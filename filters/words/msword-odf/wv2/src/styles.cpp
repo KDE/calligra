@@ -813,6 +813,12 @@ void analyzeGrpprl(U8 *grpprl, U16 count, std::vector<SprmEntry> &entries, WordV
 {
     U16 offset = 0;
     while (offset < count) {
+        const unsigned int headerSize = version == Word8 ? 2 : 1;
+        const unsigned int remaining = count - offset;
+        if (remaining < headerSize) {
+            wvlog << "Error: Truncated SPRM header in CHPX" << Qt::endl;
+            return;
+        }
         U16 sprm;
         if (version == Word8) {
             sprm = readU16(grpprl);
@@ -826,8 +832,12 @@ void analyzeGrpprl(U8 *grpprl, U16 count, std::vector<SprmEntry> &entries, WordV
             wvlog << "####### offset: " << offset << " sprm (Word6/7): " << sprm << Qt::endl;
 #endif
         }
-        entries.push_back(SprmEntry(sprm, offset));
         const U16 len = wvWare::Word97::SPRM::determineParameterLength(sprm, grpprl, version);
+        if (len > remaining - headerSize) {
+            wvlog << "Error: SPRM extends beyond CHPX at offset " << offset << Qt::endl;
+            return;
+        }
+        entries.push_back(SprmEntry(sprm, offset));
         grpprl += len;
         offset += len + (version == Word8 ? 2 : 1);
     }
