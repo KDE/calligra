@@ -200,6 +200,11 @@ typedef enum {
 // The length of the SPRM parameter
 U16 determineParameterLength(U8 sprm, const U8 *in)
 {
+    return determineParameterLength(sprm, in, 65536);
+}
+
+int determineParameterLength(U8 sprm, const U8 *in, int remaining)
+{
     switch (sprm) {
     case SPRM::sprmNoop:
         return 0;
@@ -235,12 +240,18 @@ U16 determineParameterLength(U8 sprm, const U8 *in)
     case SPRM::sprmPDyaAfter:
         return 2;
     case SPRM::sprmPChgTabs:
+        if (remaining < 1)
+            return -1;
         if (*in == 255) {
+            if (remaining < 2)
+                return -1;
             U8 itbdDelMax = in[1];
+            if (remaining <= 1 + itbdDelMax * 4)
+                return -1;
             U8 itbdAddMax = in[1 + itbdDelMax * 4];
             return 1 + itbdDelMax * 4 + itbdAddMax * 3;
         } else
-            return *in + 1;
+            return remaining >= 1 ? *in + 1 : -1;
     case SPRM::sprmPFInTable:
     case SPRM::sprmPFTtp:
         return 1;
@@ -419,11 +430,11 @@ U16 determineParameterLength(U8 sprm, const U8 *in)
     case SPRM::sprmTTableBorders:
         return 12;
     case SPRM::sprmTDefTable10:
-        return readU16(in) + 1;
+        return remaining >= 2 ? readU16(in) + 1 : -1;
     case SPRM::sprmTDyaRowHeight:
         return 2;
     case SPRM::sprmTDefTable:
-        return readU16(in) + 1;
+        return remaining >= 2 ? readU16(in) + 1 : -1;
     case SPRM::sprmTDefTableShd:
         break; // Variable.
     case SPRM::sprmTTlp:
@@ -446,7 +457,7 @@ U16 determineParameterLength(U8 sprm, const U8 *in)
     }
 
     // Get length of variable size operand.
-    return *in + 1;
+    return remaining >= 1 ? *in + 1 : -1;
 }
 
 } // namespace SPRM

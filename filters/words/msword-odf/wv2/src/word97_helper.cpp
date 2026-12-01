@@ -367,6 +367,11 @@ typedef enum {
 // The length of the SPRM parameter
 U16 determineParameterLength(U16 sprm, const U8 *in, WordVersion version)
 {
+    return determineParameterLength(sprm, in, version, 65536);
+}
+
+int determineParameterLength(U16 sprm, const U8 *in, WordVersion version, int remaining)
+{
     if (version == Word8) {
         static const char operandSizes[8] = {1, 1, 2, 4, 2, 2, 0, 3};
 
@@ -385,18 +390,27 @@ U16 determineParameterLength(U16 sprm, const U8 *in, WordVersion version)
             switch (sprm) {
             case sprmTDefTable10:
             case sprmTDefTable:
-                return readU16(in) + 1;
+                return remaining >= 2 ? readU16(in) + 1 : -1;
                 break;
             case sprmPChgTabs:
+                if (remaining < 1) {
+                    return -1;
+                }
                 if (*in == 255) {
+                    if (remaining < 2) {
+                        return -1;
+                    }
                     U8 itbdDelMax = in[1];
+                    if (remaining <= 1 + itbdDelMax * 4) {
+                        return -1;
+                    }
                     U8 itbdAddMax = in[1 + itbdDelMax * 4];
                     return 1 + itbdDelMax * 4 + itbdAddMax * 3;
                 } else
-                    return *in + 1;
+                    return remaining >= 1 ? *in + 1 : -1;
                 break;
             default:
-                return *in + 1;
+                return remaining >= 1 ? *in + 1 : -1;
                 break;
             }
         }
@@ -404,7 +418,7 @@ U16 determineParameterLength(U16 sprm, const U8 *in, WordVersion version)
         if (sprm > 255)
             wvlog << "Error: Trying to get the length of a flaky SPRM (" << sprm << ", 0x" << Qt::hex << sprm << Qt::dec << ") via the Word 95 method!"
                   << Qt::endl;
-        return Word95::SPRM::determineParameterLength(static_cast<U8>(sprm), in);
+        return Word95::SPRM::determineParameterLength(static_cast<U8>(sprm), in, remaining);
     }
 }
 

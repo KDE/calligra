@@ -241,18 +241,22 @@ bool STD::read(const U16 cbStd, const U16 stdfSize, OLEStreamReader *stream, boo
 
     int offset = 0;
     for (U8 i = 0; i < cupx; ++i) {
-        U16 cbUPX = stream->readU16(); // size of the next UPX
+        const int remaining = cbStd - (stream->tell() - startOffset);
+        if (remaining < 2 || grupxLen - offset < 2) {
+            wvlog << "Error: Truncated UPX header" << Qt::endl;
+            return false;
+        }
+        const int cbUPX = stream->readU16() + 2;
         stream->seek(-2, WV2_SEEK_CUR); // rewind the "lookahead"
-        cbUPX += 2; // ...and correct the size
 #ifdef WV2_DEBUG_STYLESHEET
         wvlog << "cbUPX: " << cbUPX << Qt::endl;
 #endif
         // do not overflow the allocated buffer grupx
-        if (offset + cbUPX > grupxLen) {
+        if (cbUPX > remaining || cbUPX > grupxLen - offset) {
             wvlog << "====> Error: grupx would overflow!" << Qt::endl;
             return false;
         }
-        for (U16 j = 0; j < cbUPX; ++j) {
+        for (int j = 0; j < cbUPX; ++j) {
             grupx[offset + j] = stream->readU8(); // read the whole UPX
 #ifdef WV2_DEBUG_STYLESHEET
             wvlog << "  read: " << static_cast<int>(grupx[offset + j]) << Qt::endl;
@@ -270,6 +274,7 @@ bool STD::read(const U16 cbStd, const U16 stdfSize, OLEStreamReader *stream, boo
 #endif
         }
     }
+    grupxLen = offset;
 #ifdef WV2_DEBUG_STYLESHEET
     wvlog << "curr. position: " << stream->tell() << Qt::endl;
 #endif
@@ -790,13 +795,15 @@ const UPECHPX &Style::upechpx() const
 namespace
 {
 struct SprmEntry {
-    SprmEntry(U16 sp, U16 offs)
+    SprmEntry(U16 sp, U16 offs, U16 size)
         : sprm(sp)
         , offset(offs)
+        , size(size)
     {
     }
     U16 sprm;
     U16 offset;
+    U16 size;
 };
 
 bool operator<(const SprmEntry &rhs, const SprmEntry &lhs)
@@ -813,8 +820,8 @@ void analyzeGrpprl(U8 *grpprl, U16 count, std::vector<SprmEntry> &entries, WordV
 {
     U16 offset = 0;
     while (offset < count) {
-        const unsigned int headerSize = version == Word8 ? 2 : 1;
-        const unsigned int remaining = count - offset;
+        const int headerSize = version == Word8 ? 2 : 1;
+        const int remaining = count - offset;
         if (remaining < headerSize) {
             wvlog << "Error: Truncated SPRM header in CHPX" << Qt::endl;
             return;
@@ -832,41 +839,21 @@ void analyzeGrpprl(U8 *grpprl, U16 count, std::vector<SprmEntry> &entries, WordV
             wvlog << "####### offset: " << offset << " sprm (Word6/7): " << sprm << Qt::endl;
 #endif
         }
-        const U16 len = wvWare::Word97::SPRM::determineParameterLength(sprm, grpprl, version);
-        if (len > remaining - headerSize) {
+        const int len = wvWare::Word97::SPRM::determineParameterLength(sprm, grpprl, version, remaining - headerSize);
+        if (len < 0 || len > remaining - headerSize) {
             wvlog << "Error: SPRM extends beyond CHPX at offset " << offset << Qt::endl;
             return;
         }
-        entries.push_back(SprmEntry(sprm, offset));
+        entries.push_back(SprmEntry(sprm, offset, headerSize + len));
         grpprl += len;
-        offset += len + (version == Word8 ? 2 : 1);
+        offset += len + headerSize;
     }
 }
 
-U16 copySprm(U8 *destGrpprl, U8 *srcGrpprl, const SprmEntry &entry, WordVersion version)
+U16 copySprm(U8 *destGrpprl, const U8 *srcGrpprl, const SprmEntry &entry)
 {
-    srcGrpprl += entry.offset;
-
-    U16 sprm;
-    if (version == Word8) {
-        sprm = readU16(srcGrpprl);
-#ifdef WV2_DEBUG_SPRMS
-        wvlog << "####### Copying sprm 0x" << hex << sprm << dec << Qt::endl;
-#endif
-        srcGrpprl += sizeof(U16);
-    } else {
-        sprm = *srcGrpprl++;
-#ifdef WV2_DEBUG_SPRMS
-        wvlog << "####### Copying sprm (Word6/7) " << sprm << Qt::endl;
-#endif
-    }
-
-    if (sprm != entry.sprm)
-        wvlog << "Ooops, we messed up the CHPX merging!" << Qt::endl;
-    const U16 len = wvWare::Word97::SPRM::determineParameterLength(sprm, srcGrpprl, version) + (version == Word8 ? 2 : 1);
-    srcGrpprl -= version == Word8 ? 2 : 1; // back to the start
-    memcpy(destGrpprl, srcGrpprl, len);
-    return len;
+    memcpy(destGrpprl, srcGrpprl + entry.offset, entry.size);
+    return entry.size;
 }
 }
 
@@ -874,7 +861,13 @@ void Style::mergeUpechpx(const Style *parentStyle, WordVersion version)
 {
     // Analyze the source and the base grpprls
     U8 *srcGrpprl = m_std->grupx;
-    U16 cbUPX = readU16(srcGrpprl);
+    if (m_std->grupxLen < 2) {
+        return;
+    }
+    const U16 cbUPX = readU16(srcGrpprl);
+    if (cbUPX > m_std->grupxLen - 2) {
+        return;
+    }
     srcGrpprl += 2;
     std::vector<SprmEntry> source;
     analyzeGrpprl(srcGrpprl, cbUPX, source, version);
@@ -898,25 +891,25 @@ void Style::mergeUpechpx(const Style *parentStyle, WordVersion version)
     // First merge till one array is empty.
     while (sourceIt != sourceEnd && baseIt != baseEnd) {
         if (*sourceIt < *baseIt) {
-            destCount += copySprm(&m_upechpx->grpprl[destCount], srcGrpprl, *sourceIt, version);
+            destCount += copySprm(&m_upechpx->grpprl[destCount], srcGrpprl, *sourceIt);
             ++sourceIt;
         } else if (*sourceIt == *baseIt) { // prefer the "new" entry
-            destCount += copySprm(&m_upechpx->grpprl[destCount], srcGrpprl, *sourceIt, version);
+            destCount += copySprm(&m_upechpx->grpprl[destCount], srcGrpprl, *sourceIt);
             ++sourceIt;
             ++baseIt;
         } else {
-            destCount += copySprm(&m_upechpx->grpprl[destCount], baseGrpprl, *baseIt, version);
+            destCount += copySprm(&m_upechpx->grpprl[destCount], baseGrpprl, *baseIt);
             ++baseIt;
         }
     }
 
     // Then copy the rest of the longer grpprl
     while (sourceIt != sourceEnd) {
-        destCount += copySprm(&m_upechpx->grpprl[destCount], srcGrpprl, *sourceIt, version);
+        destCount += copySprm(&m_upechpx->grpprl[destCount], srcGrpprl, *sourceIt);
         ++sourceIt;
     }
     while (baseIt != baseEnd) {
-        destCount += copySprm(&m_upechpx->grpprl[destCount], baseGrpprl, *baseIt, version);
+        destCount += copySprm(&m_upechpx->grpprl[destCount], baseGrpprl, *baseIt);
         ++baseIt;
     }
     m_upechpx->cb = destCount;
