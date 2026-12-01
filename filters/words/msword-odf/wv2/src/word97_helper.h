@@ -43,6 +43,7 @@ namespace SPRM
 {
 U16 unzippedOpCode(U8 isprm);
 U16 determineParameterLength(U16 sprm, const U8 *in, WordVersion version);
+int determineParameterLength(U16 sprm, const U8 *in, WordVersion version, int remaining);
 U16 word6toWord8(U8 sprm);
 }
 } // namespace Word97

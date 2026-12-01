@@ -31,6 +31,7 @@ namespace SPRM
 {
 
 U16 determineParameterLength(U8 sprm, const U8 *in);
+int determineParameterLength(U8 sprm, const U8 *in, int remaining);
 
 } // namespace SPRM
 } // namespace Word95
