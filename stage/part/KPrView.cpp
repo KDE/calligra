@@ -25,6 +25,7 @@
 #include <KoDocumentInfo.h>
 #include <KoMainWindow.h>
 #include <KoPACanvasBase.h>
+#include <KoPageLayout.h>
 #include <KoSelection.h>
 #include <KoShapeLayer.h>
 #include <KoShapeManager.h>
@@ -518,6 +519,13 @@ void KPrView::exportToHtml()
 KoPrintJob *KPrView::createPdfPrintJob()
 {
     return new KPrPdfPrintJob(this);
+}
+
+KoPageLayout KPrView::pageLayout() const
+{
+    KoPageLayout layout = KoPAView::pageLayout();
+    layout.orientation = KoPageFormat::Landscape;
+    return layout;
 }
 
 void KPrView::insertPictures()
