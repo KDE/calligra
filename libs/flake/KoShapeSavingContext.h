@@ -60,7 +60,9 @@ public:
         /**
          * If set the z-index is saved in the shape
          */
-        ZIndex = 16
+        ZIndex = 16,
+        /// Save inherited paragraph properties explicitly for LibreOffice compatibility.
+        FlattenParagraphStyles = 32
     };
     Q_DECLARE_FLAGS(ShapeSavingOptions, ShapeSavingOption)
 

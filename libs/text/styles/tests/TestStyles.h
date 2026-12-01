@@ -21,6 +21,8 @@ private Q_SLOTS: // tests
     void testApplyParagraphStyleWithParent();
     void testCopyParagraphStyle();
     void testUnapplyStyle();
+    void testSaveFlattenedParagraphStyle_data();
+    void testSaveFlattenedParagraphStyle();
 };
 
 #endif

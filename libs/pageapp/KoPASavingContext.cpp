@@ -16,6 +16,7 @@ KoPASavingContext::KoPASavingContext(KoXmlWriter &xmlWriter, KoGenStyles &mainSt
     , m_masterPageIndex(0)
     , m_clearDrawIds(false)
 {
+    addOption(FlattenParagraphStyles);
 }
 
 KoPASavingContext::~KoPASavingContext() = default;

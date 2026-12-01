@@ -73,6 +73,26 @@ QString KoTextWriter::saveParagraphStyle(const QTextBlockFormat &blockFormat,
     if (!originalParagraphStyle)
         originalParagraphStyle = defaultParagraphStyle;
 
+    if (context.isSet(KoShapeSavingContext::FlattenParagraphStyles)) {
+        // LibreOffice needs explicit paragraph properties in drawing text.
+        KoGenStyle style(KoGenStyle::ParagraphAutoStyle, "paragraph");
+        if (context.isSet(KoShapeSavingContext::AutoStyleInStyleXml)) {
+            style.setAutoStyleInStylesDotXml(true);
+        }
+        defaultParagraphStyle->saveOdf(style, context);
+        QList<const KoParagraphStyle *> ancestors;
+        for (const KoParagraphStyle *parent = originalParagraphStyle; parent; parent = parent->parentStyle()) {
+            ancestors.prepend(parent);
+        }
+        for (const KoParagraphStyle *parent : ancestors) {
+            parent->saveOdf(style, context);
+        }
+        KoParagraphStyle paragraphStyle(blockFormat, charFormat);
+        paragraphStyle.saveOdf(style, context);
+        style.removeAttribute("style:display-name");
+        return context.mainStyles().insert(style, "P");
+    }
+
     QString generatedName;
     QString displayName = originalParagraphStyle->name();
     QString internalName = QString(QUrl::toPercentEncoding(displayName, "", " ")).replace('%', '_');
