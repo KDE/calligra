@@ -29,7 +29,7 @@ msgstr ""
 "X-Generator: KBabel 1.11.4\n"
 "#-#-#-#-#  cur_po_only_translated.po (karbon)  #-#-#-#-#\n"
 "X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: BlendEffect.cpp:18 BlendEffectFactory.cpp:14
 #, fuzzy, kde-format
