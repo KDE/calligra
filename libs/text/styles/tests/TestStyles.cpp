@@ -7,7 +7,14 @@
  */
 #include "TestStyles.h"
 
-#include "TextDebug.h"
+#include <KoEmbeddedDocumentSaver.h>
+#include <KoGenStyles.h>
+#include <KoShapeSavingContext.h>
+#include <KoStyleManager.h>
+#include <KoTextWriter.h>
+#include <KoUnit.h>
+#include <KoXmlWriter.h>
+#include <QBuffer>
 #include <QTextBlock>
 #include <QTextBlockFormat>
 #include <QTextCharFormat>
@@ -380,6 +387,79 @@ void TestStyles::testUnapplyStyle()
     QCOMPARE(cf.hasProperty(KoCharacterStyle::OverlineWidth), false);
     QCOMPARE(cf.hasProperty(QTextFormat::FontWeight), false);
     QCOMPARE(cf.hasProperty(QTextFormat::FontItalic), false);
+}
+
+void TestStyles::testSaveFlattenedParagraphStyle_data()
+{
+    QTest::addColumn<bool>("namedStyle");
+    QTest::addColumn<bool>("directFormatting");
+    QTest::addColumn<bool>("masterPage");
+    QTest::newRow("default-slide") << false << false << false;
+    QTest::newRow("named-slide") << true << false << false;
+    QTest::newRow("direct-slide") << true << true << false;
+    QTest::newRow("default-master") << false << false << true;
+    QTest::newRow("named-master") << true << false << true;
+    QTest::newRow("direct-master") << true << true << true;
+}
+
+void TestStyles::testSaveFlattenedParagraphStyle()
+{
+    QFETCH(bool, namedStyle);
+    QFETCH(bool, directFormatting);
+    QFETCH(bool, masterPage);
+
+    KoStyleManager manager;
+    manager.defaultParagraphStyle()->setForeground(QBrush(Qt::white));
+    manager.defaultParagraphStyle()->setFontPointSize(14);
+
+    auto *parent = new KoParagraphStyle;
+    parent->setName(QStringLiteral("Title"));
+    parent->setAlignment(Qt::AlignHCenter);
+    parent->setFontPointSize(60);
+    manager.add(parent);
+    auto *child = new KoParagraphStyle;
+    child->setName(QStringLiteral("Subtitle"));
+    child->setParentStyle(parent);
+    child->setFontWeight(QFont::Bold);
+    manager.add(child);
+
+    QTextBlockFormat blockFormat;
+    QTextCharFormat charFormat;
+    if (namedStyle) {
+        blockFormat.setProperty(KoParagraphStyle::StyleId, child->styleId());
+    }
+    if (directFormatting) {
+        blockFormat.setAlignment(Qt::AlignRight);
+        charFormat.setFontPointSize(43);
+        charFormat.setForeground(QBrush(Qt::red));
+    }
+
+    QBuffer buffer;
+    buffer.open(QIODevice::WriteOnly);
+    KoXmlWriter writer(&buffer);
+    KoGenStyles styles;
+    KoEmbeddedDocumentSaver embeddedSaver;
+    KoShapeSavingContext context(writer, styles, embeddedSaver);
+    context.addOption(KoShapeSavingContext::FlattenParagraphStyles);
+    if (masterPage) {
+        context.addOption(KoShapeSavingContext::AutoStyleInStyleXml);
+    }
+    const QString name = KoTextWriter::saveParagraphStyle(blockFormat, charFormat, &manager, context);
+    const KoGenStyle *style = styles.style(name, "paragraph");
+    QVERIFY(style);
+    QCOMPARE(style->type(), KoGenStyle::ParagraphAutoStyle);
+    QVERIFY(style->parentName().isEmpty());
+    QVERIFY(style->attribute("style:display-name").isEmpty());
+    QCOMPARE(style->autoStyleInStylesDotXml(), masterPage);
+    QCOMPARE(style->property("fo:color", KoGenStyle::TextType), directFormatting ? QStringLiteral("#ff0000") : QStringLiteral("#ffffff"));
+    QCOMPARE(KoUnit::parseValue(style->property("fo:font-size", KoGenStyle::TextType)), directFormatting ? 43.0 : namedStyle ? 60.0 : 14.0);
+    if (namedStyle) {
+        QCOMPARE(style->property("fo:text-align", KoGenStyle::ParagraphType), directFormatting ? QStringLiteral("end") : QStringLiteral("center"));
+        QCOMPARE(style->property("fo:font-weight", KoGenStyle::TextType), QStringLiteral("bold"));
+    }
+    QVERIFY(!parent->isApplied());
+    QVERIFY(!child->isApplied());
+    QCOMPARE(parent->fontPointSize(), 60.0);
 }
 
 QTEST_MAIN(TestStyles)
