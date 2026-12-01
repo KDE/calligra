@@ -32,19 +32,21 @@ void KPrPdfPrintJob::startPrinting(RemovePolicy removePolicy)
     KoZoomHandler zoomHandler;
     zoomHandler.setResolution(m_printer.resolution(), m_printer.resolution());
     m_printer.setFullPage(true);
-    const KoPageLayout &firstLayout = m_pages.at(fromPage)->pageLayout();
-    m_printer.setPageSize(QPageSize(QSizeF(firstLayout.width, firstLayout.height), QPageSize::Millimeter));
-    QPainter painter(&m_printer);
+    QPainter painter;
 
     for (int i = fromPage; i <= toPage; ++i) {
         KoPAPageBase *page = m_pages.at(i);
         const KoPageLayout &layout = page->pageLayout();
-        m_printer.setPageSize(QPageSize(QSizeF(layout.width, layout.height), QPageSize::Millimeter));
-        QSizeF size = m_printer.pageLayout().paintRect().size();
-        painter.save();
-        if (i != fromPage) {
-            m_printer.newPage();
+        const bool landscape = layout.width > layout.height;
+        const QSizeF paperSize = landscape ? QSizeF(layout.height, layout.width) : QSizeF(layout.width, layout.height);
+        m_printer.setPageSize(QPageSize(paperSize, QPageSize::Point, QString(), QPageSize::ExactMatch));
+        m_printer.setPageOrientation(landscape ? QPageLayout::Landscape : QPageLayout::Portrait);
+        const bool pageStarted = i == fromPage ? painter.begin(&m_printer) : m_printer.newPage();
+        if (!pageStarted) {
+            break;
         }
+        const QSize size = m_printer.pageLayout().fullRectPixels(m_printer.resolution()).size();
+        painter.save();
         KoPAUtil::setZoom(layout, size, zoomHandler);
         QRect pageRect(KoPAUtil::pageRect(layout, size, zoomHandler));
         painter.setClipRect(pageRect);

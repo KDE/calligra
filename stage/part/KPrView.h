@@ -173,6 +173,7 @@ private:
     KoZoomMode::Mode m_zoomMode;
 
     KoPrintJob *createPdfPrintJob() override;
+    KoPageLayout pageLayout() const override;
 };
 
 #endif /* KPRVIEW_H */
