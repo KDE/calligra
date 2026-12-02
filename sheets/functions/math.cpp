@@ -11,6 +11,7 @@
 #include "MathModule.h"
 
 #include "engine/CellBase.h"
+#include "engine/CellBaseStorage.h"
 #include "engine/Function.h"
 #include "engine/FunctionRepository.h"
 #include "engine/SheetBase.h"
@@ -249,6 +250,7 @@ MathModule::MathModule(QObject *parent, const QVariantList &)
     f = new Function("COUNTBLANK", func_countblank);
     f->setParamCount(1, -1);
     f->setAcceptArray();
+    f->setNeedsExtra(true);
     add(f);
     f = new Function("COUNTIF", func_countif);
     f->setParamCount(2);
@@ -1099,20 +1101,38 @@ Value func_counta(valVector args, ValueCalc *calc, FuncExtra *)
 }
 
 // Function: COUNTBLANK
-Value func_countblank(valVector args, ValueCalc *, FuncExtra *)
+Value func_countblank(valVector args, ValueCalc *, FuncExtra *extra)
 {
-    int cnt = 0;
-    for (int i = 0; i < args.count(); ++i)
-        if (args[i].isArray()) {
-            int rows = args[i].rows();
-            int cols = args[i].columns();
-            for (int r = 0; r < rows; ++r)
-                for (int c = 0; c < cols; ++c)
-                    if (args[i].element(c, r).isEmpty())
-                        cnt++;
-        } else if (args[i].isEmpty())
-            cnt++;
-    return Value(cnt);
+    const auto isBlank = [](const Value &value) {
+        return value.isEmpty() || (value.isString() && value.asString().isEmpty());
+    };
+    const auto countBlanks = [&isBlank](const Value &value) -> int64_t {
+        if (!value.isArray())
+            return isBlank(value) ? 1 : 0;
+
+        int64_t count = int64_t(value.rows()) * value.columns();
+        for (uint i = 0; i < value.count(); ++i) {
+            if (!isBlank(value.element(i)))
+                --count;
+        }
+        return count;
+    };
+
+    int64_t count = 0;
+    for (qsizetype i = 0; i < args.size(); ++i) {
+        const Region *region = extra && i < extra->regions.size() ? &extra->regions[i] : nullptr;
+        if (region && region->isValid() && !region->isContiguous()) {
+            for (auto it = region->constBegin(); it != region->constEnd(); ++it) {
+                const Region::Element *element = *it;
+                SheetBase *sheet = element->sheet();
+                const Region area(element->rect(), sheet);
+                count += countBlanks(sheet->cellStorage()->valueRegion(area));
+            }
+        } else {
+            count += countBlanks(args[i]);
+        }
+    }
+    return Value(count);
 }
 
 // Function: COUNTIF

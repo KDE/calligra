@@ -14,6 +14,10 @@
 #include "engine/ValueStorage.h"
 #include <eigen3/Eigen/QR>
 
+#include <algorithm>
+#include <cmath>
+#include <limits>
+
 using namespace Calligra::Sheets;
 using namespace Qt::StringLiterals;
 
@@ -202,6 +206,7 @@ StatisticalModule::StatisticalModule(QObject *parent, const QVariantList &)
     f->setParamCount(2);
     add(f);
     f = new Function("CONFIDENCE", func_confidence);
+    f->setAlternateName("COM.MICROSOFT.CONFIDENCE.NORM");
     f->setParamCount(3);
     add(f);
     f = new Function("CORREL", func_correl_pop);
@@ -454,6 +459,10 @@ StatisticalModule::StatisticalModule(QObject *parent, const QVariantList &)
     f = new Function("PHI", func_phi);
     add(f);
     f = new Function("POISSON", func_poisson);
+    f->setParamCount(2, 3);
+    add(f);
+    f = new Function("POISSON.DIST", func_poisson);
+    f->setAlternateName("COM.MICROSOFT.POISSON.DIST");
     f->setParamCount(3);
     add(f);
     f = new Function("PROB", func_prob);
@@ -461,6 +470,7 @@ StatisticalModule::StatisticalModule(QObject *parent, const QVariantList &)
     f->setAcceptArray();
     add(f);
     f = new Function("RANK", func_rank);
+    f->setAlternateName("COM.MICROSOFT.RANK.EQ");
     f->setParamCount(2, 3);
     f->setAcceptArray();
     add(f);
@@ -1586,10 +1596,14 @@ Value func_finv(valVector args, ValueCalc *calc, FuncExtra *)
 //
 Value func_fisher(valVector args, ValueCalc *calc, FuncExtra *)
 {
-    // 0.5 * ln ((1.0 + fVal) / (1.0 - fVal))
-    Value fVal = args[0];
-    Value num = calc->div(calc->add(fVal, 1.0), calc->sub(1.0, fVal));
-    return calc->mul(calc->ln(num), 0.5);
+    if (args[0].isError())
+        return args[0];
+
+    bool ok;
+    const Number value = calc->conv()->asFloat(args[0], &ok).asFloat();
+    if (!ok || !(value > -1 && value < 1))
+        return Value::errorVALUE();
+    return Value(std::atanh(value));
 }
 
 //
@@ -2979,50 +2993,61 @@ Value func_phi(valVector args, ValueCalc *calc, FuncExtra *)
     return calc->phi(args[0]);
 }
 
-//
-// Function: poisson
-//
-// returns the Poisson distribution
-//
-Value func_poisson(valVector args, ValueCalc *calc, FuncExtra *)
+static Number poissonMass(Number events, Number mean)
 {
-    Value x = args[0];
-    Value lambda = args[1];
-    Value kum = args[2];
+    return std::exp(events * std::log(mean) - mean - std::lgamma(events + 1));
+}
 
-    // lambda < 0.0 || x < 0.0
-    if (calc->lower(lambda, Value(0.0)) || calc->lower(x, Value(0.0)))
-        return Value::errorVALUE();
-
-    Value result;
-
-    // ex = exp (-lambda)
-    Value ex = calc->exp(calc->mul(lambda, -1));
-
-    if (calc->isZero(kum)) { // density
-        if (calc->isZero(lambda))
-            result = Value(0);
-        else
-            // ex * pow (lambda, x) / fact (x)
-            result = calc->div(calc->mul(ex, calc->pow(lambda, x)), calc->fact(x));
-    } else { // distribution
-        if (calc->isZero(lambda))
-            result = Value(1);
-        else {
-            result = Value(1.0);
-            Value fFak(1.0);
-            int64_t nEnd = calc->conv()->asInteger(x).asInteger();
-            for (int64_t i = 1; i <= nEnd; ++i) {
-                // fFak *= i
-                fFak = calc->mul(fFak, (int)i);
-                // result += pow (lambda, i) / fFak
-                result = calc->add(result, calc->div(calc->pow(lambda, (int)i), fFak));
-            }
-            result = calc->mul(result, ex);
-        }
+static Number poissonCumulative(Number events, Number mean)
+{
+    if (mean >= 1e8L) {
+        // Apply continuity and skewness corrections to the normal approximation.
+        const Number z = (events + 0.5L - mean) / std::sqrt(mean);
+        const Number normal = std::erfc(-z / std::sqrt(2.0L)) / 2;
+        if (std::abs(z) >= 10)
+            return normal;
+        const Number correction = (1 - z * z) * std::exp(-z * z / 2) / (6 * std::sqrt(2 * M_PI * mean));
+        return std::clamp(normal + correction, Number(0), Number(1));
     }
 
-    return result;
+    // Sum the tail that starts at the requested count and moves away from the mode.
+    const Number epsilon = std::numeric_limits<Number>::epsilon();
+    if (events < mean) {
+        Number term = poissonMass(events, mean);
+        Number sum = term;
+        for (Number k = events; k > 0 && term > epsilon * sum; --k) {
+            term *= k / mean;
+            sum += term;
+        }
+        return sum;
+    }
+
+    Number term = poissonMass(events + 1, mean);
+    Number sum = term;
+    for (Number k = events + 2; term > epsilon * sum; ++k) {
+        term *= mean / k;
+        sum += term;
+    }
+    return 1 - sum;
+}
+
+Value func_poisson(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    for (const Value &arg : args) {
+        if (arg.isError())
+            return arg;
+    }
+
+    bool validEvents;
+    bool validMean;
+    const Number events = std::floor(calc->conv()->asFloat(args[0], &validEvents).asFloat());
+    const Number mean = calc->conv()->asFloat(args[1], &validMean).asFloat();
+    if (!validEvents || !validMean || !std::isfinite(events) || !std::isfinite(mean) || events < 0 || mean <= 0)
+        return Value::errorVALUE();
+
+    const bool cumulative = args.size() == 2 || !calc->isZero(args[2]);
+    const Number result = cumulative ? poissonCumulative(events, mean) : poissonMass(events, mean);
+    return std::isfinite(result) ? Value(result) : Value::errorNUM();
 }
 
 //
