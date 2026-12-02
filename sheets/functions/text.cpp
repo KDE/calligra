@@ -679,20 +679,25 @@ Value func_midb(valVector args, ValueCalc *calc, FuncExtra *)
 // Function: NUMBERVALUE
 Value func_numbervalue(valVector args, ValueCalc *calc, FuncExtra *)
 {
-    QString text = calc->conv()->asString(args[0]).asString().trimmed();
-
-    QString decimalSep = calc->settings()->locale()->decimalSymbol();
+    QString decimalSep;
     QString groupSep;
     if (args.size() > 1) {
         decimalSep = calc->conv()->asString(args[1]).asString();
+        if (decimalSep.size() != 1) {
+            return Value::errorVALUE();
+        }
     }
     if (args.size() > 2) {
         groupSep = calc->conv()->asString(args[2]).asString();
     }
-    if (!groupSep.isEmpty() && decimalSep == groupSep) {
+    if (!decimalSep.isEmpty() && groupSep.contains(decimalSep)) {
         return Value::errorVALUE();
     }
+    if (args[0].isNumber()) {
+        return calc->conv()->asFloat(args[0]);
+    }
 
+    QString text = calc->conv()->asString(args[0]).asString().trimmed();
     if (!groupSep.isEmpty()) {
         text.replace(groupSep, QString());
     }
