@@ -1,27 +1,29 @@
 /* This file is part of the KDE project
  * SPDX-FileCopyrightText: 2014 Dan Leinir Turthra Jensen <admin@leinir.dk>
+ * SPDX-FileCopyrightText: 2026 Carl Schwan <carl@carlschwan.eu>
  *
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
 import QtQuick
 import QtQuick.Controls as QQC2
-import org.kde.kirigami 2.7 as Kirigami
+import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.delegates as Delegates
 import "components"
-import org.kde.calligra 1.0 as Calligra
+import org.kde.calligra as Calligra
 import org.kde.calligra.gemini
 
 Item {
-    id: base;
-    signal canvasInteractionStarted();
-    signal loadingFailed(string message);
-    property alias document: wordsDocument;
-    property alias textEditor: wordsDocument.textEditor;
-    property QtObject canvas: wordsCanvas;
-    property alias source: wordsDocument.source;
-    property alias navigateMode: controllerFlickable.enabled;
-    property double toolbarOpacity: base.state === "readermode" ? 0.3 : 1;
+    id: base
+
+    signal canvasInteractionStarted()
+    signal loadingFailed(string message)
+
+    property alias document: wordsDocument
+    property alias textEditor: wordsDocument.textEditor
+    property QtObject canvas: wordsCanvas
+    property alias source: wordsDocument.source
+    property alias navigateMode: controllerFlickable.enabled
 
     readonly property real zoom: controllerItem.zoom
     readonly property real minimumZoom: controllerItem.minimumZoom
@@ -29,662 +31,256 @@ Item {
     // Whether the zoom follows the width of the page
     property bool zoomFits: false
 
-    function setZoom(value) {
+    // The page at the top of the view, starting at 1
+    readonly property int currentPage: {
+        controllerFlickable.contentY; // Re-evaluate when scrolling
+        return wordsDocument.currentIndex;
+    }
+
+    function setZoom(value: real): void {
         zoomFits = false;
         controllerItem.zoom = value;
     }
-    function zoomToFit() {
+
+    function zoomToFit(): void {
         zoomFits = true;
-        controllerItem.zoomToFitWidth(base.width - navigatorHandle.width * 2);
+        controllerItem.zoomToFitWidth(documentArea.width - Kirigami.Units.gridUnit * 2);
     }
 
-    // Scroll to the top of a page, page numbers start at 1.
-    // Reading Document.currentIndex gives the page number, but setting it is zero based.
-    function goToPage(page) {
+    // Scroll to the top of a page, page numbers start at 1
+    function goToPage(page: int): void {
+        // Setting Document.currentIndex is zero based
         wordsDocument.currentIndex = page - 1;
     }
-    Calligra.Document {
-        id: wordsDocument;
-        onStatusChanged: {
-            if(status == Calligra.DocumentStatus.Loading) {
-                baseLoadingDialog.open();
-            }
-            else if(status == Calligra.DocumentStatus.Loaded) {
-                console.debug("doc and part: " + wordsDocument.document + " " + wordsDocument.part);
-                ApplicationController.setDocAndPart(wordsDocument.document, wordsDocument.part);
-                baseLoadingDialog.hideMe();
-            }
-            else if(status == Calligra.DocumentStatus.Failed) {
-                baseLoadingDialog.close();
-                base.loadingFailed(errorMessage);
-            }
-        }
-        onCurrentIndexChanged: navigatorListView.positionViewAtIndex(currentIndex - 1, ListView.Center);
+
+    function scrollToEnd(): void {
+        controllerFlickable.contentY = controllerFlickable.contentHeight - controllerFlickable.height;
     }
-    Calligra.ContentsModel {
-        id: wordsContentModel;
-        document: wordsDocument;
-        useToC: false;
-        thumbnailSize: Qt.size(Kirigami.Units.gridUnit * 8.75, Kirigami.Units.gridUnit * 11.25);
-    }
+
     onNavigateModeChanged: {
-        if(navigateMode === true) {
-            // This means we've just changed back from having edited stuff.
-            // Consequently we want to deselect all selections. Tell the canvas about that.
+        if (navigateMode) {
+            // Back from editing, so drop the selection
             wordsDocument.deselectEverything();
             toolManager.requestToolChange("PageToolFactory_ID");
         }
     }
-    Connections {
-        target: Constants;
-        onGridSizeChanged: {
-            var newState = (Constants.IsLandscape ? "" : "readermode");
-            if(base.state !== newState) {
-                base.state = newState;
+
+    Calligra.Document {
+        id: wordsDocument
+
+        onStatusChanged: {
+            if (status == Calligra.DocumentStatus.Loading) {
+                baseLoadingDialog.open();
+            } else if (status == Calligra.DocumentStatus.Loaded) {
+                ApplicationController.setDocAndPart(wordsDocument.document, wordsDocument.part);
+                baseLoadingDialog.hideMe();
+            } else if (status == Calligra.DocumentStatus.Failed) {
+                baseLoadingDialog.close();
+                base.loadingFailed(errorMessage);
             }
         }
-    }
-    onWidthChanged: {
-        if(base.state === "readermode") {
-            d.zoomToFit();
-        } else if(zoomFits) {
-            Qt.callLater(zoomToFit);
-        }
-    }
-    onHeightChanged: {
-        if(base.state === "readermode") {
-            d.zoomToFit();
-        }
-    }
-    function scrollToEnd() {
-        controllerFlickable.contentY = controllerFlickable.contentHeight - controllerFlickable.height;
-    }
-    Rectangle {
-        anchors.fill: parent;
-        color: Kirigami.Theme.backgroundColor;
     }
 
-    Flickable {
-        id: bgScrollArea;
-        anchors.fill: parent;
-        contentHeight: wordsDocument.documentSize.height;
-        interactive: base.state !== "readermode";
-        boundsBehavior: controllerFlickable.boundsBehavior;
-        Item {
-            width: parent.width;
-            height: wordsDocument.documentSize.height;
-            MouseArea {
-                anchors.fill: parent;
-                property int oldX: 0
-                property int oldY: 0
-                property int swipeDistance: 10;
-                onPressed: {
-                    oldX = mouseX;
-                    oldY = mouseY;
-                }
-                onReleased: {
-                    base.canvasInteractionStarted();
-                    controllerItem.pageChanging = true;
-                    var xDiff = oldX - mouseX;
-                    var yDiff = oldY - mouseY;
-                    // Don't react if the swipe distance is too small
-                    if(Math.abs(xDiff) < swipeDistance && Math.abs(yDiff) < swipeDistance) {
-                        if(Math.abs(xDiff) > 2 || Math.abs(yDiff) > 2) {
-                            // If the swipe distance is sort of big (2 pixels on a 1080p screen)
-                            // we can assume the finger has moved some distance and should be ignored
-                            // as not-a-tap.
-                            controllerItem.pageChanging = false;
-                            return;
-                        }
-                        // This might be done in onClick, but that then eats the events, which is not useful
-                        // for reader mode we'll accept clicks here, to simulate an e-reader style navigation mode
-                        if(mouse.x < width / 2) {
-                            controllerFlickable.pageUp();
-                        }
-                        else if(mouse.x > width / 2) {
-                            controllerFlickable.pageDown();
-                        }
-                    }
-                    else if(base.state === "readermode") {
-                        if ( Math.abs(xDiff) > Math.abs(yDiff) ) {
-                            if( oldX > mouseX) {
-                                // left
-                                controllerFlickable.pageDown();
-                            } else {
-                                // right
-                                controllerFlickable.pageUp()
-                            }
-                        } else {
-                            if( oldY > mouseY) {
-                                // up
-                                controllerFlickable.pageDown();
-                            }
-                            else {
-                                // down
-                                controllerFlickable.pageUp();
-                            }
-                        }
-                    }
-                    controllerItem.pageChanging = false;
-                }
-            }
-        }
+    Calligra.ContentsModel {
+        id: wordsContentModel
+        document: wordsDocument
+        useToC: false
+        thumbnailSize: Qt.size(Kirigami.Units.gridUnit * 6, Kirigami.Units.gridUnit * 8)
     }
-    Binding {
-        target: controllerFlickable;
-        property: "contentY";
-        value: bgScrollArea.contentY;
-        when: controllerFlickable.verticalVelocity === 0;
-    }
-    Binding {
-        target: bgScrollArea;
-        property: "contentY";
-        value: controllerFlickable.contentY;
-        when: bgScrollArea.verticalVelocity === 0;
-    }
-    Item {
-        id: wordsContentItem;
+
+    onCurrentPageChanged: pageList.positionViewAtIndex(currentPage - 1, ListView.Contain)
+
+    QQC2.ScrollView {
+        id: pageSidebar
+
         anchors {
-            top: parent.top;
-            bottom: parent.bottom;
-            horizontalCenter: parent.horizontalCenter;
+            top: parent.top
+            left: parent.left
+            bottom: parent.bottom
         }
-        width: Math.min(wordsDocument.documentSize.width, base.width);
+        width: Kirigami.Units.gridUnit * 8
 
-        Calligra.View {
-            id: wordsCanvas;
-            anchors.fill: parent;
-            document: wordsDocument;
-        }
+        QQC2.ScrollBar.horizontal.policy: QQC2.ScrollBar.AlwaysOff
 
-        Flickable {
-            id: controllerFlickable;
-            anchors {
-                top: parent.top;
-                topMargin: Kirigami.Units.gridUnit * 3;
-                right: parent.right;
-                bottom: enabled ? parent.bottom : parent.top;
-                bottomMargin: enabled ? 0 : -Kirigami.Units.gridUnit * 3;
-            }
-            width: Math.min(parent.width, base.width - navigatorHandle.width);
-            interactive: base.state !== "readermode";
-            property int fastVelocity: 1000;
-            onVerticalVelocityChanged: {
-                if(Math.abs(verticalVelocity) > fastVelocity && !controllerItem.pageChanging) {
-                    d.showThings();
-                }
-                else {
-                    d.hideThings();
-                }
-            }
-
-            boundsBehavior: wordsDocument.documentSize.width < base.width ? Flickable.StopAtBounds : Flickable.DragAndOvershootBounds;
-
-            function pageUp() {
-                if(base.state === "readermode") {
-                    if(wordsDocument.currentIndex === 1) {
-                        base.goToPage(wordsDocument.indexCount);
-                    }
-                    else {
-                        base.goToPage(wordsDocument.currentIndex - 1);
-                    }
-                }
-                else {
-                    controllerFlickable.contentY = Math.max(0, controllerFlickable.contentY - controllerFlickable.height + (Constants.GridHeight * 1.5));
-                }
-            }
-            function pageDown() {
-                if(base.state === "readermode") {
-                    base.goToPage(wordsDocument.currentIndex + 1);
-                }
-                else {
-                    controllerFlickable.contentY = Math.min(controllerFlickable.contentHeight - controllerFlickable.height, controllerFlickable.contentY + controllerFlickable.height - (Constants.GridHeight * 1.5));
-                }
-            }
-
-            Image {
-                height: Kirigami.Units.gridUnit * 1.25;
-                width: Kirigami.Units.gridUnit * 1.25;
-                source: Qt.resolvedUrl("assets/intel-Words-Handle-cursor.svg");
-                opacity: wordsCanvas.hasSelection ? 1 : 0;
-                Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-                x: wordsCanvas.hasSelection ? wordsCanvas.selectionStartPos.x - width / 2 : 0;
-                y: wordsCanvas.hasSelection ? wordsCanvas.selectionStartPos.y - (height - 4) : 0;
-                Rectangle {
-                    anchors {
-                        top: parent.bottom;
-                        horizontalCenter: parent.horizontalCenter;
-                    }
-                    height: wordsCanvas.hasSelection ? wordsCanvas.selectionStartPos.height - 4 : 0;
-                    width: 4;
-                    color: "#009bcd";
-                }
-            }
-            Image {
-                height: Kirigami.Units.gridUnit * 1.25;
-                width: Kirigami.Units.gridUnit * 1.25;
-                source: Qt.resolvedUrl("assets/intel-Words-Handle-cursor.svg");
-                opacity: wordsCanvas.hasSelection ? 1 : 0;
-                Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-                x: wordsCanvas.hasSelection ? wordsCanvas.selectionEndPos.x - width / 2 : 0;
-                y: wordsCanvas.hasSelection ? wordsCanvas.selectionEndPos.y + (wordsCanvas.selectionEndPos.height - 4) : 0;
-                Rectangle {
-                    anchors {
-                        bottom: parent.top;
-                        horizontalCenter: parent.horizontalCenter;
-                    }
-                    height: wordsCanvas.hasSelection ? wordsCanvas.selectionEndPos.height - 4 : 0;
-                    width: 4;
-                    color: "#009bcd";
-                }
-            }
-
-            PinchArea {
-                x: controllerFlickable.contentX;
-                y: controllerFlickable.contentY;
-                height: controllerFlickable.height;
-                width: controllerFlickable.width;
-
-                enabled: base.state !== "readermode";
-
-                onPinchStarted: {
-                    base.canvasInteractionStarted();
-                }
-                onPinchUpdated: {
-                    var newCenter = mapToItem( controllerFlickable, pinch.center.x, pinch.center.y );
-                    controllerItem.zoomAroundPoint(pinch.scale - pinch.previousScale, newCenter.x, newCenter.y );
-                }
-                onPinchFinished: {
-                    controllerFlickable.returnToBounds();
-                }
-
-                MouseArea {
-                    anchors.fill: parent;
-                    onDoubleClicked: {
-                        if(base.state === "readermode") {
-                            // for reader mode, we don't accept editing input
-                            base.canvasInteractionStarted();
-                            return;
-                        }
-                        toolManager.requestToolChange("TextToolFactory_ID");
-                        base.navigateMode = false;
-                        base.canvasInteractionStarted();
-                    }
-
-                    property int oldX: 0
-                    property int oldY: 0
-                    property int swipeDistance: 10;
-                    onPressed: {
-                        oldX = mouseX;
-                        oldY = mouseY;
-                    }
-                    onReleased: {
-                        base.canvasInteractionStarted();
-                        if(base.state !== "readermode") {
-                            return;
-                        }
-                        var xDiff = oldX - mouseX;
-                        var yDiff = oldY - mouseY;
-                        controllerItem.pageChanging = true;
-                        // Don't react if the swipe distance is too small
-                        if(Math.abs(xDiff) < swipeDistance && Math.abs(yDiff) < swipeDistance) {
-                            if(Math.abs(xDiff) > 2 || Math.abs(yDiff) > 2) {
-                                // If the swipe distance is sort of big (2 pixels on a 1080p screen)
-                                // we can assume the finger has moved some distance and should be ignored
-                                // as not-a-tap.
-                                controllerItem.pageChanging = false;
-                                return;
-                            }
-                            // This might be done in onClick, but that then eats the events, which is not useful
-                            // for reader mode we'll accept clicks here, to simulate an e-reader style navigation mode
-                            if(mouse.x < width / 4) {
-                                controllerFlickable.pageUp();
-                            }
-                            else if(mouse.x > width * 3 / 4) {
-                                controllerFlickable.pageDown();
-                            }
-                        }
-                        else if( Math.abs(xDiff) > Math.abs(yDiff) ) {
-                            if( oldX > mouseX) {
-                                // left
-                                controllerFlickable.pageDown();
-                            } else {
-                                // right
-                                controllerFlickable.pageUp();
-                            }
-                        } else {
-                            if( oldY > mouseY) {
-                                // up
-                                controllerFlickable.pageDown();
-                            }
-                            else {
-                                // down
-                                controllerFlickable.pageUp();
-                            }
-                        }
-                        controllerItem.pageChanging = false;
-                    }
-                }
-            }
-
-            Calligra.ViewController {
-                id: controllerItem;
-                objectName: "controllerItem";
-                view: wordsCanvas;
-                flickable: controllerFlickable;
-                property bool pageChanging: false;
-                zoom: 1.0;
-                minimumZoom: 0.25;
-                maximumZoom: 4.0;
-            }
-        }
-    }
-
-    QtObject {
-        id: d;
-        property double previouszoom: 0;
-        function restoreZoom() {
-            controllerItem.zoom = previouszoom;
-            previouszoom = 0;
-        }
-        function zoomToFit() {
-            if(previouszoom === 0) {
-                previouszoom = controllerItem.zoom;
-            }
-            controllerItem.zoomToFitWidth(base.width);
-        }
-        function showThings() {
-            if(base.state === "readermode") {
-                return;
-            }
-            base.state = "sidebarShown";
-            pageNumber.opacity = 1;
-            hideTimer.stop();
-            hidePageNumTimer.stop();
-        }
-        function hideThings() {
-            if(navigatorSidebar.containsMouse) {
-                return;
-            }
-            hideTimer.start();
-            hidePageNumTimer.start();
-        }
-    }
-    Timer {
-        id: hidePageNumTimer;
-        running: false;
-        repeat: false;
-        interval: 500;
-        onTriggered: {
-            pageNumber.opacity = 0;
-        }
-    }
-    Timer {
-        id: hideTimer;
-        running: false;
-        repeat: false;
-        interval: 2000;
-        onTriggered: {
-            if(base.state === "readermode") {
-                return;
-            }
-            base.state = "";
-        }
-    }
-    states: [
-        State {
-            name: "sidebarShown"
-            AnchorChanges { target: navigatorSidebar; anchors.left: parent.left; anchors.right: undefined; }
-        },
-        State {
-            name: "readermode"
-            PropertyChanges { target: navigatorSidebar; opacity: 0; }
-        }
-        ]
-    transitions: [ Transition {
-            AnchorAnimation { duration: Kirigami.Units.shortDuration; easing.type: Easing.InOutQuad; }
-        },
-        Transition {
-            to: "readermode";
-            ScriptAction {
-                script: {
-                    d.zoomToFit();
-                    base.goToPage(wordsDocument.currentIndex);
-					base.canvasInteractionStarted();
-                    if(Window.window.visibility === Window.Maximized) {
-                        Window.window.showFullScreen();
-                    }
-                }
-            }
-        },
-        Transition {
-            from: "readermode";
-            ScriptAction {
-                script: {
-                    d.restoreZoom();
-					base.canvasInteractionStarted();
-                    if(Window.window.visibility === Window.FullScreen) {
-                        Window.window.showMaximized();
-                    }
-                }
-            }
-        }
-        ]
-    Item {
-        id: navigatorSidebar;
-        property alias containsMouse: listViewMouseArea.containsMouse;
-        anchors {
-            top: parent.top;
-            right: parent.left;
-            bottom: parent.bottom;
-            topMargin: Kirigami.Units.gridUnit * 1.25 + Constants.ToolbarHeight;
-            bottomMargin: Kirigami.Units.gridUnit * 1.25;
-        }
-        width: Kirigami.Units.gridUnit * 6;
-        Item {
-            id: navigatorHandle;
-            anchors {
-                left: parent.right;
-                verticalCenter: parent.verticalCenter;
-            }
-            height: Constants.GridHeight * 2;
-            width: Kirigami.Units.largeSpacing * 3;
-            clip: true;
-            Rectangle {
-                anchors {
-                    fill: parent;
-                    leftMargin: -(radius + 1);
-                }
-                radius: Kirigami.Units.largeSpacing;
-                color: Kirigami.Theme.backgroundColor;
-                opacity: 0.5;
-            }
-            Rectangle {
-                anchors {
-                    top: parent.top;
-                    bottom: parent.bottom;
-                    margins: Kirigami.Units.largeSpacing;
-                    horizontalCenter: parent.horizontalCenter;
-                }
-                width: 4;
-                radius: 2;
-                color: "white";
-                opacity: 0.5;
-            }
-            MouseArea {
-                anchors.fill: parent;
-                onClicked: {
-                    if(base.state === "sidebarShown" && base.state !== "readermode") {
-                        base.state = "";
-                        pageNumber.opacity = 0;
-                    }
-                    else {
-                        d.showThings();
-                    }
-                    base.canvasInteractionStarted();
-                }
-            }
-        }
-        Rectangle {
-            anchors {
-                fill: parent;
-                leftMargin: -Kirigami.Units.largeSpacing + 1;
-            }
-            radius: Kirigami.Units.largeSpacing;
+        background: Rectangle {
             color: Kirigami.Theme.backgroundColor
-            Rectangle {
-                anchors.fill: parent;
-                radius: parent.radius;
-                color: "transparent";
-                border.width: 1;
-                border.color: "black";
-                opacity: 0.6;
-            }
+            Kirigami.Theme.colorSet: Kirigami.Theme.View
         }
-        MouseArea {
-            id: listViewMouseArea;
-            anchors.fill: parent;
-            hoverEnabled: true;
-        }
-        QQC2.Button {
-            anchors {
-                top: parent.top;
-                left: parent.left;
-                right: parent.right;
-            }
-            height: Constants.GridHeight / 2;
-            icon.name: "go-up";
-            Rectangle {
-                anchors {
-                    left: parent.left;
-                    right: parent.right;
-                    rightMargin: 1;
-                    bottom: parent.bottom;
-                }
-                height: 1;
-                color: "black";
-                opacity: 0.3;
-            }
-        }
-        QQC2.Button {
-            anchors {
-                left: parent.left;
-                right: parent.right;
-                bottom: parent.bottom;
-            }
-            height: Constants.GridHeight / 2;
-            icon.name: "go-down";
-            Rectangle {
-                anchors {
-                    top: parent.top;
-                    left: parent.left;
-                    right: parent.right;
-                    rightMargin: 1;
-                }
-                height: 1;
-                color: "black";
-                opacity: 0.3;
-            }
-        }
-        ListView {
-            id: navigatorListView;
-            anchors {
-                fill: parent;
-                topMargin: Constants.GridHeight / 2;
-                bottomMargin: Constants.GridHeight / 2;
-                rightMargin: 1;
-            }
-            clip: true;
-            model: wordsContentModel;
-            delegate: Delegates.RoundedItemDelegate {
-                width: Kirigami.Units.gridUnit * 6;
-                height: Kirigami.Units.gridUnit * 6;
 
-                highlighted: wordsDocument.currentIndex === model.contentIndex
-                Accessible.name: String(index + 1)
+        ListView {
+            id: pageList
+
+            model: wordsContentModel
+            topMargin: Kirigami.Units.smallSpacing
+            bottomMargin: Kirigami.Units.smallSpacing
+
+            delegate: Delegates.RoundedItemDelegate {
+                id: pageDelegate
+
+                required property int index
+                required property var thumbnail
+
+                width: ListView.view.width
+                highlighted: base.currentPage === index + 1
+                text: i18nc("@info:tooltip page number", "Page %1", index + 1)
                 onClicked: {
-                    wordsDocument.currentIndex = model.contentIndex
-                    base.canvasInteractionStarted()
+                    base.goToPage(index + 1);
+                    base.canvasInteractionStarted();
                 }
-                contentItem: Item {
-                    Calligra.ImageDataItem {
-                        id: navigatorThumbnail;
-                        anchors {
-                            top: parent.top;
-                            right: parent.right;
-                            bottom: parent.bottom;
-                            margins: 5;
-                        }
-                        width: Kirigami.Units.gridUnit * 4.5;
-                        data: model.thumbnail;
-                    }
-                    Rectangle {
-                        anchors.fill: navigatorThumbnail;
-                        color: "transparent";
-                        border.width: 1;
-                        border.color: "black";
-                        opacity: 0.1;
+
+                contentItem: Column {
+                    spacing: Kirigami.Units.smallSpacing
+
+                    Thumbnail {
+                        width: parent.width
+                        height: Kirigami.Units.gridUnit * 8
+                        image: pageDelegate.thumbnail
                     }
                     QQC2.Label {
-                        anchors {
-                            left: parent.left;
-                            leftMargin: Kirigami.Units.largeSpacing;
-                            verticalCenter: parent.verticalCenter;
-                        }
-                        text: index + 1;
+                        width: parent.width
+                        horizontalAlignment: Text.AlignHCenter
+                        text: pageDelegate.index + 1
+                        Accessible.ignored: true
                     }
                 }
             }
         }
+    }
+
+    Kirigami.Separator {
+        id: sidebarSeparator
+        anchors {
+            top: parent.top
+            left: pageSidebar.right
+            bottom: parent.bottom
+        }
+    }
+
+    Item {
+        id: documentArea
+
+        anchors {
+            top: parent.top
+            left: sidebarSeparator.right
+            right: parent.right
+            bottom: parent.bottom
+        }
+        clip: true
+
+        onWidthChanged: {
+            if (base.zoomFits) {
+                Qt.callLater(base.zoomToFit);
+            }
+        }
+
+        Rectangle {
+            anchors.fill: parent
+            color: Kirigami.Theme.backgroundColor
+        }
+
+        // Scrolls with the wheel and the scroll bar, also while the canvas has the
+        // input in edit mode
+        Flickable {
+            id: bgScrollArea
+
+            anchors.fill: parent
+            contentHeight: wordsDocument.documentSize.height
+            boundsBehavior: Flickable.StopAtBounds
+
+            QQC2.ScrollBar.vertical: verticalScrollBar
+        }
+        Binding {
+            target: controllerFlickable
+            property: "contentY"
+            value: bgScrollArea.contentY
+            when: controllerFlickable.verticalVelocity === 0
+        }
+        Binding {
+            target: bgScrollArea
+            property: "contentY"
+            value: controllerFlickable.contentY
+            when: bgScrollArea.verticalVelocity === 0
+        }
+
         Item {
-            anchors.fill: navigatorListView;
-            clip: true;
-            Item {
-                id: visualiserContainer;
-                property double scale: height / controllerFlickable.contentHeight;
-                width: parent.width;
-                height: (wordsDocument === null) ? 0 : wordsDocument.indexCount * Kirigami.Units.gridUnit * 6;
-                x: 0;
-                y: -navigatorListView.contentY;
-                Rectangle {
-                    x: 0;
-                    y: controllerFlickable.contentY * visualiserContainer.scale;
-                    width: Kirigami.Units.gridUnit * 6;
-                    height: visualiserContainer.scale * controllerFlickable.height;
-                    color: Kirigami.Theme.highlightColor
-                    opacity: 0.4;
+            id: wordsContentItem
+
+            anchors {
+                top: parent.top
+                bottom: parent.bottom
+                horizontalCenter: parent.horizontalCenter
+            }
+            width: Math.min(wordsDocument.documentSize.width, documentArea.width)
+
+            Calligra.View {
+                id: wordsCanvas
+                anchors.fill: parent
+                document: wordsDocument
+            }
+
+            Flickable {
+                id: controllerFlickable
+
+                anchors {
+                    top: parent.top
+                    left: parent.left
+                    right: parent.right
+                    // Out of the way in edit mode, so the canvas gets the input
+                    bottom: enabled ? parent.bottom : parent.top
+                }
+                boundsBehavior: Flickable.StopAtBounds
+
+                PinchArea {
+                    x: controllerFlickable.contentX
+                    y: controllerFlickable.contentY
+                    width: controllerFlickable.width
+                    height: controllerFlickable.height
+
+                    onPinchStarted: base.canvasInteractionStarted()
+                    onPinchUpdated: pinch => {
+                        const center = mapToItem(controllerFlickable, pinch.center.x, pinch.center.y);
+                        controllerItem.zoomAroundPoint(pinch.scale - pinch.previousScale, center.x, center.y);
+                        base.zoomFits = false;
+                    }
+                    onPinchFinished: controllerFlickable.returnToBounds()
+
+                    MouseArea {
+                        anchors.fill: parent
+                        onClicked: base.canvasInteractionStarted()
+                        onDoubleClicked: {
+                            toolManager.requestToolChange("TextToolFactory_ID");
+                            base.navigateMode = false;
+                            base.canvasInteractionStarted();
+                        }
+                    }
+                }
+
+                Calligra.ViewController {
+                    id: controllerItem
+                    objectName: "controllerItem"
+                    view: wordsCanvas
+                    flickable: controllerFlickable
+                    zoom: 1.0
+                    minimumZoom: 0.25
+                    maximumZoom: 4.0
                 }
             }
         }
-    }
-    Item {
-        id: pageNumber;
-        anchors {
-            right: parent.right;
-            bottom: parent.bottom;
-            margins: Kirigami.Units.largeSpacing;
+
+        QQC2.ScrollBar {
+            id: verticalScrollBar
+            anchors {
+                top: parent.top
+                right: parent.right
+                bottom: parent.bottom
+            }
         }
-        opacity: 0;
-        Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-        height: Constants.GridHeight / 2;
-        width: Constants.GridWidth;
-        Rectangle {
-            anchors.fill: parent;
-            radius: Kirigami.Units.largeSpacing;
-            color: Kirigami.Theme.backgroundColor;
-            opacity: 0.7;
+
+        ZoomWheelHandler {
+            anchors.fill: parent
+            flickable: controllerFlickable
+            viewController: controllerItem
+            onZoomed: base.zoomFits = false
         }
-        Label {
-            anchors.centerIn: parent;
-            color: Kirigami.Theme.textColor;
-            text: (wordsDocument === null) ? 0 : wordsDocument.currentIndex + " of " + wordsDocument.indexCount;
-        }
-    }
-    ZoomWheelHandler {
-        anchors.fill: parent
-        flickable: controllerFlickable
-        viewController: controllerItem
-        enabled: base.state !== "readermode"
-        onZoomed: base.zoomFits = false
     }
 }

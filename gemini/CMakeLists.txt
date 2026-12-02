@@ -69,6 +69,7 @@ qt_add_qml_module(calligragemini
         qml/WordsDocumentPage.qml
         qml/components/DocumentTile.qml
         qml/components/FormatAction.qml
+        qml/components/Thumbnail.qml
         qml/components/ZoomWheelHandler.qml
         qml/components/Label.qml
         qml/components/RangeInput.qml
@@ -99,7 +100,6 @@ qt_add_qml_module(calligragemini
         qml/assets/Sticker-Ribbon.svg
         qml/assets/Sticker-ThumbsUp.svg
         qml/assets/checker-small.svg
-        qml/assets/intel-Words-Handle-cursor.svg
         qml/assets/intel-Words-Note-Circle-Green.svg
         qml/assets/intel-Words-Note-Circle-Red.svg
         qml/assets/intel-Words-Note-Circle-Yellow.svg
