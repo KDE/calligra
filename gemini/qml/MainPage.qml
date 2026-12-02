@@ -317,7 +317,18 @@ Kirigami.Page {
     }
     Component { id: stageView; StageDocumentPage {} }
     Component { id: wordsView; WordsDocumentPage {} }
-    Component { id: presentationDJMode; PresentationDJMode { } }
+    Component {
+        id: presentationDJMode
+        PresentationDJMode {
+            contentsModel: presentationModel
+            onCloseRequested: base.application.pageStack.layers.pop()
+            QQC2.StackView.onRemoved: {
+                if (base.application.visibility === Window.FullScreen) {
+                    base.application.showMaximized();
+                }
+            }
+        }
+    }
 
     Calligra.ContentsModel {
         id: presentationModel

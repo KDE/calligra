@@ -97,8 +97,6 @@ qt_add_qml_module(calligragemini
         qml/assets/Sticker-Ribbon.svg
         qml/assets/Sticker-ThumbsUp.svg
         qml/assets/checker-small.svg
-        qml/assets/intel-Stage-Slide-PieChart-Default.svg
-        qml/assets/intel-Stage-Slide-PieChart-PieceTappedOn.svg
         qml/assets/intel-Words-Handle-cursor.svg
         qml/assets/intel-Words-Note-Circle-Green.svg
         qml/assets/intel-Words-Note-Circle-Red.svg
