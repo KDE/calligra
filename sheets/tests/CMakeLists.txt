@@ -312,7 +312,6 @@ target_compile_definitions(FodsStatistical PRIVATE FODS_TEST_DATA_DIR="${CMAKE_C
 )
 target_compile_definitions(FodsSpreadsheetText PRIVATE FODS_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data/fods" FODS_TEST_GROUP_SPREADSHEET_TEXT)
 
- set_property(TEST sheets-FodsArrayDatabaseDateTime sheets-FodsFinancialInformationLambdaLogical sheets-FodsMathematical sheets-FodsSpreadsheetText
+ set_property(TEST sheets-FodsArrayDatabaseDateTime sheets-FodsFinancialInformationLambdaLogical sheets-FodsMathematical sheets-FodsStatistical sheets-FodsSpreadsheetText
     APPEND PROPERTY ENVIRONMENT "QT_LOGGING_RULES=*.debug=false")
- set_tests_properties(sheets-FodsStatistical PROPERTIES DISABLED TRUE)
 endif()

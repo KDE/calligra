@@ -18,6 +18,7 @@
 
 #include <QDir>
 #include <QDirIterator>
+#include <QSet>
 #include <QTest>
 
 using namespace Calligra::Sheets;
@@ -45,7 +46,20 @@ static bool isSelectedGroup(const QString &name)
 #elif defined(FODS_TEST_GROUP_MATHEMATICAL)
     return name.startsWith("mathematical/"_L1);
 #elif defined(FODS_TEST_GROUP_STATISTICAL)
-    return name.startsWith("statistical/"_L1);
+    constexpr QStringView prefix = u"statistical/fods/";
+    if (!name.startsWith(prefix))
+        return false;
+
+    // Enable fixtures as their checks pass in Sheets.
+    static const QSet<QStringView> supportedFixtures = {
+        u"avedev.fods",       u"average.fods",        u"averagea.fods",    u"binom.dist.fods",   u"confidence.fods", u"erf.precise.fods", u"erfc.precise.fods",
+        u"expon.dist.fods",   u"expondist.fods",      u"fisherinv.fods",   u"gauss.fods",        u"geomean.fods",    u"harmean.fods",     u"loginv.fods",
+        u"lognorm.dist.fods", u"lognorm.inv.fods",    u"lognormdist.fods", u"max.fods",          u"maxa.fods",       u"min.fods",         u"mina.fods",
+        u"norm.dist.fods",    u"norm.inv.fods",       u"norm.s.dist.fods", u"norm.s.inv.fods",   u"normdist.fods",   u"norminv.fods",     u"normsdist.fods",
+        u"normsinv.fods",     u"percentile.exc.fods", u"permut.fods",      u"permutationa.fods", u"phi.fods",        u"prob.fods",        u"quartile.fods",
+        u"rank.fods",         u"slope.fods",          u"standardize.fods", u"var.fods",          u"var.p.fods",      u"var.s.fods",       u"weibull.fods",
+    };
+    return supportedFixtures.contains(QStringView(name).sliced(prefix.size()));
 #else
     return name.startsWith("spreadsheet/"_L1) || name.startsWith("text/"_L1) || name.startsWith("fods/"_L1);
 #endif
@@ -70,10 +84,9 @@ void TestFods::testFods_data()
         if (name == "financial/pmt.fods"_L1 || name == "text/fods/clean.fods"_L1 || name == "text/fods/lower.fods"_L1
             || name == "date_time/fods/datedif.fods"_L1 || name == "array/fods/frequency.fods"_L1 || name == "spreadsheet/fods/index.fods"_L1
             || name == "spreadsheet/fods/lookup.fods"_L1 || name == "spreadsheet/fods/sheets.fods"_L1 || name == "spreadsheet/fods/xlookup.fods"_L1
-            || name.startsWith("statistical/fods/"_L1) || name == "fods/gammaln.precise.fods"_L1 || name == "fods/own_function.fods"_L1
-            || name == "fods/reference_operators.fods"_L1 || name == "information/fods/iserr.fods"_L1 || name == "information/fods/iserror.fods"_L1
-            || name == "information/fods/type.fods"_L1 || name == "lambda/fods/isomitted.fods"_L1 || name == "lambda/fods/map.fods"_L1
-            || name == "logical/fods/iferror.fods"_L1) {
+            || name == "fods/gammaln.precise.fods"_L1 || name == "fods/own_function.fods"_L1 || name == "fods/reference_operators.fods"_L1
+            || name == "information/fods/iserr.fods"_L1 || name == "information/fods/iserror.fods"_L1 || name == "information/fods/type.fods"_L1
+            || name == "lambda/fods/isomitted.fods"_L1 || name == "lambda/fods/map.fods"_L1 || name == "logical/fods/iferror.fods"_L1) {
             continue; // Known failures tracked separately while implementations are completed.
         }
         QTest::newRow(qPrintable(name)) << filePath;

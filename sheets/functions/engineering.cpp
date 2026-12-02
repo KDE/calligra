@@ -144,9 +144,15 @@ EngineeringModule::EngineeringModule(QObject *parent, const QVariantList &)
     f->setAlternateName("COM.SUN.STAR.SHEET.ADDIN.ANALYSIS.GETERF");
     f->setParamCount(1, 2);
     add(f);
+    f = new Function("ERF.PRECISE", func_erf);
+    f->setAlternateName("COM.MICROSOFT.ERF.PRECISE");
+    add(f);
     f = new Function("ERFC", func_erfc);
     f->setAlternateName("COM.SUN.STAR.SHEET.ADDIN.ANALYSIS.GETERFC");
     f->setParamCount(1, 2);
+    add(f);
+    f = new Function("ERFC.PRECISE", func_erfc);
+    f->setAlternateName("COM.MICROSOFT.ERFC.PRECISE");
     add(f);
     f = new Function("GESTEP", func_gestep);
     f->setAlternateName("COM.SUN.STAR.SHEET.ADDIN.ANALYSIS.GETGESTEP");

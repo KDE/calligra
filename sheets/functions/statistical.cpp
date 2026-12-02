@@ -228,6 +228,7 @@ StatisticalModule::StatisticalModule(QObject *parent, const QVariantList &)
     f->setAcceptArray();
     add(f);
     f = new Function("EXPONDIST", func_expondist);
+    f->setAlternateName("COM.MICROSOFT.EXPON.DIST");
     f->setParamCount(3);
     add(f);
     f = new Function("FDIST", func_fdist);
@@ -976,7 +977,20 @@ Value func_average(valVector args, ValueCalc *calc, FuncExtra *)
 //
 Value func_averagea(valVector args, ValueCalc *calc, FuncExtra *)
 {
-    return calc->avg(args);
+    Value sum(0);
+    calc->arrayWalk(
+        args,
+        sum,
+        [](ValueCalc *calc, Value &sum, Value value, Value) {
+            if (!sum.isError() && !value.isEmpty() && !value.isString())
+                sum = calc->add(sum, value);
+        },
+        Value());
+    if (sum.isError())
+        return sum;
+
+    const int count = calc->count(args, true);
+    return count ? calc->div(sum, count) : Value(0.0);
 }
 
 //
