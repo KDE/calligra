@@ -196,3 +196,15 @@ RecentFileManager *RecentFileManager::create(QQmlEngine *qmlEngine, QJSEngine *j
     QQmlEngine::setObjectOwnership(instance, QQmlEngine::CppOwnership);
     return instance;
 }
+
+void RecentFileManager::removeRecent(const QString &url)
+{
+    const QString filePath = QDir::toNativeSeparators(url);
+    const auto removed = d->recents.removeIf([&filePath](const RecentFileEntry &entry) {
+        return entry.filePath == filePath;
+    });
+    if (removed > 0) {
+        d->saveEntries(KConfigGroup(KSharedConfig::openConfig(), "RecentFiles"));
+        Q_EMIT recentFilesListChanged();
+    }
+}

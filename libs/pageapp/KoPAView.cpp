@@ -858,7 +858,7 @@ void KoPAView::navigatePage(KoPageApp::PageNavigation pageNavigation)
 
 KoPrintJob *KoPAView::createPrintJob()
 {
-    return new KoPAPrintJob(this);
+    return new KoPAPrintJob(d->doc, this);
 }
 
 void KoPAView::pageOffsetChanged()

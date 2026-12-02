@@ -37,6 +37,8 @@ class Document : public QObject
     Q_PROPERTY(QObject *part READ part NOTIFY documentChanged)
     Q_PROPERTY(Calligra::Components::DocumentType::Type documentType READ documentType NOTIFY documentTypeChanged)
     Q_PROPERTY(Calligra::Components::DocumentStatus::Status status READ status NOTIFY statusChanged)
+    /// Why loading failed, may be empty
+    Q_PROPERTY(QString errorMessage READ errorMessage NOTIFY statusChanged)
     Q_PROPERTY(QSize documentSize READ documentSize NOTIFY documentSizeChanged)
     Q_PROPERTY(bool readOnly READ readOnly WRITE setReadOnly NOTIFY readOnlyChanged)
 
@@ -92,6 +94,7 @@ public:
 
     DocumentType::Type documentType() const;
     DocumentStatus::Status status() const;
+    QString errorMessage() const;
     QSize documentSize() const;
     QObject *document() const;
     virtual QObject *part() const;

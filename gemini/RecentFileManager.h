@@ -50,6 +50,9 @@ public Q_SLOTS:
     /// add the given filename to the front of the list of recent filenames
     void addRecent(const QString &_url);
 
+    /// remove the given filename from the list of recent filenames
+    void removeRecent(const QString &url);
+
 private:
     class Private;
     Private *d;

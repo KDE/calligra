@@ -59,7 +59,7 @@ Kirigami.ApplicationWindow {
      * Save the current document, asking for a file name if it does not have one yet.
      * onSaved is called once the document was saved.
      */
-    function saveDocument(onSaved) {
+    function saveDocument(onSaved: var): void {
         if (ApplicationController.hasFileName()) {
             if (ApplicationController.save()) {
                 if (onSaved) {
@@ -69,13 +69,38 @@ Kirigami.ApplicationWindow {
                 showPassiveNotification(i18nc("@info", "Could not save the document."));
             }
         } else {
-            saveAsDialog.onSaved = onSaved ? onSaved : null;
-            saveAsDialog.nameFilters = ApplicationController.saveFileNameFilters();
-            saveAsDialog.open();
+            openSaveAsDialog(onSaved);
         }
     }
 
-    function openFile(fileName) {
+    function saveDocumentAs(): void {
+        openSaveAsDialog(null);
+    }
+
+    function openSaveAsDialog(onSaved: var): void {
+        saveAsDialog.onSaved = onSaved ? onSaved : null;
+        saveAsDialog.nameFilters = ApplicationController.saveFileNameFilters();
+        saveAsDialog.selectedFile = ApplicationController.suggestedFileUrl("");
+        saveAsDialog.open();
+    }
+
+    function exportToPdf(): void {
+        exportPdfDialog.selectedFile = ApplicationController.suggestedFileUrl("pdf");
+        exportPdfDialog.open();
+    }
+
+    function showOpenError(fileName: string, message: string): void {
+        openErrorDialog.fileName = fileName;
+        openErrorDialog.subtitle = message.length > 0 ? message : i18nc("@info", "The document is damaged or in an unsupported format.");
+        openErrorDialog.open();
+    }
+
+    function openFile(fileName: string): void {
+        const error = ApplicationController.checkFileCanBeOpened(fileName);
+        if (error.length > 0) {
+            showOpenError(fileName, error);
+            return;
+        }
         baseLoadingDialog.open();
         loadInitiator.fileName = fileName;
         loadInitiator.start();
@@ -236,6 +261,39 @@ Kirigami.ApplicationWindow {
             onSaved = null;
         }
         onRejected: onSaved = null
+    }
+
+    Dialogs.FileDialog {
+        id: exportPdfDialog
+        title: i18nc("@title:window", "Export as PDF")
+        fileMode: Dialogs.FileDialog.SaveFile
+        defaultSuffix: "pdf"
+        nameFilters: [i18nc("@item:inlistbox file dialog filter", "PDF Documents (*.pdf)")]
+        onAccepted: {
+            if (ApplicationController.exportToPdf(selectedFile)) {
+                base.showPassiveNotification(i18nc("@info", "Exported to %1", ApplicationController.urlToLocalFile(selectedFile)));
+            } else {
+                base.showPassiveNotification(i18nc("@info", "Could not export the document."));
+            }
+        }
+    }
+
+    Kirigami.PromptDialog {
+        id: openErrorDialog
+        property string fileName
+        readonly property bool missing: fileName.length > 0 && !fileName.includes(":") && !ApplicationController.fileExists(fileName)
+
+        title: i18nc("@title:dialog %1 is a file name", "Could Not Open “%1”", fileName.substring(fileName.lastIndexOf("/") + 1))
+        standardButtons: Kirigami.Dialog.Ok
+        customFooterActions: Kirigami.Action {
+            text: i18nc("@action:button", "Remove from Recent Documents")
+            icon.name: "edit-delete-remove"
+            visible: openErrorDialog.missing
+            onTriggered: {
+                RecentFileManager.removeRecent(openErrorDialog.fileName);
+                openErrorDialog.close();
+            }
+        }
     }
 
     QQC2.Dialog {

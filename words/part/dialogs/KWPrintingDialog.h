@@ -7,6 +7,7 @@
 #ifndef KWPRINTINGDIALOG_H
 #define KWPRINTINGDIALOG_H
 
+#include "words_export.h"
 #include <KWView.h>
 
 #include <KoImageData.h>
@@ -18,7 +19,7 @@
 class KoShapeManager;
 class KWDocument;
 
-class KWPrintingDialog : public KoPrintingDialog
+class WORDS_EXPORT KWPrintingDialog : public KoPrintingDialog
 {
 public:
     KWPrintingDialog(KWDocument *document, KoShapeManager *shapeManager, KWView *view);

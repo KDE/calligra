@@ -9,15 +9,17 @@
 
 #include <KoPAPrintJob.h>
 
+#include "stage_export.h"
+
 #include <QPrinter>
 
-class KPrView;
+class KoPADocument;
 
-class KPrPdfPrintJob : public KoPAPrintJob
+class STAGE_EXPORT KPrPdfPrintJob : public KoPAPrintJob
 {
     Q_OBJECT
 public:
-    explicit KPrPdfPrintJob(KPrView *view);
+    explicit KPrPdfPrintJob(KoPADocument *document, QObject *parent = nullptr);
     ~KPrPdfPrintJob() override;
 
 public Q_SLOTS:

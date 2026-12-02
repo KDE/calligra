@@ -10,17 +10,16 @@
 #include "KoPAPageBase.h"
 #include "KoPAPageProvider.h"
 #include "KoPAUtil.h"
-#include "KoPAView.h"
 #include <KoText.h>
 #include <KoZoomHandler.h>
 
 #include <QPainter>
 
-KoPAPrintJob::KoPAPrintJob(KoPAView *view)
-    : KoPrintJob(view)
-    , m_pages(view->kopaDocument()->pages())
+KoPAPrintJob::KoPAPrintJob(KoPADocument *document, QObject *parent)
+    : KoPrintJob(parent)
+    , m_pages(document->pages())
 {
-    QVariant var = view->kopaDocument()->resourceManager()->resource(KoText::PageProvider);
+    QVariant var = document->resourceManager()->resource(KoText::PageProvider);
     m_pageProvider = static_cast<KoPAPageProvider *>(var.value<void *>());
     // TODO this feels wrong
     printer().setFromTo(1, m_pages.size());

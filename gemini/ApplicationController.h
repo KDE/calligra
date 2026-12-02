@@ -44,6 +44,11 @@ public:
 
     Q_INVOKABLE QString urlToLocalFile(const QUrl &url) const;
 
+    /// Why @p fileName cannot be opened, or an empty string if it can be tried
+    Q_INVOKABLE QString checkFileCanBeOpened(const QString &fileName) const;
+
+    Q_INVOKABLE bool fileExists(const QString &fileName) const;
+
     /// Whether the current document can be saved without asking for a file name
     Q_INVOKABLE bool hasFileName() const;
 
@@ -58,6 +63,12 @@ public:
 
     /// File dialog filters for saving the current document
     Q_INVOKABLE QStringList saveFileNameFilters() const;
+
+    /// Export the current document to a PDF file at @p url
+    Q_INVOKABLE bool exportToPdf(const QUrl &url);
+
+    /// Suggested file for @p extension, next to the current document. Without extension, use the native one.
+    Q_INVOKABLE QUrl suggestedFileUrl(const QString &extension) const;
 
 public Q_SLOTS:
     void undo();

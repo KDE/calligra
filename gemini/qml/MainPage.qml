@@ -112,7 +112,7 @@ Kirigami.Page {
             icon.name: "document-save";
             onTriggered: {
                 closeToolbarMenus();
-                base.application.saveDocument();
+                base.application.saveDocument(null);
             }
         },
         Kirigami.Action {
@@ -402,6 +402,30 @@ Kirigami.Page {
             }
         },
 
+        Kirigami.Action {
+            text: i18nc("@action:inmenu", "Save As…");
+            icon.name: "document-save-as";
+            shortcut: StandardKey.SaveAs;
+            displayHint: Kirigami.DisplayHint.AlwaysHide;
+            onTriggered: {
+                closeToolbarMenus();
+                base.application.saveDocumentAs();
+            }
+        },
+        Kirigami.Action {
+            text: i18nc("@action:inmenu", "Export as PDF…");
+            icon.name: "application-pdf";
+            displayHint: Kirigami.DisplayHint.AlwaysHide;
+            onTriggered: {
+                closeToolbarMenus();
+                base.application.exportToPdf();
+            }
+        },
+        Kirigami.Action {
+            separator: true;
+            displayHint: Kirigami.DisplayHint.AlwaysHide;
+        },
+
         // Not implemented yet
         Kirigami.Action {
             text: i18nc("@action:inmenu", "Help");
@@ -455,6 +479,14 @@ Kirigami.Page {
         // ok, so this looks weird, but we explicitly want to keep the notes
         // panel open unless they're interacting with the other gui bits, not
         // if they're moving through the document
+        function onLoadingFailed(message: string): void {
+            const fileName = Settings.currentFile;
+            // Leave the document page once its loading code has returned
+            Qt.callLater(() => {
+                base.application.showOpenError(fileName, message);
+                base.application.pageStack.layers.pop();
+            });
+        }
         function onCanvasInteractionStarted() {
             base.closeToolbarMenus(true);
         }

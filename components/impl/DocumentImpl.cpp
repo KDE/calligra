@@ -9,6 +9,8 @@
 
 #include "DocumentImpl.h"
 
+#include <KoDocument.h>
+
 #include <KActionCollection>
 
 #include <KoCanvasBase.h>
@@ -95,6 +97,10 @@ void DocumentImpl::setDocumentType(DocumentType::Type type)
 void DocumentImpl::setKoDocument(KoDocument *document)
 {
     d->document = document;
+    // Errors are reported through Document::errorMessage
+    if (document) {
+        document->setAutoErrorHandlingEnabled(false);
+    }
 }
 
 void DocumentImpl::setCanvas(QGraphicsWidget *newCanvas)

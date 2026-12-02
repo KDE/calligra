@@ -121,7 +121,7 @@ int main(int argc, char **argv)
     }
 
     if (!fileNames.isEmpty()) {
-        QMetaObject::invokeMethod(engine.rootObjects().constFirst(), "openFile", Q_ARG(QVariant, fileNames.constFirst()));
+        QMetaObject::invokeMethod(engine.rootObjects().constFirst(), "openFile", Q_ARG(QString, fileNames.constFirst()));
     }
 
     return app.exec();

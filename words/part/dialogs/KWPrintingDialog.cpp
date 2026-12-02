@@ -95,7 +95,7 @@ int KWPrintingDialog::documentLastPage() const
 
 int KWPrintingDialog::documentCurrentPage() const
 {
-    return m_view->currentPage().pageNumber();
+    return m_view ? m_view->currentPage().pageNumber() : documentFirstPage();
 }
 
 QAbstractPrintDialog::PrintDialogOptions KWPrintingDialog::printDialogOptions() const

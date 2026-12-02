@@ -15,6 +15,7 @@ import org.kde.calligra 1.0 as Calligra
 Item {
     id: base;
     signal canvasInteractionStarted();
+    signal loadingFailed(string message);
     property alias document: stageDocument;
     property alias textEditor: stageDocument.textEditor;
     property QtObject canvas: stageCanvas;
@@ -49,6 +50,10 @@ Item {
                 if(base.zoomFits) {
                     Qt.callLater(base.zoomToFit);
                 }
+            }
+            else if(status == Calligra.DocumentStatus.Failed) {
+                baseLoadingDialog.close();
+                base.loadingFailed(errorMessage);
             }
         }
     }

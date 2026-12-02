@@ -121,6 +121,15 @@ DocumentStatus::Status Document::status() const
     return d->status;
 }
 
+QString Document::errorMessage() const
+{
+    if (d->status != DocumentStatus::Failed || !d->impl || !d->impl->koDocument()) {
+        return {};
+    }
+    const QString message = d->impl->koDocument()->errorMessage();
+    return message == QLatin1String("USER_CANCELED") ? QString() : message;
+}
+
 QSize Document::documentSize() const
 {
     if (d->impl) {

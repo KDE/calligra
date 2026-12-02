@@ -6,16 +6,24 @@
 
 #include "ApplicationController.h"
 
+#include <QFileInfo>
 #include <QJsonObject>
 #include <QMimeDatabase>
+#include <QStandardPaths>
 
 #include <KLocalizedString>
 
 #include <KPrDocument.h>
+#include <KPrPdfPrintJob.h>
+#include <KWDocument.h>
+#include <KoCanvasBase.h>
+#include <KoCanvasController.h>
 #include <KoDocument.h>
 #include <KoDocumentEntry.h>
 #include <KoFilterManager.h>
 #include <KoPart.h>
+#include <KoToolManager.h>
+#include <dialogs/KWPrintingDialog.h>
 #include <kundo2stack.h>
 
 #include "DocumentManager.h"
@@ -123,6 +131,34 @@ QString ApplicationController::urlToLocalFile(const QUrl &url) const
     return url.toLocalFile();
 }
 
+QString ApplicationController::checkFileCanBeOpened(const QString &fileName) const
+{
+    // New documents and templates are not files
+    if (fileName.startsWith(QLatin1String("newfile:")) || fileName.startsWith(QLatin1String("template:"))) {
+        return {};
+    }
+
+    const QFileInfo info(fileName);
+    if (!info.exists()) {
+        return i18nc("@info", "The file does not exist anymore.");
+    }
+    if (!info.isReadable()) {
+        return i18nc("@info", "You do not have permission to read the file.");
+    }
+
+    const QMimeType mimeType = QMimeDatabase().mimeTypeForFile(info);
+    const KoDocumentEntry entry = KoDocumentEntry::queryByMimeType(mimeType.name());
+    if (!entry.supportsMimeType(QLatin1String(WORDS_MIME_TYPE)) && !entry.supportsMimeType(QLatin1String(STAGE_MIME_TYPE))) {
+        return i18nc("@info %1 is a file type", "Calligra Gemini cannot open files of type %1.", mimeType.comment());
+    }
+    return {};
+}
+
+bool ApplicationController::fileExists(const QString &fileName) const
+{
+    return QFileInfo::exists(fileName);
+}
+
 QStringList ApplicationController::openFileNameFilters() const
 {
     QStringList mimeTypes;
@@ -203,4 +239,58 @@ QStringList ApplicationController::saveFileNameFilters() const
         return {};
     }
     return {mimeType.filterString()};
+}
+
+bool ApplicationController::exportToPdf(const QUrl &url)
+{
+    if (!m_document || !url.isLocalFile()) {
+        return false;
+    }
+
+    std::unique_ptr<KoPrintJob> job;
+    if (auto document = qobject_cast<KPrDocument *>(m_document)) {
+        job = std::make_unique<KPrPdfPrintJob>(document);
+    } else if (auto document = qobject_cast<KWDocument *>(m_document)) {
+        // Words prints the shapes of the canvas
+        KoCanvasController *controller = KoToolManager::instance()->activeCanvasController();
+        if (!controller || !controller->canvas()) {
+            return false;
+        }
+        auto dialog = std::make_unique<KWPrintingDialog>(document, controller->canvas()->shapeManager(), nullptr);
+        dialog->printer().setResolution(600);
+        dialog->printer().setFullPage(true);
+        job = std::move(dialog);
+    } else {
+        return false;
+    }
+
+    QPrinter &printer = job->printer();
+    printer.setOutputFormat(QPrinter::PdfFormat);
+    printer.setOutputFileName(url.toLocalFile());
+    printer.setColorMode(QPrinter::Color);
+    printer.setCreator(QStringLiteral("Calligra Gemini"));
+    printer.setDocName(m_document->url().fileName());
+    if (!job->canPrint()) {
+        return false;
+    }
+
+    job->setProperty("blocking", true);
+    job->setProperty("noprogressdialog", true);
+    job->startPrinting(KoPrintJob::DoNotDelete);
+    return QFileInfo::exists(url.toLocalFile());
+}
+
+QUrl ApplicationController::suggestedFileUrl(const QString &_extension) const
+{
+    QString extension = _extension;
+    if (extension.isEmpty() && m_document) {
+        extension = QMimeDatabase().mimeTypeForName(QString::fromLatin1(m_document->nativeFormatMimeType())).preferredSuffix();
+    }
+    if (m_document && m_document->url().isLocalFile()) {
+        const QFileInfo info(m_document->url().toLocalFile());
+        return QUrl::fromLocalFile(info.absolutePath() + QLatin1Char('/') + info.completeBaseName() + QLatin1Char('.') + extension);
+    }
+    const QString folder = QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation);
+    const QString name = i18nc("default file name of a document which was not saved yet", "Untitled");
+    return QUrl::fromLocalFile(folder + QLatin1Char('/') + name + QLatin1Char('.') + extension);
 }

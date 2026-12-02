@@ -490,7 +490,7 @@ void KPrView::exportToHtml()
 
 KoPrintJob *KPrView::createPdfPrintJob()
 {
-    return new KPrPdfPrintJob(this);
+    return new KPrPdfPrintJob(kopaDocument(), this);
 }
 
 KoPageLayout KPrView::pageLayout() const

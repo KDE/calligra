@@ -13,7 +13,7 @@
 
 #include "kopageapp_export.h"
 
-class KoPAView;
+class KoPADocument;
 class KoPAPageBase;
 class KoPAPageProvider;
 
@@ -25,7 +25,7 @@ class KOPAGEAPP_EXPORT KoPAPrintJob : public KoPrintJob
 {
     Q_OBJECT
 public:
-    explicit KoPAPrintJob(KoPAView *view);
+    explicit KoPAPrintJob(KoPADocument *document, QObject *parent = nullptr);
     ~KoPAPrintJob() override;
 
     QPrinter &printer() override;

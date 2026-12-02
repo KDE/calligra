@@ -7,15 +7,14 @@
 
 #include "KPrPdfPrintJob.h"
 
-#include "KPrView.h"
 #include "KoPAPageBase.h"
 #include "KoPAPageProvider.h"
 #include "KoPAUtil.h"
 #include <KoPageLayout.h>
 #include <KoZoomHandler.h>
 #include <QPainter>
-KPrPdfPrintJob::KPrPdfPrintJob(KPrView *view)
-    : KoPAPrintJob(view)
+KPrPdfPrintJob::KPrPdfPrintJob(KoPADocument *document, QObject *parent)
+    : KoPAPrintJob(document, parent)
 {
 }
 

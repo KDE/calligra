@@ -15,6 +15,7 @@ import org.kde.calligra.gemini
 Item {
     id: base;
     signal canvasInteractionStarted();
+    signal loadingFailed(string message);
     property alias document: wordsDocument;
     property alias textEditor: wordsDocument.textEditor;
     property QtObject canvas: wordsCanvas;
@@ -52,6 +53,10 @@ Item {
                 console.debug("doc and part: " + wordsDocument.document + " " + wordsDocument.part);
                 ApplicationController.setDocAndPart(wordsDocument.document, wordsDocument.part);
                 baseLoadingDialog.hideMe();
+            }
+            else if(status == Calligra.DocumentStatus.Failed) {
+                baseLoadingDialog.close();
+                base.loadingFailed(errorMessage);
             }
         }
         onCurrentIndexChanged: navigatorListView.positionViewAtIndex(currentIndex - 1, ListView.Center);
