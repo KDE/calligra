@@ -221,7 +221,7 @@ void CropWidget::emitCropRegionChanged()
 
 void CropWidget::calcImageRect()
 {
-    if (m_pictureShape) {
+    if (m_pictureShape && m_pictureShape->imageData()) {
         QSizeF imageSize = m_pictureShape->imageData()->image().size();
         imageSize = imageSize * calcScale(imageSize, size(), true);
         m_imageRect = centerRectHorizontally(QRect(0, 0, imageSize.width(), imageSize.height()), size());

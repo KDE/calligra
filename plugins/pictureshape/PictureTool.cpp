@@ -115,7 +115,8 @@ QWidget *PictureTool::createOptionWidget()
 
 void PictureTool::updateControlElements()
 {
-    if (m_pictureshape) {
+    // A newly drawn picture shape has no image yet
+    if (m_pictureshape && m_pictureshape->imageData()) {
         QSizeF imageSize = m_pictureshape->imageData()->imageSize();
         PictureShape::ColorMode mode = m_pictureshape->colorMode();
         ClippingRect clippingRect(m_pictureshape->cropRect());
@@ -168,6 +169,10 @@ void PictureTool::changeUrlPressed()
 
 void PictureTool::cropEditFieldsChanged()
 {
+    if (!m_pictureshape || !m_pictureshape->imageData()) {
+        return;
+    }
+
     ClippingRect clippingRect;
     clippingRect.left = m_pictureToolUI->leftDoubleSpinBox->value();
     clippingRect.right = m_pictureToolUI->rightDoubleSpinBox->value();
@@ -210,6 +215,9 @@ void PictureTool::aspectCheckBoxChanged(bool checked)
 
 void PictureTool::contourCheckBoxChanged(bool checked)
 {
+    if (!m_pictureshape || !m_pictureshape->imageData()) {
+        return;
+    }
     canvas()->addCommand(new ClipCommand(m_pictureshape, checked));
 }
 
