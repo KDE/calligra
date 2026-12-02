@@ -31,6 +31,13 @@
 
 int main(int argc, char **argv)
 {
+    // Calligra.View paints the document in QQuickPaintedItem::paint(), which the threaded
+    // render loop calls from the render thread. Calligra's painting code isn't thread safe
+    // (e.g. QPixmapCache only works on the GUI thread), so render on the GUI thread.
+    if (qEnvironmentVariableIsEmpty("QSG_RENDER_LOOP")) {
+        qputenv("QSG_RENDER_LOOP", "basic");
+    }
+
     QApplication app(argc, argv);
 
     // Default to org.kde.desktop style unless the user forces another style

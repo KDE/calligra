@@ -25,6 +25,7 @@ set(calligragemini_SRCS
     ToolManager.cpp
     ParagraphStylesModel.cpp
     ScribbleArea.cpp
+    ShapeFormat.cpp
     TextFormat.cpp
     RecentImageImageProvider.cpp
     RecentFilesModel.cpp

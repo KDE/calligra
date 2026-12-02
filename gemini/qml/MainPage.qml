@@ -6,6 +6,8 @@
 
 import QtQuick
 import QtQuick.Controls as QQC2
+import QtQuick.Dialogs as Dialogs
+import QtCore
 import "components"
 import "panels"
 import org.kde.calligra.gemini
@@ -64,6 +66,15 @@ Kirigami.Page {
         if (viewLoader.item) {
             viewLoader.item.canvas.forceActiveFocus();
         }
+    }
+
+    // Ask for a color, then pass it to onAccepted
+    function pickColor(title, color, onAccepted) {
+        closeToolbarMenus();
+        colorDialog.title = title;
+        colorDialog.selectedColor = color.valid ? color : "black";
+        colorDialog.acceptCallback = onAccepted;
+        colorDialog.open();
     }
 
     function zoomBy(factor) {
@@ -221,48 +232,107 @@ Kirigami.Page {
             visible: base.imageToolActive;
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Insert Image");
+            text: i18nc("@action:intoolbar", "Insert Image…");
             icon.name: "insert-image";
-            visible: base.imageToolActive;
+            visible: base.imageToolActive && shapeFormat.canInsertImage;
             displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
+            onTriggered: {
+                closeToolbarMenus();
+                insertImageDialog.open();
+            }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Freehand");
-            icon.name: "draw-freehand";
-            visible: base.imageToolActive;
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
-        },
-        Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Fill Color");
+            text: i18nc("@action:intoolbar", "Fill");
             icon.name: "format-fill-color";
             visible: base.imageToolActive;
+            enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
+
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "Fill Color…");
+                icon.name: "color-picker";
+                onTriggered: base.pickColor(i18nc("@title:window", "Fill Color"), shapeFormat.fillColor, color => shapeFormat.fillColor = color);
+            }
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "No Fill");
+                enabled: shapeFormat.fillColor.valid;
+                onTriggered: shapeFormat.removeFill();
+            }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Line");
+            text: i18nc("@action:intoolbar", "Outline");
             icon.name: "draw-line";
             visible: base.imageToolActive;
+            enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
+
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "Outline Color…");
+                icon.name: "color-picker";
+                onTriggered: base.pickColor(i18nc("@title:window", "Outline Color"), shapeFormat.strokeColor, color => shapeFormat.strokeColor = color);
+            }
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "No Outline");
+                enabled: shapeFormat.strokeColor.valid;
+                onTriggered: shapeFormat.removeStroke();
+            }
         },
-        Kirigami.Action {
+        FormatAction {
             text: i18nc("@action:intoolbar", "Shadow");
             icon.name: "edit-shadows";
             visible: base.imageToolActive;
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
+            enabled: shapeFormat.hasSelection;
+            formatActive: shapeFormat.shadow;
+            onFormatToggled: active => shapeFormat.shadow = active;
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Image Adjustments");
+            text: i18nc("@action:intoolbar", "Arrange");
+            icon.name: "object-order-front";
+            visible: base.imageToolActive;
+            enabled: shapeFormat.hasSelection;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "Bring to Front");
+                icon.name: "object-order-front";
+                onTriggered: shapeFormat.bringToFront();
+            }
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "Raise");
+                icon.name: "object-order-raise";
+                onTriggered: shapeFormat.raise();
+            }
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "Lower");
+                icon.name: "object-order-lower";
+                onTriggered: shapeFormat.lower();
+            }
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "Send to Back");
+                icon.name: "object-order-back";
+                onTriggered: shapeFormat.sendToBack();
+            }
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Opacity");
             icon.name: "image-adjust";
             visible: base.imageToolActive;
+            enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
                 closeToolbarMenus(true);
                 imageToolsPopup.open();
+            }
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Delete");
+            icon.name: "edit-delete";
+            visible: base.imageToolActive;
+            enabled: shapeFormat.hasSelection;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: {
+                closeToolbarMenus();
+                shapeFormat.deleteSelection();
             }
         },
 
@@ -353,6 +423,21 @@ Kirigami.Page {
         }
     ]
 
+    ShapeFormat {
+        id: shapeFormat;
+    }
+    Dialogs.ColorDialog {
+        id: colorDialog;
+        property var acceptCallback;
+        onAccepted: acceptCallback(selectedColor);
+    }
+    Dialogs.FileDialog {
+        id: insertImageDialog;
+        title: i18nc("@title:window", "Insert Image");
+        currentFolder: StandardPaths.writableLocation(StandardPaths.PicturesLocation);
+        nameFilters: [i18nc("@item:inlistbox file dialog filter", "Images (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)")];
+        onAccepted: shapeFormat.insertImage(selectedFile);
+    }
     TextFormat {
         id: textFormat;
         textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
@@ -411,9 +496,9 @@ Kirigami.Page {
         id: imageToolsPopup;
         x: base.width - width - Kirigami.Units.smallSpacing;
         y: Kirigami.Units.smallSpacing;
-        padding: 0;
+        padding: Kirigami.Units.largeSpacing;
         contentItem: ImageToolsPanel {
-            canvas: viewLoader.item && viewLoader.item.canvas ? viewLoader.item.canvas : null;
+            shapeFormat: shapeFormat;
         }
     }
     QQC2.Popup {
