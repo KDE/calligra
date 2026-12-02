@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-02 01:06+0000\n"
 "PO-Revision-Date: 2013-03-28 14:37+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -419,7 +419,7 @@ msgstr "निळा"
 msgid "Yellow"
 msgstr "पिवळा"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:95
 #, kde-format
 msgid "Next Slide"
 msgstr "पुढील स्लाइड"
@@ -491,173 +491,173 @@ msgstr "येथे प्रत करा (&C)"
 msgid "C&ancel"
 msgstr "रद्द करा (&A)"
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:75
 #, kde-format
 msgid "Normal"
 msgstr "सामान्य"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:80
 #, kde-format
 msgid "Show Master Slides"
 msgstr "मास्टर स्लाइड्स दर्शवा"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:81
 #, kde-format
 msgid "Import Slideshow..."
 msgstr "स्लाइड शो आयात करा..."
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:82
 #, kde-format
 msgid "Insert Slide"
 msgstr "स्लाइड अंतर्भूत करा"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:83 part/KPrView.cpp:84
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr "वर्तमान स्लाइड नंतर नवीन स्लाइड अंतर्भूत करा"
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Copy Slide"
 msgstr "स्लाइडची प्रत करा"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:86 part/KPrView.cpp:87
 #, kde-format
 msgid "Copy the current slide"
 msgstr "वर्तमान स्लाइडची प्रत करा"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:88 part/KPrViewModeSlidesSorter.cpp:174
 #, kde-format
 msgid "Delete Slide"
 msgstr "स्लाइड काढून टाका"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:89 part/KPrView.cpp:90
 #, kde-format
 msgid "Delete the current slide"
 msgstr "वर्तमान स्लाइड काढून टाका"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:91
 #, kde-format
 msgid "Master Slide..."
 msgstr "मास्टर स्लाइड..."
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:92
 #, kde-format
 msgid "Previous Slide"
 msgstr "मागील स्लाइड"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Go to previous slide"
 msgstr "मागील स्लाइडवर जा"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, kde-format
 msgid "Go to next slide"
 msgstr "पुढील स्लाइडवर जा"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:98
 #, kde-format
 msgid "First Slide"
 msgstr "पहिली स्लाइड"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, kde-format
 msgid "Go to first slide"
 msgstr "पहिल्या स्लाइड वर जा"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:101
 #, kde-format
 msgid "Last Slide"
 msgstr "शेवटची स्लाइड"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:102 part/KPrView.cpp:103
 #, kde-format
 msgid "Go to last slide"
 msgstr "शेवटच्या स्लाइडवर जा"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:104
 #, kde-format
 msgid "Configure Stage..."
 msgstr "स्टेज संयोजीत करा..."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:239
 #, kde-format
 msgid "Export as HTML..."
 msgstr "एचटीएमएल याप्रकारे निर्यात करा..."
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:265
 #, kde-format
 msgid "Insert Pictures as Slides..."
 msgstr "चित्रे स्लाइड म्हणून अंतर्भूत करा..."
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:274
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "प्रकट ऍनीमेशन तयार करा"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:278
 #, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "ऐच्छिक स्लाइड शो संपादित करा ..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:282
 #, kde-format
 msgid "Start Presentation"
 msgstr "सादरीकरण सुरु करा"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:285
 #, kde-format
 msgid "From Current Slide"
 msgstr "वर्तमान स्लाइड पासून"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:289
 #, kde-format
 msgid "From First Slide"
 msgstr "पहिल्या स्लाइड पासून"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:294
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Stop presentation"
 msgstr "सादरीकरण सुरु करा"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:300
 #, kde-format
 msgid "Show Status Bar"
 msgstr "स्थिती पट्टी दर्शवा"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Hide Status Bar"
 msgstr "स्थिती पट्टी लपवा"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:302
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "स्थिती पट्टी दर्शवितो व लपवतो"
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:311
 #, kde-format
 msgid "Configure Slide Show..."
 msgstr "स्लाइड शो संयोजीत करा..."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:315
 #, kde-format
 msgid "Configure Presenter View..."
 msgstr "सादरकर्ता दृश्य संयोजीत करा..."
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:319
 #, kde-format
 msgid "Draw on the presentation..."
 msgstr "सादरीकरणावर चित्र काढा..."
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:326
 #, kde-format
 msgid "Highlight the presentation..."
 msgstr "सादरीकरण स्पष्ट करा..."
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:333
 #, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "सादरीकरणावर काळी स्क्रीन..."

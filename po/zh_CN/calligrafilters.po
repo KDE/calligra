@@ -20,12 +20,12 @@ msgstr ""
 #: karbon/image/ImageExport.cpp:88
 #, kde-format
 msgid "%1 Export Options"
-msgstr ""
+msgstr "%1 导出选项"
 
 #: karbon/image/ImageExportOptionsWidget.cpp:48
 #, kde-format
 msgid "Page %1"
-msgstr ""
+msgstr "页面 %1"
 
 #. i18n: ectx: property (text), widget (QLabel, m_pageLabel)
 #: karbon/image/ImageExportOptionsWidget.ui:19

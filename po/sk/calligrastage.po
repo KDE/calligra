@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: stage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-02 01:06+0000\n"
 "PO-Revision-Date: 2021-11-15 17:29+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -408,7 +408,7 @@ msgstr "Modrá"
 msgid "Yellow"
 msgstr "Žltá"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:95
 #, kde-format
 msgid "Next Slide"
 msgstr "Ďalšia snímka"
@@ -480,172 +480,172 @@ msgstr "&Kopírovať sem"
 msgid "C&ancel"
 msgstr "&Zrušiť"
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:75
 #, kde-format
 msgid "Normal"
 msgstr "Normálna"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:80
 #, kde-format
 msgid "Show Master Slides"
 msgstr "Ukázať hlavné snímky"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:81
 #, kde-format
 msgid "Import Slideshow..."
 msgstr "Impotovať slideshow..."
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:82
 #, kde-format
 msgid "Insert Slide"
 msgstr "Vložiť stránku"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:83 part/KPrView.cpp:84
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr "Vložiť novú snímku za aktuálnou"
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Copy Slide"
 msgstr "Kopírovať stránku"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:86 part/KPrView.cpp:87
 #, kde-format
 msgid "Copy the current slide"
 msgstr "Kopírovať aktuálnu snímku"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:88 part/KPrViewModeSlidesSorter.cpp:174
 #, kde-format
 msgid "Delete Slide"
 msgstr "Vymazať snímku"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:89 part/KPrView.cpp:90
 #, kde-format
 msgid "Delete the current slide"
 msgstr "Vymazať aktuálnu snímku"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:91
 #, kde-format
 msgid "Master Slide..."
 msgstr "Hlavná snímka..."
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:92
 #, kde-format
 msgid "Previous Slide"
 msgstr "Predošlá snímka"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Go to previous slide"
 msgstr "Prejsť na predošlú snímku"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, kde-format
 msgid "Go to next slide"
 msgstr "Prejsť na ďalšiu snímku"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:98
 #, kde-format
 msgid "First Slide"
 msgstr "Prvá snímka"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, kde-format
 msgid "Go to first slide"
 msgstr "Prejsť na prvú snímku"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:101
 #, kde-format
 msgid "Last Slide"
 msgstr "Posledná snímka"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:102 part/KPrView.cpp:103
 #, kde-format
 msgid "Go to last slide"
 msgstr "Prejsť na poslednú snímku"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:104
 #, kde-format
 msgid "Configure Stage..."
 msgstr "&Nastaviť Stage..."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:239
 #, kde-format
 msgid "Export as HTML..."
 msgstr "Exportovať ako HTML..."
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:265
 #, kde-format
 msgid "Insert Pictures as Slides..."
 msgstr "Vložiť obrázky ako snímky..."
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:274
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "Vytvoriť animáciu objavenia"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:278
 #, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "Upraviť vlastné prezentácie..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:282
 #, kde-format
 msgid "Start Presentation"
 msgstr "Spustiť prezentáciu"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:285
 #, kde-format
 msgid "From Current Slide"
 msgstr "Od aktuálnej snímky"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:289
 #, kde-format
 msgid "From First Slide"
 msgstr "Od prvej snímky"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:294
 #, kde-format
 msgid "Stop presentation"
 msgstr "Zastaviť prezentáciu"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:300
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Zobraziť stavový riadok"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Hide Status Bar"
 msgstr "Skryť stavový riadok"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:302
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Zobrazí alebo skryje stavový riadok"
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:311
 #, kde-format
 msgid "Configure Slide Show..."
 msgstr "Nastavenie prezentácie..."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:315
 #, kde-format
 msgid "Configure Presenter View..."
 msgstr "Povoliť zobrazenie presentera..."
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:319
 #, kde-format
 msgid "Draw on the presentation..."
 msgstr "Kresliť na prezentáciu..."
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:326
 #, kde-format
 msgid "Highlight the presentation..."
 msgstr "Vysvietiť prezentáciu..."
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:333
 #, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "Prázdna obrazovka na prezentáciu..."
