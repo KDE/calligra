@@ -56,7 +56,6 @@ Q_SIGNALS:
     void textEditorChanged();
 
 protected:
-    bool event(QEvent *event) override;
     void geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry) override;
     void openFile(const QString &file) override;
 

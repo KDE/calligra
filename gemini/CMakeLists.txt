@@ -1,18 +1,7 @@
 project(calligragemini)
 
-# TEMPORARY: for  Qt6/KF6 build porting phase deprecation warnings are only annoying noise
-# if (CMAKE_COMPILER_IS_GNUCXX OR CMAKE_COMPILER_IS_GNUC)
-    # add_definitions(-Wno-deprecated -Wno-deprecated-declarations)
-# endif ()
-add_subdirectory(lib)
-
-if (WIN32)
-    option(ENABLE_GEMINI_STARTUP_MAGIC "Enable Gemini's windows startup magic" ON)
-
-    if (ENABLE_GEMINI_STARTUP_MAGIC)
-        add_definitions(-DGEMINI_ENABLE_STARTUP_MAGIC)
-    endif ()
-endif ()
+include(ECMFindQmlModule)
+ecm_find_qmlmodule(org.kde.kirigamiaddons.delegates REQUIRED)
 
 include_directories(${KOMAIN_INCLUDES}
                     ${CMAKE_CURRENT_SOURCE_DIR}
@@ -26,21 +15,15 @@ include_directories(${KOMAIN_INCLUDES}
 
 set(calligragemini_SRCS
     main.cpp
-    MainWindow.cpp
-    desktopviewproxy.cpp
+    ApplicationController.cpp
     Constants.cpp
     DocumentListModel.cpp
     DocumentManager.cpp
     ProgressProxy.cpp
-    QmlGlobalEngine.cpp
     RecentFileManager.cpp
     Settings.cpp
-    SimpleTouchArea.cpp
-#     TouchDeclarativeView.cpp
-    Theme.cpp
     ToolManager.cpp
     ParagraphStylesModel.cpp
-    KeyboardModel.cpp
     ScribbleArea.cpp
     RecentImageImageProvider.cpp
     RecentFilesModel.cpp
@@ -70,27 +53,75 @@ target_link_libraries(calligrageminithumbnailhelper
 
 add_executable(calligragemini ${calligragemini_SRCS})
 
-target_link_libraries(calligragemini
+if(QT_KNOWN_POLICY_QTP0004)
+    qt_policy(SET QTP0004 NEW)
+endif()
+
+qt_add_qml_module(calligragemini
+    URI org.kde.calligra.gemini
+    QML_FILES
+        qml/MainPage.qml
+        qml/PresentationDJMode.qml
+        qml/StageDocumentPage.qml
+        qml/WelcomePage.qml
+        qml/WordsDocumentPage.qml
+        qml/components/DocumentTile.qml
+        qml/components/Label.qml
+        qml/components/RangeInput.qml
+        qml/components/ScrollDecorator.qml
+        qml/panels/ImageToolsPanel.qml
+        qml/panels/NotesPanel.qml
+        qml/panels/TextStylePanel.qml
+        qml/panels/notespanelpages/NotesPanelAddCustom.qml
+        qml/panels/notespanelpages/NotesPanelMain.qml
+        qml/panels/notespanelpages/NotesPanelSummary.qml
+        qml/welcomepages/CustomDocWords.qml
+        qml/welcomepages/VariantSelector.qml
+        qml/welcomepages/WelcomePageFilebrowser.qml
+        qml/welcomepages/WelcomePageRecent.qml
+        qml/welcomepages/WelcomePageStage.qml
+        qml/welcomepages/WelcomePageWords.qml
+    RESOURCES
+        qml/assets/Sticker-A.svg
+        qml/assets/Sticker-Apple.svg
+        qml/assets/Sticker-ArrowTarget.svg
+        qml/assets/Sticker-B.svg
+        qml/assets/Sticker-C.svg
+        qml/assets/Sticker-D.svg
+        qml/assets/Sticker-F.svg
+        qml/assets/Sticker-Feather.svg
+        qml/assets/Sticker-Lightbulb.svg
+        qml/assets/Sticker-OK.svg
+        qml/assets/Sticker-Ribbon.svg
+        qml/assets/Sticker-ThumbsUp.svg
+        qml/assets/checker-small.svg
+        qml/assets/intel-Stage-Slide-PieChart-Default.svg
+        qml/assets/intel-Stage-Slide-PieChart-PieceTappedOn.svg
+        qml/assets/intel-Words-Handle-cursor.svg
+        qml/assets/intel-Words-Note-Circle-Green.svg
+        qml/assets/intel-Words-Note-Circle-Red.svg
+        qml/assets/intel-Words-Note-Circle-Yellow.svg
+    DEPENDENCIES
+        QtQuick
+        org.kde.kirigami
+)
+
+target_link_libraries(calligragemini PRIVATE
     Qt6::Quick
-    Qt6::QuickWidgets
+    Qt6::QuickControls2
     Qt6::Qml
     Qt6::Gui
     Qt6::Core
+    KF6::I18nQml
     KF6::IconThemes
     komain
     wordsprivate
     calligrastageprivate
-    gemini
 )
 
 install(TARGETS   calligragemini calligrageminithumbnailhelper ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
 install(PROGRAMS  org.kde.calligra.gemini.desktop               DESTINATION ${KDE_INSTALL_APPDIR})
 install(FILES org.kde.calligra.gemini.metainfo.xml DESTINATION ${KDE_INSTALL_METAINFODIR})
-#install(FILES     calligrageminirc calligrageminipanelsrc DESTINATION ${KDE_INSTALL_CONFDIR} )
-install(FILES     calligragemini.qml                   DESTINATION ${KDE_INSTALL_DATADIR}/calligragemini)
-#install(FILES     calligragemini.rc                    DESTINATION ${KDE_INSTALL_DATADIR}/calligragemini)
-install(DIRECTORY qml                                       DESTINATION ${KDE_INSTALL_DATADIR}/calligragemini)
-install(DIRECTORY themes                                    DESTINATION ${KDE_INSTALL_DATADIR}/calligragemini)
 if(APPLE)
    install( FILES ${CMAKE_CURRENT_BINARY_DIR}/calligragemini_SRCS.icns DESTINATION ${KDE_INSTALL_BUNDLEDIR}/calligragemini.app/Contents/Resources)
 endif()

@@ -7,7 +7,7 @@
 import QtQuick 2.0
 import org.kde.kirigami 2.14 as Kirigami
 import QtQuick.Controls 2.15 as QQC2
-import org.calligra 1.0
+import org.kde.calligra.gemini
 import "../components"
 
 Kirigami.Page {
@@ -427,7 +427,7 @@ Kirigami.Page {
         text: i18n("Create Document");
         onClicked: {
             var queryString = "newfile:///";
-            queryString += "?mimetype=" + WORDS_MIME_TYPE;
+            queryString += "?mimetype=" + Constants.WordsMimeType;
             queryString += "&columncount=" + columnCount.value;
             queryString += "&columngap=" + columnSpacing.value;
             queryString += "&unit=" + unitModel.get(unitList.currentIndex).unit;

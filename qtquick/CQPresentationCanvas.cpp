@@ -12,8 +12,6 @@
 #include "CQCanvasController.h"
 #include "CQPresentationView.h"
 
-#include "gemini/ViewModeSwitchEvent.h"
-
 #include <QStyleOptionGraphicsItem>
 
 #include <KoCanvasBase.h>
@@ -345,54 +343,6 @@ void CQPresentationCanvas::createAndSetZoomController(KoCanvasBase *canvas)
 void CQPresentationCanvas::updateDocumentSize(const QSize &size)
 {
     zoomController()->setDocumentSize(d->canvasBase->viewConverter()->viewToDocument(size), false);
-}
-
-bool CQPresentationCanvas::event(QEvent *event)
-{
-    switch (static_cast<int>(event->type())) {
-    case ViewModeSwitchEvent::AboutToSwitchViewModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-
-        // Simplest of transfer - no zoom transfer for presentations, just current slide
-        syncObject->currentSlide = d->currentSlide;
-        syncObject->shapes = d->canvasBase->shapeManager()->shapes();
-        syncObject->initialized = true;
-
-        return true;
-    }
-    case ViewModeSwitchEvent::SwitchedToTouchModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-
-        if (syncObject->initialized) {
-            d->canvasBase->shapeManager()->setShapes(syncObject->shapes);
-
-            zoomController()->setZoom(KoZoomMode::ZOOM_PAGE, 1.0);
-            zoomController()->zoomAction()->zoomOut();
-
-            setCurrentSlide(syncObject->currentSlide);
-            qApp->processEvents();
-
-            KoToolManager::instance()->switchToolRequested("InteractionTool");
-        }
-
-        return true;
-    }
-        //         case KisTabletEvent::TabletPressEx:
-        //         case KisTabletEvent::TabletReleaseEx:
-        //             Q_EMIT interactionStarted();
-        //             d->canvas->inputManager()->eventFilter(this, event);
-        //             return true;
-        //         case KisTabletEvent::TabletMoveEx:
-        //             d->tabletEventCount++; //Note that this will wraparound at some point; This is intentional.
-        // #ifdef Q_OS_X11
-        //             if (d->tabletEventCount % 2 == 0)
-        // #endif
-        //                 d->canvas->inputManager()->eventFilter(this, event);
-        //             return true;
-    default:
-        break;
-    }
-    return QQuickPaintedItem::event(event);
 }
 
 void CQPresentationCanvas::geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry)

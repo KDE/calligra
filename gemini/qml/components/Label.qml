@@ -4,17 +4,10 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
-import QtQuick 2.0
+import QtQuick
+import QtQuick.Controls as QQC2
 
-Text {
-    verticalAlignment: Text.AlignVCenter;
-
-//     font.pixelSize: Constants.DefaultFontSize;
-
-    color: Settings.theme.color("components/label");
-//     font.family: "Source Sans Pro"
-
-    font: Settings.theme.font("application");
-
-    elide: Text.ElideRight;
+QQC2.Label {
+    verticalAlignment: Text.AlignVCenter
+    elide: Text.ElideRight
 }

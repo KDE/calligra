@@ -9,30 +9,34 @@
 #include <QDebug>
 #include <QDir>
 #include <QFile>
-#include <QFontDatabase>
-#include <QMessageBox>
+#include <QIcon>
+#include <QProcess>
 #include <QProcessEnvironment>
-#include <QSplashScreen>
+#include <QQmlApplicationEngine>
+#include <QQuickStyle>
 #include <QString>
 #include <QStringList>
 
 #include <KAboutData>
-#include <KIconLoader>
+#include <KLocalizedQmlContext>
 #include <KLocalizedString>
 
-#include "MainWindow.h"
+#include <KoGlobal.h>
 
-// #include "sketch/SketchInputContext.h"
+#include "DocumentManager.h"
+#include "RecentFileManager.h"
+#include "RecentImageImageProvider.h"
 
 #include <calligra-version.h>
 
 int main(int argc, char **argv)
 {
-#if defined HAVE_X11
-    QApplication::setAttribute(Qt::AA_X11InitThreads);
-#endif
-
     QApplication app(argc, argv);
+
+    // Default to org.kde.desktop style unless the user forces another style
+    if (qEnvironmentVariableIsEmpty("QT_QUICK_CONTROLS_STYLE")) {
+        QQuickStyle::setStyle(QStringLiteral("org.kde.desktop"));
+    }
 
     KAboutData aboutData(QStringLiteral("calligragemini"),
                          i18n("Calligra Gemini"),
@@ -43,25 +47,22 @@ int main(int argc, char **argv)
                          QString(),
                          QStringLiteral("https://www.calligra.org"),
                          QStringLiteral("submit@bugs.kde.org"));
-
-    app.setAttribute(Qt::AA_DontCreateNativeWidgetSiblings, true);
+    aboutData.setDesktopFileName(QStringLiteral("org.kde.calligra.gemini"));
     KAboutData::setApplicationData(aboutData);
 
     QGuiApplication::setWindowIcon(QIcon::fromTheme(QStringLiteral("calligragemini")));
 
     QCommandLineParser parser;
     aboutData.setupCommandLine(&parser);
-
     parser.addPositionalArgument(QStringLiteral("[file(s)]"), i18n("Document to open"));
-    parser.addOption(QCommandLineOption(QStringList() << QStringLiteral("vkb"), i18n("Use the virtual keyboard")));
-
     parser.process(app);
     aboutData.processCommandLine(&parser);
 
     QStringList fileNames;
-    foreach (const QString &fileName, parser.positionalArguments()) {
+    const QStringList positionalArguments = parser.positionalArguments();
+    for (const QString &fileName : positionalArguments) {
         if (QFile::exists(fileName)) {
-            fileNames << fileName;
+            fileNames << QDir::current().absoluteFilePath(fileName);
         }
     }
 
@@ -94,28 +95,27 @@ int main(int argc, char **argv)
     app.addLibraryPath(appdir.absolutePath());
     app.addLibraryPath(appdir.absolutePath() + "/bin");
     app.addLibraryPath(appdir.absolutePath() + "/lib");
-    app.addLibraryPath(appdir.absolutePath() + "/lib/kde4");
 #endif
 
-    KIconLoader::global()->addAppDir("calligra");
-    KIconLoader::global()->addAppDir("calligragemini");
-    KIconLoader::global()->addAppDir("calligrawords");
-    KIconLoader::global()->addAppDir("calligrastage");
-    KIconLoader::global()->addAppDir("calligrasheets");
+    // Initialize all Calligra directories etc.
+    KoGlobal::initialize();
 
-    app.processEvents();
-
-    MainWindow window(fileNames);
-
-    if (parser.isSet("vkb")) {
-        //        app.setInputContext(new SketchInputContext(&app));
+    for (const QString &fileName : std::as_const(fileNames)) {
+        DocumentManager::instance()->recentFileManager()->addRecent(fileName);
     }
 
-#ifdef Q_OS_WIN
-    window.showMaximized();
-#else
-    window.show();
-#endif
+    QQmlApplicationEngine engine;
+    KLocalization::setupLocalizedContext(&engine);
+    engine.addImageProvider(QStringLiteral("recentimage"), new RecentImageImageProvider);
+    engine.loadFromModule("org.kde.calligra.gemini", u"WelcomePage");
+
+    if (engine.rootObjects().isEmpty()) {
+        return -1;
+    }
+
+    if (!fileNames.isEmpty()) {
+        QMetaObject::invokeMethod(engine.rootObjects().constFirst(), "openFile", Q_ARG(QVariant, fileNames.constFirst()));
+    }
 
     return app.exec();
 }

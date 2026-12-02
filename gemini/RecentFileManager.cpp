@@ -5,6 +5,10 @@
  */
 #include "RecentFileManager.h"
 
+#include <QQmlEngine>
+
+#include "DocumentManager.h"
+
 #include <QDebug>
 #include <QDir>
 #include <QFile>
@@ -182,4 +186,13 @@ QString RecentFileManager::recentFileName(int index) const
         return d->recents.at(index).fileName;
     }
     return QString();
+}
+
+RecentFileManager *RecentFileManager::create(QQmlEngine *qmlEngine, QJSEngine *jsEngine)
+{
+    Q_UNUSED(qmlEngine)
+    Q_UNUSED(jsEngine)
+    auto instance = DocumentManager::instance()->recentFileManager();
+    QQmlEngine::setObjectOwnership(instance, QQmlEngine::CppOwnership);
+    return instance;
 }

@@ -5,8 +5,10 @@
  */
 
 import QtQuick 2.0
+import QtQuick.Controls as QQC2
+import org.kde.kirigami as Kirigami
 import "../../components"
-import org.calligra 1.0
+import org.kde.calligra.gemini
 
 Item {
     id: base;
@@ -27,7 +29,7 @@ Item {
                 right: parent.right;
             }
             height: Constants.GridHeight;
-            color: "#e8e9ea";
+            color: Kirigami.Theme.backgroundColor;
             Rectangle {
                 anchors {
                     left: parent.left;
@@ -38,7 +40,7 @@ Item {
                 color: "black";
                 opacity: 0.5;
             }
-            Button {
+            QQC2.Button {
                 anchors {
                     left: parent.left;
                     leftMargin: Constants.DefaultMargin;
@@ -46,7 +48,7 @@ Item {
                 }
                 height: parent.height - Constants.DefaultMargin * 2;
                 width: height;
-                image: Settings.theme.icon("SVG-Icon-MenuBack-1");
+                icon.name: "go-previous";
                 onClicked: notesPageStack.pop();
             }
             Label {
@@ -97,7 +99,7 @@ Item {
                         width: height;
                         opacity: height > 0 ? 1 : 0;
                         Behavior on opacity { PropertyAnimation { duration: Constants.AnimationDuration; } }
-                        source: Settings.theme.icon("SVG-FillLabel-%1-1".arg(model.color));
+                        source: Qt.resolvedUrl("../../assets/intel-Words-Note-Circle-%1.svg".arg(model.color));
                         sourceSize.width: width > height ? height : width;
                         sourceSize.height: width > height ? height : width;
                         Label {
@@ -114,7 +116,7 @@ Item {
                                 leftMargin: Constants.DefaultMargin;
                                 verticalCenter: parent.verticalCenter;
                             }
-                            color: "#00adf5";
+                            color: Kirigami.Theme.highlightColor;
                             opacity: 0.6;
                             text: model.categoryName;
                         }
@@ -178,7 +180,7 @@ Item {
         height: Constants.GridHeight;
         Rectangle {
             anchors.fill: parent;
-            color: "#e8e9ea";
+            color: Kirigami.Theme.backgroundColor;
             opacity: 0.7;
         }
         Rectangle {
@@ -199,18 +201,18 @@ Item {
                 anchors.centerIn: parent;
                 height: parent.height / 3;
                 spacing: Constants.DefaultMargin;
-                Image {
+                Kirigami.Icon {
                     height: parent.height;
                     width: height;
-                    source: Settings.theme.icon("SVG-AddComment-Inline-1");
-                    sourceSize.width: width > height ? height : width;
-                    sourceSize.height: width > height ? height : width;
+                    source: "comment-new";
+
+
                 }
                 Text {
                     anchors.verticalCenter: parent.verticalCenter;
                     width: paintedWidth;
                     font.pixelSize: parent.height;
-                    color: "#00adf5";
+                    color: Kirigami.Theme.highlightColor;
                     text: "Add Final Note";
                     opacity: 0.6;
                 }

@@ -14,8 +14,6 @@
 #include "CQTextDocumentModel.h"
 #include "CQTextDocumentNotesModel.h"
 
-#include "gemini/ViewModeSwitchEvent.h"
-
 #include <KWCanvasItem.h>
 #include <KWDocument.h>
 #include <KWPage.h>
@@ -475,9 +473,19 @@ QObject *CQTextDocumentCanvas::notes() const
     return d->notes;
 }
 
+// Images can come from the local file system or from the application's resources
+static QString imageUrlToPath(const QString &imageUrl)
+{
+    const QUrl url(imageUrl);
+    if (url.scheme() == QLatin1String("qrc")) {
+        return QLatin1Char(':') + url.path();
+    }
+    return url.toLocalFile();
+}
+
 void CQTextDocumentCanvas::addSticker(const QString &imageUrl)
 {
-    QSvgRenderer renderer(QUrl(imageUrl).toLocalFile());
+    QSvgRenderer renderer(imageUrlToPath(imageUrl));
     // Prepare a QImage with desired characteristics
     QImage image(200, 200, QImage::Format_ARGB32);
     image.fill(Qt::transparent);
@@ -517,7 +525,7 @@ void CQTextDocumentCanvas::addSticker(const QString &imageUrl)
 
 void CQTextDocumentCanvas::addNote(const QString &text, const QString &color, const QString &imageUrl)
 {
-    QSvgRenderer renderer(QUrl(imageUrl).toLocalFile());
+    QSvgRenderer renderer(imageUrlToPath(imageUrl));
 
     // Prepare a QImage with desired characteritisc
     QImage image(400, 200, QImage::Format_ARGB32);
@@ -607,57 +615,6 @@ void CQTextDocumentCanvas::render(QPainter *painter, const QRectF &target)
     option.exposedRect = QRect(0, 0, width(), height());
     option.rect = option.exposedRect.toAlignedRect();
     d->canvas->canvasItem()->paint(painter, &option);
-}
-
-bool CQTextDocumentCanvas::event(QEvent *event)
-{
-    switch (static_cast<int>(event->type())) {
-    case ViewModeSwitchEvent::AboutToSwitchViewModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-
-        if (d->canvas) {
-            syncObject->documentOffset = d->canvas->documentOffset();
-            syncObject->zoomLevel = zoomController()->zoomAction()->effectiveZoom();
-            syncObject->activeToolId = KoToolManager::instance()->activeToolId();
-            syncObject->shapes = d->canvas->shapeManager()->shapes();
-            syncObject->initialized = true;
-        }
-
-        return true;
-    }
-    case ViewModeSwitchEvent::SwitchedToTouchModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-
-        if (d->canvas && syncObject->initialized) {
-            d->canvas->shapeManager()->setShapes(syncObject->shapes);
-
-            KoToolManager::instance()->switchToolRequested("PageToolFactory_ID");
-            qApp->processEvents();
-
-            zoomController()->setZoom(KoZoomMode::ZOOM_CONSTANT, syncObject->zoomLevel);
-
-            qApp->processEvents();
-            Q_EMIT positionShouldChange(syncObject->documentOffset);
-        }
-
-        return true;
-    }
-        //         case KisTabletEvent::TabletPressEx:
-        //         case KisTabletEvent::TabletReleaseEx:
-        //             Q_EMIT interactionStarted();
-        //             d->canvas->inputManager()->eventFilter(this, event);
-        //             return true;
-        //         case KisTabletEvent::TabletMoveEx:
-        //             d->tabletEventCount++; //Note that this will wraparound at some point; This is intentional.
-        // #ifdef Q_OS_X11
-        //             if (d->tabletEventCount % 2 == 0)
-        // #endif
-        //                 d->canvas->inputManager()->eventFilter(this, event);
-        //             return true;
-    default:
-        break;
-    }
-    return QQuickPaintedItem::event(event);
 }
 
 void CQTextDocumentCanvas::currentToolChanged(KoCanvasController *controller, int uniqueToolId)

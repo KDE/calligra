@@ -11,12 +11,14 @@
 #include <QDateTime>
 #include <QQmlParserStatus>
 #include <QRunnable>
+#include <qqmlregistration.h>
 
 class SearchThread;
 
 class DocumentListModel : public QAbstractListModel, public QQmlParserStatus
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(DocumentType filter READ filter WRITE setFilter NOTIFY filterChanged)
     Q_PROPERTY(QString documentsFolder READ documentsFolder CONSTANT)
     Q_INTERFACES(QQmlParserStatus)

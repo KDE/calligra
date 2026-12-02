@@ -9,10 +9,12 @@
 #define PARAGRAPHSTYLESMODEL_H
 
 #include <QModelIndex>
+#include <qqmlregistration.h>
 
 class ParagraphStylesModel : public QAbstractListModel
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(QObject *document READ document WRITE setDocument NOTIFY documentChanged)
     Q_PROPERTY(QObject *textEditor READ textEditor WRITE setTextEditor NOTIFY textEditorChanged)
     Q_PROPERTY(QFont cursorFont READ cursorFont NOTIFY cursorFontChanged)

@@ -6,16 +6,13 @@
 import QtQuick 2.11
 import QtQuick.Controls 2.15 as QQC2
 import QtQuick.Layouts 1.15
-import org.kde.kirigami 2.7 as Kirigami
-import org.calligra 1.0
+import org.kde.kirigamiaddons.delegates as Delegates
 
-QQC2.ItemDelegate {
+Delegates.RoundedItemDelegate {
     id: component;
     property string filePath;
     property string imageUrl: "image://recentimage/" + component.filePath;
-    property alias title: lblName.text;
-    implicitWidth: GridView.view.cellWidth;
-    implicitHeight: GridView.view.cellHeight
+    property alias title: component.text
     contentItem: ColumnLayout {
         Image {
             id: documentImage;
@@ -27,13 +24,13 @@ QQC2.ItemDelegate {
             asynchronous: true;
             QQC2.BusyIndicator {
                 anchors.centerIn: parent
-                width: docList.cellWidth / 3
+                width: Math.min(documentImage.width, documentImage.height) / 3
                 height: width
                 running: parent.status === Image.Loading
             }
         }
         QQC2.Label {
-            id: lblName;
+            text: component.text
             horizontalAlignment: Text.AlignHCenter;
             verticalAlignment: Text.AlignVCenter;
             elide: Text.ElideRight

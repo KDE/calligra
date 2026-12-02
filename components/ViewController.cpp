@@ -17,7 +17,6 @@
 #include <QSGTransformNode>
 #include <QTimer>
 
-#include "gemini/ViewModeSwitchEvent.h"
 #include <KoCanvasBase.h>
 #include <KoCanvasController.h>
 #include <KoShapeManager.h>
@@ -267,49 +266,6 @@ void ViewController::setUseZoomProxy(bool proxy)
 
         Q_EMIT useZoomProxyChanged();
     }
-}
-
-bool ViewController::event(QEvent *event)
-{
-    switch (static_cast<int>(event->type())) {
-    case ViewModeSwitchEvent::AboutToSwitchViewModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-
-        if (d->canvasController) {
-            syncObject->scrollBarValue = d->canvasController->documentOffset();
-            syncObject->zoomLevel = zoom();
-            syncObject->activeToolId = KoToolManager::instance()->activeToolId();
-            syncObject->shapes = d->canvasController->canvas()->shapeManager()->shapes();
-            syncObject->currentIndex = d->view->document()->currentIndex();
-            syncObject->initialized = true;
-        }
-
-        return true;
-    }
-    case ViewModeSwitchEvent::SwitchedToTouchModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-
-        if (d->canvasController && syncObject->initialized) {
-            d->canvasController->canvas()->shapeManager()->setShapes(syncObject->shapes);
-
-            KoToolManager::instance()->switchToolRequested("PageToolFactory_ID");
-            qApp->processEvents();
-
-            setZoom(syncObject->zoomLevel);
-
-            qApp->processEvents();
-            if (syncObject->scrollBarValue.isNull()) {
-                d->view->document()->setCurrentIndex(syncObject->currentIndex);
-            } else {
-                d->canvasController->setScrollBarValue(syncObject->scrollBarValue);
-            }
-            Q_EMIT d->view->document()->requestViewUpdate();
-        }
-
-        return true;
-    }
-    }
-    return QQuickItem::event(event);
 }
 
 void ViewController::zoomAroundPoint(float amount, float x, float y)

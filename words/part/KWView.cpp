@@ -28,7 +28,6 @@
 #include "frames/KWCopyShape.h"
 #include "frames/KWFrame.h"
 #include "frames/KWTextFrameSet.h"
-#include "gemini/ViewModeSwitchEvent.h"
 #include "ui_KWInsertImage.h"
 #include "widgets/KoFindToolbar.h"
 
@@ -924,50 +923,6 @@ void KWView::showEvent(QShowEvent *e)
 {
     KoView::showEvent(e);
     QTimer::singleShot(0, this, &KWView::updateStatusBarAction);
-}
-
-bool KWView::event(QEvent *event)
-{
-    switch (static_cast<int>(event->type())) {
-    case ViewModeSwitchEvent::AboutToSwitchViewModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-        if (m_canvas) {
-            syncObject->scrollBarValue = m_canvas->canvasController()->scrollBarValue();
-            syncObject->zoomLevel = zoomController()->zoomAction()->effectiveZoom();
-            syncObject->activeToolId = KoToolManager::instance()->activeToolId();
-            syncObject->shapes = m_canvas->shapeManager()->shapes();
-            syncObject->initialized = true;
-        }
-
-        return true;
-    }
-    case ViewModeSwitchEvent::SwitchedToDesktopModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-        if (m_canvas && syncObject->initialized) {
-            m_canvas->canvasWidget()->setFocus();
-            qApp->processEvents();
-
-            m_canvas->shapeManager()->setShapes(syncObject->shapes);
-
-            zoomController()->setZoom(KoZoomMode::ZOOM_CONSTANT, syncObject->zoomLevel);
-
-            qApp->processEvents();
-            m_canvas->canvasController()->setScrollBarValue(syncObject->scrollBarValue);
-
-            qApp->processEvents();
-            foreach (KoShape *shape, m_canvas->shapeManager()->shapesAt(currentPage().rect())) {
-                if (qobject_cast<KoTextShapeDataBase *>(shape->userData())) {
-                    m_canvas->shapeManager()->selection()->select(shape);
-                    break;
-                }
-            }
-            KoToolManager::instance()->switchToolRequested("TextToolFactory_ID");
-        }
-
-        return true;
-    }
-    }
-    return QWidget::event(event);
 }
 
 void KWView::updateStatusBarAction()

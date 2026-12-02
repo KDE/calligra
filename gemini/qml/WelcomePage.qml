@@ -7,13 +7,32 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15 as QQC2
 import QtQuick.Layouts 1.15
-import org.calligra 1.0
+import QtQuick.Dialogs as Dialogs
+import QtCore
+import org.kde.calligra.gemini
 import org.kde.kirigami 2.1 as Kirigami
+import org.kde.kirigamiaddons.delegates as Delegates
 import "welcomepages"
 import "components"
 
-Kirigami.ApplicationItem {
+Kirigami.ApplicationWindow {
     id: base;
+
+    // Set once the user has decided what to do with unsaved changes, so the window can close.
+    property bool closeConfirmed: false
+
+    title: ApplicationController.windowTitle
+    width: Kirigami.Units.gridUnit * 60
+    height: Kirigami.Units.gridUnit * 40
+    minimumWidth: Kirigami.Units.gridUnit * 20
+    minimumHeight: Kirigami.Units.gridUnit * 20
+
+    onClosing: close => {
+        if (!closeConfirmed && ApplicationController.isDocumentModified()) {
+            close.accepted = false;
+            saveBeforeQuitDialog.open();
+        }
+    }
     onWidthChanged: {
         Constants.setGridWidth( width / Constants.GridColumns );
         drawer.modal = width < Kirigami.Units.gridUnit * 20;
@@ -25,7 +44,6 @@ Kirigami.ApplicationItem {
 
     pageStack.initialPage: welcomePageFilebrowser;
     pageStack.defaultColumnWidth: pageStack.width
-    pageStack.layers.onCurrentItemChanged: pageStack.layers.currentItem !== null ? mainWindow.currentTouchPage = (pageStack.layers.currentItem.pageName !== undefined) ? pageStack.layers.currentItem.pageName : pageStack.layers.currentItem.toString() : ""
     pageStack.globalToolBar.style: Kirigami.ApplicationHeaderStyle.Auto
     Component.onCompleted: {
         if(RecentFileManager.size() > 0) {
@@ -33,8 +51,12 @@ Kirigami.ApplicationItem {
         }
     }
 
+    function openFileDialog() {
+        openDialog.open();
+    }
+
     function openFile(fileName) {
-        baseLoadingDialog.visible = true;
+        baseLoadingDialog.open();
         loadInitiator.fileName = fileName;
         loadInitiator.start();
     }
@@ -57,14 +79,12 @@ Kirigami.ApplicationItem {
 
     Connections {
         target: pageStack.layers
-        onDepthChanged: {
+        function onDepthChanged() {
             if (pageStack.layers.depth === 1) {
-                base.globalDrawer.drawerOpen = true
-                applicationWindow().controlsVisible = true
+                base.globalDrawer.drawerOpen = !base.globalDrawer.modal
             } else {
-                base,globalDrawer.drawerOpen = false
+                base.globalDrawer.drawerOpen = false
                 base.contextDrawer.drawerOpen = false
-                applicationWindow().controlsVisible = false
             }
         }
     }
@@ -98,25 +118,12 @@ Kirigami.ApplicationItem {
             opacity: 0.7
         }
 
-        component PlaceItem : QQC2.ItemDelegate {
-            id: item
+        component PlaceItem : Delegates.RoundedItemDelegate {
             checkable: true
             Layout.fillWidth: true
             Keys.onDownPressed: nextItemInFocusChain().forceActiveFocus(Qt.TabFocusReason)
             Keys.onUpPressed: nextItemInFocusChain(false).forceActiveFocus(Qt.TabFocusReason)
             Accessible.role: Accessible.MenuItem
-            highlighted: checked
-            contentItem: Row {
-                Kirigami.Icon {
-                    source: item.icon.name
-                    width: height
-                    height: Kirigami.Units.iconSizes.small
-                }
-                QQC2.Label {
-                    leftPadding: Kirigami.Units.smallSpacing
-                    text: item.text
-                }
-            }
         }
 
         // Place
@@ -183,24 +190,67 @@ Kirigami.ApplicationItem {
     Component { id: welcomePageStage; WelcomePageStage { } }
     Component { id: welcomePageWords; WelcomePageWords { } }
 
-    VariantSelector { id: variantSelector; }
-    VariantSelector { id: wordsVariantSelector; selectorType: "words"; }
+    Dialogs.FileDialog {
+        id: openDialog
+        title: i18nc("@title:window", "Open Document")
+        fileMode: Dialogs.FileDialog.OpenFile
+        nameFilters: ApplicationController.openFileNameFilters
+        currentFolder: StandardPaths.writableLocation(StandardPaths.DocumentsLocation)
+        onAccepted: base.openFile(ApplicationController.urlToLocalFile(selectedFile))
+    }
+
+    QQC2.Dialog {
+        id: saveBeforeQuitDialog
+        parent: QQC2.Overlay.overlay
+        anchors.centerIn: parent
+        modal: true
+        title: i18nc("@title:window", "Save Changes")
+        standardButtons: QQC2.Dialog.Save | QQC2.Dialog.Discard | QQC2.Dialog.Cancel
+
+        contentItem: QQC2.Label {
+            text: i18nc("@info", "The document was modified. Do you want to save it before closing?")
+            wrapMode: Text.WordWrap
+        }
+
+        onAccepted: {
+            if (DocumentManager.save()) {
+                base.closeConfirmed = true;
+                base.close();
+            }
+        }
+        onDiscarded: {
+            base.closeConfirmed = true;
+            base.close();
+        }
+    }
+
+    VariantSelector {
+        id: variantSelector
+        onTemplateSelected: url => base.openFile("template://" + url)
+    }
 
     // This component is used to get around the fact that MainPage takes a very long time to initialise in some cases
-    Dialog {
-        id: baseLoadingDialog;
-        title: i18n("Loading");
-        message: i18n("Please wait...");
-        textAlign: Text.AlignHCenter;
-        modalBackgroundColor: "#ffffff";
-        opacity: 1;
-        progress: 0;
-        visible: false;
-        function hideMe() { timer.start(); }
+    QQC2.Dialog {
+        id: baseLoadingDialog
+        parent: QQC2.Overlay.overlay
+        anchors.centerIn: parent
+        title: i18nc("@title:window", "Loading Document")
+        modal: true
+        closePolicy: QQC2.Popup.NoAutoClose
+
+        contentItem: QQC2.ProgressBar {
+            indeterminate: true
+            Accessible.name: baseLoadingDialog.title
+        }
+
+        function hideMe() {
+            loadingTimer.restart()
+        }
+
         Timer {
-            id: timer;
-            interval: 500; running: false; repeat: false;
-            onTriggered: { parent.visible = false; baseLoadingDialog.progress = -1; }
+            id: loadingTimer
+            interval: 500
+            onTriggered: baseLoadingDialog.close()
         }
     }
 }

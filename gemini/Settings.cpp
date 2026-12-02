@@ -5,7 +5,11 @@
  */
 
 #include "Settings.h"
+
+#include <QQmlEngine>
+
 #include "DocumentListModel.h"
+#include "DocumentManager.h"
 
 #include <QApplication>
 #include <QMimeDatabase>
@@ -13,10 +17,6 @@
 #include <QUrl>
 #include <QUrlQuery>
 
-#include <KConfigGroup>
-#include <KSharedConfig>
-
-#include "Theme.h"
 // #include <qtquick/CQTextDocumentCanvas.h>
 #include <KoDocumentEntry.h>
 #include <part/KWDocument.h>
@@ -27,24 +27,18 @@ class Settings::Private
 public:
     Private()
         : temporaryFile(false)
-        , focusItem(nullptr)
     {
     }
 
     QString currentFile;
     QString currentFileClass;
     bool temporaryFile;
-    QQuickItem *focusItem;
-    Theme *theme;
 };
 
 Settings::Settings(QObject *parent)
     : QObject(parent)
     , d(new Private)
 {
-    QString theme = KSharedConfig::openConfig()->group("General").readEntry<QString>("theme", "default");
-    d->theme = Theme::load(theme, this);
-    connect(d->theme, &Theme::fontCacheRebuilt, this, &Settings::themeChanged);
 }
 
 Settings::~Settings()
@@ -104,47 +98,6 @@ void Settings::setTemporaryFile(bool temp)
     }
 }
 
-QQuickItem *Settings::focusItem()
-{
-    return d->focusItem;
-}
-
-void Settings::setFocusItem(QQuickItem *item)
-{
-    if (item != d->focusItem) {
-        d->focusItem = item;
-        emit focusItemChanged();
-    }
-}
-
-QObject *Settings::theme() const
-{
-    return d->theme;
-}
-
-QString Settings::themeID() const
-{
-    if (d->theme)
-        return d->theme->id();
-
-    return QString();
-}
-
-void Settings::setThemeID(const QString &id)
-{
-    if (!d->theme || id != d->theme->id()) {
-        if (d->theme) {
-            delete d->theme;
-            d->theme = nullptr;
-        }
-
-        d->theme = Theme::load(id, this);
-        KSharedConfig::openConfig()->group("General").writeEntry<QString>("theme", id);
-
-        emit themeChanged();
-    }
-}
-
 int Settings::mimeTypeToDocumentClass(QString mimeType) const
 {
     DocumentListModel::DocumentType documentClass = DocumentListModel::UnknownType;
@@ -175,4 +128,13 @@ int Settings::mimeTypeToDocumentClass(QString mimeType) const
     //         documentClass = DocumentListModel::SpreadSheetType;
     //     }
     return documentClass;
+}
+
+Settings *Settings::create(QQmlEngine *qmlEngine, QJSEngine *jsEngine)
+{
+    Q_UNUSED(qmlEngine)
+    Q_UNUSED(jsEngine)
+    auto instance = DocumentManager::instance()->settingsManager();
+    QQmlEngine::setObjectOwnership(instance, QQmlEngine::CppOwnership);
+    return instance;
 }

@@ -8,10 +8,12 @@
 #define TEMPLATESMODEL_H
 
 #include <QAbstractListModel>
+#include <qqmlregistration.h>
 
 class TemplatesModel : public QAbstractListModel
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(QString templateType READ templateType WRITE setTemplateType NOTIFY templateTypeChanged)
     Q_PROPERTY(bool showWide READ showWide WRITE setShowWide NOTIFY showWideChanged)
 public:

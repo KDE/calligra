@@ -5,7 +5,8 @@
  */
 
 import QtQuick 2.0
-import org.calligra 1.0
+import org.kde.kirigami as Kirigami
+import org.kde.calligra.gemini
 
 Item {
     id: base;
@@ -19,9 +20,9 @@ Item {
             rightMargin: Constants.DefaultMargin;
         }
         visible: (flickableItem.contentHeight > flickableItem.height);
-        color: Settings.theme.color("components/scrollDecorator/base");
+        color: Kirigami.Theme.backgroundColor;
         border.width: 1;
-        border.color: Settings.theme.color("components/scrollDecorator/border");
+        border.color: Kirigami.Theme.disabledTextColor;
         radius: Constants.DefaultMargin / 2;
         width: Constants.DefaultMargin;
         height: (flickableItem.height * (flickableItem.height / flickableItem.contentHeight)) - Constants.DefaultMargin * 2;
@@ -36,9 +37,9 @@ Item {
             bottomMargin: Constants.DefaultMargin;
         }
         visible: (flickableItem.contentWidth > flickableItem.width);
-        color: Settings.theme.color("components/scrollDecorator/base");
+        color: Kirigami.Theme.backgroundColor;
         border.width: 1;
-        border.color: Settings.theme.color("components/scrollDecorator/border");
+        border.color: Kirigami.Theme.disabledTextColor;
         radius: Constants.DefaultMargin / 2;
         height: Constants.DefaultMargin;
         width: (flickableItem.width * (flickableItem.width / flickableItem.contentWidth)) - Constants.DefaultMargin * 2;

@@ -7,6 +7,10 @@
 #define RECENTFILEMANAGER_H
 
 #include <QObject>
+#include <qqmlregistration.h>
+
+class QQmlEngine;
+class QJSEngine;
 
 /**
  * @brief The RecentFileManager class keeps track of recent files
@@ -14,7 +18,11 @@
 class RecentFileManager : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
 public:
+    static RecentFileManager *create(QQmlEngine *qmlEngine, QJSEngine *jsEngine);
+
     explicit RecentFileManager(QObject *parent = nullptr);
     ~RecentFileManager() override;
 

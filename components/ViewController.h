@@ -187,10 +187,6 @@ public:
      */
     void setUseZoomProxy(bool proxy);
 
-    /**
-     * Reimlemented from superclass
-     */
-    bool event(QEvent *event) override;
 public Q_SLOTS:
     /**
      * \brief Zoom by a specific amount around a centre point.

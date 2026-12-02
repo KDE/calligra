@@ -5,9 +5,10 @@
 
 import QtQuick 2.14
 import org.kde.kirigami 2.14 as Kirigami
+import org.kde.kirigamiaddons.delegates as Delegates
 import QtQuick.Controls 2.15 as QQC2
 import QtQuick.Layouts 1.15
-import org.calligra 1.0
+import org.kde.calligra.gemini
 
 Kirigami.ScrollablePage {
     id: base;
@@ -22,12 +23,12 @@ Kirigami.ScrollablePage {
     }
     TemplatesModel {
         id: stageTemplates;
-        templateType: STAGE_MIME_TYPE;
+        templateType: Constants.StageMimeType;
         showWide: true;
     }
     TemplatesModel {
         id: stageTemplatesClassic;
-        templateType: STAGE_MIME_TYPE;
+        templateType: Constants.StageMimeType;
         showWide: false;
     }
 
@@ -64,9 +65,9 @@ Kirigami.ScrollablePage {
         cellHeight: cellWidth - Kirigami.Units.gridUnit * 6 + Kirigami.Theme.defaultFont.pixelSize
         model: showClassicModel ? stageTemplatesClassic : stageTemplates
 
-        delegate: QQC2.ItemDelegate {
-            implicitWidth: GridView.view.cellWidth;
-            implicitHeight: GridView.view.cellHeight
+        delegate: Delegates.RoundedItemDelegate {
+            id: templateDelegate
+            text: model.text
             padding: Kirigami.Units.largeSpacing
             onClicked: {
                 if (model.variantCount === 0) {
@@ -74,7 +75,7 @@ Kirigami.ScrollablePage {
                 } else {
                     // then there are variants to choose between, let the user see!
                     variantSelector.model = model.variants;
-                    variantSelector.opacity = 1;
+                    variantSelector.open()
                 }
             }
             contentItem: ColumnLayout {
@@ -116,7 +117,7 @@ Kirigami.ScrollablePage {
                     verticalAlignment: Text.AlignVCenter;
                     elide: Text.ElideRight
                     Layout.fillWidth: true
-                    text: model.text;
+                    text: templateDelegate.text;
                 }
             }
         }

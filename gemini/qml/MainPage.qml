@@ -4,25 +4,39 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
-import QtQuick 2.0
-import "components"
+import QtQuick
+import QtQuick.Controls as QQC2
 import "panels"
-import org.calligra 1.0
+import org.kde.calligra.gemini
 import org.kde.calligra 1.0 as Calligra
 import org.kde.kirigami 2.7 as Kirigami
 
 Kirigami.Page {
     id: base;
     property string pageName: "MainPage";
-    // Not very Kirigami-ish, but we're just going to leave the base interaction for now
+
+    readonly property bool textToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "TextToolFactory_ID";
+    readonly property bool imageToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "InteractionTool";
+    readonly property bool hasNotes: notesPanel.canvas !== null;
+
+    title: ApplicationController.windowTitle;
     topPadding: 0;
     leftPadding: 0;
     rightPadding: 0;
     bottomPadding: 0;
+
+    onBackRequested: event => {
+        closeToolbarMenus();
+        if (viewLoader.item && viewLoader.item.canvas.document.document.isModified()) {
+            event.accepted = true;
+            saveBeforeExitDialog.open();
+        }
+    }
+
     function openFileReal(fileName) {
-        if(Settings.currentFileClass === WORDS_MIME_TYPE) {
+        if(Settings.currentFileClass === Constants.WordsMimeType) {
             viewLoader.sourceComponent = wordsView;
-        } else if(Settings.currentFileClass === STAGE_MIME_TYPE) {
+        } else if(Settings.currentFileClass === Constants.StageMimeType) {
             viewLoader.sourceComponent = stageView;
         } else {
             if(Settings.currentFile !== "") {
@@ -40,480 +54,297 @@ Kirigami.Page {
             }
         }
     }
+
+    // Close the tool popups, optionally leaving the notes panel open
+    function closeToolbarMenus(keepNotes) {
+        textStylePopup.close();
+        imageToolsPopup.close();
+        if (!keepNotes) {
+            notesPopup.close();
+        }
+    }
+
+    actions: [
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Save");
+            icon.name: "document-save";
+            onTriggered: {
+                closeToolbarMenus();
+                viewLoader.item.canvas.document.save();
+            }
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Undo");
+            icon.name: "edit-undo";
+            enabled: ApplicationController.canUndo;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: {
+                closeToolbarMenus();
+                ApplicationController.undo();
+            }
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Redo");
+            icon.name: "edit-redo";
+            enabled: ApplicationController.canRedo;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: {
+                closeToolbarMenus();
+                ApplicationController.redo();
+            }
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar Stop editing the document", "Done");
+            icon.name: "dialog-ok";
+            visible: viewLoader.item ? !viewLoader.item.navigateMode : false;
+            onTriggered: {
+                closeToolbarMenus();
+                viewLoader.item.navigateMode = true;
+            }
+        },
+
+        // Text tool
+        Kirigami.Action {
+            separator: true;
+            visible: base.textToolActive;
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Text Style");
+            icon.name: "format-text-rich";
+            visible: base.textToolActive;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: {
+                closeToolbarMenus(true);
+                textStylePopup.open();
+            }
+        },
+        Kirigami.Action {
+            visible: base.textToolActive;
+            displayComponent: QQC2.Label {
+                text: i18nc("@info:status font family and point size", "%1 %2", textStylePanel.cursorFont.family, textStylePanel.cursorFont.pointSize);
+            }
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Bold");
+            icon.name: "format-text-bold";
+            visible: base.textToolActive;
+            checkable: true;
+            checked: textStylePanel.cursorFont ? textStylePanel.cursorFont.bold : false;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Italic");
+            icon.name: "format-text-italic";
+            visible: base.textToolActive;
+            checkable: true;
+            checked: textStylePanel.cursorFont ? textStylePanel.cursorFont.italic : false;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Underline");
+            icon.name: "format-text-underline";
+            visible: base.textToolActive;
+            checkable: true;
+            checked: textStylePanel.cursorFont ? textStylePanel.cursorFont.underline : false;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "List");
+            icon.name: "format-list-unordered";
+            visible: base.textToolActive;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Align Left");
+            icon.name: "format-justify-left";
+            visible: base.textToolActive;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+
+        // Image tool
+        Kirigami.Action {
+            separator: true;
+            visible: base.imageToolActive;
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Insert Image");
+            icon.name: "insert-image";
+            visible: base.imageToolActive;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Freehand");
+            icon.name: "draw-freehand";
+            visible: base.imageToolActive;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Fill Color");
+            icon.name: "format-fill-color";
+            visible: base.imageToolActive;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Line");
+            icon.name: "draw-line";
+            visible: base.imageToolActive;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Shadow");
+            icon.name: "edit-shadows";
+            visible: base.imageToolActive;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: closeToolbarMenus();
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Image Adjustments");
+            icon.name: "image-adjust";
+            visible: base.imageToolActive;
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            onTriggered: {
+                closeToolbarMenus(true);
+                imageToolsPopup.open();
+            }
+        },
+
+        Kirigami.Action {
+            separator: true;
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Present");
+            icon.name: "view-presentation";
+            visible: Settings.currentFileClass === Constants.StageMimeType;
+            onTriggered: {
+                closeToolbarMenus();
+                applicationWindow().pageStack.layers.push(presentationDJMode);
+                // With an external screen the slides are shown there (see PresentationDJMode),
+                // and this window becomes the full screen presenter console.
+                if(Qt.application.screens.length > 1) {
+                    applicationWindow().showFullScreen();
+                }
+            }
+        },
+        Kirigami.Action {
+            text: i18nc("@action:intoolbar", "Notes");
+            icon.name: "comment-new";
+            visible: base.hasNotes;
+            onTriggered: {
+                closeToolbarMenus();
+                notesPopup.open();
+            }
+        },
+
+        // Not implemented yet
+        Kirigami.Action {
+            text: i18nc("@action:inmenu", "Help");
+            icon.name: "help-contents";
+            enabled: false;
+            displayHint: Kirigami.DisplayHint.AlwaysHide;
+        },
+        Kirigami.Action {
+            text: i18nc("@action:inmenu", "Find");
+            icon.name: "edit-find";
+            enabled: false;
+            displayHint: Kirigami.DisplayHint.AlwaysHide;
+        },
+        Kirigami.Action {
+            text: i18nc("@action:inmenu", "Check Spelling");
+            icon.name: "tools-check-spelling";
+            enabled: false;
+            displayHint: Kirigami.DisplayHint.AlwaysHide;
+        }
+    ]
+
     ToolManager {
         id: toolManager;
         onCurrentToolChanged: console.debug("Current tool is now " + currentTool.toolId());
     }
     Loader {
         id: viewLoader;
-        anchors {
-            top: toolbar.top;
-            left: parent.left;
-            right: parent.right;
-            bottom: parent.bottom;
-        }
+        anchors.fill: parent;
     }
     Connections {
         target: viewLoader.item;
         // ok, so this looks weird, but we explicitly want to keep the notes
         // panel open unless they're interacting with the other gui bits, not
         // if they're moving through the document
-        onCanvasInteractionStarted: closeToolbarMenus(notesButton);
+        function onCanvasInteractionStarted() {
+            base.closeToolbarMenus(true);
+        }
     }
     Component { id: stageView; StageDocumentPage {} }
     Component { id: wordsView; WordsDocumentPage {} }
-    function closeToolbarMenus(sender) {
-        if(sender !== textStyleButton) { textStyleButton.checked = false; }
-        if(sender !== imageToolsButton) { imageToolsButton.checked = false; }
-        if(sender !== optionsButton1) { optionsButton1.checked = false; }
-        if(sender !== notesButton) { notesButton.checked = false; }
-        if(sender !== optionsButton2) { optionsButton2.checked = false; }
+    Component { id: presentationDJMode; PresentationDJMode { } }
+
+    Calligra.ContentsModel {
+        id: presentationModel
+        document: viewLoader.item ? viewLoader.item.document : null;
+        thumbnailSize: Qt.size(base.width, base.height);
     }
-    Item {
-        id: toolbar;
-        anchors {
-            top: parent.top;
-            left: parent.left;
-            right: parent.right;
-        }
-        opacity: viewLoader.item ? viewLoader.item.toolbarOpacity : 1;
-        Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-        height: Settings.theme.adjustedPixel(86);
-        MouseArea {
-            anchors.fill: parent;
-            // same logic as on canvas interaction - close menus, leave notes menu open
-            onClicked: closeToolbarMenus(notesButton);
-        }
-        Rectangle {
-            anchors.fill: parent;
-            color: Settings.theme.color("components/toolbar/base");
-            opacity: 0.96;
-        }
-        Rectangle {
-            anchors {
-                left: parent.left;
-                right: parent.right;
-                bottom: parent.bottom;
-            }
-            height: 1;
-            color: "black";
-            opacity: 0.1;
-        }
-        Item {
-            id: appButton;
-            height: parent.height;
-            width: Settings.theme.adjustedPixel(110);
-            Rectangle {
-                anchors.fill: parent;
-                color: "#f2b200";
-            }
-            Image {
-                anchors {
-                    left: parent.left;
-                    verticalCenter: parent.verticalCenter;
-                }
-                height: Settings.theme.adjustedPixel(32);
-                width: height;
-                source: Settings.theme.icon("Arrow-Back-FileBrowse-1");
-                sourceSize.width: width > height ? height : width;
-                sourceSize.height: width > height ? height : width;
-            }
-            Image {
-                anchors {
-                    right: parent.right;
-                    rightMargin: Kirigami.Units.largeSpacing;
-                    verticalCenter: parent.verticalCenter;
-                }
-                height: Settings.theme.adjustedPixel(86) - Kirigami.Units.largeSpacing * 2;
-                width: height;
-                source: Settings.theme.icon("Calligra-MockIcon-1");
-                sourceSize.width: width > height ? height : width;
-                sourceSize.height: width > height ? height : width;
-            }
-            MouseArea {
-                anchors.fill: parent;
-                onClicked: {
-                    closeToolbarMenus();
-                    if(viewLoader.item.canvas.document.document.isModified()) {
-                        saveBeforeExitDialog.show();
-                    }
-                    else {
-                        applicationWindow().pageStack.layers.pop();
-                    }
-                }
-            }
-        }
-        Row {
-            anchors {
-                left: appButton.right;
-                leftMargin: 20;
-                verticalCenter: parent.verticalCenter;
-            }
-            height: Settings.theme.adjustedPixel(66);
-            spacing: Settings.theme.adjustedPixel(8);
-            CohereButton {
-                anchors.verticalCenter: parent.verticalCenter;
-                text: "SAVE";
-                textColor: Settings.theme.color("components/toolbar/text");
-                font: Settings.theme.font("toolbar");
-                onClicked: {
-                    closeToolbarMenus();
-                    viewLoader.item.canvas.document.save();
-                }
-            }
-            CohereButton {
-                anchors.verticalCenter: parent.verticalCenter;
-                text: "UNDO";
-                textColor: Settings.theme.color("components/toolbar/text");
-                font: Settings.theme.font("toolbar");
-                enabled: typeof(undoaction) !== "undefined" ? undoaction.enabled : false;
-                onClicked: {
-                    closeToolbarMenus();
-                    undoaction.trigger();
-                }
-            }
-            Button {
-                height: parent.height;
-                width: height * 2;
-                text: "REDO";
-                textColor: Settings.theme.color("components/toolbar/text");
-                font: Settings.theme.font("toolbar");
-                enabled: typeof(redoaction) !== "undefined" ? redoaction.enabled : false;
-                onClicked: {
-                    closeToolbarMenus();
-                    redoaction.trigger();
-                }
-            }
-            Item {
-                height: parent.height;
-                width: Settings.theme.adjustedPixel(8);
-            }
-            CohereButton {
-                anchors.verticalCenter: parent.verticalCenter;
-                text: "DONE"
-                textColor: Settings.theme.color("components/toolbar/text");
-                font: Settings.theme.font("toolbar");
-                visible: viewLoader.item ? !viewLoader.item.navigateMode : false;
-                onClicked: {
-                    closeToolbarMenus();
-                    viewLoader.item.navigateMode = true;
-                }
-            }
-        }
-        Row {
-            id: toolbarTextTool
-            anchors.centerIn: parent;
-            height: Settings.theme.adjustedPixel(54);
-            spacing: Settings.theme.adjustedPixel(4);
-            opacity: (toolManager.currentTool !== null && toolManager.currentTool.toolId() === "TextToolFactory_ID") ? 1 : 0;
-            Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-            Button {
-                id: textStyleButton;
-                image: Settings.theme.icon("SVG-Icon-TextStyle-1");
-                imageMargin: 2;
-                height: parent.height; width: height;
-                textColor: Settings.theme.color("components/toolbar/text");
-                checkable: true; checkedMargin: 0;
-                radius: 4;
-                onClicked: closeToolbarMenus(textStyleButton);
-                Rectangle {
-                    anchors.horizontalCenter: parent.horizontalCenter;
-                    anchors.top: parent.bottom;
-                    height: Kirigami.Units.largeSpacing;
-                    width: height;
-                    color: "#e8e9ea";
-                    rotation: 45;
-                    opacity: parent.checked ? 1 : 0;
-                    Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-                }
-                TextStylePanel {
-                    id: textStylePanel;
-                    document: viewLoader.item ? viewLoader.item.document : null;
-                    textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
-                    zoomLevel: viewLoader.item && viewLoader.item.canvas && viewLoader.item.canvas.zoomAction ? viewLoader.item.canvas.zoomAction.effectiveZoom : 1;
-                }
-            }
-            Item { height: parent.height; width: 1; }
-            Rectangle { color: Settings.theme.color("components/toolbar/text"); opacity: 0.3; height: parent.height; width: 1; }
-            Item { height: parent.height; width: 1; }
-            Label {
-                text: textStylePanel.cursorFont.family;
-                height: parent.height; width: Constants.GridWidth;
-                color: Settings.theme.color("components/toolbar/text");
-                font: Settings.theme.font("toolbar");
-                horizontalAlignment: Text.AlignLeft;
-            }
-            Label {
-                text: textStylePanel.cursorFont.pointSize;
-                height: parent.height; width: Constants.GridWidth / 2;
-                color: Settings.theme.color("components/toolbar/text");
-                font: Settings.theme.font("toolbar");
-                horizontalAlignment: Text.AlignRight
-                verticalAlignment: Text.AlignVCenter;
-            }
-            Item { height: parent.height; width: 1; }
-            Rectangle { color: Settings.theme.color("components/toolbar/text"); opacity: 0.3; height: parent.height; width: 1; }
-            Item { height: parent.height; width: 1; }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-Bold-1");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                textColor: Settings.theme.color("components/toolbar/text");
-                radius: 4;
-                checkedMargin: 0;
-                checked: textStylePanel.cursorFont ? textStylePanel.cursorFont.bold : false;
-                onClicked: closeToolbarMenus();
-            }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-Italic-1");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                textColor: Settings.theme.color("components/toolbar/text");
-                radius: 4;
-                checkedMargin: 0;
-                checked: textStylePanel.cursorFont ? textStylePanel.cursorFont.italic : false;
-                onClicked: closeToolbarMenus();
-            }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-Underline-1");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                textColor: Settings.theme.color("components/toolbar/text");
-                radius: 4;
-                checkedMargin: 0;
-                checked: textStylePanel.cursorFont ? textStylePanel.cursorFont.underline : false;
-                onClicked: closeToolbarMenus();
-            }
-            Item { height: parent.height; width: 1; }
-            Rectangle { color: Settings.theme.color("components/toolbar/text"); opacity: 0.3; height: parent.height; width: 1; }
-            Item { height: parent.height; width: 1; }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-BulletList-1");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                textColor: Settings.theme.color("components/toolbar/text");
-                onClicked: closeToolbarMenus();
-            }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-TextAlignment-1");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                textColor: Settings.theme.color("components/toolbar/text");
-                onClicked: closeToolbarMenus();
-            }
-        }
-        Row {
-            id: toolbarImageTool
-            anchors.centerIn: parent;
-            height: Settings.theme.adjustedPixel(54);
-            spacing: Settings.theme.adjustedPixel(4);
-            opacity: (toolManager.currentTool !== null && toolManager.currentTool.toolId() === "InteractionTool") ? 1 : 0;
-            Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-Image");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                onClicked: closeToolbarMenus();
-            }
-            Item { height: parent.height; width: 1; }
-            Rectangle { color: Settings.theme.color("components/toolbar/text"); opacity: 0.3; height: parent.height; width: 1; }
-            Item { height: parent.height; width: 1; }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-Pen");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                onClicked: closeToolbarMenus();
-            }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-Fill");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                onClicked: closeToolbarMenus();
-            }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-Lines");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                onClicked: closeToolbarMenus();
-            }
-            Button {
-                image: Settings.theme.icon("SVG-Icon-Shadow");
-                imageMargin: 4;
-                height: parent.height; width: height;
-                onClicked: closeToolbarMenus();
-            }
-            Item { height: parent.height; width: 1; }
-            Rectangle { color: Settings.theme.color("components/toolbar/text"); opacity: 0.3; height: parent.height; width: 1; }
-            Item { height: parent.height; width: 1; }
-            Button {
-                id: imageToolsButton;
-                height: parent.height; width: height;
-                image: Settings.theme.icon("SVG-Icon-ImageAdjustment-1");
-                imageMargin: 4;
-                checkable: true; checkedMargin: 0;
-                radius: 4;
-                onClicked: closeToolbarMenus(imageToolsButton);
-                Rectangle {
-                    anchors.horizontalCenter: parent.horizontalCenter;
-                    anchors.top: parent.bottom;
-                    height: Kirigami.Units.largeSpacing;
-                    width: height;
-                    color: "#22282f";
-                    rotation: 45;
-                    opacity: parent.checked ? 0.96 : 0;
-                    Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-                }
-                ImageToolsPanel { canvas: viewLoader.item && viewLoader.item.canvas ? viewLoader.item.canvas : null; }
-            }
-        }
-        Row {
-            anchors {
-                right: parent.right;
-                verticalCenter: parent.verticalCenter;
-                rightMargin: Settings.theme.adjustedPixel(10);
-            }
-            height: Settings.theme.adjustedPixel(66);
-            spacing: Settings.theme.adjustedPixel(10);
-            visible: notesPanel.canvas ? false : true;
-//             Button {
-//                 height: parent.height; width: height;
-//                 image: Settings.theme.icon("SVG-Icon-AddShape-1");
-//                 onClicked: closeToolbarMenus();
-//             }
-//             Button {
-//                 height: parent.height; width: height;
-//                 image: Settings.theme.icon("SVG-Icon-Animations-1");
-//                 onClicked: closeToolbarMenus();
-//             }
-            Button {
-                height: parent.height; width: height;
-                image: Settings.theme.icon("SVG-Icon-PlayPresentation-1");
-                onClicked: {
-                    applicationWindow().pageStack.layers.push(presentationDJMode);
-                    closeToolbarMenus();
-                    if(mainWindow.lastScreen() > 0) {
-                        // don't do the whole song and dance with presenting unless we've got a useful
-                        // external screen to do the presentation on. For on-device presentations, we
-                        // need desktop controls anyway, so heuristics say - presentation in touch need
-                        // external screen.
-                        mainWindow.fullScreen = true;
-                        DocumentManager.doc().setPresentationMonitor(mainWindow.lastScreen());
-                        DocumentManager.doc().setPresenterViewEnabled(false);
-                        mainWindow.desktopKoView.startPresentationFromBeginning();
-                    }
-                }
-                Calligra.ContentsModel {
-                    id: presentationModel
-                    document: viewLoader.item ? viewLoader.item.document : null;
-                    thumbnailSize: Qt.size(base.width, base.height);
-                }
-                Component { id: presentationDJMode; PresentationDJMode { }}//canvas: viewLoader.item ? viewLoader.item.canvas : null; } }
-            }
-            Button {
-                id: optionsButton1;
-                height: parent.height;
-                width: height;
-                image: Settings.theme.icon("SVG-Icon-Options-1");
-                checkable: true;
-                radius: 4;
-                checkedColor: "#00adf5";
-                checkedOpacity: 0.6;
-                onClicked: closeToolbarMenus(optionsButton1);
-                Rectangle {
-                    anchors.horizontalCenter: parent.horizontalCenter;
-                    anchors.top: parent.bottom;
-                    height: Kirigami.Units.largeSpacing;
-                    width: height;
-                    color: "#4e5359";
-                    rotation: 45;
-                    opacity: parent.checked ? 0.96 : 0;
-                    Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-                }
-                OptionsPanel { onInteractionStarted: closeToolbarMenus(); }
-            }
-        }
-        Row {
-            anchors {
-                right: parent.right;
-                verticalCenter: parent.verticalCenter;
-                rightMargin: Settings.theme.adjustedPixel(10);
-            }
-            height: Settings.theme.adjustedPixel(66);
-            spacing: Settings.theme.adjustedPixel(10);
-            visible: notesPanel.canvas ? true : false;
-//             Button {
-//                 height: parent.height; width: height;
-//                 image: Settings.theme.icon("SVG-Icon-AddShape-1");
-//                 onClicked: closeToolbarMenus();
-//             }
-            Button {
-                id: notesButton;
-                height: parent.height; width: height;
-                image: Settings.theme.icon("SVG-Icon-AddNote-1");
-                checkable: true;
-                radius: 4;
-                checkedColor: "#00adf5";
-                checkedOpacity: 0.6;
-                onClicked: closeToolbarMenus(notesButton);
-                Rectangle {
-                    anchors.horizontalCenter: parent.horizontalCenter;
-                    anchors.top: parent.bottom;
-                    height: Kirigami.Units.largeSpacing;
-                    width: height;
-                    color: "#e8e9ea";
-                    rotation: 45;
-                    opacity: parent.checked ? 1 : 0;
-                    Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-                }
-                NotesPanel {
-                    id: notesPanel;
-                    anchors {
-                        top: parent.bottom;
-                        right: parent.right;
-                        rightMargin: - (parent.width + 20);
-                        topMargin: 4;
-                    }
-                    opacity: parent.checked ? 1 : 0;
-                    canvas: viewLoader.item && viewLoader.item.canvas && viewLoader.item.canvas.notes ? viewLoader.item.canvas : null;
-                }
-            }
-            Button {
-                id: optionsButton2;
-                height: parent.height;
-                width: height;
-                image: Settings.theme.icon("SVG-Icon-Options-1");
-                checkable: true;
-                radius: 4;
-                checkedColor: "#00adf5";
-                checkedOpacity: 0.6;
-                onClicked: closeToolbarMenus(optionsButton2);
-                OptionsPanel { onInteractionStarted: closeToolbarMenus(); }
-                Rectangle {
-                    anchors.horizontalCenter: parent.horizontalCenter;
-                    anchors.top: parent.bottom;
-                    height: Kirigami.Units.largeSpacing + 2;
-                    width: height;
-                    color: "#4e5359";
-                    rotation: 45;
-                    opacity: parent.checked ? 0.96 : 0;
-                    Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-                }
-            }
+
+    QQC2.Popup {
+        id: textStylePopup;
+        x: Kirigami.Units.smallSpacing;
+        y: Kirigami.Units.smallSpacing;
+        padding: 0;
+        contentItem: TextStylePanel {
+            id: textStylePanel;
+            document: viewLoader.item ? viewLoader.item.document : null;
+            textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
+            zoomLevel: viewLoader.item && viewLoader.item.canvas && viewLoader.item.canvas.zoomAction ? viewLoader.item.canvas.zoomAction.effectiveZoom : 1;
         }
     }
-    Dialog {
-        id: saveBeforeExitDialog;
-        title: "Save?";
-        message: "The document was modified. Would you like to save it before closing it?";
-        buttons: [ "Save", "Discard", "Cancel" ]
-        onButtonClicked: {
-            if(button === 0) {
-                viewLoader.item.canvas.document.save();
-            }
-            else if(button === 1) {
-                viewLoader.item.canvas.document.setModified(false);
-                applicationWindow().pageStack.layers.pop();
-            }
+    QQC2.Popup {
+        id: imageToolsPopup;
+        x: base.width - width - Kirigami.Units.smallSpacing;
+        y: Kirigami.Units.smallSpacing;
+        padding: 0;
+        contentItem: ImageToolsPanel {
+            canvas: viewLoader.item && viewLoader.item.canvas ? viewLoader.item.canvas : null;
+        }
+    }
+    QQC2.Popup {
+        id: notesPopup;
+        x: base.width - width - Kirigami.Units.smallSpacing;
+        y: Kirigami.Units.smallSpacing;
+        padding: 0;
+        closePolicy: QQC2.Popup.CloseOnEscape;
+        contentItem: NotesPanel {
+            id: notesPanel;
+            canvas: viewLoader.item && viewLoader.item.canvas && viewLoader.item.canvas.notes ? viewLoader.item.canvas : null;
+        }
+    }
+
+    QQC2.Dialog {
+        id: saveBeforeExitDialog
+        parent: QQC2.Overlay.overlay
+        anchors.centerIn: parent
+        modal: true
+        title: i18nc("@title:window", "Save Changes")
+        standardButtons: QQC2.Dialog.Save | QQC2.Dialog.Discard | QQC2.Dialog.Cancel
+
+        contentItem: QQC2.Label {
+            text: i18nc("@info", "The document was modified. Do you want to save it before closing?")
+            wrapMode: Text.WordWrap
+        }
+
+        onAccepted: {
+            viewLoader.item.canvas.document.save()
+            applicationWindow().pageStack.layers.pop()
+        }
+        onDiscarded: {
+            viewLoader.item.canvas.document.setModified(false)
+            applicationWindow().pageStack.layers.pop()
         }
     }
 }

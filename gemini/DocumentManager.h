@@ -9,17 +9,25 @@
 
 #include <QObject>
 #include <QVariantMap>
+#include <qqmlregistration.h>
 
 #include <KWDocument.h>
 
 class RecentFileManager;
 class Settings;
 class ProgressProxy;
-class KoPart;
+#include <KoPart.h>
+class QQmlEngine;
+class QJSEngine;
+
 class DocumentManager : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
 public:
+    static DocumentManager *create(QQmlEngine *qmlEngine, QJSEngine *jsEngine);
+
     KoDocument *document() const;
     Q_INVOKABLE QObject *doc() const;
     KoPart *part(const QString &type = WORDS_MIME_TYPE);

@@ -7,10 +7,12 @@
 #define RECENTFILESMODEL_H
 
 #include <QAbstractListModel>
+#include <qqmlregistration.h>
 
 class RecentFilesModel : public QAbstractListModel
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(QObject *recentFileManager READ recentFileManager WRITE setRecentFileManager NOTIFY recentFileManagerChanged)
 public:
     enum PresetRoles {

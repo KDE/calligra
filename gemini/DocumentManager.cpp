@@ -21,6 +21,7 @@
 
 #include <QMimeDatabase>
 #include <QMimeType>
+#include <QQmlEngine>
 #include <QTimer>
 
 class DocumentManager::Private
@@ -260,6 +261,15 @@ void DocumentManager::setTemporaryFile(bool temp)
     emit documentSaved();
 }
 
+DocumentManager *DocumentManager::create(QQmlEngine *qmlEngine, QJSEngine *jsEngine)
+{
+    Q_UNUSED(qmlEngine)
+    Q_UNUSED(jsEngine)
+    auto manager = instance();
+    QQmlEngine::setObjectOwnership(manager, QQmlEngine::CppOwnership);
+    return manager;
+}
+
 DocumentManager *DocumentManager::instance()
 {
     if (!sm_instance) {
@@ -275,6 +285,7 @@ DocumentManager::DocumentManager(QObject *parent)
 {
     d->proxy = new ProgressProxy(this);
     d->recentFileManager = new RecentFileManager(this);
+    d->settingsManager = new Settings(this);
 }
 
 DocumentManager::~DocumentManager()

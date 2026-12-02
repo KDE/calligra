@@ -5,8 +5,10 @@
  */
 
 import QtQuick 2.0
+import QtQuick.Controls as QQC2
+import org.kde.kirigami as Kirigami
 import "../../components"
-import org.calligra 1.0
+import org.kde.calligra.gemini
 
 Item {
     id: base;
@@ -19,7 +21,7 @@ Item {
             right: parent.right;
         }
         height: Constants.GridHeight;
-        color: "#e8e9ea";
+        color: Kirigami.Theme.backgroundColor;
         Rectangle {
             anchors {
                 left: parent.left;
@@ -48,26 +50,26 @@ Item {
                 verticalCenter: parent.verticalCenter;
             }
             height: parent.height - Constants.DefaultMargin * 2;
-            Button {
+            QQC2.Button {
                 height: parent.height;
                 width: height;
-                image: Settings.theme.icon("SVG-Icon-AddVoiceComment-1");
+                icon.name: "media-record";
             }
-            Button {
+            QQC2.Button {
                 height: parent.height;
                 width: height;
-                image: Settings.theme.icon("SVG-Icon-AddPhotoComment-1");
+                icon.name: "insert-image";
             }
-            Button {
+            QQC2.Button {
                 height: parent.height;
                 width: height;
-                image: Settings.theme.icon("SVG-Icon-NotesSummary-1");
+                icon.name: "view-list-details";
                 onClicked: notesPageStack.push(summaryView);
-                Image {
+                Kirigami.Icon {
                     anchors.fill: parent;
-                    source: Settings.theme.icon("SVG-NotesSummary-Counter-1");
-                    sourceSize.width: width > height ? height : width;
-                    sourceSize.height: width > height ? height : width;
+                    source: "dialog-information";
+
+
                     Text {
                         anchors {
                             right: parent.right;
@@ -78,7 +80,7 @@ Item {
                         color: "white";
                         horizontalAlignment: Text.AlignHCenter;
                         verticalAlignment: Text.AlignVCenter;
-                        font: Settings.theme.font("small");
+                        font: Kirigami.Theme.defaultFont;
                         text: base.canvas ? base.canvas.notes.count : "";
                     }
                 }
@@ -122,13 +124,13 @@ Item {
                     anchors.centerIn: parent;
                     height: parent.height - Constants.DefaultMargin;
                     width: height;
-                    source: Settings.theme.image(model.image);
+                    source: Qt.resolvedUrl("../../assets/" + model.image);
                     sourceSize.width: width > height ? height : width;
                     sourceSize.height: width > height ? height : width;
                     MouseArea {
                         anchors.fill: parent;
                         onClicked: {
-                            base.canvas.addSticker(Settings.theme.image(model.image));
+                            base.canvas.addSticker(Qt.resolvedUrl("../../assets/" + model.image));
                             toolManager.requestToolChange("InteractionTool");
                             viewLoader.item.navigateMode = false;
                         }
@@ -170,7 +172,7 @@ Item {
                     MouseArea {
                         anchors.fill: parent;
                         onClicked: {
-                            base.canvas.addNote(model.text, model.color, Settings.theme.image(model.image));
+                            base.canvas.addNote(model.text, model.color, Qt.resolvedUrl("../../assets/" + model.image));
                             toolManager.requestToolChange("InteractionTool");
                             viewLoader.item.navigateMode = false;
                         }
@@ -178,7 +180,7 @@ Item {
                     Rectangle {
                         width: base.width;
                         height: 1;
-                        color: "#e8e9ea";
+                        color: Kirigami.Theme.backgroundColor;
                         opacity: 0.7;
                     }
                     Row {
@@ -186,12 +188,12 @@ Item {
                         height: Constants.GridHeight / 2;
                         width: base.width;
                         Item { height: parent.height; width: Constants.DefaultMargin; }
-                        Image {
+                        Kirigami.Icon {
                             height: parent.height;
                             width: height * 0.26470588;
-                            source: Settings.theme.icon("SVG-Comment-DragHandle-1");
-                            sourceSize.width: width > height ? height : width;
-                            sourceSize.height: width > height ? height : width;
+                            source: "handle-move";
+
+
                         }
                         Item { height: parent.height; width: Constants.DefaultMargin * 2; }
                         Label {
@@ -203,7 +205,7 @@ Item {
                         Image {
                             height: parent.height;
                             width: height;
-                            source: Settings.theme.icon("SVG-Label-%1-1".arg(model.circleColor));
+                            source: Qt.resolvedUrl("../../assets/intel-Words-Note-Circle-%1.svg".arg(model.circleColor));
                             sourceSize.width: width > height ? height : width;
                             sourceSize.height: width > height ? height : width;
                         }
@@ -223,7 +225,7 @@ Item {
         height: Constants.GridHeight;
         Rectangle {
             anchors.fill: parent;
-            color: "#e8e9ea";
+            color: Kirigami.Theme.backgroundColor;
             opacity: 0.7;
         }
         Rectangle {
@@ -243,18 +245,18 @@ Item {
                 anchors.centerIn: parent;
                 height: parent.height / 3;
                 spacing: Constants.DefaultMargin;
-                Image {
+                Kirigami.Icon {
                     height: parent.height;
                     width: height;
-                    source: Settings.theme.icon("SVG-AddComment-Inline-1");
-                    sourceSize.width: width > height ? height : width;
-                    sourceSize.height: width > height ? height : width;
+                    source: "comment-new";
+
+
                 }
                 Text {
                     anchors.verticalCenter: parent.verticalCenter;
                     width: paintedWidth;
                     font.pixelSize: parent.height;
-                    color: "#00adf5";
+                    color: Kirigami.Theme.highlightColor;
                     text: "Add Custom Note";
                     opacity: 0.6;
                 }

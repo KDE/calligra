@@ -130,7 +130,6 @@ public Q_SLOTS:
 protected:
     void initGUI();
     void initActions();
-    bool event(QEvent *event) override;
 
 protected Q_SLOTS:
     void createAnimation();

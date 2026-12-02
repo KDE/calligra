@@ -5,8 +5,11 @@
  */
 
 import QtQuick 2.0
+import QtQuick.Controls as QQC2
 import org.kde.kirigami 2.7 as Kirigami
+import org.kde.kirigamiaddons.delegates as Delegates
 import "components"
+import org.kde.calligra.gemini
 import org.kde.calligra 1.0 as Calligra
 
 Item {
@@ -22,13 +25,13 @@ Item {
         id: stageDocument;
         onStatusChanged: {
             if(status == Calligra.DocumentStatus.Loading) {
-                baseLoadingDialog.visible = true;
+                baseLoadingDialog.open();
             }
             else if(status == Calligra.DocumentStatus.Loaded) {
                 console.debug("doc and part: " + stageDocument.document + " " + stageDocument.part);
-                mainWindow.setDocAndPart(stageDocument.document, stageDocument.part);
+                ApplicationController.setDocAndPart(stageDocument.document, stageDocument.part);
                 baseLoadingDialog.hideMe();
-//                 thumbnailSize = Qt.size(Settings.theme.adjustedPixel(280), Settings.theme.adjustedPixel(360));
+//                 thumbnailSize = Qt.size(Kirigami.Units.gridUnit * 8.75, Kirigami.Units.gridUnit * 11.25);
             }
         }
     }
@@ -46,20 +49,20 @@ Item {
             left: stageNavigator.right;
             right: parent.right;
             bottom: parent.bottom;
-            topMargin: Settings.theme.adjustedPixel(86);
+            topMargin: Kirigami.Units.gridUnit * 3;
         }
         clip: true;
         Rectangle {
             anchors.fill: parent;
-            color: "#4e5359";
+            color: Kirigami.Theme.backgroundColor;
         }
-        
+
         Item {
             anchors.centerIn: parent;
-            
+
             width: Math.min(stageDocument.documentSize.width, parent.width);
             height: Math.min(stageDocument.documentSize.height, parent.height);
-        
+
             Calligra.View {
                 id: stageCanvas;
                 anchors.fill: parent;
@@ -67,13 +70,13 @@ Item {
             }
 //             Calligra.PresentationCanvas {
 //                 id: stageCanvas;
-//                 
+//
 //                 anchors.fill: parent;
-// 
-//                 onLoadingBegun: baseLoadingDialog.visible = true;
+//
+//                 onLoadingBegun: baseLoadingDialog.open();
 //                 onLoadingFinished: {
 //                     console.debug("doc and part: " + doc() + " " + part());
-//                     mainWindow.setDocAndPart(doc(), part());
+//                     ApplicationController.setDocAndPart(doc(), part());
 //                     baseLoadingDialog.hideMe();
 //                 }
 //                 onCurrentSlideChanged: navigatorListView.positionViewAtIndex(currentSlide, ListView.Contain);
@@ -163,10 +166,10 @@ Item {
             left: parent.left;
             bottom: parent.bottom;
         }
-        width: Settings.theme.adjustedPixel(240);
+        width: Kirigami.Units.gridUnit * 7.5;
         Rectangle {
             anchors.fill: parent;
-            color: "#4e5359";
+            color: Kirigami.Theme.backgroundColor
         }
         Rectangle {
             anchors {
@@ -182,49 +185,44 @@ Item {
             id: navigatorListView;
             anchors {
                 fill: parent;
-                topMargin: Settings.theme.adjustedPixel(86);
+                topMargin: Kirigami.Units.gridUnit * 3;
             }
             model: Calligra.ContentsModel {
                     id: stageNavigatorModel;
                     document: stageDocument;
-                    thumbnailSize: Qt.size(Settings.theme.adjustedPixel(104) * 2, (navigatorListView.width - Settings.theme.adjustedPixel(56)) * 2);
+                    thumbnailSize: Qt.size(Kirigami.Units.gridUnit * 3.25 * 2, (navigatorListView.width - Kirigami.Units.gridUnit * 1.75) * 2);
                 }
-            delegate: Item {
-                height: Settings.theme.adjustedPixel(136);
+            delegate: Delegates.RoundedItemDelegate {
+                height: Kirigami.Units.gridUnit * 4.25;
                 width: ListView.view.width;
-                Rectangle {
-                    anchors.fill: parent;
-                    opacity: index === stageDocument.currentIndex ? 0.6 : 0;
-                    Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-                    color: "#00adf5";
+
+                highlighted: stageDocument.currentIndex === index
+                Accessible.name: String(index + 1)
+                onClicked: {
+                    stageDocument.currentIndex = index
+                    base.canvasInteractionStarted()
                 }
-                Label {
-                    anchors {
-                        top: parent.top;
-                        left: parent.left;
-                        bottom: parent.bottom;
+                contentItem: Item {
+                    QQC2.Label {
+                        anchors {
+                            top: parent.top;
+                            left: parent.left;
+                            bottom: parent.bottom;
+                        }
+                        width: Kirigami.Units.gridUnit * 1.25;
+                        text: index + 1;
+                        horizontalAlignment: Text.AlignHCenter;
+                        verticalAlignment: Text.AlignVCenter;
                     }
-                    width: Settings.theme.adjustedPixel(40);
-                    color: index === stageDocument.currentIndex ? "white" : "#c1cdd1";
-                    text: index + 1;
-                    horizontalAlignment: Text.AlignHCenter;
-                    verticalAlignment: Text.AlignVCenter;
-                }
-                Calligra.ImageDataItem {
-                    anchors {
-                        top: parent.top;
-                        right: parent.right;
-                        bottom: parent.bottom;
-                        margins: Settings.theme.adjustedPixel(16);
-                    }
-                    width: parent.width - Settings.theme.adjustedPixel(56);
-                    data: model.thumbnail;
-                }
-                MouseArea {
-                    anchors.fill: parent;
-                    onClicked: {
-                        stageDocument.currentIndex = index;
-                        base.canvasInteractionStarted();
+                    Calligra.ImageDataItem {
+                        anchors {
+                            top: parent.top;
+                            right: parent.right;
+                            bottom: parent.bottom;
+                            margins: Kirigami.Units.largeSpacing;
+                        }
+                        width: parent.width - Kirigami.Units.gridUnit * 1.75;
+                        data: model.thumbnail;
                     }
                 }
             }

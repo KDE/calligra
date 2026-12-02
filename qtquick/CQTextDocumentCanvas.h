@@ -101,7 +101,6 @@ Q_SIGNALS:
     void thumbnailSizeChanged();
 
 protected:
-    bool event(QEvent *event) override;
     void geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry) override;
     void openFile(const QString &uri) override;
     void mouseMoveEvent(QMouseEvent *e) override;

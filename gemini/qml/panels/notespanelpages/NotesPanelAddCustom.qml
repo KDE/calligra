@@ -5,8 +5,10 @@
  */
 
 import QtQuick 2.0
+import QtQuick.Controls as QQC2
+import org.kde.kirigami as Kirigami
 import "../../components"
-import org.calligra 1.0
+import org.kde.calligra.gemini
 
 Item {
     id: base;
@@ -20,7 +22,7 @@ Item {
             right: parent.right;
         }
         height: Constants.GridHeight;
-        color: "#e8e9ea";
+        color: Kirigami.Theme.backgroundColor;
         Rectangle {
             anchors {
                 left: parent.left;
@@ -31,7 +33,7 @@ Item {
             color: "black";
             opacity: 0.5;
         }
-        Button {
+        QQC2.Button {
             anchors {
                 left: parent.left;
                 leftMargin: Constants.DefaultMargin;
@@ -39,10 +41,10 @@ Item {
             }
             height: parent.height - Constants.DefaultMargin * 2;
             width: height;
-            image: Settings.theme.icon("SVG-Icon-MenuBack-1");
+            icon.name: "go-previous";
             onClicked: notesPageStack.pop();
         }
-        Button {
+        QQC2.Button {
             anchors {
                 right: parent.right;
                 rightMargin: Constants.DefaultMargin;
@@ -50,10 +52,10 @@ Item {
             }
             height: parent.height - Constants.DefaultMargin * 2;
             width: height;
-            image: Settings.theme.icon("SVG-Icon-OK-1");
+            icon.name: "dialog-ok";
             enabled: noteText.text !== "";
             onClicked: {
-                base.canvas.addNote(noteText.text, colorModel.actualSelectedColor, Settings.theme.image("intel-Words-Note-Circle-%1.svg".arg(colorModel.selectedColor)));
+                base.canvas.addNote(noteText.text, colorModel.actualSelectedColor, Qt.resolvedUrl("../../assets/intel-Words-Note-Circle-%1.svg".arg(colorModel.selectedColor)));
                 toolManager.requestToolChange("InteractionTool");
                 viewLoader.item.navigateMode = false;
                 notesPageStack.pop();
@@ -107,19 +109,19 @@ Item {
             }
             Repeater {
                 model: colorModel;
-                Image {
+                Kirigami.Icon {
                     height: Constants.GridHeight / 2;
                     width: height;
-                    source: Settings.theme.icon("SVG-Label-%1-1".arg(model.color));
-                    sourceSize.width: width > height ? height : width;
-                    sourceSize.height: width > height ? height : width;
-                    Image {
+                    source: Qt.resolvedUrl("../../assets/intel-Words-Note-Circle-%1.svg".arg(model.color));
+
+
+                    Kirigami.Icon {
                         anchors.fill: parent;
                         opacity: model.selected ? 1 : 0;
                         Behavior on opacity { PropertyAnimation { duration: Constants.AnimationDuration; } }
-                        source: Settings.theme.icon("SVG-Label-SelectedRing-1");
-                        sourceSize.width: width > height ? height : width;
-                        sourceSize.height: width > height ? height : width;
+                        source: "emblem-ok";
+
+
                     }
                     MouseArea {
                         anchors.fill: parent;
@@ -137,10 +139,10 @@ Item {
     }
     Item {
         anchors {
-            top: labelContainer.bottom;
-            left: parent.left;
-            right: parent.right;
-            bottom: keyboard.top;
+            top: labelContainer.bottom
+            left: parent.left
+            right: parent.right
+            bottom: parent.bottom
         }
         Label {
             anchors {
@@ -159,21 +161,8 @@ Item {
                 fill: parent;
                 margins: Constants.DefaultMargin;
             }
-            font: Settings.theme.font("application");
+            font: Kirigami.Theme.defaultFont;
             color: "#5b6573";
-        }
-    }
-    Item {
-        id: keyboard;
-        anchors {
-            left: parent.left;
-            right: parent.right;
-            bottom: parent.bottom;
-        }
-        height: Constants.GridHeight * 4;
-        VirtualKeyboard {
-            anchors.fill: parent;
-            state: "visible";
         }
     }
 }

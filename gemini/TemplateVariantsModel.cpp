@@ -8,6 +8,7 @@
 #include <KIconLoader>
 #include <QColor>
 #include <QDebug>
+#include <QUrl>
 #include <kicontheme.h>
 struct TemplateVariant {
     TemplateVariant() = default;
@@ -67,7 +68,12 @@ QVariant TemplateVariantsModel::data(const QModelIndex &index, int role) const
             result = entry->color;
             break;
         case ThumbnailRole:
-            result = entry->thumbnail;
+            // The QML is loaded from qrc, so a bare path would be resolved relative to it
+            if (!entry->thumbnail.isEmpty()) {
+                result = entry->thumbnail.startsWith(QLatin1Char(':')) ? QUrl(QLatin1String("qrc") + entry->thumbnail) : QUrl::fromLocalFile(entry->thumbnail);
+            } else {
+                result = QString();
+            }
             break;
         case SwatchRole:
             result = entry->swatch;

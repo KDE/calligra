@@ -10,10 +10,12 @@
 
 #include <QImage>
 #include <QQuickPaintedItem>
+#include <qqmlregistration.h>
 
 class ScribbleArea : public QQuickPaintedItem
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(QColor color READ color WRITE setColor NOTIFY colorChanged)
     Q_PROPERTY(int penWidth READ penWidth WRITE setPenWidth NOTIFY penWidthChanged)
 

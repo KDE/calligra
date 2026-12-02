@@ -4,10 +4,13 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
-import QtQuick 2.11
+import QtQuick
+import QtQuick.Controls as QQC2
 import org.kde.kirigami 2.7 as Kirigami
+import org.kde.kirigamiaddons.delegates as Delegates
 import "components"
 import org.kde.calligra 1.0 as Calligra
+import org.kde.calligra.gemini
 
 Item {
     id: base;
@@ -22,11 +25,11 @@ Item {
         id: wordsDocument;
         onStatusChanged: {
             if(status == Calligra.DocumentStatus.Loading) {
-                baseLoadingDialog.visible = true;
+                baseLoadingDialog.open();
             }
             else if(status == Calligra.DocumentStatus.Loaded) {
                 console.debug("doc and part: " + wordsDocument.document + " " + wordsDocument.part);
-                mainWindow.setDocAndPart(wordsDocument.document, wordsDocument.part);
+                ApplicationController.setDocAndPart(wordsDocument.document, wordsDocument.part);
                 baseLoadingDialog.hideMe();
             }
         }
@@ -36,7 +39,7 @@ Item {
         id: wordsContentModel;
         document: wordsDocument;
         useToC: false;
-        thumbnailSize: Qt.size(Settings.theme.adjustedPixel(280), Settings.theme.adjustedPixel(360));
+        thumbnailSize: Qt.size(Kirigami.Units.gridUnit * 8.75, Kirigami.Units.gridUnit * 11.25);
     }
     onNavigateModeChanged: {
         if(navigateMode === true) {
@@ -70,7 +73,7 @@ Item {
     }
     Rectangle {
         anchors.fill: parent;
-        color: "#e8e9ea";
+        color: Kirigami.Theme.backgroundColor;
     }
 
     Flickable {
@@ -86,7 +89,7 @@ Item {
                 anchors.fill: parent;
                 property int oldX: 0
                 property int oldY: 0
-                property int swipeDistance: Settings.theme.adjustedPixel(10);
+                property int swipeDistance: 10;
                 onPressed: {
                     oldX = mouseX;
                     oldY = mouseY;
@@ -98,7 +101,7 @@ Item {
                     var yDiff = oldY - mouseY;
                     // Don't react if the swipe distance is too small
                     if(Math.abs(xDiff) < swipeDistance && Math.abs(yDiff) < swipeDistance) {
-                        if(Math.abs(xDiff) > Settings.theme.adjustedPixel(2) || Math.abs(yDiff) > Settings.theme.adjustedPixel(2)) {
+                        if(Math.abs(xDiff) > 2 || Math.abs(yDiff) > 2) {
                             // If the swipe distance is sort of big (2 pixels on a 1080p screen)
                             // we can assume the finger has moved some distance and should be ignored
                             // as not-a-tap.
@@ -170,14 +173,14 @@ Item {
             id: controllerFlickable;
             anchors {
                 top: parent.top;
-                topMargin: Settings.theme.adjustedPixel(86);
+                topMargin: Kirigami.Units.gridUnit * 3;
                 right: parent.right;
                 bottom: enabled ? parent.bottom : parent.top;
-                bottomMargin: enabled ? 0 : -Settings.theme.adjustedPixel(86);
+                bottomMargin: enabled ? 0 : -Kirigami.Units.gridUnit * 3;
             }
             width: Math.min(parent.width, base.width - navigatorHandle.width);
             interactive: base.state !== "readermode";
-            property int fastVelocity: Settings.theme.adjustedPixel(1000);
+            property int fastVelocity: 1000;
             onVerticalVelocityChanged: {
                 if(Math.abs(verticalVelocity) > fastVelocity && !controllerItem.pageChanging) {
                     d.showThings();
@@ -212,9 +215,9 @@ Item {
             }
 
             Image {
-                height: Settings.theme.adjustedPixel(40);
-                width: Settings.theme.adjustedPixel(40);
-                source: Settings.theme.icon("intel-Words-Handle-cursor");
+                height: Kirigami.Units.gridUnit * 1.25;
+                width: Kirigami.Units.gridUnit * 1.25;
+                source: Qt.resolvedUrl("assets/intel-Words-Handle-cursor.svg");
                 opacity: wordsCanvas.hasSelection ? 1 : 0;
                 Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
                 x: wordsCanvas.hasSelection ? wordsCanvas.selectionStartPos.x - width / 2 : 0;
@@ -230,9 +233,9 @@ Item {
                 }
             }
             Image {
-                height: Settings.theme.adjustedPixel(40);
-                width: Settings.theme.adjustedPixel(40);
-                source: Settings.theme.icon("intel-Words-Handle-cursor");
+                height: Kirigami.Units.gridUnit * 1.25;
+                width: Kirigami.Units.gridUnit * 1.25;
+                source: Qt.resolvedUrl("assets/intel-Words-Handle-cursor.svg");
                 opacity: wordsCanvas.hasSelection ? 1 : 0;
                 Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
                 x: wordsCanvas.hasSelection ? wordsCanvas.selectionEndPos.x - width / 2 : 0;
@@ -282,7 +285,7 @@ Item {
 
                     property int oldX: 0
                     property int oldY: 0
-                    property int swipeDistance: Settings.theme.adjustedPixel(10);
+                    property int swipeDistance: 10;
                     onPressed: {
                         oldX = mouseX;
                         oldY = mouseY;
@@ -297,7 +300,7 @@ Item {
                         controllerItem.pageChanging = true;
                         // Don't react if the swipe distance is too small
                         if(Math.abs(xDiff) < swipeDistance && Math.abs(yDiff) < swipeDistance) {
-                            if(Math.abs(xDiff) > Settings.theme.adjustedPixel(2) || Math.abs(yDiff) > Settings.theme.adjustedPixel(2)) {
+                            if(Math.abs(xDiff) > 2 || Math.abs(yDiff) > 2) {
                                 // If the swipe distance is sort of big (2 pixels on a 1080p screen)
                                 // we can assume the finger has moved some distance and should be ignored
                                 // as not-a-tap.
@@ -419,8 +422,8 @@ Item {
                     d.zoomToFit();
                     controllerFlickable.contentY = wordsCanvas.pagePosition(wordsDocument.currentIndex) + 1;
 					base.canvasInteractionStarted();
-                    if(mainWindow.maximized) {
-                        mainWindow.fullScreen = true;
+                    if(applicationWindow().visibility === Window.Maximized) {
+                        applicationWindow().showFullScreen();
                     }
                 }
             }
@@ -431,7 +434,9 @@ Item {
                 script: {
                     d.restoreZoom();
 					base.canvasInteractionStarted();
-                    mainWindow.fullScreen = false;
+                    if(applicationWindow().visibility === Window.FullScreen) {
+                        applicationWindow().showMaximized();
+                    }
                 }
             }
         }
@@ -443,38 +448,10 @@ Item {
             top: parent.top;
             right: parent.left;
             bottom: parent.bottom;
-            topMargin: Settings.theme.adjustedPixel(40) + Constants.ToolbarHeight;
-            bottomMargin: Settings.theme.adjustedPixel(40);
+            topMargin: Kirigami.Units.gridUnit * 1.25 + Constants.ToolbarHeight;
+            bottomMargin: Kirigami.Units.gridUnit * 1.25;
         }
-        width: Settings.theme.adjustedPixel(190);
-        BorderImage {
-            anchors {
-                fill: parent;
-                topMargin: -28;
-                leftMargin: -36;
-                rightMargin: -36;
-                bottomMargin: -44;
-            }
-            border { left: 36; top: 28; right: 36; bottom: 44; }
-            horizontalTileMode: BorderImage.Stretch;
-            verticalTileMode: BorderImage.Stretch;
-            source: Settings.theme.image("drop-shadows.png");
-            opacity: (base.state === "sidebarShown") ? 1 : 0;
-            Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-            BorderImage {
-                anchors {
-                    fill: parent;
-                    topMargin: 28;
-                    leftMargin: 36;
-                    rightMargin: 36;
-                    bottomMargin: 44;
-                }
-                border { left: 8; top: 8; right: 8; bottom: 8; }
-                horizontalTileMode: BorderImage.Stretch;
-                verticalTileMode: BorderImage.Stretch;
-                source: Settings.theme.image("drop-corners.png");
-            }
-        }
+        width: Kirigami.Units.gridUnit * 6;
         Item {
             id: navigatorHandle;
             anchors {
@@ -490,7 +467,7 @@ Item {
                     leftMargin: -(radius + 1);
                 }
                 radius: Kirigami.Units.largeSpacing;
-                color: "#55595e";
+                color: Kirigami.Theme.backgroundColor;
                 opacity: 0.5;
             }
             Rectangle {
@@ -525,8 +502,7 @@ Item {
                 leftMargin: -Kirigami.Units.largeSpacing + 1;
             }
             radius: Kirigami.Units.largeSpacing;
-            color: "#55595e";
-            opacity: 0.5;
+            color: Kirigami.Theme.backgroundColor
             Rectangle {
                 anchors.fill: parent;
                 radius: parent.radius;
@@ -541,15 +517,14 @@ Item {
             anchors.fill: parent;
             hoverEnabled: true;
         }
-        Button {
+        QQC2.Button {
             anchors {
                 top: parent.top;
                 left: parent.left;
                 right: parent.right;
             }
             height: Constants.GridHeight / 2;
-            image: Settings.theme.icon("Arrow-ScrollUp-1");
-            imageMargin: 2;
+            icon.name: "go-up";
             Rectangle {
                 anchors {
                     left: parent.left;
@@ -562,15 +537,14 @@ Item {
                 opacity: 0.3;
             }
         }
-        Button {
+        QQC2.Button {
             anchors {
                 left: parent.left;
                 right: parent.right;
                 bottom: parent.bottom;
             }
             height: Constants.GridHeight / 2;
-            image: Settings.theme.icon("Arrow-ScrollDown-1");
-            imageMargin: 2;
+            icon.name: "go-down";
             Rectangle {
                 anchors {
                     top: parent.top;
@@ -593,43 +567,42 @@ Item {
             }
             clip: true;
             model: wordsContentModel;
-            delegate: Item {
-                width: Settings.theme.adjustedPixel(190);
-                height: Settings.theme.adjustedPixel(190);
-                Calligra.ImageDataItem {
-                    id: navigatorThumbnail;
-                    anchors {
-                        top: parent.top;
-                        right: parent.right;
-                        bottom: parent.bottom;
-                        margins: Settings.theme.adjustedPixel(5);
+            delegate: Delegates.RoundedItemDelegate {
+                width: Kirigami.Units.gridUnit * 6;
+                height: Kirigami.Units.gridUnit * 6;
+
+                highlighted: wordsDocument.currentIndex === model.contentIndex
+                Accessible.name: String(index + 1)
+                onClicked: {
+                    wordsDocument.currentIndex = model.contentIndex
+                    base.canvasInteractionStarted()
+                }
+                contentItem: Item {
+                    Calligra.ImageDataItem {
+                        id: navigatorThumbnail;
+                        anchors {
+                            top: parent.top;
+                            right: parent.right;
+                            bottom: parent.bottom;
+                            margins: 5;
+                        }
+                        width: Kirigami.Units.gridUnit * 4.5;
+                        data: model.thumbnail;
                     }
-                    width: Settings.theme.adjustedPixel(140);
-                    data: model.thumbnail;
-                }
-                Rectangle {
-                    anchors.fill: navigatorThumbnail;
-                    color: "transparent";
-                    border.width: 1;
-                    border.color: "black";
-                    opacity: 0.1;
-                }
-                Label {
-                    anchors {
-                        left: parent.left;
-                        leftMargin: Kirigami.Units.largeSpacing;
-                        verticalCenter: parent.verticalCenter;
+                    Rectangle {
+                        anchors.fill: navigatorThumbnail;
+                        color: "transparent";
+                        border.width: 1;
+                        border.color: "black";
+                        opacity: 0.1;
                     }
-                    text: index + 1;
-                    font: Settings.theme.font("applicationSemi");
-                    color: "#c1cdd1";
-                }
-                MouseArea {
-                    anchors.fill: parent;
-                    onClicked: {
-                        wordsDocument.currentIndex = model.contentIndex;
-//                         controllerFlickable.contentY = wordsCanvas.pagePosition(index + 1) + 1;
-                        base.canvasInteractionStarted();
+                    QQC2.Label {
+                        anchors {
+                            left: parent.left;
+                            leftMargin: Kirigami.Units.largeSpacing;
+                            verticalCenter: parent.verticalCenter;
+                        }
+                        text: index + 1;
                     }
                 }
             }
@@ -641,15 +614,15 @@ Item {
                 id: visualiserContainer;
                 property double scale: height / controllerFlickable.contentHeight;
                 width: parent.width;
-                height: (wordsDocument === null) ? 0 : wordsDocument.indexCount * Settings.theme.adjustedPixel(190);
+                height: (wordsDocument === null) ? 0 : wordsDocument.indexCount * Kirigami.Units.gridUnit * 6;
                 x: 0;
                 y: -navigatorListView.contentY;
                 Rectangle {
                     x: 0;
                     y: controllerFlickable.contentY * visualiserContainer.scale;
-                    width: Settings.theme.adjustedPixel(190);
+                    width: Kirigami.Units.gridUnit * 6;
                     height: visualiserContainer.scale * controllerFlickable.height;
-                    color: "#00adf5"
+                    color: Kirigami.Theme.highlightColor
                     opacity: 0.4;
                 }
             }
@@ -669,12 +642,12 @@ Item {
         Rectangle {
             anchors.fill: parent;
             radius: Kirigami.Units.largeSpacing;
-            color: Settings.theme.color("components/overlay/base");
+            color: Kirigami.Theme.backgroundColor;
             opacity: 0.7;
         }
         Label {
             anchors.centerIn: parent;
-            color: Settings.theme.color("components/overlay/text");
+            color: Kirigami.Theme.textColor;
             text: (wordsDocument === null) ? 0 : wordsDocument.currentIndex + " of " + wordsDocument.indexCount;
         }
     }
@@ -692,7 +665,7 @@ Item {
         Rectangle {
             anchors.fill: parent;
             radius: Kirigami.Units.largeSpacing;
-            color: Settings.theme.color("components/overlay/base");
+            color: Kirigami.Theme.backgroundColor;
             opacity: 0.7;
         }
         Timer {
@@ -702,7 +675,7 @@ Item {
         }
         Label {
             anchors.centerIn: parent;
-            color: Settings.theme.color("components/overlay/text");
+            color: Kirigami.Theme.textColor;
             text: wordsCanvas.zoomAction ? (wordsCanvas.zoomAction.effectiveZoom * 100).toFixed(2) + "%" : "";
             onTextChanged: {
                 zoomLevel.opacity = 1;

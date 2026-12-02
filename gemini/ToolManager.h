@@ -8,12 +8,14 @@
 #define TOOLMANAGER_H
 
 #include <QQuickItem>
+#include <qqmlregistration.h>
 
-class KoCanvasController;
+#include <KoCanvasController.h>
 
 class ToolManager : public QQuickItem
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(QObject *currentTool READ currentTool NOTIFY currentToolChanged);
 
 public:

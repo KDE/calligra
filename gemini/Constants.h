@@ -9,10 +9,13 @@
 
 #include <QColor>
 #include <QObject>
+#include <qqmlregistration.h>
 
 class Constants : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
     Q_PROPERTY(int AnimationDuration READ animationDuration CONSTANT)
     Q_PROPERTY(int GridRows READ gridRows NOTIFY gridSizeChanged)
     Q_PROPERTY(int GridColumns READ gridColumns CONSTANT)
@@ -26,9 +29,14 @@ class Constants : public QObject
     Q_PROPERTY(qreal DefaultFontSize READ defaultFontSize NOTIFY gridSizeChanged)
     Q_PROPERTY(qreal LargeFontSize READ largeFontSize NOTIFY gridSizeChanged)
     Q_PROPERTY(qreal HugeFontSize READ hugeFontSize NOTIFY gridSizeChanged)
+    Q_PROPERTY(QString WordsMimeType READ wordsMimeType CONSTANT)
+    Q_PROPERTY(QString StageMimeType READ stageMimeType CONSTANT)
 
 public:
     explicit Constants(QObject *parent = nullptr);
+
+    QString wordsMimeType() const;
+    QString stageMimeType() const;
 
     int animationDuration() const;
     qreal gridHeight() const;
@@ -55,6 +63,9 @@ private:
     qreal m_gridHeight;
     qreal m_toolbarButtonSize;
     qreal m_toolbarHeight;
+    // Size of the window the grid is computed from
+    qreal m_windowWidth;
+    qreal m_windowHeight;
 };
 
 #endif // CONSTANTS_H

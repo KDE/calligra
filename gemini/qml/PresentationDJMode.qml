@@ -4,15 +4,17 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
-import QtQuick 2.0
+import QtQuick
+import QtQuick.Controls as QQC2
 import org.kde.kirigami 2.7 as Kirigami
+import org.kde.kirigamiaddons.delegates as Delegates
 import "components"
-import org.calligra 1.0
+import org.kde.calligra.gemini
 import org.kde.calligra 1.0 as Calligra
 
 Rectangle {
     id: base;
-    color: "#22282f";
+    color: Kirigami.Theme.backgroundColor;
     property int currentSlide: 0;
     property int timePassed: 0;
     Connections {
@@ -26,19 +28,38 @@ Rectangle {
         laserScribbler.clear();
         scribbler.opacity = 0;
         scribbler.clear();
-        if(mainWindow.lastScreen() > 0) {
-            mainWindow.desktopKoView.presentationMode().navigateToPage(goToSlide);
-        }
         base.currentSlide = goToSlide;
+    }
+
+    // Show the slides full screen on an external screen, if there is one
+    Window {
+        id: presentationWindow;
+        readonly property var targetScreen: Qt.application.screens.length > 1 ? Qt.application.screens[Qt.application.screens.length - 1] : null;
+        title: i18nc("@title:window", "Presentation");
+        color: "black";
+        screen: targetScreen;
+        x: targetScreen ? targetScreen.virtualX : 0;
+        y: targetScreen ? targetScreen.virtualY : 0;
+        visibility: targetScreen ? Window.FullScreen : Window.Hidden;
+
+        Calligra.ContentsModel {
+            id: presentationScreenModel;
+            document: presentationModel.document;
+            thumbnailSize: Qt.size(presentationWindow.width, presentationWindow.height);
+        }
+        Calligra.ImageDataItem {
+            anchors.fill: parent;
+            data: presentationScreenModel.thumbnail(base.currentSlide, presentationWindow.width);
+        }
     }
     Item {
         id: currentSlideContainer;
         anchors {
             fill: parent;
-            topMargin: Settings.theme.adjustedPixel(166);
-            leftMargin: Settings.theme.adjustedPixel(10);
+            topMargin: Kirigami.Units.gridUnit * 5.25;
+            leftMargin: 10;
             rightMargin: parent.width / 3;
-            bottomMargin: Settings.theme.adjustedPixel(200);
+            bottomMargin: Kirigami.Units.gridUnit * 6.25;
         }
         Rectangle {
             anchors.fill: parent;
@@ -52,7 +73,7 @@ Rectangle {
 //             width: parent.ListView.view.thumbnailWidth;
 //             height: parent.ListView.view.thumbnailHeight;
 
-            data: presentationModel.thumbnail(currentSlide);
+            data: presentationModel.thumbnail(currentSlide, width);
             visible: fakePieChart.opacity === 0 && fakePieChartTapped.opacity === 0;
         }
 //         Thumbnail {
@@ -65,7 +86,7 @@ Rectangle {
             Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
             anchors.fill: parent;
             fillMode: Image.PreserveAspectFit
-            source: Settings.theme.image("intel-Stage-Slide-PieChart-Default.svg");
+            source: Qt.resolvedUrl("assets/intel-Stage-Slide-PieChart-Default.svg");
             MouseArea {
                 anchors.fill: parent;
                 enabled: parent.opacity > 0;
@@ -78,7 +99,7 @@ Rectangle {
             Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
             anchors.fill: parent;
             fillMode: Image.PreserveAspectFit
-            source: Settings.theme.image("intel-Stage-Slide-PieChart-PieceTappedOn.svg");
+            source: Qt.resolvedUrl("assets/intel-Stage-Slide-PieChart-PieceTappedOn.svg");
             MouseArea {
                 anchors.fill: parent;
                 enabled: parent.opacity > 0;
@@ -123,11 +144,11 @@ Rectangle {
         id: nextSlideContainer;
         anchors {
             top: parent.top;
-            topMargin: Settings.theme.adjustedPixel(166);
+            topMargin: Kirigami.Units.gridUnit * 5.25;
             left: currentSlideContainer.right;
-            leftMargin: Settings.theme.adjustedPixel(10);
+            leftMargin: 10;
             right: parent.right;
-            rightMargin: Settings.theme.adjustedPixel(10);
+            rightMargin: 10;
         }
         height: width * (currentSlideContainer.height / currentSlideContainer.width);
         Rectangle {
@@ -142,7 +163,7 @@ Rectangle {
 //             width: parent.ListView.view.thumbnailWidth;
 //             height: parent.ListView.view.thumbnailHeight;
 
-            data: presentationModel.thumbnail(currentSlide + 1);
+            data: presentationModel.thumbnail(currentSlide + 1, width);
 //             visible: fakePieChart.opacity === 0 && fakePieChartTapped.opacity === 0;
         }
 //         Thumbnail {
@@ -158,24 +179,23 @@ Rectangle {
             }
         }
     }
-    Image {
+    Kirigami.Icon {
         anchors {
             top: parent.top;
             right: parent.right;
-            rightMargin: Settings.theme.adjustedPixel(20);
+            rightMargin: 20;
         }
-        height: Settings.theme.adjustedPixel(166);
-        width: Settings.theme.adjustedPixel(136);
-        source: Settings.theme.icon("SVG-Exit-1");
-        fillMode: Image.PreserveAspectFit
+        height: Kirigami.Units.gridUnit * 5.25;
+        width: Kirigami.Units.gridUnit * 4.25;
+        source: "application-exit";
+
         MouseArea {
             anchors.fill: parent;
             onClicked: {
-                mainWindow.desktopKoView.stopPresentation();
-                pageStack.layers.pop();
-                if(mainWindow.fullScreen === true) {
-                    mainWindow.fullScreen = false;
+                if(applicationWindow().visibility === Window.FullScreen) {
+                    applicationWindow().showMaximized();
                 }
+                pageStack.layers.pop();
             }
         }
     }
@@ -187,9 +207,9 @@ Rectangle {
         }
         horizontalAlignment: Text.AlignHCenter;
         verticalAlignment: Text.AlignVCenter;
-        height: Settings.theme.adjustedPixel(166)
-        font: Settings.theme.font("presentationTime");
-        color: "#c1cdd1";
+        height: Kirigami.Units.gridUnit * 5.25
+        font: Kirigami.Theme.defaultFont;
+        color: Kirigami.Theme.textColor;
         Timer {
             interval: 1000;
             running: true;
@@ -208,15 +228,13 @@ Rectangle {
             bottom: parent.bottom;
             margins: Kirigami.Units.largeSpacing;
         }
-        height: Settings.theme.adjustedPixel(136);
+        height: Kirigami.Units.gridUnit * 4.25;
         spacing: Kirigami.Units.largeSpacing;
-        Button {
+        QQC2.Button {
             height: parent.height;
             width: height;
-            image: Settings.theme.icon("SVG-Nudge-1");
+            icon.name: "notifications";
             checked: fakePieChart.opacity === 1 || fakePieChartTapped.opacity === 1;
-            checkedColor: "#00adf5"; checkedOpacity: 0.6;
-            radius: 8;
             onClicked: {
                 if(fakePieChart.opacity === 0) {
                     fakePieChart.opacity = 1;
@@ -230,13 +248,11 @@ Rectangle {
                 }
             }
         }
-        Button {
+        QQC2.Button {
             height: parent.height;
             width: height;
-            image: Settings.theme.icon("SVG-Pointer-1");
+            icon.name: "cursor-arrow";
             checked: laserScribbler.opacity === 1;
-            checkedColor: "#00adf5"; checkedOpacity: 0.6;
-            radius: 8;
             onClicked: {
                 if(laserScribbler.opacity === 0) {
                     fakePieChart.opacity = 0;
@@ -250,13 +266,11 @@ Rectangle {
                 }
             }
         }
-        Button {
+        QQC2.Button {
             height: parent.height;
             width: height;
-            image: Settings.theme.icon("SVG-Highlighter-1");
+            icon.name: "draw-highlight";
             checked: scribbler.opacity === 0.7;
-            checkedColor: "#00adf5"; checkedOpacity: 0.6;
-            radius: 8;
             onClicked: {
                 if(scribbler.opacity === 0) {
                     fakePieChart.opacity = 0;
@@ -278,22 +292,22 @@ Rectangle {
             bottom: parent.bottom;
             margins: Kirigami.Units.largeSpacing;
         }
-        height: Settings.theme.adjustedPixel(136);
+        height: Kirigami.Units.gridUnit * 4.25;
         spacing: Kirigami.Units.largeSpacing;
-        Button {
+        QQC2.Button {
             height: parent.height;
             width: height;
-            image: Settings.theme.icon("SVG-PreviousSlide-1");
+            icon.name: "go-previous";
             onClicked: {
                 if(base.currentSlide > 0) {
                     base.changeSlide(base.currentSlide - 1);
                 }
             }
         }
-        Button {
+        QQC2.Button {
             height: parent.height;
             width: height;
-            image: Settings.theme.icon("SVG-NextSlide-1");
+            icon.name: "go-next";
             onClicked: {
                 if(base.currentSlide < presentationModel.canvas.slideCount()) {
                     base.changeSlide(base.currentSlide + 1);
@@ -301,15 +315,15 @@ Rectangle {
             }
         }
     }
-    Button {
+    QQC2.Button {
         anchors {
             right: parent.right;
             bottom: parent.bottom;
             margins: Kirigami.Units.largeSpacing;
         }
-        height: Settings.theme.adjustedPixel(136);
+        height: Kirigami.Units.gridUnit * 4.25;
         width: height;
-        image: Settings.theme.icon("SVG-FXTransition-1");
+        icon.name: "view-presentation";
         onClicked: base.state = "sidebarShown";
     }
     states: State {
@@ -328,8 +342,7 @@ Rectangle {
         }
         Rectangle {
             anchors.fill: parent;
-            color: "#22282f";
-            opacity: 0.96;
+            color: Kirigami.Theme.backgroundColor
         }
         Rectangle {
             anchors {
@@ -338,14 +351,12 @@ Rectangle {
                 right: parent.right;
             }
             height: Constants.GridHeight;
-            color: "#4e5359";
-            Label {
+            color: Kirigami.Theme.alternateBackgroundColor
+            QQC2.Label {
                 anchors.fill: parent;
                 horizontalAlignment: Text.AlignHCenter;
                 verticalAlignment: Text.AlignVCenter;
-                color: "#c1cdd1";
-                font: Settings.theme.font("small");
-                text: "SELECT A NEW\nTRANSITION EFFECT";
+                text: i18nc("@title:group", "Transition Effects")
             }
             Rectangle {
                 anchors {
@@ -354,7 +365,7 @@ Rectangle {
                     bottom: parent.bottom;
                 }
                 height: 1;
-                color: "#c1cccd";
+                color: Kirigami.Theme.disabledTextColor;
             }
             MouseArea {
                 anchors.fill: parent;
@@ -388,55 +399,47 @@ Rectangle {
                 ListElement { text: "Spiral"; }
                 ListElement { text: "Swap effect"; }
             }
-            delegate: Item {
+            delegate: Delegates.RoundedItemDelegate {
                 height: Constants.GridHeight * 2;
                 width: ListView.view.width;
-                MouseArea {
-                    anchors.fill: parent;
-                    onClicked: {
-                        base.state = "";
-                        if(base.currentSlide < presentationModel.canvas.slideCount()) {
-                            base.changeSlide(base.currentSlide + 1);
+
+                highlighted: false
+                Accessible.name: model.text
+                onClicked: {
+                    base.state = ""
+                    if (base.currentSlide < presentationModel.canvas.slideCount())
+                        base.changeSlide(base.currentSlide + 1)
+                }
+                contentItem: Item {
+                    Kirigami.Icon {
+                        anchors.centerIn: parent;
+                        height: Constants.GridHeight * 1.3;
+                        width: height;
+                        source: "view-presentation";
+
+
+                    }
+                    QQC2.Label {
+                        anchors {
+                            left: parent.left;
+                            right: parent.right;
+                            bottom: parent.bottom;
+                            margins: Kirigami.Units.largeSpacing;
                         }
+                        height: font.pixelSize;
+                        horizontalAlignment: Text.AlignHCenter;
+                        verticalAlignment: Text.AlignVCenter;
+                        text: model.text;
                     }
                     Rectangle {
-                        anchors.fill: parent;
-                        opacity: parent.pressed ? 0.6 : 0;
-                        Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-                        radius: Settings.theme.adjustedPixel(8);
-                        color: "#00adf5";
+                        anchors {
+                            left: parent.left;
+                            right: parent.right;
+                            bottom: parent.bottom;
+                        }
+                        height: 1;
+                        color: Kirigami.Theme.disabledTextColor;
                     }
-                }
-                Image {
-                    anchors.centerIn: parent;
-                    height: Constants.GridHeight * 1.3;
-                    width: height;
-                    source: Settings.theme.icon("SVG-Icon-Animations-1");
-                    sourceSize.width: width > height ? height : width;
-                    sourceSize.height: width > height ? height : width;
-                }
-                Label {
-                    anchors {
-                        left: parent.left;
-                        right: parent.right;
-                        bottom: parent.bottom;
-                        margins: Kirigami.Units.largeSpacing;
-                    }
-                    height: font.pixelSize;
-                    horizontalAlignment: Text.AlignHCenter;
-                    verticalAlignment: Text.AlignVCenter;
-                    color: "#c1cdd1";
-                    font: Settings.theme.font("presentationFx");
-                    text: model.text;
-                }
-                Rectangle {
-                    anchors {
-                        left: parent.left;
-                        right: parent.right;
-                        bottom: parent.bottom;
-                    }
-                    height: 1;
-                    color: "#c1cccd";
                 }
             }
         }

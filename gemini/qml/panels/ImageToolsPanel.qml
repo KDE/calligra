@@ -5,50 +5,19 @@
  */
 
 import QtQuick 2.0
+import QtQuick.Controls as QQC2
+import org.kde.kirigami as Kirigami
 import "../components"
-import org.calligra 1.0
+import org.kde.calligra.gemini
 
 Item {
-    opacity: parent.checked ? 1 : 0;
     property QtObject canvas: null;
     Connections {
         target: canvas;
         onShapeTransparencyChanged: transparencySlider.value = 100 - (100 * canvas.shapeTransparency);
     }
-    Behavior on opacity { PropertyAnimation { duration: Constants.AnimationDuration; } }
-    anchors {
-        top: parent.bottom;
-        right: parent.right;
-        topMargin: 4;
-    }
-    BorderImage {
-        anchors {
-            fill: parent;
-            topMargin: -28;
-            leftMargin: -36;
-            rightMargin: -36;
-            bottomMargin: -44;
-        }
-        border { left: 36; top: 28; right: 36; bottom: 44; }
-        horizontalTileMode: BorderImage.Stretch;
-        verticalTileMode: BorderImage.Stretch;
-        source: Settings.theme.image("drop-shadows.png");
-        BorderImage {
-            anchors {
-                fill: parent;
-                topMargin: 28;
-                leftMargin: 36;
-                rightMargin: 36;
-                bottomMargin: 44;
-            }
-            border { left: 8; top: 8; right: 8; bottom: 8; }
-            horizontalTileMode: BorderImage.Stretch;
-            verticalTileMode: BorderImage.Stretch;
-            source: Settings.theme.image("drop-corners.png");
-        }
-    }
-    height: Constants.GridHeight * 4 + 2 * Constants.DefaultMargin;
-    width: Constants.GridWidth * 3;
+    implicitHeight: Constants.GridHeight * 4 + 2 * Constants.DefaultMargin;
+    implicitWidth: Constants.GridWidth * 3;
     Item {
         id: titleBar;
         clip: true;
@@ -68,10 +37,10 @@ Item {
                     rightMargin: 1;
                 }
                 radius: Constants.DefaultMargin;
-                color: "#22282f";
+                color: Kirigami.Theme.backgroundColor;
                 opacity: 0.96
                 border.width: 1;
-                border.color: "#22282f";
+                border.color: Kirigami.Theme.backgroundColor;
             }
         }
         Label {
@@ -81,8 +50,8 @@ Item {
                 verticalCenter: parent.verticalCenter;
             }
             text: "IMAGE TOOLS";
-            color: "#c1cdd1";
-            font: Settings.theme.font("applicationSemi");
+            color: Kirigami.Theme.textColor;
+            font: Kirigami.Theme.defaultFont;
         }
         Row {
             anchors {
@@ -92,31 +61,28 @@ Item {
             }
             height: parent.height - Constants.DefaultMargin * 2;
             spacing: Constants.DefaultMargin;
-            Button {
-                image: Settings.theme.icon("SVG-IMGTOOLS-ReplaceImage-1");
+            QQC2.Button {
+                icon.name: "document-open";
                 height: parent.height; width: height;
             }
-            Button {
-                image: Settings.theme.icon("SVG-IMGTOOLS-Wand-1");
+            QQC2.Button {
+                icon.name: "image-auto-adjust";
                 height: parent.height; width: height;
             }
-            Button {
-                image: Settings.theme.icon("SVG-IMGTOOLS-Crop-1");
+            QQC2.Button {
+                icon.name: "transform-crop";
                 height: parent.height; width: height;
             }
-            Button {
-                image: Settings.theme.icon("SVG-IMGTOOLS-Sliders-1");
+            QQC2.Button {
+                icon.name: "image-adjust";
                 height: parent.height; width: height;
                 checked: true;
-                checkedColor: "#00adf5";
-                checkedOpacity: 0.6;
-                radius: 4;
                 Rectangle {
                     anchors.horizontalCenter: parent.horizontalCenter;
                     anchors.top: parent.bottom;
                     height: Constants.DefaultMargin * 2;
                     width: height;
-                    color: "#4e5359";
+                    color: Kirigami.Theme.backgroundColor;
                     rotation: 45;
                     opacity: parent.checked ? 0.96 : 0;
                     Behavior on opacity { PropertyAnimation { duration: Constants.AnimationDuration; } }
@@ -134,8 +100,8 @@ Item {
                 rightMargin: 1;
             }
             radius: Constants.DefaultMargin;
-            color: "#4e5359";
-            border.color: "#22282f";
+            color: Kirigami.Theme.backgroundColor;
+            border.color: Kirigami.Theme.backgroundColor;
             border.width: 1;
             opacity: 0.96;
         }
@@ -151,7 +117,7 @@ Item {
         Item {
             width: parent.width;
             height: Constants.GridHeight;
-            Image {
+            Kirigami.Icon {
                 id: brightnessLabel;
                 anchors {
                     left: parent.left;
@@ -160,11 +126,13 @@ Item {
                 }
                 height: parent.height - Constants.DefaultMargin * 2;
                 width: height;
-                source: Settings.theme.icon("SVG-IMGTOOLS-Brightness-1");
-                sourceSize.width: width > height ? height : width;
-                sourceSize.height: width > height ? height : width;
+                source: "adjust-brightness";
+
+
             }
-            Slider {
+            QQC2.Slider {
+                to: 100
+                stepSize: 1
                 id: brightnessSlider;
                 anchors {
                     verticalCenter: parent.verticalCenter;
@@ -184,8 +152,8 @@ Item {
                 }
                 height: parent.height - Constants.DefaultMargin * 2;
                 width: height;
-                color: "#c1cdd1";
-                font: Settings.theme.font("toolbar");
+                color: Kirigami.Theme.textColor;
+                font: Kirigami.Theme.defaultFont;
                 text: brightnessSlider.value - 50;
             }
         }
@@ -193,7 +161,7 @@ Item {
         Item {
             width: parent.width;
             height: Constants.GridHeight;
-            Image {
+            Kirigami.Icon {
                 id: contrastLabel;
                 anchors {
                     left: parent.left;
@@ -202,11 +170,13 @@ Item {
                 }
                 height: parent.height - Constants.DefaultMargin * 2;
                 width: height;
-                source: Settings.theme.icon("SVG-IMGTOOLS-Contrast-1");
-                sourceSize.width: width > height ? height : width;
-                sourceSize.height: width > height ? height : width;
+                source: "adjust-contrast";
+
+
             }
-            Slider {
+            QQC2.Slider {
+                to: 100
+                stepSize: 1
                 id: contrastSlider;
                 anchors {
                     verticalCenter: parent.verticalCenter;
@@ -226,8 +196,8 @@ Item {
                 }
                 height: parent.height - Constants.DefaultMargin * 2;
                 width: height;
-                color: "#c1cdd1";
-                font: Settings.theme.font("toolbar");
+                color: Kirigami.Theme.textColor;
+                font: Kirigami.Theme.defaultFont;
                 text: contrastSlider.value - 50;
             }
         }
@@ -235,7 +205,7 @@ Item {
         Item {
             width: parent.width;
             height: Constants.GridHeight;
-            Image {
+            Kirigami.Icon {
                 id: transparencyLabel;
                 anchors {
                     left: parent.left;
@@ -244,11 +214,13 @@ Item {
                 }
                 height: parent.height - Constants.DefaultMargin * 2;
                 width: height;
-                source: Settings.theme.icon("SVG-IMGTOOLS-Transparency-1");
-                sourceSize.width: width > height ? height : width;
-                sourceSize.height: width > height ? height : width;
+                source: "opacity";
+
+
             }
-            Slider {
+            QQC2.Slider {
+                to: 100
+                stepSize: 1
                 id: transparencySlider;
                 anchors {
                     verticalCenter: parent.verticalCenter;
@@ -257,7 +229,7 @@ Item {
                     margins: Constants.DefaultMargin;
                 }
                 height: Constants.GridHeight - Constants.DefaultMargin * 4;
-                highPrecision: false;
+
                 Component.onCompleted: value = 100;
                 onValueChanged: { if(canvas) { canvas.shapeTransparency = (100 - value) / 100; } }
             }
@@ -270,8 +242,8 @@ Item {
                 }
                 height: parent.height - Constants.DefaultMargin * 2;
                 width: height;
-                color: "#c1cdd1";
-                font: Settings.theme.font("toolbar");
+                color: Kirigami.Theme.textColor;
+                font: Kirigami.Theme.defaultFont;
                 text: transparencySlider.value + "%";
             }
         }

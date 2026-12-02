@@ -150,7 +150,6 @@ public Q_SLOTS:
 protected:
     /// reimplemented method from superclass
     void showEvent(QShowEvent *event) override;
-    bool event(QEvent *event) override;
 
 private:
     void setupActions();

@@ -8,20 +8,24 @@
 #define SETTINGS_H
 
 #include <QObject>
-#include <QQuickItem>
 #include <QString>
+#include <qqmlregistration.h>
+
+class QQmlEngine;
+class QJSEngine;
 
 class Settings : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
     Q_PROPERTY(QString currentFile READ currentFile WRITE setCurrentFile NOTIFY currentFileChanged)
     Q_PROPERTY(QString currentFileClass READ currentFileClass NOTIFY currentFileChanged)
     Q_PROPERTY(bool temporaryFile READ isTemporaryFile WRITE setTemporaryFile NOTIFY temporaryFileChanged)
-    Q_PROPERTY(QQuickItem *focusItem READ focusItem WRITE setFocusItem NOTIFY focusItemChanged)
-    Q_PROPERTY(QObject *theme READ theme NOTIFY themeChanged)
-    Q_PROPERTY(QString themeID READ themeID WRITE setThemeID NOTIFY themeChanged)
 
 public:
+    static Settings *create(QQmlEngine *qmlEngine, QJSEngine *jsEngine);
+
     explicit Settings(QObject *parent = nullptr);
     ~Settings() override;
 
@@ -34,22 +38,12 @@ public Q_SLOTS:
     bool isTemporaryFile() const;
     void setTemporaryFile(bool temp);
 
-    QQuickItem *focusItem();
-    void setFocusItem(QQuickItem *item);
-
-    QObject *theme() const;
-
-    QString themeID() const;
-    void setThemeID(const QString &id);
-
     int mimeTypeToDocumentClass(QString mimeType) const;
 
 Q_SIGNALS:
     void canvasChanged();
     void currentFileChanged();
     void temporaryFileChanged();
-    void focusItemChanged();
-    void themeChanged();
     void loadingFinished();
 
 private:

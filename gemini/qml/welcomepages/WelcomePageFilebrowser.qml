@@ -7,7 +7,7 @@
 import QtQuick 2.0
 import QtQuick.Controls 2.2 as QtControls
 import org.kde.kirigami 2.14 as Kirigami
-import org.calligra 1.0
+import org.kde.calligra.gemini
 import "../components"
 
 Kirigami.ScrollablePage {
@@ -19,7 +19,7 @@ Kirigami.ScrollablePage {
         Kirigami.Action {
             text: i18n("Open Other...");
             icon.name: "document-open";
-            onTriggered: mainWindow.openFile();
+            onTriggered: applicationWindow().openFileDialog();
         },
         Kirigami.Action {
             text: i18n("Text Documents");

@@ -59,7 +59,6 @@
 #include "ui/KPrHtmlExportDialog.h"
 
 #include "KPrPdfPrintJob.h"
-#include "gemini/ViewModeSwitchEvent.h"
 
 KPrView::KPrView(KPrPart *part, KPrDocument *document, QWidget *parent)
     : KoPAView(part, document, KoPAView::ModeBox, parent)
@@ -338,33 +337,6 @@ void KPrView::initActions()
     m_actionBlackPresentation->setEnabled(false);
 
     connect(tabBar(), &QTabBar::currentChanged, this, &KPrView::changeViewByIndex);
-}
-
-bool KPrView::event(QEvent *event)
-{
-    switch (static_cast<int>(event->type())) {
-    case ViewModeSwitchEvent::AboutToSwitchViewModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-        if (activePage()) {
-            syncObject->currentIndex = kopaDocument()->pageIndex(activePage());
-            syncObject->shapes = shapeManager()->shapes();
-            syncObject->initialized = true;
-        }
-
-        return true;
-    }
-    case ViewModeSwitchEvent::SwitchedToDesktopModeEvent: {
-        ViewModeSynchronisationObject *syncObject = static_cast<ViewModeSwitchEvent *>(event)->synchronisationObject();
-        if (syncObject->initialized) {
-            shapeManager()->setShapes(syncObject->shapes);
-            doUpdateActivePage(kopaDocument()->pageByIndex(syncObject->currentIndex, false));
-            KoToolManager::instance()->switchToolRequested("InteractionTool");
-        }
-
-        return true;
-    }
-    }
-    return QWidget::event(event);
 }
 
 void KPrView::startPresentation()
