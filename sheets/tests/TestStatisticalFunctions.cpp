@@ -8,6 +8,7 @@
 
 #include <math.h>
 
+#include <QDate>
 #include <QTest>
 
 #include <engine/CalculationSettings.h>
@@ -242,20 +243,21 @@ void TestStatisticalFunctions::initTestCase()
     storage->setValue(7, 59, Value(24));
     storage->setValue(7, 60, Value(27));
 
-    // H19:H31
-    storage->setValue(8, 19, Value("2005-03-12"));
-    storage->setValue(8, 20, Value("2002-02-03"));
-    storage->setValue(8, 21, Value("2005-03-08"));
-    storage->setValue(8, 22, Value("1991-03-27"));
-    storage->setValue(8, 23, Value("1967-07-05"));
-    storage->setValue(8, 24, Value("1912-12-23"));
-    storage->setValue(8, 25, Value("1992-02-06"));
-    storage->setValue(8, 26, Value("1934-07-04"));
-    storage->setValue(8, 27, Value("1909-01-08"));
-    storage->setValue(8, 28, Value("1989-11-28"));
-    storage->setValue(8, 29, Value("2000-02-22"));
-    storage->setValue(8, 30, Value("2004-03-29"));
-    storage->setValue(8, 31, Value("1946-07-13"));
+    // H19:H31 contains spreadsheet dates.
+    const auto *settings = m_map->calculationSettings();
+    storage->setValue(8, 19, Value(QDate(2005, 3, 12), settings));
+    storage->setValue(8, 20, Value(QDate(2002, 2, 3), settings));
+    storage->setValue(8, 21, Value(QDate(2005, 3, 8), settings));
+    storage->setValue(8, 22, Value(QDate(1991, 3, 27), settings));
+    storage->setValue(8, 23, Value(QDate(1967, 7, 5), settings));
+    storage->setValue(8, 24, Value(QDate(1912, 12, 23), settings));
+    storage->setValue(8, 25, Value(QDate(1992, 2, 6), settings));
+    storage->setValue(8, 26, Value(QDate(1934, 7, 4), settings));
+    storage->setValue(8, 27, Value(QDate(1909, 1, 8), settings));
+    storage->setValue(8, 28, Value(QDate(1989, 11, 28), settings));
+    storage->setValue(8, 29, Value(QDate(2000, 2, 22), settings));
+    storage->setValue(8, 30, Value(QDate(2004, 3, 29), settings));
+    storage->setValue(8, 31, Value(QDate(1946, 7, 13), settings));
 
     // I19:I31
     storage->setValue(9, 19, Value(13));

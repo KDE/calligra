@@ -8,7 +8,9 @@
 #include "StatisticalModule.h"
 
 #include "engine/CellBase.h"
+#include "engine/CellBaseStorage.h"
 #include "engine/Function.h"
+#include "engine/SheetBase.h"
 #include "engine/ValueCalc.h"
 #include "engine/ValueConverter.h"
 #include "engine/ValueStorage.h"
@@ -90,6 +92,7 @@ Value func_phi(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_poisson(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_prob(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_rank(valVector args, ValueCalc *calc, FuncExtra *);
+Value func_rankavg(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_rsq(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_quartile(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_quartile_exc(valVector args, ValueCalc *calc, FuncExtra *);
@@ -323,6 +326,7 @@ StatisticalModule::StatisticalModule(QObject *parent, const QVariantList &)
     f = new Function("LARGE", func_large);
     f->setParamCount(2);
     f->setAcceptArray();
+    f->setNeedsExtra(true);
     add(f);
     f = new Function("LEGACYCHIDIST", func_legacychidist);
     f->setParamCount(2);
@@ -473,6 +477,13 @@ StatisticalModule::StatisticalModule(QObject *parent, const QVariantList &)
     f->setAlternateName("COM.MICROSOFT.RANK.EQ");
     f->setParamCount(2, 3);
     f->setAcceptArray();
+    f->setNeedsExtra(true);
+    add(f);
+    f = new Function("RANK.AVG", func_rankavg);
+    f->setAlternateName("COM.MICROSOFT.RANK.AVG");
+    f->setParamCount(2, 3);
+    f->setAcceptArray();
+    f->setNeedsExtra(true);
     add(f);
     f = new Function("RSQ", func_rsq);
     f->setParamCount(2);
@@ -510,6 +521,7 @@ StatisticalModule::StatisticalModule(QObject *parent, const QVariantList &)
     f = new Function("SMALL", func_small);
     f->setParamCount(2);
     f->setAcceptArray();
+    f->setNeedsExtra(true);
     add(f);
     f = new Function("STANDARDIZE", func_standardize);
     f->setParamCount(3);
@@ -1026,7 +1038,9 @@ Value func_averageif(valVector args, ValueCalc *calc, FuncExtra *e)
 //
 Value func_averageifs(valVector args, ValueCalc *calc, FuncExtra *e)
 {
-    int lim = (int)(args.count() - 1) / 2;
+    if (args.size() % 2 == 0)
+        return Value::errorVALUE();
+    const int lim = (args.size() - 1) / 2;
 
     QList<Value> c_Range;
     QStringList condition;
@@ -1428,20 +1442,71 @@ Value func_confidence(valVector args, ValueCalc *calc, FuncExtra *)
     return calc->div(calc->mul(g, sigma), calc->sqrt(n));
 }
 
-//
-// function: correl_pop
-//
-Value func_correl_pop(valVector args, ValueCalc *calc, FuncExtra *)
-{
-    Value covar = func_covar(args, calc, nullptr);
-    Value stdevp1 = calc->stddevP(args[0]);
-    Value stdevp2 = calc->stddevP(args[1]);
+struct PairedStatistics {
+    QList<std::pair<Number, Number>> values;
+    Number meanX = 0;
+    Number meanY = 0;
+    Number sumXX = 0;
+    Number sumYY = 0;
+    Number sumXY = 0;
+};
 
-    if (calc->isZero(stdevp1) || calc->isZero(stdevp2))
+static Value pairedStatistics(const Value &xValues, const Value &yValues, PairedStatistics &stats)
+{
+    if (xValues.rows() != yValues.rows() || xValues.columns() != yValues.columns())
+        return Value::errorVALUE();
+
+    Number originX = 0;
+    Number originY = 0;
+    for (unsigned row = 0; row < xValues.rows(); ++row) {
+        for (unsigned column = 0; column < xValues.columns(); ++column) {
+            const Value x = xValues.element(column, row);
+            const Value y = yValues.element(column, row);
+            if (x.isString() || x.isEmpty() || y.isString() || y.isEmpty())
+                continue;
+            if (x.isError())
+                return x;
+            if (y.isError())
+                return y;
+            const Number xNumber = x.isBoolean() ? Number(x.asBoolean()) : x.asFloat();
+            const Number yNumber = y.isBoolean() ? Number(y.asBoolean()) : y.asFloat();
+            if (stats.values.isEmpty()) {
+                originX = xNumber;
+                originY = yNumber;
+            }
+            const Number shiftedX = xNumber - originX;
+            const Number shiftedY = yNumber - originY;
+            stats.values.append({shiftedX, shiftedY});
+            stats.meanX += shiftedX;
+            stats.meanY += shiftedY;
+        }
+    }
+
+    if (stats.values.isEmpty())
         return Value::errorDIV0();
 
-    // covar / (stdevp1 * stdevp2)
-    return calc->div(covar, calc->mul(stdevp1, stdevp2));
+    stats.meanX /= stats.values.size();
+    stats.meanY /= stats.values.size();
+    for (const auto &[x, y] : stats.values) {
+        const Number dx = x - stats.meanX;
+        const Number dy = y - stats.meanY;
+        stats.sumXX += dx * dx;
+        stats.sumYY += dy * dy;
+        stats.sumXY += dx * dy;
+    }
+    return Value();
+}
+
+Value func_correl_pop(valVector args, ValueCalc *, FuncExtra *)
+{
+    PairedStatistics stats;
+    const Value error = pairedStatistics(args[0], args[1], stats);
+    if (error.isError())
+        return error;
+    if (stats.sumXX < std::numeric_limits<double>::min() || stats.sumYY < std::numeric_limits<double>::min())
+        return Value::errorDIV0();
+
+    return Value(stats.sumXY / std::sqrt(stats.sumXX) / std::sqrt(stats.sumYY));
 }
 
 //
@@ -2432,27 +2497,74 @@ Value func_kurtosis_pop(valVector args, ValueCalc *calc, FuncExtra *)
     return calc->sub(calc->div(x4, count), 3);
 }
 
-//
-// function: large
-//
-Value func_large(valVector args, ValueCalc *calc, FuncExtra *)
+static Value collectOrderValues(const Value &value, QList<Number> &numbers)
 {
-    // does NOT support anything other than doubles !!!
-    int k = calc->conv()->asInteger(args[1]).asInteger();
-    if (k < 1)
-        return Value::errorVALUE();
+    if (value.isError())
+        return value;
+    if (value.isNumber() || value.isBoolean()) {
+        const Number number = value.isBoolean() ? Number(value.asBoolean()) : value.asFloat();
+        if (!std::isfinite(number))
+            return Value::errorNUM();
+        numbers.append(number);
+    } else if (value.isArray()) {
+        for (unsigned i = 0; i < value.count(); ++i) {
+            const Value error = collectOrderValues(value.element(i), numbers);
+            if (error.isError())
+                return error;
+        }
+    }
+    return Value();
+}
 
-    List array;
-    int number = 1;
+static Value collectOrderValues(const valVector &args, qsizetype index, const FuncExtra *extra, QList<Number> &numbers)
+{
+    const Region *region = extra && index < extra->regions.size() ? &extra->regions[index] : nullptr;
+    if (!region || !region->isValid() || region->isContiguous())
+        return collectOrderValues(args[index], numbers);
 
-    func_array_helper(args[0], calc, array, number);
+    for (auto it = region->constBegin(); it != region->constEnd(); ++it) {
+        SheetBase *sheet = (*it)->sheet();
+        const Value values = sheet->cellStorage()->valueRegion(Region((*it)->rect(), sheet));
+        const Value error = collectOrderValues(values, numbers);
+        if (error.isError())
+            return error;
+    }
+    return Value();
+}
 
-    if (k >= number || number - k - 1 >= array.count())
-        return Value::errorVALUE();
+static Value orderStatistic(const valVector &args, ValueCalc *calc, const FuncExtra *extra, bool largest)
+{
+    QList<Number> numbers;
+    const Value error = collectOrderValues(args, 0, extra, numbers);
+    if (error.isError())
+        return error;
 
-    std::sort(array.begin(), array.end());
-    double d = array.at(number - k - 1);
-    return Value(d);
+    const auto select = [&](const Value &rank) -> Value {
+        if (rank.isError())
+            return rank;
+        const Number number = calc->conv()->toFloat(rank);
+        const Number k = largest ? std::ceil(number) : std::floor(number);
+        if (!(k >= 1 && k <= numbers.size()))
+            return Value::errorNUM();
+        const auto index = static_cast<qsizetype>(k);
+        return Value(numbers[largest ? numbers.size() - index : index - 1]);
+    };
+
+    std::sort(numbers.begin(), numbers.end());
+    if (!args[1].isArray())
+        return select(args[1]);
+
+    Value result(Value::Array);
+    for (unsigned row = 0; row < args[1].rows(); ++row) {
+        for (unsigned column = 0; column < args[1].columns(); ++column)
+            result.setElement(column, row, select(args[1].element(column, row)));
+    }
+    return result;
+}
+
+Value func_large(valVector args, ValueCalc *calc, FuncExtra *extra)
+{
+    return orderStatistic(args, calc, extra, true);
 }
 
 //
@@ -3093,118 +3205,53 @@ Value func_prob(valVector args, ValueCalc *calc, FuncExtra *)
 // Function: rank
 //
 // rank(rank; ref.;sort order)
-Value func_rank(valVector args, ValueCalc *calc, FuncExtra *)
+static Value rankValue(const valVector &args, ValueCalc *calc, const FuncExtra *extra, bool averageTies)
 {
+    if (args[0].isError())
+        return args[0];
     if (!args[0].isNumber())
         return Value::errorVALUE();
 
-    double x = calc->conv()->asFloat(args[0]).asFloat();
+    QList<Number> numbers;
+    const Value error = collectOrderValues(args, 1, extra, numbers);
+    if (error.isError())
+        return error;
 
-    // default
-    bool descending = true;
-
-    double count = 1.0;
-    double val = 0.0;
-    bool valid = false; // flag
-
-    // opt. parameter
-    if (args.count() > 2)
-        descending = !calc->conv()->asInteger(args[2]).asInteger();
-
-    // does NOT support anything other than doubles !!!
-    List array;
-    int number = 0;
-
-    if (args[1].isArray()) {
-        for (unsigned int row = 0; row < args[1].rows(); ++row)
-            for (unsigned int col = 0; col < args[1].columns(); ++col) {
-                const Value value = args[1].element(col, row);
-                if (value.isNumber()) {
-                    array << numToDouble(value.asFloat());
-                    ++number;
-                }
-            }
-    } else if (args[1].isNumber()) {
-        array << numToDouble(args[1].asFloat());
-        ++number;
-    } else {
-        return Value::errorVALUE();
+    const Number value = args[0].asFloat();
+    const bool ascending = args.size() > 2 && !calc->isZero(args[2]);
+    qsizetype before = 0;
+    qsizetype equal = 0;
+    for (const Number number : numbers) {
+        if (number == value)
+            ++equal;
+        else if (ascending ? number < value : number > value)
+            ++before;
     }
 
-    if (number == 0)
+    if (equal == 0)
         return Value::errorNA();
+    return Value(Number(before) + 1 + (averageTies ? Number(equal - 1) / 2 : 0));
+}
 
-    // sort array
-    std::sort(array.begin(), array.end());
+Value func_rank(valVector args, ValueCalc *calc, FuncExtra *extra)
+{
+    return rankValue(args, calc, extra, false);
+}
 
-    for (int i = 0; i < array.count(); ++i) {
-        if (descending)
-            val = array[array.count() - count];
-        else
-            val = array[i];
-
-        // debugSheets<<"count ="<<count<<" val = "<<val<<" x = "<<x;
-
-        if (x == val) {
-            valid = true;
-            break;
-        } else if ((!descending && x > val) || (descending && x < val))
-            ++count;
-    }
-
-    if (valid)
-        return Value(count);
-    else
-        return Value::errorNA();
+Value func_rankavg(valVector args, ValueCalc *calc, FuncExtra *extra)
+{
+    return rankValue(args, calc, extra, true);
 }
 
 //
 // Function: rsq
 //
-Value func_rsq(valVector args, ValueCalc *calc, FuncExtra *)
+Value func_rsq(valVector args, ValueCalc *calc, FuncExtra *extra)
 {
-    const Value matrixA = args[0];
-    const Value matrixB = args[1];
-
-    // check constraints - arrays must have the same size
-    if (matrixA.count() != matrixB.count())
-        return Value::errorVALUE();
-
-    double valA = 0.0; // stores current array value
-    double valB = 0.0; // stores current array value
-    double count = 0.0; // count fields with numbers
-    double sumA = 0.0, sumSqrA = 0.0;
-    double sumB = 0.0, sumSqrB = 0.0;
-    double sumAB = 0.0;
-
-    // calc sums
-    for (uint v = 0; v < matrixA.count(); ++v) {
-        Value vA(calc->conv()->asFloat(matrixA.element(v)));
-        Value vB(calc->conv()->asFloat(matrixB.element(v)));
-
-        // TODO add unittest for check
-        if (!vA.isError() && !vB.isError()) { // only if numbers are in both fields
-            valA = calc->conv()->asFloat(matrixA.element(v)).asFloat();
-            valB = calc->conv()->asFloat(matrixB.element(v)).asFloat();
-            ++count;
-            // debugSheets<<"valA ="<<valA<<" valB ="<<valB;
-
-            // value A
-            sumA += valA; // add sum
-            sumSqrA += valA * valA; // add square
-            // value B
-            sumB += valB; // add sum
-            sumSqrB += valB * valB; // add square
-
-            sumAB += valA * valB;
-        }
-    }
-
-    // check constraints
-    if (count < 2)
-        return Value::errorNA();
-    else
-        return Value((count * sumAB - sumA * sumB) * (count * sumAB - sumA * sumB) / (count * sumSqrA - sumA * sumA) / (count * sumSqrB - sumB * sumB));
+    const Value correlation = func_correl_pop(args, calc, extra);
+    if (correlation.isError())
+        return correlation;
+    return calc->sqr(correlation);
 }
 
 //
@@ -3375,24 +3422,9 @@ Value func_slope(valVector args, ValueCalc *calc, FuncExtra *)
 //
 // function: small
 //
-Value func_small(valVector args, ValueCalc *calc, FuncExtra *)
+Value func_small(valVector args, ValueCalc *calc, FuncExtra *extra)
 {
-    // does NOT support anything other than doubles !!!
-    int k = calc->conv()->asInteger(args[1]).asInteger();
-    if (k < 1)
-        return Value::errorVALUE();
-
-    List array;
-    int number = 1;
-
-    func_array_helper(args[0], calc, array, number);
-
-    if (k > number || k - 1 >= array.count())
-        return Value::errorVALUE();
-
-    std::sort(array.begin(), array.end());
-    double d = array.at(k - 1);
-    return Value(d);
+    return orderStatistic(args, calc, extra, false);
 }
 
 //
@@ -3462,22 +3494,22 @@ Value func_stdnormdist(valVector args, ValueCalc *calc, FuncExtra *)
 //
 // Function: STEYX
 //
-Value func_steyx(valVector args, ValueCalc *calc, FuncExtra *)
+Value func_steyx(valVector args, ValueCalc *, FuncExtra *)
 {
-    int number = calc->count(args[0]);
+    PairedStatistics stats;
+    const Value error = pairedStatistics(args[1], args[0], stats);
+    if (error.isError())
+        return error;
+    if (stats.values.size() < 3 || stats.sumXX < std::numeric_limits<double>::min())
+        return Value::errorDIV0();
 
-    if (number < 1 || number != calc->count(args[1]))
-        return Value::errorVALUE();
-
-    Value varX, varY;
-    Value avgY = calc->avg(args[0]);
-    Value avgX = calc->avg(args[1]);
-    Value cov = func_covar_helper(args[0], args[1], calc, avgY, avgX);
-    calc->arrayWalk(args[0], varY, calc->awFunc("devsq"), avgY);
-    calc->arrayWalk(args[1], varX, calc->awFunc("devsq"), avgX);
-    Value numerator = calc->sub(varY, calc->div(calc->sqr(cov), varX));
-    Value denominator = calc->sub(Value(number), 2);
-    return calc->sqrt(calc->div(numerator, denominator));
+    const Number slope = stats.sumXY / stats.sumXX;
+    Number squaredResiduals = 0;
+    for (const auto &[x, y] : stats.values) {
+        const Number residual = (y - stats.meanY) - slope * (x - stats.meanX);
+        squaredResiduals += residual * residual;
+    }
+    return Value(std::sqrt(squaredResiduals / (stats.values.size() - 2)));
 }
 
 //

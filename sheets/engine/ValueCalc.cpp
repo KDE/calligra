@@ -2386,12 +2386,11 @@ Value ValueCalc::averageIfs(const CellBase &avgRangeStart, QList<Value> range, Q
                 }
                 val = range[0].element(c, r);
             }
-            if (flag) {
-                ++cnt;
-                flag = true;
-            }
-            if (val.isNumber()) { // only add numbers, no conversion from string allowed
+            if (flag && val.isError())
+                return val;
+            if (flag && val.isNumber()) {
                 res = add(res, val);
+                ++cnt;
             }
         }
     }
