@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-02 03:13+0000\n"
 "PO-Revision-Date: 2025-11-30 15:16+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -447,7 +447,7 @@ msgstr "நீலம்"
 msgid "Yellow"
 msgstr "மெதுவாக."
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:95
 #, fuzzy, kde-format
 #| msgid "&Next Slide"
 msgid "Next Slide"
@@ -527,197 +527,197 @@ msgstr "படவில்லையை நகலெடு   "
 msgid "C&ancel"
 msgstr "ரத்து செய்"
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:75
 #, kde-format
 msgid "Normal"
 msgstr "இயல்பான"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:80
 #, fuzzy, kde-format
 #| msgid "Paste Slide"
 msgid "Show Master Slides"
 msgstr "படவில்லையை ஒட்டு "
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:81
 #, fuzzy, kde-format
 #| msgid "Goto Slide..."
 msgid "Import Slideshow..."
 msgstr "படவில்லைக்கு செல் ... "
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:82
 #, kde-format
 msgid "Insert Slide"
 msgstr "படவில்லையை நுழை"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:83 part/KPrView.cpp:84
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr ""
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Copy Slide"
 msgstr "படவில்லையை நகலெடு   "
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:86 part/KPrView.cpp:87
 #, fuzzy, kde-format
 #| msgid "Before Current Slide"
 msgid "Copy the current slide"
 msgstr "தற்போதைய படவில்லைக்கு முன்"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:88 part/KPrViewModeSlidesSorter.cpp:174
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Delete Slide"
 msgstr "படவில்லை நீக்கு"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:89 part/KPrView.cpp:90
 #, fuzzy, kde-format
 #| msgid "Before Current Slide"
 msgid "Delete the current slide"
 msgstr "தற்போதைய படவில்லைக்கு முன்"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:91
 #, fuzzy, kde-format
 #| msgid "Insert &Slide..."
 msgid "Master Slide..."
 msgstr "படவில்லையைச் செருகு..."
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:92
 #, fuzzy, kde-format
 #| msgid "&Previous Slide"
 msgid "Previous Slide"
 msgstr "முந்தைய படவில்லை"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, fuzzy, kde-format
 #| msgid "Previous slide"
 msgid "Go to previous slide"
 msgstr "முந்தைய படவில்லை"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, fuzzy, kde-format
 #| msgid "Go to slide:"
 msgid "Go to next slide"
 msgstr "படவில்லைக்கு செல் :"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:98
 #, fuzzy, kde-format
 #| msgid "Paste Slide"
 msgid "First Slide"
 msgstr "படவில்லையை ஒட்டு "
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, fuzzy, kde-format
 #| msgid "Go to slide:"
 msgid "Go to first slide"
 msgstr "படவில்லைக்கு செல் :"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:101
 #, fuzzy, kde-format
 #| msgid "Paste Slide"
 msgid "Last Slide"
 msgstr "படவில்லையை ஒட்டு "
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:102 part/KPrView.cpp:103
 #, fuzzy, kde-format
 #| msgid "Go to slide:"
 msgid "Go to last slide"
 msgstr "படவில்லைக்கு செல் :"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:104
 #, fuzzy, kde-format
 #| msgid "&Configure Slide Show..."
 msgid "Configure Stage..."
 msgstr "படவில்லையை உள்ளமை."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:239
 #, kde-format
 msgid "Export as HTML..."
 msgstr ""
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:265
 #, fuzzy, kde-format
 #| msgid "Insert Picture"
 msgid "Insert Pictures as Slides..."
 msgstr "படத்தை செருகு"
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:274
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "Create Appear Animation"
 msgstr "HTML-காட்சியமைப்பை படைக்கவும்"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:278
 #, fuzzy, kde-format
 #| msgid "Custom Slide Show..."
 msgid "Edit Custom Slide Shows..."
 msgstr "தனிப்பயன் படவில்லைக் காட்சி..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:282
 #, fuzzy, kde-format
 #| msgid "Presentation"
 msgid "Start Presentation"
 msgstr "முன்வைப்பு"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:285
 #, fuzzy, kde-format
 #| msgid "After Current Slide"
 msgid "From Current Slide"
 msgstr "தற்போதைய படவில்லைக்கு பின்"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:289
 #, fuzzy, kde-format
 #| msgid "Start From &First Slide"
 msgid "From First Slide"
 msgstr "முதல் படவில்லையை ஆரம்பி "
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:294
 #, fuzzy, kde-format
 msgid "Stop presentation"
 msgstr "முன்வைப்பு"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:300
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Show Status Bar"
 msgstr "நிலைப்பட்டையை காட்டவும்"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:301
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Hide Status Bar"
 msgstr "நிலைப்பட்டையை காட்டவும்"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:302
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Shows or hides the status bar"
 msgstr "நிலைப்பட்டையை காட்டவும்"
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:311
 #, fuzzy, kde-format
 #| msgid "&Configure Slide Show..."
 msgid "Configure Slide Show..."
 msgstr "படவில்லையை உள்ளமை."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:315
 #, fuzzy, kde-format
 #| msgid "Configure KPresenter..."
 msgid "Configure Presenter View..."
 msgstr "KPresenter கட்டமை "
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:319
 #, fuzzy, kde-format
 msgid "Draw on the presentation..."
 msgstr "முன்வைப்பை மேல் எழுது"
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:326
 #, fuzzy, kde-format
 msgid "Highlight the presentation..."
 msgstr "முன்வைப்பை மேல் எழுது"
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:333
 #, fuzzy, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "முன்வைப்பை மேல் எழுது"

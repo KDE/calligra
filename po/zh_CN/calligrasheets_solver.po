@@ -25,7 +25,7 @@ msgstr "函数优化器..."
 #: Solver.cpp:101
 msgctxt "(qtundo-format)"
 msgid "Optimize"
-msgstr ""
+msgstr "优化"
 
 #. i18n: ectx: Menu (tools)
 #: solver.rc:4
