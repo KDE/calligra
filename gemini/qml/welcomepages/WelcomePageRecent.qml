@@ -12,11 +12,12 @@ import "../components"
 Kirigami.ScrollablePage {
     id: base;
     objectName: "WelcomePageRecent";
+    signal openFileRequested();
     title: i18n("Recently Opened Document")
     actions:Kirigami.Action {
         text: i18n("Open Other...");
         icon.name: "document-open";
-        onTriggered: applicationWindow().openFileDialog();
+        onTriggered: base.openFileRequested();
     }
 
     GridView {

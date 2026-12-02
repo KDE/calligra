@@ -14,6 +14,7 @@ import org.kde.kirigami 2.7 as Kirigami
 Kirigami.Page {
     id: base;
     property string pageName: "MainPage";
+    required property WelcomePage application;
 
     readonly property bool textToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "TextToolFactory_ID";
     readonly property bool imageToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "InteractionTool";
@@ -27,7 +28,7 @@ Kirigami.Page {
 
     onBackRequested: event => {
         closeToolbarMenus();
-        if (viewLoader.item && viewLoader.item.canvas.document.document.isModified()) {
+        if (ApplicationController.isDocumentModified()) {
             event.accepted = true;
             saveBeforeExitDialog.open();
         }
@@ -70,7 +71,7 @@ Kirigami.Page {
             icon.name: "document-save";
             onTriggered: {
                 closeToolbarMenus();
-                viewLoader.item.canvas.document.save();
+                base.application.saveDocument();
             }
         },
         Kirigami.Action {
@@ -226,11 +227,11 @@ Kirigami.Page {
             visible: Settings.currentFileClass === Constants.StageMimeType;
             onTriggered: {
                 closeToolbarMenus();
-                applicationWindow().pageStack.layers.push(presentationDJMode);
+                base.application.pageStack.layers.push(presentationDJMode);
                 // With an external screen the slides are shown there (see PresentationDJMode),
                 // and this window becomes the full screen presenter console.
                 if(Qt.application.screens.length > 1) {
-                    applicationWindow().showFullScreen();
+                    base.application.showFullScreen();
                 }
             }
         },
@@ -338,13 +339,10 @@ Kirigami.Page {
             wrapMode: Text.WordWrap
         }
 
-        onAccepted: {
-            viewLoader.item.canvas.document.save()
-            applicationWindow().pageStack.layers.pop()
-        }
+        onAccepted: base.application.saveDocument(() => base.application.pageStack.layers.pop())
         onDiscarded: {
-            viewLoader.item.canvas.document.setModified(false)
-            applicationWindow().pageStack.layers.pop()
+            ApplicationController.discardChanges()
+            base.application.pageStack.layers.pop()
         }
     }
 }

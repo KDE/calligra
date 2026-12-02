@@ -13,13 +13,14 @@ import "../components"
 Kirigami.ScrollablePage {
     id: base;
     objectName: "WelcomePageFilebrowser";
+    signal openFileRequested();
     title: i18n("Open From Your Library");
     property string categoryUIName: (docList.model === textDocumentsModel) ? "text documents" : "presentations"
     actions: [
         Kirigami.Action {
             text: i18n("Open Other...");
             icon.name: "document-open";
-            onTriggered: applicationWindow().openFileDialog();
+            onTriggered: base.openFileRequested();
         },
         Kirigami.Action {
             text: i18n("Text Documents");

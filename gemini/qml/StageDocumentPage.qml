@@ -39,7 +39,7 @@ Item {
         if(navigateMode === true) {
             // This means we've just changed back from having edited stuff.
             // Consequently we want to deselect all selections. Tell the canvas about that.
-            stageCanvas.deselectEverything();
+            stageDocument.deselectEverything();
             toolManager.requestToolChange("InteractionTool");
         }
     }
@@ -130,7 +130,7 @@ Item {
                         onClicked: {
                             if(mouse.x < width / 6) {
                                 if(stageDocument.currentIndex === 0) {
-                                    stageDocument.currentIndex = stageCanvas.indexCount() - 1;
+                                    stageDocument.currentIndex = stageDocument.indexCount - 1;
                                 }
                                 else {
                                     stageDocument.currentIndex = stageDocument.currentIndex - 1;

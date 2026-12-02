@@ -55,6 +55,26 @@ Kirigami.ApplicationWindow {
         openDialog.open();
     }
 
+    /**
+     * Save the current document, asking for a file name if it does not have one yet.
+     * onSaved is called once the document was saved.
+     */
+    function saveDocument(onSaved) {
+        if (ApplicationController.hasFileName()) {
+            if (ApplicationController.save()) {
+                if (onSaved) {
+                    onSaved();
+                }
+            } else {
+                showPassiveNotification(i18nc("@info", "Could not save the document."));
+            }
+        } else {
+            saveAsDialog.onSaved = onSaved ? onSaved : null;
+            saveAsDialog.nameFilters = ApplicationController.saveFileNameFilters();
+            saveAsDialog.open();
+        }
+    }
+
     function openFile(fileName) {
         baseLoadingDialog.open();
         loadInitiator.fileName = fileName;
@@ -184,9 +204,9 @@ Kirigami.ApplicationWindow {
         }
     }
 
-    Component { id: mainPage; MainPage { } }
-    Component { id: welcomePageFilebrowser; WelcomePageFilebrowser { } }
-    Component { id: welcomePageRecent; WelcomePageRecent { } }
+    Component { id: mainPage; MainPage { application: base } }
+    Component { id: welcomePageFilebrowser; WelcomePageFilebrowser { onOpenFileRequested: base.openFileDialog() } }
+    Component { id: welcomePageRecent; WelcomePageRecent { onOpenFileRequested: base.openFileDialog() } }
     Component { id: welcomePageStage; WelcomePageStage { } }
     Component { id: welcomePageWords; WelcomePageWords { } }
 
@@ -197,6 +217,25 @@ Kirigami.ApplicationWindow {
         nameFilters: ApplicationController.openFileNameFilters
         currentFolder: StandardPaths.writableLocation(StandardPaths.DocumentsLocation)
         onAccepted: base.openFile(ApplicationController.urlToLocalFile(selectedFile))
+    }
+
+    Dialogs.FileDialog {
+        id: saveAsDialog
+        property var onSaved: null
+        title: i18nc("@title:window", "Save Document")
+        fileMode: Dialogs.FileDialog.SaveFile
+        currentFolder: StandardPaths.writableLocation(StandardPaths.DocumentsLocation)
+        onAccepted: {
+            if (ApplicationController.saveAs(selectedFile)) {
+                if (onSaved) {
+                    onSaved();
+                }
+            } else {
+                base.showPassiveNotification(i18nc("@info", "Could not save the document."));
+            }
+            onSaved = null;
+        }
+        onRejected: onSaved = null
     }
 
     QQC2.Dialog {
@@ -212,13 +251,12 @@ Kirigami.ApplicationWindow {
             wrapMode: Text.WordWrap
         }
 
-        onAccepted: {
-            if (DocumentManager.save()) {
-                base.closeConfirmed = true;
-                base.close();
-            }
-        }
+        onAccepted: base.saveDocument(() => {
+            base.closeConfirmed = true;
+            base.close();
+        })
         onDiscarded: {
+            ApplicationController.discardChanges();
             base.closeConfirmed = true;
             base.close();
         }

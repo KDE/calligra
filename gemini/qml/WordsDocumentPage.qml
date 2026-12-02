@@ -21,6 +21,12 @@ Item {
     property alias source: wordsDocument.source;
     property alias navigateMode: controllerFlickable.enabled;
     property double toolbarOpacity: base.state === "readermode" ? 0.3 : 1;
+
+    // Scroll to the top of a page, page numbers start at 1.
+    // Reading Document.currentIndex gives the page number, but setting it is zero based.
+    function goToPage(page) {
+        wordsDocument.currentIndex = page - 1;
+    }
     Calligra.Document {
         id: wordsDocument;
         onStatusChanged: {
@@ -45,7 +51,7 @@ Item {
         if(navigateMode === true) {
             // This means we've just changed back from having edited stuff.
             // Consequently we want to deselect all selections. Tell the canvas about that.
-            wordsCanvas.deselectEverything();
+            wordsDocument.deselectEverything();
             toolManager.requestToolChange("PageToolFactory_ID");
         }
     }
@@ -195,10 +201,10 @@ Item {
             function pageUp() {
                 if(base.state === "readermode") {
                     if(wordsDocument.currentIndex === 1) {
-                        controllerFlickable.contentY = wordsCanvas.pagePosition(wordsDocument.indexCount) + 1;
+                        base.goToPage(wordsDocument.indexCount);
                     }
                     else {
-                        controllerFlickable.contentY = wordsCanvas.pagePosition(wordsDocument.currentIndex - 1) + 1;
+                        base.goToPage(wordsDocument.currentIndex - 1);
                     }
                 }
                 else {
@@ -207,7 +213,7 @@ Item {
             }
             function pageDown() {
                 if(base.state === "readermode") {
-                    controllerFlickable.contentY = wordsCanvas.pagePosition(wordsDocument.currentIndex + 1) + 1;
+                    base.goToPage(wordsDocument.currentIndex + 1);
                 }
                 else {
                     controllerFlickable.contentY = Math.min(controllerFlickable.contentHeight - controllerFlickable.height, controllerFlickable.contentY + controllerFlickable.height - (Constants.GridHeight * 1.5));
@@ -420,10 +426,10 @@ Item {
             ScriptAction {
                 script: {
                     d.zoomToFit();
-                    controllerFlickable.contentY = wordsCanvas.pagePosition(wordsDocument.currentIndex) + 1;
+                    base.goToPage(wordsDocument.currentIndex);
 					base.canvasInteractionStarted();
-                    if(applicationWindow().visibility === Window.Maximized) {
-                        applicationWindow().showFullScreen();
+                    if(Window.window.visibility === Window.Maximized) {
+                        Window.window.showFullScreen();
                     }
                 }
             }
@@ -434,8 +440,8 @@ Item {
                 script: {
                     d.restoreZoom();
 					base.canvasInteractionStarted();
-                    if(applicationWindow().visibility === Window.FullScreen) {
-                        applicationWindow().showMaximized();
+                    if(Window.window.visibility === Window.FullScreen) {
+                        Window.window.showMaximized();
                     }
                 }
             }

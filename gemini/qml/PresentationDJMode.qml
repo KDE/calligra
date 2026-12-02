@@ -173,7 +173,7 @@ Rectangle {
         MouseArea {
             anchors.fill: parent;
             onClicked: {
-                if(base.currentSlide < presentationModel.canvas.slideCount()) {
+                if(base.currentSlide < presentationModel.document.indexCount - 1) {
                     base.changeSlide(base.currentSlide + 1);
                 }
             }
@@ -192,8 +192,8 @@ Rectangle {
         MouseArea {
             anchors.fill: parent;
             onClicked: {
-                if(applicationWindow().visibility === Window.FullScreen) {
-                    applicationWindow().showMaximized();
+                if(Window.window.visibility === Window.FullScreen) {
+                    Window.window.showMaximized();
                 }
                 pageStack.layers.pop();
             }
@@ -309,7 +309,7 @@ Rectangle {
             width: height;
             icon.name: "go-next";
             onClicked: {
-                if(base.currentSlide < presentationModel.canvas.slideCount()) {
+                if(base.currentSlide < presentationModel.document.indexCount - 1) {
                     base.changeSlide(base.currentSlide + 1);
                 }
             }
@@ -407,7 +407,7 @@ Rectangle {
                 Accessible.name: model.text
                 onClicked: {
                     base.state = ""
-                    if (base.currentSlide < presentationModel.canvas.slideCount())
+                    if (base.currentSlide < presentationModel.document.indexCount - 1)
                         base.changeSlide(base.currentSlide + 1)
                 }
                 contentItem: Item {

@@ -44,6 +44,21 @@ public:
 
     Q_INVOKABLE QString urlToLocalFile(const QUrl &url) const;
 
+    /// Whether the current document can be saved without asking for a file name
+    Q_INVOKABLE bool hasFileName() const;
+
+    /// Save the current document to its file
+    Q_INVOKABLE bool save();
+
+    /// Save the current document to @p url in its native format
+    Q_INVOKABLE bool saveAs(const QUrl &url);
+
+    /// Forget the unsaved changes of the current document
+    Q_INVOKABLE void discardChanges();
+
+    /// File dialog filters for saving the current document
+    Q_INVOKABLE QStringList saveFileNameFilters() const;
+
 public Q_SLOTS:
     void undo();
     void redo();

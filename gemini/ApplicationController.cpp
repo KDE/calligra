@@ -18,8 +18,9 @@
 #include <KoPart.h>
 #include <kundo2stack.h>
 
-#include "Constants.h"
 #include "DocumentManager.h"
+#include "RecentFileManager.h"
+#include "Settings.h"
 
 ApplicationController::ApplicationController(QObject *parent)
     : QObject(parent)
@@ -150,4 +151,56 @@ QStringList ApplicationController::openFileNameFilters() const
 
     filters.prepend(i18nc("@item:inlistbox file dialog filter", "All Supported Documents (%1)", allPatterns.join(QLatin1Char(' '))));
     return filters;
+}
+
+bool ApplicationController::hasFileName() const
+{
+    return m_document && m_document->url().isLocalFile();
+}
+
+bool ApplicationController::save()
+{
+    if (!hasFileName()) {
+        return false;
+    }
+    return DocumentManager::instance()->save();
+}
+
+bool ApplicationController::saveAs(const QUrl &url)
+{
+    if (!m_document || !url.isLocalFile()) {
+        return false;
+    }
+
+    // Save synchronously: the caller may close the document right afterwards
+    m_document->setOutputMimeType(m_document->nativeFormatMimeType());
+    if (!m_document->saveAs(url)) {
+        return false;
+    }
+
+    const QString fileName = url.toLocalFile();
+    DocumentManager::instance()->settingsManager()->setCurrentFile(fileName);
+    DocumentManager::instance()->recentFileManager()->addRecent(fileName);
+    Q_EMIT windowTitleChanged();
+    return true;
+}
+
+void ApplicationController::discardChanges()
+{
+    if (m_document) {
+        m_document->removeAutoSaveFiles();
+        m_document->setModified(false);
+    }
+}
+
+QStringList ApplicationController::saveFileNameFilters() const
+{
+    if (!m_document) {
+        return {};
+    }
+    const QMimeType mimeType = QMimeDatabase().mimeTypeForName(QString::fromLatin1(m_document->nativeFormatMimeType()));
+    if (!mimeType.isValid()) {
+        return {};
+    }
+    return {mimeType.filterString()};
 }
