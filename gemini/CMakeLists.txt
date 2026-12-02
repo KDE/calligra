@@ -19,6 +19,7 @@ set(calligragemini_SRCS
     Constants.cpp
     DocumentListModel.cpp
     DocumentManager.cpp
+    DocumentSearch.cpp
     ProgressProxy.cpp
     RecentFileManager.cpp
     Settings.cpp
@@ -68,6 +69,7 @@ qt_add_qml_module(calligragemini
         qml/WelcomePage.qml
         qml/WordsDocumentPage.qml
         qml/components/DocumentTile.qml
+        qml/components/FindBar.qml
         qml/components/FormatAction.qml
         qml/components/Thumbnail.qml
         qml/components/ZoomWheelHandler.qml

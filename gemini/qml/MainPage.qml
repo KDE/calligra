@@ -24,6 +24,13 @@ Kirigami.Page {
     readonly property bool hasNotes: notesPanel.canvas !== null;
 
     title: ApplicationController.windowTitle;
+
+    header: FindBar {
+        id: findBar;
+        visible: false;
+        search: documentSearch;
+        onCloseRequested: base.closeFind();
+    }
     topPadding: 0;
     leftPadding: 0;
     rightPadding: 0;
@@ -75,6 +82,19 @@ Kirigami.Page {
         colorDialog.selectedColor = color.valid ? color : "black";
         colorDialog.acceptCallback = onAccepted;
         colorDialog.open();
+    }
+
+    function openFind(): void {
+        closeToolbarMenus();
+        findBar.visible = true;
+        findBar.focusSearchField();
+    }
+
+    function closeFind(): void {
+        findBar.visible = false;
+        if (viewLoader.item) {
+            viewLoader.item.canvas.forceActiveFocus();
+        }
     }
 
     function zoomBy(factor) {
@@ -434,10 +454,11 @@ Kirigami.Page {
             displayHint: Kirigami.DisplayHint.AlwaysHide;
         },
         Kirigami.Action {
-            text: i18nc("@action:inmenu", "Find");
+            text: i18nc("@action:inmenu", "Find…");
             icon.name: "edit-find";
-            enabled: false;
+            enabled: viewLoader.item !== null;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
+            onTriggered: base.openFind();
         },
         Kirigami.Action {
             text: i18nc("@action:inmenu", "Check Spelling");
@@ -449,6 +470,30 @@ Kirigami.Page {
 
     ShapeFormat {
         id: shapeFormat;
+    }
+    DocumentSearch {
+        id: documentSearch;
+        document: viewLoader.item ? viewLoader.item.document.document : null;
+        onSlideRequested: index => {
+            if (viewLoader.item && viewLoader.item.goToSlide) {
+                viewLoader.item.goToSlide(index);
+            }
+        }
+    }
+    Shortcut {
+        sequence: StandardKey.Find;
+        enabled: viewLoader.item !== null;
+        onActivated: base.openFind();
+    }
+    Shortcut {
+        sequence: StandardKey.FindNext;
+        enabled: findBar.visible;
+        onActivated: documentSearch.findNext();
+    }
+    Shortcut {
+        sequence: StandardKey.FindPrevious;
+        enabled: findBar.visible;
+        onActivated: documentSearch.findPrevious();
     }
     Dialogs.ColorDialog {
         id: colorDialog;

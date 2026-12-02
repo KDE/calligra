@@ -88,6 +88,8 @@ void Document::setSource(const QUrl &value)
             d->status = DocumentStatus::Unloaded;
         }
 
+        // The KoDocument and its part only exist once loading started
+        Q_EMIT documentChanged();
         Q_EMIT indexCountChanged();
         Q_EMIT statusChanged();
     }

@@ -18,6 +18,8 @@
 #include <QDebug>
 
 #include <KoCanvasBase.h>
+#include <KoShape.h>
+#include <KoViewConverter.h>
 
 using namespace Calligra::Components;
 
@@ -116,13 +118,44 @@ void ComponentsKoCanvasController::zoomIn(const QPoint &center)
 
 void ComponentsKoCanvasController::ensureVisible(KoShape *shape)
 {
-    Q_UNUSED(shape)
+    if (shape && d->canvas) {
+        ensureVisible(d->canvas->viewConverter()->documentToView(shape->boundingRect()), false);
+    }
 }
 
 void ComponentsKoCanvasController::ensureVisible(const QRectF &rect, bool smooth)
 {
-    Q_UNUSED(rect)
-    Q_UNUSED(smooth)
+    const QRect visible(documentOffset(), viewportSize());
+    const QRect viewRect = rect.toRect();
+    if (!viewRect.isValid() || visible.contains(viewRect)) {
+        return;
+    }
+
+    // Move a bit more than needed, so that the next move comes later
+    const int jumpWidth = smooth || viewRect.width() + visible.width() / 5 > visible.width() ? 0 : visible.width() / 5;
+    const int jumpHeight = smooth || viewRect.height() + visible.height() / 5 > visible.height() ? 0 : visible.height() / 5;
+
+    int dx = 0;
+    if (visible.width() <= viewRect.width()) {
+        dx = viewRect.center().x() - visible.center().x();
+    } else if (viewRect.left() < visible.left()) {
+        dx = viewRect.left() - visible.left() - jumpWidth;
+    } else if (viewRect.right() > visible.right()) {
+        dx = viewRect.right() - visible.right() + jumpWidth;
+    }
+
+    int dy = 0;
+    if (visible.height() <= viewRect.height()) {
+        dy = viewRect.center().y() - visible.center().y();
+    } else if (viewRect.top() < visible.top()) {
+        dy = viewRect.top() - visible.top() - jumpHeight;
+    } else if (viewRect.bottom() > visible.bottom()) {
+        dy = viewRect.bottom() - visible.bottom() + jumpHeight;
+    }
+
+    if (dx != 0 || dy != 0) {
+        pan(QPoint(dx, dy));
+    }
 }
 
 int ComponentsKoCanvasController::canvasOffsetY() const
