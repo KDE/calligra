@@ -17,6 +17,8 @@ public:
     Private(ParagraphStylesModel *qq)
         : q(qq)
         , document(nullptr)
+        , cursorStyle(nullptr)
+        , zoomLevel(1.0)
     {
     }
     ParagraphStylesModel *q;
@@ -33,6 +35,10 @@ public:
         styles.clear();
         if (document) {
             KoStyleManager *styleManager = document->resourceManager()->resource(KoText::StyleManager).value<KoStyleManager *>();
+            if (!styleManager) {
+                q->endResetModel();
+                return;
+            }
             QList<KoParagraphStyle *> paragraphStyles = styleManager->paragraphStyles();
             KoParagraphStyle *defaultParagraphStyle = styleManager->defaultParagraphStyle();
             foreach (KoParagraphStyle *style, paragraphStyles) {
@@ -146,10 +152,18 @@ void ParagraphStylesModel::setTextEditor(QObject *newEditor)
 
 void ParagraphStylesModel::cursorPositionChanged()
 {
-    QTextBlockFormat bf = d->textEditor->blockFormat();
-    d->cursorStyle =
-        d->document->resourceManager()->resource(KoText::StyleManager).value<KoStyleManager *>()->paragraphStyle(bf.intProperty(KoParagraphStyle::StyleId));
-    dataChanged(index(0), index(d->styles.count() - 1));
+    if (!d->textEditor) {
+        return;
+    }
+
+    KoStyleManager *styleManager = d->document ? d->document->resourceManager()->resource(KoText::StyleManager).value<KoStyleManager *>() : nullptr;
+    if (styleManager) {
+        const QTextBlockFormat bf = d->textEditor->blockFormat();
+        d->cursorStyle = styleManager->paragraphStyle(bf.intProperty(KoParagraphStyle::StyleId));
+        if (!d->styles.isEmpty()) {
+            Q_EMIT dataChanged(index(0), index(d->styles.count() - 1));
+        }
+    }
 
     QTextCharFormat charFormat = d->textEditor->charFormat();
     d->cursorFont = charFormat.font();

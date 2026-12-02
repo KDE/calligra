@@ -25,6 +25,7 @@ set(calligragemini_SRCS
     ToolManager.cpp
     ParagraphStylesModel.cpp
     ScribbleArea.cpp
+    TextFormat.cpp
     RecentImageImageProvider.cpp
     RecentFilesModel.cpp
     TemplatesModel.cpp
@@ -66,6 +67,7 @@ qt_add_qml_module(calligragemini
         qml/WelcomePage.qml
         qml/WordsDocumentPage.qml
         qml/components/DocumentTile.qml
+        qml/components/FormatAction.qml
         qml/components/Label.qml
         qml/components/RangeInput.qml
         qml/components/ScrollDecorator.qml

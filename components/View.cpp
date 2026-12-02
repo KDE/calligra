@@ -9,14 +9,20 @@
 
 #include "View.h"
 
+#include <QCoreApplication>
+#include <QGraphicsScene>
+#include <QGraphicsSceneMouseEvent>
 #include <QGraphicsWidget>
 #include <QPainter>
+#include <QPointer>
 #include <QQuickWindow>
 #include <QStyleOptionGraphicsItem>
 #include <QTimer>
 
 #include "Document.h"
+#include <KoCanvasBase.h>
 #include <KoCanvasController.h>
+#include <KoToolProxy.h>
 #include <KoZoomController.h>
 
 using namespace Calligra::Components;
@@ -32,11 +38,19 @@ public:
     }
 
     void updateCanvas();
+    void setCanvas(QGraphicsWidget *newCanvas);
+    bool sendEvent(QEvent *event);
+    void setActive(bool newActive);
+    void sendMouseEvent(QMouseEvent *event, QEvent::Type type);
 
     View *q;
 
     Document *document;
-    QGraphicsWidget *canvas;
+    QPointer<QGraphicsWidget> canvas;
+
+    // Only used to deliver input events to the canvas
+    QGraphicsScene inputScene;
+    bool active = false;
 
     QTimer updateTimer;
 };
@@ -45,10 +59,14 @@ View::View(QQuickItem *parent)
     : QQuickPaintedItem{parent}
     , d{new Private{this}}
 {
+    setAcceptedMouseButtons(Qt::LeftButton);
+    setFlag(QQuickItem::ItemAcceptsInputMethod);
 }
 
 View::~View()
 {
+    // The canvas belongs to the document
+    d->setCanvas(nullptr);
     delete d;
 }
 
@@ -118,13 +136,148 @@ void View::geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry)
     QQuickPaintedItem::geometryChange(newGeometry, oldGeometry);
 }
 
+void View::mousePressEvent(QMouseEvent *event)
+{
+    forceActiveFocus(Qt::MouseFocusReason);
+    d->sendMouseEvent(event, QEvent::GraphicsSceneMousePress);
+    // Accept to receive the move and release events
+    event->accept();
+}
+
+void View::mouseMoveEvent(QMouseEvent *event)
+{
+    d->sendMouseEvent(event, QEvent::GraphicsSceneMouseMove);
+}
+
+void View::mouseReleaseEvent(QMouseEvent *event)
+{
+    d->sendMouseEvent(event, QEvent::GraphicsSceneMouseRelease);
+}
+
+void View::mouseDoubleClickEvent(QMouseEvent *event)
+{
+    d->sendMouseEvent(event, QEvent::GraphicsSceneMouseDoubleClick);
+    event->accept();
+}
+
+void View::keyPressEvent(QKeyEvent *event)
+{
+    if (!d->sendEvent(event)) {
+        QQuickPaintedItem::keyPressEvent(event);
+    }
+}
+
+void View::keyReleaseEvent(QKeyEvent *event)
+{
+    if (!d->sendEvent(event)) {
+        QQuickPaintedItem::keyReleaseEvent(event);
+    }
+}
+
+void View::inputMethodEvent(QInputMethodEvent *event)
+{
+    if (!d->sendEvent(event)) {
+        QQuickPaintedItem::inputMethodEvent(event);
+    }
+}
+
+void View::focusInEvent(QFocusEvent *event)
+{
+    QQuickPaintedItem::focusInEvent(event);
+    d->setActive(true);
+}
+
+void View::focusOutEvent(QFocusEvent *event)
+{
+    QQuickPaintedItem::focusOutEvent(event);
+    d->setActive(false);
+}
+
+QVariant View::inputMethodQuery(Qt::InputMethodQuery query) const
+{
+    if (d->document && d->canvas && d->document->canvasController()) {
+        KoCanvasBase *canvasBase = d->document->canvasController()->canvas();
+        if (canvasBase && canvasBase->toolProxy() && canvasBase->viewConverter()) {
+            return canvasBase->toolProxy()->inputMethodQuery(query, *canvasBase->viewConverter());
+        }
+    }
+    return QQuickPaintedItem::inputMethodQuery(query);
+}
+
 void View::Private::updateCanvas()
 {
     if (document && document->status() == DocumentStatus::Loaded) {
-        canvas = document->canvas();
-        canvas->setGeometry(0, 0, q->width(), q->height());
+        setCanvas(document->canvas());
+        if (canvas) {
+            canvas->setGeometry(0, 0, q->width(), q->height());
+        }
         q->update();
     } else {
-        canvas = nullptr;
+        setCanvas(nullptr);
     }
+}
+
+void View::Private::setCanvas(QGraphicsWidget *newCanvas)
+{
+    if (canvas == newCanvas) {
+        return;
+    }
+
+    if (canvas && canvas->scene() == &inputScene) {
+        inputScene.removeItem(canvas);
+    }
+
+    canvas = newCanvas;
+
+    // Do not take the canvas away from another scene
+    if (canvas && !canvas->scene()) {
+        inputScene.addItem(canvas);
+        if (active) {
+            canvas->setFocus(Qt::OtherFocusReason);
+        }
+    }
+}
+
+void View::Private::setActive(bool newActive)
+{
+    if (active == newActive) {
+        return;
+    }
+    active = newActive;
+
+    // The canvas only has focus, and the text tool only shows its caret, in an active scene
+    QEvent event(active ? QEvent::WindowActivate : QEvent::WindowDeactivate);
+    QCoreApplication::sendEvent(&inputScene, &event);
+    if (active && canvas && canvas->scene() == &inputScene) {
+        canvas->setFocus(Qt::OtherFocusReason);
+    }
+    q->update();
+}
+
+bool View::Private::sendEvent(QEvent *event)
+{
+    if (!canvas || canvas->scene() != &inputScene) {
+        return false;
+    }
+    event->setAccepted(false);
+    inputScene.sendEvent(canvas, event);
+    return event->isAccepted();
+}
+
+void View::Private::sendMouseEvent(QMouseEvent *event, QEvent::Type type)
+{
+    // The canvas is at our origin
+    QGraphicsSceneMouseEvent sceneEvent(type);
+    sceneEvent.setPos(event->position());
+    sceneEvent.setScenePos(event->position());
+    sceneEvent.setScreenPos(event->globalPosition().toPoint());
+    sceneEvent.setButton(event->button());
+    sceneEvent.setButtons(event->buttons());
+    sceneEvent.setModifiers(event->modifiers());
+    if (event->button() != Qt::NoButton) {
+        sceneEvent.setButtonDownPos(event->button(), event->position());
+        sceneEvent.setButtonDownScenePos(event->button(), event->position());
+        sceneEvent.setButtonDownScreenPos(event->button(), event->globalPosition().toPoint());
+    }
+    sendEvent(&sceneEvent);
 }

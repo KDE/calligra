@@ -6,6 +6,7 @@
 
 import QtQuick
 import QtQuick.Controls as QQC2
+import "components"
 import "panels"
 import org.kde.calligra.gemini
 import org.kde.calligra 1.0 as Calligra
@@ -53,6 +54,15 @@ Kirigami.Page {
                 }
                 viewLoader.item.source = "file://" + fileName;
             }
+        }
+    }
+
+    // Apply a format change and give the keyboard focus back to the document
+    function applyFormat(change) {
+        closeToolbarMenus();
+        change();
+        if (viewLoader.item) {
+            viewLoader.item.canvas.forceActiveFocus();
         }
     }
 
@@ -122,49 +132,67 @@ Kirigami.Page {
         Kirigami.Action {
             visible: base.textToolActive;
             displayComponent: QQC2.Label {
-                text: i18nc("@info:status font family and point size", "%1 %2", textStylePanel.cursorFont.family, textStylePanel.cursorFont.pointSize);
+                text: i18nc("@info:status font family and point size", "%1 %2", textFormat.fontFamily, textFormat.fontSize);
             }
         },
-        Kirigami.Action {
+        FormatAction {
             text: i18nc("@action:intoolbar", "Bold");
             icon.name: "format-text-bold";
             visible: base.textToolActive;
-            checkable: true;
-            checked: textStylePanel.cursorFont ? textStylePanel.cursorFont.bold : false;
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
+            formatActive: textFormat.bold;
+            onFormatToggled: active => base.applyFormat(() => textFormat.bold = active);
         },
-        Kirigami.Action {
+        FormatAction {
             text: i18nc("@action:intoolbar", "Italic");
             icon.name: "format-text-italic";
             visible: base.textToolActive;
-            checkable: true;
-            checked: textStylePanel.cursorFont ? textStylePanel.cursorFont.italic : false;
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
+            formatActive: textFormat.italic;
+            onFormatToggled: active => base.applyFormat(() => textFormat.italic = active);
         },
-        Kirigami.Action {
+        FormatAction {
             text: i18nc("@action:intoolbar", "Underline");
             icon.name: "format-text-underline";
             visible: base.textToolActive;
-            checkable: true;
-            checked: textStylePanel.cursorFont ? textStylePanel.cursorFont.underline : false;
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
+            formatActive: textFormat.underline;
+            onFormatToggled: active => base.applyFormat(() => textFormat.underline = active);
         },
-        Kirigami.Action {
-            text: i18nc("@action:intoolbar", "List");
+        FormatAction {
+            text: i18nc("@action:intoolbar", "Bullet List");
             icon.name: "format-list-unordered";
             visible: base.textToolActive;
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
+            formatActive: textFormat.bulletList;
+            onFormatToggled: active => base.applyFormat(() => textFormat.bulletList = active);
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Align Left");
-            icon.name: "format-justify-left";
+            text: i18nc("@action:intoolbar", "Alignment");
+            icon.name: ["format-justify-left", "format-justify-center", "format-justify-right", "format-justify-fill"][textFormat.alignment];
             visible: base.textToolActive;
             displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: closeToolbarMenus();
+
+            FormatAction {
+                text: i18nc("@action:inmenu", "Align Left");
+                icon.name: "format-justify-left";
+                formatActive: textFormat.alignment === TextFormat.AlignLeft;
+                onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignLeft);
+            }
+            FormatAction {
+                text: i18nc("@action:inmenu", "Align Center");
+                icon.name: "format-justify-center";
+                formatActive: textFormat.alignment === TextFormat.AlignCenter;
+                onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignCenter);
+            }
+            FormatAction {
+                text: i18nc("@action:inmenu", "Align Right");
+                icon.name: "format-justify-right";
+                formatActive: textFormat.alignment === TextFormat.AlignRight;
+                onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignRight);
+            }
+            FormatAction {
+                text: i18nc("@action:inmenu", "Justify");
+                icon.name: "format-justify-fill";
+                formatActive: textFormat.alignment === TextFormat.AlignJustify;
+                onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignJustify);
+            }
         },
 
         // Image tool
@@ -266,6 +294,10 @@ Kirigami.Page {
         }
     ]
 
+    TextFormat {
+        id: textFormat;
+        textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
+    }
     ToolManager {
         id: toolManager;
         onCurrentToolChanged: console.debug("Current tool is now " + currentTool.toolId());
@@ -300,7 +332,7 @@ Kirigami.Page {
         padding: 0;
         contentItem: TextStylePanel {
             id: textStylePanel;
-            document: viewLoader.item ? viewLoader.item.document : null;
+            document: viewLoader.item ? viewLoader.item.document.document : null;
             textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
             zoomLevel: viewLoader.item && viewLoader.item.canvas && viewLoader.item.canvas.zoomAction ? viewLoader.item.canvas.zoomAction.effectiveZoom : 1;
         }
