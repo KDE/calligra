@@ -22,6 +22,21 @@ Item {
     property alias navigateMode: controllerFlickable.enabled;
     property double toolbarOpacity: base.state === "readermode" ? 0.3 : 1;
 
+    readonly property real zoom: controllerItem.zoom
+    readonly property real minimumZoom: controllerItem.minimumZoom
+    readonly property real maximumZoom: controllerItem.maximumZoom
+    // Whether the zoom follows the width of the page
+    property bool zoomFits: false
+
+    function setZoom(value) {
+        zoomFits = false;
+        controllerItem.zoom = value;
+    }
+    function zoomToFit() {
+        zoomFits = true;
+        controllerItem.zoomToFitWidth(base.width - navigatorHandle.width * 2);
+    }
+
     // Scroll to the top of a page, page numbers start at 1.
     // Reading Document.currentIndex gives the page number, but setting it is zero based.
     function goToPage(page) {
@@ -67,6 +82,8 @@ Item {
     onWidthChanged: {
         if(base.state === "readermode") {
             d.zoomToFit();
+        } else if(zoomFits) {
+            Qt.callLater(zoomToFit);
         }
     }
     onHeightChanged: {
@@ -352,7 +369,8 @@ Item {
                 flickable: controllerFlickable;
                 property bool pageChanging: false;
                 zoom: 1.0;
-                minimumZoom: 0.5;
+                minimumZoom: 0.25;
+                maximumZoom: 4.0;
             }
         }
     }
@@ -368,7 +386,7 @@ Item {
             if(previouszoom === 0) {
                 previouszoom = controllerItem.zoom;
             }
-            controllerItem.zoomToPage();
+            controllerItem.zoomToFitWidth(base.width);
         }
         function showThings() {
             if(base.state === "readermode") {
@@ -657,36 +675,11 @@ Item {
             text: (wordsDocument === null) ? 0 : wordsDocument.currentIndex + " of " + wordsDocument.indexCount;
         }
     }
-    Item {
-        id: zoomLevel;
-        anchors {
-            right: parent.right;
-            bottom: (pageNumber.opacity > 0) ? pageNumber.top : parent.bottom;
-            margins: Kirigami.Units.largeSpacing;
-        }
-        opacity: 0;
-        Behavior on opacity { NumberAnimation { duration: Kirigami.Units.shortDuration; } }
-        height: Constants.GridHeight / 2;
-        width: Constants.GridWidth;
-        Rectangle {
-            anchors.fill: parent;
-            radius: Kirigami.Units.largeSpacing;
-            color: Kirigami.Theme.backgroundColor;
-            opacity: 0.7;
-        }
-        Timer {
-            id: hideZoomLevelTimer;
-            repeat: false; running: false; interval: 1000;
-            onTriggered: zoomLevel.opacity = 0;
-        }
-        Label {
-            anchors.centerIn: parent;
-            color: Kirigami.Theme.textColor;
-            text: wordsCanvas.zoomAction ? (wordsCanvas.zoomAction.effectiveZoom * 100).toFixed(2) + "%" : "";
-            onTextChanged: {
-                zoomLevel.opacity = 1;
-                hideZoomLevelTimer.start();
-            }
-        }
+    ZoomWheelHandler {
+        anchors.fill: parent
+        flickable: controllerFlickable
+        viewController: controllerItem
+        enabled: base.state !== "readermode"
+        onZoomed: base.zoomFits = false
     }
 }

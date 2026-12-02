@@ -202,7 +202,8 @@ void ViewController::setZoom(float newZoom)
 {
     newZoom = qBound(d->minimumZoom, newZoom, d->maximumZoom);
     if (newZoom != d->zoom) {
-        if (d->useZoomProxy && d->view) {
+        // The proxy is a snapshot of the flickable, so it needs one with a size
+        if (d->useZoomProxy && d->view && d->flickable && d->flickable->width() >= 1 && d->flickable->height() >= 1) {
             if (!d->zoomProxy) {
                 d->zoomProxy = new QImage{int(d->flickable->width()), int(d->flickable->height()), QImage::Format_ARGB32};
 
@@ -284,6 +285,16 @@ void ViewController::zoomToFitWidth(float width)
 
     if (d->documentSize.width() > 0.f && d->documentSize.width() < 2e6)
         setZoom(width / (d->documentSize.width() / d->zoom));
+}
+
+void ViewController::zoomToFit(float width, float height)
+{
+    if (width < 0.01f || height < 0.01f || d->zoom < 0.01f || d->documentSize.isEmpty())
+        return;
+
+    const float documentWidth = d->documentSize.width() / d->zoom;
+    const float documentHeight = d->documentSize.height() / d->zoom;
+    setZoom(qMin(width / documentWidth, height / documentHeight));
 }
 
 QSGNode *ViewController::updatePaintNode(QSGNode *node, QQuickItem::UpdatePaintNodeData *)

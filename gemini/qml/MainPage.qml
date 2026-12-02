@@ -66,6 +66,26 @@ Kirigami.Page {
         }
     }
 
+    function zoomBy(factor) {
+        if (viewLoader.item) {
+            viewLoader.item.setZoom(viewLoader.item.zoom * factor);
+        }
+    }
+
+    Shortcut {
+        sequences: [StandardKey.ZoomIn, "Ctrl+="]
+        onActivated: base.zoomBy(1.25)
+    }
+    Shortcut {
+        sequence: StandardKey.ZoomOut
+        onActivated: base.zoomBy(0.8)
+    }
+    Shortcut {
+        sequence: "Ctrl+0"
+        enabled: viewLoader.item !== null
+        onActivated: viewLoader.item.setZoom(1)
+    }
+
     // Close the tool popups, optionally leaving the notes panel open
     function closeToolbarMenus(keepNotes) {
         textStylePopup.close();
@@ -250,6 +270,45 @@ Kirigami.Page {
             separator: true;
         },
         Kirigami.Action {
+            text: viewLoader.item ? i18nc("@action:intoolbar %1 is the zoom level", "%1%", Math.round(viewLoader.item.zoom * 100)) : "";
+            tooltip: i18nc("@info:tooltip", "Zoom");
+            icon.name: "zoom";
+            visible: viewLoader.item !== null;
+
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "Zoom In");
+                icon.name: "zoom-in";
+                enabled: viewLoader.item && viewLoader.item.zoom < viewLoader.item.maximumZoom;
+                onTriggered: base.zoomBy(1.25);
+            }
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "Zoom Out");
+                icon.name: "zoom-out";
+                enabled: viewLoader.item && viewLoader.item.zoom > viewLoader.item.minimumZoom;
+                onTriggered: base.zoomBy(0.8);
+            }
+            Kirigami.Action {
+                separator: true;
+            }
+            Kirigami.Action {
+                text: i18nc("@action:inmenu", "Actual Size");
+                icon.name: "zoom-original";
+                onTriggered: viewLoader.item.setZoom(1);
+            }
+            Kirigami.Action {
+                text: Settings.currentFileClass === Constants.StageMimeType
+                    ? i18nc("@action:inmenu", "Fit Slide")
+                    : i18nc("@action:inmenu", "Fit Width");
+                icon.name: Settings.currentFileClass === Constants.StageMimeType ? "zoom-fit-best" : "zoom-fit-width";
+                checkable: true;
+                checked: viewLoader.item ? viewLoader.item.zoomFits : false;
+                onTriggered: {
+                    viewLoader.item.zoomToFit();
+                    checked = Qt.binding(() => viewLoader.item ? viewLoader.item.zoomFits : false);
+                }
+            }
+        },
+        Kirigami.Action {
             text: i18nc("@action:intoolbar", "Present");
             icon.name: "view-presentation";
             visible: Settings.currentFileClass === Constants.StageMimeType;
@@ -345,7 +404,7 @@ Kirigami.Page {
             id: textStylePanel;
             document: viewLoader.item ? viewLoader.item.document.document : null;
             textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
-            zoomLevel: viewLoader.item && viewLoader.item.canvas && viewLoader.item.canvas.zoomAction ? viewLoader.item.canvas.zoomAction.effectiveZoom : 1;
+            zoomLevel: viewLoader.item ? viewLoader.item.zoom : 1;
         }
     }
     QQC2.Popup {

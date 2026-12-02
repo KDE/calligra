@@ -68,6 +68,7 @@ qt_add_qml_module(calligragemini
         qml/WordsDocumentPage.qml
         qml/components/DocumentTile.qml
         qml/components/FormatAction.qml
+        qml/components/ZoomWheelHandler.qml
         qml/components/Label.qml
         qml/components/RangeInput.qml
         qml/components/ScrollDecorator.qml

@@ -21,6 +21,21 @@ Item {
     property alias source: stageDocument.source;
     property alias navigateMode: controllerFlickable.enabled;
     property double toolbarOpacity: 1;
+
+    readonly property real zoom: controllerItem.zoom
+    readonly property real minimumZoom: controllerItem.minimumZoom
+    readonly property real maximumZoom: controllerItem.maximumZoom
+    // Whether the zoom follows the size of the slide area
+    property bool zoomFits: true
+
+    function setZoom(value) {
+        zoomFits = false;
+        controllerItem.zoom = value;
+    }
+    function zoomToFit() {
+        zoomFits = true;
+        controllerItem.zoomToFit(slideArea.width, slideArea.height);
+    }
     Calligra.Document {
         id: stageDocument;
         onStatusChanged: {
@@ -31,7 +46,9 @@ Item {
                 console.debug("doc and part: " + stageDocument.document + " " + stageDocument.part);
                 ApplicationController.setDocAndPart(stageDocument.document, stageDocument.part);
                 baseLoadingDialog.hideMe();
-//                 thumbnailSize = Qt.size(Kirigami.Units.gridUnit * 8.75, Kirigami.Units.gridUnit * 11.25);
+                if(base.zoomFits) {
+                    Qt.callLater(base.zoomToFit);
+                }
             }
         }
     }
@@ -44,6 +61,9 @@ Item {
         }
     }
     Item {
+        id: slideArea;
+        onWidthChanged: if(base.zoomFits) Qt.callLater(base.zoomToFit);
+        onHeightChanged: if(base.zoomFits) Qt.callLater(base.zoomToFit);
         anchors {
             top: parent.top;
             left: stageNavigator.right;
@@ -68,19 +88,6 @@ Item {
                 anchors.fill: parent;
                 document: stageDocument;
             }
-//             Calligra.PresentationCanvas {
-//                 id: stageCanvas;
-//
-//                 anchors.fill: parent;
-//
-//                 onLoadingBegun: baseLoadingDialog.open();
-//                 onLoadingFinished: {
-//                     console.debug("doc and part: " + doc() + " " + part());
-//                     ApplicationController.setDocAndPart(doc(), part());
-//                     baseLoadingDialog.hideMe();
-//                 }
-//                 onCurrentSlideChanged: navigatorListView.positionViewAtIndex(currentSlide, ListView.Contain);
-//             }
 
             Flickable {
                 id: controllerFlickable;
@@ -98,7 +105,8 @@ Item {
                     objectName: "controllerItem";
                     view: stageCanvas;
                     flickable: controllerFlickable;
-                    minimumZoomFitsWidth: true;
+                    minimumZoom: 0.1;
+                    maximumZoom: 4.0;
                     Calligra.LinkArea {
                         anchors.fill: parent;
                         document: stageDocument;
@@ -227,5 +235,11 @@ Item {
                 }
             }
         }
+    }
+    ZoomWheelHandler {
+        anchors.fill: slideArea
+        flickable: controllerFlickable
+        viewController: controllerItem
+        onZoomed: base.zoomFits = false
     }
 }

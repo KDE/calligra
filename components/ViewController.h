@@ -214,6 +214,10 @@ public Q_SLOTS:
      * \param width The width to fit to.
      */
     void zoomToFitWidth(float width);
+    /**
+     * \brief Zoom the item such that the whole document fits in @p width x @p height.
+     */
+    void zoomToFit(float width, float height);
 
 Q_SIGNALS:
     /**
