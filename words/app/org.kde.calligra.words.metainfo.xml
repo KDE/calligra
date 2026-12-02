@@ -448,6 +448,7 @@
           <li xml:lang="sl">Izboljša združljivost s standardom OpenDocument 1.4.</li>
           <li xml:lang="tr">OpenDocument 1.4 standardıyla uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено сумісність зі стандартом OpenDocument 1.4.</li>
+          <li xml:lang="zh-CN">提高与 OpenDocument 1.4 标准的兼容性。</li>
           <li>Restore password protection in Document Properties and support AES-256 encryption for OpenDocument files.</li>
           <li xml:lang="ar">استعادة حماية كلمة السر في خصائص المستند، ودعم تعمية AES-256 لملفات OpenDocument.</li>
           <li xml:lang="ca">Restaura la protecció amb contrasenya a les Propietats del document i admet l'encriptatge AES-256 als fitxers OpenDocument.</li>
