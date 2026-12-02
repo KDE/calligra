@@ -546,8 +546,10 @@ void KoPADocument::removeShape(KoShape *shape)
 
     Q_EMIT shapeRemoved(shape);
 
-    page->shapeRemoved(shape);
-    postRemoveShape(page, shape);
+    if (page) {
+        page->shapeRemoved(shape);
+        postRemoveShape(page, shape);
+    }
 }
 
 void KoPADocument::postRemoveShape(KoPAPageBase *page, KoShape *shape)

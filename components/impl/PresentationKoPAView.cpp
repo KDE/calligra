@@ -59,6 +59,9 @@ PresentationKoPAView::PresentationKoPAView(KoCanvasController *canvasController,
 
     KoPAViewModeNormal *mode = new KoPAViewModeNormal(this, d->paCanvas);
     setViewMode(mode);
+    // Keep the canvas in sync when tools add or remove shapes
+    QObject::connect(d->prDocument, &KoPADocument::shapeAdded, mode, &KoPAViewMode::addShape);
+    QObject::connect(d->prDocument, &KoPADocument::shapeRemoved, mode, &KoPAViewMode::removeShape);
 }
 
 PresentationKoPAView::~PresentationKoPAView() = default;
