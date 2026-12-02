@@ -15,6 +15,7 @@ Dependencies:
     'frameworks/kguiaddons': '@latest-kf6'
     'frameworks/ki18n': '@latest-kf6'
     'frameworks/kiconthemes': '@latest-kf6'
+    'frameworks/kirigami': '@latest-kf6'
     'frameworks/kitemviews': '@latest-kf6'
     'frameworks/kjobwidgets': '@latest-kf6'
     'frameworks/kcmutils': '@latest-kf6'
@@ -28,6 +29,8 @@ Dependencies:
     'frameworks/kxmlgui': '@latest-kf6'
     'frameworks/threadweaver': '@latest-kf6'
     'graphics/kdiagram': '@latest-kf6'
+    'graphics/okular': '@latest-kf6'
+    'libraries/kirigami-addons': '@latest-kf6'
     'libraries/qrtfreader': '@latest-kf6'
 
 - 'on': [ 'Linux', 'FreeBSD' ]
