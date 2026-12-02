@@ -39,6 +39,7 @@ int main(int argc, char **argv)
     }
 
     QApplication app(argc, argv);
+    KLocalizedString::setApplicationDomain("calligragemini");
 
     // Default to org.kde.desktop style unless the user forces another style
     if (qEnvironmentVariableIsEmpty("QT_QUICK_CONTROLS_STYLE")) {
