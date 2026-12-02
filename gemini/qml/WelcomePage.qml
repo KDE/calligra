@@ -33,24 +33,21 @@ Kirigami.ApplicationItem {
         }
     }
 
-    function openFile(fileName, alternativeSaveAction) {
+    function openFile(fileName) {
         baseLoadingDialog.visible = true;
         loadInitiator.fileName = fileName;
-        loadInitiator.alternativeSaveAction = alternativeSaveAction;
         loadInitiator.start();
     }
     Timer {
         id: loadInitiator
         running: false; repeat: false; interval: 1
         property string fileName
-        property var alternativeSaveAction
         onTriggered: {
             pageStack.layers.push(mainPage);
             Settings.currentFile = "";
             Settings.currentFile = fileName;
             pageStack.layers.currentItem.openFileReal(fileName);
             RecentFileManager.addRecent(fileName);
-            mainWindow.setAlternativeSaveAction(alternativeSaveAction);
         }
     }
 
@@ -159,13 +156,6 @@ Kirigami.ApplicationItem {
                     onToggled: if(checked) { pageStack.replace(welcomePageFilebrowser) }
                     QQC2.ButtonGroup.group: placeGroup
                 }
-                PlaceItem {
-                    id: cloudItem
-                    text: i18n("Cloud")
-                    icon.name: "folder-cloud"
-                    onToggled: if(checked) { pageStack.replace(welcomePageCloud) }
-                    QQC2.ButtonGroup.group: placeGroup
-                }
                 PlaceHeading {
                     text: i18n("Create new")
                 }
@@ -192,7 +182,6 @@ Kirigami.ApplicationItem {
     Component { id: welcomePageRecent; WelcomePageRecent { } }
     Component { id: welcomePageStage; WelcomePageStage { } }
     Component { id: welcomePageWords; WelcomePageWords { } }
-    Component { id: welcomePageCloud; WelcomePageCloud { } }
 
     VariantSelector { id: variantSelector; }
     VariantSelector { id: wordsVariantSelector; selectorType: "words"; }

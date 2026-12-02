@@ -30,7 +30,6 @@
 #include <KConfigGroup>
 #include <KMessageBox>
 #include <KSharedConfig>
-#include <KToolBar>
 
 #include <KoAbstractGradient.h>
 #include <KoCanvasBase.h>
@@ -52,13 +51,11 @@
 #include <stage/part/KPrFactory.h>
 #include <stage/part/KPrViewModePresentation.h>
 
-#include "CloudAccountsModel.h"
 #include "Constants.h"
 #include "DocumentListModel.h"
 #include "DocumentManager.h"
 #include "KeyboardModel.h"
 #include "ParagraphStylesModel.h"
-#include "PropertyContainer.h"
 #include "QmlGlobalEngine.h"
 #include "RecentFileManager.h"
 #include "RecentFilesModel.h"
@@ -102,7 +99,6 @@ public:
         , toDesktop(nullptr)
         , toTouch(nullptr)
         , switcher(nullptr)
-        , alternativeSaveAction(nullptr)
     {
 #ifdef Q_OS_WIN
         // slateMode = (GetSystemMetrics(SM_CONVERTIBLESLATEMODE) == 0);
@@ -135,7 +131,6 @@ public:
     QAction *toDesktop;
     QAction *toTouch;
     QToolButton *switcher;
-    QAction *alternativeSaveAction;
     QTimer *fullScreenThrottle;
 
     void shouldAcceptTouchEvents(QWidget *widget)
@@ -258,24 +253,17 @@ public:
         desktopViewProxy = new DesktopViewProxy(q, desktopView);
         connect(desktopViewProxy, &DesktopViewProxy::documentSaved, q, &MainWindow::documentSaved);
         connect(desktopViewProxy, &DesktopViewProxy::documentSaved, q, &MainWindow::resetWindowTitle);
-        connect(desktopViewProxy, &DesktopViewProxy::documentSaved, q, &MainWindow::enableAltSaveAction);
     }
 
     void notifySlateModeChange();
     void notifyDockingModeChange();
     bool queryClose();
-    void altSaveQuery();
 };
 
 MainWindow::MainWindow(QStringList fileNames, QWidget *parent, Qt::WindowFlags flags)
     : QMainWindow(parent, flags)
     , d(new Private(this))
 {
-    qmlRegisterUncreatableType<PropertyContainer>("org.calligra",
-                                                  1,
-                                                  0,
-                                                  "PropertyContainer",
-                                                  "Contains properties and naively extends QML to support dynamic properties");
     qmlRegisterType<Theme>("org.calligra", 1, 0, "Theme");
     qmlRegisterType<DocumentListModel>("org.calligra", 1, 0, "DocumentListModel");
     qmlRegisterType<SimpleTouchArea>("org.calligra", 1, 0, "SimpleTouchArea");
@@ -285,7 +273,6 @@ MainWindow::MainWindow(QStringList fileNames, QWidget *parent, Qt::WindowFlags f
     qmlRegisterType<ScribbleArea>("org.calligra", 1, 0, "ScribbleArea");
     qmlRegisterType<RecentFilesModel>("org.calligra", 1, 0, "RecentFilesModel");
     qmlRegisterType<TemplatesModel>("org.calligra", 1, 0, "TemplatesModel");
-    qmlRegisterType<CloudAccountsModel>("org.calligra", 1, 0, "CloudAccountsModel");
     qRegisterMetaType<KPrViewModePresentation>();
     qRegisterMetaType<QAction *>();
 
@@ -302,7 +289,6 @@ MainWindow::MainWindow(QStringList fileNames, QWidget *parent, Qt::WindowFlags f
     connect(DocumentManager::instance(), &DocumentManager::documentChanged, this, &MainWindow::documentChanged);
     connect(DocumentManager::instance(), &DocumentManager::documentChanged, this, &MainWindow::resetWindowTitle);
     connect(DocumentManager::instance(), &DocumentManager::documentSaved, this, &MainWindow::resetWindowTitle);
-    connect(DocumentManager::instance(), &DocumentManager::documentSaved, this, &MainWindow::enableAltSaveAction);
     connect(DocumentManager::instance(), &DocumentManager::aboutToDeleteDocument, this, &MainWindow::closeWindow);
 
     d->initTouchView(this);
@@ -538,53 +524,6 @@ void MainWindow::setCurrentTouchPage(QString newPage)
     }
 }
 
-void MainWindow::setAlternativeSaveAction(QAction *altAction)
-{
-    // if mainwindow exists, and alt action exists, remove alt action from current mainwindow
-    if (d->desktopView && d->alternativeSaveAction) {
-        d->desktopView->actionCollection()->removeAction(d->alternativeSaveAction);
-        d->desktopView->actionCollection()->action("file_save")->disconnect(d->alternativeSaveAction);
-    }
-    d->alternativeSaveAction = altAction;
-    // if mainwindow exists, set alt action into current mainwindow
-    if (d->desktopView && d->alternativeSaveAction) {
-        QAction *cloudSave = d->desktopView->actionCollection()->addAction("cloud_save", d->alternativeSaveAction);
-        KToolBar *tb = d->desktopView->toolBar("mainToolBar");
-        if (tb) {
-            tb->removeAction(cloudSave);
-            // find the action /after/ the save action (because we want the alt save there, not before it)
-            QAction *saveAction = d->desktopView->actionCollection()->action("file_save");
-            QAction *afterSave = nullptr;
-            bool useNext = false;
-            Q_FOREACH (QAction *action, tb->actions()) {
-                if (useNext) {
-                    afterSave = action;
-                    break;
-                }
-                if (action == saveAction) {
-                    useNext = true;
-                }
-            }
-            if (afterSave) {
-                tb->insertAction(afterSave, cloudSave);
-            } else {
-                tb->addAction(cloudSave);
-            }
-        }
-    }
-    if (d->alternativeSaveAction) {
-        // disabled for a start - this is called on load completion, so let's just assume we're not ready to reupload yet
-        d->alternativeSaveAction->setEnabled(false);
-    }
-}
-
-void MainWindow::enableAltSaveAction()
-{
-    if (d->alternativeSaveAction) {
-        d->alternativeSaveAction->setEnabled(true);
-    }
-}
-
 void MainWindow::openFile()
 {
     QStringList mimeFilter;
@@ -693,7 +632,6 @@ void MainWindow::closeWindow()
     }
 
     if (d->allowClose) {
-        d->altSaveQuery();
         d->settings->setCurrentFile("");
     }
     qApp->processEvents();
@@ -733,29 +671,6 @@ bool MainWindow::Private::queryClose()
         }
     }
     return true;
-}
-
-void MainWindow::Private::altSaveQuery()
-{
-    if (alternativeSaveAction && alternativeSaveAction->isEnabled()) {
-        int res = KMessageBox::warningTwoActions(q,
-                                                 i18n("<p>The cloud copy of the document is out of date. Do you want to upload a new copy?</p>"),
-                                                 {},
-                                                 KGuiItem(i18nc("@action:button", "Upload")),
-                                                 KStandardGuiItem::cancel());
-        switch (res) {
-        case KMessageBox::PrimaryAction: {
-            alternativeSaveAction->trigger();
-            while (alternativeSaveAction->isEnabled()) {
-                qApp->processEvents();
-            }
-            break;
-        }
-        case KMessageBox::SecondaryAction:
-        default:
-            break;
-        }
-    }
 }
 
 void MainWindow::closeEvent(QCloseEvent *event)

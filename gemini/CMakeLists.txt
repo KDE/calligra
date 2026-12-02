@@ -37,7 +37,6 @@ set(calligragemini_SRCS
     Settings.cpp
     SimpleTouchArea.cpp
 #     TouchDeclarativeView.cpp
-    PropertyContainer.cpp
     Theme.cpp
     ToolManager.cpp
     ParagraphStylesModel.cpp
@@ -47,7 +46,6 @@ set(calligragemini_SRCS
     RecentFilesModel.cpp
     TemplatesModel.cpp
     TemplateVariantsModel.cpp
-    CloudAccountsModel.cpp
 )
 
 set(thumbnailhelper_SRCS
@@ -98,4 +96,3 @@ if(APPLE)
 endif()
 
 add_subdirectory(pics)
-add_subdirectory(cloud)

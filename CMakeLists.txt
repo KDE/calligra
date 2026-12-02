@@ -648,11 +648,6 @@ set_package_properties(PopplerXPDFHeaders PROPERTIES
 )
 
 ##
-## Test for libgit2
-##
-macro_optional_find_package(LibGit2)
-
-##
 ## Generate a file for prefix information
 ##
 
@@ -892,10 +887,6 @@ calligra_drop_product_on_bad_condition( FILTER_KSPREAD_TO_LATEX
 calligra_drop_product_on_bad_condition( APP_BRAINDUMP
     Qt6WebEngineWidgets_FOUND "QWebEnginePage needed for webpage plugin"
 )
-
-calligra_drop_product_on_bad_condition( PLUGIN_CALLIGRAGEMINI_GIT
-    LIBGIT2_FOUND  "libgit2 devel not found"
-    )
 
 calligra_drop_product_on_bad_condition( PART_QTQUICK
     Qt6Quick_FOUND "QtQuick not found"

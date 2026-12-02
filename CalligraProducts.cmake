@@ -129,7 +129,6 @@ calligra_define_product(PLUGIN_SEMANTICITEMS "Semantic items plugins" REQUIRES F
 calligra_define_product(PLUGIN_SHAPEFILTEREFFECTS "Default shape filtereffects plugin" REQUIRES LIB_CALLIGRA)
 calligra_define_product(PLUGIN_STENCILSDOCKER "Stencils docker plugin" REQUIRES LIB_CALLIGRA)
 calligra_define_product(PLUGIN_KARBONPLUGINS "Semantic items plugins" REQUIRES LIB_CALLIGRA)
-calligra_define_product(PLUGIN_CALLIGRAGEMINI_GIT "Git support plugin for Calligra Gemini")
 
 # staging plugins
 calligra_define_product(PLUGIN_THREEDSHAPE "3D shape plugin"  STAGING  REQUIRES LIB_CALLIGRA)
@@ -447,7 +446,6 @@ calligra_define_productset(GEMINI "Calligra for 2:1 devices"
     OPTIONAL
         # plugins
         PLUGIN_ARTISTICTEXTSHAPE
-        PLUGIN_CALLIGRAGEMINI_GIT
         PLUGIN_CHARTSHAPE
         PLUGIN_DEFAULTTOOLS
         PLUGIN_DOCKERS

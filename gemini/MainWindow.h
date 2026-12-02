@@ -47,8 +47,6 @@ public:
     QObject *desktopKoView() const;
     Q_INVOKABLE int lastScreen() const;
 
-    Q_INVOKABLE void setAlternativeSaveAction(QAction *altAction);
-
     void closeEvent(QCloseEvent *event) override;
 
     Q_INVOKABLE void setDocAndPart(QObject *document, QObject *part);
@@ -82,7 +80,6 @@ private Q_SLOTS:
     void switchDesktopForced();
     void switchTouchForced();
     void touchChange();
-    void enableAltSaveAction();
 
 private:
     class Private;

@@ -16,7 +16,6 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 
-#include "PropertyContainer.h"
 #include "Theme.h"
 // #include <qtquick/CQTextDocumentCanvas.h>
 #include <KoDocumentEntry.h>

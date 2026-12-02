@@ -431,44 +431,6 @@
   <!-- <url type="help">https://userbase.kde.org/Gemini/Manual</url> -->
   <screenshots>
     <screenshot type="default">
-      <caption>A presentation loaded directly from DropBox, in Edit mode</caption>
-      <caption xml:lang="ar">عرض تقديميّ حُمِّل مباشرة من دروبوكس، في نمط التحرير</caption>
-      <caption xml:lang="ca">Una presentació carregada directament des del DropBox, en mode d'edició</caption>
-      <caption xml:lang="ca-valencia">Una presentació carregada directament des de DropBox, en mode edició</caption>
-      <caption xml:lang="cs">Prezentace načtená přímo z DropBoxu v režimu úprav</caption>
-      <caption xml:lang="el">Μια παρουσίαση φορτώθηκε απευθείας από το DropBox, σε λειτουργία επεξεργασίας</caption>
-      <caption xml:lang="en-GB">A presentation loaded directly from DropBox, in Edit mode</caption>
-      <caption xml:lang="eo">Prezento ŝargita rekte de DropBox, en Redakta reĝimo</caption>
-      <caption xml:lang="es">Una presentación cargada directamente de DropBox, en modo de edición</caption>
-      <caption xml:lang="et">Otse DropBoxist laaditud esitlus muutmisrežiimis</caption>
-      <caption xml:lang="eu">Zuzenean «DropBox»etik zamatutako aurkezpen bat, Editatzeko moduan</caption>
-      <caption xml:lang="fi">DropBoxista suoraan muokkaustilaan ladattu esitys</caption>
-      <caption xml:lang="fr">Une présentation téléchargée directement à partir de DropBox en mode « Modification »</caption>
-      <caption xml:lang="ga">Cur i láthair a luchtaíodh go díreach ó DropBox, i mód Eagarthóireachta</caption>
-      <caption xml:lang="gl">Unha presentación cargada directamente de DropBox, en modo de edición.</caption>
-      <caption xml:lang="he">מצגת שנטענה ישירות מ־DropBox, במצב עריכה</caption>
-      <caption xml:lang="hu">Egy közvetlenül a DropBoxból betöltött prezentáció, szerkesztési módban</caption>
-      <caption xml:lang="id">Presentasi dimuat langsung dari DropBox, dalam mode Edit</caption>
-      <caption xml:lang="it">Una presentazione caricata direttamente da DropBox, in modalità Modifica</caption>
-      <caption xml:lang="ka">პრეზენტაციის ჩატვირთვა DropBox-დან, რედაქტირების რეჟიმში</caption>
-      <caption xml:lang="ko">DropBox에서 프레젠테이션 직접 불러오기(편집 모드)</caption>
-      <caption xml:lang="lv">Prezentācija rediģēšanas režīmā, kas tiešā veidā ir ielādēta no „DropBox“</caption>
-      <caption xml:lang="nl">Een directly van DropBox geladen presentatie, in bewerkingsmodus</caption>
-      <caption xml:lang="pl">Prezentacja wczytana bezpośrednio z DropBoksa, w trybie edycji</caption>
-      <caption xml:lang="pt">Uma apresentação carregada directamente do DropBox, no modo de Edição</caption>
-      <caption xml:lang="pt-BR">Uma apresentação carregada diretamente do DropBox, no modo Edição</caption>
-      <caption xml:lang="ru">Презентация загружается прямо с DropBox в режиме редактирования</caption>
-      <caption xml:lang="sa">DropBox तः प्रत्यक्षतया लोड् कृतं प्रस्तुतिम्, Edit मोड् मध्ये</caption>
-      <caption xml:lang="sk">Prezentácia načítaná priamo z DropBoxu, v editačnom režime</caption>
-      <caption xml:lang="sl">Predstavitev naložena direktno iz DropBoxa, v urejevalnem načinu</caption>
-      <caption xml:lang="sv">En presentation inläst direkt från DropBox, i redigeringsläge</caption>
-      <caption xml:lang="tr">Düzenle kipinde, DropBox’tan doğrudan yüklenen bir sunum</caption>
-      <caption xml:lang="uk">Презентація, завантажена безпосередньо з DropBox, у режимі редагування</caption>
-      <caption xml:lang="zh-CN">在编辑模式下直接从 DropBox 加载的演示文稿</caption>
-      <caption xml:lang="zh-TW">一個直接從 DropBox 載入的簡報，處於編輯模式</caption>
-      <image>https://cdn.kde.org/screenshots/calligra/presentation-loaded-from-dropbox.png</image>
-    </screenshot>
-    <screenshot>
       <caption>A text document in the traditional desktop style UI (Create mode)</caption>
       <caption xml:lang="ar">مستند نصيّ في واجهة المستخدم بأسلوب سطح المكتب التقليديّ (نمط الإنشاء)</caption>
       <caption xml:lang="ca">Un document de text en la IU d'estil d'escriptori tradicional (mode creació)</caption>
