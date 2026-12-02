@@ -108,9 +108,9 @@ if (RELEASE_BUILD)
         set(CALLIGRA_SHOULD_BUILD_UNMAINTAINED FALSE)
     endif()
 else ()
+    set(CALLIGRA_SHOULD_BUILD_GEMINI TRUE)
     set(CALLIGRA_SHOULD_BUILD_STAGING TRUE)
     set(CALLIGRA_SHOULD_BUILD_UNMAINTAINED TRUE)
-    set(CALLIGRA_SHOULD_BUILD_GEMINI TRUE)
     set(CALLIGRA_SHOULD_BUILD_BRAINDUMP TRUE)
 endif ()
 
@@ -896,6 +896,11 @@ calligra_drop_product_on_bad_condition( PART_COMPONENTS
     Qt6Quick_FOUND "QtQuick not found"
 )
 
+calligra_drop_product_on_bad_condition( APP_GEMINI
+    CALLIGRA_SHOULD_BUILD_GEMINI "Gemini is disabled in release builds"
+    Qt6QuickWidgets_FOUND "Qt Quick Widgets not found"
+)
+
 calligra_drop_product_on_bad_condition( APP_SLIDECOMPARE
     Qt6OpenGL_FOUND "Qt OpenGL not found"
 )
@@ -969,9 +974,9 @@ if(SHOULD_BUILD_PART_COMPONENTS)
     add_subdirectory(components)
 endif()
 
-#if(SHOULD_BUILD_GEMINI)
-#    add_subdirectory(gemini)
-#endif()
+if(SHOULD_BUILD_APP_GEMINI)
+    add_subdirectory(gemini)
+endif()
 
 # non-app directories are moved here because they can depend on SHOULD_BUILD_{appname} variables set above
 add_subdirectory(libs)
