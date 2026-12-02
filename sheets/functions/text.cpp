@@ -1718,7 +1718,13 @@ void lclAppendBlock(QString &rText, qint32 nValue)
 // Function: BAHTTEXT
 Value func_bahttext(valVector args, ValueCalc *calc, FuncExtra *)
 {
-    double value = numToDouble(calc->conv()->toFloat(args[0]));
+    if (args[0].isError())
+        return args[0];
+
+    bool ok;
+    double value = numToDouble(calc->conv()->asFloat(args[0], &ok).asFloat());
+    if (!ok)
+        return Value::errorVALUE();
 
     // sign
     bool bMinus = value < 0.0;
@@ -1726,6 +1732,8 @@ Value func_bahttext(valVector args, ValueCalc *calc, FuncExtra *)
 
     // round to 2 digits after decimal point, value contains Satang as integer
     value = floor(value * 100.0 + 0.5);
+    if (!std::isfinite(value))
+        return Value::errorVALUE();
 
     // split Baht and Satang
     double fBaht = 0.0;

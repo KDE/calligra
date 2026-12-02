@@ -235,6 +235,7 @@ FinancialModule::FinancialModule(QObject *parent, const QVariantList &)
     f = new Function("NPV", func_npv);
     f->setParamCount(2, -1);
     f->setAcceptArray();
+    f->setNeedsExtra(true);
     add(f);
     //   f = new Function ("ODDFPRICE", func_oddfprice);
     //   f->setAlternateName("COM.SUN.STAR.SHEET.ADDIN.ANALYSIS.GETODDFPRICE");
@@ -1982,17 +1983,25 @@ Value func_nper(valVector args, ValueCalc *calc, FuncExtra *)
 //
 // NPV
 //
-Value func_npv(valVector args, ValueCalc *calc, FuncExtra *)
+Value func_npv(valVector args, ValueCalc *calc, FuncExtra *extra)
 {
     Value result(Value::Array);
     result.setElement(0, 0, Value(0.0)); // actual result
     result.setElement(1, 0, Value(1.0)); // counter
-    if (args.count() == 2) {
-        Value vector = args[1]; // may be an array
-        calc->arrayWalk(vector, result, awNpv, calc->conv()->asFloat(args[0]));
-    } else {
-        valVector vector = args.mid(1);
-        calc->arrayWalk(vector, result, awNpv, calc->conv()->asFloat(args[0]));
+    const Value rate = calc->conv()->asFloat(args[0]);
+    const arrayWalkFunc addReferencedCashFlow = [](ValueCalc *calc, Value &result, Value cashFlow, Value rate) {
+        if (result.isError())
+            return;
+        if (cashFlow.isError())
+            result = cashFlow;
+        else if (cashFlow.isNumber() || cashFlow.isBoolean())
+            awNpv(calc, result, cashFlow, rate);
+    };
+    for (qsizetype i = 1; i < args.size(); ++i) {
+        const bool isReference = extra && i < extra->regions.size() && extra->regions[i].isValid();
+        calc->arrayWalk(args[i], result, isReference ? addReferencedCashFlow : awNpv, rate);
+        if (result.isError())
+            return result;
     }
     return result.element(0, 0);
 }
