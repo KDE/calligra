@@ -634,9 +634,10 @@ bool CellToolBase::createEditor(bool clear, bool focus, bool captureArrows)
 
         const QRectF rect(xpos + 0.5, ypos + 0.5, w - 0.5, h - 0.5); // needed to circumvent rounding issue with height/width
         const QRectF zoomedRect = canvas()->viewConverter()->documentToView(rect);
-        d->cellEditor->setGeometry(zoomedRect.toRect().adjusted(1, 1, -1, -1));
+        // Before the geometry, which a graphics proxy would otherwise bound by the minimum size hint
         d->cellEditor->setMinimumSize(
             QSize((int)canvas()->viewConverter()->documentToViewX(min_w) - 1, (int)canvas()->viewConverter()->documentToViewY(min_h) - 1));
+        d->cellEditor->setGeometry(zoomedRect.toRect().adjusted(1, 1, -1, -1));
         d->cellEditor->show();
 
         // Laurent 2001-12-05

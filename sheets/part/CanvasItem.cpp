@@ -104,6 +104,12 @@ CanvasItem::CanvasItem(Doc *doc, QGraphicsItem *parent)
     connect(d->selection, &Selection::visibleSheetRequested, this, &CanvasItem::setActiveSheet);
     connect(d->selection, &Selection::updateAccessedCellRange, this, &CanvasItem::updateAccessedCellRange);
     connect(doc->map(), &Map::damagesFlushed, this, &CanvasItem::handleDamages);
+    // Repaint the old and new selection, as the Sheets View does for its canvas
+    connect(d->selection, &Selection::changed, this, [this](const Region &region) {
+        if (region.isValid() && !d->doc->map()->isLoading()) {
+            d->doc->map()->addDamage(new SelectionDamage(region));
+        }
+    });
 }
 
 CanvasItem::~CanvasItem()
