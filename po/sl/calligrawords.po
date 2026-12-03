@@ -1,7 +1,7 @@
 # translation of kword.po to Slovenian
 # Translation of kword.po to Slovenian
 # Copyright (C) 2001,2003, 2004, 2005, 2006 Free Software Foundation, Inc.
-# $Id$
+# $Id: calligrawords.po 1755070 2026-12-03 01:47:17Z scripty $
 # $Source$
 #
 # Marko Samastur <markos@elite.org>, 2000.
@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2024-08-25 08:04+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -549,7 +549,7 @@ msgstr "Slog"
 msgid "Clone"
 msgstr "Kloniraj"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
 #, kde-format
 msgid "Delete"
 msgstr "Izbriši"
@@ -661,7 +661,7 @@ msgid "Page Size && Margins"
 msgstr "Velikost strani in robovi"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
+#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
 #, kde-format
 msgid "Create"
 msgstr "Ustvari"
@@ -1509,32 +1509,32 @@ msgstr "Miškin kazalec X:Y"
 msgid "Zoom Controller"
 msgstr "Nadzornik zooma"
 
-#: part/KWView.cpp:186
+#: part/KWView.cpp:185
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Izhod iz celozaslonskega načina"
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Lastnosti oblike..."
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:279
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Spremeni obnašanje oblike"
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:288
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Ustvari predlogo iz dokumenta..."
 
-#: part/KWView.cpp:290
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Shrani ta dokument in ga kasneje uporabi kot predlogo"
 
-#: part/KWView.cpp:292
+#: part/KWView.cpp:291
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1543,17 +1543,17 @@ msgstr ""
 "Ta dokument lahko shranite kot predlogo.<br><br>To novo predlogo lahko "
 "uporabite kot začetno točko za drug dokument."
 
-#: part/KWView.cpp:311
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Pokaži oblikovne znake"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Preklopi prikaz netiskanih znakov"
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:318
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1564,17 +1564,17 @@ msgstr ""
 "prikaže tabulatorje, presledke, znake za novo vrstico in druge netiskane "
 "znake."
 
-#: part/KWView.cpp:322
+#: part/KWView.cpp:321
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Prikaži osenčena polja"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:327
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Preklapljaj osenčeno ozadje polj"
 
-#: part/KWView.cpp:329
+#: part/KWView.cpp:328
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1583,17 +1583,17 @@ msgstr ""
 "Preklapljaj vidnost polj (spremenljivk, itd.) z dodajanjem ozadja v "
 "kontrastni barvi."
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Prikaži obrobe besedilne oblike"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:331
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Preklapljaj prikaz obrob"
 
-#: part/KWView.cpp:339
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1603,17 +1603,17 @@ msgstr ""
 "Preklopi prikaz meja.<br/><br/>Meje niso nikoli tiskane. Ta možnost je "
 "uporabna, če bi radi videli, kako bo dokument zgledal na tiskani strani."
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:341
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Prikaži robove tabele"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:347
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Preklopi prikaz robov tabele"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:349
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1622,17 +1622,17 @@ msgstr ""
 "Preklopi prikaz robov razpredelnice.<br/><br/>Ko je to omogočeno, Words "
 "prikaže vse nevidne obrobe razpredelnice s tanko sivo črto."
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:351
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Prikaži meje razdelka"
 
-#: part/KWView.cpp:358
+#: part/KWView.cpp:357
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Preklapljaj  prikaz meja razdelka"
 
-#: part/KWView.cpp:360
+#: part/KWView.cpp:359
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1641,17 +1641,17 @@ msgstr ""
 "Preklopi prikaz robov razpredelnice.<br/><br/>Ko je to omogočeno, Words "
 "prikaže vse nevidne obrobe razpredelnice s tankimi sivimi oklepaji."
 
-#: part/KWView.cpp:362
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Show Rulers"
 msgstr "Prikaži ravnila"
 
-#: part/KWView.cpp:364
+#: part/KWView.cpp:363
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Prikaže ali skrije ravnila"
 
-#: part/KWView.cpp:366
+#: part/KWView.cpp:365
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1664,42 +1664,42 @@ msgstr ""
 "uporabljajo za postavljanje tabulatorjev.<p>Odznačite to, da se ravnila ne "
 "kažejo.</p>"
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Pripni k mreži"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Prikaži vrstico stanja"
 
-#: part/KWView.cpp:386
+#: part/KWView.cpp:385
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Prikaže ali skrije vrstico stanja"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:391
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Celozaslonski način"
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:392
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Prikaži pogled v celozaslonskem načinu"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:399
 #, kde-format
 msgid "Semantic Stylesheets..."
 msgstr "Semantične predloge..."
 
-#: part/KWView.cpp:402
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Modify and add semantic stylesheets"
 msgstr "Spremeni in dodaj semantične sloge"
 
-#: part/KWView.cpp:403
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Stylesheets are used to format the display of information which is stored in "
@@ -1708,22 +1708,22 @@ msgstr ""
 "Slogovne tabele uporabljamo za oblikovanje prikaza informacij, ki so "
 "shranjene v RDF."
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:417
 #, kde-format
 msgid "Configure..."
 msgstr "Nastavi..."
 
-#: part/KWView.cpp:427
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Page Layout..."
 msgstr "Postavitev strani..."
 
-#: part/KWView.cpp:429
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Spremeni lastnosti celotne strani"
 
-#: part/KWView.cpp:431
+#: part/KWView.cpp:430
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1732,32 +1732,32 @@ msgstr ""
 "Spremeni lastnosti celotne strani.<p>Trenutno lahko spremenite velikost "
 "papirja, usmerjenost, velikosti glave in noge ter nastavitve stolpcev.</p>"
 
-#: part/KWView.cpp:434
+#: part/KWView.cpp:433
 #, kde-format
 msgid "Create Header"
 msgstr "Ustvari glavo"
 
-#: part/KWView.cpp:440
+#: part/KWView.cpp:439
 #, kde-format
 msgid "Create Footer"
 msgstr "Ustvari nogo"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:446
 #, kde-format
 msgid "Show Comments"
 msgstr "Prikaži komentarje"
 
-#: part/KWView.cpp:448
+#: part/KWView.cpp:447
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Prikazuj komentarje v dokumentu"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:453
 #, kde-format
 msgid "Word Count"
 msgstr "Število besed"
 
-#: part/KWView.cpp:455
+#: part/KWView.cpp:454
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Prikaže ali skrije število besed v vrstici stanja"

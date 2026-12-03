@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2004-04-16 18:01+0200\n"
 "Last-Translator: Prof. Dr. Eduard Werner <e.werner@rz.uni-leipzig.de>\n"
 "Language-Team: Upper Sorbian\n"
@@ -542,7 +542,7 @@ msgstr "Stil"
 msgid "Clone"
 msgstr "Klonować"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
 #, kde-format
 msgid "Delete"
 msgstr "Zničić"
@@ -654,7 +654,7 @@ msgid "Page Size && Margins"
 msgstr "Wulkosć strony a kromy"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
+#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
 #, kde-format
 msgid "Create"
 msgstr "Wutworić"
@@ -1498,32 +1498,32 @@ msgstr "Myšacy cursor X:Y"
 msgid "Zoom Controller"
 msgstr "Zoomowy rjadowak"
 
-#: part/KWView.cpp:186
+#: part/KWView.cpp:185
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Modus cyłeje wobrazowki wopušćić"
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Swójstwa formy..."
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:279
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Změnić, kak so forma zadźerži"
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:288
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Šablonu z dokumenta wutworić..."
 
-#: part/KWView.cpp:290
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Tutón dokument zawěsćić a pozdźišo jako šablonu wužiwać"
 
-#: part/KWView.cpp:292
+#: part/KWView.cpp:291
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1532,17 +1532,17 @@ msgstr ""
 "Móžeće tutón dokument jako šablonu zawěsćić.<br><br>Tutu šablonu móžeće "
 "pozdźišo jako zarodk za nowy dokument wužić."
 
-#: part/KWView.cpp:311
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Formatěrowanske pismiki pokazać"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Njećišćomne pismiki pokazać/chować"
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:318
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1550,35 +1550,35 @@ msgid ""
 "printing characters."
 msgstr ""
 
-#: part/KWView.cpp:322
+#: part/KWView.cpp:321
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:327
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:329
+#: part/KWView.cpp:328
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:330
 #, fuzzy, kde-format
 #| msgid "Configure Frame Borders"
 msgid "Show Text Shape Borders"
 msgstr "Kromy ramika nastajeć"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:331
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr ""
 
-#: part/KWView.cpp:339
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1586,54 +1586,54 @@ msgid ""
 "page."
 msgstr ""
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:341
 #, fuzzy, kde-format
 #| msgid "Configure Frame Borders"
 msgid "Show Table Borders"
 msgstr "Kromy ramika nastajeć"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:347
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr ""
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:349
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
 "shows you any invisible table borders with a thin gray line."
 msgstr ""
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:351
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:358
+#: part/KWView.cpp:357
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr ""
 
-#: part/KWView.cpp:360
+#: part/KWView.cpp:359
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
 "section bounds will be indicated with a thin gray horizontal brackets."
 msgstr ""
 
-#: part/KWView.cpp:362
+#: part/KWView.cpp:361
 #, fuzzy, kde-format
 #| msgid "Configure Frame Borders"
 msgid "Show Rulers"
 msgstr "Kromy ramika nastajeć"
 
-#: part/KWView.cpp:364
+#: part/KWView.cpp:363
 #, fuzzy, kde-format
 #| msgid "Configure Frame Borders"
 msgid "Shows or hides rulers"
 msgstr "Kromy ramika nastajeć"
 
-#: part/KWView.cpp:366
+#: part/KWView.cpp:365
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1642,96 +1642,96 @@ msgid ""
 "being displayed.</p>"
 msgstr ""
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Snap to Grid"
 msgstr ""
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Show Status Bar"
 msgstr ""
 
-#: part/KWView.cpp:386
+#: part/KWView.cpp:385
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr ""
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:391
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Modus cyłeje wobrazowki"
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:392
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:399
 #, kde-format
 msgid "Semantic Stylesheets..."
 msgstr ""
 
-#: part/KWView.cpp:402
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Modify and add semantic stylesheets"
 msgstr ""
 
-#: part/KWView.cpp:403
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Stylesheets are used to format the display of information which is stored in "
 "RDF."
 msgstr ""
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:417
 #, kde-format
 msgid "Configure..."
 msgstr "Nastajić..."
 
-#: part/KWView.cpp:427
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Page Layout..."
 msgstr "Layout strony ..."
 
-#: part/KWView.cpp:429
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Swójstwa cyłeje strony změnić"
 
-#: part/KWView.cpp:431
+#: part/KWView.cpp:430
 #, fuzzy, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
 "paper orientation, header and footer sizes, and column settings.</p>"
 msgstr "Změnić<p>."
 
-#: part/KWView.cpp:434
+#: part/KWView.cpp:433
 #, kde-format
 msgid "Create Header"
 msgstr "Hłowu stworić"
 
-#: part/KWView.cpp:440
+#: part/KWView.cpp:439
 #, kde-format
 msgid "Create Footer"
 msgstr "Nohu stworić"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:446
 #, kde-format
 msgid "Show Comments"
 msgstr "Přispomnjeja pokazać"
 
-#: part/KWView.cpp:448
+#: part/KWView.cpp:447
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Pokazuje přispomnjenja w dokumenće"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:453
 #, kde-format
 msgid "Word Count"
 msgstr "Ličba słowow"
 
-#: part/KWView.cpp:455
+#: part/KWView.cpp:454
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Pokazuje abo chowa ličbu słowow w statusowym pasu"

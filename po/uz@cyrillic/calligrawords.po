@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2006-12-17 13:48+0000\n"
 "Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
@@ -591,7 +591,7 @@ msgstr "Фреймнинг услуби:"
 msgid "Clone"
 msgstr ""
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
 #, fuzzy, kde-format
 msgid "Delete"
 msgstr "Сатрни ўчириш"
@@ -710,7 +710,7 @@ msgid "Page Size && Margins"
 msgstr "Бетнинг ўлчами ва бўш жойлар"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
+#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
 #, kde-format
 msgid "Create"
 msgstr "Яратиш"
@@ -1589,51 +1589,51 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:186
+#: part/KWView.cpp:185
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:277
 #, fuzzy, kde-format
 #| msgid "Frame Properties"
 msgid "Shape Properties..."
 msgstr "Фреймнинг хоссалари"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:279
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:288
 #, kde-format
 msgid "Create Template From Document..."
 msgstr ""
 
-#: part/KWView.cpp:290
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:292
+#: part/KWView.cpp:291
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:311
+#: part/KWView.cpp:310
 #, fuzzy, kde-format
 #| msgid "&Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "Форматлаш &белгилари"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:316
 #, fuzzy, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Босиб чиқарилмайдиган белгиларни кўрсатиш усулига ўтиш."
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:318
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1641,35 +1641,35 @@ msgid ""
 "printing characters."
 msgstr ""
 
-#: part/KWView.cpp:322
+#: part/KWView.cpp:321
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:327
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:329
+#: part/KWView.cpp:328
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:330
 #, fuzzy, kde-format
 #| msgid "Frame &Borders"
 msgid "Show Text Shape Borders"
 msgstr "Фреймнинг че&гаралари"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 msgid "Turns the border display on and off"
 msgstr "Чегараларни кўрсатишни ўчириш ва ёқиш."
 
-#: part/KWView.cpp:339
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1677,52 +1677,52 @@ msgid ""
 "page."
 msgstr ""
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:341
 #, fuzzy, kde-format
 #| msgid "Frame &Borders"
 msgid "Show Table Borders"
 msgstr "Фреймнинг че&гаралари"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:347
 #, fuzzy, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Босиб чиқарилмайдиган белгиларни кўрсатиш усулига ўтиш."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:349
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
 "shows you any invisible table borders with a thin gray line."
 msgstr ""
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:351
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:358
+#: part/KWView.cpp:357
 #, fuzzy, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Босиб чиқарилмайдиган белгиларни кўрсатиш усулига ўтиш."
 
-#: part/KWView.cpp:360
+#: part/KWView.cpp:359
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
 "section bounds will be indicated with a thin gray horizontal brackets."
 msgstr ""
 
-#: part/KWView.cpp:362
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Show Rulers"
 msgstr "Линейкаларни кўрсатиш"
 
-#: part/KWView.cpp:364
+#: part/KWView.cpp:363
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "Линейкаларни кўрсатиш ёки бекитиш."
 
-#: part/KWView.cpp:366
+#: part/KWView.cpp:365
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1731,104 +1731,104 @@ msgid ""
 "being displayed.</p>"
 msgstr ""
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:376
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "Тўрни кўрсатиш"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:384
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Show Status Bar"
 msgstr "&Ҳолат панелини кўрсатиш"
 
-#: part/KWView.cpp:386
+#: part/KWView.cpp:385
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides the status bar"
 msgstr "&Ҳолат панелини кўрсатиш"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:391
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:392
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:399
 #, fuzzy, kde-format
 #| msgid "Import Styles..."
 msgid "Semantic Stylesheets..."
 msgstr "Услубларни импорт қилиш"
 
-#: part/KWView.cpp:402
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 #| msgid "Import Styles..."
 msgid "Modify and add semantic stylesheets"
 msgstr "Услубларни импорт қилиш"
 
-#: part/KWView.cpp:403
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Stylesheets are used to format the display of information which is stored in "
 "RDF."
 msgstr ""
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:417
 #, fuzzy, kde-format
 #| msgid "P&icture..."
 msgid "Configure..."
 msgstr "&Расм"
 
-#: part/KWView.cpp:427
+#: part/KWView.cpp:426
 #, fuzzy, kde-format
 #| msgid "Page &Layout..."
 msgid "Page Layout..."
 msgstr "Бет &мосламалари"
 
-#: part/KWView.cpp:429
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 msgid "Change properties of entire page"
 msgstr "Бетнинг хоссаларини мослаш."
 
-#: part/KWView.cpp:431
+#: part/KWView.cpp:430
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
 "paper orientation, header and footer sizes, and column settings.</p>"
 msgstr ""
 
-#: part/KWView.cpp:434
+#: part/KWView.cpp:433
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Header"
 msgstr "Матн фреймини яратиш"
 
-#: part/KWView.cpp:440
+#: part/KWView.cpp:439
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Footer"
 msgstr "Матн фреймини яратиш"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:446
 #, kde-format
 msgid "Show Comments"
 msgstr ""
 
-#: part/KWView.cpp:448
+#: part/KWView.cpp:447
 #, kde-format
 msgid "Shows comments in the document"
 msgstr ""
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:453
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:455
+#: part/KWView.cpp:454
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides word counting in status bar"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:06+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2020-02-06 15:10+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -408,7 +408,7 @@ msgstr "Sinine"
 msgid "Yellow"
 msgstr "Kollane"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:95
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
 #, kde-format
 msgid "Next Slide"
 msgstr "Järgmine slaid"
@@ -480,172 +480,172 @@ msgstr "&Kopeeri siia"
 msgid "C&ancel"
 msgstr "&Loobu"
 
-#: part/KPrView.cpp:75
+#: part/KPrView.cpp:74
 #, kde-format
 msgid "Normal"
 msgstr "Tavaline"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:79
 #, kde-format
 msgid "Show Master Slides"
 msgstr "Näita juhtslaide"
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:80
 #, kde-format
 msgid "Import Slideshow..."
 msgstr "Impordi slaidiseanss..."
 
-#: part/KPrView.cpp:82
+#: part/KPrView.cpp:81
 #, kde-format
 msgid "Insert Slide"
 msgstr "Lisa slaid"
 
-#: part/KPrView.cpp:83 part/KPrView.cpp:84
+#: part/KPrView.cpp:82 part/KPrView.cpp:83
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr "Uue slaidi lisamine aktiivse järele"
 
-#: part/KPrView.cpp:85
+#: part/KPrView.cpp:84
 #, kde-format
 msgid "Copy Slide"
 msgstr "Kopeeri slaid"
 
-#: part/KPrView.cpp:86 part/KPrView.cpp:87
+#: part/KPrView.cpp:85 part/KPrView.cpp:86
 #, kde-format
 msgid "Copy the current slide"
 msgstr "Aktiivne slaidi kopeerimine"
 
-#: part/KPrView.cpp:88 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
 #, kde-format
 msgid "Delete Slide"
 msgstr "Kustuta slaid"
 
-#: part/KPrView.cpp:89 part/KPrView.cpp:90
+#: part/KPrView.cpp:88 part/KPrView.cpp:89
 #, kde-format
 msgid "Delete the current slide"
 msgstr "Aktiivse slaidi kustutamine"
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:90
 #, kde-format
 msgid "Master Slide..."
 msgstr "Juhtslaid..."
 
-#: part/KPrView.cpp:92
+#: part/KPrView.cpp:91
 #, kde-format
 msgid "Previous Slide"
 msgstr "Eelmine slaid"
 
-#: part/KPrView.cpp:93 part/KPrView.cpp:94
+#: part/KPrView.cpp:92 part/KPrView.cpp:93
 #, kde-format
 msgid "Go to previous slide"
 msgstr "Liikumine eelmisele slaidile"
 
-#: part/KPrView.cpp:96 part/KPrView.cpp:97
+#: part/KPrView.cpp:95 part/KPrView.cpp:96
 #, kde-format
 msgid "Go to next slide"
 msgstr "Liikumine järgmisele slaidile"
 
-#: part/KPrView.cpp:98
+#: part/KPrView.cpp:97
 #, kde-format
 msgid "First Slide"
 msgstr "Esimene slaid"
 
-#: part/KPrView.cpp:99 part/KPrView.cpp:100
+#: part/KPrView.cpp:98 part/KPrView.cpp:99
 #, kde-format
 msgid "Go to first slide"
 msgstr "Liikumine esimesele slaidile"
 
-#: part/KPrView.cpp:101
+#: part/KPrView.cpp:100
 #, kde-format
 msgid "Last Slide"
 msgstr "Viimane slaid"
 
-#: part/KPrView.cpp:102 part/KPrView.cpp:103
+#: part/KPrView.cpp:101 part/KPrView.cpp:102
 #, kde-format
 msgid "Go to last slide"
 msgstr "Liikumine viimasele slaidile"
 
-#: part/KPrView.cpp:104
+#: part/KPrView.cpp:103
 #, kde-format
 msgid "Configure Stage..."
 msgstr "Seadista slaidiseanssi..."
 
-#: part/KPrView.cpp:239
+#: part/KPrView.cpp:238
 #, kde-format
 msgid "Export as HTML..."
 msgstr "Ekspordi HTML-ina..."
 
-#: part/KPrView.cpp:265
+#: part/KPrView.cpp:264
 #, kde-format
 msgid "Insert Pictures as Slides..."
 msgstr "Lisa pilte slaidina..."
 
-#: part/KPrView.cpp:274
+#: part/KPrView.cpp:273
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "Loo ilmumisanimatsioon"
 
-#: part/KPrView.cpp:278
+#: part/KPrView.cpp:277
 #, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "Muuda kohandatud slaidiseansse..."
 
-#: part/KPrView.cpp:282
+#: part/KPrView.cpp:281
 #, kde-format
 msgid "Start Presentation"
 msgstr "Käivita esitlus"
 
-#: part/KPrView.cpp:285
+#: part/KPrView.cpp:284
 #, kde-format
 msgid "From Current Slide"
 msgstr "Alates aktiivsest slaidist"
 
-#: part/KPrView.cpp:289
+#: part/KPrView.cpp:288
 #, kde-format
 msgid "From First Slide"
 msgstr "Alates esimesest slaidist"
 
-#: part/KPrView.cpp:294
+#: part/KPrView.cpp:293
 #, kde-format
 msgid "Stop presentation"
 msgstr "Peata esitlus"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:299
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Olekuriba näitamine"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:300
 #, kde-format
 msgid "Hide Status Bar"
 msgstr "Olekuriba peitmine"
 
-#: part/KPrView.cpp:302
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Olekuriba näitamine või peitmine"
 
-#: part/KPrView.cpp:311
+#: part/KPrView.cpp:310
 #, kde-format
 msgid "Configure Slide Show..."
 msgstr "Seadista slaidiseanssi..."
 
-#: part/KPrView.cpp:315
+#: part/KPrView.cpp:314
 #, kde-format
 msgid "Configure Presenter View..."
 msgstr "Seadista esitlusvaadet..."
 
-#: part/KPrView.cpp:319
+#: part/KPrView.cpp:318
 #, kde-format
 msgid "Draw on the presentation..."
 msgstr "Joonista esitlusele..."
 
-#: part/KPrView.cpp:326
+#: part/KPrView.cpp:325
 #, kde-format
 msgid "Highlight the presentation..."
 msgstr "Tõsta esitlus esile..."
 
-#: part/KPrView.cpp:333
+#: part/KPrView.cpp:332
 #, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "Esitluse muutmine mustaks..."

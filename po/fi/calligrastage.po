@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: showcase\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:06+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2026-02-06 11:42+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -445,7 +445,7 @@ msgstr "Sininen"
 msgid "Yellow"
 msgstr "Keltainen"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:95
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
 #, kde-format
 msgid "Next Slide"
 msgstr "Seuraava dia"
@@ -517,172 +517,172 @@ msgstr "&Kopioi tähän"
 msgid "C&ancel"
 msgstr "&Peru"
 
-#: part/KPrView.cpp:75
+#: part/KPrView.cpp:74
 #, kde-format
 msgid "Normal"
 msgstr "Tavallinen"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:79
 #, kde-format
 msgid "Show Master Slides"
 msgstr "Näytä pohjadiat"
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:80
 #, kde-format
 msgid "Import Slideshow..."
 msgstr "Tuo diaesitys…"
 
-#: part/KPrView.cpp:82
+#: part/KPrView.cpp:81
 #, kde-format
 msgid "Insert Slide"
 msgstr "Lisää dia"
 
-#: part/KPrView.cpp:83 part/KPrView.cpp:84
+#: part/KPrView.cpp:82 part/KPrView.cpp:83
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr "Lisää uusi dia nykyisen jälkeen"
 
-#: part/KPrView.cpp:85
+#: part/KPrView.cpp:84
 #, kde-format
 msgid "Copy Slide"
 msgstr "Kopioi dia"
 
-#: part/KPrView.cpp:86 part/KPrView.cpp:87
+#: part/KPrView.cpp:85 part/KPrView.cpp:86
 #, kde-format
 msgid "Copy the current slide"
 msgstr "Kopioi nykyinen dia"
 
-#: part/KPrView.cpp:88 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
 #, kde-format
 msgid "Delete Slide"
 msgstr "Poista dia"
 
-#: part/KPrView.cpp:89 part/KPrView.cpp:90
+#: part/KPrView.cpp:88 part/KPrView.cpp:89
 #, kde-format
 msgid "Delete the current slide"
 msgstr "Poista nykyinen dia"
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:90
 #, kde-format
 msgid "Master Slide..."
 msgstr "Pohjadia…"
 
-#: part/KPrView.cpp:92
+#: part/KPrView.cpp:91
 #, kde-format
 msgid "Previous Slide"
 msgstr "Edellinen dia"
 
-#: part/KPrView.cpp:93 part/KPrView.cpp:94
+#: part/KPrView.cpp:92 part/KPrView.cpp:93
 #, kde-format
 msgid "Go to previous slide"
 msgstr "Siirry edelliseen diaan"
 
-#: part/KPrView.cpp:96 part/KPrView.cpp:97
+#: part/KPrView.cpp:95 part/KPrView.cpp:96
 #, kde-format
 msgid "Go to next slide"
 msgstr "Siirry seuraavaan diaan"
 
-#: part/KPrView.cpp:98
+#: part/KPrView.cpp:97
 #, kde-format
 msgid "First Slide"
 msgstr "Ensimmäinen dia"
 
-#: part/KPrView.cpp:99 part/KPrView.cpp:100
+#: part/KPrView.cpp:98 part/KPrView.cpp:99
 #, kde-format
 msgid "Go to first slide"
 msgstr "Siirry ensimmäiseen diaan"
 
-#: part/KPrView.cpp:101
+#: part/KPrView.cpp:100
 #, kde-format
 msgid "Last Slide"
 msgstr "Viimeinen dia"
 
-#: part/KPrView.cpp:102 part/KPrView.cpp:103
+#: part/KPrView.cpp:101 part/KPrView.cpp:102
 #, kde-format
 msgid "Go to last slide"
 msgstr "Siirry viimeiseen diaan"
 
-#: part/KPrView.cpp:104
+#: part/KPrView.cpp:103
 #, kde-format
 msgid "Configure Stage..."
 msgstr "Stagen asetukset…"
 
-#: part/KPrView.cpp:239
+#: part/KPrView.cpp:238
 #, kde-format
 msgid "Export as HTML..."
 msgstr "Vie HTML:nä…"
 
-#: part/KPrView.cpp:265
+#: part/KPrView.cpp:264
 #, kde-format
 msgid "Insert Pictures as Slides..."
 msgstr "Lisää kuvia dioiksi…"
 
-#: part/KPrView.cpp:274
+#: part/KPrView.cpp:273
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "Luo ilmestymisanimaatio"
 
-#: part/KPrView.cpp:278
+#: part/KPrView.cpp:277
 #, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "Muokkaa mukautettua diaesitystä…"
 
-#: part/KPrView.cpp:282
+#: part/KPrView.cpp:281
 #, kde-format
 msgid "Start Presentation"
 msgstr "Aloita esitys"
 
-#: part/KPrView.cpp:285
+#: part/KPrView.cpp:284
 #, kde-format
 msgid "From Current Slide"
 msgstr "Nykyisestä diasta"
 
-#: part/KPrView.cpp:289
+#: part/KPrView.cpp:288
 #, kde-format
 msgid "From First Slide"
 msgstr "Ensimmäisestä diasta"
 
-#: part/KPrView.cpp:294
+#: part/KPrView.cpp:293
 #, kde-format
 msgid "Stop presentation"
 msgstr "Pysäytä esitys"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:299
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Näytä tilarivi"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:300
 #, kde-format
 msgid "Hide Status Bar"
 msgstr "Piilota tilarivi"
 
-#: part/KPrView.cpp:302
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Näytä tai piilota tilarivi"
 
-#: part/KPrView.cpp:311
+#: part/KPrView.cpp:310
 #, kde-format
 msgid "Configure Slide Show..."
 msgstr "Diaesityksen asetukset…"
 
-#: part/KPrView.cpp:315
+#: part/KPrView.cpp:314
 #, kde-format
 msgid "Configure Presenter View..."
 msgstr "Esitysnäkymän asetukset…"
 
-#: part/KPrView.cpp:319
+#: part/KPrView.cpp:318
 #, kde-format
 msgid "Draw on the presentation..."
 msgstr "Piirrä esitykseen…"
 
-#: part/KPrView.cpp:326
+#: part/KPrView.cpp:325
 #, kde-format
 msgid "Highlight the presentation..."
 msgstr "Korosta esitystä…"
 
-#: part/KPrView.cpp:333
+#: part/KPrView.cpp:332
 #, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "Tyhjä ruutu esityksessä…"

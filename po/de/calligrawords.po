@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrawords\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2026-08-16 16:11+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -547,7 +547,7 @@ msgstr "Design"
 msgid "Clone"
 msgstr "Klonen"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
 #, kde-format
 msgid "Delete"
 msgstr "Löschen"
@@ -659,7 +659,7 @@ msgid "Page Size && Margins"
 msgstr "Seitengröße && Ränder"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
+#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
 #, kde-format
 msgid "Create"
 msgstr "Anlegen"
@@ -1508,32 +1508,32 @@ msgstr "Mauszeiger X:Y"
 msgid "Zoom Controller"
 msgstr "Zoom-Steuerung"
 
-#: part/KWView.cpp:186
+#: part/KWView.cpp:185
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Vollbildmodus beenden"
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Objekteigenschaften …"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:279
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Ändert das Verhalten des Objekts"
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:288
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Vorlage aus Dokument erstellen …"
 
-#: part/KWView.cpp:290
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Dieses Dokument speichern und es später als Vorlage verwenden"
 
-#: part/KWView.cpp:292
+#: part/KWView.cpp:291
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1542,17 +1542,17 @@ msgstr ""
 "Sie können dieses Dokument als Vorlage speichern.<br><br>Dann können Sie "
 "diese neue Vorlage als Ausgangspunkt für ein anderes Dokument verwenden."
 
-#: part/KWView.cpp:311
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Formatierungszeichen anzeigen"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Anzeige von Formatierungszeichen ein-/ausschalten"
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:318
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1563,17 +1563,17 @@ msgstr ""
 "werden Symbole für Tabulatoren, Leerzeichen, Zeilenumbrüche und andere "
 "Elemente angezeigt, die nicht mit gedruckt werden."
 
-#: part/KWView.cpp:322
+#: part/KWView.cpp:321
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Schattierung der Felder anzeigen"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:327
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Schaltet den schattierten Hintergrund von Feldern ein oder aus."
 
-#: part/KWView.cpp:329
+#: part/KWView.cpp:328
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1582,17 +1582,17 @@ msgstr ""
 "Schaltet bei der Darstellung von Felder wie zum Beispiel von Variablen für "
 "den Hintergrund eine Kontrast ein oder aus,"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Ränder des Textobjekts anzeigen"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:331
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Anzeige der Umrandung ein-/ausschalten"
 
-#: part/KWView.cpp:339
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1603,17 +1603,17 @@ msgstr ""
 "generell nicht mit ausgedruckt. Diese Option ist nützlich, um zu sehen, wie "
 "sich das Dokument im Druck ausnimmt."
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:341
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Tabellenumrandungen anzeigen"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:347
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Anzeige von Tabellenumrandungen ein-/ausschalten"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:349
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1622,17 +1622,17 @@ msgstr ""
 "Anzeige von Tabellenumrandungen ein-/ausschalten.<br/><br/>Bei Aktivierung "
 "werden alle unsichtbaren Tabellenumrandungen als dünne graue Linie angezeigt."
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:351
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Abschnittsgrenzen anzeigen"
 
-#: part/KWView.cpp:358
+#: part/KWView.cpp:357
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Anzeige von Abschnittsgrenzen ein-/ausschalten"
 
-#: part/KWView.cpp:360
+#: part/KWView.cpp:359
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1641,17 +1641,17 @@ msgstr ""
 "Anzeige von Abschnittsgrenzen ein-/ausschalten.<br/><br/>Bei Aktivierung "
 "werden alle Abschnittsgrenzen als dünne graue waagerechte Klammern angezeigt."
 
-#: part/KWView.cpp:362
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Show Rulers"
 msgstr "Lineale anzeigen"
 
-#: part/KWView.cpp:364
+#: part/KWView.cpp:363
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Lineale anzeigen oder ausblenden"
 
-#: part/KWView.cpp:366
+#: part/KWView.cpp:365
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1664,42 +1664,42 @@ msgstr ""
 "Positionierung von Tabulatoren verwenden.<p>Deaktivieren Sie diese Option, "
 "wenn Sie die Lineale ausblenden möchten.</p>"
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Snap to Grid"
 msgstr "An Gitter ausrichten"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Statusleiste anzeigen"
 
-#: part/KWView.cpp:386
+#: part/KWView.cpp:385
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Statusleiste anzeigen bzw. ausblenden"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:391
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Vollbildmodus"
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:392
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Ansicht im Vollbildmodus einstellen"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:399
 #, kde-format
 msgid "Semantic Stylesheets..."
 msgstr "Semantische Stilvorlagen …"
 
-#: part/KWView.cpp:402
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Modify and add semantic stylesheets"
 msgstr "Semantische Stilvorlagen bearbeiten und hinzufügen"
 
-#: part/KWView.cpp:403
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Stylesheets are used to format the display of information which is stored in "
@@ -1708,22 +1708,22 @@ msgstr ""
 "Stilvorlagen werden verwendet, um Informationen, die in RDF gespeichert "
 "werden, zu formatieren."
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:417
 #, kde-format
 msgid "Configure..."
 msgstr "Einrichten …"
 
-#: part/KWView.cpp:427
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Page Layout..."
 msgstr "Seitenlayout …"
 
-#: part/KWView.cpp:429
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Eigenschaften der ganzen Seite ändern"
 
-#: part/KWView.cpp:431
+#: part/KWView.cpp:430
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1733,32 +1733,32 @@ msgstr ""
 "Papierformat und -ausrichtung, die Größen der Kopf- und Fußzeilenrahmen "
 "sowie die Spalten-Einstellungen ändern.</p>"
 
-#: part/KWView.cpp:434
+#: part/KWView.cpp:433
 #, kde-format
 msgid "Create Header"
 msgstr "Kopfzeile erstellen"
 
-#: part/KWView.cpp:440
+#: part/KWView.cpp:439
 #, kde-format
 msgid "Create Footer"
 msgstr "Fußzeile erstellen"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:446
 #, kde-format
 msgid "Show Comments"
 msgstr "Kommentare anzeigen"
 
-#: part/KWView.cpp:448
+#: part/KWView.cpp:447
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Zeigt alle Kommentare im Dokument an"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:453
 #, kde-format
 msgid "Word Count"
 msgstr "Wortanzahl"
 
-#: part/KWView.cpp:455
+#: part/KWView.cpp:454
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Wortanzahl in der Statusleiste anzeigen oder ausblenden"

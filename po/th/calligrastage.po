@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:06+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2008-04-29 15:06+0700\n"
 "Last-Translator: Thanomsub Noppaburana <donga.nb@gmail.com>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -431,7 +431,7 @@ msgstr "ปุ่มหน้ารายการ"
 msgid "Yellow"
 msgstr "นำเสนอภาพนิ่ง"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:95
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
 #, fuzzy, kde-format
 #| msgid "&Next Slide"
 msgid "Next Slide"
@@ -509,180 +509,180 @@ msgstr "ภาพนิ่ง"
 msgid "C&ancel"
 msgstr "ย&กเลิก"
 
-#: part/KPrView.cpp:75
+#: part/KPrView.cpp:74
 #, fuzzy, kde-format
 msgid "Normal"
 msgstr "ธรรมดา"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:79
 #, fuzzy, kde-format
 msgid "Show Master Slides"
 msgstr "วางข้อความ"
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:80
 #, fuzzy, kde-format
 msgid "Import Slideshow..."
 msgstr "ไปยังภาพนิ่งที่..."
 
-#: part/KPrView.cpp:82
+#: part/KPrView.cpp:81
 #, fuzzy, kde-format
 msgid "Insert Slide"
 msgstr "แทรกเส้น"
 
-#: part/KPrView.cpp:83 part/KPrView.cpp:84
+#: part/KPrView.cpp:82 part/KPrView.cpp:83
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr ""
 
-#: part/KPrView.cpp:85
+#: part/KPrView.cpp:84
 #, fuzzy, kde-format
 msgid "Copy Slide"
 msgstr "ภาพนิ่ง"
 
-#: part/KPrView.cpp:86 part/KPrView.cpp:87
+#: part/KPrView.cpp:85 part/KPrView.cpp:86
 #, fuzzy, kde-format
 msgid "Copy the current slide"
 msgstr "ก่อนภาพนิ่งปัจจุบัน"
 
-#: part/KPrView.cpp:88 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
 #, kde-format
 msgid "Delete Slide"
 msgstr "ลบภาพนิ่ง"
 
-#: part/KPrView.cpp:89 part/KPrView.cpp:90
+#: part/KPrView.cpp:88 part/KPrView.cpp:89
 #, fuzzy, kde-format
 msgid "Delete the current slide"
 msgstr "ก่อนภาพนิ่งปัจจุบัน"
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:90
 #, fuzzy, kde-format
 msgid "Master Slide..."
 msgstr "แทรกแฟ้ม"
 
-#: part/KPrView.cpp:92
+#: part/KPrView.cpp:91
 #, fuzzy, kde-format
 #| msgid "&Previous Slide"
 msgid "Previous Slide"
 msgstr "ภาพนิ่ง&ก่อนนี้"
 
-#: part/KPrView.cpp:93 part/KPrView.cpp:94
+#: part/KPrView.cpp:92 part/KPrView.cpp:93
 #, fuzzy, kde-format
 msgid "Go to previous slide"
 msgstr "ภาพนิ่ง&ก่อนนี้"
 
-#: part/KPrView.cpp:96 part/KPrView.cpp:97
+#: part/KPrView.cpp:95 part/KPrView.cpp:96
 #, fuzzy, kde-format
 msgid "Go to next slide"
 msgstr "ไปยังภาพนิ่งที่:"
 
-#: part/KPrView.cpp:98
+#: part/KPrView.cpp:97
 #, fuzzy, kde-format
 msgid "First Slide"
 msgstr "วางข้อความ"
 
-#: part/KPrView.cpp:99 part/KPrView.cpp:100
+#: part/KPrView.cpp:98 part/KPrView.cpp:99
 #, fuzzy, kde-format
 msgid "Go to first slide"
 msgstr "ไปยังภาพนิ่งที่:"
 
-#: part/KPrView.cpp:101
+#: part/KPrView.cpp:100
 #, fuzzy, kde-format
 msgid "Last Slide"
 msgstr "วางข้อความ"
 
-#: part/KPrView.cpp:102 part/KPrView.cpp:103
+#: part/KPrView.cpp:101 part/KPrView.cpp:102
 #, fuzzy, kde-format
 msgid "Go to last slide"
 msgstr "ไปยังภาพนิ่งที่:"
 
-#: part/KPrView.cpp:104
+#: part/KPrView.cpp:103
 #, fuzzy, kde-format
 msgid "Configure Stage..."
 msgstr "ปรับแต่งการ&ทำให้สมบูรณ์..."
 
-#: part/KPrView.cpp:239
+#: part/KPrView.cpp:238
 #, kde-format
 msgid "Export as HTML..."
 msgstr ""
 
-#: part/KPrView.cpp:265
+#: part/KPrView.cpp:264
 #, fuzzy, kde-format
 #| msgid "Insert Picture"
 msgid "Insert Pictures as Slides..."
 msgstr "แทรกรูปภาพ"
 
-#: part/KPrView.cpp:274
+#: part/KPrView.cpp:273
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "สร้างการเคลื่อนไหวของการปรากฎ"
 
-#: part/KPrView.cpp:278
+#: part/KPrView.cpp:277
 #, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "แก้ไขกำหนดการนำเสนอภาพนิ่งเอง..."
 
-#: part/KPrView.cpp:282
+#: part/KPrView.cpp:281
 #, kde-format
 msgid "Start Presentation"
 msgstr "เริ่มการนำเสนอ"
 
-#: part/KPrView.cpp:285
+#: part/KPrView.cpp:284
 #, fuzzy, kde-format
 #| msgid "From Current Page"
 msgid "From Current Slide"
 msgstr "จากภาพนิ่งปัจจุบัน"
 
-#: part/KPrView.cpp:289
+#: part/KPrView.cpp:288
 #, fuzzy, kde-format
 #| msgid "From First Page"
 msgid "From First Slide"
 msgstr "จากภาพนิ่งแรก"
 
-#: part/KPrView.cpp:294
+#: part/KPrView.cpp:293
 #, fuzzy, kde-format
 msgid "Stop presentation"
 msgstr "การนำเสนอ"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:299
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Show Status Bar"
 msgstr "แสดงแถบสถานะ"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:300
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Hide Status Bar"
 msgstr "แสดงแถบสถานะ"
 
-#: part/KPrView.cpp:302
+#: part/KPrView.cpp:301
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Shows or hides the status bar"
 msgstr "แสดงแถบสถานะ"
 
-#: part/KPrView.cpp:311
+#: part/KPrView.cpp:310
 #, fuzzy, kde-format
 msgid "Configure Slide Show..."
 msgstr "ปรับแต่งการ&ทำให้สมบูรณ์..."
 
-#: part/KPrView.cpp:315
+#: part/KPrView.cpp:314
 #, fuzzy, kde-format
 #| msgid "Configure KPresenter..."
 msgid "Configure Presenter View..."
 msgstr "ปรับแต่ง นำเสนอภาพนิ่ง K..."
 
-#: part/KPrView.cpp:319
+#: part/KPrView.cpp:318
 #, fuzzy, kde-format
 msgid "Draw on the presentation..."
 msgstr "&ออกจากการนำเสนอ"
 
-#: part/KPrView.cpp:326
+#: part/KPrView.cpp:325
 #, fuzzy, kde-format
 msgid "Highlight the presentation..."
 msgstr "&ออกจากการนำเสนอ"
 
-#: part/KPrView.cpp:333
+#: part/KPrView.cpp:332
 #, fuzzy, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "&ออกจากการนำเสนอ"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -542,7 +542,7 @@ msgstr "शैली"
 msgid "Clone"
 msgstr "क्लोन"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
 #, kde-format
 msgid "Delete"
 msgstr "लुप्"
@@ -654,7 +654,7 @@ msgid "Page Size && Margins"
 msgstr "पृष्ठ आकार && मार्जिन"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
+#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
 #, kde-format
 msgid "Create"
 msgstr "निर्मियताम्"
@@ -1499,32 +1499,32 @@ msgstr "माउस कर्सर X:Y"
 msgid "Zoom Controller"
 msgstr "जूम नियंत्रक"
 
-#: part/KWView.cpp:186
+#: part/KWView.cpp:185
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Fullscreen Mode इत्यस्मात् निर्गच्छन्तु"
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Shape Properties..."
 msgstr "आकार गुण..."
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:279
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "आकारः कथं वर्तते इति परिवर्तयतु"
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:288
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "दस्तावेजात् टेम्पलेट् रचयन्तु..."
 
-#: part/KWView.cpp:290
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "एतत् दस्तावेजं रक्षन्तु, पश्चात् टेम्पलेट् रूपेण तस्य उपयोगं कुर्वन्तु"
 
-#: part/KWView.cpp:292
+#: part/KWView.cpp:291
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1533,17 +1533,17 @@ msgstr ""
 "भवान् एतत् दस्तावेजं टेम्पलेट् रूपेण रक्षितुं शक्नोति ।<br><br> अन्यस्य दस्तावेजस्य आरम्भबिन्दुरूपेण "
 "एतत् नूतनं टेम्पलेट् उपयोक्तुं शक्नुवन्ति ।"
 
-#: part/KWView.cpp:311
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "स्वरूपणवर्णान् दर्शयतु"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "अमुद्रणवर्णानां प्रदर्शनं टॉग्ल् कुर्वन्तु"
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:318
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1553,34 +1553,34 @@ msgstr ""
 "अमुद्रणवर्णानां प्रदर्शनं टॉग्ल् कुर्वन्तु ।<br/><br/> यदा एतत् सक्षमं भवति तदा Words भवन्तं "
 "ट्याब्, स्पेस, कैरिज रिटर्न् इत्यादीन् अमुद्रणवर्णान् दर्शयति ।"
 
-#: part/KWView.cpp:322
+#: part/KWView.cpp:321
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Field Shadings दर्शयतु"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:327
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "क्षेत्राणां छायाकृतपृष्ठभूमिं टॉग्ल् कुर्वन्तु"
 
-#: part/KWView.cpp:329
+#: part/KWView.cpp:328
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr "क्षेत्राणां (चर इत्यादीनां) पृष्ठभूमिं विपरीतवर्णेन आकर्षयित्वा दृश्यीकरणं टॉगल कुर्वन्तु ।"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "पाठ आकार सीमां दर्शयतु"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:331
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "सीमाप्रदर्शनं चालू-निष्क्रान्तं च करोति"
 
-#: part/KWView.cpp:339
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1590,17 +1590,17 @@ msgstr ""
 "सीमाप्रदर्शनं चालू-निष्क्रान्तं च करोति ।<br/><br/> सीमाः कदापि मुद्रिताः न भवन्ति। "
 "मुद्रितपृष्ठे दस्तावेजं कथं दृश्यते इति द्रष्टुं एषः विकल्पः उपयोगी भवति ।"
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:341
 #, kde-format
 msgid "Show Table Borders"
 msgstr "सारणीसीमाः दर्शयतु"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:347
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "सारणीसीमानां प्रदर्शनं टॉग्ल् कुर्वन्तु"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:349
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1609,17 +1609,17 @@ msgstr ""
 "सारणीसीमानां प्रदर्शनं टॉग्ल् कुर्वन्तु ।<br/><br/> यदा एतत् सक्षमं भवति तदा Words भवन्तं "
 "कृशधूसररेखायाः सह किमपि अदृश्यं सारणीसीमा दर्शयति ।"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:351
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "खण्ड सीमां दर्शयतु"
 
-#: part/KWView.cpp:358
+#: part/KWView.cpp:357
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "खण्डसीमानां प्रदर्शनं टॉग्ल् कुर्वन्तु"
 
-#: part/KWView.cpp:360
+#: part/KWView.cpp:359
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1628,17 +1628,17 @@ msgstr ""
 "खण्डसीमानां प्रदर्शनं टॉग्ल् कुर्वन्तु ।<br/><br/> यदा एतत् सक्षमं भवति तदा कस्यापि "
 "खण्डसीमाः कृशधूसरेण क्षैतिजकोष्ठकैः सूचिताः भविष्यन्ति ।"
 
-#: part/KWView.cpp:362
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Show Rulers"
 msgstr "शासकाः दर्शयतु"
 
-#: part/KWView.cpp:364
+#: part/KWView.cpp:363
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "शासकान् दर्शयति वा गोपयति वा"
 
-#: part/KWView.cpp:366
+#: part/KWView.cpp:365
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1650,42 +1650,42 @@ msgstr ""
 "विस्तारं च दर्शयन्ति, अन्येषां मध्ये सारणीकर्तृणां स्थापनार्थं च उपयोक्तुं शक्यन्ते ।<p> शासकानाम् "
 "प्रदर्शनं निष्क्रियं कर्तुं एतत् अनचेक् कुर्वन्तु ।</p>"
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Snap to Grid"
 msgstr "ग्रिड् मध्ये स्नैप कुर्वन्तु"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Show Status Bar"
 msgstr "स्थितिपट्टिकां दर्शयतु"
 
-#: part/KWView.cpp:386
+#: part/KWView.cpp:385
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "स्थितिपट्टिकां दर्शयति वा गोपयति वा"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:391
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "पूर्णपर्दे मोड"
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:392
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "पूर्णपर्दे दृश्यं सेट् कुर्वन्तु"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:399
 #, kde-format
 msgid "Semantic Stylesheets..."
 msgstr "शब्दार्थ शैलीपत्रिकाएँ..."
 
-#: part/KWView.cpp:402
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Modify and add semantic stylesheets"
 msgstr "शब्दार्थशैलीपत्राणि परिवर्त्य योजयन्तु"
 
-#: part/KWView.cpp:403
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Stylesheets are used to format the display of information which is stored in "
@@ -1693,22 +1693,22 @@ msgid ""
 msgstr ""
 "सूचनायाः प्रदर्शनस्य स्वरूपणार्थं शैलीपत्राणां उपयोगः भवति यत् RDF मध्ये संगृहीतं भवति ।"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:417
 #, kde-format
 msgid "Configure..."
 msgstr "विन्यस्तं कुर्वन्तु..."
 
-#: part/KWView.cpp:427
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Page Layout..."
 msgstr "पृष्ठ विन्यास..."
 
-#: part/KWView.cpp:429
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "सम्पूर्णपृष्ठस्य गुणाः परिवर्तयन्तु"
 
-#: part/KWView.cpp:431
+#: part/KWView.cpp:430
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1717,32 +1717,32 @@ msgstr ""
 "सम्पूर्णस्य पृष्ठस्य गुणाः परिवर्तयन्तु ।<p> सम्प्रति भवान् कागदस्य आकारं, कागदस्य अभिमुखीकरणं, "
 "शीर्षकस्य पादलेखस्य च आकारं, स्तम्भसेटिंग्स् च परिवर्तयितुं शक्नोति ।</p>"
 
-#: part/KWView.cpp:434
+#: part/KWView.cpp:433
 #, kde-format
 msgid "Create Header"
 msgstr "शीर्षकं रचयन्तु"
 
-#: part/KWView.cpp:440
+#: part/KWView.cpp:439
 #, kde-format
 msgid "Create Footer"
 msgstr "पादलेखं रचयन्तु"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:446
 #, kde-format
 msgid "Show Comments"
 msgstr "टिप्पणीं दर्शयतु"
 
-#: part/KWView.cpp:448
+#: part/KWView.cpp:447
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "दस्तावेजे टिप्पण्यानि दर्शयति"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:453
 #, kde-format
 msgid "Word Count"
 msgstr "शब्दगणना"
 
-#: part/KWView.cpp:455
+#: part/KWView.cpp:454
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "स्थितिपट्टिकायां शब्दगणनां दर्शयति वा गोपयति वा"

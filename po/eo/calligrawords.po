@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrawords\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2024-09-14 11:22+0200\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -544,7 +544,7 @@ msgstr "Stilo"
 msgid "Clone"
 msgstr "Kloni"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
 #, kde-format
 msgid "Delete"
 msgstr "Forigi"
@@ -656,7 +656,7 @@ msgid "Page Size && Margins"
 msgstr "Paĝa Grandeco && Marĝenoj"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
+#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
 #, kde-format
 msgid "Create"
 msgstr "Krei"
@@ -1502,32 +1502,32 @@ msgstr "Musa Kursoro X:Y"
 msgid "Zoom Controller"
 msgstr "Zomo-Regilo"
 
-#: part/KWView.cpp:186
+#: part/KWView.cpp:185
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Eliri Plenekranan Reĝimon"
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Formtrajtoj..."
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:279
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Ŝanĝi kiel la formo kondutu"
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:288
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Krei Ŝablonon el Dokumento..."
 
-#: part/KWView.cpp:290
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Konservi ĉi tiun dokumenton kaj uzi ĝin poste kiel ŝablonon"
 
-#: part/KWView.cpp:292
+#: part/KWView.cpp:291
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1536,17 +1536,17 @@ msgstr ""
 "Vi povas konservi ĉi tiun dokumenton kiel ŝablonon.<br><br>Vi povas uzi ĉi "
 "tiun novan ŝablonon kiel deirpunkton por alia dokumento."
 
-#: part/KWView.cpp:311
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Montri Formatajn Signojn"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Baskuligi la montradon de nepresaj signoj"
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:318
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1557,17 +1557,17 @@ msgstr ""
 "ebligita, Words montras al vi tabojn, spacojn, kaleŝojn kaj aliajn "
 "nepreseblajn signojn."
 
-#: part/KWView.cpp:322
+#: part/KWView.cpp:321
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Montri Kampajn Ombrigojn"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:327
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Baskuligi la ombritan fonon de kampoj"
 
-#: part/KWView.cpp:329
+#: part/KWView.cpp:328
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1576,17 +1576,17 @@ msgstr ""
 "Baskuligi la bildigon de kampoj (variabloj ktp.) desegnante ilian fonon en "
 "kontrasta koloro."
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Montri Tekstformajn Borderojn"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:331
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Enŝaltas kaj malŝaltas la randmontradon"
 
-#: part/KWView.cpp:339
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1597,17 +1597,17 @@ msgstr ""
 "presitaj. Ĉi tiu opcio estas utila por vidi kiel la dokumento aperos sur la "
 "presita paĝo."
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:341
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Montri Tabelajn Bordojn"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:347
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Baskuligi la montradon de tabelbordoj"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:349
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1616,17 +1616,17 @@ msgstr ""
 "Baskuligi la montradon de tabelborderoj.<br/><br/>Kiam tio estas ebligita, "
 "Words montras al vi nevideblajn tabelrandojn kun maldika griza linio."
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:351
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Montri Sekciajn Limojn"
 
-#: part/KWView.cpp:358
+#: part/KWView.cpp:357
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Baskuligi la montradon de sekcilimoj"
 
-#: part/KWView.cpp:360
+#: part/KWView.cpp:359
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1635,17 +1635,17 @@ msgstr ""
 "Ŝaltu la montradon de sekcilimoj.<br/><br/>Kiam tio estas ebligita, ajnaj "
 "sekcilimoj estos indikitaj per maldikaj grizaj horizontalaj krampoj."
 
-#: part/KWView.cpp:362
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Show Rulers"
 msgstr "Montri mezurilojn"
 
-#: part/KWView.cpp:364
+#: part/KWView.cpp:363
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Montras aŭ kaŝas mezurilojn"
 
-#: part/KWView.cpp:366
+#: part/KWView.cpp:365
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1658,42 +1658,42 @@ msgstr ""
 "kaj povas esti uzataj por poziciigi tabelulojn inter aliaj.<p>Malmarku ĉi "
 "tion por malebligi la montradon de la mezuriloj.</p>"
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Kapti al krado"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Montri Statobreton"
 
-#: part/KWView.cpp:386
+#: part/KWView.cpp:385
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Montras aŭ kaŝas la statusbreton"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:391
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Plenekrana Reĝimo"
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:392
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Agordi vidon en plenekrana reĝimo"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:399
 #, kde-format
 msgid "Semantic Stylesheets..."
 msgstr "Semantikaj stilfolioj..."
 
-#: part/KWView.cpp:402
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Modify and add semantic stylesheets"
 msgstr "Modifi kaj aldoni semantikajn stilfoliojn"
 
-#: part/KWView.cpp:403
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Stylesheets are used to format the display of information which is stored in "
@@ -1702,22 +1702,22 @@ msgstr ""
 "Stilfolioj estas uzataj por formati la montradon de informoj, kiuj estas "
 "konservitaj en RDF."
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:417
 #, kde-format
 msgid "Configure..."
 msgstr "Agordi..."
 
-#: part/KWView.cpp:427
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Page Layout..."
 msgstr "Paĝaranĝo..."
 
-#: part/KWView.cpp:429
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Ŝanĝi ecojn de tuta paĝo"
 
-#: part/KWView.cpp:431
+#: part/KWView.cpp:430
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1727,32 +1727,32 @@ msgstr ""
 "paperorientiĝon, kapliniajn kaj piedliniajn grandecojn kaj kolumnajn "
 "agordojn.</p>"
 
-#: part/KWView.cpp:434
+#: part/KWView.cpp:433
 #, kde-format
 msgid "Create Header"
 msgstr "Krei Kapon"
 
-#: part/KWView.cpp:440
+#: part/KWView.cpp:439
 #, kde-format
 msgid "Create Footer"
 msgstr "Krei Piedon"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:446
 #, kde-format
 msgid "Show Comments"
 msgstr "Montri Komentojn"
 
-#: part/KWView.cpp:448
+#: part/KWView.cpp:447
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Montras komentojn en la dokumento"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:453
 #, kde-format
 msgid "Word Count"
 msgstr "Sumo da vortoj"
 
-#: part/KWView.cpp:455
+#: part/KWView.cpp:454
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Montras aŭ kaŝas vortkalkuladon en statusbreto"

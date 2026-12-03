@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:06+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2005-05-09 17:30+0200\n"
 "Last-Translator:  <hertn@gmx.de>\n"
 "Language-Team: Hornjoserbšćina <hsb@li.org>\n"
@@ -435,7 +435,7 @@ msgstr ""
 msgid "Yellow"
 msgstr ""
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:95
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Next Slide"
@@ -515,200 +515,200 @@ msgstr "Sćin"
 msgid "C&ancel"
 msgstr ""
 
-#: part/KPrView.cpp:75
+#: part/KPrView.cpp:74
 #, fuzzy, kde-format
 #| msgid "Normalize"
 msgid "Normal"
 msgstr "Normalizować"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:79
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Show Master Slides"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:80
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Import Slideshow..."
 msgstr "Sćin"
 
-#: part/KPrView.cpp:82
+#: part/KPrView.cpp:81
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Insert Slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:83 part/KPrView.cpp:84
+#: part/KPrView.cpp:82 part/KPrView.cpp:83
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr ""
 
-#: part/KPrView.cpp:85
+#: part/KPrView.cpp:84
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Copy Slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:86 part/KPrView.cpp:87
+#: part/KPrView.cpp:85 part/KPrView.cpp:86
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Copy the current slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:88 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
 #, fuzzy, kde-format
 #| msgid "Image &effect:"
 msgid "Delete Slide"
 msgstr "&Wobrazowy efekt:"
 
-#: part/KPrView.cpp:89 part/KPrView.cpp:90
+#: part/KPrView.cpp:88 part/KPrView.cpp:89
 #, fuzzy, kde-format
 #| msgid "Image &effect:"
 msgid "Delete the current slide"
 msgstr "&Wobrazowy efekt:"
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:90
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Master Slide..."
 msgstr "Sćin"
 
-#: part/KPrView.cpp:92
+#: part/KPrView.cpp:91
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Previous Slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:93 part/KPrView.cpp:94
+#: part/KPrView.cpp:92 part/KPrView.cpp:93
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Go to previous slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:96 part/KPrView.cpp:97
+#: part/KPrView.cpp:95 part/KPrView.cpp:96
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Go to next slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:98
+#: part/KPrView.cpp:97
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "First Slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:99 part/KPrView.cpp:100
+#: part/KPrView.cpp:98 part/KPrView.cpp:99
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Go to first slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:101
+#: part/KPrView.cpp:100
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Last Slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:102 part/KPrView.cpp:103
+#: part/KPrView.cpp:101 part/KPrView.cpp:102
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Go to last slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:104
+#: part/KPrView.cpp:103
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Configure Stage..."
 msgstr "Sćin"
 
-#: part/KPrView.cpp:239
+#: part/KPrView.cpp:238
 #, kde-format
 msgid "Export as HTML..."
 msgstr ""
 
-#: part/KPrView.cpp:265
+#: part/KPrView.cpp:264
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Insert Pictures as Slides..."
 msgstr "Sćin"
 
-#: part/KPrView.cpp:274
+#: part/KPrView.cpp:273
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Create Appear Animation"
 msgstr "Nawigacija"
 
-#: part/KPrView.cpp:278
+#: part/KPrView.cpp:277
 #, fuzzy, kde-format
 #| msgid "Image &effect:"
 msgid "Edit Custom Slide Shows..."
 msgstr "&Wobrazowy efekt:"
 
-#: part/KPrView.cpp:282
+#: part/KPrView.cpp:281
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Start Presentation"
 msgstr "Nawigacija"
 
-#: part/KPrView.cpp:285
+#: part/KPrView.cpp:284
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "From Current Slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:289
+#: part/KPrView.cpp:288
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "From First Slide"
 msgstr "Sćin"
 
-#: part/KPrView.cpp:294
+#: part/KPrView.cpp:293
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Stop presentation"
 msgstr "Nawigacija"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:299
 #, kde-format
 msgid "Show Status Bar"
 msgstr ""
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:300
 #, kde-format
 msgid "Hide Status Bar"
 msgstr ""
 
-#: part/KPrView.cpp:302
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr ""
 
-#: part/KPrView.cpp:311
+#: part/KPrView.cpp:310
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Configure Slide Show..."
 msgstr "Sćin"
 
-#: part/KPrView.cpp:315
+#: part/KPrView.cpp:314
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Configure Presenter View..."
 msgstr "Sćin"
 
-#: part/KPrView.cpp:319
+#: part/KPrView.cpp:318
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Draw on the presentation..."
 msgstr "Nawigacija"
 
-#: part/KPrView.cpp:326
+#: part/KPrView.cpp:325
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Highlight the presentation..."
 msgstr "Nawigacija"
 
-#: part/KPrView.cpp:333
+#: part/KPrView.cpp:332
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Blackscreen on the presentation..."

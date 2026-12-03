@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2021-05-15 16:15+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian\n"
@@ -541,7 +541,7 @@ msgstr "Stil"
 msgid "Clone"
 msgstr "Clonează"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
 #, kde-format
 msgid "Delete"
 msgstr "Șterge"
@@ -655,7 +655,7 @@ msgid "Page Size && Margins"
 msgstr "Dimensiuni pagină și margini"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
+#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
 #, kde-format
 msgid "Create"
 msgstr "Creează"
@@ -1519,32 +1519,32 @@ msgstr "Cursorul mausului X:Y"
 msgid "Zoom Controller"
 msgstr "Controlează Zoom-ul"
 
-#: part/KWView.cpp:186
+#: part/KWView.cpp:185
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Proprietăți formă..."
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:279
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Modifică comportamentul formei"
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:288
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Creare șablon din document..."
 
-#: part/KWView.cpp:290
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Documentul este salvat și folosit ulterior ca șablon"
 
-#: part/KWView.cpp:292
+#: part/KWView.cpp:291
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1553,17 +1553,17 @@ msgstr ""
 "Puteți salva acest document ca șablon.<br /><br />Puteți folosi acest nou "
 "șablon ca punct de pornire pentru alt document."
 
-#: part/KWView.cpp:311
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Arată caractere de formatare"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Comută afișarea caracterelor netipăribile"
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:318
 #, fuzzy, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1574,34 +1574,34 @@ msgstr ""
 "permisă , Cuvintele îți afișează taburi,spații și alte caractere "
 "neprintabile."
 
-#: part/KWView.cpp:322
+#: part/KWView.cpp:321
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:327
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:329
+#: part/KWView.cpp:328
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Arătați Marginile Formei Textului"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:331
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Pornește și oprește afișajul de pe margine"
 
-#: part/KWView.cpp:339
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1612,17 +1612,17 @@ msgstr ""
 "niciodată.Această opțiune este folositoare în a vedea cum documentul va "
 "apărea pe pagina printată."
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:341
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Afoșează Marginile Tabelului"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:347
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Comuntați afișajul marginilor tabelelor"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:349
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1632,18 +1632,18 @@ msgstr ""
 "adăugate, Cuvintele vor arăta orice margini invizibile de tabele cu o linie "
 "groasă gri."
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:351
 #, fuzzy, kde-format
 msgid "Show Section Bounds"
 msgstr "Autocorecție avansată"
 
-#: part/KWView.cpp:358
+#: part/KWView.cpp:357
 #, fuzzy, kde-format
 #| msgid "Toggle the display of table borders"
 msgid "Toggle the display of section bounds"
 msgstr "Comuntați afișajul marginilor tabelelor"
 
-#: part/KWView.cpp:360
+#: part/KWView.cpp:359
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1656,17 +1656,17 @@ msgstr ""
 "adăugate, Cuvintele vor arăta orice margini invizibile de tabele cu o linie "
 "groasă gri."
 
-#: part/KWView.cpp:362
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Show Rulers"
 msgstr "Afișează Rigle"
 
-#: part/KWView.cpp:364
+#: part/KWView.cpp:363
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Afișează sau ascunde rigle"
 
-#: part/KWView.cpp:366
+#: part/KWView.cpp:365
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1679,42 +1679,42 @@ msgstr ""
 "să poziționeze tabulatori printre altele.<p>Debifați căsuța pentru a nu mai "
 "afișa riglele.</p>"
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Treceți la Grilă"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Afișează Bara de Status "
 
-#: part/KWView.cpp:386
+#: part/KWView.cpp:385
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Afișează sau ascunde bara de status "
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:391
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:392
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:399
 #, kde-format
 msgid "Semantic Stylesheets..."
 msgstr "Fișiere semantice de stil..."
 
-#: part/KWView.cpp:402
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Modify and add semantic stylesheets"
 msgstr "Modificați și adăugați Fișe semantice de stil"
 
-#: part/KWView.cpp:403
+#: part/KWView.cpp:402
 #, fuzzy, kde-format
 #| msgid ""
 #| "Stylesheets are used to format contact, event, and location information "
@@ -1726,22 +1726,22 @@ msgstr ""
 "Stylesheet-urile sunt folosite pentru a formata informațiile legate de "
 "contact , eveniment și locație care sunt in Rdf"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:417
 #, kde-format
 msgid "Configure..."
 msgstr "Configurare..."
 
-#: part/KWView.cpp:427
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Page Layout..."
 msgstr "Formatul Paginii..."
 
-#: part/KWView.cpp:429
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Schimbă proprietățile întregii paginii"
 
-#: part/KWView.cpp:431
+#: part/KWView.cpp:430
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1751,33 +1751,33 @@ msgstr ""
 "dimensiunile și orientarea hârtiei , dimensiunile antetului și a "
 "subsolului , și setările coloanei.</p>"
 
-#: part/KWView.cpp:434
+#: part/KWView.cpp:433
 #, kde-format
 msgid "Create Header"
 msgstr "Creează antet"
 
-#: part/KWView.cpp:440
+#: part/KWView.cpp:439
 #, kde-format
 msgid "Create Footer"
 msgstr "Creează subsol"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:446
 #, fuzzy, kde-format
 msgid "Show Comments"
 msgstr "Șterge coloană"
 
-#: part/KWView.cpp:448
+#: part/KWView.cpp:447
 #, fuzzy, kde-format
 #| msgid "No framesets in document"
 msgid "Shows comments in the document"
 msgstr "Niciun set de cadre în document"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:453
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:455
+#: part/KWView.cpp:454
 #, fuzzy, kde-format
 #| msgid "Shows or hides the status bar"
 msgid "Shows or hides word counting in status bar"

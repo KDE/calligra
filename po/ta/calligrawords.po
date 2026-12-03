@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2008-02-08 20:05+0530\n"
 "Last-Translator: ஸ்ரீராமதாஸ் <shriramadhas@gmail.com>\n"
 "Language-Team: தமிழ் <ubuntu-l10n-tam@lists.ubuntu.com>\n"
@@ -588,7 +588,7 @@ msgstr "&பக்க முறை"
 msgid "Clone"
 msgstr "மூடப்படுகிறது"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
 #, fuzzy, kde-format
 #| msgid "Delete Page"
 msgid "Delete"
@@ -710,7 +710,7 @@ msgid "Page Size && Margins"
 msgstr "பக்க முறிவு "
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
+#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
 #, fuzzy, kde-format
 msgid "Create"
 msgstr "அட்டவணையை உருவாக்கு"
@@ -1595,51 +1595,51 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:186
+#: part/KWView.cpp:185
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:277
 #, fuzzy, kde-format
 #| msgid "Frame Properties"
 msgid "Shape Properties..."
 msgstr "சட்ட பண்புகள்"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:279
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:288
 #, kde-format
 msgid "Create Template From Document..."
 msgstr ""
 
-#: part/KWView.cpp:290
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:292
+#: part/KWView.cpp:291
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:311
+#: part/KWView.cpp:310
 #, fuzzy, kde-format
 #| msgid "&Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "வடிவ எழுத்துக்கள்"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:316
 #, fuzzy, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்."
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:318
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1653,35 +1653,35 @@ msgstr ""
 "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்.<br><br>இது செயலாக்கப்பட்ட பின், தத்தல், "
 "இடைவெளிகள், நகர்த்தி திரும்புகை மற்றும் மற்ற அச்சிடப்படாத எழுத்துகளை KWord காண்பிக்கும்."
 
-#: part/KWView.cpp:322
+#: part/KWView.cpp:321
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:327
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:329
+#: part/KWView.cpp:328
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:330
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "அட்டவணை ஓரங்களை உள்ளமை"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 msgid "Turns the border display on and off"
 msgstr "எல்லை காட்சி நிறுத்து/தொடங்கு "
 
-#: part/KWView.cpp:339
+#: part/KWView.cpp:338
 #, fuzzy, kde-format
 #| msgid ""
 #| "Turns the border display on and off.<br><br>The borders are never "
@@ -1695,18 +1695,18 @@ msgstr ""
 "எல்லை காட்சியை காட்டுக மற்றும் மறைக்க செய்யும்.<br><br>எல்லைகள் அச்சிடப்படாது. ஆவணங்கள் "
 "அச்சிட்ட பக்கத்தில் எப்படி இருக்கும் என்பதை இந்த தேர்வு காண்பிக்க உபயோகிக்கலாம்."
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:341
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "அட்டவணை ஓரங்களை உள்ளமை"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:347
 #, fuzzy, kde-format
 msgid "Toggle the display of table borders"
 msgstr "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:349
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1719,17 +1719,17 @@ msgstr ""
 "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்.<br><br>இது செயலாக்கப்பட்ட பின், தத்தல், "
 "இடைவெளிகள், நகர்த்தி திரும்புகை மற்றும் மற்ற அச்சிடப்படாத எழுத்துகளை KWord காண்பிக்கும்."
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:351
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:358
+#: part/KWView.cpp:357
 #, fuzzy, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்."
 
-#: part/KWView.cpp:360
+#: part/KWView.cpp:359
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1742,17 +1742,17 @@ msgstr ""
 "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்.<br><br>இது செயலாக்கப்பட்ட பின், தத்தல், "
 "இடைவெளிகள், நகர்த்தி திரும்புகை மற்றும் மற்ற அச்சிடப்படாத எழுத்துகளை KWord காண்பிக்கும்."
 
-#: part/KWView.cpp:362
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Show Rulers"
 msgstr "அளவுகோல்களை காட்டு."
 
-#: part/KWView.cpp:364
+#: part/KWView.cpp:363
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "அளவுகோல்களை  காட்டு அல்லது மறை."
 
-#: part/KWView.cpp:366
+#: part/KWView.cpp:365
 #, fuzzy, kde-format
 #| msgid ""
 #| "The rulers are the white measuring spaces top and left of the document. "
@@ -1769,68 +1769,68 @@ msgstr ""
 "பக்கங்களின் இடம் மற்றும் அகல்த்தை காட்டும். பட்டியலாக்கியின் இடத்தையும் மற்றும் பலவற்றுக்கு "
 "உதவும்.<p>வரைகோல்களை நீக்க இந்த குறிப்புப்பெட்டியின் குறியை நீக்குக."
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:376
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "முடிப்பியை காட்டு"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:384
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Show Status Bar"
 msgstr "நிலைப்பட்டையை காட்டு"
 
-#: part/KWView.cpp:386
+#: part/KWView.cpp:385
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides the status bar"
 msgstr "நிலைப்பட்டையை காட்டு"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:391
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:392
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:399
 #, kde-format
 msgid "Semantic Stylesheets..."
 msgstr ""
 
-#: part/KWView.cpp:402
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Modify and add semantic stylesheets"
 msgstr ""
 
-#: part/KWView.cpp:403
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Stylesheets are used to format the display of information which is stored in "
 "RDF."
 msgstr ""
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:417
 #, fuzzy, kde-format
 #| msgid "Insert Page"
 msgid "Configure..."
 msgstr "பக்கத்தை செருகு"
 
-#: part/KWView.cpp:427
+#: part/KWView.cpp:426
 #, fuzzy, kde-format
 #| msgid "Page &Layout..."
 msgid "Page Layout..."
 msgstr "பக்கம் உருவரை"
 
-#: part/KWView.cpp:429
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 msgid "Change properties of entire page"
 msgstr "முழு பக்கத்தின் பண்புகளை மாற்று."
 
-#: part/KWView.cpp:431
+#: part/KWView.cpp:430
 #, fuzzy, kde-format
 #| msgid ""
 #| "Change properties of the entire page.<p>Currently you can change paper "
@@ -1842,34 +1842,34 @@ msgstr ""
 "முழு பக்கத்தின் பண்புகளை மாற்று.<p>தற்போது உங்களால் பக்கத்தின் அளவு, பக்கத்தின் "
 "ஆற்றுபடுத்தல், தலைப்பு மற்றும் முடிப்பு அளவுகள், மற்றும் நெடுக்கை அமைப்புகள் மாற்றலாம்."
 
-#: part/KWView.cpp:434
+#: part/KWView.cpp:433
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Header"
 msgstr "உரை சட்டத்தை உருவாக்குக"
 
-#: part/KWView.cpp:440
+#: part/KWView.cpp:439
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Footer"
 msgstr "உரை சட்டத்தை உருவாக்குக"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:446
 #, kde-format
 msgid "Show Comments"
 msgstr ""
 
-#: part/KWView.cpp:448
+#: part/KWView.cpp:447
 #, kde-format
 msgid "Shows comments in the document"
 msgstr ""
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:453
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:455
+#: part/KWView.cpp:454
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides word counting in status bar"

@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2002-11-08 16:06+0200\n"
 "Last-Translator: Thelma Lungcuzo <thelma@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -590,7 +590,7 @@ msgstr "Uhlobo:"
 msgid "Clone"
 msgstr "Iyavala:"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
 #, fuzzy, kde-format
 msgid "Delete"
 msgstr "Cima Umqolo"
@@ -710,7 +710,7 @@ msgid "Page Size && Margins"
 msgstr "Khusela Ubungakanani"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
+#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
 #, fuzzy, kde-format
 msgid "Create"
 msgstr "Yenza i Table"
@@ -1592,34 +1592,34 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:186
+#: part/KWView.cpp:185
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:277
 #, fuzzy, kde-format
 #| msgid "Frame Properties"
 msgid "Shape Properties..."
 msgstr "Izinto zobumnini Zesakhelo"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:279
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:288
 #, fuzzy, kde-format
 #| msgid "&Create Template From Document..."
 msgid "Create Template From Document..."
 msgstr "&Yenza i Template Esuka Kuxwebhu..."
 
-#: part/KWView.cpp:290
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Gcina olu xwebhu kwaye ulusebenzise mva njenge template"
 
-#: part/KWView.cpp:292
+#: part/KWView.cpp:291
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1628,18 +1628,18 @@ msgstr ""
 "Ungagcina olu xwebhu njenge template. <br><br>Ungasebenzisa le template "
 "intsha njengenqaku lokuqala lolunye uxwebhu."
 
-#: part/KWView.cpp:311
+#: part/KWView.cpp:310
 #, fuzzy, kde-format
 #| msgid "&Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "&Ifomatha Iimpawu"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:316
 #, fuzzy, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Qhobosha umboniso weempawu ezinga-shicilelwayo."
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:318
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1654,35 +1654,35 @@ msgstr ""
 "KWord ikubonisa i tabs, izithuba, ubuyiselo labagcwalisi kunye nabanye "
 "abasebenzi abanga-shicilelwayo."
 
-#: part/KWView.cpp:322
+#: part/KWView.cpp:321
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:327
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:329
+#: part/KWView.cpp:328
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:330
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "Qwalasela Imida ye table"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 msgid "Turns the border display on and off"
 msgstr "Ijika umboniso womda ngokuvula nokuvala."
 
-#: part/KWView.cpp:339
+#: part/KWView.cpp:338
 #, fuzzy, kde-format
 #| msgid ""
 #| "Turns the border display on and off.<br><br>The borders are never "
@@ -1697,18 +1697,18 @@ msgstr ""
 "khetho luyasebenziseka ukubona indlela uxwebhu lizakuvela ngalo kwiphepha "
 "elishicilelweyo."
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:341
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "Qwalasela Imida ye table"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:347
 #, fuzzy, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Qhobosha umboniso weempawu ezinga-shicilelwayo."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:349
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1722,17 +1722,17 @@ msgstr ""
 "KWord ikubonisa i tabs, izithuba, ubuyiselo labagcwalisi kunye nabanye "
 "abasebenzi abanga-shicilelwayo."
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:351
 #, fuzzy, kde-format
 msgid "Show Section Bounds"
 msgstr "Tshintsha iinketho zolungiso oluzenzekelayo."
 
-#: part/KWView.cpp:358
+#: part/KWView.cpp:357
 #, fuzzy, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Qhobosha umboniso weempawu ezinga-shicilelwayo."
 
-#: part/KWView.cpp:360
+#: part/KWView.cpp:359
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1746,17 +1746,17 @@ msgstr ""
 "KWord ikubonisa i tabs, izithuba, ubuyiselo labagcwalisi kunye nabanye "
 "abasebenzi abanga-shicilelwayo."
 
-#: part/KWView.cpp:362
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Show Rulers"
 msgstr "Bonisa Iirula"
 
-#: part/KWView.cpp:364
+#: part/KWView.cpp:363
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "Bonisa okanye fihla iirula."
 
-#: part/KWView.cpp:366
+#: part/KWView.cpp:365
 #, fuzzy, kde-format
 #| msgid ""
 #| "The rulers are the white measuring spaces top and left of the document. "
@@ -1774,67 +1774,67 @@ msgstr ""
 "zingasetyenziswa ukubeka iziniki zithuba phakathi kwezinye.<p>Sukukhangela "
 "le ukuze ukhubazise iirula ukuba zingaboniswa."
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:376
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "Bonisa Umbhalo ozantsi ephepheni"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:384
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Show Status Bar"
 msgstr "Bonisa &Imo yebar "
 
-#: part/KWView.cpp:386
+#: part/KWView.cpp:385
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides the status bar"
 msgstr "Bonisa &Imo yebar "
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:391
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:392
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:399
 #, fuzzy, kde-format
 msgid "Semantic Stylesheets..."
 msgstr "Rhweba ngaphakathi Uhlobo..."
 
-#: part/KWView.cpp:402
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 msgid "Modify and add semantic stylesheets"
 msgstr "Rhweba ngaphakathi Uhlobo..."
 
-#: part/KWView.cpp:403
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Stylesheets are used to format the display of information which is stored in "
 "RDF."
 msgstr ""
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:417
 #, fuzzy, kde-format
 #| msgid "C&onfigure..."
 msgid "Configure..."
 msgstr "Q&walasela..."
 
-#: part/KWView.cpp:427
+#: part/KWView.cpp:426
 #, fuzzy, kde-format
 msgid "Page Layout..."
 msgstr "Tshintsha Ubeko"
 
-#: part/KWView.cpp:429
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 msgid "Change properties of entire page"
 msgstr "Tshintsha izinto zobumnini zephepha lonke."
 
-#: part/KWView.cpp:431
+#: part/KWView.cpp:430
 #, fuzzy, kde-format
 #| msgid ""
 #| "Change properties of the entire page.<p>Currently you can change paper "
@@ -1847,35 +1847,35 @@ msgstr ""
 "ubungakanani bephepha, ulungiso kakuhle lephepha, umbhalo ophezulu ephepheni "
 "nombhalo osezantsi ephepheni, kunye nezicwangciso zomhlathi."
 
-#: part/KWView.cpp:434
+#: part/KWView.cpp:433
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Header"
 msgstr "Yenza Isakhelo Sombhalo"
 
-#: part/KWView.cpp:440
+#: part/KWView.cpp:439
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Footer"
 msgstr "Yenza Isakhelo Sombhalo"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:446
 #, fuzzy, kde-format
 #| msgid "Remove Comment"
 msgid "Show Comments"
 msgstr "Susa Ugqabazo"
 
-#: part/KWView.cpp:448
+#: part/KWView.cpp:447
 #, fuzzy, kde-format
 msgid "Shows comments in the document"
 msgstr "Bonisa kuphela umbhalo woxwebhu."
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:453
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:455
+#: part/KWView.cpp:454
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides word counting in status bar"
