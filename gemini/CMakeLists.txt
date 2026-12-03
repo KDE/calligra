@@ -12,11 +12,14 @@ include_directories(${KOMAIN_INCLUDES}
                     ${CMAKE_SOURCE_DIR}/stage
                     ${CMAKE_SOURCE_DIR}/stage/part
                     ${CMAKE_SOURCE_DIR}/words
-                    ${CMAKE_SOURCE_DIR}/words/part)
+                    ${CMAKE_SOURCE_DIR}/words/part
+                    ${CMAKE_SOURCE_DIR}/sheets
+                    ${CMAKE_BINARY_DIR}/sheets)
 
 set(calligragemini_SRCS
     main.cpp
     ApplicationController.cpp
+    CellInput.cpp
     DocumentListModel.cpp
     DocumentSearch.cpp
     RecentFileManager.cpp
@@ -100,6 +103,10 @@ target_link_libraries(calligragemini PRIVATE
     komain
     wordsprivate
     calligrastageprivate
+    calligrasheetspartlib
+    calligrasheetsui
+    calligrasheetscore
+    calligrasheetsengine
 )
 
 install(TARGETS   calligragemini calligrageminithumbnailhelper ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})

@@ -5,6 +5,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import QtQuick.Controls as QQC2
+import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.calligra as Calligra
 import org.kde.calligra.gemini
@@ -20,6 +21,11 @@ DocumentPage {
     navigateMode: false
 
     onFitRequested: controllerItem.zoomToFitWidth(documentArea.width)
+
+    // Give the keyboard back to the cells
+    function focusCanvas(): void {
+        sheetsCanvas.forceActiveFocus();
+    }
 
     onNavigateModeChanged: {
         if (!navigateMode) {
@@ -47,11 +53,81 @@ DocumentPage {
         document: sheetsDocument
     }
 
+    CellInput {
+        id: cellInput
+    }
+
+    QQC2.ToolBar {
+        id: formulaBar
+
+        anchors {
+            top: parent.top
+            left: parent.left
+            right: parent.right
+        }
+        visible: base.loaded
+
+        contentItem: RowLayout {
+            spacing: Kirigami.Units.smallSpacing
+
+            QQC2.TextField {
+                id: cellNameField
+
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 5
+                enabled: cellInput.active
+                text: cellInput.cellName
+                horizontalAlignment: TextInput.AlignHCenter
+                Accessible.name: KI18n.i18nc("@label:textbox", "Cell")
+                QQC2.ToolTip.text: KI18n.i18nc("@info:tooltip", "Type a cell, such as B5, to go to it")
+                QQC2.ToolTip.visible: hovered
+                QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+
+                onAccepted: {
+                    if (!cellInput.goToCell(text)) {
+                        text = Qt.binding(() => cellInput.cellName);
+                    }
+                    base.focusCanvas();
+                }
+                Keys.onEscapePressed: {
+                    text = Qt.binding(() => cellInput.cellName);
+                    base.focusCanvas();
+                }
+            }
+
+            QQC2.Label {
+                text: KI18n.i18nc("@label formula bar, short for function", "fx")
+                font.italic: true
+                Accessible.ignored: true
+            }
+
+            QQC2.TextField {
+                id: cellContentField
+
+                Layout.fillWidth: true
+                enabled: cellInput.active
+                readOnly: cellInput.readOnly
+                text: cellInput.text
+                placeholderText: KI18n.i18nc("@info:placeholder", "Cell contents or formula")
+                Accessible.name: KI18n.i18nc("@label:textbox", "Cell contents")
+
+                onAccepted: {
+                    cellInput.apply(text);
+                    text = Qt.binding(() => cellInput.text);
+                    base.focusCanvas();
+                }
+                Keys.onEscapePressed: {
+                    text = Qt.binding(() => cellInput.text);
+                    base.focusCanvas();
+                }
+            }
+        }
+    }
+
     Item {
         id: documentArea
 
         anchors {
-            top: parent.top
+            top: formulaBar.visible ? formulaBar.bottom : parent.top
             left: parent.left
             right: parent.right
             bottom: sheetTabs.top
