@@ -23,8 +23,6 @@
 
 #include <KoGlobal.h>
 
-#include "DocumentManager.h"
-#include "RecentFileManager.h"
 #include "RecentImageImageProvider.h"
 
 #include <calligra-version.h>
@@ -107,10 +105,6 @@ int main(int argc, char **argv)
 
     // Initialize all Calligra directories etc.
     KoGlobal::initialize();
-
-    for (const QString &fileName : std::as_const(fileNames)) {
-        DocumentManager::instance()->recentFileManager()->addRecent(fileName);
-    }
 
     QQmlApplicationEngine engine;
     KLocalization::setupLocalizedContext(&engine);

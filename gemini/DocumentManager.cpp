@@ -221,7 +221,6 @@ bool DocumentManager::save()
 {
     if (d->document->save()) {
         d->recentFileManager->addRecent(d->document->url().toLocalFile());
-        d->settingsManager->setCurrentFile(d->document->url().toLocalFile());
         emit documentSaved();
         return true;
     }
@@ -242,7 +241,6 @@ void DocumentManager::saveAs(const QString &filename, const QString &mimetype)
 void DocumentManager::delayedSaveAs()
 {
     d->document->saveAs(QUrl::fromLocalFile(d->saveAsFilename));
-    d->settingsManager->setCurrentFile(d->saveAsFilename);
     d->recentFileManager->addRecent(d->saveAsFilename);
     emit documentSaved();
 }

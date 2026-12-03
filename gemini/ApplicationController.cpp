@@ -10,6 +10,7 @@
 #include <QJsonObject>
 #include <QMimeDatabase>
 #include <QStandardPaths>
+#include <QUrlQuery>
 
 #include <KLocalizedString>
 
@@ -146,12 +147,37 @@ QString ApplicationController::checkFileCanBeOpened(const QString &fileName) con
         return i18nc("@info", "You do not have permission to read the file.");
     }
 
-    const QMimeType mimeType = QMimeDatabase().mimeTypeForFile(info);
-    const KoDocumentEntry entry = KoDocumentEntry::queryByMimeType(mimeType.name());
-    if (!entry.supportsMimeType(QLatin1String(WORDS_MIME_TYPE)) && !entry.supportsMimeType(QLatin1String(STAGE_MIME_TYPE))) {
+    if (documentClass(fileName).isEmpty()) {
+        const QMimeType mimeType = QMimeDatabase().mimeTypeForFile(info);
         return i18nc("@info %1 is a file type", "Calligra Gemini cannot open files of type %1.", mimeType.comment());
     }
     return {};
+}
+
+QString ApplicationController::documentClass(const QString &fileName) const
+{
+    const QUrl url = documentUrl(fileName);
+    if (url.scheme() == QLatin1String("newfile")) {
+        return QUrlQuery(url).queryItemValue(QStringLiteral("mimetype"));
+    }
+
+    QMimeDatabase db;
+    const QMimeType mimeType = url.isLocalFile() ? db.mimeTypeForFile(url.toLocalFile()) : db.mimeTypeForFile(url.path(), QMimeDatabase::MatchExtension);
+    const KoDocumentEntry entry = KoDocumentEntry::queryByMimeType(mimeType.name());
+    for (const char *nativeMimeType : {WORDS_MIME_TYPE, STAGE_MIME_TYPE}) {
+        if (entry.supportsMimeType(QLatin1String(nativeMimeType))) {
+            return QLatin1String(nativeMimeType);
+        }
+    }
+    return {};
+}
+
+QUrl ApplicationController::documentUrl(const QString &fileName) const
+{
+    if (fileName.contains(QLatin1String("://"))) {
+        return QUrl(fileName);
+    }
+    return QUrl::fromLocalFile(fileName);
 }
 
 bool ApplicationController::fileExists(const QString &fileName) const
@@ -215,7 +241,6 @@ bool ApplicationController::saveAs(const QUrl &url)
     }
 
     const QString fileName = url.toLocalFile();
-    DocumentManager::instance()->settingsManager()->setCurrentFile(fileName);
     DocumentManager::instance()->recentFileManager()->addRecent(fileName);
     Q_EMIT windowTitleChanged();
     return true;

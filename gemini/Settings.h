@@ -19,8 +19,6 @@ class Settings : public QObject
     Q_OBJECT
     QML_ELEMENT
     QML_SINGLETON
-    Q_PROPERTY(QString currentFile READ currentFile WRITE setCurrentFile NOTIFY currentFileChanged)
-    Q_PROPERTY(QString currentFileClass READ currentFileClass NOTIFY currentFileChanged)
     Q_PROPERTY(bool temporaryFile READ isTemporaryFile WRITE setTemporaryFile NOTIFY temporaryFileChanged)
     Q_PROPERTY(QString wordsMimeType READ wordsMimeType CONSTANT)
     Q_PROPERTY(QString stageMimeType READ stageMimeType CONSTANT)
@@ -33,10 +31,6 @@ public:
 
 public Q_SLOTS:
 
-    QString currentFile() const;
-    QString currentFileClass() const;
-    void setCurrentFile(const QString &fileName);
-
     bool isTemporaryFile() const;
     void setTemporaryFile(bool temp);
 
@@ -47,7 +41,6 @@ public Q_SLOTS:
 
 Q_SIGNALS:
     void canvasChanged();
-    void currentFileChanged();
     void temporaryFileChanged();
     void loadingFinished();
 

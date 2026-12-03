@@ -25,6 +25,7 @@ Item {
     property QtObject canvas: stageCanvas
     property alias source: stageDocument.source
     property alias navigateMode: controllerFlickable.enabled
+    readonly property bool loaded: stageDocument.status === Calligra.DocumentStatus.Loaded
 
     readonly property real zoom: controllerItem.zoom
     readonly property real minimumZoom: controllerItem.minimumZoom
@@ -60,16 +61,12 @@ Item {
         id: stageDocument
 
         onStatusChanged: {
-            if (status == Calligra.DocumentStatus.Loading) {
-                baseLoadingDialog.open();
-            } else if (status == Calligra.DocumentStatus.Loaded) {
+            if (status == Calligra.DocumentStatus.Loaded) {
                 ApplicationController.setDocAndPart(stageDocument.document, stageDocument.part);
-                baseLoadingDialog.hideMe();
                 if (base.zoomFits) {
                     Qt.callLater(base.zoomToFit);
                 }
             } else if (status == Calligra.DocumentStatus.Failed) {
-                baseLoadingDialog.close();
                 base.loadingFailed(errorMessage);
             }
         }

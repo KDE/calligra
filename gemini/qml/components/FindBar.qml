@@ -21,7 +21,11 @@ QQC2.ToolBar {
     }
 
     // Only highlight the matches while the bar is shown
-    onVisibleChanged: search.text = visible ? searchField.text : ""
+    onVisibleChanged: {
+        if (search) {
+            search.text = visible ? searchField.text : "";
+        }
+    }
 
     contentItem: RowLayout {
         spacing: Kirigami.Units.smallSpacing

@@ -95,21 +95,7 @@ Kirigami.ApplicationWindow {
             showOpenError(fileName, error);
             return;
         }
-        baseLoadingDialog.open();
-        loadInitiator.fileName = fileName;
-        loadInitiator.start();
-    }
-    Timer {
-        id: loadInitiator
-        running: false; repeat: false; interval: 1
-        property string fileName
-        onTriggered: {
-            pageStack.layers.push(mainPage);
-            Settings.currentFile = "";
-            Settings.currentFile = fileName;
-            pageStack.layers.currentItem.openFileReal(fileName);
-            RecentFileManager.addRecent(fileName);
-        }
+        pageStack.layers.push(mainPage, { fileName: fileName });
     }
 
     contextDrawer: Kirigami.ContextDrawer {
@@ -340,31 +326,6 @@ Kirigami.ApplicationWindow {
             ApplicationController.discardChanges();
             base.closeConfirmed = true;
             base.close();
-        }
-    }
-
-    // This component is used to get around the fact that MainPage takes a very long time to initialise in some cases
-    QQC2.Dialog {
-        id: baseLoadingDialog
-        parent: QQC2.Overlay.overlay
-        anchors.centerIn: parent
-        title: KI18n.i18nc("@title:window", "Loading Document")
-        modal: true
-        closePolicy: QQC2.Popup.NoAutoClose
-
-        contentItem: QQC2.ProgressBar {
-            indeterminate: true
-            Accessible.name: baseLoadingDialog.title
-        }
-
-        function hideMe() {
-            loadingTimer.restart()
-        }
-
-        Timer {
-            id: loadingTimer
-            interval: 500
-            onTriggered: baseLoadingDialog.close()
         }
     }
 }

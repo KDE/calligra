@@ -49,6 +49,12 @@ public:
 
     Q_INVOKABLE bool fileExists(const QString &fileName) const;
 
+    /// The native mime type of the application handling @p fileName, or an empty string if none does
+    Q_INVOKABLE QString documentClass(const QString &fileName) const;
+
+    /// @p fileName, a local file or a newfile: or template: url, as a url to load
+    Q_INVOKABLE QUrl documentUrl(const QString &fileName) const;
+
     /// Whether the current document can be saved without asking for a file name
     Q_INVOKABLE bool hasFileName() const;
 

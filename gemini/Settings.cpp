@@ -30,8 +30,6 @@ public:
     {
     }
 
-    QString currentFile;
-    QString currentFileClass;
     bool temporaryFile;
 };
 
@@ -44,45 +42,6 @@ Settings::Settings(QObject *parent)
 Settings::~Settings()
 {
     delete d;
-}
-
-QString Settings::currentFile() const
-{
-    return d->currentFile;
-}
-
-QString Settings::currentFileClass() const
-{
-    return d->currentFileClass;
-}
-
-void Settings::setCurrentFile(const QString &fileName)
-{
-    qApp->processEvents();
-    if (fileName.isEmpty()) {
-        d->currentFile = fileName;
-        d->currentFileClass = "No document set, consequently no class. This is expected behaviour, do not report.";
-        emit currentFileChanged();
-    } else if (fileName != d->currentFile) {
-        QUrl url(fileName);
-        if (url.scheme() == "newfile") {
-            QUrlQuery query(url.query());
-            d->currentFileClass = query.queryItemValue("mimetype");
-        } else {
-            QMimeDatabase db;
-            QMimeType mimeType = db.mimeTypeForUrl(url);
-            KoDocumentEntry documentEntry = KoDocumentEntry::queryByMimeType(mimeType.name());
-            if (documentEntry.supportsMimeType(WORDS_MIME_TYPE)) {
-                d->currentFileClass = WORDS_MIME_TYPE;
-            } else if (documentEntry.supportsMimeType(STAGE_MIME_TYPE)) {
-                d->currentFileClass = STAGE_MIME_TYPE;
-            } else {
-                d->currentFileClass = QString("Unsupported document! Reported mimetype is %1").arg(mimeType.name());
-            }
-        }
-        d->currentFile = fileName;
-        emit currentFileChanged();
-    }
 }
 
 bool Settings::isTemporaryFile() const

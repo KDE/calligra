@@ -19,6 +19,11 @@ Kirigami.Page {
     id: base;
     property string pageName: "MainPage";
     required property WelcomePage application;
+    /// Local file, or newfile: or template: url, of the document to open
+    property string fileName
+    readonly property string documentClass: ApplicationController.documentClass(fileName)
+    readonly property bool isPresentation: documentClass === Settings.stageMimeType
+    readonly property bool loaded: viewLoader.item !== null && viewLoader.item.loaded
 
     readonly property bool textToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "TextToolFactory_ID";
     readonly property bool imageToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "InteractionTool";
@@ -41,28 +46,6 @@ Kirigami.Page {
         if (ApplicationController.isDocumentModified()) {
             event.accepted = true;
             saveBeforeExitDialog.open();
-        }
-    }
-
-    function openFileReal(fileName) {
-        if(Settings.currentFileClass === Settings.wordsMimeType) {
-            viewLoader.sourceComponent = wordsView;
-        } else if(Settings.currentFileClass === Settings.stageMimeType) {
-            viewLoader.sourceComponent = stageView;
-        } else {
-            if(Settings.currentFile !== "") {
-                console.debug("BANG!");
-            }
-        }
-        if(viewLoader.item) {
-            if(fileName.indexOf("://") > 0) {
-                viewLoader.item.source = fileName;
-            } else {
-                if(fileName[0] !== "/") {
-                    fileName = "/" + fileName;
-                }
-                viewLoader.item.source = "file://" + fileName;
-            }
         }
     }
 
@@ -179,66 +162,66 @@ Kirigami.Page {
         Kirigami.Action {
             visible: base.textToolActive;
             displayComponent: QQC2.Label {
-                text: textFormat.fontFamily.length > 0 ? KI18n.i18nc("@info:status font family and point size", "%1 %2", textFormat.fontFamily, textFormat.fontSize) : "";
+                text: textFormatting.fontFamily.length > 0 ? KI18n.i18nc("@info:status font family and point size", "%1 %2", textFormatting.fontFamily, textFormatting.fontSize) : "";
             }
         },
         FormatAction {
             text: KI18n.i18nc("@action:intoolbar", "Bold");
             icon.name: "format-text-bold";
             visible: base.textToolActive;
-            formatActive: textFormat.bold;
-            onFormatToggled: active => base.applyFormat(() => textFormat.bold = active);
+            formatActive: textFormatting.bold;
+            onFormatToggled: active => base.applyFormat(() => textFormatting.bold = active);
         },
         FormatAction {
             text: KI18n.i18nc("@action:intoolbar", "Italic");
             icon.name: "format-text-italic";
             visible: base.textToolActive;
-            formatActive: textFormat.italic;
-            onFormatToggled: active => base.applyFormat(() => textFormat.italic = active);
+            formatActive: textFormatting.italic;
+            onFormatToggled: active => base.applyFormat(() => textFormatting.italic = active);
         },
         FormatAction {
             text: KI18n.i18nc("@action:intoolbar", "Underline");
             icon.name: "format-text-underline";
             visible: base.textToolActive;
-            formatActive: textFormat.underline;
-            onFormatToggled: active => base.applyFormat(() => textFormat.underline = active);
+            formatActive: textFormatting.underline;
+            onFormatToggled: active => base.applyFormat(() => textFormatting.underline = active);
         },
         FormatAction {
             text: KI18n.i18nc("@action:intoolbar", "Bullet List");
             icon.name: "format-list-unordered";
             visible: base.textToolActive;
-            formatActive: textFormat.bulletList;
-            onFormatToggled: active => base.applyFormat(() => textFormat.bulletList = active);
+            formatActive: textFormatting.bulletList;
+            onFormatToggled: active => base.applyFormat(() => textFormatting.bulletList = active);
         },
         Kirigami.Action {
             text: KI18n.i18nc("@action:intoolbar", "Alignment");
-            icon.name: ["format-justify-left", "format-justify-center", "format-justify-right", "format-justify-fill"][textFormat.alignment];
+            icon.name: ["format-justify-left", "format-justify-center", "format-justify-right", "format-justify-fill"][textFormatting.alignment];
             visible: base.textToolActive;
             displayHint: Kirigami.DisplayHint.IconOnly;
 
             FormatAction {
                 text: KI18n.i18nc("@action:inmenu", "Align Left");
                 icon.name: "format-justify-left";
-                formatActive: textFormat.alignment === TextFormat.AlignLeft;
-                onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignLeft);
+                formatActive: textFormatting.alignment === TextFormat.AlignLeft;
+                onFormatToggled: base.applyFormat(() => textFormatting.alignment = TextFormat.AlignLeft);
             }
             FormatAction {
                 text: KI18n.i18nc("@action:inmenu", "Align Center");
                 icon.name: "format-justify-center";
-                formatActive: textFormat.alignment === TextFormat.AlignCenter;
-                onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignCenter);
+                formatActive: textFormatting.alignment === TextFormat.AlignCenter;
+                onFormatToggled: base.applyFormat(() => textFormatting.alignment = TextFormat.AlignCenter);
             }
             FormatAction {
                 text: KI18n.i18nc("@action:inmenu", "Align Right");
                 icon.name: "format-justify-right";
-                formatActive: textFormat.alignment === TextFormat.AlignRight;
-                onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignRight);
+                formatActive: textFormatting.alignment === TextFormat.AlignRight;
+                onFormatToggled: base.applyFormat(() => textFormatting.alignment = TextFormat.AlignRight);
             }
             FormatAction {
                 text: KI18n.i18nc("@action:inmenu", "Justify");
                 icon.name: "format-justify-fill";
-                formatActive: textFormat.alignment === TextFormat.AlignJustify;
-                onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignJustify);
+                formatActive: textFormatting.alignment === TextFormat.AlignJustify;
+                onFormatToggled: base.applyFormat(() => textFormatting.alignment = TextFormat.AlignJustify);
             }
         },
 
@@ -384,10 +367,10 @@ Kirigami.Page {
                 onTriggered: viewLoader.item.setZoom(1);
             }
             Kirigami.Action {
-                text: Settings.currentFileClass === Settings.stageMimeType
+                text: base.isPresentation
                     ? KI18n.i18nc("@action:inmenu", "Fit Slide")
                     : KI18n.i18nc("@action:inmenu", "Fit Width");
-                icon.name: Settings.currentFileClass === Settings.stageMimeType ? "zoom-fit-best" : "zoom-fit-width";
+                icon.name: base.isPresentation ? "zoom-fit-best" : "zoom-fit-width";
                 checkable: true;
                 checked: viewLoader.item ? viewLoader.item.zoomFits : false;
                 onTriggered: {
@@ -399,7 +382,7 @@ Kirigami.Page {
         Kirigami.Action {
             text: KI18n.i18nc("@action:intoolbar", "Present");
             icon.name: "view-presentation";
-            visible: Settings.currentFileClass === Settings.stageMimeType;
+            visible: base.isPresentation;
             onTriggered: {
                 closeToolbarMenus();
                 base.application.pageStack.layers.push(presentationDJMode);
@@ -497,7 +480,7 @@ Kirigami.Page {
         onAccepted: shapeFormat.insertImage(selectedFile);
     }
     TextFormat {
-        id: textFormat;
+        id: textFormatting;
         textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
     }
     ToolManager {
@@ -507,11 +490,33 @@ Kirigami.Page {
     Loader {
         id: viewLoader;
         anchors.fill: parent;
+        // Loading blocks the event loop, so only start once the page and its placeholder are shown
+        active: false;
+        sourceComponent: base.isPresentation ? stageView : wordsView;
+        // Set once the page exists, so the Connections below see a failure
+        onLoaded: item.source = ApplicationController.documentUrl(base.fileName);
+    }
+    Connections {
+        target: base.Window.window;
+        enabled: !viewLoader.active && base.QQC2.StackView.status === QQC2.StackView.Active;
+        function onFrameSwapped(): void {
+            viewLoader.active = true;
+        }
+    }
+    Rectangle {
+        anchors.fill: parent;
+        visible: !base.loaded;
+        color: Kirigami.Theme.backgroundColor;
+
+        Kirigami.LoadingPlaceholder {
+            anchors.centerIn: parent;
+            text: KI18n.i18nc("@info:placeholder", "Loading document…");
+        }
     }
     Connections {
         target: viewLoader.item;
         function onLoadingFailed(message: string): void {
-            const fileName = Settings.currentFile;
+            const fileName = base.fileName;
             // Leave the document page once its loading code has returned
             Qt.callLater(() => {
                 base.application.showOpenError(fileName, message);
@@ -524,6 +529,13 @@ Kirigami.Page {
     }
     Component { id: stageView; StageDocumentPage {} }
     Component { id: wordsView; WordsDocumentPage {} }
+
+    onLoadedChanged: {
+        // New documents and templates are not files to come back to
+        if (loaded && ApplicationController.fileExists(fileName)) {
+            RecentFileManager.addRecent(fileName);
+        }
+    }
     Component {
         id: presentationDJMode
         PresentationDJMode {
