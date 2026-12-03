@@ -6,6 +6,7 @@
 import QtQuick
 import org.kde.kirigami as Kirigami
 import org.kde.calligra.gemini
+import org.kde.ki18n
 
 Kirigami.ScrollablePage {
     id: root
@@ -14,10 +15,10 @@ Kirigami.ScrollablePage {
     signal customDocumentRequested()
 
     objectName: "WelcomePageWords"
-    title: i18nc("@title", "Create a Text Document")
+    title: KI18n.i18nc("@title", "Create a Text Document")
 
     actions: Kirigami.Action {
-        text: i18nc("@action:button", "Create Custom Document…")
+        text: KI18n.i18nc("@action:button", "Create Custom Document…")
         icon.name: "configure"
         onTriggered: root.customDocumentRequested()
     }

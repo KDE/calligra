@@ -11,6 +11,7 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.calligra.gemini
 import org.kde.calligra as Calligra
+import org.kde.ki18n
 
 // Presenter console, with the slides shown full screen on an external screen if there is one
 Kirigami.Page {
@@ -54,18 +55,18 @@ Kirigami.Page {
         }
     }
 
-    title: i18nc("@title", "Slide %1 of %2", root.currentSlide + 1, root.slideCount)
+    title: KI18n.i18nc("@title", "Slide %1 of %2", root.currentSlide + 1, root.slideCount)
 
     actions: [
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Previous Slide")
+            text: KI18n.i18nc("@action:intoolbar", "Previous Slide")
             icon.name: "go-previous"
             enabled: root.currentSlide > 0
             displayHint: Kirigami.DisplayHint.IconOnly
             onTriggered: root.goToSlide(root.currentSlide - 1)
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Next Slide")
+            text: KI18n.i18nc("@action:intoolbar", "Next Slide")
             icon.name: "go-next"
             enabled: root.currentSlide < root.slideCount - 1
             displayHint: Kirigami.DisplayHint.IconOnly
@@ -76,7 +77,7 @@ Kirigami.Page {
         },
         Kirigami.Action {
             id: pointerAction
-            text: i18nc("@action:intoolbar", "Pointer")
+            text: KI18n.i18nc("@action:intoolbar", "Pointer")
             icon.name: "cursor-arrow"
             checkable: true
             checked: true
@@ -84,7 +85,7 @@ Kirigami.Page {
         },
         Kirigami.Action {
             id: highlighterAction
-            text: i18nc("@action:intoolbar", "Highlighter")
+            text: KI18n.i18nc("@action:intoolbar", "Highlighter")
             icon.name: "draw-highlight"
             checkable: true
             QQC2.ActionGroup.group: toolGroup
@@ -93,7 +94,7 @@ Kirigami.Page {
             separator: true
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "End Presentation")
+            text: KI18n.i18nc("@action:intoolbar", "End Presentation")
             icon.name: "media-playback-stop"
             shortcut: "Escape"
             onTriggered: root.closeRequested()
@@ -164,7 +165,7 @@ Kirigami.Page {
             spacing: Kirigami.Units.largeSpacing
 
             Kirigami.Heading {
-                text: i18nc("@title:group", "Next Slide")
+                text: KI18n.i18nc("@title:group", "Next Slide")
                 level: 3
             }
             Slide {
@@ -178,7 +179,7 @@ Kirigami.Page {
                 }
             }
             QQC2.Label {
-                text: i18nc("@info", "End of the presentation")
+                text: KI18n.i18nc("@info", "End of the presentation")
                 visible: root.currentSlide >= root.slideCount - 1
                 color: Kirigami.Theme.disabledTextColor
             }
@@ -194,7 +195,7 @@ Kirigami.Page {
                 TapHandler {
                     onTapped: root.elapsedSeconds = 0
                 }
-                QQC2.ToolTip.text: i18nc("@info:tooltip", "Time elapsed. Click to reset.")
+                QQC2.ToolTip.text: KI18n.i18nc("@info:tooltip", "Time elapsed. Click to reset.")
                 QQC2.ToolTip.visible: hoverHandler.hovered
                 QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
@@ -210,7 +211,7 @@ Kirigami.Page {
 
         readonly property var targetScreen: Qt.application.screens.length > 1 ? Qt.application.screens[Qt.application.screens.length - 1] : null
 
-        title: i18nc("@title:window", "Presentation")
+        title: KI18n.i18nc("@title:window", "Presentation")
         color: "black"
         screen: targetScreen
         x: targetScreen ? targetScreen.virtualX : 0

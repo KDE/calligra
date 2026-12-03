@@ -12,6 +12,7 @@ import org.kde.kirigamiaddons.delegates as Delegates
 import "components"
 import org.kde.calligra as Calligra
 import org.kde.calligra.gemini
+import org.kde.ki18n
 
 Item {
     id: base
@@ -118,7 +119,7 @@ Item {
 
                 width: ListView.view.width
                 highlighted: base.currentPage === index + 1
-                text: i18nc("@info:tooltip page number", "Page %1", index + 1)
+                text: KI18n.i18nc("@info:tooltip page number", "Page %1", index + 1)
                 onClicked: {
                     base.goToPage(index + 1);
                     base.canvasInteractionStarted();

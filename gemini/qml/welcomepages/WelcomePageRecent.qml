@@ -8,15 +8,16 @@ import QtQuick 2.0
 import org.kde.calligra.gemini
 import org.kde.kirigami 2.14 as Kirigami
 import "../components"
+import org.kde.ki18n
 
 Kirigami.ScrollablePage {
     id: base;
     objectName: "WelcomePageRecent";
     signal openFileRequested()
     signal fileSelected(fileName: string)
-    title: i18n("Recently Opened Document")
+    title: KI18n.i18nc("@title", "Recent Documents")
     actions:Kirigami.Action {
-        text: i18n("Open Other...");
+        text: KI18n.i18nc("@action:button", "Open Other…");
         icon.name: "document-open";
         onTriggered: base.openFileRequested();
     }
@@ -34,7 +35,8 @@ Kirigami.ScrollablePage {
         }
         Kirigami.PlaceholderMessage {
             anchors.centerIn: parent;
-            text: i18n("There are no recent documents to list.\n\nTo see anything here, open some documents and they\nwill show up here in the order in which they were opened.");
+            text: KI18n.i18nc("@info:placeholder", "No recent documents");
+            explanation: KI18n.i18nc("@info:placeholder", "Documents you open will show up here");
             width: parent.width - (Kirigami.Units.largeSpacing * 4)
             visible: docList.count === 0;
         }

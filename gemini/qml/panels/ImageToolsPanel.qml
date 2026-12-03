@@ -10,6 +10,7 @@ import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.calligra.gemini
+import org.kde.ki18n
 
 RowLayout {
     id: root
@@ -33,12 +34,12 @@ RowLayout {
         live: false
         value: Math.round(root.shapeFormat.opacity * 100)
         enabled: root.shapeFormat.hasSelection
-        Accessible.name: i18nc("@label:slider", "Opacity")
+        Accessible.name: KI18n.i18nc("@label:slider", "Opacity")
         Layout.preferredWidth: Kirigami.Units.gridUnit * 10
         onMoved: root.shapeFormat.opacity = value / 100
     }
     QQC2.Label {
-        text: i18nc("@info opacity in percent", "%1%", Math.round(opacitySlider.valueAt(opacitySlider.position)))
+        text: KI18n.i18nc("@info opacity in percent", "%1%", Math.round(opacitySlider.valueAt(opacitySlider.position)))
         horizontalAlignment: Text.AlignRight
         Layout.minimumWidth: Kirigami.Units.gridUnit * 2.5
     }

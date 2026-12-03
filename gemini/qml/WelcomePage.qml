@@ -14,6 +14,7 @@ import org.kde.kirigami 2.1 as Kirigami
 import org.kde.kirigamiaddons.delegates as Delegates
 import "welcomepages"
 import "components"
+import org.kde.ki18n
 
 Kirigami.ApplicationWindow {
     id: base;
@@ -59,7 +60,7 @@ Kirigami.ApplicationWindow {
                     onSaved();
                 }
             } else {
-                showPassiveNotification(i18nc("@info", "Could not save the document."));
+                showPassiveNotification(KI18n.i18nc("@info", "Could not save the document."));
             }
         } else {
             openSaveAsDialog(onSaved);
@@ -84,7 +85,7 @@ Kirigami.ApplicationWindow {
 
     function showOpenError(fileName: string, message: string): void {
         openErrorDialog.fileName = fileName;
-        openErrorDialog.subtitle = message.length > 0 ? message : i18nc("@info", "The document is damaged or in an unsupported format.");
+        openErrorDialog.subtitle = message.length > 0 ? message : KI18n.i18nc("@info", "The document is damaged or in an unsupported format.");
         openErrorDialog.open();
     }
 
@@ -144,7 +145,7 @@ Kirigami.ApplicationWindow {
             rightPadding: Kirigami.Units.largeSpacing
             Kirigami.Heading {
                 level: 1
-                text: i18n("Calligra Gemini")
+                text: KI18n.i18nc("@title", "Calligra Gemini")
             }
         }
 
@@ -184,11 +185,11 @@ Kirigami.ApplicationWindow {
                 }
 
                 PlaceHeading {
-                    text: i18n("Open")
+                    text: KI18n.i18nc("@title:group", "Open")
                 }
                 PlaceItem {
                     id: recentDocumentsItem
-                    text: i18n("Recent Documents")
+                    text: KI18n.i18nc("@action:button", "Recent Documents")
                     icon.name: "document-open-recent"
                     onToggled: if(checked) { pageStack.replace(welcomePageRecent) }
                     QQC2.ButtonGroup.group: placeGroup
@@ -196,24 +197,24 @@ Kirigami.ApplicationWindow {
                 }
                 PlaceItem {
                     id: libraryItem
-                    text: i18n("Library")
+                    text: KI18n.i18nc("@action:button", "Library")
                     icon.name: "folder-documents"
                     onToggled: if(checked) { pageStack.replace(welcomePageFilebrowser) }
                     QQC2.ButtonGroup.group: placeGroup
                 }
                 PlaceHeading {
-                    text: i18n("Create new")
+                    text: KI18n.i18nc("@title:group", "Create New")
                 }
                 PlaceItem {
                     id: documentItem
-                    text: i18n("Document")
+                    text: KI18n.i18nc("@action:button", "Document")
                     icon.name: "x-office-document"
                     onToggled: if(checked) { pageStack.replace(welcomePageWords) }
                     QQC2.ButtonGroup.group: placeGroup
                 }
                 PlaceItem {
                     id: presentationItem
-                    text: i18n("Presentation")
+                    text: KI18n.i18nc("@action:button", "Presentation")
                     icon.name: "x-office-presentation"
                     onToggled: if(checked) { pageStack.replace(welcomePageStage) }
                     QQC2.ButtonGroup.group: placeGroup
@@ -259,7 +260,7 @@ Kirigami.ApplicationWindow {
 
     Dialogs.FileDialog {
         id: openDialog
-        title: i18nc("@title:window", "Open Document")
+        title: KI18n.i18nc("@title:window", "Open Document")
         fileMode: Dialogs.FileDialog.OpenFile
         nameFilters: ApplicationController.openFileNameFilters
         currentFolder: StandardPaths.writableLocation(StandardPaths.DocumentsLocation)
@@ -269,7 +270,7 @@ Kirigami.ApplicationWindow {
     Dialogs.FileDialog {
         id: saveAsDialog
         property var onSaved: null
-        title: i18nc("@title:window", "Save Document")
+        title: KI18n.i18nc("@title:window", "Save Document")
         fileMode: Dialogs.FileDialog.SaveFile
         currentFolder: StandardPaths.writableLocation(StandardPaths.DocumentsLocation)
         onAccepted: {
@@ -278,7 +279,7 @@ Kirigami.ApplicationWindow {
                     onSaved();
                 }
             } else {
-                base.showPassiveNotification(i18nc("@info", "Could not save the document."));
+                base.showPassiveNotification(KI18n.i18nc("@info", "Could not save the document."));
             }
             onSaved = null;
         }
@@ -287,15 +288,15 @@ Kirigami.ApplicationWindow {
 
     Dialogs.FileDialog {
         id: exportPdfDialog
-        title: i18nc("@title:window", "Export as PDF")
+        title: KI18n.i18nc("@title:window", "Export as PDF")
         fileMode: Dialogs.FileDialog.SaveFile
         defaultSuffix: "pdf"
-        nameFilters: [i18nc("@item:inlistbox file dialog filter", "PDF Documents (*.pdf)")]
+        nameFilters: [KI18n.i18nc("@item:inlistbox file dialog filter", "PDF Documents (*.pdf)")]
         onAccepted: {
             if (ApplicationController.exportToPdf(selectedFile)) {
-                base.showPassiveNotification(i18nc("@info", "Exported to %1", ApplicationController.urlToLocalFile(selectedFile)));
+                base.showPassiveNotification(KI18n.i18nc("@info", "Exported to %1", ApplicationController.urlToLocalFile(selectedFile)));
             } else {
-                base.showPassiveNotification(i18nc("@info", "Could not export the document."));
+                base.showPassiveNotification(KI18n.i18nc("@info", "Could not export the document."));
             }
         }
     }
@@ -305,10 +306,10 @@ Kirigami.ApplicationWindow {
         property string fileName
         readonly property bool missing: fileName.length > 0 && !fileName.includes(":") && !ApplicationController.fileExists(fileName)
 
-        title: i18nc("@title:dialog %1 is a file name", "Could Not Open “%1”", fileName.substring(fileName.lastIndexOf("/") + 1))
+        title: KI18n.i18nc("@title:dialog %1 is a file name", "Could Not Open “%1”", fileName.substring(fileName.lastIndexOf("/") + 1))
         standardButtons: Kirigami.Dialog.Ok
         customFooterActions: Kirigami.Action {
-            text: i18nc("@action:button", "Remove from Recent Documents")
+            text: KI18n.i18nc("@action:button", "Remove from Recent Documents")
             icon.name: "edit-delete-remove"
             visible: openErrorDialog.missing
             onTriggered: {
@@ -323,11 +324,11 @@ Kirigami.ApplicationWindow {
         parent: QQC2.Overlay.overlay
         anchors.centerIn: parent
         modal: true
-        title: i18nc("@title:window", "Save Changes")
+        title: KI18n.i18nc("@title:window", "Save Changes")
         standardButtons: QQC2.Dialog.Save | QQC2.Dialog.Discard | QQC2.Dialog.Cancel
 
         contentItem: QQC2.Label {
-            text: i18nc("@info", "The document was modified. Do you want to save it before closing?")
+            text: KI18n.i18nc("@info", "The document was modified. Do you want to save it before closing?")
             wrapMode: Text.WordWrap
         }
 
@@ -347,7 +348,7 @@ Kirigami.ApplicationWindow {
         id: baseLoadingDialog
         parent: QQC2.Overlay.overlay
         anchors.centerIn: parent
-        title: i18nc("@title:window", "Loading Document")
+        title: KI18n.i18nc("@title:window", "Loading Document")
         modal: true
         closePolicy: QQC2.Popup.NoAutoClose
 

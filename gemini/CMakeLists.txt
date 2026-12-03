@@ -2,6 +2,7 @@ project(calligragemini)
 
 include(ECMFindQmlModule)
 ecm_find_qmlmodule(org.kde.kirigamiaddons.delegates REQUIRED)
+ecm_find_qmlmodule(org.kde.ki18n REQUIRED)
 
 include_directories(${KOMAIN_INCLUDES}
                     ${CMAKE_CURRENT_SOURCE_DIR}

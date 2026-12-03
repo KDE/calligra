@@ -13,6 +13,7 @@ import "panels"
 import org.kde.calligra.gemini
 import org.kde.calligra 1.0 as Calligra
 import org.kde.kirigami 2.7 as Kirigami
+import org.kde.ki18n
 
 Kirigami.Page {
     id: base;
@@ -123,7 +124,7 @@ Kirigami.Page {
 
     actions: [
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Save");
+            text: KI18n.i18nc("@action:intoolbar", "Save");
             icon.name: "document-save";
             onTriggered: {
                 closeToolbarMenus();
@@ -131,7 +132,7 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Undo");
+            text: KI18n.i18nc("@action:intoolbar", "Undo");
             icon.name: "edit-undo";
             enabled: ApplicationController.canUndo;
             displayHint: Kirigami.DisplayHint.IconOnly;
@@ -141,7 +142,7 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Redo");
+            text: KI18n.i18nc("@action:intoolbar", "Redo");
             icon.name: "edit-redo";
             enabled: ApplicationController.canRedo;
             displayHint: Kirigami.DisplayHint.IconOnly;
@@ -151,7 +152,7 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar Stop editing the document", "Done");
+            text: KI18n.i18nc("@action:intoolbar Stop editing the document", "Done");
             icon.name: "dialog-ok";
             visible: viewLoader.item ? !viewLoader.item.navigateMode : false;
             onTriggered: {
@@ -166,7 +167,7 @@ Kirigami.Page {
             visible: base.textToolActive;
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Text Style");
+            text: KI18n.i18nc("@action:intoolbar", "Text Style");
             icon.name: "draw-text";
             visible: base.textToolActive;
             displayHint: Kirigami.DisplayHint.IconOnly;
@@ -178,63 +179,63 @@ Kirigami.Page {
         Kirigami.Action {
             visible: base.textToolActive;
             displayComponent: QQC2.Label {
-                text: textFormat.fontFamily.length > 0 ? i18nc("@info:status font family and point size", "%1 %2", textFormat.fontFamily, textFormat.fontSize) : "";
+                text: textFormat.fontFamily.length > 0 ? KI18n.i18nc("@info:status font family and point size", "%1 %2", textFormat.fontFamily, textFormat.fontSize) : "";
             }
         },
         FormatAction {
-            text: i18nc("@action:intoolbar", "Bold");
+            text: KI18n.i18nc("@action:intoolbar", "Bold");
             icon.name: "format-text-bold";
             visible: base.textToolActive;
             formatActive: textFormat.bold;
             onFormatToggled: active => base.applyFormat(() => textFormat.bold = active);
         },
         FormatAction {
-            text: i18nc("@action:intoolbar", "Italic");
+            text: KI18n.i18nc("@action:intoolbar", "Italic");
             icon.name: "format-text-italic";
             visible: base.textToolActive;
             formatActive: textFormat.italic;
             onFormatToggled: active => base.applyFormat(() => textFormat.italic = active);
         },
         FormatAction {
-            text: i18nc("@action:intoolbar", "Underline");
+            text: KI18n.i18nc("@action:intoolbar", "Underline");
             icon.name: "format-text-underline";
             visible: base.textToolActive;
             formatActive: textFormat.underline;
             onFormatToggled: active => base.applyFormat(() => textFormat.underline = active);
         },
         FormatAction {
-            text: i18nc("@action:intoolbar", "Bullet List");
+            text: KI18n.i18nc("@action:intoolbar", "Bullet List");
             icon.name: "format-list-unordered";
             visible: base.textToolActive;
             formatActive: textFormat.bulletList;
             onFormatToggled: active => base.applyFormat(() => textFormat.bulletList = active);
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Alignment");
+            text: KI18n.i18nc("@action:intoolbar", "Alignment");
             icon.name: ["format-justify-left", "format-justify-center", "format-justify-right", "format-justify-fill"][textFormat.alignment];
             visible: base.textToolActive;
             displayHint: Kirigami.DisplayHint.IconOnly;
 
             FormatAction {
-                text: i18nc("@action:inmenu", "Align Left");
+                text: KI18n.i18nc("@action:inmenu", "Align Left");
                 icon.name: "format-justify-left";
                 formatActive: textFormat.alignment === TextFormat.AlignLeft;
                 onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignLeft);
             }
             FormatAction {
-                text: i18nc("@action:inmenu", "Align Center");
+                text: KI18n.i18nc("@action:inmenu", "Align Center");
                 icon.name: "format-justify-center";
                 formatActive: textFormat.alignment === TextFormat.AlignCenter;
                 onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignCenter);
             }
             FormatAction {
-                text: i18nc("@action:inmenu", "Align Right");
+                text: KI18n.i18nc("@action:inmenu", "Align Right");
                 icon.name: "format-justify-right";
                 formatActive: textFormat.alignment === TextFormat.AlignRight;
                 onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignRight);
             }
             FormatAction {
-                text: i18nc("@action:inmenu", "Justify");
+                text: KI18n.i18nc("@action:inmenu", "Justify");
                 icon.name: "format-justify-fill";
                 formatActive: textFormat.alignment === TextFormat.AlignJustify;
                 onFormatToggled: base.applyFormat(() => textFormat.alignment = TextFormat.AlignJustify);
@@ -247,7 +248,7 @@ Kirigami.Page {
             visible: base.imageToolActive;
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Insert Image…");
+            text: KI18n.i18nc("@action:intoolbar", "Insert Image…");
             icon.name: "insert-image";
             visible: base.imageToolActive && shapeFormat.canInsertImage;
             displayHint: Kirigami.DisplayHint.IconOnly;
@@ -257,43 +258,43 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Fill");
+            text: KI18n.i18nc("@action:intoolbar", "Fill");
             icon.name: "format-fill-color";
             visible: base.imageToolActive;
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
 
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "Fill Color…");
+                text: KI18n.i18nc("@action:inmenu", "Fill Color…");
                 icon.name: "color-picker";
-                onTriggered: base.pickColor(i18nc("@title:window", "Fill Color"), shapeFormat.fillColor, color => shapeFormat.fillColor = color);
+                onTriggered: base.pickColor(KI18n.i18nc("@title:window", "Fill Color"), shapeFormat.fillColor, color => shapeFormat.fillColor = color);
             }
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "No Fill");
+                text: KI18n.i18nc("@action:inmenu", "No Fill");
                 enabled: shapeFormat.fillColor.valid;
                 onTriggered: shapeFormat.removeFill();
             }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Outline");
+            text: KI18n.i18nc("@action:intoolbar", "Outline");
             icon.name: "draw-line";
             visible: base.imageToolActive;
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
 
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "Outline Color…");
+                text: KI18n.i18nc("@action:inmenu", "Outline Color…");
                 icon.name: "color-picker";
-                onTriggered: base.pickColor(i18nc("@title:window", "Outline Color"), shapeFormat.strokeColor, color => shapeFormat.strokeColor = color);
+                onTriggered: base.pickColor(KI18n.i18nc("@title:window", "Outline Color"), shapeFormat.strokeColor, color => shapeFormat.strokeColor = color);
             }
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "No Outline");
+                text: KI18n.i18nc("@action:inmenu", "No Outline");
                 enabled: shapeFormat.strokeColor.valid;
                 onTriggered: shapeFormat.removeStroke();
             }
         },
         FormatAction {
-            text: i18nc("@action:intoolbar", "Shadow");
+            text: KI18n.i18nc("@action:intoolbar", "Shadow");
             icon.name: "";
             // No shadow icon in Breeze
             displayHint: Kirigami.DisplayHint.NoPreference;
@@ -303,35 +304,35 @@ Kirigami.Page {
             onFormatToggled: active => shapeFormat.shadow = active;
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Arrange");
+            text: KI18n.i18nc("@action:intoolbar", "Arrange");
             icon.name: "object-order-front";
             visible: base.imageToolActive;
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
 
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "Bring to Front");
+                text: KI18n.i18nc("@action:inmenu", "Bring to Front");
                 icon.name: "object-order-front";
                 onTriggered: shapeFormat.bringToFront();
             }
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "Raise");
+                text: KI18n.i18nc("@action:inmenu", "Raise");
                 icon.name: "object-order-raise";
                 onTriggered: shapeFormat.raise();
             }
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "Lower");
+                text: KI18n.i18nc("@action:inmenu", "Lower");
                 icon.name: "object-order-lower";
                 onTriggered: shapeFormat.lower();
             }
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "Send to Back");
+                text: KI18n.i18nc("@action:inmenu", "Send to Back");
                 icon.name: "object-order-back";
                 onTriggered: shapeFormat.sendToBack();
             }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Opacity");
+            text: KI18n.i18nc("@action:intoolbar", "Opacity");
             icon.name: "edit-opacity";
             visible: base.imageToolActive;
             enabled: shapeFormat.hasSelection;
@@ -342,7 +343,7 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Delete");
+            text: KI18n.i18nc("@action:intoolbar", "Delete");
             icon.name: "edit-delete";
             visible: base.imageToolActive;
             enabled: shapeFormat.hasSelection;
@@ -357,19 +358,19 @@ Kirigami.Page {
             separator: true;
         },
         Kirigami.Action {
-            text: viewLoader.item ? i18nc("@action:intoolbar %1 is the zoom level", "%1%", Math.round(viewLoader.item.zoom * 100)) : "";
-            tooltip: i18nc("@info:tooltip", "Zoom");
+            text: viewLoader.item ? KI18n.i18nc("@action:intoolbar %1 is the zoom level", "%1%", Math.round(viewLoader.item.zoom * 100)) : "";
+            tooltip: KI18n.i18nc("@info:tooltip", "Zoom");
             icon.name: "zoom";
             visible: viewLoader.item !== null;
 
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "Zoom In");
+                text: KI18n.i18nc("@action:inmenu", "Zoom In");
                 icon.name: "zoom-in";
                 enabled: viewLoader.item && viewLoader.item.zoom < viewLoader.item.maximumZoom;
                 onTriggered: base.zoomBy(1.25);
             }
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "Zoom Out");
+                text: KI18n.i18nc("@action:inmenu", "Zoom Out");
                 icon.name: "zoom-out";
                 enabled: viewLoader.item && viewLoader.item.zoom > viewLoader.item.minimumZoom;
                 onTriggered: base.zoomBy(0.8);
@@ -378,14 +379,14 @@ Kirigami.Page {
                 separator: true;
             }
             Kirigami.Action {
-                text: i18nc("@action:inmenu", "Actual Size");
+                text: KI18n.i18nc("@action:inmenu", "Actual Size");
                 icon.name: "zoom-original";
                 onTriggered: viewLoader.item.setZoom(1);
             }
             Kirigami.Action {
                 text: Settings.currentFileClass === Settings.stageMimeType
-                    ? i18nc("@action:inmenu", "Fit Slide")
-                    : i18nc("@action:inmenu", "Fit Width");
+                    ? KI18n.i18nc("@action:inmenu", "Fit Slide")
+                    : KI18n.i18nc("@action:inmenu", "Fit Width");
                 icon.name: Settings.currentFileClass === Settings.stageMimeType ? "zoom-fit-best" : "zoom-fit-width";
                 checkable: true;
                 checked: viewLoader.item ? viewLoader.item.zoomFits : false;
@@ -396,7 +397,7 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Present");
+            text: KI18n.i18nc("@action:intoolbar", "Present");
             icon.name: "view-presentation";
             visible: Settings.currentFileClass === Settings.stageMimeType;
             onTriggered: {
@@ -411,7 +412,7 @@ Kirigami.Page {
         },
 
         Kirigami.Action {
-            text: i18nc("@action:inmenu", "Save As…");
+            text: KI18n.i18nc("@action:inmenu", "Save As…");
             icon.name: "document-save-as";
             shortcut: StandardKey.SaveAs;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
@@ -421,7 +422,7 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
-            text: i18nc("@action:inmenu", "Export as PDF…");
+            text: KI18n.i18nc("@action:inmenu", "Export as PDF…");
             icon.name: "application-pdf";
             displayHint: Kirigami.DisplayHint.AlwaysHide;
             onTriggered: {
@@ -436,20 +437,20 @@ Kirigami.Page {
 
         // Not implemented yet
         Kirigami.Action {
-            text: i18nc("@action:inmenu", "Help");
+            text: KI18n.i18nc("@action:inmenu", "Help");
             icon.name: "help-contents";
             enabled: false;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
         },
         Kirigami.Action {
-            text: i18nc("@action:inmenu", "Find…");
+            text: KI18n.i18nc("@action:inmenu", "Find…");
             icon.name: "edit-find";
             enabled: viewLoader.item !== null;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
             onTriggered: base.openFind();
         },
         Kirigami.Action {
-            text: i18nc("@action:inmenu", "Check Spelling");
+            text: KI18n.i18nc("@action:inmenu", "Check Spelling");
             icon.name: "tools-check-spelling";
             enabled: false;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
@@ -490,9 +491,9 @@ Kirigami.Page {
     }
     Dialogs.FileDialog {
         id: insertImageDialog;
-        title: i18nc("@title:window", "Insert Image");
+        title: KI18n.i18nc("@title:window", "Insert Image");
         currentFolder: StandardPaths.writableLocation(StandardPaths.PicturesLocation);
-        nameFilters: [i18nc("@item:inlistbox file dialog filter", "Images (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)")];
+        nameFilters: [KI18n.i18nc("@item:inlistbox file dialog filter", "Images (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)")];
         onAccepted: shapeFormat.insertImage(selectedFile);
     }
     TextFormat {
@@ -568,11 +569,11 @@ Kirigami.Page {
         parent: QQC2.Overlay.overlay
         anchors.centerIn: parent
         modal: true
-        title: i18nc("@title:window", "Save Changes")
+        title: KI18n.i18nc("@title:window", "Save Changes")
         standardButtons: QQC2.Dialog.Save | QQC2.Dialog.Discard | QQC2.Dialog.Cancel
 
         contentItem: QQC2.Label {
-            text: i18nc("@info", "The document was modified. Do you want to save it before closing?")
+            text: KI18n.i18nc("@info", "The document was modified. Do you want to save it before closing?")
             wrapMode: Text.WordWrap
         }
 

@@ -12,6 +12,7 @@ import org.kde.kirigamiaddons.delegates as Delegates
 import "components"
 import org.kde.calligra.gemini
 import org.kde.calligra as Calligra
+import org.kde.ki18n
 
 Item {
     id: base
@@ -122,7 +123,7 @@ Item {
 
                 width: ListView.view.width
                 highlighted: stageDocument.currentIndex === index
-                text: i18nc("@info:tooltip", "Slide %1", index + 1)
+                text: KI18n.i18nc("@info:tooltip", "Slide %1", index + 1)
                 onClicked: {
                     base.goToSlide(index);
                     base.canvasInteractionStarted();

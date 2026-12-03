@@ -12,6 +12,7 @@ import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.delegates as Delegates
 import org.kde.calligra.gemini
+import org.kde.ki18n
 
 QQC2.ScrollView {
     id: root
@@ -35,7 +36,7 @@ QQC2.ScrollView {
 
         header: Kirigami.ListSectionHeader {
             width: ListView.view.width
-            text: i18nc("@title", "Paragraph Styles")
+            text: KI18n.i18nc("@title", "Paragraph Styles")
         }
 
         delegate: Delegates.RoundedItemDelegate {

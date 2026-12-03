@@ -6,6 +6,7 @@ import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.calligra.gemini
+import org.kde.ki18n
 
 QQC2.ToolBar {
     id: root
@@ -28,7 +29,7 @@ QQC2.ToolBar {
         Kirigami.SearchField {
             id: searchField
 
-            placeholderText: i18nc("@info:placeholder", "Find in document…")
+            placeholderText: KI18n.i18nc("@info:placeholder", "Find in document…")
             autoAccept: true
             delaySearch: true
             Layout.fillWidth: true
@@ -53,7 +54,7 @@ QQC2.ToolBar {
 
         QQC2.ToolButton {
             icon.name: "go-up"
-            text: i18nc("@action:button", "Previous Match")
+            text: KI18n.i18nc("@action:button", "Previous Match")
             display: QQC2.AbstractButton.IconOnly
             enabled: root.search.matchCount > 0
             onClicked: root.search.findPrevious()
@@ -64,7 +65,7 @@ QQC2.ToolBar {
         }
         QQC2.ToolButton {
             icon.name: "go-down"
-            text: i18nc("@action:button", "Next Match")
+            text: KI18n.i18nc("@action:button", "Next Match")
             display: QQC2.AbstractButton.IconOnly
             enabled: root.search.matchCount > 0
             onClicked: root.search.findNext()
@@ -76,13 +77,13 @@ QQC2.ToolBar {
         QQC2.Label {
             text: {
                 if (root.search.matchCount > 0) {
-                    return i18nc("@info %1 is the current match, %2 the number of matches", "%1 of %2", root.search.currentMatch, root.search.matchCount);
+                    return KI18n.i18nc("@info %1 is the current match, %2 the number of matches", "%1 of %2", root.search.currentMatch, root.search.matchCount);
                 }
-                return root.search.text.length > 0 ? i18nc("@info", "No matches") : "";
+                return root.search.text.length > 0 ? KI18n.i18nc("@info", "No matches") : "";
             }
         }
         QQC2.ToolButton {
-            text: i18nc("@option:check", "Match Case")
+            text: KI18n.i18nc("@option:check", "Match Case")
             checkable: true
             checked: root.search.caseSensitive
             onToggled: root.search.caseSensitive = checked
@@ -92,7 +93,7 @@ QQC2.ToolBar {
         }
         QQC2.ToolButton {
             icon.name: "dialog-close"
-            text: i18nc("@action:button", "Close")
+            text: KI18n.i18nc("@action:button", "Close")
             display: QQC2.AbstractButton.IconOnly
             onClicked: root.closeRequested()
 

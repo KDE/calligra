@@ -11,6 +11,7 @@ import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.delegates as Delegates
+import org.kde.ki18n
 
 QQC2.Dialog {
     id: selector
@@ -23,7 +24,7 @@ QQC2.Dialog {
     width: Math.min(parent.width, Kirigami.Units.gridUnit * 36)
     height: Math.min(parent.height, Kirigami.Units.gridUnit * 24)
     modal: true
-    title: i18nc("@title:window", "Select a Template Style")
+    title: KI18n.i18nc("@title:window", "Select a Template Style")
     standardButtons: QQC2.Dialog.Cancel
 
     contentItem: GridView {

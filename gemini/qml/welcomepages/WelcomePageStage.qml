@@ -7,6 +7,7 @@ import QtQuick
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
 import org.kde.calligra.gemini
+import org.kde.ki18n
 
 Kirigami.ScrollablePage {
     id: root
@@ -16,17 +17,17 @@ Kirigami.ScrollablePage {
     signal fileSelected(fileName: string)
 
     objectName: "WelcomePageStage"
-    title: i18nc("@title", "Pick a Presentation Template")
+    title: KI18n.i18nc("@title", "Pick a Presentation Template")
 
     actions: [
         Kirigami.Action {
-            text: i18nc("@option:radio slide format", "Classic")
+            text: KI18n.i18nc("@option:radio slide format", "Classic")
             checkable: true
             checked: root.showClassicModel
             onTriggered: root.showClassicModel = true
         },
         Kirigami.Action {
-            text: i18nc("@option:radio slide format", "Wide")
+            text: KI18n.i18nc("@option:radio slide format", "Wide")
             checkable: true
             checked: !root.showClassicModel
             onTriggered: root.showClassicModel = false
