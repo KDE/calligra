@@ -4,7 +4,7 @@
 add_executable(calligralauncher main.cpp helper.cpp helper.h)
 
 qt_add_qml_module(calligralauncher
-    URI org.kde.calligra
+    URI org.kde.calligra.launcher
     QML_FILES
         Main.qml
     DEPENDENCIES

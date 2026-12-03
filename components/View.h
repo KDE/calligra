@@ -11,6 +11,7 @@
 #define CALLIGRA_COMPONENTS_VIEW_H
 
 #include <QQuickPaintedItem>
+#include <qqmlregistration.h>
 
 namespace Calligra
 {
@@ -28,6 +29,7 @@ class Document;
 class View : public QQuickPaintedItem
 {
     Q_OBJECT
+    QML_ELEMENT
     /**
      * \property document
      * \brief The document this object provides a view on.

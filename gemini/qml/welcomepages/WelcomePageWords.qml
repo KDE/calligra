@@ -25,7 +25,7 @@ Kirigami.ScrollablePage {
 
     TemplateGrid {
         model: TemplatesModel {
-            templateType: Settings.wordsMimeType
+            templateType: ApplicationController.wordsMimeType
         }
         onTemplateSelected: url => root.fileSelected(url)
     }

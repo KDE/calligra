@@ -22,6 +22,7 @@ class RecentFileManager : public QObject
     QML_SINGLETON
 public:
     static RecentFileManager *create(QQmlEngine *qmlEngine, QJSEngine *jsEngine);
+    static RecentFileManager *instance();
 
     explicit RecentFileManager(QObject *parent = nullptr);
     ~RecentFileManager() override;

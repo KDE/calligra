@@ -27,26 +27,11 @@
 #include <dialogs/KWPrintingDialog.h>
 #include <kundo2stack.h>
 
-#include "DocumentManager.h"
 #include "RecentFileManager.h"
-#include "Settings.h"
 
 ApplicationController::ApplicationController(QObject *parent)
     : QObject(parent)
 {
-    connect(DocumentManager::instance(), &DocumentManager::documentChanged, this, [this]() {
-        setDocument(DocumentManager::instance()->document());
-    });
-    connect(DocumentManager::instance(), &DocumentManager::documentSaved, this, &ApplicationController::windowTitleChanged);
-    // The document is still being destroyed when this is emitted, so wait for it to be gone.
-    connect(
-        DocumentManager::instance(),
-        &DocumentManager::aboutToDeleteDocument,
-        this,
-        [this]() {
-            setDocument(DocumentManager::instance()->document());
-        },
-        Qt::QueuedConnection);
 }
 
 ApplicationController::~ApplicationController() = default;
@@ -68,16 +53,25 @@ void ApplicationController::setDocument(KoDocument *document)
         connect(m_document, &KoDocument::modified, this, &ApplicationController::windowTitleChanged);
         connect(m_document->undoStack(), &KUndo2QStack::canUndoChanged, this, &ApplicationController::undoStateChanged);
         connect(m_document->undoStack(), &KUndo2QStack::canRedoChanged, this, &ApplicationController::undoStateChanged);
+        // The document is still being destroyed when this is emitted, so wait for it to be gone
+        connect(
+            m_document,
+            &QObject::destroyed,
+            this,
+            [this]() {
+                Q_EMIT windowTitleChanged();
+                Q_EMIT undoStateChanged();
+            },
+            Qt::QueuedConnection);
     }
 
     Q_EMIT windowTitleChanged();
     Q_EMIT undoStateChanged();
 }
 
-void ApplicationController::setDocAndPart(QObject *document, QObject *part)
+void ApplicationController::setCurrentDocument(QObject *document)
 {
-    DocumentManager::instance()->setDocAndPart(qobject_cast<KoDocument *>(document), qobject_cast<KoPart *>(part));
-    setDocument(DocumentManager::instance()->document());
+    setDocument(qobject_cast<KoDocument *>(document));
 }
 
 QString ApplicationController::windowTitle() const
@@ -215,6 +209,16 @@ QStringList ApplicationController::openFileNameFilters() const
     return filters;
 }
 
+QString ApplicationController::wordsMimeType() const
+{
+    return QStringLiteral(WORDS_MIME_TYPE);
+}
+
+QString ApplicationController::stageMimeType() const
+{
+    return QStringLiteral(STAGE_MIME_TYPE);
+}
+
 bool ApplicationController::hasFileName() const
 {
     return m_document && m_document->url().isLocalFile();
@@ -225,7 +229,12 @@ bool ApplicationController::save()
     if (!hasFileName()) {
         return false;
     }
-    return DocumentManager::instance()->save();
+    if (!m_document->save()) {
+        return false;
+    }
+    RecentFileManager::instance()->addRecent(m_document->url().toLocalFile());
+    Q_EMIT windowTitleChanged();
+    return true;
 }
 
 bool ApplicationController::saveAs(const QUrl &url)
@@ -241,7 +250,7 @@ bool ApplicationController::saveAs(const QUrl &url)
     }
 
     const QString fileName = url.toLocalFile();
-    DocumentManager::instance()->recentFileManager()->addRecent(fileName);
+    RecentFileManager::instance()->addRecent(fileName);
     Q_EMIT windowTitleChanged();
     return true;
 }

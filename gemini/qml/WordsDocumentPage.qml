@@ -5,6 +5,8 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
+pragma ComponentBehavior: Bound
+
 import QtQuick
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
@@ -14,24 +16,12 @@ import org.kde.calligra as Calligra
 import org.kde.calligra.gemini
 import org.kde.ki18n
 
-Item {
+DocumentPage {
     id: base
 
-    signal canvasInteractionStarted()
-    signal loadingFailed(string message)
-
-    property alias document: wordsDocument
-    property alias textEditor: wordsDocument.textEditor
-    property QtObject canvas: wordsCanvas
-    property alias source: wordsDocument.source
-    property alias navigateMode: controllerFlickable.enabled
-    readonly property bool loaded: wordsDocument.status === Calligra.DocumentStatus.Loaded
-
-    readonly property real zoom: controllerItem.zoom
-    readonly property real minimumZoom: controllerItem.minimumZoom
-    readonly property real maximumZoom: controllerItem.maximumZoom
-    // Whether the zoom follows the width of the page
-    property bool zoomFits: false
+    document: wordsDocument
+    canvas: wordsCanvas
+    viewController: controllerItem
 
     // The page at the top of the view, starting at 1
     readonly property int currentPage: {
@@ -39,15 +29,7 @@ Item {
         return wordsDocument.currentIndex;
     }
 
-    function setZoom(value: real): void {
-        zoomFits = false;
-        controllerItem.zoom = value;
-    }
-
-    function zoomToFit(): void {
-        zoomFits = true;
-        controllerItem.zoomToFitWidth(documentArea.width - Kirigami.Units.gridUnit * 2);
-    }
+    onFitRequested: controllerItem.zoomToFitWidth(documentArea.width - Kirigami.Units.gridUnit * 2)
 
     // Scroll to the top of a page, page numbers start at 1
     function goToPage(page: int): void {
@@ -59,7 +41,7 @@ Item {
         if (navigateMode) {
             // Back from editing, so drop the selection
             wordsDocument.deselectEverything();
-            toolManager.requestToolChange("PageToolFactory_ID");
+            ToolManager.requestToolChange("PageToolFactory_ID");
         }
     }
 
@@ -68,7 +50,7 @@ Item {
 
         onStatusChanged: {
             if (status == Calligra.DocumentStatus.Loaded) {
-                ApplicationController.setDocAndPart(wordsDocument.document, wordsDocument.part);
+                ApplicationController.setCurrentDocument(wordsDocument.document);
             } else if (status == Calligra.DocumentStatus.Failed) {
                 base.loadingFailed(errorMessage);
             }
@@ -215,6 +197,8 @@ Item {
             Flickable {
                 id: controllerFlickable
 
+                enabled: base.navigateMode
+
                 anchors {
                     top: parent.top
                     left: parent.left
@@ -242,7 +226,7 @@ Item {
                         anchors.fill: parent
                         onClicked: base.canvasInteractionStarted()
                         onDoubleClicked: {
-                            toolManager.requestToolChange("TextToolFactory_ID");
+                            ToolManager.requestToolChange("TextToolFactory_ID");
                             base.navigateMode = false;
                             base.canvasInteractionStarted();
                         }

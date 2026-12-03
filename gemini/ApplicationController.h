@@ -26,6 +26,8 @@ class ApplicationController : public QObject
     Q_PROPERTY(bool canUndo READ canUndo NOTIFY undoStateChanged)
     Q_PROPERTY(bool canRedo READ canRedo NOTIFY undoStateChanged)
     Q_PROPERTY(QStringList openFileNameFilters READ openFileNameFilters CONSTANT)
+    Q_PROPERTY(QString wordsMimeType READ wordsMimeType CONSTANT)
+    Q_PROPERTY(QString stageMimeType READ stageMimeType CONSTANT)
 
 public:
     explicit ApplicationController(QObject *parent = nullptr);
@@ -35,9 +37,11 @@ public:
     bool canUndo() const;
     bool canRedo() const;
     QStringList openFileNameFilters() const;
+    QString wordsMimeType() const;
+    QString stageMimeType() const;
 
-    /// Make the document loaded by the QML document component the current document
-    Q_INVOKABLE void setDocAndPart(QObject *document, QObject *part);
+    /// Make the KoDocument loaded by a Calligra.Document the current document
+    Q_INVOKABLE void setCurrentDocument(QObject *document);
 
     /// Whether the current document has unsaved changes
     Q_INVOKABLE bool isDocumentModified() const;

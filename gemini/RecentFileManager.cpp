@@ -5,9 +5,8 @@
  */
 #include "RecentFileManager.h"
 
+#include <QCoreApplication>
 #include <QQmlEngine>
-
-#include "DocumentManager.h"
 
 #include <QDebug>
 #include <QDir>
@@ -192,9 +191,15 @@ RecentFileManager *RecentFileManager::create(QQmlEngine *qmlEngine, QJSEngine *j
 {
     Q_UNUSED(qmlEngine)
     Q_UNUSED(jsEngine)
-    auto instance = DocumentManager::instance()->recentFileManager();
-    QQmlEngine::setObjectOwnership(instance, QQmlEngine::CppOwnership);
-    return instance;
+    auto manager = instance();
+    QQmlEngine::setObjectOwnership(manager, QQmlEngine::CppOwnership);
+    return manager;
+}
+
+RecentFileManager *RecentFileManager::instance()
+{
+    static RecentFileManager *manager = new RecentFileManager(QCoreApplication::instance());
+    return manager;
 }
 
 void RecentFileManager::removeRecent(const QString &url)

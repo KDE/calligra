@@ -4,6 +4,8 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
+pragma ComponentBehavior: Bound
+
 import QtQuick 2.0
 import QtQuick.Controls 2.2 as QtControls
 import org.kde.kirigami 2.14 as Kirigami
@@ -51,7 +53,9 @@ Kirigami.ScrollablePage {
         cellHeight: cellWidth + Kirigami.Theme.defaultFont.pixelSize
         model: textDocumentsModel;
         delegate: DocumentTile {
-            title: model.fileName.length > 0 ? model.fileName : ""
+            required property var model
+
+            title: model.fileName
             filePath: model.filePath
             onClicked: base.fileSelected(model.filePath)
         }

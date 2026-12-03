@@ -11,6 +11,8 @@
 #define CALLIGRA_COMPONENTS_GLOBAL_H
 
 #include <QObject>
+#include <QUrl>
+#include <qqmlregistration.h>
 
 #include "Enums.h"
 
@@ -27,6 +29,8 @@ namespace Components
 class Global : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
 public:
     explicit Global(QObject *parent = nullptr);
 

@@ -4,6 +4,8 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
+pragma ComponentBehavior: Bound
+
 import QtQuick 2.15
 import QtQuick.Controls 2.15 as QQC2
 import QtQuick.Layouts 1.15
@@ -37,11 +39,11 @@ Kirigami.ApplicationWindow {
     onWidthChanged: drawer.modal = width < Kirigami.Units.gridUnit * 20
 
     pageStack.initialPage: welcomePageFilebrowser;
-    pageStack.defaultColumnWidth: pageStack.width
+    pageStack.defaultColumnWidth: base.pageStack.width
     pageStack.globalToolBar.style: Kirigami.ApplicationHeaderStyle.Auto
     Component.onCompleted: {
         if(RecentFileManager.size() > 0) {
-            pageStack.replace(welcomePageRecent);
+            base.pageStack.replace(welcomePageRecent);
         }
     }
 
@@ -95,7 +97,7 @@ Kirigami.ApplicationWindow {
             showOpenError(fileName, error);
             return;
         }
-        pageStack.layers.push(mainPage, { fileName: fileName });
+        base.pageStack.layers.push(mainPage, { fileName: fileName });
     }
 
     contextDrawer: Kirigami.ContextDrawer {
@@ -103,9 +105,9 @@ Kirigami.ApplicationWindow {
     }
 
     Connections {
-        target: pageStack.layers
+        target: base.pageStack.layers
         function onDepthChanged() {
-            if (pageStack.layers.depth === 1) {
+            if (base.pageStack.layers.depth === 1) {
                 base.globalDrawer.drawerOpen = !base.globalDrawer.modal
             } else {
                 base.globalDrawer.drawerOpen = false
@@ -177,7 +179,7 @@ Kirigami.ApplicationWindow {
                     id: recentDocumentsItem
                     text: KI18n.i18nc("@action:button", "Recent Documents")
                     icon.name: "document-open-recent"
-                    onToggled: if(checked) { pageStack.replace(welcomePageRecent) }
+                    onToggled: if(checked) { base.pageStack.replace(welcomePageRecent) }
                     QQC2.ButtonGroup.group: placeGroup
                     checked: true
                 }
@@ -185,7 +187,7 @@ Kirigami.ApplicationWindow {
                     id: libraryItem
                     text: KI18n.i18nc("@action:button", "Library")
                     icon.name: "folder-documents"
-                    onToggled: if(checked) { pageStack.replace(welcomePageFilebrowser) }
+                    onToggled: if(checked) { base.pageStack.replace(welcomePageFilebrowser) }
                     QQC2.ButtonGroup.group: placeGroup
                 }
                 PlaceHeading {
@@ -195,14 +197,14 @@ Kirigami.ApplicationWindow {
                     id: documentItem
                     text: KI18n.i18nc("@action:button", "Document")
                     icon.name: "x-office-document"
-                    onToggled: if(checked) { pageStack.replace(welcomePageWords) }
+                    onToggled: if(checked) { base.pageStack.replace(welcomePageWords) }
                     QQC2.ButtonGroup.group: placeGroup
                 }
                 PlaceItem {
                     id: presentationItem
                     text: KI18n.i18nc("@action:button", "Presentation")
                     icon.name: "x-office-presentation"
-                    onToggled: if(checked) { pageStack.replace(welcomePageStage) }
+                    onToggled: if(checked) { base.pageStack.replace(welcomePageStage) }
                     QQC2.ButtonGroup.group: placeGroup
                 }
             }

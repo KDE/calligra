@@ -26,7 +26,7 @@ Kirigami.ScrollablePage {
         const height = root.customSize ? heightInput.realValue : paperSize.height;
         // The page layout values are in millimeters, whatever the unit
         const query = [
-            "mimetype=" + Settings.wordsMimeType,
+            "mimetype=" + ApplicationController.wordsMimeType,
             "columncount=" + columnCount.value,
             "columngap=" + columnSpacing.realValue,
             "unit=" + unitList.currentValue,

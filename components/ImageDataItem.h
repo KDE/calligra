@@ -12,6 +12,7 @@
 
 #include <QPixmap>
 #include <QQuickItem>
+#include <qqmlregistration.h>
 
 namespace Calligra
 {
@@ -26,6 +27,7 @@ namespace Components
 class ImageDataItem : public QQuickItem
 {
     Q_OBJECT
+    QML_ELEMENT
 
     /**
      * \property data

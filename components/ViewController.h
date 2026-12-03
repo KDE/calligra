@@ -11,6 +11,7 @@
 #define CALLIGRA_COMPONENTS_VIEWCONTROLLER_H
 
 #include <QQuickItem>
+#include <qqmlregistration.h>
 
 namespace Calligra
 {
@@ -40,6 +41,7 @@ class View;
 class ViewController : public QQuickItem
 {
     Q_OBJECT
+    QML_ELEMENT
     /**
      * \property view
      * \brief The view to control.

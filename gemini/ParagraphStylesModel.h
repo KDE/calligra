@@ -8,6 +8,7 @@
 #ifndef PARAGRAPHSTYLESMODEL_H
 #define PARAGRAPHSTYLESMODEL_H
 
+#include <QFont>
 #include <QModelIndex>
 #include <qqmlregistration.h>
 

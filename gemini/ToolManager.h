@@ -1,40 +1,36 @@
 /*
     SPDX-FileCopyrightText: 2012 Dan Leinir Turthra Jensen <admin@leinir.dk>
+    SPDX-FileCopyrightText: 2026 Carl Schwan <carl@carlschwan.eu>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
 
-#ifndef TOOLMANAGER_H
-#define TOOLMANAGER_H
+#pragma once
 
-#include <QQuickItem>
+#include <QObject>
+#include <QString>
 #include <qqmlregistration.h>
 
-#include <KoCanvasController.h>
-
-class ToolManager : public QQuickItem
+/**
+ * Switches between and reports the Calligra tools of the active canvas.
+ */
+class ToolManager : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
-    Q_PROPERTY(QObject *currentTool READ currentTool NOTIFY currentToolChanged);
+    QML_SINGLETON
+    Q_PROPERTY(QString currentToolId READ currentToolId NOTIFY currentToolChanged)
 
 public:
-    explicit ToolManager(QQuickItem *parent = nullptr);
-    ~ToolManager() override;
+    explicit ToolManager(QObject *parent = nullptr);
 
-    QObject *currentTool() const;
+    QString currentToolId() const;
 
-    Q_INVOKABLE void requestToolChange(QString toolID);
-
-public Q_SLOTS:
-    void slotToolChanged(KoCanvasController *canvas, int toolId);
+    Q_INVOKABLE void requestToolChange(const QString &toolId);
 
 Q_SIGNALS:
     void currentToolChanged();
 
 private:
-    class Private;
-    Private *d;
+    QString m_currentToolId;
 };
-
-#endif // TOOLMANAGER_H

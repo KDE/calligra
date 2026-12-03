@@ -4,6 +4,8 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
+pragma ComponentBehavior: Bound
+
 import QtQuick 2.0
 import org.kde.calligra.gemini
 import org.kde.kirigami 2.14 as Kirigami
@@ -28,9 +30,11 @@ Kirigami.ScrollablePage {
         cellHeight: cellWidth + Kirigami.Theme.defaultFont.pixelSize
         model: RecentFilesModel { recentFileManager: RecentFileManager; }
         delegate: DocumentTile {
-            filePath: model.url;
-            imageUrl: model.image;
-            title: model.text.length > 0 ? model.text : "";
+            required property var model
+
+            filePath: model.url
+            imageUrl: model.image
+            title: model.text
             onClicked: base.fileSelected(model.url)
         }
         Kirigami.PlaceholderMessage {

@@ -4,6 +4,8 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
+pragma ComponentBehavior: Bound
+
 import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Dialogs as Dialogs
@@ -22,11 +24,12 @@ Kirigami.Page {
     /// Local file, or newfile: or template: url, of the document to open
     property string fileName
     readonly property string documentClass: ApplicationController.documentClass(fileName)
-    readonly property bool isPresentation: documentClass === Settings.stageMimeType
-    readonly property bool loaded: viewLoader.item !== null && viewLoader.item.loaded
+    readonly property bool isPresentation: documentClass === ApplicationController.stageMimeType
+    readonly property DocumentPage documentPage: viewLoader.item as DocumentPage
+    readonly property bool loaded: documentPage !== null && documentPage.loaded
 
-    readonly property bool textToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "TextToolFactory_ID";
-    readonly property bool imageToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "InteractionTool";
+    readonly property bool textToolActive: ToolManager.currentToolId === "TextToolFactory_ID";
+    readonly property bool imageToolActive: ToolManager.currentToolId === "InteractionTool";
 
     title: ApplicationController.windowTitle;
 
@@ -42,7 +45,7 @@ Kirigami.Page {
     bottomPadding: 0;
 
     onBackRequested: event => {
-        closeToolbarMenus();
+        base.closeToolbarMenus();
         if (ApplicationController.isDocumentModified()) {
             event.accepted = true;
             saveBeforeExitDialog.open();
@@ -51,16 +54,16 @@ Kirigami.Page {
 
     // Apply a format change and give the keyboard focus back to the document
     function applyFormat(change) {
-        closeToolbarMenus();
+        base.closeToolbarMenus();
         change();
-        if (viewLoader.item) {
-            viewLoader.item.canvas.forceActiveFocus();
+        if (base.documentPage) {
+            base.documentPage.canvas.forceActiveFocus();
         }
     }
 
     // Ask for a color, then pass it to onAccepted
     function pickColor(title, color, onAccepted) {
-        closeToolbarMenus();
+        base.closeToolbarMenus();
         colorDialog.title = title;
         colorDialog.selectedColor = color.valid ? color : "black";
         colorDialog.acceptCallback = onAccepted;
@@ -68,21 +71,21 @@ Kirigami.Page {
     }
 
     function openFind(): void {
-        closeToolbarMenus();
+        base.closeToolbarMenus();
         findBar.visible = true;
         findBar.focusSearchField();
     }
 
     function closeFind(): void {
         findBar.visible = false;
-        if (viewLoader.item) {
-            viewLoader.item.canvas.forceActiveFocus();
+        if (base.documentPage) {
+            base.documentPage.canvas.forceActiveFocus();
         }
     }
 
     function zoomBy(factor) {
-        if (viewLoader.item) {
-            viewLoader.item.setZoom(viewLoader.item.zoom * factor);
+        if (base.documentPage) {
+            base.documentPage.setZoom(base.documentPage.zoom * factor);
         }
     }
 
@@ -96,8 +99,8 @@ Kirigami.Page {
     }
     Shortcut {
         sequence: "Ctrl+0"
-        enabled: viewLoader.item !== null
-        onActivated: viewLoader.item.setZoom(1)
+        enabled: base.documentPage !== null
+        onActivated: base.documentPage.setZoom(1)
     }
 
     function closeToolbarMenus(): void {
@@ -110,7 +113,7 @@ Kirigami.Page {
             text: KI18n.i18nc("@action:intoolbar", "Save");
             icon.name: "document-save";
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 base.application.saveDocument(null);
             }
         },
@@ -120,7 +123,7 @@ Kirigami.Page {
             enabled: ApplicationController.canUndo;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 ApplicationController.undo();
             }
         },
@@ -130,17 +133,17 @@ Kirigami.Page {
             enabled: ApplicationController.canRedo;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 ApplicationController.redo();
             }
         },
         Kirigami.Action {
             text: KI18n.i18nc("@action:intoolbar Stop editing the document", "Done");
             icon.name: "dialog-ok";
-            visible: viewLoader.item ? !viewLoader.item.navigateMode : false;
+            visible: base.documentPage ? !base.documentPage.navigateMode : false;
             onTriggered: {
-                closeToolbarMenus();
-                viewLoader.item.navigateMode = true;
+                base.closeToolbarMenus();
+                base.documentPage.navigateMode = true;
             }
         },
 
@@ -155,7 +158,7 @@ Kirigami.Page {
             visible: base.textToolActive;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 textStylePopup.open();
             }
         },
@@ -236,7 +239,7 @@ Kirigami.Page {
             visible: base.imageToolActive && shapeFormat.canInsertImage;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 insertImageDialog.open();
             }
         },
@@ -321,7 +324,7 @@ Kirigami.Page {
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 imageToolsPopup.open();
             }
         },
@@ -332,7 +335,7 @@ Kirigami.Page {
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 shapeFormat.deleteSelection();
             }
         },
@@ -341,21 +344,21 @@ Kirigami.Page {
             separator: true;
         },
         Kirigami.Action {
-            text: viewLoader.item ? KI18n.i18nc("@action:intoolbar %1 is the zoom level", "%1%", Math.round(viewLoader.item.zoom * 100)) : "";
+            text: base.documentPage ? KI18n.i18nc("@action:intoolbar %1 is the zoom level", "%1%", Math.round(base.documentPage.zoom * 100)) : "";
             tooltip: KI18n.i18nc("@info:tooltip", "Zoom");
             icon.name: "zoom";
-            visible: viewLoader.item !== null;
+            visible: base.documentPage !== null;
 
             Kirigami.Action {
                 text: KI18n.i18nc("@action:inmenu", "Zoom In");
                 icon.name: "zoom-in";
-                enabled: viewLoader.item && viewLoader.item.zoom < viewLoader.item.maximumZoom;
+                enabled: base.documentPage !== null && base.documentPage.zoom < base.documentPage.maximumZoom;
                 onTriggered: base.zoomBy(1.25);
             }
             Kirigami.Action {
                 text: KI18n.i18nc("@action:inmenu", "Zoom Out");
                 icon.name: "zoom-out";
-                enabled: viewLoader.item && viewLoader.item.zoom > viewLoader.item.minimumZoom;
+                enabled: base.documentPage !== null && base.documentPage.zoom > base.documentPage.minimumZoom;
                 onTriggered: base.zoomBy(0.8);
             }
             Kirigami.Action {
@@ -364,7 +367,7 @@ Kirigami.Page {
             Kirigami.Action {
                 text: KI18n.i18nc("@action:inmenu", "Actual Size");
                 icon.name: "zoom-original";
-                onTriggered: viewLoader.item.setZoom(1);
+                onTriggered: base.documentPage.setZoom(1);
             }
             Kirigami.Action {
                 text: base.isPresentation
@@ -372,10 +375,10 @@ Kirigami.Page {
                     : KI18n.i18nc("@action:inmenu", "Fit Width");
                 icon.name: base.isPresentation ? "zoom-fit-best" : "zoom-fit-width";
                 checkable: true;
-                checked: viewLoader.item ? viewLoader.item.zoomFits : false;
+                checked: base.documentPage ? base.documentPage.zoomFits : false;
                 onTriggered: {
-                    viewLoader.item.zoomToFit();
-                    checked = Qt.binding(() => viewLoader.item ? viewLoader.item.zoomFits : false);
+                    base.documentPage.zoomToFit();
+                    checked = Qt.binding(() => base.documentPage ? base.documentPage.zoomFits : false);
                 }
             }
         },
@@ -384,11 +387,11 @@ Kirigami.Page {
             icon.name: "view-presentation";
             visible: base.isPresentation;
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 base.application.pageStack.layers.push(presentationDJMode);
                 // With an external screen the slides are shown there (see PresentationDJMode),
                 // and this window becomes the full screen presenter console.
-                if(Qt.application.screens.length > 1) {
+                if(Application.screens.length > 1) {
                     base.application.showFullScreen();
                 }
             }
@@ -400,7 +403,7 @@ Kirigami.Page {
             shortcut: StandardKey.SaveAs;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 base.application.saveDocumentAs();
             }
         },
@@ -409,7 +412,7 @@ Kirigami.Page {
             icon.name: "application-pdf";
             displayHint: Kirigami.DisplayHint.AlwaysHide;
             onTriggered: {
-                closeToolbarMenus();
+                base.closeToolbarMenus();
                 base.application.exportToPdf();
             }
         },
@@ -428,7 +431,7 @@ Kirigami.Page {
         Kirigami.Action {
             text: KI18n.i18nc("@action:inmenu", "Find…");
             icon.name: "edit-find";
-            enabled: viewLoader.item !== null;
+            enabled: base.documentPage !== null;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
             onTriggered: base.openFind();
         },
@@ -445,16 +448,17 @@ Kirigami.Page {
     }
     DocumentSearch {
         id: documentSearch;
-        document: viewLoader.item ? viewLoader.item.document.document : null;
+        document: base.documentPage ? base.documentPage.document.document : null;
         onSlideRequested: index => {
-            if (viewLoader.item && viewLoader.item.goToSlide) {
-                viewLoader.item.goToSlide(index);
+            const stagePage = base.documentPage as StageDocumentPage;
+            if (stagePage) {
+                stagePage.goToSlide(index);
             }
         }
     }
     Shortcut {
         sequence: StandardKey.Find;
-        enabled: viewLoader.item !== null;
+        enabled: base.documentPage !== null;
         onActivated: base.openFind();
     }
     Shortcut {
@@ -481,11 +485,7 @@ Kirigami.Page {
     }
     TextFormat {
         id: textFormatting;
-        textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
-    }
-    ToolManager {
-        id: toolManager;
-        onCurrentToolChanged: console.debug("Current tool is now " + currentTool.toolId());
+        textEditor: base.documentPage ? base.documentPage.textEditor : null;
     }
     Loader {
         id: viewLoader;
@@ -494,7 +494,7 @@ Kirigami.Page {
         active: false;
         sourceComponent: base.isPresentation ? stageView : wordsView;
         // Set once the page exists, so the Connections below see a failure
-        onLoaded: item.source = ApplicationController.documentUrl(base.fileName);
+        onLoaded: base.documentPage.document.source = ApplicationController.documentUrl(base.fileName);
     }
     Connections {
         target: base.Window.window;
@@ -514,7 +514,7 @@ Kirigami.Page {
         }
     }
     Connections {
-        target: viewLoader.item;
+        target: base.documentPage;
         function onLoadingFailed(message: string): void {
             const fileName = base.fileName;
             // Leave the document page once its loading code has returned
@@ -551,7 +551,7 @@ Kirigami.Page {
 
     Calligra.ContentsModel {
         id: presentationModel
-        document: viewLoader.item ? viewLoader.item.document : null;
+        document: base.documentPage ? base.documentPage.document : null;
         thumbnailSize: Qt.size(base.width, base.height);
     }
 
@@ -561,8 +561,8 @@ Kirigami.Page {
         y: Kirigami.Units.smallSpacing;
         padding: 0;
         contentItem: TextStylePanel {
-            document: viewLoader.item ? viewLoader.item.document.document : null;
-            textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
+            document: base.documentPage ? base.documentPage.document.document : null;
+            textEditor: base.documentPage ? base.documentPage.textEditor : null;
             onStyleActivated: textStylePopup.close()
         }
     }

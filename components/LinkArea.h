@@ -12,6 +12,7 @@
 #define LINKAREA_H
 
 #include <QQuickItem>
+#include <qqmlregistration.h>
 
 #include "Document.h"
 
@@ -22,6 +23,7 @@ namespace Components
 class LinkArea : public QQuickItem
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(Calligra::Components::Document *document READ document WRITE setDocument NOTIFY documentChanged)
     Q_PROPERTY(float controllerZoom READ controllerZoom WRITE setControllerZoom NOTIFY controllerZoomChanged)
 

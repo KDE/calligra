@@ -5,6 +5,8 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
+pragma ComponentBehavior: Bound
+
 import QtQuick
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
@@ -14,34 +16,15 @@ import org.kde.calligra.gemini
 import org.kde.calligra as Calligra
 import org.kde.ki18n
 
-Item {
+DocumentPage {
     id: base
 
-    signal canvasInteractionStarted()
-    signal loadingFailed(string message)
+    document: stageDocument
+    canvas: stageCanvas
+    viewController: controllerItem
+    zoomFits: true
 
-    property alias document: stageDocument
-    property alias textEditor: stageDocument.textEditor
-    property QtObject canvas: stageCanvas
-    property alias source: stageDocument.source
-    property alias navigateMode: controllerFlickable.enabled
-    readonly property bool loaded: stageDocument.status === Calligra.DocumentStatus.Loaded
-
-    readonly property real zoom: controllerItem.zoom
-    readonly property real minimumZoom: controllerItem.minimumZoom
-    readonly property real maximumZoom: controllerItem.maximumZoom
-    // Whether the zoom follows the size of the slide area
-    property bool zoomFits: true
-
-    function setZoom(value: real): void {
-        zoomFits = false;
-        controllerItem.zoom = value;
-    }
-
-    function zoomToFit(): void {
-        zoomFits = true;
-        controllerItem.zoomToFit(slideArea.width, slideArea.height);
-    }
+    onFitRequested: controllerItem.zoomToFit(slideArea.width, slideArea.height)
 
     function goToSlide(index: int): void {
         if (index >= 0 && index < stageDocument.indexCount) {
@@ -53,7 +36,7 @@ Item {
         if (navigateMode) {
             // Back from editing, so drop the selection
             stageDocument.deselectEverything();
-            toolManager.requestToolChange("InteractionTool");
+            ToolManager.requestToolChange("InteractionTool");
         }
     }
 
@@ -62,7 +45,7 @@ Item {
 
         onStatusChanged: {
             if (status == Calligra.DocumentStatus.Loaded) {
-                ApplicationController.setDocAndPart(stageDocument.document, stageDocument.part);
+                ApplicationController.setCurrentDocument(stageDocument.document);
                 if (base.zoomFits) {
                     Qt.callLater(base.zoomToFit);
                 }
@@ -195,6 +178,8 @@ Item {
             Flickable {
                 id: controllerFlickable
 
+                enabled: base.navigateMode
+
                 anchors {
                     top: parent.top
                     left: parent.left
@@ -237,7 +222,7 @@ Item {
                         anchors.fill: parent
                         onClicked: base.canvasInteractionStarted()
                         onDoubleClicked: {
-                            toolManager.requestToolChange("InteractionTool");
+                            ToolManager.requestToolChange("InteractionTool");
                             base.navigateMode = false;
                             base.canvasInteractionStarted();
                         }

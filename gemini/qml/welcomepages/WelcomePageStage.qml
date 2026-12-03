@@ -36,12 +36,12 @@ Kirigami.ScrollablePage {
 
     TemplatesModel {
         id: wideTemplates
-        templateType: Settings.stageMimeType
+        templateType: ApplicationController.stageMimeType
         showWide: true
     }
     TemplatesModel {
         id: classicTemplates
-        templateType: Settings.stageMimeType
+        templateType: ApplicationController.stageMimeType
         showWide: false
     }
 

@@ -1,59 +1,32 @@
 /*
     SPDX-FileCopyrightText: 2012 Dan Leinir Turthra Jensen <admin@leinir.dk>
+    SPDX-FileCopyrightText: 2026 Carl Schwan <carl@carlschwan.eu>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
 
 #include "ToolManager.h"
-#include <KoCanvasController.h>
-#include <KoToolBase.h>
+
 #include <KoToolManager.h>
-#include <KoToolRegistry.h>
-#include <QPointer>
 
-class ToolManager::Private
+ToolManager::ToolManager(QObject *parent)
+    : QObject(parent)
 {
-public:
-    Private()
-    {
-        toolManager = KoToolManager::instance();
-    };
-
-    QPointer<KoToolManager> toolManager;
-    QPointer<KoToolBase> currentTool;
-};
-
-ToolManager::ToolManager(QQuickItem *parent)
-    : QQuickItem(parent)
-    , d(new Private)
-{
-    connect(KoToolManager::instance(), &KoToolManager::changedTool, this, &ToolManager::slotToolChanged);
+    connect(KoToolManager::instance(), &KoToolManager::changedTool, this, [this]() {
+        const QString toolId = KoToolManager::instance()->activeToolId();
+        if (toolId != m_currentToolId) {
+            m_currentToolId = toolId;
+            Q_EMIT currentToolChanged();
+        }
+    });
 }
 
-ToolManager::~ToolManager()
+QString ToolManager::currentToolId() const
 {
-    delete d;
+    return m_currentToolId;
 }
 
-void ToolManager::requestToolChange(QString toolID)
+void ToolManager::requestToolChange(const QString &toolId)
 {
-    d->toolManager->switchToolRequested(toolID);
-}
-
-QObject *ToolManager::currentTool() const
-{
-    return d->currentTool;
-}
-
-void ToolManager::slotToolChanged(KoCanvasController *canvas, int toolId)
-{
-    Q_UNUSED(canvas);
-    Q_UNUSED(toolId);
-
-    if (!d->toolManager)
-        return;
-
-    QString id = KoToolManager::instance()->activeToolId();
-    d->currentTool = qobject_cast<KoToolBase *>(KoToolManager::instance()->toolById(canvas->canvas(), id));
-    emit currentToolChanged();
+    KoToolManager::instance()->switchToolRequested(toolId);
 }

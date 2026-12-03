@@ -63,7 +63,7 @@ int main(int argc, char *argv[])
     QQmlApplicationEngine engine;
 
     engine.rootContext()->setContextObject(new KLocalizedContext(&engine));
-    engine.loadFromModule("org.kde.calligra", u"Main");
+    engine.loadFromModule("org.kde.calligra.launcher", u"Main");
 
     if (engine.rootObjects().isEmpty()) {
         return -1;

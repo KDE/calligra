@@ -11,6 +11,7 @@
 #define CALLIGRA_COMPONENTS_ENUMS_H
 
 #include <QObject>
+#include <qqmlregistration.h>
 
 namespace Calligra
 {
@@ -20,6 +21,8 @@ namespace Components
 class DocumentType : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_UNCREATABLE("Provides the DocumentType enum")
 
 public:
     enum Type {
@@ -36,6 +39,8 @@ public:
 class DocumentStatus : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_UNCREATABLE("Provides the DocumentStatus enum")
 
 public:
     enum Status {

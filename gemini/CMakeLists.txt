@@ -18,11 +18,8 @@ set(calligragemini_SRCS
     main.cpp
     ApplicationController.cpp
     DocumentListModel.cpp
-    DocumentManager.cpp
     DocumentSearch.cpp
-    ProgressProxy.cpp
     RecentFileManager.cpp
-    Settings.cpp
     ToolManager.cpp
     ParagraphStylesModel.cpp
     ScribbleArea.cpp
@@ -63,6 +60,7 @@ endif()
 qt_add_qml_module(calligragemini
     URI org.kde.calligra.gemini
     QML_FILES
+        qml/DocumentPage.qml
         qml/MainPage.qml
         qml/PresentationDJMode.qml
         qml/StageDocumentPage.qml
@@ -82,6 +80,8 @@ qt_add_qml_module(calligragemini
         qml/welcomepages/WelcomePageRecent.qml
         qml/welcomepages/WelcomePageStage.qml
         qml/welcomepages/WelcomePageWords.qml
+    # Where the Calligra components module is built
+    IMPORT_PATH ${CMAKE_BINARY_DIR}/bin
     DEPENDENCIES
         QtQuick
         org.kde.kirigami

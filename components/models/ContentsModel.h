@@ -12,6 +12,7 @@
 
 #include <QAbstractListModel>
 #include <QImage>
+#include <qqmlregistration.h>
 
 namespace Calligra
 {
@@ -22,6 +23,7 @@ class Document;
 class ContentsModel : public QAbstractListModel
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(Calligra::Components::Document *document READ document WRITE setDocument NOTIFY documentChanged)
     /**
      * \property thumbnailSize

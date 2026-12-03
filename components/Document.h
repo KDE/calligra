@@ -11,6 +11,7 @@
 #define CALLIGRA_COMPONENTS_DOCUMENT_H
 
 #include <QObject>
+#include <qqmlregistration.h>
 
 #include "Global.h"
 
@@ -32,6 +33,7 @@ namespace Components
 class Document : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(QUrl source READ source WRITE setSource NOTIFY sourceChanged)
     Q_PROPERTY(QObject *document READ document NOTIFY documentChanged)
     Q_PROPERTY(QObject *part READ part NOTIFY documentChanged)

@@ -5,6 +5,8 @@
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
+pragma ComponentBehavior: Bound
+
 import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
@@ -209,7 +211,7 @@ Kirigami.Page {
     Window {
         id: presentationWindow
 
-        readonly property var targetScreen: Qt.application.screens.length > 1 ? Qt.application.screens[Qt.application.screens.length - 1] : null
+        readonly property var targetScreen: Application.screens.length > 1 ? Application.screens[Application.screens.length - 1] : null
 
         title: KI18n.i18nc("@title:window", "Presentation")
         color: "black"

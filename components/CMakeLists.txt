@@ -1,12 +1,13 @@
 project(calligracomponentsplugin)
 
+include(ECMQmlModule)
+
 # TEMPORARY: for  Qt6/KF6 build porting phase deprecation warnings are only annoying noise
 if (CMAKE_COMPILER_IS_GNUCXX OR CMAKE_COMPILER_IS_GNUC)
     add_definitions(-Wno-deprecated -Wno-deprecated-declarations)
 endif ()
 
 set(components_SRCS
-    CalligraComponentsPlugin.cpp
     Document.cpp
     Enums.cpp
     Global.cpp
@@ -28,16 +29,15 @@ set(components_SRCS
     impl/ComponentsKoCanvasController.cpp
 )
 
-if(WIN32)
-add_library(CalligraComponentsPlugin MODULE ${components_SRCS})
-else()
-add_library(CalligraComponentsPlugin SHARED ${components_SRCS})
-endif()
+ecm_add_qml_module(CalligraComponentsPlugin URI "org.kde.calligra" VERSION 1.0 GENERATE_PLUGIN_SOURCE)
+target_sources(CalligraComponentsPlugin PRIVATE ${components_SRCS})
+
 target_include_directories(CalligraComponentsPlugin
     PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}
+    ${CMAKE_CURRENT_SOURCE_DIR}/models
 )
-target_link_libraries( CalligraComponentsPlugin
+target_link_libraries(CalligraComponentsPlugin PRIVATE
     Qt6::Core
     Qt6::Gui
     Qt6::Qml
@@ -49,5 +49,4 @@ target_link_libraries( CalligraComponentsPlugin
     koplugin
 )
 
-install(TARGETS CalligraComponentsPlugin DESTINATION ${KDE_INSTALL_QMLDIR}/org/kde/calligra)
-install(FILES qmldir DESTINATION ${KDE_INSTALL_QMLDIR}/org/kde/calligra)
+ecm_finalize_qml_module(CalligraComponentsPlugin DESTINATION ${KDE_INSTALL_QMLDIR})

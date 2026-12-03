@@ -888,10 +888,6 @@ calligra_drop_product_on_bad_condition( APP_BRAINDUMP
     Qt6WebEngineWidgets_FOUND "QWebEnginePage needed for webpage plugin"
 )
 
-calligra_drop_product_on_bad_condition( PART_QTQUICK
-    Qt6Quick_FOUND "QtQuick not found"
-)
-
 calligra_drop_product_on_bad_condition( PART_COMPONENTS
     Qt6Quick_FOUND "QtQuick not found"
 )
@@ -964,10 +960,6 @@ endif()
 
 if(SHOULD_BUILD_DOC)
     add_subdirectory(doc)
-endif()
-
-if(SHOULD_BUILD_PART_QTQUICK)
-    add_subdirectory(qtquick)
 endif()
 
 if(SHOULD_BUILD_PART_COMPONENTS)
