@@ -28,6 +28,7 @@ class ApplicationController : public QObject
     Q_PROPERTY(QStringList openFileNameFilters READ openFileNameFilters CONSTANT)
     Q_PROPERTY(QString wordsMimeType READ wordsMimeType CONSTANT)
     Q_PROPERTY(QString stageMimeType READ stageMimeType CONSTANT)
+    Q_PROPERTY(QString sheetsMimeType READ sheetsMimeType CONSTANT)
 
 public:
     explicit ApplicationController(QObject *parent = nullptr);
@@ -39,6 +40,7 @@ public:
     QStringList openFileNameFilters() const;
     QString wordsMimeType() const;
     QString stageMimeType() const;
+    QString sheetsMimeType() const;
 
     /// Make the KoDocument loaded by a Calligra.Document the current document
     Q_INVOKABLE void setCurrentDocument(QObject *document);
@@ -74,7 +76,7 @@ public:
     /// File dialog filters for saving the current document
     Q_INVOKABLE QStringList saveFileNameFilters() const;
 
-    /// Export the current document to a PDF file at @p url
+    /// Export the current document to a PDF file at @p url, not supported for spreadsheets
     Q_INVOKABLE bool exportToPdf(const QUrl &url);
 
     /// Suggested file for @p extension, next to the current document. Without extension, use the native one.

@@ -46,6 +46,7 @@ Kirigami.ScrollablePage {
     }
 
     TemplateGrid {
+        mimeType: ApplicationController.stageMimeType
         tileWidth: Kirigami.Units.gridUnit * 14
         cellHeight: cellWidth - Kirigami.Units.gridUnit * 6 + Kirigami.Theme.defaultFont.pixelSize
         model: root.showClassicModel ? classicTemplates : wideTemplates

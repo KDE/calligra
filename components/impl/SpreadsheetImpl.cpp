@@ -21,6 +21,7 @@
 #include <KoShapeContainer.h>
 #include <KoViewConverter.h>
 #include <KoZoomController.h>
+#include <kundo2stack.h>
 #include <libs/textlayout/KoTextShapeData.h>
 #include <sheets/core/Map.h>
 #include <sheets/core/Sheet.h>
@@ -28,6 +29,7 @@
 #include <sheets/part/CanvasItem.h>
 #include <sheets/part/Doc.h>
 #include <sheets/part/Part.h>
+#include <sheets/part/ToolRegistry.h>
 
 using namespace Calligra::Components;
 
@@ -158,9 +160,28 @@ bool SpreadsheetImpl::load(const QUrl &url)
     setKoDocument(d->document);
     d->part->setDocument(d->document);
 
-    bool retval = d->document->openUrl(url);
+    bool retval = true;
+    if (url.scheme() == QLatin1String("newfile")) {
+        d->document->initEmpty();
+    } else if (url.scheme() == QLatin1String("template")) {
+        if (d->document->loadNativeFormat(url.path())) {
+            // A document made from a template, which may be in an older format, is a new native one
+            d->document->setMimeTypeAfterLoading(QString::fromLatin1(d->document->nativeFormatMimeType()));
+            d->document->resetURL();
+            d->document->setEmpty();
+        } else {
+            d->document->initEmpty();
+        }
+        d->document->undoStack()->clear();
+        d->document->setModified(true);
+    } else {
+        retval = d->document->openUrl(url);
+    }
 
     d->canvas = static_cast<Calligra::Sheets::CanvasItem *>(d->part->canvasItem(d->document));
+
+    // Registers the cell tool, which is otherwise only done by the desktop view
+    Calligra::Sheets::ToolRegistry::instance();
 
     createAndSetCanvasController(d->canvas);
     createAndSetZoomController(d->canvas);
@@ -202,8 +223,14 @@ void SpreadsheetImpl::setCurrentIndex(int newValue)
 void SpreadsheetImpl::updateDocumentSize(const QSize &size)
 {
     Q_UNUSED(size);
-    QRectF activeRect =
-        d->canvas->viewConverter()->documentToView(d->canvas->activeSheet()->cellCoordinatesToDocument(d->canvas->activeSheet()->usedArea(true)));
+    Calligra::Sheets::Sheet *sheet = d->canvas->activeSheet();
+    if (!sheet) {
+        return;
+    }
+    // Leave room after the used cells to add more
+    const QRect usedArea = sheet->usedArea(true);
+    const QRect area(QPoint(1, 1), usedArea.bottomRight() + QPoint(26, 100));
+    QRectF activeRect = d->canvas->viewConverter()->documentToView(sheet->cellCoordinatesToDocument(area));
     zoomController()->setDocumentSize(activeRect.size(), false);
     setDocumentSize(activeRect.size().toSize());
 }

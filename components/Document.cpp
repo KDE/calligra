@@ -85,7 +85,8 @@ void Document::setSource(const QUrl &value)
                 d->status = DocumentStatus::Failed;
             }
         } else {
-            d->status = DocumentStatus::Unloaded;
+            // Nothing can open this kind of document
+            d->status = value.isEmpty() ? DocumentStatus::Unloaded : DocumentStatus::Failed;
         }
 
         // The KoDocument and its part only exist once loading started

@@ -29,6 +29,9 @@
 
 #include "RecentFileManager.h"
 
+// Not taken from Calligra Sheets, whose headers need its export macros
+#define SHEETS_MIME_TYPE "application/vnd.oasis.opendocument.spreadsheet"
+
 ApplicationController::ApplicationController(QObject *parent)
     : QObject(parent)
 {
@@ -151,14 +154,16 @@ QString ApplicationController::checkFileCanBeOpened(const QString &fileName) con
 QString ApplicationController::documentClass(const QString &fileName) const
 {
     const QUrl url = documentUrl(fileName);
-    if (url.scheme() == QLatin1String("newfile")) {
-        return QUrlQuery(url).queryItemValue(QStringLiteral("mimetype"));
+    // New documents and templates say what they are
+    const QUrlQuery query(url);
+    if (query.hasQueryItem(QStringLiteral("mimetype"))) {
+        return query.queryItemValue(QStringLiteral("mimetype"));
     }
 
     QMimeDatabase db;
     const QMimeType mimeType = url.isLocalFile() ? db.mimeTypeForFile(url.toLocalFile()) : db.mimeTypeForFile(url.path(), QMimeDatabase::MatchExtension);
     const KoDocumentEntry entry = KoDocumentEntry::queryByMimeType(mimeType.name());
-    for (const char *nativeMimeType : {WORDS_MIME_TYPE, STAGE_MIME_TYPE}) {
+    for (const char *nativeMimeType : {WORDS_MIME_TYPE, STAGE_MIME_TYPE, SHEETS_MIME_TYPE}) {
         if (entry.supportsMimeType(QLatin1String(nativeMimeType))) {
             return QLatin1String(nativeMimeType);
         }
@@ -182,7 +187,7 @@ bool ApplicationController::fileExists(const QString &fileName) const
 QStringList ApplicationController::openFileNameFilters() const
 {
     QStringList mimeTypes;
-    for (const char *nativeMimeType : {WORDS_MIME_TYPE, STAGE_MIME_TYPE}) {
+    for (const char *nativeMimeType : {WORDS_MIME_TYPE, STAGE_MIME_TYPE, SHEETS_MIME_TYPE}) {
         const KoDocumentEntry entry = KoDocumentEntry::queryByMimeType(QString::fromLatin1(nativeMimeType));
         if (entry.isEmpty()) {
             continue;
@@ -217,6 +222,11 @@ QString ApplicationController::wordsMimeType() const
 QString ApplicationController::stageMimeType() const
 {
     return QStringLiteral(STAGE_MIME_TYPE);
+}
+
+QString ApplicationController::sheetsMimeType() const
+{
+    return QStringLiteral(SHEETS_MIME_TYPE);
 }
 
 bool ApplicationController::hasFileName() const

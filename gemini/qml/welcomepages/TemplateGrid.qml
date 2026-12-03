@@ -13,6 +13,8 @@ import org.kde.kirigamiaddons.delegates as Delegates
 GridView {
     id: root
 
+    /// The native mime type of the documents made from the templates
+    required property string mimeType
     property real tileWidth: Kirigami.Units.gridUnit * 10
 
     /// Emitted with the file of the picked template or template variant
@@ -22,7 +24,8 @@ GridView {
         if (templateFile === "" || templateFile.endsWith("/")) {
             return;
         }
-        root.templateSelected("template://" + templateFile);
+        // Templates can be in an older format, so tell what they are for
+        root.templateSelected("template://" + templateFile + "?mimetype=" + root.mimeType);
     }
 
     cellWidth: Math.floor(width / Math.max(1, Math.floor(width / (tileWidth + Kirigami.Units.largeSpacing * 2))))

@@ -159,7 +159,7 @@ bool PresentationImpl::load(const QUrl &url)
 
     bool retval = false;
     if (url.scheme() == QStringLiteral("template")) {
-        bool ok = d->document->loadNativeFormat(url.toString().mid(11));
+        bool ok = d->document->loadNativeFormat(url.path());
         d->document->setModified(false);
         d->document->undoStack()->clear();
 

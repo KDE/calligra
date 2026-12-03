@@ -24,6 +24,7 @@ Kirigami.ScrollablePage {
     }
 
     TemplateGrid {
+        mimeType: ApplicationController.wordsMimeType
         model: TemplatesModel {
             templateType: ApplicationController.wordsMimeType
         }

@@ -63,6 +63,7 @@ qt_add_qml_module(calligragemini
         qml/DocumentPage.qml
         qml/MainPage.qml
         qml/PresentationDJMode.qml
+        qml/SheetsDocumentPage.qml
         qml/StageDocumentPage.qml
         qml/WelcomePage.qml
         qml/WordsDocumentPage.qml
@@ -78,6 +79,7 @@ qt_add_qml_module(calligragemini
         qml/welcomepages/VariantSelector.qml
         qml/welcomepages/WelcomePageFilebrowser.qml
         qml/welcomepages/WelcomePageRecent.qml
+        qml/welcomepages/WelcomePageSheets.qml
         qml/welcomepages/WelcomePageStage.qml
         qml/welcomepages/WelcomePageWords.qml
     # Where the Calligra components module is built

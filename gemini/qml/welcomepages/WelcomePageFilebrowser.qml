@@ -21,6 +21,7 @@ Kirigami.ScrollablePage {
     title: KI18n.i18nc("@title", "Open From Your Library");
     DocumentListModel { id: textDocumentsModel; filter: DocumentListModel.TextDocumentType; }
     DocumentListModel { id: presentationDocumentsModel; filter: DocumentListModel.PresentationType; }
+    DocumentListModel { id: spreadsheetDocumentsModel; filter: DocumentListModel.SpreadsheetType; }
     actions: [
         Kirigami.Action {
             text: KI18n.i18nc("@action:button", "Open Other…");
@@ -44,6 +45,11 @@ Kirigami.ScrollablePage {
                 }
             }
             checked: docList.model === presentationDocumentsModel;
+        },
+        Kirigami.Action {
+            text: KI18n.i18nc("@action:button", "Spreadsheets");
+            onTriggered: docList.model = spreadsheetDocumentsModel
+            checked: docList.model === spreadsheetDocumentsModel;
         }
     ]
 
@@ -61,7 +67,14 @@ Kirigami.ScrollablePage {
         }
         Kirigami.PlaceholderMessage {
             anchors.centerIn: parent;
-            text: docList.model === textDocumentsModel ? KI18n.i18nc("@info:placeholder", "No text documents") : KI18n.i18nc("@info:placeholder", "No presentations");
+            text: {
+                if (docList.model === textDocumentsModel) {
+                    return KI18n.i18nc("@info:placeholder", "No text documents");
+                } else if (docList.model === presentationDocumentsModel) {
+                    return KI18n.i18nc("@info:placeholder", "No presentations");
+                }
+                return KI18n.i18nc("@info:placeholder", "No spreadsheets");
+            }
             explanation: KI18n.i18nc("@info:placeholder %1 is a folder", "Add some to your Documents folder (%1)", docList.model.documentsFolder);
             width: parent.width - (Kirigami.Units.largeSpacing * 4)
             visible: docList.count === 0;

@@ -54,6 +54,8 @@ public:
             tree = new KoTemplateTree("calligrawords/templates/", true);
         else if (templateType == STAGE_MIME_TYPE)
             tree = new KoTemplateTree("calligrastage/templates/", true);
+        else if (templateType == QLatin1String("application/vnd.oasis.opendocument.spreadsheet"))
+            tree = new KoTemplateTree("calligrasheets/templates/", true);
         if (!tree)
             return;
 

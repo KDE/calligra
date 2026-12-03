@@ -25,6 +25,7 @@ Kirigami.Page {
     property string fileName
     readonly property string documentClass: ApplicationController.documentClass(fileName)
     readonly property bool isPresentation: documentClass === ApplicationController.stageMimeType
+    readonly property bool isSpreadsheet: documentClass === ApplicationController.sheetsMimeType
     readonly property DocumentPage documentPage: viewLoader.item as DocumentPage
     readonly property bool loaded: documentPage !== null && documentPage.loaded
 
@@ -410,6 +411,7 @@ Kirigami.Page {
         Kirigami.Action {
             text: KI18n.i18nc("@action:inmenu", "Export as PDF…");
             icon.name: "application-pdf";
+            visible: !base.isSpreadsheet;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
             onTriggered: {
                 base.closeToolbarMenus();
@@ -431,7 +433,7 @@ Kirigami.Page {
         Kirigami.Action {
             text: KI18n.i18nc("@action:inmenu", "Find…");
             icon.name: "edit-find";
-            enabled: base.documentPage !== null;
+            enabled: base.documentPage !== null && !base.isSpreadsheet;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
             onTriggered: base.openFind();
         },
@@ -458,7 +460,7 @@ Kirigami.Page {
     }
     Shortcut {
         sequence: StandardKey.Find;
-        enabled: base.documentPage !== null;
+        enabled: base.documentPage !== null && !base.isSpreadsheet;
         onActivated: base.openFind();
     }
     Shortcut {
@@ -492,7 +494,7 @@ Kirigami.Page {
         anchors.fill: parent;
         // Loading blocks the event loop, so only start once the page and its placeholder are shown
         active: false;
-        sourceComponent: base.isPresentation ? stageView : wordsView;
+        sourceComponent: base.isPresentation ? stageView : base.isSpreadsheet ? sheetsView : wordsView;
         // Set once the page exists, so the Connections below see a failure
         onLoaded: base.documentPage.document.source = ApplicationController.documentUrl(base.fileName);
     }
@@ -528,6 +530,7 @@ Kirigami.Page {
         }
     }
     Component { id: stageView; StageDocumentPage {} }
+    Component { id: sheetsView; SheetsDocumentPage {} }
     Component { id: wordsView; WordsDocumentPage {} }
 
     onLoadedChanged: {

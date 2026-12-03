@@ -207,6 +207,12 @@ Kirigami.ApplicationWindow {
                     onToggled: if(checked) { base.pageStack.replace(welcomePageStage) }
                     QQC2.ButtonGroup.group: placeGroup
                 }
+                PlaceItem {
+                    text: KI18n.i18nc("@action:button", "Spreadsheet")
+                    icon.name: "x-office-spreadsheet"
+                    onToggled: if(checked) { base.pageStack.replace(welcomePageSheets) }
+                    QQC2.ButtonGroup.group: placeGroup
+                }
             }
         }
     }
@@ -229,6 +235,12 @@ Kirigami.ApplicationWindow {
     Component {
         id: welcomePageStage
         WelcomePageStage {
+            onFileSelected: fileName => base.openFile(fileName)
+        }
+    }
+    Component {
+        id: welcomePageSheets
+        WelcomePageSheets {
             onFileSelected: fileName => base.openFile(fileName)
         }
     }

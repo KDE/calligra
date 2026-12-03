@@ -213,8 +213,7 @@ bool TextDocumentImpl::load(const QUrl &url)
         d->document->relayout();
         retval = true;
     } else if (url.scheme() == QStringLiteral("template")) {
-        // Nip away the manually added template:// bit of the uri passed from the caller
-        bool ok = d->document->loadNativeFormat(url.toString().mid(11));
+        bool ok = d->document->loadNativeFormat(url.path());
         d->document->setModified(false);
         d->document->undoStack()->clear();
 
