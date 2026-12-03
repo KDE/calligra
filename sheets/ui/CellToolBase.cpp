@@ -64,6 +64,7 @@
 #include <QApplication>
 #include <QDomDocument>
 #include <QFile>
+#include <QGraphicsProxyWidget>
 #include <QPainter>
 #include <QStandardPaths>
 
@@ -209,11 +210,13 @@ void CellToolBase::mouseReleaseEvent(KoPointerEvent *event)
     scrollToCell(selection()->cursor());
 }
 
-void CellToolBase::mouseDoubleClickEvent(KoPointerEvent *)
+void CellToolBase::mouseDoubleClickEvent(KoPointerEvent *event)
 {
     cancelCurrentStrategy();
     scrollToCell(selection()->cursor());
     createEditor(false /* keep content */, true, true /*full editing*/);
+    // Handled, so no other tool is suggested for the click
+    event->accept();
 }
 
 void CellToolBase::keyPressEvent(QKeyEvent *event)
@@ -556,7 +559,10 @@ double CellToolBase::canvasOffsetY() const
 
 double CellToolBase::canvasWidth() const
 {
-    return canvas()->viewConverter()->viewToDocumentX(canvas()->canvasWidget()->width());
+    if (const QWidget *widget = canvas()->canvasWidget()) {
+        return canvas()->viewConverter()->viewToDocumentX(widget->width());
+    }
+    return canvas()->viewConverter()->viewToDocumentX(canvas()->canvasItem()->boundingRect().width());
 }
 
 bool CellToolBase::createEditor(bool clear, bool focus, bool captureArrows)
@@ -568,6 +574,12 @@ bool CellToolBase::createEditor(bool clear, bool focus, bool captureArrows)
 
     if (!editor()) {
         d->cellEditor = new CellEditor(this, d->wordCollection, canvas()->canvasWidget());
+        if (!canvas()->canvasWidget() && canvas()->canvasItem()) {
+            // The canvas is an item of a graphics scene (as in Calligra Gemini), so the editor goes there too.
+            // The proxy is deleted with the editor.
+            auto proxy = new QGraphicsProxyWidget(canvas()->canvasItem());
+            proxy->setWidget(d->cellEditor);
+        }
         d->cellEditor->setEditorFont(cell.style().font(), true, canvas()->viewConverter());
 
         if (d->externalEditor) {
@@ -608,7 +620,7 @@ bool CellToolBase::createEditor(bool clear, bool focus, bool captureArrows)
         QPalette editorPalette(d->cellEditor->palette());
         QColor color = style.fontColor();
         if (!color.isValid())
-            color = canvas()->canvasWidget()->palette().text().color();
+            color = d->cellEditor->palette().text().color();
         editorPalette.setColor(QPalette::Text, color);
         color = style.backgroundColor();
         if (!color.isValid())
@@ -695,7 +707,11 @@ void CellToolBase::deleteEditor(bool saveChanges, bool expandMatrix)
         d->externalEditor->applyAction()->setEnabled(false);
         d->externalEditor->cancelAction()->setEnabled(false);
     }
-    canvas()->canvasWidget()->setFocus();
+    if (QWidget *widget = canvas()->canvasWidget()) {
+        widget->setFocus();
+    } else if (QGraphicsObject *item = canvas()->canvasItem()) {
+        item->setFocus();
+    }
 }
 
 void CellToolBase::activeSheetChanged(Sheet *sheet)
