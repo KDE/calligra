@@ -10,6 +10,7 @@
 #include "View.h"
 
 #include <QCoreApplication>
+#include <QGraphicsProxyWidget>
 #include <QGraphicsScene>
 #include <QGraphicsSceneMouseEvent>
 #include <QGraphicsWidget>
@@ -61,6 +62,11 @@ View::View(QQuickItem *parent)
 {
     setAcceptedMouseButtons(Qt::LeftButton);
     setFlag(QQuickItem::ItemAcceptsInputMethod);
+
+    // Canvases like the Sheets one repaint with QGraphicsItem::update()
+    connect(&d->inputScene, &QGraphicsScene::changed, this, [this]() {
+        update();
+    });
 }
 
 View::~View()
@@ -80,7 +86,22 @@ void View::paint(QPainter *painter)
     QStyleOptionGraphicsItem option;
     option.exposedRect = QRectF{0, 0, width(), height()};
     option.rect = option.exposedRect.toAlignedRect();
+    // The canvas leaves its zoom on the painter
+    painter->save();
     d->canvas->paint(painter, &option);
+    painter->restore();
+
+    // Items on the canvas, like the Sheets cell editor
+    const auto children = d->canvas->childItems();
+    for (QGraphicsItem *child : children) {
+        auto proxy = qgraphicsitem_cast<QGraphicsProxyWidget *>(child);
+        if (proxy && proxy->isVisible() && proxy->widget()) {
+            painter->save();
+            painter->translate(proxy->scenePos());
+            proxy->widget()->render(painter, QPoint(), QRegion(), QWidget::DrawWindowBackground | QWidget::DrawChildren);
+            painter->restore();
+        }
+    }
 }
 
 Document *View::document() const
@@ -156,7 +177,8 @@ void View::mouseReleaseEvent(QMouseEvent *event)
 
 void View::mouseDoubleClickEvent(QMouseEvent *event)
 {
-    d->sendMouseEvent(event, QEvent::GraphicsSceneMouseDoubleClick);
+    // Qt Quick already delivered this click as a press, from which the tool
+    // proxy detects double clicks: sending it again makes it a triple click
     event->accept();
 }
 
@@ -259,8 +281,15 @@ bool View::Private::sendEvent(QEvent *event)
     if (!canvas || canvas->scene() != &inputScene) {
         return false;
     }
+    // Keys go to the focused item, which can be on the canvas, like the Sheets cell editor
+    QGraphicsItem *target = canvas;
+    if (event->type() == QEvent::KeyPress || event->type() == QEvent::KeyRelease || event->type() == QEvent::InputMethod) {
+        if (QGraphicsItem *focusItem = inputScene.focusItem()) {
+            target = focusItem;
+        }
+    }
     event->setAccepted(false);
-    inputScene.sendEvent(canvas, event);
+    inputScene.sendEvent(target, event);
     return event->isAccepted();
 }
 
