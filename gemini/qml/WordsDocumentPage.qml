@@ -53,10 +53,6 @@ Item {
         wordsDocument.currentIndex = page - 1;
     }
 
-    function scrollToEnd(): void {
-        controllerFlickable.contentY = controllerFlickable.contentHeight - controllerFlickable.height;
-    }
-
     onNavigateModeChanged: {
         if (navigateMode) {
             // Back from editing, so drop the selection

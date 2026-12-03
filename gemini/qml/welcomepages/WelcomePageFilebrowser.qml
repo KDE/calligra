@@ -13,8 +13,11 @@ import "../components"
 Kirigami.ScrollablePage {
     id: base;
     objectName: "WelcomePageFilebrowser";
-    signal openFileRequested();
+    signal openFileRequested()
+    signal fileSelected(fileName: string)
     title: i18n("Open From Your Library");
+    DocumentListModel { id: textDocumentsModel; filter: DocumentListModel.TextDocumentType; }
+    DocumentListModel { id: presentationDocumentsModel; filter: DocumentListModel.PresentationType; }
     property string categoryUIName: (docList.model === textDocumentsModel) ? "text documents" : "presentations"
     actions: [
         Kirigami.Action {
@@ -50,7 +53,7 @@ Kirigami.ScrollablePage {
         delegate: DocumentTile {
             title: model.fileName.length > 0 ? model.fileName : ""
             filePath: model.filePath
-            onClicked: openFile(model.filePath);
+            onClicked: base.fileSelected(model.filePath)
         }
         Kirigami.PlaceholderMessage {
             anchors.centerIn: parent;

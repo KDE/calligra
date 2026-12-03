@@ -16,7 +16,6 @@ include_directories(${KOMAIN_INCLUDES}
 set(calligragemini_SRCS
     main.cpp
     ApplicationController.cpp
-    Constants.cpp
     DocumentListModel.cpp
     DocumentManager.cpp
     DocumentSearch.cpp
@@ -73,38 +72,15 @@ qt_add_qml_module(calligragemini
         qml/components/FormatAction.qml
         qml/components/Thumbnail.qml
         qml/components/ZoomWheelHandler.qml
-        qml/components/Label.qml
-        qml/components/RangeInput.qml
-        qml/components/ScrollDecorator.qml
         qml/panels/ImageToolsPanel.qml
-        qml/panels/NotesPanel.qml
         qml/panels/TextStylePanel.qml
-        qml/panels/notespanelpages/NotesPanelAddCustom.qml
-        qml/panels/notespanelpages/NotesPanelMain.qml
-        qml/panels/notespanelpages/NotesPanelSummary.qml
         qml/welcomepages/CustomDocWords.qml
+        qml/welcomepages/TemplateGrid.qml
         qml/welcomepages/VariantSelector.qml
         qml/welcomepages/WelcomePageFilebrowser.qml
         qml/welcomepages/WelcomePageRecent.qml
         qml/welcomepages/WelcomePageStage.qml
         qml/welcomepages/WelcomePageWords.qml
-    RESOURCES
-        qml/assets/Sticker-A.svg
-        qml/assets/Sticker-Apple.svg
-        qml/assets/Sticker-ArrowTarget.svg
-        qml/assets/Sticker-B.svg
-        qml/assets/Sticker-C.svg
-        qml/assets/Sticker-D.svg
-        qml/assets/Sticker-F.svg
-        qml/assets/Sticker-Feather.svg
-        qml/assets/Sticker-Lightbulb.svg
-        qml/assets/Sticker-OK.svg
-        qml/assets/Sticker-Ribbon.svg
-        qml/assets/Sticker-ThumbsUp.svg
-        qml/assets/checker-small.svg
-        qml/assets/intel-Words-Note-Circle-Green.svg
-        qml/assets/intel-Words-Note-Circle-Red.svg
-        qml/assets/intel-Words-Note-Circle-Yellow.svg
     DEPENDENCIES
         QtQuick
         org.kde.kirigami

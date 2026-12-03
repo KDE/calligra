@@ -138,3 +138,13 @@ Settings *Settings::create(QQmlEngine *qmlEngine, QJSEngine *jsEngine)
     QQmlEngine::setObjectOwnership(instance, QQmlEngine::CppOwnership);
     return instance;
 }
+
+QString Settings::wordsMimeType() const
+{
+    return QStringLiteral(WORDS_MIME_TYPE);
+}
+
+QString Settings::stageMimeType() const
+{
+    return QStringLiteral(STAGE_MIME_TYPE);
+}

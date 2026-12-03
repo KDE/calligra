@@ -22,6 +22,8 @@ class Settings : public QObject
     Q_PROPERTY(QString currentFile READ currentFile WRITE setCurrentFile NOTIFY currentFileChanged)
     Q_PROPERTY(QString currentFileClass READ currentFileClass NOTIFY currentFileChanged)
     Q_PROPERTY(bool temporaryFile READ isTemporaryFile WRITE setTemporaryFile NOTIFY temporaryFileChanged)
+    Q_PROPERTY(QString wordsMimeType READ wordsMimeType CONSTANT)
+    Q_PROPERTY(QString stageMimeType READ stageMimeType CONSTANT)
 
 public:
     static Settings *create(QQmlEngine *qmlEngine, QJSEngine *jsEngine);
@@ -39,6 +41,9 @@ public Q_SLOTS:
     void setTemporaryFile(bool temp);
 
     int mimeTypeToDocumentClass(QString mimeType) const;
+
+    QString wordsMimeType() const;
+    QString stageMimeType() const;
 
 Q_SIGNALS:
     void canvasChanged();

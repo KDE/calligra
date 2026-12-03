@@ -21,7 +21,6 @@ Kirigami.Page {
 
     readonly property bool textToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "TextToolFactory_ID";
     readonly property bool imageToolActive: toolManager.currentTool !== null && toolManager.currentTool.toolId() === "InteractionTool";
-    readonly property bool hasNotes: notesPanel.canvas !== null;
 
     title: ApplicationController.windowTitle;
 
@@ -45,9 +44,9 @@ Kirigami.Page {
     }
 
     function openFileReal(fileName) {
-        if(Settings.currentFileClass === Constants.WordsMimeType) {
+        if(Settings.currentFileClass === Settings.wordsMimeType) {
             viewLoader.sourceComponent = wordsView;
-        } else if(Settings.currentFileClass === Constants.StageMimeType) {
+        } else if(Settings.currentFileClass === Settings.stageMimeType) {
             viewLoader.sourceComponent = stageView;
         } else {
             if(Settings.currentFile !== "") {
@@ -117,13 +116,9 @@ Kirigami.Page {
         onActivated: viewLoader.item.setZoom(1)
     }
 
-    // Close the tool popups, optionally leaving the notes panel open
-    function closeToolbarMenus(keepNotes) {
+    function closeToolbarMenus(): void {
         textStylePopup.close();
         imageToolsPopup.close();
-        if (!keepNotes) {
-            notesPopup.close();
-        }
     }
 
     actions: [
@@ -172,18 +167,18 @@ Kirigami.Page {
         },
         Kirigami.Action {
             text: i18nc("@action:intoolbar", "Text Style");
-            icon.name: "format-text-rich";
+            icon.name: "draw-text";
             visible: base.textToolActive;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
-                closeToolbarMenus(true);
+                closeToolbarMenus();
                 textStylePopup.open();
             }
         },
         Kirigami.Action {
             visible: base.textToolActive;
             displayComponent: QQC2.Label {
-                text: i18nc("@info:status font family and point size", "%1 %2", textFormat.fontFamily, textFormat.fontSize);
+                text: textFormat.fontFamily.length > 0 ? i18nc("@info:status font family and point size", "%1 %2", textFormat.fontFamily, textFormat.fontSize) : "";
             }
         },
         FormatAction {
@@ -299,7 +294,9 @@ Kirigami.Page {
         },
         FormatAction {
             text: i18nc("@action:intoolbar", "Shadow");
-            icon.name: "edit-shadows";
+            icon.name: "";
+            // No shadow icon in Breeze
+            displayHint: Kirigami.DisplayHint.NoPreference;
             visible: base.imageToolActive;
             enabled: shapeFormat.hasSelection;
             formatActive: shapeFormat.shadow;
@@ -335,12 +332,12 @@ Kirigami.Page {
         },
         Kirigami.Action {
             text: i18nc("@action:intoolbar", "Opacity");
-            icon.name: "image-adjust";
+            icon.name: "edit-opacity";
             visible: base.imageToolActive;
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
-                closeToolbarMenus(true);
+                closeToolbarMenus();
                 imageToolsPopup.open();
             }
         },
@@ -386,10 +383,10 @@ Kirigami.Page {
                 onTriggered: viewLoader.item.setZoom(1);
             }
             Kirigami.Action {
-                text: Settings.currentFileClass === Constants.StageMimeType
+                text: Settings.currentFileClass === Settings.stageMimeType
                     ? i18nc("@action:inmenu", "Fit Slide")
                     : i18nc("@action:inmenu", "Fit Width");
-                icon.name: Settings.currentFileClass === Constants.StageMimeType ? "zoom-fit-best" : "zoom-fit-width";
+                icon.name: Settings.currentFileClass === Settings.stageMimeType ? "zoom-fit-best" : "zoom-fit-width";
                 checkable: true;
                 checked: viewLoader.item ? viewLoader.item.zoomFits : false;
                 onTriggered: {
@@ -401,7 +398,7 @@ Kirigami.Page {
         Kirigami.Action {
             text: i18nc("@action:intoolbar", "Present");
             icon.name: "view-presentation";
-            visible: Settings.currentFileClass === Constants.StageMimeType;
+            visible: Settings.currentFileClass === Settings.stageMimeType;
             onTriggered: {
                 closeToolbarMenus();
                 base.application.pageStack.layers.push(presentationDJMode);
@@ -410,15 +407,6 @@ Kirigami.Page {
                 if(Qt.application.screens.length > 1) {
                     base.application.showFullScreen();
                 }
-            }
-        },
-        Kirigami.Action {
-            text: i18nc("@action:intoolbar", "Notes");
-            icon.name: "comment-new";
-            visible: base.hasNotes;
-            onTriggered: {
-                closeToolbarMenus();
-                notesPopup.open();
             }
         },
 
@@ -521,9 +509,6 @@ Kirigami.Page {
     }
     Connections {
         target: viewLoader.item;
-        // ok, so this looks weird, but we explicitly want to keep the notes
-        // panel open unless they're interacting with the other gui bits, not
-        // if they're moving through the document
         function onLoadingFailed(message: string): void {
             const fileName = Settings.currentFile;
             // Leave the document page once its loading code has returned
@@ -532,8 +517,8 @@ Kirigami.Page {
                 base.application.pageStack.layers.pop();
             });
         }
-        function onCanvasInteractionStarted() {
-            base.closeToolbarMenus(true);
+        function onCanvasInteractionStarted(): void {
+            base.closeToolbarMenus();
         }
     }
     Component { id: stageView; StageDocumentPage {} }
@@ -563,10 +548,9 @@ Kirigami.Page {
         y: Kirigami.Units.smallSpacing;
         padding: 0;
         contentItem: TextStylePanel {
-            id: textStylePanel;
             document: viewLoader.item ? viewLoader.item.document.document : null;
             textEditor: viewLoader.item ? viewLoader.item.textEditor : null;
-            zoomLevel: viewLoader.item ? viewLoader.item.zoom : 1;
+            onStyleActivated: textStylePopup.close()
         }
     }
     QQC2.Popup {
@@ -576,17 +560,6 @@ Kirigami.Page {
         padding: Kirigami.Units.largeSpacing;
         contentItem: ImageToolsPanel {
             shapeFormat: shapeFormat;
-        }
-    }
-    QQC2.Popup {
-        id: notesPopup;
-        x: base.width - width - Kirigami.Units.smallSpacing;
-        y: Kirigami.Units.smallSpacing;
-        padding: 0;
-        closePolicy: QQC2.Popup.CloseOnEscape;
-        contentItem: NotesPanel {
-            id: notesPanel;
-            canvas: viewLoader.item && viewLoader.item.canvas && viewLoader.item.canvas.notes ? viewLoader.item.canvas : null;
         }
     }
 

@@ -33,14 +33,7 @@ Kirigami.ApplicationWindow {
             saveBeforeQuitDialog.open();
         }
     }
-    onWidthChanged: {
-        Constants.setGridWidth( width / Constants.GridColumns );
-        drawer.modal = width < Kirigami.Units.gridUnit * 20;
-    }
-    onHeightChanged: Constants.setGridHeight( height / Constants.GridRows );
-    DocumentListModel { id: allDocumentsModel; }
-    DocumentListModel { id: textDocumentsModel; filter: DocumentListModel.TextDocumentType; }
-    DocumentListModel { id: presentationDocumentsModel; filter: DocumentListModel.PresentationType; }
+    onWidthChanged: drawer.modal = width < Kirigami.Units.gridUnit * 20
 
     pageStack.initialPage: welcomePageFilebrowser;
     pageStack.defaultColumnWidth: pageStack.width
@@ -51,7 +44,7 @@ Kirigami.ApplicationWindow {
         }
     }
 
-    function openFileDialog() {
+    function openFileDialog(): void {
         openDialog.open();
     }
 
@@ -230,10 +223,39 @@ Kirigami.ApplicationWindow {
     }
 
     Component { id: mainPage; MainPage { application: base } }
-    Component { id: welcomePageFilebrowser; WelcomePageFilebrowser { onOpenFileRequested: base.openFileDialog() } }
-    Component { id: welcomePageRecent; WelcomePageRecent { onOpenFileRequested: base.openFileDialog() } }
-    Component { id: welcomePageStage; WelcomePageStage { } }
-    Component { id: welcomePageWords; WelcomePageWords { } }
+    Component {
+        id: welcomePageFilebrowser
+        WelcomePageFilebrowser {
+            onOpenFileRequested: base.openFileDialog()
+            onFileSelected: fileName => base.openFile(fileName)
+        }
+    }
+    Component {
+        id: welcomePageRecent
+        WelcomePageRecent {
+            onOpenFileRequested: base.openFileDialog()
+            onFileSelected: fileName => base.openFile(fileName)
+        }
+    }
+    Component {
+        id: welcomePageStage
+        WelcomePageStage {
+            onFileSelected: fileName => base.openFile(fileName)
+        }
+    }
+    Component {
+        id: welcomePageWords
+        WelcomePageWords {
+            onFileSelected: fileName => base.openFile(fileName)
+            onCustomDocumentRequested: base.pageStack.push(customDocWords)
+        }
+    }
+    Component {
+        id: customDocWords
+        CustomDocWords {
+            onCreateRequested: url => base.openFile(url)
+        }
+    }
 
     Dialogs.FileDialog {
         id: openDialog
@@ -318,11 +340,6 @@ Kirigami.ApplicationWindow {
             base.closeConfirmed = true;
             base.close();
         }
-    }
-
-    VariantSelector {
-        id: variantSelector
-        onTemplateSelected: url => base.openFile("template://" + url)
     }
 
     // This component is used to get around the fact that MainPage takes a very long time to initialise in some cases

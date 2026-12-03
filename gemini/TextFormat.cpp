@@ -173,7 +173,13 @@ void TextFormat::setBulletList(bool bulletList)
 
 QString TextFormat::fontFamily() const
 {
-    return m_textEditor ? m_textEditor->charFormat().font().family() : QString();
+    if (!m_textEditor) {
+        return {};
+    }
+    // KoCharacterStyle uses the Qt 5 property, which QTextCharFormat::font() ignores
+    const QTextCharFormat format = m_textEditor->charFormat();
+    const QString family = format.stringProperty(QTextFormat::FontFamily);
+    return family.isEmpty() ? format.fontFamilies().toStringList().value(0) : family;
 }
 
 qreal TextFormat::fontSize() const

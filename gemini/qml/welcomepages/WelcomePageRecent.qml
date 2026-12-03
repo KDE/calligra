@@ -12,7 +12,8 @@ import "../components"
 Kirigami.ScrollablePage {
     id: base;
     objectName: "WelcomePageRecent";
-    signal openFileRequested();
+    signal openFileRequested()
+    signal fileSelected(fileName: string)
     title: i18n("Recently Opened Document")
     actions:Kirigami.Action {
         text: i18n("Open Other...");
@@ -29,7 +30,7 @@ Kirigami.ScrollablePage {
             filePath: model.url;
             imageUrl: model.image;
             title: model.text.length > 0 ? model.text : "";
-            onClicked: openFile(model.url);
+            onClicked: base.fileSelected(model.url)
         }
         Kirigami.PlaceholderMessage {
             anchors.centerIn: parent;

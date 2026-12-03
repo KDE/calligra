@@ -1,101 +1,69 @@
 /* This file is part of the KDE project
  * SPDX-FileCopyrightText: 2014 Dan Leinir Turthra Jensen <admin@leinir.dk>
+ * SPDX-FileCopyrightText: 2026 Carl Schwan <carl@carlschwan.eu>
  *
  *  SPDX-License-Identifier: GPL-2.0-or-later
  */
 
-import QtQuick 2.0
+pragma ComponentBehavior: Bound
+
+import QtQuick
+import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
-import "../components"
+import org.kde.kirigamiaddons.delegates as Delegates
 import org.kde.calligra.gemini
 
-Item {
-    property alias zoomLevel: paragraphStyles.zoomLevel;
-    property alias document: paragraphStyles.document;
-    property alias textEditor: paragraphStyles.textEditor;
-    property alias cursorFont: paragraphStyles.cursorFont;
-    implicitHeight: Constants.GridHeight * 6;
-    implicitWidth: Constants.GridWidth * 2;
-    Rectangle {
-        anchors.fill: parent;
-        color: "white";
-        border.color: Kirigami.Theme.backgroundColor;
-        border.width: 1;
-        opacity: 0.96;
-    }
-    Rectangle {
-        id: titleBar;
-        anchors {
-            top: parent.top;
-            left: parent.left;
-            right: parent.right;
-        }
-        height: Constants.SmallFontSize + 2 * Constants.DefaultMargin;
-        color: Kirigami.Theme.backgroundColor;
-        Label {
-            anchors {
-                left: parent.left;
-                leftMargin: Constants.DefaultMargin;
-                verticalCenter: parent.verticalCenter;
-            }
-            text: "PARAGRAPH STYLES";
-            color: "#5b6573";
-            font: Kirigami.Theme.defaultFont;
-        }
-        Rectangle {
-            anchors {
-                left: parent.left;
-                right: parent.right;
-                bottom: parent.bottom;
-            }
-            height: 1;
-            color: "black";
-            opacity: 0.5;
-        }
-    }
-    ParagraphStylesModel {
-        id: paragraphStyles;
-        onCurrentStyleChanged: stylesList.positionViewAtIndex(currentStyle, ListView.Contain);
-    }
+QQC2.ScrollView {
+    id: root
+
+    property alias document: paragraphStyles.document
+    property alias textEditor: paragraphStyles.textEditor
+
+    signal styleActivated()
+
+    implicitWidth: Kirigami.Units.gridUnit * 16
+    implicitHeight: Kirigami.Units.gridUnit * 20
+
     ListView {
-        id: stylesList;
-        anchors {
-            top: titleBar.bottom;
-            left: parent.left;
-            right: parent.right;
-            bottom: parent.bottom;
+        id: stylesList
+
+        clip: true
+        currentIndex: paragraphStyles.currentStyle
+        model: ParagraphStylesModel {
+            id: paragraphStyles
         }
-        clip: true;
-        model: paragraphStyles;
-        delegate: Item {
-            width: ListView.view.width;
-            height: Constants.GridHeight;
-            clip: true;
-            Rectangle {
-                anchors.fill: parent;
-                color: Kirigami.Theme.highlightColor;
-                opacity: model.current ? 0.6 : 0;
-                Behavior on opacity { PropertyAnimation { duration: Constants.AnimationDuration; } }
+
+        header: Kirigami.ListSectionHeader {
+            width: ListView.view.width
+            text: i18nc("@title", "Paragraph Styles")
+        }
+
+        delegate: Delegates.RoundedItemDelegate {
+            id: delegate
+
+            required property int index
+            required property string name
+            required property bool current
+            required property string fontFamily
+            required property bool fontItalic
+            required property int fontWeight
+            required property bool fontUnderline
+
+            width: ListView.view.width
+            highlighted: current
+
+            contentItem: QQC2.Label {
+                text: delegate.name
+                elide: Text.ElideRight
+                font.family: delegate.fontFamily.length > 0 ? delegate.fontFamily : Kirigami.Theme.defaultFont.family
+                font.italic: delegate.fontItalic
+                font.weight: delegate.fontWeight
+                font.underline: delegate.fontUnderline
             }
-            Text {
-                anchors {
-                    fill: parent;
-                    leftMargin: Constants.DefaultMargin;
-                }
-                text: model.name;
-                verticalAlignment: Text.AlignVCenter;
-                font: model.font;
-            }
-            Rectangle {
-                anchors.bottom: parent.bottom;
-                width: parent.width;
-                height: 1;
-                color: Kirigami.Theme.backgroundColor;
-                opacity: 0.7;
-            }
-            MouseArea {
-                anchors.fill: parent;
-                onClicked: paragraphStyles.activate(index);
+
+            onClicked: {
+                paragraphStyles.activate(index);
+                root.styleActivated();
             }
         }
     }
