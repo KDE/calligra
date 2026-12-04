@@ -4,7 +4,6 @@
 import QtQuick
 import org.kde.calligra as Calligra
 
-// Zooms the document with Ctrl+wheel, around the mouse pointer
 Item {
     id: root
 
@@ -13,18 +12,33 @@ Item {
 
     signal zoomed()
 
+    function zoomAt(factor: real, x: real, y: real): void {
+        const center = root.mapToItem(root.flickable, x, y);
+        const zoom = root.viewController.zoom;
+        root.viewController.zoomAroundPoint(zoom * (factor - 1), center.x, center.y);
+        root.zoomed();
+    }
+
+    PinchHandler {
+        target: null
+        acceptedDevices: PointerDevice.TouchPad
+        onScaleChanged: delta => {
+            if (active && delta !== 1) {
+                root.zoomAt(delta, centroid.position.x, centroid.position.y);
+            }
+        }
+    }
+
     WheelHandler {
+        acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
         acceptedModifiers: Qt.ControlModifier
         target: null
         onWheel: event => {
-            const steps = event.angleDelta.y / 120;
+            const steps = event.pixelDelta.y !== 0 ? event.pixelDelta.y / 60 : event.angleDelta.y / 120;
             if (steps === 0) {
                 return;
             }
-            const center = root.mapToItem(root.flickable, event.x, event.y);
-            const zoom = root.viewController.zoom;
-            root.viewController.zoomAroundPoint(zoom * (Math.pow(1.1, steps) - 1), center.x, center.y);
-            root.zoomed();
+            root.zoomAt(Math.pow(1.1, steps), event.x, event.y);
             event.accepted = true;
         }
     }

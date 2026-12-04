@@ -212,7 +212,7 @@ DocumentPage {
                 onPinchStarted: base.canvasInteractionStarted()
                 onPinchUpdated: pinch => {
                     const center = mapToItem(controllerFlickable, pinch.center.x, pinch.center.y);
-                    controllerItem.zoomAroundPoint(pinch.scale - pinch.previousScale, center.x, center.y);
+                    controllerItem.zoomAroundPoint(controllerItem.zoom * (pinch.scale / pinch.previousScale - 1), center.x, center.y);
                     base.zoomFits = false;
                 }
                 onPinchFinished: controllerFlickable.returnToBounds()

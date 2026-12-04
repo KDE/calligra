@@ -61,9 +61,6 @@ public:
     bool ignoreOffsetChange;
     bool ignoreFlickableChange;
 
-    float newX;
-    float newY;
-
     float minimumZoom;
     bool minimumZoomFitsWidth;
     float zoom;
@@ -88,7 +85,7 @@ ViewController::ViewController(QQuickItem *parent)
     KoZoomMode::setMaximumZoom(d->maximumZoom);
 
     d->zoomTimer = new QTimer{this};
-    d->zoomTimer->setInterval(500);
+    d->zoomTimer->setInterval(150);
     d->zoomTimer->setSingleShot(true);
     connect(d->zoomTimer, &QTimer::timeout, this, &ViewController::zoomTimeout);
 }
@@ -201,7 +198,7 @@ float ViewController::zoom() const
 void ViewController::setZoom(float newZoom)
 {
     newZoom = qBound(d->minimumZoom, newZoom, d->maximumZoom);
-    if (newZoom != d->zoom) {
+    if (newZoom != zoom()) {
         // The proxy is a snapshot of the flickable, so it needs one with a size
         if (d->useZoomProxy && d->view && d->flickable && d->flickable->width() >= 1 && d->flickable->height() >= 1) {
             if (!d->zoomProxy) {
@@ -271,8 +268,13 @@ void ViewController::setUseZoomProxy(bool proxy)
 
 void ViewController::zoomAroundPoint(float amount, float x, float y)
 {
-    d->zoomCenter = QVector3D{-1 * x, y, 0.f};
-    setZoom(zoom() + amount);
+    const float newZoom = qBound(d->minimumZoom, zoom() + amount, d->maximumZoom);
+    if (newZoom == zoom()) {
+        return;
+    }
+
+    d->zoomCenter = QVector3D{x, y, 0.f};
+    setZoom(newZoom);
 }
 
 void ViewController::zoomToFitWidth(float width)
@@ -311,37 +313,17 @@ QSGNode *ViewController::updatePaintNode(QSGNode *node, QQuickItem::UpdatePaintN
         root = new QSGTransformNode{};
     }
 
+    const float scale = (d->zoom + d->zoomChange) / d->zoom;
+    const QVector3D offset{d->flickable->property("contentX").toFloat(), d->flickable->property("contentY").toFloat(), 0.f};
     QMatrix4x4 itemToView;
-    itemToView.translate(QVector3D{d->flickable->property("contentX").toFloat(), d->flickable->property("contentY").toFloat(), 0.f} + d->zoomCenter);
+    itemToView.translate(offset + d->zoomCenter * (1.f - scale));
+    itemToView.scale(scale);
     root->setMatrix(itemToView);
 
-    auto center = static_cast<QSGTransformNode *>(root->firstChild());
-    if (!center) {
-        center = new QSGTransformNode{};
-        root->appendChildNode(center);
-    }
-
-    float newScale = 1.f + d->zoomChange;
-
-    QMatrix4x4 centerToView;
-    centerToView.scale(newScale);
-
-    float newWidth = d->zoomProxy->width() * newScale;
-    float newHeight = d->zoomProxy->height() * newScale;
-
-    float left = -newWidth * (d->zoomCenter.x() / newWidth);
-    float top = -newHeight * (d->zoomCenter.y() / newHeight);
-
-    d->newX = -left;
-    d->newY = -top;
-
-    centerToView.translate(left, top);
-    center->setMatrix(centerToView);
-
-    auto texNode = static_cast<QSGSimpleTextureNode *>(center->firstChild());
+    auto texNode = static_cast<QSGSimpleTextureNode *>(root->firstChild());
     if (!texNode) {
         texNode = new QSGSimpleTextureNode{};
-        center->appendChildNode(texNode);
+        root->appendChildNode(texNode);
     }
     texNode->setRect(d->zoomProxy->rect());
 
@@ -362,10 +344,9 @@ void ViewController::contentPositionChanged()
     float newX = d->flickable->property("contentX").toFloat();
     float newY = d->flickable->property("contentY").toFloat();
 
-    // TODO: The rounding here causes some issues at edges. Need to investigate how to fix it.
-    QPointF diff = QPointF{newX - d->lastX, newY - d->lastY};
+    const QPoint delta = QPointF{newX, newY}.toPoint() - QPointF{d->lastX, d->lastY}.toPoint();
     d->ignoreOffsetChange = true;
-    d->canvasController->pan(diff.toPoint());
+    d->canvasController->pan(delta);
     d->ignoreOffsetChange = false;
 
     d->lastX = newX;
@@ -434,22 +415,19 @@ void ViewController::zoomTimeout()
     delete d->zoomProxy;
     d->zoomProxy = nullptr;
 
-    float newZoom = d->zoom + d->zoomChange;
-
-    float oldX = d->flickable->property("contentX").toReal();
-    float oldY = d->flickable->property("contentY").toReal();
-
-    float z = 1.0 + d->zoomChange;
-    d->flickable->setProperty("contentX", oldX + ((d->zoomCenter.x() * z - d->zoomCenter.x())));
-    d->flickable->setProperty("contentY", oldY + ((d->zoomCenter.y() * z - d->zoomCenter.y())));
-
-    QMetaObject::invokeMethod(d->flickable, "returnToBounds");
+    const float newZoom = d->zoom + d->zoomChange;
+    const float scale = newZoom / d->zoom;
+    const QPointF oldOffset{d->flickable->property("contentX").toReal(), d->flickable->property("contentY").toReal()};
+    const QPointF newOffset = oldOffset * scale + d->zoomCenter.toPointF() * (scale - 1.f);
 
     d->zoom = newZoom;
-
     d->ignoreOffsetChange = true;
     d->view->setZoom(newZoom);
     d->ignoreOffsetChange = false;
+
+    d->flickable->setProperty("contentX", newOffset.x());
+    d->flickable->setProperty("contentY", newOffset.y());
+    QMetaObject::invokeMethod(d->flickable, "returnToBounds");
 
     d->view->setVisible(true);
     d->zoomCenter = QVector3D{};

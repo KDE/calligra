@@ -172,28 +172,20 @@ DocumentPage {
             color: Kirigami.Theme.backgroundColor
         }
 
-        // Scrolls with the wheel and the scroll bar, also while the canvas has the
-        // input in edit mode
+        // Keeps the scroll bars available while the canvas has input.
         Flickable {
             id: bgScrollArea
 
             anchors.fill: parent
+            contentWidth: wordsDocument.documentSize.width
             contentHeight: wordsDocument.documentSize.height
             boundsBehavior: Flickable.StopAtBounds
 
+            onContentXChanged: controllerFlickable.contentX = contentX
+            onContentYChanged: controllerFlickable.contentY = contentY
+
             QQC2.ScrollBar.vertical: verticalScrollBar
-        }
-        Binding {
-            target: controllerFlickable
-            property: "contentY"
-            value: bgScrollArea.contentY
-            when: controllerFlickable.verticalVelocity === 0
-        }
-        Binding {
-            target: bgScrollArea
-            property: "contentY"
-            value: controllerFlickable.contentY
-            when: bgScrollArea.verticalVelocity === 0
+            QQC2.ScrollBar.horizontal: horizontalScrollBar
         }
 
         Item {
@@ -217,14 +209,11 @@ DocumentPage {
 
                 enabled: base.navigateMode
 
-                anchors {
-                    top: parent.top
-                    left: parent.left
-                    right: parent.right
-                    // Out of the way in edit mode, so the canvas gets the input
-                    bottom: enabled ? parent.bottom : parent.top
-                }
+                anchors.fill: parent
                 boundsBehavior: Flickable.StopAtBounds
+
+                onContentXChanged: bgScrollArea.contentX = contentX
+                onContentYChanged: bgScrollArea.contentY = contentY
 
                 PinchArea {
                     x: controllerFlickable.contentX
@@ -235,7 +224,7 @@ DocumentPage {
                     onPinchStarted: base.canvasInteractionStarted()
                     onPinchUpdated: pinch => {
                         const center = mapToItem(controllerFlickable, pinch.center.x, pinch.center.y);
-                        controllerItem.zoomAroundPoint(pinch.scale - pinch.previousScale, center.x, center.y);
+                        controllerItem.zoomAroundPoint(controllerItem.zoom * (pinch.scale / pinch.previousScale - 1), center.x, center.y);
                         base.zoomFits = false;
                     }
                     onPinchFinished: controllerFlickable.returnToBounds()
@@ -268,7 +257,46 @@ DocumentPage {
             anchors {
                 top: parent.top
                 right: parent.right
+                bottom: horizontalScrollBar.top
+            }
+        }
+        QQC2.ScrollBar {
+            id: horizontalScrollBar
+            anchors {
+                left: parent.left
+                right: verticalScrollBar.left
                 bottom: parent.bottom
+            }
+        }
+
+        function scrollWheel(event): void {
+            const pixels = event.pixelDelta;
+            const hasPixels = pixels.x !== 0 || pixels.y !== 0;
+            const dx = hasPixels ? pixels.x : event.angleDelta.x / 3;
+            const dy = hasPixels ? pixels.y : event.angleDelta.y / 3;
+            const x = Math.max(0, Math.min(bgScrollArea.contentWidth - bgScrollArea.width, bgScrollArea.contentX - dx));
+            const y = Math.max(0, Math.min(bgScrollArea.contentHeight - bgScrollArea.height, bgScrollArea.contentY - dy));
+            event.accepted = x !== bgScrollArea.contentX || y !== bgScrollArea.contentY;
+            bgScrollArea.contentX = x;
+            bgScrollArea.contentY = y;
+        }
+
+        component ScrollWheelHandler: WheelHandler {
+            acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
+            acceptedModifiers: Qt.NoModifier
+            target: null
+        }
+
+        ScrollWheelHandler {
+            orientation: Qt.Horizontal
+            onWheel: event => documentArea.scrollWheel(event)
+        }
+        ScrollWheelHandler {
+            orientation: Qt.Vertical
+            onWheel: event => {
+                if (event.pixelDelta.x === 0 && event.angleDelta.x === 0) {
+                    documentArea.scrollWheel(event);
+                }
             }
         }
 
