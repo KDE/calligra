@@ -22,6 +22,7 @@ DocumentPage {
     document: wordsDocument
     canvas: wordsCanvas
     viewController: controllerItem
+    zoomFits: compactLayout
 
     // The page at the top of the view, starting at 1
     readonly property int currentPage: {
@@ -51,6 +52,9 @@ DocumentPage {
         onStatusChanged: {
             if (status == Calligra.DocumentStatus.Loaded) {
                 ApplicationController.setCurrentDocument(wordsDocument.document);
+                if (base.zoomFits) {
+                    Qt.callLater(base.zoomToFit);
+                }
             } else if (status == Calligra.DocumentStatus.Failed) {
                 base.loadingFailed(errorMessage);
             }
@@ -66,15 +70,27 @@ DocumentPage {
 
     onCurrentPageChanged: pageList.positionViewAtIndex(currentPage - 1, ListView.Contain)
 
+    thumbnailDrawer: QQC2.Drawer {
+        id: drawer
+
+        parent: QQC2.Overlay.overlay
+        width: Math.min(base.width * 0.8, Kirigami.Units.gridUnit * 12)
+        height: parent ? parent.height : base.height
+        interactive: base.compactLayout
+        contentItem: Item {}
+    }
+
     QQC2.ScrollView {
         id: pageSidebar
+
+        parent: base.compactLayout ? drawer.contentItem : base
 
         anchors {
             top: parent.top
             left: parent.left
             bottom: parent.bottom
         }
-        width: Kirigami.Units.gridUnit * 8
+        width: base.compactLayout ? parent.width : Kirigami.Units.gridUnit * 8
 
         QQC2.ScrollBar.horizontal.policy: QQC2.ScrollBar.AlwaysOff
 
@@ -101,6 +117,7 @@ DocumentPage {
                 text: KI18n.i18nc("@info:tooltip page number", "Page %1", index + 1)
                 onClicked: {
                     base.goToPage(index + 1);
+                    drawer.close();
                     base.canvasInteractionStarted();
                 }
 
@@ -125,9 +142,10 @@ DocumentPage {
 
     Kirigami.Separator {
         id: sidebarSeparator
+        visible: !base.compactLayout
+        x: pageSidebar.width
         anchors {
             top: parent.top
-            left: pageSidebar.right
             bottom: parent.bottom
         }
     }
@@ -137,7 +155,7 @@ DocumentPage {
 
         anchors {
             top: parent.top
-            left: sidebarSeparator.right
+            left: base.compactLayout ? parent.left : sidebarSeparator.right
             right: parent.right
             bottom: parent.bottom
         }

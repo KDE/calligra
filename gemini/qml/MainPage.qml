@@ -111,6 +111,25 @@ Kirigami.Page {
 
     actions: [
         Kirigami.Action {
+            text: base.isPresentation
+                ? KI18n.i18nc("@action:intoolbar", "Slides")
+                : KI18n.i18nc("@action:intoolbar", "Pages");
+            icon.name: base.documentPage?.thumbnailDrawer?.visible
+                ? "sidebar-collapse-left-symbolic"
+                : "sidebar-expand-left-symbolic";
+            displayHint: Kirigami.DisplayHint.IconOnly;
+            visible: Kirigami.Settings.isMobile && base.loaded && base.documentPage.compactLayout && base.documentPage.thumbnailDrawer !== null;
+            onTriggered: {
+                base.closeToolbarMenus();
+                const drawer = base.documentPage.thumbnailDrawer;
+                if (drawer.visible) {
+                    drawer.close();
+                } else {
+                    drawer.open();
+                }
+            }
+        },
+        Kirigami.Action {
             text: KI18n.i18nc("@action:intoolbar", "Save");
             icon.name: "document-save";
             onTriggered: {

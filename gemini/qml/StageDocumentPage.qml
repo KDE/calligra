@@ -68,15 +68,27 @@ DocumentPage {
         onActivated: base.goToSlide(stageDocument.currentIndex + 1)
     }
 
+    thumbnailDrawer: QQC2.Drawer {
+        id: drawer
+
+        parent: QQC2.Overlay.overlay
+        width: Math.min(base.width * 0.8, Kirigami.Units.gridUnit * 12)
+        height: parent ? parent.height : base.height
+        interactive: base.compactLayout
+        contentItem: Item {}
+    }
+
     QQC2.ScrollView {
         id: slideSidebar
+
+        parent: base.compactLayout ? drawer.contentItem : base
 
         anchors {
             top: parent.top
             left: parent.left
             bottom: parent.bottom
         }
-        width: Kirigami.Units.gridUnit * 8
+        width: base.compactLayout ? parent.width : Kirigami.Units.gridUnit * 8
 
         QQC2.ScrollBar.horizontal.policy: QQC2.ScrollBar.AlwaysOff
 
@@ -106,6 +118,7 @@ DocumentPage {
                 text: KI18n.i18nc("@info:tooltip", "Slide %1", index + 1)
                 onClicked: {
                     base.goToSlide(index);
+                    drawer.close();
                     base.canvasInteractionStarted();
                 }
 
@@ -130,9 +143,10 @@ DocumentPage {
 
     Kirigami.Separator {
         id: sidebarSeparator
+        visible: !base.compactLayout
+        x: slideSidebar.width
         anchors {
             top: parent.top
-            left: slideSidebar.right
             bottom: parent.bottom
         }
     }
@@ -142,7 +156,7 @@ DocumentPage {
 
         anchors {
             top: parent.top
-            left: sidebarSeparator.right
+            left: base.compactLayout ? parent.left : sidebarSeparator.right
             right: parent.right
             bottom: parent.bottom
         }
