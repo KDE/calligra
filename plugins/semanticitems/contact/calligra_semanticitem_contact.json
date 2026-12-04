@@ -29,6 +29,7 @@
         "Description[sv]": "Ett insticksprogram för att avbilda kontaktobjekt mellan dokument och en RDF-databas",
         "Description[tr]": "Belge ve RDF veri tabanı arasında kişi ögelerini eşlemlemek için bir eklenti",
         "Description[uk]": "Додаток для створення зв’язку між записами контактів у документі та у базі даних RDF",
+        "Description[uz]": "Hujjat va RDF maʼlumotlar bazasi örtasida kontakt elementlarini moslaştiriş plagini",
         "Description[zh_CN]": "映射文档和 RDF 数据库之间联系项的插件",
         "Description[zh_TW]": "讓文件與 RDF 資料庫聯絡人項目對應的外掛程式",
         "Name": "RDF Contact Plugin",
@@ -60,6 +61,7 @@
         "Name[sv]": "Insticksprogram för RDF-kontakt",
         "Name[tr]": "RDF Kişi Eklentisi",
         "Name[uk]": "Додаток контактів RDF",
+        "Name[uz]": "RDF kontakt plagini",
         "Name[zh_CN]": "RDF 联系人插件",
         "Name[zh_TW]": "RDF 聯絡人外掛程式",
         "ServiceTypes": [

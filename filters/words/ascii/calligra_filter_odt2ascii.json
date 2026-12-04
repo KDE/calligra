@@ -29,6 +29,7 @@
         "Name[sv]": "Words ASCII-exportfilter",
         "Name[tr]": "Sözcükler ASCII Dışa Aktarma Süzgeci",
         "Name[uk]": "Фільтр імпортування даних ASCII для Words",
+        "Name[uz]": "Words ASCII eksport filtri",
         "Name[zh_CN]": "Words ASCII 导出过滤器",
         "Name[zh_TW]": "Words ASCII 匯出過濾程式",
         "ServiceTypes": [

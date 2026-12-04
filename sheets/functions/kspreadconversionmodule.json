@@ -32,6 +32,7 @@
                 "Name[sv]": "Kspread-gruppen",
                 "Name[tr]": "KSpread Takımı",
                 "Name[uk]": "Команда KSpread",
+                "Name[uz]": "KSpread jamoasi",
                 "Name[zh_CN]": "KSpread 团队",
                 "Name[zh_TW]": "KSpread 團隊"
             }
@@ -65,6 +66,7 @@
         "Description[sv]": "ARABIC, ASCIITOCHAR, BOOL2INT, BOOL2STRING, CARX, CARY, CHARTOASCII, DECSEX, INT2BOOL, NUM2STRING, POLA, POLR, ROMAN, SEXDEC, STRING",
         "Description[tr]": "ARABIC, ASCIITOCHAR, BOOL2INT, BOOL2STRING, CARX, CARY, CHARTOASCII, DECSEX, INT2BOOL, NUM2STRING, POLA, POLR, ROMAN, SEXDEC, STRING",
         "Description[uk]": "ARABIC, ASCIITOCHAR, BOOL2INT, BOOL2STRING, CARX, CARY, CHARTOASCII, DECSEX, INT2BOOL, NUM2STRING, POLA, POLR, ROMAN, SEXDEC, STRING",
+        "Description[uz]": "ARABIC, ASCIITOCHAR, BOOL2INT, BOOL2STRING, CARX, CARY, CHARTOASCII, DECSEX, INT2BOOL, NUM2STRING, POLA, POLR, ROMAN, SEXDEC, STRING",
         "Description[zh_CN]": "ARABIC, ASCIITOCHAR, BOOL2INT, BOOL2STRING, CARX, CARY, CHARTOASCII, DECSEX, INT2BOOL, NUM2STRING, POLA, POLR, ROMAN, SEXDEC, STRING",
         "Description[zh_TW]": "ARABIC, ASCIITOCHAR, BOOL2INT, BOOL2STRING, CARX, CARY, CHARTOASCII, DECSEX, INT2BOOL, NUM2STRING, POLA, POLR, ROMAN, SEXDEC, STRING",
         "EnabledByDefault": true,
@@ -99,6 +101,7 @@
         "Name[sv]": "Konverteringsfunktioner",
         "Name[tr]": "Dönüştürme İşlevleri",
         "Name[uk]": "Функції перетворення",
+        "Name[uz]": "Ögiriş funksiyalari",
         "Name[zh_CN]": "转换函数",
         "Name[zh_TW]": "轉換函數",
         "ServiceTypes": [

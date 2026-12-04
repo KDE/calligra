@@ -29,6 +29,7 @@
         "Description[sv]": "Visa relaterade ord",
         "Description[tr]": "İlgili sözcükleri göster",
         "Description[uk]": "Показати пов’язані слова",
+        "Description[uz]": "Aloqador sözlarni körsatiş",
         "Description[zh_CN]": "显示相关单词",
         "Description[zh_TW]": "顯示相關單字",
         "Icon": "",
@@ -61,6 +62,7 @@
         "Name[sv]": "Synonymverktyg",
         "Name[tr]": "Eşanlamlılar Sözlüğü Aracı",
         "Name[uk]": "Засіб синонімів",
+        "Name[uz]": "Tezaurus asbobi",
         "Name[zh_CN]": "词典工具",
         "Name[zh_TW]": "同義字工具",
         "ServiceTypes": [

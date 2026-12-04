@@ -28,6 +28,7 @@
         "Description[sv]": "Sideffekter: Matrissuddning",
         "Description[tr]": "Matrix Sil Sayfa Efektleri",
         "Description[uk]": "Ефект матричного витирання сторінки",
+        "Description[uz]": "Matritsali pardalaş sahifa effektlari",
         "Description[zh_CN]": "矩阵擦除页面特效",
         "Description[zh_TW]": "矩陣掃描頁面效果",
         "Name": "Matrix wipe",
@@ -59,6 +60,7 @@
         "Name[sv]": "Matrissuddning",
         "Name[tr]": "Matrix Sil",
         "Name[uk]": "Матричне витирання",
+        "Name[uz]": "Matritsali pardalaş",
         "Name[zh_CN]": "矩阵擦除",
         "Name[zh_TW]": "矩陣掃描",
         "ServiceTypes": [

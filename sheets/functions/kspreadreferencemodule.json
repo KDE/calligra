@@ -32,6 +32,7 @@
                 "Name[sv]": "Kspread-gruppen",
                 "Name[tr]": "KSpread Takımı",
                 "Name[uk]": "Команда KSpread",
+                "Name[uz]": "KSpread jamoasi",
                 "Name[zh_CN]": "KSpread 团队",
                 "Name[zh_TW]": "KSpread 團隊"
             }
@@ -65,6 +66,7 @@
         "Description[sv]": "ADDRESS, AREAS, CHOOSE, COLUMN, COLUMNS, HLOOKUP, INDEX, INDIRECT, LOOKUP, MULTIPLE.OPERATIONS ROW, ROWS, VLOOKUP",
         "Description[tr]": "ADDRESS, AREAS, CHOOSE, COLUMN, COLUMNS, HLOOKUP, INDEX, INDIRECT, LOOKUP, MULTIPLE.OPERATIONS ROW, ROWS, VLOOKUP",
         "Description[uk]": "ADDRESS, AREAS, CHOOSE, COLUMN, COLUMNS, HLOOKUP, INDEX, INDIRECT, LOOKUP, MULTIPLE.OPERATIONS ROW, ROWS, VLOOKUP",
+        "Description[uz]": "ADDRESS, AREAS, CHOOSE, COLUMN, COLUMNS, HLOOKUP, INDEX, INDIRECT, LOOKUP, MULTIPLE.OPERATIONS ROW, ROWS, VLOOKUP",
         "Description[zh_CN]": "ADDRESS, AREAS, CHOOSE, COLUMN, COLUMNS, HLOOKUP, INDEX, INDIRECT, LOOKUP, MULTIPLE.OPERATIONS ROW, ROWS, VLOOKUP",
         "Description[zh_TW]": "ADDRESS, AREAS, CHOOSE, COLUMN, COLUMNS, HLOOKUP, INDEX, INDIRECT, LOOKUP, MULTIPLE.OPERATIONS ROW, ROWS, VLOOKUP",
         "EnabledByDefault": true,
@@ -99,6 +101,7 @@
         "Name[sv]": "Referensfunktioner",
         "Name[tr]": "Başvuru İşlevleri",
         "Name[uk]": "Еталонні функції",
+        "Name[uz]": "Havola funksiyalari",
         "Name[zh_CN]": "引用函数",
         "Name[zh_TW]": "參考函數",
         "ServiceTypes": [

@@ -28,6 +28,7 @@
         "Description[sv]": "Ett insticksprogram för att avbilda platsobjekt mellan dokument och en RDF-databas",
         "Description[tr]": "Belge ve RDF veri tabanı arasında konum ögelerini eşlemlemek için bir eklenti",
         "Description[uk]": "Додаток для створення зв’язку між записами місць у документі та у базі даних RDF",
+        "Description[uz]": "Hujjat va RDF maʼlumotlar bazasi örtasida joylaşuv elementlarini moslaştiriş plagini",
         "Description[zh_CN]": "映射文档和 RDF 数据库之间的位置项的插件",
         "Description[zh_TW]": "讓文件與 RDF 資料庫位置項目對應的外掛程式",
         "Name": "RDF Location Plugin",
@@ -59,6 +60,7 @@
         "Name[sv]": "Insticksprogram för RDF-plats",
         "Name[tr]": "RDF Konum Eklentisi",
         "Name[uk]": "Додаток місць RDF",
+        "Name[uz]": "RDF joylaşuv plagini",
         "Name[zh_CN]": "RDF 位置插件",
         "Name[zh_TW]": "RDF 位置外掛程式",
         "ServiceTypes": [

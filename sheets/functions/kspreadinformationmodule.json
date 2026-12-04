@@ -32,6 +32,7 @@
                 "Name[sv]": "Kspread-gruppen",
                 "Name[tr]": "KSpread Takımı",
                 "Name[uk]": "Команда KSpread",
+                "Name[uz]": "KSpread jamoasi",
                 "Name[zh_CN]": "KSpread 团队",
                 "Name[zh_TW]": "KSpread 團隊"
             }
@@ -65,6 +66,7 @@
         "Description[sv]": "ERRORTYPE, FILENAME, INFO, ISBLANK, ISDATE, ISERR, ISERROR, ISEVEN, ISLOGICAL, ISNA, ISNONTEXT, ISNOTTEXT, ISNUM, ISNUMBER, ISODD, ISREF, ISTEXT, ISTIME, N, NA, TYPE",
         "Description[tr]": "ERRORTYPE, FILENAME, INFO, ISBLANK, ISDATE, ISERR, ISERROR, ISEVEN, ISLOGICAL, ISNA, ISNONTEXT, ISNOTTEXT, ISNUM, ISNUMBER, ISODD, ISREF, ISTEXT, ISTIME, N, NA, TYPE",
         "Description[uk]": "ERRORTYPE, FILENAME, INFO, ISBLANK, ISDATE, ISERR, ISERROR, ISEVEN, ISLOGICAL, ISNA, ISNONTEXT, ISNOTTEXT, ISNUM, ISNUMBER, ISODD, ISREF, ISTEXT, ISTIME, N, NA, TYPE",
+        "Description[uz]": "ERRORTYPE, FILENAME, INFO, ISBLANK, ISDATE, ISERR, ISERROR, ISEVEN, ISLOGICAL, ISNA, ISNONTEXT, ISNOTTEXT, ISNUM, ISNUMBER, ISODD, ISREF, ISTEXT, ISTIME, N, NA, TYPE",
         "Description[zh_CN]": "ERRORTYPE, FILENAME, INFO, ISBLANK, ISDATE, ISERR, ISERROR, ISEVEN, ISLOGICAL, ISNA, ISNONTEXT, ISNOTTEXT, ISNUM, ISNUMBER, ISODD, ISREF, ISTEXT, ISTIME, N, NA, TYPE",
         "Description[zh_TW]": "ERRORTYPE, FILENAME, INFO, ISBLANK, ISDATE, ISERR, ISERROR, ISEVEN, ISLOGICAL, ISNA, ISNONTEXT, ISNOTTEXT, ISNUM, ISNUMBER, ISODD, ISREF, ISTEXT, ISTIME, N, NA, TYPE",
         "EnabledByDefault": true,
@@ -99,6 +101,7 @@
         "Name[sv]": "Informationsfunktioner",
         "Name[tr]": "Bilgi İşlevleri",
         "Name[uk]": "Інформаційні функції",
+        "Name[uz]": "Maʼlumot funksiyalari",
         "Name[zh_CN]": "信息函数",
         "Name[zh_TW]": "資訊函數",
         "ServiceTypes": [

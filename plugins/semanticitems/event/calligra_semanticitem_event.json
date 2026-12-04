@@ -28,6 +28,7 @@
         "Description[sv]": "Ett insticksprogram för att avbilda kalenderhändelseobjekt mellan dokument och en RDF-databas",
         "Description[tr]": "Belge ve RDF veri tabanı arasında takvim etkinliği ögelerini eşlemlemek için bir eklenti",
         "Description[uk]": "Додаток для створення зв’язку між записами подій календаря у документі та у базі даних RDF",
+        "Description[uz]": "Hujjat va RDF maʼlumotlar bazasi örtasida taqvim tadbiri elementlarini moslaştiriş plagini",
         "Description[zh_CN]": "在文档和 RDF 数据库之间映射日历事件项的插件",
         "Description[zh_TW]": "讓文件與 RDF 資料庫行事曆事件項目對應的外掛程式",
         "Name": "RDF Calendar Event Plugin",
@@ -59,6 +60,7 @@
         "Name[sv]": "Insticksprogram för RDF-kalenderhändelser",
         "Name[tr]": "RDF Takvim Etkinliği Eklentisi",
         "Name[uk]": "Додаток подій календаря RDF",
+        "Name[uz]": "RDF taqvim tadbiri plagini",
         "Name[zh_CN]": "RDF 日历事件插件",
         "Name[zh_TW]": "RDF 行事曆事件外掛程式",
         "ServiceTypes": [

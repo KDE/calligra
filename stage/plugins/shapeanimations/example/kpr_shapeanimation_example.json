@@ -28,6 +28,7 @@
         "Description[sv]": "Vicka och skaka formen!",
         "Description[tr]": "Şekli sallayın ve kıpırdatın!",
         "Description[uk]": "Похитайте і потрусіть цю форму!",
+        "Description[uz]": "Uşbu şaklni titrating va çayqating!",
         "Description[zh_CN]": "微调那个形状！",
         "Description[zh_TW]": "讓元件動起來！",
         "Name": "Jiggle and Wiggle",
@@ -58,6 +59,7 @@
         "Name[sv]": "Vicka och skaka",
         "Name[tr]": "Salla ve Kıpırdat",
         "Name[uk]": "Похитати і потрусити",
+        "Name[uz]": "Titraş va çayqaliş",
         "Name[zh_CN]": "微调工具",
         "Name[zh_TW]": "搖搖擺擺",
         "ServiceTypes": [

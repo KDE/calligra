@@ -33,6 +33,7 @@
                 "Name[sv]": "Raphael Langerhorst",
                 "Name[tr]": "Raphael Langerhorst",
                 "Name[uk]": "Raphael Langerhorst",
+                "Name[uz]": "Raphael Langerhorst",
                 "Name[zh_CN]": "Raphael Langerhorst",
                 "Name[zh_TW]": "Raphael Langerhorst"
             }
@@ -66,6 +67,7 @@
         "Description[sv]": "Infogar en kalender i ett cellområde.",
         "Description[tr]": "Bir hücre erimine bir takvim ekler.",
         "Description[uk]": "Вставляє календар у діапазон комірок.",
+        "Description[uz]": "Katakçalar oraliğiga taqvim kiritadi.",
         "Description[zh_CN]": "在单元格范围中插入日历。",
         "Description[zh_TW]": "將行事曆插入一塊儲存格範圍。",
         "EnabledByDefault": true,
@@ -102,6 +104,7 @@
         "Name[tr]": "Takvim Aracı",
         "Name[ug]": "يىلنامە قورالى",
         "Name[uk]": "Інструмент календаря",
+        "Name[uz]": "Taqvim asbobi",
         "Name[zh_CN]": "日历工具",
         "Name[zh_TW]": "行事曆工具",
         "ServiceTypes": [
