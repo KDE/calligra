@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2026-08-04 05:25+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -17237,7 +17237,7 @@ msgctxt "(qtundo-format)"
 msgid "Add Validity Check"
 msgstr "新增有效性檢查"
 
-#: ui/CellToolBase.cpp:813
+#: ui/CellToolBase.cpp:830
 #, kde-format
 msgid "Unable to locate action %1"
 msgstr "無法找到動作 %1"

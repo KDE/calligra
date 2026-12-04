@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2022-05-15 22:14+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -17555,7 +17555,7 @@ msgctxt "(qtundo-format)"
 msgid "Add Validity Check"
 msgstr "유효성 검사 추가"
 
-#: ui/CellToolBase.cpp:813
+#: ui/CellToolBase.cpp:830
 #, kde-format
 msgid "Unable to locate action %1"
 msgstr ""

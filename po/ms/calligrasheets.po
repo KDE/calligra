@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mimos\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2006-10-05 19:47+0800\n"
 "Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>\n"
 "Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
@@ -18309,7 +18309,7 @@ msgctxt "(qtundo-format)"
 msgid "Add Validity Check"
 msgstr "Kriteria Kesahan"
 
-#: ui/CellToolBase.cpp:813
+#: ui/CellToolBase.cpp:830
 #, kde-format
 msgid "Unable to locate action %1"
 msgstr ""

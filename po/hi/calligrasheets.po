@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2021-08-21 16:25+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: kde-hindi\n"
@@ -17523,7 +17523,7 @@ msgctxt "(qtundo-format)"
 msgid "Add Validity Check"
 msgstr "वैधता जांच जोड़ें"
 
-#: ui/CellToolBase.cpp:813
+#: ui/CellToolBase.cpp:830
 #, kde-format
 msgid "Unable to locate action %1"
 msgstr ""

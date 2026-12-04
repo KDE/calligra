@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tables\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2011-07-07 08:22+0000\n"
 "Last-Translator: \n"
 "Language-Team:  <is@li.org>\n"
@@ -17188,7 +17188,7 @@ msgctxt "(qtundo-format)"
 msgid "Add Validity Check"
 msgstr "Lögmætisforsenda :"
 
-#: ui/CellToolBase.cpp:813
+#: ui/CellToolBase.cpp:830
 #, kde-format
 msgid "Unable to locate action %1"
 msgstr ""

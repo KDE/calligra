@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-10-14 12:24+0200\n"
+"PO-Revision-Date: 2026-12-03 16:11+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -4821,13 +4821,13 @@ msgstr "Marge de la vora de la pàgina:"
 #: widgets/KoPageLayoutWidget.cpp:286
 #, kde-format
 msgid "Facing Pages:"
-msgstr "Pàgines cara a cara:"
+msgstr "Pàgines oposades:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, facingPages)
 #: widgets/KoPageLayoutWidget.cpp:287 widgets/KoPageLayoutWidget.ui:160
 #, kde-format
 msgid "Facing pages"
-msgstr "Pàgines cara a cara"
+msgstr "Pàgines oposades"
 
 #: widgets/KoPageLayoutWidget.cpp:289
 #, kde-format
@@ -4891,13 +4891,13 @@ msgstr "Apaïsat"
 #: widgets/KoPageLayoutWidget.ui:143
 #, kde-format
 msgid "Facing pages:"
-msgstr "Pàgines cara a cara:"
+msgstr "Pàgines oposades:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, singleSided)
 #: widgets/KoPageLayoutWidget.ui:153
 #, kde-format
 msgid "Single sided"
-msgstr "Cara simple"
+msgstr "Pàgina individual"
 
 #. i18n: ectx: property (text), widget (QLabel, directionLabel)
 #: widgets/KoPageLayoutWidget.ui:167

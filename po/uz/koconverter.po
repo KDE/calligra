@@ -4,108 +4,106 @@
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2006.
 # Nurali Abdurahmonov <mavnur@gmail.com>, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: koconverter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2006-05-01 10:55+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: calligraconverter.cpp:179
-#, fuzzy, kde-format
-#| msgid "KOffice Document Converter"
+#, kde-format
 msgid "CalligraConverter"
-msgstr "KOffice hujjatlarini boshqa formatga aylantirish"
+msgstr "CalligraConverter"
 
 #: calligraconverter.cpp:181
-#, fuzzy, kde-format
-#| msgid "KOffice Document Converter"
+#, kde-format
 msgid "Calligra Document Converter"
-msgstr "KOffice hujjatlarini boshqa formatga aylantirish"
+msgstr "Calligra hujjat konvertori"
 
 #: calligraconverter.cpp:183
-#, fuzzy, kde-format
-#| msgid "(c) 2001-2004 KOffice developers"
+#, kde-format
 msgid "Copyright 2001-%1 Calligra developers"
-msgstr "(C) 2001-2004, KOffice tuzuvchilari"
+msgstr "Mualliflik huquqi 2001-%1 Calligra dasturçilari"
 
 #: calligraconverter.cpp:184
 #, kde-format
 msgid "David Faure"
-msgstr ""
+msgstr "David Faure"
 
 #: calligraconverter.cpp:185
 #, kde-format
 msgid "Nicolas Goutte"
-msgstr ""
+msgstr "Nicolas Goutte"
 
 #: calligraconverter.cpp:186
 #, kde-format
 msgid "Dan Leinir Turthra Jensen"
-msgstr ""
+msgstr "Dan Leinir Turthra Jensen"
 
 #: calligraconverter.cpp:193
 #, kde-format
 msgid "Input file"
-msgstr "Kiritish fayli"
+msgstr "Kiriş fayli"
 
 #: calligraconverter.cpp:194
 #, kde-format
 msgid "Output file"
-msgstr "Natija fayli"
+msgstr "Çiqiş fayli"
 
 #: calligraconverter.cpp:195
 #, kde-format
 msgid "Make a backup of the destination file"
-msgstr "Natija faylidan zahira nusxasini olish"
+msgstr "Manzil faylning zaxira nusxasini yaratiş"
 
 #: calligraconverter.cpp:196
 #, kde-format
 msgid "Batch mode: do not show dialogs"
-msgstr ""
+msgstr "Paket rejimi: oynalarni körsatmaslik"
 
 #: calligraconverter.cpp:197
 #, kde-format
 msgid "Interactive mode: show dialogs (default)"
-msgstr ""
+msgstr "Interaktiv rejim: oynalarni körsatiş (sukut böyiça)"
 
 #: calligraconverter.cpp:198
 #, kde-format
 msgid "Mimetype of the output file"
-msgstr ""
+msgstr "Çiqiş faylining MIME turi"
 
 #: calligraconverter.cpp:202
 #, kde-format
 msgid "The print orientation. This could be either Portrait or Landscape."
-msgstr ""
+msgstr "Çop etiş yönalişi. Bu Kitobiy yoki Albom bölişi mumkin."
 
 #: calligraconverter.cpp:205
 #, kde-format
 msgid "The paper size. A4, Legal, Letter, ..."
-msgstr ""
+msgstr "Qoğoz ölçami. A4, Legal, Letter, ..."
 
 #: calligraconverter.cpp:207
 #, kde-format
 msgid "The size of the paper margin. By default this is 0.2."
-msgstr ""
+msgstr "Qoğoz hoşiyasi ölçami. Sukut böyiça bu 0.2."
 
 #: calligraconverter.cpp:215
 #, kde-format
@@ -115,84 +113,19 @@ msgstr "Ikkita argument talab qilinadi"
 #: calligraconverter.cpp:243
 #, kde-format
 msgid "Mimetype for input file %1 not found!"
-msgstr ""
+msgstr "%1 kiriş fayli uçun MIME turi topilmadi!"
 
 #: calligraconverter.cpp:252
 #, kde-format
 msgid "Mimetype not found %1"
-msgstr ""
+msgstr "MIME turi topilmadi %1"
 
 #: calligraconverter.cpp:258
 #, kde-format
 msgid "Mimetype not found, try using the -mimetype option"
-msgstr ""
+msgstr "MIME turi topilmadi, -mimetype parametridan foydalanib köring"
 
 #: calligraconverter.cpp:282
 #, kde-format
 msgid "*** The conversion failed! ***"
-msgstr "*** Aylantirish muvaffaqiyatsiz tugadi! ***"
-
-#, fuzzy
-#~| msgctxt "NAME OF TRANSLATORS"
-#~| msgid "Your names"
-#~ msgctxt "(qtundo-format) NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Mashrab Quvatov"
-
-#, fuzzy
-#~| msgctxt "EMAIL OF TRANSLATORS"
-#~| msgid "Your emails"
-#~ msgctxt "(qtundo-format) EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "kmashrab@uni-bremen.de"
-
-#, fuzzy
-#~| msgid "KOffice Document Converter"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "CalligraConverter"
-#~ msgstr "KOffice hujjatlarini boshqa formatga aylantirish"
-
-#, fuzzy
-#~| msgid "KOffice Document Converter"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "Calligra Document Converter"
-#~ msgstr "KOffice hujjatlarini boshqa formatga aylantirish"
-
-#, fuzzy
-#~| msgid "(c) 2001-2004 KOffice developers"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "Copyright 2001-%1 Calligra developers"
-#~ msgstr "(C) 2001-2004, KOffice tuzuvchilari"
-
-#, fuzzy
-#~| msgid "Input file"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "Input file"
-#~ msgstr "Kiritish fayli"
-
-#, fuzzy
-#~| msgid "Output file"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "Output file"
-#~ msgstr "Natija fayli"
-
-#, fuzzy
-#~| msgid "Make a backup of the destination file"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "Make a backup of the destination file"
-#~ msgstr "Natija faylidan zahira nusxasini olish"
-
-#, fuzzy
-#~| msgid "Two arguments required"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "Two arguments required"
-#~ msgstr "Ikkita argument talab qilinadi"
-
-#, fuzzy
-#~| msgid "*** The conversion failed! ***"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "*** The conversion failed! ***"
-#~ msgstr "*** Aylantirish muvaffaqiyatsiz tugadi! ***"
-
-#~ msgid "KOConverter"
-#~ msgstr "KOConverter"
+msgstr "*** Konvertatsiya muvaffaqiyatsiz tugadi! ***"

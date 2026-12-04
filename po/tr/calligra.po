@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-11-23 18:10+0300\n"
+"PO-Revision-Date: 2026-12-03 16:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1851,7 +1851,7 @@ msgstr "ISO B5"
 #: odf/KoPageFormat.cpp:56
 msgctxt "Page size"
 msgid "US Executive"
-msgstr "ABD Yöneticisi"
+msgstr "ABD Yönetici"
 
 #: odf/KoPageFormat.cpp:57
 msgctxt "Page size"
@@ -4809,13 +4809,13 @@ msgstr "Sayfa kenarı boşluğu:"
 #: widgets/KoPageLayoutWidget.cpp:286
 #, kde-format
 msgid "Facing Pages:"
-msgstr "Dönen Sayfalar:"
+msgstr "Yüzleşen sayfalar:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, facingPages)
 #: widgets/KoPageLayoutWidget.cpp:287 widgets/KoPageLayoutWidget.ui:160
 #, kde-format
 msgid "Facing pages"
-msgstr "Dönen sayfalar"
+msgstr "Yüzleşen sayfalar"
 
 #: widgets/KoPageLayoutWidget.cpp:289
 #, kde-format
@@ -4879,7 +4879,7 @@ msgstr "Yatay"
 #: widgets/KoPageLayoutWidget.ui:143
 #, kde-format
 msgid "Facing pages:"
-msgstr "Birbirine bakan sayfalar:"
+msgstr "Yüzleşen sayfalar:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, singleSided)
 #: widgets/KoPageLayoutWidget.ui:153

@@ -1,0 +1,307 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: calligra_shape_formula\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: FormulaCommand.cpp:59
+msgctxt "(qtundo-format)"
+msgid "Add text to formula"
+msgstr "Formulaga matn qöşiş"
+
+#: FormulaCommand.cpp:218
+msgctxt "(qtundo-format)"
+msgid "Change rows"
+msgstr "Satrlarni özgartiriş"
+
+#: FormulaEditor.cpp:79
+msgctxt "(qtundo-format)"
+msgid "Add text"
+msgstr "Matn qöşiş"
+
+#: FormulaEditor.cpp:112
+msgctxt "(qtundo-format)"
+msgid "Insert row"
+msgstr "Satr qöşiş"
+
+#: FormulaEditor.cpp:117
+msgctxt "(qtundo-format)"
+msgid "Remove row"
+msgstr "Qatorni olib taşlaş"
+
+#: FormulaEditor.cpp:125
+msgctxt "(qtundo-format)"
+msgid "Insert column"
+msgstr "Ustun qöşiş"
+
+#: FormulaEditor.cpp:130
+msgctxt "(qtundo-format)"
+msgid "Remove column"
+msgstr "Ustunni olib taşlaş"
+
+#: FormulaEditor.cpp:164
+msgctxt "(qtundo-format)"
+msgid "Insert formula elements."
+msgstr "Formula elementlarini kiritiş."
+
+#: FormulaEditor.cpp:200
+msgctxt "(qtundo-format)"
+msgid "Remove formula elements"
+msgstr "Formula elementlarini olib taşlaş"
+
+#: FormulaToolEditWidget.cpp:28
+#, kde-format
+msgctxt "@title:group"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: FormulaToolEditWidget.ui:17
+#, kde-format
+msgid "Font:"
+msgstr "Şrift:"
+
+#: FormulaToolWidget.cpp:28
+#, kde-format
+msgctxt "@title:group"
+msgid "Insert"
+msgstr "Insert"
+
+#: FormulaToolWidget.cpp:70
+#, kde-format
+msgid "Arrows"
+msgstr "Körsatkiçlar (strelkalar)"
+
+#: FormulaToolWidget.cpp:72
+#, kde-format
+msgid "Greek"
+msgstr "Yunon yozuvi"
+
+#: FormulaToolWidget.cpp:74
+#, kde-format
+msgid "Relations"
+msgstr "Munosabatlar"
+
+#: FormulaToolWidget.cpp:78
+#, kde-format
+msgid "Operators"
+msgstr "Operatorlar"
+
+#: FormulaToolWidget.cpp:81
+#, kde-format
+msgid "Miscellaneous"
+msgstr "Har xil"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: FormulaToolWidget.ui:17
+#, kde-format
+msgid "Elements:"
+msgstr "Elementlar:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: FormulaToolWidget.ui:106
+#, kde-format
+msgid "Symbols:"
+msgstr "Belgilar:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: FormulaToolWidget.ui:195
+#, kde-format
+msgid "Actions:"
+msgstr "Amallar:"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonLoad)
+#: FormulaToolWidget.ui:245
+#, kde-format
+msgctxt "This button opens a file dialog to load a MathML file"
+msgid "Load..."
+msgstr "Yuklaş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonSave)
+#: FormulaToolWidget.ui:252
+#, kde-format
+msgid "Save..."
+msgstr "Saqlaş..."
+
+#: KoFormulaShape.cpp:195
+#, kde-format
+msgid ""
+"This document contains an external link to a remote document\n"
+"%1"
+msgstr ""
+"Uşbu hujjatda masofaviy hujjatga taşqi havola mavjud\n"
+"%1"
+
+#: KoFormulaShape.cpp:196
+#, kde-format
+msgid "Confirmation Required"
+msgstr "Tasdiqlaş talab qilinadi"
+
+#: KoFormulaShape.cpp:197
+#, kde-format
+msgid "Download"
+msgstr "Yuklab oliş"
+
+#: KoFormulaShape.cpp:198
+#, kde-format
+msgid "Skip"
+msgstr "Ötkazib yuboriş"
+
+#: KoFormulaShapeFactory.cpp:20
+#, kde-format
+msgid "Formula"
+msgstr "Formula"
+
+#: KoFormulaShapeFactory.cpp:22
+#, kde-format
+msgid "A formula"
+msgstr "Formula"
+
+#: KoFormulaTool.cpp:404
+#, kde-format
+msgid "Insert fenced element"
+msgstr "Qavslangan element kiritiş"
+
+#: KoFormulaTool.cpp:405
+#, kde-format
+msgid "Insert enclosed element"
+msgstr "Öralgan element kiritiş"
+
+#: KoFormulaTool.cpp:407
+#, kde-format
+msgid "Insert root"
+msgstr "Ildiz kiritiş"
+
+#: KoFormulaTool.cpp:408
+#, kde-format
+msgid "Insert square root"
+msgstr "Kvadrat ildiz kiritiş"
+
+#: KoFormulaTool.cpp:410
+#, kde-format
+msgid "Insert fraction"
+msgstr "Kasr kiritiş"
+
+#: KoFormulaTool.cpp:411
+#, kde-format
+msgid "Insert bevelled fraction"
+msgstr "Qiya kasr kiritiş"
+
+#: KoFormulaTool.cpp:416
+#, kde-format
+msgid "Insert 3x3 table"
+msgstr "3x3 jadval kiritiş"
+
+#: KoFormulaTool.cpp:422
+#, kde-format
+msgid "Insert 2 dimensional vector"
+msgstr "2 ölçamli vektor kiritiş"
+
+#: KoFormulaTool.cpp:427
+#, kde-format
+msgid "Insert subscript"
+msgstr "Pastki indeks kiritiş"
+
+#: KoFormulaTool.cpp:428
+#, kde-format
+msgid "Insert superscript"
+msgstr "Yuqori indeks kiritiş"
+
+#: KoFormulaTool.cpp:429
+#, kde-format
+msgid "Insert sub- and superscript"
+msgstr "Pastki va yuqori indeks kiritiş"
+
+#: KoFormulaTool.cpp:433
+#, kde-format
+msgid "Insert overscript"
+msgstr "Ustki yozuv kiritiş"
+
+#: KoFormulaTool.cpp:434
+#, kde-format
+msgid "Insert underscript"
+msgstr "Ostki yozuv kiritiş"
+
+#: KoFormulaTool.cpp:435
+#, kde-format
+msgid "Insert under- and overscript"
+msgstr "Ostki va ustki yozuv kiritiş"
+
+#: KoFormulaTool.cpp:446
+#, kde-format
+msgid "Insert row"
+msgstr "Satr kiritiş"
+
+#: KoFormulaTool.cpp:453
+#, kde-format
+msgid "Insert column"
+msgstr "Ustun kiritiş"
+
+#: KoFormulaTool.cpp:460
+#, kde-format
+msgid "Remove row"
+msgstr "Qatorni olib taşlaş"
+
+#: KoFormulaTool.cpp:467
+#, kde-format
+msgid "Remove column"
+msgstr "Ustunni olib taşlaş"
+
+#: KoFormulaToolFactory.cpp:17
+#, kde-format
+msgid "Formula editing"
+msgstr "Formulani tahrirlaş"
+
+#: KoM2MMLForumulaTool.cpp:98
+#, kde-format
+msgid "Mode: "
+msgstr "Rejim: "
+
+#: KoM2MMLForumulaTool.cpp:101
+#, kde-format
+msgid "LaTeX"
+msgstr "LaTeX"
+
+#: KoM2MMLForumulaTool.cpp:103
+#, kde-format
+msgid "Matlab"
+msgstr "Matlab"
+
+#: KoM2MMLForumulaTool.cpp:175
+#, kde-format
+msgid "Parse error."
+msgstr "Tahlil xatosi."
+
+#: KoM2MMLForumulaTool.cpp:204
+#, kde-format
+msgid "Edit formula with LaTeX/Matlab syntax"
+msgstr "Formulani LaTeX/Matlab sintaksisi bilan tahrirlaş"
+
+#: KoM2MMLForumulaTool.cpp:206
+#, kde-format
+msgid "Edit formula with LaTeX syntax"
+msgstr "Formulani LaTeX sintaksisi bilan tahrirlaş"

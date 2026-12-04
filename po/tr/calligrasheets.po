@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Calligra Suite\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-11-26 19:10+0300\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"PO-Revision-Date: 2026-12-03 20:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -193,7 +193,7 @@ msgstr "Tam sayı (1, 23, 874 gibi)"
 #: engine/FunctionDescription.cpp:41
 #, kde-format
 msgid "A truth value (TRUE or FALSE)"
-msgstr "Bir doğruluk değeri (true veya false)"
+msgstr "Bir doğruluk değeri (doğru veya yanlış)"
 
 #: engine/FunctionDescription.cpp:43
 #, kde-format
@@ -213,7 +213,7 @@ msgstr "Tarihi gösteren bir dizge (“2/2/2012” gibi)"
 #: engine/FunctionDescription.cpp:52
 #, kde-format
 msgid "A range of strings"
-msgstr "Diziler erimi"
+msgstr "Dizgeler erimi"
 
 #: engine/FunctionDescription.cpp:54
 #, kde-format
@@ -223,7 +223,7 @@ msgstr "Tam sayı erimi (1, 132, 2344 gibi)"
 #: engine/FunctionDescription.cpp:56
 #, kde-format
 msgid "A range of truth values (TRUE or FALSE)"
-msgstr "Doğruluk değeri erimi (true veya false)"
+msgstr "Doğruluk değeri erimi (doğru veya yanlış)"
 
 #: engine/FunctionDescription.cpp:58
 #, kde-format
@@ -513,7 +513,7 @@ msgstr "BOOL2STRING(değer)"
 #: functions/conversion.xml:17
 #, kde-format
 msgid "BOOL2STRING(true) returns \"True\""
-msgstr "BOOL2STRING(true), “doğru” döndürür"
+msgstr "BOOL2STRING(doğru), “doğru” döndürür"
 
 #: functions/conversion.xml:18
 #, kde-format
@@ -591,7 +591,7 @@ msgstr "BOOL2INT(False), 0 döndürür"
 #: functions/conversion.xml:60 functions/conversion.xml:77
 #, kde-format
 msgid "Number to convert into string"
-msgstr "Diziye dönüştürülecek sayı"
+msgstr "Dizgeye dönüştürülecek sayı"
 
 #: functions/conversion.xml:64
 #, kde-format
@@ -982,7 +982,7 @@ msgstr "Veri tabanı için seçim erimi"
 #: functions/database.xml:241 functions/database.xml:264
 #, kde-format
 msgid "String marking the column in the database"
-msgstr "Veri tabanındaki sütunu imleyen dizi"
+msgstr "Veri tabanındaki sütunu imleyen dizge"
 
 #: functions/database.xml:19 functions/database.xml:41
 #: functions/database.xml:63 functions/database.xml:86
@@ -4705,7 +4705,7 @@ msgstr "NPER(0,06; 0; -10000; 20000 ;0), 11,906 döndürür"
 #: functions/financial.xml:877
 #, kde-format
 msgid "Values (array)"
-msgstr "Değerler (diziliş)"
+msgstr "Değerler (dizi)"
 
 #: functions/financial.xml:881
 #, kde-format
@@ -5188,7 +5188,7 @@ msgid ""
 "The XIRR function calculates the internal rate of return for a non-periodic "
 "series of cash flows."
 msgstr ""
-"XIRR işlevi, periyodik olmayan para akışı dizi için dahili oranı hesaplar."
+"XIRR işlevi, periyodik olmayan para akışı dizisi için dâhili oranı hesaplar."
 
 #: functions/financial.xml:1408
 #, kde-format
@@ -5210,7 +5210,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "The XNPV function calculates the net present value of a series of cash flows."
-msgstr "XNPV işlevi, bir nakit akışı dizisinin mevcut net değerini hesaplar."
+msgstr "XNPV işlevi, bir nakit akışı dizisinin şu anki net değerini hesaplar."
 
 #: functions/financial.xml:1431
 #, kde-format
@@ -5463,7 +5463,7 @@ msgid ""
 "current operating system."
 msgstr ""
 "INFO() işlevi, geçerli işletim ortamı hakkında bilgi döndürür. Parametre "
-"türü ne tür bilgi döndürürleceğini belirtir. Şunlardan biri olabilir: "
+"türü ne tür bilgi döndürüleceğini belirtir. Şunlardan biri olabilir: "
 "“directory”, geçerli dizini döndürür; “numfile”, etkin belge sayısını "
 "döndürür; “release”, Calligra Tablolar sürümünü karakter dizisi olarak "
 "döndürür; “recalc”, geçerli yeniden hesaplama kipini döndürür: “automatic” "
@@ -6963,7 +6963,7 @@ msgid ""
 "The MAX() function returns the largest value given in the parameters. String "
 "and logical values are ignored."
 msgstr ""
-"MAK() işlevi, verilen değerler içinden en büyük olan değeri döndürür. Dizi "
+"MAK() işlevi, verilen değerler içinden en büyük olan değeri döndürür. Dizge "
 "ve mantıksal değerler yok sayılır."
 
 #: functions/math.xml:542
@@ -6993,7 +6993,7 @@ msgid ""
 "evaluates to 1, FALSE evaluates to 0. String values are ignored."
 msgstr ""
 "MAKA() işlevi, verilen değerler içinden en büyük olan değeri döndürür. TRUE "
-"değeri 1 değerine, FALSE değeri 0 değerine döndürülür. Diziler yok sayılır."
+"değeri 1 değerine, FALSE değeri 0 değerine döndürülür. Dizgeler yok sayılır."
 
 #: functions/math.xml:563
 #, kde-format
@@ -7938,8 +7938,8 @@ msgid ""
 "Since the result is an array, you need to use Ctrl+Alt+Enter (instead of "
 "just Enter) to display the array elements in separate cells."
 msgstr ""
-"Sonuç bir diziliş olduğu için diziliş ögelerini ayrı hücrelerde göstermek "
-"için Kontrol+Seçenek+Giriş (yalnızca Giriş yerine) kullanmanız gerekiyor."
+"Sonuç bir dizi olduğu için dizi ögelerini ayrı hücrelerde göstermek için "
+"Kontrol+Seçenek+Giriş (yalnızca Giriş yerine) kullanmanız gerekiyor."
 
 #: functions/math.xml:1240
 #, kde-format
@@ -8171,7 +8171,7 @@ msgstr "CELL(\"ADDRESS\", C7), $C$7 döndürür"
 #: functions/reference.xml:82
 #, kde-format
 msgid "Index"
-msgstr "Dizin"
+msgstr "İndeks"
 
 #: functions/reference.xml:86
 #, kde-format
@@ -8181,7 +8181,7 @@ msgstr "Argümanlar"
 #: functions/reference.xml:89
 #, kde-format
 msgid "Returns the parameter specified by the index."
-msgstr "Dizin ile belirtilen paramtreyi döndürür."
+msgstr "İndeks ile belirtilen parametreyi döndürür."
 
 #: functions/reference.xml:90
 #, kde-format
@@ -8260,8 +8260,7 @@ msgid ""
 "is given, which contains an array, then one element of the array is returned."
 msgstr ""
 "Bir erim verilirse belirtilen satır/sütunda saklanan değeri döndürür. Bir "
-"hücre verilirse ve bu hücre bir diziliş içeriyorsa dizilişin bir ögesi "
-"döndürülür."
+"hücre verilirse ve bu hücre bir dizi içeriyorsa dizinin bir ögesi döndürülür."
 
 #: functions/reference.xml:146
 #, kde-format
@@ -8284,7 +8283,7 @@ msgid ""
 "INDEX(A1;2;2), if A1 is a result of array calculation, returns its (2,2) "
 "element."
 msgstr ""
-"INDEX(A1;2;2); eğer A1 bir diziliş hesaplaması sonucu ise onun (2,2) ögesini "
+"INDEX(A1;2;2); eğer A1 bir dizi hesaplaması sonucu ise onun (2,2) ögesini "
 "döndürür."
 
 #: functions/reference.xml:164
@@ -8359,7 +8358,7 @@ msgid ""
 "Returns the sheet number of the reference or the string representing a sheet "
 "name."
 msgstr ""
-"Kaynağın sayfa numarasını veya sayfa adını temsil eden diziyi döndürür."
+"Kaynağın sayfa numarasını veya sayfa adını temsil eden dizgeyi döndürür."
 
 #: functions/reference.xml:214
 #, kde-format
@@ -8435,12 +8434,12 @@ msgstr "LOOKUP(1,232; A1:A6; B1:B6), A1 = 1, A2 = 2 için B1’in döndürür."
 #: functions/reference.xml:257
 #, kde-format
 msgid "Lookup array"
-msgstr "Bakılacak diziliş"
+msgstr "Bakılacak dizi"
 
 #: functions/reference.xml:258
 #, kde-format
 msgid "Return array"
-msgstr "Döndürülecek diziliş"
+msgstr "Döndürülecek dizi"
 
 #: functions/reference.xml:259
 #, kde-format
@@ -8453,13 +8452,13 @@ msgid ""
 "Searches an array for a value and returns the corresponding value from a "
 "result array."
 msgstr ""
-"Bir dizilişte bir değeri arar ve sonuç dizilişinden karşılık gelen değeri "
+"Bir dizide bir değeri arar ve sonuç dizisinden karşılık gelen değeri "
 "döndürür."
 
 #: functions/reference.xml:262
 #, kde-format
 msgid "XLOOKUP(value; lookup array; return array; if not found)"
-msgstr "XLOOKUP(değer; bakılacak_diziliş; döndürülecek_diziliş; bulunmazsa şu)"
+msgstr "XLOOKUP(değer; bakılacak_dizi; döndürülecek_dizi; bulunmazsa şu)"
 
 #: functions/reference.xml:274 functions/reference.xml:300
 #, kde-format
@@ -8831,7 +8830,7 @@ msgstr "AVERAGE(12,5; 2) eşittir 7,25"
 #: functions/text.xml:455 functions/text.xml:459 functions/text.xml:463
 #, kde-format
 msgid "String values"
-msgstr "Dizi değerleri"
+msgstr "Dizge değerleri"
 
 #: functions/statistical.xml:81
 #, kde-format
@@ -9349,14 +9348,14 @@ msgid ""
 "                   If the second parameter is empty, all values in the first "
 "parameter are counted."
 msgstr ""
-"İkinci paramtredeki değerler aralıkların üst sınırlarını belirlerler.\n"
-"                Aralıklar üst sınırları da içerir.\n"
-"               Döndürülen diziliş bir sütun vektörüdür ve ikinci "
-"parametreden bir fazla ögeye sahiptir;\n"
-"                son eleman ikinci parametredeki son değerden daha büyük olan "
-"bütün ögelerin sayısını gösterir.\n"
-"                   Eğer ikinci parametre boşsa ilk parametredeki bütün "
-"sayılar sayılır."
+"İkinci parametredeki değerler aralıkların üst sınırlarını belirlerler.\n"
+"               Aralıklar üst sınırları da içerir.\n"
+"               Döndürülen dizi bir sütun vektörüdür ve ikinci parametreden\n"
+"               bir fazla ögeye sahiptir; son eleman ikinci parametredeki\n"
+"               son değerden daha büyük olan bütün ögelerin sayısını "
+"gösterir.\n"
+"               Eğer ikinci parametre boşsa ilk parametredeki bütün sayılar "
+"sayılır."
 
 #: functions/statistical.xml:421
 #, kde-format
@@ -9365,9 +9364,9 @@ msgid ""
 "array, use Ctrl+Alt+Enter (instead of just Enter) to display the array "
 "elements in separate cells. "
 msgstr ""
-"Verinin sütunlarda olması gerektiğini ve sonuç sütun dizilişi olduğu için "
-"dizi ögelerini ayrı hücrelerde görüntülemek için Kontrol+Seçenek+Giriş "
-"(yalnızca Giriş yerine) düğmelerini kullanın. "
+"Verinin sütunlarda olması gerektiğini ve sonuç sütun dizisi olduğu için dizi "
+"ögelerini ayrı hücrelerde görüntülemek için Kontrol+Seçenek+Giriş (yalnızca "
+"Giriş yerine) düğmelerini kullanın. "
 
 #: functions/statistical.xml:422
 #, kde-format
@@ -9552,13 +9551,13 @@ msgstr "HYPGEOMDIST(2; 5; 6; 20), 0,3522 döndürür"
 #: functions/statistical.xml:1313
 #, kde-format
 msgid "y values (array)"
-msgstr "y değerleri (diziliş)"
+msgstr "y değerleri (dizi)"
 
 #: functions/statistical.xml:591 functions/statistical.xml:1131
 #: functions/statistical.xml:1317
 #, kde-format
 msgid "x values (array)"
-msgstr "x değerleri (diziliş)"
+msgstr "x değerleri (dizi)"
 
 #: functions/statistical.xml:595
 #, kde-format
@@ -10036,7 +10035,7 @@ msgid ""
 "MEDIAN. Blank cells will be considered as a zero, and cells with text will "
 "be ignored."
 msgstr ""
-"PERCENTILE() işlevi, Veri içindeki veri değerlerinin x. örnek yüzdesini "
+"PERCENTILE() işlevi, veri içindeki veri değerlerinin x. örnek yüzdesini "
 "döndürür. Bir yüzde, veri dizisinin en küçük değerinden (alfa=0) en büyük "
 "değerine giden (alfa=1) bir veri dizisi için ölçek döndürür. Alfa = %​25 için "
 "yüzde ilk dördünü ifade eder; alfa = %​50 ORTANCA’dır. Boş hücreler sıfır "
@@ -10104,7 +10103,7 @@ msgstr "POISSON(60; 50; 1) eşittir 0,927840"
 #: functions/statistical.xml:1032
 #, kde-format
 msgid "Data (array)"
-msgstr "Veri (diziliş)"
+msgstr "Veri (dizi)"
 
 #: functions/statistical.xml:1036
 #, kde-format
@@ -10144,12 +10143,12 @@ msgstr "RANK (2; {1; 2; 3}) eşittir 2"
 #: functions/statistical.xml:1053
 #, kde-format
 msgid "known Y (array)"
-msgstr "bilinen Y (diziliş)"
+msgstr "bilinen Y (dizi)"
 
 #: functions/statistical.xml:1057
 #, kde-format
 msgid "known X (array)"
-msgstr "bilinen X (diziliş)"
+msgstr "bilinen X (dizi)"
 
 #: functions/statistical.xml:1061
 #, kde-format
@@ -10166,8 +10165,8 @@ msgid ""
 "If \"arrayY\" and \"arrayX\" are empty or have a different number of data "
 "points, then #N/A is returned."
 msgstr ""
-"Eğer “dizilişY” ve “dizilişX” boş veya farklı sayıda veri noktasına sahipse "
-"#YOK değeri döndürülür."
+"Eğer “diziY” ve “dizil” boş veya farklı sayıda veri noktasına sahipse #YOK "
+"değeri döndürülür."
 
 #: functions/statistical.xml:1063
 #, kde-format
@@ -10307,9 +10306,8 @@ msgid ""
 msgstr ""
 "STDEVA() işlevi, bir örneğe bağlı olarak tahmini standart sapmayı döndürür. "
 "Standart sapma, değerlerin ortalama değerden ne kadar dağıtık olduğu "
-"konusunda bir ölçüdür. Eğer başvurulan hücre karakter dizisi ya da FALSE "
-"Boole değerini içeriyorsa 0 olarak sayılır. Eğer Boole değişken TRUE ise 1 "
-"olarak sayılır."
+"konusunda bir ölçüdür. Eğer başvurulan hücre metin veya FALSE Boole değerini "
+"içeriyorsa 0 olarak sayılır. Eğer Boole değişken TRUE ise 1 olarak sayılır."
 
 #: functions/statistical.xml:1236
 #, kde-format
@@ -10351,7 +10349,7 @@ msgid ""
 "FALSE, it is counted as 0. If the boolean value is TRUE it is counted as 1."
 msgstr ""
 "STDEVPA() işlevi, bütün bir nüfusa bağlı standart sapmayı döndürür. Eğer bir "
-"kaynak hücre karakter dizisi FALSE mantıksal değerini içeriyor ise 0 olarak "
+"kaynak hücre metin veya FALSE mantıksal değerini içeriyor ise 0 olarak "
 "sayılır. Eğer mantıksal değer TRUE ise 1 olarak sayılır."
 
 #: functions/statistical.xml:1300
@@ -10394,7 +10392,7 @@ msgstr "STEYX(y; x)"
 #: functions/statistical.xml:1783 functions/statistical.xml:1787
 #, kde-format
 msgid "Value (array)"
-msgstr "Value (diziliş)"
+msgstr "Value (dizi)"
 
 #: functions/statistical.xml:1346
 #, kde-format
@@ -10404,13 +10402,13 @@ msgid ""
 "this function returns Err."
 msgstr ""
 "SUMPRODUCT() işlevi, (SUM(X*Y)) verilen değerlerin çarpımının toplamını "
-"döndürür. İki dizilişteki değerlerin sayısı eşit olmalıdır. Diğer durumlarda "
-"bu işlev Err sonucunu döndürür."
+"döndürür. İki dizideki değerlerin sayısı eşit olmalıdır. Diğer durumlarda bu "
+"işlev Err sonucunu döndürür."
 
 #: functions/statistical.xml:1347
 #, kde-format
 msgid "SUMPRODUCT(array1;array2)"
-msgstr "SUMPRODUCT(diziliş1; diziliş2)"
+msgstr "SUMPRODUCT(dizi1; dizi2)"
 
 #: functions/statistical.xml:1348
 #, kde-format
@@ -10426,13 +10424,13 @@ msgid ""
 "Otherwise this function returns Err."
 msgstr ""
 "SUMX2PY2() işlevi veya (SUM(X^2+Y^2)), verilen değerlerin karelerinin "
-"toplamını hesaplar. İki dizilişteki değerlerin toplamı eşit olmalıdır. Diğer "
+"toplamını hesaplar. İki dizideki değerlerin toplamı eşit olmalıdır. Diğer "
 "durumlarda Err döndürülür."
 
 #: functions/statistical.xml:1365
 #, kde-format
 msgid "SUMX2PY2(array1;array2)"
-msgstr "SUMX2PY2(diziliş1; diziliş2)"
+msgstr "SUMX2PY2(dizi1; dizi2)"
 
 #: functions/statistical.xml:1366
 #, kde-format
@@ -10448,13 +10446,13 @@ msgid ""
 "Otherwise this function returns Err."
 msgstr ""
 "SUMX2MY2() işlevi veya (SUM(X^2-Y^2)), verilen değerlerin karelerinin "
-"farkını hesaplar. Dizilişlerdeki değerlerin sayısı aynı olmalıdır. Diğer "
+"farkını hesaplar. Dizilerdeki değerlerin sayısı aynı olmalıdır. Diğer "
 "durumlarda Err döndürülür."
 
 #: functions/statistical.xml:1383
 #, kde-format
 msgid "SUMX2MY2(array1;array2)"
-msgstr "SUMX2MY2(diziliş1; diziliş2)"
+msgstr "SUMX2MY2(dizi1; dizi2)"
 
 #: functions/statistical.xml:1384
 #, kde-format
@@ -10574,7 +10572,7 @@ msgid ""
 "Since the result is an array, use Ctrl+Alt+Enter (instead of just Enter) to "
 "display the values in separate cells."
 msgstr ""
-"Sonuç bir dizilişse değerleri ayrı bir hücrede göstermek için Kontrol+Seçenek"
+"Sonuç bir dizi ise değerleri ayrı bir hücrede göstermek için Kontrol+Seçenek"
 "+Giriş (yalnızca Giriş yerine) düğme kombinasyonunu kullanın."
 
 #: functions/statistical.xml:1437
@@ -10617,12 +10615,12 @@ msgstr "TRIMMEAN(veri_kümesi; kesilen_bölüm)"
 #: functions/statistical.xml:1468
 #, kde-format
 msgid "x (array) The set of observed data for the first condition."
-msgstr "x (diziliş) İlk durum için gözlenen veri kümesi."
+msgstr "x (dizi) İlk durum için gözlenen veri kümesi."
 
 #: functions/statistical.xml:1472
 #, kde-format
 msgid "y (array) The set of observed data for the second condition."
-msgstr "y (diziliş) İkinci durum için gözlenen veri kümesi."
+msgstr "y (dizi) İkinci durum için gözlenen veri kümesi."
 
 #: functions/statistical.xml:1476
 #, kde-format
@@ -10700,11 +10698,11 @@ msgid ""
 "sized; for paired t-tests the two ranges are required to contain the same "
 "number of cells."
 msgstr ""
-"Eşleştirilmiş testler (tip = 1, aşağıdaki sözdizimine bakın) yalnızca her "
+"Eşleştirilmiş testler (tip = 1, aşağıdaki söz dizimine bakın) yalnızca her "
 "iki veri kümesi de aynı kaynaktan alındığında uygundur (yani, her veri "
-"kaynağı birinci veri aralığında bir öge ve ikinci veri aralığında bir öge "
+"kaynağı birinci veri aralığında bir öge ve ikinci veri eriminde bir öge "
 "sağlamıştır). Koşu hızı örneğinde, bir kişi hem kısa hem de uzun olamayacağı "
-"için bu olanaklı değildir: her kişi yalnızca bir grup veya diğer grup için "
+"için bu olanaklı değildir: Her kişi yalnızca bir grup veya diğer grup için "
 "veri sağlayabilir. Bu gibi durumlarda, her veri kümesindeki değerler farklı "
 "kaynaklardan alındığında, eşleştirilmemiş t testi uygundur (tip = 2 veya tip "
 "= 3). Eşleştirilmemiş t testleri için iki veri eriminin eşit büyüklükte "
@@ -10910,7 +10908,7 @@ msgstr "WEIBULL(2; 1; 1; 1) eşittir 0,864665"
 #: functions/statistical.xml:1704
 #, kde-format
 msgid "x (array)"
-msgstr "x (diziliş)"
+msgstr "x (dizi)"
 
 #: functions/statistical.xml:1708
 #, kde-format
@@ -10987,13 +10985,13 @@ msgid ""
 "Otherwise this function returns Err."
 msgstr ""
 "SUMXMY2 () işlevi, (SUM ((X-Y)^2)), bu değerlerin farklarının karesini "
-"döndürür. İki dizilişteki değerlerin sayısı eşit olmalıdır. Aksi takdirde bu "
+"döndürür. İki dizideki değerlerin sayısı eşit olmalıdır. Aksi takdirde bu "
 "işlev Err döndürür."
 
 #: functions/statistical.xml:1792
 #, kde-format
 msgid "SUMXMY2(array1;array2)"
-msgstr "SUMXMY2(diziliş1; diziliş2)"
+msgstr "SUMXMY2(dizi1; dizi2)"
 
 #: functions/statistical.xml:1793
 #, kde-format
@@ -11240,7 +11238,7 @@ msgstr ""
 "ve {m, b} döndürür. İstatistikler DOĞRU ise bunun yerine m’nin ve b’nin "
 "standart hatalarını, R kareyi ve Y tahmininin standart hatasını, F "
 "istatistiğini ve serbestlik derecelerini, ayrıca regresyon ve artık kareler "
-"toplamlarını içeren 5 satırlık bir diziliş döndürür."
+"toplamlarını içeren 5 satırlık bir dizi döndürür."
 
 #: functions/statistical.xml:1990
 #, kde-format
@@ -11474,7 +11472,7 @@ msgid ""
 "find_text, from the leftmost character of within_text."
 msgstr ""
 "SEARCH() işlevi, bir metin dizgesini (aranılan_metin) başka bir metin "
-"dizisinde arar (ana_metin) ve sonucu aranılan_metin’in en soldaki değerinin "
+"dizgesinde arar (ana_metin) ve sonucu aranılan_metin’in en soldaki değerinin "
 "bulunduğu ana_metin’deki yeri sayı olarak döndürür."
 
 #: functions/text.xml:99 functions/text.xml:127
@@ -11484,7 +11482,7 @@ msgid ""
 "question mark matches any single character, an asterisk matches any "
 "sequences of characters."
 msgstr ""
-"Arama karaktrlerini, soru işareti (?) ve yıldız (*), kullanabilirsiniz.   "
+"Arama karakterlerini, soru işareti (?) ve yıldız (*), kullanabilirsiniz.   "
 "Soru işareti herhangi bir tek karakteri, yıldız ise herhangi uzunluktaki "
 "karakter dizisini bulur."
 
@@ -11598,7 +11596,7 @@ msgstr "TEXT(\"KSpread\"), “KSpread” döndürür"
 #: functions/text.xml:404 functions/text.xml:420 functions/text.xml:433
 #, kde-format
 msgid "String"
-msgstr "Dizi"
+msgstr "Dizge"
 
 #: functions/text.xml:174
 #, kde-format
@@ -11622,12 +11620,12 @@ msgstr "PROPER(\"this is a title\"), “This Is A Title” döndürür"
 #: functions/text.xml:184
 #, kde-format
 msgid "First string"
-msgstr "İlk dizi"
+msgstr "İlk dizge"
 
 #: functions/text.xml:188
 #, kde-format
 msgid "String to compare with"
-msgstr "Karşılaştırılacak dizi"
+msgstr "Karşılaştırılacak dizge"
 
 #: functions/text.xml:192
 #, kde-format
@@ -11640,13 +11638,13 @@ msgid ""
 "The COMPARE() function returns 0 if the two strings are equal; -1 if the "
 "first one is lower in value than the second one; otherwise it returns 1."
 msgstr ""
-"EXACT() işlevi, eğer iki dizi eşit ise True döndürür. Aksi durumda False "
+"EXACT() işlevi, eğer iki dizge eşit ise True döndürür. Aksi durumda False "
 "döndürür."
 
 #: functions/text.xml:197
 #, kde-format
 msgid "COMPARE(string1; string2; true|false)"
-msgstr "COMPARE(dizi1; dizi2; true|false)"
+msgstr "COMPARE(dizge1; dizge2; doğru|yanlış)"
 
 #: functions/text.xml:198
 #, kde-format
@@ -11675,7 +11673,7 @@ msgstr ""
 #: functions/text.xml:218
 #, kde-format
 msgid "EXACT(string1;string2)"
-msgstr "EXACT(dizi1; dizi2)"
+msgstr "EXACT(dizge1; dizge2)"
 
 #: functions/text.xml:219
 #, kde-format
@@ -11685,7 +11683,7 @@ msgstr "EXACT(\"Calligra\"; \"Calligra\"), “doğru” döndürür"
 #: functions/text.xml:220
 #, kde-format
 msgid "EXACT(\"KSpread\";\"Calligra\") returns False"
-msgstr "EXACT(\"KSpread\"; \"Calligra\"), False döndürür"
+msgstr "EXACT(\"KSpread\"; \"Calligra\"), “yanlış” döndürür"
 
 #: functions/text.xml:229
 #, kde-format
@@ -11719,7 +11717,7 @@ msgstr ""
 #: functions/text.xml:246
 #, kde-format
 msgid "REPLACE(text;position;length;new_text)"
-msgstr "REPLACE(dizi;konum;uzunluk;yeni_dizi)"
+msgstr "REPLACE(metin; konum; uzunluk; yeni_metin)"
 
 #: functions/text.xml:247
 #, kde-format
@@ -11856,7 +11854,7 @@ msgstr "FINDB(metni_bul;metin_içinde;BaytKonumu Başlangıcı)"
 #: functions/text.xml:634 functions/text.xml:649 functions/text.xml:666
 #, kde-format
 msgid "Source string"
-msgstr "Kaynak dizi"
+msgstr "Kaynak dizge"
 
 #: functions/text.xml:352 ui/dialogs/LayoutDialog.cpp:144
 #, kde-format
@@ -11913,8 +11911,8 @@ msgid ""
 "The MIDB() function returns a substring that contains 'length' characters of "
 "the string, starting at 'position' index using byte positions."
 msgstr ""
-"MIDB() işlevi, bayt konumlarını kullanarak dizinin “konum” indisinden "
-"başlayarak “uzunluk” karakterini içeren bir alt dizi döndürür."
+"MIDB() işlevi, bayt konumlarını kullanarak dizgenin “konum” indisinden "
+"başlayarak “uzunluk” karakterini içeren bir alt dizge döndürür."
 
 #: functions/text.xml:390
 #, kde-format
@@ -11929,7 +11927,7 @@ msgstr "MIDB(metin;Bayt Konumu Başlangıcı)"
 #: functions/text.xml:408
 #, kde-format
 msgid "The LEN() function returns the length of the string."
-msgstr "UZUNLUK() işlevi, dizinin uzunluğunu döndürür."
+msgstr "LEN() işlevi, dizgenin uzunluğunu döndürür."
 
 #: functions/text.xml:409
 #, kde-format
@@ -11981,8 +11979,8 @@ msgid ""
 "The CONCATENATE() function returns a string which is the concatenation of "
 "the strings passed as parameters."
 msgstr ""
-"CONCATENATE() işlevi, verilen dizilerin arka arkaya eklenmesi sonucunda "
-"oluşan metni döndürür."
+"CONCATENATE() işlevi, verilen dizgelerin arka arkaya eklenmesi sonucunda "
+"oluşan dizgeyi döndürür."
 
 #: functions/text.xml:468
 #, kde-format
@@ -12009,8 +12007,8 @@ msgid ""
 "rightmost characters of the string. The whole string is returned if 'length' "
 "exceeds the length of the string."
 msgstr ""
-"RIGHT() işlevi, verilen diziden uzunluk kadar bir dizgeyi, sağdan, alır.Eğer "
-"verilen uzunluk, girilen dizininkinden fazla ise tüm dizi döndürülür."
+"RIGHT() işlevi, verilen dizgeden uzunluk kadar bir dizgeyi sağdan alır. Eğer "
+"verilen uzunluk, girilen dizgeninkinden fazla ise tüm dizge döndürülür."
 
 #: functions/text.xml:486
 #, kde-format
@@ -12194,7 +12192,7 @@ msgstr "TOGGLE(\"MeRhAbA\"), “mErHaBa” döndürür"
 #, kde-format
 msgid ""
 "The CLEAN() function removes every non-printable character from the string"
-msgstr "CLEAN() işlevi, diziden yazdırılmayacak karakterleri çıkarır"
+msgstr "CLEAN() işlevi, dizgeden yazdırılmayacak karakterleri çıkarır."
 
 #: functions/text.xml:625
 #, kde-format
@@ -12209,7 +12207,7 @@ msgstr "CLEAN(AsciiToChar(7) + \"MERHABA\"), “MERHABA” döndürür"
 #: functions/text.xml:638
 #, kde-format
 msgid "The SLEEK() function removes all spaces from the string."
-msgstr "SLEEK() işlevi, dizideki tüm boşlukları kaldırır."
+msgstr "SLEEK() işlevi, dizgedeki tüm boşlukları kaldırır."
 
 #: functions/text.xml:639
 #, kde-format
@@ -12287,7 +12285,7 @@ msgid ""
 "The CODE() function returns a numeric code for the first character in a text "
 "string."
 msgstr ""
-"KOD() işlevi, bir metin dizisindeki ilk karakter için bir sayısal kod "
+"KOD() işlevi, bir metin dizgesindeki ilk karakter için bir sayısal kod "
 "döndürür."
 
 #: functions/text.xml:703
@@ -15599,7 +15597,7 @@ msgstr "İlk değer bir sayıysa, ikinci değerinde br sayı olması gerekir."
 msgid ""
 "If the first value is a string, the second value also has to be a string."
 msgstr ""
-"Eğer birinci değer bir dizeyse, ikinci değerin de bir dize olması gerekir."
+"Eğer birinci değer bir dizgeyse ikinci değerin de bir dizge olması gerekir."
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:48
 #, kde-format
@@ -17793,7 +17791,7 @@ msgctxt "(qtundo-format)"
 msgid "Add Validity Check"
 msgstr "Geçerlilik Denetimi Ekle"
 
-#: ui/CellToolBase.cpp:813
+#: ui/CellToolBase.cpp:830
 #, kde-format
 msgid "Unable to locate action %1"
 msgstr "%1 eylemi bulunamıyor"
