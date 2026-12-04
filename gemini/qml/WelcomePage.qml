@@ -23,12 +23,14 @@ Kirigami.ApplicationWindow {
 
     // Set once the user has decided what to do with unsaved changes, so the window can close.
     property bool closeConfirmed: false
+    readonly property bool wideMode: width >= Kirigami.Units.gridUnit * 50
+    readonly property Component initialWelcomePage: RecentFileManager.size() > 0 ? welcomePageRecent : welcomePageFilebrowser
 
     title: ApplicationController.windowTitle
     width: Kirigami.Units.gridUnit * 60
     height: Kirigami.Units.gridUnit * 40
-    minimumWidth: Kirigami.Units.gridUnit * 20
-    minimumHeight: Kirigami.Units.gridUnit * 20
+    minimumWidth: Kirigami.Units.gridUnit * (Kirigami.Settings.isMobile ? 10 : 20)
+    minimumHeight: Kirigami.Settings.isMobile ? 0 : Kirigami.Units.gridUnit * 20
 
     onClosing: close => {
         if (!closeConfirmed && ApplicationController.isDocumentModified()) {
@@ -36,16 +38,10 @@ Kirigami.ApplicationWindow {
             saveBeforeQuitDialog.open();
         }
     }
-    onWidthChanged: drawer.modal = width < Kirigami.Units.gridUnit * 20
-
-    pageStack.initialPage: welcomePageFilebrowser;
+    pageStack.initialPage: base.initialWelcomePage
     pageStack.defaultColumnWidth: base.pageStack.width
+    pageStack.globalToolBar.canContainHandles: true
     pageStack.globalToolBar.style: Kirigami.ApplicationHeaderStyle.Auto
-    Component.onCompleted: {
-        if(RecentFileManager.size() > 0) {
-            base.pageStack.replace(welcomePageRecent);
-        }
-    }
 
     function openFileDialog(): void {
         openDialog.open();
@@ -107,10 +103,7 @@ Kirigami.ApplicationWindow {
     Connections {
         target: base.pageStack.layers
         function onDepthChanged() {
-            if (base.pageStack.layers.depth === 1) {
-                base.globalDrawer.drawerOpen = !base.globalDrawer.modal
-            } else {
-                base.globalDrawer.drawerOpen = false
+            if (base.pageStack.layers.depth > 1) {
                 base.contextDrawer.drawerOpen = false
             }
         }
@@ -118,8 +111,17 @@ Kirigami.ApplicationWindow {
 
     globalDrawer: Kirigami.GlobalDrawer {
         id: drawer
-        // Autohiding behavior
+        property Component selectedPage: base.initialWelcomePage
+
+        enabled: base.pageStack.layers.depth <= 1
+        modal: !base.wideMode || !enabled
         onModalChanged: drawerOpen = !modal
+
+        handleClosedIcon.name: "open-menu-symbolic"
+        handleOpenIcon.name: "sidebar-collapse"
+        handleVisible: enabled
+        preferredSize: Kirigami.Units.gridUnit * 14
+        interactiveResizeEnabled: enabled && !modal
 
         leftPadding: 0
         rightPadding: 0
@@ -146,27 +148,39 @@ Kirigami.ApplicationWindow {
         }
 
         component PlaceItem : Delegates.RoundedItemDelegate {
+            required property Component page
+
             checkable: true
+            checked: drawer.selectedPage === page
+            padding: Kirigami.Units.largeSpacing
             Layout.fillWidth: true
+            QQC2.ButtonGroup.group: placeGroup
+            onClicked: {
+                if (drawer.selectedPage !== page || base.pageStack.depth > 1) {
+                    base.pageStack.clear()
+                    base.pageStack.push(page)
+                    drawer.selectedPage = page
+                }
+                if (drawer.modal) {
+                    drawer.close()
+                }
+            }
             Keys.onDownPressed: nextItemInFocusChain().forceActiveFocus(Qt.TabFocusReason)
             Keys.onUpPressed: nextItemInFocusChain(false).forceActiveFocus(Qt.TabFocusReason)
             Accessible.role: Accessible.MenuItem
         }
 
-        // Place
         QQC2.ScrollView {
             id: scrollView
-            Layout.topMargin: -Kirigami.Units.smallSpacing;
-            Layout.bottomMargin: -Kirigami.Units.smallSpacing;
+
             Layout.fillHeight: true
             Layout.fillWidth: true
-
+            contentWidth: availableWidth
             Accessible.role: Accessible.MenuBar
 
             ColumnLayout {
-                id: placeColumn
                 spacing: 1
-                width: scrollView.width
+                width: scrollView.contentWidth
 
                 QQC2.ButtonGroup {
                     id: placeGroup
@@ -176,42 +190,32 @@ Kirigami.ApplicationWindow {
                     text: KI18n.i18nc("@title:group", "Open")
                 }
                 PlaceItem {
-                    id: recentDocumentsItem
+                    page: welcomePageRecent
                     text: KI18n.i18nc("@action:button", "Recent Documents")
                     icon.name: "document-open-recent"
-                    onToggled: if(checked) { base.pageStack.replace(welcomePageRecent) }
-                    QQC2.ButtonGroup.group: placeGroup
-                    checked: true
                 }
                 PlaceItem {
-                    id: libraryItem
+                    page: welcomePageFilebrowser
                     text: KI18n.i18nc("@action:button", "Library")
                     icon.name: "folder-documents"
-                    onToggled: if(checked) { base.pageStack.replace(welcomePageFilebrowser) }
-                    QQC2.ButtonGroup.group: placeGroup
                 }
                 PlaceHeading {
                     text: KI18n.i18nc("@title:group", "Create New")
                 }
                 PlaceItem {
-                    id: documentItem
+                    page: welcomePageWords
                     text: KI18n.i18nc("@action:button", "Document")
                     icon.name: "x-office-document"
-                    onToggled: if(checked) { base.pageStack.replace(welcomePageWords) }
-                    QQC2.ButtonGroup.group: placeGroup
                 }
                 PlaceItem {
-                    id: presentationItem
+                    page: welcomePageStage
                     text: KI18n.i18nc("@action:button", "Presentation")
                     icon.name: "x-office-presentation"
-                    onToggled: if(checked) { base.pageStack.replace(welcomePageStage) }
-                    QQC2.ButtonGroup.group: placeGroup
                 }
                 PlaceItem {
+                    page: welcomePageSheets
                     text: KI18n.i18nc("@action:button", "Spreadsheet")
                     icon.name: "x-office-spreadsheet"
-                    onToggled: if(checked) { base.pageStack.replace(welcomePageSheets) }
-                    QQC2.ButtonGroup.group: placeGroup
                 }
             }
         }

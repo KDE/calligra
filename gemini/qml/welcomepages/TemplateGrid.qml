@@ -15,7 +15,6 @@ GridView {
 
     /// The native mime type of the documents made from the templates
     required property string mimeType
-    property real tileWidth: Kirigami.Units.gridUnit * 10
 
     /// Emitted with the file of the picked template or template variant
     signal templateSelected(url: string)
@@ -28,7 +27,7 @@ GridView {
         root.templateSelected("template://" + templateFile + "?mimetype=" + root.mimeType);
     }
 
-    cellWidth: Math.floor(width / Math.max(1, Math.floor(width / (tileWidth + Kirigami.Units.largeSpacing * 2))))
+    cellWidth: Math.floor(width / Math.max(1, Math.floor(width / (Kirigami.Units.gridUnit * 8 + Kirigami.Units.largeSpacing * 2))))
     cellHeight: cellWidth + Kirigami.Theme.defaultFont.pixelSize
 
     delegate: Delegates.RoundedItemDelegate {
