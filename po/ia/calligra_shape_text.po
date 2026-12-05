@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2026-07-29 11:45+0200\n"
+"PO-Revision-Date: 2026-12-04 16:56+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -2580,7 +2580,7 @@ msgstr "Inserta paragrapho inter sectiones"
 #: TextTool.cpp:215
 #, kde-format
 msgid "Paste As Text"
-msgstr "Colla como testo"
+msgstr "Colla como texto"
 
 #: TextTool.cpp:220
 #, kde-format
