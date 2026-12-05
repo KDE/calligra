@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
-"PO-Revision-Date: 2026-09-01 17:26+0200\n"
+"PO-Revision-Date: 2026-12-04 17:22+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -1429,7 +1429,7 @@ msgstr "Standard"
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
-"Il non pote trovar le necessari componente de testo, Words nunc quitara"
+"Il non pote trovar le necessari componente de texto, Words nunc quitara"
 
 #: part/KWPart.cpp:139
 #, kde-format
