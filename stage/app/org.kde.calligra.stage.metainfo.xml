@@ -38,6 +38,7 @@
   <name xml:lang="sv">Calligra Stage</name>
   <name xml:lang="tr">Calligra Sahne</name>
   <name xml:lang="uk">Calligra Stage</name>
+  <name xml:lang="uz">Calligra Stage</name>
   <name xml:lang="zh-CN">Calligra Stage</name>
   <name xml:lang="zh-TW">Calligra Stage</name>
   <summary>Presentation</summary>
@@ -77,6 +78,7 @@
   <summary xml:lang="tr">Sunum</summary>
   <summary xml:lang="ug">كۆرسەتمە</summary>
   <summary xml:lang="uk">Презентації</summary>
+  <summary xml:lang="uz">Taqdimot</summary>
   <summary xml:lang="zh-CN">演示文稿制作软件</summary>
   <summary xml:lang="zh-TW">簡報</summary>
   <description>
@@ -119,6 +121,7 @@
     <p xml:lang="sv">Calligra Stage är ett lättanvänt men ändå flexibelt presentationsprogram. Du kan enkelt skapa presentationer som innehåller en rik variation av element, från grafik till text, från diagram till bilder. Calligra Stage är utökningsbar via ett insticksprogramsystem, så det är lätt att lägga till nya effekter, nya innehållselement eller till och med nya sätt att hantera presentationer. På grund av integration med Calligra är de kraftfulla och flexibla innehållselementen i Calligra tillgängliga för Stage.</p>
     <p xml:lang="tr">Calligra Sahne, kullanımı kolay ve aynı zamanda esnek bir sunum uygulamasıdır. Grafikten metne, çizelgelerden görsellere kadar birçok zengin nesne çeşitliliği içeren sunumlar oluşturabilirsiniz. Calligra Sahne’yi bir eklenti sistemi ile genişletebilirsiniz; böylece yeni efektler, yeni içerik nesneleri ve hatta sunumunuzu yönetmenin yeni yollarını eklemek çok kolaydır. Calligra ile olan tümleştirmeden dolayı, Calligra içerik ögelerinin tüm gücü ve esnekliği, Calligra Sahne ile kullanılabilir.</p>
     <p xml:lang="uk">Calligra Stage — проста, але потужна програма для роботи з презентаціями. За її допомогою ви без проблем зможете створити презентацію з багатим набором елементів, від графіки до тексту, від діаграм до зображень. Можливості Calligra Stage можна розширити за допомогою системи додатків: ви можете додати нові ефекти, нові елементи вмісту і навіть нові способи керування презентацією. Через тісну інтеграцію з рештою програм Calligra ви можете скористатися усіма потужними та гнучкими елементами решти програм Calligra безпосередньо у Stage.</p>
+    <p xml:lang="uz">Calligra Stage — foydalanişga qulay va moslaşuvçan taqdimot ilovasi. Grafika, matn, diagramma va rasmlar kabi turli elementlardan iborat taqdimotlarni osongina yaratişingiz mumkin.</p>
     <p xml:lang="zh-CN">Calligra Stage 是一款易学易用却又不失强大的演示文稿制作与展示程序。您可以使用它方便地制作样式美观，包含文字、图形、图像、图表在内的演示文稿。Calligra Stage 可以通过插件进行扩展，可以方便地添加更多特效、视觉元素和演示文稿管理手段。Calligra Stage 是 Callibra 办公套件的组成部分。所有其他 Calligra 组件的功能和内容都可在 Calligra Stage 中使用。</p>
     <p xml:lang="zh-TW">Calligra Stage 是一個容易使用但仍然有彈性的簡報應用程式。它讓您可以輕易的建立包含各式各樣元素的簡報，像是圖形、文字、圖表與影像。Calligra Stage 可透過外掛程式系統進行擴展，可以輕易添加效果、新的內容元素，或甚至是管理簡報的新方法。由於它與 Calligra 整合，所有 Calligra 內容元素的功能和彈性都可以從 Stage 使用。</p>
     <p>Features:</p>
@@ -158,6 +161,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-CN">程序功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -197,6 +201,7 @@
       <li xml:lang="sv">Flera förlagssidor</li>
       <li xml:lang="tr">Birden çok ana slayt</li>
       <li xml:lang="uk">Використання декількох основних слайдів.</li>
+      <li xml:lang="uz">Bir neçta asosiy slaydlar</li>
       <li xml:lang="zh-CN">多张主幻灯片</li>
       <li xml:lang="zh-TW">多個主投影片</li>
       <li>Easily switch between slides during a presentation</li>
@@ -235,6 +240,7 @@
       <li xml:lang="sv">Enkelt byte mellan bilder under presentationer</li>
       <li xml:lang="tr">Bir sunum sırasında slaytlar arasında kolaylıkla geçiş yapın</li>
       <li xml:lang="uk">Просте перемикання між слайдами під час презентації.</li>
+      <li xml:lang="uz">Taqdimot vaqtida slaydlar örtasida osongina almaşiş</li>
       <li xml:lang="zh-CN">演示时可以在多张幻灯片之间轻松切换</li>
       <li xml:lang="zh-TW">展示時輕易切換投影片</li>
       <li>Add notes for your slide</li>
@@ -273,6 +279,7 @@
       <li xml:lang="sv">Lägg till anteckningar för bilder</li>
       <li xml:lang="tr">Slaytlarınız için not ekleyin</li>
       <li xml:lang="uk">Додавання нотаток до слайдів.</li>
+      <li xml:lang="uz">Slaydingiz uçun qaydlar qöşiş</li>
       <li xml:lang="zh-CN">向幻灯片添加备注</li>
       <li xml:lang="zh-TW">加入筆記到投影片</li>
       <li>Supports most ODF file transitions</li>
@@ -311,6 +318,7 @@
       <li xml:lang="sv">Stöder de flesta ODF-filövergångar</li>
       <li xml:lang="tr">Çoğu ODF dosya geçişlerini destekler</li>
       <li xml:lang="uk">Підтримка більшості переходів у файлах ODF.</li>
+      <li xml:lang="uz">Köpçilik ODF fayl ötişlarini qöllab-quvvatlaydi</li>
       <li xml:lang="zh-CN">支持大多数 ODF 转场过渡效果</li>
       <li xml:lang="zh-TW">支援大部分 ODF 檔案轉變</li>
     </ul>
@@ -356,6 +364,7 @@
       <caption xml:lang="tr">Calligra Sahne ana penceresi</caption>
       <caption xml:lang="ug">Calligra Stage ئاساسىي كۆزنىكى</caption>
       <caption xml:lang="uk">Головне вікно Calligra Stage</caption>
+      <caption xml:lang="uz">Calligra Stage asosiy oynasi</caption>
       <caption xml:lang="zh-CN">Calligra Stage 主窗口</caption>
       <caption xml:lang="zh-TW">Calligra Stage 主視窗</caption>
     </screenshot>
@@ -393,6 +402,7 @@
           <li xml:lang="sl">Izboljša združljivost s standardom OpenDocument 1.4.</li>
           <li xml:lang="tr">OpenDocument 1.4 standardıyla uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено сумісність зі стандартом OpenDocument 1.4.</li>
+          <li xml:lang="uz">OpenDocument 1.4 standarti bilan moslik yaxşilandi.</li>
           <li>Restore password protection in Document Properties and support AES-256 encryption for OpenDocument files.</li>
           <li xml:lang="ar">استعادة حماية كلمة السر في خصائص المستند، ودعم تعمية AES-256 لملفات OpenDocument.</li>
           <li xml:lang="ca">Restaura la protecció amb contrasenya a les Propietats del document i admet l'encriptatge AES-256 als fitxers OpenDocument.</li>
@@ -408,6 +418,7 @@
           <li xml:lang="sl">Obnovi zaščito z geslom v lastnostih dokumenta in zagotovi podporo za šifriranje AES-256 za datoteke OpenDocument.</li>
           <li xml:lang="tr">OpenDocument dosyaları için AES-256 şifrelemesi desteği ve belge özelliklerinde parola koruması özellikleri geri getirildi.</li>
           <li xml:lang="uk">Відновлено захист паролем у властивостях документа і додано підтримку шифрування AES-256 для файлів OpenDocument.</li>
+          <li xml:lang="uz">Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi.</li>
           <li>Fix font selection and preserve font families when loading styles and formatting text.</li>
           <li xml:lang="ar">إصلاح اختيار الخطوط والحفاظ على عائلات الخطوط عند تحميل الأنماط وتنسيق النص.</li>
           <li xml:lang="ca">Corregeix la selecció de les lletres i conserva les famílies de lletres quan es carreguen els estils i el format de text.</li>
@@ -423,6 +434,7 @@
           <li xml:lang="sl">Popravi izbiro pisave in ohrani družine pisav pri nalaganju slogov ter oblikovanju besedila.</li>
           <li xml:lang="tr">Stilleri ve metin biçimlendirmesini yüklerken yazı tipi seçimi ve yazı tipi aileleri artık korunuyor.</li>
           <li xml:lang="uk">Виправлено вибір шрифтів і збереження гарнітури шрифтів під час завантаження стилів та форматування тексту.</li>
+          <li xml:lang="uz">Uslublarni yuklaş va matnni formatlaşda şrift tanlaş va şrift oilalarini saqlaş tuzatildi.</li>
           <li>Improve undo and redo when moving path points and control points.</li>
           <li xml:lang="ar">تحسين وظيفتي التراجع والإعادة عند تحريك نقاط المسار ونقاط التحكم.</li>
           <li xml:lang="ca">Millora el desfer i refer en moure els punts de camí i els punts de control.</li>
@@ -438,6 +450,7 @@
           <li xml:lang="sl">Izboljša razveljavljanje in uveljavljanje dejanj pri premikanju točk poti in kontrolnih točk.</li>
           <li xml:lang="tr">Yol ve denetim noktalarını hareket ettirme ile ilgili geri alma/yineleme işlemleri iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено скасування та повторення дій під час пересування точок контуру і контрольних точок.</li>
+          <li xml:lang="uz">Yöl nuqtalari va boşqaruv nuqtalarini siljitişda bekor qiliş va qaytariş yaxşilandi.</li>
           <li>Fix memory leaks in slide animations and document editing.</li>
           <li xml:lang="ar">إصلاح تسريبات الذاكرة في رسوم الشرائح المتحركة وتحرير المستندات.</li>
           <li xml:lang="ca">Corregeix fuites de memòria a les animacions de diapositives i l'edició de documents.</li>
@@ -454,6 +467,7 @@
           <li xml:lang="sl">Odpravite uhajanje pomnilnika pri animacijah predstavitev in urejanju dokumentov.</li>
           <li xml:lang="tr">Belge düzenlerken ve şekillerle çalışırken oluşan bellek sızıntıları giderildi.</li>
           <li xml:lang="uk">Усунено витоки пам'яті в анімаціях слайдів та під час редагування документів.</li>
+          <li xml:lang="uz">Slayd animatsiyalari va hujjatni tahrirlaşdagi xotira sizib çiqişlari tuzatildi.</li>
         </ul>
       </description>
     </release>
@@ -505,6 +519,7 @@
         <p xml:lang="sv">Den här utgåvan lägger till stöd för flatpak i Calligra-kontorssviten. Det innehåller även några små grafiska ändringar i bildlistan och rättar den automatiska förhandsvisningen av animeringarna.</p>
         <p xml:lang="tr">Bu yayım, Calligra ofis paketine Flatpak desteği ekler. Ayrıca slaytlar listesine ufak grafiksel değişiklikler yapıldı ve canlandırmaların otomatik ön izlemesi onarıldı.</p>
         <p xml:lang="uk">У цьому випуску додано підтримку flatpak для усього комплекту програм Calligra Office. Також було реалізовано незначні графічні зміни для слайдів та виправлено автоматичний перегляд анімацій.</p>
+        <p xml:lang="uz">Uşbu reliz Calligra Office töplamiga Flatpak qöllab-quvvatlovini qöşadi va slaydlar röyxatiga kiçik grafik yaxşilanişlar kiritadi.</p>
         <p xml:lang="zh-CN">这个版本为 Calligra Office 套件添加了 flatpak 支持。</p>
         <p xml:lang="zh-TW">這個版本為 Calligra 辦公軟體新增 Flatpak 支援。這個版本也稍微改變了投影片清單的顯示，並修正動畫的自動預覽。</p>
       </description>
@@ -533,6 +548,7 @@
         <p xml:lang="sv">De viktigaste förändringarna är att Calligra har helt övergått till Qt6 och KF6, tillsammans med en större översyn av användargränssnittet.</p>
         <p xml:lang="tr">En önemli değişikliklerden biri, Calligra’nın artık Qt6’ya ve KF6’ya tümüyle geçmiş olması ve kullanıcı arayüzünün tümüyle elden geçirilmesidir.</p>
         <p xml:lang="uk">Найбільш суттєвими змінами є повний перехід Calligra на Qt6 та KF6, а також значний перегляд інтерфейсу користувача.</p>
+        <p xml:lang="uz">Eng muhim özgarişlar: Calligra töliq Qt6 va KF6 ga ötkazildi hamda foydalanuvçi interfeysi tubdan yangilandi.</p>
         <p xml:lang="zh-CN">最重要的变化是 Calligra 已经完全过渡到 Qt6 和 KF6，同时对其用户界面进行了大修。</p>
         <p xml:lang="zh-TW">最大的變更是 Calligra 已完全移植到 Qt6 與 KF6，同時大幅更新使用者介面。</p>
         <p>Stage didn’t really change aside of the sidebar redesign. The tooltip for the slides are also now compatible with Wayland.</p>
@@ -556,6 +572,7 @@
         <p xml:lang="sv">Stage ändrades egentligen inte förutom omkonstruktionen av sidoraden. Verktygstipsen för bilderna är nu också kompatibla med Wayland.</p>
         <p xml:lang="tr">Sahne, kenar çubuğu tasarımı dışında pek değişikliğe uğramadı. Slaytlar için olan araç ipuçları artık Wayland ile uyumlu.</p>
         <p xml:lang="uk">Окрім редизайну бічної панелі, Stage практично не змінився. Підказки для слайдів тепер також сумісні з Wayland.</p>
+        <p xml:lang="uz">Yon panelning qayta dizaynidan taşqari Stage deyarli özgarmadi. Slaydlar uçun maslahatlar endi Wayland bilan ham mos.</p>
         <p xml:lang="zh-CN">除了侧边栏重新设计以外，Stage实际上没有变。幻灯片的工具提示现在也兼容 Wayland。</p>
         <p xml:lang="zh-TW">Stage 除了新的側邊欄設計以外沒有什麼改變。這個版本也讓投影片的工具提示與 Wayland 相容。</p>
       </description>

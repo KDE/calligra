@@ -38,6 +38,7 @@
   <name xml:lang="sv">Calligra Words</name>
   <name xml:lang="tr">Calligra Sözcükler</name>
   <name xml:lang="uk">Calligra Words</name>
+  <name xml:lang="uz">Calligra Words</name>
   <name xml:lang="zh-CN">Calligra Words</name>
   <name xml:lang="zh-TW">Calligra Words</name>
   <summary>Word Processor</summary>
@@ -80,6 +81,7 @@
   <summary xml:lang="tr">Sözcük İşlemcisi</summary>
   <summary xml:lang="ug">يېزىق بىر تەرەپ قىلىش</summary>
   <summary xml:lang="uk">Текстовий процесор</summary>
+  <summary xml:lang="uz">Matn protsessori</summary>
   <summary xml:lang="zh-CN">文字处理与排版软件</summary>
   <summary xml:lang="zh-TW">文書處理器</summary>
   <description>
@@ -124,6 +126,7 @@
     <p xml:lang="sv">Words är en intuitiv ordbehandlare och skrivbordspubliceringsprogram. Det gör att du kan skapa informativa och attraktiva dokument med nöje och enkelhet.</p>
     <p xml:lang="tr">Sözcükler, sezgisel bir sözcük işlemcisi ve masaüstü yayın uygulamasıdır. Bununla birlikte, zevkli ve kolaylıkla bilgilendirici ve çekici belgeler oluşturabilirsiniz.</p>
     <p xml:lang="uk">Words — інтуїтивно зрозуміла у користування програма для редагування текстів та приготування матеріалів для друку. За її допомогою ви можете створювати інформативні та візуально красиві документи із задоволенням та без напруження.</p>
+    <p xml:lang="uz">Words — tuşunarli matn protsessori va sahifalaş ilovasi. Uning yordamida mazmunli va çiroyli hujjatlarni zavq va osonlik bilan yaratişingiz mumkin.</p>
     <p xml:lang="zh-CN">Calligra Word 是一款直观易用的文字处理和桌面出版应用程序。您可以用它轻松创建内容丰富和版式美观的文档。</p>
     <p xml:lang="zh-TW">Words 是一個直覺的文書處理器與桌面出版應用程式。它讓您可以輕易建立內容豐富且美觀的文件。</p>
     <p>Features:</p>
@@ -166,6 +169,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-CN">程序功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -208,6 +212,7 @@
       <li xml:lang="sv">Rambaserad redigering</li>
       <li xml:lang="tr">Çerçeve tabanlı düzenleme</li>
       <li xml:lang="uk">Редагування на основі блоків.</li>
+      <li xml:lang="uz">Ramkaga asoslangan tahrirlaş</li>
       <li xml:lang="zh-CN">基于框架的排版编辑</li>
       <li xml:lang="zh-TW">基於框架的編輯</li>
       <li>Allows embedding of Documents</li>
@@ -249,6 +254,7 @@
       <li xml:lang="sv">Tillåter att dokument inbäddas</li>
       <li xml:lang="tr">Belgelerin gömülmesine izin verir</li>
       <li xml:lang="uk">Вбудовування об’єктів до документів.</li>
+      <li xml:lang="uz">Hujjatlarni joylaştirişga imkon beradi</li>
       <li xml:lang="zh-CN">允许在文档中嵌入内容</li>
       <li xml:lang="zh-TW">允許嵌入文件</li>
       <li>Customization of user interface</li>
@@ -290,6 +296,7 @@
       <li xml:lang="sv">Anpassning av användargränssnitt</li>
       <li xml:lang="tr">Kullanıcı arayüzü özelleştirmesi</li>
       <li xml:lang="uk">Налаштовуваність інтерфейсу користувача.</li>
+      <li xml:lang="uz">Foydalanuvçi interfeysini moslaştiriş</li>
       <li xml:lang="zh-CN">可自定义用户界面</li>
       <li xml:lang="zh-TW">可自訂的使用者介面</li>
       <li>Includes all features expected from a modern word processor</li>
@@ -331,6 +338,7 @@
       <li xml:lang="sv">Innehåller alla funktioner som förväntas av en modern ordbehandlare</li>
       <li xml:lang="tr">Çağdaş bir sözcük işlemcisinden beklenen tüm özellikleri sağlar</li>
       <li xml:lang="uk">Повний спектр можливостей сучасної програми для редагування тексту.</li>
+      <li xml:lang="uz">Zamonaviy matn protsessoridan kutiladigan barça imkoniyatlarni öz içiga oladi</li>
       <li xml:lang="zh-CN">包含当代文字处理工具所必备的全部功能</li>
       <li xml:lang="zh-TW">包含所有現代文書處理器該有的功能</li>
       <li>ODT (Open Document Text) support</li>
@@ -372,6 +380,7 @@
       <li xml:lang="sv">Stöd för ODT (Open Document Text)</li>
       <li xml:lang="tr">ODT (Open Document Text) desteği</li>
       <li xml:lang="uk">Підтримка стандартів ODT (Open Document Text).</li>
+      <li xml:lang="uz">ODT (Open Document Text) qöllab-quvvatlovi</li>
       <li xml:lang="zh-CN">ODT (OpenDocument 文字) 格式支持</li>
       <li xml:lang="zh-TW">ODT (Open Document Text) 支援</li>
     </ul>
@@ -412,6 +421,7 @@
       <caption xml:lang="sv">Calligra Words huvudfönster</caption>
       <caption xml:lang="tr">Calligra Sözcükler ana penceresi</caption>
       <caption xml:lang="uk">Головне вікно Calligra Words</caption>
+      <caption xml:lang="uz">Calligra Words asosiy oynasi</caption>
       <caption xml:lang="zh-CN">Calligra Words 主窗口</caption>
       <caption xml:lang="zh-TW">Calligra Words 主視窗</caption>
     </screenshot>
@@ -448,6 +458,7 @@
           <li xml:lang="sl">Izboljša združljivost s standardom OpenDocument 1.4.</li>
           <li xml:lang="tr">OpenDocument 1.4 standardıyla uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено сумісність зі стандартом OpenDocument 1.4.</li>
+          <li xml:lang="uz">OpenDocument 1.4 standarti bilan moslik yaxşilandi.</li>
           <li xml:lang="zh-CN">提高与 OpenDocument 1.4 标准的兼容性。</li>
           <li>Restore password protection in Document Properties and support AES-256 encryption for OpenDocument files.</li>
           <li xml:lang="ar">استعادة حماية كلمة السر في خصائص المستند، ودعم تعمية AES-256 لملفات OpenDocument.</li>
@@ -464,6 +475,7 @@
           <li xml:lang="sl">Obnovi zaščito z geslom v lastnostih dokumenta in zagotovi podporo za šifriranje AES-256 za datoteke OpenDocument.</li>
           <li xml:lang="tr">OpenDocument dosyaları için AES-256 şifrelemesi desteği ve belge özelliklerinde parola koruması özellikleri geri getirildi.</li>
           <li xml:lang="uk">Відновлено захист паролем у властивостях документа і додано підтримку шифрування AES-256 для файлів OpenDocument.</li>
+          <li xml:lang="uz">Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi.</li>
           <li>Fix font selection and preserve font families when loading styles and formatting text.</li>
           <li xml:lang="ar">إصلاح اختيار الخطوط والحفاظ على عائلات الخطوط عند تحميل الأنماط وتنسيق النص.</li>
           <li xml:lang="ca">Corregeix la selecció de les lletres i conserva les famílies de lletres quan es carreguen els estils i el format de text.</li>
@@ -479,6 +491,7 @@
           <li xml:lang="sl">Popravi izbiro pisave in ohrani družine pisav pri nalaganju slogov ter oblikovanju besedila.</li>
           <li xml:lang="tr">Stilleri ve metin biçimlendirmesini yüklerken yazı tipi seçimi ve yazı tipi aileleri artık korunuyor.</li>
           <li xml:lang="uk">Виправлено вибір шрифтів і збереження гарнітури шрифтів під час завантаження стилів та форматування тексту.</li>
+          <li xml:lang="uz">Uslublarni yuklaş va matnni formatlaşda şrift tanlaş va şrift oilalarini saqlaş tuzatildi.</li>
           <li>Update RTF document import to use QRtfReader.</li>
           <li xml:lang="ar">تحديث عملية استيراد مستندات RTF لاستخدام QRtfReader.</li>
           <li xml:lang="ca">Actualitza la importació de documents RTF per utilitzar QRtfReader.</li>
@@ -494,6 +507,7 @@
           <li xml:lang="sl">Posodobite uvoz dokumentov RTF, tako da uporablja QRtfReader.</li>
           <li xml:lang="tr">RTF belgesi içe aktarma, artık QRtfReader kullanıyor.</li>
           <li xml:lang="uk">Оновлено засіб імпортування документів RTF з метою використання QRtfReader.</li>
+          <li xml:lang="uz">QRtfReader dan foydalaniş uçun RTF hujjat importi yangilandi.</li>
           <li>Improve mathematical formula editing experience.</li>
           <li xml:lang="ar">تحسين تجربة تحرير الصيغ الرياضية.</li>
           <li xml:lang="ca">Millorar l'experiència d'edició de fórmules matemàtiques.</li>
@@ -509,6 +523,7 @@
           <li xml:lang="sl">Izboljša izkušnjo urejanja matematičnih formul.</li>
           <li xml:lang="tr">Matematiksel formül düzenleme deneyimi iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено середовище редагування математичних формул.</li>
+          <li xml:lang="uz">Matematik formulalarni tahrirlaş qulayligi oşirildi.</li>
           <li>Improve undo handling for section names and list numbering.</li>
           <li xml:lang="ar">تحسين معالجة التراجع فيما يخص أسماء الأقسام وترقيم القوائم.</li>
           <li xml:lang="ca">Millora la gestió de desfer dels noms de seccions i la numeració de llistes.</li>
@@ -524,6 +539,7 @@
           <li xml:lang="sl">Izboljša delovanje razveljavitve za imena razdelkov in oštevilčevanje seznamov.</li>
           <li xml:lang="tr">Bölüm adları ve liste numaralandırması için geri alma iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено обробку скасування дій для назв розділів і нумерації списків.</li>
+          <li xml:lang="uz">Bölim nomlari va röyxat raqamlari uçun bekor qiliş işi yaxşilandi.</li>
           <li>Fix memory leaks when editing documents and working with shapes.</li>
           <li xml:lang="ar">إصلاح تسريبات الذاكرة عند تحرير المستندات والتعامل مع الأشكال.</li>
           <li xml:lang="ca">Corregeix fuites de memòria en editar documents i treballar amb formes.</li>
@@ -539,6 +555,7 @@
           <li xml:lang="sl">Odpravi uhajanje pomnilnika pri urejanju dokumentov in delu z liki.</li>
           <li xml:lang="tr">Belge düzenlerken ve şekillerle çalışırken oluşan bellek sızıntıları giderildi.</li>
           <li xml:lang="uk">Виправлено витоки пам’яті під час редагування документів і роботи з формами.</li>
+          <li xml:lang="uz">Hujjatlarni tahrirlaş va şakllar bilan işlaşdagi xotira sizib çiqişlari tuzatildi.</li>
         </ul>
       </description>
     </release>
@@ -591,6 +608,7 @@
         <p xml:lang="sv">Den här utgåvan lägger till stöd för flatpak i Calligra-kontorssviten.</p>
         <p xml:lang="tr">Bu yayım, Calligra ofis paketine Flatpak desteği ekler.</p>
         <p xml:lang="uk">У цьому випуску додано підтримку flatpak для усього комплекту програм Calligra Office.</p>
+        <p xml:lang="uz">Uşbu reliz Calligra Office töplamiga Flatpak qöllab-quvvatlovini qöşadi.</p>
         <p xml:lang="zh-CN">这个版本为 Calligra Office 套件添加了 flatpak 支持。</p>
         <p xml:lang="zh-TW">這個版本為 Calligra 辦公軟體新增 Flatpak 支援。</p>
       </description>
@@ -619,6 +637,7 @@
         <p xml:lang="sv">De viktigaste förändringarna är att Calligra har helt övergått till Qt6 och KF6, tillsammans med en större översyn av användargränssnittet.</p>
         <p xml:lang="tr">En önemli değişikliklerden biri, Calligra’nın artık Qt6’ya ve KF6’ya tümüyle geçmiş olması ve kullanıcı arayüzünün tümüyle elden geçirilmesidir.</p>
         <p xml:lang="uk">Найбільш суттєвими змінами є повний перехід Calligra на Qt6 та KF6, а також значний перегляд інтерфейсу користувача.</p>
+        <p xml:lang="uz">Eng muhim özgarişlar: Calligra töliq Qt6 va KF6 ga ötkazildi hamda foydalanuvçi interfeysi tubdan yangilandi.</p>
         <p xml:lang="zh-CN">最重要的变化是 Calligra 已经完全过渡到 Qt6 和 KF6，同时对其用户界面进行了大修。</p>
         <p xml:lang="zh-TW">最大的變更是 Calligra 已完全移植到 Qt6 與 KF6，同時大幅更新使用者介面。</p>
         <p>Word now features the new sidebar design, and the main view uses a shadow to define the document borders. The Style Manager and Page Layout dialog were also updated with a new design.</p>
@@ -642,6 +661,7 @@
         <p xml:lang="sv">Word har nu den nya sidoradsdesignen, och huvudvyn använder en skugga för att definiera dokumentkanterna. Dialogrutan Stilhanteraren och Sidlayout har också uppdaterats med en ny design.</p>
         <p xml:lang="tr">Sözcükler artık yeni bir kenar çubuğu tasarımı kullanıyor ve ana görünüm belge kenarlıklarını göstermek için gölge yapıyor. Stil Yöneticisi ve Sayfa Yerleşimi iletişim kutuları da yeni bir tasarıma geçtiler.</p>
         <p xml:lang="uk">У Word оновлено дизайн бічної панелі, а на головній панелі перегляду використано тінь для визначення меж документа. Диспетчер стилів і діалогове вікно «Компонування сторінки» також отримали новий дизайн.</p>
+        <p xml:lang="uz">Words endi yangi yon panel dizayniga ega, asosiy körinişda esa hujjat çegaralarini ajratiş uçun soya işlatiladi. Uslublar boşqaruvçisi va Sahifa maketi oynalari ham yangilandi.</p>
         <p xml:lang="zh-CN">单词现在具有新的侧边栏设计，主视图使用阴影来定义文件边界。样式管理器和页面布局对话框也更新了，设计改了。</p>
         <p xml:lang="zh-TW">Word 現在使用新的側邊欄設計，並讓主檢視用陰影來顯示文件邊框。樣式管理者與頁面佈局對話框也更新成新的設計。</p>
       </description>

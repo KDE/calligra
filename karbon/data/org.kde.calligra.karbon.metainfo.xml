@@ -45,6 +45,7 @@
   <name xml:lang="sv">Karbon</name>
   <name xml:lang="tr">Karbon</name>
   <name xml:lang="uk">Karbon</name>
+  <name xml:lang="uz">Karbon</name>
   <name xml:lang="zh-CN">Karbon</name>
   <name xml:lang="zh-TW">Karbon</name>
   <summary>Scalable Graphics</summary>
@@ -83,6 +84,7 @@
   <summary xml:lang="sv">Skalbar grafik</summary>
   <summary xml:lang="tr">Ölçeklenebilir Grafikler</summary>
   <summary xml:lang="uk">Програма для роботи з масштабованою графікою</summary>
+  <summary xml:lang="uz">Masştablanuvçan grafika</summary>
   <summary xml:lang="zh-CN">矢量图形绘制工具</summary>
   <summary xml:lang="zh-TW">可縮放圖形</summary>
   <description>
@@ -124,6 +126,7 @@
     <p xml:lang="sv">Karbon är ett vektorritprogram med ett användargränssnitt som är lätt att använda, ytterst anpassningsbart och utökningsbart. Det gör Karbon till ett utmärkt program för användare som börjar utforska vektorgrafikvärlden samt för konstnärer som vill skapa hänförande vektorkonst.</p>
     <p xml:lang="tr">Karbon, kullanımı kolay, son derece özelleştirilebilir ve genişletilebilir bir kullanıcı arayüzüne sahip bir vektör çizim uygulamasıdır. Bu, Karbon’u vektör grafikleri dünyasını keşfetmeye başlayan kullanıcılar ve nefes kesici vektör sanatı yaratmak isteyen sanatçılar için harika bir uygulama haline getiriyor.</p>
     <p xml:lang="uk">Karbon — програма для векторного малювання з простим, гнучким та придатним до розширення інтерфейсом користувача. Це робить Karbon чудовою програмою для користувачів, які починають знайомитися зі світом векторної графіки, а також для художників, які хочуть створити захопливі векторні твори.</p>
+    <p xml:lang="uz">Karbon — foydalanişga qulay, yuqori darajada moslaştiriladigan va kengaytiriladigan interfeysga ega vektorli rasm çiziş ilovasi.</p>
     <p xml:lang="zh-CN">Karbon 是一款矢量绘图程序，具有易用、高度可定制和可扩展的用户界面。它既适合初次接触矢量图形的新手小试牛刀，也适合经验丰富的画师绘制精美的作品。</p>
     <p xml:lang="zh-TW">Karbon 是一個向量繪圖應用程式，提供容易使用且極度可自訂又可擴展的使用者介面。Karbon 對於向量圖形初學者與專家皆適合。</p>
     <p>Features:</p>
@@ -163,6 +166,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-CN">程序功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -204,6 +208,7 @@
       <li xml:lang="sv">Stöd för att läsa in ODG, SVG, WPG, WMF, EPS/PS</li>
       <li xml:lang="tr">ODG, SVG, WPG, WMF, EPS/PS için yükleme desteği</li>
       <li xml:lang="uk">Підтримка завантаження даних ODG, SVG, WPG, WMF, EPS/PS.</li>
+      <li xml:lang="uz">ODG, SVG, WPG, WMF, EPS/PS formatlarini yuklaş qöllab-quvvatlovi</li>
       <li xml:lang="zh-CN">支持加载 ODG、SVG、WPG、WMF、EPS/PS 等图像格式</li>
       <li xml:lang="zh-TW">支援載入 ODG、SVG、WPG、WMF、EPS/PS</li>
       <li>
@@ -244,6 +249,7 @@
       <li xml:lang="sv">Stöd för att skriva ut ODG, SVG, PNG, PDF, WMF</li>
       <li xml:lang="tr">ODG, SVG, PNG, PDF, WMF için yazma desteği</li>
       <li xml:lang="uk">Підтримка запису у форматах ODG, SVG, PNG, PDF, WMF.</li>
+      <li xml:lang="uz">ODG, SVG, PNG, PDF, WMF formatlariga yoziş qöllab-quvvatlovi</li>
       <li xml:lang="zh-CN">写入支持 ODG，SVG，PNG，PDF，WMF</li>
       <li xml:lang="zh-TW">支援寫入 ODG、SVG、PNG、PDF、WMF</li>
       <li>
@@ -283,6 +289,7 @@
       <li xml:lang="sv">Anpassningsbart användargränssnitt med verktygsrader och paneler som kan placeras fritt</li>
       <li xml:lang="tr">Serbestçe konumlandırılabilir araç çubukları ve rıhtımlar ile özelliştirilebilir kullanıcı arayüzü</li>
       <li xml:lang="uk">Придатний до налаштовування інтерфейс користувача з довільним розташуванням панелей інструментів та бічних панелей.</li>
+      <li xml:lang="uz">Erkin joylaştiriladigan asboblar panellari va doklarga ega moslaştiriluvçan interfeys</li>
       <li xml:lang="zh-CN">可自定义的用户界面，工具栏和面板可以自由放置</li>
       <li xml:lang="zh-TW">可自訂的使用者介面，工具列與面板皆可自由放置</li>
       <li>
@@ -321,6 +328,7 @@
       <li xml:lang="sv">Lagerpanel för enkel hantering av komplexa dokument inklusive miniatyrbilder för förhandsgranskning, stöd för att gruppera former via drag och släpp, styra eller låsning synlighet av former</li>
       <li xml:lang="tr">Ön izleme küçük görselleri, sürükle ve bırak yoluyla şekilleri gruplandırma desteği, şekillerin görünürlüğünü denetleme veya kilitleme içerilmek üzere karmaşık belgelerin kolay kullanımı için katman rıhtımı</li>
       <li xml:lang="uk">Панель шарів для полегшення обробки складних документів з мініатюрами об’єктів, підтримка групування форм перетягуванням зі скиданням, керування показом форм та блокуванням.</li>
+      <li xml:lang="uz">Murakkab hujjatlar bilan oson işlaş uçun qatlamlar paneli: eskizlarni oldindan köriş, şakllarni guruhlaş, körinişini boşqariş va qulflaş</li>
       <li xml:lang="zh-CN">图层面板可用于处理复杂的图形，支持缩略图预览、拖拽组合形状、显示/隐藏或者锁定形状</li>
       <li xml:lang="zh-TW">圖層工具面板讓複雜文件可以更容易處理，提供預覽縮圖、拖放物件以將其群組化、控制物件是否可見與是否鎖定的功能</li>
       <li>
@@ -358,6 +366,7 @@
       <li xml:lang="sv">Avancerat konturredigeringsverktyg med utmärkta redigeringsmöjligheter direkt på duken</li>
       <li xml:lang="tr">Harika tuval üzerinde düzenleme özelliklerine sahip gelişmiş yol düzenleme aracı</li>
       <li xml:lang="uk">Інструмент редагування контурів з чудовими можливостями редагування безпосередньо на полотні.</li>
+      <li xml:lang="uz">Tuvalda qulay tahrirlaş imkoniyatlariga ega ilğor yöllarni tahrirlaş vositasi</li>
       <li xml:lang="zh-CN">高级路径编辑工具可直接在画布上对图形进行深度操作</li>
       <li xml:lang="zh-TW">進階路徑編輯工具，能夠有效地在畫布上進行編輯</li>
       <li>
@@ -395,6 +404,7 @@
       <li xml:lang="sv">Diverse ritverktyg för att skapa konturformer som inkluderar ett konturritverktyg, ett pennverktyg samt ett kalligrafiskt ritverktyg</li>
       <li xml:lang="tr">Yol çizme aracı, kurşun kalem aracı ve hat çizim aracı dahil olmak üzere yol şekilleri oluşturmak için çeşitli çizim araçları</li>
       <li xml:lang="uk">Різноманітні інструменти малювання для створення контурів, зокрема інструмент малювання контуру, олівець та інструмент каліграфічного малювання.</li>
+      <li xml:lang="uz">Yöl şakllarini yaratiş uçun turli çiziş vositalari: yöl çiziş, qalam va xattotlik vositasi</li>
       <li xml:lang="zh-CN">多种绘图工具可用于创建路径形状，包括路径绘制工具、铅笔工具和西文书法工具等</li>
       <li xml:lang="zh-TW">許多用來建立路徑物件的繪圖工具，包含繪製路徑工具、鉛筆工具、以及西文書法工具</li>
       <li>
@@ -432,6 +442,7 @@
       <li xml:lang="sv">Tonings- och mönsterverktyg för enkelt redigering av tonings- och mönsterstilar direkt på duken</li>
       <li xml:lang="tr">Gradyan ve desen stillerinin tuval üzerinde kolay düzenlenmesi için gradyan ve desen araçları</li>
       <li xml:lang="uk">Інструменти градієнта і візерунка для полегшення редагування на полотні областей з заповненням градієнтом і візерунком.</li>
+      <li xml:lang="uz">Gradient va naqş uslublarini tuvalda oson tahrirlaş vositalari</li>
       <li xml:lang="zh-CN">渐变和图案工具可以轻松地在画布上编辑渐变和图案样式</li>
       <li xml:lang="zh-TW">漸層與圖樣工具，幫助輕易在畫布上編輯漸層與圖樣的樣式</li>
       <li>
@@ -470,6 +481,7 @@
       <li xml:lang="sv">Väldigt bra låsfunktioner för att rita och redigera med styrning (t.ex. låsa till rutnät, styrlinjer, konturnoder, omgivande rutor, ortogonala positioner, korsningar av konturformer eller förlängningar av linjer och konturer)</li>
       <li xml:lang="tr">Kılavuzlu çizim ve düzenleme için birinci sınıf yapıştırma olanakları (örneğin ızgaraya, kılavuz çizgilere, yol düğümlerine, sınırlayıcı kutulara, ortogonal konumlara, yol şekillerinin kesişimlerine veya çizgilerin ve yolların uzantılarına yapıştırma)</li>
       <li xml:lang="uk">Можливості використання прилипання та малювання за напрямними (прилипання до сітки, напрямні, вузли контурів, обмежувальні рамки, ортогональне розташування, перетини та розширення ліній і контурів).</li>
+      <li xml:lang="uz">Aniq çiziş va tahrirlaş uçun yuqori darajadagi boğlaş imkoniyatlari (törga, yönaltiruvçi çiziqlarga, tugunlarga va h.k.)</li>
       <li xml:lang="zh-CN">强大的吸附功能，可用于辅助绘制和编辑 (例如吸附到网格、参考线、路径节点、外框、正交位置、路径交点或线段的延长线等)</li>
       <li xml:lang="zh-TW">非常好用的貼齊工具，來利用導線繪圖或編輯（例如：貼齊格線、導線、路徑節點、邊界方框、正交位置、路徑物件的相交，或是線條與路徑的擴充）</li>
       <li>
@@ -508,6 +520,7 @@
       <li xml:lang="sv">Innehåller många fördefinierade former inklusive grundläggande former som stjärnor, cirkel/ellips, rektangel, bild</li>
       <li xml:lang="tr">Yıldızlar, daire/elips, dikdörtgen, görüntü gibi temel şekiller dahil olmak üzere önceden tanımlanmış birçok şekil içerir</li>
       <li xml:lang="uk">Передбачено багато готових форм, зокрема базові форми зірки, кола або еліпса, прямокутника та зображення.</li>
+      <li xml:lang="uz">Yulduzlar, aylana/ellips, töğri törtburçak, rasm kabi köplab tayyor şakllarni öz içiga oladi</li>
       <li xml:lang="zh-CN">包含大量预制形状，如星形、圆形、椭圆形、矩形、图像等</li>
       <li xml:lang="zh-TW">包含許多預先定義的形狀物件，包含星星、圓形/橢圓、矩形、影像等基礎物件</li>
       <li>
@@ -545,6 +558,7 @@
       <li xml:lang="sv">Artistisk textform med stöd för att följa konturlinjer (t.ex. text på en kontur)</li>
       <li xml:lang="tr">Aşağıdaki yol ana hatlarını destekleyen sanatsal metin şekli (örn. yol üzerindeki metin)</li>
       <li xml:lang="uk">Форма художнього тексту для розташування тексту вздовж контуру.</li>
+      <li xml:lang="uz">Yöl konturi böylab joylaşadigan badiiy matn şakli (yöldagi matn)</li>
       <li xml:lang="zh-CN">艺术字形状支持文本跟随路径</li>
       <li xml:lang="zh-TW">藝術文字物件，支援跟隨路徑輪廓（亦即文字路徑）</li>
       <li>
@@ -582,6 +596,7 @@
       <li xml:lang="sv">Komplexa konturoperationer och effekter som Booleska mängdoperationer, konturutplattning, rundning och förfining samt virvla- och klämeffekter</li>
       <li xml:lang="tr">Boole küme işlemleri, yol düzleştirme, yuvarlama ve iyileştirme gibi karmaşık yol işlemleri ve efektleri ile burma/kıstırma efektleri</li>
       <li xml:lang="uk">Складні дії над контурами та ефекти, зокрема набір булівських операцій, спрощення контуру, заокруглення та покращення, ефекти вихору та втягування</li>
+      <li xml:lang="uz">Mantiqiy amallar, yölni tekislaş, yaxlitlaş va buriş/siqiş kabi murakkab yöl amallari va effektlari</li>
       <li xml:lang="zh-CN">复杂路径操作和特效，例如布尔运算、路径扁平化、简化和优化，以及旋转和揉捏特效等</li>
       <li xml:lang="zh-TW">複雜路徑操作、布林集操作等效果、路徑扁平化、圓滑化與改善，以及漩渦/擠壓效果</li>
       <li>
@@ -620,6 +635,7 @@
       <li xml:lang="sv">Utökningsbart genom att skriva insticksprogram för nya verktyg, former och paneler</li>
       <li xml:lang="tr">Yeni araçlar, şekiller ve rıhtımlar için eklentiler yazarak genişletilebilir</li>
       <li xml:lang="uk">Можливість розширення додатками нових інструментів, форм та панелей.</li>
+      <li xml:lang="uz">Yangi vositalar, şakllar va panellar uçun plaginlar yoziş orqali kengaytiriladi</li>
       <li xml:lang="zh-CN">可通过自行编写插件制作新工具、形状和面板</li>
       <li xml:lang="zh-TW">可藉由撰寫外掛程式提供新工具、物件與工具面板，進行擴展</li>
     </ul>
@@ -666,6 +682,7 @@
       <caption xml:lang="tr">Karbon’un ana penceresi</caption>
       <caption xml:lang="ug">Karbon نىڭ ئاساسىي كۆزنىكى</caption>
       <caption xml:lang="uk">Головне вікно Karbon</caption>
+      <caption xml:lang="uz">Karbon ning asosiy oynasi</caption>
       <caption xml:lang="zh-CN">Karbon 主窗口</caption>
       <caption xml:lang="zh-TW">Karbon 的主視窗</caption>
     </screenshot>
@@ -693,6 +710,7 @@
           <li xml:lang="sl">Izboljša združljivost s standardom OpenDocument 1.4.</li>
           <li xml:lang="tr">OpenDocument 1.4 standardıyla uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено сумісність зі стандартом OpenDocument 1.4.</li>
+          <li xml:lang="uz">OpenDocument 1.4 standarti bilan moslik yaxşilandi.</li>
           <li>Restore password protection in Document Properties and support AES-256 encryption for OpenDocument files.</li>
           <li xml:lang="ar">استعادة حماية كلمة السر في خصائص المستند، ودعم تعمية AES-256 لملفات OpenDocument.</li>
           <li xml:lang="ca">Restaura la protecció amb contrasenya a les Propietats del document i admet l'encriptatge AES-256 als fitxers OpenDocument.</li>
@@ -708,6 +726,7 @@
           <li xml:lang="sl">Obnovi zaščito z geslom v lastnostih dokumenta in zagotovi podporo za šifriranje AES-256 za datoteke OpenDocument.</li>
           <li xml:lang="tr">OpenDocument dosyaları için AES-256 şifrelemesi desteği ve belge özelliklerinde parola koruması özellikleri geri getirildi.</li>
           <li xml:lang="uk">Відновлено захист паролем у властивостях документа і додано підтримку шифрування AES-256 для файлів OpenDocument.</li>
+          <li xml:lang="uz">Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi.</li>
           <li>Fix font selection and preserve font families when loading styles and formatting text.</li>
           <li xml:lang="ar">إصلاح اختيار الخطوط والحفاظ على عائلات الخطوط عند تحميل الأنماط وتنسيق النص.</li>
           <li xml:lang="ca">Corregeix la selecció de les lletres i conserva les famílies de lletres quan es carreguen els estils i el format de text.</li>
@@ -723,6 +742,7 @@
           <li xml:lang="sl">Popravi izbiro pisave in ohrani družine pisav pri nalaganju slogov ter oblikovanju besedila.</li>
           <li xml:lang="tr">Stilleri ve metin biçimlendirmesini yüklerken yazı tipi seçimi ve yazı tipi aileleri artık korunuyor.</li>
           <li xml:lang="uk">Виправлено вибір шрифтів і збереження гарнітури шрифтів під час завантаження стилів та форматування тексту.</li>
+          <li xml:lang="uz">Uslublarni yuklaş va matnni formatlaşda şrift tanlaş va şrift oilalarini saqlaş tuzatildi.</li>
           <li>Improve undo and redo when moving path points and control points.</li>
           <li xml:lang="ar">تحسين وظيفتي التراجع والإعادة عند تحريك نقاط المسار ونقاط التحكم.</li>
           <li xml:lang="ca">Millora el desfer i refer en moure els punts de camí i els punts de control.</li>
@@ -738,6 +758,7 @@
           <li xml:lang="sl">Izboljša razveljavljanje in uveljavljanje dejanj pri premikanju točk poti in kontrolnih točk.</li>
           <li xml:lang="tr">Yol ve denetim noktalarını hareket ettirme ile ilgili geri alma/yineleme işlemleri iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено скасування та повторення дій під час пересування точок контуру і контрольних точок.</li>
+          <li xml:lang="uz">Yöl nuqtalari va boşqaruv nuqtalarini siljitişda bekor qiliş va qaytariş yaxşilandi.</li>
           <li>Fix memory leaks when editing documents and working with shapes.</li>
           <li xml:lang="ar">إصلاح تسريبات الذاكرة عند تحرير المستندات والتعامل مع الأشكال.</li>
           <li xml:lang="ca">Corregeix fuites de memòria en editar documents i treballar amb formes.</li>
@@ -753,6 +774,7 @@
           <li xml:lang="sl">Odpravi uhajanje pomnilnika pri urejanju dokumentov in delu z liki.</li>
           <li xml:lang="tr">Belge düzenlerken ve şekillerle çalışırken oluşan bellek sızıntıları giderildi.</li>
           <li xml:lang="uk">Виправлено витоки пам’яті під час редагування документів і роботи з формами.</li>
+          <li xml:lang="uz">Hujjatlarni tahrirlaş va şakllar bilan işlaşdagi xotira sizib çiqişlari tuzatildi.</li>
         </ul>
       </description>
     </release>
@@ -804,6 +826,7 @@
         <p xml:lang="sv">Den här utgåvan lägger till stöd för flatpak i Calligra-kontorssviten.</p>
         <p xml:lang="tr">Bu yayım, Calligra ofis paketine Flatpak desteği ekler.</p>
         <p xml:lang="uk">У цьому випуску додано підтримку flatpak для усього комплекту програм Calligra Office.</p>
+        <p xml:lang="uz">Uşbu reliz Calligra Office töplamiga Flatpak qöllab-quvvatlovini qöşadi.</p>
         <p xml:lang="zh-CN">这个版本为 Calligra Office 套件添加了 flatpak 支持。</p>
         <p xml:lang="zh-TW">這個版本為 Calligra 辦公軟體新增 Flatpak 支援。</p>
       </description>
@@ -831,6 +854,7 @@
         <p xml:lang="sv">De viktigaste förändringarna är att Calligra har helt övergått till Qt6 och KF6, tillsammans med en större översyn av användargränssnittet.</p>
         <p xml:lang="tr">En önemli değişikliklerden biri, Calligra’nın artık Qt6’ya ve KF6’ya tümüyle geçmiş olması ve kullanıcı arayüzünün tümüyle elden geçirilmesidir.</p>
         <p xml:lang="uk">Найбільш суттєвими змінами є повний перехід Calligra на Qt6 та KF6, а також значний перегляд інтерфейсу користувача.</p>
+        <p xml:lang="uz">Eng muhim özgarişlar: Calligra töliq Qt6 va KF6 ga ötkazildi hamda foydalanuvçi interfeysi tubdan yangilandi.</p>
         <p xml:lang="zh-CN">最重要的变化是 Calligra 已经完全过渡到 Qt6 和 KF6，同时对其用户界面进行了大修。</p>
         <p xml:lang="zh-TW">最大的變更是 Calligra 已完全移植到 Qt6 與 KF6，同時大幅更新使用者介面。</p>
         <p>Karbon didn’t received much change outside of the one affecting the whole platform.</p>
@@ -853,6 +877,7 @@
         <p xml:lang="sv">Karbon har inte många förändringar utöver de som påverkar hela plattformen.</p>
         <p xml:lang="tr">Karbon, diğer tüm paketi de etkileyen bir değişiklik dışında pek bir değişikliğe uğramadı.</p>
         <p xml:lang="uk">Karbon не зазнав значних змін, окрім тих, які стосуються усієї платформи.</p>
+        <p xml:lang="uz">Butun platformaga taʼsir qiluvçi özgarişlardan taşqari, Karbon da katta özgarişlar bölmadi.</p>
         <p xml:lang="zh-CN">除了那个影响整个平台的变化以外，Karbon 没有受到太多的改变。</p>
         <p xml:lang="zh-TW">Karbon 除了影響整個平台的改變以外沒有什麼變更。</p>
       </description>

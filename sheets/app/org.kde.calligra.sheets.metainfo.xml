@@ -38,6 +38,7 @@
   <name xml:lang="tr">Calligra Tablolar</name>
   <name xml:lang="ug">Calligra ۋاراقلار</name>
   <name xml:lang="uk">Calligra Sheets</name>
+  <name xml:lang="uz">Calligra Sheets</name>
   <name xml:lang="zh-CN">Calligra Sheets</name>
   <name xml:lang="zh-TW">Calligra Sheets</name>
   <summary>Spreadsheet</summary>
@@ -78,6 +79,7 @@
   <summary xml:lang="tr">Hesap Tablosu</summary>
   <summary xml:lang="ug">ئېلېكترونلۇق جەدۋەل</summary>
   <summary xml:lang="uk">Електронні таблиці</summary>
+  <summary xml:lang="uz">Elektron jadval</summary>
   <summary xml:lang="zh-CN">电子表格处理软件</summary>
   <summary xml:lang="zh-TW">工作表</summary>
   <description>
@@ -121,6 +123,7 @@
     <p xml:lang="sv">Calligra Sheets är ett fullfjädrat beräknings- och kalkylarksverktyg. Använd det för att snabbt skapa och beräkna diverse affärsrelaterade kalkylark, såsom inkomster och utgifter, anställdas arbetstimmar, etc.</p>
     <p xml:lang="tr">Calligra Tablolar, tam özellikli bir hesap tablosu uygulamasıdır. Bu uygulamayı, çeşitli iş ile ilgili birçok hesap tablosunu; örneğin gelir/gider, çalışan mesai saatleri gibi, yaratmak için kullanabilirsiniz.</p>
     <p xml:lang="uk">Calligra Sheets — повноцінне середовище для обчислень та роботи з електронними таблицями. Програмою можна скористатися для швидкого створення та обчислень на різноманітних пов’язаних із бізнесом електронних таблицях, зокрема вхідних та вихідних рахунках, табелів робочого часу тощо.</p>
+    <p xml:lang="uz">Calligra Sheets — töliq funksiyali hisob-kitob va elektron jadvallar vositasi. Undan daromad va xarajatlar, xodimlarning iş vaqti kabi turli jadvallarni tez yaratiş va hisoblaş uçun foydalaning.</p>
     <p xml:lang="zh-CN">Calligra Sheets 是一款全功能的电子表格和计算统计程序。您可以使用它来快速创建电子表格并对数据进行各种计算处理，例如用度、工时等。</p>
     <p xml:lang="zh-TW">Calligra Sheets 是一個功能完善的計算與工作表工具。您可以使用它來快速建立並計算各種商業用工作表，像是收入與支出、員工工作時間等等。</p>
     <p>Features:</p>
@@ -161,6 +164,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-CN">程序功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -201,6 +205,7 @@
       <li xml:lang="sv">Använd former för att göra anteckningar eller tankekartor</li>
       <li xml:lang="tr">Notlar tutmak veya düşünce haritaları oluşturmak için şekilleri kullanın</li>
       <li xml:lang="uk">Використання форм для зберігання нотаток або записів на пам’ять.</li>
+      <li xml:lang="uz">Qaydlar yoki aql xaritalarini yaratiş uçun şakllardan foydalaning</li>
       <li xml:lang="zh-CN">插入各种图形来进行标记或制作思维导图</li>
       <li xml:lang="zh-TW">用元件來做備註或是製作心智圖</li>
       <li>Large range of pre-defined templates</li>
@@ -239,6 +244,7 @@
       <li xml:lang="sv">Stort antal fördefinierade mallar</li>
       <li xml:lang="tr">Birçok amaç için önceden tanımlanmış şablonlar</li>
       <li xml:lang="uk">Широкий діапазон попередньо визначених шаблонів.</li>
+      <li xml:lang="uz">Oldindan tayyorlangan andozalarning katta tanlovi</li>
       <li xml:lang="zh-CN">种类丰富的预制模板</li>
       <li xml:lang="zh-TW">種類廣泛的樣本</li>
       <li>Powerful and comprehensive formula list</li>
@@ -277,6 +283,7 @@
       <li xml:lang="sv">Kraftfull och omfattande formellista</li>
       <li xml:lang="tr">Güçlü ve anlaşılabilir formüller listesi</li>
       <li xml:lang="uk">Потужний і повний список функцій.</li>
+      <li xml:lang="uz">Kuçli va keng qamrovli formulalar röyxati</li>
       <li xml:lang="zh-CN">强大的和全面的公式列表</li>
       <li xml:lang="zh-TW">強大且完整的公式列表</li>
       <li>Work in a familiar environment</li>
@@ -315,6 +322,7 @@
       <li xml:lang="sv">Arbeta i en välbekant omgivning</li>
       <li xml:lang="tr">Tanıdık bir çevrede çalışın</li>
       <li xml:lang="uk">Робота у знайомому середовищі.</li>
+      <li xml:lang="uz">Taniş muhitda işlaş</li>
       <li xml:lang="zh-CN">与现有同类软件操作类似易上手</li>
       <li xml:lang="zh-TW">在習慣的環境下操作</li>
     </ul>
@@ -359,6 +367,7 @@
           <li xml:lang="sl">Izboljša združljivost s standardom OpenDocument 1.4 in doda podporo za odpiranje ravnih datotek OpenDocument v obliki (FODS).</li>
           <li xml:lang="tr">OpenDocument 1.4 standardıyla uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено сумісність із OpenDocument 1.4 і додано підтримку відкривання електронних таблиць OpenDocument у простому форматі (FODS).</li>
+          <li xml:lang="uz">OpenDocument 1.4 mosligi yaxşilandi va tekis OpenDocument jadvallarini (FODS) oçiş qöllab-quvvatlovi qöşildi.</li>
           <li>Expand spreadsheet function support, including LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC and YIELD, and improve compatibility with LibreOffice.</li>
           <li xml:lang="ar">توسيع نطاق دعم دوال جداول البيانات، بما في ذلك LINEST وLOGEST وFORECAST وCHISQDIST وCHISQINV وPRICE وPRICEDISC وYIELD، وتحسين التوافق مع LibreOffice.</li>
           <li xml:lang="ca">Amplia el suport de funcions de full de càlcul, incloent-hi LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC i YIELD, i millora la compatibilitat amb el LibreOffice.</li>
@@ -374,6 +383,7 @@
           <li xml:lang="sl">Razširi podporo za funkcije v preglednicah, vključno z LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC in YIELD, ter izboljša združljivost s programom LibreOffice.</li>
           <li xml:lang="tr">LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC ve YIELD içerilmek üzere hesap tablosu işlev desteği ve LibreOffice ile uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Розширено підтримку функцій електронних таблиць, зокрема LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC та YIELD, а також удосконалено сумісність із LibreOffice.</li>
+          <li xml:lang="uz">LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC va YIELD kabi jadval funksiyalari qöllab-quvvatlovi kengaytirildi hamda LibreOffice bilan moslik yaxşilandi.</li>
           <li>Fix formula evaluation, matrix import, array calculations and recalculation of dependent formulas. Improve calculation performance and prevent crashes, infinite loops and division by zero in financial functions.</li>
           <li xml:lang="ar">إصلاح عمليات تقييم الصيغ، واستيراد المصفوفات، وحسابات النطاقات (arrays)، وإعادة احتساب الصيغ المعتمدة على غيرها. تحسين أداء العمليات الحسابية، ومنع حدوث أعطال أو حلقات تكرارية لا نهائية أو حالات القسمة على صفر في الدوال المالية.</li>
           <li xml:lang="ca">Corregeix l'avaluació de fórmules, la importació de matrius, els càlculs de matrius i el càlcul de fórmules dependents. Millora el rendiment dels càlculs i evita fallades, bucles infinits i divisió per zero en funcions financeres.</li>
@@ -389,6 +399,7 @@
           <li xml:lang="sl">Popravi vrednotenje formul, uvoz matrik, izračune polj in ponovni izračun odvisnih formul. Izboljša učinkovitost izračuna in preprečuje sesutja, neskončne zanke in deljenje z ničlo v finančnih funkcijah.</li>
           <li xml:lang="tr">Formül değerlendirmesi, matris içe aktarma, diziliş hesaplamaları ve bağımlı formüllerin yeniden hesaplanmasındaki sorunlar düzeltildi. Finansal fonksiyonlarda hesaplama performansını iyileştirildi ve çökmeler, sonsuz döngüler ve sıfıra bölme önleniyor.</li>
           <li xml:lang="uk">Виправлено обчислення формул, імпортування матриць, операції з масивами та перерахунок залежних формул. Підвищено продуктивність обчислень, а також усунено причини аварій, виникнення нескінченних циклів і ділення на нуль у фінансових функціях.</li>
+          <li xml:lang="uz">Formulalarni hisoblaş, matritsa importi, massiv hisob-kitoblari va boğliq formulalarni qayta hisoblaş tuzatildi. Hisoblaş unumdorligi oşirildi.</li>
           <li>Restore password protection in Document Properties and support AES-256 encryption for OpenDocument files.</li>
           <li xml:lang="ar">استعادة حماية كلمة السر في خصائص المستند، ودعم تعمية AES-256 لملفات OpenDocument.</li>
           <li xml:lang="ca">Restaura la protecció amb contrasenya a les Propietats del document i admet l'encriptatge AES-256 als fitxers OpenDocument.</li>
@@ -404,6 +415,7 @@
           <li xml:lang="sl">Obnovi zaščito z geslom v lastnostih dokumenta in zagotovi podporo za šifriranje AES-256 za datoteke OpenDocument.</li>
           <li xml:lang="tr">OpenDocument dosyaları için AES-256 şifrelemesi desteği ve belge özelliklerinde parola koruması özellikleri geri getirildi.</li>
           <li xml:lang="uk">Відновлено захист паролем у властивостях документа і додано підтримку шифрування AES-256 для файлів OpenDocument.</li>
+          <li xml:lang="uz">Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi.</li>
           <li>Fix memory leaks when editing documents and working with shapes.</li>
           <li xml:lang="ar">إصلاح تسريبات الذاكرة عند تحرير المستندات والتعامل مع الأشكال.</li>
           <li xml:lang="ca">Corregeix fuites de memòria en editar documents i treballar amb formes.</li>
@@ -419,6 +431,7 @@
           <li xml:lang="sl">Odpravi uhajanje pomnilnika pri urejanju dokumentov in delu z liki.</li>
           <li xml:lang="tr">Belge düzenlerken ve şekillerle çalışırken oluşan bellek sızıntıları giderildi.</li>
           <li xml:lang="uk">Виправлено витоки пам’яті під час редагування документів і роботи з формами.</li>
+          <li xml:lang="uz">Hujjatlarni tahrirlaş va şakllar bilan işlaşdagi xotira sizib çiqişlari tuzatildi.</li>
         </ul>
       </description>
     </release>
@@ -471,6 +484,7 @@
         <p xml:lang="sv">Den här utgåvan lägger till stöd för flatpak i Calligra-kontorssviten.</p>
         <p xml:lang="tr">Bu yayım, Calligra ofis paketine Flatpak desteği ekler.</p>
         <p xml:lang="uk">У цьому випуску додано підтримку flatpak для усього комплекту програм Calligra Office.</p>
+        <p xml:lang="uz">Uşbu reliz Calligra Office töplamiga Flatpak qöllab-quvvatlovini qöşadi.</p>
         <p xml:lang="zh-CN">这个版本为 Calligra Office 套件添加了 flatpak 支持。</p>
         <p xml:lang="zh-TW">這個版本為 Calligra 辦公軟體新增 Flatpak 支援。</p>
       </description>
@@ -499,6 +513,7 @@
         <p xml:lang="sv">De viktigaste förändringarna är att Calligra har helt övergått till Qt6 och KF6, tillsammans med en större översyn av användargränssnittet.</p>
         <p xml:lang="tr">En önemli değişikliklerden biri, Calligra’nın artık Qt6’ya ve KF6’ya tümüyle geçmiş olması ve kullanıcı arayüzünün tümüyle elden geçirilmesidir.</p>
         <p xml:lang="uk">Найбільш суттєвими змінами є повний перехід Calligra на Qt6 та KF6, а також значний перегляд інтерфейсу користувача.</p>
+        <p xml:lang="uz">Eng muhim özgarişlar: Calligra töliq Qt6 va KF6 ga ötkazildi hamda foydalanuvçi interfeysi tubdan yangilandi.</p>
         <p xml:lang="zh-CN">最重要的变化是 Calligra 已经完全过渡到 Qt6 和 KF6，同时对其用户界面进行了大修。</p>
         <p xml:lang="zh-TW">最大的變更是 Calligra 已完全移植到 Qt6 與 KF6，同時大幅更新使用者介面。</p>
         <p>As part of the Qt6 port, Sheets lost its scripting system based on the unmaintained Kross framework. Visually a noticable change is that the cell editor moved from a docker positioned on the left of the spreadsheet view by default to a normal widget on the top. This takes a lot less space which can be used by the spreadsheet.</p>
@@ -522,6 +537,7 @@
         <p xml:lang="sv">Som en del av konverteringen till Qt6 förlorade Sheets sitt skriptsystem baserat på det Kross-ramverket som inte längre underhålls. Visuellt sett är en märkbar förändring att celleditorn flyttats från en panel placerad till vänster på kalkylbladet till en vanlig grafisk komponent längst upp. Det tar upp mycket mindre utrymme som kan användas av kalkylbladet.</p>
         <p xml:lang="tr">Qt6 aktarımının bir parçası olarak Tablolar, artık bakımı yapılmayan Kross çatısının sağladığı betik yazımı desteğini kaybetti. Görsel bir değişiklik olarak, hücre düzenleyicisi soldaki panel konumundan üstteki normal bir konuma taşındı. Bu, hesap sayfasının kullanabileceği bayağı bir alan açtı.</p>
         <p xml:lang="uk">У рамках портування Qt6, Таблиці втратили свою систему скриптів, засновану на непідтримуваних бібліотеках Kross. Візуально помітною зміною є те, що редактор комірок перемістився з бічної панелі, типово розташованої ліворуч від панелі перегляду електронної таблиці, до звичайного віджета згори. Це набагато зменшує займане місце, яке може використати для електронної таблиці.</p>
+        <p xml:lang="uz">Qt6 ga ötiş doirasida katak muharriri çap yon paneldan yuqoriga, oddiy vidjetga köçirildi, bu esa jadval uçun köproq joy böşatadi.</p>
         <p xml:lang="zh-CN">作为 Qt6 移植工作的一部分，Sheets 失去了基于失去维护的 Kross 框架的脚本系统。视觉上可注意的更改是单元格编辑器默认从位于电子表格视图左侧的停靠处移至顶部的普通部件。这花费的空间要少得多，这样电子表格就能使用空出的。</p>
         <p xml:lang="zh-TW">移植到 Qt6 的同時 Sheets 也不再使用舊的 Kross 框架提供指令稿系統。這代表指令稿功能已移除。在外觀上，儲存格編輯器原本預設會作為工具面板放在工作表的左邊，現在它被改成放在上方的普通元件，來大幅節省空間給工作表利用。</p>
       </description>
