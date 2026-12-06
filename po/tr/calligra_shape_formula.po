@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-11-15 18:59+0300\n"
+"PO-Revision-Date: 2026-12-05 20:44+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -302,12 +302,12 @@ msgstr "Ayrıştırma hatası."
 #: KoM2MMLForumulaTool.cpp:204
 #, kde-format
 msgid "Edit formula with LaTeX/Matlab syntax"
-msgstr "Formülü, LaTeX/Matlab sözdizimi ile düzenle"
+msgstr "Formülü, LaTeX/Matlab söz dizimi ile düzenle"
 
 #: KoM2MMLForumulaTool.cpp:206
 #, kde-format
 msgid "Edit formula with LaTeX syntax"
-msgstr "Formülü, LaTeX sözdizimi ile düzenle"
+msgstr "Formülü, LaTeX söz dizimi ile düzenle"
 
 #~ msgid "General options"
 #~ msgstr "Genel seçenekler"

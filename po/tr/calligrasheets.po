@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Calligra Suite\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:01+0000\n"
-"PO-Revision-Date: 2026-12-03 20:46+0300\n"
+"PO-Revision-Date: 2026-12-05 21:59+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -92,8 +92,8 @@ msgid ""
 "When you open it with this version of Calligra Sheets, some information may "
 "be lost."
 msgstr ""
-"Bu belge, Calligra Tablolar’ın daha yeni bir sürümü ile oluşturulmuş "
-"(sözdizim sürümü: %1)\n"
+"Bu belge, Calligra Tablolar’ın daha yeni bir sürümü ile oluşturulmuş (söz "
+"dizimi sürümü: %1)\n"
 "Calligra Tablolar’ın bu sürümü ile açarsanız bazı bilgiler kaybolabilir."
 
 #: core/ksp/SheetsKspDoc.cpp:55
@@ -249,7 +249,7 @@ msgstr "<p><b>Dönüş türü:</b> %1</p>"
 #: engine/FunctionDescription.cpp:168
 #, kde-format
 msgid "Syntax"
-msgstr "Sözdizim"
+msgstr "Söz dizimi"
 
 #: engine/FunctionDescription.cpp:177 ui/actions/dialogs/FormulaDialog.cpp:169
 #: ui/actions/dialogs/SeriesDialog.cpp:67
@@ -2232,7 +2232,7 @@ msgid ""
 "or an array of dates."
 msgstr ""
 "Tatiller şunlardan biri olmalıdır: Sayı = eklenecek gün, tek bir gün veya "
-"bir tarih dizilişi."
+"bir tarih dizisi."
 
 #: functions/datetime.xml:683
 #, kde-format
@@ -5849,8 +5849,8 @@ msgid ""
 "get its return type."
 msgstr ""
 "TYPE() işlevi, sonucunda 1 sayı, 2 metin, 4 mantıksal değer, 16 hata değeri, "
-"64 ise bir dizilişe karşılık gelir. Eğer incelenen hücrede bir formül varsa "
-"o hücredeki sonucun dönüş türünü alırsınız."
+"64 ise bir diziye karşılık gelir. Eğer incelenen hücrede bir formül varsa o "
+"hücredeki sonucun dönüş türünü alırsınız."
 
 #: functions/information.xml:327
 #, kde-format
