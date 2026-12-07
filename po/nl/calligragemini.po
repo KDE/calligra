@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:01+0000\n"
-"PO-Revision-Date: 2026-12-04 15:34+0100\n"
+"PO-Revision-Date: 2026-12-06 14:54+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -99,19 +99,19 @@ msgstr "Zoeken in document…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Previous Match"
-msgstr ""
+msgstr "Vorige overeenkomst"
 
 #: qml/components/FindBar.qml:72
 #, kde-format
 msgctxt "@action:button"
 msgid "Next Match"
-msgstr ""
+msgstr "Volgende overeenkomst"
 
 #: qml/components/FindBar.qml:84
 #, kde-format
 msgctxt "@info %1 is the current match, %2 the number of matches"
 msgid "%1 of %2"
-msgstr ""
+msgstr "%1 van %2"
 
 #: qml/components/FindBar.qml:86
 #, kde-format
@@ -165,7 +165,7 @@ msgstr "Tekststijl"
 #, kde-format
 msgctxt "@info:status font family and point size"
 msgid "%1 %2"
-msgstr ""
+msgstr "%1 %2"
 
 #: qml/MainPage.qml:173
 #, kde-format
@@ -327,7 +327,7 @@ msgstr "Verwijderen"
 #, kde-format
 msgctxt "@action:intoolbar %1 is the zoom level"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: qml/MainPage.qml:349
 #, kde-format
@@ -357,7 +357,7 @@ msgstr "Werkelijke grootte"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Fit Slide"
-msgstr ""
+msgstr "In dia passen"
 
 #: qml/MainPage.qml:376
 #, kde-format
@@ -411,13 +411,13 @@ msgstr "Afbeelding invoegen"
 #, kde-format
 msgctxt "@item:inlistbox file dialog filter"
 msgid "Images (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
-msgstr ""
+msgstr "Afbeeldingen (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
 
 #: qml/MainPage.qml:515
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Loading document…"
-msgstr ""
+msgstr "Document laden…"
 
 #: qml/MainPage.qml:587 qml/WelcomePage.qml:327
 #, kde-format
@@ -429,7 +429,7 @@ msgstr "Wijzigingen opslaan"
 #, kde-format
 msgctxt "@info"
 msgid "The document was modified. Do you want to save it before closing?"
-msgstr ""
+msgstr "Het document is gewijzigd. Wilt u het opslaan voor het afsluiten?"
 
 #: qml/panels/ImageToolsPanel.qml:37
 #, kde-format
@@ -441,19 +441,19 @@ msgstr "Dekking"
 #, kde-format
 msgctxt "@info opacity in percent"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: qml/panels/TextStylePanel.qml:39
 #, kde-format
 msgctxt "@title"
 msgid "Paragraph Styles"
-msgstr ""
+msgstr "Paragraafstijlen"
 
 #: qml/PresentationDJMode.qml:60
 #, kde-format
 msgctxt "@title"
 msgid "Slide %1 of %2"
-msgstr ""
+msgstr "Dia %1 van %2"
 
 #: qml/PresentationDJMode.qml:64
 #, kde-format
@@ -495,13 +495,13 @@ msgstr "Volgende dia"
 #, kde-format
 msgctxt "@info"
 msgid "End of the presentation"
-msgstr ""
+msgstr "Einde van de presentatie"
 
 #: qml/PresentationDJMode.qml:200
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Time elapsed. Click to reset."
-msgstr ""
+msgstr "Verstreken tijd. Klik om te resetten."
 
 #: qml/PresentationDJMode.qml:216
 #, kde-format
@@ -519,7 +519,7 @@ msgstr "Cel"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Type a cell, such as B5, to go to it"
-msgstr ""
+msgstr "Typ een cel, zoals B5, om er naartoe te gaan"
 
 #: qml/SheetsDocumentPage.qml:98
 #, kde-format
@@ -531,7 +531,7 @@ msgstr "fx"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Cell contents or formula"
-msgstr ""
+msgstr "Celinhoud of formule"
 
 #: qml/SheetsDocumentPage.qml:111
 #, kde-format
@@ -549,13 +549,14 @@ msgstr "Dia %1"
 #, kde-format
 msgctxt "@info"
 msgid "Could not save the document."
-msgstr ""
+msgstr "Kon het document niet opslaan."
 
 #: qml/WelcomePage.qml:90
 #, kde-format
 msgctxt "@info"
 msgid "The document is damaged or in an unsupported format."
 msgstr ""
+"Het document is beschadigd of heeft een indeling die niet wordt ondersteund."
 
 #: qml/WelcomePage.qml:136
 #, kde-format
@@ -627,19 +628,19 @@ msgstr "Als PDF exporteren"
 #, kde-format
 msgctxt "@item:inlistbox file dialog filter"
 msgid "PDF Documents (*.pdf)"
-msgstr ""
+msgstr "PDF-documenten (*.pdf)"
 
 #: qml/WelcomePage.qml:297
 #, kde-format
 msgctxt "@info"
 msgid "Exported to %1"
-msgstr ""
+msgstr "Geëxporteerd naar %1"
 
 #: qml/WelcomePage.qml:299
 #, kde-format
 msgctxt "@info"
 msgid "Could not export the document."
-msgstr ""
+msgstr "Kon het document niet exporteren."
 
 #: qml/WelcomePage.qml:309
 #, kde-format
@@ -651,7 +652,7 @@ msgstr "Kon “%1” niet openen"
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove from Recent Documents"
-msgstr ""
+msgstr "Verwijderen uit recente documenten"
 
 #: qml/welcomepages/CustomDocWords.qml:46
 #, kde-format
@@ -1017,13 +1018,13 @@ msgstr "Rechts:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Select a Template Style"
-msgstr ""
+msgstr "Een sjabloonstijl selecteren"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:21
 #, kde-format
 msgctxt "@title"
 msgid "Open From Your Library"
-msgstr ""
+msgstr "Openen uit uw bibliotheek"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:27
 #: qml/welcomepages/WelcomePageRecent.qml:22
@@ -1066,13 +1067,13 @@ msgstr "Geen presentaties"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No spreadsheets"
-msgstr ""
+msgstr "Geen rekenbladen"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:78
 #, kde-format
 msgctxt "@info:placeholder %1 is a folder"
 msgid "Add some to your Documents folder (%1)"
-msgstr ""
+msgstr "Voeg wat toe aan uw map Documenten (%1)"
 
 #: qml/welcomepages/WelcomePageRecent.qml:20
 #, kde-format
@@ -1090,19 +1091,19 @@ msgstr "Geen recente documenten"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Documents you open will show up here"
-msgstr ""
+msgstr "Documenten die u opent, verschijnen hier"
 
 #: qml/welcomepages/WelcomePageSheets.qml:15
 #, kde-format
 msgctxt "@title"
 msgid "Create a Spreadsheet"
-msgstr ""
+msgstr "Maak een rekenblad aan"
 
 #: qml/welcomepages/WelcomePageSheets.qml:18
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Spreadsheet"
-msgstr ""
+msgstr "Leeg rekenblad"
 
 #: qml/welcomepages/WelcomePageStage.qml:20
 #, kde-format
@@ -1132,7 +1133,7 @@ msgstr "Een tekstdocument aanmaken"
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Custom Document…"
-msgstr ""
+msgstr "Aangepast document aanmaken…"
 
 #: qml/WordsDocumentPage.qml:101
 #, kde-format
@@ -1148,27 +1149,27 @@ msgstr "Afbeelding invoegen"
 #: thumbnailhelper.cpp:41
 #, kde-format
 msgid "Calligra Gemini Thumbnailer"
-msgstr ""
+msgstr "Calligra Gemini maker van miniaturen"
 
 #: thumbnailhelper.cpp:55
 #, kde-format
 msgid "Document to thumbnail"
-msgstr ""
+msgstr "Document naar miniatuur"
 
 #: thumbnailhelper.cpp:56
 #, kde-format
 msgid "The full path for the thumbnail file"
-msgstr ""
+msgstr "Het volledige pad naar het miniatuurbestand"
 
 #: thumbnailhelper.cpp:57
 #, kde-format
 msgid "The width in pixels of the thumbnail"
-msgstr ""
+msgstr "De breedte van de miniatuur in pixels"
 
 #: thumbnailhelper.cpp:58
 #, kde-format
 msgid "The height in pixels of the thumbnail"
-msgstr ""
+msgstr "De hoogte van de miniatuur in pixels"
 
 #~ msgctxt "@action:intoolbar"
 #~ msgid "Notes"

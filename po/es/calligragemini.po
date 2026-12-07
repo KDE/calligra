@@ -1,0 +1,1174 @@
+# Spanish translations for calligragemini.po package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the calligra package.
+# Automatically generated, 2026.
+#
+# SPDX-FileCopyrightText: 2026 Sofía Priego <spriego@darksylvania.net>
+msgid ""
+msgstr ""
+"Project-Id-Version: calligragemini\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"PO-Revision-Date: 2026-12-06 10:38+0100\n"
+"Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
+"Language-Team: Spanish <kde-l10n-es@kde.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Sofía Priego"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "spriego@darksylvania.net"
+
+#: ApplicationController.cpp:89
+#, kde-format
+msgctxt "@title:window name of a document which was not saved yet"
+msgid "Untitled"
+msgstr "Sin título"
+
+#: ApplicationController.cpp:93
+#, kde-format
+msgctxt "@title:window %1 is the document name"
+msgid "%1 [modified]"
+msgstr "%1 [modificado]"
+
+#: ApplicationController.cpp:141
+#, kde-format
+msgctxt "@info"
+msgid "The file does not exist anymore."
+msgstr "El archivo ya no existe."
+
+#: ApplicationController.cpp:144
+#, kde-format
+msgctxt "@info"
+msgid "You do not have permission to read the file."
+msgstr "No tiene permiso para leer el archivo."
+
+#: ApplicationController.cpp:149
+#, kde-format
+msgctxt "@info %1 is a file type"
+msgid "Calligra Gemini cannot open files of type %1."
+msgstr "Calligra Gemini no puede abrir abrir archivos de tipo %1."
+
+#: ApplicationController.cpp:213
+#, kde-format
+msgctxt "@item:inlistbox file dialog filter"
+msgid "All Supported Documents (%1)"
+msgstr "Todos los documentos compatibles (%1)"
+
+#: ApplicationController.cpp:338
+#, kde-format
+msgctxt "default file name of a document which was not saved yet"
+msgid "Untitled"
+msgstr "Sin título"
+
+#: main.cpp:48
+#, kde-format
+msgid "Calligra Gemini"
+msgstr "Calligra Gemini"
+
+#: main.cpp:50 thumbnailhelper.cpp:43
+#, kde-format
+msgid "Calligra Gemini: Writing and Presenting at Home and on the Go"
+msgstr ""
+"Calligra Gemini: Escribir y hacer presentaciones en casa y fuera de ella"
+
+#: main.cpp:52 thumbnailhelper.cpp:45
+#, kde-format
+msgid "(c) 1999-%1 The Calligra team and KO GmbH.\n"
+msgstr "© 1999-%1 El equipo de Calligra y KO GmbH.\n"
+
+#: main.cpp:63
+#, kde-format
+msgid "Document to open"
+msgstr "Documento a abrir"
+
+#: qml/components/FindBar.qml:36
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Find in document…"
+msgstr "Buscar en documento…"
+
+#: qml/components/FindBar.qml:61
+#, kde-format
+msgctxt "@action:button"
+msgid "Previous Match"
+msgstr "Coincidencia anterior"
+
+#: qml/components/FindBar.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Next Match"
+msgstr "Coincidencia siguiente"
+
+#: qml/components/FindBar.qml:84
+#, kde-format
+msgctxt "@info %1 is the current match, %2 the number of matches"
+msgid "%1 of %2"
+msgstr "%1 de %2"
+
+#: qml/components/FindBar.qml:86
+#, kde-format
+msgctxt "@info"
+msgid "No matches"
+msgstr "Sin coincidencias"
+
+#: qml/components/FindBar.qml:90
+#, kde-format
+msgctxt "@option:check"
+msgid "Match Case"
+msgstr "Distinguir entre mayúsculas y minúsculas"
+
+#: qml/components/FindBar.qml:100
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Cerrar"
+
+#: qml/MainPage.qml:114
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Save"
+msgstr "Guardar"
+
+#: qml/MainPage.qml:122
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Undo"
+msgstr "Deshacer"
+
+#: qml/MainPage.qml:132
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Redo"
+msgstr "Rehacer"
+
+#: qml/MainPage.qml:142
+#, kde-format
+msgctxt "@action:intoolbar Stop editing the document"
+msgid "Done"
+msgstr "Terminado"
+
+#: qml/MainPage.qml:157
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Text Style"
+msgstr "Estilo del texto"
+
+#: qml/MainPage.qml:169
+#, kde-format
+msgctxt "@info:status font family and point size"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: qml/MainPage.qml:173
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Bold"
+msgstr "Negrita"
+
+#: qml/MainPage.qml:180
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Italic"
+msgstr "Cursiva"
+
+#: qml/MainPage.qml:187
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Underline"
+msgstr "Subrayado"
+
+#: qml/MainPage.qml:194
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Bullet List"
+msgstr "Lista de viñetas"
+
+#: qml/MainPage.qml:201
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Alignment"
+msgstr "Alineación"
+
+#: qml/MainPage.qml:207
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Align Left"
+msgstr "Alinear a la izquierda"
+
+#: qml/MainPage.qml:213
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Align Center"
+msgstr "Alinear al centro"
+
+#: qml/MainPage.qml:219
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Align Right"
+msgstr "Alinear a la derecha"
+
+#: qml/MainPage.qml:225
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Justify"
+msgstr "Justificar"
+
+#: qml/MainPage.qml:238
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Insert Image…"
+msgstr "Insertar imagen…"
+
+#: qml/MainPage.qml:248
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Fill"
+msgstr "Rellenar"
+
+#: qml/MainPage.qml:255
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fill Color…"
+msgstr "Color de relleno…"
+
+#: qml/MainPage.qml:257
+#, kde-format
+msgctxt "@title:window"
+msgid "Fill Color"
+msgstr "Color de relleno"
+
+#: qml/MainPage.qml:260
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "No Fill"
+msgstr "Sin relleno"
+
+#: qml/MainPage.qml:266
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Outline"
+msgstr "Contorno"
+
+#: qml/MainPage.qml:273
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Outline Color…"
+msgstr "Color del contorno…"
+
+#: qml/MainPage.qml:275
+#, kde-format
+msgctxt "@title:window"
+msgid "Outline Color"
+msgstr "Color del contorno"
+
+#: qml/MainPage.qml:278
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "No Outline"
+msgstr "Sin contorno"
+
+#: qml/MainPage.qml:284
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Shadow"
+msgstr "Sombra"
+
+#: qml/MainPage.qml:294
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Arrange"
+msgstr "Organizar"
+
+#: qml/MainPage.qml:301
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Bring to Front"
+msgstr "Enviar al frente"
+
+#: qml/MainPage.qml:306
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Raise"
+msgstr "Pasar al frente"
+
+#: qml/MainPage.qml:311
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Lower"
+msgstr "Pasar atrás"
+
+#: qml/MainPage.qml:316
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Send to Back"
+msgstr "Enviar al fondo"
+
+#: qml/MainPage.qml:322
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Opacity"
+msgstr "Opacidad"
+
+#: qml/MainPage.qml:333
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Delete"
+msgstr "Borrar"
+
+#: qml/MainPage.qml:348
+#, kde-format
+msgctxt "@action:intoolbar %1 is the zoom level"
+msgid "%1%"
+msgstr "%1 %"
+
+#: qml/MainPage.qml:349
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Zoom"
+msgstr "Ampliación"
+
+#: qml/MainPage.qml:354
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Zoom In"
+msgstr "Acercar"
+
+#: qml/MainPage.qml:360
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Zoom Out"
+msgstr "Alejar"
+
+#: qml/MainPage.qml:369
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Actual Size"
+msgstr "Tamaño real"
+
+#: qml/MainPage.qml:375
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fit Slide"
+msgstr "Ajustar a la diapositiva"
+
+#: qml/MainPage.qml:376
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fit Width"
+msgstr "Ajustar a la anchura"
+
+#: qml/MainPage.qml:387
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Present"
+msgstr "Mostrar"
+
+#: qml/MainPage.qml:402
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save As…"
+msgstr "Guardar como…"
+
+#: qml/MainPage.qml:412
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export as PDF…"
+msgstr "Exportar como PDF…"
+
+#: qml/MainPage.qml:428
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Help"
+msgstr "Ayuda"
+
+#: qml/MainPage.qml:434
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Find…"
+msgstr "Buscar…"
+
+#: qml/MainPage.qml:441
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Check Spelling"
+msgstr "Comprobar la ortografía"
+
+#: qml/MainPage.qml:483
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Image"
+msgstr "Insertar imagen"
+
+#: qml/MainPage.qml:485
+#, kde-format
+msgctxt "@item:inlistbox file dialog filter"
+msgid "Images (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
+msgstr "Imágenes (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
+
+#: qml/MainPage.qml:515
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Loading document…"
+msgstr "Cargando documento…"
+
+#: qml/MainPage.qml:587 qml/WelcomePage.qml:327
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Changes"
+msgstr "Guardar cambios"
+
+#: qml/MainPage.qml:591 qml/WelcomePage.qml:331
+#, kde-format
+msgctxt "@info"
+msgid "The document was modified. Do you want to save it before closing?"
+msgstr "Se ha modificado el documento. ¿Desea guardarlo antes de cerrarlo?"
+
+#: qml/panels/ImageToolsPanel.qml:37
+#, kde-format
+msgctxt "@label:slider"
+msgid "Opacity"
+msgstr "Opacidad"
+
+#: qml/panels/ImageToolsPanel.qml:42
+#, kde-format
+msgctxt "@info opacity in percent"
+msgid "%1%"
+msgstr "%1 %"
+
+#: qml/panels/TextStylePanel.qml:39
+#, kde-format
+msgctxt "@title"
+msgid "Paragraph Styles"
+msgstr "Estilos de párrafo"
+
+#: qml/PresentationDJMode.qml:60
+#, kde-format
+msgctxt "@title"
+msgid "Slide %1 of %2"
+msgstr "Diapositiva %1 de %2"
+
+#: qml/PresentationDJMode.qml:64
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Previous Slide"
+msgstr "Diapositiva anterior"
+
+#: qml/PresentationDJMode.qml:71
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Next Slide"
+msgstr "Diapositiva siguiente"
+
+#: qml/PresentationDJMode.qml:82
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Pointer"
+msgstr "Puntero"
+
+#: qml/PresentationDJMode.qml:90
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Highlighter"
+msgstr "Resaltador"
+
+#: qml/PresentationDJMode.qml:99
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "End Presentation"
+msgstr "Terminar presentación"
+
+#: qml/PresentationDJMode.qml:170
+#, kde-format
+msgctxt "@title:group"
+msgid "Next Slide"
+msgstr "Diapositiva siguiente"
+
+#: qml/PresentationDJMode.qml:184
+#, kde-format
+msgctxt "@info"
+msgid "End of the presentation"
+msgstr "Fin de la presentación"
+
+#: qml/PresentationDJMode.qml:200
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Time elapsed. Click to reset."
+msgstr "Tiempo transcurrido. Clic para reiniciar."
+
+#: qml/PresentationDJMode.qml:216
+#, kde-format
+msgctxt "@title:window"
+msgid "Presentation"
+msgstr "Presentación"
+
+#: qml/SheetsDocumentPage.qml:80
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Cell"
+msgstr "Celda"
+
+#: qml/SheetsDocumentPage.qml:81
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Type a cell, such as B5, to go to it"
+msgstr "Escriba una celda, como B5, para ir a ella"
+
+#: qml/SheetsDocumentPage.qml:98
+#, kde-format
+msgctxt "@label formula bar, short for function"
+msgid "fx"
+msgstr "fx"
+
+#: qml/SheetsDocumentPage.qml:110
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Cell contents or formula"
+msgstr "Contenido de la celda o fórmula"
+
+#: qml/SheetsDocumentPage.qml:111
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Cell contents"
+msgstr "Contenido de la celda"
+
+#: qml/StageDocumentPage.qml:106
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Slide %1"
+msgstr "Dispositiva %1"
+
+#: qml/WelcomePage.qml:65 qml/WelcomePage.qml:282
+#, kde-format
+msgctxt "@info"
+msgid "Could not save the document."
+msgstr "No se ha podido guardar el documento."
+
+#: qml/WelcomePage.qml:90
+#, kde-format
+msgctxt "@info"
+msgid "The document is damaged or in an unsupported format."
+msgstr "El documento está dañado o en un formato no compatible."
+
+#: qml/WelcomePage.qml:136
+#, kde-format
+msgctxt "@title"
+msgid "Calligra Gemini"
+msgstr "Calligra Gemini"
+
+#: qml/WelcomePage.qml:176
+#, kde-format
+msgctxt "@title:group"
+msgid "Open"
+msgstr "Abrir"
+
+#: qml/WelcomePage.qml:180
+#, kde-format
+msgctxt "@action:button"
+msgid "Recent Documents"
+msgstr "Documentos recientes"
+
+#: qml/WelcomePage.qml:188
+#, kde-format
+msgctxt "@action:button"
+msgid "Library"
+msgstr "Biblioteca"
+
+#: qml/WelcomePage.qml:194
+#, kde-format
+msgctxt "@title:group"
+msgid "Create New"
+msgstr "Crear nuevo"
+
+#: qml/WelcomePage.qml:198
+#, kde-format
+msgctxt "@action:button"
+msgid "Document"
+msgstr "Documento"
+
+#: qml/WelcomePage.qml:205
+#, kde-format
+msgctxt "@action:button"
+msgid "Presentation"
+msgstr "Presentación"
+
+#: qml/WelcomePage.qml:211
+#, kde-format
+msgctxt "@action:button"
+msgid "Spreadsheet"
+msgstr "Hoja de cálculo"
+
+#: qml/WelcomePage.qml:263
+#, kde-format
+msgctxt "@title:window"
+msgid "Open Document"
+msgstr "Abrir documento"
+
+#: qml/WelcomePage.qml:273
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Document"
+msgstr "Guardar documento"
+
+#: qml/WelcomePage.qml:291
+#, kde-format
+msgctxt "@title:window"
+msgid "Export as PDF"
+msgstr "Exportar como PDF"
+
+#: qml/WelcomePage.qml:294
+#, kde-format
+msgctxt "@item:inlistbox file dialog filter"
+msgid "PDF Documents (*.pdf)"
+msgstr "Documentos PDF (*.pdf)"
+
+#: qml/WelcomePage.qml:297
+#, kde-format
+msgctxt "@info"
+msgid "Exported to %1"
+msgstr "Exportado a %1"
+
+#: qml/WelcomePage.qml:299
+#, kde-format
+msgctxt "@info"
+msgid "Could not export the document."
+msgstr "No se ha podido exportar el documento."
+
+#: qml/WelcomePage.qml:309
+#, kde-format
+msgctxt "@title:dialog %1 is a file name"
+msgid "Could Not Open “%1”"
+msgstr "No se ha podido abrir «%1»"
+
+#: qml/WelcomePage.qml:312
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove from Recent Documents"
+msgstr "Eliminar de documentos recientes"
+
+#: qml/welcomepages/CustomDocWords.qml:46
+#, kde-format
+msgctxt "@title"
+msgid "Create Custom Document"
+msgstr "Crear documento personalizado"
+
+#: qml/welcomepages/CustomDocWords.qml:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Document"
+msgstr "Crear documento"
+
+#: qml/welcomepages/CustomDocWords.qml:58
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "Custom"
+msgstr "Personalizado"
+
+#: qml/welcomepages/CustomDocWords.qml:59
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "Screen"
+msgstr "Pantalla"
+
+#: qml/welcomepages/CustomDocWords.qml:60
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A0"
+msgstr "ISO A0"
+
+#: qml/welcomepages/CustomDocWords.qml:61
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A1"
+msgstr "ISO A1"
+
+#: qml/welcomepages/CustomDocWords.qml:62
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A2"
+msgstr "ISO A2"
+
+#: qml/welcomepages/CustomDocWords.qml:63
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A3"
+msgstr "ISO A3"
+
+#: qml/welcomepages/CustomDocWords.qml:64
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A4"
+msgstr "ISO A4"
+
+#: qml/welcomepages/CustomDocWords.qml:65
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A5"
+msgstr "ISO A5"
+
+#: qml/welcomepages/CustomDocWords.qml:66
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A6"
+msgstr "ISO A6"
+
+#: qml/welcomepages/CustomDocWords.qml:67
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A7"
+msgstr "ISO A7"
+
+#: qml/welcomepages/CustomDocWords.qml:68
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A8"
+msgstr "ISO A8"
+
+#: qml/welcomepages/CustomDocWords.qml:69
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A9"
+msgstr "ISO A9"
+
+#: qml/welcomepages/CustomDocWords.qml:70
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B0"
+msgstr "ISO B0"
+
+#: qml/welcomepages/CustomDocWords.qml:71
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B1"
+msgstr "ISO B1"
+
+#: qml/welcomepages/CustomDocWords.qml:72
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B2"
+msgstr "ISO B2"
+
+#: qml/welcomepages/CustomDocWords.qml:73
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B3"
+msgstr "ISO B3"
+
+#: qml/welcomepages/CustomDocWords.qml:74
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B4"
+msgstr "ISO B4"
+
+#: qml/welcomepages/CustomDocWords.qml:75
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B5"
+msgstr "ISO B5"
+
+#: qml/welcomepages/CustomDocWords.qml:76
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B6"
+msgstr "ISO B6"
+
+#: qml/welcomepages/CustomDocWords.qml:77
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B10"
+msgstr "ISO B10"
+
+#: qml/welcomepages/CustomDocWords.qml:78
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO C5"
+msgstr "ISO C5"
+
+#: qml/welcomepages/CustomDocWords.qml:79
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO DL"
+msgstr "ISO DL"
+
+#: qml/welcomepages/CustomDocWords.qml:80
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Letter"
+msgstr "Carta EE. UU."
+
+#: qml/welcomepages/CustomDocWords.qml:81
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Legal"
+msgstr "Legal EE. UU."
+
+#: qml/welcomepages/CustomDocWords.qml:82
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Executive"
+msgstr "Ejecutivo EE. UU."
+
+#: qml/welcomepages/CustomDocWords.qml:83
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Folio"
+msgstr "Folio EE. UU."
+
+#: qml/welcomepages/CustomDocWords.qml:84
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Ledger"
+msgstr "Libro mayor EE. UU."
+
+#: qml/welcomepages/CustomDocWords.qml:85
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Tabloid"
+msgstr "Tabloide EE. UU."
+
+#: qml/welcomepages/CustomDocWords.qml:86
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Common 10"
+msgstr "Estándar 10 de EE. UU."
+
+#: qml/welcomepages/CustomDocWords.qml:100
+#, kde-format
+msgctxt "@label:spinbox value in millimeters"
+msgid "%1 mm"
+msgstr "%1 mm"
+
+#: qml/welcomepages/CustomDocWords.qml:112
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Unit:"
+msgstr "Unidad:"
+
+#: qml/welcomepages/CustomDocWords.qml:116
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Millimeters (mm)"
+msgstr "Milímetros (mm)"
+
+#: qml/welcomepages/CustomDocWords.qml:117
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Centimeters (cm)"
+msgstr "Centímetros (cm)"
+
+#: qml/welcomepages/CustomDocWords.qml:118
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Decimeters (dm)"
+msgstr "Decímetros (dm)"
+
+#: qml/welcomepages/CustomDocWords.qml:119
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Inches (in)"
+msgstr "Pulgadas (in)"
+
+#: qml/welcomepages/CustomDocWords.qml:120
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Pica (pi)"
+msgstr "Picas (pi)"
+
+#: qml/welcomepages/CustomDocWords.qml:121
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Cicero (cc)"
+msgstr "Cíceros (cc)"
+
+#: qml/welcomepages/CustomDocWords.qml:122
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Points (pt)"
+msgstr "Puntos (pt)"
+
+#: qml/welcomepages/CustomDocWords.qml:129
+#, kde-format
+msgctxt "@title:group"
+msgid "Page"
+msgstr "Página"
+
+#: qml/welcomepages/CustomDocWords.qml:135
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Size:"
+msgstr "Tamaño:"
+
+#: qml/welcomepages/CustomDocWords.qml:142
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Width:"
+msgstr "Anchura:"
+
+#: qml/welcomepages/CustomDocWords.qml:150
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Height:"
+msgstr "Altura:"
+
+#: qml/welcomepages/CustomDocWords.qml:156
+#, kde-format
+msgctxt "@label"
+msgid "Orientation:"
+msgstr "Orientación:"
+
+#: qml/welcomepages/CustomDocWords.qml:160
+#, kde-format
+msgctxt "@option:radio page orientation"
+msgid "Portrait"
+msgstr "Retrato"
+
+#: qml/welcomepages/CustomDocWords.qml:164
+#, kde-format
+msgctxt "@option:radio page orientation"
+msgid "Landscape"
+msgstr "Apaisado"
+
+#: qml/welcomepages/CustomDocWords.qml:168
+#, kde-format
+msgctxt "@label"
+msgid "Pages:"
+msgstr "Páginas:"
+
+#: qml/welcomepages/CustomDocWords.qml:171
+#, kde-format
+msgctxt "@option:radio"
+msgid "Single sided"
+msgstr "Una cara"
+
+#: qml/welcomepages/CustomDocWords.qml:176
+#, kde-format
+msgctxt "@option:radio"
+msgid "Facing"
+msgstr "Dos caras"
+
+#: qml/welcomepages/CustomDocWords.qml:182
+#, kde-format
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Columnas"
+
+#: qml/welcomepages/CustomDocWords.qml:188
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Number of columns:"
+msgstr "Número de columnas:"
+
+#: qml/welcomepages/CustomDocWords.qml:196
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing:"
+msgstr "Espaciado:"
+
+#: qml/welcomepages/CustomDocWords.qml:203
+#, kde-format
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Márgenes"
+
+#: qml/welcomepages/CustomDocWords.qml:209
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Top:"
+msgstr "Superior:"
+
+#: qml/welcomepages/CustomDocWords.qml:215
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Bottom:"
+msgstr "Inferior:"
+
+#: qml/welcomepages/CustomDocWords.qml:221
+#, kde-format
+msgctxt "@label:spinbox page margin"
+msgid "Binding:"
+msgstr "Encuadernación:"
+
+#: qml/welcomepages/CustomDocWords.qml:221
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Left:"
+msgstr "Izquierdo:"
+
+#: qml/welcomepages/CustomDocWords.qml:227
+#, kde-format
+msgctxt "@label:spinbox page margin"
+msgid "Outside:"
+msgstr "Exterior:"
+
+#: qml/welcomepages/CustomDocWords.qml:227
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Right:"
+msgstr "Derecho:"
+
+#: qml/welcomepages/VariantSelector.qml:27
+#, kde-format
+msgctxt "@title:window"
+msgid "Select a Template Style"
+msgstr "Seleccione estilo de plantilla"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:21
+#, kde-format
+msgctxt "@title"
+msgid "Open From Your Library"
+msgstr "Abrir de la biblioteca"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:27
+#: qml/welcomepages/WelcomePageRecent.qml:22
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Other…"
+msgstr "Abrir otro…"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:32
+#, kde-format
+msgctxt "@action:button"
+msgid "Text Documents"
+msgstr "Documentos de texto"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Presentations"
+msgstr "Presentaciones"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:50
+#, kde-format
+msgctxt "@action:button"
+msgid "Spreadsheets"
+msgstr "Hojas de cálculo"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:72
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No text documents"
+msgstr "No hay documentos de texto"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:74
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No presentations"
+msgstr "No hay presentaciones"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:76
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No spreadsheets"
+msgstr "No hay hojas de cálculo"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:78
+#, kde-format
+msgctxt "@info:placeholder %1 is a folder"
+msgid "Add some to your Documents folder (%1)"
+msgstr "Añadir algo a la carpeta de documentos (%1)"
+
+#: qml/welcomepages/WelcomePageRecent.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Recent Documents"
+msgstr "Documentos recientes"
+
+#: qml/welcomepages/WelcomePageRecent.qml:42
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No recent documents"
+msgstr "No hay documentos recientes"
+
+#: qml/welcomepages/WelcomePageRecent.qml:43
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Documents you open will show up here"
+msgstr "Los documentos que abra se mostrarán aquí"
+
+#: qml/welcomepages/WelcomePageSheets.qml:15
+#, kde-format
+msgctxt "@title"
+msgid "Create a Spreadsheet"
+msgstr "Crear una hoja de cálculo"
+
+#: qml/welcomepages/WelcomePageSheets.qml:18
+#, kde-format
+msgctxt "@action:button"
+msgid "Empty Spreadsheet"
+msgstr "Hoja de cálculo vacía"
+
+#: qml/welcomepages/WelcomePageStage.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Pick a Presentation Template"
+msgstr "Seleccione una plantilla de presentación"
+
+#: qml/welcomepages/WelcomePageStage.qml:24
+#, kde-format
+msgctxt "@option:radio slide format"
+msgid "Classic"
+msgstr "Clásica"
+
+#: qml/welcomepages/WelcomePageStage.qml:30
+#, kde-format
+msgctxt "@option:radio slide format"
+msgid "Wide"
+msgstr "Grande"
+
+#: qml/welcomepages/WelcomePageWords.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Create a Text Document"
+msgstr "Crear un documento de texto"
+
+#: qml/welcomepages/WelcomePageWords.qml:21
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Custom Document…"
+msgstr "Crear documento personalizado…"
+
+#: qml/WordsDocumentPage.qml:101
+#, kde-format
+msgctxt "@info:tooltip page number"
+msgid "Page %1"
+msgstr "Página %1"
+
+#: ShapeFormat.cpp:260
+msgctxt "(qtundo-format)"
+msgid "Insert Image"
+msgstr "Insertar imagen"
+
+#: thumbnailhelper.cpp:41
+#, kde-format
+msgid "Calligra Gemini Thumbnailer"
+msgstr "Generador de miniaturas de Calligra Gemini"
+
+#: thumbnailhelper.cpp:55
+#, kde-format
+msgid "Document to thumbnail"
+msgstr "Generar miniatura del documento"
+
+#: thumbnailhelper.cpp:56
+#, kde-format
+msgid "The full path for the thumbnail file"
+msgstr "Ruta completa del archivo de miniatura"
+
+#: thumbnailhelper.cpp:57
+#, kde-format
+msgid "The width in pixels of the thumbnail"
+msgstr "Anchura de la miniatura en píxeles"
+
+#: thumbnailhelper.cpp:58
+#, kde-format
+msgid "The height in pixels of the thumbnail"
+msgstr "Altura de la miniatura en píxeles"

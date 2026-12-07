@@ -6,7 +6,7 @@
 # Ilpo Kantonen <ilpo@iki.fi>, 2005.
 # Mikko Piippo <piippo@cc.helsinki.fi>, 2007.
 # Lasse Liehu <lasse.liehu@gmail.com>, 2011, 2012, 2013, 2014, 2015, 2016.
-# SPDX-FileCopyrightText: 2012, 2018, 2019, 2020, 2021, 2022, 2026 Tommi Nieminen <translator@legisign.org>
+# SPDX-FileCopyrightText: 2012, 2018-2022, 2026 Tommi Nieminen <translator@legisign.org>
 # Copyright © 2011, 2012 This_file_is_part_of_KDE
 #
 # KDE Finnish translation sprint participants:
@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kcells\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:01+0000\n"
-"PO-Revision-Date: 2026-03-11 15:48+0200\n"
+"PO-Revision-Date: 2026-11-30 17:37+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -3590,10 +3590,9 @@ msgid "Issue date"
 msgstr "Ensimmäinen avain"
 
 #: functions/financial.xml:15
-#, fuzzy, kde-format
-#| msgid "First Sheet"
+#, kde-format
 msgid "First interest"
-msgstr "Ensimmäinen laskentataulukko"
+msgstr "Ensikorko"
 
 #: functions/financial.xml:19 functions/financial.xml:54
 #: functions/financial.xml:181 functions/financial.xml:349
@@ -4882,16 +4881,14 @@ msgid "PV_ANNUITY(1000;0.05;5) equals 4329.48"
 msgstr "PV_ANNUITY(1000;0.05;5) on 4329,48"
 
 #: functions/financial.xml:1150
-#, fuzzy, kde-format
-#| msgid "Payment per period"
+#, kde-format
 msgid "Payment period"
-msgstr "Maksu jaksoa kohden"
+msgstr "Maksuaika"
 
 #: functions/financial.xml:1154
-#, fuzzy, kde-format
-#| msgid "Regular expression"
+#, kde-format
 msgid "Regular payments"
-msgstr "Säännöllinen lauseke"
+msgstr "Säännölliset maksut"
 
 #: functions/financial.xml:1166 functions/reference.xml:63
 #: ui/actions/dialogs/SeriesDialog.cpp:49
@@ -8326,10 +8323,9 @@ msgid "Return array"
 msgstr ""
 
 #: functions/reference.xml:259
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "If not found (optional)"
-msgstr "Laskutapa (valinnainen)"
+msgstr "Ellei löydy (valinnainen)"
 
 #: functions/reference.xml:261
 #, kde-format
@@ -8517,15 +8513,14 @@ msgid ""
 msgstr "OFFSET(viittaus;solusiirtymä;sarakesiirtymä;uusi_korkeus;uusi_leveys)"
 
 #: functions/reference.xml:401
-#, fuzzy, kde-format
-#| msgid "Spreadsheet Application"
+#, kde-format
 msgid "Server application"
-msgstr "Taulukkolaskentaohjelma"
+msgstr "Palvelinsovellus"
 
 #: functions/reference.xml:405
 #, kde-format
 msgid "Topic"
-msgstr ""
+msgstr "Aihe"
 
 #: functions/reference.xml:409
 #, fuzzy, kde-format
@@ -8553,15 +8548,14 @@ msgid "DDE(server; topic; item; mode)"
 msgstr ""
 
 #: functions/reference.xml:426
-#, fuzzy, kde-format
-#| msgid "EUR"
+#, kde-format
 msgid "URL"
-msgstr "EUR"
+msgstr "Verkko-osoite"
 
 #: functions/reference.xml:430
 #, kde-format
 msgid "Display text (defaults to the URL)"
-msgstr ""
+msgstr "Näytä teksti (oletuksena verkko-osoite)"
 
 #: functions/reference.xml:434
 #, kde-format
@@ -8570,11 +8564,14 @@ msgid ""
 "text is given. Following the link is handled by the application, not by "
 "formula evaluation."
 msgstr ""
+"Palauttaa hyperlinkin näyttötekstin tai verkko-osoitteen itsensä, ellei "
+"näyttötekstiä ole annettu. Linkin seuraamisen käsittelee sovellus, ei kaavan "
+"suoritus."
 
 #: functions/reference.xml:435
 #, kde-format
 msgid "HYPERLINK(url; display text)"
-msgstr ""
+msgstr "HYPERLINK(verkko-osoite; näyttöteksti)"
 
 #: functions/reference.xml:436
 #, fuzzy, kde-format
@@ -10892,10 +10889,9 @@ msgid "GAMMALN(2) returns 0"
 msgstr "GAMMALN(2) palauttaa 0"
 
 #: functions/statistical.xml:1841 functions/statistical.xml:1912
-#, fuzzy, kde-format
-#| msgid "Probability"
+#, kde-format
 msgid "Success probability"
-msgstr "Todennäköisyys"
+msgstr "Onnistumistodennäköisyys"
 
 #: functions/statistical.xml:1845
 #, kde-format
@@ -11007,16 +11003,14 @@ msgid "The x-value for which a y-value is estimated"
 msgstr ""
 
 #: functions/statistical.xml:1935 functions/statistical.xml:1973
-#, fuzzy, kde-format
-#| msgid "Boolean values"
+#, kde-format
 msgid "Known y-values"
-msgstr "Totuusarvot"
+msgstr "Tunnetut y-arvot"
 
 #: functions/statistical.xml:1939
-#, fuzzy, kde-format
-#| msgid "Boolean values"
+#, kde-format
 msgid "Known x-values"
-msgstr "Totuusarvot"
+msgstr "Tunnetut x-arvot"
 
 #: functions/statistical.xml:1943
 #, kde-format
@@ -11031,16 +11025,14 @@ msgid "FORECAST(x; known_y's; known_x's)"
 msgstr ""
 
 #: functions/statistical.xml:1955
-#, fuzzy, kde-format
-#| msgid "Zero values"
+#, kde-format
 msgid "Observed values"
-msgstr "Nolla-arvot"
+msgstr "Havaitut arvot"
 
 #: functions/statistical.xml:1959
-#, fuzzy, kde-format
-#| msgid "Face value"
+#, kde-format
 msgid "Expected values"
-msgstr "Arvo"
+msgstr "Odotetut arvot"
 
 #: functions/statistical.xml:1963
 #, kde-format
@@ -11088,10 +11080,9 @@ msgid "LINEST(known_y's; known_x's; const; stats)"
 msgstr ""
 
 #: functions/statistical.xml:2002
-#, fuzzy, kde-format
-#| msgid "End and start value must be positive."
+#, kde-format
 msgid "Known y-values (must be positive)"
-msgstr "Loppu- ja alkuarvojen tulee olla positiivisia."
+msgstr "Tunnetut y-arvot (tulee olla positiivisia)"
 
 #: functions/statistical.xml:2018
 #, kde-format
@@ -11108,10 +11099,9 @@ msgid "LOGEST(known_y's; known_x's; const; stats)"
 msgstr ""
 
 #: functions/statistical.xml:2029
-#, fuzzy, kde-format
-#| msgid "Database"
+#, kde-format
 msgid "Data set"
-msgstr "Tietokanta"
+msgstr "Tietojoukko"
 
 #: functions/statistical.xml:2033
 #, fuzzy, kde-format
@@ -12811,7 +12801,7 @@ msgstr "Copyright 1998–%1 Calligra Sheets -työryhmä"
 #: part/AboutData.h:36
 #, kde-format
 msgid "Carl Schwan"
-msgstr ""
+msgstr "Carl Schwan"
 
 #: part/AboutData.h:37
 #, kde-format
@@ -13356,7 +13346,7 @@ msgstr "&Yksikkö:"
 #: part/dialogs/InterfaceOptionsWidget.ui:63
 #, kde-format
 msgid "Choose the default unit that will be used in your sheets."
-msgstr ""
+msgstr "Valitse laskentataulukossa käytettävän oletusyksikön."
 
 #. i18n: ectx: property (text), widget (QLabel, m_indentationLabel)
 #: part/dialogs/InterfaceOptionsWidget.ui:70
@@ -14590,100 +14580,84 @@ msgstr ""
 "reunojen muuttaminen"
 
 #: ui/actions/AdjustRowCol.cpp:31
-#, fuzzy, kde-format
-#| msgid "Insert Columns"
+#, kde-format
 msgid "Insert Columns"
 msgstr "Lisää sarakkeita"
 
 #: ui/actions/AdjustRowCol.cpp:31
-#, fuzzy, kde-format
-#| msgid "Insert Rows"
+#, kde-format
 msgid "Insert Rows"
 msgstr "Lisää rivejä"
 
 #: ui/actions/AdjustRowCol.cpp:31
-#, fuzzy, kde-format
-#| msgid "Remove Columns"
+#, kde-format
 msgid "Remove Columns"
 msgstr "Poista sarakkeita"
 
 #: ui/actions/AdjustRowCol.cpp:31
-#, fuzzy, kde-format
-#| msgid "Remove Rows"
+#, kde-format
 msgid "Remove Rows"
 msgstr "Poista rivejä"
 
 #: ui/actions/AdjustRowCol.cpp:48
-#, fuzzy, kde-format
-#| msgid "Inserts a new row into the spreadsheet"
+#, kde-format
 msgid "Inserts a new row into the spreadsheet"
-msgstr "Lisää uuden rivin laskentataulukkoon"
+msgstr "Lisää laskentataulukkoon uuden rivin"
 
 #: ui/actions/AdjustRowCol.cpp:50
-#, fuzzy, kde-format
-#| msgid "Removes a row from the spreadsheet"
+#, kde-format
 msgid "Removes a row from the spreadsheet"
-msgstr "Poistaa rivin laskentataulukosta"
+msgstr "Poistaa laskentataulukosta rivin"
 
 #: ui/actions/AdjustRowCol.cpp:53
-#, fuzzy, kde-format
-#| msgid "Inserts a new column into the spreadsheet"
+#, kde-format
 msgid "Inserts a new column into the spreadsheet"
-msgstr "Lisää uuden sarakkeen laskentataulukkoon"
+msgstr "Lisää laskentataulukkoon uuden sarakkeen"
 
 #: ui/actions/AdjustRowCol.cpp:55
-#, fuzzy, kde-format
-#| msgid "Removes the selected columns from the spreadsheet"
+#, kde-format
 msgid "Removes the selected columns from the spreadsheet"
-msgstr "Poistaa valitut sarakkeet laskentataulukosta"
+msgstr "Poistaa laskentataulukosta valitut sarakkeet"
 
 #: ui/actions/AdjustRowCol.cpp:93
-#, fuzzy, kde-format
-#| msgid "Hide Columns"
+#, kde-format
 msgid "Hide Columns"
 msgstr "Piilota sarakkeet"
 
 #: ui/actions/AdjustRowCol.cpp:93
-#, fuzzy, kde-format
-#| msgid "Hide Rows"
+#, kde-format
 msgid "Hide Rows"
 msgstr "Piilota rivit"
 
 #: ui/actions/AdjustRowCol.cpp:93 ui/actions/dialogs/ShowColRowDialog.cpp:39
-#, fuzzy, kde-format
-#| msgid "Show Columns"
+#, kde-format
 msgid "Show Columns"
 msgstr "Näytä sarakkeet"
 
 #: ui/actions/AdjustRowCol.cpp:93 ui/actions/dialogs/ShowColRowDialog.cpp:36
-#, fuzzy, kde-format
-#| msgid "Show Rows"
+#, kde-format
 msgid "Show Rows"
 msgstr "Näytä rivit"
 
 #: ui/actions/AdjustRowCol.cpp:109
-#, fuzzy, kde-format
-#| msgid "Show hidden rows in the selection"
+#, kde-format
 msgid "Show hidden rows in the selection"
-msgstr "Näyttää piilotetut rivit valitulla alueella."
+msgstr "Näytä valinnan piilotetut rivit"
 
 #: ui/actions/AdjustRowCol.cpp:111
-#, fuzzy, kde-format
-#| msgid "Merge the selected region"
+#, kde-format
 msgid "Hide the selected rows"
-msgstr "Yhdistä valittu alue"
+msgstr "Piilota valitut rivit"
 
 #: ui/actions/AdjustRowCol.cpp:114
-#, fuzzy, kde-format
-#| msgid "Show hidden columns in the selection"
+#, kde-format
 msgid "Show hidden columns in the selection"
-msgstr "Näytä valinnan piilosarakkeet"
+msgstr "Näytä valinnan piilotetut sarakkeet"
 
 #: ui/actions/AdjustRowCol.cpp:116
-#, fuzzy, kde-format
-#| msgid "Merge the selected region"
+#, kde-format
 msgid "Hide the selected columns"
-msgstr "Yhdistä valittu alue"
+msgstr "Piilota valitut sarakkeet"
 
 #: ui/actions/AdjustRowCol.cpp:182
 #, fuzzy, kde-format
@@ -14698,158 +14672,129 @@ msgid "Equalize Row"
 msgstr "Muuta rivit saman korkuisiksi"
 
 #: ui/actions/AdjustRowCol.cpp:196
-#, fuzzy, kde-format
-#| msgid "Resizes selected rows to be the same size"
+#, kde-format
 msgid "Resizes selected rows to be the same size"
-msgstr "Muuttaa valittujen rivien korkeuden samaksi."
+msgstr "Muuttaa valitut rivit samankorkuisiksi"
 
 #: ui/actions/AdjustRowCol.cpp:198
-#, fuzzy, kde-format
-#| msgid "Resizes selected columns to be the same size"
+#, kde-format
 msgid "Resizes selected columns to be the same size"
-msgstr "Muuttaa valitut sarakkeet samankokoisiksi"
+msgstr "Muuttaa valitut sarakkeet samanlevyisiksi"
 
 #: ui/actions/AdjustRowCol.cpp:252
-#, fuzzy, kde-format
-#| msgid "Adjust Column"
+#, kde-format
 msgid "Adjust Column"
-msgstr "Sovita sarake"
+msgstr "Säädä saraketta"
 
 #: ui/actions/AdjustRowCol.cpp:252
-#, fuzzy, kde-format
-#| msgid "Adjust Row"
+#, kde-format
 msgid "Adjust Row"
-msgstr "Sovita rivi"
+msgstr "Säädä riviä"
 
 #: ui/actions/AdjustRowCol.cpp:252
-#, fuzzy, kde-format
-#| msgid "Adjust Row && Column"
+#, kde-format
 msgid "Adjust Row && Column"
-msgstr "Sovita rivi ja sarake"
+msgstr "Säädä riviä ja saraketta"
 
 #: ui/actions/AdjustRowCol.cpp:268
-#, fuzzy, kde-format
-#| msgid "Adjusts row/column size so that the contents will fit"
+#, kde-format
 msgid "Adjusts row/column size so that the contents will fit"
-msgstr "Muokkaa rivin ja sarakkeen kokoa niin että sisältö mahtuu siihen."
+msgstr "Säätää rivin tai sarakkeen kokoa niin, että sisältö mahtuu"
 
 #: ui/actions/AdjustRowCol.cpp:270
-#, fuzzy, kde-format
-#| msgid "Adjusts row/column size so that the contents will fit"
+#, kde-format
 msgid "Adjusts row size so that the contents will fit"
-msgstr "Muokkaa rivin ja sarakkeen kokoa niin että sisältö mahtuu siihen."
+msgstr "Säätää rivin korkeutta niin, että sisältö mahtuu"
 
 #: ui/actions/AdjustRowCol.cpp:272
-#, fuzzy, kde-format
-#| msgid "Adjusts row/column size so that the contents will fit"
+#, kde-format
 msgid "Adjusts column size so that the contents will fit"
-msgstr "Muokkaa rivin ja sarakkeen kokoa niin että sisältö mahtuu siihen."
+msgstr "Säätää sarakkeen leveyttä niin, että sisältö mahtuu"
 
 #: ui/actions/AdjustRowCol.cpp:292
-#, fuzzy, kde-format
-#| msgid "Show Columns..."
+#, kde-format
 msgid "Show Columns..."
 msgstr "Näytä sarakkeet…"
 
 #: ui/actions/AdjustRowCol.cpp:292
-#, fuzzy, kde-format
-#| msgid "Show Rows..."
+#, kde-format
 msgid "Show Rows..."
 msgstr "Näytä rivit…"
 
 #: ui/actions/AdjustRowCol.cpp:294
-#, fuzzy, kde-format
-#| msgid "Show hidden columns"
+#, kde-format
 msgid "Show hidden columns"
-msgstr "Näytä piilosarakkeet"
+msgstr "Näytä piilotetut sarakkeet"
 
 #: ui/actions/AdjustRowCol.cpp:294
-#, fuzzy, kde-format
-#| msgid "Show hidden rows"
+#, kde-format
 msgid "Show hidden rows"
 msgstr "Näytä piilotetut rivit"
 
 #: ui/actions/AdjustRowCol.cpp:327 ui/actions/AdjustRowCol.cpp:329
-#, fuzzy, kde-format
-#| msgid "Column: %1"
+#, kde-format
 msgid "Column: %1"
 msgstr "Sarake: %1"
 
 #: ui/actions/AdjustRowCol.cpp:341
-#, fuzzy, kde-format
-#| msgid "Row: %1"
+#, kde-format
 msgid "Row: %1"
 msgstr "Rivi: %1"
 
 #: ui/actions/AdjustRowCol.cpp:374
-#, fuzzy, kde-format
-#| msgid "Resize Column..."
+#, kde-format
 msgid "Resize Column..."
-msgstr "Muuta sarakkeen kokoa…"
+msgstr "Muuta sarakkeen leveyttä…"
 
 #: ui/actions/AdjustRowCol.cpp:374
-#, fuzzy, kde-format
-#| msgid "Resize Row..."
+#, kde-format
 msgid "Resize Row..."
-msgstr "Muuta rivin kokoa…"
+msgstr "Muuta rivin korkeutta…"
 
 #: ui/actions/AdjustRowCol.cpp:376
-#, fuzzy, kde-format
-#| msgid "Change the height of a row"
+#, kde-format
 msgid "Change the height of a row"
 msgstr "Muuta rivin korkeutta"
 
 #: ui/actions/AdjustRowCol.cpp:376
-#, fuzzy, kde-format
-#| msgid "Change the width of a column"
+#, kde-format
 msgid "Change the width of a column"
-msgstr "Muuta sarakkeen leveyttä"
+msgstr "Muuta sarakeleveyttä"
 
 #: ui/actions/Align.cpp:19
-#, fuzzy, kde-format
-#| msgid "Align Left"
+#, kde-format
 msgid "Align Left"
 msgstr "Tasaa vasemmalle"
 
 #: ui/actions/Align.cpp:19
-#, fuzzy, kde-format
-#| msgid "Left justify the cell contents"
+#, kde-format
 msgid "Left justify the cell contents"
-msgstr "Tasaa solun sisältö vasempaan reunaan"
+msgstr "Tasaa solun sisältö vasemmalle"
 
 #: ui/actions/Align.cpp:36 ui/actions/Align.cpp:68 ui/actions/Align.cpp:100
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Horizontal Alignment"
 msgctxt "(qtundo-format)"
 msgid "Change Horizontal Alignment"
-msgstr ""
-"Muuta vaakatasausta\n"
-"vaakatasauksen muuttaminen"
+msgstr "Muuta vaakatasausta"
 
 #: ui/actions/Align.cpp:51
-#, fuzzy, kde-format
-#| msgid "Align Right"
+#, kde-format
 msgid "Align Right"
 msgstr "Tasaa oikealle"
 
 #: ui/actions/Align.cpp:51
-#, fuzzy, kde-format
-#| msgid "Right justify the cell contents"
+#, kde-format
 msgid "Right justify the cell contents"
-msgstr "Tasaa solun sisältö oikeaan reunaan"
+msgstr "Tasaa solun sisältö oikealle"
 
 #: ui/actions/Align.cpp:83
-#, fuzzy, kde-format
-#| msgid "Align Center"
+#, kde-format
 msgid "Align Center"
 msgstr "Keskitä vaakasuunnassa"
 
 #: ui/actions/Align.cpp:83
-#, fuzzy, kde-format
-#| msgid "Center the cell contents"
+#, kde-format
 msgid "Center the cell contents"
-msgstr "Keskitä solun sisältö vaakasuunnassa"
+msgstr "Keskitä solun sisältö"
 
 #. i18n: ectx: property (text), widget (QRadioButton, center)
 #: ui/actions/Align.cpp:92 ui/dialogs/PositionWidget.ui:68
@@ -14858,16 +14803,14 @@ msgid "Center"
 msgstr "Keskitä"
 
 #: ui/actions/Align.cpp:115
-#, fuzzy, kde-format
-#| msgid "Align Top"
+#, kde-format
 msgid "Align Top"
 msgstr "Tasaa ylös"
 
 #: ui/actions/Align.cpp:115
-#, fuzzy, kde-format
-#| msgid "Align cell contents along the top of the cell"
+#, kde-format
 msgid "Align cell contents along the top of the cell"
-msgstr "Tasaa solun sisältö solun yläreunaan"
+msgstr "Tasaa solun sisältö solun ylälaitaan"
 
 #. i18n: ectx: property (text), widget (QRadioButton, top)
 #: ui/actions/Align.cpp:124 ui/actions/Border.cpp:97
@@ -14877,26 +14820,19 @@ msgid "Top"
 msgstr "Ylös"
 
 #: ui/actions/Align.cpp:132 ui/actions/Align.cpp:168 ui/actions/Align.cpp:204
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Vertical Alignment"
 msgctxt "(qtundo-format)"
 msgid "Change Vertical Alignment"
-msgstr ""
-"Muuta pystytasausta\n"
-"pystytasauksen muuttaminen"
+msgstr "Muuta pystytasausta"
 
 #: ui/actions/Align.cpp:149
-#, fuzzy, kde-format
-#| msgid "Align Bottom"
+#, kde-format
 msgid "Align Bottom"
 msgstr "Tasaa alas"
 
 #: ui/actions/Align.cpp:151
-#, fuzzy, kde-format
-#| msgid "Align cell contents along the bottom of the cell"
+#, kde-format
 msgid "Align cell contents along the bottom of the cell"
-msgstr "Tasaa solun sisältö solun alareunaan"
+msgstr "Tasaa solun sisältö solun alalaitaan"
 
 #. i18n: ectx: property (text), widget (QRadioButton, bottom)
 #: ui/actions/Align.cpp:160 ui/actions/Border.cpp:126
@@ -14906,16 +14842,14 @@ msgid "Bottom"
 msgstr "Alas"
 
 #: ui/actions/Align.cpp:185
-#, fuzzy, kde-format
-#| msgid "Align Middle"
+#, kde-format
 msgid "Align Middle"
 msgstr "Keskitä pystysuunnassa"
 
 #: ui/actions/Align.cpp:187
-#, fuzzy, kde-format
-#| msgid "Align cell contents centered in the cell"
+#, kde-format
 msgid "Align cell contents centered in the cell"
-msgstr "Keskitä solun sisältö pystysuunnassa"
+msgstr "Tasan solun sisältö keskitetysti soluun"
 
 #. i18n: ectx: property (text), widget (QRadioButton, middle)
 #: ui/actions/Align.cpp:196 ui/dialogs/PositionWidget.ui:148
@@ -14924,174 +14858,134 @@ msgid "Middle"
 msgstr "Keskitä"
 
 #: ui/actions/Angle.cpp:25
-#, fuzzy, kde-format
-#| msgid "Change Angle..."
+#, kde-format
 msgid "Change Angle..."
 msgstr "Muuta kulmaa…"
 
 #: ui/actions/Angle.cpp:25
-#, fuzzy, kde-format
-#| msgid "Change the angle that cell contents are printed"
+#, kde-format
 msgid "Change the angle that cell contents are printed"
 msgstr "Muuta kulmaa, jossa solun sisältö tulostetaan"
 
 #: ui/actions/Angle.cpp:34
-#, fuzzy, kde-format
-#| msgid "Angle"
+#, kde-format
 msgid "Angle"
 msgstr "Kulma"
 
 #: ui/actions/Angle.cpp:56
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Angle"
 msgctxt "(qtundo-format)"
 msgid "Change Angle"
-msgstr ""
-"Valitse kulma\n"
-"kulman valinta"
+msgstr "Muuta kulmaa"
 
 #: ui/actions/AutoFilter.cpp:21
-#, fuzzy, kde-format
-#| msgid "&Auto-Filter"
+#, kde-format
 msgid "&Auto-Filter"
-msgstr "&Automaattisuodatin"
+msgstr "&Automaattisuodatus"
 
 #: ui/actions/AutoFilter.cpp:21
-#, fuzzy, kde-format
-#| msgid "Add an automatic filter to a cell range"
+#, kde-format
 msgid "Add an automatic filter to a cell range"
-msgstr "Lisää automaattisen suodattimen solualueelle"
+msgstr "Lisää solualueelle automaattinen suodatus"
 
 #: ui/actions/AutoFilter.cpp:52
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Auto-Filter"
 msgctxt "(qtundo-format)"
 msgid "Auto-Filter"
-msgstr ""
-"Automaattisuodatus\n"
-"automaattisuodatus"
+msgstr "Automaattisuodatus"
 
 #: ui/actions/AutoFormat.cpp:31
-#, fuzzy, kde-format
-#| msgid "Apply a predefined style to the selected cells"
+#, kde-format
 msgid "Apply pre-defined formatting to a range of cells."
-msgstr "Käytä ennalta määriteltyä tyyliä valituille soluille."
+msgstr "Käyttää solualueeseen esimääritettyä muotoilua."
 
 #: ui/actions/AutoFormat.cpp:31
-#, fuzzy, kde-format
-#| msgid "Auto-Format..."
+#, kde-format
 msgid "Auto-Format..."
-msgstr "Automaattimuotoilu…"
+msgstr "Automaattimuotoilu"
 
 #: ui/actions/AutoFormat.cpp:78
-#, fuzzy, kde-format
-#| msgid "Could not find sheet-style XML file '%1'."
+#, kde-format
 msgid "Could not find sheet-style XML file '%1'."
-msgstr "Taulukkotyylistä XML-tiedostoa ”%1” ei löydy."
+msgstr "Laskentataulukkotyylin XML-tiedostoa ”%1” ei löytynyt."
 
 #: ui/actions/AutoFormat.cpp:84
-#, fuzzy, kde-format
-#| msgid "Could not find sheet-style XML file '%1'."
+#, kde-format
 msgid "Could not open sheet-style XML file %1."
-msgstr "Taulukkotyylistä XML-tiedostoa ”%1” ei löydy."
+msgstr "Ei voitu avata laskentataulukkotyylin XML-tiedostoa %1."
 
 #: ui/actions/AutoFormat.cpp:94
-#, fuzzy, kde-format
-#| msgid "Parsing error in sheet-style XML file %1."
+#, kde-format
 msgid "Parsing error in sheet-style XML file %1."
-msgstr "Jäsennysvirhe taulukkotyylisessä XML-tiedostossa %1."
+msgstr "Jäsennysvirhe laskentataulukkotyylin XML-tiedostossa %1."
 
 #: ui/actions/AutoFormat.cpp:136
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Auto-Format"
 msgctxt "(qtundo-format)"
 msgid "Auto-Format"
-msgstr ""
-"Automaattimuotoilu\n"
-"automaattimuotoilu"
+msgstr "Automaattimuotoilu"
 
 #: ui/actions/AutoSum.cpp:22
-#, fuzzy, kde-format
-#| msgid "Autosum"
+#, kde-format
 msgid "Autosum"
 msgstr "Automaattisumma"
 
 #: ui/actions/AutoSum.cpp:22
-#, fuzzy, kde-format
-#| msgid "Insert the 'sum' function"
+#, kde-format
 msgid "Insert the 'sum' function"
-msgstr "Summa"
+msgstr "Lisää ”summa”-funktion"
 
 #: ui/actions/AutoSum.cpp:62
-#, fuzzy
-#| msgid "Autosum"
 msgctxt "(qtundo-format)"
 msgid "Auto Sum"
 msgstr "Automaattisumma"
 
 #: ui/actions/Border.cpp:24
-#, fuzzy, kde-format
-#| msgid "Border Left"
+#, kde-format
 msgid "Border Left"
-msgstr "Vasen reunaviiva"
+msgstr "Reunaviiva vasemmalle"
 
 #: ui/actions/Border.cpp:24
-#, fuzzy, kde-format
-#| msgid "Set a left border to the selected area"
+#, kde-format
 msgid "Set a left border to the selected area"
-msgstr "Aseta valitulle alueelle vasen reunaviiva"
+msgstr "Aseta valitun alueen vasempaan reunaan reunaviiva"
 
 #: ui/actions/Border.cpp:56
-#, fuzzy, kde-format
-#| msgid "Border Right"
+#, kde-format
 msgid "Border Right"
-msgstr "Oikea reunaviiva"
+msgstr "Reunaviiva oikealle"
 
-# ”Oikea reunaviiva” kuulostaa ”väärän” vastakohdalta, mutta jos tämä esiintyy siinä missä muutkin viiva-asetukset, tulkintavaikeutta ei jääne?
 #: ui/actions/Border.cpp:56
-#, fuzzy, kde-format
-#| msgid "Set a right border to the selected area"
+#, kde-format
 msgid "Set a right border to the selected area"
-msgstr "Aseta valitulle alueelle oikea reunaviiva"
+msgstr "Aseta valitun alueen oikeaan reunaan reunaviiva"
 
 #: ui/actions/Border.cpp:88
-#, fuzzy, kde-format
-#| msgid "Border Top"
+#, kde-format
 msgid "Border Top"
-msgstr "Yläreunaviiva"
+msgstr "Reunaviiva ylös"
 
 #: ui/actions/Border.cpp:88
-#, fuzzy, kde-format
-#| msgid "Set a top border to the selected area"
+#, kde-format
 msgid "Set a top border to the selected area"
-msgstr "Aseta valitulle alueelle yläreunaviiva"
+msgstr "Aseta valitun alueen yläreunaan reunaviiva"
 
 #: ui/actions/Border.cpp:117
-#, fuzzy, kde-format
-#| msgid "Border Bottom"
+#, kde-format
 msgid "Border Bottom"
-msgstr "Alareunaviiva"
+msgstr "Reunaviiva alas"
 
 #: ui/actions/Border.cpp:117
-#, fuzzy, kde-format
-#| msgid "Set a bottom border to the selected area"
+#, kde-format
 msgid "Set a bottom border to the selected area"
-msgstr "Aseta valitulle alueelle alareunaviiva"
+msgstr "Aseta valitun alueen alareunaan reunaviiva"
 
 #: ui/actions/Border.cpp:146
-#, fuzzy, kde-format
-#| msgid "All Borders"
+#, kde-format
 msgid "All Borders"
 msgstr "Kaikki reunaviivat"
 
 #: ui/actions/Border.cpp:146
-#, fuzzy, kde-format
-#| msgid "Set a border around all cells in the selected area"
+#, kde-format
 msgid "Set a border around all cells in the selected area"
-msgstr "Aseta reunaviiva valitun solun kaikkien solujen ympärille"
+msgstr "Aseta valitun alueen kaikkien solujen ympärille reunaviiva"
 
 #: ui/actions/Border.cpp:155 ui/actions/dialogs/FormulaDialog.cpp:82
 #: ui/actions/dialogs/FormulaDialog.cpp:185
@@ -15102,114 +14996,89 @@ msgid "All"
 msgstr "Kaikki"
 
 #: ui/actions/Border.cpp:180
-#, fuzzy, kde-format
-#| msgid "No Borders"
+#, kde-format
 msgid "No Borders"
-msgstr "Ei reunoja"
+msgstr "Ei reunaviivoja"
 
 #: ui/actions/Border.cpp:180
-#, fuzzy, kde-format
-#| msgid "Remove all borders in the selected area"
+#, kde-format
 msgid "Remove all borders in the selected area"
-msgstr "Poista valitun alueen kaikki reunaviivat"
+msgstr "Poista valitulta alueelta kaikki reunaviivat"
 
 #: ui/actions/Border.cpp:213
-#, fuzzy, kde-format
-#| msgid "Border Outline"
+#, kde-format
 msgid "Border Outline"
-msgstr "Ulkoreunaviiva"
+msgstr "Äärireunaviiva"
 
 #: ui/actions/Border.cpp:215
-#, fuzzy, kde-format
-#| msgid "Set a border to the outline of the selected area"
+#, kde-format
 msgid "Set a border to the outline of the selected area"
-msgstr "Aseta valitulle alueelle ulkoreunaviiva"
+msgstr "Aseta valitun alueen reunaviiva"
 
 #: ui/actions/Border.cpp:224
-#, fuzzy, kde-format
-#| msgid "Outline"
+#, kde-format
 msgid "Outline"
-msgstr "Ulkoreunaviiva"
+msgstr "Ääriviiva"
 
 #: ui/actions/Border.cpp:247
-#, fuzzy, kde-format
-#| msgid "Border Color"
+#, kde-format
 msgid "Border Color"
-msgstr "Reunaväri"
+msgstr "Reunaviivan väri"
 
 #: ui/actions/Border.cpp:247
-#, fuzzy, kde-format
-#| msgid "Select a new border color"
+#, kde-format
 msgid "Select a new border color"
 msgstr "Valitse uusi reunaväri"
 
 #: ui/actions/Border.cpp:285
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Border Color"
 msgctxt "(qtundo-format)"
 msgid "Change Border Color"
-msgstr ""
-"Vaihda reunaviivan väriä\n"
-"reunaviivan värin vaihto"
+msgstr "Vaihda reunaviivan väri"
 
 #: ui/actions/Cells.cpp:20 ui/actions/Cells.cpp:34
-#, fuzzy, kde-format
-#| msgid "Insert Cells..."
+#, kde-format
 msgid "Insert Cells..."
 msgstr "Lisää soluja…"
 
 #: ui/actions/Cells.cpp:20
-#, fuzzy, kde-format
-#| msgid "Insert a blank cell into the spreadsheet"
+#, kde-format
 msgid "Insert a blank cell into the spreadsheet"
-msgstr "Lisää tyhjän solun laskentataulukkoon"
+msgstr "Lisää laskentataulukkoon tyhjä solu"
 
 #: ui/actions/Cells.cpp:71 ui/actions/Cells.cpp:85
-#, fuzzy, kde-format
-#| msgid "Remove Cells..."
+#, kde-format
 msgid "Remove Cells..."
 msgstr "Poista soluja…"
 
 #: ui/actions/Cells.cpp:71
-#, fuzzy, kde-format
-#| msgid "Removes the cells from the spreadsheet"
+#, kde-format
 msgid "Removes the cells from the spreadsheet"
-msgstr "Poistaa valitut solut laskentataulukosta."
+msgstr "Poistaa solut laskentataulukosta"
 
 #: ui/actions/Clear.cpp:23
-#, fuzzy, kde-format
-#| msgid "Clear All"
+#, kde-format
 msgid "Clear All"
 msgstr "Tyhjennä kaikki"
 
 #: ui/actions/Clear.cpp:23
-#, fuzzy, kde-format
-#| msgid "Clear all contents and formatting of the current cell"
+#, kde-format
 msgid "Clear all contents and formatting of the current cell"
-msgstr "Poista nykyisen solun sisältö ja muotoilut"
+msgstr "Tyhjennä valitun solun kaikki sisältö ja muotoilu"
 
 #: ui/actions/Clear.cpp:38
-#, fuzzy, kde-format
-#| msgid "Clear Contents"
+#, kde-format
 msgid "Clear Contents"
-msgstr "Poista sisältö"
+msgstr "Tyhjennä sisältö"
 
 #: ui/actions/Clear.cpp:38
-#, fuzzy, kde-format
-#| msgid "Remove the contents of the current cell"
+#, kde-format
 msgid "Remove the contents of the current cell"
-msgstr "Poistaa valitun solun sisältö"
+msgstr "Poistaa valitun solun sisällön"
 
 #: ui/actions/Clear.cpp:51
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Clear Text"
 msgctxt "(qtundo-format)"
 msgid "Clear Text"
-msgstr ""
-"Poista teksti\n"
-"tekstin poisto"
+msgstr "Tyhjennä teksti"
 
 #: ui/actions/Clear.cpp:64 ui/commands/DeleteCommand.cpp:22
 msgctxt "(qtundo-format)"
@@ -15219,104 +15088,74 @@ msgstr ""
 "poisto"
 
 #: ui/actions/Comment.cpp:20
-#, fuzzy, kde-format
-#| msgid "Comment..."
+#, kde-format
 msgid "Comment..."
-msgstr "Kommentti…"
+msgstr "Kommentoi…"
 
 #: ui/actions/Comment.cpp:20
-#, fuzzy, kde-format
-#| msgid "Edit a comment for this cell"
+#, kde-format
 msgid "Edit a comment for this cell"
 msgstr "Muokkaa tämän solun kommenttia"
 
 #: ui/actions/Comment.cpp:51
-#, fuzzy, kde-format
-#| msgid "Clear Comment"
+#, kde-format
 msgid "Clear Comment"
-msgstr "Poista kommentti"
+msgstr "Tyhjennä kommentti"
 
 #: ui/actions/Comment.cpp:51
-#, fuzzy, kde-format
-#| msgid "Remove this cell's comment"
+#, kde-format
 msgid "Remove this cell's comment"
-msgstr "Poista tämän solun kommentti"
+msgstr "Poistaa solun kommentin"
 
 #: ui/actions/Comment.cpp:60
-#, fuzzy, kde-format
-#| msgid "Remove Comment"
+#, kde-format
 msgid "Remove Comment"
 msgstr "Poista kommentti"
 
 #: ui/actions/Comment.cpp:89
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Remove Comment"
 msgctxt "(qtundo-format)"
 msgid "Remove Comment"
-msgstr ""
-"Poista kommentti\n"
-"kommentin poisto"
+msgstr "Poista kommentti"
 
 #: ui/actions/Comment.cpp:91
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Add Comment"
 msgctxt "(qtundo-format)"
 msgid "Add Comment"
-msgstr ""
-"Lisää kommentti\n"
-"kommentin lisäys"
+msgstr "Lisää kommentti"
 
 #: ui/actions/Conditional.cpp:26
-#, fuzzy, kde-format
-#| msgid "Conditional Styles..."
+#, kde-format
 msgid "Conditional Styles..."
 msgstr "Ehdolliset tyylit…"
 
 #: ui/actions/Conditional.cpp:26
-#, fuzzy, kde-format
-#| msgid "Set cell style based on certain conditions"
+#, kde-format
 msgid "Set cell style based on certain conditions"
-msgstr "Aseta solun tyyli määräehtojen mukaan"
+msgstr "Aseta solutyyli määräehtojen mukaan"
 
 #: ui/actions/Conditional.cpp:88 ui/actions/dialogs/ConditionalDialog.cpp:227
-#, fuzzy, kde-format
-#| msgid "Conditional Styles"
+#, kde-format
 msgid "Conditional Styles"
 msgstr "Ehdolliset tyylit"
 
 #: ui/actions/Conditional.cpp:88
-#, fuzzy, kde-format
-#| msgid "Remove the conditional cell styles"
+#, kde-format
 msgid "Remove the conditional cell styles"
 msgstr "Poista ehdolliset solutyylit"
 
 #: ui/actions/Conditional.cpp:97
-#, fuzzy, kde-format
-#| msgid "Remove Conditional Styles"
+#, kde-format
 msgid "Remove Conditional Styles"
 msgstr "Poista ehdolliset tyylit"
 
 #: ui/actions/Conditional.cpp:126
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Remove Conditional Formatting"
 msgctxt "(qtundo-format)"
 msgid "Remove Conditional Formatting"
-msgstr ""
-"Poista ehdollinen muotoilu\n"
-"ehdollisen muotoilun poisto"
+msgstr "Poista ehdollinen muotoilu"
 
 #: ui/actions/Conditional.cpp:128
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Add Conditional Formatting"
 msgctxt "(qtundo-format)"
 msgid "Add Conditional Formatting"
-msgstr ""
-"Lisää ehdollinen muotoilu\n"
-"ehdollisen muotoilun lisäys"
+msgstr "Lisää ehdollinen muotoilu"
 
 #: ui/actions/Consolidate.cpp:22
 #, fuzzy, kde-format
@@ -15342,216 +15181,166 @@ msgstr ""
 "kokoaminen"
 
 #: ui/actions/Copy.cpp:25
-#, fuzzy, kde-format
-#| msgid "Copy the cell object to the clipboard"
+#, kde-format
 msgid "Copy the cell object to the clipboard"
-msgstr "Kopio solu leikepöydälle."
+msgstr "Kopioi solun olion leikepöydälle"
 
 #: ui/actions/Copy.cpp:57
-#, fuzzy, kde-format
-#| msgid "Move the cell object to the clipboard"
+#, kde-format
 msgid "Move the cell object to the clipboard"
-msgstr "Siirrä solu leikepöydälle."
+msgstr "Siirrä solun olio leikepöydälle"
 
 #: ui/actions/CSVActions.cpp:38
-#, fuzzy, kde-format
-#| msgid "From &Text File..."
+#, kde-format
 msgid "Insert From &Text File..."
-msgstr "&Tekstitiedostosta…"
+msgstr "Lisää &tekstitiedostosta…"
 
 #: ui/actions/CSVActions.cpp:40
-#, fuzzy, kde-format
-#| msgid ""
-#| "Insert data from a text file to the current cursor position/selection"
+#, kde-format
 msgid "Insert data from a text file to the current cursor position/selection"
-msgstr "Lisää tietoja tekstitiedostosta kohdistimen kohdalle tai valintaan"
+msgstr ""
+"Lisää tietoa tekstitiedostosta kohdistimen nykyiseen sijaintiin tai valintaan"
 
 #: ui/actions/CSVActions.cpp:55
-#, fuzzy, kde-format
-#| msgid "Text File"
+#, kde-format
 msgid "Text File"
 msgstr "Tekstitiedosto"
 
 #: ui/actions/CSVActions.cpp:62
-#, fuzzy, kde-format
-#| msgid "Import CSV Data File"
+#, kde-format
 msgid "Import CSV Data File"
-msgstr "Tuo CSV-tiedosto"
+msgstr "Tuo CSV-datatiedosto"
 
 #: ui/actions/CSVActions.cpp:63
-#, fuzzy, kde-format
-#| msgid "CSV data files (*.csv)"
+#, kde-format
 msgid "CSV data files (*.csv)"
-msgstr "CSV-tiedostot (*.csv)"
+msgstr "CSV-datatiedostot (*.csv)"
 
 #: ui/actions/CSVActions.cpp:69
-#, fuzzy, kde-format
-#| msgid "Cannot open input file."
+#, kde-format
 msgid "Cannot open input file."
-msgstr "Tuontitiedostoa ei voida avata."
+msgstr "Syötetiedostoa ei voi avata."
 
 #: ui/actions/CSVActions.cpp:77
-#, fuzzy, kde-format
-#| msgid "Inserting Text File"
+#, kde-format
 msgid "Inserting Text File"
-msgstr "Tekstitiedoston lisääminen"
+msgstr "Lisätään tekstitiedostoa"
 
 #: ui/actions/CSVActions.cpp:101
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Inserting Text File"
 msgctxt "(qtundo-format)"
 msgid "Inserting Text File"
-msgstr ""
-"Lisätään tekstitiedostoa\n"
-"tekstitiedoston lisäys"
+msgstr "Lisätään tekstitiedostoa"
 
 #: ui/actions/CSVActions.cpp:121
-#, fuzzy, kde-format
-#| msgid "Inserting From Clipboard"
+#, kde-format
 msgid "Insert From &Clipboard..."
-msgstr "Lisäys leikepöydältä"
+msgstr "Lisää l&eikepöydältä…"
 
 #: ui/actions/CSVActions.cpp:123
-#, fuzzy, kde-format
-#| msgid ""
-#| "Insert CSV data from the clipboard to the current cursor position/"
-#| "selection"
+#, kde-format
 msgid ""
 "Insert CSV data from the clipboard to the current cursor position/selection"
 msgstr ""
-"Lisää CSV-tiedot leikepöydältä kohdistimen sijaintiin tai valittuun "
-"alueeseen."
+"Lisää CSV-data leikepöydältä kohdistimen nykyiseen sijaintiin tai valintaan"
 
 #: ui/actions/CSVActions.cpp:138
-#, fuzzy, kde-format
-#| msgid "Clipboard"
+#, kde-format
 msgid "Clipboard"
 msgstr "Leikepöytä"
 
 #: ui/actions/CSVActions.cpp:146
-#, fuzzy, kde-format
-#| msgid "There is no data in the clipboard."
+#, kde-format
 msgid "There is no data in the clipboard."
 msgstr "Leikepöydällä ei ole tietoa."
 
 #: ui/actions/CSVActions.cpp:150
-#, fuzzy, kde-format
-#| msgid "There is no usable data in the clipboard."
+#, kde-format
 msgid "There is no usable data in the clipboard."
-msgstr "Leikepöydällä ei ole käytettävää tietoa."
+msgstr "Leikepöydällä ei ole käytettävissä olevaa tietoa."
 
 #: ui/actions/CSVActions.cpp:155
-#, fuzzy, kde-format
-#| msgid "Inserting From Clipboard"
+#, kde-format
 msgid "Inserting From Clipboard"
-msgstr "Lisäys leikepöydältä"
+msgstr "Lisätään leikepöydältä"
 
 #: ui/actions/CSVActions.cpp:182
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Inserting From Clipboard"
 msgctxt "(qtundo-format)"
 msgid "Inserting From Clipboard"
-msgstr ""
-"Lisäys leikepöydältä\n"
-"lisäys leikepöydältä"
+msgstr "Lisätään leikepöydältä"
 
 #: ui/actions/CSVActions.cpp:201
-#, fuzzy, kde-format
-#| msgid "&Text to Columns..."
+#, kde-format
 msgid "&Text to Columns..."
-msgstr "&Teksti sarakkeisiin…"
+msgstr "Tek&sti sarakkeiksi…"
 
 #: ui/actions/CSVActions.cpp:201
-#, fuzzy, kde-format
-#| msgid "Expand the content of cells to multiple columns"
+#, kde-format
 msgid "Expand the content of cells to multiple columns"
-msgstr "Levittää solujen sisällön useampaan sarakkeeseen "
+msgstr "Laajenna solujen sisältö useaan sarakkeeseen"
 
 #: ui/actions/CSVActions.cpp:241
-#, fuzzy, kde-format
-#| msgid "Text to Columns"
+#, kde-format
 msgid "Text to Columns"
 msgstr "Teksti sarakkeiksi"
 
 #: ui/actions/CSVActions.cpp:267
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Text to Columns"
 msgctxt "(qtundo-format)"
 msgid "Text to Columns"
-msgstr ""
-"Teksti sarakkeiksi\n"
-"teksti sarakkeiksi"
+msgstr "Teksti sarakkeiksi"
 
 #: ui/actions/CustomLists.cpp:26
-#, fuzzy, kde-format
-#| msgid "Create custom lists for sorting or autofill"
+#, kde-format
 msgid "Create custom lists for sorting or autofill"
-msgstr "Luo omia luetteloita lajittelua ja automaattista täyttöä varten"
+msgstr "Luo mukautettuja luetteloita lajitteluun tai automaattitäyttöön"
 
 #: ui/actions/CustomLists.cpp:26
-#, fuzzy, kde-format
-#| msgid "Custom Lists..."
+#, kde-format
 msgid "Custom Lists..."
-msgstr "Omat luettelot…"
+msgstr "Mukautetut luettelot…"
 
 #: ui/actions/dialogs/AddNamedAreaDialog.cpp:25
 #: ui/actions/dialogs/AddNamedAreaDialog.cpp:26
-#, fuzzy, kde-format
-#| msgid "Add Named Area"
+#, kde-format
 msgid "Add Named Area"
 msgstr "Lisää nimetty alue"
 
 #: ui/actions/dialogs/AddNamedAreaDialog.cpp:34
-#, fuzzy, kde-format
-#| msgid "Enter the area name:"
+#, kde-format
 msgid "Enter the area name:"
-msgstr "Syötä alueen nimi:"
+msgstr "Anna alueen nimi:"
 
 #: ui/actions/dialogs/AngleDialog.cpp:25 ui/actions/dialogs/AngleDialog.cpp:26
-#, fuzzy, kde-format
-#| msgid "Change Angle"
+#, kde-format
 msgid "Change Angle"
-msgstr "Valitse kulma"
+msgstr "Muuta kulmaa"
 
 #: ui/actions/dialogs/AngleDialog.cpp:33
-#, fuzzy, kde-format
-#| msgid "Angle:"
+#, kde-format
 msgid "Angle:"
 msgstr "Kulma:"
 
 #: ui/actions/dialogs/AutoFormatDialog.cpp:39
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Auto-Format"
+#, kde-format
 msgid "Automatic Format"
-msgstr ""
-"Automaattimuotoilu\n"
-"automaattimuotoilu"
+msgstr "Automaattimuotoilu"
 
 #: ui/actions/dialogs/AutoFormatDialog.cpp:46
-#, fuzzy, kde-format
-#| msgid "Select the sheet style to apply:"
+#, kde-format
 msgid "Select the sheet style to apply:"
-msgstr "Valitse taulukko, jonka asetuksia muutetaan:"
+msgstr "Valitse käytettävä laskentataulukkotyyli:"
 
 #: ui/actions/dialogs/CharacterSelectDialog.cpp:35
-#, fuzzy, kde-format
-#| msgid "Select Character"
+#, kde-format
 msgid "Select Character"
 msgstr "Valitse merkki"
 
 #: ui/actions/dialogs/CharacterSelectDialog.cpp:56
-#, fuzzy, kde-format
-#| msgid "Insert the selected character in the text"
+#, kde-format
 msgid "Insert the selected character in the text"
-msgstr "Lisää valittu merkki tekstiin"
+msgstr "Lisää tekstiin valittu merkki"
 
 #: ui/actions/dialogs/CommentDialog.cpp:23
-#, fuzzy, kde-format
-#| msgid "Cell Comment"
+#, kde-format
 msgid "Cell Comment"
 msgstr "Solun kommentti"
 
@@ -15559,101 +15348,87 @@ msgstr "Solun kommentti"
 #: ui/actions/dialogs/ConditionalDialog.cpp:165
 #: ui/actions/dialogs/ConditionalDialog.cpp:184
 #: ui/actions/dialogs/ConditionalDialog.cpp:203
-#, fuzzy, kde-format
-#| msgid "<none>"
+#, kde-format
 msgid "<none>"
-msgstr "<ei mikään>"
+msgstr "<ei mitään>"
 
 #. i18ncheckarg
 #: ui/actions/dialogs/ConditionalDialog.cpp:130
 #: ui/actions/dialogs/ValidityDialog.cpp:78
-#, fuzzy, kde-format
-#| msgid "equal to"
+#, kde-format
 msgid "equal to"
-msgstr "yhtä suuri kuin"
+msgstr "yhtä kuin"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:131
 #: ui/actions/dialogs/ValidityDialog.cpp:79
-#, fuzzy, kde-format
-#| msgid "greater than"
+#, kde-format
 msgid "greater than"
 msgstr "suurempi kuin"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:132
 #: ui/actions/dialogs/ValidityDialog.cpp:80
-#, fuzzy, kde-format
-#| msgid "less than"
+#, kde-format
 msgid "less than"
 msgstr "pienempi kuin"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:133
 #: ui/actions/dialogs/ValidityDialog.cpp:81
-#, fuzzy, kde-format
-#| msgid "equal to or greater than"
+#, kde-format
 msgid "equal to or greater than"
-msgstr "yhtä suuri tai suurempi kuin"
+msgstr "sama tai suurempi kuin"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:134
 #: ui/actions/dialogs/ValidityDialog.cpp:82
-#, fuzzy, kde-format
-#| msgid "equal to or less than"
+#, kde-format
 msgid "equal to or less than"
-msgstr "yhtä suuri tai pienempi kuin"
+msgstr "sama tai pienempi kuin"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:135
 #: ui/actions/dialogs/ConditionalDialog.cpp:172
 #: ui/actions/dialogs/ConditionalDialog.cpp:191
 #: ui/actions/dialogs/ConditionalDialog.cpp:209
 #: ui/actions/dialogs/ValidityDialog.cpp:83
-#, fuzzy, kde-format
-#| msgid "between"
+#, kde-format
 msgid "between"
-msgstr "välissä"
+msgstr "välillä"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:136
-#, fuzzy, kde-format
-#| msgid "outside range"
+#, kde-format
 msgid "outside range"
 msgstr "alueen ulkopuolella"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:137
 #: ui/actions/dialogs/ValidityDialog.cpp:85
-#, fuzzy, kde-format
-#| msgid "different to"
+#, kde-format
 msgid "different to"
 msgstr "eri kuin"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:146
-#, fuzzy, kde-format
-#| msgid "First Condition"
+#, kde-format
 msgid "First Condition"
 msgstr "Ensimmäinen ehto"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:147
-#, fuzzy, kde-format
-#| msgid "Second Condition"
+#, kde-format
 msgid "Second Condition"
 msgstr "Toinen ehto"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:148
-#, fuzzy, kde-format
-#| msgid "Third Condition"
+#, kde-format
 msgid "Third Condition"
 msgstr "Kolmas ehto"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:149
 #: ui/actions/dialogs/ConditionalDialog.cpp:150
 #: ui/actions/dialogs/ConditionalDialog.cpp:151
-#, fuzzy, kde-format
-#| msgid "Cell is"
+#, kde-format
 msgid "Cell is"
 msgstr "Solu on"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:152
 #: ui/actions/dialogs/ConditionalDialog.cpp:153
 #: ui/actions/dialogs/ConditionalDialog.cpp:154
-#, fuzzy, kde-format
-#| msgid "Cell style"
+#, kde-format
 msgid "Cell style"
 msgstr "Solun tyyli"
 
@@ -15661,27 +15436,21 @@ msgstr "Solun tyyli"
 #: ui/actions/dialogs/ConditionalDialog.cpp:191
 #: ui/actions/dialogs/ConditionalDialog.cpp:209
 #: ui/actions/dialogs/ValidityDialog.cpp:84
-#, fuzzy, kde-format
-#| msgid "different from"
+#, kde-format
 msgid "different from"
 msgstr "eri kuin"
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:390
-#, fuzzy, kde-format
-#| msgid ""
-#| "If the first value is a number, the second value also has to be a number."
+#, kde-format
 msgid ""
 "If the first value is a number, the second value also has to be a number."
-msgstr "Jos ensimmäinen arvo on numero, toisenkin arvon täytyy olla numero."
+msgstr "Jos ensimmäinen arvo on luku, toisenkin on oltava."
 
 #: ui/actions/dialogs/ConditionalDialog.cpp:392
-#, fuzzy, kde-format
-#| msgid ""
-#| "If the first value is a string, the second value also has to be a string."
+#, kde-format
 msgid ""
 "If the first value is a string, the second value also has to be a string."
-msgstr ""
-"Jos ensimmäinen arvo on merkkijono, toisenkin arvon täytyy olla merkkijono."
+msgstr "Jos ensimmäinen arvo on merkkijono, toisenkin on oltava."
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:48
 #, fuzzy, kde-format
@@ -15691,56 +15460,43 @@ msgstr "Kokoa"
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:70
 #: ui/actions/dialogs/SubtotalDialog.cpp:88
-#, fuzzy, kde-format
-#| msgid "Product"
+#, kde-format
 msgid "Product"
 msgstr "Tulo"
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:71
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgid "Standard Deviation"
 msgstr "Keskihajonta"
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:72
-#, fuzzy, kde-format
-#| msgid "Variance"
+#, kde-format
 msgid "Variance"
 msgstr "Varianssi"
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:126
-#, fuzzy, kde-format
-#| msgid "You have to define at least one source range."
+#, kde-format
 msgid "You have to define at least one source range."
-msgstr "Määritä vähintään yksi lähdealue."
+msgstr "Ainakin yksi lähdealue on määritettävä."
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:141
-#, fuzzy, kde-format
-#| msgid "%1 is not a valid cell range."
+#, kde-format
 msgid "%1 is not a valid cell range."
 msgstr "%1 ei ole kelvollinen solualue."
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:146
-#, fuzzy, kde-format
-#| msgid ""
-#| "The range\n"
-#| "%1\n"
-#| "is too small"
+#, kde-format
 msgid ""
 "The range\n"
 "%1\n"
 "is too small"
 msgstr ""
-"Alue\n"
+"Väli\n"
 "%1\n"
 "on liian pieni"
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:150
-#, fuzzy, kde-format
-#| msgid ""
-#| "The range\n"
-#| "%1\n"
-#| "is too large"
+#, kde-format
 msgid ""
 "The range\n"
 "%1\n"
@@ -15748,13 +15504,12 @@ msgid ""
 msgstr ""
 "Alue\n"
 "%1\n"
-"on liian suuri"
+"on liian iso"
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:155
-#, fuzzy, kde-format
-#| msgid "The source range intersects the destination range."
+#, kde-format
 msgid "The source range intersects the destination range."
-msgstr "Lähde- ja kohdealueet lomittuvat."
+msgstr "Lähde- ja kohdealue lomittuvat."
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:199
 #, fuzzy, kde-format
@@ -15772,97 +15527,79 @@ msgstr ""
 "on virheellinen"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:58
-#, fuzzy, kde-format
-#| msgid "Insert Data From Database"
+#, kde-format
 msgid "Insert Data From Database"
-msgstr "Lisää tietoja tietokannasta"
+msgstr "Lisää tietoa tietokannasta"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:59
 #, kde-format
 msgid "Finish"
-msgstr ""
+msgstr "Viimeistele"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:74
-#, fuzzy, kde-format
-#| msgid "Type:"
+#, kde-format
 msgid "Type:"
 msgstr "Tyyppi:"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:82
-#, fuzzy, kde-format
-#| msgid "Database name: "
+#, kde-format
 msgid "Database name: "
-msgstr "Tietokannan nimi: "
+msgstr "Tietokannan nimi:"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:90
-#, fuzzy, kde-format
-#| msgid "Host:"
+#, kde-format
 msgid "Host:"
 msgstr "Palvelin:"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:99
-#, fuzzy, kde-format
-#| msgid ""
-#| "Port:\n"
-#| "(if necessary)"
+#, kde-format
 msgid ""
 "Port:\n"
 "(if necessary)"
 msgstr ""
 "Portti:\n"
-"(jos tarvitaan)"
+"(jos tarpeen)"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:109
-#, fuzzy, kde-format
-#| msgid ""
-#| "User name:\n"
-#| "(if necessary)"
+#, kde-format
 msgid ""
 "User name:\n"
 "(if necessary)"
 msgstr ""
 "Käyttäjätunnus:\n"
-"(jos tarvitaan)"
+"(jos tarpeen)"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:119
-#, fuzzy, kde-format
-#| msgid ""
-#| "Password:\n"
-#| "(if necessary)"
+#, kde-format
 msgid ""
 "Password:\n"
 "(if necessary)"
 msgstr ""
 "Salasana:\n"
-"(jos tarvitaan)"
+"(jos tarpeen)"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:162
-#, fuzzy, kde-format
-#| msgid "Select tables:"
+#, kde-format
 msgid "Select tables:"
 msgstr "Valitse taulukot:"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:174
-#, fuzzy, kde-format
-#| msgid "Tables"
+#, kde-format
 msgid "Tables"
 msgstr "Taulukot"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:183
-#, fuzzy, kde-format
-#| msgid "Select columns:"
+#, kde-format
 msgid "Select columns:"
 msgstr "Valitse sarakkeet:"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:188
-#, fuzzy, kde-format
-#| msgid "Table"
+#, kde-format
 msgid "Table"
 msgstr "Taulukko"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:198
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgid "Columns"
 msgstr "Sarakkeet"
 
@@ -15881,18 +15618,16 @@ msgstr "Mikä tahansa alla oleva ehto täyttyy (OR)"
 #: ui/actions/dialogs/DatabaseDialog.cpp:219
 #: ui/actions/dialogs/DatabaseDialog.cpp:238
 #: ui/actions/dialogs/DatabaseDialog.cpp:254
-#, fuzzy, kde-format
-#| msgid "equals"
+#, kde-format
 msgid "equals"
-msgstr "yhtä suuri kuin"
+msgstr "on sama kuin"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:220
 #: ui/actions/dialogs/DatabaseDialog.cpp:239
 #: ui/actions/dialogs/DatabaseDialog.cpp:255
-#, fuzzy, kde-format
-#| msgid "not equal"
+#, kde-format
 msgid "not equal"
-msgstr "eri suuri kuin"
+msgstr "on eri kuin"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:221
 #: ui/actions/dialogs/DatabaseDialog.cpp:240
@@ -15921,222 +15656,181 @@ msgstr "kuten"
 #: ui/actions/dialogs/DatabaseDialog.cpp:224
 #: ui/actions/dialogs/DatabaseDialog.cpp:243
 #: ui/actions/dialogs/DatabaseDialog.cpp:259
-#, fuzzy, kde-format
-#| msgid "greater"
+#, kde-format
 msgid "greater"
-msgstr "suurempi kuin"
+msgstr "suurempi"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:225
 #: ui/actions/dialogs/DatabaseDialog.cpp:244
 #: ui/actions/dialogs/DatabaseDialog.cpp:260
-#, fuzzy, kde-format
-#| msgid "lesser"
+#, kde-format
 msgid "lesser"
 msgstr "pienempi"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:226
-#, fuzzy, kde-format
-#| msgid "greater or equal"
+#, kde-format
 msgid "greater or equal"
-msgstr "suurempi tai yhtä suuri"
+msgstr "suurempi tai sama"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:227
-#, fuzzy, kde-format
-#| msgid "less or equal"
+#, kde-format
 msgid "less or equal"
-msgstr "pienempi tai yhtä suuri"
+msgstr "pienempi tai sama"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:267
 #: ui/actions/dialogs/DatabaseDialog.cpp:279
-#, fuzzy, kde-format
-#| msgid "Sorted by"
+#, kde-format
 msgid "Sorted by"
-msgstr "Lajittele kentän"
+msgstr "Lajittelutapa"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:274
 #: ui/actions/dialogs/DatabaseDialog.cpp:286
 #: ui/actions/dialogs/SortDialog.cpp:490 ui/actions/dialogs/SortDialog.cpp:565
-#, fuzzy, kde-format
-#| msgid "Ascending"
+#, kde-format
 msgid "Ascending"
-msgstr "mukaan nousevasti"
+msgstr "Nouseva"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:275
 #: ui/actions/dialogs/DatabaseDialog.cpp:287
 #: ui/actions/dialogs/SortDialog.cpp:486
-#, fuzzy, kde-format
-#| msgid "Descending"
+#, kde-format
 msgid "Descending"
-msgstr "mukaan laskevasti"
+msgstr "Laskeva"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:296
-#, fuzzy, kde-format
-#| msgid "Distinct"
+#, kde-format
 msgid "Distinct"
-msgstr "Vain ainutkertaiset tietueet"
+msgstr "Erillinen"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:301
-#, fuzzy, kde-format
-#| msgid "Query Options"
+#, kde-format
 msgid "Query Options"
-msgstr "Kyselyn asetukset"
+msgstr "Kyselyvalinnat"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:310
-#, fuzzy, kde-format
-#| msgid "SQL query:"
+#, kde-format
 msgid "SQL query:"
 msgstr "SQL-kysely:"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:323
-#, fuzzy, kde-format
-#| msgid "Insert in region"
+#, kde-format
 msgid "Insert in region"
-msgstr "Lisää alueeseen"
+msgstr "Lisää alueelle"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:330
-#, fuzzy, kde-format
-#| msgid "Starting in cell"
+#, kde-format
 msgid "Starting in cell"
-msgstr "Aloita solusta"
+msgstr "Aloitetaan solusta"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:341
-#, fuzzy, kde-format
-#| msgid "Result"
+#, kde-format
 msgid "Result"
 msgstr "Tulos"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:498
 #: ui/actions/dialogs/DatabaseDialog.cpp:518
-#, fuzzy, kde-format
-#| msgid "You cannot specify a table here."
+#, kde-format
 msgid "You cannot specify a table here."
-msgstr "Tässä kohdassa ei voi määritellä taulua."
+msgstr "Tässä ei voi määrittää taulukkoa."
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:505
-#, fuzzy, kde-format
-#| msgid "You have to specify a valid region."
+#, kde-format
 msgid "You have to specify a valid region."
-msgstr "Määrittele kelvollinen alue."
+msgstr "On määritettävä kelvollinen alue."
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:525
-#, fuzzy, kde-format
-#| msgid "You have to specify a valid cell."
+#, kde-format
 msgid "You have to specify a valid cell."
-msgstr "Määritelty solu on virheellinen."
+msgstr "On määritettävä kelvollinen solu."
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:537
-#, fuzzy, kde-format
-#| msgid "Executing query failed."
+#, kde-format
 msgid "Executing query failed."
-msgstr "Kyselyn suoritus epäonnistui."
+msgstr "Kyselyn suorittaminen epäonnistui."
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:542
-#, fuzzy, kde-format
-#| msgid "You did not get any results with this query."
+#, kde-format
 msgid "You did not get any results with this query."
-msgstr "Tämä kysely ei palauttanut tietoja."
+msgstr "Kysely ei tuottanut tuloksia."
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:591
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Data From Database"
 msgctxt "(qtundo-format)"
 msgid "Insert Data From Database"
-msgstr ""
-"Lisää tietoja tietokannasta\n"
-"tietojen lisääminen tietokannasta"
+msgstr "Lisää tietoa tietokannasta"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:622
-#, fuzzy, kde-format
-#| msgid "The port must be a number"
+#, kde-format
 msgid "The port must be a number"
-msgstr "Portin täytyy olla luku"
+msgstr "Portin on oltava luku"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:628
-#, fuzzy, kde-format
-#| msgid "Connecting to database..."
+#, kde-format
 msgid "Connecting to database..."
 msgstr "Yhdistetään tietokantaan…"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:630
-#, fuzzy, kde-format
-#| msgid "Connected. Retrieving table information..."
+#, kde-format
 msgid "Connected. Retrieving table information..."
-msgstr "Yhdistetty. Haetaan taulukkojen tietoja…"
+msgstr "Yhdistetty. Noudetaan taulukkotietoa…"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:634
-#, fuzzy, kde-format
-#| msgid "This database contains no tables"
+#, kde-format
 msgid "This database contains no tables"
-msgstr "Tietokanta ei sisällä taulukkoja"
+msgstr "Tietokannassa ei ole taulukoita"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:670
-#, fuzzy, kde-format
-#| msgid "Driver could not be loaded"
+#, kde-format
 msgid "Driver could not be loaded"
-msgstr "Ajuria ei voitu ladata."
+msgstr "Ajuria ei voitu ladata"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:680
-#, fuzzy, kde-format
-#| msgid "Retrieving meta data of tables..."
+#, kde-format
 msgid "Retrieving meta data of tables..."
-msgstr "Haetaan taulujen metadataa…"
+msgstr "Noudetaan taulukkojen metatietoa…"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:693
-#, fuzzy, kde-format
-#| msgid "You have to select at least one table."
+#, kde-format
 msgid "You have to select at least one table."
-msgstr "Valitse vähintään yksi taulukko."
+msgstr "On valittava vähintään yksi taulukko."
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:729
-#, fuzzy, kde-format
-#| msgid "You have to select at least one column."
+#, kde-format
 msgid "You have to select at least one column."
-msgstr "Valitse vähintään yksi sarake."
+msgstr "On valittava vähintään yksi sarake."
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:836
 #: ui/actions/dialogs/DatabaseDialog.cpp:851
 #: ui/actions/dialogs/DatabaseDialog.cpp:866
-#, fuzzy, kde-format
-#| msgid ""
-#| "'*' or '?' are not valid wildcards in SQL. The proper replacements are "
-#| "'%' or '_'. Do you want to replace them?"
+#, kde-format
 msgid ""
 "'*' or '?' are not valid wildcards in SQL. The proper replacements are '%' "
 "or '_'. Do you want to replace them?"
 msgstr ""
-"Merkkejä ”*” ja ”?” ei voi käyttää SQL:ssä korvausmerkkeinä. Vastaavat "
-"korvausmerkit ovat ”%” or ”_”. Vaihdetaanko niiksi?"
+"”*” ja ”?” eivät ole SQL:ssä kelvollisia jokerimerkkejä. Oikeat merkit ovat "
+"”%” ja ”_”. Haluatko että ne korvataan?"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:839
 #: ui/actions/dialogs/DatabaseDialog.cpp:854
 #: ui/actions/dialogs/DatabaseDialog.cpp:869
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Replace"
+#, kde-format
 msgctxt "@action:button"
 msgid "Replace"
-msgstr ""
-"Korvaa\n"
-"korvaus"
+msgstr "Korvaa"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:56
-#, fuzzy, kde-format
-#| msgid "Document Settings"
+#, kde-format
 msgid "Document Settings"
 msgstr "Tiedoston asetukset"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:63
-#, fuzzy, kde-format
-#| msgid "Calculation"
+#, kde-format
 msgid "Calculation"
 msgstr "Laskenta"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:69
-#, fuzzy, kde-format
-#| msgid "Locale"
+#, kde-format
 msgid "Locale"
-msgstr "Maa-asetus"
+msgstr "Alue ja kieli"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:91
 #, fuzzy, kde-format
@@ -16145,38 +15839,32 @@ msgid "Case sensitive"
 msgstr "Erota pien- ja suuraakkoset"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:94
-#, fuzzy, kde-format
-#| msgid "Precision as shown"
+#, kde-format
 msgid "Precision as shown"
-msgstr "Tarkkuus kuten näkyy"
+msgstr "Näyttötarkkuus"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:97
-#, fuzzy, kde-format
-#| msgid "Search criteria must apply to whole cell"
+#, kde-format
 msgid "Search criteria must apply to whole cell"
-msgstr "Hakuehtojen on sovittava koko soluun"
+msgstr "Hakuehtojen tulee käyttää koko solua"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:100
-#, fuzzy, kde-format
-#| msgid "Automatic"
+#, kde-format
 msgid "Automatic find labels"
-msgstr "Automaattinen"
+msgstr "Etsi selitteet automaattisesti"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:106
-#, fuzzy, kde-format
-#| msgid "String comparison:"
+#, kde-format
 msgid "String comparison:"
 msgstr "Merkkijonovertailu:"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:112
-#, fuzzy, kde-format
-#| msgid "Regular Expressions"
+#, kde-format
 msgid "Regular Expressions"
 msgstr "Säännölliset lausekkeet"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:112
-#, fuzzy, kde-format
-#| msgid "Wildcards"
+#, kde-format
 msgid "Wildcards"
 msgstr "Jokerimerkit"
 
@@ -16187,338 +15875,280 @@ msgid "Null Year:"
 msgstr "Tyhjä vuosi:"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:157
-#, fuzzy, kde-format
-#| msgid "&Use System's Locale Settings"
+#, kde-format
 msgid "&Use System's Locale Settings"
-msgstr "Käytä &järjestelmän kotoistusasetuksia"
+msgstr "Käytä &järjestelmän maa-asetuksia"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:185
-#, fuzzy, kde-format
-#| msgid "Language: %1 (%2)"
+#, kde-format
 msgid "Language: %1 (%2)"
 msgstr "Kieli: %1 (%2)"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:186
-#, fuzzy, kde-format
-#| msgid "Default number format: %1"
+#, kde-format
 msgid "Default number format: %1"
 msgstr "Oletuslukumuoto: %1"
 
 #. i18ncheckarg
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:187
-#, fuzzy, kde-format
-#| msgid "Long date format: %1"
+#, kde-format
 msgid "Long date format: %1"
-msgstr "Pitkä päivämäärämuoto: %1"
+msgstr "Pitkä päiväysmuoto: %1"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:188
-#, fuzzy, kde-format
-#| msgid "Short date format: %1"
+#, kde-format
 msgid "Short date format: %1"
-msgstr "Lyhyt päivämäärämuoto: %1"
+msgstr "Lyhyt päiväysmuoto: %1"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:189
-#, fuzzy, kde-format
-#| msgid "Time format: %1"
+#, kde-format
 msgid "Time format: %1"
-msgstr "Kellonaikamuoto: %1"
+msgstr "Ajan muoto: %1"
 
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:190
-#, fuzzy, kde-format
-#| msgid "Currency format: %1"
+#, kde-format
 msgid "Currency format: %1"
 msgstr "Valuuttamuoto: %1"
 
 #: ui/actions/dialogs/FindDialog.cpp:23 ui/actions/dialogs/FindDialog.cpp:93
-#, fuzzy, kde-format
-#| msgid "More Options"
+#, kde-format
 msgid "More Options"
-msgstr "Lisää asetuksia"
+msgstr "Lisää valintoja"
 
 #: ui/actions/dialogs/FindDialog.cpp:31
-#, fuzzy, kde-format
-#| msgid "Search entire sheet"
+#, kde-format
 msgid "Search entire sheet"
-msgstr "Etsi koko taulukko"
+msgstr "Etsi koko laskentataulukosta"
 
 #: ui/actions/dialogs/FindDialog.cpp:35
-#, fuzzy, kde-format
-#| msgid "Search in:"
+#, kde-format
 msgid "Search in:"
-msgstr "Etsi:"
+msgstr "Etsi kohteesta:"
 
 #: ui/actions/dialogs/FindDialog.cpp:43
-#, fuzzy, kde-format
-#| msgid "Cell Values"
+#, kde-format
 msgid "Cell Values"
 msgstr "Solun arvot"
 
 #: ui/actions/dialogs/FindDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Comments"
+#, kde-format
 msgid "Comments"
 msgstr "Kommentit"
 
 #: ui/actions/dialogs/FindDialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "Search direction:"
+#, kde-format
 msgid "Search direction:"
 msgstr "Hakusuunta:"
 
 #: ui/actions/dialogs/FindDialog.cpp:56
-#, fuzzy, kde-format
-#| msgid "Across then Down"
+#, kde-format
 msgid "Across then Down"
-msgstr "Ensin poikittain, sitten alas"
+msgstr "Sivulle, sitten alas"
 
 #: ui/actions/dialogs/FindDialog.cpp:57
-#, fuzzy, kde-format
-#| msgid "Down then Across"
+#, kde-format
 msgid "Down then Across"
-msgstr "Ensin alas, sitten poikittain"
+msgstr "Alas, sitten sivulle"
 
 #: ui/actions/dialogs/FindDialog.cpp:90
-#, fuzzy, kde-format
-#| msgid "Fewer Options"
+#, kde-format
 msgid "Fewer Options"
-msgstr "Vähemmän asetuksia"
+msgstr "Vähemmän valintoja"
 
 #: ui/actions/dialogs/FormulaDialog.cpp:52
-#, fuzzy, kde-format
-#| msgid "Related Functions"
+#, kde-format
 msgid "Set Function"
-msgstr "Samantapaisia funktioita"
+msgstr "Aseta funktio"
 
 #: ui/actions/dialogs/FormulaDialog.cpp:114
-#, fuzzy, kde-format
-#| msgid "Insert function"
+#, kde-format
 msgid "Insert function"
 msgstr "Lisää funktio"
 
 #: ui/actions/dialogs/FormulaDialog.cpp:129
-#, fuzzy, kde-format
-#| msgid "Help"
+#, kde-format
 msgid "Help"
 msgstr "Ohje"
 
 #: ui/actions/dialogs/FormulaDialog.cpp:614
-#, fuzzy, kde-format
-#| msgid "This function has no parameters."
+#, kde-format
 msgid "This function has no parameters."
-msgstr "Tällä funktiolla ei ole parametreja."
+msgstr "Tässä funktiolla ei ole parametreja."
 
 #: ui/actions/dialogs/FormulaDialog.cpp:641
-#, fuzzy, kde-format
-#| msgid "Description is not available."
+#, kde-format
 msgid "Description is not available."
-msgstr "Kuvausta ei ole saatavilla"
+msgstr "Kuvaus ei ole saatavilla."
 
 #: ui/actions/dialogs/GoalSeekDialog.cpp:37
 #: ui/actions/dialogs/GoalSeekDialog.cpp:43
-#, fuzzy, kde-format
-#| msgid "Goal Seek"
+#, kde-format
 msgid "Goal Seek"
-msgstr "Tavoitteen haku"
+msgstr "Tavoitehaku"
 
 #: ui/actions/dialogs/GotoDialog.cpp:27 ui/actions/dialogs/GotoDialog.cpp:29
-#, fuzzy, kde-format
-#| msgid "Goto Cell"
+#, kde-format
 msgid "Goto Cell"
 msgstr "Siirry soluun"
 
 #: ui/actions/dialogs/GotoDialog.cpp:35
-#, fuzzy, kde-format
-#| msgid "Enter cell:"
+#, kde-format
 msgid "Enter cell:"
 msgstr "Anna solu:"
 
 #: ui/actions/dialogs/InsertDialog.cpp:38
 #: ui/actions/dialogs/PasteInsertDialog.cpp:35
-#, fuzzy, kde-format
-#| msgid "Insert"
+#, kde-format
 msgid "Insert"
 msgstr "Lisää"
 
 #: ui/actions/dialogs/InsertDialog.cpp:41
 #: ui/actions/dialogs/PasteInsertDialog.cpp:37
-#, fuzzy, kde-format
-#| msgid "Move towards right"
+#, kde-format
 msgid "Move towards right"
-msgstr "Siirry oikealle"
+msgstr "Siirrä oikealle"
 
 #: ui/actions/dialogs/InsertDialog.cpp:42
 #: ui/actions/dialogs/PasteInsertDialog.cpp:38
-#, fuzzy, kde-format
-#| msgid "Move towards bottom"
+#, kde-format
 msgid "Move towards bottom"
 msgstr "Siirry alaspäin"
 
 #: ui/actions/dialogs/InsertDialog.cpp:43
-#, fuzzy, kde-format
-#| msgid "Insert rows"
+#, kde-format
 msgid "Insert rows"
 msgstr "Lisää rivejä"
 
 #: ui/actions/dialogs/InsertDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Insert columns"
+#, kde-format
 msgid "Insert columns"
 msgstr "Lisää sarakkeita"
 
 #: ui/actions/dialogs/InsertDialog.cpp:45
-#, fuzzy, kde-format
-#| msgid "Insert Cells"
+#, kde-format
 msgid "Insert Cells"
 msgstr "Lisää soluja"
 
 #: ui/actions/dialogs/InsertDialog.cpp:47 ui/actions/dialogs/ListDialog.cpp:78
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgid "Remove"
 msgstr "Poista"
 
 #: ui/actions/dialogs/InsertDialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "Move towards left"
+#, kde-format
 msgid "Move towards left"
-msgstr "Siirry vasemmalle"
+msgstr "Siirrä vasemmalle"
 
 #: ui/actions/dialogs/InsertDialog.cpp:49
-#, fuzzy, kde-format
-#| msgid "Move towards top"
+#, kde-format
 msgid "Move towards top"
 msgstr "Siirry ylöspäin"
 
 #: ui/actions/dialogs/InsertDialog.cpp:50
-#, fuzzy, kde-format
-#| msgid "Remove rows"
+#, kde-format
 msgid "Remove rows"
 msgstr "Poista rivejä"
 
 #: ui/actions/dialogs/InsertDialog.cpp:51
-#, fuzzy, kde-format
-#| msgid "Remove columns"
+#, kde-format
 msgid "Remove columns"
 msgstr "Poista sarakkeita"
 
 #: ui/actions/dialogs/InsertDialog.cpp:52
-#, fuzzy, kde-format
-#| msgid "Remove Cells"
+#, kde-format
 msgid "Remove Cells"
 msgstr "Poista soluja"
 
 #: ui/actions/dialogs/LinkDialog.cpp:58 ui/actions/dialogs/LinkDialog.cpp:59
-#, fuzzy, kde-format
-#| msgid "Insert Link"
+#, kde-format
 msgid "Insert Link"
 msgstr "Lisää linkki"
 
 #: ui/actions/dialogs/LinkDialog.cpp:67
-#, fuzzy, kde-format
-#| msgid "Internet"
+#, kde-format
 msgid "Internet"
 msgstr "Internet"
 
 #: ui/actions/dialogs/LinkDialog.cpp:68
-#, fuzzy, kde-format
-#| msgid "Link to Internet Address"
+#, kde-format
 msgid "Link to Internet Address"
 msgstr "Linkki internetosoitteeseen"
 
 #: ui/actions/dialogs/LinkDialog.cpp:71 ui/actions/dialogs/LinkDialog.cpp:86
 #: ui/actions/dialogs/LinkDialog.cpp:104 ui/actions/dialogs/LinkDialog.cpp:142
-#, fuzzy, kde-format
-#| msgid "Text to display:"
+#, kde-format
 msgid "Text to display:"
 msgstr "Näytettävä teksti:"
 
 #: ui/actions/dialogs/LinkDialog.cpp:74
-#, fuzzy, kde-format
-#| msgid "Internet address:"
+#, kde-format
 msgid "Internet address:"
-msgstr "Internet-osoite:"
+msgstr "Internetosoite:"
 
 #: ui/actions/dialogs/LinkDialog.cpp:82
-#, fuzzy, kde-format
-#| msgid "Email"
+#, kde-format
 msgid "Email"
 msgstr "Sähköposti"
 
 #: ui/actions/dialogs/LinkDialog.cpp:83
-#, fuzzy, kde-format
-#| msgid "Link to Email Address"
+#, kde-format
 msgid "Link to Email Address"
 msgstr "Linkki sähköpostiosoitteeseen"
 
 #: ui/actions/dialogs/LinkDialog.cpp:89
-#, fuzzy, kde-format
-#| msgid "Email address:"
+#, kde-format
 msgid "Email address:"
 msgstr "Sähköpostiosoite:"
 
 #: ui/actions/dialogs/LinkDialog.cpp:93
-#, fuzzy, kde-format
-#| msgid "Subject:"
+#, kde-format
 msgid "Subject:"
-msgstr "Aihe"
+msgstr "Aihe:"
 
 #: ui/actions/dialogs/LinkDialog.cpp:100
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File"
 msgstr "Tiedosto"
 
 #: ui/actions/dialogs/LinkDialog.cpp:101
-#, fuzzy, kde-format
-#| msgid "Link to File"
+#, kde-format
 msgid "Link to File"
 msgstr "Linkki tiedostoon"
 
 #: ui/actions/dialogs/LinkDialog.cpp:107
-#, fuzzy, kde-format
-#| msgid "File location:"
+#, kde-format
 msgid "File location:"
 msgstr "Tiedoston sijainti:"
 
 #: ui/actions/dialogs/LinkDialog.cpp:112
-#, fuzzy, kde-format
-#| msgid "Recent file:"
+#, kde-format
 msgid "Recent file:"
-msgstr "Viimeksi avattu tiedosto:"
+msgstr "Viimeaikainen tiedosto:"
 
 #: ui/actions/dialogs/LinkDialog.cpp:132
-#, fuzzy, kde-format
-#| msgid "No Entries"
+#, kde-format
 msgid "No Entries"
-msgstr "Ei merkintöjä"
+msgstr "Ei tietueita"
 
 #: ui/actions/dialogs/LinkDialog.cpp:139
-#, fuzzy, kde-format
-#| msgid "Link to Cell"
+#, kde-format
 msgid "Link to Cell"
 msgstr "Linkki soluun"
 
 #: ui/actions/dialogs/LinkDialog.cpp:145
-#, fuzzy, kde-format
-#| msgid "Cell or Named Area:"
+#, kde-format
 msgid "Cell or Named Area:"
 msgstr "Solu tai nimetty alue:"
 
 #: ui/actions/dialogs/ListDialog.cpp:45
-#, fuzzy, kde-format
-#| msgid "Custom Lists"
+#, kde-format
 msgid "Custom Lists"
-msgstr "Omat luettelot"
+msgstr "Mukautetut luettelot"
 
-# ”Aakkoslaji” on minusta kökkö, mutta onko parempaakaan vaihtoehtoa?
 #: ui/actions/dialogs/ListDialog.cpp:46
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Case"
+#, kde-format
 msgid "Save Changes"
-msgstr ""
-"Vaihda aakkoslajia\n"
-"aakkoslajin vaihto"
+msgstr "Tallenna muutokset"
 
 #: ui/actions/dialogs/ListDialog.cpp:54
 #, fuzzy, kde-format
@@ -16527,14 +16157,12 @@ msgid "List:"
 msgstr "Luettelo:"
 
 #: ui/actions/dialogs/ListDialog.cpp:61
-#, fuzzy, kde-format
-#| msgid "Entry:"
+#, kde-format
 msgid "Entry:"
-msgstr "Arvo:"
+msgstr "Tietue:"
 
 #: ui/actions/dialogs/ListDialog.cpp:67
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgid "Add"
 msgstr "Lisää"
 
@@ -16544,32 +16172,27 @@ msgid "Cancel"
 msgstr "Peru"
 
 #: ui/actions/dialogs/ListDialog.cpp:75
-#, fuzzy, kde-format
-#| msgid "New"
+#, kde-format
 msgid "New"
 msgstr "Uusi"
 
 #: ui/actions/dialogs/ListDialog.cpp:81
-#, fuzzy, kde-format
-#| msgid "Modify"
+#, kde-format
 msgid "Modify"
-msgstr "Muokkaa"
+msgstr "Muuta"
 
 #: ui/actions/dialogs/ListDialog.cpp:84
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgid "Copy"
 msgstr "Kopioi"
 
 #: ui/actions/dialogs/ListDialog.cpp:240
-#, fuzzy, kde-format
-#| msgid "Do you really want to remove this list?"
+#, kde-format
 msgid "Do you really want to remove this list?"
-msgstr "Haluatko varmasti poistaa luettelon?"
+msgstr "Haluatko varmasti poistaa tämän luettelon?"
 
 #: ui/actions/dialogs/ListDialog.cpp:240
-#, fuzzy, kde-format
-#| msgid "Remove List"
+#, kde-format
 msgid "Remove List"
 msgstr "Poista luettelo"
 
@@ -16586,70 +16209,60 @@ msgstr ""
 "Haluatko jatkaa?"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:50 ui/actions/NamedAreas.cpp:91
-#, fuzzy, kde-format
-#| msgid "Named Areas"
+#, kde-format
 msgid "Named Areas"
 msgstr "Nimetyt alueet"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:71
 #: ui/actions/dialogs/NamedAreaDialog.cpp:175
-#, fuzzy, kde-format
-#| msgid "Area: %1"
+#, kde-format
 msgid "Area: %1"
 msgstr "Alue: %1"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:84
-#, fuzzy, kde-format
-#| msgid "Cells:"
+#, kde-format
 msgid "Cells:"
 msgstr "Solut:"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:91
-#, fuzzy, kde-format
-#| msgid "Sheet:"
+#, kde-format
 msgid "Sheet:"
-msgstr "Taulukko:"
+msgstr "Laskentataulukko:"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:98
-#, fuzzy, kde-format
-#| msgid "Area name:"
+#, kde-format
 msgid "Area name:"
 msgstr "Alueen nimi:"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:104
-#, fuzzy, kde-format
-#| msgid "&Remove"
+#, kde-format
 msgid "&Remove"
-msgstr "&Poista"
+msgstr "P&oista"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:106
-#, fuzzy, kde-format
-#| msgid "Open/Save"
+#, kde-format
 msgid "Save"
-msgstr "Avaus/tallennus"
+msgstr "Tallenna"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:131
 #, kde-format
 msgid "(new area)"
-msgstr ""
+msgstr "(uusi alue)"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:192
-#, fuzzy, kde-format
-#| msgid "Do you really want to remove this named area?"
+#, kde-format
 msgid "Do you really want to remove this named area?"
 msgstr "Haluatko varmasti poistaa tämän nimetyn alueen?"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:193
-#, fuzzy, kde-format
-#| msgid "Remove Named Area"
+#, kde-format
 msgid "Remove Named Area"
 msgstr "Poista nimetty alue"
 
 #: ui/actions/dialogs/NamedAreaDialog.cpp:219
-#, fuzzy, kde-format
-#| msgid "Cell reference is invalid."
+#, kde-format
 msgid "The provided region is not valid."
-msgstr "Virheellinen soluviittaus."
+msgstr "Annettu alue ei ole kelvollinen."
 
 #: ui/actions/dialogs/PasteInsertDialog.cpp:26
 #, fuzzy, kde-format
@@ -16658,8 +16271,7 @@ msgid "Paste Inserting Cells"
 msgstr "Liitä lisäämällä soluja"
 
 #: ui/actions/dialogs/pivot.cpp:29
-#, fuzzy, kde-format
-#| msgid "Select Source"
+#, kde-format
 msgid "Select Source"
 msgstr "Valitse lähde"
 
@@ -16669,8 +16281,7 @@ msgid "Pivot Table Configuration Window"
 msgstr ""
 
 #: ui/actions/dialogs/pivotmain.cpp:51
-#, fuzzy, kde-format
-#| msgid "Add Filter"
+#, kde-format
 msgid "Add Filter"
 msgstr "Lisää suodatin"
 
@@ -16681,67 +16292,54 @@ msgid "Pivot Options"
 msgstr "Bittioperaatiot"
 
 #: ui/actions/dialogs/Resize2Dialog.cpp:31
-#, fuzzy, kde-format
-#| msgid "Resize Row"
+#, kde-format
 msgid "Resize Row"
-msgstr "Muuta rivin kokoa"
+msgstr "Muuta rivin korkeutta"
 
 #: ui/actions/dialogs/Resize2Dialog.cpp:42
-#, fuzzy, kde-format
-#| msgid "Height:"
+#, kde-format
 msgid "Height:"
 msgstr "Korkeus:"
 
 #: ui/actions/dialogs/Resize2Dialog.cpp:78
-#, fuzzy, kde-format
-#| msgid "Resize Column"
+#, kde-format
 msgid "Resize Column"
-msgstr "Muuta sarakkeen kokoa"
+msgstr "Muuta sarakkeen leveyttä"
 
 #: ui/actions/dialogs/Resize2Dialog.cpp:89
-#, fuzzy, kde-format
-#| msgid "Width:"
+#, kde-format
 msgid "Width:"
 msgstr "Leveys:"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:29
-#, fuzzy, kde-format
-#| msgid "Series"
+#, kde-format
 msgid "Series"
-msgstr "Sarja"
+msgstr "Sarjat"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:31
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Series"
+#, kde-format
 msgid "Insert Series"
-msgstr ""
-"Lisää sarja\n"
-"sarjan lisäys"
+msgstr "Lisää sarja"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:38
-#, fuzzy, kde-format
-#| msgid "Insert Values"
+#, kde-format
 msgid "Insert Values"
 msgstr "Lisää arvoja"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:41
-#, fuzzy, kde-format
-#| msgid "Insert the series vertically, one below the other"
+#, kde-format
 msgid "Insert the series vertically, one below the other"
-msgstr "Lisää sarja pystysuuntaan, yläkkäin"
+msgstr "Lisää sarja pystyyn ylhäältä alas"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:43
-#, fuzzy, kde-format
-#| msgid "Insert the series horizontally, from left to right"
+#, kde-format
 msgid "Insert the series horizontally, from left to right"
-msgstr "Lisää sarja vaakasuuntaan, vasemmalta oikealle"
+msgstr "Lisää sarja vaakaan vasemmalta oikealle"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:51
-#, fuzzy, kde-format
-#| msgid "Linear (2,4,6,...)"
+#, kde-format
 msgid "Linear (2,4,6,...)"
-msgstr "Lineaarinen (2, 4, 6,…)"
+msgstr "Lineaarinen (2, 4, 6…)"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:53
 #, fuzzy, kde-format
@@ -16759,10 +16357,9 @@ msgstr ""
 "'Askeleen' verran suurempi kuin edellinen arvo."
 
 #: ui/actions/dialogs/SeriesDialog.cpp:56
-#, fuzzy, kde-format
-#| msgid "Geometric (2,4,8,...)"
+#, kde-format
 msgid "Geometric (2,4,8,...)"
-msgstr "Nouseva (2, 4, 8,…)"
+msgstr "Geometrinen (2, 4, 8…)"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:58
 #, fuzzy, kde-format
@@ -16784,22 +16381,19 @@ msgstr ""
 "viidellä kerrottuna on 625."
 
 #: ui/actions/dialogs/SeriesDialog.cpp:70
-#, fuzzy, kde-format
-#| msgid "Start value:"
+#, kde-format
 msgid "Start value:"
 msgstr "Aloitusarvo:"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:79
-#, fuzzy, kde-format
-#| msgid "Stop value:"
+#, kde-format
 msgid "Stop value:"
-msgstr "Loppuarvo:"
+msgstr "Lopetusarvo:"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:88
-#, fuzzy, kde-format
-#| msgid "Step value:"
+#, kde-format
 msgid "Step value:"
-msgstr "Askelarvo:"
+msgstr "Askel:"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:114
 #, fuzzy, kde-format
@@ -16832,22 +16426,17 @@ msgid "Step value must be different from 1"
 msgstr "Askelarvon on oltava jotakin muuta kuin 1"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:134
-#, fuzzy, kde-format
-#| msgid "Step is negative."
+#, kde-format
 msgid "Step is negative."
-msgstr "Askelarvo on negatiivinen."
+msgstr "Askel on negatiivinen."
 
 #: ui/actions/dialogs/SeriesDialog.cpp:142
-#, fuzzy, kde-format
-#| msgid ""
-#| "The step value must be greater than zero; otherwise, the linear series is "
-#| "infinite."
+#, kde-format
 msgid ""
 "The step value must be greater than zero; otherwise, the linear series is "
 "infinite."
 msgstr ""
-"Askelarvon tulee olla suurempi kuin nolla, muuten lineaarisesta sarjasta "
-"tulisi päättymätön."
+"Askelarvon tulee olla suurempi kuin 0, muuten lineaarinen sarja on ääretön."
 
 #: ui/actions/dialogs/SeriesDialog.cpp:148
 #, fuzzy, kde-format
@@ -16885,14 +16474,12 @@ msgid "Select hidden columns to show:"
 msgstr "Valitse näytettävät piilosarakkeet:"
 
 #: ui/actions/dialogs/SortDialog.cpp:76 ui/actions/dialogs/SortDialog.cpp:220
-#, fuzzy, kde-format
-#| msgid "Column %1"
+#, kde-format
 msgid "Column %1"
 msgstr "Sarake %1"
 
 #: ui/actions/dialogs/SortDialog.cpp:99 ui/actions/dialogs/SortDialog.cpp:210
-#, fuzzy, kde-format
-#| msgid "Row %1"
+#, kde-format
 msgid "Row %1"
 msgstr "Rivi %1"
 
@@ -16909,8 +16496,7 @@ msgid "&First row contains column headers"
 msgstr "&Ensimmäinen rivi sisältää sarakeotsikot"
 
 #: ui/actions/dialogs/SortDialog.cpp:275
-#, fuzzy, kde-format
-#| msgid "Sort"
+#, kde-format
 msgid "Sort"
 msgstr "Lajittele"
 
@@ -16927,14 +16513,12 @@ msgid "Special Paste"
 msgstr "Liitä määräten"
 
 #: ui/actions/dialogs/SpecialPasteDialog.cpp:20
-#, fuzzy, kde-format
-#| msgid "Paste"
+#, kde-format
 msgid "Paste"
 msgstr "Liitä"
 
 #: ui/actions/dialogs/StyleManagerDialog.cpp:32
-#, fuzzy, kde-format
-#| msgid "Style Manager"
+#, kde-format
 msgid "Style Manager"
 msgstr "Tyylien hallinta"
 
@@ -16945,65 +16529,55 @@ msgid "Style"
 msgstr "Tyyli"
 
 #: ui/actions/dialogs/StyleManagerDialog.cpp:47
-#, fuzzy, kde-format
-#| msgid "All Styles"
+#, kde-format
 msgid "All Styles"
 msgstr "Kaikki tyylit"
 
 #: ui/actions/dialogs/StyleManagerDialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "Custom Styles"
+#, kde-format
 msgid "Custom Styles"
-msgstr "Omat tyylit"
+msgstr "Mukautetut tyylit"
 
 #: ui/actions/dialogs/StyleManagerDialog.cpp:49
-#, fuzzy, kde-format
-#| msgid "Hierarchical"
+#, kde-format
 msgid "Hierarchical"
-msgstr "Hierarkinen"
+msgstr "Hierarkkinen"
 
 #: ui/actions/dialogs/StyleManagerDialog.cpp:57
-#, fuzzy, kde-format
-#| msgid "&New..."
+#, kde-format
 msgid "&New..."
 msgstr "&Uusi…"
 
 #: ui/actions/dialogs/StyleManagerDialog.cpp:59
-#, fuzzy, kde-format
-#| msgid "&Modify..."
+#, kde-format
 msgid "&Modify..."
-msgstr "&Muunna…"
+msgstr "&Muuta…"
 
 #: ui/actions/dialogs/StyleManagerDialog.cpp:61
-#, fuzzy, kde-format
-#| msgid "&Delete..."
+#, kde-format
 msgid "&Delete..."
-msgstr "&Poista…"
+msgstr "P&oista…"
 
 #: ui/actions/dialogs/StyleManagerDialog.cpp:168
 #: ui/actions/dialogs/StyleManagerDialog.cpp:171
-#, fuzzy, kde-format
-#| msgid "style%1"
+#, kde-format
 msgid "style%1"
-msgstr "tyyli %1"
+msgstr "tyyli%1"
 
 #: ui/actions/dialogs/SubtotalDialog.cpp:40
-#, fuzzy, kde-format
-#| msgid "Subtotals"
+#, kde-format
 msgid "Subtotals"
 msgstr "Välisummat"
 
 #: ui/actions/dialogs/SubtotalDialog.cpp:42
-#, fuzzy, kde-format
-#| msgid "Remove All"
+#, kde-format
 msgid "Remove All"
 msgstr "Poista kaikki"
 
 #: ui/actions/dialogs/SubtotalDialog.cpp:69
-#, fuzzy, kde-format
-#| msgid "Column '%1' "
+#, kde-format
 msgid "Column '%1' "
-msgstr "Sarake %1 "
+msgstr "Sarake ”%1”"
 
 #: ui/actions/dialogs/SubtotalDialog.cpp:89
 #, fuzzy, kde-format
@@ -17018,10 +16592,9 @@ msgid "StDevP"
 msgstr "StDevP"
 
 #: ui/actions/dialogs/SubtotalDialog.cpp:92
-#, fuzzy, kde-format
-#| msgid "Var"
+#, kde-format
 msgid "Var"
-msgstr "Var"
+msgstr "Muuttuja"
 
 #: ui/actions/dialogs/SubtotalDialog.cpp:93
 #, fuzzy, kde-format
@@ -17042,54 +16615,46 @@ msgid "Validity"
 msgstr "Kelpoisuus"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:42
-#, fuzzy, kde-format
-#| msgid "Clear &All"
+#, kde-format
 msgid "Clear &All"
-msgstr "Tyhjennä &kaikki"
+msgstr "Tyhjennä k&aikki"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:54
-#, fuzzy, kde-format
-#| msgid "Allow:"
+#, kde-format
 msgid "Allow:"
 msgstr "Salli:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:61
-#, fuzzy, kde-format
-#| msgid "Integer"
+#, kde-format
 msgid "Integer"
 msgstr "Kokonaisluku"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:65
-#, fuzzy, kde-format
-#| msgid "Text Length"
+#, kde-format
 msgid "Text Length"
 msgstr "Tekstin pituus"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:66
-#, fuzzy, kde-format
-#| msgid "List"
+#, kde-format
 msgid "List"
 msgstr "Luettelo"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:69
-#, fuzzy, kde-format
-#| msgid "Allow blanks"
+#, kde-format
 msgid "Allow blanks"
 msgstr "Salli tyhjät"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:73
-#, fuzzy, kde-format
-#| msgid "Data:"
+#, kde-format
 msgid "Data:"
-msgstr "Tieto:"
+msgstr "Data:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:89
 #: ui/actions/dialogs/ValidityDialog.cpp:119
 #: ui/actions/dialogs/ValidityDialog.cpp:259
 #: ui/actions/dialogs/ValidityDialog.cpp:275
 #: ui/actions/dialogs/ValidityDialog.cpp:349
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgid "Minimum:"
 msgstr "Minimi:"
 
@@ -17098,8 +16663,7 @@ msgstr "Minimi:"
 #: ui/actions/dialogs/ValidityDialog.cpp:260
 #: ui/actions/dialogs/ValidityDialog.cpp:276
 #: ui/actions/dialogs/ValidityDialog.cpp:350
-#, fuzzy, kde-format
-#| msgid "Maximum:"
+#, kde-format
 msgid "Maximum:"
 msgstr "Maksimi:"
 
@@ -17107,57 +16671,50 @@ msgstr "Maksimi:"
 #: ui/actions/dialogs/ValidityDialog.cpp:289
 #: ui/actions/dialogs/ValidityDialog.cpp:297
 #: ui/actions/dialogs/ValidityDialog.cpp:340
-#, fuzzy, kde-format
-#| msgid "Date:"
+#, kde-format
 msgid "Date:"
-msgstr "Päivämäärä:"
+msgstr "Päiväys:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:109
 #: ui/actions/dialogs/ValidityDialog.cpp:301
 #: ui/actions/dialogs/ValidityDialog.cpp:355
-#, fuzzy, kde-format
-#| msgid "Date minimum:"
+#, kde-format
 msgid "Date minimum:"
-msgstr "Päivämäärä vähintään:"
+msgstr "Päiväys vähintään:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:111
 #: ui/actions/dialogs/ValidityDialog.cpp:302
 #: ui/actions/dialogs/ValidityDialog.cpp:356
-#, fuzzy, kde-format
-#| msgid "Date maximum:"
+#, kde-format
 msgid "Date maximum:"
-msgstr "Päivämäärä enintään:"
+msgstr "Päiväys enintään:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:113
 #: ui/actions/dialogs/ValidityDialog.cpp:312
 #: ui/actions/dialogs/ValidityDialog.cpp:342
-#, fuzzy, kde-format
-#| msgid "Time:"
+#, kde-format
 msgid "Time:"
 msgstr "Aika:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:115
 #: ui/actions/dialogs/ValidityDialog.cpp:316
 #: ui/actions/dialogs/ValidityDialog.cpp:358
-#, fuzzy, kde-format
-#| msgid "Time minimum:"
+#, kde-format
 msgid "Time minimum:"
-msgstr "Aika vähintään:"
+msgstr "Ajan minimi:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:117
 #: ui/actions/dialogs/ValidityDialog.cpp:317
 #: ui/actions/dialogs/ValidityDialog.cpp:359
-#, fuzzy, kde-format
-#| msgid "Time maximum:"
+#, kde-format
 msgid "Time maximum:"
-msgstr "Aika enintään:"
+msgstr "Ajan maksimi:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:123
 #: ui/actions/dialogs/ValidityDialog.cpp:255
 #: ui/actions/dialogs/ValidityDialog.cpp:271
 #: ui/actions/dialogs/ValidityDialog.cpp:336
-#, fuzzy, kde-format
-#| msgid "Number:"
+#, kde-format
 msgid "Number:"
 msgstr "Luku:"
 
@@ -17168,10 +16725,9 @@ msgid "Entries:"
 msgstr "Merkinnät:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:136
-#, fuzzy, kde-format
-#| msgid "&Error Alert"
+#, kde-format
 msgid "Error Alert"
-msgstr "&Virheilmoitus"
+msgstr "Virhehälytys"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:140
 #, fuzzy, kde-format
@@ -17180,10 +16736,9 @@ msgid "Show error message when invalid values are entered"
 msgstr "Näytä virheviesti jos annetaan virheellisiä arvoja"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:145
-#, fuzzy, kde-format
-#| msgid "Action:"
+#, kde-format
 msgid "Action:"
-msgstr "Toiminto:"
+msgstr "Toiminta:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:150
 #, fuzzy, kde-format
@@ -17192,24 +16747,20 @@ msgid "Stop"
 msgstr "Pysäytä"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:151
-#, fuzzy, kde-format
-#| msgid "Warning"
+#, kde-format
 msgid "Warning"
 msgstr "Varoitus"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:156
 #: ui/actions/dialogs/ValidityDialog.cpp:179
-#, fuzzy, kde-format
-#| msgctxt "Title of message"
-#| msgid "Title:"
+#, kde-format
 msgctxt "Title of message"
 msgid "Title:"
 msgstr "Otsikko:"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:163
 #: ui/actions/dialogs/ValidityDialog.cpp:186
-#, fuzzy, kde-format
-#| msgid "Message:"
+#, kde-format
 msgid "Message:"
 msgstr "Viesti:"
 
@@ -17229,48 +16780,41 @@ msgstr "Näytä syöttöohje kun solu on valittuna"
 #: ui/actions/dialogs/ValidityDialog.cpp:466
 #: ui/actions/dialogs/ValidityDialog.cpp:472
 #: ui/actions/dialogs/ValidityDialog.cpp:477
-#, fuzzy, kde-format
-#| msgid "This is not a valid value."
+#, kde-format
 msgid "This is not a valid value."
-msgstr "Arvo ei kelvollinen."
+msgstr "Tämä ei ole kelvollinen arvo."
 
 #: ui/actions/dialogs/ValidityDialog.cpp:483
 #: ui/actions/dialogs/ValidityDialog.cpp:488
-#, fuzzy, kde-format
-#| msgid "This is not a valid time."
+#, kde-format
 msgid "This is not a valid time."
-msgstr "Aika ei ole kelvollinen."
+msgstr "Tämä ei ole kelvollinen kellonaika."
 
 #: ui/actions/dialogs/ValidityDialog.cpp:494
 #: ui/actions/dialogs/ValidityDialog.cpp:499
-#, fuzzy, kde-format
-#| msgid "This is not a valid date."
+#, kde-format
 msgid "This is not a valid date."
-msgstr "Päivämäärä ei ole kelvollinen."
+msgstr "Tämä ei ole kelvollinen päiväys. "
 
 #: ui/actions/DocumentSettings.cpp:22
-#, fuzzy, kde-format
-#| msgid "Document Settings..."
+#, kde-format
 msgid "Document Settings..."
 msgstr "Tiedoston asetukset…"
 
 #: ui/actions/DocumentSettings.cpp:24
-#, fuzzy, kde-format
-#| msgid "Show document settings dialog"
+#, kde-format
 msgid "Show document settings dialog"
-msgstr "Näytä tiedoston asetusikkuna"
+msgstr "Näytä tiedostovalintaikkuna"
 
 #: ui/actions/Editing.cpp:20
-#, fuzzy, kde-format
-#| msgid "Edit the highlighted cell"
+#, kde-format
 msgid "Edit the highlighted cell"
 msgstr "Muokkaa korostettua solua"
 
 #: ui/actions/Editing.cpp:20
-#, fuzzy, kde-format
-#| msgid "Modify Cell"
+#, kde-format
 msgid "Modify Cell"
-msgstr "Muokkaa solua"
+msgstr "Muuta solua"
 
 #: ui/actions/Editing.cpp:40
 #, fuzzy, kde-format
@@ -17287,121 +16831,92 @@ msgstr "Liitä leikepöydän sisältö kohdistimen kohdalle."
 #: ui/actions/Fill.cpp:64
 #, kde-format
 msgid "Fill &Up"
-msgstr ""
+msgstr "Täytä &ylöspäin"
 
 #: ui/actions/Fill.cpp:66
-#, fuzzy, kde-format
-#| msgid "&Down"
+#, kde-format
 msgid "Fill &Down"
-msgstr "&Alas"
+msgstr "Täytä &alaspäin"
 
 #: ui/actions/Fill.cpp:68
-#, fuzzy, kde-format
-#| msgid "&Left"
+#, kde-format
 msgid "Fill &Left"
-msgstr "&Vasemmalle"
+msgstr "Täytä &vasemmalle"
 
 #: ui/actions/Fill.cpp:70
-#, fuzzy, kde-format
-#| msgid "&Right"
+#, kde-format
 msgid "Fill &Right"
-msgstr "&Oikealle"
+msgstr "Täytä &oikealle"
 
 #: ui/actions/Fill.cpp:79
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Fill Selection"
 msgctxt "(qtundo-format)"
 msgid "Fill Selection"
-msgstr ""
-"Täytä valinta\n"
-"valinnan täyttö"
+msgstr "Täytä valinta"
 
 #: ui/actions/FindReplace.cpp:124
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Replace"
 msgctxt "(qtundo-format)"
 msgid "Replace"
-msgstr ""
-"Korvaa\n"
-"korvaus"
+msgstr "Korvaa"
 
 #: ui/actions/Font.cpp:30
-#, fuzzy, kde-format
-#| msgid "Select Font..."
+#, kde-format
 msgid "Select Font..."
 msgstr "Valitse fontti…"
 
 #: ui/actions/Font.cpp:30
-#, fuzzy, kde-format
-#| msgid "Set the cell formatting"
+#, kde-format
 msgid "Set the cell font"
-msgstr "Asettaa solun muotoilun"
+msgstr "Aseta solun fontti"
 
 #: ui/actions/Font.cpp:59 ui/actions/Font.cpp:106 ui/actions/Style.cpp:93
 #: ui/actions/Style.cpp:129 ui/actions/Style.cpp:165 ui/actions/Style.cpp:194
 #: ui/actions/Style.cpp:495 ui/actions/Style.cpp:519
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Font"
 msgctxt "(qtundo-format)"
 msgid "Change Font"
-msgstr ""
-"Muuta fonttia\n"
-"fontin muuttaminen"
+msgstr "Vaihda fontti"
 
 #: ui/actions/Font.cpp:77
-#, fuzzy, kde-format
-#| msgid "Select Font Size"
+#, kde-format
 msgid "Select Font Size"
 msgstr "Valitse fonttikoko"
 
 #: ui/actions/Font.cpp:77
-#, fuzzy, kde-format
-#| msgid "Set the cell formatting"
+#, kde-format
 msgid "Set the cell font size"
-msgstr "Asettaa solun muotoilun"
+msgstr "Aseta solun fonttikoko"
 
 #: ui/actions/Font.cpp:86
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Size"
 msgstr "Fonttikoko"
 
 #: ui/actions/Font.cpp:125
-#, fuzzy, kde-format
-#| msgid "Set the text color"
+#, kde-format
 msgid "Set the text color"
 msgstr "Aseta tekstiväri"
 
 #: ui/actions/Font.cpp:125
-#, fuzzy, kde-format
-#| msgid "Text Color"
+#, kde-format
 msgid "Text Color"
 msgstr "Tekstiväri"
 
 #: ui/actions/Formula.cpp:21
-#, fuzzy, kde-format
-#| msgid "&Function..."
+#, kde-format
 msgid "&Function..."
 msgstr "&Funktio…"
 
 #: ui/actions/Formula.cpp:21
-#, fuzzy, kde-format
-#| msgid "Insert math expression"
+#, kde-format
 msgid "Insert math expression"
 msgstr "Lisää matemaattinen lauseke"
 
 #: ui/actions/Formula.cpp:51 ui/actions/Formula.cpp:59
-#, fuzzy, kde-format
-#| msgid "Formula Selection"
+#, kde-format
 msgid "Formula Selection"
 msgstr "Kaavan valinta"
 
 #: ui/actions/Formula.cpp:51 ui/actions/Formula.cpp:60
-#, fuzzy, kde-format
-#| msgid "Insert a function"
+#, kde-format
 msgid "Insert a function"
 msgstr "Lisää funktio"
 
@@ -17412,10 +16927,9 @@ msgid "Others..."
 msgstr "Muut…"
 
 #: ui/actions/GoalSeek.cpp:27
-#, fuzzy, kde-format
-#| msgid "&Goal Seek..."
+#, kde-format
 msgid "&Goal Seek..."
-msgstr "&Tavoitteen haku…"
+msgstr "Tavoite&haku…"
 
 #: ui/actions/GoalSeek.cpp:27
 #, fuzzy, kde-format
@@ -17424,125 +16938,99 @@ msgid "Repeating calculation to find a specific value"
 msgstr "Toistuva laskutoimitus määräarvon löytämiseksi"
 
 #: ui/actions/GoalSeek.cpp:59 ui/actions/GoalSeek.cpp:66
-#, fuzzy, kde-format
-#| msgid "Cell reference is invalid."
+#, kde-format
 msgid "Cell reference is invalid."
-msgstr "Virheellinen soluviittaus."
+msgstr "Soluviite on virheellinen."
 
 #: ui/actions/GoalSeek.cpp:75
-#, fuzzy, kde-format
-#| msgid "Target value is invalid."
+#, kde-format
 msgid "Target value is invalid."
-msgstr "Virheellinen kohdearvo."
+msgstr "Kohdearvo on virheellinen."
 
 #: ui/actions/GoalSeek.cpp:84
-#, fuzzy, kde-format
-#| msgid "Source cell must contain a numeric value."
+#, kde-format
 msgid "Source cell must contain a numeric value."
-msgstr "Lähdesolussa täytyy olla numeerinen arvo."
+msgstr "Lähdesolussa ei saa olla numeerista arvoa."
 
 #: ui/actions/GoalSeek.cpp:90
-#, fuzzy, kde-format
-#| msgid "Target cell must contain a formula."
+#, kde-format
 msgid "Target cell must contain a formula."
-msgstr "Kohdesolussa täytyy olla kaava."
+msgstr "Kohdesolussa tulee olla kaava."
 
 #: ui/actions/GoalSeek.cpp:95
 #, kde-format
 msgid "Solving ..."
-msgstr ""
+msgstr "Ratkaistaan…"
 
 #: ui/actions/GoalSeek.cpp:169
-#, fuzzy, kde-format
-#| msgid "Goal seeking with cell %1 found a solution:"
+#, kde-format
 msgid "Goal seeking with cell %1 found a solution."
-msgstr "Solun %1 tavoitteen haussa löytyi ratkaisu:"
+msgstr "Tavoitehaku solulla %1 löysi ratkaisun."
 
 #: ui/actions/GoalSeek.cpp:179
-#, fuzzy, kde-format
-#| msgid "Goal seeking with cell %1 has found NO solution."
+#, kde-format
 msgid "Goal seeking with cell %1 has found NO solution."
-msgstr "Solun %1 tavoitteen hakuun EI LÖYTYNYT ratkaisuja."
+msgstr "Tavoitehaku solulla %1 EI löytänyt ratkaisua."
 
 #: ui/actions/Goto.cpp:25
-#, fuzzy, kde-format
-#| msgid "Goto Cell..."
+#, kde-format
 msgid "Goto Cell..."
 msgstr "Siirry soluun…"
 
 #: ui/actions/Goto.cpp:25
-#, fuzzy, kde-format
-#| msgid "Move to a particular cell"
+#, kde-format
 msgid "Move to a particular cell"
 msgstr "Siirry tiettyyn soluun"
 
 #: ui/actions/Goto.cpp:34
-#, fuzzy, kde-format
-#| msgid "Goto"
+#, kde-format
 msgid "Goto"
 msgstr "Siirry"
 
 #: ui/actions/Goto.cpp:44
-#, fuzzy, kde-format
-#| msgid "This is not a valid time."
+#, kde-format
 msgid "That is not a valid cell."
-msgstr "Aika ei ole kelvollinen."
+msgstr "Tämä ei ole kelvollinen solu."
 
 #: ui/actions/Indent.cpp:26
-#, fuzzy, kde-format
-#| msgid "Decrease Indent"
+#, kde-format
 msgid "Decrease Indent"
 msgstr "Vähennä sisennystä"
 
 #: ui/actions/Indent.cpp:26
-#, fuzzy, kde-format
-#| msgid "Increase Indent"
+#, kde-format
 msgid "Increase Indent"
-msgstr "Kasvata sisennystä"
+msgstr "Lisää sisennystä"
 
 #: ui/actions/Indent.cpp:28
-#, fuzzy, kde-format
-#| msgid "Decrease the indentation"
+#, kde-format
 msgid "Decrease the indentation"
 msgstr "Vähennä sisennystä"
 
 #: ui/actions/Indent.cpp:28
-#, fuzzy, kde-format
-#| msgid "Increase the indentation"
+#, kde-format
 msgid "Increase the indentation"
-msgstr "Kasvata sisennystä"
+msgstr "Lisää sisennystä"
 
 #: ui/actions/Indent.cpp:96
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Increase Indentation"
 msgctxt "(qtundo-format)"
 msgid "Increase Indentation"
-msgstr ""
-"Kasvata sisennystä\n"
-"sisennyksen kasvattaminen"
+msgstr "Lisää sisennystä"
 
 #: ui/actions/Indent.cpp:98
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Decrease Indentation"
 msgctxt "(qtundo-format)"
 msgid "Decrease Indentation"
-msgstr ""
-"Pienennä sisennystä\n"
-"sisennyksen pienentäminen"
+msgstr "Vähennä sisennystä"
 
 #: ui/actions/InsertFromDatabase.cpp:20
-#, fuzzy, kde-format
-#| msgid "From &Database..."
+#, kde-format
 msgid "From &Database..."
-msgstr "&Tietokannasta…"
+msgstr "T&ietokannasta…"
 
 #: ui/actions/InsertFromDatabase.cpp:20
-#, fuzzy, kde-format
-#| msgid "Insert data from a SQL database"
+#, kde-format
 msgid "Insert data from a SQL database"
-msgstr "Lisää tietoja SQL-tietokannasta"
+msgstr "Lisää tietoa SQL-tietokannasta"
 
 #: ui/actions/InsertFromDatabase.cpp:45
 #, fuzzy, kde-format
@@ -17557,30 +17045,22 @@ msgstr ""
 "asennettava tarvittavat Qt-tietokanta-ajurit."
 
 #: ui/actions/InsertSeries.cpp:27
-#, fuzzy, kde-format
-#| msgid "&Series..."
+#, kde-format
 msgid "&Series..."
-msgstr "&Sarja…"
+msgstr "Sar&ja…"
 
 #: ui/actions/InsertSeries.cpp:27
-#, fuzzy, kde-format
-#| msgid "Insert a series"
+#, kde-format
 msgid "Insert a series"
 msgstr "Lisää sarja"
 
 #: ui/actions/InsertSeries.cpp:60
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Series"
 msgctxt "(qtundo-format)"
 msgid "Insert Series"
-msgstr ""
-"Lisää sarja\n"
-"sarjan lisäys"
+msgstr "Lisää sarja"
 
 #: ui/actions/InsertSpecialChar.cpp:30
-#, fuzzy, kde-format
-#| msgid "S&pecial Character..."
+#, kde-format
 msgid "S&pecial Character..."
 msgstr "&Erikoismerkki…"
 
@@ -17597,54 +17077,39 @@ msgid "Run Inspector..."
 msgstr "Suorita tarkistus…"
 
 #: ui/actions/Link.cpp:23
-#, fuzzy, kde-format
-#| msgid "&Link..."
+#, kde-format
 msgid "&Link..."
 msgstr "&Linkki…"
 
 #: ui/actions/Link.cpp:23
-#, fuzzy, kde-format
-#| msgid "Insert an Internet hyperlink"
+#, kde-format
 msgid "Insert an Internet hyperlink"
-msgstr "Lisää Internet-hyperlinkki"
+msgstr "Lisää internethyperlinkki"
 
 #: ui/actions/Link.cpp:65
-#, fuzzy, kde-format
-#| msgid "Link"
+#, kde-format
 msgid "Link"
 msgstr "Linkki"
 
 #: ui/actions/Link.cpp:65
-#, fuzzy, kde-format
-#| msgid "Remove a link"
+#, kde-format
 msgid "Remove a link"
 msgstr "Poista linkki"
 
 #: ui/actions/Link.cpp:74
-#, fuzzy, kde-format
-#| msgid "Remove Link"
+#, kde-format
 msgid "Remove Link"
 msgstr "Poista linkki"
 
 #: ui/actions/Link.cpp:92
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Remove Link"
 msgctxt "(qtundo-format)"
 msgid "Remove Link"
-msgstr ""
-"Poista linkki\n"
-"linkin poisto"
+msgstr "Poista linkki"
 
 #: ui/actions/Link.cpp:92
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Link"
 msgctxt "(qtundo-format)"
 msgid "Set Link"
-msgstr ""
-"Aseta linkki\n"
-"linkin asettaminen"
+msgstr "Aseta linkki"
 
 #: ui/actions/ListChoose.cpp:28
 #, fuzzy, kde-format
@@ -17653,64 +17118,52 @@ msgid "Selection List..."
 msgstr "Valintaluettelo…"
 
 #: ui/actions/Merge.cpp:19
-#, fuzzy, kde-format
-#| msgid "Merge Cells Horizontally"
+#, kde-format
 msgid "Merge Cells Horizontally"
 msgstr "Yhdistä solut vaakasuunnassa"
 
 #: ui/actions/Merge.cpp:19
-#, fuzzy, kde-format
-#| msgid "Merge Cells Vertically"
+#, kde-format
 msgid "Merge Cells Vertically"
 msgstr "Yhdistä solut pystysuunnassa"
 
 #: ui/actions/Merge.cpp:34
-#, fuzzy, kde-format
-#| msgid "Merge the selected region horizontally"
+#, kde-format
 msgid "Merge the selected region horizontally"
-msgstr "Yhdistä valittu alue vaakasuuntaisesti"
+msgstr "Yhdistä valittu alue vaakasuunnassa"
 
 #: ui/actions/Merge.cpp:36
-#, fuzzy, kde-format
-#| msgid "Merge the selected region vertically"
+#, kde-format
 msgid "Merge the selected region vertically"
-msgstr "Yhdistä valittu alue pystysuuntaisesti"
+msgstr "Yhdistä valittu alue pystysuunnassa"
 
 #: ui/actions/Merge.cpp:38
-#, fuzzy, kde-format
-#| msgid "Merge the selected region"
+#, kde-format
 msgid "Merge the selected region"
 msgstr "Yhdistä valittu alue"
 
 #: ui/actions/Merge.cpp:66
-#, fuzzy, kde-format
-#| msgid "Dissociate Cells"
+#, kde-format
 msgid "Dissociate Cells"
 msgstr "Jaa solut"
 
 #: ui/actions/Merge.cpp:66
-#, fuzzy, kde-format
-#| msgid "Unmerge the selected region"
+#, kde-format
 msgid "Unmerge the selected region"
-msgstr "Erota valitun alueet solut"
+msgstr "Jaa valittu alue"
 
 #: ui/actions/NamedAreas.cpp:28
-#, fuzzy, kde-format
-#| msgid "Area Name..."
+#, kde-format
 msgid "Area Name..."
 msgstr "Alueen nimi…"
 
 #: ui/actions/NamedAreas.cpp:28
-#, fuzzy, kde-format
-#| msgid "Set a name for a region of the spreadsheet"
+#, kde-format
 msgid "Set a name for a region of the spreadsheet"
-msgstr "Asettaa laskentataulukon alueelle nimen."
+msgstr "Aseta laskentataulukon alueelle nimi"
 
 #: ui/actions/NamedAreas.cpp:53
-#, fuzzy, kde-format
-#| msgid ""
-#| "The named area '%1' already exists.\n"
-#| "Do you want to replace it?"
+#, kde-format
 msgid ""
 "The named area '%1' already exists.\n"
 "Do you want to replace it?"
@@ -17719,30 +17172,22 @@ msgstr ""
 "Haluatko korvata sen?"
 
 #: ui/actions/NamedAreas.cpp:56
-#, fuzzy, kde-format
-#| msgid "Replace Named Area"
+#, kde-format
+msgid "Replace Named Area"
+msgstr "Poista nimetty alue"
+
+#: ui/actions/NamedAreas.cpp:65
+msgctxt "(qtundo-format)"
 msgid "Replace Named Area"
 msgstr "Korvaa nimetty alue"
 
-#: ui/actions/NamedAreas.cpp:65
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Replace Named Area"
-msgctxt "(qtundo-format)"
-msgid "Replace Named Area"
-msgstr ""
-"Korvaa nimetty alue\n"
-"nimetyn alueen korvaaminen"
-
 #: ui/actions/NamedAreas.cpp:81
-#, fuzzy, kde-format
-#| msgid "Edit or select named areas"
+#, kde-format
 msgid "Edit or select named areas"
-msgstr "Muokkaa tai valitsee nimettyjä alueita"
+msgstr "Muokkaa tai valitse nimettyjä alueita"
 
 #: ui/actions/NamedAreas.cpp:81
-#, fuzzy, kde-format
-#| msgid "Named Areas..."
+#, kde-format
 msgid "Named Areas..."
 msgstr "Nimetyt alueet…"
 
@@ -17759,16 +17204,14 @@ msgid "Set a manual page break before the row"
 msgstr "Aseta pakollinen sivunvaihto ennen riviä"
 
 #: ui/actions/PageBreak.cpp:30
-#, fuzzy, kde-format
-#| msgid "Row Break"
+#, kde-format
 msgid "Row Break"
 msgstr "Rivin katkaisu"
 
 #: ui/actions/PageBreak.cpp:74
-#, fuzzy, kde-format
-#| msgid "Break Before Column"
+#, kde-format
 msgid "Break Before Column"
-msgstr "Vaihto ennen saraketta"
+msgstr "Katkaise ennen saraketta"
 
 #: ui/actions/PageBreak.cpp:74
 #, fuzzy, kde-format
@@ -17777,8 +17220,7 @@ msgid "Set a manual page break before the column"
 msgstr "Aseta pakollinen sivunvaihto ennen saraketta"
 
 #: ui/actions/PageBreak.cpp:83
-#, fuzzy, kde-format
-#| msgid "Column Break"
+#, kde-format
 msgid "Column Break"
 msgstr "Sarakkeen katkaisu"
 
@@ -17825,16 +17267,14 @@ msgid "Create Pivot Tables"
 msgstr "&Välisummat"
 
 #: ui/actions/Pivot.cpp:29
-#, fuzzy, kde-format
-#| msgid "You must select multiple cells."
+#, kde-format
 msgid "You must select multiple cells."
-msgstr "On valittava useampi solu."
+msgstr "Valitse useita soluja."
 
 #: ui/actions/SelectAll.cpp:20
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgid "Selects all cells in the current sheet"
-msgstr "Valitsee laskentataulukon kaikki solut"
+msgstr "Valitsee nykyisen laskentataulukon kaikki solut"
 
 #: ui/actions/ShowTableView.cpp:23
 #, fuzzy, kde-format
@@ -17843,14 +17283,12 @@ msgid "Show QTableView..."
 msgstr "Näytä QTableView…"
 
 #: ui/actions/Sort.cpp:25
-#, fuzzy, kde-format
-#| msgid "&Sort..."
+#, kde-format
 msgid "&Sort..."
-msgstr "&Lajittele…"
+msgstr "La&jittele…"
 
 #: ui/actions/Sort.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sort a group of cells"
+#, kde-format
 msgid "Sort a group of cells"
 msgstr "Lajittele soluryhmä"
 
@@ -17879,14 +17317,9 @@ msgid "Sort a group of cells in decreasing(last to first) order"
 msgstr "Lajittele soluryhmä laskevasti (lopusta alkuun)"
 
 #: ui/actions/Sort.cpp:183
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Sort Data"
 msgctxt "(qtundo-format)"
 msgid "Sort Data"
-msgstr ""
-"Lajittele tietoja\n"
-"tietojen lajittelu"
+msgstr "Lajittele tietoa"
 
 #: ui/actions/SpellCheck.cpp:84
 #, fuzzy, kde-format
@@ -17895,29 +17328,25 @@ msgid "Do you want to check the spelling in the next sheet?"
 msgstr "Haluatko tarkistaa seuraavan laskentataulukon oikeinkirjoituksen?"
 
 #: ui/actions/SpellCheck.cpp:88
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "@action:button"
 msgid "Check next sheet"
-msgstr "Siirry seuraavaan laskentataulukkoon"
+msgstr "Tarkista seuraava laskentataulukko"
 
 #: ui/actions/SpellCheck.cpp:237
-#, fuzzy, kde-format
-#| msgid "Check the spelling"
+#, kde-format
 msgid "Check the spelling"
-msgstr "Oikolue"
+msgstr "Tarkista oikeinkirjoitus"
 
 #: ui/actions/Style.cpp:29
-#, fuzzy, kde-format
-#| msgid "Cell Format..."
+#, kde-format
 msgid "Cell Format..."
-msgstr "Solun muotoilu…"
+msgstr "Solun muoto…"
 
 #: ui/actions/Style.cpp:29
-#, fuzzy, kde-format
-#| msgid "Set the cell formatting"
+#, kde-format
 msgid "Set the cell formatting"
-msgstr "Asettaa solun muotoilun"
+msgstr "Aseta solun muotoilu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, weight_combo)
 #: ui/actions/Style.cpp:76 ui/dialogs/FontWidget.ui:83
@@ -17938,8 +17367,7 @@ msgid "Underline"
 msgstr "Alleviivattu"
 
 #: ui/actions/Style.cpp:184
-#, fuzzy, kde-format
-#| msgid "Strike Out"
+#, kde-format
 msgid "Strike Out"
 msgstr "Yliviivaus"
 
@@ -17950,85 +17378,59 @@ msgid "Make the cell text wrap onto multiple lines"
 msgstr "Rivitä solun teksti useammalle riville"
 
 #: ui/actions/Style.cpp:213
-#, fuzzy, kde-format
-#| msgid "Wrap Text"
+#, kde-format
 msgid "Wrap Text"
-msgstr "Rivitä teksti"
+msgstr "Tekstin rivitys"
 
 #: ui/actions/Style.cpp:222
-#, fuzzy, kde-format
-#| msgid "Wrap"
+#, kde-format
 msgid "Wrap"
 msgstr "Rivitys"
 
 #: ui/actions/Style.cpp:230
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Wrap Text"
 msgctxt "(qtundo-format)"
 msgid "Wrap Text"
-msgstr ""
-"Rivitä teksti\n"
-"tekstin rivittäminen"
+msgstr "Tekstin rivitys"
 
 #: ui/actions/Style.cpp:247
-#, fuzzy, kde-format
-#| msgid "Print cell contents vertically"
+#, kde-format
 msgid "Print cell contents vertically"
-msgstr "Tulosta solun sisältö pystysuuntaisesti"
+msgstr "Tulosta solun sisältö pystysuuntaan"
 
 #: ui/actions/Style.cpp:247
-#, fuzzy, kde-format
-#| msgid "Vertical Text"
+#, kde-format
 msgid "Vertical Text"
-msgstr "Pystysuuntainen teksti"
+msgstr "Pystyteksti"
 
 #: ui/actions/Style.cpp:257
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Vertical Text"
 msgctxt "(qtundo-format)"
 msgid "Vertical Text"
-msgstr ""
-"Pystysuuntainen teksti\n"
-"pystysuuntainen teksti"
+msgstr "Pystyteksti"
 
 #: ui/actions/Style.cpp:274
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Number Format"
+#, kde-format
 msgid "Number Format"
-msgstr ""
-"Lukumuoto\n"
-"lukumuoto"
+msgstr "Lukumuoto"
 
 #: ui/actions/Style.cpp:274
-#, fuzzy, kde-format
-#| msgid "Set the cell formatting"
+#, kde-format
 msgid "Set the cell formatting to a number"
-msgstr "Asettaa solun muotoilun"
+msgstr "Aseta solun muotoilu luvuksi"
 
 #: ui/actions/Style.cpp:291
-#, fuzzy
-#| msgid "First number"
 msgctxt "(qtundo-format)"
 msgid "Format Number"
-msgstr "Ensimmäinen luku"
+msgstr "Muotoile luku"
 
 #: ui/actions/Style.cpp:307
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Scientific Format"
+#, kde-format
 msgid "Scientific Format"
-msgstr ""
-"Tieteellinen muoto\n"
-"tieteellinen muoto"
+msgstr "Tieteellinen muoto"
 
 #: ui/actions/Style.cpp:307
-#, fuzzy, kde-format
-#| msgid "Set the cell formatting to look like a percentage"
+#, kde-format
 msgid "Set the cell formatting to a scientific format"
-msgstr "Muuta solun muotoilu prosenttimuotoon"
+msgstr "Aseta solun muotoiluksi tieteellinen muoto"
 
 #: ui/actions/Style.cpp:316 ui/dialogs/LayoutPage_Float.cpp:84
 #, kde-format
@@ -18036,23 +17438,19 @@ msgid "Scientific"
 msgstr "Tieteellinen"
 
 #: ui/actions/Style.cpp:324
-#, fuzzy
-#| msgid "Scientific"
 msgctxt "(qtundo-format)"
 msgid "Format Scientific"
-msgstr "Tieteellinen"
+msgstr "Muotoile tieteellisesti"
 
 #: ui/actions/Style.cpp:342
-#, fuzzy, kde-format
-#| msgid "Percent Format"
+#, kde-format
 msgid "Percent Format"
 msgstr "Prosenttimuoto"
 
 #: ui/actions/Style.cpp:344
-#, fuzzy, kde-format
-#| msgid "Set the cell formatting to look like a percentage"
+#, kde-format
 msgid "Set the cell formatting to look like a percentage"
-msgstr "Muuta solun muotoilu prosenttimuotoon"
+msgstr "Aseta solun muotoilu näyttämään prosenttiarvoa"
 
 #: ui/actions/Style.cpp:353 ui/dialogs/LayoutPage_Float.cpp:70
 #, kde-format
@@ -18060,26 +17458,19 @@ msgid "Percent"
 msgstr "Prosentti"
 
 #: ui/actions/Style.cpp:361
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Format Percent"
 msgctxt "(qtundo-format)"
 msgid "Format Percent"
-msgstr ""
-"Prosenttien muotoilu\n"
-"prosenttien muotoilu"
+msgstr "Muotoile prosenteiksi"
 
 #: ui/actions/Style.cpp:379
-#, fuzzy, kde-format
-#| msgid "Money Format"
+#, kde-format
 msgid "Money Format"
-msgstr "Valuuttamuoto"
+msgstr "Rahamuoto"
 
 #: ui/actions/Style.cpp:381
-#, fuzzy, kde-format
-#| msgid "Set the cell formatting to look like your local currency"
+#, kde-format
 msgid "Set the cell formatting to look like your local currency"
-msgstr "Muuta solun muotoilu paikalliseen valuuttamuotoon"
+msgstr "Aseta solun muotoilu näyttämään paikallista valuuttaa"
 
 #: ui/actions/Style.cpp:390 ui/dialogs/LayoutPage_Float.cpp:77
 #, kde-format
@@ -18087,167 +17478,122 @@ msgid "Money"
 msgstr "Valuutta"
 
 #: ui/actions/Style.cpp:398
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Format Money"
 msgctxt "(qtundo-format)"
 msgid "Format Money"
-msgstr ""
-"Valuutan muotoilu\n"
-"valuutan muotoilu"
+msgstr "Muotoile rahaksi"
 
 #: ui/actions/Style.cpp:414
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Date Format"
+#, kde-format
 msgid "Date Format"
-msgstr ""
-"Päiväysmuoto\n"
-"päiväysmuoto"
+msgstr "Päiväysmuoto"
 
 #: ui/actions/Style.cpp:414
-#, fuzzy, kde-format
-#| msgid "Set the cell formatting"
+#, kde-format
 msgid "Set the cell formatting to a date"
-msgstr "Asettaa solun muotoilun"
+msgstr "Aseta solun muotoilu päiväykseksi"
 
 #: ui/actions/Style.cpp:431
-#, fuzzy
-#| msgid "Format"
 msgctxt "(qtundo-format)"
 msgid "Format Date"
-msgstr "Muotoilu"
+msgstr "Muotoile päiväykseksi"
 
 #: ui/actions/Style.cpp:447
-#, fuzzy, kde-format
-#| msgid "Set the cell formatting"
+#, kde-format
 msgid "Set the cell formatting to a time"
-msgstr "Asettaa solun muotoilun"
+msgstr "Aseta solun muotoilu kellonajaksi"
 
 #: ui/actions/Style.cpp:447
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Time Format"
+#, kde-format
 msgid "Time Format"
-msgstr ""
-"Kellonaikamuoto\n"
-"kellonaikamuoto"
+msgstr "Kellonajan muoto"
 
 #: ui/actions/Style.cpp:464
-#, fuzzy
-#| msgid "Format"
 msgctxt "(qtundo-format)"
 msgid "Format Time"
-msgstr "Muotoilu"
+msgstr "Muotoile kellonajaksi"
 
 #: ui/actions/Style.cpp:480
-#, fuzzy, kde-format
-#| msgid "Increase Font Size"
+#, kde-format
 msgid "Increase Font Size"
 msgstr "Suurenna fonttikokoa"
 
 #: ui/actions/Style.cpp:504
-#, fuzzy, kde-format
-#| msgid "Decrease Font Size"
+#, kde-format
 msgid "Decrease Font Size"
 msgstr "Pienennä fonttikokoa"
 
 #: ui/actions/Style.cpp:530
-#, fuzzy, kde-format
-#| msgid "Increase Precision"
+#, kde-format
 msgid "Increase Precision"
 msgstr "Lisää tarkkuutta"
 
 #: ui/actions/Style.cpp:532
-#, fuzzy, kde-format
-#| msgid "Increase the decimal precision shown onscreen"
+#, kde-format
 msgid "Increase the decimal precision shown onscreen"
-msgstr "Lisää näytöllä esitettyä tarkkuutta"
+msgstr "Lisää näytöllä näytettävien desimaalien määrää"
 
 #: ui/actions/Style.cpp:549
-#, fuzzy, kde-format
-#| msgid "Decrease Precision"
+#, kde-format
 msgid "Decrease Precision"
 msgstr "Vähennä tarkkuutta"
 
 #: ui/actions/Style.cpp:551
-#, fuzzy, kde-format
-#| msgid "Decrease the decimal precision shown onscreen"
+#, kde-format
 msgid "Decrease the decimal precision shown onscreen"
-msgstr "Vähennä näytöllä esitettyä tarkkuutta"
+msgstr "Vähennä näytöllä näytettävien desimaalien määrää"
 
 #: ui/actions/Style.cpp:597
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Increase Precision"
 msgctxt "(qtundo-format)"
 msgid "Increase Precision"
-msgstr ""
-"Lisää tarkkuutta\n"
-"tarkkuuden lisäys"
+msgstr "Lisää tarkkuutta"
 
 #: ui/actions/Style.cpp:599
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Decrease Precision"
 msgctxt "(qtundo-format)"
 msgid "Decrease Precision"
-msgstr ""
-"Vähennä tarkkuutta\n"
-"tarkkuuden vähennys"
+msgstr "Vähennä tarkkuutta"
 
 #: ui/actions/Style.cpp:603
-#, fuzzy, kde-format
-#| msgid "Resets to the default format"
+#, kde-format
 msgid "Resets to the default format"
-msgstr "Palauttaa oletusmuotoilun"
+msgstr "Palaa oletusmuotoiluun"
 
 #: ui/actions/Style.cpp:613
-#, fuzzy
-#| msgid "Sheet Style"
 msgctxt "(qtundo-format)"
 msgid "Set Default Style"
-msgstr "Taulukon tyyli"
+msgstr "Aseta oletustyyliksi"
 
 #: ui/actions/Style.cpp:622
-#, fuzzy, kde-format
-#| msgid "Background Color"
+#, kde-format
 msgid "Background Color"
 msgstr "Taustaväri"
 
 #: ui/actions/Style.cpp:622
-#, fuzzy, kde-format
-#| msgid "Set the background color"
+#, kde-format
 msgid "Set the background color"
 msgstr "Aseta taustaväri"
 
 #: ui/actions/Styles.cpp:31
-#, fuzzy, kde-format
-#| msgid "Create Style From Cell..."
+#, kde-format
 msgid "Create Style From Cell..."
-msgstr "Luo tyyli solusta…"
+msgstr "Luo solusta tyyli…"
 
 #: ui/actions/Styles.cpp:31
-#, fuzzy, kde-format
-#| msgid "Create a new style based on the currently selected cell"
+#, kde-format
 msgid "Create a new style based on the currently selected cell"
-msgstr "Luo uusi tyyli valitun solun pohjalta"
+msgstr "Luo valitun solun pohjalta uuden tyylin"
 
 #: ui/actions/Styles.cpp:40
-#, fuzzy, kde-format
-#| msgid "Style From Cell"
+#, kde-format
 msgid "Style From Cell"
-msgstr "Tyyli solusta"
+msgstr "Solusta tyyli"
 
 #: ui/actions/Styles.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Style From Cell"
+#, kde-format
 msgid "Create Style From Cell"
-msgstr "Luo tyyli solusta"
+msgstr "Luo solusta tyyli"
 
 #: ui/actions/Styles.cpp:61
-#, fuzzy, kde-format
-#| msgid "The style name cannot be empty."
+#, kde-format
 msgid "The style name cannot be empty."
 msgstr "Tyylin nimi ei voi olla tyhjä."
 
@@ -18257,38 +17603,31 @@ msgid "A style with this name already exists."
 msgstr "Tämän niminen tyyli on jo olemassa."
 
 #: ui/actions/Styles.cpp:86
-#, fuzzy, kde-format
-#| msgid "Edit and organize cell styles"
+#, kde-format
 msgid "Edit and organize cell styles"
-msgstr "Muokkaa ja hallitse solutyylejä"
+msgstr "Muokkaa ja järjestele solutyylejä"
 
 #: ui/actions/Styles.cpp:86
-#, fuzzy, kde-format
-#| msgid "Style Manager..."
+#, kde-format
 msgid "Style Manager..."
 msgstr "Tyylien hallinta…"
 
 #: ui/actions/Styles.cpp:122
-#, fuzzy, kde-format
-#| msgid "Apply a predefined style to the selected cells"
+#, kde-format
 msgid "Apply a predefined style to the selected cells"
-msgstr "Käytä ennalta määriteltyä tyyliä valituille soluille."
+msgstr "Käytä valittuihin soluihin esimääritettyä tyyliä"
 
 #: ui/actions/Subtotals.cpp:21
-#, fuzzy, kde-format
-#| msgid "&Subtotals..."
+#, kde-format
 msgid "&Subtotals..."
-msgstr "&Välisummat"
+msgstr "&Välisummat…"
 
 #: ui/actions/Subtotals.cpp:21
-#, fuzzy, kde-format
-#| msgid "Create different kind of subtotals to a list or database"
+#, kde-format
 msgid "Create different kind of subtotals to a list or database"
-msgstr "Luo erilaisia välisummia luetteloon tai tietokantaan"
+msgstr "Luo luetteloon tai tietokantaan erilaisia välisummia"
 
 #: ui/actions/Subtotals.cpp:118
-#, fuzzy
-#| msgid "Subtotals"
 msgctxt "(qtundo-format)"
 msgid "Subtotals"
 msgstr "Välisummat"
@@ -18312,24 +17651,14 @@ msgid "First Letter Upper"
 msgstr "Alkukirjain suuraakkoseksi"
 
 #: ui/actions/TextCase.cpp:50
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Switch to uppercase"
 msgctxt "(qtundo-format)"
 msgid "Switch to uppercase"
-msgstr ""
-"Muuta suuraakkosiin\n"
-"suuraakkosiin muuttaminen"
+msgstr "Vaihda suuraakkosiksi"
 
 #: ui/actions/TextCase.cpp:53
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Switch to lowercase"
 msgctxt "(qtundo-format)"
 msgid "Switch to lowercase"
-msgstr ""
-"Muuta pienaakkosiin\n"
-"pienaakkosiin muuttaminen"
+msgstr "Vaihda pienaakkosiksi"
 
 #: ui/actions/TextCase.cpp:56
 #, fuzzy
@@ -18342,14 +17671,12 @@ msgstr ""
 "alkukirjaimen suuraakkostaminen"
 
 #: ui/actions/TextCase.cpp:95
-#, fuzzy, kde-format
-#| msgid "Upper Case"
+#, kde-format
 msgid "Upper Case"
 msgstr "Suuraakkoset"
 
 #: ui/actions/TextCase.cpp:97
-#, fuzzy, kde-format
-#| msgid "Lower Case"
+#, kde-format
 msgid "Lower Case"
 msgstr "Pienaakkoset"
 
@@ -18372,10 +17699,9 @@ msgid "Convert all letters to lower case"
 msgstr "Muuta kirjaimet pienaakkosiksi"
 
 #: ui/actions/TextCase.cpp:112
-#, fuzzy, kde-format
-#| msgid "Capitalize the first letter"
+#, kde-format
 msgid "Capitalize the first letter"
-msgstr "Muuta alkukirjain suuraakkoseksi"
+msgstr "Suuraakkosta alkukirjain"
 
 # ”Aakkoslaji” on minusta kökkö, mutta onko parempaakaan vaihtoehtoa?
 #: ui/actions/TextCase.cpp:120
@@ -18389,53 +17715,39 @@ msgstr ""
 "aakkoslajin vaihto"
 
 #: ui/actions/Validity.cpp:21
-#, fuzzy, kde-format
-#| msgid "Set tests to confirm cell data is valid"
+#, kde-format
 msgid "Set tests to confirm cell data is valid"
-msgstr "Aseta solun kelpoisuuden vahvistavat ehdot"
+msgstr "Aseta testejä vahvistamaan solun tiedot kelvollisiksi"
 
 #: ui/actions/Validity.cpp:21
-#, fuzzy, kde-format
-#| msgid "Validity..."
+#, kde-format
 msgid "Validity..."
-msgstr "Kelpoisuus…"
+msgstr "Kelvollisuus…"
 
 #: ui/actions/Validity.cpp:55
-#, fuzzy, kde-format
-#| msgid "Remove the validity tests on this cell"
+#, kde-format
 msgid "Remove the validity tests on this cell"
-msgstr "Poistaa kelpoisuusehdot tästä solusta"
+msgstr "Poista tämän solun kelvollisuustestit"
 
 #: ui/actions/Validity.cpp:64
-#, fuzzy, kde-format
-#| msgid "Remove Validity"
+#, kde-format
 msgid "Remove Validity"
-msgstr "Poista kelpoisuusehdot"
+msgstr "Poista kelvollisuus"
 
 #: ui/actions/Validity.cpp:103
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Remove Validity Check"
 msgctxt "(qtundo-format)"
 msgid "Remove Validity Check"
-msgstr ""
-"Poista kelpoisuustarkistus\n"
-"kelpoisuustarkistuksen poisto"
+msgstr "Poista kelvollisuustarkistus"
 
 #: ui/actions/Validity.cpp:105
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Add Validity Check"
 msgctxt "(qtundo-format)"
 msgid "Add Validity Check"
-msgstr ""
-"Lisää kelpoisuustarkistus\n"
-"kelpoisuustarkistuksen lisäys"
+msgstr "Lisää kelvollisuustarkistus"
 
 #: ui/CellToolBase.cpp:830
 #, kde-format
 msgid "Unable to locate action %1"
-msgstr ""
+msgstr "Toimintoa %1 ei voida paikantaa"
 
 #. i18n: tag optionWidget attribute name
 #: ui/CellToolOptionWidgets.xml:21
@@ -19049,7 +18361,7 @@ msgstr "Viivaa yli"
 #: ui/dialogs/FontWidget.ui:149
 #, kde-format
 msgid "Choose the font size."
-msgstr ""
+msgstr "Valitse fonttikoko."
 
 #. i18n: ectx: property (whatsThis), widget (QListWidget, family_combo)
 #: ui/dialogs/FontWidget.ui:180
