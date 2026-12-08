@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-12-03 20:18+0300\n"
+"PO-Revision-Date: 2026-12-07 17:50+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -274,19 +274,19 @@ msgstr "Satır sonu:"
 #: sheets/csv/exportdialogui.ui:63
 #, kde-format
 msgid "&UNIX style (recommended; line feed only)"
-msgstr "&UNIX tarzı (önerilen; yalnızca yenisatır)"
+msgstr "&UNIX tarzı (önerilen; yalnızca yeni satır)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioEndOfLineCRLF)
 #: sheets/csv/exportdialogui.ui:73
 #, kde-format
 msgid "&Windows style (carriage return and line feed)"
-msgstr "&Windows tarzı (satırbaşı ve yenisatır)"
+msgstr "&Windows tarzı (satır başı ve yeni satır)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioEndOfLineCR)
 #: sheets/csv/exportdialogui.ui:83
 #, kde-format
 msgid "&MacOS style (carriage return only)"
-msgstr "&MacOS tarzı (yalnızca satırbaşı)"
+msgstr "&Mac OS tarzı (yalnızca satır başı)"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: sheets/csv/exportdialogui.ui:96

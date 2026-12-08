@@ -1638,7 +1638,7 @@ msgstr "&Olib taşlaş"
 #: main/KoTemplateCreateDia.cpp:145
 #, kde-format
 msgid "Picture"
-msgstr "&Rasm"
+msgstr "Rasm"
 
 #: main/KoTemplateCreateDia.cpp:148
 #, kde-format
@@ -1653,7 +1653,7 @@ msgstr "Maxsus:"
 #: main/KoTemplateCreateDia.cpp:157
 #, kde-format
 msgid "&Select..."
-msgstr "&Tanlaş..."
+msgstr "Tanlaş..."
 
 #: main/KoTemplateCreateDia.cpp:166
 #, kde-format
