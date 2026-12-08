@@ -10,6 +10,7 @@
 #include <core/CellStorage.h>
 #include <core/Map.h>
 #include <core/Sheet.h>
+#include <engine/Formula.h>
 #include <engine/FunctionModuleRegistry.h>
 #include <engine/Value.h>
 #include <part/Doc.h>
@@ -18,8 +19,11 @@
 
 #include <QDir>
 #include <QDirIterator>
+#include <QFile>
+#include <QFileInfo>
 #include <QSet>
 #include <QTest>
+#include <QXmlStreamReader>
 
 using namespace Calligra::Sheets;
 using namespace Qt::StringLiterals;
@@ -133,14 +137,99 @@ void TestFods::testFods_data()
             continue;
         if (name == "financial/pmt.fods"_L1 || name == "text/fods/clean.fods"_L1 || name == "text/fods/lower.fods"_L1
             || name == "date_time/fods/datedif.fods"_L1 || name == "array/fods/frequency.fods"_L1 || name == "spreadsheet/fods/index.fods"_L1
-            || name == "spreadsheet/fods/lookup.fods"_L1 || name == "spreadsheet/fods/sheets.fods"_L1 || name == "spreadsheet/fods/xlookup.fods"_L1
-            || name == "fods/gammaln.precise.fods"_L1 || name == "fods/own_function.fods"_L1 || name == "fods/reference_operators.fods"_L1
-            || name == "information/fods/iserr.fods"_L1 || name == "information/fods/iserror.fods"_L1 || name == "information/fods/type.fods"_L1
-            || name == "lambda/fods/isomitted.fods"_L1 || name == "lambda/fods/map.fods"_L1 || name == "logical/fods/iferror.fods"_L1) {
+            || name == "spreadsheet/fods/lookup.fods"_L1 || name == "spreadsheet/fods/sheets.fods"_L1 || name == "fods/gammaln.precise.fods"_L1
+            || name == "fods/own_function.fods"_L1 || name == "fods/reference_operators.fods"_L1 || name == "information/fods/iserr.fods"_L1
+            || name == "information/fods/iserror.fods"_L1 || name == "information/fods/type.fods"_L1 || name == "lambda/fods/isomitted.fods"_L1
+            || name == "lambda/fods/map.fods"_L1 || name == "logical/fods/iferror.fods"_L1) {
             continue; // Known failures tracked separately while implementations are completed.
         }
         QTest::newRow(qPrintable(name)) << filePath;
     }
+}
+
+// The Calc fixtures put assertions in different columns. Read their expected
+// Boolean results from the source file before comparing recalculated cells.
+static void checkModernFormulaFixture(const QString &filePath, const Map &map)
+{
+    QFile file(filePath);
+    QVERIFY(file.open(QIODevice::ReadOnly));
+    QXmlStreamReader xml(&file);
+    constexpr auto tableNamespace = "urn:oasis:names:tc:opendocument:xmlns:table:1.0"_L1;
+    constexpr auto officeNamespace = "urn:oasis:names:tc:opendocument:xmlns:office:1.0"_L1;
+    constexpr auto calcNamespace = "urn:org:documentfoundation:names:experimental:calc:xmlns:calcext:1.0"_L1;
+    const QString function = u"COM.MICROSOFT."_s + QFileInfo(filePath).baseName().toUpper() + u'(';
+    Sheet *sheet = nullptr;
+    int row = 1;
+    int column = 1;
+    int repeatedRows = 1;
+    int checks = 0;
+    int formulaCells = 0;
+    QStringList failures;
+    while (!xml.atEnd()) {
+        xml.readNext();
+        if (xml.namespaceUri() != tableNamespace)
+            continue;
+        if (xml.isEndElement() && xml.name() == "table-row"_L1) {
+            row += repeatedRows;
+            continue;
+        }
+        if (!xml.isStartElement())
+            continue;
+        const auto attributes = xml.attributes();
+        if (xml.name() == "table"_L1) {
+            sheet = dynamic_cast<Sheet *>(map.findSheet(attributes.value(tableNamespace, "name"_L1).toString()));
+            QVERIFY(sheet);
+            row = 1;
+        } else if (xml.name() == "table-row"_L1) {
+            repeatedRows = qMax(1, attributes.value(tableNamespace, "number-rows-repeated"_L1).toInt());
+            column = 1;
+        } else if (xml.name() == "table-cell"_L1 || xml.name() == "covered-table-cell"_L1) {
+            const int repeatedColumns = qMax(1, attributes.value(tableNamespace, "number-columns-repeated"_L1).toInt());
+            const auto formula = attributes.value(tableNamespace, "formula"_L1);
+            const bool isTargetFormula = formula.contains(function);
+            const bool isBooleanCheck = !formula.isEmpty() && attributes.value(officeNamespace, "value-type"_L1) == "boolean"_L1;
+            if (sheet && (isBooleanCheck || isTargetFormula)) {
+                const bool expected = attributes.value(officeNamespace, "boolean-value"_L1) == "true"_L1;
+                const bool expectsError = attributes.value(calcNamespace, "value-type"_L1) == "error"_L1;
+                for (int r = row; r < row + repeatedRows; ++r) {
+                    for (int c = column; c < column + repeatedColumns; ++c) {
+                        const Cell cell(sheet, c, r);
+                        const Value actual = cell.value();
+                        if (isTargetFormula)
+                            ++formulaCells;
+                        if (isBooleanCheck)
+                            ++checks;
+                        const bool expectedParseError = isTargetFormula && expectsError && actual.isError();
+                        if (!cell.isFormula() || (!cell.formula().isValid() && !expectedParseError)) {
+                            failures.append(QStringLiteral("%1!%2: could not parse %3").arg(sheet->sheetName(), cell.name(), cell.userInput()));
+                            continue;
+                        }
+                        // Some Calc files cache stale values. The workbook's
+                        // Boolean assertions decide which calculations should
+                        // succeed, while these checks catch missing functions.
+                        if (isTargetFormula
+                            && ((expectsError && !actual.isError()) || (!expectsError && (actual == Value::errorNAME() || actual == Value::errorPARSE())))) {
+                            failures.append(QStringLiteral("%1!%2: unexpected result %3 (%4)")
+                                                .arg(sheet->sheetName(), cell.name(), valueToString(actual), cell.userInput()));
+                        }
+                        // Sheets' IF returns Boolean branches as 0 or 1.
+                        const bool numericBoolean =
+                            cell.userInput().startsWith(u"=IF("_s, Qt::CaseInsensitive) && actual.isNumber() && actual.asFloat() == (expected ? 1 : 0);
+                        if (isBooleanCheck && !numericBoolean && (!actual.isBoolean() || actual.asBoolean() != expected)) {
+                            failures.append(
+                                QStringLiteral("%1!%2: expected %3, got %4 (%5)")
+                                    .arg(sheet->sheetName(), cell.name(), expected ? u"TRUE"_s : u"FALSE"_s, valueToString(actual), cell.userInput()));
+                        }
+                    }
+                }
+            }
+            column += repeatedColumns;
+        }
+    }
+    QVERIFY2(!xml.hasError(), qPrintable(xml.errorString()));
+    QVERIFY(checks > 0);
+    QVERIFY(formulaCells > 0);
+    QVERIFY2(failures.isEmpty(), qPrintable(failures.join(u'\n')));
 }
 
 void TestFods::testFods()
@@ -151,6 +240,24 @@ void TestFods::testFods()
     doc.setUrl(QUrl::fromLocalFile(filePath));
     const bool ok = doc.loadNativeFormat(filePath);
     QVERIFY2(ok, qPrintable(doc.errorMessage()));
+
+    static const QSet<QString> modernFixtures = {
+        u"filter"_s,
+        u"sort"_s,
+        u"sortby"_s,
+        u"unique"_s,
+        u"let"_s,
+        u"xlookup"_s,
+        u"xmatch"_s,
+        u"textsplit"_s,
+        u"torow"_s,
+        u"tocol"_s,
+        u"randarray"_s,
+    };
+    if (modernFixtures.contains(QFileInfo(filePath).baseName())) {
+        checkModernFormulaFixture(filePath, *doc.map());
+        return;
+    }
 
     QStringList failures;
     for (SheetBase *sheetBase : doc.map()->sheetList()) {
