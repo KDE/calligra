@@ -941,9 +941,14 @@ Value func_mod(valVector args, ValueCalc *calc, FuncExtra *)
 // Function: RAWSUBTRACT
 Value func_rawsubtract(valVector args, ValueCalc *, FuncExtra *)
 {
+    if (args[0].isError())
+        return args[0];
     Number result = args[0].asFloat();
-    for (int i = 1; i < args.count(); ++i)
+    for (int i = 1; i < args.count(); ++i) {
+        if (args[i].isError())
+            return args[i];
         result -= args[i].asFloat();
+    }
     if (std::abs(result) < 1e-14)
         return Value(0);
     return Value(result);

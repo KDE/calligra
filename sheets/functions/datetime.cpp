@@ -221,7 +221,8 @@ Value func_edate(valVector args, ValueCalc *calc, FuncExtra *)
             return Value::errorVALUE();
         }
     }
-    QDate date = calc->conv()->asDate(args[0]).asDate(calc->settings());
+    const Value dateValue = args[0].isEmpty() ? Value(0) : args[0];
+    QDate date = calc->conv()->asDate(dateValue).asDate(calc->settings());
     int months = calc->conv()->asInteger(args[1]).asInteger();
 
     date = date.addMonths(months);
@@ -743,7 +744,8 @@ Value func_isoWeekNum(valVector args, ValueCalc *calc, FuncExtra *)
 {
     if (args[0].isString() && !args[0].asString().contains(u'-') && !args[0].asString().contains(u'/'))
         return Value::errorVALUE();
-    QDate date = calc->conv()->asDate(args[0]).asDate(calc->settings());
+    const Value dateValue = args[0].isEmpty() ? Value(0) : args[0];
+    QDate date = calc->conv()->asDate(dateValue).asDate(calc->settings());
     if (!date.isValid())
         return Value::errorVALUE();
 

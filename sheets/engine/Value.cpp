@@ -58,6 +58,7 @@ public:
     Value::Type type;
     Value::Format format;
     bool reference = false;
+    ArgumentError argumentError = ArgumentError::None;
 
     union { // 64 bits at max!
         // b is also secondarily used to indicate a null value if type == Empty,
@@ -83,6 +84,7 @@ public:
         , type(o.type)
         , format(o.format)
         , reference(o.reference)
+        , argumentError(o.argumentError)
     {
         switch (type) {
         case Value::Empty:
@@ -145,6 +147,7 @@ public:
         if (type == Value::String)
             delete ps;
         type = Value::Empty;
+        argumentError = ArgumentError::None;
         b = 0;
     }
 
@@ -542,6 +545,11 @@ void Value::setError(const QString &msg)
     d->ps = new QString(msg);
 }
 
+Value::ArgumentError Value::argumentError() const
+{
+    return d->type == Error ? d->argumentError : ArgumentError::None;
+}
+
 // get error message
 QString Value::errorMessage() const
 {
@@ -746,6 +754,26 @@ const Value &Value::errorVALUE()
     if (!ks_error_value.isError())
         ks_error_value.setError(i18nc("Error: wrong (number of) function argument(s)", "#VALUE!"));
     return ks_error_value;
+}
+
+const Value &Value::errorMissingArgument()
+{
+    static const Value error = [] {
+        Value value = errorVALUE();
+        value.d->argumentError = ArgumentError::Missing;
+        return value;
+    }();
+    return error;
+}
+
+const Value &Value::errorInvalidArgument()
+{
+    static const Value error = [] {
+        Value value = errorVALUE();
+        value.d->argumentError = ArgumentError::Invalid;
+        return value;
+    }();
+    return error;
 }
 
 int Value::compare(Number v1, Number v2)

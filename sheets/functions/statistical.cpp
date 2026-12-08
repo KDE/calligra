@@ -28,7 +28,7 @@ Value func_arrang(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_average(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_averagea(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_averageif(valVector args, ValueCalc *calc, FuncExtra *);
-Value func_averageifs(valVector args, ValueCalc *calc, FuncExtra *e);
+Value func_averageifs(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_avedev(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_b(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_betadist(valVector args, ValueCalc *calc, FuncExtra *);
@@ -1036,27 +1036,20 @@ Value func_averageif(valVector args, ValueCalc *calc, FuncExtra *e)
 //
 // Function: averageifs
 //
-Value func_averageifs(valVector args, ValueCalc *calc, FuncExtra *e)
+Value func_averageifs(valVector args, ValueCalc *calc, FuncExtra *)
 {
     if (args.size() % 2 == 0)
         return Value::errorVALUE();
-    const int lim = (args.size() - 1) / 2;
 
-    QList<Value> c_Range;
-    QStringList condition;
-    QList<Condition> cond;
-
-    c_Range.append(args.value(0)); // first element - range to be operated on
-
-    for (int i = 1; i < args.count(); i += 2) {
-        c_Range.append(args[i]);
-        condition.append(calc->conv()->asString(args[i + 1]).asString());
-        Condition c;
-        calc->getCond(c, Value(condition.last()));
-        cond.append(c);
+    QList<Value> ranges{args[0]};
+    QList<Condition> conditions;
+    for (qsizetype i = 1; i < args.size(); i += 2) {
+        ranges.append(args[i]);
+        Condition condition;
+        calc->getCond(condition, calc->conv()->asString(args[i + 1]));
+        conditions.append(condition);
     }
-    CellBase avgRangeStart(e->sheet, e->ranges[2].col1, e->ranges[2].row1);
-    return calc->averageIfs(avgRangeStart, c_Range, cond, lim);
+    return calc->averageIfs(ranges, conditions);
 }
 
 //

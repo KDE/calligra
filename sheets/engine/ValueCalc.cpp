@@ -2349,7 +2349,7 @@ Value ValueCalc::averageIf(const CellBase &avgRangeStart, const Value &range, co
     return res;
 }
 
-Value ValueCalc::averageIfs(const CellBase &avgRangeStart, QList<Value> range, QList<Condition> cond, const float limit)
+Value ValueCalc::averageIfs(const QList<Value> &range, const QList<Condition> &cond)
 {
     if (range[0].isError())
         return range[0];
@@ -2363,13 +2363,13 @@ Value ValueCalc::averageIfs(const CellBase &avgRangeStart, QList<Value> range, Q
     for (unsigned int r = 0; r < rows; ++r) {
         for (unsigned int c = 0; c < cols; ++c) {
             bool flag = true;
-            for (unsigned int i = 1; i <= limit; ++i) {
+            for (qsizetype i = 1; i < range.size(); ++i) {
                 if (range[i].isError())
                     return range[0];
 
                 if (!range[i].isArray()) {
                     if (matches(cond[i - 1], range[i].element(0, 0))) {
-                        return avgRangeStart.value();
+                        return range[0].element(0, 0);
                     }
                     return Value(0.0);
                 }

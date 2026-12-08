@@ -53,6 +53,27 @@ Value func_na(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_type(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_version(valVector args, ValueCalc *calc, FuncExtra *);
 
+static Value calcErrorType(valVector args, ValueCalc *calc, FuncExtra *extra)
+{
+    if (args[0].argumentError() == Value::ArgumentError::Missing)
+        return Value(511);
+    if (args[0].argumentError() == Value::ArgumentError::Invalid)
+        return Value(502);
+    if (args[0] == Value::errorCIRCLE())
+        return Value(522);
+    if (args[0] == Value::errorDEPEND())
+        return Value(523);
+    if (args[0] == Value::errorPARSE())
+        return Value(508);
+    const Value standardType = func_errortype(args, calc, extra);
+    if (standardType.isError())
+        return standardType;
+    // Calc's legacy function returns internal error codes instead of the
+    // OpenFormula ERROR.TYPE enumeration.
+    constexpr int codes[] = {0, 521, 532, 519, 524, 525, 503, 32767};
+    return Value(codes[standardType.asInteger()]);
+}
+
 CALLIGRA_SHEETS_EXPORT_FUNCTION_MODULE("kspreadinformationmodule.json", InformationModule)
 
 InformationModule::InformationModule(QObject *parent, const QVariantList &)
@@ -62,6 +83,7 @@ InformationModule::InformationModule(QObject *parent, const QVariantList &)
 
     f = new Function("ERRORTYPE", func_errortype);
     add(f);
+    add(new Function("ORG.OPENOFFICE.ERRORTYPE", calcErrorType));
     f = new Function("FILENAME", func_filename);
     f->setParamCount(0);
     add(f);

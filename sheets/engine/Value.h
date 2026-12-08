@@ -382,6 +382,12 @@ public:
      * Call this function only if isError() returns true.
      */
     QString errorMessage() const;
+    enum class ArgumentError : quint8 {
+        None,
+        Missing,
+        Invalid,
+    };
+    ArgumentError argumentError() const;
 
     /**
      * Returns constant reference to empty value.
@@ -468,6 +474,8 @@ public:
      * is used, usually within a function call, e.g SIN("some text").
      */
     static const Value &errorVALUE();
+    static const Value &errorMissingArgument();
+    static const Value &errorInvalidArgument();
 
     /**
      * Returns true if it is OK to compare this value with v.

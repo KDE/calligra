@@ -87,7 +87,12 @@ void Function::setNeedsExtra(bool extra)
 
 Value Function::exec(valVector args, ValueCalc *calc, FuncExtra *extra)
 {
+    if (extra)
+        extra->resultRegion = Region();
+
     // check number of parameters
+    if (args.count() < d->paramMin)
+        return Value::errorMissingArgument();
     if (!paramCountOkay(args.count()))
         return Value::errorVALUE();
 

@@ -2453,7 +2453,7 @@ Value func_rri(valVector args, ValueCalc *calc, FuncExtra *)
 
     // constraints N>0
     if (p < 1 || pv <= 0.0 || fv <= 0.0)
-        return Value::errorVALUE();
+        return Value::errorInvalidArgument();
 
     double res = pow((fv / pv), 1 / p) - 1;
     return Value(res);

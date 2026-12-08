@@ -277,7 +277,7 @@ public:
     Value sumIfs(const CellBase &sumRangeStart, QList<Value> c_Range, QList<Condition> cond, const float limit);
     Value averageIf(const Value &range, const Condition &cond);
     Value averageIf(const CellBase &avgRangeStart, const Value &checkRange, const Condition &cond);
-    Value averageIfs(const CellBase &avgRangeStart, QList<Value> c_Range, QList<Condition> cond, const float limit);
+    Value averageIfs(const QList<Value> &range, const QList<Condition> &cond);
     int count(const Value &range, bool full = true);
     int countIf(const Value &range, const Condition &cond);
     Value countIfs(const CellBase &cntRangeStart, QList<Value> c_range, QList<Condition> cond, const float limit);
