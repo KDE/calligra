@@ -89,7 +89,13 @@ public:
         Less,
         Greater,
         Array,
-        Union
+        Union,
+        LogicalAnd,
+        LogicalOr,
+        Let,
+        MakeRange,
+        Lambda,
+        Conditional
     };
 
     unsigned type;
@@ -112,16 +118,45 @@ public:
     }
 };
 
-// used when evaluation formulas
+struct FormulaClosure;
+
+// used when evaluating formulas
 struct stackEntry {
+    stackEntry() = default;
+    stackEntry(const Value &value)
+        : val(value)
+    {
+    }
+
     void reset()
     {
         row1 = col1 = row2 = col2 = -1;
         reg = Calligra::Sheets::Region();
+        closure.reset();
     }
     Value val;
     Calligra::Sheets::Region reg;
-    int row1, col1, row2, col2;
+    int row1 = -1;
+    int col1 = -1;
+    int row2 = -1;
+    int col2 = -1;
+    QSharedPointer<const FormulaClosure> closure;
+};
+
+struct FormulaEvaluationContext {
+    QList<QHash<QString, stackEntry>> scopes;
+    int callDepth = 0;
+};
+
+struct FormulaClosure {
+    QStringList parameters;
+    Formula body;
+    FormulaEvaluationContext context;
+};
+
+struct LetProgram {
+    QList<QPair<QString, Formula>> bindings;
+    Formula body;
 };
 
 class Q_DECL_HIDDEN Formula::Private : public QSharedData
@@ -134,6 +169,9 @@ public:
     QString expression;
     mutable QVector<Opcode> codes;
     mutable QVector<Value> constants;
+    mutable QList<LetProgram> lets;
+    mutable QList<QPair<QStringList, Formula>> lambdas;
+    mutable QList<QList<Formula>> conditionals;
 
     Value valueOrElement(FuncExtra &fe, const stackEntry &entry) const;
 };
@@ -159,10 +197,23 @@ const Token Token::null;
 
 // helper function: give operator precedence
 // e.g. '+' is 1 while '*' is 3
+static QString localName(const QString &name)
+{
+    const QString folded = name.toCaseFolded();
+    return folded.startsWith(u"_xlpm."_s) ? folded.mid(6) : folded;
+}
+
 static int opPrecedence(Token::Op op)
 {
+    if (op == Token::LogicalOr)
+        return 1;
+    if (op == Token::LogicalAnd)
+        return 2;
     int prec = -1;
     switch (op) {
+    case Token::RangeSeparator:
+        prec = 9;
+        break;
     case Token::Percent:
         prec = 8;
         break;
@@ -233,7 +284,7 @@ static int opPrecedence(Token::Op op)
         prec = -1;
         break;
     }
-    return prec;
+    return prec > 0 ? prec + 2 : prec;
 }
 
 // helper function
@@ -1027,19 +1078,165 @@ Tokens Formula::scan(const QString &expr, const Localization *locale) const
         parseError = true;
     }
 
+    for (qsizetype i = 1; i < tokens.size(); ++i) {
+        const Token &token = tokens[i];
+        if (!token.isIdentifier() || tokens[i - 1].asOperator() != Token::RightPar)
+            continue;
+        const auto op = matchOperator(token.text());
+        if (op == Token::LogicalAnd || op == Token::LogicalOr)
+            tokens[i] = Token(Token::Operator, token.text(), token.pos());
+    }
+
     if (parseError)
         tokens.setValid(false);
     return tokens;
 }
 
+static int functionArguments(const Tokens &tokens, int firstArgument, QList<QPair<int, int>> &arguments)
+{
+    int start = firstArgument;
+    int depth = 0;
+    int end = start;
+    for (; end < tokens.size(); ++end) {
+        const auto op = tokens[end].asOperator();
+        if (depth == 0 && (op == Token::RightPar || op == Token::Semicolon)) {
+            arguments.append({start, end});
+            start = end + 1;
+            if (op == Token::RightPar)
+                break;
+        } else if (op == Token::LeftPar || op == Token::CurlyBra) {
+            ++depth;
+        } else if (op == Token::RightPar || op == Token::CurlyKet) {
+            --depth;
+        }
+    }
+    return end == tokens.size() ? -1 : end;
+}
+
+int Formula::compileLambda(const Tokens &tokens, int firstArgument) const
+{
+    QList<QPair<int, int>> arguments;
+    const int end = functionArguments(tokens, firstArgument, arguments);
+    if (end < 0 || arguments.isEmpty() || arguments.size() > 254)
+        return -1;
+
+    QStringList parameters;
+    for (qsizetype i = 0; i + 1 < arguments.size(); ++i) {
+        const auto [begin, finish] = arguments[i];
+        if (finish != begin + 1 || !tokens[begin].isIdentifier())
+            return -1;
+        const QString name = localName(tokens[begin].text());
+        if (parameters.contains(name))
+            return -1;
+        parameters.append(name);
+    }
+
+    Tokens bodyTokens;
+    for (int i = arguments.last().first; i < arguments.last().second; ++i)
+        bodyTokens.append(tokens[i]);
+    Formula body(d->sheet, d->cell);
+    body.compile(bodyTokens, true);
+    if (!body.d->valid)
+        return -1;
+    d->codes.append(Opcode(Opcode::Lambda, d->lambdas.size()));
+    d->lambdas.append({parameters, body});
+    return end;
+}
+
+// A scalar IF in a lambda must evaluate only the chosen branch for
+// recursive functions to reach their base case.
+int Formula::compileConditional(const Tokens &tokens, int firstArgument) const
+{
+    QList<QPair<int, int>> arguments;
+    const int end = functionArguments(tokens, firstArgument, arguments);
+    if (end < 0 || arguments.size() < 2 || arguments.size() > 3)
+        return -1;
+    QList<Formula> programs;
+    for (const auto &[begin, finish] : arguments) {
+        Tokens expression;
+        for (int i = begin; i < finish; ++i)
+            expression.append(tokens[i]);
+        if (expression.isEmpty()) {
+            if (programs.isEmpty())
+                return -1;
+            expression.append(Token(Token::Integer, u"0"_s));
+        }
+        Formula program(d->sheet, d->cell);
+        program.compile(expression, true);
+        if (!program.d->valid)
+            return -1;
+        programs.append(program);
+    }
+    d->codes.append(Opcode(Opcode::Conditional, d->conditionals.size()));
+    d->conditionals.append(programs);
+    return end;
+}
+
+// LET evaluates each binding once, in order, and makes it visible to
+// subsequent bindings and the result expression in this call.
+int Formula::compileLet(const Tokens &tokens, int firstArgument, bool inLambda) const
+{
+    QList<QPair<int, int>> arguments;
+    const int end = functionArguments(tokens, firstArgument, arguments);
+    if (end < 0)
+        return -1;
+
+    const auto appendError = [&] {
+        d->constants.append(Value::errorVALUE());
+        d->codes.append(Opcode(Opcode::Load, d->constants.size() - 1));
+    };
+    if (arguments.size() > 253 || arguments.size() % 2 == 0) {
+        appendError();
+        return end;
+    }
+
+    LetProgram program;
+    for (qsizetype i = 0; i < arguments.size(); i += 2) {
+        const auto [begin, finish] = arguments[i];
+        if (i + 1 == arguments.size()) {
+            Tokens expression;
+            for (int j = begin; j < finish; ++j)
+                expression.append(tokens[j]);
+            program.body = Formula(d->sheet, d->cell);
+            program.body.compile(expression, inLambda);
+            if (!program.body.d->valid)
+                return -1;
+            break;
+        }
+        if (finish != begin + 1 || !tokens[begin].isIdentifier()) {
+            appendError();
+            return end;
+        }
+
+        const auto [valueStart, valueEnd] = arguments[i + 1];
+        Tokens expression;
+        for (int j = valueStart; j < valueEnd; ++j)
+            expression.append(tokens[j]);
+        if (expression.isEmpty())
+            expression.append(Token(Token::Integer, u"0"_s));
+
+        Formula binding(d->sheet, d->cell);
+        binding.compile(expression, inLambda);
+        if (!binding.d->valid)
+            return -1;
+        program.bindings.append({localName(tokens[begin].text()), binding});
+    }
+    d->codes.append(Opcode(Opcode::Let, d->lets.size()));
+    d->lets.append(std::move(program));
+    return end;
+}
+
 // will affect: dirty, valid, codes, constants
-void Formula::compile(const Tokens &tokens) const
+void Formula::compile(const Tokens &tokens, bool inLambda) const
 {
     // initialize variables
     d->dirty = false;
     d->valid = false;
     d->codes.clear();
     d->constants.clear();
+    d->lets.clear();
+    d->lambdas.clear();
+    d->conditionals.clear();
 
     // sanity check
     if (tokens.count() == 0)
@@ -1053,6 +1250,10 @@ void Formula::compile(const Tokens &tokens) const
         // helper token: InvalidOp is end-of-formula
         Token token = (i < tokens.count()) ? tokens[i] : Token(Token::Operator);
         Token::Type tokenType = token.type();
+        if (token.isCell() && d->sheet && !d->sheet->map()->namedExpression(token.text()).expression.isEmpty()) {
+            token = Token(Token::Identifier, token.text(), token.pos());
+            tokenType = Token::Identifier;
+        }
 
         // unknown token is invalid
         if (tokenType == Token::Unknown)
@@ -1092,6 +1293,27 @@ void Formula::compile(const Tokens &tokens) const
             d->codes.append(Opcode(Opcode::Load, d->constants.count() - 1));
         }
 
+        if (token.isIdentifier() && i + 1 < tokens.size() && tokens[i + 1].asOperator() == Token::LeftPar) {
+            QString name = token.text().toUpper();
+            constexpr auto microsoftPrefix = "COM.MICROSOFT."_L1;
+            if (name.startsWith(microsoftPrefix))
+                name.remove(0, microsoftPrefix.size());
+            if (name == u"LET"_s || name == u"LAMBDA"_s || (inLambda && name == u"IF"_s)) {
+                int end;
+                if (name == u"LET"_s)
+                    end = compileLet(tokens, i + 2, inLambda);
+                else if (name == u"LAMBDA"_s)
+                    end = compileLambda(tokens, i + 2);
+                else
+                    end = compileConditional(tokens, i + 2);
+                if (end < 0)
+                    return;
+                syntaxStack.push(Token(Token::Integer));
+                i = end;
+                continue;
+            }
+        }
+
         // for cell, range, or identifier, push immediately to stack
         // generate code to load from reference
         if ((tokenType == Token::Cell) || (tokenType == Token::Range) || (tokenType == Token::Identifier)) {
@@ -1101,6 +1323,8 @@ void Formula::compile(const Tokens &tokens) const
                 d->codes.append(Opcode(Opcode::Cell, d->constants.count() - 1));
             else if (tokenType == Token::Range)
                 d->codes.append(Opcode(Opcode::Range, d->constants.count() - 1));
+            else if (i + 1 < tokens.size() && tokens[i + 1].asOperator() == Token::LeftPar)
+                d->codes.append(Opcode(Opcode::Load, d->constants.count() - 1));
             else
                 d->codes.append(Opcode(Opcode::Ref, d->constants.count() - 1));
         }
@@ -1357,6 +1581,16 @@ void Formula::compile(const Tokens &tokens) const
                                                 case Token::Union:
                                                     d->codes.append(Opcode::Union);
                                                     break;
+                                                case Token::RangeSeparator:
+                                                    d->codes.append(Opcode::MakeRange);
+                                                    break;
+
+                                                case Token::LogicalAnd:
+                                                    d->codes.append(Opcode::LogicalAnd);
+                                                    break;
+                                                case Token::LogicalOr:
+                                                    d->codes.append(Opcode::LogicalOr);
+                                                    break;
 
                                                     // simple value comparisons
                                                 case Token::Equal:
@@ -1437,6 +1671,14 @@ void Formula::compile(const Tokens &tokens) const
 
                     if (!ruleFound)
                         break;
+                }
+
+                // A parenthesized argument list can also call the value
+                // produced by the preceding expression, as in LAMBDA(...)(3).
+                if (token.asOperator() == Token::LeftPar && i > 0 && tokens[i - 1].asOperator() == Token::RightPar && syntaxStack.itemCount()
+                    && !syntaxStack.top().isOperator()) {
+                    syntaxStack.pop();
+                    syntaxStack.push(Token(Token::Identifier));
                 }
 
                 // can't apply rules anymore, push the token
@@ -1542,16 +1784,22 @@ static Value compareValues(ValueCalc *calc, const Value &a, const Value &b, int 
                 result.setElement(col, row, compareValues(calc, a.element(col, row), b.element(col, row), op));
         return result;
     }
+    if (a.isError())
+        return a;
+    if (b.isError())
+        return b;
+    const Value left = a.isEmpty() && b.isNumber() ? Value(0) : a;
+    const Value right = b.isEmpty() && a.isNumber() ? Value(0) : b;
     bool value = false;
     switch (op) {
     case 0:
-        value = calc->naturalEqual(a, b, calc->settings()->caseSensitiveComparisons());
+        value = calc->naturalEqual(left, right, calc->settings()->caseSensitiveComparisons());
         break;
     case 1:
-        value = calc->naturalLower(a, b, calc->settings()->caseSensitiveComparisons());
+        value = calc->naturalLower(left, right, calc->settings()->caseSensitiveComparisons());
         break;
     default:
-        value = calc->naturalGreater(a, b, calc->settings()->caseSensitiveComparisons());
+        value = calc->naturalGreater(left, right, calc->settings()->caseSensitiveComparisons());
         break;
     }
     return Value(value);
@@ -1559,7 +1807,14 @@ static Value compareValues(ValueCalc *calc, const Value &a, const Value &b, int 
 
 Value Formula::evalRecursive(CellIndirection cellIndirections, QHash<CellBase, Value> &values) const
 {
+    const Value result = evalProgram(std::move(cellIndirections), values, {}).val;
+    return result.isArray() && result.columns() == 1 && result.rows() == 1 ? result.element(0, 0) : result;
+}
+
+stackEntry Formula::evalProgram(CellIndirection cellIndirections, QHash<CellBase, Value> &values, FormulaEvaluationContext context) const
+{
     QStack<stackEntry> stack;
+    auto &localScopes = context.scopes;
     stackEntry entry;
     int index;
     Value val1, val2;
@@ -1570,6 +1825,30 @@ Value Formula::evalRecursive(CellIndirection cellIndirections, QHash<CellBase, V
     const MapBase *map = d->sheet ? d->sheet->map() : (temporaryMap = std::make_unique<MapBase>()).get();
     const ValueConverter *converter = map->converter();
     ValueCalc *calc = map->calc();
+
+    if (context.callDepth >= 128)
+        return Value::errorNUM();
+
+    const auto resolveLocal = [&](const QString &name) -> const stackEntry * {
+        const QString normalized = localName(name);
+        for (auto scope = localScopes.crbegin(); scope != localScopes.crend(); ++scope) {
+            const auto local = scope->constFind(normalized);
+            if (local != scope->cend())
+                return &local.value();
+        }
+        return nullptr;
+    };
+    const auto resolveNamed = [&](const QString &name) -> stackEntry {
+        const auto named = map->namedExpression(name);
+        if (named.expression.isEmpty())
+            return Value::errorNAME();
+        const Region base = map->regionFromName(named.baseCell, d->sheet);
+        SheetBase *sheet = base.isValid() && base.firstSheet() ? base.firstSheet() : d->sheet;
+        const CellBase cell = sheet && base.isValid() ? CellBase(sheet, base.firstRange().topLeft()) : d->cell;
+        Formula formula(sheet, cell);
+        formula.setExpression(named.expression);
+        return formula.evalProgram(cellIndirections, values, {{}, context.callDepth + 1});
+    };
 
     QSharedPointer<Function> function;
     FuncExtra fe;
@@ -1716,15 +1995,15 @@ Value Formula::evalRecursive(CellIndirection cellIndirections, QHash<CellBase, V
 
             // region union
         case Opcode::Union: {
+            const Region r2 = stack.pop().reg;
             Region r = stack.pop().reg;
-            Region r2 = stack.pop().reg;
             entry.reset();
             if (!r.isValid() || !r2.isValid()) {
                 val1 = Value::errorVALUE();
                 r = Region();
             } else {
                 r.add(r2);
-                r.firstSheet()->cellStorage()->valueRegion(r);
+                val1 = r.firstSheet()->cellStorage()->valueRegion(r);
                 // store the reference, so we can use it within functions (not entirely correct)
                 entry.col1 = r.boundingRect().left();
                 entry.row1 = r.boundingRect().top();
@@ -1735,6 +2014,31 @@ Value Formula::evalRecursive(CellIndirection cellIndirections, QHash<CellBase, V
             entry.reg = r;
             stack.push(entry);
         } break;
+
+        case Opcode::MakeRange: {
+            const stackEntry right = stack.pop();
+            const stackEntry left = stack.pop();
+            entry.reset();
+            if ((!left.reg.isValid() && left.val.isString()) || (!right.reg.isValid() && right.val.isString())) {
+                entry.val = Value::errorNAME();
+            } else if (!left.reg.isValid() && left.val.isError()) {
+                entry.val = left.val;
+            } else if (!right.reg.isValid() && right.val.isError()) {
+                entry.val = right.val;
+            } else if (!left.reg.isValid() || !right.reg.isValid() || !left.reg.firstSheet() || left.reg.firstSheet() != right.reg.firstSheet()) {
+                entry.val = Value::errorREF();
+            } else {
+                const QRect rect = left.reg.boundingRect().united(right.reg.boundingRect());
+                entry.col1 = rect.left();
+                entry.col2 = rect.right();
+                entry.row1 = rect.top();
+                entry.row2 = rect.bottom();
+                entry.reg = Region(rect, left.reg.firstSheet());
+                entry.val = left.reg.firstSheet()->cellStorage()->valueRegion(entry.reg);
+            }
+            stack.push(entry);
+            break;
+        }
 
             // logical not
         case Opcode::Not:
@@ -1751,74 +2055,16 @@ Value Formula::evalRecursive(CellIndirection cellIndirections, QHash<CellBase, V
             stack.push(entry);
             break;
 
-            // comparison
         case Opcode::Equal:
-            val1 = stack.pop().val;
-            val2 = stack.pop().val;
-            if (val1.isArray() || val2.isArray()) {
-                entry.reset();
-                entry.val = compareValues(calc, val2, val1, 0);
-                stack.push(entry);
-                break;
-            }
-            if (val1.isError())
-                ;
-            else if (val2.isError())
-                val1 = val2;
-            else if (calc->naturalEqual(val1, val2, calc->settings()->caseSensitiveComparisons()))
-                val1 = Value(true);
-            else
-                val1 = Value(false);
-            entry.reset();
-            entry.val = val1;
-            stack.push(entry);
-            break;
-
-            // less than
         case Opcode::Less:
-            val2 = stack.pop().val;
-            val1 = stack.pop().val;
-            if (val1.isArray() || val2.isArray()) {
-                entry.reset();
-                entry.val = compareValues(calc, val1, val2, 1);
-                stack.push(entry);
-                break;
-            }
-            if (val1.isError())
-                ;
-            else if (val2.isError())
-                val1 = val2;
-            else if (calc->naturalLower(val1, val2, calc->settings()->caseSensitiveComparisons()))
-                val1 = Value(true);
-            else
-                val1 = Value(false);
+        case Opcode::Greater: {
+            const Value right = stack.pop().val;
+            const Value left = stack.pop().val;
             entry.reset();
-            entry.val = val1;
+            entry.val = compareValues(calc, left, right, opcode.type - Opcode::Equal);
             stack.push(entry);
             break;
-
-            // greater than
-        case Opcode::Greater: {
-            val2 = stack.pop().val;
-            val1 = stack.pop().val;
-            if (val1.isArray() || val2.isArray()) {
-                entry.reset();
-                entry.val = compareValues(calc, val1, val2, 2);
-                stack.push(entry);
-                break;
-            }
-            if (val1.isError())
-                ;
-            else if (val2.isError())
-                val1 = val2;
-            else if (calc->naturalGreater(val1, val2, calc->settings()->caseSensitiveComparisons()))
-                val1 = Value(true);
-            else
-                val1 = Value(false);
-            entry.reset();
-            entry.val = val1;
-            stack.push(entry);
-        } break;
+        }
 
         // cell in a sheet
         case Opcode::Cell: {
@@ -1918,8 +2164,17 @@ Value Formula::evalRecursive(CellIndirection cellIndirections, QHash<CellBase, V
         } break;
 
         // reference
-        case Opcode::Ref:
+        case Opcode::Ref: {
             val1 = d->constants[index];
+            if (const auto *local = resolveLocal(val1.asString())) {
+                stack.push(*local);
+                break;
+            }
+            const auto named = resolveNamed(val1.asString());
+            if (named.val != Value::errorNAME()) {
+                stack.push(named);
+                break;
+            }
             if (index >= 0 && index < d->constants.size() && val1.isString() && val1.asString().startsWith(u"undefined"_s, Qt::CaseInsensitive)
                 && !FunctionRepository::self()->function(val1.asString())) {
                 val1 = Value::errorVALUE();
@@ -1928,13 +2183,113 @@ Value Formula::evalRecursive(CellIndirection cellIndirections, QHash<CellBase, V
             entry.val = val1;
             stack.push(entry);
             break;
+        }
+
+        case Opcode::Lambda: {
+            const auto &[parameters, body] = d->lambdas[index];
+            entry.reset();
+            entry.val = Value::errorVALUE();
+            entry.closure = QSharedPointer<FormulaClosure>::create(FormulaClosure{parameters, body, context});
+            stack.push(entry);
+            break;
+        }
+        case Opcode::Conditional: {
+            const auto &programs = d->conditionals[index];
+            const Value condition = programs[0].evalProgram(cellIndirections, values, context).val;
+            if (condition.isError()) {
+                stack.push(condition);
+                break;
+            }
+            const auto evaluateBranch = [&](qsizetype branch) {
+                return branch < programs.size() ? programs[branch].evalProgram(cellIndirections, values, context).val : Value(0);
+            };
+            const auto ifFunction = FunctionRepository::self()->function(u"IF"_s);
+            if (!ifFunction) {
+                stack.push(Value::errorNAME());
+                break;
+            }
+            FuncExtra conditionalExtra;
+            conditionalExtra.ranges.fill({-1, -1, -1, -1}, 3);
+            conditionalExtra.regions.resize(3);
+            conditionalExtra.sheet = d->sheet;
+            conditionalExtra.myrow = fe.myrow;
+            conditionalExtra.mycol = fe.mycol;
+            Value whenTrue;
+            Value whenFalse;
+            if (condition.isArray()) {
+                whenTrue = evaluateBranch(1);
+                whenFalse = evaluateBranch(2);
+            } else {
+                if (converter->asBoolean(condition).asBoolean())
+                    whenTrue = evaluateBranch(1);
+                else
+                    whenFalse = evaluateBranch(2);
+            }
+            stack.push(ifFunction->exec({condition, whenTrue, whenFalse}, calc, &conditionalExtra));
+            break;
+        }
+        case Opcode::Let: {
+            const LetProgram &program = d->lets[index];
+            FormulaEvaluationContext scope = context;
+            scope.scopes.append(QHash<QString, stackEntry>());
+            for (const auto &[name, value] : program.bindings) {
+                const auto binding = value.evalProgram(cellIndirections, values, scope);
+                scope.scopes.last().insert(name, binding);
+            }
+            stack.push(program.body.evalProgram(cellIndirections, values, std::move(scope)));
+            break;
+        }
+        case Opcode::LogicalAnd:
+        case Opcode::LogicalOr: {
+            const Value right = converter->asBoolean(stack.pop().val);
+            const Value left = converter->asBoolean(stack.pop().val);
+            entry.reset();
+            if (left.isError())
+                entry.val = left;
+            else if (right.isError())
+                entry.val = right;
+            else if (opcode.type == Opcode::LogicalAnd)
+                entry.val = Value(left.asBoolean() && right.asBoolean());
+            else
+                entry.val = Value(left.asBoolean() || right.asBoolean());
+            stack.push(entry);
+            break;
+        }
 
             // calling function
-        case Opcode::Function:
-            // sanity check, this should not happen unless opcode is wrong
-            // (i.e. there's a bug in the compile() function)
-            if (stack.count() < index)
-                return Value::errorVALUE(); // not enough arguments
+        case Opcode::Function: {
+            if (stack.count() <= index)
+                return Value::errorVALUE();
+
+            stackEntry callable = stack.at(stack.size() - index - 1);
+            function.clear();
+            if (callable.val.isString() && !callable.closure) {
+                const QString name = callable.val.asString();
+                function = FunctionRepository::self()->function(name);
+                if (!function) {
+                    if (const auto *local = resolveLocal(name))
+                        callable = *local;
+                    else
+                        callable = resolveNamed(name);
+                }
+            }
+            if (callable.closure) {
+                const auto &closure = *callable.closure;
+                if (index != closure.parameters.size()) {
+                    stack.resize(stack.size() - index - 1);
+                    stack.push(Value::errorVALUE());
+                    break;
+                }
+                FormulaEvaluationContext invocation = closure.context;
+                invocation.callDepth = context.callDepth + 1;
+                QHash<QString, stackEntry> bindings;
+                for (int i = index; i > 0; --i)
+                    bindings.insert(closure.parameters[i - 1], stack.pop());
+                stack.pop();
+                invocation.scopes.append(bindings);
+                stack.push(closure.body.evalProgram(cellIndirections, values, std::move(invocation)));
+                break;
+            }
 
             args.clear();
             fe.ranges.clear();
@@ -1953,21 +2308,31 @@ Value Formula::evalRecursive(CellIndirection cellIndirections, QHash<CellBase, V
                 fe.regions[index - 1] = e.reg;
             }
 
-            // function name as string value
-            val1 = converter->asString(stack.pop().val);
-            if (val1.isError())
-                return val1;
-            function = FunctionRepository::self()->function(val1.asString());
+            stack.pop();
             if (!function) {
-                return Value::errorNAME(); // no such function
+                val1 = converter->asString(callable.val);
+                if (!val1.isError())
+                    function = FunctionRepository::self()->function(val1.asString());
+            }
+            if (!function) {
+                stack.push(val1.isError() ? val1 : Value::errorNAME());
+                break;
             }
 
             ret = function->exec(args, calc, &fe);
             entry.reset();
             entry.val = ret;
+            if (fe.resultRegion.isValid()) {
+                const QRect rect = fe.resultRegion.boundingRect();
+                entry.col1 = rect.left();
+                entry.col2 = rect.right();
+                entry.row1 = rect.top();
+                entry.row2 = rect.bottom();
+                entry.reg = fe.resultRegion;
+            }
             stack.push(entry);
-
             break;
+        }
 
 #ifdef CALLIGRA_SHEETS_INLINE_ARRAYS
             // creating an array
@@ -1998,8 +2363,7 @@ Value Formula::evalRecursive(CellIndirection cellIndirections, QHash<CellBase, V
     if (stack.count() != 1)
         return Value::errorVALUE();
 
-    Value res = stack.pop().val;
-    return res;
+    return stack.pop();
 }
 
 Formula &Formula::operator=(const Formula &other) = default;
@@ -2097,6 +2461,24 @@ QString Formula::dump() const
         case Opcode::Array:
             ctext = QString("Array (%1x%2)").arg(d->constants[d->codes[i].index].asInteger()).arg(d->constants[d->codes[i].index + 1].asInteger());
             break;
+        case Opcode::Let:
+            ctext = QStringLiteral("Let");
+            break;
+        case Opcode::Lambda:
+            ctext = QStringLiteral("Lambda");
+            break;
+        case Opcode::Conditional:
+            ctext = QStringLiteral("Conditional");
+            break;
+        case Opcode::LogicalAnd:
+            ctext = QStringLiteral("LogicalAnd");
+            break;
+        case Opcode::LogicalOr:
+            ctext = QStringLiteral("LogicalOr");
+            break;
+        case Opcode::MakeRange:
+            ctext = QStringLiteral("MakeRange");
+            break;
         case Opcode::Nop:
             ctext = "Nop";
             break;
@@ -2183,6 +2565,9 @@ Token::Op Formula::matchOperator(const QString &text)
         case '%':
             result = Token::Percent;
             break;
+        case ':':
+            result = Token::RangeSeparator;
+            break;
         case '~':
             result = Token::Union;
             break;
@@ -2217,6 +2602,11 @@ Token::Op Formula::matchOperator(const QString &text)
         }
     }
 
+    if (text.compare(u"AND"_s, Qt::CaseInsensitive) == 0)
+        return Token::LogicalAnd;
+    if (text.compare(u"OR"_s, Qt::CaseInsensitive) == 0)
+        return Token::LogicalOr;
+
     if (text.length() == 2) {
         if (text == "<>")
             result = Token::NotEqual;
@@ -2250,6 +2640,7 @@ bool Formula::parseOperator(const QChar *&data, QChar *&out)
     case '&':
     case '%':
     case '~':
+    case ':':
 #ifdef CALLIGRA_SHEETS_INLINE_ARRAYS
     case '{':
     case '}':

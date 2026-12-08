@@ -47,6 +47,7 @@ public:
     RecalcManager *recalcManager;
 
     QList<Damage *> damages;
+    QMap<QString, NamedExpression> namedExpressions;
 };
 
 MapBase::MapBase()
@@ -98,6 +99,21 @@ MapBase::~MapBase()
     delete d->calculationSettings;
 
     delete d;
+}
+
+void MapBase::addNamedExpression(const NamedExpression &expression)
+{
+    d->namedExpressions.insert(expression.name.toCaseFolded(), expression);
+}
+
+MapBase::NamedExpression MapBase::namedExpression(const QString &name) const
+{
+    return d->namedExpressions.value(name.toCaseFolded());
+}
+
+QList<MapBase::NamedExpression> MapBase::namedExpressions() const
+{
+    return d->namedExpressions.values();
 }
 
 SheetBase *MapBase::sheet(int index) const

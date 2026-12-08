@@ -104,8 +104,9 @@ ReferenceModule::ReferenceModule(QObject *parent, const QVariantList &)
     f->setParamCount(1, 2);
     add(f);
     f = new Function("INDEX", func_index);
-    f->setParamCount(3);
+    f->setParamCount(2, 4);
     f->setAcceptArray();
+    f->setNeedsExtra(true);
     add(f);
     f = new Function("INDIRECT", func_indirect);
     f->setParamCount(1, 2);
@@ -490,37 +491,80 @@ Value func_hlookup(valVector args, ValueCalc *calc, FuncExtra *)
 //
 // Function: INDEX
 //
-Value func_index(valVector args, ValueCalc *calc, FuncExtra *)
+Value func_index(valVector args, ValueCalc *calc, FuncExtra *extra)
 {
-    // first argument can be either a range, then we return a given cell's
-    // value, or a single cell containing an array - then we return the array
-    // element. In any case, this function can assume that the given value
-    // is the same. Because it is.
+    const Value &rows = args[1];
+    const Value columns = args.value(2, Value(0));
+    const Value areas = args.value(3, Value(1));
+    const auto select = [&](const Value &row, const Value &column, const Value &area) {
+        if (row.isError())
+            return row;
+        if (column.isError())
+            return column;
+        if (area.isError())
+            return area;
+        bool rowOk = false;
+        bool columnOk = false;
+        bool areaOk = false;
+        const auto rowIndex = calc->conv()->asInteger(row, &rowOk).asInteger();
+        const auto columnIndex = calc->conv()->asInteger(column, &columnOk).asInteger();
+        const auto areaIndex = calc->conv()->asInteger(area, &areaOk).asInteger();
+        if (!rowOk || !columnOk || !areaOk || areaIndex < 1)
+            return Value::errorVALUE();
 
-    Value val = args[0];
-    const int requestedRow = calc->conv()->asInteger(args[1]).asInteger();
-    const int requestedCol = calc->conv()->asInteger(args[2]).asInteger();
-    if (requestedRow < 0 || requestedCol < 0 || requestedRow > (int)val.rows() || requestedCol > (int)val.columns()) {
-        return Value::errorREF();
-    }
-    if (requestedRow == 0 && requestedCol == 0) {
-        return val;
-    }
-    if (requestedRow == 0) {
+        Value array = args[0];
+        if (args.size() == 4 && extra && !extra->regions.isEmpty() && extra->regions[0].isValid()) {
+            const Region &region = extra->regions[0];
+            const auto count = std::distance(region.constBegin(), region.constEnd());
+            if (areaIndex > count)
+                return Value::errorREF();
+            const Region::Element *element = *std::next(region.constBegin(), areaIndex - 1);
+            if (!element->sheet())
+                return Value::errorREF();
+            array = element->sheet()->cellStorage()->valueRegion(Region(element->rect(), element->sheet()));
+        } else if (areaIndex != 1) {
+            return Value::errorREF();
+        }
+        if (array.isError())
+            return array;
+        if (rowIndex < 0 || columnIndex < 0 || rowIndex > array.rows() || columnIndex > array.columns())
+            return Value::errorREF();
+        if (rowIndex == 0 && columnIndex == 0)
+            return array;
+        if (rowIndex && columnIndex)
+            return array.element(columnIndex - 1, rowIndex - 1);
+        if (array.rows() == 1 || array.columns() == 1) {
+            if (rowIndex && array.columns() == 1)
+                return array.element(0, rowIndex - 1);
+            if (columnIndex && array.rows() == 1)
+                return array.element(columnIndex - 1, 0);
+        }
         Value result(Value::Array);
-        for (unsigned col = 0; col < val.columns(); ++col) {
-            result.setElement(col, 0, val.element(col, requestedCol - 1));
+        if (rowIndex) {
+            for (unsigned c = 0; c < array.columns(); ++c)
+                result.setElement(c, 0, array.element(c, rowIndex - 1));
+        } else {
+            for (unsigned r = 0; r < array.rows(); ++r)
+                result.setElement(0, r, array.element(columnIndex - 1, r));
         }
         return result;
-    }
-    if (requestedCol == 0) {
-        Value result(Value::Array);
-        for (unsigned row = 0; row < val.rows(); ++row) {
-            result.setElement(0, row, val.element(row, requestedRow - 1));
+    };
+    if (!rows.isArray() && !columns.isArray() && !areas.isArray())
+        return select(rows, columns, areas);
+
+    Value result(Value::Array);
+    const unsigned height = std::max({rows.rows(), columns.rows(), areas.rows()});
+    const unsigned width = std::max({rows.columns(), columns.columns(), areas.columns()});
+    const auto broadcast = [](const Value &value, unsigned column, unsigned row) {
+        return value.element(value.columns() == 1 ? 0 : column, value.rows() == 1 ? 0 : row);
+    };
+    for (unsigned row = 0; row < height; ++row) {
+        for (unsigned col = 0; col < width; ++col) {
+            const Value value = select(broadcast(rows, col, row), broadcast(columns, col, row), broadcast(areas, col, row));
+            result.setElement(col, row, value.isArray() ? value.element(0, 0) : value);
         }
-        return result;
     }
-    return val.element(requestedCol - 1, requestedRow - 1);
+    return result;
 }
 
 //

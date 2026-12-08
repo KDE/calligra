@@ -235,7 +235,7 @@ bool Odf::loadMap(Map *map, const KoXmlElement &body, KoOdfLoadingContext &odfCo
 
     // Load databases. This needs the sheets to be loaded.
     loadDatabaseRanges(map, body); // table:database-ranges
-    loadNamedAreas(map->namedAreaManager(), body); // table:named-expressions
+    loadNamedAreas(map, body); // table:named-expressions
 
     map->setLoading(false);
     return true;
@@ -352,8 +352,9 @@ void Odf::saveTableShape(Sheet *sheet, KoShapeSavingContext &context)
     tableContext.valStyle.writeStyle(context.xmlWriter());
 }
 
-void Odf::loadNamedAreas(NamedAreaManager *manager, const KoXmlElement &body)
+void Odf::loadNamedAreas(Map *map, const KoXmlElement &body)
 {
+    auto *manager = map->namedAreaManager();
     KoXmlNode namedAreas = KoXml::namedItemNS(body, KoXmlNS::table, "named-expressions");
     if (namedAreas.isNull())
         return;
@@ -393,8 +394,17 @@ void Odf::loadNamedAreas(NamedAreaManager *manager, const KoXmlElement &body)
 
             manager->insert(region, name);
         } else if (element.localName() == "named-expression") {
-            debugSheetsODF << "Named expression found.";
-            // TODO
+            const QString name = element.attributeNS(KoXmlNS::table, "name", QString());
+            const QString base = element.attributeNS(KoXmlNS::table, "base-cell-address", QString());
+            QString expression = element.attributeNS(KoXmlNS::table, "expression", QString());
+            if (!name.isEmpty() && !expression.isEmpty()) {
+                constexpr auto prefix = QLatin1StringView("of:");
+                if (expression.startsWith(prefix))
+                    expression.remove(0, prefix.size());
+                if (!expression.startsWith(u'='))
+                    expression.prepend(u'=');
+                map->addNamedExpression({name, Odf::decodeFormula(expression, map->calculationSettings()->locale()), Odf::loadRegion(base)});
+            }
         }
     }
 }
@@ -402,7 +412,8 @@ void Odf::loadNamedAreas(NamedAreaManager *manager, const KoXmlElement &body)
 void Odf::saveNamedAreas(const NamedAreaManager *manager, KoXmlWriter &xmlWriter)
 {
     QList<QString> areas = manager->areaNames();
-    if (areas.isEmpty())
+    const auto expressions = manager->map()->namedExpressions();
+    if (areas.isEmpty() && expressions.isEmpty())
         return;
 
     Region region;
@@ -414,6 +425,14 @@ void Odf::saveNamedAreas(const NamedAreaManager *manager, KoXmlWriter &xmlWriter
         xmlWriter.addAttribute("table:name", name);
         xmlWriter.addAttribute("table:base-cell-address", Odf::saveRegion(Region(1, 1, manager->sheet(name)).name()));
         xmlWriter.addAttribute("table:cell-range-address", Odf::saveRegion(&region));
+        xmlWriter.endElement();
+    }
+    for (const auto &expression : expressions) {
+        xmlWriter.startElement("table:named-expression");
+        xmlWriter.addAttribute("table:name", expression.name);
+        xmlWriter.addAttribute("table:base-cell-address", Odf::saveRegion(expression.baseCell));
+        xmlWriter.addAttribute("table:expression",
+                               QStringLiteral("of:") + Odf::encodeFormula(expression.expression, manager->map()->calculationSettings()->locale()));
         xmlWriter.endElement();
     }
     xmlWriter.endElement();

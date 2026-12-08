@@ -164,6 +164,9 @@ void CellEditor::Private::updateActiveSubRegion(const Tokens &tokens)
             case Token::GreaterEqual:
             case Token::Intersect:
             case Token::Union:
+            case Token::LogicalAnd:
+            case Token::LogicalOr:
+            case Token::RangeSeparator:
                 // Append new references by pointing behind the last.
                 currentToken = tokens.size();
                 regionStart = rangeCounter;

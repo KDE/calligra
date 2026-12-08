@@ -62,7 +62,7 @@ bool saveCalculationSettings(const CalculationSettings *settings, KoXmlWriter &s
 bool loadMap(Map *map, const KoXmlElement &body, KoOdfLoadingContext &odfContext);
 void loadMapSettings(Map *map, const KoOasisSettings &settingsDoc);
 bool saveMap(Map *map, KoXmlWriter &xmlWriter, KoShapeSavingContext &savingContext);
-void loadNamedAreas(NamedAreaManager *manager, const KoXmlElement &body);
+void loadNamedAreas(Map *map, const KoXmlElement &body);
 void saveNamedAreas(const NamedAreaManager *manager, KoXmlWriter &xmlWriter);
 bool loadDatabaseRanges(Map *map, const KoXmlElement &body);
 void saveDatabaseRanges(Map *map, KoXmlWriter &xmlWriter);

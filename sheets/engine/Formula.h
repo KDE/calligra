@@ -21,6 +21,8 @@ namespace Sheets
 {
 class Localization;
 class SheetBase;
+struct stackEntry;
+struct FormulaEvaluationContext;
 typedef QHash<CellBase, CellBase> CellIndirection;
 
 /**
@@ -72,7 +74,10 @@ public:
         CurlyBra, ///<  { (array start)
         CurlyKet, ///<  } (array end)
         Pipe, ///<  | (array row separator)
-        Union ///<  ~ (union of ranges)
+        Union, ///<  ~ (union of ranges)
+        LogicalAnd, ///<  AND in an infix expression
+        LogicalOr, ///<  OR in an infix expression
+        RangeSeparator ///<  : between two reference expressions
     };
 
     /**
@@ -426,7 +431,11 @@ public:
     static bool parseOperator(const QChar *&data, QChar *&out);
 
 protected:
-    void compile(const Tokens &tokens) const;
+    void compile(const Tokens &tokens, bool inLambda = false) const;
+    int compileLet(const Tokens &tokens, int firstArgument, bool inLambda) const;
+    int compileConditional(const Tokens &tokens, int firstArgument) const;
+    int compileLambda(const Tokens &tokens, int firstArgument) const;
+    stackEntry evalProgram(CellIndirection cellIndirections, QHash<CellBase, Value> &values, FormulaEvaluationContext context) const;
 
     /**
      * helper function: return true for valid named area

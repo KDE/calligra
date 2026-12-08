@@ -12,6 +12,7 @@
 #include "sheets_engine_export.h"
 
 #include <QList>
+#include <QMap>
 #include <QObject>
 
 namespace Calligra
@@ -66,6 +67,15 @@ public:
      * @return @c 0 if nothing was found
      */
     SheetBase *findSheet(const QString &name) const;
+
+    struct NamedExpression {
+        QString name;
+        QString expression;
+        QString baseCell;
+    };
+    void addNamedExpression(const NamedExpression &expression);
+    NamedExpression namedExpression(const QString &name) const;
+    QList<NamedExpression> namedExpressions() const;
 
     /**
      * The sheet named @p _from is being moved to the sheet @p _to.
