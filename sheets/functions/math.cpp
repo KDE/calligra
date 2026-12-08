@@ -17,6 +17,7 @@
 #include "engine/SheetBase.h"
 #include "engine/ValueCalc.h"
 #include "engine/ValueConverter.h"
+#include "engine/calligra_sheets_limits.h"
 
 // needed by MDETERM and MINVERSE
 // Don't show this warning: it's an issue in eigen
@@ -30,6 +31,9 @@
 #include <cfloat>
 #include <cmath>
 #include <limits>
+#include <random>
+
+#include <QRandomGenerator>
 
 using namespace Calligra::Sheets;
 
@@ -108,6 +112,58 @@ Value func_transpose(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_trunc(valVector args, ValueCalc *calc, FuncExtra *);
 
 // Value func_multipleOP (valVector args, ValueCalc *calc, FuncExtra *);
+
+static Value generateArray(valVector args, ValueCalc *calc, bool random)
+{
+    const auto argument = [&](qsizetype index, int fallback) {
+        return index < args.size() && !args[index].isEmpty() ? args[index] : Value(fallback);
+    };
+    bool rowsOk = false;
+    bool columnsOk = false;
+    const auto rows = calc->conv()->asInteger(argument(0, 1), &rowsOk).asInteger();
+    const auto columns = calc->conv()->asInteger(argument(1, 1), &columnsOk).asInteger();
+    if (!rowsOk || !columnsOk || rows < 1 || rows > KS_rowMax || columns < 1 || columns > KS_colMax || rows * columns > std::numeric_limits<int>::max())
+        return Value::errorVALUE();
+
+    bool startOk = false;
+    bool endOk = false;
+    const double start = numToDouble(calc->conv()->asFloat(argument(2, random ? 0 : 1), &startOk).asFloat());
+    const double stepOrEnd = numToDouble(calc->conv()->asFloat(argument(3, 1), &endOk).asFloat());
+    if (!startOk || !endOk || !std::isfinite(start) || !std::isfinite(stepOrEnd) || (random && start > stepOrEnd))
+        return Value::errorVALUE();
+
+    const bool whole = random && calc->conv()->asBoolean(argument(4, 0)).asBoolean();
+    const double low = std::ceil(start);
+    const double high = std::floor(stepOrEnd);
+    if (whole && (low > high || low < double(std::numeric_limits<qint64>::min()) || high >= double(std::numeric_limits<qint64>::max())))
+        return Value::errorVALUE();
+    auto *generator = QRandomGenerator::global();
+    std::uniform_int_distribution<qint64> integers;
+    if (whole)
+        integers.param(decltype(integers)::param_type(qint64(low), qint64(high)));
+    Value result(Value::Array);
+    for (int row = 0; row < rows; ++row) {
+        for (int column = 0; column < columns; ++column) {
+            if (whole)
+                result.setElement(column, row, Value(double(integers(*generator))));
+            else if (random)
+                result.setElement(column, row, Value(std::lerp(start, stepOrEnd, generator->generateDouble())));
+            else
+                result.setElement(column, row, Value(start + (row * columns + column) * stepOrEnd));
+        }
+    }
+    return result;
+}
+
+static Value randArray(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    return generateArray(args, calc, true);
+}
+
+static Value sequence(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    return generateArray(args, calc, false);
+}
 
 CALLIGRA_SHEETS_EXPORT_FUNCTION_MODULE("kspreadmathmodule.json", MathModule)
 
@@ -195,6 +251,16 @@ MathModule::MathModule(QObject *parent, const QVariantList &)
     add(f);
     f = new Function("RAND", func_rand);
     f->setParamCount(0);
+    add(f);
+    f = new Function("RANDARRAY", randArray);
+    f->setAlternateName("COM.MICROSOFT.RANDARRAY");
+    f->setParamCount(0, 5);
+    f->setAcceptArray();
+    add(f);
+    f = new Function("SEQUENCE", sequence);
+    f->setAlternateName("COM.MICROSOFT.SEQUENCE");
+    f->setParamCount(1, 4);
+    f->setAcceptArray();
     add(f);
     f = new Function("RANDBERNOULLI", func_randbernoulli);
     add(f);

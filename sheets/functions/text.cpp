@@ -5,6 +5,7 @@
 
 // built-in text functions
 #include "TextModule.h"
+#include <QRegularExpression>
 #include <QTimeZone>
 
 #include "JapaneseWidthFolding.h"
@@ -16,6 +17,7 @@
 #include "engine/ValueCalc.h"
 #include "engine/ValueConverter.h"
 #include "engine/ValueParser.h"
+#include "engine/calligra_sheets_limits.h"
 
 #include <cmath>
 
@@ -72,6 +74,63 @@ Value func_unicode(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_upper(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_value(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_bahttext(valVector args, ValueCalc *calc, FuncExtra *);
+
+static Value textSplit(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    const auto *converter = calc->conv();
+    const Value source = converter->asString(args[0]);
+    if (source.isError())
+        return source;
+    const auto delimiters = [&](qsizetype index) {
+        QStringList result;
+        if (index >= args.size())
+            return result;
+        const Value &array = args[index];
+        for (unsigned row = 0; row < array.rows(); ++row) {
+            for (unsigned column = 0; column < array.columns(); ++column) {
+                const QString delimiter = converter->asString(array.element(column, row)).asString();
+                if (!delimiter.isEmpty())
+                    result.append(QRegularExpression::escape(delimiter));
+            }
+        }
+        return result;
+    };
+    const QStringList columnDelimiters = delimiters(1);
+    const QStringList rowDelimiters = delimiters(2);
+    if (columnDelimiters.isEmpty() && rowDelimiters.isEmpty())
+        return Value::errorVALUE();
+
+    const bool ignoreEmpty = args.size() > 3 && converter->asBoolean(args[3]).asBoolean();
+    bool matchOk = true;
+    const auto matchMode = args.size() > 4 ? converter->asInteger(args[4], &matchOk).asInteger() : 0;
+    if (!matchOk || (matchMode != 0 && matchMode != 1))
+        return Value::errorVALUE();
+    const Value pad = args.size() > 5 && !args[5].isEmpty() ? args[5] : Value::errorNA();
+    const auto options = matchMode == 1 ? QRegularExpression::CaseInsensitiveOption : QRegularExpression::NoPatternOption;
+    const auto split = [&](const QString &text, const QStringList &separators) -> QStringList {
+        if (separators.isEmpty())
+            return {text};
+        return text.split(QRegularExpression(separators.join(u'|'), options), ignoreEmpty ? Qt::SkipEmptyParts : Qt::KeepEmptyParts);
+    };
+
+    QList<QStringList> rows;
+    qsizetype width = 0;
+    for (const QString &text : split(source.asString(), rowDelimiters)) {
+        const QStringList columns = split(text, columnDelimiters);
+        if (!ignoreEmpty || !columns.isEmpty()) {
+            width = qMax(width, columns.size());
+            rows.append(columns);
+        }
+    }
+    if (!width || width > KS_colMax || rows.size() > KS_rowMax)
+        return Value::errorVALUE();
+    Value result(Value::Array);
+    for (qsizetype row = 0; row < rows.size(); ++row) {
+        for (qsizetype column = 0; column < width; ++column)
+            result.setElement(column, row, column < rows[row].size() ? Value(rows[row][column]) : pad);
+    }
+    return result;
+}
 
 CALLIGRA_SHEETS_EXPORT_FUNCTION_MODULE("kspreadtextmodule.json", TextModule)
 
@@ -189,6 +248,11 @@ TextModule::TextModule(QObject *parent, const QVariantList &)
     add(f);
     f = new Function("TEXT", func_text);
     f->setParamCount(2);
+    add(f);
+    f = new Function("TEXTSPLIT", textSplit);
+    f->setAlternateName("COM.MICROSOFT.TEXTSPLIT");
+    f->setParamCount(2, 6);
+    f->setAcceptArray();
     add(f);
     f = new Function("BAHTTEXT", func_bahttext);
     f->setAlternateName("COM.MICROSOFT.BAHTTEXT");

@@ -1294,6 +1294,33 @@
                 </Help>
             </Function>
 
+   <Function>
+       <Name>RANDARRAY</Name>
+       <Type>Array</Type>
+       <Parameter><Comment>Rows (optional)</Comment><Type>Int</Type></Parameter>
+       <Parameter><Comment>Columns (optional)</Comment><Type>Int</Type></Parameter>
+       <Parameter><Comment>Minimum (optional)</Comment><Type>Float</Type></Parameter>
+       <Parameter><Comment>Maximum (optional)</Comment><Type>Float</Type></Parameter>
+       <Parameter><Comment>Whole numbers (optional)</Comment><Type>Boolean</Type></Parameter>
+       <Help>
+           <Text>Returns an array of random numbers between the specified bounds. All arguments are optional.</Text>
+           <Syntax>RANDARRAY(rows; columns; minimum; maximum; whole numbers)</Syntax>
+       </Help>
+   </Function>
+
+   <Function>
+       <Name>SEQUENCE</Name>
+       <Type>Array</Type>
+       <Parameter><Comment>Rows</Comment><Type>Int</Type></Parameter>
+       <Parameter><Comment>Columns (optional)</Comment><Type>Int</Type></Parameter>
+       <Parameter><Comment>First value (optional)</Comment><Type>Float</Type></Parameter>
+       <Parameter><Comment>Step (optional)</Comment><Type>Float</Type></Parameter>
+       <Help>
+           <Text>Returns an array filled with a numeric sequence in row order.</Text>
+           <Syntax>SEQUENCE(rows; columns; start; step)</Syntax>
+       </Help>
+   </Function>
+
 </Group>
 
 </KSpreadFunctions>

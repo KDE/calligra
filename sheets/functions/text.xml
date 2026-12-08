@@ -845,6 +845,21 @@
        </Help>
    </Function>
 
+   <Function>
+       <Name>TEXTSPLIT</Name>
+       <Type>Array</Type>
+       <Parameter><Comment>Text to split</Comment><Type>String</Type></Parameter>
+       <Parameter><Comment>Column delimiters</Comment><Type range="true">String</Type></Parameter>
+       <Parameter><Comment>Row delimiters (optional)</Comment><Type range="true">String</Type></Parameter>
+       <Parameter><Comment>Ignore empty fields (optional)</Comment><Type>Boolean</Type></Parameter>
+       <Parameter><Comment>Match mode (optional)</Comment><Type>Int</Type></Parameter>
+       <Parameter><Comment>Padding value (optional)</Comment><Type>Any</Type></Parameter>
+       <Help>
+           <Text>Splits text into an array using column delimiters, row delimiters, or both. Ragged rows are padded with #N/A by default.</Text>
+           <Syntax>TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; pad with)</Syntax>
+       </Help>
+   </Function>
+
 </Group>
 
 </KSpreadFunctions>

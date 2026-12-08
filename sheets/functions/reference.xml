@@ -436,6 +436,79 @@
            <Example>HYPERLINK("https://calligra.org"; "Calligra") returns "Calligra"</Example>
        </Help>
    </Function>
+   <Function>
+       <Name>FILTER</Name>
+       <Type>Array</Type>
+       <Parameter><Comment>Input array</Comment><Type range="true">Any</Type></Parameter>
+       <Parameter><Comment>Inclusion mask</Comment><Type range="true">Any</Type></Parameter>
+       <Parameter><Comment>Result when no records match (optional)</Comment><Type>Any</Type></Parameter>
+       <Help>
+           <Text>Returns the rows or columns selected by a Boolean array. Use the optional third argument when no records match.</Text>
+           <Syntax>FILTER(array; include; if empty)</Syntax>
+       </Help>
+   </Function>
+
+   <Function>
+       <Name>SORT</Name>
+       <Type>Array</Type>
+       <Parameter><Comment>Input array</Comment><Type range="true">Any</Type></Parameter>
+       <Parameter><Comment>Sort indices (optional)</Comment><Type range="true">Int</Type></Parameter>
+       <Parameter><Comment>Sort orders (optional)</Comment><Type range="true">Int</Type></Parameter>
+       <Parameter><Comment>Sort by column (optional)</Comment><Type>Boolean</Type></Parameter>
+       <Help>
+           <Text>Sorts rows by default. Set the last argument to TRUE to sort columns. Sort order is 1 for ascending and -1 for descending.</Text>
+           <Syntax>SORT(array; sort index; sort order; by column)</Syntax>
+       </Help>
+   </Function>
+
+   <Function>
+       <Name>SORTBY</Name>
+       <Type>Array</Type>
+       <Parameter><Comment>Input array</Comment><Type range="true">Any</Type></Parameter>
+       <Parameter><Comment>Sort key</Comment><Type range="true">Any</Type></Parameter>
+       <Parameter><Comment>Sort order (optional)</Comment><Type>Int</Type></Parameter>
+       <Help>
+           <Text>Sorts an array by one or more matching key arrays. Each key can have an ascending or descending sort order.</Text>
+           <Syntax>SORTBY(array; key; sort order; ...)</Syntax>
+       </Help>
+   </Function>
+
+   <Function>
+       <Name>UNIQUE</Name>
+       <Type>Array</Type>
+       <Parameter><Comment>Input array</Comment><Type range="true">Any</Type></Parameter>
+       <Parameter><Comment>Compare columns (optional)</Comment><Type>Boolean</Type></Parameter>
+       <Parameter><Comment>Return values occurring once (optional)</Comment><Type>Boolean</Type></Parameter>
+       <Help>
+           <Text>Returns distinct rows or columns in their original order. Set the last argument to TRUE to return only records that occur once.</Text>
+           <Syntax>UNIQUE(array; by column; exactly once)</Syntax>
+       </Help>
+   </Function>
+
+   <Function>
+       <Name>TOROW</Name>
+       <Type>Array</Type>
+       <Parameter><Comment>Input array</Comment><Type range="true">Any</Type></Parameter>
+       <Parameter><Comment>Values to ignore (optional)</Comment><Type>Int</Type></Parameter>
+       <Parameter><Comment>Scan by column (optional)</Comment><Type>Boolean</Type></Parameter>
+       <Help>
+           <Text>Returns the values of an array in a single row. The ignore argument can be 1 for blank cells, 2 for errors, or 3 for both.</Text>
+           <Syntax>TOROW(array; ignore; scan by column)</Syntax>
+       </Help>
+   </Function>
+
+   <Function>
+       <Name>TOCOL</Name>
+       <Type>Array</Type>
+       <Parameter><Comment>Input array</Comment><Type range="true">Any</Type></Parameter>
+       <Parameter><Comment>Values to ignore (optional)</Comment><Type>Int</Type></Parameter>
+       <Parameter><Comment>Scan by column (optional)</Comment><Type>Boolean</Type></Parameter>
+       <Help>
+           <Text>Returns the values of an array in a single column. The ignore argument can be 1 for blank cells, 2 for errors, or 3 for both.</Text>
+           <Syntax>TOCOL(array; ignore; scan by column)</Syntax>
+       </Help>
+   </Function>
+
 </Group>
 
 </KSpreadFunctions>

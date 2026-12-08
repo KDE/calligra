@@ -16,9 +16,11 @@
 #include "engine/SheetBase.h"
 #include "engine/ValueCalc.h"
 #include "engine/ValueConverter.h"
+#include "engine/calligra_sheets_limits.h"
 
 #include <QRegularExpression>
 #include <algorithm>
+#include <numeric>
 
 using namespace Calligra::Sheets;
 using namespace Qt::StringLiterals;
@@ -36,7 +38,7 @@ Value func_hyperlink(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_index(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_indirect(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_lookup(valVector args, ValueCalc *calc, FuncExtra *);
-Value func_xlookup(valVector args, ValueCalc *calc, FuncExtra *);
+Value func_xlookup(valVector args, ValueCalc *calc, FuncExtra *extra);
 Value func_match(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_multiple_operations(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_offset(valVector args, ValueCalc *calc, FuncExtra *);
@@ -45,6 +47,16 @@ Value func_rows(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_sheet(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_sheets(valVector args, ValueCalc *calc, FuncExtra *);
 Value func_vlookup(valVector args, ValueCalc *calc, FuncExtra *);
+
+namespace
+{
+Value filterArray(valVector args, ValueCalc *calc, FuncExtra *);
+Value sortArray(valVector args, ValueCalc *calc, FuncExtra *);
+Value sortBy(valVector args, ValueCalc *calc, FuncExtra *);
+Value uniqueArray(valVector args, ValueCalc *calc, FuncExtra *);
+Value toRow(valVector args, ValueCalc *calc, FuncExtra *);
+Value toColumn(valVector args, ValueCalc *calc, FuncExtra *);
+}
 
 CALLIGRA_SHEETS_EXPORT_FUNCTION_MODULE("kspreadreferencemodule.json", ReferenceModule)
 
@@ -102,6 +114,19 @@ ReferenceModule::ReferenceModule(QObject *parent, const QVariantList &)
     f->setParamCount(3);
     f->setAcceptArray();
     add(f);
+    const auto addArrayFunction = [this](const QString &name, FunctionPtr implementation, int minimum, int maximum) {
+        auto *function = new Function(name, implementation);
+        function->setAlternateName(u"COM.MICROSOFT."_s + name);
+        function->setParamCount(minimum, maximum);
+        function->setAcceptArray();
+        add(function);
+    };
+    addArrayFunction(u"FILTER"_s, filterArray, 2, 3);
+    addArrayFunction(u"SORT"_s, sortArray, 1, 4);
+    addArrayFunction(u"SORTBY"_s, sortBy, 2, -1);
+    addArrayFunction(u"UNIQUE"_s, uniqueArray, 1, 3);
+    addArrayFunction(u"TOROW"_s, toRow, 1, 3);
+    addArrayFunction(u"TOCOL"_s, toColumn, 1, 3);
     f = new Function("XLOOKUP", func_xlookup);
     f->setParamCount(3, 6);
     f->setAcceptArray();
@@ -537,6 +562,255 @@ Value func_indirect(valVector args, ValueCalc *calc, FuncExtra *e)
     if (!cell.isNull())
         return cell.value();
     return Value::errorVALUE();
+}
+
+namespace
+{
+Value optionalArgument(const valVector &args, qsizetype index, const Value &defaultValue)
+{
+    return index < args.size() && !args[index].isEmpty() ? args[index] : defaultValue;
+}
+
+Value vectorElement(const Value &array, unsigned index)
+{
+    return array.rows() == 1 ? array.element(index, 0) : array.element(0, index);
+}
+
+bool isVector(const Value &array)
+{
+    return array.rows() == 1 || array.columns() == 1;
+}
+
+// Each index selects one complete row or column of the input.
+Value selectRecords(const Value &array, const QList<unsigned> &indices, bool byColumn)
+{
+    Value result(Value::Array);
+    const unsigned width = byColumn ? array.rows() : array.columns();
+    for (unsigned dest = 0; dest < unsigned(indices.size()); ++dest) {
+        for (unsigned j = 0; j < width; ++j) {
+            const Value item = byColumn ? array.element(indices[dest], j) : array.element(j, indices[dest]);
+            result.setElement(byColumn ? dest : j, byColumn ? j : dest, item);
+        }
+    }
+    return result;
+}
+
+Value filterArray(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    const Value &data = args[0];
+    const Value &include = args[1];
+    if (include.isError())
+        return include;
+    if (!isVector(include))
+        return Value::errorVALUE();
+
+    const bool byColumn = include.rows() == 1 && (include.columns() > 1 || data.rows() != 1);
+    const unsigned count = byColumn ? data.columns() : data.rows();
+    if (count != (byColumn ? include.columns() : include.rows()))
+        return Value::errorVALUE();
+
+    QList<unsigned> indices;
+    for (unsigned i = 0; i < count; ++i) {
+        const Value item = vectorElement(include, i);
+        if (item.isError())
+            return item;
+        bool ok = false;
+        const bool selected = calc->conv()->asBoolean(item, &ok).asBoolean();
+        if (!ok)
+            return Value::errorVALUE();
+        if (selected)
+            indices.append(i);
+    }
+    return indices.isEmpty() ? optionalArgument(args, 2, Value::errorNA()) : selectRecords(data, indices, byColumn);
+}
+
+struct SortKey {
+    Value array;
+    bool ascending;
+};
+
+Value sortRecords(const Value &data, const QList<SortKey> &keys, bool byColumn, ValueCalc *calc)
+{
+    QList<unsigned> indices(byColumn ? data.columns() : data.rows());
+    std::iota(indices.begin(), indices.end(), 0u);
+    std::stable_sort(indices.begin(), indices.end(), [&](unsigned left, unsigned right) {
+        for (const SortKey &key : keys) {
+            const Value a = vectorElement(key.array, left);
+            const Value b = vectorElement(key.array, right);
+            if (a.isEmpty() != b.isEmpty())
+                return b.isEmpty();
+            if (a.isError() != b.isError())
+                return key.ascending ? a.isError() : b.isError();
+            if (a.isError()) {
+                const int comparison = a.errorMessage().compare(b.errorMessage());
+                if (comparison)
+                    return key.ascending ? comparison < 0 : comparison > 0;
+                continue;
+            }
+            if (calc->naturalLower(a, b, false))
+                return key.ascending;
+            if (calc->naturalLower(b, a, false))
+                return !key.ascending;
+        }
+        return false;
+    });
+    return selectRecords(data, indices, byColumn);
+}
+
+Value sortArray(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    const Value &data = args[0];
+    if (data.isError())
+        return data;
+    const Value indices = optionalArgument(args, 1, Value(1));
+    const Value orders = optionalArgument(args, 2, Value(1));
+    const bool byColumn = calc->conv()->asBoolean(optionalArgument(args, 3, Value(false))).asBoolean();
+    if (!isVector(indices) || !isVector(orders))
+        return Value::errorVALUE();
+    const unsigned keyCount = qMax(indices.rows(), indices.columns());
+    const unsigned orderCount = qMax(orders.rows(), orders.columns());
+    if (orderCount != 1 && orderCount != keyCount)
+        return Value::errorVALUE();
+
+    QList<SortKey> keys;
+    for (unsigned i = 0; i < keyCount; ++i) {
+        bool indexOk = false;
+        bool orderOk = false;
+        const auto index = calc->conv()->asInteger(vectorElement(indices, i), &indexOk).asInteger();
+        const auto order = calc->conv()->asInteger(vectorElement(orders, orderCount == 1 ? 0 : i), &orderOk).asInteger();
+        if (!indexOk || !orderOk || index < 1 || index > (byColumn ? data.rows() : data.columns()) || (order != 1 && order != -1))
+            return Value::errorVALUE();
+        Value key(Value::Array);
+        const unsigned count = byColumn ? data.columns() : data.rows();
+        for (unsigned j = 0; j < count; ++j)
+            key.setElement(0, j, byColumn ? data.element(j, index - 1) : data.element(index - 1, j));
+        keys.append({key, order == 1});
+    }
+    return sortRecords(data, keys, byColumn, calc);
+}
+
+Value sortBy(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    const Value &data = args[0];
+    const Value &firstKey = args[1];
+    const bool byColumn = firstKey.rows() == 1 && (firstKey.columns() > 1 || data.columns() == 1);
+    QList<SortKey> keys;
+    for (qsizetype i = 1; i < args.size(); i += 2) {
+        const Value &key = args[i];
+        if (key.isError())
+            return key;
+        if (byColumn ? key.rows() != 1 || key.columns() != data.columns() : key.columns() != 1 || key.rows() != data.rows())
+            return Value::errorVALUE();
+        bool ok = false;
+        const auto order = calc->conv()->asInteger(optionalArgument(args, i + 1, Value(1)), &ok).asInteger();
+        if (!ok || (order != 1 && order != -1))
+            return Value::errorVALUE();
+        keys.append({key, order == 1});
+    }
+    return sortRecords(data, keys, byColumn, calc);
+}
+
+Value uniqueArray(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    const Value &data = args[0];
+    const bool byColumn = calc->conv()->asBoolean(optionalArgument(args, 1, Value(false))).asBoolean();
+    const bool exactlyOnce = calc->conv()->asBoolean(optionalArgument(args, 2, Value(false))).asBoolean();
+    const unsigned count = byColumn ? data.columns() : data.rows();
+    const unsigned width = byColumn ? data.rows() : data.columns();
+
+    // Hash only values that compare alike. Check the original values to resolve
+    // hash collisions and keep the first occurrence in input order.
+    const auto itemAt = [&](unsigned record, unsigned field) {
+        return byColumn ? data.element(record, field) : data.element(field, record);
+    };
+    const auto keyFor = [](const Value &item, size_t seed) {
+        if (item.isNumber())
+            return qHash(numToDouble(item.asFloat()), qHash(Value::Float, seed));
+        if (item.isString())
+            return qHash(item.asString().toCaseFolded(), qHash(Value::String, seed));
+        return qHash(item, seed);
+    };
+    const auto equal = [](const Value &left, const Value &right) {
+        if (left.isNumber() && right.isNumber())
+            return left.asFloat() == right.asFloat();
+        if (left.isString() && right.isString())
+            return left.asString().toCaseFolded() == right.asString().toCaseFolded();
+        return left == right;
+    };
+    QHash<size_t, QList<qsizetype>> buckets;
+    QList<unsigned> indices;
+    QList<unsigned> occurrences;
+    for (unsigned i = 0; i < count; ++i) {
+        size_t hash = 0;
+        for (unsigned j = 0; j < width; ++j)
+            hash = keyFor(itemAt(i, j), hash);
+        auto &bucket = buckets[hash];
+        auto match = std::find_if(bucket.cbegin(), bucket.cend(), [&](qsizetype candidate) {
+            for (unsigned j = 0; j < width; ++j) {
+                const Value left = itemAt(i, j);
+                const Value right = itemAt(indices[candidate], j);
+                if (!equal(left, right))
+                    return false;
+            }
+            return true;
+        });
+        if (match == bucket.cend()) {
+            bucket.append(indices.size());
+            indices.append(i);
+            occurrences.append(1);
+        } else {
+            ++occurrences[*match];
+        }
+    }
+    if (!exactlyOnce)
+        return selectRecords(data, indices, byColumn);
+    QList<unsigned> singletons;
+    for (qsizetype i = 0; i < indices.size(); ++i) {
+        if (occurrences[i] == 1)
+            singletons.append(indices[i]);
+    }
+    return singletons.isEmpty() ? Value::errorNA() : selectRecords(data, singletons, byColumn);
+}
+
+Value flattenArray(const valVector &args, ValueCalc *calc, bool outputColumn)
+{
+    const Value &array = args[0];
+    bool ok = false;
+    const auto ignore = calc->conv()->asInteger(optionalArgument(args, 1, Value(0)), &ok).asInteger();
+    if (!ok || ignore < 0 || ignore > 3)
+        return Value::errorVALUE();
+    const bool byColumn = calc->conv()->asBoolean(optionalArgument(args, 2, Value(false))).asBoolean();
+    const unsigned inner = byColumn ? array.rows() : array.columns();
+    const unsigned outer = byColumn ? array.columns() : array.rows();
+    const unsigned limit = outputColumn ? KS_rowMax : KS_colMax;
+    Value result(Value::Array);
+    unsigned index = 0;
+    for (unsigned i = 0; i < outer; ++i) {
+        for (unsigned j = 0; j < inner; ++j) {
+            Value value = byColumn ? array.element(i, j) : array.element(j, i);
+            if ((value.isEmpty() && (ignore & 1)) || (value.isError() && (ignore & 2)))
+                continue;
+            if (index == limit)
+                return Value::errorVALUE();
+            if (value.isEmpty())
+                value = Value(0);
+            result.setElement(outputColumn ? 0 : index, outputColumn ? index : 0, value);
+            ++index;
+        }
+    }
+    return index ? result : Value::errorNA();
+}
+
+Value toRow(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    return flattenArray(args, calc, false);
+}
+
+Value toColumn(valVector args, ValueCalc *calc, FuncExtra *)
+{
+    return flattenArray(args, calc, true);
+}
+
 }
 
 //
