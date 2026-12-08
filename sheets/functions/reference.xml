@@ -257,9 +257,11 @@
        <Parameter><Comment>Lookup array</Comment><Type>Array</Type></Parameter>
        <Parameter><Comment>Return array</Comment><Type>Array</Type></Parameter>
        <Parameter><Comment>If not found (optional)</Comment><Type>Any</Type></Parameter>
+       <Parameter><Comment>Match mode (optional)</Comment><Type>Int</Type></Parameter>
+       <Parameter><Comment>Search mode (optional)</Comment><Type>Int</Type></Parameter>
        <Help>
            <Text>Searches an array for a value and returns the corresponding value from a result array.</Text>
-           <Syntax>XLOOKUP(value; lookup array; return array; if not found)</Syntax>
+           <Syntax>XLOOKUP(value; lookup array; return array; if not found; match mode; search mode)</Syntax>
        </Help>
    </Function>
 
@@ -506,6 +508,19 @@
        <Help>
            <Text>Returns the values of an array in a single column. The ignore argument can be 1 for blank cells, 2 for errors, or 3 for both.</Text>
            <Syntax>TOCOL(array; ignore; scan by column)</Syntax>
+       </Help>
+   </Function>
+
+   <Function>
+       <Name>XMATCH</Name>
+       <Type>Int</Type>
+       <Parameter><Comment>Lookup value</Comment><Type>Any</Type></Parameter>
+       <Parameter><Comment>Lookup array</Comment><Type range="true">Any</Type></Parameter>
+       <Parameter><Comment>Match mode (optional)</Comment><Type>Int</Type></Parameter>
+       <Parameter><Comment>Search mode (optional)</Comment><Type>Int</Type></Parameter>
+       <Help>
+           <Text>Returns the one-based position of a match in a single row or column. The optional modes control what counts as a match and how the array is searched.</Text>
+           <Syntax>XMATCH(value; lookup array; match mode; search mode)</Syntax>
        </Help>
    </Function>
 

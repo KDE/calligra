@@ -41,6 +41,7 @@ struct FuncExtra {
     QVector<Region> regions;
     SheetBase *sheet;
     int myrow, mycol;
+    Region resultRegion; // Set by a function that returns a cell reference.
 };
 
 typedef Value (*FunctionPtr)(valVector, ValueCalc *, FuncExtra *);

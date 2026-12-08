@@ -56,6 +56,7 @@ Value sortBy(valVector args, ValueCalc *calc, FuncExtra *);
 Value uniqueArray(valVector args, ValueCalc *calc, FuncExtra *);
 Value toRow(valVector args, ValueCalc *calc, FuncExtra *);
 Value toColumn(valVector args, ValueCalc *calc, FuncExtra *);
+Value xmatch(valVector args, ValueCalc *calc, FuncExtra *);
 }
 
 CALLIGRA_SHEETS_EXPORT_FUNCTION_MODULE("kspreadreferencemodule.json", ReferenceModule)
@@ -127,11 +128,8 @@ ReferenceModule::ReferenceModule(QObject *parent, const QVariantList &)
     addArrayFunction(u"UNIQUE"_s, uniqueArray, 1, 3);
     addArrayFunction(u"TOROW"_s, toRow, 1, 3);
     addArrayFunction(u"TOCOL"_s, toColumn, 1, 3);
-    f = new Function("XLOOKUP", func_xlookup);
-    f->setParamCount(3, 6);
-    f->setAcceptArray();
-    f->setNeedsExtra(true);
-    add(f);
+    addArrayFunction(u"XMATCH"_s, xmatch, 2, 4);
+    addArrayFunction(u"XLOOKUP"_s, func_xlookup, 3, 6);
     f = new Function("MATCH", func_match);
     f->setParamCount(2, 3);
     f->setAcceptArray();
@@ -811,47 +809,155 @@ Value toColumn(valVector args, ValueCalc *calc, FuncExtra *)
     return flattenArray(args, calc, true);
 }
 
+Value findLookupPosition(const Value &needle, const Value &array, const Value &matchArgument, const Value &searchArgument, ValueCalc *calc)
+{
+    if (needle.isError())
+        return needle;
+    if (!isVector(array))
+        return Value::errorVALUE();
+    bool matchOk = false;
+    bool searchOk = false;
+    const auto match = calc->conv()->asInteger(matchArgument, &matchOk).asInteger();
+    const auto search = calc->conv()->asInteger(searchArgument, &searchOk).asInteger();
+    if (!matchOk || !searchOk || match < -1 || match > 3 || search < -2 || search > 2 || search == 0)
+        return Value::errorVALUE();
+
+    if (match >= 2 && qAbs(search) == 2)
+        return Value::errorVALUE();
+
+    QRegularExpression pattern;
+    if (match == 2 || match == 3) {
+        const QString text = calc->conv()->asString(needle).asString();
+        pattern = match == 2 ? QRegularExpression::fromWildcard(text, Qt::CaseInsensitive, QRegularExpression::NonPathWildcardConversion)
+                             : QRegularExpression(text, QRegularExpression::CaseInsensitiveOption);
+        if (!pattern.isValid())
+            return Value::errorVALUE();
+    }
+
+    const int count = qMax(array.rows(), array.columns());
+    const auto before = [&](const Value &a, const Value &b) {
+        if (a.isEmpty() != b.isEmpty())
+            return b.isEmpty();
+        return calc->naturalLower(a, b, false);
+    };
+    const auto equal = [&](const Value &a, const Value &b) {
+        if (a.isBoolean() && b.isNumber())
+            return calc->naturalEqual(Value(int(a.asBoolean())), b, false);
+        if (b.isBoolean() && a.isNumber())
+            return calc->naturalEqual(a, Value(int(b.asBoolean())), false);
+        return calc->naturalEqual(a, b, false);
+    };
+    if (qAbs(search) == 2) {
+        // Visit either ordering in ascending order. Blank cells do not
+        // participate in a binary search for a populated value.
+        const auto position = [&](int index) {
+            return search == 2 ? index : count - 1 - index;
+        };
+        const auto isGap = [&](int index) {
+            return !needle.isEmpty() && vectorElement(array, position(index)).isEmpty();
+        };
+        int first = 0;
+        int last = count;
+        int lower = -1;
+        int upper = -1;
+        while (first < last) {
+            const int middle = first + (last - first) / 2;
+            int probe = middle;
+            while (probe < last && isGap(probe))
+                ++probe;
+            if (probe == last) {
+                probe = middle - 1;
+                while (probe >= first && isGap(probe))
+                    --probe;
+                if (probe < first)
+                    break;
+            }
+            const Value item = vectorElement(array, position(probe));
+            if (!equal(item, needle) && before(item, needle)) {
+                lower = position(probe);
+                first = probe + 1;
+            } else {
+                upper = position(probe);
+                last = probe;
+            }
+        }
+        if (upper >= 0 && equal(vectorElement(array, upper), needle))
+            return Value(upper);
+        const int candidate = match == -1 ? lower : upper;
+        return match && candidate >= 0 ? Value(candidate) : Value::errorNA();
+    }
+
+    int candidate = -1;
+    for (int step = 0; step < count; ++step) {
+        const int i = search < 0 ? count - 1 - step : step;
+        const Value item = vectorElement(array, i);
+        if (match >= 2 ? !item.isError() && pattern.match(calc->conv()->asString(item).asString()).hasMatch() : equal(item, needle))
+            return Value(i);
+        if (match == -1 && before(item, needle) && (candidate < 0 || before(vectorElement(array, candidate), item)))
+            candidate = i;
+        if (match == 1 && before(needle, item) && (candidate < 0 || before(item, vectorElement(array, candidate))))
+            candidate = i;
+    }
+    return candidate < 0 ? Value::errorNA() : Value(candidate);
 }
 
-//
-// Function: LOOKUP
-//
-Value func_xlookup(valVector args, ValueCalc *, FuncExtra *e)
+Value xmatch(valVector args, ValueCalc *calc, FuncExtra *)
 {
-    const Value lookupValue = args[0];
-    Value lookupArray = args[1];
-    Value returnArray = args[2];
-    if (lookupArray.type() == Value::CellRange && e && !e->ranges.isEmpty()) {
-        auto range = e->ranges[0];
-        lookupArray = Value(Value::Array);
-        for (int row = 0; row < range.rows(); ++row) {
-            for (int col = 0; col < range.columns(); ++col) {
-                lookupArray.setElement(col, row, CellBase(e->sheet, range.col1 + col, range.row1 + row).value());
-            }
+    const Value match = optionalArgument(args, 2, Value(0));
+    const Value search = optionalArgument(args, 3, Value(1));
+    const auto position = [&](const Value &needle) {
+        const Value found = findLookupPosition(needle, args[1], match, search, calc);
+        return found.isError() ? found : Value(found.asInteger() + 1);
+    };
+    if (!args[0].isArray())
+        return position(args[0]);
+    Value result(Value::Array);
+    for (unsigned row = 0; row < args[0].rows(); ++row) {
+        for (unsigned column = 0; column < args[0].columns(); ++column)
+            result.setElement(column, row, position(args[0].element(column, row)));
+    }
+    return result;
+}
+}
+
+Value func_xlookup(valVector args, ValueCalc *calc, FuncExtra *extra)
+{
+    const Value &lookup = args[1];
+    const Value &data = args[2];
+    const bool horizontal = lookup.rows() == 1;
+    if (!isVector(lookup) || (horizontal ? lookup.columns() != data.columns() : lookup.rows() != data.rows()))
+        return Value::errorVALUE();
+
+    const Value match = optionalArgument(args, 4, Value(0));
+    const Value search = optionalArgument(args, 5, Value(1));
+    const auto resultFor = [&](const Value &needle) {
+        const Value found = findLookupPosition(needle, lookup, match, search, calc);
+        if (found == Value::errorNA())
+            return optionalArgument(args, 3, found);
+        if (found.isError())
+            return found;
+        const unsigned index = found.asInteger();
+        if (!args[0].isArray() && extra && extra->regions.size() > 2 && extra->regions[2].isValid()) {
+            const Region &source = extra->regions[2];
+            const QRect range = source.firstRange();
+            const QRect selected =
+                horizontal ? QRect(range.left() + index, range.top(), 1, range.height()) : QRect(range.left(), range.top() + index, range.width(), 1);
+            extra->resultRegion = Region(selected, source.firstSheet());
         }
-    }
-    if (returnArray.type() == Value::CellRange && e && e->ranges.size() > 1) {
-        auto range = e->ranges[1];
-        returnArray = Value(Value::Array);
-        for (int row = 0; row < range.rows(); ++row) {
-            for (int col = 0; col < range.columns(); ++col) {
-                returnArray.setElement(col, row, CellBase(e->sheet, range.col1 + col, range.row1 + row).value());
-            }
+        if ((horizontal ? data.rows() : data.columns()) == 1) {
+            const Value result = vectorElement(data, index);
+            return result.isEmpty() ? Value(0) : result;
         }
+        return selectRecords(data, {index}, horizontal);
+    };
+    if (!args[0].isArray())
+        return resultFor(args[0]);
+    Value result(Value::Array);
+    for (unsigned row = 0; row < args[0].rows(); ++row) {
+        for (unsigned column = 0; column < args[0].columns(); ++column)
+            result.setElement(column, row, resultFor(args[0].element(column, row)).element(0, 0));
     }
-    for (unsigned row = 0; row < lookupArray.rows(); ++row) {
-        for (unsigned col = 0; col < lookupArray.columns(); ++col) {
-            if (lookupArray.element(col, row) == lookupValue) {
-                const unsigned resultRow = returnArray.rows() == 1 ? 0 : row;
-                const unsigned resultCol = returnArray.columns() == 1 ? 0 : col;
-                return returnArray.element(resultCol, resultRow);
-            }
-        }
-    }
-    if (args.size() > 3 && !args[3].isEmpty()) {
-        return args[3];
-    }
-    return Value::errorNA();
+    return result;
 }
 
 Value func_lookup(valVector args, ValueCalc *calc, FuncExtra *e)
