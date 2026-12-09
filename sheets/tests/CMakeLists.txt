@@ -227,6 +227,12 @@ sheets_add_unit_test(Sheet
     LINK_LIBRARIES calligrasheetscore Qt6::Test
 )
 
+sheets_add_unit_test(PivotTable
+    TestPivotTable.cpp
+    LINK_LIBRARIES calligrasheetspartlib Qt6::Test
+)
+target_compile_definitions(PivotTable PRIVATE PIVOT_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data/pivot")
+
 # see comment at respective add_definitions(...)
 remove_definitions("-DCALLIGRA_SHEETS_UNIT_TEST")
 
