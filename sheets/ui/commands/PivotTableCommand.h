@@ -20,6 +20,7 @@ public:
 
 protected:
     Value newValue(Element *, int column, int row, bool *, Format::Type *) override;
+    bool performCommands() override;
     bool performNonCommandActions() override;
     bool undoNonCommandActions() override;
 
