@@ -16,7 +16,10 @@
 #include "../engine/SheetBase.h"
 #include "../engine/calligra_sheets_limits.h"
 
+#include "PivotTable.h"
 #include "sheets_core_export.h"
+
+#include <optional>
 
 #include "../engine/ProtectableObject.h"
 
@@ -93,6 +96,21 @@ public:
      * \return the document this sheet belongs to.
      */
     DocBase *doc() const;
+
+    const QList<PivotTable> &pivotTables() const;
+    const PivotTable *pivotTable(QPoint origin = QPoint(1, 1)) const;
+    const PivotTable *pivotTableIn(const QList<QRect> &ranges) const;
+    void setPivotTable(PivotTable definition);
+    void removePivotTable(QPoint origin);
+
+    QList<QRect> importedPivotRanges() const;
+    struct ImportedPivot {
+        QRect range;
+        QString name;
+        QByteArray xml;
+    };
+    void addImportedPivot(ImportedPivot pivot);
+    const QList<ImportedPivot> &importedPivots() const;
 
     SheetModel *model() const;
 

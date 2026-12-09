@@ -5,27 +5,31 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
-#ifndef CALLIGRA_SHEETS_ACTION_PIVOT
-#define CALLIGRA_SHEETS_ACTION_PIVOT
+#pragma once
 
 #include "CellAction.h"
 
-namespace Calligra
+namespace Calligra::Sheets
 {
-namespace Sheets
-{
+
 class Pivot : public CellAction
 {
-    Q_OBJECT
 public:
-    Pivot(Actions *actions);
-    virtual ~Pivot();
+    explicit Pivot(Actions *actions);
+    void updateOnChange(Selection *selection, const Cell &activeCell) override;
 
 protected:
-    virtual void execute(Selection *selection, Sheet *sheet, QWidget *canvasWidget) override;
+    void execute(Selection *selection, Sheet *sheet, QWidget *canvasWidget) override;
 };
 
-} // namespace Sheets
-} // namespace Calligra
+class RefreshPivot : public CellAction
+{
+public:
+    explicit RefreshPivot(Actions *actions);
 
-#endif // CALLIGRA_SHEETS_ACTION_PIVOT
+protected:
+    bool enabledForSelection(Selection *selection, const Cell &activeCell) override;
+    void execute(Selection *selection, Sheet *sheet, QWidget *canvasWidget) override;
+};
+
+}

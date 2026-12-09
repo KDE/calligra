@@ -17,6 +17,8 @@
 
 #include <KoShape.h>
 
+#include <utility>
+
 #include "engine/Damages.h"
 #include "engine/Formula.h"
 #include "engine/NamedAreaManager.h"
@@ -67,6 +69,8 @@ public:
     // We store this here even though MapBase also has a copy, so that we don't need to recast from MapBase to Map in main app.
     Map *workbook;
     SheetModel *model;
+    QList<PivotTable> pivotTables;
+    QList<ImportedPivot> importedPivots;
 
     Qt::LayoutDirection layoutDirection;
 
@@ -154,6 +158,7 @@ Sheet::Sheet(const Sheet &other)
     , d(new Private(this))
 {
     d->workbook = other.d->workbook;
+    d->pivotTables = other.d->pivotTables;
 
     // Set a valid object name, so that we can offer scripting.
     setObjectName(createObjectName(sheetName()));
@@ -217,6 +222,68 @@ Sheet::~Sheet()
     delete d->headerFooter;
     qDeleteAll(d->shapes);
     delete d;
+}
+
+const QList<PivotTable> &Sheet::pivotTables() const
+{
+    return d->pivotTables;
+}
+
+const PivotTable *Sheet::pivotTable(QPoint origin) const
+{
+    for (const auto &pivot : std::as_const(d->pivotTables)) {
+        if (pivot.outputOrigin == origin)
+            return &pivot;
+    }
+    return nullptr;
+}
+
+const PivotTable *Sheet::pivotTableIn(const QList<QRect> &ranges) const
+{
+    for (const auto &pivot : std::as_const(d->pivotTables)) {
+        for (const QRect &range : ranges) {
+            if (pivot.outputRange().intersects(range))
+                return &pivot;
+        }
+    }
+    return nullptr;
+}
+
+void Sheet::setPivotTable(PivotTable definition)
+{
+    for (auto &pivot : d->pivotTables) {
+        if (pivot.outputOrigin == definition.outputOrigin) {
+            pivot = std::move(definition);
+            return;
+        }
+    }
+    d->pivotTables.append(std::move(definition));
+}
+
+void Sheet::removePivotTable(QPoint origin)
+{
+    d->pivotTables.removeIf([origin](const PivotTable &pivot) {
+        return pivot.outputOrigin == origin;
+    });
+}
+
+QList<QRect> Sheet::importedPivotRanges() const
+{
+    QList<QRect> ranges;
+    ranges.reserve(d->importedPivots.size());
+    for (const auto &pivot : std::as_const(d->importedPivots))
+        ranges.append(pivot.range);
+    return ranges;
+}
+
+void Sheet::addImportedPivot(ImportedPivot pivot)
+{
+    d->importedPivots.append(std::move(pivot));
+}
+
+const QList<Sheet::ImportedPivot> &Sheet::importedPivots() const
+{
+    return d->importedPivots;
 }
 
 Map *Sheet::fullMap() const

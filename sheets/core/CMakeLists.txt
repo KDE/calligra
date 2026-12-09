@@ -30,6 +30,7 @@ set (calligrasheetscore_LIB_SRCS
     Cell.cpp
     Map.cpp
     Sheet.cpp
+    PivotTable.cpp
     SheetAccessModel.cpp
     Style.cpp
     StyleStorage.cpp

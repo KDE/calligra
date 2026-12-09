@@ -42,7 +42,7 @@
 #include "NamedAreas.h"
 #include "PageBreak.h"
 #include "Paste.h"
-// #include "Pivot.h"
+#include "Pivot.h"
 #include "SelectAll.h"
 #ifndef NDEBUG
 #include "ShowTableView.h"
@@ -198,7 +198,8 @@ void Actions::createActions()
     addAction(new PasteSpecial(this));
     addAction(new PasteWithInsert(this));
     // Pivot
-    //    addAction(new Pivot(this));
+    addAction(new Pivot(this));
+    addAction(new RefreshPivot(this));
     // SelectAll
     addAction(new SelectAll(this));
 #ifndef NDEBUG

@@ -37,7 +37,7 @@ set (actions_DIR_SRCS
     actions/NamedAreas.cpp
     actions/PageBreak.cpp
     actions/Paste.cpp
-#    actions/Pivot.cpp
+    actions/Pivot.cpp
     actions/SelectAll.cpp
     actions/ShowTableView.cpp
     actions/Sort.cpp
@@ -111,6 +111,7 @@ set (commands_DIR_SRCS
     commands/SheetCommands.cpp
     commands/StyleCommand.cpp
     commands/CopyCommand.cpp
+    commands/PivotTableCommand.cpp
     commands/PasteCommand.cpp
     )
 
