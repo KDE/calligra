@@ -24,6 +24,7 @@
 #include "engine/CalculationSettings.h"
 #include "engine/NamedAreaManager.h"
 
+#include "Cell.h"
 #include "CellStorage.h"
 #include "ColFormatStorage.h"
 #include "Condition.h"
@@ -45,6 +46,11 @@
 #include <KoUnit.h>
 #include <KoXmlNS.h>
 #include <KoXmlWriter.h>
+
+#include <QDomDocument>
+#include <QSet>
+
+using namespace Qt::StringLiterals;
 
 // This file contains functionality to load/save a Map
 
@@ -92,6 +98,190 @@ void Odf::fixupStyle(KoCharacterStyle *style)
         break;
     }
     style->copyProperties(format);
+}
+
+static constexpr const char *pivotFunctions[] = {"sum", "count", "average", "min", "max", "countnums", "product", "stdev", "stdevp", "var", "varp"};
+
+static QStringList pivotHeaders(const PivotTable &pivot)
+{
+    QStringList headers;
+    for (int column = pivot.sourceRange.left(); column <= pivot.sourceRange.right(); ++column)
+        headers.append(Cell(pivot.sourceSheet, column, pivot.sourceRange.top()).displayText());
+    return headers;
+}
+
+static std::optional<PivotTable> readPivot(const KoXmlElement &element, Map *map, const QRect &target)
+{
+    const auto sourceElement = KoXml::namedItemNS(element, KoXmlNS::table, "source-cell-range");
+    const Region source = map->regionFromName(Odf::loadRegion(sourceElement.attributeNS(KoXmlNS::table, "cell-range-address", QString())));
+    if (!source.isValid() || !source.isContiguous())
+        return std::nullopt;
+
+    PivotTable pivot;
+    pivot.name = element.attributeNS(KoXmlNS::table, "name", QString());
+    const QString totals = element.attributeNS(KoXmlNS::table, "grand-total", u"both"_s);
+    pivot.showRowTotals = totals == "both"_L1 || totals == "row"_L1;
+    pivot.showColumnTotals = totals == "both"_L1 || totals == "column"_L1;
+    pivot.sourceSheet = dynamic_cast<Sheet *>(source.firstSheet());
+    if (!pivot.sourceSheet)
+        return std::nullopt;
+    pivot.sourceRange = source.firstRange();
+    pivot.outputOrigin = target.topLeft();
+    pivot.outputSize = target.size();
+    const QStringList headers = pivotHeaders(pivot);
+
+    KoXmlElement field;
+    forEachElement(field, element)
+    {
+        if (field.namespaceURI() != KoXmlNS::table || field.localName() != "data-pilot-field")
+            continue;
+        const QString orientation = field.attributeNS(KoXmlNS::table, "orientation", QString());
+        if (orientation == "hidden"_L1 || field.attributeNS(KoXmlNS::table, "is-data-layout-field", QString()) == "true"_L1)
+            continue;
+        const QString name = field.attributeNS(KoXmlNS::table, "source-field-name", QString());
+        const int index = headers.indexOf(name);
+        if (index < 0 || headers.lastIndexOf(name) != index)
+            return std::nullopt;
+        if (orientation == "row"_L1) {
+            if (pivot.rowField == -1)
+                pivot.rowField = index;
+            else
+                pivot.additionalRowFields.append(index);
+        } else if (orientation == "column"_L1) {
+            if (pivot.columnField == -1)
+                pivot.columnField = index;
+            else
+                pivot.additionalColumnFields.append(index);
+        } else if (orientation == "data"_L1) {
+            const QString function = field.attributeNS(KoXmlNS::table, "function", QString());
+            bool found = false;
+            for (int i = 0; i <= int(PivotTable::Function::PopulationVariance); ++i) {
+                if (function == QLatin1StringView(pivotFunctions[i])) {
+                    if (pivot.valueField == -1) {
+                        pivot.valueField = index;
+                        pivot.function = PivotTable::Function(i);
+                    } else {
+                        pivot.additionalMeasures.append(PivotTable::Measure{index, PivotTable::Function(i)});
+                    }
+                    found = true;
+                    break;
+                }
+            }
+            if (!found)
+                return std::nullopt;
+        } else {
+            return std::nullopt;
+        }
+    }
+    if (!pivot.additionalMeasures.isEmpty() && pivot.columnField >= 0)
+        return std::nullopt;
+    return pivot.isValid() ? std::optional<PivotTable>(pivot) : std::nullopt;
+}
+
+static void loadPivotTables(Map *map, const KoXmlElement &body)
+{
+    const auto tables = KoXml::namedItemNS(body, KoXmlNS::table, "data-pilot-tables");
+    KoXmlElement element;
+    forEachElement(element, tables)
+    {
+        if (element.namespaceURI() != KoXmlNS::table || element.localName() != "data-pilot-table")
+            continue;
+        const Region target = map->regionFromName(Odf::loadRegion(element.attributeNS(KoXmlNS::table, "target-range-address", QString())));
+        if (!target.isValid() || !target.isContiguous())
+            continue;
+        auto *sheet = dynamic_cast<Sheet *>(target.firstSheet());
+        if (!sheet)
+            continue;
+        auto pivot = readPivot(element, map, target.firstRange());
+        if (pivot && !sheet->pivotTableIn({target.firstRange()}) && (pivot->sourceSheet != sheet || !pivot->sourceRange.intersects(target.firstRange())))
+            sheet->setPivotTable(std::move(*pivot));
+        else {
+            QDomDocument definition;
+            KoXml::asQDomElement(definition, element);
+            const QString name = element.attributeNS(KoXmlNS::table, "name", QString());
+            sheet->addImportedPivot({target.firstRange(), name, definition.toByteArray(-1)});
+        }
+    }
+}
+
+static void savePivotTables(Map *map, KoXmlWriter &writer)
+{
+    const auto sheets = map->sheetList();
+    QSet<QString> reservedNames;
+    for (const SheetBase *base : sheets) {
+        const auto *sheet = static_cast<const Sheet *>(base);
+        for (const auto &imported : sheet->importedPivots())
+            reservedNames.insert(imported.name);
+        for (const auto &pivot : sheet->pivotTables())
+            reservedNames.insert(pivot.name);
+    }
+
+    bool started = false;
+    const auto startTables = [&] {
+        if (!started) {
+            writer.startElement("table:data-pilot-tables");
+            started = true;
+        }
+    };
+    int count = 0;
+    for (const SheetBase *base : sheets) {
+        const auto *sheet = static_cast<const Sheet *>(base);
+        for (const auto &imported : sheet->importedPivots()) {
+            startTables();
+            writer.addCompleteElement(imported.xml.constData());
+        }
+        for (const auto &pivot : sheet->pivotTables()) {
+            if (!pivot.isValid())
+                continue;
+            QString name = pivot.name;
+            if (name.isEmpty()) {
+                do {
+                    name = u"DataPilot%1"_s.arg(++count);
+                } while (reservedNames.contains(name));
+            }
+            startTables();
+            writer.startElement("table:data-pilot-table");
+            writer.addAttribute("table:name", name);
+            writer.addAttribute("table:target-range-address", Odf::saveRegion(Region(pivot.outputRange(), sheet).name()));
+            const char *totals = pivot.showRowTotals ? (pivot.showColumnTotals ? "both" : "row") : (pivot.showColumnTotals ? "column" : "none");
+            writer.addAttribute("table:grand-total", totals);
+            writer.addAttribute("table:show-filter-button", false);
+            writer.startElement("table:source-cell-range");
+            writer.addAttribute("table:cell-range-address", Odf::saveRegion(Region(pivot.sourceRange, pivot.sourceSheet).name()));
+            writer.endElement();
+
+            const QStringList headers = pivotHeaders(pivot);
+            const auto writeField = [&](int index, const char *orientation, const char *function) {
+                if (index < 0)
+                    return;
+                writer.startElement("table:data-pilot-field");
+                writer.addAttribute("table:source-field-name", headers.at(index));
+                writer.addAttribute("table:orientation", orientation);
+                writer.addAttribute("table:function", function);
+                writer.endElement();
+            };
+            if (!pivot.additionalMeasures.isEmpty()) {
+                writer.startElement("table:data-pilot-field");
+                writer.addAttribute("table:source-field-name", "");
+                writer.addAttribute("table:is-data-layout-field", true);
+                writer.addAttribute("table:orientation", "column");
+                writer.addAttribute("table:function", "auto");
+                writer.endElement();
+            }
+            writeField(pivot.rowField, "row", "auto");
+            for (int field : pivot.additionalRowFields)
+                writeField(field, "row", "auto");
+            writeField(pivot.columnField, "column", "auto");
+            for (int field : pivot.additionalColumnFields)
+                writeField(field, "column", "auto");
+            writeField(pivot.valueField, "data", pivotFunctions[int(pivot.function)]);
+            for (const auto &measure : pivot.additionalMeasures)
+                writeField(measure.field, "data", pivotFunctions[int(measure.function)]);
+            writer.endElement();
+        }
+    }
+    if (started)
+        writer.endElement();
 }
 
 bool Odf::loadMap(Map *map, const KoXmlElement &body, KoOdfLoadingContext &odfContext)
@@ -236,7 +426,7 @@ bool Odf::loadMap(Map *map, const KoXmlElement &body, KoOdfLoadingContext &odfCo
     // Load databases. This needs the sheets to be loaded.
     loadDatabaseRanges(map, body); // table:database-ranges
     loadNamedAreas(map, body); // table:named-expressions
-
+    loadPivotTables(map, body);
     map->setLoading(false);
     return true;
 }
@@ -303,6 +493,7 @@ bool Odf::saveMap(Map *map, KoXmlWriter &xmlWriter, KoShapeSavingContext &saving
 
     saveNamedAreas(map->namedAreaManager(), savingContext.xmlWriter());
     saveDatabaseRanges(map, savingContext.xmlWriter());
+    savePivotTables(map, xmlWriter);
     return true;
 }
 
