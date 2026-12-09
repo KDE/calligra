@@ -40,6 +40,7 @@ set (calligrasheetspartlib_LIB_SRCS
     Canvas.cpp
     CanvasItem.cpp
     CellEditorWidget.cpp
+    PivotTableTool.cpp
     CellTool.cpp
     CellToolFactory.cpp
     Doc.cpp

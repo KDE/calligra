@@ -22,6 +22,7 @@
 #include "Doc.h"
 #include "Factory.h"
 #include "HeaderWidgets.h"
+#include "PivotTableTool.h"
 #include "PrintJob.h"
 #include "RightToLeftPaintingStrategy.h"
 #include "TabBar.h"
@@ -731,6 +732,16 @@ void View::initView()
         QDockWidget *modeBox = mainWindow()->createDockWidget(&modeBoxFactory);
         mainWindow()->dockerManager()->removeToolOptionsDocker();
         dynamic_cast<KoCanvasObserverBase *>(modeBox)->setObservedCanvas(d->canvas);
+        const auto updatePivotTool = [this, modeBox] {
+            const bool visible = PivotTableToolFactory::hasPivotSelection(d->selection);
+            auto *manager = KoToolManager::instance();
+            if (!visible && manager->activeCanvasController() == d->canvasController && manager->activeToolId() == PivotTableToolFactory::idForTool())
+                manager->switchToolRequested(QStringLiteral("KSpreadCellToolId"));
+            KoModeBoxFactory::setToolVisible(modeBox, PivotTableToolFactory::idForTool(), visible);
+        };
+        connect(d->selection, &Selection::changed, this, updatePivotTool);
+        connect(d->selection, &Selection::activeSheetChanged, this, updatePivotTool);
+        updatePivotTool();
 
         // Setup the tool options dock widget manager.
         // connect(canvasController, SIGNAL(toolOptionWidgetsChanged(QList<QPointer<QWidget> >)),

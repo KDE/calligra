@@ -7,6 +7,7 @@
 #include "ToolRegistry.h"
 
 #include "CellToolFactory.h"
+#include "PivotTableTool.h"
 
 #include <engine/SheetsDebug.h>
 
@@ -28,6 +29,7 @@ ToolRegistry::ToolRegistry()
 {
     // Add the built-in cell tool.
     KoToolRegistry::instance()->add(new CellToolFactory("KSpreadCellToolId"));
+    KoToolRegistry::instance()->add(new PivotTableToolFactory);
     // Load the tool plugins.
     loadTools();
 }

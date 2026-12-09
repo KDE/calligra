@@ -29,6 +29,12 @@ KoModeBoxFactory::~KoModeBoxFactory()
     delete d;
 }
 
+void KoModeBoxFactory::setToolVisible(QDockWidget *docker, const QString &toolId, bool visible)
+{
+    if (auto *box = qobject_cast<KoModeBox *>(docker->widget()))
+        box->setToolVisible(toolId, visible);
+}
+
 QString KoModeBoxFactory::id() const
 {
     return QString("ModeBox");

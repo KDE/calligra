@@ -55,6 +55,8 @@ public:
         RightSide
     };
 
+    void setToolVisible(const QString &toolId, bool visible);
+
 public Q_SLOTS:
     /**
      * Using the buttongroup id passed in addButton() you can set the new active tool.

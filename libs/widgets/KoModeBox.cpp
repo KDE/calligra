@@ -69,6 +69,8 @@ public:
     QSet<QWidget *> currentAuxWidgets;
     int activeId;
     QTabBar *tabBar;
+    QSet<QString> hiddenToolIds;
+    QList<QString> currentToolCodes;
     QStackedWidget *stack;
     bool iconTextFitted;
     int fittingIterations;
@@ -312,8 +314,21 @@ void KoModeBox::addItem(KoToolAction *toolAction)
     d->addedToolActions.append(toolAction);
 }
 
+void KoModeBox::setToolVisible(const QString &toolId, bool visible)
+{
+    if (visible == !d->hiddenToolIds.contains(toolId))
+        return;
+    if (visible)
+        d->hiddenToolIds.remove(toolId);
+    else
+        d->hiddenToolIds.insert(toolId);
+    const auto codes = d->currentToolCodes;
+    updateShownTools(codes);
+}
+
 void KoModeBox::updateShownTools(const QList<QString> &codes)
 {
+    d->currentToolCodes = codes;
     if (d->iconTextFitted) {
         d->fittingIterations = 0;
     }
@@ -331,6 +346,8 @@ void KoModeBox::updateShownTools(const QList<QString> &codes)
     int newIndex = -1;
     foreach (KoToolAction *toolAction, d->toolActions) {
         const QString toolCodes = toolAction->visibilityCode();
+        if (d->hiddenToolIds.contains(toolAction->id()))
+            continue;
         if (toolAction->buttonGroupId() == d->activeId) {
             newIndex = d->addedToolActions.length();
         }

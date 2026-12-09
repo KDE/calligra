@@ -27,6 +27,8 @@ public:
     explicit KoModeBoxFactory(KoCanvasControllerWidget *canvas, const QString &applicationName, const QString &appName);
     ~KoModeBoxFactory() override;
 
+    static void setToolVisible(QDockWidget *docker, const QString &toolId, bool visible);
+
     QString id() const override;
     KoDockFactoryBase::DockPosition defaultDockPosition() const override;
     QDockWidget *createDockWidget() override;
