@@ -349,6 +349,13 @@
     <url>https://kde.org</url>
   </developer>
   <releases>
+    <release version="27.03.70" type="snapshot">
+      <description>
+        <ul>
+          <li>Improve compatibility with LibreOffice spreadsheets by adding support for FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY and SEQUENCE, and extend XLOOKUP.</li>
+        </ul>
+      </description>
+    </release>
     <release version="26.12.0" date="2026-12-10">
       <description>
         <ul>
