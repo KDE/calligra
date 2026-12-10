@@ -73,7 +73,7 @@ Value PivotTableCommand::newValue(Element *, int column, int row, bool *, Format
 
 bool PivotTableCommand::performCommands()
 {
-    if (!m_previous)
+    if (!m_previous || !m_oldRange.isValid())
         return AbstractDataManipulator::performCommands();
 
     const auto headerColumns = [](const PivotTable &pivot) {
@@ -92,15 +92,14 @@ bool PivotTableCommand::performCommands()
         return std::min(oldHeaders + offset - newHeaders, lastBody);
     };
 
-    // Read the old backgrounds before moving any of them to their new positions.
-    QList<std::pair<QPoint, Style>> backgrounds;
+    // Snapshot styles before applying changes because the old and new ranges overlap.
+    QList<std::pair<QPoint, Style>> styles;
     for (auto it = constBegin(); it != constEnd(); ++it) {
         const QRect range = (*it)->rect();
         for (int row = range.top(); row <= range.bottom(); ++row) {
             for (int column = range.left(); column <= range.right(); ++column) {
                 const QPoint position(column, row);
-                QColor color;
-                QBrush brush;
+                Style style;
                 if (m_newRange.contains(position)) {
                     const int oldColumn = mapOffset(column - m_newRange.left(),
                                                     m_newRange.width(),
@@ -116,28 +115,26 @@ bool PivotTableCommand::performCommands()
                                                  m_oldRange.height(),
                                                  headerRows(*m_previous),
                                                  m_previous->rowField >= 0 && m_previous->showColumnTotals);
-                    const Style source = Cell(sheet(), m_oldRange.topLeft() + QPoint(oldColumn, oldRow)).style();
-                    color = source.backgroundColor();
-                    brush = source.backgroundBrush();
+                    style = Cell(sheet(), m_oldRange.topLeft() + QPoint(oldColumn, oldRow)).style();
                 }
-                const Style current = Cell(sheet(), position).style();
-                Style background;
-                const bool colorChanged = color != current.backgroundColor();
-                const bool brushChanged = brush != current.backgroundBrush();
-                if (colorChanged)
-                    background.setBackgroundColor(color);
-                if (brushChanged)
-                    background.setBackgroundBrush(brush);
-                if (colorChanged || brushChanged)
-                    backgrounds.append({position, background});
+                if (style != Cell(sheet(), position).style())
+                    styles.append({position, style});
             }
         }
     }
 
     if (!AbstractDataManipulator::performCommands())
         return false;
-    for (const auto &[position, background] : std::as_const(backgrounds))
-        Cell(sheet(), position).setStyle(background);
+    Style defaultStyle;
+    defaultStyle.setDefault();
+    for (const auto &[position, style] : std::as_const(styles)) {
+        Cell cell(sheet(), position);
+        // Setting a style normally merges its attributes into the cell.
+        // Reset first so attributes from the previous layout do not linger.
+        cell.setStyle(defaultStyle);
+        if (!style.isEmpty())
+            cell.setStyle(style);
+    }
     return true;
 }
 
