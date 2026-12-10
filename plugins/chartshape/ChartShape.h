@@ -164,6 +164,7 @@ public:
      * See sheets/SheetAccessModel.h for details.
      */
     void setSheetAccessModel(QAbstractItemModel *model) override;
+    QString pivotSourceName() const override;
 
     /**
      * Re-initializes the chart with data from an arbitrary region.

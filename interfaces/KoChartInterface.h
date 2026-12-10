@@ -34,6 +34,8 @@ public:
      */
     virtual void setSheetAccessModel(QAbstractItemModel *model) = 0;
 
+    virtual QString pivotSourceName() const = 0;
+
     /**
      * Re-initializes the chart with data from an arbitrary region.
      *

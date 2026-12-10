@@ -160,6 +160,7 @@ public:
     void deleteLoadingInfo();
 
     SheetAccessModel *sheetAccessModel() const;
+    void updatePivotCharts();
 
     /**
      * Return a pointer to the resource manager associated with the

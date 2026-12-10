@@ -191,6 +191,7 @@ public:
     TableSource tableSource;
     SingleModelHelper *internalModelHelper;
 
+    QString pivotSourceName;
     bool usesInternalModelOnly; /// @see usesInternalModelOnly()
 
     ChartDocument *document;
@@ -568,6 +569,13 @@ bool ChartShape::isThreeD() const
     return d->plotArea->isThreeD();
 }
 
+static constexpr auto pivotChartNamespace = "urn:org:documentfoundation:names:experimental:office:xmlns:loext:1.0";
+
+QString ChartShape::pivotSourceName() const
+{
+    return d->pivotSourceName;
+}
+
 void ChartShape::setSheetAccessModel(QAbstractItemModel *model)
 {
     d->tableSource.setSheetAccessModel(model);
@@ -577,11 +585,14 @@ void ChartShape::reset(const QString &region, bool firstRowIsLabel, bool firstCo
 {
     // This method is provided via KoChartInterface, which is
     // used by embedding applications.
+    const CellRegion dataRegion(&d->tableSource, region);
+    if (!d->pivotSourceName.isEmpty() && !d->usesInternalModelOnly && d->proxyModel->cellRangeAddress() == dataRegion)
+        return;
     d->usesInternalModelOnly = false;
     d->proxyModel->setFirstRowIsLabel(firstRowIsLabel);
     d->proxyModel->setFirstColumnIsLabel(firstColumnIsLabel);
     d->proxyModel->setDataDirection(dataDirection);
-    d->proxyModel->reset(CellRegion(&d->tableSource, region));
+    d->proxyModel->reset(dataRegion);
 }
 
 void ChartShape::setChartType(ChartType type)
@@ -789,6 +800,15 @@ bool ChartShape::loadOdf(const KoXmlElement &element, KoShapeLoadingContext &con
     // don't forget to also change in saveOdf().
     loadOdfAttributes(element, context, OdfAllAttributes);
     bool r = loadOdfFrame(element, context);
+    if (r && !d->pivotSourceName.isEmpty() && d->internalModel) {
+        // LibreOffice uses symbolic series addresses in pivot charts. Use the
+        // embedded data until the workbook can resolve the named pivot table.
+        d->usesInternalModelOnly = true;
+        d->proxyModel->setFirstRowIsLabel(true);
+        d->proxyModel->setFirstColumnIsLabel(true);
+        d->proxyModel->setDataDirection(Qt::Vertical);
+        d->proxyModel->reset(CellRegion(d->tableSource.get(d->internalModel)));
+    }
 
     return r;
 }
@@ -825,6 +845,7 @@ bool ChartShape::loadOdfChartElement(const KoXmlElement &chartElement, KoShapeLo
         }
     };
     ProxyModelLoadState proxyModelLoadState(proxyModel(), layout());
+    d->pivotSourceName = chartElement.attributeNS(QString::fromLatin1(pivotChartNamespace), QStringLiteral("data-pilot-source"));
 
     // The shared data will automatically be deleted in the destructor
     // of KoShapeLoadingContext
@@ -1060,6 +1081,10 @@ void ChartShape::saveOdf(KoShapeSavingContext &context) const
     }
 
     bodyWriter.startElement("chart:chart");
+    if (!d->pivotSourceName.isEmpty()) {
+        bodyWriter.addAttribute("xmlns:loext", pivotChartNamespace);
+        bodyWriter.addAttribute("loext:data-pilot-source", d->pivotSourceName);
+    }
 
     saveOdfAttributes(context, OdfSize);
 

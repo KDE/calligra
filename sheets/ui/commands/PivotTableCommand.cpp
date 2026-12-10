@@ -4,6 +4,7 @@
 #include "PivotTableCommand.h"
 
 #include "core/Cell.h"
+#include "core/Map.h"
 #include "core/Sheet.h"
 #include "core/Style.h"
 
@@ -141,6 +142,8 @@ bool PivotTableCommand::performCommands()
 bool PivotTableCommand::performNonCommandActions()
 {
     sheet()->setPivotTable(m_definition);
+    if (!m_definition.name.isEmpty())
+        sheet()->fullMap()->updatePivotCharts();
     return true;
 }
 
@@ -150,5 +153,7 @@ bool PivotTableCommand::undoNonCommandActions()
         sheet()->setPivotTable(*m_previous);
     else
         sheet()->removePivotTable(m_definition.outputOrigin);
+    if (!m_definition.name.isEmpty())
+        sheet()->fullMap()->updatePivotCharts();
     return true;
 }

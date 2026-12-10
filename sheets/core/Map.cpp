@@ -11,6 +11,10 @@
 #include <KLocalizedString>
 
 #include <KoGlobal.h>
+#include <KoShapeContainer.h>
+#include <interfaces/KoChartInterface.h>
+
+#include "odf/SheetsOdf.h"
 #include <KoProgressUpdater.h>
 #include <KoStyleManager.h>
 #include <KoUpdater.h>
@@ -208,6 +212,44 @@ KoStyleManager *Map::textStyleManager() const
 ValueFormatter *Map::formatter() const
 {
     return d->formatter;
+}
+
+void Map::updatePivotCharts()
+{
+    QHash<QString, QString> pivotRanges;
+    const auto sheets = sheetList();
+    for (SheetBase *base : sheets) {
+        auto *sheet = static_cast<Sheet *>(base);
+        for (const auto &pivot : sheet->pivotTables()) {
+            if (pivot.name.isEmpty())
+                continue;
+            QRect data = pivot.outputRange();
+            data.adjust(int(pivot.additionalRowFields.size()),
+                        int(pivot.additionalColumnFields.size()) + !pivot.additionalMeasures.isEmpty(),
+                        -(pivot.showRowTotals && pivot.columnField >= 0),
+                        -(pivot.showColumnTotals && pivot.rowField >= 0));
+            if (data.width() > 1 && data.height() > 1)
+                pivotRanges.insert(pivot.name, Odf::saveRegion(Region(data, sheet).name()));
+        }
+    }
+    if (pivotRanges.isEmpty())
+        return;
+
+    const auto bind = [&](const auto &self, const QList<KoShape *> &shapes) -> void {
+        for (auto *shape : shapes) {
+            if (auto *chart = dynamic_cast<KoChart::ChartInterface *>(shape)) {
+                const auto range = pivotRanges.constFind(chart->pivotSourceName());
+                if (range != pivotRanges.cend()) {
+                    chart->setSheetAccessModel(sheetAccessModel());
+                    chart->reset(range.value(), true, true, Qt::Vertical);
+                }
+            } else if (auto *container = dynamic_cast<KoShapeContainer *>(shape)) {
+                self(self, container->shapes());
+            }
+        }
+    };
+    for (SheetBase *base : sheets)
+        bind(bind, static_cast<Sheet *>(base)->shapes());
 }
 
 SheetAccessModel *Map::sheetAccessModel() const

@@ -224,8 +224,8 @@ static void savePivotTables(Map *map, KoXmlWriter &writer)
         }
     };
     int count = 0;
-    for (const SheetBase *base : sheets) {
-        const auto *sheet = static_cast<const Sheet *>(base);
+    for (SheetBase *base : sheets) {
+        auto *sheet = static_cast<Sheet *>(base);
         for (const auto &imported : sheet->importedPivots()) {
             startTables();
             writer.addCompleteElement(imported.xml.constData());
@@ -427,6 +427,7 @@ bool Odf::loadMap(Map *map, const KoXmlElement &body, KoOdfLoadingContext &odfCo
     loadDatabaseRanges(map, body); // table:database-ranges
     loadNamedAreas(map, body); // table:named-expressions
     loadPivotTables(map, body);
+    map->updatePivotCharts();
     map->setLoading(false);
     return true;
 }
