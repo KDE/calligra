@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:01+0000\n"
-"PO-Revision-Date: 2026-12-04 16:15+0400\n"
+"PO-Revision-Date: 2026-12-10 09:46+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -418,7 +418,7 @@ msgstr "صور (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Loading document…"
-msgstr ""
+msgstr "تحميل المستند…"
 
 #: qml/MainPage.qml:587 qml/WelcomePage.qml:327
 #, kde-format
@@ -448,7 +448,7 @@ msgstr "%1%"
 #, kde-format
 msgctxt "@title"
 msgid "Paragraph Styles"
-msgstr ""
+msgstr "أنماط الفقرات"
 
 #: qml/PresentationDJMode.qml:60
 #, kde-format
@@ -514,31 +514,31 @@ msgstr "عرض تقديمي"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Cell"
-msgstr ""
+msgstr "خلية"
 
 #: qml/SheetsDocumentPage.qml:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Type a cell, such as B5, to go to it"
-msgstr ""
+msgstr "اكتب خلية، مثل B5، للانتقال إليها"
 
 #: qml/SheetsDocumentPage.qml:98
 #, kde-format
 msgctxt "@label formula bar, short for function"
 msgid "fx"
-msgstr ""
+msgstr "دالّة"
 
 #: qml/SheetsDocumentPage.qml:110
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Cell contents or formula"
-msgstr ""
+msgstr "محتويات الخلية أو صيغة"
 
 #: qml/SheetsDocumentPage.qml:111
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Cell contents"
-msgstr ""
+msgstr "محتويات الخلية"
 
 #: qml/StageDocumentPage.qml:106
 #, kde-format
@@ -562,49 +562,49 @@ msgstr "المستند تالف أو بصيغة غير مدعومة."
 #, kde-format
 msgctxt "@title"
 msgid "Calligra Gemini"
-msgstr ""
+msgstr "كاليغرا Gemini"
 
 #: qml/WelcomePage.qml:176
 #, kde-format
 msgctxt "@title:group"
 msgid "Open"
-msgstr ""
+msgstr "افتح"
 
 #: qml/WelcomePage.qml:180
 #, kde-format
 msgctxt "@action:button"
 msgid "Recent Documents"
-msgstr ""
+msgstr "المستندات الأخيرة"
 
 #: qml/WelcomePage.qml:188
 #, kde-format
 msgctxt "@action:button"
 msgid "Library"
-msgstr ""
+msgstr "المكتبة"
 
 #: qml/WelcomePage.qml:194
 #, kde-format
 msgctxt "@title:group"
 msgid "Create New"
-msgstr ""
+msgstr "أنشئ جديدًا"
 
 #: qml/WelcomePage.qml:198
 #, kde-format
 msgctxt "@action:button"
 msgid "Document"
-msgstr ""
+msgstr "مستند"
 
 #: qml/WelcomePage.qml:205
 #, kde-format
 msgctxt "@action:button"
 msgid "Presentation"
-msgstr ""
+msgstr "عرض تقديمي"
 
 #: qml/WelcomePage.qml:211
 #, kde-format
 msgctxt "@action:button"
 msgid "Spreadsheet"
-msgstr ""
+msgstr "ورقة عمل"
 
 #: qml/WelcomePage.qml:263
 #, kde-format
@@ -658,361 +658,361 @@ msgstr "أزل من المستندات الأخيرة"
 #, kde-format
 msgctxt "@title"
 msgid "Create Custom Document"
-msgstr ""
+msgstr "أنشئ مستندًا مخصصًا"
 
 #: qml/welcomepages/CustomDocWords.qml:49
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Document"
-msgstr ""
+msgstr "أنشئ مستندًا"
 
 #: qml/welcomepages/CustomDocWords.qml:58
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "Custom"
-msgstr ""
+msgstr "مخصص"
 
 #: qml/welcomepages/CustomDocWords.qml:59
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "Screen"
-msgstr ""
+msgstr "الشّاشة"
 
 #: qml/welcomepages/CustomDocWords.qml:60
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A0"
-msgstr ""
+msgstr "ISO A0"
 
 #: qml/welcomepages/CustomDocWords.qml:61
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A1"
-msgstr ""
+msgstr "ISO A1"
 
 #: qml/welcomepages/CustomDocWords.qml:62
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A2"
-msgstr ""
+msgstr "ISO A2"
 
 #: qml/welcomepages/CustomDocWords.qml:63
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A3"
-msgstr ""
+msgstr "ISO A3"
 
 #: qml/welcomepages/CustomDocWords.qml:64
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A4"
-msgstr ""
+msgstr "ISO A4"
 
 #: qml/welcomepages/CustomDocWords.qml:65
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A5"
-msgstr ""
+msgstr "ISO A5"
 
 #: qml/welcomepages/CustomDocWords.qml:66
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A6"
-msgstr ""
+msgstr "ISO A6"
 
 #: qml/welcomepages/CustomDocWords.qml:67
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A7"
-msgstr ""
+msgstr "ISO A7"
 
 #: qml/welcomepages/CustomDocWords.qml:68
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A8"
-msgstr ""
+msgstr "ISO A8"
 
 #: qml/welcomepages/CustomDocWords.qml:69
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO A9"
-msgstr ""
+msgstr "ISO A9"
 
 #: qml/welcomepages/CustomDocWords.qml:70
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO B0"
-msgstr ""
+msgstr "ISO B0"
 
 #: qml/welcomepages/CustomDocWords.qml:71
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO B1"
-msgstr ""
+msgstr "ISO B1"
 
 #: qml/welcomepages/CustomDocWords.qml:72
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO B2"
-msgstr ""
+msgstr "ISO B2"
 
 #: qml/welcomepages/CustomDocWords.qml:73
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO B3"
-msgstr ""
+msgstr "ISO B3"
 
 #: qml/welcomepages/CustomDocWords.qml:74
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO B4"
-msgstr ""
+msgstr "ISO B4"
 
 #: qml/welcomepages/CustomDocWords.qml:75
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO B5"
-msgstr ""
+msgstr "ISO B5"
 
 #: qml/welcomepages/CustomDocWords.qml:76
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO B6"
-msgstr ""
+msgstr "ISO B6"
 
 #: qml/welcomepages/CustomDocWords.qml:77
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO B10"
-msgstr ""
+msgstr "ISO B10"
 
 #: qml/welcomepages/CustomDocWords.qml:78
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO C5"
-msgstr ""
+msgstr "ISO C5"
 
 #: qml/welcomepages/CustomDocWords.qml:79
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "ISO DL"
-msgstr ""
+msgstr "ISO DL"
 
 #: qml/welcomepages/CustomDocWords.qml:80
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "US Letter"
-msgstr ""
+msgstr "رسالة أمريكية"
 
 #: qml/welcomepages/CustomDocWords.qml:81
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "US Legal"
-msgstr ""
+msgstr "قانون أمريكية"
 
 #: qml/welcomepages/CustomDocWords.qml:82
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "US Executive"
-msgstr ""
+msgstr "تنفيذي أمريكية"
 
 #: qml/welcomepages/CustomDocWords.qml:83
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "US Folio"
-msgstr ""
+msgstr "مطوية أمريكية"
 
 #: qml/welcomepages/CustomDocWords.qml:84
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "US Ledger"
-msgstr ""
+msgstr "دفتر الأستاذ أمريكية"
 
 #: qml/welcomepages/CustomDocWords.qml:85
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "US Tabloid"
-msgstr ""
+msgstr "صحيفة أمريكة"
 
 #: qml/welcomepages/CustomDocWords.qml:86
 #, kde-format
 msgctxt "@item:inlistbox paper size"
 msgid "US Common 10"
-msgstr ""
+msgstr "أمريكية شائعة 10"
 
 #: qml/welcomepages/CustomDocWords.qml:100
 #, kde-format
 msgctxt "@label:spinbox value in millimeters"
 msgid "%1 mm"
-msgstr ""
+msgstr "%1 مم"
 
 #: qml/welcomepages/CustomDocWords.qml:112
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Unit:"
-msgstr ""
+msgstr "الوحدة:"
 
 #: qml/welcomepages/CustomDocWords.qml:116
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Millimeters (mm)"
-msgstr ""
+msgstr "مليمتر (مم)"
 
 #: qml/welcomepages/CustomDocWords.qml:117
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Centimeters (cm)"
-msgstr ""
+msgstr "سنتيمتر (سم)"
 
 #: qml/welcomepages/CustomDocWords.qml:118
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Decimeters (dm)"
-msgstr ""
+msgstr "ديسيمتر (دم)"
 
 #: qml/welcomepages/CustomDocWords.qml:119
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Inches (in)"
-msgstr ""
+msgstr "بوصة (ب)"
 
 #: qml/welcomepages/CustomDocWords.qml:120
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pica (pi)"
-msgstr ""
+msgstr "Pica (pi)"
 
 #: qml/welcomepages/CustomDocWords.qml:121
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Cicero (cc)"
-msgstr ""
+msgstr "سيسيرو (cc)"
 
 #: qml/welcomepages/CustomDocWords.qml:122
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Points (pt)"
-msgstr ""
+msgstr "نقطة (pt)"
 
 #: qml/welcomepages/CustomDocWords.qml:129
 #, kde-format
 msgctxt "@title:group"
 msgid "Page"
-msgstr ""
+msgstr "للصفحة"
 
 #: qml/welcomepages/CustomDocWords.qml:135
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Size:"
-msgstr ""
+msgstr "الحجم:"
 
 #: qml/welcomepages/CustomDocWords.qml:142
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Width:"
-msgstr ""
+msgstr "العرض:"
 
 #: qml/welcomepages/CustomDocWords.qml:150
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Height:"
-msgstr ""
+msgstr "الارتفاع:"
 
 #: qml/welcomepages/CustomDocWords.qml:156
 #, kde-format
 msgctxt "@label"
 msgid "Orientation:"
-msgstr ""
+msgstr "الاتجاه:"
 
 #: qml/welcomepages/CustomDocWords.qml:160
 #, kde-format
 msgctxt "@option:radio page orientation"
 msgid "Portrait"
-msgstr ""
+msgstr "طولي"
 
 #: qml/welcomepages/CustomDocWords.qml:164
 #, kde-format
 msgctxt "@option:radio page orientation"
 msgid "Landscape"
-msgstr ""
+msgstr "عرضي"
 
 #: qml/welcomepages/CustomDocWords.qml:168
 #, kde-format
 msgctxt "@label"
 msgid "Pages:"
-msgstr ""
+msgstr "صفحات:"
 
 #: qml/welcomepages/CustomDocWords.qml:171
 #, kde-format
 msgctxt "@option:radio"
 msgid "Single sided"
-msgstr ""
+msgstr "وجه واحد"
 
 #: qml/welcomepages/CustomDocWords.qml:176
 #, kde-format
 msgctxt "@option:radio"
 msgid "Facing"
-msgstr ""
+msgstr "متقابلة"
 
 #: qml/welcomepages/CustomDocWords.qml:182
 #, kde-format
 msgctxt "@title:group"
 msgid "Columns"
-msgstr ""
+msgstr "الأعمدة"
 
 #: qml/welcomepages/CustomDocWords.qml:188
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Number of columns:"
-msgstr ""
+msgstr "عدد الأعمدة:"
 
 #: qml/welcomepages/CustomDocWords.qml:196
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing:"
-msgstr ""
+msgstr "التّباعد:"
 
 #: qml/welcomepages/CustomDocWords.qml:203
 #, kde-format
 msgctxt "@title:group"
 msgid "Margins"
-msgstr ""
+msgstr "الهوامش"
 
 #: qml/welcomepages/CustomDocWords.qml:209
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Top:"
-msgstr ""
+msgstr "العلويّ:"
 
 #: qml/welcomepages/CustomDocWords.qml:215
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Bottom:"
-msgstr ""
+msgstr "الأسفل:"
 
 #: qml/welcomepages/CustomDocWords.qml:221
 #, kde-format
 msgctxt "@label:spinbox page margin"
 msgid "Binding:"
-msgstr ""
+msgstr "التجليد:"
 
 #: qml/welcomepages/CustomDocWords.qml:221
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Left:"
-msgstr ""
+msgstr "اليسار:"
 
 #: qml/welcomepages/CustomDocWords.qml:227
 #, kde-format
 msgctxt "@label:spinbox page margin"
 msgid "Outside:"
-msgstr ""
+msgstr "الخارج:"
 
 #: qml/welcomepages/CustomDocWords.qml:227
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Right:"
-msgstr ""
+msgstr "اليمين:"
 
 #: qml/welcomepages/VariantSelector.qml:27
 #, kde-format
@@ -1024,116 +1024,116 @@ msgstr "اختر نمط قالب"
 #, kde-format
 msgctxt "@title"
 msgid "Open From Your Library"
-msgstr ""
+msgstr "افتح من مكتبتك"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:27
 #: qml/welcomepages/WelcomePageRecent.qml:22
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Other…"
-msgstr ""
+msgstr "افتح آخر…"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:32
 #, kde-format
 msgctxt "@action:button"
 msgid "Text Documents"
-msgstr ""
+msgstr "مستندات نصية"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:41
 #, kde-format
 msgctxt "@action:button"
 msgid "Presentations"
-msgstr ""
+msgstr "عروض تقديمية"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:50
 #, kde-format
 msgctxt "@action:button"
 msgid "Spreadsheets"
-msgstr ""
+msgstr "جداول البيانات"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:72
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No text documents"
-msgstr ""
+msgstr "لا يوجد مستندات نصية"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:74
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No presentations"
-msgstr ""
+msgstr "لا يوجد عروض تقديمية"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:76
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No spreadsheets"
-msgstr ""
+msgstr "لا يوجد جداول بيانات"
 
 #: qml/welcomepages/WelcomePageFilebrowser.qml:78
 #, kde-format
 msgctxt "@info:placeholder %1 is a folder"
 msgid "Add some to your Documents folder (%1)"
-msgstr ""
+msgstr "أضف بعضها إلى مجلد مستنداتك (%1)"
 
 #: qml/welcomepages/WelcomePageRecent.qml:20
 #, kde-format
 msgctxt "@title"
 msgid "Recent Documents"
-msgstr ""
+msgstr "المستندات الأخيرة"
 
 #: qml/welcomepages/WelcomePageRecent.qml:42
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No recent documents"
-msgstr ""
+msgstr "لا يوجد مستندات حديثة"
 
 #: qml/welcomepages/WelcomePageRecent.qml:43
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Documents you open will show up here"
-msgstr ""
+msgstr "ستظهر هنا المستندات التي تفتحها"
 
 #: qml/welcomepages/WelcomePageSheets.qml:15
 #, kde-format
 msgctxt "@title"
 msgid "Create a Spreadsheet"
-msgstr ""
+msgstr "أنشئ جدول بيانات"
 
 #: qml/welcomepages/WelcomePageSheets.qml:18
 #, kde-format
 msgctxt "@action:button"
 msgid "Empty Spreadsheet"
-msgstr ""
+msgstr "جدول بيانات فارغ"
 
 #: qml/welcomepages/WelcomePageStage.qml:20
 #, kde-format
 msgctxt "@title"
 msgid "Pick a Presentation Template"
-msgstr ""
+msgstr "اختر قالب عرض تقديمي"
 
 #: qml/welcomepages/WelcomePageStage.qml:24
 #, kde-format
 msgctxt "@option:radio slide format"
 msgid "Classic"
-msgstr ""
+msgstr "تقليدي"
 
 #: qml/welcomepages/WelcomePageStage.qml:30
 #, kde-format
 msgctxt "@option:radio slide format"
 msgid "Wide"
-msgstr ""
+msgstr "عريض"
 
 #: qml/welcomepages/WelcomePageWords.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Create a Text Document"
-msgstr ""
+msgstr "أنشئ مستندًا نصيًا"
 
 #: qml/welcomepages/WelcomePageWords.qml:21
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Custom Document…"
-msgstr ""
+msgstr "أنشئ مستندًا مخصصًا…"
 
 #: qml/WordsDocumentPage.qml:101
 #, kde-format
