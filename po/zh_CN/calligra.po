@@ -1781,7 +1781,7 @@ msgstr ""
 #: odf/KoOdfReadStore.cpp:156
 #, kde-format
 msgid "Could not open %1"
-msgstr ""
+msgstr "无法打开 %1"
 
 #: odf/KoPageFormat.cpp:48
 msgctxt "Page size"

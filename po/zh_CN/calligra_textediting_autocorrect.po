@@ -26,7 +26,7 @@ msgstr "配置自动更正(&A)..."
 #: Autocorrect.cpp:30
 #, kde-format
 msgid "Enable Autocorrection"
-msgstr ""
+msgstr "启用自动更正"
 
 #: AutocorrectFactory.cpp:16
 #, kde-format
