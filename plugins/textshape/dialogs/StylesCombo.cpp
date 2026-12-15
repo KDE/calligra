@@ -43,6 +43,7 @@ StylesCombo::StylesCombo(QWidget *parent)
     view()->viewport()->installEventFilter(this);
 
     StylesDelegate *delegate = new StylesDelegate();
+    delegate->setParent(this);
     connect(delegate, &StylesDelegate::needsUpdate, m_view, QOverload<const QModelIndex &>::of(&QListView::update));
     connect(delegate, &StylesDelegate::styleManagerButtonClicked, this, &StylesCombo::slotShowDia);
     connect(delegate, &StylesDelegate::deleteStyleButtonClicked, this, &StylesCombo::slotDeleteStyle);

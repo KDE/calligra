@@ -22,6 +22,7 @@
 #include "KoPatternBackground.h"
 #include "KoPointerEvent.h"
 #include "KoSelection.h"
+#include "KoShapeAnchor.h"
 #include "KoShapeApplicationData.h"
 #include "KoShapeBackground.h"
 #include "KoShapeContainer.h"
@@ -988,10 +989,18 @@ void KoShape::setTextRunAroundContour(KoShape::TextRunAroundContour contour)
 void KoShape::setAnchor(KoShapeAnchor *anchor)
 {
     Q_D(KoShape);
-    d->anchor = anchor;
+    if (d->anchor.get() != anchor) {
+        d->anchor = anchor ? std::shared_ptr<KoShapeAnchor>(anchor) : nullptr;
+    }
 }
 
 KoShapeAnchor *KoShape::anchor() const
+{
+    Q_D(const KoShape);
+    return d->anchor.get();
+}
+
+std::shared_ptr<KoShapeAnchor> KoShape::sharedAnchor() const
 {
     Q_D(const KoShape);
     return d->anchor;

@@ -87,6 +87,10 @@ KoTextRangeManager::KoTextRangeManager(QObject *parent)
 
 KoTextRangeManager::~KoTextRangeManager()
 {
+    // QObject destroys child ranges after the manager's indexes are gone.
+    for (auto *range : findChildren<KoTextRange *>(Qt::FindDirectChildrenOnly)) {
+        range->setManager(nullptr);
+    }
     delete d;
 }
 

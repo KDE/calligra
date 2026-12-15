@@ -28,7 +28,7 @@ public:
 
 KoAnchorTextRange::KoAnchorTextRange(KoShapeAnchor *parent, const QTextCursor &cursor)
     : KoTextRange(cursor)
-    , d_ptr(new KoAnchorTextRangePrivate(parent))
+    , d_ptr(std::make_unique<KoAnchorTextRangePrivate>(parent))
 {
     Q_ASSERT(parent);
     parent->setTextLocation(this);
@@ -36,7 +36,7 @@ KoAnchorTextRange::KoAnchorTextRange(KoShapeAnchor *parent, const QTextCursor &c
 
 KoAnchorTextRange::KoAnchorTextRange(KoShapeAnchor *parent, QTextDocument *document, int position)
     : KoTextRange(document, position)
-    , d_ptr(new KoAnchorTextRangePrivate(parent))
+    , d_ptr(std::make_unique<KoAnchorTextRangePrivate>(parent))
 {
     Q_ASSERT(parent);
     parent->setTextLocation(this);

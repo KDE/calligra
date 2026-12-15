@@ -16,6 +16,7 @@
 #include <QMetaType>
 #include <QSet>
 #include <QSharedPointer>
+#include <memory>
 
 #include <KoShapeBackground.h>
 #include <KoXmlReaderForward.h>
@@ -475,7 +476,7 @@ public:
     void setTextRunAroundContour(TextRunAroundContour contour);
 
     /**
-     * Set the KoShapeAnchor
+     * Set the KoShapeAnchor and take ownership of it.
      */
     void setAnchor(KoShapeAnchor *anchor);
 
@@ -483,6 +484,9 @@ public:
      * Return the KoShapeAnchor, or 0
      */
     KoShapeAnchor *anchor() const;
+
+    /// Retain the anchor while it is in use by text layout.
+    std::shared_ptr<KoShapeAnchor> sharedAnchor() const;
 
     /**
      * Set the minimum height of the shape.

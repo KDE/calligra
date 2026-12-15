@@ -1448,19 +1448,20 @@ KoShape *KoTextLoader::loadShape(const KoXmlElement &element, QTextCursor &curso
     if (anchor->anchorType() == KoShapeAnchor::AnchorPage) {
         // nothing else to do
     } else if (anchor->anchorType() == KoShapeAnchor::AnchorAsCharacter) {
-        KoAnchorInlineObject *anchorObject = new KoAnchorInlineObject(anchor);
-
         KoInlineTextObjectManager *textObjectManager = KoTextDocument(cursor.block().document()).inlineTextObjectManager();
         if (textObjectManager) {
+            auto *anchorObject = new KoAnchorInlineObject(anchor);
+            anchorObject->setParent(textObjectManager);
             textObjectManager->insertInlineObject(cursor, anchorObject);
         }
     } else { // KoShapeAnchor::AnchorToCharacter or KoShapeAnchor::AnchorParagraph
-        KoAnchorTextRange *anchorRange = new KoAnchorTextRange(anchor, cursor.document(), cursor.position());
-
         KoTextRangeManager *textRangeManager = KoTextDocument(cursor.block().document()).textRangeManager();
-
-        anchorRange->setManager(textRangeManager);
-        textRangeManager->insert(anchorRange);
+        if (textRangeManager) {
+            auto *anchorRange = new KoAnchorTextRange(anchor, cursor.document(), cursor.position());
+            anchorRange->setParent(textRangeManager);
+            anchorRange->setManager(textRangeManager);
+            textRangeManager->insert(anchorRange);
+        }
     }
     return shape;
 }

@@ -36,8 +36,8 @@ SimpleCharacterWidget::SimpleCharacterWidget(TextTool *tool, QWidget *parent)
     , m_comboboxHasBidiItems(false)
     , m_tool(tool)
     , m_thumbnailer(new KoStyleThumbnailer())
-    , m_stylesModel(new StylesModel(nullptr, StylesModel::CharacterStyle))
-    , m_sortedStylesModel(new DockerStylesComboModel())
+    , m_stylesModel(new StylesModel(nullptr, StylesModel::CharacterStyle, this))
+    , m_sortedStylesModel(new DockerStylesComboModel(this))
     , m_stylesDelegate(nullptr)
 {
     widget.setupUi(this);
@@ -96,7 +96,6 @@ SimpleCharacterWidget::SimpleCharacterWidget(TextTool *tool, QWidget *parent)
 
 SimpleCharacterWidget::~SimpleCharacterWidget()
 {
-    // the model is set on the comboBox which takes ownership
     delete m_thumbnailer;
 }
 

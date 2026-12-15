@@ -59,8 +59,8 @@ SimpleParagraphWidget::SimpleParagraphWidget(TextTool *tool, QWidget *parent)
     , m_tool(tool)
     , m_directionButtonState(Auto)
     , m_thumbnailer(new KoStyleThumbnailer())
-    , m_stylesModel(new StylesModel(nullptr, StylesModel::ParagraphStyle))
-    , m_sortedStylesModel(new DockerStylesComboModel())
+    , m_stylesModel(new StylesModel(nullptr, StylesModel::ParagraphStyle, this))
+    , m_sortedStylesModel(new DockerStylesComboModel(this))
     , m_stylesDelegate(nullptr)
 {
     widget.setupUi(this);

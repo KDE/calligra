@@ -10,9 +10,12 @@
 #define KOLCMSCOLORSPACE_H_
 
 #include <KoColorSpaceAbstract.h>
+#include <QMutex>
 #include <colorprofiles/LcmsColorProfileContainer.h>
 
 #include <array>
+#include <memory>
+#include <vector>
 
 class LcmsColorProfileContainer;
 
@@ -51,10 +54,11 @@ private:
 };
 
 struct KoLcmsDefaultTransformations {
-    cmsHTRANSFORM toRGB;
-    cmsHTRANSFORM fromRGB;
-    static cmsHPROFILE s_RGBProfile;
-    static QMap<QString, QMap<LcmsColorProfileContainer *, KoLcmsDefaultTransformations *>> s_transformations;
+    using Transform = std::unique_ptr<void, decltype(&cmsDeleteTransform)>;
+    Transform toRGB{nullptr, cmsDeleteTransform};
+    Transform fromRGB{nullptr, cmsDeleteTransform};
+
+    static std::shared_ptr<KoLcmsDefaultTransformations> get(const QString &id, LcmsColorProfileContainer *profile, cmsUInt32Number colorSpaceType);
 };
 
 /**
@@ -81,6 +85,9 @@ class LcmsColorSpace : public KoColorSpaceAbstract<_CSTraits>, public KoLcmsInfo
         {
             if (cmstransform) {
                 cmsDeleteTransform(cmstransform);
+            }
+            if (cmsAlphaTransform) {
+                cmsDeleteTransform(cmsAlphaTransform);
             }
             if (profiles[0] && profiles[0] != csProfile) {
                 cmsCloseProfile(profiles[0]);
@@ -138,12 +145,13 @@ class LcmsColorSpace : public KoColorSpaceAbstract<_CSTraits>, public KoLcmsInfo
     };
 
     struct Private {
-        mutable std::array<quint8, 3> qcolordata{}; // A small BGR buffer for conversion from and to QColor.
-        KoLcmsDefaultTransformations *defaultTransformations;
+        std::shared_ptr<KoLcmsDefaultTransformations> defaultTransformations;
 
-        mutable cmsHPROFILE lastRGBProfile; // Last used profile to transform to/from RGB
-        mutable cmsHTRANSFORM lastToRGB; // Last used transform to transform to RGB
-        mutable cmsHTRANSFORM lastFromRGB; // Last used transform to transform from RGB
+        mutable QMutex customTransformsMutex;
+        mutable cmsHPROFILE lastToRGBProfile = nullptr;
+        mutable cmsHPROFILE lastFromRGBProfile = nullptr;
+        mutable KoLcmsDefaultTransformations::Transform lastToRGB{nullptr, cmsDeleteTransform};
+        mutable KoLcmsDefaultTransformations::Transform lastFromRGB{nullptr, cmsDeleteTransform};
         LcmsColorProfileContainer *profile;
         KoColorProfile *colorProfile;
     };
@@ -159,16 +167,11 @@ protected:
         d->profile = asLcmsProfile(p);
         Q_ASSERT(d->profile);
         d->colorProfile = p;
-        d->lastRGBProfile = nullptr;
-        d->lastToRGB = nullptr;
-        d->lastFromRGB = nullptr;
-        d->defaultTransformations = nullptr;
     }
 
     ~LcmsColorSpace() override
     {
         delete d->colorProfile;
-        delete d->defaultTransformations;
         delete d;
     }
 
@@ -176,28 +179,7 @@ protected:
     {
         Q_ASSERT(d->profile);
 
-        if (KoLcmsDefaultTransformations::s_RGBProfile == nullptr) {
-            KoLcmsDefaultTransformations::s_RGBProfile = cmsCreate_sRGBProfile();
-        }
-        d->defaultTransformations = KoLcmsDefaultTransformations::s_transformations[this->id()][d->profile];
-        if (!d->defaultTransformations) {
-            d->defaultTransformations = new KoLcmsDefaultTransformations;
-            d->defaultTransformations->fromRGB = cmsCreateTransform(KoLcmsDefaultTransformations::s_RGBProfile,
-                                                                    TYPE_BGR_8,
-                                                                    d->profile->lcmsProfile(),
-                                                                    this->colorSpaceType(),
-                                                                    KoColorConversionTransformation::internalRenderingIntent(),
-                                                                    KoColorConversionTransformation::internalConversionFlags());
-            Q_ASSERT(d->defaultTransformations->fromRGB);
-            d->defaultTransformations->toRGB = cmsCreateTransform(d->profile->lcmsProfile(),
-                                                                  this->colorSpaceType(),
-                                                                  KoLcmsDefaultTransformations::s_RGBProfile,
-                                                                  TYPE_BGR_8,
-                                                                  KoColorConversionTransformation::internalRenderingIntent(),
-                                                                  KoColorConversionTransformation::internalConversionFlags());
-            Q_ASSERT(d->defaultTransformations->toRGB);
-            KoLcmsDefaultTransformations::s_transformations[this->id()][d->profile] = d->defaultTransformations;
-        }
+        d->defaultTransformations = KoLcmsDefaultTransformations::get(this->id(), d->profile, this->colorSpaceType());
     }
 
 public:
@@ -219,27 +201,26 @@ public:
 
     void fromQColor(const QColor &color, quint8 *dst, const KoColorProfile *koprofile = nullptr) const override
     {
-        d->qcolordata[2] = color.red();
-        d->qcolordata[1] = color.green();
-        d->qcolordata[0] = color.blue();
+        const std::array<quint8, 3> qcolordata{quint8(color.blue()), quint8(color.green()), quint8(color.red())};
 
         LcmsColorProfileContainer *profile = asLcmsProfile(koprofile);
         if (profile == nullptr) {
             // Default sRGB
             Q_ASSERT(d->defaultTransformations && d->defaultTransformations->fromRGB);
 
-            cmsDoTransform(d->defaultTransformations->fromRGB, d->qcolordata.data(), dst, 1);
+            cmsDoTransform(d->defaultTransformations->fromRGB.get(), qcolordata.data(), dst, 1);
         } else {
-            if (d->lastFromRGB == nullptr || (d->lastFromRGB != nullptr && d->lastRGBProfile != profile->lcmsProfile())) {
-                d->lastFromRGB = cmsCreateTransform(profile->lcmsProfile(),
-                                                    TYPE_BGR_8,
-                                                    d->profile->lcmsProfile(),
-                                                    this->colorSpaceType(),
-                                                    KoColorConversionTransformation::internalRenderingIntent(),
-                                                    KoColorConversionTransformation::internalConversionFlags());
-                d->lastRGBProfile = profile->lcmsProfile();
+            QMutexLocker lock(&d->customTransformsMutex);
+            if (!d->lastFromRGB || d->lastFromRGBProfile != profile->lcmsProfile()) {
+                d->lastFromRGB.reset(cmsCreateTransform(profile->lcmsProfile(),
+                                                        TYPE_BGR_8,
+                                                        d->profile->lcmsProfile(),
+                                                        this->colorSpaceType(),
+                                                        KoColorConversionTransformation::internalRenderingIntent(),
+                                                        KoColorConversionTransformation::internalConversionFlags()));
+                d->lastFromRGBProfile = profile->lcmsProfile();
             }
-            cmsDoTransform(d->lastFromRGB, d->qcolordata.data(), dst, 1);
+            cmsDoTransform(d->lastFromRGB.get(), qcolordata.data(), dst, 1);
         }
 
         this->setOpacity(dst, (quint8)(color.alpha()), 1);
@@ -247,24 +228,26 @@ public:
 
     void toQColor(const quint8 *src, QColor *c, const KoColorProfile *koprofile = nullptr) const override
     {
+        std::array<quint8, 3> qcolordata{};
         LcmsColorProfileContainer *profile = asLcmsProfile(koprofile);
         if (profile == nullptr) {
             // Default sRGB transform
             Q_ASSERT(d->defaultTransformations && d->defaultTransformations->toRGB);
-            cmsDoTransform(d->defaultTransformations->toRGB, const_cast<quint8 *>(src), d->qcolordata.data(), 1);
+            cmsDoTransform(d->defaultTransformations->toRGB.get(), src, qcolordata.data(), 1);
         } else {
-            if (d->lastToRGB == nullptr || (d->lastToRGB != nullptr && d->lastRGBProfile != profile->lcmsProfile())) {
-                d->lastToRGB = cmsCreateTransform(d->profile->lcmsProfile(),
-                                                  this->colorSpaceType(),
-                                                  profile->lcmsProfile(),
-                                                  TYPE_BGR_8,
-                                                  KoColorConversionTransformation::internalRenderingIntent(),
-                                                  KoColorConversionTransformation::internalConversionFlags());
-                d->lastRGBProfile = profile->lcmsProfile();
+            QMutexLocker lock(&d->customTransformsMutex);
+            if (!d->lastToRGB || d->lastToRGBProfile != profile->lcmsProfile()) {
+                d->lastToRGB.reset(cmsCreateTransform(d->profile->lcmsProfile(),
+                                                      this->colorSpaceType(),
+                                                      profile->lcmsProfile(),
+                                                      TYPE_BGR_8,
+                                                      KoColorConversionTransformation::internalRenderingIntent(),
+                                                      KoColorConversionTransformation::internalConversionFlags()));
+                d->lastToRGBProfile = profile->lcmsProfile();
             }
-            cmsDoTransform(d->lastToRGB, const_cast<quint8 *>(src), d->qcolordata.data(), 1);
+            cmsDoTransform(d->lastToRGB.get(), src, qcolordata.data(), 1);
         }
-        c->setRgb(d->qcolordata[2], d->qcolordata[1], d->qcolordata[0]);
+        c->setRgb(qcolordata[2], qcolordata[1], qcolordata[0]);
         c->setAlpha(this->opacityU8(src));
     }
 
@@ -281,6 +264,9 @@ public:
 
         KoLcmsColorTransformation *adj = new KoLcmsColorTransformation(this);
         adj->profiles[1] = cmsCreateLinearizationDeviceLink(cmsSigLabData, transferFunctions);
+        for (auto *curve : transferFunctions) {
+            cmsFreeToneCurve(curve);
+        }
         cmsSetDeviceClass(adj->profiles[1], cmsSigAbstractClass);
 
         adj->profiles[0] = d->profile->lcmsProfile();
@@ -301,20 +287,24 @@ public:
             return nullptr;
         }
 
-        cmsToneCurve **transferFunctions = new cmsToneCurve *[this->colorChannelCount()];
+        std::vector<cmsToneCurve *> transferFunctions(this->colorChannelCount());
 
         for (uint ch = 0; ch < this->colorChannelCount(); ch++) {
             transferFunctions[ch] = transferValues[ch] ? cmsBuildTabulatedToneCurve16(nullptr, 256, transferValues[ch]) : cmsBuildGamma(nullptr, 1.0);
         }
 
-        cmsToneCurve **alphaTransferFunctions = new cmsToneCurve *[1];
+        cmsToneCurve *alphaTransferFunctions[1];
         alphaTransferFunctions[0] = transferValues[this->colorChannelCount()]
             ? cmsBuildTabulatedToneCurve16(nullptr, 256, transferValues[this->colorChannelCount()])
             : cmsBuildGamma(nullptr, 1.0);
 
         KoLcmsColorTransformation *adj = new KoLcmsColorTransformation(this);
-        adj->profiles[0] = cmsCreateLinearizationDeviceLink(this->colorSpaceSignature(), transferFunctions);
+        adj->profiles[0] = cmsCreateLinearizationDeviceLink(this->colorSpaceSignature(), transferFunctions.data());
         adj->profiles[1] = cmsCreateLinearizationDeviceLink(cmsSigGrayData, alphaTransferFunctions);
+        for (auto *curve : transferFunctions) {
+            cmsFreeToneCurve(curve);
+        }
+        cmsFreeToneCurve(alphaTransferFunctions[0]);
         adj->profiles[2] = nullptr;
         adj->csProfile = d->profile->lcmsProfile();
         adj->cmstransform = cmsCreateTransform(adj->profiles[0],
@@ -331,8 +321,6 @@ public:
                                                     KoColorConversionTransformation::adjustmentRenderingIntent(),
                                                     KoColorConversionTransformation::adjustmentConversionFlags());
 
-        delete[] transferFunctions;
-        delete[] alphaTransferFunctions;
         return adj;
     }
 

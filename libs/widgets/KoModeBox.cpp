@@ -129,6 +129,7 @@ KoModeBox::KoModeBox(KoCanvasControllerWidget *canvas, const QString &appName)
     d->tabBar->setDocumentMode(true);
     d->tabBar->setShape(QTabBar::RoundedWest);
     auto style = new KoTabBarProxyStyle;
+    style->setParent(d->tabBar);
     d->tabBar->setStyle(style);
     d->tabBar->setAutoFillBackground(true);
     QPalette palette = d->tabBar->palette();

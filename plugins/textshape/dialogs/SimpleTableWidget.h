@@ -12,6 +12,8 @@
 
 #include <QTextBlock>
 #include <QWidget>
+#include <memory>
+#include <vector>
 
 class TextTool;
 class KoStyleManager;
@@ -23,6 +25,7 @@ class SimpleTableWidget : public QWidget
     Q_OBJECT
 public:
     explicit SimpleTableWidget(TextTool *tool, QWidget *parent = nullptr);
+    ~SimpleTableWidget() override;
 
 public Q_SLOTS:
     void setStyleManager(KoStyleManager *sm);
@@ -43,7 +46,7 @@ private:
     bool m_comboboxHasBidiItems;
     QTextBlock m_currentBlock;
     TextTool *m_tool;
-    QList<KoTableCellStyle *> m_cellStyles; // we only fill out the top borderdata for the previews
+    std::vector<std::unique_ptr<KoTableCellStyle>> m_cellStyles;
     int m_lastStyleEmitted;
 };
 

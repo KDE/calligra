@@ -95,7 +95,7 @@ public:
 
     QHash<int, KoInlineObjectExtent> inlineObjectExtents; // maps text-position to whole-line-height of an inline object
     int inlineObjectOffset;
-    QList<KoShapeAnchor *> textAnchors; // list of all inserted inline objects
+    QList<std::shared_ptr<KoShapeAnchor>> textAnchors;
     QList<KoShapeAnchor *> foundAnchors; // anchors found in an iteration run
     KoTextLayoutRootArea *anchoringRootArea;
     int anchoringIndex; // index of last not positioned inline object inside textAnchors
@@ -153,7 +153,9 @@ KoTextDocumentLayout::~KoTextDocumentLayout()
     delete d->paintDevice;
     delete d->layoutPosition;
     qDeleteAll(d->anchoredObstructions);
-    qDeleteAll(d->textAnchors);
+    for (const auto &anchor : std::as_const(d->textAnchors)) {
+        anchor->setPlacementStrategy(nullptr);
+    }
     delete d;
 }
 
@@ -408,7 +410,12 @@ void KoTextDocumentLayout::drawInlineObject(QPainter *painter, const QRectF &rec
 
 QList<KoShapeAnchor *> KoTextDocumentLayout::textAnchors() const
 {
-    return d->textAnchors;
+    QList<KoShapeAnchor *> anchors;
+    anchors.reserve(d->textAnchors.size());
+    for (const auto &anchor : std::as_const(d->textAnchors)) {
+        anchors.append(anchor.get());
+    }
+    return anchors;
 }
 
 void KoTextDocumentLayout::registerAnchoredObstruction(KoTextLayoutObstruction *obstruction)
@@ -423,7 +430,7 @@ qreal KoTextDocumentLayout::maxYOfAnchoredObstructions(int firstCursorPosition, 
 
     while (index < d->anchoringIndex) {
         Q_ASSERT(index < d->textAnchors.count());
-        KoShapeAnchor *anchor = d->textAnchors[index];
+        auto *anchor = d->textAnchors[index].get();
         if (anchor->flowWithText()) {
             if (anchor->textLocation()->position() >= firstCursorPosition && anchor->textLocation()->position() <= lastCursorPosition) {
                 y = qMax(y, anchor->shape()->boundingRect().bottom() - anchor->shape()->parent()->boundingRect().y());
@@ -470,7 +477,7 @@ void KoTextDocumentLayout::positionAnchoredObstructions()
     //    MSOffice. It's clear, logical, easy and needs to be supported by all
     //    major office-suites that like to be compatible with MSOffice and OO.org.
     if (d->anchoringIndex < d->textAnchors.count()) {
-        KoShapeAnchor *textAnchor = d->textAnchors[d->anchoringIndex];
+        auto *textAnchor = d->textAnchors[d->anchoringIndex].get();
         AnchorStrategy *strategy = static_cast<AnchorStrategy *>(textAnchor->placementStrategy());
 
         strategy->setPageRect(page->rect());
@@ -529,7 +536,7 @@ void KoTextDocumentLayout::positionInlineObject(QTextInlineObject item, int posi
         // if there is no anchor strategy set then create one
         if (!anchor->placementStrategy()) {
             anchor->setPlacementStrategy(new InlineAnchorStrategy(anchorObject, d->anchoringRootArea));
-            d->textAnchors.append(anchor);
+            d->textAnchors.append(anchor->shape()->sharedAnchor());
             anchorObject->updatePosition(document(), position, cf); // by extension calls updateContainerModel
         }
         static_cast<AnchorStrategy *>(anchor->placementStrategy())->setParagraphRect(d->anchoringParagraphRect);
@@ -578,7 +585,7 @@ void KoTextDocumentLayout::positionAnchorTextRanges(int pos, int length, const Q
                     && (anchor->horizontalPos() == KoShapeAnchor::HLeft || anchor->horizontalPos() == KoShapeAnchor::HRight)) {
                     QTextBlock anchorBlock = document()->findBlock(anchorRange->position());
                     for (int i = index - 1; i >= 0; --i) {
-                        KoShapeAnchor *a = d->textAnchors[i];
+                        auto *a = d->textAnchors[i].get();
                         if (a->anchorType() != anchor->anchorType())
                             break;
                         if (a->horizontalPos() != anchor->horizontalPos())
@@ -590,7 +597,7 @@ void KoTextDocumentLayout::positionAnchorTextRanges(int pos, int length, const Q
                         --index;
                     }
                 }
-                d->textAnchors.insert(index, anchor);
+                d->textAnchors.insert(index, anchor->shape()->sharedAnchor());
                 anchorRange->updateContainerModel();
             }
             static_cast<AnchorStrategy *>(anchor->placementStrategy())->setParagraphRect(d->anchoringParagraphRect);
@@ -813,8 +820,8 @@ bool KoTextDocumentLayout::doLayout()
                 }
             } while (d->anchoringIndex < d->textAnchors.count());
 
-            foreach (KoShapeAnchor *anchor, d->textAnchors) {
-                if (!d->foundAnchors.contains(anchor)) {
+            for (const auto &anchor : std::as_const(d->textAnchors)) {
+                if (!d->foundAnchors.contains(anchor.get())) {
                     d->anchoredObstructions.remove(anchor->shape());
                     d->anchoringSoftBreak = qMin(d->anchoringSoftBreak, anchor->textLocation()->position());
                 }

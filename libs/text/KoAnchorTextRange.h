@@ -13,6 +13,7 @@
 #include "KoShapeAnchor.h"
 
 #include "kotext_export.h"
+#include <memory>
 
 class KoAnchorTextRangePrivate;
 class QTextCursor;
@@ -70,7 +71,7 @@ public:
     void saveOdf(KoShapeSavingContext &context, int position, KoTextRange::TagType tagType) const override;
 
 private:
-    KoAnchorTextRangePrivate *const d_ptr;
+    const std::unique_ptr<KoAnchorTextRangePrivate> d_ptr;
     Q_DECLARE_PRIVATE(KoAnchorTextRange)
 };
 

@@ -110,6 +110,7 @@ void KoOdfStylesReader::createStyleMap(const KoXmlDocument &doc, bool stylesDotX
             if (master.localName() == "master-page" && master.namespaceURI() == KoXmlNS::style) {
                 const QString name = master.attributeNS(KoXmlNS::style, "name", QString());
                 debugOdf << "Master style: '" << name << "' loaded";
+                delete d->masterPages.take(name);
                 d->masterPages.insert(name, new KoXmlElement(master));
             } else if (master.localName() == "layer-set" && master.namespaceURI() == KoXmlNS::draw) {
                 debugOdf << "Master style: layer-set loaded";
@@ -190,8 +191,9 @@ void KoOdfStylesReader::insertOfficeStyles(const KoXmlElement &styles)
             }
             const QString name = e.attributeNS(KoXmlNS::draw, "name", QString());
             Q_ASSERT(!name.isEmpty());
-            KoXmlElement *ep = new KoXmlElement(e);
-            d->drawStyles[drawType].insert(name, ep);
+            auto &styles = d->drawStyles[drawType];
+            delete styles.take(name);
+            styles.insert(name, new KoXmlElement(e));
         } else if (ns == KoXmlNS::table && localName == "table-template") {
             d->tableTemplates.append(new KoXmlElement(e));
         } else {
@@ -255,12 +257,15 @@ void KoOdfStylesReader::insertStyle(const KoXmlElement &e, TypeAndLocation typeA
         d->presentationPageLayouts.insert(name, new KoXmlElement(e));
     } else if (localName == "default-style" && ns == KoXmlNS::style) {
         const QString family = e.attributeNS(KoXmlNS::style, "family", QString());
-        if (!family.isEmpty())
+        if (!family.isEmpty()) {
+            delete d->defaultStyles.take(family);
             d->defaultStyles.insert(family, new KoXmlElement(e));
+        }
     } else if (ns == KoXmlNS::number
                && (localName == "number-style" || localName == "currency-style" || localName == "percentage-style" || localName == "boolean-style"
                    || localName == "text-style" || localName == "date-style" || localName == "time-style")) {
         QPair<QString, KoOdfNumberStyles::NumericStyleFormat> numberStyle = KoOdfNumberStyles::loadOdfNumberStyle(e);
+        delete d->dataFormats.take(numberStyle.first).second;
         d->dataFormats.insert(numberStyle.first, qMakePair(numberStyle.second, new KoXmlElement(e)));
     } else if (ns == KoXmlNS::text && localName == "notes-configuration") {
         if (e.attributeNS(KoXmlNS::text, "note-class", "footnote") == "footnote") {

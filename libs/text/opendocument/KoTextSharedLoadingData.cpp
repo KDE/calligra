@@ -229,7 +229,8 @@ QList<QPair<QString, KoParagraphStyle *>> KoTextSharedLoadingData::loadParagraph
         Q_ASSERT(!styleElem->isNull());
 
         QString name = styleElem->attributeNS(KoXmlNS::style, "name", QString());
-        KoParagraphStyle *parastyle = new KoParagraphStyle();
+        // The manager can decline registration when the display name is already in use.
+        KoParagraphStyle *parastyle = new KoParagraphStyle(styleManager);
         parastyle->loadOdf(styleElem, context);
         QString listStyleName = styleElem->attributeNS(KoXmlNS::style, "list-style-name", QString());
         KoListStyle *list = listStyle(listStyleName, styleTypes & StylesDotXml);
@@ -289,6 +290,7 @@ void KoTextSharedLoadingData::addCharacterStyles(KoShapeLoadingContext &context,
         }
 
         if (styleManager) {
+            odfStyle.style->setParent(styleManager);
             styleManager->add(odfStyle.style);
         } else {
             d->characterStylesToDelete.append(odfStyle.style);

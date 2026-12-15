@@ -44,10 +44,10 @@ struct Q_DECL_HIDDEN KoColorSpaceRegistry::Private {
     };
 
     KoGenericRegistry<KoColorSpaceFactory *> colorSpaceFactoryRegistry;
-    QList<KoColorSpaceFactory *> localFactories;
     QHash<QString, KoColorProfile *> profileMap;
     QHash<QString, QString> profileAlias;
     QHash<QString, const KoColorSpace *> csMap;
+    QSet<const KoColorSpace *> ownedColorSpaces;
     std::unique_ptr<KoColorProfile> dummyProfile;
     std::unique_ptr<KoColorConversionSystem> colorConversionSystem;
     std::unique_ptr<KoColorConversionCache> colorConversionCache;
@@ -78,10 +78,9 @@ void KoColorSpaceRegistry::init()
     addProfile(d->dummyProfile.get());
 
     // Create the built-in colorspaces
-    d->localFactories << new KoLabColorSpaceFactory() << new KoRgbU8ColorSpaceFactory() << new KoRgbU16ColorSpaceFactory();
-    foreach (KoColorSpaceFactory *factory, d->localFactories) {
-        add(factory);
-    }
+    add(new KoLabColorSpaceFactory());
+    add(new KoRgbU8ColorSpaceFactory());
+    add(new KoRgbU16ColorSpaceFactory());
 
     d->alphaCs.reset(new KoAlphaColorSpace());
     d->alphaCs->d->deletability = OwnedByRegistryRegistryDeletes;
@@ -116,9 +115,8 @@ KoColorSpaceRegistry::~KoColorSpaceRegistry()
     // A color space may be present under more than one cache key. Delete each
     // instance exactly once, and mark it as registry-owned so its destructor
     // does not try to modify the registry's conversion cache during teardown.
-    const QSet<const KoColorSpace *> colorSpaces(d->csMap.cbegin(), d->csMap.cend());
     d->csMap.clear();
-    for (const KoColorSpace *colorSpace : colorSpaces) {
+    for (const KoColorSpace *colorSpace : std::as_const(d->ownedColorSpaces)) {
         colorSpace->d->deletability = OwnedByRegistryRegistryDeletes;
         delete colorSpace;
     }
@@ -130,12 +128,11 @@ KoColorSpaceRegistry::~KoColorSpaceRegistry()
     // Factories are owned by the registry. Their destructors remove and delete
     // profiles they created, so destroy them before cleaning up the remaining
     // profiles in profileMap.
-    const QList<KoColorSpaceFactory *> factoryList = d->colorSpaceFactoryRegistry.values();
+    const QList<KoColorSpaceFactory *> factoryList = d->colorSpaceFactoryRegistry.values() + d->colorSpaceFactoryRegistry.doubleEntries();
     const QSet<KoColorSpaceFactory *> factories(factoryList.cbegin(), factoryList.cend());
     for (KoColorSpaceFactory *factory : factories) {
         delete factory;
     }
-    d->localFactories.clear();
 
     const QSet<KoColorProfile *> profiles(d->profileMap.cbegin(), d->profileMap.cend());
     d->profileMap.clear();
@@ -172,7 +169,6 @@ void KoColorSpaceRegistry::remove(KoColorSpaceFactory *item)
     d->registrylock.lockForWrite();
     foreach (const QString &id, toremove) {
         d->csMap.remove(id);
-        // TODO: should not it delete the color space when removing it from the map ?
     }
     d->colorSpaceFactoryRegistry.remove(item->id());
     d->registrylock.unlock();
@@ -400,6 +396,7 @@ const KoColorSpace *KoColorSpaceRegistry::colorSpace(const QString &csID, const 
             Q_ASSERT(cs->id() == csID);
             Q_ASSERT(cs->profile()->name() == profileName);
             d->csMap[idsToCacheName(cs->id(), cs->profile()->name())] = cs;
+            d->ownedColorSpaces.insert(cs);
             cs->d->deletability = OwnedByRegistryDoNotDelete;
         }
     } else {
@@ -447,6 +444,7 @@ const KoColorSpace *KoColorSpaceRegistry::colorSpace(const QString &csID, const 
 
                 QString name = idsToCacheName(csID, profile->name());
                 d->csMap[name] = cs;
+                d->ownedColorSpaces.insert(cs);
                 cs->d->deletability = OwnedByRegistryDoNotDelete;
                 dbgPigmentCSRegistry << "colorspace count: " << d->csMap.count() << ", adding name: " << name;
             }

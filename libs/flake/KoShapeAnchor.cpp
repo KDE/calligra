@@ -60,22 +60,17 @@ public:
     QString wrapInfluenceOnPosition;
     bool flowWithText;
     KoShapeAnchor::AnchorType anchorType;
-    KoShapeAnchor::PlacementStrategy *placementStrategy;
+    std::unique_ptr<KoShapeAnchor::PlacementStrategy> placementStrategy;
     int pageNumber;
     KoShapeAnchor::TextLocation *textLocation;
 };
 
 KoShapeAnchor::KoShapeAnchor(KoShape *shape)
-    : d(new Private(shape))
+    : d(std::make_unique<Private>(shape))
 {
 }
 
-KoShapeAnchor::~KoShapeAnchor()
-{
-    if (d->placementStrategy != nullptr) {
-        delete d->placementStrategy;
-    }
-}
+KoShapeAnchor::~KoShapeAnchor() = default;
 
 KoShape *KoShapeAnchor::shape() const
 {
@@ -499,14 +494,12 @@ void KoShapeAnchor::setTextLocation(TextLocation *textLocation)
 
 KoShapeAnchor::PlacementStrategy *KoShapeAnchor::placementStrategy() const
 {
-    return d->placementStrategy;
+    return d->placementStrategy.get();
 }
 
 void KoShapeAnchor::setPlacementStrategy(PlacementStrategy *placementStrategy)
 {
-    if (placementStrategy != d->placementStrategy) {
-        delete d->placementStrategy;
-
-        d->placementStrategy = placementStrategy;
+    if (placementStrategy != d->placementStrategy.get()) {
+        d->placementStrategy.reset(placementStrategy);
     }
 }

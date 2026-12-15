@@ -159,6 +159,7 @@ ItemChooserAction *FormattingButton::addItemChooser(int columns, const QString &
     m_menu->addSection(title);
 
     ItemChooserAction *styleAction = new ItemChooserAction(columns);
+    styleAction->setParent(m_menu);
 
     m_menu->addAction(styleAction);
     connect(m_menu, &QMenu::aboutToShow, this, &FormattingButton::recalcMenuSize);
@@ -197,7 +198,7 @@ QAction *FormattingButton::addItemMenuItem(ItemChooserAction *chooser, int id, c
     if (m_styleMap.contains(id)) {
         QToolButton *button = dynamic_cast<QToolButton *>(m_styleMap.value(id));
         if (button) {
-            QAction *a = new QAction(text, nullptr);
+            QAction *a = new QAction(text, button);
             button->addAction(a);
             return a;
         }

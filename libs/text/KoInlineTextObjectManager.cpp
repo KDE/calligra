@@ -24,7 +24,13 @@ KoInlineTextObjectManager::KoInlineTextObjectManager(QObject *parent)
 {
 }
 
-KoInlineTextObjectManager::~KoInlineTextObjectManager() = default;
+KoInlineTextObjectManager::~KoInlineTextObjectManager()
+{
+    // QObject destroys child anchors after the manager's indexes are gone.
+    for (auto *object : findChildren<KoInlineObject *>(Qt::FindDirectChildrenOnly)) {
+        object->setManager(nullptr);
+    }
+}
 
 KoInlineObject *KoInlineTextObjectManager::inlineTextObject(const QTextCharFormat &format) const
 {

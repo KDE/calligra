@@ -90,7 +90,7 @@ public:
     qreal textRunAroundDistanceBottom;
     qreal textRunAroundThreshold;
     KoShape::TextRunAroundContour textRunAroundContour;
-    KoShapeAnchor *anchor;
+    std::shared_ptr<KoShapeAnchor> anchor;
     qreal minimumHeight;
 
     /// Convert connection point position from shape coordinates, taking alignment into account

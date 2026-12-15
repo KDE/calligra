@@ -9,6 +9,7 @@
 #define KOSHAPEANCHOR_H
 
 #include "flake_export.h"
+#include <memory>
 
 class KoShape;
 class KoXmlElement;
@@ -244,7 +245,7 @@ public:
 
 private:
     class Private;
-    Private *const d;
+    const std::unique_ptr<Private> d;
 };
 
 #endif

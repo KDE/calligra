@@ -59,6 +59,8 @@ SimpleTableWidget::SimpleTableWidget(TextTool *tool, QWidget *parent)
     connect(widget.border, &FormattingButton::doneWithFocus, this, &SimpleTableWidget::doneWithFocus);
 }
 
+SimpleTableWidget::~SimpleTableWidget() = default;
+
 void SimpleTableWidget::restartPainting()
 {
     emitTableBorderDataUpdated(m_lastStyleEmitted);
@@ -84,69 +86,67 @@ void SimpleTableWidget::fillBorderButton(const QColor &color)
 {
     ItemChooserAction *chooser = widget.border->addItemChooser(9);
 
-    qDeleteAll(m_cellStyles);
     m_cellStyles.clear();
 
     qreal thickness[9] = {0.25, 0.5, 0.75, 1.0, 1.5, 2.25, 3.0, 4.5, 6.0};
 
     KoTableCellStyle cellStyle;
-    qDeleteAll(m_cellStyles);
-    m_cellStyles.append(KoTableCellStyle().clone());
+    m_cellStyles.emplace_back(KoTableCellStyle().clone());
     for (int i = 8; i < 9; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderDoubleWave, thickness[i], color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 6; i < 8; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderWave, thickness[i], color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 4; i < 9; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderDouble, thickness[i] * 1.5, color);
         cellStyle.setEdgeDoubleBorderValues(KoBorder::TopBorder, thickness[i], thickness[i] / 4);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 6; i < 7; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderSlash, thickness[i], color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
-    m_cellStyles.append(nullptr);
+    m_cellStyles.emplace_back(nullptr);
     for (int i = 0; i < 7; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderDouble, thickness[i] * 3, color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 0; i < 9; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderDouble, thickness[i] * 2, color);
         cellStyle.setEdgeDoubleBorderValues(KoBorder::TopBorder, thickness[i] / 2, thickness[i] / 2);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 0; i < 9; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderSolid, thickness[i], color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 0; i < 9; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderDotted, thickness[i], color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 0; i < 9; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderDashed, thickness[i], color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 0; i < 9; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderDashedLong, thickness[i], color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 0; i < 9; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderDashDot, thickness[i], color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
     for (int i = 0; i < 9; i++) {
         cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderDashDotDot, thickness[i], color);
-        m_cellStyles.append(cellStyle.clone());
+        m_cellStyles.emplace_back(cellStyle.clone());
     }
 
     int i = 1;
     KoZoomHandler zoomHandler;
-    foreach (KoTableCellStyle *style, m_cellStyles) {
+    for (const auto &style : m_cellStyles) {
         if (style == nullptr) {
             widget.border->addBlanks(chooser, 1);
             i++;

@@ -419,12 +419,13 @@ void FloatingAnchorStrategy::checkStacking(QPointF &newPosition)
         || (m_anchor->horizontalPos() != KoShapeAnchor::HLeft && m_anchor->horizontalPos() != KoShapeAnchor::HRight))
         return;
 
-    int idx = m_rootArea->documentLayout()->textAnchors().indexOf(m_anchor);
+    const auto anchors = m_rootArea->documentLayout()->textAnchors();
+    int idx = anchors.indexOf(m_anchor);
     Q_ASSERT_X(idx >= 0, __FUNCTION__, QString("WTF? How can our anchor not be in the anchor-list but still be called?").toLocal8Bit());
 
     QSizeF size = m_anchor->shape()->boundingRect().size();
     for (int i = 0; i < idx; ++i) {
-        KoShapeAnchor *a = m_rootArea->documentLayout()->textAnchors()[i];
+        KoShapeAnchor *a = anchors[i];
         if (m_anchor->anchorType() != a->anchorType() || m_anchor->horizontalPos() != a->horizontalPos())
             continue;
 

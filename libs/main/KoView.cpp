@@ -336,12 +336,12 @@ QPrintDialog *KoView::createPrintDialog(KoPrintJob *printJob, QWidget *parent)
 class AddShapeAction : public KActionMenu
 {
 public:
-    explicit AddShapeAction(QObject *parent = nullptr)
+    explicit AddShapeAction(QWidget *parent)
         : KActionMenu(parent)
     {
         delete menu();
         setPopupMode(QToolButton::InstantPopup);
-        setMenu(new KoShapeCollectionMenu);
+        setMenu(new KoShapeCollectionMenu(parent));
         setProperty("isShortcutConfigurable", false);
         setIcon(QIcon::fromTheme("shape-choose-symbolic"));
         setText(i18nc("@action:intoolbar", "Add Shape"));
