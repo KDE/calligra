@@ -18,8 +18,8 @@
 #include "ui/dialogs/LayoutDialog.h"
 
 #include <KoCanvasBase.h>
-#include <KoColor.h>
 #include <KoColorPopupAction.h>
+#include <QColor>
 
 #include <KLocalizedString>
 
@@ -635,7 +635,7 @@ QAction *FillColor::createAction()
     return m_colorAction;
 }
 
-void FillColor::triggeredFillColor(const KoColor &color)
+void FillColor::triggeredFillColor(const QColor &color)
 {
     CellToolBase *tool = m_actions->tool();
     Selection *selection = tool->selection();
@@ -645,7 +645,7 @@ void FillColor::triggeredFillColor(const KoColor &color)
     command->setSheet(sheet);
     command->setText(kundo2_i18n("Change Background Color"));
     Style s;
-    s.setBackgroundColor(color.toQColor());
+    s.setBackgroundColor(color);
     command->setStyle(s);
     command->add(*selection);
     command->execute(selection->canvas());

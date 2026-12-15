@@ -9,7 +9,7 @@
 #include <QFrame>
 
 #include "kowidgets_export.h"
-#include <KoColor.h>
+#include <QColor>
 
 /**
  *  The small widget showing the selected color
@@ -25,12 +25,12 @@ public:
      * Set the color of this color patch
      * @param c the new color
      */
-    void setColor(const KoColor &c);
+    void setColor(const QColor &c);
 
     /**
      * @return current color shown by this patch
      */
-    KoColor color() const;
+    QColor color() const;
 
 protected:
     void mousePressEvent(QMouseEvent *e) override; ///< reimplemented from QFrame
@@ -46,7 +46,7 @@ Q_SIGNALS:
     void triggered(KoColorPatch *widget);
 
 private:
-    KoColor m_color;
+    QColor m_color;
 };
 
 #endif

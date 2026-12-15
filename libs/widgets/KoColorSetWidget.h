@@ -13,7 +13,7 @@
 
 #include "kowidgets_export.h"
 
-class KoColor;
+#include <QColor>
 class KoColorSet;
 
 /**
@@ -62,7 +62,7 @@ Q_SIGNALS:
      * @param color the new color
      * @param final if the value is final (ie not produced by the pointer moving over around)
      */
-    void colorChanged(const KoColor &color, bool final);
+    void colorChanged(const QColor &color, bool final);
 
     /**
      * Emitted every time the size of this widget changes because of new colorset with

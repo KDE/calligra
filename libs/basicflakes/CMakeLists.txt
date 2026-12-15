@@ -2,7 +2,6 @@ add_subdirectory(plugin)
 
 include_directories(
     ${CMAKE_SOURCE_DIR}/libs/widgets
-    ${PIGMENT_INCLUDES}
     ${FLAKE_INCLUDES}
 )
 
@@ -18,7 +17,7 @@ ki18n_wrap_ui( basicflakes_LIB_SRCS
 add_library(basicflakes SHARED ${basicflakes_LIB_SRCS})
 generate_export_header(basicflakes)
 
-target_link_libraries(basicflakes kowidgets flake pigmentcms)
+target_link_libraries(basicflakes kowidgets flake)
 
 set_target_properties(basicflakes PROPERTIES
     VERSION ${CALLIGRA_VERSION} SOVERSION ${CALLIGRA_SOVERSION}

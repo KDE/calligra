@@ -9,7 +9,6 @@
 
 #include <KoCanvasBase.h>
 #include <KoCanvasResourceManager.h>
-#include <KoColor.h>
 #include <KoParameterShape.h>
 #include <KoPathPoint.h>
 #include <KoPathPointData.h>
@@ -22,6 +21,7 @@
 #include <KoShapePaintingContext.h>
 #include <KoShapeStroke.h>
 #include <KoStrokeConfigWidget.h>
+#include <QColor>
 
 #include <KLocalizedString>
 

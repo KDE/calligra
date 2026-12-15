@@ -7,28 +7,25 @@
 #ifndef KO_COLORSLIDER_H
 #define KO_COLORSLIDER_H
 
-#include "KoColorDisplayRendererInterface.h"
 #include "kowidgets_export.h"
 #include <kselector.h>
 
-class KoColor;
+#include <QColor>
 
 class KOWIDGETS_EXPORT KoColorSlider : public KSelector
 {
     Q_OBJECT
 public:
-    explicit KoColorSlider(QWidget *parent = nullptr, KoColorDisplayRendererInterface *displayRenderer = KoDumbColorDisplayRenderer::instance());
-    explicit KoColorSlider(Qt::Orientation orientation,
-                           QWidget *parent = nullptr,
-                           KoColorDisplayRendererInterface *displayRenderer = KoDumbColorDisplayRenderer::instance());
+    explicit KoColorSlider(QWidget *parent = nullptr);
+    explicit KoColorSlider(Qt::Orientation orientation, QWidget *parent = nullptr);
     ~KoColorSlider() override;
 
 public:
-    void setColors(const KoColor &minColor, const KoColor &maxColor);
+    void setColors(const QColor &minColor, const QColor &maxColor);
     /**
      * Return the current color
      */
-    KoColor currentColor() const;
+    QColor currentColor() const;
 
 protected:
     void drawContents(QPainter *) override;

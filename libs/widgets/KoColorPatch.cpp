@@ -20,14 +20,14 @@ QSize KoColorPatch::sizeHint() const
     return QSize(12, 12);
 }
 
-void KoColorPatch::setColor(const KoColor &c)
+void KoColorPatch::setColor(const QColor &c)
 {
     m_color = c;
 
     update();
 }
 
-KoColor KoColorPatch::color() const
+QColor KoColorPatch::color() const
 {
     return m_color;
 }
@@ -41,8 +41,7 @@ void KoColorPatch::mousePressEvent(QMouseEvent *e)
 
 void KoColorPatch::paintEvent(QPaintEvent *pe)
 {
-    QColor qc;
-    m_color.toQColor(&qc);
+    const QColor &qc = m_color;
 
     QFrame::paintEvent(pe);
     QPainter painter(this);

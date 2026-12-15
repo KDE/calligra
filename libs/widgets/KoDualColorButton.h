@@ -13,8 +13,7 @@
 
 #include <QWidget>
 
-class KoColor;
-class KoColorDisplayRendererInterface;
+#include <QColor>
 
 /**
  * @short A widget for selecting two related colors.
@@ -38,8 +37,8 @@ class KoColorDisplayRendererInterface;
 class KOWIDGETS_EXPORT KoDualColorButton : public QWidget
 {
     Q_OBJECT
-    Q_PROPERTY(KoColor foregroundColor READ foregroundColor WRITE setForegroundColor NOTIFY foregroundColorChanged)
-    Q_PROPERTY(KoColor backgroundColor READ backgroundColor WRITE setBackgroundColor NOTIFY backgroundColorChanged)
+    Q_PROPERTY(QColor foregroundColor READ foregroundColor WRITE setForegroundColor NOTIFY foregroundColorChanged)
+    Q_PROPERTY(QColor backgroundColor READ backgroundColor WRITE setBackgroundColor NOTIFY backgroundColorChanged)
     Q_PROPERTY(bool popDialog READ popDialog WRITE setPopDialog)
 
 public:
@@ -56,13 +55,7 @@ public:
      * @param parent The parent widget of the KoDualColorButton.
      * @param dialogParent The parent widget of the color selection dialog.
      */
-    KoDualColorButton(const KoColor &foregroundColor, const KoColor &backgroundColor, QWidget *parent = nullptr, QWidget *dialogParent = nullptr);
-
-    KoDualColorButton(const KoColor &foregroundColor,
-                      const KoColor &backgroundColor,
-                      const KoColorDisplayRendererInterface *displayRenderer,
-                      QWidget *parent = nullptr,
-                      QWidget *dialogParent = nullptr);
+    KoDualColorButton(const QColor &foregroundColor, const QColor &backgroundColor, QWidget *parent = nullptr, QWidget *dialogParent = nullptr);
 
     /**
      * Destroys the KoDualColorButton.
@@ -72,12 +65,12 @@ public:
     /**
      * Returns the current foreground color.
      */
-    KoColor foregroundColor() const;
+    QColor foregroundColor() const;
 
     /**
      * Returns the current background color.
      */
-    KoColor backgroundColor() const;
+    QColor backgroundColor() const;
 
     /**
      * Returns if a dialog with a color chooser will be popped up when clicking
@@ -96,12 +89,12 @@ public Q_SLOTS:
     /**
      * Sets the foreground color.
      */
-    void setForegroundColor(const KoColor &color);
+    void setForegroundColor(const QColor &color);
 
     /**
      * Sets the background color.
      */
-    void setBackgroundColor(const KoColor &color);
+    void setBackgroundColor(const QColor &color);
 
     /**
      * Sets if a dialog with a color chooser should be popped up when clicking
@@ -114,19 +107,19 @@ Q_SIGNALS:
     /**
      * Emitted when the foreground color is changed.
      */
-    void foregroundColorChanged(const KoColor &color);
+    void foregroundColorChanged(const QColor &color);
 
     /**
      * Emitted when the background color is changed.
      */
-    void backgroundColorChanged(const KoColor &color);
+    void backgroundColorChanged(const QColor &color);
 
     /**
      * Emitted when the user clicks one of the two color patches.
      * You should/could pop you own color chooser dialog in response.
      * Also see the popDialog attribute.
      */
-    void pleasePopDialog(const KoColor &color);
+    void pleasePopDialog(const QColor &color);
 
 protected:
     /**

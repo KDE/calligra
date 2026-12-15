@@ -11,15 +11,13 @@
 
 #include "kowidgets_export.h"
 
-class KoColor;
-class KoColorDisplayRendererInterface;
+#include <QColor>
 
 class KOWIDGETS_EXPORT KoTriangleColorSelector : public QWidget
 {
     Q_OBJECT
 public:
     explicit KoTriangleColorSelector(QWidget *parent);
-    explicit KoTriangleColorSelector(const KoColorDisplayRendererInterface *displayRenderer, QWidget *parent);
     ~KoTriangleColorSelector() override;
 
 protected: // events
@@ -33,7 +31,7 @@ public:
     int hue() const;
     int value() const;
     int saturation() const;
-    KoColor color() const;
+    QColor color() const;
 
 public Q_SLOTS:
     void setHue(int h);
@@ -41,10 +39,10 @@ public Q_SLOTS:
     void setSaturation(int s);
     void setHSV(int h, int s, int v);
 
-    void setColor(const KoColor &);
+    void setColor(const QColor &);
 
 Q_SIGNALS:
-    void colorChanged(const KoColor &);
+    void colorChanged(const QColor &);
 
 private Q_SLOTS:
     void configurationChanged();

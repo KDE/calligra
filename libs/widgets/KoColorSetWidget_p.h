@@ -48,7 +48,7 @@ public:
     int numRecents;
 
     void colorTriggered(KoColorPatch *patch);
-    void addRecent(const KoColor &);
+    void addRecent(const QColor &);
     void activateRecent(int i);
     void fillColors();
     void addRemoveColors();

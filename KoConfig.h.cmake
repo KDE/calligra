@@ -37,14 +37,8 @@
 /* Define for large files, on AIX-style hosts. */
 /* #undef _LARGE_FILES */
 
-/* Defines if your system has the OpenEXR library */
-#cmakedefine HAVE_OPENEXR 1
-
 /* Defines if you have GL (Mesa, OpenGL, ...) and Qt GL support */
 #cmakedefine HAVE_OPENGL 1
-
-/* Defines if we use lcms2 */
-#cmakedefine HAVE_LCMS2 1
 
 /* Defines if we use KActivities */
 #cmakedefine HAVE_KACTIVITIES 1

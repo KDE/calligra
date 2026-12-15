@@ -19,7 +19,6 @@
 
 #include <KoColorPatch.h>
 #include <KoColorSet.h>
-#include <KoColorSpaceRegistry.h>
 #include <KoFileDialog.h>
 
 // debug
@@ -124,7 +123,7 @@ void KoEditColorSetWidget::setActiveColorSet(int index)
 
 void KoEditColorSetWidget::setTextLabel(KoColorPatch *patch)
 {
-    widget.colorName->setText(patch->color().toQColor().name());
+    widget.colorName->setText(patch->color().name());
     if (m_activePatch) {
         m_activePatch->setFrameShape(QFrame::NoFrame);
         m_activePatch->setFrameShadow(QFrame::Plain);
@@ -142,7 +141,7 @@ void KoEditColorSetWidget::addColor()
     color = QColorDialog::getColor(color);
     if (color.isValid()) {
         KoColorSetEntry newEntry;
-        newEntry.color = KoColor(color, KoColorSpaceRegistry::instance()->rgb8());
+        newEntry.color = color;
         newEntry.name = QInputDialog::getText(this, i18n("Add Color To Palette"), i18n("Color name:"));
         KoColorPatch *patch = new KoColorPatch(widget.patchesFrame);
         patch->setColor(newEntry.color);

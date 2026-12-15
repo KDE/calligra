@@ -10,7 +10,6 @@
 
 #include <KoCanvasBase.h>
 #include <KoCanvasResourceManager.h>
-#include <KoColor.h>
 #include <KoColorBackground.h>
 #include <KoCurveFit.h>
 #include <KoFillConfigWidget.h>
@@ -22,6 +21,7 @@
 #include <KoShapeGroup.h>
 #include <KoShapeManager.h>
 #include <KoShapePaintingContext.h>
+#include <QColor>
 
 #include <KLocalizedString>
 #include <QAction>
@@ -87,7 +87,7 @@ void KarbonCalligraphyTool::mousePressEvent(KoPointerEvent *event)
     m_isDrawing = true;
     m_pointCount = 0;
     m_shape = new KarbonCalligraphicShape(m_caps);
-    m_shape->setBackground(QSharedPointer<KoShapeBackground>(new KoColorBackground(canvas()->resourceManager()->foregroundColor().toQColor())));
+    m_shape->setBackground(QSharedPointer<KoShapeBackground>(new KoColorBackground(canvas()->resourceManager()->foregroundColor())));
     // addPoint( event );
 }
 

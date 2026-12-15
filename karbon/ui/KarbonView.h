@@ -33,7 +33,7 @@ class QLayout;
 
 class KarbonDocument;
 
-class KoColor;
+#include <QColor>
 class KoUnit;
 
 class KarbonPaletteBarWidget;
@@ -119,7 +119,7 @@ protected Q_SLOTS:
 
     void applyFillToSelection();
     void applyStrokeToSelection();
-    void applyPaletteColor(const KoColor &color);
+    void applyPaletteColor(const QColor &color);
 
 protected:
     /// Use own configuration dialog

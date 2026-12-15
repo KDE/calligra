@@ -13,8 +13,8 @@
 #include <QSizeF>
 #include <QVariant>
 
-#include <KoColor.h>
 #include <KoUnit.h>
+#include <QColor>
 
 class KoShape;
 
@@ -30,14 +30,6 @@ public:
      * @see KoCanvasResourceManager::CanvasResource KoDocumentResourceManager::DocumentResource
      */
     void setResource(int key, const QVariant &value);
-
-    /**
-     * Set a resource of type KoColor.
-     * @param key the integer key
-     * @param color the new value for the key.
-     * @see KoCanvasResourceManager::CanvasResource KoDocumentResourceManager::DocumentResource
-     */
-    void setResource(int key, const KoColor &color);
 
     /**
      * Set a resource of type KoShape*.
@@ -78,11 +70,11 @@ public:
     int intResource(int key) const;
 
     /**
-     * Return the resource determined by param key as a KoColor.
+     * Return the resource determined by param key as a QColor.
      * @param key the identifying key for the resource
      * @see KoCanvasResourceManager::CanvasResource KoDocumentResourceManager::DocumentResource
      */
-    KoColor koColorResource(int key) const;
+    QColor colorResource(int key) const;
 
     /**
      * Return the resource determined by param key as a pointer to a KoShape.

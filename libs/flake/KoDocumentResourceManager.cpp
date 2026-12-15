@@ -44,13 +44,6 @@ QVariant KoDocumentResourceManager::resource(int key) const
     return d->manager.resource(key);
 }
 
-void KoDocumentResourceManager::setResource(int key, const KoColor &color)
-{
-    QVariant v;
-    v.setValue(color);
-    setResource(key, v);
-}
-
 void KoDocumentResourceManager::setResource(int key, KoShape *shape)
 {
     QVariant v;
@@ -65,9 +58,9 @@ void KoDocumentResourceManager::setResource(int key, const KoUnit &unit)
     setResource(key, v);
 }
 
-KoColor KoDocumentResourceManager::koColorResource(int key) const
+QColor KoDocumentResourceManager::colorResource(int key) const
 {
-    return d->manager.koColorResource(key);
+    return d->manager.colorResource(key);
 }
 
 bool KoDocumentResourceManager::boolResource(int key) const

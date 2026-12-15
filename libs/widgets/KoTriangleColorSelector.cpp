@@ -7,9 +7,6 @@
 #include "KoTriangleColorSelector.h"
 #include <math.h>
 
-#include <KoColorConversions.h>
-#include <KoColorDisplayRendererInterface.h>
-#include <KoColorSpaceRegistry.h>
 #include <QMouseEvent>
 #include <QPainter>
 #include <QPixmap>
@@ -22,9 +19,8 @@ enum CurrentHandle {
 };
 
 struct Q_DECL_HIDDEN KoTriangleColorSelector::Private {
-    Private(KoTriangleColorSelector *_q, const KoColorDisplayRendererInterface *_displayRenderer)
+    explicit Private(KoTriangleColorSelector *_q)
         : q(_q)
-        , displayRenderer(_displayRenderer)
         , hue(0)
         , saturation(0)
         , value(0)
@@ -36,7 +32,6 @@ struct Q_DECL_HIDDEN KoTriangleColorSelector::Private {
     }
 
     KoTriangleColorSelector *q;
-    const KoColorDisplayRendererInterface *displayRenderer;
     QPixmap wheelPixmap;
     QPixmap trianglePixmap;
     int hue;
@@ -79,17 +74,9 @@ void KoTriangleColorSelector::Private::init()
 
 KoTriangleColorSelector::KoTriangleColorSelector(QWidget *parent)
     : QWidget(parent)
-    , d(new Private(this, KoDumbColorDisplayRenderer::instance()))
+    , d(new Private(this))
 {
     d->init();
-}
-
-KoTriangleColorSelector::KoTriangleColorSelector(const KoColorDisplayRendererInterface *displayRenderer, QWidget *parent)
-    : QWidget(parent)
-    , d(new Private(this, displayRenderer))
-{
-    d->init();
-    connect(displayRenderer, &KoColorDisplayRendererInterface::displayConfigurationChanged, this, &KoTriangleColorSelector::configurationChanged);
 }
 
 KoTriangleColorSelector::~KoTriangleColorSelector()
@@ -145,7 +132,7 @@ void KoTriangleColorSelector::paintEvent(QPaintEvent *event)
         p.save();
         p.setPen(QPen(Qt::white, 1.0));
 
-        QColor currentColor = d->displayRenderer->toQColor(color());
+        QColor currentColor = color();
 
         p.setBrush(currentColor);
         p.rotate(hue() + 150);
@@ -224,23 +211,22 @@ void KoTriangleColorSelector::setHSV(int h, int s, int v)
     setSaturation(s);
 }
 
-KoColor KoTriangleColorSelector::color() const
+QColor KoTriangleColorSelector::color() const
 {
-    return d->displayRenderer->fromHsv(hue(), saturation(), value());
+    return QColor::fromHsv(hue(), saturation(), value());
 }
 
-void KoTriangleColorSelector::setColor(const KoColor &_color)
+void KoTriangleColorSelector::setColor(const QColor &_color)
 {
     if (color() == _color)
         return;
 
-    // displayrenderer->getHsv is what sets the foreground color in the application
     if (d->updateAllowed) {
         int hueRef = hue();
         int saturationRef = saturation();
         int valueRef = value();
 
-        d->displayRenderer->getHsv(_color, &hueRef, &saturationRef, &valueRef);
+        _color.getHsv(&hueRef, &saturationRef, &valueRef);
         setHSV(hueRef, saturationRef, valueRef);
 
         d->invalidTriangle = true;
@@ -302,8 +288,7 @@ void KoTriangleColorSelector::generateTriangle()
                 }
                 qreal coeff = va * sa;
 
-                KoColor color = d->displayRenderer->fromHsv(hue_, s, v, int(coeff * 255.0));
-                QColor qcolor = d->displayRenderer->toQColor(color);
+                const QColor qcolor = QColor::fromHsv(hue_, s, v, int(coeff * 255.0));
 
                 *data = qcolor.rgba();
             }
@@ -332,8 +317,7 @@ void KoTriangleColorSelector::generateWheel()
                 qreal angle = atan2(yc, xc);
                 int h = (int)((180 * angle / M_PI) + 180) % 360;
 
-                KoColor color = d->displayRenderer->fromHsv(h, 255, 255, int(acoef * 255.0));
-                QColor qcolor = d->displayRenderer->toQColor(color);
+                const QColor qcolor = QColor::fromHsv(h, 255, 255, int(acoef * 255.0));
 
                 image.setPixel(x, y, qcolor.rgba());
             } else {

@@ -34,7 +34,7 @@
 class InsertCharacter;
 class KoChangeTracker;
 class KoCharacterStyle;
-class KoColor;
+#include <QColor>
 class KoColorPopupAction;
 class KoParagraphStyle;
 class KoStyleManager;
@@ -256,9 +256,9 @@ private Q_SLOTS:
     /// show the style manager
     void showStyleManager(int styleId = -1);
     /// change color of a selected text
-    void setTextColor(const KoColor &color);
+    void setTextColor(const QColor &color);
     /// change background color of a selected text
-    void setBackgroundColor(const KoColor &color);
+    void setBackgroundColor(const QColor &color);
     /// Enable or disable auto-resize
     void setAutoResize(bool enabled);
     /// Enable or disable grow-width-to-fit-text.

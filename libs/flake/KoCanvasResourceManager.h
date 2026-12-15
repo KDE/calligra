@@ -14,7 +14,7 @@
 
 class KoShape;
 class KoShapeStroke;
-class KoColor;
+#include <QColor>
 class KoUnit;
 
 class QVariant;
@@ -96,14 +96,6 @@ public Q_SLOTS:
     void setResource(int key, const QVariant &value);
 
     /**
-     * Set a resource of type KoColor.
-     * @param key the integer key
-     * @param color the new value for the key.
-     * @see KoCanvasResourceManager::CanvasResource
-     */
-    void setResource(int key, const KoColor &color);
-
-    /**
      * Set a resource of type KoShape*.
      * @param key the integer key
      * @param id the new value for the key.
@@ -132,22 +124,22 @@ public:
      * Set the foregroundColor resource.
      * @param color the new foreground color
      */
-    void setForegroundColor(const KoColor &color);
+    void setForegroundColor(const QColor &color);
 
     /**
      * Return the foregroundColor
      */
-    KoColor foregroundColor() const;
+    QColor foregroundColor() const;
 
     /**
      * Set the backgroundColor resource.
      * @param color the new background color
      */
-    void setBackgroundColor(const KoColor &color);
+    void setBackgroundColor(const QColor &color);
     /**
      * Return the backgroundColor
      */
-    KoColor backgroundColor() const;
+    QColor backgroundColor() const;
 
     /// Sets the stroke resource
     void setActiveStroke(const KoShapeStroke &stroke);
@@ -170,11 +162,11 @@ public:
     int intResource(int key) const;
 
     /**
-     * Return the resource determined by param key as a KoColor.
+     * Return the resource determined by param key as a QColor.
      * @param key the identifying key for the resource
      * @see KoCanvasResourceManager::CanvasResource
      */
-    KoColor koColorResource(int key) const;
+    QColor colorResource(int key) const;
 
     /**
      * Return the resource determined by param key as a pointer to a KoShape.

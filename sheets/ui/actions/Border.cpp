@@ -13,8 +13,8 @@
 #include "ui/CellToolBase.h"
 #include "ui/commands/StyleCommand.h"
 
-#include <KoColor.h>
 #include <KoColorPopupAction.h>
+#include <QColor>
 
 #include <KLocalizedString>
 
@@ -265,7 +265,7 @@ QColor BorderColor::selectedColor()
     return m_colorAction->currentColor();
 }
 
-void BorderColor::triggeredBorderColor(const KoColor &color)
+void BorderColor::triggeredBorderColor(const QColor &color)
 {
     CellToolBase *tool = m_actions->tool();
     Selection *selection = tool->selection();
@@ -273,7 +273,7 @@ void BorderColor::triggeredBorderColor(const KoColor &color)
 
     BorderColorCommand *command = new BorderColorCommand();
     command->setSheet(sheet);
-    QColor c = color.toQColor();
+    QColor c = color;
     command->setColor(c);
     command->add(*selection);
     command->execute(selection->canvas());

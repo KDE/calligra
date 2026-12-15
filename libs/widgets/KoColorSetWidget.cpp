@@ -27,7 +27,6 @@
 
 #include <KoColorPatch.h>
 #include <KoColorSet.h>
-#include <KoColorSpaceRegistry.h>
 #include <KoEditColorSetDialog.h>
 #include <KoResourceServer.h>
 #include <KoResourceServerProvider.h>
@@ -97,7 +96,7 @@ void KoColorSetWidget::KoColorSetWidgetPrivate::addRemoveColors()
     delete dlg;
 }
 
-void KoColorSetWidget::KoColorSetWidgetPrivate::addRecent(const KoColor &color)
+void KoColorSetWidget::KoColorSetWidgetPrivate::addRecent(const QColor &color)
 {
     if (numRecents < 6) {
         recentPatches[numRecents] = new KoColorPatch(thePublic);
@@ -119,7 +118,7 @@ void KoColorSetWidget::KoColorSetWidgetPrivate::addRecent(const KoColor &color)
 
 void KoColorSetWidget::KoColorSetWidgetPrivate::activateRecent(int i)
 {
-    KoColor color = recentPatches[i]->color();
+    QColor color = recentPatches[i]->color();
 
     while (i > 0) {
         recentPatches[i]->setColor(recentPatches[i - 1]->color());
@@ -150,8 +149,7 @@ KoColorSetWidget::KoColorSetWidget(QWidget *parent)
     d->recentsLayout->addWidget(new QLabel(i18n("Recent:")));
     d->recentsLayout->addStretch(1);
 
-    KoColor color(KoColorSpaceRegistry::instance()->rgb8());
-    color.fromQColor(QColor(128, 0, 0));
+    const QColor color(128, 0, 0);
     d->addRecent(color);
 
     d->scrollArea = new QScrollArea();

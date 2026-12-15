@@ -68,7 +68,6 @@ ecm_setup_version(${PROJECT_VERSION}
 #############
 ############
 
-option(PACKAGERS_BUILD "Build support of multiple CPU architectures in one binary. Should be used by packagers only." ON)
 
 #######################
 ########################
@@ -257,7 +256,7 @@ set_package_properties(Qt6Keychain PROPERTIES
 )
 
 add_definitions(-DBOOST_ALL_NO_LIB)
-find_package(Boost REQUIRED) # for pigment and stage
+find_package(Boost REQUIRED) # for stage and sheets
 if (NOT Boost_FOUND)
     message(FATAL_ERROR "Did not find Boost. Boost is required for the core libraries, stage, sheets.")
 endif ()
@@ -272,19 +271,6 @@ find_package(QRtfReader)
 set_package_properties(QRtfReader PROPERTIES DESCRIPTION "A RTF reading library"
                        URL "https://invent.kde.org/libraries/qrtfreader" TYPE OPTIONAL
                        PURPOSE "Support for RTF import")
-
-##
-## Check for OpenEXR
-##
-
-macro_optional_find_package(Imath 3.0 CONFIG QUIET)
-if(TARGET Imath::Imath)
-    set(OPENEXR_LIBRARIES Imath::Imath)
-    set(OpenEXR_FOUND TRUE)
-else()
-    macro_optional_find_package(OpenEXR)
-endif()
-macro_bool_to_01(OpenEXR_FOUND HAVE_OPENEXR)
 
 ##
 ## Test for GNU Scientific Library
@@ -410,82 +396,6 @@ if (Soprano_FOUND)
 else()
     message(STATUS "Soprano not found. Skipped looking for Marble.")
 endif()
-
-##
-## Test for lcms
-##
-macro_optional_find_package(LCMS2 2.4)
-set_package_properties(LCMS2 PROPERTIES
-    DESCRIPTION "LittleCMS, a color management engine"
-    URL "http://www.littlecms.com"
-    PURPOSE "Will be used for color management"
-    TYPE OPTIONAL
-    )
-if(LCMS2_FOUND)
-    set(HAVE_LCMS2 TRUE)
-endif()
-
-##
-## Test for Vc
-##
-
-set(HAVE_VC FALSE)
-if (BUILD_VC)
-    # NOTE: This tampers with cmake variables (at least cmake_minimum_required), so may give build problems
-    set(OLD_CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} )
-    set(CMAKE_MODULE_PATH ${CMAKE_SOURCE_DIR}/cmake/modules )
-    if( NOT MSVC)
-	macro_optional_find_package(Vc 1.1.0)
-	set_package_properties(Vc PROPERTIES
-	    DESCRIPTION "Portable, zero-overhead SIMD library for C++"
-	    URL "https://github.com/VcDevel/Vc"
-	    PURPOSE "Required by the pigment for vectorization"
-	    TYPE OPTIONAL
-	    )
-	macro_bool_to_01(Vc_FOUND HAVE_VC)
-	macro_bool_to_01(PACKAGERS_BUILD DO_PACKAGERS_BUILD)
-    endif()
-    configure_file(config-vc.h.cmake ${CMAKE_CURRENT_BINARY_DIR}/config-vc.h )
-
-    if(HAVE_VC)
-	message(STATUS "Vc found!")
-	set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH}
-	    "${CMAKE_SOURCE_DIR}/cmake/vc")
-
-	include (VcMacros)
-
-	if(Vc_COMPILER_IS_CLANG)
-	    set(ADDITIONAL_VC_FLAGS "-Wabi -ffp-contract=fast -fPIC")
-	elseif (NOT MSVC)
-	    set(ADDITIONAL_VC_FLAGS "-Wabi -fabi-version=0 -ffp-contract=fast -fPIC")
-	endif()
-
-	macro(ko_compile_for_all_implementations_no_scalar _objs _src)
-	    if(PACKAGERS_BUILD)
-		vc_compile_for_all_implementations(${_objs} ${_src} FLAGS ${ADDITIONAL_VC_FLAGS} ONLY SSE2 SSSE3 SSE4_1 AVX AVX2+FMA+BMI2)
-	    else()
-		set(${_objs} ${_src})
-	    endif()
-	endmacro()
-
-	macro(ko_compile_for_all_implementations _objs _src)
-	    if(PACKAGERS_BUILD)
-		vc_compile_for_all_implementations(${_objs} ${_src} FLAGS ${ADDITIONAL_VC_FLAGS} ONLY Scalar SSE2 SSSE3 SSE4_1 AVX AVX2+FMA+BMI2)
-	    else()
-		set(${_objs} ${_src})
-	    endif()
-	endmacro()
-
-	if (NOT PACKAGERS_BUILD)
-	    # Optimize the whole Calligra for current architecture
-	    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${Vc_DEFINITIONS}")
-	endif ()
-    endif()
-    set(CMAKE_MODULE_PATH ${OLD_CMAKE_MODULE_PATH} )
-
-else(BUILD_VC)
-    configure_file(config-vc.h.cmake ${CMAKE_CURRENT_BINARY_DIR}/config-vc.h )
-endif(BUILD_VC)
 
 if(WIN32)
     set(LIB_INSTALL_DIR ${KDE_INSTALL_LIBDIR}
@@ -692,21 +602,11 @@ set(KOODF_INCLUDES ${CMAKE_SOURCE_DIR}/libs/odf
     ${KOVERSION_INCLUDES}
     )
 
-# pigment depends on koplugin and lcms
-set(PIGMENT_INCLUDES ${KOPLUGIN_INCLUDES}
-    ${KOVERSION_INCLUDES}
-    ${CMAKE_SOURCE_DIR}/libs/pigment
-    ${CMAKE_BINARY_DIR}/libs/pigment
-    ${CMAKE_SOURCE_DIR}/libs/pigment/compositeops
-    ${CMAKE_SOURCE_DIR}/libs/pigment/resources
-    ${Boost_INCLUDE_DIRS}
-
-    )
-
-# flake depends on koodf and pigment
+# flake depends on koodf
 set(FLAKE_INCLUDES ${CMAKE_SOURCE_DIR}/libs/flake
     ${KOODF_INCLUDES}
-    ${PIGMENT_INCLUDES}
+    ${KOPLUGIN_INCLUDES}
+    ${KOVERSION_INCLUDES}
     ${KUNDO2_INCLUDES}
     ${CMAKE_SOURCE_DIR}/libs/widgetutils
     ${CMAKE_SOURCE_DIR}/libs/flake/commands
@@ -742,6 +642,7 @@ set(KOWIDGETS_INCLUDES ${KOTEXT_INCLUDES}
     ${CMAKE_SOURCE_DIR}/libs/widgetutils
     ${CMAKE_BINARY_DIR}/libs/widgetutils
     ${CMAKE_SOURCE_DIR}/libs/widgets
+    ${CMAKE_SOURCE_DIR}/libs/widgets/resources
     ${CMAKE_BINARY_DIR}/libs/widgets)
 
 # BasicFlakes depends on flake, widgets
@@ -765,7 +666,6 @@ set(KORDF_LIBS kordf)
 
 # kopageapp
 set(KOPAGEAPP_INCLUDES ${TEXTLAYOUT_INCLUDES}
-    ${PIGMENT_INCLUDES}
     ${KOMAIN_INCLUDES}
     ${CMAKE_SOURCE_DIR}/libs/widgets
     ${CMAKE_SOURCE_DIR}/libs/pageapp

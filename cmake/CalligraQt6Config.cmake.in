@@ -15,18 +15,9 @@ find_dependency(KF6I18n @REQUIRED_KF6_VERSION@)
 find_dependency(KF6XmlGui @REQUIRED_KF6_VERSION@)
 find_dependency(KF6KIO @REQUIRED_KF6_VERSION@)
 
-set(CalligraQt6_HAVE_OPENEXR @HAVE_OPENEXR@)
-if(CalligraQt6_HAVE_OPENEXR)
-    find_dependency(Imath 3.0)
-endif()
-set(CalligraQt6_HAVE_VC @HAVE_VC@)
-if(CalligraQt6_HAVE_VC)
-    find_dependency(Vc)
-endif()
 
 set(_CalligraQt6_known_components
     flake
-    pigmentcms
     koodf
     kowidgetutils
     kundo2

@@ -37,7 +37,6 @@
 #include <KoCanvasResourceManager.h>
 #include <KoChangeTracker.h>
 #include <KoChangeTrackerElement.h>
-#include <KoColor.h>
 #include <KoColorBackground.h>
 #include <KoColorPopupAction.h>
 #include <KoInlineNote.h>
@@ -60,6 +59,7 @@
 #include <KoTextOdfSaveHelper.h>
 #include <KoTextRangeManager.h>
 #include <KoToolSelection.h>
+#include <QColor>
 // #include <ResizeTableCommand.h>
 #include <KoIcon.h>
 
@@ -2910,14 +2910,14 @@ void TextTool::characterInserted()
     }
 }
 
-void TextTool::setTextColor(const KoColor &color)
+void TextTool::setTextColor(const QColor &color)
 {
-    m_textEditor.data()->setTextColor(color.toQColor());
+    m_textEditor.data()->setTextColor(color);
 }
 
-void TextTool::setBackgroundColor(const KoColor &color)
+void TextTool::setBackgroundColor(const QColor &color)
 {
-    m_textEditor.data()->setTextBackgroundColor(color.toQColor());
+    m_textEditor.data()->setTextBackgroundColor(color);
 }
 
 void TextTool::setAutoResize(bool enabled)

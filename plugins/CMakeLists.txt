@@ -5,10 +5,6 @@ if(MSVC OR (WIN32 AND "${CMAKE_CXX_COMPILER_ID}" STREQUAL "Intel"))
 endif()
 
 
-if (SHOULD_BUILD_PLUGIN_COLORENGINES)
-    add_subdirectory( colorengines )
-endif ()
-
 if (SHOULD_BUILD_PLUGIN_MUSICSHAPE)
     add_subdirectory( musicshape )
 endif ()

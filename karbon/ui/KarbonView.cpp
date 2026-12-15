@@ -1203,7 +1203,7 @@ void KarbonView::applyStrokeToSelection()
     kopaCanvas()->addCommand(new KoShapeStrokeCommand(selection->selectedShapes(), shape->stroke()));
 }
 
-void KarbonView::applyPaletteColor(const KoColor &color)
+void KarbonView::applyPaletteColor(const QColor &color)
 {
     KoSelection *selection = shapeManager()->selection();
     if (!selection->count())
@@ -1217,16 +1217,16 @@ void KarbonView::applyPaletteColor(const KoColor &color)
             if (stroke) {
                 // preserve stroke properties
                 KoShapeStroke *newStroke = new KoShapeStroke(*stroke);
-                newStroke->setColor(color.toQColor());
+                newStroke->setColor(color);
                 newStrokes << newStroke;
             } else {
-                newStrokes << new KoShapeStroke(1.0, color.toQColor());
+                newStrokes << new KoShapeStroke(1.0, color);
             }
         }
         kopaCanvas()->addCommand(new KoShapeStrokeCommand(selection->selectedShapes(), newStrokes));
         resourceManager()->setForegroundColor(color);
     } else {
-        QSharedPointer<KoShapeBackground> fill(new KoColorBackground(color.toQColor()));
+        QSharedPointer<KoShapeBackground> fill(new KoColorBackground(color));
         kopaCanvas()->addCommand(new KoShapeBackgroundCommand(selection->selectedShapes(), fill));
         resourceManager()->setBackgroundColor(color);
     }

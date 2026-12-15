@@ -11,7 +11,7 @@
 #include "CellAction.h"
 #include "ui/commands/AbstractRegionCommand.h"
 
-class KoColor;
+#include <QColor>
 class KoColorPopupAction;
 
 namespace Calligra
@@ -112,7 +112,7 @@ public:
 
     QColor selectedColor();
 protected Q_SLOTS:
-    void triggeredBorderColor(const KoColor &color);
+    void triggeredBorderColor(const QColor &color);
 
 protected:
     virtual void execute(Selection *, Sheet *, QWidget *) override

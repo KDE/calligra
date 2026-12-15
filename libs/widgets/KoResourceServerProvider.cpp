@@ -17,7 +17,6 @@
 #include <QStandardPaths>
 #include <QStringList>
 
-#include "KoColorSpaceRegistry.h"
 #include "KoResourcePaths.h"
 #include "KoSegmentGradient.h"
 #include "KoStopGradient.h"
@@ -37,13 +36,12 @@ public:
 
     void insertSpecialGradients()
     {
-        const KoColorSpace *cs = KoColorSpaceRegistry::instance()->rgb8();
         QList<KoGradientStop> stops;
 
         KoStopGradient *gradient = new KoStopGradient("");
         gradient->setType(QGradient::LinearGradient);
         gradient->setName("Foreground to Transparent");
-        stops << KoGradientStop(0.0, KoColor(Qt::black, cs)) << KoGradientStop(1.0, KoColor(QColor(0, 0, 0, 0), cs));
+        stops << KoGradientStop(0.0, QColor(Qt::black)) << KoGradientStop(1.0, QColor(0, 0, 0, 0));
 
         gradient->setStops(stops);
         gradient->setValid(true);
@@ -55,7 +53,7 @@ public:
         gradient->setName("Foreground to Background");
 
         stops.clear();
-        stops << KoGradientStop(0.0, KoColor(Qt::black, cs)) << KoGradientStop(1.0, KoColor(Qt::white, cs));
+        stops << KoGradientStop(0.0, QColor(Qt::black)) << KoGradientStop(1.0, QColor(Qt::white));
 
         gradient->setStops(stops);
         gradient->setValid(true);

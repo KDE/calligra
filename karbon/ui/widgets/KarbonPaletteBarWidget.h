@@ -29,7 +29,7 @@ public Q_SLOTS:
 
 Q_SIGNALS:
     /// Emitted whenever a color was clicked
-    void colorSelected(const KoColor &color);
+    void colorSelected(const QColor &color);
 
 private Q_SLOTS:
     void updateButtons();

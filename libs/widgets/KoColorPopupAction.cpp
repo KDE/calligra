@@ -13,8 +13,7 @@
 #include "KoResourceServer.h"
 #include "KoResourceServerProvider.h"
 #include "KoTriangleColorSelector.h"
-#include <KoColor.h>
-#include <KoColorSpaceRegistry.h>
+#include <QColor>
 
 #include <KLocalizedString>
 #include <WidgetsDebug.h>
@@ -49,8 +48,8 @@ public:
         delete menu;
     }
 
-    KoColor currentColor;
-    KoColor buddyColor;
+    QColor currentColor;
+    QColor buddyColor;
 
     KoColorSetWidget *colorSetWidget;
     KoTriangleColorSelector *colorChooser;
@@ -107,24 +106,6 @@ KoColorPopupAction::~KoColorPopupAction()
     delete d;
 }
 
-void KoColorPopupAction::setCurrentColor(const KoColor &color)
-{
-    d->colorChooser->setColor(color);
-
-    KoColor minColor(color);
-    d->currentColor = minColor;
-
-    KoColor maxColor(color);
-    minColor.setOpacity(OPACITY_TRANSPARENT_U8);
-    maxColor.setOpacity(OPACITY_OPAQUE_U8);
-    d->opacitySlider->blockSignals(true);
-    d->opacitySlider->setColors(minColor, maxColor);
-    d->opacitySlider->setValue(color.opacityU8());
-    d->opacitySlider->blockSignals(false);
-
-    updateIcon();
-}
-
 void KoColorPopupAction::setCurrentColor(const QColor &_color)
 {
 #ifndef NDEBUG
@@ -132,16 +113,23 @@ void KoColorPopupAction::setCurrentColor(const QColor &_color)
         warnWidgets << "Invalid color given, defaulting to black";
     }
 #endif
-    const QColor color(_color.isValid() ? _color : QColor(0, 0, 0, 255));
-    setCurrentColor(KoColor(color, KoColorSpaceRegistry::instance()->rgb8()));
+    const QColor color = _color.isValid() ? _color.toRgb() : QColor(0, 0, 0, 255);
+    d->colorChooser->setColor(color);
+    d->currentColor = color;
+
+    QColor minColor(color);
+    minColor.setAlpha(0);
+    QColor maxColor(color);
+    maxColor.setAlpha(255);
+    d->opacitySlider->blockSignals(true);
+    d->opacitySlider->setColors(minColor, maxColor);
+    d->opacitySlider->setValue(color.alpha());
+    d->opacitySlider->blockSignals(false);
+
+    updateIcon();
 }
 
 QColor KoColorPopupAction::currentColor() const
-{
-    return d->currentColor.toQColor();
-}
-
-KoColor KoColorPopupAction::currentKoColor() const
 {
     return d->currentColor;
 }
@@ -171,14 +159,14 @@ void KoColorPopupAction::updateIcon()
             pm.fill(Qt::transparent);
         }
         QPainter p(&pm);
-        p.fillRect(0, iconSize.height() - 4, iconSize.width(), 4, d->currentColor.toQColor());
+        p.fillRect(0, iconSize.height() - 4, iconSize.width(), 4, d->currentColor);
         p.end();
     } else {
         pm = QImage(iconSize, QImage::Format_ARGB32_Premultiplied);
         pm.fill(Qt::transparent);
         QPainter p(&pm);
         d->checkerPainter.paint(p, QRect(QPoint(), iconSize));
-        p.fillRect(0, 0, iconSize.width(), iconSize.height(), d->currentColor.toQColor());
+        p.fillRect(0, 0, iconSize.width(), iconSize.height(), d->currentColor);
         p.end();
     }
     setIcon(QIcon(QPixmap::fromImage(pm)));
@@ -189,7 +177,7 @@ void KoColorPopupAction::emitColorChanged()
     Q_EMIT colorChanged(d->currentColor);
 }
 
-void KoColorPopupAction::colorWasSelected(const KoColor &color, bool final)
+void KoColorPopupAction::colorWasSelected(const QColor &color, bool final)
 {
     d->currentColor = color;
     if (final) {
@@ -199,16 +187,15 @@ void KoColorPopupAction::colorWasSelected(const KoColor &color, bool final)
     updateIcon();
 }
 
-void KoColorPopupAction::colorWasEdited(const KoColor &color)
+void KoColorPopupAction::colorWasEdited(const QColor &color)
 {
     d->currentColor = color;
-    quint8 opacity = d->opacitySlider->value();
-    d->currentColor.setOpacity(opacity);
+    d->currentColor.setAlpha(d->opacitySlider->value());
 
-    KoColor minColor = d->currentColor;
-    minColor.setOpacity(OPACITY_TRANSPARENT_U8);
-    KoColor maxColor = minColor;
-    maxColor.setOpacity(OPACITY_OPAQUE_U8);
+    QColor minColor = d->currentColor;
+    minColor.setAlpha(0);
+    QColor maxColor = minColor;
+    maxColor.setAlpha(255);
 
     d->opacitySlider->setColors(minColor, maxColor);
 
@@ -219,7 +206,7 @@ void KoColorPopupAction::colorWasEdited(const KoColor &color)
 
 void KoColorPopupAction::opacityWasChanged(int opacity)
 {
-    d->currentColor.setOpacity(quint8(opacity));
+    d->currentColor.setAlpha(opacity);
 
     emitColorChanged();
 }

@@ -33,13 +33,6 @@ QVariant KoResourceManager::resource(int key) const
         return m_resources.value(key);
 }
 
-void KoResourceManager::setResource(int key, const KoColor &color)
-{
-    QVariant v;
-    v.setValue(color);
-    setResource(key, v);
-}
-
 void KoResourceManager::setResource(int key, KoShape *shape)
 {
     QVariant v;
@@ -54,13 +47,13 @@ void KoResourceManager::setResource(int key, const KoUnit &unit)
     setResource(key, v);
 }
 
-KoColor KoResourceManager::koColorResource(int key) const
+QColor KoResourceManager::colorResource(int key) const
 {
     if (!m_resources.contains(key)) {
-        KoColor empty;
+        QColor empty;
         return empty;
     }
-    return resource(key).value<KoColor>();
+    return resource(key).value<QColor>();
 }
 
 KoShape *KoResourceManager::koShapeResource(int key) const

@@ -3,7 +3,7 @@ if(BUILD_TESTING)
 endif()
 add_subdirectory( pics )
 
-include_directories(${KOTEXT_INCLUDES} ${KOODF_INCLUDES} ${PIGMENT_INCLUDES})
+include_directories(${KOTEXT_INCLUDES} ${KOODF_INCLUDES} ${CMAKE_CURRENT_SOURCE_DIR}/resources)
 include_directories(${CMAKE_SOURCE_DIR}/libs/widgetutils)
 include_directories(${CMAKE_CURRENT_BINARY_DIR})
 
@@ -97,6 +97,12 @@ set(kowidgets_LIB_SRCS
 
     WidgetsDebug.cpp
 
+    resources/KoAbstractGradient.cpp
+    resources/KoColorSet.cpp
+    resources/KoPattern.cpp
+    resources/KoResource.cpp
+    resources/KoSegmentGradient.cpp
+    resources/KoStopGradient.cpp
 )
 
 ki18n_wrap_ui( kowidgets_LIB_SRCS
@@ -112,11 +118,11 @@ ki18n_wrap_ui( kowidgets_LIB_SRCS
 
 add_library(kowidgets SHARED ${kowidgets_LIB_SRCS})
 generate_export_header(kowidgets BASE_NAME kowidgets)
+target_include_directories(kowidgets PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/resources>)
 
 target_link_libraries(kowidgets
     PUBLIC
         kotext
-        pigmentcms
         kowidgetutils
         KF6::KIOWidgets
     PRIVATE
@@ -176,6 +182,13 @@ install( FILES
     KoResourceModelBase.h
 
     KoGlobal.h
+
+    resources/KoAbstractGradient.h
+    resources/KoColorSet.h
+    resources/KoPattern.h
+    resources/KoResource.h
+    resources/KoSegmentGradient.h
+    resources/KoStopGradient.h
 
     DESTINATION
     ${KDE_INSTALL_INCLUDEDIR}/calligra

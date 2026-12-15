@@ -6,12 +6,12 @@
 #include "SimpleTableWidget.h"
 #include "TextTool.h"
 
-#include <KoColor.h>
 #include <KoColorPopupAction.h>
 #include <KoIcon.h>
 #include <KoTableCellStyle.h>
 #include <KoTextLayoutCellHelper.h>
 #include <KoZoomHandler.h>
+#include <QColor>
 
 #include <QAction>
 #include <QDebug>
@@ -77,9 +77,9 @@ void SimpleTableWidget::setStyleManager(KoStyleManager *sm)
     m_styleManager = sm;
 }
 
-void SimpleTableWidget::setBorderColor(const KoColor &koColor)
+void SimpleTableWidget::setBorderColor(const QColor &koColor)
 {
-    fillBorderButton(koColor.toQColor());
+    fillBorderButton(koColor);
 }
 
 void SimpleTableWidget::fillBorderButton(const QColor &color)

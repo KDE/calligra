@@ -12,7 +12,6 @@ if (SHOULD_BUILD_LIB_CALLIGRA)
     add_subdirectory( text )
     add_subdirectory( flake )
     add_subdirectory( basicflakes )
-    add_subdirectory( pigment )
     add_subdirectory( kundo2 )
 endif ()
 

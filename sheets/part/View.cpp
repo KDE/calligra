@@ -56,7 +56,6 @@
 // Calligra includes
 #include <KoCanvasResourceIdentities.h>
 #include <KoCanvasResourceManager.h>
-#include <KoColor.h>
 #include <KoComponentData.h>
 #include <KoDockerManager.h>
 #include <KoGlobal.h>
@@ -73,6 +72,7 @@
 #include <KoToolProxy.h>
 #include <KoZoomController.h>
 #include <KoZoomHandler.h>
+#include <QColor>
 
 // Sheets includes
 #include "engine/CalculationSettings.h"
@@ -2101,7 +2101,7 @@ void View::removeSheet(SheetBase *bsheet)
 
 QColor View::borderColor() const
 {
-    return d->canvas->resourceManager()->foregroundColor().toQColor();
+    return d->canvas->resourceManager()->foregroundColor();
 }
 
 void View::updateShowSheetMenu()

@@ -15,7 +15,7 @@
 #include "KoSelection.h"
 #include "KoShapePaintingContext.h"
 #include "KoShapeStroke.h"
-#include <KoColor.h>
+#include <QColor>
 
 #include <KLocalizedString>
 
@@ -165,7 +165,7 @@ void KoCreatePathTool::mousePressEvent(KoPointerEvent *event)
         pathShape->setShapeId(KoPathShapeId);
 
         KoShapeStroke *stroke = new KoShapeStroke(canvas()->resourceManager()->activeStroke());
-        stroke->setColor(canvas()->resourceManager()->foregroundColor().toQColor());
+        stroke->setColor(canvas()->resourceManager()->foregroundColor());
 
         pathShape->setStroke(stroke);
         canvas()->updateCanvas(canvas()->snapGuide()->boundingRect());

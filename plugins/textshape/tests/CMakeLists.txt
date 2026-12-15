@@ -3,8 +3,7 @@ include_directories( ${CMAKE_SOURCE_DIR}/plugins/textshape
     ${CMAKE_SOURCE_DIR}/plugins/textshape/dialogs
     ${CMAKE_BINARY_DIR}/plugins/textshape/dialogs
     ${CMAKE_BINARY_DIR}/plugins/textshape
-    ${KOTEXT_INCLUDES}
-    ${PIGMENT_INCLUDES})
+    ${KOTEXT_INCLUDES})
 
 # call: textshape_add_unit_test(<test-name> <sources> LINK_LIBRARIES <library> [<library> [...]] [GUI])
 macro(TEXTSHAPE_ADD_UNIT_TEST _TEST_NAME)

@@ -98,7 +98,7 @@ void KarbonPaletteWidget::paintEvent(QPaintEvent *event)
     const int colorCount = m_palette->nColors();
     for (int i = m_scrollOffset; i < colorCount; ++i) {
         // draw color patch
-        painter.setBrush(m_palette->getColor(i).color.toQColor());
+        painter.setBrush(m_palette->getColor(i).color);
         painter.drawRect(QRect(colorPos, colorSize));
         // advance drawing position
         colorPos += colorOffset;
@@ -187,7 +187,7 @@ bool KarbonPaletteWidget::event(QEvent *event)
             QString text;
             if (!entry.name.isEmpty())
                 text += "<center><b>" + entry.name + "</b></center>";
-            QColor color = entry.color.toQColor();
+            QColor color = entry.color;
             text += QString("%1 (%2 %3 %4)").arg(color.name()).arg(color.red()).arg(color.green()).arg(color.blue());
 
             QToolTip::showText(helpEvent->globalPos(), text);

@@ -5,8 +5,7 @@
 */
 
 #include "KoDualColorButton.h"
-#include "KoColor.h"
-#include "KoColorDisplayRendererInterface.h"
+#include <QColor>
 #include <kcolormimedata.h>
 
 #include "dcolorarrow.xbm"
@@ -24,14 +23,12 @@
 class Q_DECL_HIDDEN KoDualColorButton::Private
 {
 public:
-    Private(const KoColor &fgColor, const KoColor &bgColor, QWidget *_dialogParent, const KoColorDisplayRendererInterface *_displayRenderer)
+    Private(const QColor &fgColor, const QColor &bgColor, QWidget *_dialogParent)
         : dialogParent(_dialogParent)
         , dragFlag(false)
         , miniCtlFlag(false)
         , foregroundColor(fgColor)
         , backgroundColor(bgColor)
-
-        , displayRenderer(_displayRenderer)
     {
         updateArrows();
         resetPixmap = QPixmap((const char **)dcolorreset_xpm);
@@ -65,12 +62,11 @@ public:
     QPixmap arrowBitmap;
     QPixmap resetPixmap;
     bool dragFlag, miniCtlFlag;
-    KoColor foregroundColor;
-    KoColor backgroundColor;
+    QColor foregroundColor;
+    QColor backgroundColor;
     QPoint dragPosition;
     Selection tmpSelection;
     bool popDialog;
-    const KoColorDisplayRendererInterface *displayRenderer;
 
     void init(KoDualColorButton *q);
 };
@@ -83,20 +79,9 @@ void KoDualColorButton::Private::init(KoDualColorButton *q)
     q->setAcceptDrops(true);
 }
 
-KoDualColorButton::KoDualColorButton(const KoColor &foregroundColor, const KoColor &backgroundColor, QWidget *parent, QWidget *dialogParent)
+KoDualColorButton::KoDualColorButton(const QColor &foregroundColor, const QColor &backgroundColor, QWidget *parent, QWidget *dialogParent)
     : QWidget(parent)
-    , d(new Private(foregroundColor, backgroundColor, dialogParent, KoDumbColorDisplayRenderer::instance()))
-{
-    d->init(this);
-}
-
-KoDualColorButton::KoDualColorButton(const KoColor &foregroundColor,
-                                     const KoColor &backgroundColor,
-                                     const KoColorDisplayRendererInterface *displayRenderer,
-                                     QWidget *parent,
-                                     QWidget *dialogParent)
-    : QWidget(parent)
-    , d(new Private(foregroundColor, backgroundColor, dialogParent, displayRenderer))
+    , d(new Private(foregroundColor, backgroundColor, dialogParent))
 {
     d->init(this);
 }
@@ -106,12 +91,12 @@ KoDualColorButton::~KoDualColorButton()
     delete d;
 }
 
-KoColor KoDualColorButton::foregroundColor() const
+QColor KoDualColorButton::foregroundColor() const
 {
     return d->foregroundColor;
 }
 
-KoColor KoDualColorButton::backgroundColor() const
+QColor KoDualColorButton::backgroundColor() const
 {
     return d->backgroundColor;
 }
@@ -126,13 +111,13 @@ QSize KoDualColorButton::sizeHint() const
     return QSize(34, 34);
 }
 
-void KoDualColorButton::setForegroundColor(const KoColor &color)
+void KoDualColorButton::setForegroundColor(const QColor &color)
 {
     d->foregroundColor = color;
     repaint();
 }
 
-void KoDualColorButton::setBackgroundColor(const KoColor &color)
+void KoDualColorButton::setBackgroundColor(const QColor &color)
 {
     d->backgroundColor = color;
     repaint();
@@ -159,8 +144,8 @@ void KoDualColorButton::paintEvent(QPaintEvent *)
     metrics(foregroundRect, backgroundRect);
 
     QBrush defBrush = palette().brush(QPalette::Button);
-    QBrush foregroundBrush(d->displayRenderer->toQColor(d->foregroundColor), Qt::SolidPattern);
-    QBrush backgroundBrush(d->displayRenderer->toQColor(d->backgroundColor), Qt::SolidPattern);
+    QBrush foregroundBrush(d->foregroundColor, Qt::SolidPattern);
+    QBrush backgroundBrush(d->backgroundColor, Qt::SolidPattern);
 
     qDrawShadeRect(&painter, backgroundRect, palette(), false, 1, 0, isEnabled() ? &backgroundBrush : &defBrush);
 
@@ -217,7 +202,7 @@ void KoDualColorButton::mousePressEvent(QMouseEvent *event)
         // We handle the swap and reset controls as soon as the mouse is
         // is pressed and ignore further events on this click (mosfet).
 
-        KoColor tmp = d->foregroundColor;
+        QColor tmp = d->foregroundColor;
         d->foregroundColor = d->backgroundColor;
         d->backgroundColor = tmp;
 
@@ -226,8 +211,8 @@ void KoDualColorButton::mousePressEvent(QMouseEvent *event)
 
         d->miniCtlFlag = true;
     } else if (event->pos().x() < backgroundRect.x()) {
-        d->foregroundColor = d->displayRenderer->approximateFromRenderedQColor(Qt::black);
-        d->backgroundColor = d->displayRenderer->approximateFromRenderedQColor(Qt::white);
+        d->foregroundColor = QColor(Qt::black);
+        d->backgroundColor = QColor(Qt::white);
 
         Q_EMIT backgroundColorChanged(d->backgroundColor);
         Q_EMIT foregroundColorChanged(d->foregroundColor);
@@ -244,10 +229,7 @@ void KoDualColorButton::mouseMoveEvent(QMouseEvent *event)
 
         if (event->position().x() >= d->dragPosition.x() + delay || event->position().x() <= d->dragPosition.x() - delay
             || event->position().y() >= d->dragPosition.y() + delay || event->position().y() <= d->dragPosition.y() - delay) {
-            KColorMimeData::createDrag(d->tmpSelection == Foreground ? d->displayRenderer->toQColor(d->foregroundColor)
-                                                                     : d->displayRenderer->toQColor(d->backgroundColor),
-                                       this)
-                ->exec(Qt::CopyAction);
+            KColorMimeData::createDrag(d->tmpSelection == Foreground ? d->foregroundColor : d->backgroundColor, this)->exec(Qt::CopyAction);
             d->dragFlag = true;
         }
     }
@@ -269,10 +251,10 @@ void KoDualColorButton::mouseReleaseEvent(QMouseEvent *event)
     if (foregroundRect.contains(event->pos())) {
         if (d->tmpSelection == Foreground) {
             if (d->popDialog) {
-                QColor c = d->displayRenderer->toQColor(d->foregroundColor);
+                QColor c = d->foregroundColor;
                 c = QColorDialog::getColor(c, this);
                 if (c.isValid()) {
-                    d->foregroundColor = d->displayRenderer->approximateFromRenderedQColor(c);
+                    d->foregroundColor = c;
                     Q_EMIT foregroundColorChanged(d->foregroundColor);
                 }
             } else
@@ -284,10 +266,10 @@ void KoDualColorButton::mouseReleaseEvent(QMouseEvent *event)
     } else if (backgroundRect.contains(event->pos())) {
         if (d->tmpSelection == Background) {
             if (d->popDialog) {
-                QColor c = d->displayRenderer->toQColor(d->backgroundColor);
+                QColor c = d->backgroundColor;
                 c = QColorDialog::getColor(c, this);
                 if (c.isValid()) {
-                    d->backgroundColor = d->displayRenderer->approximateFromRenderedQColor(c);
+                    d->backgroundColor = c;
                     Q_EMIT backgroundColorChanged(d->backgroundColor);
                 }
             } else

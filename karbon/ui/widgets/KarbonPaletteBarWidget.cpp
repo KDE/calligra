@@ -228,7 +228,7 @@ void KarbonPaletteBarWidget::updateDocumentColors()
     }
     foreach (const QColor &c, colors) {
         KoColorSetEntry e;
-        e.color.fromQColor(c);
+        e.color = c;
         m_documentColors.add(e);
     }
     m_colorBar->update();

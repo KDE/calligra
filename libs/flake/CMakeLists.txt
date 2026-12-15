@@ -223,7 +223,6 @@ generate_export_header(flake BASE_NAME flake)
 
 target_link_libraries(flake
     PUBLIC
-        pigmentcms
         kowidgetutils
         koodf
         kundo2

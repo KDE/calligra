@@ -18,7 +18,7 @@
 class TextTool;
 class KoStyleManager;
 class KoTableCellStyle;
-class KoColor;
+#include <QColor>
 
 class SimpleTableWidget : public QWidget
 {
@@ -31,7 +31,7 @@ public Q_SLOTS:
     void setStyleManager(KoStyleManager *sm);
     void emitTableBorderDataUpdated(int i = 0);
     void restartPainting();
-    void setBorderColor(const KoColor &);
+    void setBorderColor(const QColor &);
 
 Q_SIGNALS:
     void doneWithFocus();

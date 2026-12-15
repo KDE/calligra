@@ -48,9 +48,9 @@
 // Calligra
 #include <KoCanvasBase.h>
 #include <KoCanvasResourceManager.h>
-#include <KoColor.h>
 #include <KoIcon.h>
 #include <KoViewConverter.h>
+#include <QColor>
 
 // Qt
 #include <QAction>

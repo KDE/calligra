@@ -26,7 +26,6 @@
 #include <KoCanvasBase.h>
 #include <KoCanvasController.h>
 #include <KoCanvasResourceManager.h>
-#include <KoColor.h>
 #include <KoColorBackground.h>
 #include <KoColorPopupAction.h>
 #include <KoDocumentResourceManager.h>
@@ -43,6 +42,7 @@
 #include <KoShapeController.h>
 #include <KoShapeManager.h>
 #include <KoToolManager.h>
+#include <QColor>
 
 static const char *const buttonnone[] = {"16 16 3 1",        "# c #000000",      "e c #ff0000",      "- c #ffffff",      "################",
                                          "#--------------#", "#--------------#", "#--------------#", "#--------------#", "#--------------#",

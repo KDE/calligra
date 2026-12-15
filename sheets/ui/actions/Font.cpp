@@ -21,8 +21,8 @@
 #include <kfontsizeaction.h>
 
 #include "KoCanvasBase.h"
-#include "KoColor.h"
 #include "KoColorPopupAction.h"
+#include <QColor>
 
 using namespace Calligra::Sheets;
 
@@ -139,7 +139,7 @@ QAction *FontColor::createAction()
     return m_fontAction;
 }
 
-void FontColor::triggeredColor(const KoColor &color)
+void FontColor::triggeredColor(const QColor &color)
 {
     CellToolBase *tool = m_actions->tool();
     Selection *selection = tool->selection();
@@ -149,7 +149,7 @@ void FontColor::triggeredColor(const KoColor &color)
     command->setSheet(sheet);
     command->setText(kundo2_i18n("Change Text Color"));
     Style s;
-    s.setFontColor(color.toQColor());
+    s.setFontColor(color);
     command->setStyle(s);
     command->add(*selection);
     command->execute(selection->canvas());

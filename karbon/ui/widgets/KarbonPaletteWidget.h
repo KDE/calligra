@@ -7,7 +7,7 @@
 #ifndef KARBONPALETTEWIDGET_H
 #define KARBONPALETTEWIDGET_H
 
-#include <KoColor.h>
+#include <QColor>
 #include <QWidget>
 
 class KoColorSet;
@@ -42,7 +42,7 @@ public Q_SLOTS:
 
 Q_SIGNALS:
     /// Emitted whenever a color was clicked
-    void colorSelected(const KoColor &color);
+    void colorSelected(const QColor &color);
 
     /// Emitted whenever the scroll offset changed
     void scrollOffsetChanged();

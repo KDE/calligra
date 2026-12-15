@@ -12,7 +12,7 @@
 
 #include "ui/commands/AbstractRegionCommand.h"
 
-class KoColor;
+#include <QColor>
 class KoColorPopupAction;
 
 namespace Calligra
@@ -270,7 +270,7 @@ public:
     virtual ~FillColor();
 
 protected Q_SLOTS:
-    void triggeredFillColor(const KoColor &color);
+    void triggeredFillColor(const QColor &color);
 
 protected:
     virtual void execute(Selection *, Sheet *, QWidget *) override

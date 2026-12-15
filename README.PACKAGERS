@@ -17,12 +17,11 @@ Table Of Contents
 1. Recommended cmake flags
 2. Calligra plugins
 3. Calligra libraries
-4. IMPORTANT On using CPU vector capabilities in Calligra Libs
-5. Okular plugins
+4. Okular plugins
 5.1. Runtime dependency of the Okular ODP plugin
 5.2. Support for PPT, PPTX and more runtime dependency
 5.3. Support for DOC, DOCX, WPD and more runtime dependency
-6. Adding unmaintained applications/modules
+5. Adding unmaintained applications/modules
 
 
 1. Recommended cmake flags
@@ -96,56 +95,10 @@ kotext
 komain
 koodf
 kordf                                      Words/Author
-pigment
 kowidgets
 
 
-4. IMPORTANT On using CPU vector capabilities in Calligra Libs
-========================================================================
-
-IN BRIEF: 1) Install Vc library [1] and don't forget to activate
-             PACKAGERS_BUILD=ON option when building a package.
-          2) Vc library should be present on the building system only,
-             it need not be installed on all the client systems.
-
-Pigment can make use of the vector capabilities of the
-user's CPU. To make it possible Vc library [1] should be present in
-the host system. This is a static library and fully included into the
-final Pigment binary, so it is not necessary to have it
-installed in the client system.
-
-The code generation is generally controlled by two factors: the
-presence of the Vc library and a special cmake option
-'PACKAGERS_BUILD'. Consider three cases:
-
-1) Vc library is not present. PACKAGERS_BUILD=<don't care>.
-
-The calligra is build with default compiller options. The resulting
-binary is non-optimized and portable among different CPU
-architectures.
-
-2) Vc library is present. PACKAGERS_BUILD=OFF (default).
-
-All the calligra binaries are optimized for the host CPU. This is the
-most efficient type of build of Calligra. But be careful, because such
-binaries are not portable among different CPU architectures! Using
-this build for packages distributed to many users will most probably
-result in SIGILL crashes on the client system. Use this option for
-private builds only.
-
-3) Vc library is present. PACKAGERS_BUILD=ON.
-
-This option disables CPU optimizations for the most of Calligra, but
-gnerates several versions of the code for its hottest parts. The
-specific implementation of the code is chosen on the fly when Calligra
-starts. This version is a bit slower than 2) but much faster than 1)
-and is *portable* among all the CPU architectures. Use this type of
-build for building distributable packages.
-
-[1] - http://code.compeng.uni-frankfurt.de/projects/vc
-
-
-5. Okular plugins
+4. Okular plugins
 =================
 
 5.1. Runtime dependency of the Okular ODP plugin
@@ -185,7 +138,7 @@ So with those desktop files and the Okular ODT plugin installed there is a
 runtime dependency on the respective filters.
 
 
-6. Adding unmaintained applications/modules
+5. Adding unmaintained applications/modules
 ===========================================
 
 A few applications and modules do not have maintainers. So there is no one

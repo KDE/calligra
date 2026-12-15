@@ -12,7 +12,7 @@
 
 #include "kowidgets_export.h"
 
-class KoColor;
+#include <QColor>
 
 /**
  * KoColorPopupAction makes use of KoColorSetWidget to show a widget for for choosing a color (colormanaged via pigment).
@@ -39,15 +39,9 @@ public:
     /// Returns the current color
     QColor currentColor() const;
 
-    /// Returns the current color as a KoColor
-    KoColor currentKoColor() const;
-
 public Q_SLOTS:
     /// Sets a new color to be displayed
     void setCurrentColor(const QColor &color);
-
-    /// Sets a new color to be displayed
-    void setCurrentColor(const KoColor &color);
 
     /// update the icon - only needed if you resize the iconsize in the widget that shows the action
     void updateIcon();
@@ -58,12 +52,12 @@ Q_SIGNALS:
      * by user interaction.
      * @param color the new color
      */
-    void colorChanged(const KoColor &color);
+    void colorChanged(const QColor &color);
 
 private Q_SLOTS:
     void emitColorChanged();
-    void colorWasSelected(const KoColor &color, bool final);
-    void colorWasEdited(const KoColor &color);
+    void colorWasSelected(const QColor &color, bool final);
+    void colorWasEdited(const QColor &color);
     void opacityWasChanged(int opacity);
     void slotTriggered(bool);
 

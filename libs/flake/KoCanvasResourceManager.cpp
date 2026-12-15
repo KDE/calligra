@@ -14,7 +14,6 @@
 #include "KoResourceManager_p.h"
 #include "KoShape.h"
 #include "KoShapeStroke.h"
-#include <KoColorSpaceRegistry.h>
 
 class Q_DECL_HIDDEN KoCanvasResourceManager::Private
 {
@@ -26,9 +25,8 @@ KoCanvasResourceManager::KoCanvasResourceManager(QObject *parent)
     : QObject(parent)
     , d(new Private())
 {
-    const KoColorSpace *cs = KoColorSpaceRegistry::instance()->rgb8();
-    setForegroundColor(KoColor(Qt::black, cs));
-    setBackgroundColor(KoColor(Qt::white, cs));
+    setForegroundColor(Qt::black);
+    setBackgroundColor(Qt::white);
     setResource(ApplicationSpeciality, NoSpecial);
 }
 
@@ -48,13 +46,6 @@ QVariant KoCanvasResourceManager::resource(int key) const
     return d->manager.resource(key);
 }
 
-void KoCanvasResourceManager::setResource(int key, const KoColor &color)
-{
-    QVariant v;
-    v.setValue(color);
-    setResource(key, v);
-}
-
 void KoCanvasResourceManager::setResource(int key, KoShape *shape)
 {
     QVariant v;
@@ -69,29 +60,29 @@ void KoCanvasResourceManager::setResource(int key, const KoUnit &unit)
     setResource(key, v);
 }
 
-KoColor KoCanvasResourceManager::koColorResource(int key) const
+QColor KoCanvasResourceManager::colorResource(int key) const
 {
-    return d->manager.koColorResource(key);
+    return d->manager.colorResource(key);
 }
 
-void KoCanvasResourceManager::setForegroundColor(const KoColor &color)
+void KoCanvasResourceManager::setForegroundColor(const QColor &color)
 {
-    setResource(ForegroundColor, color);
+    setResource(ForegroundColor, QVariant(color));
 }
 
-KoColor KoCanvasResourceManager::foregroundColor() const
+QColor KoCanvasResourceManager::foregroundColor() const
 {
-    return koColorResource(ForegroundColor);
+    return colorResource(ForegroundColor);
 }
 
-void KoCanvasResourceManager::setBackgroundColor(const KoColor &color)
+void KoCanvasResourceManager::setBackgroundColor(const QColor &color)
 {
-    setResource(BackgroundColor, color);
+    setResource(BackgroundColor, QVariant(color));
 }
 
-KoColor KoCanvasResourceManager::backgroundColor() const
+QColor KoCanvasResourceManager::backgroundColor() const
 {
-    return koColorResource(BackgroundColor);
+    return colorResource(BackgroundColor);
 }
 
 KoShape *KoCanvasResourceManager::koShapeResource(int key) const

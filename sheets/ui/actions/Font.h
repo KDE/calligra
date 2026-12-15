@@ -15,7 +15,7 @@
 class KFontAction;
 class KFontSizeAction;
 class KoColorPopupAction;
-class KoColor;
+#include <QColor>
 
 namespace Calligra
 {
@@ -71,7 +71,7 @@ public:
 
     virtual void updateOnChange(Selection *selection, const Cell &activeCell) override;
 protected Q_SLOTS:
-    void triggeredColor(const KoColor &color);
+    void triggeredColor(const QColor &color);
 
 protected:
     virtual void execute(Selection *, Sheet *, QWidget *) override
