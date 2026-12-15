@@ -10,7 +10,6 @@
 #include "KoShapeShadow.h"
 #include "KoInsets.h"
 #include "KoPathShape.h"
-#include "KoSelection.h"
 #include "KoShape.h"
 #include "KoShapeGroup.h"
 #include "KoShapeSavingContext.h"
@@ -79,7 +78,7 @@ void KoShapeShadow::Private::paintShadow(KoShape *shape, QPainter &painter, cons
     if (!path.isEmpty()) {
         painter.save();
         KoShape::applyConversion(painter, converter);
-        painter.setBrush(QBrush(color));
+        painter.setBrush(Qt::white);
 
         // Make sure the shadow has the same fill rule as the shape.
         KoPathShape *pathShape = dynamic_cast<KoPathShape *>(shape);
@@ -225,12 +224,13 @@ void KoShapeShadow::paint(KoShape *shape, QPainter &painter, const KoViewConvert
     // We offset by the shadow offset at the time we draw into the buffer
     // Then we filter the image and draw it at the position of the bounding rect on canvas
 
-    // the boundingRect of the shape or the KoSelection boundingRect of the group
-    QRectF shadowRect = shape->boundingRect();
-    QRectF zoomedClipRegion = converter.documentToView(shadowRect);
+    const QRect bufferRect = converter.documentToView(shape->boundingRect()).toAlignedRect();
 
     // Init the buffer image
-    QImage sourceGraphic(zoomedClipRegion.size().toSize(), QImage::Format_ARGB32_Premultiplied);
+    QImage sourceGraphic(bufferRect.size(), QImage::Format_RGBA8888_Premultiplied);
+    if (sourceGraphic.isNull()) {
+        return;
+    }
     sourceGraphic.fill(qRgba(0, 0, 0, 0));
     // Init the buffer painter
     QPainter imagePainter(&sourceGraphic);
@@ -238,7 +238,7 @@ void KoShapeShadow::paint(KoShape *shape, QPainter &painter, const KoViewConvert
     imagePainter.setBrush(Qt::NoBrush);
     imagePainter.setRenderHint(QPainter::Antialiasing, painter.testRenderHint(QPainter::Antialiasing));
     // Since our imagebuffer and the canvas don't align we need to offset our drawings
-    imagePainter.translate(-1.0f * converter.documentToView(shadowRect.topLeft()));
+    imagePainter.translate(-bufferRect.topLeft());
 
     // Handle the shadow offset
     imagePainter.translate(converter.documentToView(offset()));
@@ -262,7 +262,7 @@ void KoShapeShadow::paint(KoShape *shape, QPainter &painter, const KoViewConvert
     // The painter is initialized for us with canvas transform 'plus' shape transform
     // we are only interested in the canvas transform so 'subtract' the shape transform part
     painter.setTransform(shape->absoluteTransformation(&converter).inverted() * painter.transform());
-    painter.drawImage(zoomedClipRegion.topLeft(), sourceGraphic);
+    painter.drawImage(bufferRect.topLeft(), sourceGraphic);
     painter.restore();
 }
 
@@ -317,7 +317,8 @@ void KoShapeShadow::insets(KoInsets &insets) const
         return;
     }
 
-    qreal expand = d->blur;
+    // Each of the three box passes can extend the mask by half the blur radius.
+    const qreal expand = 1.5 * d->blur;
 
     insets.left = (d->offset.x() < 0.0) ? qAbs(d->offset.x()) : 0.0;
     insets.top = (d->offset.y() < 0.0) ? qAbs(d->offset.y()) : 0.0;
