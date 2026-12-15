@@ -28,13 +28,11 @@ FilterResourceServerProvider::FilterResourceServerProvider()
     if (!QFileInfo::exists(m_filterEffectServer->saveLocation())) {
         QDir().mkpath(m_filterEffectServer->saveLocation());
     }
-    m_filterEffectThread = new KoResourceLoaderThread(m_filterEffectServer);
-    m_filterEffectThread->start();
+    m_filterEffectServer->loadResources();
 }
 
 FilterResourceServerProvider::~FilterResourceServerProvider()
 {
-    delete m_filterEffectThread;
     delete m_filterEffectServer;
 }
 
@@ -48,6 +46,5 @@ FilterResourceServerProvider *FilterResourceServerProvider::instance()
 
 KoResourceServer<FilterEffectResource> *FilterResourceServerProvider::filterEffectServer()
 {
-    m_filterEffectThread->barrier();
     return m_filterEffectServer;
 }

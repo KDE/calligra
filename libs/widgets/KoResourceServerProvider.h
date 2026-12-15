@@ -12,49 +12,11 @@
 
 #include <kowidgets_export.h>
 
-#include <QThread>
-
-#include <WidgetsDebug.h>
-
 #include "KoAbstractGradient.h"
 #include "KoColorSet.h"
 #include "KoPattern.h"
 #include "KoResourceServer.h"
 
-/**
- * KoResourceLoaderThread allows threaded loading of the resources of a resource server
- */
-class KOWIDGETS_EXPORT KoResourceLoaderThread : public QThread
-{
-    Q_OBJECT
-public:
-    /**
-     * Constructs a KoResourceLoaderThread for a server
-     * @param server the server the resources will be loaded for
-     */
-    explicit KoResourceLoaderThread(KoResourceServerBase *server);
-    ~KoResourceLoaderThread() override = default;
-public Q_SLOTS:
-    /**
-     * Checks whether the thread has finished loading and waits
-     * until it is finished if necessary
-     */
-    void barrier();
-
-protected:
-    /**
-     * Overridden from QThread
-     */
-    void run() override;
-
-private:
-    KoResourceServerBase *m_server;
-    QStringList m_fileNames;
-};
-
-/**
- * Provides default resource servers for gradients, patterns and palettes
- */
 class KOWIDGETS_EXPORT KoResourceServerProvider : public QObject
 {
     Q_OBJECT
@@ -65,9 +27,9 @@ public:
 
     static KoResourceServerProvider *instance();
 
-    KoResourceServer<KoPattern> *patternServer(bool block = true);
-    KoResourceServer<KoAbstractGradient> *gradientServer(bool block = true);
-    KoResourceServer<KoColorSet> *paletteServer(bool block = true);
+    KoResourceServer<KoPattern> *patternServer();
+    KoResourceServer<KoAbstractGradient> *gradientServer();
+    KoResourceServer<KoColorSet> *paletteServer();
 
 private:
     KoResourceServerProvider(const KoResourceServerProvider &);

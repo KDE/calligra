@@ -12,7 +12,7 @@
 #include "KoResourceItemDelegate.h"
 #include "KoResourceItemView.h"
 #include "KoResourceModel.h"
-#include "KoResourceServerAdapter.h"
+#include "KoResourceServer.h"
 #include "KoShapeBackground.h"
 #include <KoAbstractGradient.h>
 #include <KoGradientBackground.h>
@@ -46,18 +46,18 @@ public:
     KoCheckerBoardPainter checkerPainter;
 };
 
-KoResourcePopupAction::KoResourcePopupAction(QSharedPointer<KoAbstractResourceServerAdapter> resourceAdapter, QObject *parent)
+KoResourcePopupAction::KoResourcePopupAction(KoResourceServerBase *server, QObject *parent)
     : QAction(parent)
     , d(new Private())
 {
-    Q_ASSERT(resourceAdapter);
+    Q_ASSERT(server);
 
     d->menu = new QMenu();
     QWidget *widget = new QWidget();
     QWidgetAction *wdgAction = new QWidgetAction(this);
 
     d->resourceList = new KoResourceItemView(widget);
-    d->resourceList->setModel(new KoResourceModel(resourceAdapter, widget));
+    d->resourceList->setModel(new KoResourceModel(server, widget));
     d->resourceList->setItemDelegate(new KoResourceItemDelegate(widget));
     KoResourceModel *resourceModel = qobject_cast<KoResourceModel *>(d->resourceList->model());
     if (resourceModel) {
@@ -65,8 +65,8 @@ KoResourcePopupAction::KoResourcePopupAction(QSharedPointer<KoAbstractResourceSe
     }
 
     KoResource *resource = nullptr;
-    if (resourceAdapter->resources().size() > 0) {
-        resource = resourceAdapter->resources().at(0);
+    if (server->resourceCount() > 0) {
+        resource = server->resourceList().at(0);
     }
 
     KoAbstractGradient *gradient = dynamic_cast<KoAbstractGradient *>(resource);

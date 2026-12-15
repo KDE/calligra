@@ -268,7 +268,13 @@ QStringList KoResourcePathsImpl::resourceDirsInternal(const QString &type)
 
 QString KoResourcePathsImpl::saveLocationInternal(const QString &type, const QString &suffix, bool create)
 {
-    QString path = QStandardPaths::writableLocation(mapTypeToQStandardPaths(type)) + '/' + suffix;
+    QString path = QStandardPaths::writableLocation(mapTypeToQStandardPaths(type)) + '/';
+    // Save into the first directory searched for this type, so saved files are found again
+    const QStringList relatives = m_relatives.value(type);
+    if (!relatives.isEmpty()) {
+        path += relatives.first();
+    }
+    path += suffix;
     QDir d(path);
     if (!d.exists() && create) {
         d.mkpath(path);

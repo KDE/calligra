@@ -11,7 +11,7 @@
 #include <QComboBox>
 
 class QMouseEvent;
-class KoAbstractResourceServerAdapter;
+class KoResourceServerBase;
 class KoResource;
 
 /**
@@ -34,16 +34,16 @@ public:
 
     /**
      * Constructs a new resource selector showing the resources of the given resource adapter.
-     * @param resourceAdapter the resource adapter providing the resources to display
+     * @param server the resource server providing the resources to display
      * @param parent the parent widget
      */
-    explicit KoResourceSelector(QSharedPointer<KoAbstractResourceServerAdapter> resourceAdapter, QWidget *parent = nullptr);
+    explicit KoResourceSelector(KoResourceServerBase *server, QWidget *parent = nullptr);
 
     /// Destroys the resource selector
     ~KoResourceSelector() override;
 
-    /// Sets the resource adaptor to get resources from
-    void setResourceAdapter(QSharedPointer<KoAbstractResourceServerAdapter> resourceAdapter);
+    /// Sets the resource server to get resources from
+    void setResourceServer(KoResourceServerBase *server);
 
     /// Sets the display mode
     void setDisplayMode(DisplayMode mode);

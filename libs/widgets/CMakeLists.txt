@@ -15,11 +15,6 @@ set(kowidgets_LIB_SRCS
     KoDialog.cpp
     KoGlobal.cpp
     KoZoomWidget.cpp
-    KoTagToolButton.cpp
-    KoTagChooserWidget.cpp
-    KoTagFilterWidget.cpp
-    KoResourceTaggingManager.cpp
-    KoResourceItemChooserContextMenu.cpp
     KoAspectButton.cpp
     KoCsvImportDialog.cpp
     KoPageLayoutDialog.cpp
@@ -51,17 +46,15 @@ set(kowidgets_LIB_SRCS
     KoShadowConfigWidget.cpp
     KoIconToolTip.cpp
     KoResourceItemChooser.cpp
-    KoResourceItemChooserSync.cpp
     KoResourceSelector.cpp
     KoResourceModel.cpp
     KoResourceItemDelegate.cpp
     KoResourceItemView.cpp
-    KoResourceTagStore.cpp
     KoRuler.cpp
     KoRulerController.cpp
     KoItemToolTip.cpp
     KoCheckerBoardPainter.cpp
-    KoResourceServerAdapter.cpp
+    KoResourceServer.cpp
     KoResourceServerProvider.cpp
     KoLineStyleSelector.cpp
     KoLineStyleItemDelegate.cpp
@@ -73,8 +66,6 @@ set(kowidgets_LIB_SRCS
     KoDockWidgetTitleBarButton.cpp
     KoViewItemContextBar.cpp
     KoContextBarButton.cpp
-    KoResourceFiltering.cpp
-    KoResourceModelBase.cpp
 
     KoToolBoxButton.cpp
     KoToolBox.cpp
@@ -144,7 +135,6 @@ if (SHOULD_BUILD_DEVEL_HEADERS)
 
 install( FILES
     KoGlobal.h
-    KoResourceItemChooserContextMenu.h
     KoGenericRegistryModel.h
     KoPageLayoutDialog.h
     KoPageLayoutWidget.h
@@ -171,15 +161,11 @@ install( FILES
     KoResourceItemChooser.h
     KoResourceSelector.h
     KoResourceServer.h
-    KoResourceServerAdapter.h
-    KoResourceServerObserver.h
     KoResourceServerProvider.h
-    KoResourceTagStore.h
     KoLineStyleSelector.h
     KoDockWidgetTitleBar.h
     KoDockWidgetTitleBarButton.h
 
-    KoResourceModelBase.h
 
     KoGlobal.h
 

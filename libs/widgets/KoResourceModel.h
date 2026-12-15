@@ -8,20 +8,20 @@
 #ifndef KORESOURCEMODEL_H
 #define KORESOURCEMODEL_H
 
-#include <QSharedPointer>
+#include <QAbstractTableModel>
+#include <QPointer>
 
-#include "KoResourceModelBase.h"
 #include "kowidgets_export.h"
 
-class KoAbstractResourceServerAdapter;
 class KoResource;
+class KoResourceServerBase;
 
-/// The resource model managing the resource data
-class KOWIDGETS_EXPORT KoResourceModel : public KoResourceModelBase
+/// Table model showing the resources of a resource server
+class KOWIDGETS_EXPORT KoResourceModel : public QAbstractTableModel
 {
     Q_OBJECT
 public:
-    explicit KoResourceModel(QSharedPointer<KoAbstractResourceServerAdapter> resourceAdapter, QObject *parent = nullptr);
+    explicit KoResourceModel(KoResourceServerBase *server, QObject *parent = nullptr);
     ~KoResourceModel() override;
 
     /// reimplemented
@@ -32,6 +32,7 @@ public:
     QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;
     /// reimplemented
     QModelIndex index(int row, int column = 0, const QModelIndex &parent = QModelIndex()) const override;
+
     /// Sets the number of columns to display
     void setColumnCount(int columnCount);
 
@@ -41,56 +42,23 @@ public:
         LargeThumbnailRole = 33
     };
 
-    QModelIndex indexFromResource(KoResource *resource) const override;
+    QModelIndex indexFromResource(KoResource *resource) const;
 
-    /// facade for KoAbstractResourceServerAdapter
-    QString extensions() const;
-    void importResourceFile(const QString &filename);
-    void importResourceFile(const QString &filename, bool fileCreation);
-    bool removeResource(KoResource *resource) override;
-    void removeResourceFile(const QString &filename);
-    QStringList assignedTagsList(KoResource *resource) const override;
-    void addTag(KoResource *resource, const QString &tag) override;
-    void deleteTag(KoResource *resource, const QString &tag) override;
-    QStringList tagNamesList() const override;
-    QStringList searchTag(const QString &lineEditText);
-    void enableResourceFiltering(bool enable) override;
-    void setCurrentTag(const QString &currentTag) override;
-    void searchTextChanged(const QString &searchString) override;
-    void updateServer() override;
-    int resourcesCount() const override;
-    QList<KoResource *> currentlyVisibleResources() const override;
-    QList<KoResource *> serverResources() const override;
-    void tagCategoryMembersChanged() override;
-    void tagCategoryAdded(const QString &tag) override;
-    void tagCategoryRemoved(const QString &tag) override;
-
-    QString serverType() const;
+    KoResourceServerBase *server() const;
+    QList<KoResource *> resources() const;
 
 Q_SIGNALS:
-    /// XXX: not sure if this is the best place for these
-    void tagBoxEntryModified();
-    void tagBoxEntryAdded(const QString &tag);
-    void tagBoxEntryRemoved(const QString &tag);
-
     void beforeResourcesLayoutReset(KoResource *activateAfterReformat);
     void afterResourcesLayoutReset();
 
 private:
     void doSafeLayoutReset(KoResource *activateAfterReformat);
+    void resourceAdded(KoResource *resource);
+    void resourceRemoved(KoResource *resource);
+    void resourceChanged(KoResource *resource);
 
-private Q_SLOTS:
-    void resourceAdded(KoResource *resource) override;
-    void resourceRemoved(KoResource *resource) override;
-    void resourceChanged(KoResource *resource) override;
-    void tagBoxEntryWasModified() override;
-    void tagBoxEntryWasAdded(const QString &tag) override;
-    void tagBoxEntryWasRemoved(const QString &tag) override;
-
-private:
-    QSharedPointer<KoAbstractResourceServerAdapter> m_resourceAdapter;
+    QPointer<KoResourceServerBase> m_server;
     int m_columnCount;
-    QString m_currentTag;
 };
 
 #endif // KORESOURCEMODEL_H

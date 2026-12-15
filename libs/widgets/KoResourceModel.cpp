@@ -7,44 +7,42 @@
 
 #include "KoResourceModel.h"
 
-#include <KConfigGroup>
+#include "KoResourceServer.h"
+
 #include <KLocalizedString>
-#include <KSharedConfig>
 
-#include <KoResourceServerAdapter.h>
-#include <math.h>
+#include <cmath>
 
-KoResourceModel::KoResourceModel(QSharedPointer<KoAbstractResourceServerAdapter> resourceAdapter, QObject *parent)
-    : KoResourceModelBase(parent)
-    , m_resourceAdapter(resourceAdapter)
+KoResourceModel::KoResourceModel(KoResourceServerBase *server, QObject *parent)
+    : QAbstractTableModel(parent)
+    , m_server(server)
     , m_columnCount(4)
 {
-    Q_ASSERT(m_resourceAdapter);
-    m_resourceAdapter->connectToResourceServer();
-
-    connect(m_resourceAdapter.data(), &KoAbstractResourceServerAdapter::resourceAdded, this, &KoResourceModel::resourceAdded);
-    connect(m_resourceAdapter.data(), &KoAbstractResourceServerAdapter::removingResource, this, &KoResourceModel::resourceRemoved);
-    connect(m_resourceAdapter.data(), &KoAbstractResourceServerAdapter::resourceChanged, this, &KoResourceModel::resourceChanged);
-    connect(m_resourceAdapter.data(), &KoAbstractResourceServerAdapter::tagsWereChanged, this, &KoResourceModel::tagBoxEntryWasModified);
-    connect(m_resourceAdapter.data(), &KoAbstractResourceServerAdapter::tagCategoryWasAdded, this, &KoResourceModel::tagBoxEntryWasAdded);
-    connect(m_resourceAdapter.data(), &KoAbstractResourceServerAdapter::tagCategoryWasRemoved, this, &KoResourceModel::tagBoxEntryWasRemoved);
+    Q_ASSERT(m_server);
+    connect(m_server, &KoResourceServerBase::resourceAdded, this, &KoResourceModel::resourceAdded);
+    connect(m_server, &KoResourceServerBase::removingResource, this, &KoResourceModel::resourceRemoved);
+    connect(m_server, &KoResourceServerBase::resourceChanged, this, &KoResourceModel::resourceChanged);
 }
 
-KoResourceModel::~KoResourceModel()
+KoResourceModel::~KoResourceModel() = default;
+
+KoResourceServerBase *KoResourceModel::server() const
 {
-    if (!m_currentTag.isEmpty()) {
-        KConfigGroup group = KSharedConfig::openConfig()->group("SelectedTags");
-        group.writeEntry(serverType(), m_currentTag);
-    }
+    return m_server;
+}
+
+QList<KoResource *> KoResourceModel::resources() const
+{
+    return m_server ? m_server->resourceList() : QList<KoResource *>();
 }
 
 int KoResourceModel::rowCount(const QModelIndex & /*parent*/) const
 {
-    int resourceCount = m_resourceAdapter->resources().count();
+    int resourceCount = resources().count();
     if (!resourceCount)
         return 0;
 
-    return static_cast<int>(ceil(static_cast<qreal>(resourceCount) / m_columnCount));
+    return static_cast<int>(std::ceil(static_cast<qreal>(resourceCount) / m_columnCount));
 }
 
 int KoResourceModel::columnCount(const QModelIndex &) const
@@ -62,14 +60,7 @@ QVariant KoResourceModel::data(const QModelIndex &index, int role) const
         KoResource *resource = static_cast<KoResource *>(index.internalPointer());
         if (!resource)
             return QVariant();
-        QString resName = i18n(resource->name().toUtf8().data());
-
-        if (m_resourceAdapter->assignedTagsList(resource).count()) {
-            QString taglist = m_resourceAdapter->assignedTagsList(resource).join("] , [");
-            QString tagListToolTip = QString(" - %1: [%2]").arg(i18n("Tags"), taglist);
-            return QVariant(resName + tagListToolTip);
-        }
-        return QVariant(resName);
+        return QVariant(i18n(resource->name().toUtf8().data()));
     }
     case Qt::DecorationRole: {
         KoResource *resource = static_cast<KoResource *>(index.internalPointer());
@@ -107,11 +98,11 @@ QVariant KoResourceModel::data(const QModelIndex &index, int role) const
 QModelIndex KoResourceModel::index(int row, int column, const QModelIndex &) const
 {
     int index = row * m_columnCount + column;
-    const QList<KoResource *> resources = m_resourceAdapter->resources();
-    if (index >= resources.count() || index < 0)
+    const QList<KoResource *> list = resources();
+    if (index >= list.count() || index < 0)
         return QModelIndex();
 
-    return createIndex(row, column, resources[index]);
+    return createIndex(row, column, list[index]);
 }
 
 void KoResourceModel::doSafeLayoutReset(KoResource *activateAfterReformat)
@@ -135,7 +126,7 @@ void KoResourceModel::setColumnCount(int columnCount)
 
 void KoResourceModel::resourceAdded(KoResource *resource)
 {
-    int newIndex = m_resourceAdapter->resources().indexOf(resource);
+    int newIndex = resources().indexOf(resource);
     if (newIndex >= 0) {
         doSafeLayoutReset(nullptr);
     }
@@ -143,15 +134,14 @@ void KoResourceModel::resourceAdded(KoResource *resource)
 
 void KoResourceModel::resourceRemoved(KoResource *resource)
 {
-    Q_UNUSED(resource);
-
-    KoResource *first = !m_resourceAdapter->resources().isEmpty() ? m_resourceAdapter->resources().first() : 0;
+    const QList<KoResource *> remaining = resources();
+    KoResource *first = !remaining.isEmpty() && remaining.first() != resource ? remaining.first() : nullptr;
     doSafeLayoutReset(first);
 }
 
 void KoResourceModel::resourceChanged(KoResource *resource)
 {
-    int resourceIndex = m_resourceAdapter->resources().indexOf(resource);
+    int resourceIndex = resources().indexOf(resource);
     int row = resourceIndex / columnCount();
     int column = resourceIndex % columnCount();
 
@@ -163,136 +153,13 @@ void KoResourceModel::resourceChanged(KoResource *resource)
     Q_EMIT dataChanged(modelIndex, modelIndex);
 }
 
-void KoResourceModel::tagBoxEntryWasModified()
-{
-    m_resourceAdapter->updateServer();
-    Q_EMIT tagBoxEntryModified();
-}
-
-void KoResourceModel::tagBoxEntryWasAdded(const QString &tag)
-{
-    Q_EMIT tagBoxEntryAdded(tag);
-}
-
-void KoResourceModel::tagBoxEntryWasRemoved(const QString &tag)
-{
-    Q_EMIT tagBoxEntryRemoved(tag);
-}
-
 QModelIndex KoResourceModel::indexFromResource(KoResource *resource) const
 {
-    int resourceIndex = m_resourceAdapter->resources().indexOf(resource);
+    int resourceIndex = resources().indexOf(resource);
     if (columnCount() > 0) {
         int row = resourceIndex / columnCount();
         int column = resourceIndex % columnCount();
         return index(row, column);
     }
     return QModelIndex();
-}
-
-QString KoResourceModel::extensions() const
-{
-    return m_resourceAdapter->extensions();
-}
-
-void KoResourceModel::importResourceFile(const QString &filename)
-{
-    m_resourceAdapter->importResourceFile(filename);
-}
-
-void KoResourceModel::importResourceFile(const QString &filename, bool fileCreation)
-{
-    m_resourceAdapter->importResourceFile(filename, fileCreation);
-}
-
-bool KoResourceModel::removeResource(KoResource *resource)
-{
-    return m_resourceAdapter->removeResource(resource);
-}
-
-void KoResourceModel::removeResourceFile(const QString &filename)
-{
-    m_resourceAdapter->removeResourceFile(filename);
-}
-
-QStringList KoResourceModel::assignedTagsList(KoResource *resource) const
-{
-    return m_resourceAdapter->assignedTagsList(resource);
-}
-
-void KoResourceModel::addTag(KoResource *resource, const QString &tag)
-{
-    m_resourceAdapter->addTag(resource, tag);
-    Q_EMIT tagBoxEntryAdded(tag);
-}
-
-void KoResourceModel::deleteTag(KoResource *resource, const QString &tag)
-{
-    m_resourceAdapter->deleteTag(resource, tag);
-}
-
-QStringList KoResourceModel::tagNamesList() const
-{
-    return m_resourceAdapter->tagNamesList();
-}
-
-QStringList KoResourceModel::searchTag(const QString &lineEditText)
-{
-    return m_resourceAdapter->searchTag(lineEditText);
-}
-
-void KoResourceModel::searchTextChanged(const QString &searchString)
-{
-    m_resourceAdapter->searchTextChanged(searchString);
-}
-
-void KoResourceModel::enableResourceFiltering(bool enable)
-{
-    m_resourceAdapter->enableResourceFiltering(enable);
-}
-
-void KoResourceModel::setCurrentTag(const QString &currentTag)
-{
-    m_currentTag = currentTag;
-    m_resourceAdapter->setCurrentTag(currentTag);
-}
-
-void KoResourceModel::updateServer()
-{
-    m_resourceAdapter->updateServer();
-}
-
-int KoResourceModel::resourcesCount() const
-{
-    return m_resourceAdapter->resources().count();
-}
-
-QList<KoResource *> KoResourceModel::currentlyVisibleResources() const
-{
-    return m_resourceAdapter->resources();
-}
-
-void KoResourceModel::tagCategoryMembersChanged()
-{
-    m_resourceAdapter->tagCategoryMembersChanged();
-}
-
-void KoResourceModel::tagCategoryAdded(const QString &tag)
-{
-    m_resourceAdapter->tagCategoryAdded(tag);
-}
-
-void KoResourceModel::tagCategoryRemoved(const QString &tag)
-{
-    m_resourceAdapter->tagCategoryRemoved(tag);
-}
-
-QString KoResourceModel::serverType() const
-{
-    return m_resourceAdapter->serverType();
-}
-
-QList<KoResource *> KoResourceModel::serverResources() const
-{
-    return m_resourceAdapter->serverResources();
 }

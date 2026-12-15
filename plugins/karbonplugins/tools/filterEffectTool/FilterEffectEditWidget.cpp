@@ -18,7 +18,6 @@
 #include "KoFilterEffectStack.h"
 #include "KoGenericRegistryModel.h"
 #include "KoResourceModel.h"
-#include "KoResourceServerAdapter.h"
 #include "KoShape.h"
 
 #include <KoIcon.h>
@@ -40,9 +39,8 @@ FilterEffectEditWidget::FilterEffectEditWidget(QWidget *parent)
 
     FilterResourceServerProvider *serverProvider = FilterResourceServerProvider::instance();
     KoResourceServer<FilterEffectResource> *server = serverProvider->filterEffectServer();
-    QSharedPointer<KoAbstractResourceServerAdapter> adapter(new KoResourceServerAdapter<FilterEffectResource>(server));
 
-    presets->setResourceAdapter(adapter);
+    presets->setResourceServer(server);
     presets->setDisplayMode(KoResourceSelector::TextMode);
     presets->setColumnCount(1);
 

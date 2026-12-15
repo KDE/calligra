@@ -8,7 +8,7 @@
 #include <KoResourceItemDelegate.h>
 #include <KoResourceItemView.h>
 #include <KoResourceModel.h>
-#include <KoResourceServerAdapter.h>
+#include <KoResourceServer.h>
 #include <QHeaderView>
 #include <QListView>
 #include <QMouseEvent>
@@ -57,22 +57,22 @@ KoResourceSelector::KoResourceSelector(QWidget *parent)
     setMouseTracking(true);
 }
 
-KoResourceSelector::KoResourceSelector(QSharedPointer<KoAbstractResourceServerAdapter> resourceAdapter, QWidget *parent)
+KoResourceSelector::KoResourceSelector(KoResourceServerBase *server, QWidget *parent)
     : QComboBox(parent)
     , d(new Private())
 {
-    Q_ASSERT(resourceAdapter);
+    Q_ASSERT(server);
 
     setView(new KoResourceItemView(this));
-    setModel(new KoResourceModel(resourceAdapter, this));
+    setModel(new KoResourceModel(server, this));
     setItemDelegate(new KoResourceItemDelegate(this));
     setMouseTracking(true);
     d->updateIndex(this);
 
     connect(this, QOverload<int>::of(&KoResourceSelector::currentIndexChanged), this, &KoResourceSelector::indexChanged);
 
-    connect(resourceAdapter.data(), &KoAbstractResourceServerAdapter::resourceAdded, this, &KoResourceSelector::resourceAdded);
-    connect(resourceAdapter.data(), &KoAbstractResourceServerAdapter::removingResource, this, &KoResourceSelector::resourceRemoved);
+    connect(server, &KoResourceServerBase::resourceAdded, this, &KoResourceSelector::resourceAdded);
+    connect(server, &KoResourceServerBase::removingResource, this, &KoResourceSelector::resourceRemoved);
 }
 
 KoResourceSelector::~KoResourceSelector()
@@ -131,14 +131,14 @@ void KoResourceSelector::mouseMoveEvent(QMouseEvent *event)
         unsetCursor();
 }
 
-void KoResourceSelector::setResourceAdapter(QSharedPointer<KoAbstractResourceServerAdapter> resourceAdapter)
+void KoResourceSelector::setResourceServer(KoResourceServerBase *server)
 {
-    Q_ASSERT(resourceAdapter);
-    setModel(new KoResourceModel(resourceAdapter, this));
+    Q_ASSERT(server);
+    setModel(new KoResourceModel(server, this));
     d->updateIndex(this);
 
-    connect(resourceAdapter.data(), &KoAbstractResourceServerAdapter::resourceAdded, this, &KoResourceSelector::resourceAdded);
-    connect(resourceAdapter.data(), &KoAbstractResourceServerAdapter::removingResource, this, &KoResourceSelector::resourceRemoved);
+    connect(server, &KoResourceServerBase::resourceAdded, this, &KoResourceSelector::resourceAdded);
+    connect(server, &KoResourceServerBase::removingResource, this, &KoResourceSelector::resourceRemoved);
 }
 
 void KoResourceSelector::setDisplayMode(DisplayMode mode)

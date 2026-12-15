@@ -16,7 +16,6 @@
 #include <KoPointerEvent.h>
 #include <KoResource.h>
 #include <KoResourceItemChooser.h>
-#include <KoResourceServerAdapter.h>
 #include <KoResourceServerProvider.h>
 #include <KoSelection.h>
 #include <KoShape.h>
@@ -261,8 +260,7 @@ QList<QPointer<QWidget>> KarbonPatternTool::createOptionWidgets()
     connect(m_optionsWidget, &KarbonPatternOptionsWidget::patternChanged, this, &KarbonPatternTool::patternChanged);
 
     KoResourceServer<KoPattern> *rserver = KoResourceServerProvider::instance()->patternServer();
-    QSharedPointer<KoAbstractResourceServerAdapter> adapter(new KoResourceServerAdapter<KoPattern>(rserver));
-    KoResourceItemChooser *chooser = new KoResourceItemChooser(adapter, m_optionsWidget);
+    KoResourceItemChooser *chooser = new KoResourceItemChooser(rserver, m_optionsWidget);
     chooser->setObjectName("KarbonPatternChooser");
 
     connect(chooser, &KoResourceItemChooser::resourceSelected, this, &KarbonPatternTool::patternSelected);

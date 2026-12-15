@@ -20,7 +20,6 @@
 #include "KoFilterEffectRegistry.h"
 #include "KoFilterEffectStack.h"
 #include "KoResourceSelector.h"
-#include "KoResourceServerAdapter.h"
 #include "KoSelection.h"
 #include "KoShapeManager.h"
 #include "KoViewConverter.h"
@@ -424,7 +423,6 @@ QList<QPointer<QWidget>> KarbonFilterEffectsTool::createOptionWidgets()
 
     FilterResourceServerProvider *serverProvider = FilterResourceServerProvider::instance();
     KoResourceServer<FilterEffectResource> *server = serverProvider->filterEffectServer();
-    QSharedPointer<KoAbstractResourceServerAdapter> adapter(new KoResourceServerAdapter<FilterEffectResource>(server));
 
     //---------------------------------------------------------------------
 
@@ -433,7 +431,7 @@ QList<QPointer<QWidget>> KarbonFilterEffectsTool::createOptionWidgets()
     QGridLayout *addFilterLayout = new QGridLayout(addFilterWidget);
 
     d->filterSelector = new KoResourceSelector(addFilterWidget);
-    d->filterSelector->setResourceAdapter(adapter);
+    d->filterSelector->setResourceServer(server);
     d->filterSelector->setDisplayMode(KoResourceSelector::TextMode);
     d->filterSelector->setColumnCount(1);
     addFilterLayout->addWidget(new QLabel(i18n("Effects"), addFilterWidget), 0, 0);

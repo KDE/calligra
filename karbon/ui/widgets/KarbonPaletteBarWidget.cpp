@@ -38,8 +38,6 @@ KarbonPaletteBarWidget::KarbonPaletteBarWidget(Qt::Orientation orientation, QWid
     , m_colorBar(nullptr)
     , m_palettes(KoResourceServerProvider::instance()->paletteServer())
 {
-    m_palettes.connectToResourceServer();
-
     m_prevButton = new QToolButton(this);
     m_prevButton->setAutoRepeat(true);
     m_prevButton->setAutoRepeatInterval(ScrollUpdateIntervall);
@@ -66,7 +64,7 @@ KarbonPaletteBarWidget::KarbonPaletteBarWidget(Qt::Orientation orientation, QWid
 
     m_documentColors.setName(DocumentColorsName);
 
-    QList<KoResource *> resources = m_palettes.resources();
+    QList<KoResource *> resources = m_palettes->resourceList();
     if (resources.count()) {
         KConfigGroup paletteGroup = KSharedConfig::openConfig()->group("PaletteBar");
         QString lastPalette = paletteGroup.readEntry("LastPalette", "SVG Colors");
@@ -134,7 +132,7 @@ void KarbonPaletteBarWidget::updateButtons()
 
 void KarbonPaletteBarWidget::selectPalette()
 {
-    QList<KoResource *> resources = m_palettes.resources();
+    QList<KoResource *> resources = m_palettes->resourceList();
     if (!resources.count())
         return;
 

@@ -20,7 +20,6 @@
 
 #include "KoColorPopupButton.h"
 #include "KoResourceSelector.h"
-#include "KoResourceServerAdapter.h"
 #include "KoResourceServerProvider.h"
 #include "KoZoomHandler.h"
 #include <KoCanvasBase.h>
@@ -191,15 +190,13 @@ KoFillConfigWidget::KoFillConfigWidget(QWidget *parent)
 
     // Gradient selector
     KoResourceServerProvider *serverProvider = KoResourceServerProvider::instance();
-    QSharedPointer<KoAbstractResourceServerAdapter> gradientResourceAdapter(new KoResourceServerAdapter<KoAbstractGradient>(serverProvider->gradientServer()));
-    d->gradientAction = new KoResourcePopupAction(gradientResourceAdapter, d->colorButton);
+    d->gradientAction = new KoResourcePopupAction(serverProvider->gradientServer(), d->colorButton);
     d->gradientAction->setToolTip(i18n("Change the filling gradient"));
     connect(d->gradientAction, &KoResourcePopupAction::resourceSelected, this, &KoFillConfigWidget::gradientChanged);
     connect(d->colorButton, &KoColorPopupButton::iconSizeChanged, d->gradientAction, &KoResourcePopupAction::updateIcon);
 
     // Pattern selector
-    QSharedPointer<KoAbstractResourceServerAdapter> patternResourceAdapter(new KoResourceServerAdapter<KoPattern>(serverProvider->patternServer()));
-    d->patternAction = new KoResourcePopupAction(patternResourceAdapter, d->colorButton);
+    d->patternAction = new KoResourcePopupAction(serverProvider->patternServer(), d->colorButton);
     d->patternAction->setToolTip(i18n("Change the filling pattern"));
     connect(d->patternAction, &KoResourcePopupAction::resourceSelected, this, &KoFillConfigWidget::patternChanged);
     connect(d->colorButton, &KoColorPopupButton::iconSizeChanged, d->patternAction, &KoResourcePopupAction::updateIcon);

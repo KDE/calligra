@@ -10,18 +10,15 @@
 
 #include "KoResourceServerProvider.h"
 
-#include <QApplication>
 #include <QDir>
-#include <QFileInfo>
 #include <QGlobalStatic>
-#include <QStandardPaths>
+
 #include <QStringList>
+#include <memory>
 
 #include "KoResourcePaths.h"
 #include "KoSegmentGradient.h"
 #include "KoStopGradient.h"
-#include <iostream>
-using namespace std;
 
 class GradientResourceServer : public KoResourceServer<KoAbstractGradient>
 {
@@ -82,10 +79,10 @@ private:
         return grad;
     }
 
-    QList<KoAbstractGradient *> sortedResources() override
+    QList<KoResource *> sortedResources() const override
     {
-        QList<KoAbstractGradient *> resources = KoResourceServer<KoAbstractGradient>::sortedResources();
-        QList<KoAbstractGradient *> sorted;
+        QList<KoResource *> resources = KoResourceServer<KoAbstractGradient>::sortedResources();
+        QList<KoResource *> sorted;
         if (m_foregroundToTransparent && resources.contains(m_foregroundToTransparent)) {
             sorted.append(resources.takeAt(resources.indexOf(m_foregroundToTransparent)));
         }
@@ -95,52 +92,20 @@ private:
         return sorted + resources;
     }
 
-    KoAbstractGradient *m_foregroundToTransparent;
-    KoAbstractGradient *m_foregroundToBackground;
+    KoResource *m_foregroundToTransparent;
+    KoResource *m_foregroundToBackground;
 };
 
-KoResourceLoaderThread::KoResourceLoaderThread(KoResourceServerBase *server)
-    : QThread()
-    , m_server(server)
-{
-    m_fileNames = m_server->fileNames();
-    QStringList fileNames = m_server->blackListedFiles();
-
-    if (!fileNames.isEmpty()) {
-        foreach (const QString &s, fileNames) {
-            if (m_fileNames.contains(s)) {
-                m_fileNames.removeAll(s);
-            }
-        }
-    }
-    connect(qApp, &QCoreApplication::aboutToQuit, this, &KoResourceLoaderThread::barrier);
-}
-
-void KoResourceLoaderThread::run()
-{
-    m_server->loadResources(m_fileNames);
-}
-
-void KoResourceLoaderThread::barrier()
-{
-    if (isRunning()) {
-        wait();
-    }
-}
-
 struct Q_DECL_HIDDEN KoResourceServerProvider::Private {
-    KoResourceServer<KoPattern> *patternServer;
-    KoResourceServer<KoAbstractGradient> *gradientServer;
-    KoResourceServer<KoColorSet> *paletteServer;
-
-    KoResourceLoaderThread *paletteThread;
-    KoResourceLoaderThread *gradientThread;
-    KoResourceLoaderThread *patternThread;
+    std::unique_ptr<KoResourceServer<KoPattern>> patternServer;
+    std::unique_ptr<KoResourceServer<KoAbstractGradient>> gradientServer;
+    std::unique_ptr<KoResourceServer<KoColorSet>> paletteServer;
 };
 
 KoResourceServerProvider::KoResourceServerProvider()
     : d(new Private)
 {
+    KoResourcePaths::addResourceType("ko_patterns", "data", "calligra/patterns/");
     KoResourcePaths::addResourceDir("ko_patterns", "/usr/share/create/patterns/gimp");
     KoResourcePaths::addResourceDir("ko_patterns", QDir::homePath() + QString("/.create/patterns/gimp"));
 
@@ -150,54 +115,12 @@ KoResourceServerProvider::KoResourceServerProvider()
 
     KoResourcePaths::addResourceType("ko_palettes", "data", "calligra/palettes/");
     KoResourcePaths::addResourceType("ko_palettes", "data", "karbon/palettes/");
-
     KoResourcePaths::addResourceDir("ko_palettes", "/usr/share/create/swatches");
     KoResourcePaths::addResourceDir("ko_palettes", QDir::homePath() + QString("/.create/swatches"));
-
-    d->patternServer = new KoResourceServerSimpleConstruction<KoPattern>("ko_patterns", "*.pat:*.jpg:*.gif:*.png:*.tif:*.xpm:*.bmp");
-    if (!QFileInfo::exists(d->patternServer->saveLocation())) {
-        QDir().mkpath(d->patternServer->saveLocation());
-    }
-
-    d->patternThread = new KoResourceLoaderThread(d->patternServer);
-    d->patternThread->start();
-    if (qApp->applicationName().contains(QLatin1String("test"), Qt::CaseInsensitive)) {
-        d->patternThread->wait();
-    }
-
-    d->gradientServer = new GradientResourceServer("ko_gradients", "*.kgr:*.svg:*.ggr");
-    if (!QFileInfo::exists(d->gradientServer->saveLocation())) {
-        QDir().mkpath(d->gradientServer->saveLocation());
-    }
-
-    d->gradientThread = new KoResourceLoaderThread(d->gradientServer);
-    d->gradientThread->start();
-    if (qApp->applicationName().contains(QLatin1String("test"), Qt::CaseInsensitive)) {
-        d->gradientThread->wait();
-    }
-
-    d->paletteServer = new KoResourceServerSimpleConstruction<KoColorSet>("ko_palettes", "*.gpl:*.pal:*.act:*.aco:*.css:*.colors");
-    if (!QFileInfo::exists(d->paletteServer->saveLocation())) {
-        QDir().mkpath(d->paletteServer->saveLocation());
-    }
-
-    d->paletteThread = new KoResourceLoaderThread(d->paletteServer);
-    d->paletteThread->start();
-    if (qApp->applicationName().contains(QLatin1String("test"), Qt::CaseInsensitive)) {
-        d->paletteThread->wait();
-    }
 }
 
 KoResourceServerProvider::~KoResourceServerProvider()
 {
-    delete d->patternThread;
-    delete d->gradientThread;
-    delete d->paletteThread;
-
-    delete d->patternServer;
-    delete d->gradientServer;
-    delete d->paletteServer;
-
     delete d;
 }
 
@@ -208,23 +131,33 @@ KoResourceServerProvider *KoResourceServerProvider::instance()
     return s_instance;
 }
 
-KoResourceServer<KoPattern> *KoResourceServerProvider::patternServer(bool block)
+// Creates the server on first use, so resources are only read when needed
+template<class Server, class Base>
+static Base *ensureServer(std::unique_ptr<Base> &server, const QString &type, const QString &extensions)
 {
-    if (block)
-        d->patternThread->barrier();
-    return d->patternServer;
+    if (!server) {
+        server = std::make_unique<Server>(type, extensions);
+        QDir().mkpath(server->saveLocation());
+        server->loadResources();
+    }
+    return server.get();
 }
 
-KoResourceServer<KoAbstractGradient> *KoResourceServerProvider::gradientServer(bool block)
+KoResourceServer<KoPattern> *KoResourceServerProvider::patternServer()
 {
-    if (block)
-        d->gradientThread->barrier();
-    return d->gradientServer;
+    return ensureServer<KoResourceServerSimpleConstruction<KoPattern>>(d->patternServer,
+                                                                       QStringLiteral("ko_patterns"),
+                                                                       QStringLiteral("*.pat:*.jpg:*.gif:*.png:*.tif:*.xpm:*.bmp"));
 }
 
-KoResourceServer<KoColorSet> *KoResourceServerProvider::paletteServer(bool block)
+KoResourceServer<KoAbstractGradient> *KoResourceServerProvider::gradientServer()
 {
-    if (block)
-        d->paletteThread->barrier();
-    return d->paletteServer;
+    return ensureServer<GradientResourceServer>(d->gradientServer, QStringLiteral("ko_gradients"), QStringLiteral("*.kgr:*.svg:*.ggr"));
+}
+
+KoResourceServer<KoColorSet> *KoResourceServerProvider::paletteServer()
+{
+    return ensureServer<KoResourceServerSimpleConstruction<KoColorSet>>(d->paletteServer,
+                                                                        QStringLiteral("ko_palettes"),
+                                                                        QStringLiteral("*.gpl:*.pal:*.act:*.aco:*.css:*.colors"));
 }

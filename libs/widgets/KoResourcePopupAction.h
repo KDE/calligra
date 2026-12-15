@@ -15,7 +15,7 @@
 #include <QSharedPointer>
 
 class KoShapeBackground;
-class KoAbstractResourceServerAdapter;
+class KoResourceServerBase;
 class QModelIndex;
 
 class KOWIDGETS_EXPORT KoResourcePopupAction : public QAction
@@ -26,10 +26,10 @@ public:
     /**
      * Constructs a KoResourcePopupAction (gradient or pattern) with the specified parent.
      *
-     * @param gradientResourceAdapter A pointer to gradient resource adapter.
+     * @param server the resource server providing the resources
      * @param parent The parent for this action.
      */
-    explicit KoResourcePopupAction(QSharedPointer<KoAbstractResourceServerAdapter> gradientResourceAdapter, QObject *parent = nullptr);
+    explicit KoResourcePopupAction(KoResourceServerBase *server, QObject *parent = nullptr);
 
     /**
      * Destructor

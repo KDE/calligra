@@ -8,7 +8,7 @@
 #define KARBONPALETTEBARWIDGET_H
 
 #include <KoColorSet.h>
-#include <KoResourceServerAdapter.h>
+#include <KoResourceServer.h>
 #include <QWidget>
 
 class QToolButton;
@@ -44,7 +44,7 @@ private:
     KarbonPaletteWidget *m_colorBar;
 
     KoColorSet m_documentColors;
-    KoResourceServerAdapter<KoColorSet> m_palettes;
+    KoResourceServer<KoColorSet> *m_palettes;
 };
 
 #endif // KARBONPALETTEBARWIDGET_H

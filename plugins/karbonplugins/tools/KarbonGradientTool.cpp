@@ -19,7 +19,6 @@
 #include <KoPointerEvent.h>
 #include <KoResource.h>
 #include <KoResourceItemChooser.h>
-#include <KoResourceServerAdapter.h>
 #include <KoResourceServerProvider.h>
 #include <KoSelection.h>
 #include <KoShape.h>
@@ -482,8 +481,7 @@ QList<QPointer<QWidget>> KarbonGradientTool::createOptionWidgets()
     connect(m_gradientWidget, &KoGradientEditWidget::changed, this, &KarbonGradientTool::gradientChanged);
 
     KoResourceServer<KoAbstractGradient> *rserver = KoResourceServerProvider::instance()->gradientServer();
-    QSharedPointer<KoAbstractResourceServerAdapter> adapter(new KoResourceServerAdapter<KoAbstractGradient>(rserver));
-    KoResourceItemChooser *chooser = new KoResourceItemChooser(adapter, m_gradientWidget);
+    KoResourceItemChooser *chooser = new KoResourceItemChooser(rserver, m_gradientWidget);
     chooser->setObjectName("KarbonGradientChooser");
     chooser->setColumnCount(1);
 

@@ -38,9 +38,3 @@ void KoResourceItemView::selectionChanged(const QItemSelection &selected, const 
     if (!selected.isEmpty())
         Q_EMIT currentResourceChanged(selected.indexes().first());
 }
-
-void KoResourceItemView::contextMenuEvent(QContextMenuEvent *event)
-{
-    QTableView::contextMenuEvent(event);
-    Q_EMIT contextMenuRequested(event->globalPos());
-}

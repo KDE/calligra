@@ -32,10 +32,8 @@ public:
 Q_SIGNALS:
 
     void currentResourceChanged(const QModelIndex &);
-    void contextMenuRequested(const QPoint &);
 
 protected:
-    void contextMenuEvent(QContextMenuEvent *event) override;
     void selectionChanged(const QItemSelection &selected, const QItemSelection &deselected) override;
 
 private:
