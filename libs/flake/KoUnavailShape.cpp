@@ -192,19 +192,27 @@ void KoUnavailShape::paintComponent(QPainter &painter, const KoViewConverter &co
     Q_UNUSED(converter);
 }
 
+QPainterPath KoUnavailShape::shadowOutline() const
+{
+    if (shapes().isEmpty() && (d->scalablePreview->isValid() || !d->pixmapPreview.isNull())) {
+        return outline();
+    }
+
+    return KoShapeContainer::shadowOutline();
+}
+
 void KoUnavailShape::Private::draw(QPainter &painter) const
 {
     painter.save();
     painter.setRenderHint(QPainter::Antialiasing);
+    const QRectF frameRect(QPointF(), q->size());
     // Run through the previews in order of preference. Draw a placeholder
     // questionmark if there is no preview available for rendering.
     if (scalablePreview->isValid()) {
-        QRect bounds(0, 0, q->boundingRect().width(), q->boundingRect().height());
-        scalablePreview->render(&painter, bounds);
+        scalablePreview->render(&painter, frameRect);
     } else if (!pixmapPreview.isNull()) {
-        QRect bounds(0, 0, q->boundingRect().width(), q->boundingRect().height());
         painter.setRenderHint(QPainter::SmoothPixmapTransform);
-        painter.drawPixmap(bounds, pixmapPreview);
+        painter.drawPixmap(frameRect, pixmapPreview, QRectF(pixmapPreview.rect()));
     } else if (q->shapes().isEmpty()) {
         // Draw a nice question mark with a frame around it if there
         // is no other preview image. If there is a contained image

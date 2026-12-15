@@ -44,6 +44,7 @@ public:
     void paint(QPainter &painter, const KoViewConverter &converter, KoShapePaintingContext &paintcontext) override;
     /// reimplemented from KoShapeContainer
     void paintComponent(QPainter &painter, const KoViewConverter &converter, KoShapePaintingContext &paintContext) override;
+    QPainterPath shadowOutline() const override;
     /// reimplemented
     void saveOdf(KoShapeSavingContext &context) const override;
     /// reimplemented
