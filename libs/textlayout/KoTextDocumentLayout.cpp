@@ -41,6 +41,8 @@
 #include <QTextTable>
 #include <QTimer>
 #include <TextLayoutDebug.h>
+#include <memory>
+#include <vector>
 
 extern int qt_defaultDpiY();
 
@@ -105,7 +107,7 @@ public:
     bool allowPositionInlineObject;
 
     QHash<KoShape *, KoTextLayoutObstruction *> anchoredObstructions; // all obstructions created because KoShapeAnchor from m_textAnchors is in text
-    QList<KoTextLayoutObstruction *> freeObstructions; // obstructions affecting the current rootArea, and not anchored to text
+    std::vector<std::unique_ptr<KoTextLayoutObstruction>> freeObstructions;
     KoTextLayoutObstruction *continuationObstruction;
 
     KoTextDocumentLayout *referencedLayout;
@@ -150,7 +152,6 @@ KoTextDocumentLayout::~KoTextDocumentLayout()
 {
     delete d->paintDevice;
     delete d->layoutPosition;
-    qDeleteAll(d->freeObstructions);
     qDeleteAll(d->anchoredObstructions);
     qDeleteAll(d->textAnchors);
     delete d;
@@ -784,7 +785,12 @@ bool KoTextDocumentLayout::doLayout()
 
         if (shouldLayout) {
             QRectF rect = d->provider->suggestRect(rootArea);
-            d->freeObstructions = d->provider->relevantObstructions(rootArea);
+            d->freeObstructions.clear();
+            const auto obstructions = d->provider->relevantObstructions(rootArea);
+            d->freeObstructions.reserve(obstructions.size());
+            for (auto *obstruction : obstructions) {
+                d->freeObstructions.emplace_back(obstruction);
+            }
 
             rootArea->setReferenceRect(rect.left(), rect.right(), d->y + rect.top(), d->y + rect.bottom());
 
@@ -968,12 +974,16 @@ void KoTextDocumentLayout::setContinuationObstruction(KoTextLayoutObstruction *c
 
 QList<KoTextLayoutObstruction *> KoTextDocumentLayout::currentObstructions()
 {
-    if (d->continuationObstruction) {
-        // () is needed so we append to a local list and not anchoredObstructions
-        return (d->freeObstructions + d->anchoredObstructions.values()) << d->continuationObstruction;
-    } else {
-        return d->freeObstructions + d->anchoredObstructions.values();
+    QList<KoTextLayoutObstruction *> obstructions;
+    obstructions.reserve(d->freeObstructions.size() + d->anchoredObstructions.size() + 1);
+    for (const auto &obstruction : d->freeObstructions) {
+        obstructions.append(obstruction.get());
     }
+    obstructions.append(d->anchoredObstructions.values());
+    if (d->continuationObstruction) {
+        obstructions.append(d->continuationObstruction);
+    }
+    return obstructions;
 }
 
 QList<KoTextLayoutRootArea *> KoTextDocumentLayout::rootAreas() const

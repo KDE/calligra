@@ -29,19 +29,16 @@
 #include <QIODevice>
 #include <QMimeData>
 
-StencilShapeFactory::StencilShapeFactory(const QString &id, const QString &name, const KoProperties *props)
+StencilShapeFactory::StencilShapeFactory(const QString &id, const QString &name, std::unique_ptr<const KoProperties> props)
     : KoShapeFactoryBase(id, name)
-    , m_properties(props)
+    , m_properties(std::move(props))
 {
     // ensures ShapeCollectionDocker ignores the stencil shapes for now,
     // exclusively available by StencilBox
     setFamily("stencil");
 }
 
-StencilShapeFactory::~StencilShapeFactory()
-{
-    delete m_properties;
-}
+StencilShapeFactory::~StencilShapeFactory() = default;
 
 KoShape *StencilShapeFactory::createFromOdf(KoStore *store, KoDocumentResourceManager *documentRes) const
 {

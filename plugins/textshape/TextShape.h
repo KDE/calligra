@@ -17,6 +17,7 @@
 
 #include <QPainter>
 #include <QTextDocument>
+#include <memory>
 
 #define TextShape_SHAPEID "TextShapeID"
 
@@ -28,6 +29,7 @@ class KoTextDocument;
 class TextShape;
 class KoTextDocumentLayout;
 class KoParagraphStyle;
+class SimpleRootAreaProvider;
 
 /**
  * A text shape.
@@ -124,6 +126,7 @@ private:
     KoImageCollection *m_imageCollection;
     QRegion m_paintRegion;
     bool m_clip;
+    std::unique_ptr<SimpleRootAreaProvider> m_rootAreaProvider;
     KoTextDocumentLayout *m_layout;
 };
 

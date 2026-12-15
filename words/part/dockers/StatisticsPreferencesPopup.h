@@ -10,6 +10,7 @@
 #include <QMenu>
 #include <QToolButton>
 #include <QWidget>
+#include <memory>
 
 class QMenu;
 
@@ -23,8 +24,9 @@ class StatisticsPreferencesPopup : public QMenu
     Q_OBJECT
 public:
     explicit StatisticsPreferencesPopup(QWidget *parent = nullptr);
+    ~StatisticsPreferencesPopup() override;
     QSize sizeHint() const override;
-    Ui::StatisticsPreferencesPopup *w;
+    std::unique_ptr<Ui::StatisticsPreferencesPopup> w;
 
 Q_SIGNALS:
     void wordsDisplayChange(int);

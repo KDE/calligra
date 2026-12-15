@@ -12,6 +12,7 @@
 #include <QListView>
 #include <QMap>
 #include <QThread>
+#include <memory>
 
 class CollectionItemModel;
 class CollectionTreeWidget;
@@ -41,7 +42,7 @@ protected Q_SLOTS:
     void locationChanged(Qt::DockWidgetArea area);
 
 private:
-    QMap<QString, CollectionItemModel *> m_modelMap;
+    QMap<QString, std::shared_ptr<CollectionItemModel>> m_modelMap;
     // QMap<QString, QSortFilterProxyModel*> m_proxyMap;
 
     CollectionTreeWidget *m_treeWidget;

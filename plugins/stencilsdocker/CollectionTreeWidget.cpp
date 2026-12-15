@@ -131,19 +131,19 @@ CollectionTreeWidget::~CollectionTreeWidget()
     saveOptions();
 }
 
-void CollectionTreeWidget::setFamilyMap(QMap<QString, CollectionItemModel *> map)
+void CollectionTreeWidget::setFamilyMap(const QMap<QString, std::shared_ptr<CollectionItemModel>> &map)
 {
     m_familyMap = map;
 }
 
 void CollectionTreeWidget::regenerateFilteredMap()
 {
-    QMapIterator<QString, CollectionItemModel *> i(m_familyMap);
+    QMapIterator<QString, std::shared_ptr<CollectionItemModel>> i(m_familyMap);
     while (i.hasNext()) {
         i.next();
         i.value()->setViewMode(m_viewMode);
-        QSortFilterProxyModel *proxy = new QSortFilterProxyModel();
-        proxy->setSourceModel(i.value());
+        QSortFilterProxyModel *proxy = new QSortFilterProxyModel(this);
+        proxy->setSourceModel(i.value().get());
         m_filteredMap.insert(i.key(), proxy);
     }
 
@@ -214,7 +214,7 @@ void CollectionTreeWidget::slotIconMode()
 
 void CollectionTreeWidget::updateViewMode()
 {
-    QMapIterator<QString, CollectionItemModel *> i(m_familyMap);
+    QMapIterator<QString, std::shared_ptr<CollectionItemModel>> i(m_familyMap);
     while (i.hasNext()) {
         i.next();
         i.value()->setViewMode(m_viewMode);

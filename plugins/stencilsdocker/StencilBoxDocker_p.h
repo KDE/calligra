@@ -7,6 +7,7 @@
 #include <QMap>
 #include <QObject>
 #include <QString>
+#include <memory>
 
 class CollectionItemModel;
 
@@ -21,7 +22,7 @@ public:
 
     bool addCollection(const QString &path);
 
-    QMap<QString, CollectionItemModel *> m_modelMap;
+    QMap<QString, std::shared_ptr<CollectionItemModel>> m_modelMap;
 
 public Q_SLOTS:
     void loadShapeCollections();

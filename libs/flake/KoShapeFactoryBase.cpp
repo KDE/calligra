@@ -23,6 +23,7 @@
 #include <QMutex>
 #include <QMutexLocker>
 #include <QPluginLoader>
+#include <QPointer>
 
 #include <FlakeDebug.h>
 
@@ -59,7 +60,8 @@ public:
     int loadingPriority;
     QList<QPair<QString, QStringList>> xmlElements; // xml name space -> xml element names
     bool hidden;
-    QList<KoDocumentResourceManager *> resourceManagers;
+    QList<QPointer<KoDocumentResourceManager>> resourceManagers;
+    QMutex resourceManagersMutex;
 };
 
 KoShapeFactoryBase::KoShapeFactoryBase(const QString &id, const QString &name, const QString &deferredPluginName)
@@ -172,13 +174,21 @@ void KoShapeFactoryBase::setHidden(bool hidden)
 
 void KoShapeFactoryBase::newDocumentResourceManager(KoDocumentResourceManager *manager) const
 {
+    QMutexLocker lock(&d->resourceManagersMutex);
     d->resourceManagers.append(manager);
     connect(manager, &QObject::destroyed, this, &KoShapeFactoryBase::pruneDocumentResourceManager);
 }
 
 QList<KoDocumentResourceManager *> KoShapeFactoryBase::documentResourceManagers() const
 {
-    return d->resourceManagers;
+    QMutexLocker lock(&d->resourceManagersMutex);
+    QList<KoDocumentResourceManager *> managers;
+    for (const auto &manager : std::as_const(d->resourceManagers)) {
+        if (manager) {
+            managers.append(manager.data());
+        }
+    }
+    return managers;
 }
 
 KoShape *KoShapeFactoryBase::createDefaultShape(KoDocumentResourceManager *documentResources) const
@@ -247,8 +257,10 @@ void KoShapeFactoryBase::getDeferredPlugin()
     }
 }
 
-void KoShapeFactoryBase::pruneDocumentResourceManager(QObject *obj)
+void KoShapeFactoryBase::pruneDocumentResourceManager(QObject *)
 {
-    KoDocumentResourceManager *r = qobject_cast<KoDocumentResourceManager *>(obj);
-    d->resourceManagers.removeAll(r);
+    QMutexLocker lock(&d->resourceManagersMutex);
+    d->resourceManagers.removeIf([](const auto &manager) {
+        return manager.isNull();
+    });
 }

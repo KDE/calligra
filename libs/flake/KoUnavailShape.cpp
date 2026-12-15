@@ -35,6 +35,7 @@
 #include <KoXmlWriter.h>
 
 #include <FlakeDebug.h>
+#include <memory>
 
 // The XML of a frame looks something like this:
 //
@@ -86,7 +87,7 @@ struct ObjectEntry {
     QString objectName; // object name in the frame without "./"
     // This is extracted from objectXmlContents.
     bool isDir;
-    KoOdfManifestEntry *manifestEntry; // manifest entry for the above.
+    std::unique_ptr<KoOdfManifestEntry> manifestEntry;
 };
 
 // A FileEntry is used to store information about embedded files
@@ -277,7 +278,7 @@ void KoUnavailShape::saveOdf(KoShapeSavingContext &context) const
     foreach (const ObjectEntry *object, d->objectEntries) {
         QByteArray xmlArray(object->objectXmlContents);
         QString objectName(object->objectName); // Possibly empty.
-        KoOdfManifestEntry *manifestEntry(object->manifestEntry);
+        const auto *manifestEntry = object->manifestEntry.get();
 
         // Create a name for this object. If this is not the first
         // object, i.e. a replacement object (most likely a picture),
@@ -413,18 +414,16 @@ bool KoUnavailShape::loadOdf(const KoXmlElement &frameElement, KoShapeLoadingCon
         }
 
         // Get the manifest entry for this object.
-        KoOdfManifestEntry *entry = nullptr;
         QString entryName = isDir ? dirName : objectName;
         for (int j = 0; j < manifest.size(); ++j) {
             KoOdfManifestEntry *temp = manifest.value(j);
 
             if (temp->fullPath() == entryName) {
-                entry = new KoOdfManifestEntry(*temp);
+                object->manifestEntry = std::make_unique<KoOdfManifestEntry>(*temp);
                 break;
             }
         }
         object->isDir = isDir;
-        object->manifestEntry = entry;
 
         // If we have not already found a preview in previous times
         // through the loop, then see if this one may be a preview.
@@ -512,7 +511,6 @@ void KoUnavailShape::Private::storeObjects(const KoXmlElement &element)
         // 3, 4: the isDir and manifestEntry members are not set here,
         // but initialize them anyway. .
         object->isDir = false; // Has to be initialized to something.
-        object->manifestEntry = nullptr;
 
         objectEntries.append(object);
     }

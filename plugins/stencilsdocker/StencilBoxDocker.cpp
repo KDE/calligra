@@ -58,7 +58,7 @@ StencilBoxDocker::StencilBoxDocker(QWidget *parent)
     mainWidget->setAcceptDrops(true);
     setWidget(mainWidget);
 
-    m_menu = new QMenu();
+    m_menu = new QMenu(mainWidget);
     QAction *installAction = m_menu->addAction(koIcon("document-open-folder"), i18n("Add/Remove Stencil"));
     connect(installAction, &QAction::triggered, this, &StencilBoxDocker::manageStencilsFolder);
 
@@ -110,7 +110,6 @@ StencilBoxDocker::~StencilBoxDocker()
 {
     loaderThread.quit();
     loaderThread.wait();
-    qDeleteAll(m_modelMap);
 }
 
 void StencilBoxDocker::threadStarted()
@@ -121,7 +120,7 @@ void StencilBoxDocker::threadStarted()
 void StencilBoxDocker::collectionsLoaded()
 {
     debugStencilBox;
-    m_modelMap = m_loader->m_modelMap;
+    m_modelMap.swap(m_loader->m_modelMap);
     m_treeWidget->setFamilyMap(m_modelMap);
     m_treeWidget->regenerateFilteredMap();
     connect(this, &QDockWidget::dockLocationChanged, this, &StencilBoxDocker::locationChanged);
@@ -226,11 +225,10 @@ bool StencilBoxDockerLoader::addCollection(const QString &path)
     QString family = dg.readEntry("Name");
 
     if (!m_modelMap.contains(family)) {
-        CollectionItemModel *model = new CollectionItemModel();
-        m_modelMap.insert(family, model);
+        m_modelMap.insert(family, std::make_shared<CollectionItemModel>());
     }
 
-    CollectionItemModel *model = m_modelMap[family];
+    auto model = m_modelMap.value(family);
     QList<KoCollectionItem> templateList = model->shapeTemplateList();
     QStringList stencils = dir.entryList(QStringList("*.desktop"));
 
@@ -247,8 +245,6 @@ bool StencilBoxDockerLoader::addCollection(const QString &path)
         KConfigGroup content = entry.desktopGroup();
         QString name = content.readEntry("Name");
         bool keepAspectRatio = content.readEntry("CS-KeepAspectRatio", false);
-        KoProperties *props = new KoProperties();
-        props->setProperty("keepAspectRatio", keepAspectRatio);
 
         // find data file path
         QString filename = dir.absoluteFilePath(stencil);
@@ -270,7 +266,9 @@ bool StencilBoxDockerLoader::addCollection(const QString &path)
         }
 
         // register shape factory
-        StencilShapeFactory *factory = new StencilShapeFactory(source, name, props);
+        auto props = std::make_unique<KoProperties>();
+        props->setProperty("keepAspectRatio", keepAspectRatio);
+        StencilShapeFactory *factory = new StencilShapeFactory(source, name, std::move(props));
         KoShapeRegistry::instance()->add(source, factory);
 
         KoCollectionItem temp;
@@ -287,7 +285,8 @@ bool StencilBoxDockerLoader::addCollection(const QString &path)
             QPixmap pix(22, 22);
             pix.fill(Qt::white);
             if (!QPixmapCache::find(source, &pix)) {
-                KoShape *shape = factory->createDefaultShape();
+                KoDocumentResourceManager resources;
+                KoShape *shape = factory->createDefaultShape(&resources);
                 if (shape) {
                     KoZoomHandler converter;
                     qreal diffx = 20 / converter.documentToViewX(shape->size().width());
@@ -316,7 +315,7 @@ bool StencilBoxDockerLoader::addCollection(const QString &path)
 void StencilBoxDocker::removeCollection(const QString &family)
 {
     if (m_modelMap.contains(family)) {
-        CollectionItemModel *model = m_modelMap[family];
+        auto model = m_modelMap.value(family);
         QList<KoCollectionItem> list = model->shapeTemplateList();
         foreach (const KoCollectionItem &temp, list) {
             KoShapeFactoryBase *factory = KoShapeRegistry::instance()->get(temp.id);
@@ -325,7 +324,7 @@ void StencilBoxDocker::removeCollection(const QString &family)
         }
 
         m_modelMap.remove(family);
-        delete model;
+        m_treeWidget->setFamilyMap(m_modelMap);
         m_treeWidget->regenerateFilteredMap();
     }
 }

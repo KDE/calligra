@@ -12,6 +12,7 @@
 #include <QMap>
 #include <QString>
 #include <QTreeWidget>
+#include <memory>
 
 class QSortFilterProxyModel;
 class CollectionItemModel;
@@ -37,7 +38,7 @@ class CollectionTreeWidget : public QTreeWidget
 public:
     explicit CollectionTreeWidget(QWidget *parent);
     ~CollectionTreeWidget() override;
-    void setFamilyMap(QMap<QString, CollectionItemModel *> map);
+    void setFamilyMap(const QMap<QString, std::shared_ptr<CollectionItemModel>> &map);
     void regenerateFilteredMap();
     void setFilter(QRegularExpression regExp);
 
@@ -47,7 +48,7 @@ protected:
 
 private:
     QListView::ViewMode m_viewMode;
-    QMap<QString, CollectionItemModel *> m_familyMap;
+    QMap<QString, std::shared_ptr<CollectionItemModel>> m_familyMap;
     QMap<QString, QSortFilterProxyModel *> m_filteredMap;
     StencilListView *stencilListViewAt(int idx) const;
     void addStencilListView(QTreeWidgetItem *parent, QListView::ViewMode viewMode, QSortFilterProxyModel *model);
