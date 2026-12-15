@@ -213,17 +213,20 @@ bool KoEmbeddedDocumentSaver::saveEmbeddedDocuments(KoDocumentBase::SavingContex
     // Write the embedded files.
     foreach (FileEntry *entry, d->files) {
         QString path = entry->path;
+        if (path.startsWith(QLatin1String("./"))) {
+            path.remove(0, 2);
+        }
         debugOdf << "saving" << path;
 
         // To make the children happy cd to the correct directory
         store->pushDirectory();
 
-        int index = path.lastIndexOf('/');
-        const QString dirPath = path.left(index);
-        const QString fileName = path.right(path.size() - index - 1);
-        store->enterDirectory(dirPath);
+        const auto index = path.lastIndexOf('/');
+        if (index >= 0) {
+            store->enterDirectory(path.left(index));
+        }
 
-        if (!store->open(fileName)) {
+        if (!store->open(path.mid(index + 1))) {
             return false;
         }
         store->write(entry->contents);
@@ -233,9 +236,6 @@ bool KoEmbeddedDocumentSaver::saveEmbeddedDocuments(KoDocumentBase::SavingContex
         store->popDirectory();
 
         // Create the manifest entry.
-        if (path.startsWith(QLatin1String("./"))) {
-            path.remove(0, 2); // remove leading './', not wanted in manifest
-        }
         documentContext.odfStore.manifestWriter()->addManifestEntry(path, entry->mimeType);
     }
 
