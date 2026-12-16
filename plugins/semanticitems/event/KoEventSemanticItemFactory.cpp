@@ -70,7 +70,8 @@ void KoEventSemanticItemFactory::updateSemanticItems(QList<hKoRdfBasicSemanticIt
         hKoRdfBasicSemanticItem newSemanticItem(new KoRdfCalendarEvent(0, rdf, it));
 
         const QString newSemanticItemLinkingSubject = newSemanticItem->linkingSubject().toString();
-        foreach (hKoRdfBasicSemanticItem semItem, oldSemanticItems) {
+        const auto semItems = oldSemanticItems;
+        for (hKoRdfBasicSemanticItem semItem : semItems) {
             if (newSemanticItemLinkingSubject == semItem->linkingSubject().toString()) {
                 oldSemanticItems.removeAll(semItem);
                 newSemanticItem = 0;
@@ -83,7 +84,7 @@ void KoEventSemanticItemFactory::updateSemanticItems(QList<hKoRdfBasicSemanticIt
         }
     }
 
-    foreach (hKoRdfBasicSemanticItem semItem, oldSemanticItems) {
+    for (hKoRdfBasicSemanticItem semItem : std::as_const(oldSemanticItems)) {
         semanticItems.removeAll(semItem);
     }
 }

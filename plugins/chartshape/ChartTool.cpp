@@ -226,14 +226,16 @@ void ChartTool::activate(ToolActivation, const QSet<KoShape *> &shapes)
     }
     useCursor(Qt::ArrowCursor);
 
-    foreach (QWidget *w, optionWidgets()) {
+    const auto allAllOptionWidgets = optionWidgets();
+    for (QWidget *w : allAllOptionWidgets) {
         ConfigWidgetBase *widget = dynamic_cast<ConfigWidgetBase *>(w);
         Q_ASSERT(widget);
         if (widget) {
             widget->open(d->shape);
         }
     }
-    foreach (QWidget *w, optionWidgets()) {
+    const auto allOptionWidgets = optionWidgets();
+    for (QWidget *w : allOptionWidgets) {
         ConfigWidgetBase *widget = dynamic_cast<ConfigWidgetBase *>(w);
         Q_ASSERT(widget);
         if (widget) {
@@ -250,7 +252,8 @@ void ChartTool::deactivate()
         // activated without shape
         return;
     }
-    foreach (QWidget *w, optionWidgets()) {
+    const auto allOptionWidgets = optionWidgets();
+    for (QWidget *w : allOptionWidgets) {
         ConfigWidgetBase *configWidget = dynamic_cast<ConfigWidgetBase *>(w);
         if (configWidget)
             configWidget->deactivate();
@@ -406,7 +409,8 @@ void ChartTool::setChartType(ChartType type, ChartSubtype subtype)
         command->setChartType(type, subtype);
         canvas()->addCommand(command);
     }
-    foreach (QWidget *w, optionWidgets()) {
+    const auto allOptionWidgets = optionWidgets();
+    for (QWidget *w : allOptionWidgets) {
         ConfigWidgetBase *cw = dynamic_cast<ConfigWidgetBase *>(w);
         if (cw) {
             cw->updateData();

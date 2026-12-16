@@ -34,7 +34,7 @@ KoShapeReorderCommand::KoShapeReorderCommand(const QList<KoShape *> &shapes, QLi
     , d(new KoShapeReorderCommandPrivate(shapes, newIndexes))
 {
     Q_ASSERT(shapes.count() == newIndexes.count());
-    foreach (KoShape *shape, shapes)
+    for (KoShape *shape : shapes)
         d->previousIndexes.append(shape->zIndex());
 
     setText(kundo2_i18n("Reorder shapes"));

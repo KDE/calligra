@@ -363,7 +363,7 @@ void TestFrameLayout::testCreateNewFrameForPage()
     styles.insert(style5.name(), style5);
 
     KWPageManager manager;
-    foreach (const QString &styleName, pages) {
+    for (const QString &styleName : std::as_const(pages)) {
         QVERIFY(styles.contains(styleName));
         manager.appendPage(styles[styleName]);
     }
@@ -380,7 +380,8 @@ void TestFrameLayout::testCreateNewFrameForPage()
 
     frameLayout.createNewFramesForPage(pageNumber);
     QCOMPARE(tfs.frameCount(), expectedFrameCount);
-    foreach (KoShape *shape, tfs.shapes()) {
+    const auto allShapes = tfs.shapes();
+    for (KoShape *shape : allShapes) {
         QVERIFY(page.rect().contains(shape->position()));
     }
 }
@@ -700,7 +701,8 @@ void TestFrameLayout::testPageBackground()
     QCOMPARE(bfl.m_backgroundFrameSet->frameCount(), 2);
 
     KWFrameSet *bfs = bfl.m_backgroundFrameSet;
-    foreach (KoShape *shape, bfs->shapes()) {
+    const auto allShapes = bfs->shapes();
+    for (KoShape *shape : allShapes) {
         QCOMPARE(shape->background(), page1.pageStyle().background());
     }
 
@@ -718,8 +720,10 @@ void TestFrameLayout::addFS(KWFrameSet *fs)
 
 void TestFrameLayout::removeAllFrames()
 {
-    foreach (KWFrameSet *fs, m_frames) {
-        foreach (KoShape *shape, fs->shapes()) {
+    const auto frames = m_frames;
+    for (KWFrameSet *fs : frames) {
+        const auto allShapes = fs->shapes();
+        for (KoShape *shape : allShapes) {
             fs->removeShape(shape);
             delete shape;
         }

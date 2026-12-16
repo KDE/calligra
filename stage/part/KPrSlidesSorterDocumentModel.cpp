@@ -168,7 +168,7 @@ QMimeData *KPrSlidesSorterDocumentModel::mimeData(const QModelIndexList &indexes
 
     QList<KoPAPageBase *> slides = map.values();
 
-    foreach (KoPAPageBase *slide, slides) {
+    for (KoPAPageBase *slide : std::as_const(slides)) {
         stream << QVariant::fromValue(qulonglong((void *)slide));
     }
 
@@ -263,7 +263,8 @@ void KPrSlidesSorterDocumentModel::doDrop(QList<KoPAPageBase *> slides, KoPAPage
     Qt::KeyboardModifiers modifiers = QApplication::keyboardModifiers();
     bool enableMove = true;
 
-    foreach (KoPAPageBase *slide, slides) {
+    const auto allAllSlides = slides;
+    for (KoPAPageBase *slide : allAllSlides) {
         if (!m_document->pages(false).contains(slide)) {
             KoPAPageBase *newSlide = slide;
             slides.replace(slides.indexOf(slide), newSlide);
@@ -314,7 +315,8 @@ void KPrSlidesSorterDocumentModel::doDrop(QList<KoPAPageBase *> slides, KoPAPage
     switch (action) {
     case Qt::MoveAction: {
         // You can't move slides that not belong to the current document
-        foreach (KoPAPageBase *slide, slides) {
+        const auto allSlides = slides;
+        for (KoPAPageBase *slide : allSlides) {
             if (!m_document->pages(false).contains(slide)) {
                 slides.removeAll(slide);
             }

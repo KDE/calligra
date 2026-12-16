@@ -72,7 +72,7 @@ KarbonPaletteBarWidget::KarbonPaletteBarWidget(Qt::Orientation orientation, QWid
         if (lastPalette == DocumentColorsName) {
             r = &m_documentColors;
         } else {
-            foreach (KoResource *res, resources) {
+            for (KoResource *res : std::as_const(resources)) {
                 if (res->name() == lastPalette) {
                     r = res;
                     break;
@@ -146,7 +146,7 @@ void KarbonPaletteBarWidget::selectPalette()
         action->setChecked(true);
     }
 
-    foreach (KoResource *r, resources) {
+    for (KoResource *r : std::as_const(resources)) {
         QAction *a = palletteMenu.addAction(r->name());
         if (r == m_colorBar->palette()) {
             a->setCheckable(true);
@@ -190,7 +190,8 @@ void KarbonPaletteBarWidget::updateDocumentColors()
 
     QMap<uint, QColor> colors;
 
-    foreach (KoShape *shape, canvas->shapeManager()->shapes()) {
+    const auto allShapes = canvas->shapeManager()->shapes();
+    for (KoShape *shape : allShapes) {
         QSharedPointer<KoShapeBackground> fill = shape->background();
         if (fill) {
             QSharedPointer<KoColorBackground> cbg = qSharedPointerDynamicCast<KoColorBackground>(shape->background());
@@ -200,7 +201,8 @@ void KarbonPaletteBarWidget::updateDocumentColors()
             }
             QSharedPointer<KoGradientBackground> gbg = qSharedPointerDynamicCast<KoGradientBackground>(shape->background());
             if (gbg) {
-                foreach (const QGradientStop &stop, gbg->gradient()->stops()) {
+                const auto allStops = gbg->gradient()->stops();
+                for (const QGradientStop &stop : allStops) {
                     colors.insert(qHash(stop.second), stop.second);
                 }
             }
@@ -212,7 +214,8 @@ void KarbonPaletteBarWidget::updateDocumentColors()
                 if (lb->lineStyle() == Qt::SolidLine) {
                     colors.insert(qHash(lb->color()), lb->color());
                 } else if (lb->lineBrush().gradient()) {
-                    foreach (const QGradientStop &stop, lb->lineBrush().gradient()->stops()) {
+                    const auto allAllStops = lb->lineBrush().gradient()->stops();
+                    for (const QGradientStop &stop : allAllStops) {
                         colors.insert(qHash(stop.second), stop.second);
                     }
                 }
@@ -224,7 +227,7 @@ void KarbonPaletteBarWidget::updateDocumentColors()
     for (int i = 0; i < colorCount; ++i) {
         m_documentColors.remove(m_documentColors.getColor(0));
     }
-    foreach (const QColor &c, colors) {
+    for (const QColor &c : std::as_const(colors)) {
         KoColorSetEntry e;
         e.color = c;
         m_documentColors.add(e);

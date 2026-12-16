@@ -143,7 +143,7 @@ bool parseSummaryInformationStream(POLE::Storage &storage, SummaryInformationPro
 template<typename T>
 const T *get(const PowerPointStructs &pps, quint32 offset)
 {
-    foreach (const PowerPointStruct &p, pps.anon) {
+    for (const PowerPointStruct &p : std::as_const(pps.anon)) {
         if (p.anon.is<T>() && p.anon.get<T>()->streamOffset == offset) {
             return p.anon.get<T>();
         } else if (p.anon.is<MasterOrSlideContainer>()) {
@@ -162,7 +162,7 @@ void parsePersistDirectory(const PowerPointStructs &pps, const UserEditAtom *use
     const PersistDirectoryAtom *persistDirectoryAtom = get<PersistDirectoryAtom>(pps, userEditAtom->offsetPersistDirectory);
     if (!persistDirectoryAtom)
         return;
-    foreach (const PersistDirectoryEntry &pde, persistDirectoryAtom->rgPersistDirEntry) {
+    for (const PersistDirectoryEntry &pde : std::as_const(persistDirectoryAtom->rgPersistDirEntry)) {
         for (int i = 0; i < pde.rgPersistOffset.size(); ++i) {
             if (!persistDirectory.contains(pde.persistId + i)) {
                 persistDirectory[pde.persistId + i] = pde.rgPersistOffset[i];
@@ -329,7 +329,7 @@ const MSO::MasterOrSlideContainer *ParsedPresentation::getMaster(const SlideCont
     // record is a MainMasterContainer record (MS-PPT 2.5.10)
     if (!slide)
         return nullptr;
-    foreach (const MasterPersistAtom &m, documentContainer->masterList.rgMasterPersistAtom) {
+    for (const MasterPersistAtom &m : std::as_const(documentContainer->masterList.rgMasterPersistAtom)) {
         if (m.masterId == slide->slideAtom.masterIdRef) {
             quint32 offset = persistDirectory[m.persistIdRef];
             return get<MasterOrSlideContainer>(presentation, offset);

@@ -135,7 +135,8 @@ void KoFontFamilyAction::setFont(const QString &family)
     // Suppress triggered(QString) signal and prevent recursive call to ourself.
     d->settingFont++;
 
-    foreach (QWidget *w, createdWidgets()) {
+    const auto ws = createdWidgets();
+    for (QWidget *w : ws) {
         KoFontComboBox *cb = qobject_cast<KoFontComboBox *>(w);
         debugTextShape << "\tw=" << w << "cb=" << cb;
 

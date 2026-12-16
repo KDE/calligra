@@ -52,7 +52,7 @@ void DocxStyleWriter::read()
 
     QList<KoOdfStyle *> defaultStyles = manager->defaultStyles();
     m_documentWriter->startElement("w:docDefaults");
-    foreach (KoOdfStyle *style, defaultStyles) {
+    for (KoOdfStyle *style : std::as_const(defaultStyles)) {
         if (!style->isFromStylesXml()) {
             continue;
         }
@@ -80,7 +80,7 @@ void DocxStyleWriter::read()
     m_documentWriter->endElement(); // w:docDefaults
 
     QList<KoOdfStyle *> styles = manager->styles();
-    foreach (KoOdfStyle *style, styles) {
+    for (KoOdfStyle *style : std::as_const(styles)) {
         if (!style->isFromStylesXml()) {
             continue;
         }

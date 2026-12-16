@@ -206,7 +206,7 @@ void processRecordForHeader(QDomElement e, QTextStream &out)
     processEnumsForHeader(typeNodes, out);
 
     // getters and setters
-    foreach (const Field &f, fields) {
+    for (const Field &f : std::as_const(fields)) {
         out << "    " << f.type << " " << f.getterName() << "(";
         if (f.isArray)
             out << " unsigned index ";
@@ -822,7 +822,7 @@ void processRecordForImplementation(QDomElement e, QTextStream &out)
     // private class
     out << "class " << className << "::Private\n{\n"
         << "public:\n";
-    foreach (const Field &f, fields) {
+    for (const Field &f : std::as_const(fields)) {
         if (f.isArray)
             out << "    std::vector<" << f.type << "> " << f.name << ";\n";
         else if (!f.isStringLength)
@@ -839,7 +839,7 @@ void processRecordForImplementation(QDomElement e, QTextStream &out)
     // constructor
     out << className << "::" << className << "(Swinder::Workbook *book)\n";
     out << "    : Record(book), d(new Private)\n{\n";
-    foreach (const Field &f, fields) {
+    for (const Field &f : std::as_const(fields)) {
         if (f.isArray || f.isStringLength)
             continue;
         QString val;
@@ -881,7 +881,7 @@ void processRecordForImplementation(QDomElement e, QTextStream &out)
     processEnumsForImplementation(typeNodes, className, out);
 
     // getters and setters
-    foreach (const Field &f, fields) {
+    for (const Field &f : std::as_const(fields)) {
         if (f.isStringLength)
             continue;
 
@@ -904,7 +904,7 @@ void processRecordForImplementation(QDomElement e, QTextStream &out)
         out << " = " << f.name << ";\n";
 
         if (f.isArrayLength) {
-            foreach (const Field &af, f.arrayFields) {
+            for (const Field &af : std::as_const(f.arrayFields)) {
                 out << "    d->" << af.name << ".resize(" << f.name << ");\n";
             }
         }

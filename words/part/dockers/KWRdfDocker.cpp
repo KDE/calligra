@@ -119,7 +119,7 @@ void KWRdfDocker::showSemanticViewContextMenu(const QPoint &position)
         }
     }
     if (actions.count() > 0) {
-        foreach (QAction *a, actions) {
+        for (QAction *a : std::as_const(actions)) {
             menu->addAction(a);
         }
         menu->exec(widgetDocker.semanticView->mapToGlobal(position));

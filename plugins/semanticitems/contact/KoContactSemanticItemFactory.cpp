@@ -83,7 +83,8 @@ void KoContactSemanticItemFactory::updateSemanticItems(QList<hKoRdfBasicSemantic
         hKoRdfBasicSemanticItem newSemanticItem(new KoRdfFoaF(0, rdf, it));
 
         const QString newItemLs = newSemanticItem->linkingSubject().toString();
-        foreach (hKoRdfBasicSemanticItem semItem, oldSemanticItems) {
+        const auto semItems = oldSemanticItems;
+        for (hKoRdfBasicSemanticItem semItem : semItems) {
             if (newItemLs == semItem->linkingSubject().toString()) {
                 oldSemanticItems.removeAll(semItem);
                 newSemanticItem = 0;
@@ -96,7 +97,7 @@ void KoContactSemanticItemFactory::updateSemanticItems(QList<hKoRdfBasicSemantic
         }
     }
 
-    foreach (hKoRdfBasicSemanticItem semItem, oldSemanticItems) {
+    for (hKoRdfBasicSemanticItem semItem : std::as_const(oldSemanticItems)) {
         semanticItems.removeAll(semItem);
     }
 
@@ -104,7 +105,7 @@ void KoContactSemanticItemFactory::updateSemanticItems(QList<hKoRdfBasicSemantic
     if (semanticItems.empty() && m->statementCount()) {
         kDebug(30015) << "foaf() have data, but no foafs!" << Qt::endl;
         QList<Soprano::Statement> allStatements = m->listStatements().allElements();
-        foreach (Soprano::Statement s, allStatements) {
+        for (Soprano::Statement s : std::as_const(allStatements)) {
             kDebug(30015) << s;
         }
     }

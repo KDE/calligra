@@ -128,7 +128,8 @@ private Q_SLOTS:
             }
         } else {
             QRegExp pattern(QString(slideNamePattern).replace("%1", "(\\d+)"));
-            foreach (const QString &name, dir.entryList()) {
+            const auto allEntryList = dir.entryList();
+            for (const QString &name : allEntryList) {
                 if (pattern.indexIn(name) != -1) {
                     bool ok;
                     int slideNumber = pattern.cap(1).toInt(&ok);

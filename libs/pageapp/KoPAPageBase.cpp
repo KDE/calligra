@@ -78,7 +78,7 @@ void KoPAPageBase::saveOdfLayers(KoPASavingContext &paContext) const
 {
     QList<KoShape *> shapes(this->shapes());
     std::sort(shapes.begin(), shapes.end(), KoShape::compareShapeZIndex);
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         KoShapeLayer *layer = dynamic_cast<KoShapeLayer *>(shape);
         if (layer) {
             paContext.addLayerForSaving(layer);
@@ -98,7 +98,7 @@ void KoPAPageBase::saveOdfShapes(KoShapeSavingContext &context) const
 
     std::sort(tlshapes.begin(), tlshapes.end(), KoShape::compareShapeZIndex);
 
-    foreach (KoShape *shape, tlshapes) {
+    for (KoShape *shape : std::as_const(tlshapes)) {
         shape->saveOdf(context);
     }
 }
@@ -224,7 +224,8 @@ QRectF KoPAPageBase::boundingRect() const
 QRectF KoPAPageBase::contentRect() const
 {
     QRectF bb;
-    foreach (KoShape *layer, shapes()) {
+    const auto allShapes = shapes();
+    for (KoShape *layer : allShapes) {
         if (bb.isNull()) {
             bb = layer->boundingRect();
         } else {

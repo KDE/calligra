@@ -83,7 +83,7 @@ void Find::findImplementation(const QString &pattern, KoFindBase::KoFindMatchLis
 void Find::clearMatches()
 {
     KoFindMatchList list = matches();
-    foreach (const KoFindMatch &match, list) {
+    for (const KoFindMatch &match : std::as_const(list)) {
         d->currentSheetView->setHighlighted(match.location().value<Cell>().cellPosition(), false);
     }
 }

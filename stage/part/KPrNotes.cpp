@@ -106,7 +106,8 @@ void KPrNotes::saveOdf(KoShapeSavingContext &context) const
     writer.endElement(); // draw:page-thumbnail
 
     KoShapeLayer *layer = static_cast<KoShapeLayer *>(shapes().last());
-    foreach (KoShape *shape, layer->shapes()) {
+    const auto allShapes = layer->shapes();
+    for (KoShape *shape : allShapes) {
         if (shape != m_textShape && shape != m_thumbnailShape) {
             shape->saveOdf(context);
         }

@@ -31,7 +31,7 @@ void MusicTool::activate(ToolActivation toolActivation, const QSet<KoShape *> &s
     Q_UNUSED(toolActivation);
     // debugMusic ;
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         m_musicshape = dynamic_cast<MusicShape *>(shape);
         if (m_musicshape)
             break;

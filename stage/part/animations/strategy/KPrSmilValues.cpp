@@ -82,7 +82,7 @@ bool KPrSmilValues::loadValues(const QString &values, const QString &keyTimes, c
         return false;
     }
 
-    foreach (const QString &value, valuesList) {
+    for (const QString &value : std::as_const(valuesList)) {
         KPrFormulaParser parser(value, m_shape, m_textBlockData, KPrFormulaParser::Values);
         if (!parser.valid()) {
             return false;
@@ -144,7 +144,7 @@ bool KPrSmilValues::saveOdf(KoPASavingContext &paContext) const
     KoXmlWriter &writer = paContext.xmlWriter();
     // values
     QString values;
-    foreach (const KPrFormulaParser &valueParser, m_values) {
+    for (const KPrFormulaParser &valueParser : std::as_const(m_values)) {
         if (values.isEmpty()) {
             values = QString("%1").arg(valueParser.formula());
         } else {
@@ -161,7 +161,7 @@ bool KPrSmilValues::saveOdf(KoPASavingContext &paContext) const
     }
     // keyTimes
     QString keyTimes;
-    foreach (qreal time, m_times) {
+    for (qreal time : std::as_const(m_times)) {
         if (keyTimes.isEmpty()) {
             keyTimes = QString("%1").arg(time);
         } else {

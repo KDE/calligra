@@ -22,7 +22,8 @@ void KoInputDeviceHandlerRegistry::init()
     config.group = "calligra";
     KoPluginLoader::load(QStringLiteral("calligra/devices"), config);
 
-    foreach (const QString &id, keys()) {
+    const auto allKeys = keys();
+    for (const QString &id : allKeys) {
         KoInputDeviceHandler *d = value(id);
         if (d)
             d->start();
@@ -31,13 +32,15 @@ void KoInputDeviceHandlerRegistry::init()
 
 KoInputDeviceHandlerRegistry::~KoInputDeviceHandlerRegistry()
 {
-    foreach (const QString &id, keys()) {
+    const auto allAllKeys = keys();
+    for (const QString &id : allAllKeys) {
         KoInputDeviceHandler *d = value(id);
         if (d) {
             d->stop();
         }
     }
-    foreach (const QString &id, keys()) {
+    const auto allKeys = keys();
+    for (const QString &id : allKeys) {
         get(id)->deleteLater();
     }
     // just leak on exit -- we get into trouble for explicitly

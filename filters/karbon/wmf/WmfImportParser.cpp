@@ -386,7 +386,7 @@ void WMFImportParser::drawPolyPolygon(Libwmf::WmfDeviceContext &context, QList<Q
 
     QString path;
     QPointF p;
-    foreach (const QPolygon &poly, listPa) {
+    for (const QPolygon &poly : std::as_const(listPa)) {
         int pointCount = poly.size();
         if (pointCount <= 1)
             continue;

@@ -115,7 +115,7 @@ int Bar::staffElementCount(Staff *staff) const
 {
     Q_ASSERT(staff);
     int cnt = 0;
-    foreach (StaffElement *e, d->staffElements) {
+    for (StaffElement *e : std::as_const(d->staffElements)) {
         if (e->staff() == staff) {
             cnt++;
         }
@@ -127,7 +127,7 @@ StaffElement *Bar::staffElement(Staff *staff, int index)
 {
     Q_ASSERT(staff);
     int cnt = 0;
-    foreach (StaffElement *e, d->staffElements) {
+    for (StaffElement *e : std::as_const(d->staffElements)) {
         if (e->staff() == staff) {
             if (cnt == index)
                 return e;

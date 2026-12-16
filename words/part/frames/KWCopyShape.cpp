@@ -66,7 +66,7 @@ void KWCopyShape::paint(QPainter &painter, const KoViewConverter &converter, KoS
 
         KWPage copypage = m_pageManager->page(this);
         Q_ASSERT(copypage.isValid());
-        foreach (KoShape *shape, sortedObjects) {
+        for (KoShape *shape : std::as_const(sortedObjects)) {
             painter.save();
             if (shape != m_original) {
                 painter.setTransform(shape->absoluteTransformation(&converter) * baseMatrix);
@@ -136,7 +136,8 @@ QRectF KWCopyShape::boundingRect() const
 
     KoShapeContainer *container = dynamic_cast<KoShapeContainer *>(m_original);
     if (container) {
-        foreach (KoShape *shape, container->shapes()) {
+        const auto allShapes = container->shapes();
+        for (KoShape *shape : allShapes) {
             bb |= shape->boundingRect().translated(offset);
         }
     }

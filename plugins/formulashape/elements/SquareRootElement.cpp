@@ -50,7 +50,8 @@ void SquareRootElement::layout(const AttributeManager *am)
     setBaseLine(baseLine() + childOffset.y());
 
     // Adapt the children's positions to the new offset
-    foreach (BasicElement *element, childElements())
+    const auto allChildElements = childElements();
+    for (BasicElement *element : allChildElements)
         element->setOrigin(element->origin() + childOffset);
 
     QRectF rect = childrenBoundingRect();

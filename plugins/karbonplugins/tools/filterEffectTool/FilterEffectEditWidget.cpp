@@ -88,7 +88,7 @@ FilterEffectEditWidget::FilterEffectEditWidget(QWidget *parent)
     inputs << ConnectionSource::StrokePaint;
 
     m_defaultSourceSelector = new KComboBox(this);
-    foreach (ConnectionSource::SourceType source, inputs) {
+    for (ConnectionSource::SourceType source : std::as_const(inputs)) {
         m_defaultSourceSelector->addItem(ConnectionSource::typeToString(source));
     }
     m_defaultSourceSelector->hide();
@@ -190,7 +190,7 @@ void FilterEffectEditWidget::removeSelectedItem()
             KoFilterEffect *nextEffect = filterEffects[i];
             QList<QString> inputs = nextEffect->inputs();
             int inputIndex = 0;
-            foreach (const QString &input, inputs) {
+            for (const QString &input : std::as_const(inputs)) {
                 if (input == effect->output()) {
                     InputChangeData data(nextEffect, inputIndex, input, "");
                     changeData.append(data);
@@ -205,7 +205,7 @@ void FilterEffectEditWidget::removeSelectedItem()
         QString outputName = ConnectionSource::typeToString(item.type());
         QList<QString> inputs = effect->inputs();
         int inputIndex = 0;
-        foreach (const QString &input, inputs) {
+        for (const QString &input : std::as_const(inputs)) {
             if (input == outputName) {
                 InputChangeData data(effect, inputIndex, input, "");
                 changeData.append(data);
@@ -268,7 +268,7 @@ void FilterEffectEditWidget::connectionCreated(ConnectionSource source, Connecti
             }
             if (renameOutput) {
                 QSet<QString> uniqueOutputNames;
-                foreach (KoFilterEffect *effect, filterEffects) {
+                for (KoFilterEffect *effect : std::as_const(filterEffects)) {
                     uniqueOutputNames.insert(effect->output());
                 }
                 int index = 0;
@@ -283,7 +283,8 @@ void FilterEffectEditWidget::connectionCreated(ConnectionSource source, Connecti
                 for (int i = sourceEffectIndex + 1; i < targetEffectIndex; ++i) {
                     KoFilterEffect *effect = filterEffects[i];
                     int inputIndex = 0;
-                    foreach (const QString &input, effect->inputs()) {
+                    const auto allInputs = effect->inputs();
+                    for (const QString &input : allInputs) {
                         if (input.isEmpty() && (i == sourceEffectIndex + 1 || input == sourceName)) {
                             InputChangeData data(effect, inputIndex, input, newOutputName);
                             changeData.append(data);
@@ -494,7 +495,8 @@ void FilterEffectEditWidget::defaultSourceChanged(int index)
 
     InputChangeData data;
     int inputIndex = 0;
-    foreach (const QString &input, filterEffect->inputs()) {
+    const auto allInputs = filterEffect->inputs();
+    for (const QString &input : allInputs) {
         if (input == oldInput || (effectIndex == 0 && oldInput == defInput)) {
             data = InputChangeData(filterEffect, inputIndex, input, newInput);
             break;

@@ -33,7 +33,8 @@ SectionGroup::SectionGroup(SectionGroup *parent)
 SectionGroup::SectionGroup(const SectionGroup &_rhs)
     : m_parent(nullptr)
 {
-    foreach (Section *section, _rhs.m_children) {
+    const auto children = _rhs.m_children;
+    for (Section *section : children) {
         insertSection(new Section(*section));
     }
 }

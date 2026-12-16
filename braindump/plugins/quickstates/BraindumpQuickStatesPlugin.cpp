@@ -46,8 +46,10 @@ BraindumpQuickStatesPlugin::BraindumpQuickStatesPlugin(QObject *parent, const QS
     KActionMenu *actionMenu = new KActionMenu(i18n("States"), this);
     actionCollection()->addAction("States", actionMenu);
 
-    foreach (const QString &catId, StatesRegistry::instance()->categorieIds()) {
-        foreach (const QString &stateId, StatesRegistry::instance()->stateIds(catId)) {
+    const auto allCategorieIds = StatesRegistry::instance()->categorieIds();
+    for (const QString &catId : allCategorieIds) {
+        const auto allStateIds = StatesRegistry::instance()->stateIds(catId);
+        for (const QString &stateId : allStateIds) {
             const State *state = StatesRegistry::instance()->state(catId, stateId);
             QAction *action = new QAction(state->name(), this);
             actionCollection()->addAction(QString("State_%1_%2").arg(catId).arg(stateId), action);

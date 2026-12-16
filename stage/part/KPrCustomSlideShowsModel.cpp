@@ -140,7 +140,7 @@ QMimeData *KPrCustomSlideShowsModel::mimeData(const QModelIndexList &indexes) co
 
     QList<KoPAPageBase *> slides = map.values();
 
-    foreach (KoPAPageBase *slide, slides) {
+    for (KoPAPageBase *slide : std::as_const(slides)) {
         stream << QVariant::fromValue(qulonglong((void *)slide));
     }
 
@@ -275,7 +275,7 @@ void KPrCustomSlideShowsModel::removeSlidesByIndexes(const QModelIndexList &page
     QList<KoPAPageBase *> slides;
     QList<int> indexesList;
 
-    foreach (const QModelIndex &index, pageIndexes) {
+    for (const QModelIndex &index : pageIndexes) {
         indexesList.append(index.row());
     }
 
@@ -301,7 +301,7 @@ bool KPrCustomSlideShowsModel::doCustomSlideShowAction(const CustomShowActions &
     if (action == KPrCustomSlideShowsModel::SlidesAdd) {
         // insert the slides on the current custom show
         int i = beginRow;
-        foreach (KoPAPageBase *page, slides) {
+        for (KoPAPageBase *page : slides) {
             selectedSlideShow.insert(i, page);
             i++;
         }
@@ -313,7 +313,7 @@ bool KPrCustomSlideShowsModel::doCustomSlideShowAction(const CustomShowActions &
             beginRow = selectedSlideShow.count();
         }
         int i = 0;
-        foreach (KoPAPageBase *page, slides) {
+        for (KoPAPageBase *page : slides) {
             int from = selectedSlideShow.indexOf(page);
             if (from < beginRow) {
                 selectedSlideShow.move(from, beginRow - 1);
@@ -330,7 +330,7 @@ bool KPrCustomSlideShowsModel::doCustomSlideShowAction(const CustomShowActions &
         // more than one copy of the same slide.
         std::sort(indexes.begin(), indexes.end());
         int i = 0;
-        foreach (int row, indexes) {
+        for (int row : indexes) {
             selectedSlideShow.removeAt(row - i);
             i++;
         }

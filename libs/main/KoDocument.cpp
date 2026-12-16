@@ -737,11 +737,13 @@ void KoDocument::setReadWrite(bool readwrite)
     setAutoSave(d->autoSaveDelay);
 
     // XXX: this doesn't belong in KoDocument
-    foreach (KoView *view, d->parentPart->views()) {
+    const auto allViews = d->parentPart->views();
+    for (KoView *view : allViews) {
         view->updateReadWrite(readwrite);
     }
 
-    foreach (KoMainWindow *mainWindow, d->parentPart->mainWindows()) {
+    const auto allMainWindows = d->parentPart->mainWindows();
+    for (KoMainWindow *mainWindow : allMainWindows) {
         mainWindow->setReadWrite(readwrite);
     }
 }

@@ -163,7 +163,8 @@ void KWDocumentStatistics::updateData()
     d->running = true;
     reset();
 
-    foreach (KWFrameSet *fs, d->document->frameSets()) {
+    const auto allFrameSets = d->document->frameSets();
+    for (KWFrameSet *fs : allFrameSets) {
         QPointer<KWTextFrameSet> tfs = dynamic_cast<KWTextFrameSet *>(fs);
         if (!tfs)
             continue;

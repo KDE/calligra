@@ -23,7 +23,7 @@ KoPathShapeMarkerCommand::KoPathShapeMarkerCommand(const QList<KoPathShape *> &s
     setText(kundo2_i18n("Set marker"));
 
     // save old markers
-    foreach (KoPathShape *shape, m_shapes) {
+    for (KoPathShape *shape : std::as_const(m_shapes)) {
         m_oldMarkers.append(shape->marker(position));
     }
 }
@@ -33,7 +33,7 @@ KoPathShapeMarkerCommand::~KoPathShapeMarkerCommand() = default;
 void KoPathShapeMarkerCommand::redo()
 {
     KUndo2Command::redo();
-    foreach (KoPathShape *shape, m_shapes) {
+    for (KoPathShape *shape : std::as_const(m_shapes)) {
         shape->setMarker(m_marker, m_position);
         shape->update();
     }
@@ -43,7 +43,7 @@ void KoPathShapeMarkerCommand::undo()
 {
     KUndo2Command::undo();
     QList<KoMarker *>::ConstIterator markerIt = m_oldMarkers.constBegin();
-    foreach (KoPathShape *shape, m_shapes) {
+    for (KoPathShape *shape : std::as_const(m_shapes)) {
         shape->setMarker(*markerIt, m_position);
         shape->update();
         ++markerIt;

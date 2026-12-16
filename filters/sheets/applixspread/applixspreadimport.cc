@@ -330,7 +330,7 @@ KoFilter::ConversionStatus APPLIXSPREADImport::convert(const QByteArray& from, c
             int fg = -1; // fg = foregound
 
             const QStringList typeCharList = typeCharStr.split(',', Qt::SkipEmptyParts);
-            Q_FOREACH(const QString& typeChar, typeCharList) {
+            for (const QString &typeChar : typeCharList) {
                 // Output
                 qDebug() << "typeChar: " << typeChar;
 
@@ -365,7 +365,7 @@ KoFilter::ConversionStatus APPLIXSPREADImport::convert(const QByteArray& from, c
             int align = 0, valign = 0;
 
             const QStringList typeFormList = typeFormStr.split(',', Qt::SkipEmptyParts);
-            Q_FOREACH(const QString& typeFormat, typeFormList) {
+            for (const QString &typeFormat : typeFormList) {
                 // Grep horizontal alignment
                 if (typeFormat == "1") {
                     qDebug() << " = left align";
@@ -393,7 +393,6 @@ KoFilter::ConversionStatus APPLIXSPREADImport::convert(const QByteArray& from, c
                 }
             }
 
-
             /********************************************************************
              * examine cell format String, split it up in basic parts           *
              ********************************************************************/
@@ -406,8 +405,7 @@ KoFilter::ConversionStatus APPLIXSPREADImport::convert(const QByteArray& from, c
             int bottombrushstyle = 0, bottombrushcolor = 1, bottomfg_bg = 1;
 
             const QStringList typeCellList = typeCellStr.split(',', Qt::SkipEmptyParts);
-            Q_FOREACH(/*can't use const QString&*/ QString typeCell, typeCellList) {
-
+            for (/*can't use const QString&*/ QString typeCell : typeCellList) {
                 if (typeCell[0] == 'T') {
                     qDebug() << " = top";
                     transPenFormat(typeCell, &topPenWidth, &topPenStyle);
@@ -458,12 +456,7 @@ KoFilter::ConversionStatus APPLIXSPREADImport::convert(const QByteArray& from, c
                 else {
                     qDebug() << "   = ??? unknown typeCell" << typeCell;
                 }
-
             }
-
-
-
-
 
             QString col;
 
@@ -903,7 +896,7 @@ APPLIXSPREADImport::readColormap(QTextStream &stream,  QList<t_mycolor*> &mcol)
 
     qDebug() << "... done" << mcol.size();
 
-    foreach(t_mycolor* emp, mcol) {
+    for (t_mycolor *emp : std::as_const(mcol)) {
         printf(" c:%3d m:%3d y:%3d k:%3d   r:%3d g:%3d b:%3d\n",
                emp->c, emp->m, emp->y, emp->k, emp->r, emp->g, emp->b);
     }

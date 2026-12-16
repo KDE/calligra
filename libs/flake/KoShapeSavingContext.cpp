@@ -66,7 +66,8 @@ KoShapeSavingContextPrivate::KoShapeSavingContextPrivate(KoXmlWriter &w, KoGenSt
 
 KoShapeSavingContextPrivate::~KoShapeSavingContextPrivate()
 {
-    foreach (KoSharedSavingData *data, sharedData) {
+    const auto datas = sharedData;
+    for (KoSharedSavingData *data : datas) {
         delete data;
     }
 }
@@ -174,7 +175,8 @@ KoElementReference KoShapeSavingContext::existingXmlid(const void *referent)
 void KoShapeSavingContext::clearXmlIds(const QString &prefix)
 {
     if (d->prefixedReferences.contains(prefix)) {
-        foreach (const void *ptr, d->prefixedReferences[prefix]) {
+        const auto ptrs = d->prefixedReferences[prefix];
+        for (const void *ptr : ptrs) {
             d->references.remove(ptr);
         }
         d->prefixedReferences.remove(prefix);
@@ -194,7 +196,7 @@ void KoShapeSavingContext::addLayerForSaving(const KoShapeLayer *layer)
 void KoShapeSavingContext::saveLayerSet(KoXmlWriter &xmlWriter) const
 {
     xmlWriter.startElement("draw:layer-set");
-    foreach (const KoShapeLayer *layer, d->layers) {
+    for (const KoShapeLayer *layer : std::as_const(d->layers)) {
         xmlWriter.startElement("draw:layer");
         xmlWriter.addAttribute("draw:name", layer->name());
         if (layer->isGeometryProtected())
@@ -260,7 +262,7 @@ void KoShapeSavingContext::addDataCenter(KoDataCenterBase *dataCenter)
 bool KoShapeSavingContext::saveDataCenter(KoStore *store, KoXmlWriter *manifestWriter)
 {
     bool ok = true;
-    foreach (KoDataCenterBase *dataCenter, d->dataCenters) {
+    for (KoDataCenterBase *dataCenter : std::as_const(d->dataCenters)) {
         ok = ok && dataCenter->completeSaving(store, manifestWriter, this);
         // debugFlake << "ok" << ok;
     }

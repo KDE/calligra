@@ -186,7 +186,8 @@ void KWTextFrameSet::setPageStyle(const KWPageStyle &style)
     // TODO: check if this is really needed here, when KWFrameLayout::layoutFramesOnPage() also
     // ensures the background is set. Especially as the separator data is only set there to the text background shape
     if (style.isValid()) {
-        foreach (KoShape *shape, shapes()) {
+        const auto allShapes = shapes();
+        for (KoShape *shape : allShapes) {
             shape->setBackground(style.background());
         }
     }

@@ -254,7 +254,7 @@ QVariant KPrShapeAnimations::headerData(int section, Qt::Orientation orientation
 void KPrShapeAnimations::dump() const
 {
     debugStageAnimation << "Share animations:";
-    foreach (KPrAnimationStep *step, m_shapeAnimations) {
+    for (KPrAnimationStep *step : std::as_const(m_shapeAnimations)) {
         debugStageAnimation << "  Step:";
         for (int i = 0; i < step->animationCount(); i++) {
             QAbstractAnimation *animation = step->animationAt(i);
@@ -282,7 +282,7 @@ int KPrShapeAnimations::rowCount(const QModelIndex &parent) const
         return 0;
     }
     int rowCount = 0;
-    foreach (KPrAnimationStep *step, m_shapeAnimations) {
+    for (KPrAnimationStep *step : std::as_const(m_shapeAnimations)) {
         for (int i = 0; i < step->animationCount(); i++) {
             QAbstractAnimation *animation = step->animationAt(i);
             if (KPrAnimationSubStep *a = dynamic_cast<KPrAnimationSubStep *>(animation)) {
@@ -710,7 +710,7 @@ bool KPrShapeAnimations::setNodeType(KPrShapeAnimation *animation, const KPrShap
                 newSubStep->addAnimation(oldSubStep->takeAnimation(oldSubStep->indexOfAnimation(animation)));
             }
             if (!movedChildren.isEmpty()) {
-                foreach (KPrShapeAnimation *anim, movedChildren) {
+                for (KPrShapeAnimation *anim : std::as_const(movedChildren)) {
                     if ((oldSubStep->indexOfAnimation(anim) >= 0) && (oldSubStep->indexOfAnimation(anim) < oldSubStep->animationCount())) {
                         newSubStep->addAnimation(oldSubStep->takeAnimation(oldSubStep->indexOfAnimation(anim)));
                     }
@@ -727,7 +727,7 @@ bool KPrShapeAnimations::setNodeType(KPrShapeAnimation *animation, const KPrShap
             } else {
                 movedSubSteps.insert(0, newSubStep);
             }
-            foreach (KPrAnimationSubStep *subStep, movedSubSteps) {
+            for (KPrAnimationSubStep *subStep : std::as_const(movedSubSteps)) {
                 newStep->addAnimation(subStep);
             }
         }
@@ -832,7 +832,7 @@ KoShape *KPrShapeAnimations::shapeByIndex(const QModelIndex &index) const
 QModelIndex KPrShapeAnimations::indexByShape(KoShape *shape) const
 {
     int rowCount = 0;
-    foreach (KPrAnimationStep *step, m_shapeAnimations) {
+    for (KPrAnimationStep *step : std::as_const(m_shapeAnimations)) {
         for (int i = 0; i < step->animationCount(); i++) {
             QAbstractAnimation *animation = step->animationAt(i);
             if (KPrAnimationSubStep *a = dynamic_cast<KPrAnimationSubStep *>(animation)) {
@@ -904,7 +904,7 @@ KPrShapeAnimation *KPrShapeAnimations::animationByRow(int row, int *pGroup, KPrS
     int rowCount = 0;
     int groupCount = 0;
     KPrShapeAnimation::NodeType currentNodeType = KPrShapeAnimation::OnClick;
-    foreach (KPrAnimationStep *step, m_shapeAnimations) {
+    for (KPrAnimationStep *step : std::as_const(m_shapeAnimations)) {
         int stepChild = -1;
         if (step->animationCount() > 0) {
             currentNodeType = KPrShapeAnimation::OnClick;
@@ -1106,7 +1106,7 @@ void KPrShapeAnimations::setTimeRangeIncrementalChange(KPrShapeAnimation *item, 
 QModelIndex KPrShapeAnimations::indexByAnimation(KPrShapeAnimation *animation) const
 {
     int rowCount = 0;
-    foreach (KPrAnimationStep *step, m_shapeAnimations) {
+    for (KPrAnimationStep *step : std::as_const(m_shapeAnimations)) {
         for (int i = 0; i < step->animationCount(); i++) {
             QAbstractAnimation *subStep = step->animationAt(i);
             if (KPrAnimationSubStep *a = dynamic_cast<KPrAnimationSubStep *>(subStep)) {
@@ -1130,7 +1130,7 @@ QModelIndex KPrShapeAnimations::indexByAnimation(KPrShapeAnimation *animation) c
 void KPrShapeAnimations::resyncStepsWithAnimations()
 {
     int row = -1;
-    foreach (KPrAnimationStep *step, m_shapeAnimations) {
+    for (KPrAnimationStep *step : std::as_const(m_shapeAnimations)) {
         row++;
         for (int i = 0; i < step->animationCount(); i++) {
             QAbstractAnimation *subStep = step->animationAt(i);

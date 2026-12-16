@@ -308,7 +308,7 @@ static QString formatTableName(const QString &name)
     static const QList<QChar> specialChars = QList<QChar>() << ' ' << '\t' << '-' << '\'';
 
     bool containsSpecialChars = false;
-    foreach (QChar c, specialChars)
+    for (QChar c : specialChars)
         containsSpecialChars = containsSpecialChars || name.contains(c);
 
     if (containsSpecialChars)
@@ -446,7 +446,7 @@ CellRegion::CellRegion(Table *table, const QVector<QRect> &rects)
     : d(new Private())
 {
     d->table = table;
-    foreach (const QRect &rect, rects)
+    for (const QRect &rect : rects)
         add(rect);
 }
 
@@ -539,7 +539,7 @@ QString CellRegion::toString() const
 
 bool CellRegion::contains(const QPoint &point, bool proper) const
 {
-    foreach (const QRect &rect, d->rects) {
+    for (const QRect &rect : std::as_const(d->rects)) {
         if (rect.contains(point, proper))
             return true;
     }
@@ -549,7 +549,7 @@ bool CellRegion::contains(const QPoint &point, bool proper) const
 
 bool CellRegion::contains(const QRect &rect, bool proper) const
 {
-    foreach (const QRect &r, d->rects) {
+    for (const QRect &r : std::as_const(d->rects)) {
         if (r.contains(rect, proper))
             return true;
     }
@@ -564,8 +564,9 @@ bool CellRegion::intersects(const CellRegion &other) const
     if (table() && other.table() && table() != other.table())
         return false;
 
-    foreach (const QRect &r, d->rects) {
-        foreach (const QRect &_r, other.d->rects) {
+    const auto allRects = d->rects;
+    for (const QRect &r : allRects) {
+        for (const QRect &_r : std::as_const(other.d->rects)) {
             if (r.intersects(_r))
                 return true;
         }
@@ -578,7 +579,7 @@ CellRegion CellRegion::intersected(const QRect &rect) const
 {
     CellRegion intersections;
 
-    foreach (const QRect &r, d->rects) {
+    for (const QRect &r : std::as_const(d->rects)) {
         if (r.intersects(rect))
             intersections.add(r.intersected(rect));
     }
@@ -588,7 +589,7 @@ CellRegion CellRegion::intersected(const QRect &rect) const
 
 Qt::Orientation CellRegion::orientation() const
 {
-    foreach (const QRect &rect, d->rects) {
+    for (const QRect &rect : std::as_const(d->rects)) {
         if (rect.width() > 1)
             return Qt::Horizontal;
         if (rect.height() > 1)
@@ -615,10 +616,10 @@ int CellRegion::cellCount() const
     */
 
     if (orientation() == Qt::Horizontal) {
-        foreach (const QRect &rect, d->rects)
+        for (const QRect &rect : std::as_const(d->rects))
             count += rect.width();
     } else {
-        foreach (const QRect &rect, d->rects)
+        for (const QRect &rect : std::as_const(d->rects))
             count += rect.height();
     }
     return count;
@@ -657,7 +658,7 @@ void CellRegion::add(const QRect &rect)
 
 void CellRegion::add(const QVector<QRect> &rects)
 {
-    foreach (const QRect &rect, rects)
+    for (const QRect &rect : rects)
         add(rect);
 }
 
@@ -676,7 +677,7 @@ QPoint CellRegion::pointAtIndex(int index) const
     // sum of all previous rectangle indices
     int i = 0;
 
-    foreach (const QRect &rect, d->rects) {
+    for (const QRect &rect : std::as_const(d->rects)) {
         // Rectangle is horizontal
         if (rect.width() > 1) {
             // Found it!
@@ -712,7 +713,7 @@ int CellRegion::indexAtPoint(const QPoint &point) const
     int indicesLeftToPoint = 0;
     bool found = false;
 
-    foreach (const QRect &rect, d->rects) {
+    for (const QRect &rect : std::as_const(d->rects)) {
         if (!rect.contains(point)) {
             indicesLeftToPoint += rect.width() > 1 ? rect.width() : rect.height();
             continue;

@@ -354,7 +354,7 @@ private:
         int y = 0;
         bool firstSection = true;
         if (!applyGeometry) {
-            foreach (QWidgetItem *wi, m_sections) {
+            for (QWidgetItem *wi : std::as_const(m_sections)) {
                 Section *section = static_cast<Section *>(wi->widget());
                 const int buttonCount = section->visibleButtonCount();
                 if (buttonCount == 0) {
@@ -379,7 +379,7 @@ private:
                 y += (neededRowCount - 1) * iconHeight;
             }
         } else {
-            foreach (QWidgetItem *wi, m_sections) {
+            for (QWidgetItem *wi : std::as_const(m_sections)) {
                 Section *section = static_cast<Section *>(wi->widget());
                 const int buttonCount = section->visibleButtonCount();
                 if (buttonCount == 0) {

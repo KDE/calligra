@@ -27,7 +27,7 @@ void SelectionTransformCommand::redo()
     m_selection->blockSignals(true);
 
     m_selection->deselectAll();
-    foreach (KoShape *shape, m_selectedShapes)
+    for (KoShape *shape : std::as_const(m_selectedShapes))
         m_selection->select(shape, false);
 
     m_selection->setTransformation(m_newTransformation);
@@ -40,7 +40,7 @@ void SelectionTransformCommand::undo()
     m_selection->blockSignals(true);
 
     m_selection->deselectAll();
-    foreach (KoShape *shape, m_selectedShapes)
+    for (KoShape *shape : std::as_const(m_selectedShapes))
         m_selection->select(shape, false);
 
     m_selection->setTransformation(m_oldTransformation);

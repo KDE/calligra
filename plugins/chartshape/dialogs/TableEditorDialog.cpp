@@ -264,7 +264,7 @@ void TableEditorDialog::deleteSelectedRowsOrColumns(Qt::Orientation orientation)
     QList<int> rowsToBeRemoved;
     // Make sure we don't delete a row twice, as indexes can exist
     // multiple times for one row
-    foreach (const QModelIndex &index, selectedIndexes) {
+    for (const QModelIndex &index : selectedIndexes) {
         const int row = orientation == Qt::Horizontal ? index.row() : index.column();
         if (!rowsToBeRemoved.contains(row))
             rowsToBeRemoved.append(row);
@@ -274,7 +274,7 @@ void TableEditorDialog::deleteSelectedRowsOrColumns(Qt::Orientation orientation)
     // to not change the indexes of the selected rows
     std::sort(rowsToBeRemoved.begin(), rowsToBeRemoved.end(), std::greater<int>());
 
-    foreach (int row, rowsToBeRemoved) {
+    for (int row : std::as_const(rowsToBeRemoved)) {
         Q_ASSERT(row >= 0);
         if (orientation == Qt::Horizontal)
             m_tableView->model()->removeRow(row);

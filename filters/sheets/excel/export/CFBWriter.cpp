@@ -260,7 +260,7 @@ void CFBWriter::DirectoryEntry::buildChildrenTree()
     QList<QString> names = children.keys();
     std::sort(names.begin(), names.end(), compareNames);
     QList<DirectoryEntry *> entries;
-    foreach (const QString &name, names) {
+    for (const QString &name : std::as_const(names)) {
         entries.append(children[name]);
     }
     int h = entries.size() / 2;
@@ -294,7 +294,7 @@ void CFBWriter::close()
     Q_ASSERT(!m_device->isSequential());
 
     // close streams
-    foreach (StreamIODevice *stream, m_openStreams)
+    for (StreamIODevice *stream : std::as_const(m_openStreams))
         stream->close();
 
     // write directory entries

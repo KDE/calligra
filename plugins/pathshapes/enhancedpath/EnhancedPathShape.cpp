@@ -74,7 +74,7 @@ void EnhancedPathShape::updatePath(const QSizeF &size)
         clear();
         enableResultCache(true);
 
-        foreach (EnhancedPathCommand *cmd, m_commands)
+        for (EnhancedPathCommand *cmd : std::as_const(m_commands))
             cmd->execute();
 
         enableResultCache(false);
@@ -97,8 +97,9 @@ void EnhancedPathShape::updatePath(const QSizeF &size)
         } else {
             matrix = m_mirrorMatrix * m_viewMatrix * matrix;
         }
-        foreach (KoSubpath *subpath, m_subpaths) {
-            foreach (KoPathPoint *point, *subpath) {
+        for (KoSubpath *subpath : std::as_const(m_subpaths)) {
+            const auto points = *subpath;
+            for (KoPathPoint *point : points) {
                 point->map(matrix);
             }
         }
@@ -360,8 +361,9 @@ bool EnhancedPathShape::useStretchPoints(const QSizeF &size, qreal &scale)
         qreal scaleY = size.height();
         if (m_viewBox.width() / m_viewBox.height() < scaleX / scaleY) {
             qreal deltaX = (scaleX * m_viewBox.height()) / scaleY - m_viewBox.width();
-            foreach (KoSubpath *subpath, m_subpaths) {
-                foreach (KoPathPoint *currPoint, *subpath) {
+            for (KoSubpath *subpath : std::as_const(m_subpaths)) {
+                const auto currPoints = *subpath;
+                for (KoPathPoint *currPoint : currPoints) {
                     if (currPoint->point().x() >= m_pathStretchPointX && currPoint->controlPoint1().x() >= m_pathStretchPointX
                         && currPoint->controlPoint2().x() >= m_pathStretchPointX) {
                         currPoint->setPoint(QPointF(currPoint->point().x() + deltaX, currPoint->point().y()));
@@ -374,8 +376,9 @@ bool EnhancedPathShape::useStretchPoints(const QSizeF &size, qreal &scale)
             scale = scaleY / m_viewBox.height();
         } else if (m_viewBox.width() / m_viewBox.height() > scaleX / scaleY) {
             qreal deltaY = (m_viewBox.width() * scaleY) / scaleX - m_viewBox.height();
-            foreach (KoSubpath *subpath, m_subpaths) {
-                foreach (KoPathPoint *currPoint, *subpath) {
+            for (KoSubpath *subpath : std::as_const(m_subpaths)) {
+                const auto allCurrPoints = *subpath;
+                for (KoPathPoint *currPoint : allCurrPoints) {
                     if (currPoint->point().y() >= m_pathStretchPointY && currPoint->controlPoint1().y() >= m_pathStretchPointY
                         && currPoint->controlPoint2().y() >= m_pathStretchPointY) {
                         currPoint->setPoint(QPointF(currPoint->point().x(), currPoint->point().y() + deltaY));
@@ -472,7 +475,7 @@ void EnhancedPathShape::saveEnhancedGeometry(KoShapeSavingContext &context) cons
     }
 
     QString modifiers;
-    foreach (qreal modifier, m_modifiers)
+    for (qreal modifier : std::as_const(m_modifiers))
         modifiers += QString::number(modifier) + ' ';
     context.xmlWriter().addAttribute("draw:modifiers", modifiers.trimmed());
 
@@ -481,7 +484,7 @@ void EnhancedPathShape::saveEnhancedGeometry(KoShapeSavingContext &context) cons
     }
 
     QString path;
-    foreach (EnhancedPathCommand *c, m_commands)
+    for (EnhancedPathCommand *c : std::as_const(m_commands))
         path += c->toString() + ' ';
     context.xmlWriter().addAttribute("draw:enhanced-path", path.trimmed());
 
@@ -493,7 +496,7 @@ void EnhancedPathShape::saveEnhancedGeometry(KoShapeSavingContext &context) cons
         context.xmlWriter().endElement(); // draw:equation
     }
 
-    foreach (EnhancedPathHandle *handle, m_enhancedHandles)
+    for (EnhancedPathHandle *handle : std::as_const(m_enhancedHandles))
         handle->saveOdf(context);
 
     context.xmlWriter().endElement(); // draw:enhanced-geometry

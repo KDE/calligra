@@ -34,7 +34,7 @@ KPrDeleteSlidesCommand::KPrDeleteSlidesCommand(KPrDocument *document, const QLis
     Q_ASSERT(m_document->pages().count() > pages.count());
     int index = -1;
 
-    foreach (KoPAPageBase *page, pages) {
+    for (KoPAPageBase *page : pages) {
         Q_ASSERT(page);
         index = m_document->pageIndex(page);
         Q_ASSERT(index != -1);
@@ -60,7 +60,7 @@ void KPrDeleteSlidesCommand::redo()
     int index = -1;
     QStringList customShows;
 
-    foreach (KoPAPageBase *page, m_pages) {
+    for (KoPAPageBase *page : std::as_const(m_pages)) {
         customShows.append(m_document->customSlideShows()->namesByPage(page));
         index = m_document->takePage(page);
         Q_ASSERT(index != -1);
@@ -68,11 +68,11 @@ void KPrDeleteSlidesCommand::redo()
     Q_UNUSED(index); // to build with unused-but-set-variable
     customShows.removeDuplicates();
     // Save custom slides shows
-    foreach (const QString &name, customShows) {
+    for (const QString &name : std::as_const(customShows)) {
         m_customSlideShows.insert(name, m_document->customSlideShows()->getByName(name));
     }
     // Remove slide from all custom slides shows
-    foreach (KoPAPageBase *page, m_pages) {
+    for (KoPAPageBase *page : std::as_const(m_pages)) {
         m_document->customSlideShows()->removeSlideFromAll(page);
     }
     m_deletePages = true;

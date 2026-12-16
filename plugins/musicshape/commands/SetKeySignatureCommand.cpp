@@ -133,10 +133,10 @@ SetKeySignatureCommand::SetKeySignatureCommand(MusicShape *shape, int startBar, 
 
 void SetKeySignatureCommand::redo()
 {
-    foreach (const BarKeySignaturePair &p, m_oldKeySignatures) {
+    for (const BarKeySignaturePair &p : std::as_const(m_oldKeySignatures)) {
         p.first->removeStaffElement(p.second, false);
     }
-    foreach (const BarKeySignaturePair &p, m_newKeySignatures) {
+    for (const BarKeySignaturePair &p : std::as_const(m_newKeySignatures)) {
         p.first->addStaffElement(p.second);
     }
     if (m_staff) {
@@ -150,10 +150,10 @@ void SetKeySignatureCommand::redo()
 
 void SetKeySignatureCommand::undo()
 {
-    foreach (const BarKeySignaturePair &p, m_newKeySignatures) {
+    for (const BarKeySignaturePair &p : std::as_const(m_newKeySignatures)) {
         p.first->removeStaffElement(p.second, false);
     }
-    foreach (const BarKeySignaturePair &p, m_oldKeySignatures) {
+    for (const BarKeySignaturePair &p : std::as_const(m_oldKeySignatures)) {
         p.first->addStaffElement(p.second);
     }
     if (m_staff) {

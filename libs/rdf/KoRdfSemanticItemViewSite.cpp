@@ -49,7 +49,7 @@ Soprano::Node KoRdfSemanticItemViewSite::linkingSubject() const
     // try to find it if it already exists
     StatementIterator it = m->listStatements(Node(), pred, obj, context);
     QList<Statement> allStatements = it.allElements();
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         return s.subject();
     }
     Node ret = m->createBlankNode();
@@ -65,7 +65,7 @@ QString KoRdfSemanticItemViewSite::getProperty(const QString &prop, const QStrin
     QSharedPointer<Soprano::Model> m = rdf->model();
     StatementIterator it = m->listStatements(ls, Node::createResourceNode(QUrl(fqprop)), Node(), rdf->manifestRdfNode());
     QList<Statement> allStatements = it.allElements();
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         return s.object().toString();
     }
     return defval;

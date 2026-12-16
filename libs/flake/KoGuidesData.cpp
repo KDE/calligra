@@ -121,12 +121,12 @@ void KoGuidesData::paintGuides(QPainter &painter, const KoViewConverter &convert
         return;
 
     painter.setPen(QPen(d->guidesColor, 0));
-    foreach (qreal guide, d->horzGuideLines) {
+    for (qreal guide : std::as_const(d->horzGuideLines)) {
         if (guide < area.top() || guide > area.bottom())
             continue;
         painter.drawLine(converter.documentToView(QPointF(area.left(), guide)), converter.documentToView(QPointF(area.right(), guide)));
     }
-    foreach (qreal guide, d->vertGuideLines) {
+    for (qreal guide : std::as_const(d->vertGuideLines)) {
         if (guide < area.left() || guide > area.right())
             continue;
         painter.drawLine(converter.documentToView(QPointF(guide, area.top())), converter.documentToView(QPointF(guide, area.bottom())));
@@ -176,11 +176,11 @@ void KoGuidesData::saveOdfSettings(KoXmlWriter &settingsWriter)
 
     QString lineStr;
 
-    foreach (qreal h, d->horzGuideLines) {
+    for (qreal h : std::as_const(d->horzGuideLines)) {
         int tmpY = static_cast<int>(POINT_TO_MM(h * 100.0));
         lineStr += 'H' + QString::number(tmpY);
     }
-    foreach (qreal v, d->vertGuideLines) {
+    for (qreal v : std::as_const(d->vertGuideLines)) {
         int tmpX = static_cast<int>(POINT_TO_MM(v * 100.0));
         lineStr += 'V' + QString::number(tmpX);
     }

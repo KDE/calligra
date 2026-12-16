@@ -72,7 +72,8 @@ void KoSelectionPrivate::selectGroupChildren(KoShapeGroup *group)
     if (!group)
         return;
 
-    foreach (KoShape *shape, group->shapes()) {
+    const auto allShapes = group->shapes();
+    for (KoShape *shape : allShapes) {
         if (selectedShapes.contains(shape))
             continue;
         selectedShapes << shape;
@@ -88,7 +89,8 @@ void KoSelectionPrivate::deselectGroupChildren(KoShapeGroup *group)
     if (!group)
         return;
 
-    foreach (KoShape *shape, group->shapes()) {
+    const auto allShapes = group->shapes();
+    for (KoShape *shape : allShapes) {
         if (selectedShapes.contains(shape))
             selectedShapes.removeAll(shape);
 
@@ -224,7 +226,7 @@ int KoSelection::count() const
 {
     Q_D(const KoSelection);
     int count = 0;
-    foreach (KoShape *shape, d->selectedShapes)
+    for (KoShape *shape : std::as_const(d->selectedShapes))
         if (dynamic_cast<KoShapeGroup *>(shape) == nullptr)
             ++count;
     return count;
@@ -263,7 +265,7 @@ const QList<KoShape *> KoSelection::selectedShapes(KoFlake::SelectionType strip)
     QList<KoShape *> answer;
     // strip the child objects when there is also a parent included.
     bool doStripping = strip == KoFlake::StrippedSelection;
-    foreach (KoShape *shape, d->selectedShapes) {
+    for (KoShape *shape : std::as_const(d->selectedShapes)) {
         KoShapeContainer *container = shape->parent();
         if (strip != KoFlake::TopLevelSelection && dynamic_cast<KoShapeGroup *>(shape))
             // since a KoShapeGroup
@@ -290,7 +292,7 @@ bool KoSelection::isSelected(const KoShape *shape) const
     if (shape == this)
         return true;
 
-    foreach (KoShape *s, d->selectedShapes) {
+    for (KoShape *s : std::as_const(d->selectedShapes)) {
         if (s == shape)
             return true;
     }

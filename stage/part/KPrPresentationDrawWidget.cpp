@@ -43,7 +43,7 @@ void KPrPresentationDrawWidget::paintEvent(QPaintEvent *event)
     QPainter painter(this);
     QBrush brush(Qt::SolidPattern);
     QPen pen(brush, m_penSize, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin);
-    foreach (const KPrPresentationDrawPath &path, m_pointVectors) {
+    for (const KPrPresentationDrawPath &path : std::as_const(m_pointVectors)) {
         pen.setColor(path.color);
         pen.setWidth(path.size);
         painter.setPen(pen);

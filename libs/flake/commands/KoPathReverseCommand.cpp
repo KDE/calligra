@@ -22,7 +22,7 @@ public:
         if (!paths.size())
             return;
 
-        foreach (KoPathShape *shape, paths) {
+        for (KoPathShape *shape : std::as_const(paths)) {
             int subpathCount = shape->subpathCount();
             for (int i = 0; i < subpathCount; ++i)
                 shape->reverseSubpath(i);

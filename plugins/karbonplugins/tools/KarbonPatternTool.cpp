@@ -44,7 +44,7 @@ void KarbonPatternTool::paint(QPainter &painter, const KoViewConverter &converte
     painter.setPen(QPen(Qt::blue, 0)); // TODO make configurable
 
     // paint all the strategies
-    foreach (KarbonPatternEditStrategyBase *strategy, m_strategies) {
+    for (KarbonPatternEditStrategyBase *strategy : std::as_const(m_strategies)) {
         if (strategy == m_currentStrategy)
             continue;
 
@@ -62,7 +62,7 @@ void KarbonPatternTool::paint(QPainter &painter, const KoViewConverter &converte
 
 void KarbonPatternTool::repaintDecorations()
 {
-    foreach (KarbonPatternEditStrategyBase *strategy, m_strategies)
+    for (KarbonPatternEditStrategyBase *strategy : std::as_const(m_strategies))
         canvas()->updateCanvas(strategy->boundingRect());
 }
 
@@ -70,7 +70,7 @@ void KarbonPatternTool::mousePressEvent(KoPointerEvent *event)
 {
     // m_currentStrategy = 0;
 
-    foreach (KarbonPatternEditStrategyBase *strategy, m_strategies) {
+    for (KarbonPatternEditStrategyBase *strategy : std::as_const(m_strategies)) {
         if (strategy->selectHandle(event->point, *canvas()->viewConverter())) {
             m_currentStrategy = strategy;
             m_currentStrategy->repaint();
@@ -94,7 +94,7 @@ void KarbonPatternTool::mouseMoveEvent(KoPointerEvent *event)
             return;
         }
     }
-    foreach (KarbonPatternEditStrategyBase *strategy, m_strategies) {
+    for (KarbonPatternEditStrategyBase *strategy : std::as_const(m_strategies)) {
         if (strategy->selectHandle(event->point, *canvas()->viewConverter())) {
             useCursor(Qt::SizeAllCursor);
             return;
@@ -144,7 +144,8 @@ void KarbonPatternTool::initialize()
     QList<KoShape *> selectedShapes = canvas()->shapeManager()->selection()->selectedShapes();
 
     // remove all pattern strategies no longer applicable
-    foreach (KarbonPatternEditStrategyBase *strategy, m_strategies) {
+    const auto allStrategies = m_strategies;
+    for (KarbonPatternEditStrategyBase *strategy : allStrategies) {
         // is this gradient shape still selected ?
         if (!selectedShapes.contains(strategy->shape()) || !strategy->shape()->isEditable()) {
             m_strategies.remove(strategy->shape());
@@ -172,7 +173,7 @@ void KarbonPatternTool::initialize()
     KoImageCollection *imageCollection = canvas()->shapeController()->resourceManager()->imageCollection();
 
     // now create new strategies if needed
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (!shape->isEditable())
             continue;
 
@@ -219,14 +220,15 @@ void KarbonPatternTool::deactivate()
     // we are not interested in selection content changes when not active
     disconnect(canvas()->shapeManager(), &KoShapeManager::selectionContentChanged, this, &KarbonPatternTool::initialize);
 
-    foreach (KarbonPatternEditStrategyBase *strategy, m_strategies) {
+    for (KarbonPatternEditStrategyBase *strategy : std::as_const(m_strategies)) {
         strategy->repaint();
     }
 
     qDeleteAll(m_strategies);
     m_strategies.clear();
 
-    foreach (KoShape *shape, canvas()->shapeManager()->selection()->selectedShapes())
+    const auto allSelectedShapes = canvas()->shapeManager()->selection()->selectedShapes();
+    for (KoShape *shape : allSelectedShapes)
         shape->update();
 
     m_currentStrategy = nullptr;
@@ -236,12 +238,12 @@ void KarbonPatternTool::documentResourceChanged(int key, const QVariant &res)
 {
     switch (key) {
     case KoDocumentResourceManager::HandleRadius:
-        foreach (KarbonPatternEditStrategyBase *strategy, m_strategies)
+        for (KarbonPatternEditStrategyBase *strategy : std::as_const(m_strategies))
             strategy->repaint();
 
         KarbonPatternEditStrategyBase::setHandleRadius(res.toUInt());
 
-        foreach (KarbonPatternEditStrategyBase *strategy, m_strategies)
+        for (KarbonPatternEditStrategyBase *strategy : std::as_const(m_strategies))
             strategy->repaint();
         break;
     case KoDocumentResourceManager::GrabSensitivity:

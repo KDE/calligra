@@ -407,7 +407,8 @@ void KWView::setupActions()
         actionCollection()->addAction("insert_semanticobject_ref", createRef);
         KActionMenu *subMenu = new KActionMenu(i18n("Create"), this);
         actionCollection()->addAction("insert_semanticobject_new", subMenu);
-        foreach (QAction *action, rdf->createInsertSemanticObjectNewActions(canvasBase())) {
+        const auto actions = rdf->createInsertSemanticObjectNewActions(canvasBase());
+        for (QAction *action : actions) {
             subMenu->addAction(action);
         }
     }
@@ -492,7 +493,8 @@ KoShape *KWView::selectedShape() const
 {
     KoSelection *selection = canvasBase()->shapeManager()->selection();
 
-    foreach (KoShape *s, selection->selectedShapes(KoFlake::TopLevelSelection)) {
+    const auto allSelectedShapes = selection->selectedShapes(KoFlake::TopLevelSelection);
+    for (KoShape *s : allSelectedShapes) {
         if (s->isGeometryProtected())
             continue;
         return s;
@@ -672,7 +674,8 @@ void KWView::setFullscreenMode(bool status)
     mainWindow()->menuBar()->setVisible(!status);
 
     mainWindow()->viewFullscreen(status);
-    foreach (KToolBar *toolbar, mainWindow()->toolBars()) {
+    const auto allToolBars = mainWindow()->toolBars();
+    for (KToolBar *toolbar : allToolBars) {
         if (toolbar->isVisible() == status) {
             toolbar->setVisible(!status);
         }
@@ -846,10 +849,11 @@ void KWView::goToPreviousPage(Qt::KeyboardModifiers modifiers)
     // Find textshape under that position and from current frameset
     QList<KoShape *> possibleTextShapes = m_canvas->shapeManager()->shapesAt(QRectF(pos.x() - 20, pos.y() - 20, 40, 40));
     KoTextShapeData *textShapeData = nullptr;
-    foreach (KoShape *shape, possibleTextShapes) {
+    for (KoShape *shape : std::as_const(possibleTextShapes)) {
         KoShapeUserData *userData = shape->userData();
         if ((textShapeData = dynamic_cast<KoTextShapeData *>(userData))) {
-            foreach (KoShape *s, currentFrameSet->shapes()) {
+            const auto allShapes = currentFrameSet->shapes();
+            for (KoShape *s : allShapes) {
                 if (s == shape) {
                     pos = shape->absoluteTransformation(nullptr).inverted().map(pos);
                     pos += QPointF(0.0, textShapeData->documentOffset());
@@ -888,10 +892,11 @@ void KWView::goToNextPage(Qt::KeyboardModifiers modifiers)
     // Find textshape under that position and from current frameset
     QList<KoShape *> possibleTextShapes = m_canvas->shapeManager()->shapesAt(QRectF(pos.x() - 20, pos.y() - 20, 40, 40));
     KoTextShapeData *textShapeData = nullptr;
-    foreach (KoShape *shape, possibleTextShapes) {
+    for (KoShape *shape : std::as_const(possibleTextShapes)) {
         KoShapeUserData *userData = shape->userData();
         if ((textShapeData = dynamic_cast<KoTextShapeData *>(userData))) {
-            foreach (KoShape *s, currentFrameSet->shapes()) {
+            const auto allShapes = currentFrameSet->shapes();
+            for (KoShape *s : allShapes) {
                 if (s == shape) {
                     pos = shape->absoluteTransformation(nullptr).inverted().map(pos);
                     pos += QPointF(0.0, textShapeData->documentOffset());
@@ -1028,7 +1033,8 @@ void KWView::findMatchFound(const KoFindMatch &match)
 void KWView::refreshFindTexts()
 {
     QList<QTextDocument *> texts;
-    foreach (KWFrameSet *fSet, m_document->frameSets()) {
+    const auto allFrameSets = m_document->frameSets();
+    for (KWFrameSet *fSet : allFrameSets) {
         KWTextFrameSet *tFSet = dynamic_cast<KWTextFrameSet *>(fSet);
         if (tFSet) {
             texts.append(tFSet->document());
@@ -1056,7 +1062,7 @@ void KWView::addImages(const QVector<QImage> &imageList, const QPoint &insertAt)
         return;
     }
 
-    foreach (const QImage &image, imageList) {
+    for (const QImage &image : imageList) {
         KoProperties params;
         params.setProperty("qimage", image);
 

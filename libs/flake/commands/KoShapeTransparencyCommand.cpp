@@ -25,7 +25,7 @@ KoShapeTransparencyCommand::KoShapeTransparencyCommand(const QList<KoShape *> &s
     , d(new Private())
 {
     d->shapes = shapes;
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         d->oldTransparencies.append(shape->transparency());
         d->newTransparencies.append(transparency);
     }
@@ -49,7 +49,7 @@ KoShapeTransparencyCommand::KoShapeTransparencyCommand(const QList<KoShape *> &s
     , d(new Private())
 {
     d->shapes = shapes;
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         d->oldTransparencies.append(shape->transparency());
     }
     d->newTransparencies = transparencies;
@@ -66,7 +66,7 @@ void KoShapeTransparencyCommand::redo()
 {
     KUndo2Command::redo();
     QList<qreal>::ConstIterator transparencyIt = d->newTransparencies.constBegin();
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->setTransparency(*transparencyIt);
         shape->update();
         ++transparencyIt;
@@ -77,7 +77,7 @@ void KoShapeTransparencyCommand::undo()
 {
     KUndo2Command::undo();
     QList<qreal>::ConstIterator transparencyIt = d->oldTransparencies.constBegin();
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->setTransparency(*transparencyIt);
         shape->update();
         ++transparencyIt;

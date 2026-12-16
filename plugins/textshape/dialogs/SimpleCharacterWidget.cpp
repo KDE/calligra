@@ -157,7 +157,8 @@ void SimpleCharacterWidget::setCurrentFormat(const QTextCharFormat &format, cons
         if (m_currentCharFormat.properties().count() != comparisonFormat.properties().count()) {
             unchanged = false;
         } else {
-            foreach (int property, m_currentCharFormat.properties().keys()) {
+            const auto allKeys = m_currentCharFormat.properties().keys();
+            for (int property : allKeys) {
                 if (m_currentCharFormat.property(property) != comparisonFormat.property(property)) {
                     unchanged = false;
                 }
@@ -181,7 +182,8 @@ void SimpleCharacterWidget::setCurrentFormat(const QTextCharFormat &format, cons
 
 void SimpleCharacterWidget::clearUnsetProperties(QTextFormat &format)
 {
-    foreach (int property, format.properties().keys()) {
+    const auto allKeys = format.properties().keys();
+    for (int property : allKeys) {
         if (!format.property(property).toBool()) {
             format.clearProperty(property);
         }

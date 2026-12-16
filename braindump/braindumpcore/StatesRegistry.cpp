@@ -111,14 +111,14 @@ StatesRegistry::StatesRegistry()
     QStringList statesFilenames;
     const QStringList stateFileDirs =
         QStandardPaths::locateAll(QStandardPaths::GenericDataLocation, "calligra_shape_state/states/", QStandardPaths::LocateDirectory);
-    Q_FOREACH (const QString &dir, stateFileDirs) {
+    for (const QString &dir : stateFileDirs) {
         QDirIterator iter(dir, QStringList() << QStringLiteral("*.xml"));
         while (iter.hasNext()) {
             statesFilenames.append(iter.next());
         }
     }
 
-    foreach (const QString &filename, statesFilenames) {
+    for (const QString &filename : std::as_const(statesFilenames)) {
         qDebug() << "Load state: " << filename;
         d->parseStatesRC(filename);
     }

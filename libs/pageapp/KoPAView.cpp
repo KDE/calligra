@@ -186,7 +186,7 @@ void KoPAView::addImages(const QVector<QImage> &imageList, const QPoint &insertA
         return;
     }
 
-    foreach (const QImage &image, imageList) {
+    for (const QImage &image : imageList) {
         KoProperties params;
         auto v = QVariant::fromValue(image);
         params.setProperty("qimage", v);
@@ -416,7 +416,8 @@ void KoPAView::initActions()
     d->pageNavigator->initActions();
 
     KActionMenu *actionMenu = new KActionMenu(i18n("Variable"), this);
-    foreach (QAction *action, d->doc->inlineTextObjectManager()->createInsertVariableActions(d->canvas))
+    const auto actions = d->doc->inlineTextObjectManager()->createInsertVariableActions(d->canvas);
+    for (QAction *action : actions)
         actionMenu->addAction(action);
     actionCollection()->addAction("insert_variable", actionMenu);
 
@@ -605,12 +606,13 @@ void KoPAView::editSelectAll()
 
     QList<KoShape *> shapes = activePage()->shapes();
 
-    foreach (KoShape *shape, shapes) {
+    const auto allShapes = shapes;
+    for (KoShape *shape : allShapes) {
         KoShapeLayer *layer = dynamic_cast<KoShapeLayer *>(shape);
 
         if (layer) {
             QList<KoShape *> layerShapes(layer->shapes());
-            foreach (KoShape *layerShape, layerShapes) {
+            for (KoShape *layerShape : std::as_const(layerShapes)) {
                 selection->select(layerShape);
                 layerShape->update();
             }
@@ -760,7 +762,8 @@ void KoPAView::updateCanvasSize(bool forceUpdate)
 
     // Now make a union with the bounding rect of all shapes
     // Fetch boundingRect like this as a viewmode might have set other shapes than the page
-    foreach (KoShape *layer, d->canvas->shapeManager()->shapes()) {
+    const auto allShapes = d->canvas->shapeManager()->shapes();
+    for (KoShape *layer : allShapes) {
         if (!dynamic_cast<KoShapeLayer *>(layer)) {
             documentRect = documentRect.united(layer->boundingRect());
         }
@@ -1043,7 +1046,7 @@ void KoPAView::clipboardDataChanged()
         mimeTypes << KoOdf::mimeType(KoOdf::Graphics);
         mimeTypes << KoOdf::mimeType(KoOdf::Presentation);
 
-        foreach (const QString &mimeType, mimeTypes) {
+        for (const QString &mimeType : std::as_const(mimeTypes)) {
             if (data->hasFormat(mimeType)) {
                 paste = true;
                 break;
@@ -1197,7 +1200,7 @@ bool KoPAView::isMasterUsed(KoPAPageBase *page)
 
     if (master) {
         QList<KoPAPageBase *> pages = d->doc->pages();
-        foreach (KoPAPageBase *page, pages) {
+        for (KoPAPageBase *page : std::as_const(pages)) {
             KoPAPage *p = dynamic_cast<KoPAPage *>(page);
             Q_ASSERT(p);
             if (p && p->masterPage() == master) {

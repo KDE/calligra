@@ -162,12 +162,14 @@ hKoSemanticStylesheet KoRdfSemanticItem::findStylesheetByUuid(const QString &id)
     if (id.isEmpty()) {
         return ret;
     }
-    foreach (hKoSemanticStylesheet ss, stylesheets()) {
+    const auto allStylesheets = stylesheets();
+    for (hKoSemanticStylesheet ss : allStylesheets) {
         if (ss->uuid() == id) {
             return ss;
         }
     }
-    foreach (hKoSemanticStylesheet ss, userStylesheets()) {
+    const auto allUserStylesheets = userStylesheets();
+    for (hKoSemanticStylesheet ss : allUserStylesheets) {
         if (ss->uuid() == id) {
             return ss;
         }
@@ -178,7 +180,7 @@ hKoSemanticStylesheet KoRdfSemanticItem::findStylesheetByUuid(const QString &id)
 hKoSemanticStylesheet KoRdfSemanticItem::findStylesheetByName(const QList<hKoSemanticStylesheet> &ssheets, const QString &n) const
 {
     hKoSemanticStylesheet ret = hKoSemanticStylesheet(0);
-    foreach (hKoSemanticStylesheet ss, ssheets) {
+    for (hKoSemanticStylesheet ss : ssheets) {
         if (ss->name() == n) {
             return ss;
         }
@@ -302,7 +304,7 @@ void KoRdfSemanticItem::loadUserStylesheets(QSharedPointer<Soprano::Model> model
     Soprano::Node ListHeadSubject = Node::createResourceNode(QUrl(nodePrefix + "list"));
     QList<Statement> listNodes = KoTextRdfCore::loadList(model, ListHeadSubject);
     kDebug(30015) << "semanticClass:" << semanticClass << " listNodes.sz:" << listNodes.size();
-    foreach (const Soprano::Statement &s, listNodes) {
+    for (const Soprano::Statement &s : std::as_const(listNodes)) {
         Soprano::Node dataBNode = s.object();
 
         QString uuid = KoTextRdfCore::getObject(model, dataBNode, Node::createResourceNode(QUrl(nodePrefix + "uuid"))).toString();
@@ -340,7 +342,7 @@ void KoRdfSemanticItem::saveUserStylesheets(QSharedPointer<Soprano::Model> model
     QList<Soprano::Node> dataBNodeList;
 
     QList<hKoSemanticStylesheet> ssl = userStylesheets();
-    foreach (hKoSemanticStylesheet ss, ssl) {
+    for (hKoSemanticStylesheet ss : std::as_const(ssl)) {
         kDebug(30015) << "saving sheet:" << ss->name();
 
         dataBNode = model->createBlankNode();
@@ -358,7 +360,7 @@ void KoRdfSemanticItem::saveUserStylesheets(QSharedPointer<Soprano::Model> model
 QList<hKoRdfSemanticItem> KoRdfSemanticItem::fromList(const QList<hKoRdfBasicSemanticItem> &lst)
 {
     QList<hKoRdfSemanticItem> res;
-    foreach (const hKoRdfBasicSemanticItem &l, lst) {
+    for (const hKoRdfBasicSemanticItem &l : lst) {
         KoRdfSemanticItem *newl = dynamic_cast<KoRdfSemanticItem *>(l.data());
         if (newl) {
             res << hKoRdfSemanticItem(newl);

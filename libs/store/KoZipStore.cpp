@@ -171,7 +171,8 @@ QStringList KoZipStore::directoryList() const
 {
     QStringList retval;
     const KArchiveDirectory *directory = m_pZip->directory();
-    foreach (const QString &name, directory->entries()) {
+    const auto allEntries = directory->entries();
+    for (const QString &name : allEntries) {
         const KArchiveEntry *fileArchiveEntry = m_pZip->directory()->entry(name);
         if (fileArchiveEntry->isDirectory()) {
             retval << name;

@@ -309,7 +309,7 @@ QString WordsGraphicsHandler::handleInlineObject(const wvWare::PictureData &data
     PictureReference ref;
     // store picture data if present and update m_picNames
     m_store->enterDirectory("Pictures");
-    foreach (const OfficeArtBStoreContainerFileBlock &block, co.rgfb) {
+    for (const OfficeArtBStoreContainerFileBlock &block : std::as_const(co.rgfb)) {
         const OfficeArtFBSE *fbse = block.anon.get<MSO::OfficeArtFBSE>();
         if (!fbse) {
             debugMsDoc << "Warning: FBSE container not found, skipping ";

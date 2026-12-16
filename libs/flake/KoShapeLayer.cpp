@@ -38,7 +38,8 @@ QRectF KoShapeLayer::boundingRect() const
 {
     QRectF bb;
 
-    foreach (KoShape *shape, shapes()) {
+    const auto allShapes = shapes();
+    for (KoShape *shape : allShapes) {
         if (bb.isEmpty())
             bb = shape->boundingRect();
         else
@@ -53,7 +54,7 @@ void KoShapeLayer::saveOdf(KoShapeSavingContext &context) const
     QList<KoShape *> shapes = this->shapes();
     std::sort(shapes.begin(), shapes.end(), KoShape::compareShapeZIndex);
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         shape->saveOdf(context);
     }
 }

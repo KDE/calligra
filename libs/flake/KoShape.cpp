@@ -111,7 +111,8 @@ KoShapePrivate::~KoShapePrivate()
     Q_Q(KoShape);
     if (parent)
         parent->removeShape(q);
-    foreach (KoShapeManager *manager, shapeManagers) {
+    const auto managers = shapeManagers;
+    for (KoShapeManager *manager : managers) {
         manager->remove(q);
         manager->removeAdditional(q);
     }
@@ -133,7 +134,7 @@ void KoShapePrivate::shapeChanged(KoShape::ChangeType type)
     if (parent)
         parent->model()->childChanged(q, type);
     q->shapeChanged(type);
-    foreach (KoShape *shape, dependees)
+    for (KoShape *shape : std::as_const(dependees))
         shape->shapeChanged(type, q);
 }
 
@@ -573,7 +574,7 @@ void KoShape::update() const
 
     if (!d->shapeManagers.empty()) {
         QRectF rect(boundingRect());
-        foreach (KoShapeManager *manager, d->shapeManagers) {
+        for (KoShapeManager *manager : std::as_const(d->shapeManagers)) {
             manager->update(rect, this, true);
         }
     }
@@ -589,7 +590,7 @@ void KoShape::update(const QRectF &rect) const
 
     if (!d->shapeManagers.empty() && isVisible()) {
         QRectF rc(absoluteTransformation(nullptr).mapRect(rect));
-        foreach (KoShapeManager *manager, d->shapeManagers) {
+        for (KoShapeManager *manager : std::as_const(d->shapeManagers)) {
             manager->update(rc);
         }
     }
@@ -657,7 +658,8 @@ void KoShape::copySettings(const KoShape *shape)
     Q_D(KoShape);
     d->size = shape->size();
     d->connectors.clear();
-    foreach (const KoConnectionPoint &point, shape->connectionPoints())
+    const auto allConnectionPoints = shape->connectionPoints();
+    for (const KoConnectionPoint &point : allConnectionPoints)
         addConnectionPoint(point);
     d->zIndex = shape->zIndex();
     d->visible = shape->isVisible();
@@ -676,7 +678,7 @@ void KoShape::copySettings(const KoShape *shape)
 void KoShape::notifyChanged()
 {
     Q_D(KoShape);
-    foreach (KoShapeManager *manager, d->shapeManagers) {
+    for (KoShapeManager *manager : std::as_const(d->shapeManagers)) {
         manager->notifyShapeChanged(this);
     }
 }
@@ -1660,7 +1662,7 @@ bool KoShape::loadOdfAttributes(const KoXmlElement &element, KoShapeLoadingConte
 
     if (attributes & OdfAdditionalAttributes) {
         QSet<KoShapeLoadingContext::AdditionalAttributeData> additionalAttributeData = KoShapeLoadingContext::additionalAttributeData();
-        foreach (const KoShapeLoadingContext::AdditionalAttributeData &attributeData, additionalAttributeData) {
+        for (const KoShapeLoadingContext::AdditionalAttributeData &attributeData : std::as_const(additionalAttributeData)) {
             if (element.hasAttributeNS(attributeData.ns, attributeData.tag)) {
                 QString value = element.attributeNS(attributeData.ns, attributeData.tag);
                 // debugFlake << "load additional attribute" << attributeData.tag << value;
@@ -2139,7 +2141,7 @@ void KoShape::saveOdfCommonChildElements(KoShapeSavingContext &context) const
     // save event listeners see ODF 9.2.21 Event Listeners
     if (d->eventActions.size() > 0) {
         context.xmlWriter().startElement("office:event-listeners");
-        foreach (KoEventAction *action, d->eventActions) {
+        for (KoEventAction *action : std::as_const(d->eventActions)) {
             action->saveOdf(context);
         }
         context.xmlWriter().endElement();

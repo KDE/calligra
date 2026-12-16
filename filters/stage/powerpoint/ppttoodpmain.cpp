@@ -26,7 +26,8 @@ int convert(const QString &in, KoStore *out)
 int convertAllFilesInDir(const QDir &dir, const QString firstFile = QString())
 {
     bool skip = firstFile.size() > 0;
-    foreach (const QFileInfo &f, dir.entryInfoList(QDir::Files, QDir::Size | QDir::Reversed)) {
+    const auto allEntryInfoList = dir.entryInfoList(QDir::Files, QDir::Size | QDir::Reversed);
+    for (const QFileInfo &f : allEntryInfoList) {
         if (skip) {
             skip = !f.absoluteFilePath().endsWith(firstFile);
         }

@@ -64,7 +64,7 @@ bool KoShapePaste::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
     int zIndex = 0;
     if (!shapes.isEmpty()) {
         zIndex = shapes.first()->zIndex();
-        foreach (KoShape *shape, shapes) {
+        for (KoShape *shape : std::as_const(shapes)) {
             zIndex = qMax(zIndex, shape->zIndex());
         }
         ++zIndex;
@@ -101,7 +101,7 @@ bool KoShapePaste::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
     if (pasteAtCursor) {
         QRectF bbox;
         // determine bounding rect of all pasted shapes
-        foreach (KoShape *shape, d->pastedShapes) {
+        for (KoShape *shape : std::as_const(d->pastedShapes)) {
             if (bbox.isEmpty())
                 bbox = shape->boundingRect();
             else
@@ -121,7 +121,7 @@ bool KoShapePaste::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
         // now we can determine the offset to apply, with the center of the pasted shapes
         // bounding rect at the current mouse position
         QPointF pasteOffset = mouseDocumentPos - bbox.center();
-        foreach (KoShape *shape, d->pastedShapes) {
+        for (KoShape *shape : std::as_const(d->pastedShapes)) {
             QPointF move(pasteOffset);
             d->canvas->clipToDocument(shape, move);
             if (move.x() != 0 || move.y() != 0) {
@@ -129,12 +129,14 @@ bool KoShapePaste::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
             }
         }
     } else {
-        foreach (KoShape *shape, d->pastedShapes) {
+        const auto allPastedShapesCopy = d->pastedShapes;
+        for (KoShape *shape : allPastedShapesCopy) {
             bool done = true;
             do {
                 // find a nice place for our shape.
                 done = true;
-                foreach (const KoShape *s, sm->shapesAt(shape->boundingRect()) + d->pastedShapes) {
+                const auto ses = sm->shapesAt(shape->boundingRect()) + d->pastedShapes;
+                for (const KoShape *s : ses) {
                     if (d->layer && s->parent() != d->layer)
                         continue;
                     if (s->name() != shape->name())
@@ -168,7 +170,8 @@ bool KoShapePaste::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
     }
 
     // add shapes to the document
-    foreach (KoShape *shape, d->pastedShapes) {
+    const auto pastedShapesCopy = d->pastedShapes;
+    for (KoShape *shape : pastedShapesCopy) {
         if (!shape->parent()) {
             shape->setParent(d->layer);
         }

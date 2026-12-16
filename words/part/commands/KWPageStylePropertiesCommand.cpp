@@ -47,7 +47,8 @@ void KWPageStylePropertiesCommand::setLayout(const KoPageLayout &layout)
     KWPageStyle style = m_page.pageStyle();
     style.setPageLayout(layout);
 
-    foreach (KWPage page, m_document->m_pageManager.pages(style.name())) {
+    const auto allPages = m_document->m_pageManager.pages(style.name());
+    for (KWPage page : allPages) {
         page.setPageSide(page.pageNumber() % 2 == 0 ? KWPage::Left : KWPage::Right);
     }
 }

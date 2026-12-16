@@ -74,7 +74,8 @@ void Part::openTemplate(const QUrl &url)
 void Part::addView(KoView *_view, KoDocument *document)
 {
     KoPart::addView(_view, document);
-    foreach (KoView *view, views()) {
+    const auto allViews = views();
+    for (KoView *view : allViews) {
         static_cast<View *>(view)->selection()->emitCloseEditor(true);
     }
 }

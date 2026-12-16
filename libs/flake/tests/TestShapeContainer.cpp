@@ -123,7 +123,7 @@ void TestShapeContainer::testScaling()
 
     QVector<QTransform> oldTransformations;
     QVector<QTransform> newTransformations;
-    foreach (const KoShape *shape, transformShapes) {
+    for (const KoShape *shape : std::as_const(transformShapes)) {
         QTransform oldTransform = shape->transformation();
         oldTransformations.append(oldTransform);
         QTransform globalTransform = shape->absoluteTransformation(nullptr);
@@ -185,7 +185,7 @@ void TestShapeContainer::testScaling2()
 
     QVector<QTransform> oldTransformations;
     QVector<QTransform> newTransformations;
-    foreach (const KoShape *shape, transformShapes) {
+    for (const KoShape *shape : std::as_const(transformShapes)) {
         QTransform oldTransform = shape->transformation();
         oldTransformations.append(oldTransform);
         newTransformations.append(oldTransform * matrix);

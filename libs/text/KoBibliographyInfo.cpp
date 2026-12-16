@@ -30,7 +30,7 @@ KoBibliographyInfo::KoBibliographyInfo()
 
 KoBibliographyInfo::~KoBibliographyInfo()
 {
-    foreach (const BibliographyEntryTemplate &entryTemplate, m_entryTemplate) {
+    for (const BibliographyEntryTemplate &entryTemplate : std::as_const(m_entryTemplate)) {
         qDeleteAll(entryTemplate.indexEntries);
     }
     delete m_generator;
@@ -106,7 +106,7 @@ void KoBibliographyInfo::saveOdf(KoXmlWriter *writer) const
 
     m_indexTitleTemplate.saveOdf(writer);
 
-    foreach (const BibliographyEntryTemplate &entry, m_entryTemplate) {
+    for (const BibliographyEntryTemplate &entry : std::as_const(m_entryTemplate)) {
         entry.saveOdf(writer);
     }
 

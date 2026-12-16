@@ -180,7 +180,8 @@ void Viewport::handleDropEvent(QDropEvent *event)
         KoSelection *selection = m_parent->canvas()->shapeManager()->selection();
 
         // repaint selection before selecting newly create shape
-        foreach (KoShape *shape, selection->selectedShapes())
+        const auto allSelectedShapes = selection->selectedShapes();
+        for (KoShape *shape : allSelectedShapes)
             shape->update();
 
         selection->deselectAll();

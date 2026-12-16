@@ -175,7 +175,7 @@ int CSTCompareView::updateResult(int index)
     m_data.clear();
     m_data.append(filename.join(" "));
     std::sort(pageNumbers.begin(), pageNumbers.end());
-    foreach (int n, pageNumbers)
+    for (int n : std::as_const(pageNumbers))
         m_data.append(QString::number(n));
 
     if (m_data.size()) {

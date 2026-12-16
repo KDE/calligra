@@ -70,7 +70,7 @@ void KarbonGradientTool::paint(QPainter &painter, const KoViewConverter &convert
     painter.setBrush(Qt::green); // TODO make configurable
     painter.setPen(QPen(Qt::blue, 0)); // TODO make configurable
 
-    foreach (GradientStrategy *strategy, m_strategies) {
+    for (GradientStrategy *strategy : std::as_const(m_strategies)) {
         bool current = (strategy == m_currentStrategy);
         painter.save();
         if (current) {
@@ -83,7 +83,7 @@ void KarbonGradientTool::paint(QPainter &painter, const KoViewConverter &convert
 
 void KarbonGradientTool::repaintDecorations()
 {
-    foreach (GradientStrategy *strategy, m_strategies)
+    for (GradientStrategy *strategy : std::as_const(m_strategies))
         canvas()->updateCanvas(strategy->boundingRect(*canvas()->viewConverter()));
 }
 
@@ -130,7 +130,7 @@ void KarbonGradientTool::mousePressEvent(KoPointerEvent *event)
 
     GradientStrategy *newStrategy = nullptr;
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         if (!selection->isSelected(shape))
             continue;
 
@@ -222,7 +222,7 @@ void KarbonGradientTool::mouseMoveEvent(KoPointerEvent *event)
     // the mouse hovers over another gradient (handles and line)
 
     // first check if we hit any handles
-    foreach (GradientStrategy *strategy, m_strategies) {
+    for (GradientStrategy *strategy : std::as_const(m_strategies)) {
         if (strategy->hitHandle(event->point, *canvas()->viewConverter(), false)) {
             m_hoverStrategy = strategy;
             useCursor(KarbonCursor::needleMoveArrow());
@@ -230,7 +230,7 @@ void KarbonGradientTool::mouseMoveEvent(KoPointerEvent *event)
         }
     }
     // now check if we hit any lines
-    foreach (GradientStrategy *strategy, m_strategies) {
+    for (GradientStrategy *strategy : std::as_const(m_strategies)) {
         if (strategy->hitLine(event->point, *canvas()->viewConverter(), false)) {
             m_hoverStrategy = strategy;
             useCursor(Qt::SizeAllCursor);
@@ -331,7 +331,7 @@ void KarbonGradientTool::initialize()
     QList<KoShape *> selectedShapes = canvas()->shapeManager()->selection()->selectedShapes();
     QList<GradientStrategy *> strategies = m_strategies.values();
     // remove all gradient strategies no longer applicable
-    foreach (GradientStrategy *strategy, strategies) {
+    for (GradientStrategy *strategy : std::as_const(strategies)) {
         // is this gradient shape still selected ?
         if (!selectedShapes.contains(strategy->shape()) || !strategy->shape()->isEditable()) {
             m_strategies.remove(strategy->shape(), strategy);
@@ -367,14 +367,15 @@ void KarbonGradientTool::initialize()
     }
 
     // now create new strategies if needed
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (!shape->isEditable())
             continue;
 
         bool strokeExists = false;
         bool fillExists = false;
         // check which gradient strategies exist for this shape
-        foreach (GradientStrategy *strategy, m_strategies.values(shape)) {
+        const auto allValues = m_strategies.values(shape);
+        for (GradientStrategy *strategy : allValues) {
             if (strategy->target() == GradientStrategy::Fill) {
                 fillExists = true;
                 strategy->updateStops();
@@ -457,10 +458,10 @@ void KarbonGradientTool::documentResourceChanged(int key, const QVariant &res)
 {
     switch (key) {
     case KoDocumentResourceManager::HandleRadius:
-        foreach (GradientStrategy *strategy, m_strategies)
+        for (GradientStrategy *strategy : std::as_const(m_strategies))
             strategy->repaint(*canvas()->viewConverter());
         GradientStrategy::setHandleRadius(res.toUInt());
-        foreach (GradientStrategy *strategy, m_strategies)
+        for (GradientStrategy *strategy : std::as_const(m_strategies))
             strategy->repaint(*canvas()->viewConverter());
         break;
     case KoDocumentResourceManager::GrabSensitivity:
@@ -523,7 +524,7 @@ void KarbonGradientTool::gradientChanged()
 
     if (m_gradientWidget->target() == KoGradientEditWidget::FillGradient) {
         QList<QSharedPointer<KoShapeBackground>> newFills;
-        foreach (KoShape *shape, selectedShapes) {
+        for (KoShape *shape : std::as_const(selectedShapes)) {
             QSharedPointer<KoGradientBackground> newFill;
             QSharedPointer<KoGradientBackground> oldFill = qSharedPointerDynamicCast<KoGradientBackground>(shape->background());
             if (oldFill) {
@@ -540,7 +541,7 @@ void KarbonGradientTool::gradientChanged()
         canvas()->addCommand(new KoShapeBackgroundCommand(selectedShapes, newFills));
     } else {
         QList<KoShapeStrokeModel *> newStrokes;
-        foreach (KoShape *shape, selectedShapes) {
+        for (KoShape *shape : std::as_const(selectedShapes)) {
             KoShapeStroke *stroke = dynamic_cast<KoShapeStroke *>(shape->stroke());
             KoShapeStroke *newStroke = nullptr;
             if (stroke)

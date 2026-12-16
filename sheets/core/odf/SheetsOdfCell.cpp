@@ -130,7 +130,7 @@ bool Odf::loadCell(Cell *cell,
         // each spreadsheet application likes to safe formulas with a different namespace
         // prefix, so remove all of them
         QString namespacePrefix;
-        foreach (const QString &prefix, formulaNSPrefixes) {
+        for (const QString &prefix : formulaNSPrefixes) {
             if (oasisFormula.startsWith(prefix)) {
                 oasisFormula.remove(0, prefix.length());
                 namespacePrefix = prefix;

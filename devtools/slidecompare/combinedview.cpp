@@ -152,7 +152,8 @@ void CombinedView::slotHandleOoPng(const QString & /*path*/)
 }
 void CombinedView::dragEnterEvent(QDragEnterEvent *event)
 {
-    foreach (const QUrl &url, event->mimeData()->urls()) {
+    const auto allUrls = event->mimeData()->urls();
+    for (const QUrl &url : allUrls) {
         const QString path(url.toLocalFile());
         if (path.isEmpty()) { // url is not local
             event->acceptProposedAction();

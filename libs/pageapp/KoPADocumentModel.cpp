@@ -452,7 +452,7 @@ bool KoPADocumentModel::dropMimeData(const QMimeData *data, Qt::DropAction actio
     QList<KoPAPageBase *> pages;
     // remove shapes having its parent in the list
     // and separate the layers
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         // check whether the selection contains page
         // by the UI rules, the selection should contains page only
         KoPAPageBase *page = dynamic_cast<KoPAPageBase *>(shape);
@@ -524,7 +524,7 @@ bool KoPADocumentModel::dropMimeData(const QMimeData *data, Qt::DropAction actio
             KUndo2Command *cmd = new KUndo2Command();
             cmd->setText(kundo2_i18n("Reparent shapes"));
 
-            foreach (KoShape *shape, toplevelShapes) {
+            for (KoShape *shape : std::as_const(toplevelShapes)) {
                 new KoShapeUngroupCommand(shape->parent(), QList<KoShape *>() << shape, QList<KoShape *>(), cmd);
             }
 
@@ -545,7 +545,7 @@ bool KoPADocumentModel::dropMimeData(const QMimeData *data, Qt::DropAction actio
 
                 QList<bool> clipped;
                 QList<bool> inheritsTransform;
-                foreach (KoShape *shape, toplevelShapes) {
+                for (KoShape *shape : std::as_const(toplevelShapes)) {
                     if (!shape->parent()) {
                         clipped.append(false);
                         inheritsTransform.append(false);
@@ -660,7 +660,8 @@ bool KoPADocumentModel::doDrop(QList<KoPAPageBase *> pages, KoPAPageBase *pageAf
     Qt::KeyboardModifiers modifiers = QApplication::keyboardModifiers();
     bool enableMove = true;
 
-    foreach (KoPAPageBase *page, pages) {
+    const auto allPages = pages;
+    for (KoPAPageBase *page : allPages) {
         if (!m_document->pages(false).contains(page)) {
             KoPAPageBase *newPage = page;
             pages.replace(pages.indexOf(page), newPage);

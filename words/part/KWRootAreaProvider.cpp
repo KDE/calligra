@@ -84,7 +84,7 @@ void KWRootAreaProvider::clearPages(int pageNumber)
                 continue; // this page doesn't have any root-areas so try the next previous page
             }
             QList<KoTextLayoutRootArea *> rootAreas = prevPage->rootAreas;
-            foreach (KoTextLayoutRootArea *area, rootAreas) {
+            for (KoTextLayoutRootArea *area : std::as_const(rootAreas)) {
                 releaseAllAfter(area);
                 lay->removeRootArea(area);
             }
@@ -110,7 +110,7 @@ void KWRootAreaProvider::setPageDirty(int pageNumber)
 {
     if (pageNumber - 1 < m_pages.count()) {
         KWRootAreaPage *page = m_pages[pageNumber - 1];
-        foreach (KoTextLayoutRootArea *rootArea, page->rootAreas) {
+        for (KoTextLayoutRootArea *rootArea : std::as_const(page->rootAreas)) {
             rootArea->setDirty(); // be sure the root-areas from the page are relayouted
         }
     }
@@ -133,7 +133,7 @@ void KWRootAreaProvider::handleDependentProviders(int pageNumber)
         }
     }
 
-    foreach (KoTextDocumentLayout *lay, layouts) {
+    for (KoTextDocumentLayout *lay : std::as_const(layouts)) {
         lay->setContinuousLayout(true); // to not abort the current layout-loop any longer
         lay->setBlockLayout(false); // allow layouting again
         lay->layout(); // continue layouting but don't schedule so we are sure it's done instantly
@@ -208,11 +208,13 @@ KoTextLayoutRootArea *KWRootAreaProvider::provideNext(KoTextDocumentLayout *docu
 
     // position OtherFrameSet's which are anchored to this page
     if (frameSet()->textFrameSetType() == Words::MainTextFrameSet) {
-        foreach (KWFrameSet *fs, kwdoc->frameSets()) {
+        const auto allFrameSets = kwdoc->frameSets();
+        for (KWFrameSet *fs : allFrameSets) {
             KWTextFrameSet *tfs = qobject_cast<KWTextFrameSet *>(fs);
             if (tfs && tfs->textFrameSetType() != Words::OtherTextFrameSet)
                 continue;
-            foreach (KWFrame *frame, fs->frames()) {
+            const auto allFrames = fs->frames();
+            for (KWFrame *frame : allFrames) {
                 KoShape *shape = frame->shape();
                 int anchoredPageNumber = shape->anchor() ? shape->anchor()->pageNumber() : -1;
                 if (anchoredPageNumber == pageNumber) {
@@ -384,7 +386,7 @@ void KWRootAreaProvider::releaseAllAfter(KoTextLayoutRootArea *afterThis)
     if (afterIndex >= 0) {
         for (int i = m_pages.count() - 1; i > afterIndex; --i) {
             KWRootAreaPage *page = m_pages.takeLast();
-            foreach (KoTextLayoutRootArea *area, page->rootAreas)
+            for (KoTextLayoutRootArea *area : std::as_const(page->rootAreas))
                 m_pageHash.remove(area);
             delete page;
 
@@ -489,7 +491,8 @@ void KWRootAreaProvider::doPostLayout(KoTextLayoutRootArea *rootArea, bool isNew
         rootArea->associatedShape()->setSize(newSize);
 
         // transfer the new size to the copy-shapes
-        foreach (KWCopyShape *cs, frameSet()->copyShapes()) {
+        const auto allAllCopyShapes = frameSet()->copyShapes();
+        for (KWCopyShape *cs : allAllCopyShapes) {
             cs->setSize(newSize);
         }
 
@@ -501,7 +504,8 @@ void KWRootAreaProvider::doPostLayout(KoTextLayoutRootArea *rootArea, bool isNew
                 firstShape->setMinimumHeight(newSize.height());
 
                 // transfer the new minimumFrameHeight to the copy-shapes too
-                foreach (KWCopyShape *cs, frameSet()->copyShapes()) {
+                const auto allCopyShapes = frameSet()->copyShapes();
+                for (KWCopyShape *cs : allCopyShapes) {
                     cs->setMinimumHeight(newSize.height());
                 }
                 // cause the header/footer's height changed we have to relayout the whole page

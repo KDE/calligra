@@ -127,7 +127,7 @@ bool KoOdfParagraphProperties::saveOdf(const QString &propertySet, KoXmlWriter *
     }
     if (!d->tabStops.isEmpty()) {
         writer->startElement("style:tab-stops");
-        foreach (KoOdfStyleTabStop *tabStop, d->tabStops) {
+        for (KoOdfStyleTabStop *tabStop : std::as_const(d->tabStops)) {
             writer->startElement("style:tab-stop");
             ::saveAttributes(tabStop->attributes, writer);
             writer->endElement(); // style:tab-stop

@@ -56,9 +56,10 @@ void KWFrameConnectSelector::frameSetSelected()
 void KWFrameConnectSelector::nameChanged(const QString &text)
 {
     widget.newRadio->setChecked(true);
-    foreach (QTreeWidgetItem *item, widget.framesList->selectedItems())
+    const auto allSelectedItems = widget.framesList->selectedItems();
+    for (QTreeWidgetItem *item : allSelectedItems)
         item->setSelected(false);
-    foreach (QTreeWidgetItem *item, m_items) {
+    for (QTreeWidgetItem *item : std::as_const(m_items)) {
         if (item->text(0) == text) {
             widget.framesList->setCurrentItem(item);
             return;
@@ -97,7 +98,8 @@ void KWFrameConnectSelector::open(KoShape *shape)
     if (widget.frameSetName->text().isEmpty())
         widget.frameSetName->setText(m_state->document()->uniqueFrameSetName(i18n("frameset")));
 
-    foreach (KWFrameSet *fs, m_state->document()->frameSets()) {
+    const auto allFrameSets = m_state->document()->frameSets();
+    for (KWFrameSet *fs : allFrameSets) {
         KWTextFrameSet *textFs = dynamic_cast<KWTextFrameSet *>(fs);
         if (textFs == nullptr || textFs->textFrameSetType() != Words::OtherTextFrameSet)
             continue;

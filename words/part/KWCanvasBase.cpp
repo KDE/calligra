@@ -99,7 +99,8 @@ void KWCanvasBase::clipToDocument(const KoShape *shape, QPointF &move) const
     const QPointF destination = absPos + move;
     qreal bottomOfPage = 0.0;
     KWPage page;
-    foreach (const KWPage &p, m_document->pageManager()->pages()) {
+    const auto allPages = m_document->pageManager()->pages();
+    for (const KWPage &p : allPages) {
         bottomOfPage += p.height();
         if (bottomOfPage >= absPos.y())
             page = p;
@@ -235,7 +236,7 @@ void KWCanvasBase::paint(QPainter &painter, const QRectF &paintRect)
         if (!m_cacheEnabled || !m_pageCacheManager) { // no caching, simple case
 
             QVector<KWViewMode::ViewMap> map = m_viewMode->mapExposedRects(paintRect.translated(m_documentOffset), viewConverter());
-            foreach (KWViewMode::ViewMap vm, map) {
+            for (KWViewMode::ViewMap vm : std::as_const(map)) {
                 painter.save();
 
                 // Set up the painter to clip the part of the canvas that contains the rect.
@@ -278,7 +279,7 @@ void KWCanvasBase::paint(QPainter &painter, const QRectF &paintRect)
 #endif
             QVector<KWViewMode::ViewMap> map = m_viewMode->mapExposedRects(paintRect.translated(m_documentOffset), viewConverter());
 
-            foreach (KWViewMode::ViewMap vm, map) {
+            for (KWViewMode::ViewMap vm : std::as_const(map)) {
                 painter.save();
 
                 // Set up the painter to clip the part of the canvas that contains the rect.
@@ -465,7 +466,7 @@ void KWCanvasBase::paint(QPainter &painter, const QRectF &paintRect)
                 QVector<KWViewMode::ViewMap> map =
                         m_viewMode->mapExposedRects(paintRect.translated(m_documentOffset),
                                                     viewConverter());
-                foreach (KWViewMode::ViewMap vm, map) {
+                for (KWViewMode::ViewMap vm : std::as_const(map)) {
 
                     painter.save();
 
@@ -623,7 +624,7 @@ void KWCanvasBase::updateCanvas(const QRectF &rc)
     if (!m_cacheEnabled) { // no caching
         QRectF zoomedRect = m_viewMode->documentToView(rc, viewConverter());
         QVector<KWViewMode::ViewMap> map = m_viewMode->mapExposedRects(zoomedRect, viewConverter());
-        foreach (KWViewMode::ViewMap vm, map) {
+        for (KWViewMode::ViewMap vm : std::as_const(map)) {
             vm.clipRect.adjust(-2, -2, 2, 2); // grow for anti-aliasing
             QRect finalClip((int)(vm.clipRect.x() + vm.distance.x() - m_documentOffset.x()),
                             (int)(vm.clipRect.y() + vm.distance.y() - m_documentOffset.y()),
@@ -635,7 +636,7 @@ void KWCanvasBase::updateCanvas(const QRectF &rc)
         if (viewConverter()->zoom() <= m_maxZoom) {
             QRectF zoomedRect = m_viewMode->documentToView(rc, viewConverter());
             QVector<KWViewMode::ViewMap> map = m_viewMode->mapExposedRects(zoomedRect, viewConverter());
-            foreach (KWViewMode::ViewMap vm, map) {
+            for (KWViewMode::ViewMap vm : std::as_const(map)) {
                 vm.clipRect.adjust(-2, -2, 2, 2); // grow for anti-aliasing
                 QRect finalClip((int)(vm.clipRect.x() + vm.distance.x() - m_documentOffset.x()),
                                 (int)(vm.clipRect.y() + vm.distance.y() - m_documentOffset.y()),

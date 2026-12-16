@@ -289,7 +289,7 @@ void RadarDataSetConfigWidget::updateData(ChartType chartType, ChartSubtype subt
 
     // always update, in case titles have changed
     QList<DataSet *> newDataSets = chart->plotArea()->dataSets();
-    foreach (DataSet *dataSet, newDataSets) {
+    for (DataSet *dataSet : std::as_const(newDataSets)) {
         QString title = dataSet->labelData().toString();
         if (title.isEmpty())
             title = i18n("Data Set %1", d->ui.dataSets->count() + 1);

@@ -70,7 +70,7 @@ public:
                 }
         */
         if (pageTmp != pageNumber || chapterTmp != chapterPosition) {
-            foreach (KoTextReference *reference, listeners)
+            for (KoTextReference *reference : std::as_const(listeners))
                 reference->variableMoved(nullptr, 0);
         }
     }

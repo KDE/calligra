@@ -65,7 +65,7 @@ void MoveStartOffsetStrategy::handleMouseMove(const QPointF &mouseLocation, Qt::
     qreal nearestPointParam = 0.0;
     KoPathPointIndex nearestPathPoint;
     qreal minDistance = HUGE_VAL;
-    foreach (const KoPathSegment &s, segments) {
+    for (const KoPathSegment &s : std::as_const(segments)) {
         qreal t = s.nearestPoint(localMousePoint);
         qreal distance = squaredDistance(localMousePoint, s.pointAt(t));
         if (distance < minDistance) {

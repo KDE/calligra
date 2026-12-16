@@ -104,7 +104,7 @@ void BibliographyGenerator::generate()
                         KoTextDocument(m_block.document()).styleManager()->bibliographyConfiguration()->sortKeys());
     }
 
-    foreach (KoInlineCite *cite, citeList) {
+    for (KoInlineCite *cite : std::as_const(citeList)) {
         KoParagraphStyle *bibTemplateStyle = nullptr;
         BibliographyEntryTemplate bibEntryTemplate;
         if (m_bibInfo->m_entryTemplate.contains(cite->bibliographyType())) {
@@ -125,7 +125,7 @@ void BibliographyGenerator::generate()
         bibTemplateStyle->applyStyle(bibEntryTextBlock);
         bool spanEnabled = false; // true if data field is not empty
 
-        foreach (IndexEntry *entry, bibEntryTemplate.indexEntries) {
+        for (IndexEntry *entry : std::as_const(bibEntryTemplate.indexEntries)) {
             switch (entry->name) {
             case IndexEntry::BIBLIOGRAPHY: {
                 IndexEntryBibliography *indexEntry = static_cast<IndexEntryBibliography *>(entry);
@@ -169,7 +169,8 @@ void BibliographyGenerator::generate()
 QMap<QString, BibliographyEntryTemplate> BibliographyGenerator::defaultBibliographyEntryTemplates()
 {
     QMap<QString, BibliographyEntryTemplate> entryTemplates;
-    foreach (const QString &bibType, KoOdfBibliographyConfiguration::bibTypes) {
+    const auto allBibTypes = KoOdfBibliographyConfiguration::bibTypes;
+    for (const QString &bibType : allBibTypes) {
         BibliographyEntryTemplate bibEntryTemplate;
 
         // Now creating default IndexEntries for all BibliographyEntryTemplates

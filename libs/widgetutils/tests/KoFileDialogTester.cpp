@@ -107,7 +107,7 @@ void KoFileDialogTester::testOpenFiles()
     }
 
     QStringList urls = dlg.filenames();
-    foreach (const QString &url, urls) {
+    for (const QString &url : std::as_const(urls)) {
         ui->listResults->addItem(url);
     }
     ui->lblMime->setText(dlg.selectedMimeType());
@@ -203,7 +203,7 @@ void KoFileDialogTester::testImportFiles()
     }
 
     QStringList urls = dlg.filenames();
-    foreach (const QString &url, urls) {
+    for (const QString &url : std::as_const(urls)) {
         ui->listResults->addItem(url);
     }
     ui->lblMime->setText(dlg.selectedMimeType());

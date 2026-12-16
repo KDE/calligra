@@ -100,7 +100,8 @@ void KWNavigationWidget::updateData()
     QStack<QPair<QStandardItem *, int>> curChain;
     curChain.push(QPair<QStandardItem *, int>(m_model->invisibleRootItem(), 0));
 
-    foreach (KWFrameSet *fs, m_document->frameSets()) {
+    const auto allFrameSets = m_document->frameSets();
+    for (KWFrameSet *fs : allFrameSets) {
         KWTextFrameSet *tfs = dynamic_cast<KWTextFrameSet *>(fs);
         if (tfs == nullptr)
             continue;

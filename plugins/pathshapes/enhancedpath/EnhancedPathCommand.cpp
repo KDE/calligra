@@ -303,7 +303,7 @@ QString EnhancedPathCommand::toString() const
 {
     QString cmd = m_command;
 
-    foreach (EnhancedPathParameter *p, m_parameters)
+    for (EnhancedPathParameter *p : std::as_const(m_parameters))
         cmd += p->toString() + ' ';
 
     return cmd.trimmed();

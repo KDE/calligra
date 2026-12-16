@@ -590,7 +590,7 @@ void KoTableStyle::saveOdf(KoGenStyle &style)
         keys.removeAll(QTextFormat::FrameRightMargin);
         keys.removeAll(QTextFormat::FrameLeftMargin);
     }
-    foreach (int key, keys) {
+    for (int key : std::as_const(keys)) {
         if (key == QTextFormat::FrameWidth) {
             QTextLength width = propertyLength(QTextFormat::FrameWidth);
             if (width.type() == QTextLength::PercentageLength) {

@@ -151,7 +151,7 @@ void FilterPopup::updateFilter(Filter *filter) const
             matchList.append("");
         else
             notMatchList.append("");
-        foreach (QCheckBox *checkbox, d->checkboxes) {
+        for (QCheckBox *checkbox : std::as_const(d->checkboxes)) {
             if (checkbox->isChecked())
                 matchList.append(checkbox->text());
             else
@@ -194,14 +194,14 @@ void FilterPopup::buttonClicked(QAbstractButton *button)
 {
     d->dirty = true;
     if (button == d->allCheckbox) {
-        foreach (QCheckBox *checkbox, d->checkboxes)
+        for (QCheckBox *checkbox : std::as_const(d->checkboxes))
             checkbox->setChecked(button->isChecked());
         d->emptyCheckbox->setChecked(button->isChecked());
         d->notEmptyCheckbox->setChecked(button->isChecked());
     } else if (button == d->emptyCheckbox) {
         bool isAll = button->isChecked();
         if (isAll) {
-            foreach (QCheckBox *checkbox, d->checkboxes) {
+            for (QCheckBox *checkbox : std::as_const(d->checkboxes)) {
                 if (!checkbox->isChecked()) {
                     isAll = false;
                     break;
@@ -210,13 +210,13 @@ void FilterPopup::buttonClicked(QAbstractButton *button)
         }
         d->allCheckbox->setChecked(isAll);
     } else if (button == d->notEmptyCheckbox) {
-        foreach (QCheckBox *checkbox, d->checkboxes)
+        for (QCheckBox *checkbox : std::as_const(d->checkboxes))
             checkbox->setChecked(button->isChecked());
         d->allCheckbox->setChecked(button->isChecked() && d->emptyCheckbox->isChecked());
     } else {
         bool isAll = d->emptyCheckbox->isChecked();
         if (isAll) {
-            foreach (QCheckBox *checkbox, d->checkboxes) {
+            for (QCheckBox *checkbox : std::as_const(d->checkboxes)) {
                 if (!checkbox->isChecked()) {
                     isAll = false;
                     break;

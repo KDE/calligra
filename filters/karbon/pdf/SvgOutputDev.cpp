@@ -377,7 +377,8 @@ QString SvgOutputDev::printStroke()
         //*stream << " stroke-dashoffset=\"" << line->dashPattern().offset() << "\"";
         stroke += " stroke-dasharray=\" ";
 
-        foreach (qreal dash, d->pen.dashPattern()) {
+        const auto dashes = d->pen.dashPattern();
+        for (qreal dash : dashes) {
             stroke += QChar(int(dash)) + ' ';
         }
         stroke += "\"";

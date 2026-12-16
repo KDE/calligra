@@ -380,7 +380,8 @@ QMap<QByteArray, QString> createPictures(KoStore *store, KoXmlWriter *manifest, 
     if (!rgfb)
         return fileNames;
 
-    foreach (const MSO::OfficeArtBStoreContainerFileBlock &block, *rgfb) {
+    const auto blocks = *rgfb;
+    for (const MSO::OfficeArtBStoreContainerFileBlock &block : blocks) {
         ref = savePicture(block, store);
 
         if (ref.name.length() == 0) {

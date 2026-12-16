@@ -277,14 +277,15 @@ void KarbonCalligraphicShape::updatePath(const QSizeF &size)
     clear();
     setPosition(QPoint(0, 0));
 
-    foreach (KarbonCalligraphicPoint *p, m_points)
+    const auto allPoints = m_points;
+    for (KarbonCalligraphicPoint *p : allPoints)
         appendPointToPath(*p);
 
     simplifyPath();
 
     QVector<QPointF> handles;
     handles.reserve(m_points.count());
-    foreach (KarbonCalligraphicPoint *p, m_points) {
+    for (KarbonCalligraphicPoint *p : std::as_const(m_points)) {
         handles.append(p->point());
     }
     setHandles(handles);

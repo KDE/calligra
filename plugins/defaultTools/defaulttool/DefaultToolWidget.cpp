@@ -91,7 +91,7 @@ void DefaultToolWidget::updatePosition()
 
     QList<KoShape *> selectedShapes = selection->selectedShapes(KoFlake::TopLevelSelection);
     bool aspectLocked = false;
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         aspectLocked = aspectLocked | shape->keepAspectRatio();
     aspectButton->setKeepAspectRatio(aspectLocked);
     m_blockSignals = false;
@@ -116,7 +116,7 @@ void DefaultToolWidget::positionHasChanged()
     const int selectedShapesCount = selectedShapes.count();
     oldPositions.reserve(selectedShapesCount);
     newPositions.reserve(selectedShapesCount);
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         oldPositions.append(shape->position());
         newPositions.append(shape->position() + moveBy);
     }
@@ -185,7 +185,7 @@ void DefaultToolWidget::sizeHasChanged()
         oldState.reserve(selectedShapesCount);
         newState.reserve(selectedShapesCount);
 
-        foreach (KoShape *shape, selectedShapes) {
+        for (KoShape *shape : std::as_const(selectedShapes)) {
             shape->update();
             QSizeF oldSize = shape->size();
             oldState << shape->transformation();
@@ -253,7 +253,8 @@ void DefaultToolWidget::aspectButtonToggled(bool keepAspect)
     if (m_blockSignals)
         return;
     KoSelection *selection = m_tool->canvas()->shapeManager()->selection();
-    foreach (KoShape *shape, selection->selectedShapes(KoFlake::TopLevelSelection)) {
+    const auto allSelectedShapes = selection->selectedShapes(KoFlake::TopLevelSelection);
+    for (KoShape *shape : allSelectedShapes) {
         shape->setKeepAspectRatio(keepAspect);
     }
 }

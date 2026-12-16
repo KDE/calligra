@@ -92,7 +92,8 @@ Canvas::Canvas(View *view)
 
 Canvas::~Canvas()
 {
-    foreach (QAction *action, actions()) {
+    const auto allActions = actions();
+    for (QAction *action : allActions) {
         removeAction(action);
     }
 

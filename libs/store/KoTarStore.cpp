@@ -82,7 +82,8 @@ QStringList KoTarStore::directoryList() const
 {
     QStringList retval;
     const KArchiveDirectory *directory = m_pTar->directory();
-    foreach (const QString &name, directory->entries()) {
+    const auto allEntries = directory->entries();
+    for (const QString &name : allEntries) {
         const KArchiveEntry *fileArchiveEntry = m_pTar->directory()->entry(name);
         if (fileArchiveEntry->isDirectory()) {
             retval << name;

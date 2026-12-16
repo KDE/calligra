@@ -52,7 +52,8 @@ void KPrPlaceholders::setLayout(KPrPageLayout *layout,
 
     QMap<QString, QVector<QRectF>> placeholders;
     if (layout) {
-        foreach (KPrPlaceholder *placeholder, layout->placeholders()) {
+        const auto allPlaceholders = layout->placeholders();
+        for (KPrPlaceholder *placeholder : allPlaceholders) {
             placeholders[placeholder->presentationObject()].append(placeholder->rect(pageSize));
         }
     }
@@ -166,7 +167,8 @@ void KPrPlaceholders::shapeRemoved(KoShape *shape)
 
 void KPrPlaceholders::add(const QList<KoShape *> &shapes)
 {
-    foreach (KoShape *shape, shapes) {
+    const auto allShapes = shapes;
+    for (KoShape *shape : allShapes) {
         QString presentationClass = shape->additionalAttribute("presentation:class");
         QString placeholder = shape->additionalAttribute("presentation:placeholder");
         if (!presentationClass.isNull()) {

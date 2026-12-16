@@ -96,11 +96,11 @@ bool CommentShape::loadOdf(const KoXmlElement &element, KoShapeLoadingContext &c
                 QStringList creatorNames = m_creator.split(' ');
                 QString initials;
                 if (KoApplication::isLeftToRight()) {
-                    foreach (const QString &name, creatorNames) {
+                    for (const QString &name : std::as_const(creatorNames)) {
                         initials += name.left(1);
                     }
                 } else {
-                    foreach (const QString &name, creatorNames) {
+                    for (const QString &name : std::as_const(creatorNames)) {
                         initials += name.right(1);
                     }
                 }

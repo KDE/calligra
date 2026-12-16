@@ -288,7 +288,7 @@ bool StarShape::loadOdf(const KoXmlElement &element, KoShapeLoadingContext &cont
         if (properties.count() == 0)
             return false;
 
-        foreach (const QString &property, properties) {
+        for (const QString &property : std::as_const(properties)) {
             QStringList pair = property.split(':');
             if (pair.count() != 2)
                 continue;

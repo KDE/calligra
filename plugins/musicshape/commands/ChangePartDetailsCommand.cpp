@@ -84,18 +84,18 @@ void ChangePartDetailsCommand::redo()
     m_part->setName(m_newName);
     m_part->setShortName(m_newAbbr);
     if (m_newStaffCount > m_oldStaffCount) {
-        foreach (Staff *s, m_staves) {
+        for (Staff *s : std::as_const(m_staves)) {
             m_part->addStaff(s);
         }
     } else if (m_newStaffCount < m_oldStaffCount) {
-        foreach (Staff *s, m_staves) {
+        for (Staff *s : std::as_const(m_staves)) {
             m_part->removeStaff(s, false);
         }
         Staff *s = m_part->staff(m_newStaffCount - 1);
-        foreach (const VoiceElementStaffPair &p, m_elements) {
+        for (const VoiceElementStaffPair &p : std::as_const(m_elements)) {
             p.first->setStaff(s);
         }
-        foreach (const NoteStaffPair &p, m_notes) {
+        for (const NoteStaffPair &p : std::as_const(m_notes)) {
             p.first->setStaff(s);
         }
     }
@@ -111,17 +111,17 @@ void ChangePartDetailsCommand::undo()
     m_part->setName(m_oldName);
     m_part->setShortName(m_oldAbbr);
     if (m_oldStaffCount > m_newStaffCount) {
-        foreach (Staff *s, m_staves) {
+        for (Staff *s : std::as_const(m_staves)) {
             m_part->addStaff(s);
         }
-        foreach (const VoiceElementStaffPair &p, m_elements) {
+        for (const VoiceElementStaffPair &p : std::as_const(m_elements)) {
             p.first->setStaff(p.second);
         }
-        foreach (const NoteStaffPair &p, m_notes) {
+        for (const NoteStaffPair &p : std::as_const(m_notes)) {
             p.first->setStaff(p.second);
         }
     } else if (m_oldStaffCount < m_newStaffCount) {
-        foreach (Staff *s, m_staves) {
+        for (Staff *s : std::as_const(m_staves)) {
             m_part->removeStaff(s, false);
         }
     }

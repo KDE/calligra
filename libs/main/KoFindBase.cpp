@@ -153,7 +153,7 @@ void KoFindBase::replaceCurrent(const QVariant &value)
 
 void KoFindBase::replaceAll(const QVariant &value)
 {
-    foreach (const KoFindMatch &match, d->matches) {
+    for (const KoFindMatch &match : std::as_const(d->matches)) {
         replaceImplementation(match, value);
     }
 

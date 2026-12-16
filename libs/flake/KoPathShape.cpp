@@ -349,8 +349,10 @@ QRect KoPathShape::loadOdfViewbox(const KoXmlElement &element)
 
 void KoPathShape::clear()
 {
-    foreach (KoSubpath *subpath, m_subpaths) {
-        foreach (KoPathPoint *point, *subpath)
+    const auto subpaths = m_subpaths;
+    for (KoSubpath *subpath : subpaths) {
+        const auto points = *subpath;
+        for (KoPathPoint *point : points)
             delete point;
         delete subpath;
     }
@@ -435,10 +437,11 @@ void KoPathShape::paintPoints(QPainter &painter, const KoViewConverter &converte
 QPainterPath KoPathShape::outline() const
 {
     QPainterPath path;
-    foreach (KoSubpath *subpath, m_subpaths) {
+    for (KoSubpath *subpath : std::as_const(m_subpaths)) {
         KoPathPoint *lastPoint = subpath->first();
         bool activeCP = false;
-        foreach (KoPathPoint *currPoint, *subpath) {
+        const auto currPoints = *subpath;
+        for (KoPathPoint *currPoint : currPoints) {
             KoPathPoint::PointProperties currProperties = currPoint->properties();
             if (currPoint == subpath->first()) {
                 if (currProperties & KoPathPoint::StartSubpath) {
@@ -1012,7 +1015,8 @@ bool KoPathShape::join(int subpathIndex)
     nextSubpath->first()->unsetProperty(KoPathPoint::StartSubpath);
 
     // append the second subpath to the first
-    foreach (KoPathPoint *p, *nextSubpath)
+    const auto ps = *nextSubpath;
+    for (KoPathPoint *p : ps)
         subpath->append(p);
 
     // remove the nextSubpath from path
@@ -1157,10 +1161,11 @@ bool KoPathShape::combine(KoPathShape *path)
     QTransform pathMatrix = path->absoluteTransformation(nullptr);
     QTransform myMatrix = absoluteTransformation(nullptr).inverted();
 
-    foreach (KoSubpath *subpath, path->m_subpaths) {
+    for (KoSubpath *subpath : std::as_const(path->m_subpaths)) {
         KoSubpath *newSubpath = new KoSubpath();
 
-        foreach (KoPathPoint *point, *subpath) {
+        const auto points = *subpath;
+        for (KoPathPoint *point : points) {
             KoPathPoint *newPoint = new KoPathPoint(*point);
             newPoint->map(pathMatrix);
             newPoint->map(myMatrix);
@@ -1180,7 +1185,8 @@ bool KoPathShape::separate(QList<KoPathShape *> &separatedPaths)
 
     QTransform myMatrix = absoluteTransformation(nullptr);
 
-    foreach (KoSubpath *subpath, m_subpaths) {
+    const auto subpaths = m_subpaths;
+    for (KoSubpath *subpath : subpaths) {
         KoPathShape *shape = new KoPathShape();
         if (!shape)
             continue;
@@ -1190,7 +1196,8 @@ bool KoPathShape::separate(QList<KoPathShape *> &separatedPaths)
 
         KoSubpath *newSubpath = new KoSubpath();
 
-        foreach (KoPathPoint *point, *subpath) {
+        const auto points = *subpath;
+        for (KoPathPoint *point : points) {
             KoPathPoint *newPoint = new KoPathPoint(*point);
             newPoint->map(myMatrix);
             newSubpath->append(newPoint);

@@ -120,7 +120,7 @@ bool Odf::loadDocument(DocBase *doc, KoOdfReadStore &odfStore)
     // update plugins that rely on bindings, as loading order can mess up the data of the plugins
     SheetAccessModel *sheetModel = doc->map()->sheetAccessModel();
     QList<SheetBase *> sheets = doc->map()->sheetList();
-    Q_FOREACH (SheetBase *sheet, sheets) {
+    for (SheetBase *sheet : std::as_const(sheets)) {
         // This region contains the entire sheet
         const QRect region(0, 0, KS_colMax - 1, KS_rowMax - 1);
         QModelIndex index = sheetModel->index(0, doc->map()->indexOf(sheet));
@@ -317,7 +317,8 @@ void Odf::saveSettings(DocBase *doc, KoXmlWriter &settingsWriter)
     //<config:config-item-map-named config:name="Tables">
     settingsWriter.startElement("config:config-item-map-named");
     settingsWriter.addAttribute("config:name", "Tables");
-    foreach (SheetBase *sheet, doc->map()->sheetList()) {
+    const auto allSheetList = doc->map()->sheetList();
+    for (SheetBase *sheet : allSheetList) {
         settingsWriter.startElement("config:config-item-map-entry");
         settingsWriter.addAttribute("config:name", sheet->sheetName());
         Sheet *fullSheet = dynamic_cast<Sheet *>(sheet);

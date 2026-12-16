@@ -64,7 +64,7 @@ void KPrPlaceholderTool::activate(ToolActivation toolActivation, const QSet<KoSh
     Q_UNUSED(toolActivation);
     QList<KPrPlaceholderShape *> selectedShapes;
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         if (KPrPlaceholderShape *ps = dynamic_cast<KPrPlaceholderShape *>(shape)) {
             selectedShapes.append(ps);
         }

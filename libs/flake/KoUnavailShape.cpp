@@ -275,7 +275,7 @@ void KoUnavailShape::saveOdf(KoShapeSavingContext &context) const
     // Write the stored XML to the file, but don't reuse object names.
     int lap = 0;
     QString newName;
-    foreach (const ObjectEntry *object, d->objectEntries) {
+    for (const ObjectEntry *object : std::as_const(d->objectEntries)) {
         QByteArray xmlArray(object->objectXmlContents);
         QString objectName(object->objectName); // Possibly empty.
         const auto *manifestEntry = object->manifestEntry.get();
@@ -309,7 +309,7 @@ void KoUnavailShape::saveOdf(KoShapeSavingContext &context) const
         }
 
         // Save embedded files for this object.
-        foreach (FileEntry *entry, d->embeddedFiles) {
+        for (FileEntry *entry : std::as_const(d->embeddedFiles)) {
             QString fileName(entry->path);
 
             // If we found a file for this object, we need to write it
@@ -355,7 +355,7 @@ bool KoUnavailShape::loadOdf(const KoXmlElement &frameElement, KoShapeLoadingCon
 
 #if 0 // Enable to show all manifest entries.
     debugFlake << "MANIFEST: ";
-    foreach (KoOdfManifestEntry *entry, manifest) {
+    for (KoOdfManifestEntry *entry : std::as_const(manifest)) {
         debugFlake << entry->mediaType() << entry->fullPath() << entry->version();
     }
 #endif
@@ -371,7 +371,7 @@ bool KoUnavailShape::loadOdf(const KoXmlElement &frameElement, KoShapeLoadingCon
     // Debug only
     debugFlake << "----------------------------------------------------------------";
     debugFlake << "After storeObjects():";
-    foreach (ObjectEntry *object, d->objectEntries) {
+    for (ObjectEntry *object : std::as_const(d->objectEntries)) {
         debugFlake << "objectXmlContents: " << object->objectXmlContents << "objectName: " << object->objectName;
         // Note: at this point, isDir and manifestEntry are not set.
 #endif
@@ -385,7 +385,7 @@ bool KoUnavailShape::loadOdf(const KoXmlElement &frameElement, KoShapeLoadingCon
     //
     // In this loop, isDir and manifestEntry of each ObjectEntry are set.
     bool foundPreview = false;
-    foreach (ObjectEntry *object, d->objectEntries) {
+    for (ObjectEntry *object : std::as_const(d->objectEntries)) {
         QString objectName = object->objectName;
 
         if (objectName.isEmpty())
@@ -400,7 +400,7 @@ bool KoUnavailShape::loadOdf(const KoXmlElement &frameElement, KoShapeLoadingCon
         bool isDir = !context.odfLoadingContext().mimeTypeForPath(dirName).isEmpty();
         if (isDir) {
             // A directory: the files can be found in the manifest.
-            foreach (KoOdfManifestEntry *entry, manifest) {
+            for (KoOdfManifestEntry *entry : std::as_const(manifest)) {
                 if (entry->fullPath() == dirName)
                     continue;
 

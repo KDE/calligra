@@ -98,7 +98,7 @@ FormulaCommandReplaceElements::FormulaCommandReplaceElements(RowElement *owner,
 
     // we have to remember to which descendant of m_added the elements got moved
     BasicElement *placeholder = nullptr;
-    foreach (BasicElement *tmp, m_added) {
+    for (BasicElement *tmp : std::as_const(m_added)) {
         if ((placeholder = tmp->emptyDescendant())) {
             break;
         }
@@ -125,12 +125,14 @@ FormulaCommandReplaceElements::~FormulaCommandReplaceElements()
 {
     if (m_done) {
         if (!(m_wrap && m_placeholderParent)) {
-            foreach (BasicElement *tmp, m_removed) {
+            const auto removed = m_removed;
+            for (BasicElement *tmp : removed) {
                 delete tmp;
             }
         }
     } else {
-        foreach (BasicElement *tmp, m_added) {
+        const auto added = m_added;
+        for (BasicElement *tmp : added) {
             delete tmp;
         }
     }
@@ -144,7 +146,7 @@ void FormulaCommandReplaceElements::redo()
     }
     if (m_wrap && m_placeholderParent != nullptr) {
         int counter = 0;
-        foreach (BasicElement *tmp, m_removed) {
+        for (BasicElement *tmp : std::as_const(m_removed)) {
             m_placeholderParent->insertChild(m_placeholderPosition + counter, tmp);
             counter++;
         }
@@ -161,7 +163,7 @@ void FormulaCommandReplaceElements::undo()
         m_ownerElement->removeChild(m_added[i]);
     }
     if (m_wrap && m_placeholderParent != nullptr) {
-        foreach (BasicElement *tmp, m_removed) {
+        for (BasicElement *tmp : std::as_const(m_removed)) {
             m_placeholderParent->removeChild(tmp);
         }
     }
@@ -344,8 +346,9 @@ FormulaCommandReplaceColumn::~FormulaCommandReplaceColumn()
         if (m_empty) {
             qDeleteAll(m_oldRows);
         } else {
-            foreach (QList<BasicElement *> column, m_oldColumns) {
-                foreach (BasicElement *element, column) {
+            const auto oldColumns = m_oldColumns;
+            for (QList<BasicElement *> column : oldColumns) {
+                for (BasicElement *element : std::as_const(column)) {
                     delete element;
                 }
             }
@@ -354,8 +357,9 @@ FormulaCommandReplaceColumn::~FormulaCommandReplaceColumn()
         if (m_empty) {
             delete m_empty;
         } else {
-            foreach (QList<BasicElement *> column, m_newColumns) {
-                foreach (BasicElement *element, column) {
+            const auto newColumns = m_newColumns;
+            for (QList<BasicElement *> column : newColumns) {
+                for (BasicElement *element : std::as_const(column)) {
                     delete element;
                 }
             }

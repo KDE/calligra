@@ -224,7 +224,7 @@ QList<QPair<QString, KoParagraphStyle *>> KoTextSharedLoadingData::loadParagraph
     QHash<KoParagraphStyle *, QString> nextStyles;
     QHash<KoParagraphStyle *, QString> parentStyles;
 
-    foreach (KoXmlElement *styleElem, styleElements) {
+    for (KoXmlElement *styleElem : styleElements) {
         Q_ASSERT(styleElem);
         Q_ASSERT(!styleElem->isNull());
 
@@ -260,12 +260,14 @@ QList<QPair<QString, KoParagraphStyle *>> KoTextSharedLoadingData::loadParagraph
 
     // second pass; resolve all the 'next-style's and parent-style's.
     // TODO iterate via values
-    foreach (KoParagraphStyle *style, nextStyles.keys()) {
+    const auto allAllKeys = nextStyles.keys();
+    for (KoParagraphStyle *style : allAllKeys) {
         KoParagraphStyle *next = d->namedParagraphStyles.value(nextStyles.value(style));
         if (next && next->styleId() >= 0)
             style->setNextStyle(next->styleId());
     }
-    foreach (KoParagraphStyle *style, parentStyles.keys()) {
+    const auto allKeys = parentStyles.keys();
+    for (KoParagraphStyle *style : allKeys) {
         KoParagraphStyle *parent = d->namedParagraphStyles.value(parentStyles.value(style));
         if (parent)
             style->setParentStyle(parent);
@@ -281,7 +283,7 @@ void KoTextSharedLoadingData::addCharacterStyles(KoShapeLoadingContext &context,
 {
     QVector<OdfCharStyle> characterStyles(loadCharacterStyles(context, styleElements));
 
-    foreach (const OdfCharStyle &odfStyle, characterStyles) {
+    for (const OdfCharStyle &odfStyle : std::as_const(characterStyles)) {
         if (styleTypes & ContentDotXml) {
             d->characterContentDotXmlStyles.insert(odfStyle.odfName, odfStyle.style);
         }
@@ -298,7 +300,7 @@ void KoTextSharedLoadingData::addCharacterStyles(KoShapeLoadingContext &context,
     }
 
     // now that all name styles have been added we resolve parent relation ships
-    foreach (const OdfCharStyle &odfStyle, characterStyles) {
+    for (const OdfCharStyle &odfStyle : std::as_const(characterStyles)) {
         KoCharacterStyle *parent = nullptr;
         if (!odfStyle.parentStyle.isEmpty()) {
             parent = characterStyle(odfStyle.parentStyle, false);
@@ -325,7 +327,7 @@ QVector<KoTextSharedLoadingData::OdfCharStyle> KoTextSharedLoadingData::loadChar
     QVector<OdfCharStyle> characterStyles;
     characterStyles.reserve(styleElements.size());
 
-    foreach (KoXmlElement *styleElem, styleElements) {
+    for (KoXmlElement *styleElem : styleElements) {
         Q_ASSERT(styleElem);
         Q_ASSERT(!styleElem->isNull());
 
@@ -369,7 +371,7 @@ QList<QPair<QString, KoListStyle *>> KoTextSharedLoadingData::loadListStyles(KoS
 {
     QList<QPair<QString, KoListStyle *>> listStyles;
 
-    foreach (KoXmlElement *styleElem, styleElements) {
+    for (KoXmlElement *styleElem : styleElements) {
         Q_ASSERT(styleElem);
         Q_ASSERT(!styleElem->isNull());
 
@@ -410,7 +412,7 @@ QList<QPair<QString, KoTableStyle *>> KoTextSharedLoadingData::loadTableStyles(K
 {
     QList<QPair<QString, KoTableStyle *>> tableStyles;
 
-    foreach (KoXmlElement *styleElem, styleElements) {
+    for (KoXmlElement *styleElem : styleElements) {
         Q_ASSERT(styleElem);
         Q_ASSERT(!styleElem->isNull());
 
@@ -453,7 +455,7 @@ QList<QPair<QString, KoTableColumnStyle *>> KoTextSharedLoadingData::loadTableCo
 {
     QList<QPair<QString, KoTableColumnStyle *>> tableColumnStyles;
 
-    foreach (KoXmlElement *styleElem, styleElements) {
+    for (KoXmlElement *styleElem : styleElements) {
         Q_ASSERT(styleElem);
         Q_ASSERT(!styleElem->isNull());
 
@@ -495,7 +497,7 @@ QList<QPair<QString, KoTableRowStyle *>> KoTextSharedLoadingData::loadTableRowSt
 {
     QList<QPair<QString, KoTableRowStyle *>> tableRowStyles;
 
-    foreach (KoXmlElement *styleElem, styleElements) {
+    for (KoXmlElement *styleElem : styleElements) {
         Q_ASSERT(styleElem);
         Q_ASSERT(!styleElem->isNull());
 
@@ -538,7 +540,7 @@ QList<QPair<QString, KoTableCellStyle *>> KoTextSharedLoadingData::loadTableCell
 {
     QList<QPair<QString, KoTableCellStyle *>> tableCellStyles;
 
-    foreach (KoXmlElement *styleElem, styleElements) {
+    for (KoXmlElement *styleElem : styleElements) {
         Q_ASSERT(styleElem);
         Q_ASSERT(!styleElem->isNull());
 
@@ -580,7 +582,7 @@ QList<QPair<QString, KoSectionStyle *>> KoTextSharedLoadingData::loadSectionStyl
 {
     QList<QPair<QString, KoSectionStyle *>> sectionStyles;
 
-    foreach (KoXmlElement *styleElem, styleElements) {
+    for (KoXmlElement *styleElem : styleElements) {
         Q_ASSERT(styleElem);
         Q_ASSERT(!styleElem->isNull());
 
@@ -723,7 +725,8 @@ QList<QPair<QString, KoTextTableTemplate *>> KoTextSharedLoadingData::loadTableT
 {
     QList<QPair<QString, KoTextTableTemplate *>> tableTemplates;
 
-    foreach (KoXmlElement *styleElem, context.odfLoadingContext().stylesReader().tableTemplates()) {
+    const auto allTableTemplates = context.odfLoadingContext().stylesReader().tableTemplates();
+    for (KoXmlElement *styleElem : allTableTemplates) {
         Q_ASSERT(styleElem);
         Q_ASSERT(!styleElem->isNull());
 

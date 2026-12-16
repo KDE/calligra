@@ -618,7 +618,7 @@ KoConnectionShape *ConnectionTool::nearestConnectionShape(const QList<KoShape *>
     qreal minSquaredDistance = HUGE_VAL;
     const qreal maxSquaredDistance = grabDistance * grabDistance;
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         KoConnectionShape *connectionShape = dynamic_cast<KoConnectionShape *>(shape);
         if (!connectionShape || !connectionShape->isParametricShape())
             continue;
@@ -630,7 +630,7 @@ KoConnectionShape *ConnectionTool::nearestConnectionShape(const QList<KoShape *>
 
         // check all segments of this shape which intersect the region of interest
         QList<KoPathSegment> segments = connectionShape->segmentsAt(roi);
-        foreach (const KoPathSegment &s, segments) {
+        for (const KoPathSegment &s : std::as_const(segments)) {
             qreal nearestPointParam = s.nearestPoint(p);
             QPointF nearestPoint = s.pointAt(nearestPointParam);
             QPointF diff = p - nearestPoint;
@@ -655,7 +655,7 @@ void ConnectionTool::setEditMode(EditMode mode, KoShape *currentShape, int handl
     m_editMode = mode;
     if (m_currentShape != currentShape) {
         KoConnectionShape *connectionShape = dynamic_cast<KoConnectionShape *>(currentShape);
-        foreach (KoShapeConfigWidgetBase *cw, m_connectionShapeWidgets) {
+        for (KoShapeConfigWidgetBase *cw : std::as_const(m_connectionShapeWidgets)) {
             if (connectionShape)
                 cw->open(currentShape);
         }
@@ -684,9 +684,11 @@ void ConnectionTool::updateActions()
         KoConnectionPoint cp = m_currentShape->connectionPoint(m_activeHandle);
 
         m_alignPercent->setChecked(false);
-        foreach (QAction *action, m_alignHorizontal->actions())
+        const auto allAllActions = m_alignHorizontal->actions();
+        for (QAction *action : allAllActions)
             action->setChecked(false);
-        foreach (QAction *action, m_alignVertical->actions())
+        const auto allActionsCopy = m_alignVertical->actions();
+        for (QAction *action : allActionsCopy)
             action->setChecked(false);
         switch (cp.alignment) {
         case KoConnectionPoint::AlignNone:
@@ -729,7 +731,8 @@ void ConnectionTool::updateActions()
             m_alignBottom->setChecked(true);
             break;
         }
-        foreach (QAction *action, m_escapeDirections->actions())
+        const auto allActions = m_escapeDirections->actions();
+        for (QAction *action : allActions)
             action->setChecked(false);
         switch (cp.escapeDirection) {
         case KoConnectionPoint::AllDirections:
@@ -806,7 +809,7 @@ QList<QPointer<QWidget>> ConnectionTool::createOptionWidgets()
     KoShapeFactoryBase *factory = KoShapeRegistry::instance()->get(KOCONNECTIONSHAPEID);
     if (factory) {
         QList<KoShapeConfigWidgetBase *> widgets = factory->createShapeOptionPanels();
-        foreach (KoShapeConfigWidgetBase *cw, widgets) {
+        for (KoShapeConfigWidgetBase *cw : std::as_const(widgets)) {
             if (cw->showOnShapeCreate() || !cw->showOnShapeSelect()) {
                 delete cw;
                 continue;
@@ -854,9 +857,11 @@ void ConnectionTool::verticalAlignChanged()
 
 void ConnectionTool::relativeAlignChanged()
 {
-    foreach (QAction *action, m_alignHorizontal->actions())
+    const auto allAllActions = m_alignHorizontal->actions();
+    for (QAction *action : allAllActions)
         action->setChecked(false);
-    foreach (QAction *action, m_alignVertical->actions())
+    const auto allActions = m_alignVertical->actions();
+    for (QAction *action : allActions)
         action->setChecked(false);
     m_alignPercent->setChecked(true);
 
@@ -928,7 +933,7 @@ void ConnectionTool::connectionChanged()
     if (!connectionShape)
         return;
 
-    foreach (KoShapeConfigWidgetBase *cw, m_connectionShapeWidgets) {
+    for (KoShapeConfigWidgetBase *cw : std::as_const(m_connectionShapeWidgets)) {
         canvas()->addCommand(cw->createCommand());
     }
 }

@@ -32,7 +32,7 @@ ShapeShearStrategy::ShapeShearStrategy(KoToolBase *tool, const QPointF &clicked,
     // FIXME: This test is also done in DefaultTool, so it should also be responsible for setting the shapes to operate on
     KoSelection *sel = tool->canvas()->shapeManager()->selection();
     QList<KoShape *> selectedShapes = sel->selectedShapes(KoFlake::StrippedSelection);
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (shape->allowedInteraction(KoShape::ShearingAllowed, false)) {
             m_selectedShapes << shape;
             m_oldTransforms << shape->transformation();
@@ -166,7 +166,7 @@ void ShapeShearStrategy::handleMouseMove(const QPointF &point, Qt::KeyboardModif
 
     QTransform applyMatrix = matrix * m_shearMatrix.inverted();
 
-    foreach (KoShape *shape, m_selectedShapes) {
+    for (KoShape *shape : std::as_const(m_selectedShapes)) {
         shape->update();
         shape->applyAbsoluteTransformation(applyMatrix);
         shape->update();
@@ -187,7 +187,7 @@ KUndo2Command *ShapeShearStrategy::createCommand()
 {
     QVector<QTransform> newTransforms;
     newTransforms.reserve(m_selectedShapes.count());
-    foreach (KoShape *shape, m_selectedShapes)
+    for (KoShape *shape : std::as_const(m_selectedShapes))
         newTransforms << shape->transformation();
     KoShapeTransformCommand *cmd = new KoShapeTransformCommand(m_selectedShapes, m_oldTransforms, newTransforms);
     cmd->setText(kundo2_i18n("Shear"));

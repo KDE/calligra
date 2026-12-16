@@ -39,7 +39,8 @@ void KoPAPixmapCache::clear(bool all)
         QMap<QString, QVector<QSize>>::ConstIterator it(m_keySize.constBegin());
 
         for (; it != m_keySize.constEnd(); ++it) {
-            foreach (const QSize &size, it.value()) {
+            const auto sizes = it.value();
+            for (const QSize &size : sizes) {
                 QString k = generateKey(it.key(), size);
                 QPixmapCache::remove(k);
             }
@@ -66,7 +67,8 @@ void KoPAPixmapCache::remove(const QString &key)
     QMap<QString, QVector<QSize>>::iterator it(m_keySize.find(key));
 
     if (it != m_keySize.end()) {
-        foreach (const QSize &size, it.value()) {
+        const auto sizes = it.value();
+        for (const QSize &size : sizes) {
             QString k = generateKey(key, size);
             QPixmapCache::remove(k);
         }

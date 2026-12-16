@@ -52,7 +52,7 @@ QStringList KoApplicationAdaptor::getDocuments()
 {
     QStringList lst;
     QList<KoPart *> parts = m_application->partList();
-    foreach (KoPart *part, parts) {
+    for (KoPart *part : std::as_const(parts)) {
         lst.append('/' + part->document()->objectName());
     }
     return lst;
@@ -62,8 +62,9 @@ QStringList KoApplicationAdaptor::getViews()
 {
     QStringList lst;
     QList<KoPart *> parts = m_application->partList();
-    foreach (KoPart *part, parts) {
-        foreach (KoView *view, part->views()) {
+    for (KoPart *part : std::as_const(parts)) {
+        const auto allViews = part->views();
+        for (KoView *view : allViews) {
             lst.append('/' + view->objectName());
         }
     }
@@ -76,7 +77,7 @@ QStringList KoApplicationAdaptor::getWindows()
     QStringList lst;
     QList<KMainWindow *> mainWindows = KMainWindow::memberList();
     if (!mainWindows.isEmpty()) {
-        foreach (KMainWindow *mainWindow, mainWindows) {
+        for (KMainWindow *mainWindow : std::as_const(mainWindows)) {
             lst.append(static_cast<KoMainWindow *>(mainWindow)->objectName());
         }
     }

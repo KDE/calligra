@@ -38,7 +38,8 @@ public:
 
     virtual ~KoToolBasePrivate()
     {
-        foreach (QPointer<QWidget> optionWidget, optionWidgets) {
+        const auto allOptionWidgets = optionWidgets;
+        for (QPointer<QWidget> optionWidget : allOptionWidgets) {
             if (optionWidget) {
                 optionWidget->setParent(nullptr);
                 delete optionWidget;

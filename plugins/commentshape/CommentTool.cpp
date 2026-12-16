@@ -32,7 +32,7 @@ void CommentTool::activate(KoToolBase::ToolActivation toolActivation, const QSet
     Q_EMIT useCursor(cursor);
 
     QList<KoShape *> allShapes = m_canvas->shapeManager()->shapes();
-    foreach (KoShape *shape, allShapes) {
+    for (KoShape *shape : std::as_const(allShapes)) {
         InitialsCommentShape *initialsShape = dynamic_cast<InitialsCommentShape *>(shape);
         if (initialsShape) {
             initialsShape->setSelectable(true);
@@ -45,7 +45,7 @@ void CommentTool::activate(KoToolBase::ToolActivation toolActivation, const QSet
 void CommentTool::deactivate()
 {
     QList<KoShape *> allShapes = m_canvas->shapeManager()->shapes();
-    foreach (KoShape *shape, allShapes) {
+    for (KoShape *shape : std::as_const(allShapes)) {
         InitialsCommentShape *initialsShape = dynamic_cast<InitialsCommentShape *>(shape);
         if (initialsShape) {
             initialsShape->setSelectable(false);

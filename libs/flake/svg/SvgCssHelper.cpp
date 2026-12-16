@@ -250,7 +250,7 @@ public:
 
     bool match(const KoXmlElement &e) override
     {
-        foreach (CssSelectorBase *s, m_selectors) {
+        for (CssSelectorBase *s : std::as_const(m_selectors)) {
             if (!s->match(e))
                 return false;
         }
@@ -261,7 +261,7 @@ public:
     QString toString() const override
     {
         QString str;
-        foreach (CssSelectorBase *s, m_selectors) {
+        for (CssSelectorBase *s : std::as_const(m_selectors)) {
             str += s->toString();
         }
         return str;
@@ -269,7 +269,7 @@ public:
     int priority() override
     {
         int p = 0;
-        foreach (CssSelectorBase *s, m_selectors) {
+        for (CssSelectorBase *s : std::as_const(m_selectors)) {
             p += s->priority();
         }
         return p;
@@ -463,7 +463,7 @@ public:
     int priority() override
     {
         int p = 0;
-        foreach (CssSelectorBase *s, m_selectors) {
+        for (CssSelectorBase *s : std::as_const(m_selectors)) {
             p += s->priority();
         }
         return p;
@@ -472,7 +472,7 @@ public:
 private:
     void compile(const QList<CssToken> &tokens)
     {
-        foreach (const CssToken &token, tokens) {
+        for (const CssToken &token : tokens) {
             if (token.first == SelectorToken) {
                 m_selectors.append(new CssSimpleSelector(token.second));
             } else {
@@ -495,7 +495,7 @@ class SvgCssHelper::Private
 public:
     ~Private()
     {
-        foreach (const CssRule &rule, cssRules) {
+        for (const CssRule &rule : std::as_const(cssRules)) {
             qDeleteAll(rule.first);
         }
     }
@@ -660,8 +660,8 @@ QStringList SvgCssHelper::matchStyles(const KoXmlElement &element) const
 {
     QMap<int, QString> prioritizedRules;
     // match rules to element
-    foreach (const CssRule &rule, d->cssRules) {
-        foreach (CssSelectorBase *s, rule.first) {
+    for (const CssRule &rule : std::as_const(d->cssRules)) {
+        for (CssSelectorBase *s : std::as_const(rule.first)) {
             bool matched = s->match(element);
             if (matched)
                 prioritizedRules[s->priority()] = rule.second;

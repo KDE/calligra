@@ -51,7 +51,8 @@ public:
                 KoShapeFactoryBase *factory = KoShapeRegistry::instance()->value(shape->shapeId());
                 Q_ASSERT(factory);
                 int z = 0;
-                foreach (KoShape *sh, canvas->shapeManager()->shapes())
+                const auto allShapes = canvas->shapeManager()->shapes();
+                for (KoShape *sh : allShapes)
                     z = qMax(z, sh->zIndex());
                 shape->setZIndex(z + 1);
 
@@ -63,7 +64,7 @@ public:
                 QList<KoShapeConfigFactoryBase *> panels = factory->panelFactories();
                 std::sort(panels.begin(), panels.end(), KoShapeConfigFactoryBase::compare);
                 QList<KoShapeConfigWidgetBase *> widgets;
-                foreach (KoShapeConfigFactoryBase *panelFactory, panels) {
+                for (KoShapeConfigFactoryBase *panelFactory : std::as_const(panels)) {
                     if (!panelFactory->showForShapeId(shape->shapeId()))
                         continue;
                     KoShapeConfigWidgetBase *widget = panelFactory->createConfigWidget(shape);
@@ -80,7 +81,8 @@ public:
                     dialog->addPage(widget, panelFactory->name());
                     pageCount++;
                 }
-                foreach (KoShapeConfigWidgetBase *panel, factory->createShapeOptionPanels()) {
+                const auto allPanels = factory->createShapeOptionPanels();
+                for (KoShapeConfigWidgetBase *panel : allPanels) {
                     if (!panel->showOnShapeCreate())
                         continue;
                     panel->open(shape);
@@ -100,7 +102,7 @@ public:
                         delete dialog;
                         return nullptr;
                     }
-                    foreach (KoShapeConfigWidgetBase *widget, widgets)
+                    for (KoShapeConfigWidgetBase *widget : std::as_const(widgets))
                         widget->save();
                 }
                 delete dialog;
@@ -116,7 +118,8 @@ public:
 
     void handleAttachedConnections(KoShape *shape, KUndo2Command *parentCmd)
     {
-        foreach (KoShape *dependee, shape->dependees()) {
+        const auto allDependees = shape->dependees();
+        for (KoShape *dependee : allDependees) {
             KoConnectionShape *connection = dynamic_cast<KoConnectionShape *>(dependee);
             if (connection) {
                 if (shape == connection->firstShape()) {
@@ -181,7 +184,7 @@ KUndo2Command *KoShapeController::removeShapes(const QList<KoShape *> &shapes, K
 {
     KUndo2Command *cmd = new KoShapeDeleteCommand(d->shapeBasedDocument, shapes, parent);
     d->shapeBasedDocument->shapesRemoved(shapes, cmd);
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         d->handleAttachedConnections(shape, cmd);
     }
     return cmd;

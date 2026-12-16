@@ -124,7 +124,7 @@ QList<FileCollector::FileInfo *> FileCollector::files() const
 KoFilter::ConversionStatus FileCollector::writeFiles(KoStore *store)
 {
     // Write contents of added files.
-    foreach (FileInfo *file, d->m_files) {
+    for (FileInfo *file : std::as_const(d->m_files)) {
         // Zip contents do not work with absolute value for lo/msoff
         QString fileName = file->fileName;
         if (fileName.at(0) == '/') {

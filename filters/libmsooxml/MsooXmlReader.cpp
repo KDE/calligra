@@ -216,7 +216,8 @@ bool MsooXmlReader::expectEl(const QString &qualifiedElementName)
 bool MsooXmlReader::expectEl(const QList<QByteArray> &qualifiedElementNames)
 {
     if (isStartElement()) {
-        foreach (const QByteArray &qualifiedElementName, qualifiedElementNames) {
+        const auto allQualifiedElementNames = qualifiedElementNames;
+        for (const QByteArray &qualifiedElementName : allQualifiedElementNames) {
             if (qualifiedName().toString() == qualifiedElementName) {
                 // debugMsooXml << qualifiedElementNames << "found:" << qualifiedName();
                 return true;
@@ -224,7 +225,7 @@ bool MsooXmlReader::expectEl(const QList<QByteArray> &qualifiedElementNames)
         }
     }
     QString list;
-    foreach (const QByteArray &qualifiedElementName, qualifiedElementNames) {
+    for (const QByteArray &qualifiedElementName : qualifiedElementNames) {
         if (!list.isEmpty())
             list += QLatin1String(", ");
         list += qualifiedElementName;

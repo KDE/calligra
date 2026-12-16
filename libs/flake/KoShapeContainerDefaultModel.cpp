@@ -42,7 +42,7 @@ public:
 
     Relation *findRelation(const KoShape *child) const
     {
-        foreach (Relation *relation, relations) {
+        for (Relation *relation : std::as_const(relations)) {
             if (relation->child() == child) {
                 return relation;
             }
@@ -120,7 +120,7 @@ int KoShapeContainerDefaultModel::count() const
 QList<KoShape *> KoShapeContainerDefaultModel::shapes() const
 {
     QList<KoShape *> answer;
-    foreach (Private::Relation *relation, d->relations) {
+    for (Private::Relation *relation : std::as_const(d->relations)) {
         answer.append(relation->child());
     }
     return answer;

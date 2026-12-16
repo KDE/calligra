@@ -117,7 +117,8 @@ QString KoResourcePathsImpl::findResourceInternal(const QString &type, const QSt
     const QStandardPaths::StandardLocation location = mapTypeToQStandardPaths(type);
     QString resource = QStandardPaths::locate(location, fileName, QStandardPaths::LocateFile);
     if (resource.isEmpty()) {
-        foreach (const QString &relative, m_relatives.value(type)) {
+        const auto relatives = m_relatives.value(type);
+        for (const QString &relative : relatives) {
             resource = QStandardPaths::locate(location, relative + fileName, QStandardPaths::LocateFile);
             if (!resource.isEmpty()) {
                 break;
@@ -125,7 +126,8 @@ QString KoResourcePathsImpl::findResourceInternal(const QString &type, const QSt
         }
     }
     if (resource.isEmpty()) {
-        foreach (const QString &absolute, m_absolutes.value(type)) {
+        const auto absolutes = m_absolutes.value(type);
+        for (const QString &absolute : absolutes) {
             const QString filePath = absolute + fileName;
             if (QFileInfo::exists(filePath)) {
                 resource = filePath;
@@ -144,11 +146,13 @@ QStringList KoResourcePathsImpl::findDirsInternal(const QString &type, const QSt
 
     QStringList dirs = QStandardPaths::locateAll(location, relDir, QStandardPaths::LocateDirectory);
 
-    foreach (const QString &relative, m_relatives.value(type)) {
+    const auto relatives = m_relatives.value(type);
+    for (const QString &relative : relatives) {
         dirs << QStandardPaths::locateAll(location, relative + relDir, QStandardPaths::LocateDirectory);
     }
 
-    foreach (const QString &absolute, m_absolutes.value(type)) {
+    const auto absolutes = m_absolutes.value(type);
+    for (const QString &absolute : absolutes) {
         const QString dirPath = absolute + relDir;
         if (QDir(dirPath).exists()) {
             dirs << dirPath;
@@ -170,7 +174,7 @@ QStringList filesInDir(const QString &startdir, const QString &filter, bool nodu
     nameFilters << filter;
     const QStringList fileNames = QDir(startdir).entryList(nameFilters, QDir::Files | QDir::CaseSensitive, QDir::Name);
     // qDebug() << "\tFound:" << fileNames.size() << ":" << fileNames;
-    Q_FOREACH (const QString &fileName, fileNames) {
+    for (const QString &fileName : fileNames) {
         QString file = startdir + '/' + fileName;
         result << file;
     }
@@ -178,7 +182,7 @@ QStringList filesInDir(const QString &startdir, const QString &filter, bool nodu
     // And then everything underneath, if recursive is specified
     if (recursive) {
         const QStringList entries = QDir(startdir).entryList(QDir::Dirs | QDir::NoDotAndDotDot);
-        Q_FOREACH (const QString &subdir, entries) {
+        for (const QString &subdir : entries) {
             // qDebug() << "\tGoing to look in subdir" << subdir << "of" << startdir;
             result << filesInDir(startdir + '/' + subdir, filter, noduplicates, recursive);
         }
@@ -253,10 +257,12 @@ QStringList KoResourcePathsImpl::resourceDirsInternal(const QString &type)
     QStringList resourceDirs;
 
     const QStandardPaths::StandardLocation location = mapTypeToQStandardPaths(type);
-    foreach (const QString &relative, m_relatives.value(type)) {
+    const auto relatives = m_relatives.value(type);
+    for (const QString &relative : relatives) {
         resourceDirs << QStandardPaths::locateAll(location, relative, QStandardPaths::LocateDirectory);
     }
-    foreach (const QString &absolute, m_absolutes.value(type)) {
+    const auto absolutes = m_absolutes.value(type);
+    for (const QString &absolute : absolutes) {
         if (QDir(absolute).exists()) {
             resourceDirs << absolute;
         }

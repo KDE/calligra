@@ -241,7 +241,7 @@ bool TableRowElement::moveCursor(FormulaCursor &newcursor, FormulaCursor &oldcur
 const QList<BasicElement *> TableRowElement::childElements() const
 {
     QList<BasicElement *> tmp;
-    foreach (TableDataElement *element, m_data)
+    for (TableDataElement *element : std::as_const(m_data))
         tmp << element;
 
     return tmp;
@@ -295,7 +295,7 @@ bool TableRowElement::readMathMLContent(const KoXmlElement &element)
 
 void TableRowElement::writeMathMLContent(KoXmlWriter *writer, const QString &ns) const
 {
-    foreach (TableDataElement *tmpData, m_data) {
+    for (TableDataElement *tmpData : std::as_const(m_data)) {
         tmpData->writeMathML(writer, ns);
     }
 }

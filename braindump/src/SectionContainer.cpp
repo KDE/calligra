@@ -156,7 +156,7 @@ void SectionContainer::saveOdf(KoShapeSavingContext &context) const
     QList<KoShape *> shapes = m_layer->shapes();
     std::sort(shapes.begin(), shapes.end(), KoShape::compareShapeZIndex);
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         shape->saveOdf(context);
     }
 

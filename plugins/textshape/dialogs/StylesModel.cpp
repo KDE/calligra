@@ -329,7 +329,7 @@ void StylesModel::updateParagraphStyles()
     QList<KoParagraphStyle *> styles = m_styleManager->paragraphStyles();
     std::sort(styles.begin(), styles.end(), sortParagraphStyleByName);
 
-    foreach (KoParagraphStyle *style, styles) {
+    for (KoParagraphStyle *style : std::as_const(styles)) {
         if (style != m_styleManager->defaultParagraphStyle()) { // The default character style is not user selectable. It only provides individual property
                                                                 // defaults and is not a style per say.
             int styleId = style->styleId();
@@ -397,7 +397,7 @@ void StylesModel::updateCharacterStyles()
     QList<KoCharacterStyle *> styles = m_styleManager->characterStyles();
     std::sort(styles.begin(), styles.end(), sortCharacterStyleByName);
 
-    foreach (KoCharacterStyle *style, styles) {
+    for (KoCharacterStyle *style : std::as_const(styles)) {
         if (style != m_styleManager->defaultCharacterStyle()) { // The default character style is not user selectable. It only provides individual property
                                                                 // defaults and is not a style per say.
             int styleId = style->styleId();

@@ -27,7 +27,8 @@ TableOfContentsStyleModel::TableOfContentsStyleModel(const KoStyleManager *manag
 
     m_styleThumbnailer->setThumbnailSize(QSize(250, 48));
 
-    foreach (const KoParagraphStyle *style, m_styleManager->paragraphStyles()) {
+    const auto allParagraphStyles = m_styleManager->paragraphStyles();
+    for (const KoParagraphStyle *style : allParagraphStyles) {
         m_styleList.append(style->styleId());
         m_outlineLevel.append(getOutlineLevel(style->styleId()));
     }
@@ -136,7 +137,7 @@ void TableOfContentsStyleModel::saveData()
 {
     int row = 0;
 
-    foreach (const int styleId, m_styleList) {
+    for (const int styleId : std::as_const(m_styleList)) {
         KoParagraphStyle *paragStyle = m_styleManager->paragraphStyle(styleId);
         if (paragStyle) {
             setOutlineLevel(styleId, m_outlineLevel[row]);
@@ -147,8 +148,8 @@ void TableOfContentsStyleModel::saveData()
 
 int TableOfContentsStyleModel::getOutlineLevel(int styleId)
 {
-    foreach (const IndexSourceStyles &indexSourceStyles, m_tocInfo->m_indexSourceStyles) {
-        foreach (const IndexSourceStyle &indexStyle, indexSourceStyles.styles) {
+    for (const IndexSourceStyles &indexSourceStyles : std::as_const(m_tocInfo->m_indexSourceStyles)) {
+        for (const IndexSourceStyle &indexStyle : std::as_const(indexSourceStyles.styles)) {
             if (m_styleManager->paragraphStyle(indexStyle.styleId) && styleId == indexStyle.styleId) {
                 return indexSourceStyles.outlineLevel;
             }
@@ -174,9 +175,10 @@ void TableOfContentsStyleModel::setOutlineLevel(int styleId, int outLineLevel)
     IndexSourceStyle indexStyleMoved;
     bool styleFound = false;
     int sourceStyleIndex = 0;
-    foreach (const IndexSourceStyles &indexSourceStyles, m_tocInfo->m_indexSourceStyles) {
+    const auto allAllIndexSourceStyles = m_tocInfo->m_indexSourceStyles;
+    for (const IndexSourceStyles &indexSourceStyles : allAllIndexSourceStyles) {
         int index = 0;
-        foreach (const IndexSourceStyle &indexStyle, indexSourceStyles.styles) {
+        for (const IndexSourceStyle &indexStyle : std::as_const(indexSourceStyles.styles)) {
             if (styleId == indexStyle.styleId) {
                 styleFound = true;
                 indexStyleMoved = m_tocInfo->m_indexSourceStyles[sourceStyleIndex].styles.takeAt(index);
@@ -199,7 +201,7 @@ void TableOfContentsStyleModel::setOutlineLevel(int styleId, int outLineLevel)
 
     // check if IndexSourceStyles are there for this outlineLevel, if not create it
     bool sourceStylePresent = false;
-    foreach (const IndexSourceStyles &indexSourceStyles, m_tocInfo->m_indexSourceStyles) {
+    for (const IndexSourceStyles &indexSourceStyles : std::as_const(m_tocInfo->m_indexSourceStyles)) {
         if (outLineLevel == indexSourceStyles.outlineLevel) {
             sourceStylePresent = true;
             break;
@@ -213,7 +215,8 @@ void TableOfContentsStyleModel::setOutlineLevel(int styleId, int outLineLevel)
     }
 
     sourceStyleIndex = 0;
-    foreach (const IndexSourceStyles &indexSourceStyles, m_tocInfo->m_indexSourceStyles) {
+    const auto allIndexSourceStyles = m_tocInfo->m_indexSourceStyles;
+    for (const IndexSourceStyles &indexSourceStyles : allIndexSourceStyles) {
         if (outLineLevel == indexSourceStyles.outlineLevel) {
             m_tocInfo->m_indexSourceStyles[sourceStyleIndex].styles.append(indexStyleMoved);
             break;

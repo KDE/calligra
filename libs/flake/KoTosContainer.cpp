@@ -324,7 +324,8 @@ void KoTosContainer::shapeChanged(ChangeType type, KoShape *shape)
     }
     // TODO is this needed?
 #if 0
-    foreach(KoShape *shape, d->model->shapes())
+    const auto allShapes = d->model->shapes();
+    for (KoShape *shape : allShapes)
         shape->notifyChanged();
 #endif
 }

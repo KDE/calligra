@@ -58,7 +58,7 @@ void CalloutPathTool::activate(ToolActivation toolActivation, const QSet<KoShape
 
     repaintDecorations();
     QList<KoPathShape *> selectedShapes;
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         PathShape *pathShape = dynamic_cast<PathShape *>(shape);
         debugCalloutF << shape->shapeId();
         if (shape->isSelectable() && pathShape) {

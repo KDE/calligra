@@ -72,7 +72,8 @@ void KWRootAreaProviderBase::doPostLayout(KoTextLayoutRootArea *rootArea, bool /
         rootArea->associatedShape()->setSize(newSize);
 
         // transfer the new size to the copy-shapes
-        foreach (KWCopyShape *cs, frameSet()->copyShapes()) {
+        const auto allCopyShapes = frameSet()->copyShapes();
+        for (KWCopyShape *cs : allCopyShapes) {
             cs->setSize(newSize);
         }
     }
@@ -83,7 +84,8 @@ void KWRootAreaProviderBase::doPostLayout(KoTextLayoutRootArea *rootArea, bool /
 
 void KWRootAreaProviderBase::updateAll()
 {
-    foreach (KoShape *shape, frameSet()->shapes()) {
+    const auto allShapes = frameSet()->shapes();
+    for (KoShape *shape : allShapes) {
         shape->update();
     }
 }
@@ -139,7 +141,8 @@ QList<KoTextLayoutObstruction *> KWRootAreaProviderBase::relevantObstructions(Ko
     QRectF rect = currentShape->boundingRect();
 
     // TODO would probably be faster if we could use the RTree of the shape manager
-    foreach (KWFrameSet *fs, frameSet()->wordsDocument()->frameSets()) {
+    const auto allFrameSets = frameSet()->wordsDocument()->frameSets();
+    for (KWFrameSet *fs : allFrameSets) {
         if (fs == frameSet()) {
             continue; // we don't collide with ourselves
         }
@@ -150,7 +153,8 @@ QList<KoTextLayoutObstruction *> KWRootAreaProviderBase::relevantObstructions(Ko
             }
         }
 
-        foreach (KoShape *shape, fs->shapes()) {
+        const auto allShapes = fs->shapes();
+        for (KoShape *shape : allShapes) {
             if (shape == currentShape) {
                 continue;
             }

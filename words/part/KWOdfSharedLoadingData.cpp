@@ -92,7 +92,8 @@ void KWOdfSharedLoadingData::connectFlowingTextShapes()
             QString nextName = m_nextShapeNames[shape];
             shape = nullptr;
 
-            foreach (KoShape *s, m_shapesToProcess) {
+            const auto shapesToProcess = m_shapesToProcess;
+            for (KoShape *s : shapesToProcess) {
                 if (s->name() == nextName) {
                     shape = s;
                     m_shapesToProcess.removeAll(shape);

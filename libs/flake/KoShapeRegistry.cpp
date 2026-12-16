@@ -111,7 +111,8 @@ void KoShapeRegistry::Private::insertFactory(KoShapeFactoryBase *factory)
     } else {
         int priority = factory->loadingPriority();
         for (QList<QPair<QString, QStringList>>::const_iterator it(odfElements.begin()); it != odfElements.end(); ++it) {
-            foreach (const QString &elementName, (*it).second) {
+            const auto elementNames = (*it).second;
+            for (const QString &elementName : elementNames) {
                 QPair<QString, QString> p((*it).first, elementName);
 
                 QMultiMap<int, KoShapeFactoryBase *> &priorityMap = factoryMap[p];
@@ -269,7 +270,7 @@ KoShape *KoShapeRegistry::Private::createShapeInternal(const KoXmlElement &fullE
 
 #ifndef NDEBUG
     debugFlake << "Supported factories for=" << p;
-    foreach (KoShapeFactoryBase *f, factories)
+    for (KoShapeFactoryBase *f : std::as_const(factories))
         debugFlake << f->id() << f->name();
 #endif
 
@@ -318,7 +319,7 @@ QList<KoShapeFactoryBase *> KoShapeRegistry::factoriesForElement(const QString &
     QMultiMap<int, KoShapeFactoryBase *> priorityMap = d->factoryMap.value(p);
     QList<KoShapeFactoryBase *> shapeFactories;
     // sort list by priority
-    foreach (KoShapeFactoryBase *f, priorityMap) {
+    for (KoShapeFactoryBase *f : std::as_const(priorityMap)) {
         shapeFactories.prepend(f);
     }
 

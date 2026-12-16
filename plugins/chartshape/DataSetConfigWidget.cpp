@@ -645,7 +645,7 @@ void DataSetConfigWidget::updateData(ChartType chartType, ChartSubtype subtype)
     }
 
     // always update, in case titles have changed
-    foreach (DataSet *dataSet, newDataSets) {
+    for (DataSet *dataSet : std::as_const(newDataSets)) {
         QString title = dataSet->labelData().toString();
         if (title.isEmpty())
             title = i18n("Data Set %1", d->ui.dataSets->count() + 1);

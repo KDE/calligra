@@ -164,7 +164,7 @@ QVector<QPointF> ArtisticTextShape::calculateAbstractCharacterPositions()
 
     const bool attachedToPath = isOnPath();
 
-    foreach (const ArtisticTextRange &range, m_ranges) {
+    for (const ArtisticTextRange &range : std::as_const(m_ranges)) {
         QFontMetricsF metrics(QFont(range.font(), &m_paintDevice));
         const QString textRange = range.text();
         const qreal letterSpacing = range.letterSpacing();
@@ -236,7 +236,7 @@ void ArtisticTextShape::createOutline()
         qreal startCharOffset = m_startOffset * m_baseline.length();
         // calculate total text width
         qreal totalTextWidth = 0.0;
-        foreach (const ArtisticTextRange &range, m_ranges) {
+        for (const ArtisticTextRange &range : std::as_const(m_ranges)) {
             QFontMetricsF metrics(QFont(range.font(), &m_paintDevice));
             totalTextWidth += metrics.boundingRect(range.text()).width();
         }
@@ -250,7 +250,7 @@ void ArtisticTextShape::createOutline()
         qreal rotation = 0.0;
         qreal charOffset;
 
-        foreach (const ArtisticTextRange &range, m_ranges) {
+        for (const ArtisticTextRange &range : std::as_const(m_ranges)) {
             const QFont rangeFont(range.font(), &m_paintDevice);
             const QFontMetricsF metrics(rangeFont);
             const QString localText = range.text();
@@ -309,7 +309,7 @@ void ArtisticTextShape::createOutline()
         m_charOffsets[globalCharIndex] = m_baseline.percentAtLength(startCharOffset + m_charPositions[globalCharIndex].x());
         m_charPositions[globalCharIndex] = m_baseline.pointAtPercent(m_charOffsets[globalCharIndex]);
     } else {
-        foreach (const ArtisticTextRange &range, m_ranges) {
+        for (const ArtisticTextRange &range : std::as_const(m_ranges)) {
             const QString localText = range.text();
             const int localTextLength = localText.length();
             const QFont rangeFont(range.font(), &m_paintDevice);
@@ -363,7 +363,7 @@ void ArtisticTextShape::setPlainText(const QString &newText)
 QString ArtisticTextShape::plainText() const
 {
     QString allText;
-    foreach (const ArtisticTextRange &range, m_ranges) {
+    for (const ArtisticTextRange &range : std::as_const(m_ranges)) {
         allText += range.text();
     }
 
@@ -501,7 +501,7 @@ void ArtisticTextShape::setTextAnchor(TextAnchor anchor)
         return;
 
     qreal totalTextWidth = 0.0;
-    foreach (const ArtisticTextRange &range, m_ranges) {
+    for (const ArtisticTextRange &range : std::as_const(m_ranges)) {
         QFontMetricsF metrics(QFont(range.font(), &m_paintDevice));
         totalTextWidth += metrics.boundingRect(range.text()).width();
     }
@@ -755,13 +755,13 @@ void ArtisticTextShape::insertText(int charIndex, const QList<ArtisticTextRange>
     ArtisticTextRange &hitRange = m_ranges[charPos.first];
     if (charPos.second == 0) {
         // insert ranges before the hit range
-        foreach (const ArtisticTextRange &range, textRanges) {
+        for (const ArtisticTextRange &range : textRanges) {
             m_ranges.insert(charPos.first, range);
             charPos.first++;
         }
     } else if (charPos.second == hitRange.text().length()) {
         // insert ranges after the hit range
-        foreach (const ArtisticTextRange &range, textRanges) {
+        for (const ArtisticTextRange &range : textRanges) {
             m_ranges.insert(charPos.first + 1, range);
             charPos.first++;
         }
@@ -770,7 +770,7 @@ void ArtisticTextShape::insertText(int charIndex, const QList<ArtisticTextRange>
         ArtisticTextRange right = hitRange.extract(charPos.second, hitRange.text().length());
         m_ranges.insert(charPos.first + 1, right);
         // now insert after the left part of hit range
-        foreach (const ArtisticTextRange &range, textRanges) {
+        for (const ArtisticTextRange &range : textRanges) {
             m_ranges.insert(charPos.first + 1, range);
             charPos.first++;
         }
@@ -951,7 +951,7 @@ CharIndex ArtisticTextShape::indexOfChar(int charIndex) const
 
     int rangeIndex = 0;
     int textLength = 0;
-    foreach (const ArtisticTextRange &range, m_ranges) {
+    for (const ArtisticTextRange &range : std::as_const(m_ranges)) {
         const int rangeTextLength = range.text().length();
         if (static_cast<int>(charIndex) < textLength + rangeTextLength) {
             return CharIndex(rangeIndex, charIndex - textLength);
@@ -1013,7 +1013,7 @@ bool ArtisticTextShape::saveSvg(SvgSavingContext &context)
         context.shapeWriter().addAttributePt("x", anchorOffset);
         context.shapeWriter().addAttributePt("y", baselineOffset());
         context.shapeWriter().addAttribute("transform", SvgUtil::transformToString(transformation()));
-        foreach (const ArtisticTextRange &range, formattedText) {
+        for (const ArtisticTextRange &range : formattedText) {
             saveSvgTextRange(range, context, !hasSingleRange, baselineOffset());
         }
     } else {
@@ -1029,7 +1029,7 @@ bool ArtisticTextShape::saveSvg(SvgSavingContext &context)
         context.shapeWriter().addAttribute("xlink:href", QLatin1Char('#') + id);
         if (startOffset() > 0.0)
             context.shapeWriter().addAttribute("startOffset", QString("%1%").arg(startOffset() * 100.0));
-        foreach (const ArtisticTextRange &range, formattedText) {
+        for (const ArtisticTextRange &range : formattedText) {
             saveSvgTextRange(range, context, !hasSingleRange, baselineOffset());
         }
         context.shapeWriter().endElement();
@@ -1254,7 +1254,8 @@ void ArtisticTextShape::parseTextRanges(const KoXmlElement &element, SvgLoadingC
             QString href = e.attribute("xlink:href").mid(1);
             ArtisticTextShape *refText = dynamic_cast<ArtisticTextShape *>(context.shapeById(href));
             if (refText) {
-                foreach (const ArtisticTextRange &range, refText->text()) {
+                const auto ranges = refText->text();
+                for (const ArtisticTextRange &range : ranges) {
                     appendText(range);
                 }
             } else if (context.hasDefinition(href)) {

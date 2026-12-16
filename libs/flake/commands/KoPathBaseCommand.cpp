@@ -21,7 +21,7 @@ KoPathBaseCommand::KoPathBaseCommand(KoPathShape *shape, KUndo2Command *parent)
 
 void KoPathBaseCommand::repaint(bool normalizeShapes)
 {
-    foreach (KoPathShape *shape, m_shapes) {
+    for (KoPathShape *shape : std::as_const(m_shapes)) {
         if (normalizeShapes)
             shape->normalize();
         shape->update();

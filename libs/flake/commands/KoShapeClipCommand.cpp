@@ -52,12 +52,12 @@ KoShapeClipCommand::KoShapeClipCommand(KoShapeBasedDocumentBase *controller,
     d->shapesToClip = shapes;
     d->clipPathShapes = clipPathShapes;
     d->clipData = new KoClipData(clipPathShapes);
-    foreach (KoShape *shape, d->shapesToClip) {
+    for (KoShape *shape : std::as_const(d->shapesToClip)) {
         d->oldClipPaths.append(shape->clipPath());
         d->newClipPaths.append(new KoClipPath(shape, d->clipData.data()));
     }
 
-    foreach (KoPathShape *path, clipPathShapes) {
+    for (KoPathShape *path : clipPathShapes) {
         d->oldParents.append(path->parent());
     }
 
@@ -74,7 +74,7 @@ KoShapeClipCommand::KoShapeClipCommand(KoShapeBasedDocumentBase *controller, KoS
     d->oldClipPaths.append(shape->clipPath());
     d->newClipPaths.append(new KoClipPath(shape, d->clipData.data()));
 
-    foreach (KoPathShape *path, clipPathShapes) {
+    for (KoPathShape *path : clipPathShapes) {
         d->oldParents.append(path->parent());
     }
 

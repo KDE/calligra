@@ -163,7 +163,8 @@ KoFilter::ConversionStatus EpubFile::writeOpf(KoStore *epubStore, QHash<QString,
     writer.startElement("manifest");
 
     // Write manifest entry for each embedded file.
-    foreach (FileInfo *file, files()) {
+    const auto allAllFiles = files();
+    for (FileInfo *file : allAllFiles) {
         // Since paths are relative from where this file is, remove
         // the common prefix from the reference.
         QString relativeFilename = file->m_fileName;
@@ -193,7 +194,8 @@ KoFilter::ConversionStatus EpubFile::writeOpf(KoStore *epubStore, QHash<QString,
     // If there is a cover image, it should be the first page for now
     // maybe we can have an option to lets user choose the cover page
     // number in future.
-    foreach (FileInfo *file, files()) {
+    const auto allFilesCopy = files();
+    for (FileInfo *file : allFilesCopy) {
         if (file->m_id == "cover") {
             writer.startElement("itemref");
             writer.addAttribute("idref", file->m_id);
@@ -201,7 +203,8 @@ KoFilter::ConversionStatus EpubFile::writeOpf(KoStore *epubStore, QHash<QString,
             break;
         }
     }
-    foreach (FileInfo *file, files()) {
+    const auto filesCopy = files();
+    for (FileInfo *file : filesCopy) {
         // Since paths are relative from where this file is, remove
         // the common prefix from the reference.
         if (file->m_id == "cover") {
@@ -227,7 +230,8 @@ KoFilter::ConversionStatus EpubFile::writeOpf(KoStore *epubStore, QHash<QString,
     */
     bool atLeastOneInfo = false;
 
-    foreach (FileInfo *file, files()) {
+    const auto items = files();
+    for (FileInfo *file : items) {
         // Here we could expand the filter with cover | toc | index, etc..
         // For now, be simple
         if (file->m_id == "cover") {
@@ -242,7 +246,8 @@ KoFilter::ConversionStatus EpubFile::writeOpf(KoStore *epubStore, QHash<QString,
         writer.startElement("guide");
 
         // if there is a cover
-        foreach (FileInfo *file, files()) {
+        const auto allFiles = files();
+        for (FileInfo *file : allFiles) {
             if (file->m_id == "cover") {
                 writer.startElement("reference");
                 writer.addAttribute("href", "cover.xhtml");
@@ -328,7 +333,8 @@ KoFilter::ConversionStatus EpubFile::writeNcx(KoStore *epubStore, QHash<QString,
     writer.startElement("navMap");
 
     int playOrder = 1;
-    foreach (FileInfo *file, files()) {
+    const auto allAllFiles = files();
+    for (FileInfo *file : allAllFiles) {
         if (file->m_id == "cover") {
             writer.startElement("navPoint");
             writer.addAttribute("id", "navpoint-" + QString::number(playOrder));
@@ -354,7 +360,8 @@ KoFilter::ConversionStatus EpubFile::writeNcx(KoStore *epubStore, QHash<QString,
         }
     }
 
-    foreach (FileInfo *file, files()) {
+    const auto allFiles = files();
+    for (FileInfo *file : allFiles) {
         if (file->m_label.isEmpty()) {
             continue;
         }

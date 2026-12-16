@@ -74,7 +74,8 @@ void MergeEffect::save(KoXmlWriter &writer)
 
     saveCommonAttributes(writer);
 
-    foreach (const QString &input, inputs()) {
+    const auto allInputs = inputs();
+    for (const QString &input : allInputs) {
         writer.startElement("feMergeNode");
         writer.addAttribute("in", input);
         writer.endElement();

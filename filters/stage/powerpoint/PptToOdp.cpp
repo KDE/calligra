@@ -412,7 +412,7 @@ void PptToOdp::DrawClient::processClientData(const MSO::OfficeArtClientTextBox *
     if (ct) {
         if (ct->anon.is<PptOfficeArtClientTextBox>()) {
             const PptOfficeArtClientTextBox *tb = ct->anon.get<PptOfficeArtClientTextBox>();
-            foreach (const TextClientDataSubContainerOrAtom &tc, tb->rgChildRec) {
+            for (const TextClientDataSubContainerOrAtom &tc : std::as_const(tb->rgChildRec)) {
                 if (tc.anon.is<OutlineAtom>()) {
                     const OutlineAtom *outlineAtom = tc.anon.get<OutlineAtom>();
                     if (outlineAtom->textRulerAtom) {
@@ -452,7 +452,7 @@ void PptToOdp::DrawClient::processClientTextBox(const MSO::OfficeArtClientTextBo
         const MSO::TextContainer *textContainer = nullptr;
         const MSO::TextRuler *textRuler = nullptr;
 
-        foreach (const TextClientDataSubContainerOrAtom &tc, tb->rgChildRec) {
+        for (const TextClientDataSubContainerOrAtom &tc : std::as_const(tb->rgChildRec)) {
             if (tc.anon.is<TextContainer>()) {
                 textContainer = tc.anon.get<TextContainer>();
                 if (textContainer->textRulerAtom) {
@@ -868,7 +868,7 @@ QMap<quint16, QString> createBulletPictures(const PP9DocBinaryTagExtension *pp9,
     if (!pp9 || !pp9->blipCollectionContainer) {
         return ids;
     }
-    foreach (const BlipEntityAtom &a, pp9->blipCollectionContainer->rgBlipEntityAtom) {
+    for (const BlipEntityAtom &a : std::as_const(pp9->blipCollectionContainer->rgBlipEntityAtom)) {
         PictureReference ref = savePicture(a.blip, store);
         if (ref.name.length() == 0)
             continue;
@@ -1226,7 +1226,7 @@ QString PptToOdp::getPicturePath(const quint32 pib) const
     }
     if (use_offset) {
         const OfficeArtBStoreDelay &d = p->pictures.anon1;
-        foreach (const OfficeArtBStoreContainerFileBlock &block, d.rgfb) {
+        for (const OfficeArtBStoreContainerFileBlock &block : std::as_const(d.rgfb)) {
             if (block.anon.is<OfficeArtBlip>()) {
                 if (block.anon.get<OfficeArtBlip>()->streamOffset == offset) {
                     const OfficeArtBlip *b = block.anon.get<OfficeArtBlip>();
@@ -1856,7 +1856,7 @@ void handleOfficeArtContainer(O &handler, const OfficeArtSpgrContainerFileBlock 
     if (a) {
         handler.handle(*a);
     } else {
-        foreach (const OfficeArtSpgrContainerFileBlock &fb, b->rgfb) {
+        for (const OfficeArtSpgrContainerFileBlock &fb : std::as_const(b->rgfb)) {
             handleOfficeArtContainer(handler, fb);
         }
     }
@@ -1868,7 +1868,7 @@ void handleOfficeArtContainer(O &handler, const MSO::OfficeArtDgContainer &c)
         handler.handle(*c.shape);
     }
     if (c.groupShape) {
-        foreach (const OfficeArtSpgrContainerFileBlock &fb, c.groupShape->rgfb) {
+        for (const OfficeArtSpgrContainerFileBlock &fb : std::as_const(c.groupShape->rgfb)) {
             handleOfficeArtContainer(handler, fb);
         }
     }
@@ -1889,7 +1889,7 @@ public:
         if (o.clientTextbox) {
             const PptOfficeArtClientTextBox *b = o.clientTextbox->anon.get<PptOfficeArtClientTextBox>();
             if (b) {
-                foreach (const TextClientDataSubContainerOrAtom &a, b->rgChildRec) {
+                for (const TextClientDataSubContainerOrAtom &a : std::as_const(b->rgChildRec)) {
                     const TextContainer *tc = a.anon.get<TextContainer>();
                     if (tc && tc->textHeaderAtom.textType == wanted) {
                         if (sp) {
@@ -1905,7 +1905,7 @@ public:
 };
 void PptToOdp::defineMasterStyles(KoGenStyles &styles)
 {
-    foreach (const MSO::MasterOrSlideContainer *m, p->masters) {
+    for (const MSO::MasterOrSlideContainer *m : std::as_const(p->masters)) {
         m_currentMaster = m;
         const SlideContainer *sc = m->anon.get<SlideContainer>();
         const MainMasterContainer *mm = m->anon.get<MainMasterContainer>();
@@ -1957,7 +1957,7 @@ void PptToOdp::defineAutomaticDrawingPageStyles(KoGenStyles &styles)
     ODrawToOdf odrawtoodf(drawclient);
 
     // define for master for use in <master-page style:name="...">
-    foreach (const MSO::MasterOrSlideContainer *m, p->masters) {
+    for (const MSO::MasterOrSlideContainer *m : std::as_const(p->masters)) {
         KoGenStyle dp(KoGenStyle::DrawingPageAutoStyle, "drawing-page");
         dp.setAutoStyleInStylesDotXml(true);
         const SlideContainer *sc = m->anon.get<SlideContainer>();
@@ -2002,7 +2002,7 @@ void PptToOdp::defineAutomaticDrawingPageStyles(KoGenStyles &styles)
     // style:name="...">
 
     // define for slides for use in <draw:page style:name="...">
-    foreach (const MSO::SlideContainer *sc, p->slides) {
+    for (const MSO::SlideContainer *sc : std::as_const(p->slides)) {
         KoGenStyle dp(KoGenStyle::DrawingPageAutoStyle, "drawing-page");
         dp.setAutoStyleInStylesDotXml(false);
         const MasterOrSlideContainer *m = p->getMaster(sc);
@@ -2045,7 +2045,7 @@ void PptToOdp::defineAutomaticDrawingPageStyles(KoGenStyles &styles)
     }
 
     // define for notes for use in <presentation:notes style:name="...">
-    foreach (const MSO::NotesContainer *nc, p->notes) {
+    for (const MSO::NotesContainer *nc : std::as_const(p->notes)) {
         if (!nc)
             continue;
         const HeadersFootersAtom *hf = nullptr;
@@ -2197,7 +2197,7 @@ void PptToOdp::createMainStyles(KoGenStyles &styles)
     }
     m_processingMasters = true;
 
-    foreach (const MSO::MasterOrSlideContainer *m, p->masters) {
+    for (const MSO::MasterOrSlideContainer *m : std::as_const(p->masters)) {
         const SlideContainer *sc = m->anon.get<SlideContainer>();
         const MainMasterContainer *mm = m->anon.get<MainMasterContainer>();
         const DrawingContainer *drawing = nullptr;
@@ -2354,7 +2354,7 @@ QPair<QString, QString> PptToOdp::findHyperlink(const quint32 id)
     if (!p->documentContainer->exObjList)
         return qMakePair(friendly, target);
 
-    foreach (const ExObjListSubContainer &container, p->documentContainer->exObjList->rgChildRec) {
+    for (const ExObjListSubContainer &container : std::as_const(p->documentContainer->exObjList->rgChildRec)) {
         // Search all ExHyperlinkContainers for specified id
         const ExHyperlinkContainer *hyperlink = container.anon.get<ExHyperlinkContainer>();
         if (hyperlink && hyperlink->exHyperlinkAtom.exHyperLinkId == id) {
@@ -2374,7 +2374,7 @@ QPair<QString, QString> PptToOdp::findHyperlink(const quint32 id)
 const TextCFRun *findTextCFRun(const StyleTextPropAtom &style, unsigned int pos)
 {
     quint32 counter = 0;
-    foreach (const TextCFRun &cf, style.rgTextCFRun) {
+    for (const TextCFRun &cf : std::as_const(style.rgTextCFRun)) {
         if (pos >= counter && pos < counter + cf.count) {
             return &cf;
         }
@@ -2386,7 +2386,7 @@ const TextCFRun *findTextCFRun(const StyleTextPropAtom &style, unsigned int pos)
 const TextPFRun *findTextPFRun(const StyleTextPropAtom &style, unsigned int pos)
 {
     quint32 counter = 0;
-    foreach (const TextPFRun &pf, style.rgTextPFRun) {
+    for (const TextPFRun &pf : std::as_const(style.rgTextPFRun)) {
         if (pos >= counter && pos < counter + pf.count) {
             return &pf;
         }
@@ -2950,7 +2950,8 @@ void PptToOdp::processSlideForBody(unsigned slideNo, Writer &out)
     }
     // look for a title on the slide
     if (nameStr.isEmpty()) {
-        foreach (const TextContainer &tc, p->documentContainer->slideList->rgChildRec[slideNo].atoms) {
+        const auto tcs = p->documentContainer->slideList->rgChildRec[slideNo].atoms;
+        for (const TextContainer &tc : tcs) {
             if (tc.textHeaderAtom.textType == Tx_TYPE_TITLE) {
                 nameStr = getText(&tc);
                 break;
@@ -3409,7 +3410,7 @@ const TextContainer *PptToOdp::getTextContainer(const PptOfficeArtClientTextBox 
     }
     if (clientTextbox) {
         // find the text type
-        foreach (const TextClientDataSubContainerOrAtom &a, clientTextbox->rgChildRec) {
+        for (const TextClientDataSubContainerOrAtom &a : std::as_const(clientTextbox->rgChildRec)) {
             const TextContainer *tc = a.anon.get<TextContainer>();
             if (tc) {
                 return tc;
@@ -3577,7 +3578,7 @@ const OfficeArtSpContainer *checkGroupShape(const OfficeArtSpgrContainer &o, qui
         return nullptr;
 
     const OfficeArtSpContainer *sp = nullptr;
-    foreach (const OfficeArtSpgrContainerFileBlock &co, o.rgfb) {
+    for (const OfficeArtSpgrContainerFileBlock &co : std::as_const(o.rgfb)) {
         if (co.anon.is<OfficeArtSpContainer>()) {
             sp = co.anon.get<OfficeArtSpContainer>();
             if (sp->shapeProp.spid == spid) {
@@ -3594,7 +3595,7 @@ const OfficeArtSpContainer *PptToOdp::retrieveMasterShape(quint32 spid) const
     const OfficeArtSpContainer *sp = nullptr;
 
     // check all main master slides
-    foreach (const MSO::MasterOrSlideContainer *m, p->masters) {
+    for (const MSO::MasterOrSlideContainer *m : std::as_const(p->masters)) {
         const SlideContainer *sc = m->anon.get<SlideContainer>();
         const MainMasterContainer *mm = m->anon.get<MainMasterContainer>();
         const DrawingContainer *drawing = nullptr;

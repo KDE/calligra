@@ -73,7 +73,8 @@ DocxFile::writeDocx(const QString &fileName, const QByteArray &appIdentification
     OpcContentTypes contentTypes;
     contentTypes.addDefault("rels", "application/vnd.openxmlformats-package.relationships+xml");
     contentTypes.addDefault("xml", "application/xml");
-    foreach (const FileInfo *file, files()) {
+    const auto allFiles = files();
+    for (const FileInfo *file : allFiles) {
         contentTypes.addFile(file->fileName, file->mimetype);
     }
     contentTypes.writeToStore(docxStore);

@@ -40,7 +40,7 @@ void OpenCalcStyles::writeStyles(QDomDocument & doc, QDomElement & autoStyles)
 
 void OpenCalcStyles::writeFontDecl(QDomDocument & doc, QDomElement & fontDecls)
 {
-    foreach(QFont * f, m_fontList) {
+    for (QFont *f : std::as_const(m_fontList)) {
         QDomElement fontDecl = doc.createElement("style:font-decl");
 
         fontDecl.setAttribute("style:name", f->family());
@@ -60,10 +60,9 @@ void OpenCalcStyles::addFont(QFont const & font, bool def)
     if (def)
         m_defaultFont = font;
 
-    foreach(QFont * f, m_fontList) {
+    for (QFont *f : std::as_const(m_fontList)) {
         if (f->family() == font.family())
             return;
-
     }
 
     QFont * f = new QFont(font);
@@ -72,13 +71,12 @@ void OpenCalcStyles::addFont(QFont const & font, bool def)
 
 QString OpenCalcStyles::cellStyle(CellStyle const & cs)
 {
-    CellStyle * t = nullptr;
-    foreach(t, m_cellStyles) {
+    for (CellStyle *t : std::as_const(m_cellStyles)) {
         if (CellStyle::isEqual(t, cs))
             return t->name;
     }
 
-    t = new CellStyle();
+    auto t = new CellStyle();
     t->copyData(cs);
 
     m_cellStyles.append(t);
@@ -90,13 +88,12 @@ QString OpenCalcStyles::cellStyle(CellStyle const & cs)
 
 QString OpenCalcStyles::columnStyle(ColumnStyle const & cs)
 {
-    ColumnStyle * t = nullptr;
-    foreach(t, m_columnStyles) {
+    for (ColumnStyle *t : std::as_const(m_columnStyles)) {
         if (ColumnStyle::isEqual(t, cs))
             return t->name;
     }
 
-    t = new ColumnStyle();
+    auto t = new ColumnStyle();
     t->copyData(cs);
 
     m_columnStyles.append(t);
@@ -113,13 +110,12 @@ QString OpenCalcStyles::numberStyle(NumberStyle const &)
 
 QString OpenCalcStyles::rowStyle(RowStyle const & rs)
 {
-    RowStyle * t = nullptr;
-    foreach(t, m_rowStyles) {
+    for (RowStyle *t : std::as_const(m_rowStyles)) {
         if (RowStyle::isEqual(t, rs))
             return t->name;
     }
 
-    t = new RowStyle();
+    auto t = new RowStyle();
     t->copyData(rs);
 
     m_rowStyles.append(t);
@@ -131,13 +127,12 @@ QString OpenCalcStyles::rowStyle(RowStyle const & rs)
 
 QString OpenCalcStyles::sheetStyle(SheetStyle const & ts)
 {
-    SheetStyle * t = nullptr;
-    foreach(t, m_sheetStyles) {
+    for (SheetStyle *t : std::as_const(m_sheetStyles)) {
         if (SheetStyle::isEqual(t, ts))
             return t->name;
     }
 
-    t = new SheetStyle();
+    auto t = new SheetStyle();
     t->copyData(ts);
 
     m_sheetStyles.append(t);
@@ -157,9 +152,7 @@ QString convertPenToString(QPen const & pen)
 
 void OpenCalcStyles::addCellStyles(QDomDocument & doc, QDomElement & autoStyles)
 {
-
-    CellStyle * t = nullptr;
-    foreach(t, m_cellStyles) {
+    for (CellStyle *t : std::as_const(m_cellStyles)) {
         QDomElement ts = doc.createElement("style:style");
         ts.setAttribute("style:name", t->name);
         ts.setAttribute("style:family", "table-cell");
@@ -265,8 +258,7 @@ void OpenCalcStyles::addCellStyles(QDomDocument & doc, QDomElement & autoStyles)
 
 void OpenCalcStyles::addColumnStyles(QDomDocument & doc, QDomElement & autoStyles)
 {
-    ColumnStyle * t = nullptr;
-    foreach(t, m_columnStyles) {
+    for (ColumnStyle *t : std::as_const(m_columnStyles)) {
         QDomElement ts = doc.createElement("style:style");
         ts.setAttribute("style:name", t->name);
         ts.setAttribute("style:family", "table-column");
@@ -287,8 +279,7 @@ void OpenCalcStyles::addNumberStyles(QDomDocument & /*doc*/, QDomElement & /*aut
 
 void OpenCalcStyles::addRowStyles(QDomDocument & doc, QDomElement & autoStyles)
 {
-    RowStyle * t = nullptr;
-    foreach(t, m_rowStyles) {
+    for (RowStyle *t : std::as_const(m_rowStyles)) {
         QDomElement ts = doc.createElement("style:style");
         ts.setAttribute("style:name", t->name);
         ts.setAttribute("style:family", "table-row");
@@ -300,14 +291,12 @@ void OpenCalcStyles::addRowStyles(QDomDocument & doc, QDomElement & autoStyles)
 
         ts.appendChild(prop);
         autoStyles.appendChild(ts);
-
     }
 }
 
 void OpenCalcStyles::addSheetStyles(QDomDocument & doc, QDomElement & autoStyles)
 {
-    SheetStyle * t = nullptr;
-    foreach(t, m_sheetStyles) {
+    for (SheetStyle *t : std::as_const(m_sheetStyles)) {
         QDomElement ts = doc.createElement("style:style");
         ts.setAttribute("style:name", t->name);
         ts.setAttribute("style:family", "table");

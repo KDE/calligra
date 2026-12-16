@@ -163,7 +163,8 @@ void KoToolProxy::touchEvent(QTouchEvent *event)
     QVector<KoTouchPoint> touchPoints;
 
     bool isPrimary = true;
-    foreach (QTouchEvent::TouchPoint p, event->points()) {
+    const auto allPoints = event->points();
+    for (QTouchEvent::TouchPoint p : allPoints) {
         QPointF docPoint = widgetToDocument(p.globalPosition());
         if (isPrimary) {
             point = docPoint;
@@ -545,7 +546,8 @@ bool KoToolProxy::paste()
             success = paste.paste(KoOdf::Text, data);
             if (success) {
                 shapeManager->selection()->deselectAll();
-                foreach (KoShape *shape, paste.pastedShapes()) {
+                const auto allPastedShapes = paste.pastedShapes();
+                for (KoShape *shape : allPastedShapes) {
                     shapeManager->selection()->select(shape);
                 }
             }
@@ -563,7 +565,7 @@ bool KoToolProxy::paste()
             imageList << image;
         } else if (data->hasUrls()) {
             QList<QUrl> urls = QApplication::clipboard()->mimeData()->urls();
-            foreach (const QUrl &url, urls) {
+            for (const QUrl &url : std::as_const(urls)) {
                 QImage image;
                 // make sure we download the files before inserting them
                 if (!url.isLocalFile()) {
@@ -588,7 +590,7 @@ bool KoToolProxy::paste()
         const KoViewConverter *converter = canvas->viewConverter();
         if (imageList.length() > 0 && factory && canvasWidget) {
             auto cmd = std::make_unique<KUndo2Command>(kundo2_i18n("Paste Image"));
-            foreach (const QImage &image, imageList) {
+            for (const QImage &image : std::as_const(imageList)) {
                 if (!image.isNull()) {
                     QPointF p = converter->viewToDocument(canvasWidget->mapFromGlobal(QCursor::pos()) + canvas->canvasController()->documentOffset()
                                                           - canvasWidget->pos());

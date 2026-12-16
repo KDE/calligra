@@ -73,7 +73,7 @@ Layout *LayoutFactoryRegistry::createLayout(const QString &id) const
 QList<QPair<QString, QString>> LayoutFactoryRegistry::factories() const
 {
     QList<QPair<QString, QString>> lists;
-    foreach (LayoutFactory *factory, d->factories) {
+    for (LayoutFactory *factory : std::as_const(d->factories)) {
         lists.push_back(QPair<QString, QString>(factory->id(), factory->name()));
     }
     return lists;

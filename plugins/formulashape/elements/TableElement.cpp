@@ -160,7 +160,7 @@ qreal TableElement::rowHeight(TableRowElement *row)
 const QList<BasicElement *> TableElement::childElements() const
 {
     QList<BasicElement *> tmp;
-    foreach (TableRowElement *tmpRow, m_rows)
+    for (TableRowElement *tmpRow : std::as_const(m_rows))
         tmp << tmpRow;
     return tmp;
 }
@@ -341,7 +341,7 @@ bool TableElement::readMathMLContent(const KoXmlElement &element)
 
 void TableElement::writeMathMLContent(KoXmlWriter *writer, const QString &ns) const
 {
-    foreach (TableRowElement *tmpRow, m_rows) { // write each mtr element
+    for (TableRowElement *tmpRow : std::as_const(m_rows)) { // write each mtr element
         tmpRow->writeMathML(writer, ns);
     }
 }

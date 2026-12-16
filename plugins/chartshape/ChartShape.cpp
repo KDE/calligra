@@ -478,7 +478,8 @@ QList<KoShape *> ChartShape::labels() const
     labels.append(d->title);
     labels.append(d->footer);
     labels.append(d->subTitle);
-    foreach (Axis *axis, plotArea()->axes()) {
+    const auto allAxes = plotArea()->axes();
+    for (Axis *axis : allAxes) {
         labels.append(axis->title());
     }
     return labels;

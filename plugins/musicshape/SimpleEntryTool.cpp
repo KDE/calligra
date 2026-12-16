@@ -302,7 +302,7 @@ SimpleEntryTool::~SimpleEntryTool()
 void SimpleEntryTool::activate(ToolActivation toolActivation, const QSet<KoShape *> &shapes)
 {
     Q_UNUSED(toolActivation);
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         m_musicshape = dynamic_cast<MusicShape *>(shape);
         if (m_musicshape) {
             // TODO get the cursor that was used the last time for that sheet from some map
@@ -406,7 +406,8 @@ void SimpleEntryTool::mousePressEvent(KoPointerEvent *event)
 {
     if (!m_musicshape->boundingRect().contains(event->point)) {
         QRectF area(event->point, QSizeF(1, 1));
-        foreach (KoShape *shape, canvas()->shapeManager()->shapesAt(area, true)) {
+        const auto shapes = canvas()->shapeManager()->shapesAt(area, true);
+        for (KoShape *shape : shapes) {
             MusicShape *musicshape = dynamic_cast<MusicShape *>(shape);
             if (musicshape) {
                 m_musicshape->update();
@@ -486,7 +487,8 @@ void SimpleEntryTool::mousePressEvent(KoPointerEvent *event)
         }
     }
 
-    foreach (QAction *a, popupActionList()) {
+    const auto allPopupActionList = popupActionList();
+    for (QAction *a : allPopupActionList) {
         a->setVisible(bar);
     }
 
@@ -515,7 +517,8 @@ void SimpleEntryTool::mouseMoveEvent(KoPointerEvent *event)
 {
     if (!m_musicshape->boundingRect().contains(event->point)) {
         QRectF area(event->point, QSizeF(1, 1));
-        foreach (KoShape *shape, canvas()->shapeManager()->shapesAt(area, true)) {
+        const auto shapes = canvas()->shapeManager()->shapesAt(area, true);
+        for (KoShape *shape : shapes) {
             MusicShape *musicshape = dynamic_cast<MusicShape *>(shape);
             if (musicshape) {
                 if (musicshape->sheet() == m_musicshape->sheet() || !event->buttons()) {

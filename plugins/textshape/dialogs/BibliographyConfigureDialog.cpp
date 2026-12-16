@@ -39,7 +39,8 @@ BibliographyConfigureDialog::BibliographyConfigureDialog(const QTextDocument *do
         m_bibConfiguration->setSortKeys(m_bibConfiguration->sortKeys() << QPair<QString, Qt::SortOrder>("identifier", Qt::AscendingOrder));
     }
 
-    foreach (const SortKeyPair &key, m_bibConfiguration->sortKeys()) {
+    const auto allSortKeys = m_bibConfiguration->sortKeys();
+    for (const SortKeyPair &key : allSortKeys) {
         dialog.sortKeyGroupBox->layout()->addWidget(new SortKeyWidget(key.first, key.second, dialog.sortKeyGroupBox));
     }
 
@@ -57,7 +58,8 @@ void BibliographyConfigureDialog::save(QAbstractButton *button)
 
         QVector<SortKeyPair> sortKeys;
 
-        foreach (QObject *o, dialog.sortKeyGroupBox->children()) {
+        const auto os = dialog.sortKeyGroupBox->children();
+        for (QObject *o : os) {
             SortKeyWidget *widget = dynamic_cast<SortKeyWidget *>(o);
             if (widget) {
                 sortKeys << SortKeyPair(widget->sortKey(), widget->sortOrder());

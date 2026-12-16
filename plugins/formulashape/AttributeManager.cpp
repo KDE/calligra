@@ -88,7 +88,7 @@ QList<qreal> AttributeManager::doubleListOf(const QString &attribute, const Basi
 {
     QList<qreal> doubleList;
     QStringList tmp = findValue(attribute, element).split(' ');
-    foreach (const QString &doubleValue, tmp)
+    for (const QString &doubleValue : std::as_const(tmp))
         doubleList << lengthToPixels(parseUnit(doubleValue, element), element, attribute);
 
     return doubleList;
@@ -118,7 +118,7 @@ QList<Align> AttributeManager::alignListOf(const QString &attribute, const Basic
     QList<Align> alignList;
     QStringList tmpList = findValue(attribute, element).split(' ');
 
-    foreach (const QString &tmp, tmpList)
+    for (const QString &tmp : std::as_const(tmpList))
         alignList << parseAlign(tmp);
 
     return alignList;
@@ -134,7 +134,7 @@ QList<Qt::PenStyle> AttributeManager::penStyleListOf(const QString &attribute, c
     QList<Qt::PenStyle> penStyleList;
     QStringList tmpList = findValue(attribute, element).split(' ');
 
-    foreach (const QString &tmp, tmpList)
+    for (const QString &tmp : std::as_const(tmpList))
         penStyleList << parsePenStyle(tmp);
 
     return penStyleList;
@@ -360,7 +360,8 @@ void AttributeManager::setViewConverter(KoViewConverter *converter)
 qreal AttributeManager::maxHeightOfChildren(const BasicElement *element) const
 {
     qreal maxHeight = 0.0;
-    foreach (BasicElement *tmp, element->childElements())
+    const auto allChildElements = element->childElements();
+    for (BasicElement *tmp : allChildElements)
         maxHeight = qMax(maxHeight, tmp->height());
 
     return maxHeight;
@@ -369,7 +370,8 @@ qreal AttributeManager::maxHeightOfChildren(const BasicElement *element) const
 qreal AttributeManager::maxWidthOfChildren(const BasicElement *element) const
 {
     qreal maxWidth = 0.0;
-    foreach (BasicElement *tmp, element->childElements())
+    const auto allChildElements = element->childElements();
+    for (BasicElement *tmp : allChildElements)
         maxWidth = qMax(maxWidth, tmp->width());
 
     return maxWidth;

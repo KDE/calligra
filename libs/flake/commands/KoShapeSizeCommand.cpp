@@ -42,7 +42,7 @@ void KoShapeSizeCommand::redo()
 {
     KUndo2Command::redo();
     int i = 0;
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->update();
         shape->setSize(d->newSizes[i++]);
         shape->update();
@@ -53,7 +53,7 @@ void KoShapeSizeCommand::undo()
 {
     KUndo2Command::undo();
     int i = 0;
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->update();
         shape->setSize(d->previousSizes[i++]);
         shape->update();

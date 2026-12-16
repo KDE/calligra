@@ -232,10 +232,10 @@ const T *getPP(const MSO::DocumentContainer *dc)
 {
     if (dc == nullptr || dc->docInfoList == nullptr)
         return nullptr;
-    foreach (const MSO::DocInfoListSubContainerOrAtom &a, dc->docInfoList->rgChildRec) {
+    for (const MSO::DocInfoListSubContainerOrAtom &a : std::as_const(dc->docInfoList->rgChildRec)) {
         const MSO::DocProgTagsContainer *d = a.anon.get<MSO::DocProgTagsContainer>();
         if (d) {
-            foreach (const MSO::DocProgTagsSubContainerOrAtom &da, d->rgChildRec) {
+            for (const MSO::DocProgTagsSubContainerOrAtom &da : std::as_const(d->rgChildRec)) {
                 const MSO::DocProgBinaryTagContainer *c = da.anon.get<MSO::DocProgBinaryTagContainer>();
                 if (c) {
                     const T *t = c->rec.anon.get<T>();
@@ -251,10 +251,10 @@ const T *getPP(const MSO::DocumentContainer *dc)
 template<class T>
 const T *getPP(const MSO::PptOfficeArtClientData &o)
 {
-    foreach (const MSO::ShapeClientRoundtripDataSubcontainerOrAtom &s, o.rgShapeClientRoundtripData) {
+    for (const MSO::ShapeClientRoundtripDataSubcontainerOrAtom &s : std::as_const(o.rgShapeClientRoundtripData)) {
         const MSO::ShapeProgsTagContainer *p = s.anon.get<MSO::ShapeProgsTagContainer>();
         if (p) {
-            foreach (const MSO::ShapeProgTagsSubContainerOrAtom &s, p->rgChildRec) {
+            for (const MSO::ShapeProgTagsSubContainerOrAtom &s : std::as_const(p->rgChildRec)) {
                 const MSO::ShapeProgBinaryTagContainer *a = s.anon.get<MSO::ShapeProgBinaryTagContainer>();
                 if (a) {
                     const T *pp = a->rec.anon.get<T>();
@@ -265,10 +265,10 @@ const T *getPP(const MSO::PptOfficeArtClientData &o)
             }
         }
     }
-    foreach (const MSO::ShapeClientRoundtripDataSubcontainerOrAtom &s, o.rgShapeClientRoundtripData0) {
+    for (const MSO::ShapeClientRoundtripDataSubcontainerOrAtom &s : std::as_const(o.rgShapeClientRoundtripData0)) {
         const MSO::ShapeProgsTagContainer *p = s.anon.get<MSO::ShapeProgsTagContainer>();
         if (p) {
-            foreach (const MSO::ShapeProgTagsSubContainerOrAtom &s, p->rgChildRec) {
+            for (const MSO::ShapeProgTagsSubContainerOrAtom &s : std::as_const(p->rgChildRec)) {
                 const MSO::ShapeProgBinaryTagContainer *a = s.anon.get<MSO::ShapeProgBinaryTagContainer>();
                 if (a) {
                     const T *pp = a->rec.anon.get<T>();
@@ -290,7 +290,7 @@ const T *getPP(const C *c)
     const MSO::SlideProgTagsContainer *sc = c->slideProgTagsContainer.data();
     if (!sc)
         return nullptr;
-    foreach (const MSO::SlideProgTagsSubContainerOrAtom &a, sc->rgTypeRec) {
+    for (const MSO::SlideProgTagsSubContainerOrAtom &a : std::as_const(sc->rgTypeRec)) {
         const MSO::SlideProgBinaryTagContainer *bt = a.anon.get<MSO::SlideProgBinaryTagContainer>();
         if (bt) {
             const T *t = bt->rec.anon.get<T>();

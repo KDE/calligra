@@ -89,7 +89,8 @@ KoFilter::ConversionStatus OdtHtmlConverter::convertContent(KoStore *odfStore,
 
 #if 0 // Debug
     debugSharedExport << "======== >> Styles";
-    foreach(const QString &name, m_styles.keys()) {
+    const auto allKeys = m_styles.keys();
+    for (const QString &name : allKeys) {
         debugSharedExport << "==" << name << ":\t"
                       << m_styles.value(name)->parent
                       << m_styles.value(name)->family
@@ -319,7 +320,8 @@ void OdtHtmlConverter::createHtmlHead(KoXmlWriter *writer, QHash<QString, QStrin
         // write meta tag
         // m-meta <Tagname, Text>
         // <meta name = "Tagname" content = "Text" />
-        foreach (const QString &name, metaData.keys()) {
+        const auto allKeys = metaData.keys();
+        for (const QString &name : allKeys) {
             // Title is handled above.
             if (name == "title")
                 continue;
@@ -945,7 +947,8 @@ void OdtHtmlConverter::writeFootNotes(KoXmlWriter *htmlWriter)
 
     htmlWriter->startElement("ul", m_doIndent);
     int noteCounts = 1;
-    foreach (const QString &id, m_footNotes.keys()) {
+    const auto allKeys = m_footNotes.keys();
+    for (const QString &id : allKeys) {
         htmlWriter->startElement("li", m_doIndent);
         htmlWriter->addAttribute("id", id + "n");
 
@@ -973,7 +976,8 @@ void OdtHtmlConverter::writeEndNotes(KoXmlWriter *htmlWriter)
 
     htmlWriter->startElement("ul", m_doIndent);
     int noteCounts = 1;
-    foreach (const QString &id, m_endNotes.keys()) {
+    const auto allKeys = m_endNotes.keys();
+    for (const QString &id : allKeys) {
         htmlWriter->startElement("li", m_doIndent);
         htmlWriter->addAttribute("id", id.section("/", 1) + "n");
 
@@ -1004,7 +1008,8 @@ void OdtHtmlConverter::writeMediaOverlayDocumentFile()
 
     writer.startElement("body");
 
-    foreach (const QString &mediaReference, m_mediaFilesList.keys()) {
+    const auto allKeys = m_mediaFilesList.keys();
+    for (const QString &mediaReference : allKeys) {
         writer.startElement("par");
 
         writer.startElement("text");
@@ -1238,7 +1243,8 @@ void OdtHtmlConverter::collectStyleAttributes(KoXmlElement &propertiesElement, S
         << "auto";
 
     // Handle all general text formatting attributes
-    foreach (const QString &attrName, attributes) {
+    const auto attrNames = attributes;
+    for (const QString &attrName : attrNames) {
         QString attrVal = propertiesElement.attribute(attrName);
 
         if (!attrVal.isEmpty()) {
@@ -1352,7 +1358,8 @@ void OdtHtmlConverter::fixStyleTree(QHash<QString, StyleInfo *> &styles)
 {
     // For all styles:
     //    Propagate the shouldBreakChapter bool upwards in the inheritance tree.
-    foreach (const QString &styleName, styles.keys()) {
+    const auto allKeys = styles.keys();
+    for (const QString &styleName : allKeys) {
         QVector<StyleInfo *> styleStack(styles.size());
 
         // Create a stack of styles that we have to check.
@@ -1392,7 +1399,8 @@ KoFilter::ConversionStatus OdtHtmlConverter::createCSS(QHash<QString, StyleInfo 
 
     QByteArray begin("{\n");
     QByteArray end("}\n");
-    foreach (const QString &styleName, styles.keys()) {
+    const auto allAllKeys = styles.keys();
+    for (const QString &styleName : allAllKeys) {
         QByteArray head;
         QByteArray attributeList;
 
@@ -1406,7 +1414,8 @@ KoFilter::ConversionStatus OdtHtmlConverter::createCSS(QHash<QString, StyleInfo 
         cssContent.append(head);
         cssContent.append(begin);
 
-        foreach (const QString &propName, styleInfo->attributes.keys()) {
+        const auto allKeys = styleInfo->attributes.keys();
+        for (const QString &propName : allKeys) {
             attributeList += QString(propName + ':' + styleInfo->attributes.value(propName)).toUtf8() + ";\n";
         }
 
@@ -1420,7 +1429,8 @@ KoFilter::ConversionStatus OdtHtmlConverter::createCSS(QHash<QString, StyleInfo 
 void OdtHtmlConverter::flattenStyles(QHash<QString, StyleInfo *> &styles)
 {
     QSet<QString> doneStyles;
-    foreach (const QString &styleName, styles.keys()) {
+    const auto allKeys = styles.keys();
+    for (const QString &styleName : allKeys) {
         if (!doneStyles.contains(styleName)) {
             flattenStyle(styleName, styles, doneStyles);
         }
@@ -1449,7 +1459,8 @@ void OdtHtmlConverter::flattenStyle(const QString &styleName, QHash<QString, Sty
     if (!parentInfo)
         return;
 
-    foreach (const QString &paramName, parentInfo->attributes.keys()) {
+    const auto allKeys = parentInfo->attributes.keys();
+    for (const QString &paramName : allKeys) {
         if (styleInfo->attributes.value(paramName).isEmpty()) {
             styleInfo->attributes.insert(paramName, parentInfo->attributes.value(paramName));
         }

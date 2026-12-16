@@ -26,7 +26,7 @@ KoPAChangePageLayoutCommand::KoPAChangePageLayoutCommand(KoPADocument *document,
         m_oldLayouts.insert(masterPage, masterPage->pageLayout());
     } else {
         QList<KoPAPageBase *> masterPages = m_document->pages(true);
-        foreach (KoPAPageBase *page, masterPages) {
+        for (KoPAPageBase *page : std::as_const(masterPages)) {
             KoPAMasterPage *masterPage = static_cast<KoPAMasterPage *>(page);
             m_oldLayouts.insert(masterPage, masterPage->pageLayout());
         }

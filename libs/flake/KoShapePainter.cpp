@@ -135,7 +135,8 @@ void KoShapePainter::setShapes(const QList<KoShape *> &shapes)
 
 void KoShapePainter::paint(QPainter &painter, KoViewConverter &converter)
 {
-    foreach (KoShape *shape, d->canvas->shapeManager()->shapes()) {
+    const auto allShapes = d->canvas->shapeManager()->shapes();
+    for (KoShape *shape : allShapes) {
         shape->waitUntilReady(converter, false);
     }
 
@@ -194,7 +195,8 @@ void KoShapePainter::paint(QImage &image)
 QRectF KoShapePainter::contentRect() const
 {
     QRectF bound;
-    foreach (KoShape *shape, d->canvas->shapeManager()->shapes()) {
+    const auto allShapes = d->canvas->shapeManager()->shapes();
+    for (KoShape *shape : allShapes) {
         if (!shape->isVisible(true))
             continue;
         if (dynamic_cast<KoShapeGroup *>(shape))

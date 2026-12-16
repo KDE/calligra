@@ -58,7 +58,8 @@ void InsertBibliographyDialog::updateFields()
     dialog.addedFields->clear();
 
     QSet<QString> addedFields;
-    foreach (IndexEntry *entry, m_bibInfo->m_entryTemplate[bibliographyType()].indexEntries) {
+    const auto entries = m_bibInfo->m_entryTemplate[bibliographyType()].indexEntries;
+    for (IndexEntry *entry : entries) {
         if (entry->name == IndexEntry::BIBLIOGRAPHY) {
             IndexEntryBibliography *bibEntry = static_cast<IndexEntryBibliography *>(entry);
             QListWidgetItem *bibItem = new QListWidgetItem(bibEntry->dataField, dialog.addedFields);
@@ -75,7 +76,8 @@ void InsertBibliographyDialog::updateFields()
     QSet<QString> availableFields =
         QSet<QString>(KoOdfBibliographyConfiguration::bibDataFields.begin(), KoOdfBibliographyConfiguration::bibDataFields.end()) - addedFields;
 
-    foreach (const QString &field, availableFields) {
+    const auto fields = availableFields;
+    for (const QString &field : fields) {
         new QListWidgetItem(field, dialog.availableFields);
     }
     dialog.availableFields->sortItems();

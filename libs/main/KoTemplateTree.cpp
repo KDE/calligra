@@ -46,7 +46,8 @@ void KoTemplateTree::writeTemplateTree()
 {
     const QString localDir = KoResourcePaths::saveLocation("data", m_templatesResourcePath);
 
-    foreach (KoTemplateGroup *group, m_groups) {
+    const auto groups = m_groups;
+    for (KoTemplateGroup *group : groups) {
         // kDebug( 30003 ) <<"---------------------------------";
         // kDebug( 30003 ) <<"group:" << group->name();
 
@@ -73,7 +74,7 @@ void KoTemplateTree::writeTemplateTree()
                 }
             }
         }
-        foreach (KoTemplate *t, templates) {
+        for (KoTemplate *t : templates) {
             if (t->touched()) {
                 // kDebug( 30003 ) <<"++template:" << t->name();
                 writeTemplate(t, group, localDir);
@@ -120,14 +121,14 @@ KoTemplateGroup *KoTemplateTree::find(const QString &name) const
 void KoTemplateTree::readGroups()
 {
     const QStringList dirs = KoResourcePaths::findDirs("data", m_templatesResourcePath);
-    foreach (const QString &dirName, dirs) {
+    for (const QString &dirName : dirs) {
         // kDebug( 30003 ) <<"dir:" << *it;
         QDir dir(dirName);
         // avoid the annoying warning
         if (!dir.exists())
             continue;
         QStringList templateDirs = dir.entryList(QDir::Dirs | QDir::NoDotAndDotDot);
-        foreach (const QString &templateDirName, templateDirs) {
+        for (const QString &templateDirName : std::as_const(templateDirs)) {
             QDir templateDir(dirName + templateDirName);
             QString name = templateDirName;
             QString defaultTab;
@@ -152,7 +153,8 @@ void KoTemplateTree::readTemplates()
 {
     QString dontShow = "hide nothing at all - show all the templates, please, and let the user make the choice";
 
-    foreach (KoTemplateGroup *group, m_groups) {
+    const auto groups = m_groups;
+    for (KoTemplateGroup *group : groups) {
         QStringList dirs = group->dirs();
         for (QStringList::ConstIterator it = dirs.constBegin(); it != dirs.constEnd(); ++it) {
             QDir d(*it);

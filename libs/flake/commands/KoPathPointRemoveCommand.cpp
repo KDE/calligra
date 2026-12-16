@@ -94,7 +94,7 @@ KUndo2Command *KoPathPointRemoveCommand::createCommand(const QList<KoPathPointDa
     if (pointsToDelete.size() > 0) {
         new KoPathPointRemoveCommand(pointsToDelete, cmd);
     }
-    foreach (const KoPathPointData &pd, subpathToDelete) {
+    for (const KoPathPointData &pd : std::as_const(subpathToDelete)) {
         new KoSubpathRemoveCommand(pd.pathShape, pd.pointIndex.first, cmd);
     }
     if (shapesToDelete.size() > 0) {

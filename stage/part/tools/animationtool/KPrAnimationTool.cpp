@@ -57,7 +57,8 @@ KPrAnimationTool::~KPrAnimationTool()
 
 void KPrAnimationTool::paint(QPainter &painter, const KoViewConverter &converter)
 {
-    foreach (KoShape *shape, canvas()->shapeManager()->selection()->selectedShapes()) {
+    const auto allSelectedShapes = canvas()->shapeManager()->selection()->selectedShapes();
+    for (KoShape *shape : allSelectedShapes) {
         painter.save();
         // save the original painter transformation
         QTransform painterMatrix = painter.worldTransform();
@@ -112,7 +113,7 @@ void KPrAnimationTool::activate(ToolActivation toolActivation, const QSet<KoShap
 
     // Init parent tool if motion path shape is selected
     QList<KoPathShape *> selectedShapes;
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         KoPathShape *pathShape = dynamic_cast<KoPathShape *>(shape);
         if (shape->isEditable() && pathShape && !shape->isPrintable()) {
             if (m_currentMotionPathSelected == pathShape) {
@@ -148,7 +149,8 @@ void KPrAnimationTool::mousePressEvent(KoPointerEvent *event)
 {
     // If no shape was click deselect all
     KoSelection *selection = canvas()->shapeManager()->selection();
-    foreach (KoShape *shape, selection->selectedShapes()) {
+    const auto allSelectedShapes = selection->selectedShapes();
+    for (KoShape *shape : allSelectedShapes) {
         shape->update();
     }
     selection->deselectAll();
@@ -274,7 +276,8 @@ void KPrAnimationTool::cleanMotionPathManager()
     if (!m_pathShapeManager) {
         return;
     }
-    foreach (KoShape *shape, m_pathShapeManager->shapes()) {
+    const auto allShapes = m_pathShapeManager->shapes();
+    for (KoShape *shape : allShapes) {
         m_pathShapeManager->remove(shape);
     }
     m_animateMotionMap.clear();

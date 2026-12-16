@@ -115,10 +115,11 @@ QStringList Attribute::listValuesFromNode(const QDomElement &m_node)
                         } while (!subValueChild.isNull());
                         QStringList mergedAllowedValues;
                         while (mergedAllowedValues.length() != (pow((double)allowedValues.length(), allowedValues.length()))) {
-                            foreach (QString baseValue, allowedValues) {
+                            for (QString baseValue : std::as_const(allowedValues)) {
                                 if (!mergedAllowedValues.contains(baseValue))
                                     mergedAllowedValues << baseValue;
-                                foreach (QString knownValue, mergedAllowedValues) {
+                                const auto knownValues = mergedAllowedValues;
+                                for (QString knownValue : knownValues) {
                                     if ((knownValue == baseValue) || (knownValue.contains(baseValue + ' ')) || (knownValue.contains(' ' + baseValue))) {
                                         continue;
                                     }
@@ -128,14 +129,14 @@ QStringList Attribute::listValuesFromNode(const QDomElement &m_node)
                                 }
                             }
                         }
-                        foreach (QString allowedValue, mergedAllowedValues) {
+                        for (QString allowedValue : std::as_const(mergedAllowedValues)) {
                             QStringList equivalenceList;
                             equivalenceList << allowedValue;
 
                             QStringList currentList = allowedValue.split(' ');
                             currentList.sort();
 
-                            foreach (QString otherAllowedValue, mergedAllowedValues) {
+                            for (QString otherAllowedValue : std::as_const(mergedAllowedValues)) {
                                 if (otherAllowedValue == allowedValue)
                                     continue;
 
@@ -192,7 +193,7 @@ QStringList Attribute::listValuesFromNode(const QDomElement &m_node)
                      << "positiveLength";
     }
 
-    foreach (QString reference, m_references) {
+    for (QString reference : std::as_const(m_references)) {
         if (reference == "boolean") {
             result << "true"
                    << "false";
@@ -325,7 +326,7 @@ QStringList Attribute::listValuesFromNode(const QDomElement &m_node)
                  << "dot"
                  << "circle"
                  << "disc";
-            foreach (QString _base, base) {
+            for (QString _base : std::as_const(base)) {
                 result << _base + " above" << _base + " below";
             }
         } else if (reference == "fontFamilyGeneric") {
@@ -398,7 +399,7 @@ bool Attribute::compare(const QString &initialValue, const QString &outputValue)
         return KoText::directionFromString(initialValue) == KoText::directionFromString(outputValue);
     // -----------
 
-    foreach (QString reference, m_references) {
+    for (QString reference : std::as_const(m_references)) {
         if ((reference == "positiveLength") || (reference == "nonNegativeLength") || (reference == "length")) {
             if (qAbs(KoUnit::parseValue(initialValue) - KoUnit::parseValue(outputValue)) < 0.0001)
                 return true;
@@ -430,9 +431,9 @@ bool Attribute::compare(const QString &initialValue, const QString &outputValue)
     }
     if (!m_equivalences.empty()) {
         // Check every equivalence value
-        foreach (QStringList equivalenceList, m_equivalences) {
+        for (QStringList equivalenceList : std::as_const(m_equivalences)) {
             if (equivalenceList.contains(outputValue)) {
-                foreach (QString otherValue, equivalenceList) {
+                for (QString otherValue : std::as_const(equivalenceList)) {
                     if ((otherValue != outputValue) && (compare(initialValue, otherValue)))
                         return true;
                 }
@@ -482,7 +483,7 @@ QList<Attribute *> TestOpenDocumentStyle::listAttributesFromRNGName(const QStrin
         elements.clear();
         elements.append(root);
     }
-    foreach (QDomElement element, elements) {
+    for (QDomElement element : std::as_const(elements)) {
         QDomElement child = element.firstChildElement();
         do {
             if (child.tagName() == "ref") {
@@ -694,8 +695,9 @@ void TestOpenDocumentStyle::testTableColumnStyle_data()
     QList<Attribute *> attributes = listAttributesFromRNGName("style-table-column-properties-attlist");
     QTest::addColumn<Attribute *>("attribute");
     QTest::addColumn<QString>("value");
-    foreach (Attribute *attribute, attributes) {
-        foreach (QString value, attribute->listValues()) {
+    for (Attribute *attribute : std::as_const(attributes)) {
+        const auto allListValues = attribute->listValues();
+        for (QString value : allListValues) {
             QTest::newRow(attribute->name().toLatin1()) << attribute << value;
         }
     }
@@ -714,8 +716,9 @@ void TestOpenDocumentStyle::testTableStyle_data()
     QList<Attribute *> attributes = listAttributesFromRNGName("style-table-properties-attlist");
     QTest::addColumn<Attribute *>("attribute");
     QTest::addColumn<QString>("value");
-    foreach (Attribute *attribute, attributes) {
-        foreach (QString value, attribute->listValues()) {
+    for (Attribute *attribute : std::as_const(attributes)) {
+        const auto allListValues = attribute->listValues();
+        for (QString value : allListValues) {
             QTest::newRow(attribute->name().toLatin1()) << attribute << value;
         }
     }
@@ -734,8 +737,9 @@ void TestOpenDocumentStyle::testTableRowStyle_data()
     QList<Attribute *> attributes = listAttributesFromRNGName("style-table-row-properties-attlist");
     QTest::addColumn<Attribute *>("attribute");
     QTest::addColumn<QString>("value");
-    foreach (Attribute *attribute, attributes) {
-        foreach (QString value, attribute->listValues()) {
+    for (Attribute *attribute : std::as_const(attributes)) {
+        const auto allListValues = attribute->listValues();
+        for (QString value : allListValues) {
             QTest::newRow(attribute->name().toLatin1()) << attribute << value;
         }
     }
@@ -754,8 +758,9 @@ void TestOpenDocumentStyle::testTableCellStyle_data()
     QList<Attribute *> attributes = listAttributesFromRNGName("style-table-cell-properties-attlist");
     QTest::addColumn<Attribute *>("attribute");
     QTest::addColumn<QString>("value");
-    foreach (Attribute *attribute, attributes) {
-        foreach (QString value, attribute->listValues()) {
+    for (Attribute *attribute : std::as_const(attributes)) {
+        const auto allListValues = attribute->listValues();
+        for (QString value : allListValues) {
             QTest::newRow(attribute->name().toLatin1()) << attribute << value;
         }
     }
@@ -774,8 +779,9 @@ void TestOpenDocumentStyle::testParagraphStyle_data()
     QList<Attribute *> attributes = listAttributesFromRNGName("style-paragraph-properties-attlist");
     QTest::addColumn<Attribute *>("attribute");
     QTest::addColumn<QString>("value");
-    foreach (Attribute *attribute, attributes) {
-        foreach (QString value, attribute->listValues()) {
+    for (Attribute *attribute : std::as_const(attributes)) {
+        const auto allListValues = attribute->listValues();
+        for (QString value : allListValues) {
             QTest::newRow((attribute->name() + QLatin1Char('/') + value).toLatin1()) << attribute << value;
         }
     }
@@ -794,8 +800,9 @@ void TestOpenDocumentStyle::testCharacterStyle_data()
     QList<Attribute *> attributes = listAttributesFromRNGName("style-text-properties-attlist");
     QTest::addColumn<Attribute *>("attribute");
     QTest::addColumn<QString>("value");
-    foreach (Attribute *attribute, attributes) {
-        foreach (QString value, attribute->listValues()) {
+    for (Attribute *attribute : std::as_const(attributes)) {
+        const auto allListValues = attribute->listValues();
+        for (QString value : allListValues) {
             QTest::newRow(attribute->name().toLatin1()) << attribute << value;
         }
     }

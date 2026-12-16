@@ -315,7 +315,7 @@ void buildGraph(QHash<QByteArray, Vertex *> &vertices, KoFilterManager::Directio
     QList<KoFilterEntry::Ptr> filters = KoFilterEntry::query(); // no constraint here - we want *all* :)
     QList<KoFilterEntry::Ptr>::ConstIterator it = filters.constBegin();
     QList<KoFilterEntry::Ptr>::ConstIterator end = filters.constEnd();
-    foreach (KoFilterEntry::Ptr filterEntry, filters)
+    for (KoFilterEntry::Ptr filterEntry : std::as_const(filters))
         for (; it != end; ++it) {
             QStringList impList; // Import list
             QStringList expList; // Export list
@@ -323,14 +323,16 @@ void buildGraph(QHash<QByteArray, Vertex *> &vertices, KoFilterManager::Directio
             // Now we have to exclude the "stop" mimetypes (in the right direction!)
             if (direction == KoFilterManager::Import) {
                 // Import: "stop" mime type should not appear in export
-                foreach (const QString &testIt, (*it)->export_) {
+                const auto testIts = (*it)->export_;
+                for (const QString &testIt : testIts) {
                     if (!stopList.contains(testIt))
                         expList.append(testIt);
                 }
                 impList = (*it)->import;
             } else {
                 // Export: "stop" mime type should not appear in import
-                foreach (const QString &testIt, (*it)->import) {
+                const auto allTestIts = (*it)->import;
+                for (const QString &testIt : allTestIts) {
                     if (!stopList.contains(testIt))
                         impList.append(testIt);
                 }
@@ -412,7 +414,7 @@ QStringList connected(const QHash<QByteArray, Vertex *> &vertices, const QByteAr
         v = queue.front();
         queue.pop();
         QList<Vertex *> edges = v->edges();
-        foreach (Vertex *current, edges) {
+        for (Vertex *current : std::as_const(edges)) {
             if (current->color() == Vertex::White) {
                 current->setColor(Vertex::Gray);
                 queue.push(current);

@@ -501,12 +501,14 @@ void KoTemplateCreateDia::updatePixmap()
 
 void KoTemplateCreateDia::fillGroupTree()
 {
-    foreach (KoTemplateGroup *group, d->m_tree->groups()) {
+    const auto allGroups = d->m_tree->groups();
+    for (KoTemplateGroup *group : allGroups) {
         if (group->isHidden())
             continue;
         QTreeWidgetItem *groupItem = new QTreeWidgetItem(d->m_groups, QStringList() << group->name());
 
-        foreach (KoTemplate *t, group->templates()) {
+        const auto allTemplates = group->templates();
+        for (KoTemplate *t : allTemplates) {
             if (t->isHidden())
                 continue;
             (void)new QTreeWidgetItem(groupItem, QStringList() << t->name());

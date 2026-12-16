@@ -20,13 +20,14 @@ public:
         , combinedPathParent(nullptr)
         , isCombined(false)
     {
-        foreach (KoPathShape *path, paths)
+        for (KoPathShape *path : std::as_const(paths))
             oldParents.append(path->parent());
     }
     ~Private()
     {
         if (isCombined && controller) {
-            foreach (KoPathShape *path, paths)
+            const auto allAllPaths = paths;
+            for (KoPathShape *path : allAllPaths)
                 delete path;
         } else
             delete combinedPath;
@@ -50,7 +51,7 @@ KoPathCombineCommand::KoPathCombineCommand(KoShapeBasedDocumentBase *controller,
     d->combinedPath->setStroke(d->paths.first()->stroke());
     d->combinedPath->setShapeId(d->paths.first()->shapeId());
     // combine the paths
-    foreach (KoPathShape *path, d->paths) {
+    for (KoPathShape *path : std::as_const(d->paths)) {
         d->combinedPath->combine(path);
         if (!d->combinedPathParent && path->parent())
             d->combinedPathParent = path->parent();
@@ -73,7 +74,7 @@ void KoPathCombineCommand::redo()
 
     if (d->controller) {
         QList<KoShapeContainer *>::iterator parentIt = d->oldParents.begin();
-        foreach (KoPathShape *p, d->paths) {
+        for (KoPathShape *p : std::as_const(d->paths)) {
             d->controller->removeShape(p);
             if (*parentIt)
                 (*parentIt)->removeShape(p);
@@ -97,7 +98,8 @@ void KoPathCombineCommand::undo()
         if (d->combinedPath->parent())
             d->combinedPath->parent()->removeShape(d->combinedPath);
         QList<KoShapeContainer *>::iterator parentIt = d->oldParents.begin();
-        foreach (KoPathShape *p, d->paths) {
+        const auto allPaths = d->paths;
+        for (KoPathShape *p : allPaths) {
             d->controller->addShape(p);
             p->setParent(*parentIt);
             ++parentIt;

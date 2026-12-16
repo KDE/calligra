@@ -298,7 +298,7 @@ KoFilter::ConversionStatus APPLIXWORDImport::convert(const QByteArray& from, con
             KoGenStyle paragStyle(KoGenStyle::ParagraphAutoStyle, "paragraph");
 
             const QStringList typeList = mystr.split(' ', Qt::SkipEmptyParts);
-            Q_FOREACH(const QString& type, typeList) {
+            for (const QString &type : typeList) {
                 if (type == "justifyFull") {
                     paragStyle.addAttribute("fo:text-align", "justify");
                 } else if (type == "justifyCenter") {
@@ -383,7 +383,7 @@ KoFilter::ConversionStatus APPLIXWORDImport::convert(const QByteArray& from, con
 
             // split format
             const QStringList typeList = mystr.split(' ', Qt::SkipEmptyParts);
-            Q_FOREACH(const QString& type, typeList) {
+            for (const QString &type : typeList) {
                 //debugAw << "Text formatting:" << type;
                 if (!parseFontProperty(type, style)) {
                     debugAw << "Unhandled text format:" << type;

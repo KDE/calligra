@@ -56,7 +56,8 @@ void BasicElement::layout(const AttributeManager *)
 
 void BasicElement::stretch()
 {
-    foreach (BasicElement *tmpElement, childElements()) {
+    const auto allChildElements = childElements();
+    for (BasicElement *tmpElement : allChildElements) {
         tmpElement->stretch();
     }
 }
@@ -138,7 +139,8 @@ BasicElement *BasicElement::childElementAt(const QPointF &p)
         return this;
 
     BasicElement *ownerElement = nullptr;
-    foreach (BasicElement *tmpElement, childElements()) {
+    const auto allChildElements = childElements();
+    for (BasicElement *tmpElement : allChildElements) {
         ownerElement = tmpElement->childElementAt(p);
 
         if (ownerElement)
@@ -187,7 +189,7 @@ bool BasicElement::readMathML(const KoXmlElement &element)
 bool BasicElement::readMathMLAttributes(const KoXmlElement &element)
 {
     QStringList attributeList = KoXml::attributeNames(element);
-    foreach (const QString &attributeName, attributeList) {
+    for (const QString &attributeName : std::as_const(attributeList)) {
         m_attributes.insert(attributeName.toLower(), element.attribute(attributeName).toLower());
     }
     return true;
@@ -207,7 +209,8 @@ void BasicElement::writeMathML(KoXmlWriter *writer, const QString &ns) const
 
     // Collapse a an <mrow> with only one child element to the child element itself.
     if ((elementType() == Row) && (childElements().size() == 1)) {
-        foreach (BasicElement *tmp, childElements()) {
+        const auto allChildElements = childElements();
+        for (BasicElement *tmp : allChildElements) {
             tmp->writeMathML(writer, ns);
         }
     } else {
@@ -254,7 +257,7 @@ void BasicElement::writeMathMLAttributes(KoXmlWriter *writer) const
     }
 
     // finally write all attributes, by estimated sorting
-    foreach (ConstAttributeIterator it, sits) {
+    for (ConstAttributeIterator it : std::as_const(sits)) {
         writer->addAttribute(it.key().toLatin1(), it.value());
     }
 }
@@ -400,7 +403,8 @@ bool BasicElement::hasDescendant(BasicElement *other) const
     if (other == this) {
         return true;
     }
-    foreach (BasicElement *tmp, childElements()) {
+    const auto allChildElements = childElements();
+    for (BasicElement *tmp : allChildElements) {
         if (tmp->hasDescendant(other)) {
             return true;
         }
@@ -414,7 +418,8 @@ BasicElement *BasicElement::emptyDescendant()
     if (isEmpty() && parentElement() && parentElement()->isInferredRow()) {
         return this;
     }
-    foreach (BasicElement *child, childElements()) {
+    const auto allChildElements = childElements();
+    for (BasicElement *child : allChildElements) {
         if ((tmp = child->emptyDescendant())) {
             return tmp;
         }
@@ -459,7 +464,8 @@ void BasicElement::writeElementTree(int indent, bool wrong) const
         s += " -> wrong parent !!!";
     }
     debugFormula << s;
-    foreach (BasicElement *tmp, childElements()) {
+    const auto allChildElements = childElements();
+    for (BasicElement *tmp : allChildElements) {
         if (tmp->parentElement() != this) {
             tmp->writeElementTree(indent + 1, true);
         } else {
@@ -480,7 +486,8 @@ bool BasicElement::isInferredRow() const
 
 void BasicElement::cleanElementTree(BasicElement *element)
 {
-    foreach (BasicElement *tmp, element->childElements()) {
+    const auto allChildElements = element->childElements();
+    for (BasicElement *tmp : allChildElements) {
         cleanElementTree(tmp);
     }
     if (element->elementType() == Row && element->parentElement() && element->parentElement()->isInferredRow()) {

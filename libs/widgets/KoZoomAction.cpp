@@ -86,7 +86,7 @@ QList<qreal> KoZoomAction::Private::filterMenuZoomLevels(const QList<qreal> &zoo
 {
     QList<qreal> filteredZoomLevels;
 
-    foreach (qreal zoom, zoomLevels) {
+    for (qreal zoom : zoomLevels) {
         if (zoom >= 0.2 && zoom <= 10) {
             filteredZoomLevels << zoom;
         }
@@ -182,7 +182,7 @@ void KoZoomAction::regenerateItems(const qreal zoom, bool asCurrent)
         values << KoZoomMode::toString(KoZoomMode::ZOOM_PAGE);
     }
 
-    foreach (qreal value, zoomLevels) {
+    for (qreal value : std::as_const(zoomLevels)) {
         const qreal valueInPercent = value * 100;
         const int precision = (value > 10.0) ? 0 : 1;
 

@@ -326,7 +326,8 @@ bool KoChangeTracker::saveInlineChange(int changeId, KoGenChange &change)
 
 QMap<int, QString> KoChangeTracker::saveInlineChanges(QMap<int, QString> changeTransTable, KoGenChanges &genChanges)
 {
-    foreach (int changeId, d->changes.keys()) {
+    const auto allKeys = d->changes.keys();
+    for (int changeId : allKeys) {
         // return if the id we find in the changetranstable already has a length.
         if (changeTransTable.value(changeId).length()) {
             continue;
@@ -446,7 +447,7 @@ int KoChangeTracker::getLoadedChangeId(const QString &odfId) const
 int KoChangeTracker::getDeletedChanges(QVector<KoChangeTrackerElement *> &deleteVector) const
 {
     int numAppendedItems = 0;
-    foreach (KoChangeTrackerElement *element, d->changes) {
+    for (KoChangeTrackerElement *element : std::as_const(d->changes)) {
         if (element->getChangeType() == KoGenChange::DeleteChange && !element->acceptedRejected()) {
             deleteVector << element;
             numAppendedItems++;

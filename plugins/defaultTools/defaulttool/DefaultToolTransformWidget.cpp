@@ -69,7 +69,7 @@ void DefaultToolTransformWidget::rotationChanged()
     QVector<QTransform> oldTransforms;
     oldTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         oldTransforms << shape->transformation();
 
     qreal angle = rotateSpinBox->value();
@@ -79,7 +79,7 @@ void DefaultToolTransformWidget::rotationChanged()
     matrix.rotate(angle);
     matrix.translate(-rotationCenter.x(), -rotationCenter.y());
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         shape->update();
         shape->applyAbsoluteTransformation(matrix);
         shape->update();
@@ -90,7 +90,7 @@ void DefaultToolTransformWidget::rotationChanged()
     QVector<QTransform> newTransforms;
     newTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         newTransforms << shape->transformation();
 
     KoShapeTransformCommand *cmd = new KoShapeTransformCommand(selectedShapes, oldTransforms, newTransforms);
@@ -107,7 +107,7 @@ void DefaultToolTransformWidget::shearXChanged()
     QVector<QTransform> oldTransforms;
     oldTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         oldTransforms << shape->transformation();
 
     qreal shearX = shearXSpinBox->value() / selection->size().height();
@@ -117,7 +117,7 @@ void DefaultToolTransformWidget::shearXChanged()
     matrix.shear(shearX, 0.0);
     matrix.translate(-basePoint.x(), -basePoint.y());
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         shape->update();
         shape->applyAbsoluteTransformation(matrix);
         shape->update();
@@ -128,7 +128,7 @@ void DefaultToolTransformWidget::shearXChanged()
     QVector<QTransform> newTransforms;
     newTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         newTransforms << shape->transformation();
 
     KoShapeTransformCommand *cmd = new KoShapeTransformCommand(selectedShapes, oldTransforms, newTransforms);
@@ -145,7 +145,7 @@ void DefaultToolTransformWidget::shearYChanged()
     QVector<QTransform> oldTransforms;
     oldTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         oldTransforms << shape->transformation();
 
     qreal shearY = shearYSpinBox->value() / selection->size().width();
@@ -155,7 +155,7 @@ void DefaultToolTransformWidget::shearYChanged()
     matrix.shear(0.0, shearY);
     matrix.translate(-basePoint.x(), -basePoint.y());
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         shape->update();
         shape->applyAbsoluteTransformation(matrix);
         shape->update();
@@ -166,7 +166,7 @@ void DefaultToolTransformWidget::shearYChanged()
     QVector<QTransform> newTransforms;
     newTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         newTransforms << shape->transformation();
 
     KoShapeTransformCommand *cmd = new KoShapeTransformCommand(selectedShapes, oldTransforms, newTransforms);
@@ -182,7 +182,7 @@ void DefaultToolTransformWidget::scaleXChanged()
     QVector<QTransform> oldTransforms;
     oldTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         oldTransforms << shape->transformation();
 
     qreal scale = scaleXSpinBox->value() * 0.01; // Input is in per cent
@@ -197,7 +197,7 @@ void DefaultToolTransformWidget::scaleXChanged()
 
     matrix.translate(-basePoint.x(), -basePoint.y());
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         shape->update();
         shape->applyAbsoluteTransformation(matrix);
         shape->update();
@@ -208,7 +208,7 @@ void DefaultToolTransformWidget::scaleXChanged()
     QVector<QTransform> newTransforms;
     newTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         newTransforms << shape->transformation();
 
     KoShapeTransformCommand *cmd = new KoShapeTransformCommand(selectedShapes, oldTransforms, newTransforms);
@@ -224,7 +224,7 @@ void DefaultToolTransformWidget::scaleYChanged()
     QVector<QTransform> oldTransforms;
     oldTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         oldTransforms << shape->transformation();
 
     qreal scale = scaleYSpinBox->value() * 0.01; // Input is in per cent
@@ -234,7 +234,7 @@ void DefaultToolTransformWidget::scaleYChanged()
     matrix.scale(1.0, scale);
     matrix.translate(-basePoint.x(), -basePoint.y());
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         shape->update();
         shape->applyAbsoluteTransformation(matrix);
         shape->update();
@@ -245,7 +245,7 @@ void DefaultToolTransformWidget::scaleYChanged()
     QVector<QTransform> newTransforms;
     newTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         newTransforms << shape->transformation();
 
     KoShapeTransformCommand *cmd = new KoShapeTransformCommand(selectedShapes, oldTransforms, newTransforms);
@@ -261,12 +261,12 @@ void DefaultToolTransformWidget::resetTransformations()
     QVector<QTransform> oldTransforms;
     oldTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         oldTransforms << shape->transformation();
 
     QTransform matrix;
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         shape->update();
         shape->setTransformation(matrix);
         shape->update();
@@ -277,7 +277,7 @@ void DefaultToolTransformWidget::resetTransformations()
     QVector<QTransform> newTransforms;
     newTransforms.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes)
+    for (KoShape *shape : std::as_const(selectedShapes))
         newTransforms << shape->transformation();
 
     KoShapeTransformCommand *cmd = new KoShapeTransformCommand(selectedShapes, oldTransforms, newTransforms);

@@ -357,7 +357,7 @@ void KPrViewModeSlidesSorter::selectSlides(const QList<KoPAPageBase *> &slides)
 
     m_slidesSorterView->clearSelection();
 
-    foreach (KoPAPageBase *slide, slides) {
+    for (KoPAPageBase *slide : slides) {
         int row = m_view->kopaDocument()->pageIndex(slide);
         QModelIndex index = m_slidesSorterModel->index(row, 0, QModelIndex());
         if (index.isValid()) {
@@ -414,7 +414,7 @@ QList<KoPAPageBase *> KPrViewModeSlidesSorter::extractSelectedSlides()
         return slides;
     }
 
-    foreach (const QModelIndex &index, selectedItems) {
+    for (const QModelIndex &index : std::as_const(selectedItems)) {
         KoPAPageBase *page = m_view->kopaDocument()->pageByIndex(index.row(), false);
         if (page) {
             slides.append(page);
@@ -423,7 +423,7 @@ QList<KoPAPageBase *> KPrViewModeSlidesSorter::extractSelectedSlides()
 
     // order slides
     QMap<int, KoPAPageBase *> map;
-    foreach (KoPAPageBase *slide, slides)
+    for (KoPAPageBase *slide : std::as_const(slides))
         map.insert(m_view->kopaDocument()->pages(false).indexOf(slide), slide);
     slides = map.values();
 

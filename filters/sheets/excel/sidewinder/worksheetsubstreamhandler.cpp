@@ -841,7 +841,8 @@ void WorksheetSubStreamHandler::handleObj(ObjRecord *record)
     }
     if (!handled && d->lastDrawingObject) {
         // Q_ASSERT(!d->globals->drawing(record->m_object->id()));
-        foreach (const MSO::OfficeArtSpgrContainerFileBlock &fb, d->lastDrawingObject->groupShape->rgfb) {
+        const auto fbs = d->lastDrawingObject->groupShape->rgfb;
+        for (const MSO::OfficeArtSpgrContainerFileBlock &fb : fbs) {
             if (fb.anon.is<MSO::OfficeArtSpgrContainer>()) {
                 delete d->lastGroupObject;
                 d->lastGroupObject = new MSO::OfficeArtSpgrContainer(*fb.anon.get<MSO::OfficeArtSpgrContainer>());

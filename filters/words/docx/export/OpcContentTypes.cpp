@@ -52,7 +52,8 @@ KoFilter::ConversionStatus OpcContentTypes::writeToStore(KoStore *opcStore)
     writer.addAttribute("xmlns", "http://schemas.openxmlformats.org/package/2006/content-types");
 
     // Write defaults
-    foreach (const QString &def, defaults.keys()) {
+    const auto allAllKeys = defaults.keys();
+    for (const QString &def : allAllKeys) {
         writer.startElement("Default");
         writer.addAttribute("Extension", def);
         writer.addAttribute("ContentType", defaults.value(def));
@@ -60,9 +61,11 @@ KoFilter::ConversionStatus OpcContentTypes::writeToStore(KoStore *opcStore)
     }
 
     // Write overrides.  Only write those which don't fit the defaults.
-    foreach (const QString &part, parts.keys()) {
+    const auto allKeysCopy = parts.keys();
+    for (const QString &part : allKeysCopy) {
         bool found = false;
-        foreach (const QString &extension, defaults.keys()) {
+        const auto allKeys = defaults.keys();
+        for (const QString &extension : allKeys) {
             if (part.endsWith(extension) && parts.value(part) == defaults.value(extension)) {
                 found = true;
                 break;

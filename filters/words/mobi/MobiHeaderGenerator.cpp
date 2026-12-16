@@ -185,7 +185,7 @@ void MobiHeaderGenerator::generatePalmDataBase()
         m_dbHeader->recordsInfo.insert(m_dbHeader->recordOffset, m_dbHeader->recordUniqueId);
         m_dbHeader->recordOffset += qint32(1);
         recordId++;
-        foreach (int imgSize, m_imgListSize) {
+        for (int imgSize : std::as_const(m_imgListSize)) {
             // Our image has just one record.
             m_dbHeader->recordUniqueId = recordId;
             m_dbHeader->recordsInfo.insert(m_dbHeader->recordOffset, m_dbHeader->recordUniqueId);

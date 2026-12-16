@@ -68,7 +68,8 @@ void SectionsIO::push(Section *_section, PushMode _pushMode)
         m_sectionsToSave.push_back(_section);
     }
     if (_pushMode == RecursivePush) {
-        foreach (Section *sec, _section->sections()) {
+        const auto allSections = _section->sections();
+        for (Section *sec : allSections) {
             push(sec, RecursivePush);
         }
     }
@@ -235,7 +236,8 @@ bool SectionsIO::SaveContext::loadSection(SectionsIO *sectionsIO, SectionsIO::Sa
 
 void SectionsIO::saveTheStructure(QDomDocument &doc, QDomElement &elt, SectionGroup *root, QList<SaveContext *> &contextToRemove)
 {
-    foreach (Section *section, root->sections()) {
+    const auto allSections = root->sections();
+    for (Section *section : allSections) {
         SaveContext *context = m_contextes[section];
         if (context) {
             contextToRemove.removeAll(context);
@@ -274,7 +276,7 @@ void SectionsIO::save()
     file.close();
 
     // Second: save each section
-    foreach (SaveContext *saveContext, m_contextes) {
+    for (SaveContext *saveContext : std::as_const(m_contextes)) {
         if (m_sectionsToSave.contains(saveContext->section)) {
             if (saveContext->saveSection(this)) {
                 qDebug() << "Successfully loaded: " << saveContext->section->name();
@@ -286,7 +288,7 @@ void SectionsIO::save()
     m_sectionsToSave.clear();
 
     // Last remove unused sections
-    foreach (SaveContext *saveContext, contextToRemove) {
+    for (SaveContext *saveContext : std::as_const(contextToRemove)) {
         QDir(m_directory + saveContext->filename).removeRecursively();
         m_contextes.remove(saveContext->section);
         delete saveContext;
@@ -335,7 +337,7 @@ void SectionsIO::load()
     loadTheStructure(docElem, m_rootSection, m_rootSection);
 
     // Second: load each section
-    foreach (SaveContext *saveContext, m_contextes) {
+    for (SaveContext *saveContext : std::as_const(m_contextes)) {
         if (!saveContext->loadSection(this, SaveContext::VERSION_1)) {
             qDebug() << "Loading failed"; // TODO: Report it
         }
@@ -354,7 +356,8 @@ QString SectionsIO::generateFileName()
 
 bool SectionsIO::usedFileName(const QString &filename)
 {
-    foreach (SaveContext *context, m_contextes.values()) {
+    const auto allValues = m_contextes.values();
+    for (SaveContext *context : allValues) {
         if (context->filename == filename)
             return true;
     }

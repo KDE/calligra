@@ -73,7 +73,8 @@ public:
         QList<KoRuler::Tab> tabs;
         QVariant variant = format.property(KoParagraphStyle::TabPositions);
         if (!variant.isNull()) {
-            foreach (const QVariant &var, qvariant_cast<QList<QVariant>>(variant)) {
+            const auto vars = qvariant_cast<QList<QVariant>>(variant);
+            for (const QVariant &var : vars) {
                 KoText::Tab textTab = var.value<KoText::Tab>();
                 KoRuler::Tab tab;
                 tab.position = textTab.position;
@@ -158,7 +159,7 @@ public:
         QVector<KoText::Tab> sortedList = tabList;
         std::sort(sortedList.begin(), sortedList.end(), compareTabs);
         QList<QVariant> list;
-        foreach (const KoText::Tab &tab, sortedList) {
+        for (const KoText::Tab &tab : std::as_const(sortedList)) {
             QVariant v;
             v.setValue(tab);
             list.append(v);

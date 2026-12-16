@@ -72,7 +72,8 @@ static int event_type_delayed_relayout = QEvent::registerEventType();
 
 void Layout::Private::removeDependees()
 {
-    foreach (KoShape *shape, shapes) {
+    const auto allShapes = shapes;
+    for (KoShape *shape : allShapes) {
         shape->removeDependee(this);
     }
 }
@@ -129,12 +130,12 @@ void Layout::replaceLayout(Layout *layout)
 
 void Layout::addShapes(QList<KoShape *> _shapes)
 {
-    foreach (KoShape *shape, _shapes) {
+    for (KoShape *shape : std::as_const(_shapes)) {
         Q_ASSERT(!d->shapes.contains(shape));
         d->shapes.push_back(shape);
     }
     shapesAdded(_shapes);
-    foreach (KoShape *shape, _shapes) {
+    for (KoShape *shape : std::as_const(_shapes)) {
         shape->addDependee(d);
     }
     d->triggerRelayout();
@@ -159,7 +160,7 @@ void Layout::removeShape(KoShape *_shape)
 
 void Layout::shapesAdded(QList<KoShape *> _shapes)
 {
-    foreach (KoShape *shape, _shapes) {
+    for (KoShape *shape : std::as_const(_shapes)) {
         shapeAdded(shape);
     }
 }

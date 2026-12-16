@@ -111,7 +111,7 @@ void SceneObject::saveObjectOdf(KoShapeSavingContext &context) const
         m_threeDParams->saveOdfChildren(writer);
 
     // 2.2 Objects in the scene
-    foreach (const Object3D *object, m_objects) {
+    for (const Object3D *object : std::as_const(m_objects)) {
         object->saveObjectOdf(context);
     }
 

@@ -225,10 +225,11 @@ void KoOdfStyleManager::collectStyleSet(KoXmlStreamReader &reader, bool fromStyl
 
 bool KoOdfStyleManager::saveNamedStyles(KoXmlWriter *writer)
 {
-    foreach (KoOdfStyle *style, d->defaultStyles) {
+    for (KoOdfStyle *style : std::as_const(d->defaultStyles)) {
         style->saveOdf(writer);
     }
-    foreach (KoOdfStyle *style, d->styles) {
+    const auto allStyles = d->styles;
+    for (KoOdfStyle *style : allStyles) {
         // FIXME: When we support named styles of types that may use
         //        automatic styles, e.g. page layouts (with
         //        headers/footers), then this logic needs to be more

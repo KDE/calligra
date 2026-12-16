@@ -81,10 +81,10 @@ void RowElement::layout(const AttributeManager *am)
     qreal width = 0.0;
     qreal topToBaseline = 0.0;
     qreal baselineToBottom = 0.0;
-    foreach (BasicElement *child, m_childElements) // iterate through the children and
+    for (BasicElement *child : std::as_const(m_childElements)) // iterate through the children and
         topToBaseline = qMax(topToBaseline, child->baseLine()); // find max baseline
 
-    foreach (BasicElement *child, m_childElements) // iterate through the children
+    for (BasicElement *child : std::as_const(m_childElements)) // iterate through the children
     {
         child->setOrigin(QPointF(width, topToBaseline - child->baseLine()));
         baselineToBottom = qMax(baselineToBottom, child->height() - child->baseLine());
@@ -297,7 +297,7 @@ int RowElement::positionOfChild(BasicElement *child) const
 
 void RowElement::writeMathMLContent(KoXmlWriter *writer, const QString &ns) const
 {
-    foreach (BasicElement *tmp, m_childElements)
+    for (BasicElement *tmp : std::as_const(m_childElements))
         tmp->writeMathML(writer, ns);
 }
 

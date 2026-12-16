@@ -89,7 +89,8 @@ KoFilter::ConversionStatus ExportMobi::convert(const QByteArray &from, const QBy
 
     // I need the text content in FileCollector
     QByteArray textContent;
-    foreach (FileCollector::FileInfo *file, mobi.files()) {
+    const auto allFiles = mobi.files();
+    for (FileCollector::FileInfo *file : allFiles) {
         if (file->m_mimetype == "application/xhtml+xml") {
             textContent = file->m_fileContents;
             break;
@@ -133,7 +134,8 @@ KoFilter::ConversionStatus ExportMobi::extractImages(KoStore *odfStore, MobiFile
     // Extract images and add them to epubFile one by one
     QByteArray imgContent;
     int imgId = 1;
-    foreach (const QString &imgSrc, m_imagesSrcList.keys()) {
+    const auto allKeys = m_imagesSrcList.keys();
+    for (const QString &imgSrc : allKeys) {
         if (!odfStore->hasFile(imgSrc)) {
             warnMobi << "Can not to extract this image, image " << imgSrc << "is an external image";
             // Ignore the external image.

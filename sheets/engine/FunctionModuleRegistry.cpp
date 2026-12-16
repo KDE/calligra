@@ -176,7 +176,7 @@ void FunctionModuleRegistry::loadFunctionModules()
     modules << new TextModule(parent);
     modules << new TrigonometryModule(parent);
 
-    Q_FOREACH (FunctionModule *module, modules) {
+    for (FunctionModule *module : std::as_const(modules)) {
         add(module->id(), module);
         d->registerFunctionModule(module);
     }

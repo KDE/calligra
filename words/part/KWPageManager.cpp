@@ -76,7 +76,8 @@ void KWPageManagerPrivate::setVisiblePageNumber(int pageId, int newPageNumber)
     pageNumbers.clear();
     pages.clear();
 
-    foreach (int id, oldPages.keys()) {
+    const auto allKeys = oldPages.keys();
+    for (int id : allKeys) {
         Page page = oldPages[id];
         if (diff < 0 && page.pageNumber >= from && page.pageNumber < to) {
             warnWords << "you requested to change the page number to a number that already exist, all will end soon";

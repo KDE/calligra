@@ -143,24 +143,28 @@ void ComponentTransferEffectConfigWidget::updateControls()
     case ComponentTransferEffect::Identity:
         m_function->setCurrentIndex(0);
         break;
-    case ComponentTransferEffect::Table:
+    case ComponentTransferEffect::Table: {
         m_function->setCurrentIndex(1);
         m_tableValues->blockSignals(true);
-        foreach (qreal v, m_effect->tableValues(m_currentChannel)) {
+        const auto tableValues = m_effect->tableValues(m_currentChannel);
+        for (qreal v : tableValues) {
             values += QString("%1;").arg(v);
         }
         m_tableValues->setText(values);
         m_tableValues->blockSignals(false);
         break;
-    case ComponentTransferEffect::Discrete:
+    }
+    case ComponentTransferEffect::Discrete: {
         m_function->setCurrentIndex(2);
         m_discreteValues->blockSignals(true);
-        foreach (qreal v, m_effect->tableValues(m_currentChannel)) {
+        const auto tableValues = m_effect->tableValues(m_currentChannel);
+        for (qreal v : tableValues) {
             values += QString("%1;").arg(v);
         }
         m_discreteValues->setText(values);
         m_discreteValues->blockSignals(false);
         break;
+    }
     case ComponentTransferEffect::Linear:
         m_function->setCurrentIndex(3);
         m_slope->blockSignals(true);
@@ -248,7 +252,7 @@ void ComponentTransferEffectConfigWidget::tableValuesChanged()
 {
     QStringList values = m_tableValues->text().split(';', Qt::SkipEmptyParts);
     QList<qreal> tableValues;
-    foreach (const QString &v, values) {
+    for (const QString &v : std::as_const(values)) {
         tableValues.append(v.toDouble());
     }
     m_effect->setTableValues(m_currentChannel, tableValues);
@@ -259,7 +263,7 @@ void ComponentTransferEffectConfigWidget::discreteValuesChanged()
 {
     QStringList values = m_discreteValues->text().split(';', Qt::SkipEmptyParts);
     QList<qreal> tableValues;
-    foreach (const QString &v, values) {
+    for (const QString &v : std::as_const(values)) {
         tableValues.append(v.toDouble());
     }
     m_effect->setTableValues(m_currentChannel, tableValues);

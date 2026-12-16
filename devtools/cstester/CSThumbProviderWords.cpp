@@ -46,7 +46,8 @@ QVector<QImage> CSThumbProviderWords::createThumbnails(const QSize &thumbSize)
 
     QVector<QImage> thumbnails;
 
-    foreach (const KWPage &page, pageManager->pages()) {
+    const auto allPages = pageManager->pages();
+    for (const KWPage &page : allPages) {
         QRectF pRect(page.rect());
         KoPageLayout layout;
         layout.width = pRect.width();

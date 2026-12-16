@@ -95,7 +95,7 @@ QList<Clef *> StaffSystem::clefs() const
 
 Clef *StaffSystem::clef(Staff *staff) const
 {
-    foreach (Clef *c, d->clefs) {
+    for (Clef *c : std::as_const(d->clefs)) {
         if (c->staff() == staff) {
             return c;
         }

@@ -57,7 +57,7 @@ void KoTextShapeContainerModel::add(KoShape *child)
     d->children.insert(child, relation);
 
     KoShapeAnchor *toBeAddedAnchor = nullptr;
-    foreach (KoShapeAnchor *anchor, d->shapeRemovedAnchors) {
+    for (KoShapeAnchor *anchor : std::as_const(d->shapeRemovedAnchors)) {
         if (child == anchor->shape()) {
             toBeAddedAnchor = anchor;
             break;
@@ -113,7 +113,7 @@ QList<KoShape *> KoTextShapeContainerModel::shapes() const
 {
     QList<KoShape *> answer;
     answer.reserve(d->children.count());
-    foreach (const Relation &relation, d->children) {
+    for (const Relation &relation : std::as_const(d->children)) {
         answer << relation.child;
     }
     return answer;

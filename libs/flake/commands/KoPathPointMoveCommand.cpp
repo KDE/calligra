@@ -35,7 +35,7 @@ KoPathPointMoveCommand::KoPathPointMoveCommand(const QList<KoPathPointData> &poi
 {
     setText(kundo2_i18n("Move points"));
 
-    foreach (const KoPathPointData &data, pointData) {
+    for (const KoPathPointData &data : pointData) {
         if (!d->points.contains(data)) {
             d->points[data] = offset;
             d->paths.insert(data.pathShape);
@@ -88,7 +88,7 @@ void KoPathPointMoveCommand::undo()
 
 void KoPathPointMoveCommandPrivate::applyOffset(qreal factor)
 {
-    foreach (KoPathShape *path, paths) {
+    for (KoPathShape *path : std::as_const(paths)) {
         // repaint old bounding rect
         path->update();
     }
@@ -106,7 +106,7 @@ void KoPathPointMoveCommandPrivate::applyOffset(qreal factor)
             p->map(matrix);
     }
 
-    foreach (KoPathShape *path, paths) {
+    for (KoPathShape *path : std::as_const(paths)) {
         path->normalize();
         // repaint new bounding rect
         path->update();

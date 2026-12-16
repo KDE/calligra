@@ -90,7 +90,8 @@ void FontSizeAction::setFontSize(qreal size)
 {
     if (size == fontSize()) {
         const QString test = format(size);
-        Q_FOREACH (QAction *action, actions()) {
+        const auto allActions = actions();
+        for (QAction *action : allActions) {
             if (action->text() == test) {
                 setCurrentAction(action);
                 return;
@@ -122,7 +123,7 @@ void FontSizeAction::setFontSize(qreal size)
 
         // Sort the list
         std::sort(lst.begin(), lst.end());
-        Q_FOREACH (qreal it, lst) {
+        for (qreal it : std::as_const(lst)) {
             QAction *const action = addAction(format(it));
             if (it == size) {
                 setCurrentAction(action);

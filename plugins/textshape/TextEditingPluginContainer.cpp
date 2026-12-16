@@ -14,7 +14,8 @@
 TextEditingPluginContainer::TextEditingPluginContainer(QObject *parent)
     : QObject(parent)
 {
-    foreach (const QString &key, KoTextEditingRegistry::instance()->keys()) {
+    const auto allKeys = KoTextEditingRegistry::instance()->keys();
+    for (const QString &key : allKeys) {
         KoTextEditingFactory *factory = KoTextEditingRegistry::instance()->value(key);
         Q_ASSERT(factory);
         if (m_textEditingPlugins.contains(factory->id())) {

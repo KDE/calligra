@@ -131,7 +131,8 @@ KoFilter::ConversionStatus ExportHtml::extractImages(KoStore *odfStore, HtmlFile
     // Extract images and add them to htmlFile one by one
     QByteArray imgContent;
     int imgId = 1;
-    foreach (const QString &imgSrc, m_imagesSrcList.keys()) {
+    const auto allKeys = m_imagesSrcList.keys();
+    for (const QString &imgSrc : allKeys) {
         debugHtml << imgSrc;
         if (!odfStore->extractFile(imgSrc, imgContent)) {
             debugHtml << "Can not to extract file";

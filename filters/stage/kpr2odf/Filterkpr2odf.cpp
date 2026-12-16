@@ -320,7 +320,7 @@ void Filterkpr2odf::convertContent(KoXmlWriter *content)
         content->startElement("draw:text-box");
         QStringList noteTextList = note.toElement().attribute("note").split('\n');
 
-        foreach (const QString &string, noteTextList) {
+        for (const QString &string : std::as_const(noteTextList)) {
             content->startElement("text:p");
             content->addTextNode(string);
             content->endElement();
@@ -1658,11 +1658,11 @@ void Filterkpr2odf::saveAnimations(KoXmlWriter *content)
     content->startElement("presentation:animations");
     QList<int> keys = m_pageAnimations.keys();
     std::sort(keys.begin(), keys.end()); // we need to store the effects in the order of their keys
-    foreach (int key, keys) {
+    for (int key : std::as_const(keys)) {
         QList<QString> effectList = m_pageAnimations.value(key);
         if (effectList.size() > 1) { // if it's just 1 effect we don't add the group tag
             content->startElement("presentation:animation-group");
-            foreach (const QString &effect, effectList) {
+            for (const QString &effect : std::as_const(effectList)) {
                 content->addCompleteElement(effect.toLatin1().data());
             }
             content->endElement(); // presentation:animation-group

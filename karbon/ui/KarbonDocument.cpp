@@ -142,7 +142,8 @@ uint KarbonDocument::maxRecentFiles() const
 
 void KarbonDocument::reorganizeGUI()
 {
-    foreach (KoView *view, documentPart()->views()) {
+    const auto allViews = documentPart()->views();
+    for (KoView *view : allViews) {
         KarbonView *kv = qobject_cast<KarbonView *>(view);
         if (kv) {
             kv->reorganizeGUI();

@@ -201,11 +201,11 @@ void StencilBoxDockerLoader::loadShapeCollections()
 {
     const QStringList dirs =
         QStandardPaths::locateAll(QStandardPaths::GenericDataLocation, QStringLiteral("calligra/stencils"), QStandardPaths::LocateDirectory);
-    foreach (const QString &path, dirs) {
+    for (const QString &path : dirs) {
         debugStencilBox << path;
         QDir dir(path);
         QStringList collectionDirs = dir.entryList(QDir::Dirs | QDir::NoDotAndDotDot);
-        foreach (const QString &collectionDirName, collectionDirs) {
+        for (const QString &collectionDirName : std::as_const(collectionDirs)) {
             addCollection(path + QLatin1Char('/') + collectionDirName);
             debugStencilBox << path + collectionDirName;
         }
@@ -237,7 +237,7 @@ bool StencilBoxDockerLoader::addCollection(const QString &path)
     const QColor blackColor = brushForeground.brush(q->palette()).color();
     const QColor whiteColor = brushBackground.brush(q->palette()).color();
 
-    foreach (const QString &stencil, stencils) {
+    for (const QString &stencil : std::as_const(stencils)) {
         if (stencil == "collection.desktop")
             continue;
 
@@ -317,7 +317,7 @@ void StencilBoxDocker::removeCollection(const QString &family)
     if (m_modelMap.contains(family)) {
         auto model = m_modelMap.value(family);
         QList<KoCollectionItem> list = model->shapeTemplateList();
-        foreach (const KoCollectionItem &temp, list) {
+        for (const KoCollectionItem &temp : std::as_const(list)) {
             KoShapeFactoryBase *factory = KoShapeRegistry::instance()->get(temp.id);
             KoShapeRegistry::instance()->remove(temp.id);
             delete factory;

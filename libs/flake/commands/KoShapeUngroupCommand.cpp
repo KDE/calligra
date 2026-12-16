@@ -35,7 +35,7 @@ KoShapeUngroupCommand::KoShapeUngroupCommand(KoShapeContainer *container,
     }
 
     int zIndex = d->container->zIndex();
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         d->clipped.append(d->container->isClipped(shape));
         d->oldParents.append(d->container->parent());
         d->oldClipped.append(d->container->isClipped(shape));

@@ -127,7 +127,7 @@ void Table::analyzePaper(const QDomNode node)
 Cell* Table::searchCell(int col, int row)
 {
     debugLatex << "search in list of" << _cells.count() << " cells";
-    foreach(Cell* cell, _cells) {
+    for (Cell *cell : std::as_const(_cells)) {
         debugLatex << "cell:" << cell->getRow() << "-" << cell->getCol();
         if (cell->getCol() == col && cell->getRow() == row)
             return cell;
@@ -137,7 +137,7 @@ Cell* Table::searchCell(int col, int row)
 
 Column* Table::searchColumn(int col)
 {
-    foreach(Column* column, _columns) {
+    for (Column *column : std::as_const(_columns)) {
         if (column->getCol() == col)
             return column;
     }
@@ -146,8 +146,7 @@ Column* Table::searchColumn(int col)
 
 Row* Table::searchRow(int rowNumber)
 {
-
-    foreach(Row* row, _rows) {
+    for (Row *row : std::as_const(_rows)) {
         if (row->getRow() == rowNumber)
             return row;
     }

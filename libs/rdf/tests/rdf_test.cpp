@@ -141,11 +141,11 @@ void RdfTest::testFindMarkers()
     QList<hTestSemanticItem> semItems = TestSemanticItem::allObjects(&rdfDoc);
     Q_ASSERT(semItems.length() == 1);
 
-    foreach (hTestSemanticItem semItem, semItems) {
+    for (hTestSemanticItem semItem : std::as_const(semItems)) {
         QStringList xmlidlist = semItem->xmlIdList();
 
         Q_ASSERT(xmlidlist.length() == 1);
-        foreach (const QString xmlid, xmlidlist) {
+        for (const QString xmlid : std::as_const(xmlidlist)) {
             Q_ASSERT(idList.contains(xmlid));
             QPair<int, int> position = rdfDoc.findExtent(xmlid);
 

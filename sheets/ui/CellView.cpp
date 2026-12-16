@@ -2045,7 +2045,7 @@ void CellView::Private::calculateAngledTextSize(const QFont &font, const QFontMe
     QStringList lines = displayText.split('\n');
     const qreal height = fontMetrics.ascent() + fontMetrics.descent() * lines.size();
     qreal width = 0;
-    foreach (const QString &line, lines) {
+    for (const QString &line : std::as_const(lines)) {
         width = qMax(width, fontMetrics.boundingRect(line).width());
     }
     textHeight = qAbs(height * ::cos(angle * M_PI / 180)) + qAbs(width * ::sin(angle * M_PI / 180));

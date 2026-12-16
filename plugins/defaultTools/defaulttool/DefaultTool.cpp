@@ -615,7 +615,8 @@ void DefaultTool::selectGuideAtPosition(const QPointF &position)
     if (guidesData && guidesData->showGuideLines()) {
         qreal minDistance = canvas()->viewConverter()->viewToDocumentX(grabSensitivity());
         uint i = 0;
-        foreach (qreal guidePos, guidesData->horizontalGuideLines()) {
+        const auto allHorizontalGuideLines = guidesData->horizontalGuideLines();
+        for (qreal guidePos : allHorizontalGuideLines) {
             qreal distance = qAbs(guidePos - position.y());
             if (distance < minDistance) {
                 orientation = Qt::Horizontal;
@@ -625,7 +626,8 @@ void DefaultTool::selectGuideAtPosition(const QPointF &position)
             i++;
         }
         i = 0;
-        foreach (qreal guidePos, guidesData->verticalGuideLines()) {
+        const auto allVerticalGuideLines = guidesData->verticalGuideLines();
+        for (qreal guidePos : allVerticalGuideLines) {
             qreal distance = qAbs(guidePos - position.x());
             if (distance < minDistance) {
                 orientation = Qt::Vertical;
@@ -664,7 +666,8 @@ void DefaultTool::mouseReleaseEvent(KoPointerEvent *event)
 void DefaultTool::mouseDoubleClickEvent(KoPointerEvent *event)
 {
     QList<KoShape *> shapes;
-    foreach (KoShape *shape, koSelection()->selectedShapes()) {
+    const auto allSelectedShapes = koSelection()->selectedShapes();
+    for (KoShape *shape : allSelectedShapes) {
         if (shape->boundingRect().contains(event->point) && // first 'cheap' check
             shape->outline().contains(event->point)) // this is more expensive but weeds out the almost hits
             shapes.append(shape);
@@ -684,12 +687,12 @@ void DefaultTool::mouseDoubleClickEvent(KoPointerEvent *event)
     }
 
     QList<KoShape *> shapes2;
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         QSet<KoShape *> delegates = shape->toolDelegates();
         if (delegates.isEmpty()) {
             shapes2.append(shape);
         } else {
-            foreach (KoShape *delegatedShape, delegates) {
+            for (KoShape *delegatedShape : std::as_const(delegates)) {
                 shapes2.append(delegatedShape);
             }
         }
@@ -722,7 +725,8 @@ bool DefaultTool::moveSelection(int direction, Qt::KeyboardModifiers modifiers)
         QVector<QPointF> prevPos;
         QVector<QPointF> newPos;
         QList<KoShape *> shapes;
-        foreach (KoShape *shape, koSelection()->selectedShapes(KoFlake::TopLevelSelection)) {
+        const auto allSelectedShapes = koSelection()->selectedShapes(KoFlake::TopLevelSelection);
+        for (KoShape *shape : allSelectedShapes) {
             if (shape->isGeometryProtected()) {
                 continue;
             }
@@ -865,7 +869,8 @@ void DefaultTool::copy() const
 void DefaultTool::deleteSelection()
 {
     QList<KoShape *> shapes;
-    foreach (KoShape *s, canvas()->shapeManager()->selection()->selectedShapes(KoFlake::TopLevelSelection)) {
+    const auto allSelectedShapes = canvas()->shapeManager()->selection()->selectedShapes(KoFlake::TopLevelSelection);
+    for (KoShape *s : allSelectedShapes) {
         if (!s->isDeletable() || s->isGeometryProtected())
             continue;
         shapes << s;
@@ -1034,7 +1039,7 @@ void DefaultTool::selectionGroup()
     QList<KoShape *> groupedShapes;
 
     // only group shapes with an unselected parent
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (!selectedShapes.contains(shape->parent()) && isEditable(shape)) {
             groupedShapes << shape;
         }
@@ -1061,7 +1066,7 @@ void DefaultTool::selectionUngroup()
     QList<KoShape *> containerSet;
 
     // only ungroup shape groups with an unselected parent
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (!selectedShapes.contains(shape->parent()) && isEditable(shape)) {
             containerSet << shape;
         }
@@ -1070,7 +1075,7 @@ void DefaultTool::selectionUngroup()
     KUndo2Command *cmd = nullptr;
 
     // add a ungroup command for each found shape container to the macro command
-    foreach (KoShape *shape, containerSet) {
+    for (KoShape *shape : std::as_const(containerSet)) {
         KoShapeGroup *group = dynamic_cast<KoShapeGroup *>(shape);
         if (group) {
             cmd = cmd ? cmd : new KUndo2Command(kundo2_i18n("Ungroup shapes"));
@@ -1106,7 +1111,7 @@ void DefaultTool::selectionAlign(KoShapeAlignCommand::Align align)
             return;
         bb = QRectF(QPointF(0, 0), canvas()->resourceManager()->sizeResource(KoCanvasResourceManager::PageSize));
     } else {
-        foreach (KoShape *shape, editableShapes) {
+        for (KoShape *shape : std::as_const(editableShapes)) {
             bb |= shape->boundingRect();
         }
     }
@@ -1347,7 +1352,7 @@ void DefaultTool::updateActions()
 
     action("object_group")->setEnabled(editableShapes.count() > 1);
     bool groupShape = false;
-    foreach (KoShape *shape, editableShapes) {
+    for (KoShape *shape : std::as_const(editableShapes)) {
         if (dynamic_cast<KoShapeGroup *>(shape)) {
             groupShape = true;
             break;
@@ -1366,7 +1371,7 @@ KoToolSelection *DefaultTool::selection()
 QList<KoShape *> DefaultTool::filterEditableShapes(const QList<KoShape *> &shapes) const
 {
     QList<KoShape *> editableShapes;
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         if (isEditable(shape))
             editableShapes.append(shape);
     }
@@ -1377,7 +1382,7 @@ QList<KoShape *> DefaultTool::filterEditableShapes(const QList<KoShape *> &shape
 uint DefaultTool::editableShapesCount(const QList<KoShape *> &shapes) const
 {
     uint count = 0;
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         if (isEditable(shape))
             count++;
     }
@@ -1393,7 +1398,7 @@ bool DefaultTool::isEditable(const KoShape *shape) const
 KoShape::AllowedInteractions DefaultTool::allowedInteractions(const QList<KoShape *> &shapes) const
 {
     KoShape::AllowedInteractions interactions;
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         interactions |= shape->allowedInteractions(false);
     }
     return interactions;

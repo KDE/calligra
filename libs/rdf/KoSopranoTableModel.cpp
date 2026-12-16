@@ -256,7 +256,7 @@ QModelIndexList KoSopranoTableModel::copyTriples(const QModelIndexList &srclist)
     kDebug(30015) << " srclist.size():" << srclist.size();
     kDebug(30015) << " first:" << FirstNewRowNumber;
     kDebug(30015) << " last:" << LastNewRowNumber;
-    foreach (const QModelIndex &src, srclist) {
+    for (const QModelIndex &src : srclist) {
         int r = src.row();
         kDebug(30015) << "r:" << r;
         Soprano::Statement st = m_statementIndex[r];
@@ -288,14 +288,12 @@ void KoSopranoTableModel::deleteTriples(const QModelIndexList &srclist)
     // down by descending row number.
     //
     QList<int> rowsToRemoveDesc;
-    foreach (const QModelIndex &src, srclist) {
+    for (const QModelIndex &src : srclist) {
         int r = src.row();
         rowsToRemoveDesc << r;
     }
-std:
-    sort(rowsToRemoveDesc.begin(), rowsToRemoveDesc.end(), std::greater<int>());
-    int r;
-    foreach (r, rowsToRemoveDesc) {
+    std::sort(rowsToRemoveDesc.begin(), rowsToRemoveDesc.end(), std::greater<int>());
+    for (int r : std::as_const(rowsToRemoveDesc)) {
         Soprano::Statement st = m_statementIndex[r];
         int firstRow = r;
         int lastRow = r;

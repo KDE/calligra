@@ -83,7 +83,8 @@ KWPageSettingsDialog::KWPageSettingsDialog(QWidget *parent, KWDocument *document
             || (m_document->pageCount() == 2 && page.pageSide() == KWPage::PageSpread);
     if (!simpleSetup) { // if there is one style, its still a simple doc
         bool onlyOneStyle = true;
-        foreach (const KWPage &p, m_document->pageManager()->pages()) {
+        const auto allPages = m_document->pageManager()->pages();
+        for (const KWPage &p : allPages) {
             if (p.pageStyle() != m_page.pageStyle()) {
                 onlyOneStyle = false;
                 break;

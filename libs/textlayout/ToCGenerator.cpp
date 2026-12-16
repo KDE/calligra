@@ -65,7 +65,7 @@ QString ToCGenerator::fetchBookmarkRef(const QTextBlock &block, KoTextRangeManag
                                                                                        block.position() + block.length(),
                                                                                        block.position(),
                                                                                        block.position() + block.length());
-    foreach (KoTextRange *range, ranges) {
+    for (KoTextRange *range : std::as_const(ranges)) {
         KoBookmark *bookmark = dynamic_cast<KoBookmark *>(range);
         if (bookmark) {
             return bookmark->name();
@@ -141,8 +141,8 @@ bool ToCGenerator::generate()
 
         if (m_ToCInfo->m_useIndexSourceStyles) {
             bool inserted = false;
-            foreach (const IndexSourceStyles &indexSourceStyles, m_ToCInfo->m_indexSourceStyles) {
-                foreach (const IndexSourceStyle &indexStyle, indexSourceStyles.styles) {
+            for (const IndexSourceStyles &indexSourceStyles : std::as_const(m_ToCInfo->m_indexSourceStyles)) {
+                for (const IndexSourceStyle &indexStyle : std::as_const(indexSourceStyles.styles)) {
                     if (indexStyle.styleId == block.blockFormat().intProperty(KoParagraphStyle::StyleId)) {
                         generateEntry(indexSourceStyles.outlineLevel, cursor, block, blockId);
                         inserted = true;
@@ -217,7 +217,7 @@ void ToCGenerator::generateEntry(int outlineLevel, QTextCursor &cursor, QTextBlo
 
             // save the current style due to hyperlinks
             QTextCharFormat savedCharFormat = cursor.charFormat();
-            foreach (IndexEntry *entry, tocEntryTemplate->indexEntries) {
+            for (IndexEntry *entry : std::as_const(tocEntryTemplate->indexEntries)) {
                 switch (entry->name) {
                 case IndexEntry::LINK_START: {
                     // IndexEntryLinkStart *linkStart = static_cast<IndexEntryLinkStart*>(entry);

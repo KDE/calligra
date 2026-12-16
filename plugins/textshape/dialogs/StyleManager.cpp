@@ -101,7 +101,7 @@ void StyleManager::setStyleManager(KoStyleManager *sm)
     QList<KoCharacterStyle *> styles;
     QList<KoParagraphStyle *> paragraphStyles = m_styleManager->paragraphStyles();
     KoParagraphStyle *defaultParagraphStyle = m_styleManager->defaultParagraphStyle();
-    foreach (KoParagraphStyle *style, paragraphStyles) {
+    for (KoParagraphStyle *style : std::as_const(paragraphStyles)) {
         if (style != defaultParagraphStyle) {
             styles.append(style);
         }

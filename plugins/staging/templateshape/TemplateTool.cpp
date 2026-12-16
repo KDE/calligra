@@ -39,7 +39,7 @@ void TemplateTool::activate(ToolActivation toolActivation, const QSet<KoShape *>
 {
     Q_UNUSED(toolActivation);
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         m_templateshape = dynamic_cast<TemplateShape *>(shape);
         if (m_templateshape)
             break;

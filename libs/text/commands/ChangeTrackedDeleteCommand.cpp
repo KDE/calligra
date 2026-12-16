@@ -296,7 +296,7 @@ if (KoTextDocument(m_document).changeTracker()->displayChanges()) {
         selection->movePosition(QTextCursor::PreviousCharacter, QTextCursor::MoveAnchor, 1);
     }
 
-    foreach (KoShape *shape, shapesInSelection) {
+    for (KoShape *shape : std::as_const(shapesInSelection)) {
         KUndo2Command *shapeDeleteCommand = m_shapeController->removeShape(shape, this);
         shapeDeleteCommand->redo();
         m_canMerge = false;
@@ -418,7 +418,8 @@ ChangeTrackedDeleteCommand::~ChangeTrackedDeleteCommand()
     if (m_undone) {
         removeChangeElement(m_addedChangeElement);
     } else {
-        foreach (int changeId, m_removedElements) {
+        const auto removedElements = m_removedElements;
+        for (int changeId : removedElements) {
             removeChangeElement(changeId);
         }
     }

@@ -44,7 +44,8 @@ KoShapeContainer::~KoShapeContainer()
 {
     Q_D(KoShapeContainer);
     if (d->model) {
-        foreach (KoShape *shape, d->model->shapes()) {
+        const auto allShapes = d->model->shapes();
+        for (KoShape *shape : allShapes) {
             delete shape;
         }
     }
@@ -179,7 +180,7 @@ void KoShapeContainer::paint(QPainter &painter, const KoViewConverter &converter
     QTransform absTrans = absoluteTransformation(nullptr);
     QRectF clipRect = absTrans.map(outline()).boundingRect();
 
-    foreach (KoShape *shape, sortedObjects) {
+    for (KoShape *shape : std::as_const(sortedObjects)) {
         // debugFlake <<"KoShapeContainer::painting shape:" << shape->shapeId() <<"," << shape->boundingRect();
         if (!shape->isVisible())
             continue;
@@ -213,7 +214,8 @@ void KoShapeContainer::shapeChanged(ChangeType type, KoShape *shape)
           || type == GenericMatrixChange))
         return;
     d->model->containerChanged(this, type);
-    foreach (KoShape *shape, d->model->shapes())
+    const auto allShapes = d->model->shapes();
+    for (KoShape *shape : allShapes)
         shape->notifyChanged();
 }
 
@@ -229,9 +231,11 @@ void KoShapeContainer::update() const
 {
     Q_D(const KoShapeContainer);
     KoShape::update();
-    if (d->model)
-        foreach (KoShape *shape, d->model->shapes())
+    if (d->model) {
+        const auto allShapes = d->model->shapes();
+        for (KoShape *shape : allShapes)
             shape->update();
+    }
 }
 
 QList<KoShape *> KoShapeContainer::shapes() const

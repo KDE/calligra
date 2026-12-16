@@ -628,7 +628,7 @@ void Sheet::dumpStats()
 {
     int ndValue = 0, ndFormula = 0, ndFormat = 0, ndColumnSpan = 0, ndRowSpan = 0, ndCovered = 0, ndColumnRepeat = 0, ndHyperlink = 0, ndNote = 0,
         ndPictures = 0, ndCharts = 0;
-    foreach (Cell *c, d->cells) {
+    for (Cell *c : std::as_const(d->cells)) {
         if (c->value() != Value())
             ndValue++;
         if (!c->formula().isEmpty())

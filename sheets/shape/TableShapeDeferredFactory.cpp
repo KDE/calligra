@@ -42,7 +42,7 @@ TableDeferredShapeFactory::~TableDeferredShapeFactory()
 KoShape *TableDeferredShapeFactory::createDefaultShape(KoDocumentResourceManager *documentResources) const
 {
     QList<KoDocumentResourceManager *> resourceManagers = m_stubFactory->documentResourceManagers();
-    foreach (KoDocumentResourceManager *documentResources, resourceManagers) {
+    for (KoDocumentResourceManager *documentResources : std::as_const(resourceManagers)) {
         if (!documentResources->hasResource(MapResourceId)) {
             // One spreadsheet map for all inserted tables to allow referencing cells among them.
             QVariant variant;

@@ -48,7 +48,8 @@ public:
     QList<KoShape *> deepShapeFind(QList<KoShape *> shapes)
     {
         QList<KoShape *> allShapes;
-        foreach (KoShape *shape, shapes) {
+        const auto shapesCopy = shapes;
+        for (KoShape *shape : shapesCopy) {
             allShapes.append(shape);
             KoShapeContainer *container = dynamic_cast<KoShapeContainer *>(shape);
             if (container) {
@@ -65,7 +66,8 @@ public:
         if (!koPaView || !koPaView->activePage())
             return;
 
-        foreach (const KoShape *shape, koPaView->activePage()->shapes()) {
+        const auto allShapesCopy = koPaView->activePage()->shapes();
+        for (const KoShape *shape : allShapesCopy) {
             if (!shape->hyperLink().isEmpty()) {
                 QRectF rect = shape->boundingRect();
                 for (KoShapeContainer *parent = shape->parent(); parent; parent = parent->parent()) {
@@ -78,7 +80,7 @@ public:
         QList<QTextDocument *> texts;
         KoFindText::findTextInShapes(koPaView->activePage()->shapes(), texts);
         QList<KoShape *> allShapes = deepShapeFind(koPaView->activePage()->shapes());
-        foreach (QTextDocument *text, texts) {
+        for (QTextDocument *text : std::as_const(texts)) {
             QTextBlock block = text->rootFrame()->firstCursorPosition().block();
             for (; block.isValid(); block = block.next()) {
                 block.begin();
@@ -90,7 +92,7 @@ public:
                         if (format.isAnchor()) {
                             // This is an anchor, store target and position...
                             QRectF rect = getFragmentPosition(block, fragment);
-                            foreach (KoShape *shape, allShapes) {
+                            for (KoShape *shape : std::as_const(allShapes)) {
                                 KoTextShapeData *shapeData = dynamic_cast<KoTextShapeData *>(shape->userData());
                                 if (!shapeData)
                                     continue;

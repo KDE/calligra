@@ -35,7 +35,8 @@ QVector<QImage> CSThumbProviderStage::createThumbnails(const QSize &thumbSize)
     // }
 
     QVector<QImage> thumbnails;
-    foreach (KoPAPageBase *page, m_doc->pages(false)) {
+    const auto allPages = m_doc->pages(false);
+    for (KoPAPageBase *page : allPages) {
         thumbnails.append(m_doc->pageThumbImage(page, thumbSize));
     }
 

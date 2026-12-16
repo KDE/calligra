@@ -216,7 +216,7 @@ bool DocumentModel::dropMimeData(const QMimeData *data, Qt::DropAction action, i
 
     if (row > group->sections().count())
         row = group->sections().count();
-    foreach (Section *section, shapes) {
+    for (Section *section : std::as_const(shapes)) {
         if (action == Qt::CopyAction) {
             if (row < 0) {
                 row = group->sections().count();

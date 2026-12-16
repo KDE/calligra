@@ -77,7 +77,7 @@ void KoFindText::findImplementation(const QString &pattern, QList<KoFindMatch> &
 
     bool before = opts->option("fromCursor")->value().toBool() && !d->currentCursor.isNull();
     QList<KoFindMatch> matchBefore;
-    foreach (QTextDocument *document, d->documents) {
+    for (QTextDocument *document : std::as_const(d->documents)) {
         QTextCursor cursor = document->find(pattern, start, flags);
         cursor.setKeepPositionOnInsert(true);
 
@@ -135,7 +135,7 @@ void KoFindText::replaceImplementation(const KoFindMatch &match, const QVariant 
     // Search for the selection matching this match.
     QVector<QAbstractTextDocumentLayout::Selection> selections = d->selections.value(match.container().value<QTextDocument *>());
     int index = 0;
-    foreach (const QAbstractTextDocumentLayout::Selection &sel, selections) {
+    for (const QAbstractTextDocumentLayout::Selection &sel : std::as_const(selections)) {
         if (sel.cursor == cursor) {
             break;
         }
@@ -156,7 +156,7 @@ void KoFindText::replaceImplementation(const KoFindMatch &match, const QVariant 
 void KoFindText::clearMatches()
 {
     d->selections.clear();
-    foreach (QTextDocument *doc, d->documents) {
+    for (QTextDocument *doc : std::as_const(d->documents)) {
         d->selections.insert(doc, QVector<QAbstractTextDocumentLayout::Selection>());
     }
     d->updateSelections();
@@ -209,7 +209,8 @@ void KoFindText::setDocuments(const QList<QTextDocument *> &documents)
 
 void KoFindText::findTextInShapes(const QList<KoShape *> &shapes, QList<QTextDocument *> &append)
 {
-    foreach (KoShape *shape, shapes) {
+    const auto allShapes = shapes;
+    for (KoShape *shape : allShapes) {
         KoShapeContainer *container = dynamic_cast<KoShapeContainer *>(shape);
         if (container) {
             findTextInShapes(container->shapes(), append);
@@ -238,7 +239,8 @@ void KoFindText::Private::updateSelections()
 
 void KoFindText::Private::updateDocumentList()
 {
-    foreach (QTextDocument *document, documents) {
+    const auto allDocuments = documents;
+    for (QTextDocument *document : allDocuments) {
         connect(document, SIGNAL(destroyed(QObject *)), q, SLOT(documentDestroyed(QObject *)), Qt::UniqueConnection);
     }
 }

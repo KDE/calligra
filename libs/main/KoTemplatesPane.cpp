@@ -43,7 +43,8 @@ KoTemplatesPane::KoTemplatesPane(QWidget *parent, const QString &header, KoTempl
     QStandardItem *rootItem = model()->invisibleRootItem();
     QStandardItem *defaultItem = nullptr;
 
-    foreach (KoTemplate *t, group->templates()) {
+    const auto allTemplates = group->templates();
+    for (KoTemplate *t : allTemplates) {
         if (t->isHidden())
             continue;
 

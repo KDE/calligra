@@ -21,7 +21,8 @@ public:
         : resourceManager(new KoDocumentResourceManager())
     {
         KoShapeRegistry *registry = KoShapeRegistry::instance();
-        foreach (const QString &id, registry->keys()) {
+        const auto allKeys = registry->keys();
+        for (const QString &id : allKeys) {
             KoShapeFactoryBase *shapeFactory = registry->value(id);
             shapeFactory->newDocumentResourceManager(resourceManager);
         }

@@ -481,7 +481,8 @@ void KoCharacterStyle::applyStyle(QTextCharFormat &format, bool emitSignal) cons
         ++it;
     }
 
-    foreach (int property, clearProperty) {
+    const auto properties = clearProperty;
+    for (int property : properties) {
         debugText << "clearProperty" << property;
         format.clearProperty(property);
     }
@@ -563,7 +564,7 @@ void KoCharacterStyle::applyStyle(QTextBlock &block) const
         }
     }
 
-    foreach (const FragmentData &fragment, fragments) {
+    for (const FragmentData &fragment : std::as_const(fragments)) {
         cursor.setPosition(fragment.position);
         cursor.setPosition(fragment.position + fragment.length, QTextCursor::KeepAnchor);
         cursor.setCharFormat(fragment.format);
@@ -1968,7 +1969,7 @@ void KoCharacterStyle::saveOdf(KoGenStyle &style) const
         style.addAttribute("style:display-name", d->name);
     }
     QList<int> keys = d->stylesPrivate.keys();
-    foreach (int key, keys) {
+    for (int key : std::as_const(keys)) {
         if (key == QTextFormat::FontWeight) {
             bool ok = false;
             int boldness = d->stylesPrivate.value(key).toInt(&ok);

@@ -518,7 +518,7 @@ static QList<Value> findInterval(const AutoFillSequence &_seqList)
         deltaSequence = _seqList.createDeltaSequence(intervalLength);
 
         QString str("Deltas: [ ");
-        foreach (const Value &v, deltaSequence) {
+        for (const Value &v : std::as_const(deltaSequence)) {
             if (v.isBoolean())
                 str += v.asBoolean() ? "change " : "nochange ";
             else if (v.isInteger())
@@ -558,7 +558,7 @@ static QList<Value> findInterval(const AutoFillSequence &_seqList)
             deltaSequence.append(Value());
 
         QString str("Deltas: [ ");
-        foreach (const Value &v, deltaSequence) {
+        for (const Value &v : std::as_const(deltaSequence)) {
             if (v.isBoolean())
                 str += v.asBoolean() ? "change " : "nochange ";
             else if (v.isInteger())

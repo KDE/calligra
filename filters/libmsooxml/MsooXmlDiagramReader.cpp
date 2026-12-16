@@ -97,13 +97,15 @@ KoFilter::ConversionStatus MsooXmlDiagramReader::read(MSOOXML::MsooXmlReaderCont
         }
 
         QMap<QString, Diagram::PointNode *> pointMap;
-        foreach (Diagram::AbstractNode *node, rootList.children()) {
+        const auto allNodes = rootList.children();
+        for (Diagram::AbstractNode *node : allNodes) {
             if (Diagram::PointNode *point = dynamic_cast<Diagram::PointNode *>(node))
                 if (!point->m_modelId.isEmpty())
                     pointMap[point->m_modelId] = point;
         }
 
-        foreach (Diagram::AbstractNode *node, m_context->m_context->m_connections->children()) {
+        const auto nodesCopy = m_context->m_context->m_connections->children();
+        for (Diagram::AbstractNode *node : nodesCopy) {
             if (Diagram::ConnectionNode *connection = dynamic_cast<Diagram::ConnectionNode *>(node)) {
                 Q_ASSERT(pointMap.contains(connection->m_srcId));
                 Q_ASSERT(pointMap.contains(connection->m_destId));
@@ -151,7 +153,8 @@ KoFilter::ConversionStatus MsooXmlDiagramReader::read(MSOOXML::MsooXmlReaderCont
         }
 
         delete m_context->m_context->m_rootPoint;
-        foreach (Diagram::AbstractNode *node, rootList.children()) {
+        const auto nodes = rootList.children();
+        for (Diagram::AbstractNode *node : nodes) {
             if (Diagram::PointNode *pt = dynamic_cast<Diagram::PointNode *>(node)) {
                 if (pt->m_type == QLatin1String("doc")) {
                     m_context->m_context->m_rootPoint = pt;

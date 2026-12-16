@@ -44,7 +44,7 @@ void ChangeTextFontCommand::redo()
         }
     } else {
         m_shape->clear();
-        foreach (const ArtisticTextRange &range, m_newText) {
+        for (const ArtisticTextRange &range : std::as_const(m_newText)) {
             m_shape->appendText(range);
         }
     }
@@ -53,7 +53,7 @@ void ChangeTextFontCommand::redo()
 void ChangeTextFontCommand::undo()
 {
     m_shape->clear();
-    foreach (const ArtisticTextRange &range, m_oldText) {
+    for (const ArtisticTextRange &range : std::as_const(m_oldText)) {
         m_shape->appendText(range);
     }
 }

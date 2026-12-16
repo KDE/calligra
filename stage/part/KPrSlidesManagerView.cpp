@@ -255,7 +255,7 @@ QPixmap KPrSlidesManagerView::createDragPixmap() const
     QPainter painter(&dragPixmap);
     int x = 0;
     int y = 0;
-    foreach (const QModelIndex &selectedIndex, selectedIndexes) {
+    for (const QModelIndex &selectedIndex : selectedIndexes) {
         const QIcon icon = (model()->data(selectedIndex, Qt::DecorationRole)).value<QIcon>();
         painter.drawPixmap(x, y, icon.pixmap(size, size));
 

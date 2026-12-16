@@ -119,7 +119,7 @@ void KoInlineTextObjectManager::setProperty(KoInlineObject::Property key, const 
         m_properties.remove(key);
     }
     m_properties.insert(key, value);
-    foreach (KoInlineObject *obj, m_listeners)
+    for (KoInlineObject *obj : std::as_const(m_listeners))
         obj->propertyChanged(key, value);
 }
 
@@ -168,7 +168,8 @@ QList<QAction *> KoInlineTextObjectManager::createInsertVariableActions(KoCanvas
 {
     QList<QAction *> answer = KoInlineObjectRegistry::instance()->createInsertVariableActions(host);
     int i = 0;
-    foreach (const QString &name, m_variableManager.variables()) {
+    const auto allVariables = m_variableManager.variables();
+    for (const QString &name : allVariables) {
         answer.insert(i++, new InsertNamedVariableAction(host, this, name));
     }
 
@@ -180,7 +181,7 @@ QList<QAction *> KoInlineTextObjectManager::createInsertVariableActions(KoCanvas
 QList<KoTextLocator *> KoInlineTextObjectManager::textLocators() const
 {
     QList<KoTextLocator *> answers;
-    foreach (KoInlineObject *object, m_objects) {
+    for (KoInlineObject *object : std::as_const(m_objects)) {
         KoTextLocator *tl = qobject_cast<KoTextLocator *>(object);
         if (tl)
             answers.append(tl);
@@ -191,7 +192,7 @@ QList<KoTextLocator *> KoInlineTextObjectManager::textLocators() const
 QList<KoInlineNote *> KoInlineTextObjectManager::endNotes() const
 {
     QList<KoInlineNote *> answers;
-    foreach (KoInlineObject *object, m_objects) {
+    for (KoInlineObject *object : std::as_const(m_objects)) {
         KoInlineNote *note = qobject_cast<KoInlineNote *>(object);
         if (note && note->type() == KoInlineNote::Endnote) {
             answers.append(note);
@@ -203,7 +204,7 @@ QList<KoInlineNote *> KoInlineTextObjectManager::endNotes() const
 QMap<QString, KoInlineCite *> KoInlineTextObjectManager::citations(bool duplicatesEnabled) const
 {
     QMap<QString, KoInlineCite *> answers;
-    foreach (KoInlineObject *object, m_objects) {
+    for (KoInlineObject *object : std::as_const(m_objects)) {
         KoInlineCite *cite = qobject_cast<KoInlineCite *>(object);
         if (cite && (cite->type() == KoInlineCite::Citation || (duplicatesEnabled && cite->type() == KoInlineCite::ClonedCitation))) {
             answers.insert(cite->identifier(), cite);

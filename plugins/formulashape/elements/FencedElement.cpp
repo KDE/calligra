@@ -35,7 +35,8 @@ void FencedElement::layout(const AttributeManager *am)
 
     const QString separators = am->stringOf("separators", this);
     int count = 0;
-    foreach (const BasicElement *tmp, childElements()) {
+    const auto allChildElements = childElements();
+    for (const BasicElement *tmp : allChildElements) {
         m_fence.moveTo(m_fence.currentPosition() + QPointF(tmp->width(), 0.0));
         if (tmp != childElements().last())
             m_fence.addPath(op.renderForFence(separators.at(count), Infix));

@@ -43,7 +43,7 @@ void KoM2MMLFormulaTool::activate(KoToolBase::ToolActivation toolActivation, con
 {
     Q_UNUSED(toolActivation);
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         m_formulaShape = dynamic_cast<KoFormulaShape *>(shape);
         if (m_formulaShape)
             break;
@@ -55,7 +55,8 @@ void KoM2MMLFormulaTool::activate(KoToolBase::ToolActivation toolActivation, con
         return;
     }
     FormulaElement *element = m_formulaShape->formulaData()->formulaElement();
-    foreach (BasicElement *elt, element->childElements()) {
+    const auto allChildElements = element->childElements();
+    for (BasicElement *elt : allChildElements) {
         if (elt->elementType() == Annotation) {
             AnnotationElement *annot = static_cast<AnnotationElement *>(elt);
             m_text = annot->content();

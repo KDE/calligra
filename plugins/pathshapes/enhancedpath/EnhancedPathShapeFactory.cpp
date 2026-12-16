@@ -76,7 +76,7 @@ KoShape *EnhancedPathShapeFactory::createShape(const KoProperties *params, KoDoc
     shape->addModifiers(params->stringProperty("modifiers"));
 
     ListType handles = params->property("handles").toList();
-    foreach (const QVariant &v, handles)
+    for (const QVariant &v : std::as_const(handles))
         shape->addHandle(v.toMap());
 
     ComplexType formulae = params->property("formulae").toMap();
@@ -86,7 +86,7 @@ KoShape *EnhancedPathShapeFactory::createShape(const KoProperties *params, KoDoc
         shape->addFormula(formula.key(), formula.value().toString());
 
     QStringList commands = params->property("commands").toStringList();
-    foreach (const QString &cmd, commands)
+    for (const QString &cmd : std::as_const(commands))
         shape->addCommand(cmd);
 
     QVariant color;

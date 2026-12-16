@@ -200,7 +200,7 @@ KoFilter::ConversionStatus HTMLImport::loadUrl(const QUrl &url)
     // the  QDOMDocument is no more and we can call us recursively now.
     if(!sheets.isEmpty()) {
         m_states.push(InFrameset);
-        foreach(const QString &src, sheets) {
+        for (const QString &src : std::as_const(sheets)) {
             const QUrl u = QUrl::fromLocalFile(QFileInfo(m_inputDir, src).absoluteFilePath());
             loadUrl(u);
         }

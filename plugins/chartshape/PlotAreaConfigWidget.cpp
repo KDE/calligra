@@ -619,7 +619,7 @@ void PlotAreaConfigWidget::updateData()
             d->dataSets = chart->plotArea()->dataSets();
             d->cellRegionDialog->dataSets->clear();
             int i = 1;
-            foreach (DataSet *dataSet, d->dataSets) {
+            for (DataSet *dataSet : std::as_const(d->dataSets)) {
                 QString title = dataSet->labelData().toString();
                 if (title.isEmpty())
                     title = i18n("Data Set %1", i++);
@@ -669,7 +669,7 @@ void PlotAreaConfigWidget::slotShowTableEditor()
                 d->dataSets = chart->plotArea()->dataSets();
                 d->cellRegionDialog->dataSets->clear();
                 int i = 1;
-                foreach (DataSet *dataSet, d->dataSets) {
+                for (DataSet *dataSet : std::as_const(d->dataSets)) {
                     QString title = dataSet->labelData().toString();
                     if (title.isEmpty())
                         title = i18n("Data Set %1", i++);

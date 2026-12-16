@@ -79,7 +79,7 @@ bool KWRunAroundProperties::open(const QList<KoShape *> &shapes)
 
     bool atLeastOne = false;
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         KWFrameSet *fs = KWFrameSet::from(shape);
         if (fs && fs->type() == Words::TextFrameSet) {
             if (static_cast<KWTextFrameSet *>(fs)->textFrameSetType() != Words::OtherTextFrameSet) {
@@ -167,7 +167,7 @@ void KWRunAroundProperties::save()
 
 void KWRunAroundProperties::save(KUndo2Command *macro)
 {
-    foreach (KoShape *shape, m_shapes) {
+    for (KoShape *shape : std::as_const(m_shapes)) {
         KWFrameSet *fs = KWFrameSet::from(shape);
         if (fs && fs->type() == Words::TextFrameSet) {
             if (static_cast<KWTextFrameSet *>(fs)->textFrameSetType() != Words::OtherTextFrameSet) {

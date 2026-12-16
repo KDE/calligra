@@ -93,7 +93,8 @@ void KoTextBlockData::clearMarkups(MarkupType type)
 
 KoTextBlockData::MarkupRange KoTextBlockData::findMarkup(MarkupType type, int positionWithin) const
 {
-    foreach (const MarkupRange &range, d->markupRangesMap[type]) {
+    const auto allRanges = d->markupRangesMap[type];
+    for (const MarkupRange &range : allRanges) {
         if (positionWithin <= range.lastChar + range.lastRebased) {
             // possible hit
             if (positionWithin >= range.firstChar + range.firstRebased) {

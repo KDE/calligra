@@ -225,7 +225,8 @@ void KoPathTool::insertPoints()
             auto cmd = std::make_unique<KoPathPointInsertCommand>(segments, 0.5);
             d->canvas->addCommand(std::move(cmd));
 
-            foreach (KoPathPoint *p, cmd->insertedPoints()) {
+            const auto allInsertedPoints = cmd->insertedPoints();
+            for (KoPathPoint *p : allInsertedPoints) {
                 m_pointSelection.add(p, false);
             }
             updateActions();
@@ -319,7 +320,8 @@ void KoPathTool::convertToPath()
 {
     Q_D(KoToolBase);
     QList<KoParameterShape *> shapesToConvert;
-    foreach (KoShape *shape, m_pointSelection.selectedShapes()) {
+    const auto allSelectedShapes = m_pointSelection.selectedShapes();
+    for (KoShape *shape : allSelectedShapes) {
         KoParameterShape *parameterShape = dynamic_cast<KoParameterShape *>(shape);
         if (parameterShape && parameterShape->isParametricShape())
             shapesToConvert.append(parameterShape);
@@ -408,7 +410,8 @@ void KoPathTool::paint(QPainter &painter, const KoViewConverter &converter)
     painter.setBrush(Qt::white); // TODO make configurable
     painter.setPen(QPen(Qt::blue, 0));
 
-    foreach (KoPathShape *shape, m_pointSelection.selectedShapes()) {
+    const auto allSelectedShapes = m_pointSelection.selectedShapes();
+    for (KoPathShape *shape : allSelectedShapes) {
         painter.save();
         painter.setTransform(shape->absoluteTransformation(&converter) * painter.transform());
 
@@ -455,7 +458,8 @@ void KoPathTool::paint(QPainter &painter, const KoViewConverter &converter)
 
 void KoPathTool::repaintDecorations()
 {
-    foreach (KoShape *shape, m_pointSelection.selectedShapes()) {
+    const auto allSelectedShapes = m_pointSelection.selectedShapes();
+    for (KoShape *shape : allSelectedShapes) {
         repaint(shape->boundingRect());
     }
 
@@ -512,7 +516,8 @@ void KoPathTool::mouseMoveEvent(KoPointerEvent *event)
     delete m_activeSegment;
     m_activeSegment = nullptr;
 
-    foreach (KoPathShape *shape, m_pointSelection.selectedShapes()) {
+    const auto allSelectedShapes = m_pointSelection.selectedShapes();
+    for (KoPathShape *shape : allSelectedShapes) {
         QRectF roi = handleGrabRect(shape->documentToShape(event->point));
         KoParameterShape *parameterShape = dynamic_cast<KoParameterShape *>(shape);
         if (parameterShape && parameterShape->isParametricShape()) {
@@ -544,7 +549,8 @@ void KoPathTool::mouseMoveEvent(KoPointerEvent *event)
                 KoPathPoint *bestPoint = nullptr;
                 KoPathPoint::PointType bestPointType = KoPathPoint::Node;
                 qreal minDistance = HUGE_VAL;
-                foreach (KoPathPoint *p, points) {
+                const auto ps = points;
+                for (KoPathPoint *p : ps) {
                     // the node point must be hit if the point is not selected yet
                     if (!m_pointSelection.contains(p) && !roi.contains(p->point()))
                         continue;
@@ -743,7 +749,8 @@ void KoPathTool::mouseDoubleClickEvent(KoPointerEvent *event)
         KoPathPointInsertCommand *cmd = command.get();
         d->canvas->addCommand(std::move(command));
 
-        foreach (KoPathPoint *p, cmd->insertedPoints()) {
+        const auto allInsertedPoints = cmd->insertedPoints();
+        for (KoPathPoint *p : allInsertedPoints) {
             m_pointSelection.add(p, false);
         }
         updateActions();
@@ -765,7 +772,8 @@ KoPathTool::PathSegment *KoPathTool::segmentAtPoint(const QPointF &point)
 
     PathSegment *segment = new PathSegment;
 
-    foreach (KoPathShape *shape, m_pointSelection.selectedShapes()) {
+    const auto allSelectedShapes = m_pointSelection.selectedShapes();
+    for (KoPathShape *shape : allSelectedShapes) {
         KoParameterShape *parameterShape = dynamic_cast<KoParameterShape *>(shape);
         if (parameterShape && parameterShape->isParametricShape())
             continue;
@@ -778,7 +786,7 @@ KoPathTool::PathSegment *KoPathTool::segmentAtPoint(const QPointF &point)
         qreal minSqaredDistance = HUGE_VAL;
         // check all segments of this shape which intersect the region of interest
         QList<KoPathSegment> segments = shape->segmentsAt(roi);
-        foreach (const KoPathSegment &s, segments) {
+        for (const KoPathSegment &s : std::as_const(segments)) {
             qreal nearestPointParam = s.nearestPoint(p);
             QPointF nearestPoint = s.pointAt(nearestPointParam);
             QPointF diff = p - nearestPoint;
@@ -813,7 +821,7 @@ void KoPathTool::activate(ToolActivation toolActivation, const QSet<KoShape *> &
 
     repaintDecorations();
     QList<KoPathShape *> selectedShapes;
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         KoPathShape *pathShape = dynamic_cast<KoPathShape *>(shape);
 
         if (shape->isEditable() && pathShape) {
@@ -839,7 +847,8 @@ void KoPathTool::activate()
 {
     Q_D(KoToolBase);
     QSet<KoShape *> shapes;
-    foreach (KoShape *shape, d->canvas->shapeManager()->selection()->selectedShapes()) {
+    const auto allSelectedShapes = d->canvas->shapeManager()->selection()->selectedShapes();
+    for (KoShape *shape : allSelectedShapes) {
         QSet<KoShape *> delegates = shape->toolDelegates();
         if (delegates.isEmpty()) {
             shapes << shape;
@@ -854,7 +863,7 @@ void KoPathTool::updateOptionsWidget()
 {
     PathToolOptionWidget::Types type;
     QList<KoPathShape *> selectedShapes = m_pointSelection.selectedShapes();
-    foreach (KoPathShape *shape, selectedShapes) {
+    for (KoPathShape *shape : std::as_const(selectedShapes)) {
         KoParameterShape *parameterShape = dynamic_cast<KoParameterShape *>(shape);
         type |= parameterShape && parameterShape->isParametricShape() ? PathToolOptionWidget::ParametricShape : PathToolOptionWidget::PlainPath;
     }
@@ -914,7 +923,8 @@ void KoPathTool::documentResourceChanged(int key, const QVariant &res)
 
         // repaint with the bigger of old and new handle radius
         int maxRadius = qMax(m_handleRadius, oldHandleRadius);
-        foreach (KoPathShape *shape, m_pointSelection.selectedShapes()) {
+        const auto allSelectedShapes = m_pointSelection.selectedShapes();
+        for (KoPathShape *shape : allSelectedShapes) {
             QRectF controlPointRect = shape->absoluteTransformation(nullptr).map(shape->outline()).controlPointRect();
             repaint(controlPointRect.adjusted(-maxRadius, -maxRadius, maxRadius, maxRadius));
         }

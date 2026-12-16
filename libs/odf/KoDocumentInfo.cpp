@@ -298,7 +298,7 @@ QString KoDocumentInfo::aboutInfo(const QString &info) const
 
 bool KoDocumentInfo::saveOasisAuthorInfo(QXmlStreamWriter &writer)
 {
-    foreach (const QString &tag, m_authorTags) {
+    for (const QString &tag : std::as_const(m_authorTags)) {
         if (!authorInfo(tag).isEmpty() && tag == "creator") {
             writer.writeStartElement("dc:creator"_L1);
             writer.writeCharacters(authorInfo("creator"));
@@ -337,7 +337,7 @@ QDomElement KoDocumentInfo::saveAuthorInfo(QDomDocument &doc)
     QDomElement e = doc.createElement("author");
     QDomElement t;
 
-    foreach (const QString &tag, m_authorTags) {
+    for (const QString &tag : std::as_const(m_authorTags)) {
         if (tag == "creator")
             t = doc.createElement("full-name");
         else
@@ -352,13 +352,14 @@ QDomElement KoDocumentInfo::saveAuthorInfo(QDomDocument &doc)
 
 bool KoDocumentInfo::saveOasisAboutInfo(QXmlStreamWriter &writer)
 {
-    foreach (const QString &tag, m_aboutTags) {
+    for (const QString &tag : std::as_const(m_aboutTags)) {
         if (m_documentStatisticTags.contains(tag)) {
             continue; // written as meta:document-statistic's attributes below
         }
         if (!aboutInfo(tag).isEmpty() || tag == "title"_L1) {
             if (tag == "keyword"_L1) {
-                foreach (const QString &tmp, aboutInfo("keyword").split(m_keywordSeparator)) {
+                const auto tmps = aboutInfo("keyword").split(m_keywordSeparator);
+                for (const QString &tmp : tmps) {
                     writer.writeStartElement("meta:keyword"_L1);
                     writer.writeCharacters(tmp);
                     writer.writeEndElement();
@@ -414,7 +415,7 @@ QDomElement KoDocumentInfo::saveAboutInfo(QDomDocument &doc)
     QDomElement e = doc.createElement("about");
     QDomElement t;
 
-    foreach (const QString &tag, m_aboutTags) {
+    for (const QString &tag : std::as_const(m_aboutTags)) {
         if (tag == "comments") {
             t = doc.createElement("abstract");
             e.appendChild(t);
@@ -499,7 +500,7 @@ void KoDocumentInfo::updateParameters()
     }
 
     // allow author info set programmatically to override info from author profile
-    foreach (const QString &tag, m_authorTags) {
+    for (const QString &tag : std::as_const(m_authorTags)) {
         if (m_authorInfoOverride.contains(tag)) {
             setActiveAuthorInfo(tag, m_authorInfoOverride.value(tag));
         }

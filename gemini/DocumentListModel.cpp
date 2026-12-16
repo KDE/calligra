@@ -235,7 +235,7 @@ void DocumentListModel::relayout()
     Q_EMIT layoutAboutToBeChanged();
 
     QList<DocumentInfo> newList;
-    foreach (const DocumentInfo &docInfo, m_allDocumentInfos) {
+    for (const DocumentInfo &docInfo : std::as_const(m_allDocumentInfos)) {
         if (m_filter == UnknownType || docInfo.docType == m_filter) {
             qDebug() << docInfo.filePath;
             newList.append(docInfo);

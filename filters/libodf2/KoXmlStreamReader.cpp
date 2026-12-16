@@ -93,13 +93,15 @@ void KoXmlStreamReader::Private::checkSoundness()
 
     // Initialize by setting all expected prefixes and all extra ones.
     prefixes.clear();
-    foreach (const QString &nsUri, expectedNamespaces.keys()) {
+    const auto allAllKeys = expectedNamespaces.keys();
+    for (const QString &nsUri : allAllKeys) {
         QString prefix = expectedNamespaces.value(nsUri);
 
         prefixes.insert(nsUri, prefix);
         usedPrefixes.insert(prefix);
     }
-    foreach (const QString &nsUri, extraNamespaces.keys()) {
+    const auto allKeys = extraNamespaces.keys();
+    for (const QString &nsUri : allKeys) {
         QString prefix = extraNamespaces.value(nsUri);
 
         prefixes.insert(nsUri, prefix);
@@ -117,7 +119,7 @@ void KoXmlStreamReader::Private::checkSoundness()
     // strange beast).
     //
     QXmlStreamNamespaceDeclarations nsDeclarations = q->QXmlStreamReader::namespaceDeclarations();
-    foreach (const QXmlStreamNamespaceDeclaration &decl, nsDeclarations) {
+    for (const QXmlStreamNamespaceDeclaration &decl : std::as_const(nsDeclarations)) {
         QString nsUri(decl.namespaceUri().toString());
         QString prefix(decl.prefix().toString());
 
@@ -164,7 +166,7 @@ void KoXmlStreamReader::Private::checkSoundness()
     // much matter what we come up with here since these will have to
     // be accessed through namespaceUri() anyway.
     int number = 1;
-    foreach (const QString &ns, namespacesToFix) {
+    for (const QString &ns : std::as_const(namespacesToFix)) {
         bool ok = false;
         QString pfx;
         while (!ok) {

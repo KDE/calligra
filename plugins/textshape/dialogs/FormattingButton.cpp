@@ -140,7 +140,8 @@ FormattingButton::FormattingButton(QWidget *parent)
 void FormattingButton::setItemsBackground(ItemChooserAction *chooser, const QColor &color)
 {
     if (chooser) {
-        foreach (QObject *o, chooser->defaultWidget()->children()) {
+        const auto os = chooser->defaultWidget()->children();
+        for (QObject *o : os) {
             QWidget *w = qobject_cast<QWidget *>(o);
             if (w) {
                 QPalette p = w->palette();

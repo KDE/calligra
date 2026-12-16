@@ -171,7 +171,7 @@ CharTransforms ArtisticTextLoadingContext::parseList(const QString &listString, 
     } else {
         CharTransforms values;
         QStringList offsets = QString(listString).replace(',', ' ').simplified().split(' ');
-        foreach (const QString &offset, offsets) {
+        for (const QString &offset : std::as_const(offsets)) {
             switch (type) {
             case Number:
                 values.append(offset.toDouble());
@@ -221,27 +221,32 @@ CharTransforms ArtisticTextLoadingContext::collectValues(int count, CharTransfor
 void ArtisticTextLoadingContext::printDebug()
 {
     QString indent;
-    foreach (const CharTransformState &state, CharTransformStack(m_absolutePosX) << m_currentAbsolutePosX) {
+    const auto allStates = CharTransformStack(m_absolutePosX) << m_currentAbsolutePosX;
+    for (const CharTransformState &state : allStates) {
         qDebug() << indent << state.data << state.hasData << state.lastTransform;
         indent.append("  ");
     }
     indent.clear();
-    foreach (const CharTransformState &state, CharTransformStack(m_absolutePosY) << m_currentAbsolutePosY) {
+    const auto statesCopy = CharTransformStack(m_absolutePosY) << m_currentAbsolutePosY;
+    for (const CharTransformState &state : statesCopy) {
         qDebug() << indent << state.data << state.hasData << state.lastTransform;
         indent.append("  ");
     }
     indent.clear();
-    foreach (const CharTransformState &state, CharTransformStack(m_relativePosX) << m_currentRelativePosX) {
+    const auto items = CharTransformStack(m_relativePosX) << m_currentRelativePosX;
+    for (const CharTransformState &state : items) {
         qDebug() << indent << state.data << state.hasData << state.lastTransform;
         indent.append("  ");
     }
     indent.clear();
-    foreach (const CharTransformState &state, CharTransformStack(m_relativePosY) << m_currentRelativePosY) {
+    const auto allItems = CharTransformStack(m_relativePosY) << m_currentRelativePosY;
+    for (const CharTransformState &state : allItems) {
         qDebug() << indent << state.data << state.hasData << state.lastTransform;
         indent.append("  ");
     }
     indent.clear();
-    foreach (const CharTransformState &state, CharTransformStack(m_rotations) << m_currentRotations) {
+    const auto states = CharTransformStack(m_rotations) << m_currentRotations;
+    for (const CharTransformState &state : states) {
         qDebug() << indent << state.data << state.hasData << state.lastTransform;
         indent.append("  ");
     }

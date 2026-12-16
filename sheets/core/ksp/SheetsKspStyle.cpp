@@ -38,7 +38,7 @@ QDomElement Ksp::saveStyles(StyleManager *manager, QDomDocument &doc)
     saveCustomStyle(def, doc, styles, manager);
 
     QStringList styleNames = manager->styleNames(false);
-    foreach (QString name, styleNames) {
+    for (QString name : std::as_const(styleNames)) {
         CustomStyle *style = manager->style(name);
         saveCustomStyle(style, doc, styles, manager);
     }

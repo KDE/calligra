@@ -160,7 +160,8 @@ bool KoOdfStyle::saveOdf(KoXmlWriter *writer)
     }
 
     // Write properties
-    foreach (const QString &propertySet, d->properties.keys()) {
+    const auto allKeys = d->properties.keys();
+    for (const QString &propertySet : allKeys) {
         d->properties.value(propertySet)->saveOdf(propertySet, writer);
     }
 

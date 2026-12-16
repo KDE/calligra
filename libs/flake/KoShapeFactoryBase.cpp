@@ -42,7 +42,8 @@ public:
 
     ~Private()
     {
-        foreach (const KoShapeTemplate &t, templates)
+        const auto ts = templates;
+        for (const KoShapeTemplate &t : ts)
             delete t.properties;
         templates.clear();
     }

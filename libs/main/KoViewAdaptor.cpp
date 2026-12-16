@@ -28,7 +28,7 @@ QStringList KoViewAdaptor::actions()
 {
     QStringList tmp_actions;
     QList<QAction *> lst = m_pView->actionCollection()->actions();
-    foreach (QAction *it, lst) {
+    for (QAction *it : std::as_const(lst)) {
         if (it->isEnabled())
             tmp_actions.append(it->objectName());
     }

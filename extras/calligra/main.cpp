@@ -28,11 +28,11 @@ static void listApplicationNames()
     const KService::List services = KServiceTypeTrader::self()->query("Calligra/Application");
     QTextStream out(stdout, QIODevice::WriteOnly);
     QStringList names;
-    foreach (KService::Ptr service, services) {
+    for (KService::Ptr service : std::as_const(services)) {
         names.append(service->desktopEntryName());
     }
     names.sort();
-    foreach (const QString &name, names) {
+    for (const QString &name : std::as_const(names)) {
         out << name << '\n';
     }
 }
@@ -53,7 +53,7 @@ static int handleUrls(const QStringList &files)
     KMimeTypeTrader *mimeTrader = KMimeTypeTrader::self();
     QList<QUrl> notHandledUrls;
     const QRegularExpression withProtocolChecker(QStringLiteral("^[a-zA-Z]+:"));
-    foreach (const QString &file, files) {
+    for (const QString &file : files) {
         // convert to an url
         const bool startsWithProtocol = (withProtocolChecker.indexIn(file) == 0);
         QUrl url = startsWithProtocol ? QUrl::fromUserInput(file) : QUrl::fromLocalFile(file);
@@ -78,7 +78,7 @@ static int handleUrls(const QStringList &files)
         qDebug() << constraint;
         KService::List services;
         KService::List offers = KServiceTypeTrader::self()->query("Calligra/Application");
-        foreach (KService::Ptr offer, offers) {
+        for (KService::Ptr offer : std::as_const(offers)) {
             QStringList defaultMimeTypes = offer->property("X-Calligra-DefaultMimeTypes").toStringList();
             if (defaultMimeTypes.contains(mimetype.name())) {
                 services << offer;
@@ -102,7 +102,7 @@ static int handleUrls(const QStringList &files)
         //  if above not found or app cannot be executed:
         KService::List mimeServices = mimeTrader->query(mimetype.name(), "Calligra/Application");
         qDebug() << "Found" << mimeServices.count() << "services by MimeType field:";
-        foreach (KService::Ptr service, mimeServices) {
+        for (KService::Ptr service : std::as_const(mimeServices)) {
             // qDebug() << "-" << service->name() << service->property("X-DBUS-ServiceName", QVariant::String);
             qDebug() << "-" << service->name() << service->hasServiceType("Calligra/Application") << service->hasMimeType(mimetype.name());
             // QVariant isCalligraApp = service->property("X-Calligra-App", QVariant::Bool);

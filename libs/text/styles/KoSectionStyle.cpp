@@ -466,7 +466,7 @@ void KoSectionStyle::saveOdf(KoGenStyle &style)
     QList<int> columnsKeys;
 
     QList<int> keys = d->stylesPrivate.keys();
-    foreach (int key, keys) {
+    for (int key : std::as_const(keys)) {
         switch (key) {
         case KoSectionStyle::TextProgressionDirection: {
             int directionValue = 0;
@@ -527,7 +527,7 @@ void KoSectionStyle::saveOdf(KoGenStyle &style)
 
         if (!columnsKeys.isEmpty()) {
             elementWriter.startElement("style:column-sep");
-            foreach (int key, columnsKeys) {
+            for (int key : std::as_const(columnsKeys)) {
                 switch (key) {
                 case SeparatorStyle:
                     elementWriter.addAttribute("style:style", KoColumns::separatorStyleString(separatorStyle()));

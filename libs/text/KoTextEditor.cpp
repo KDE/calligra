@@ -228,7 +228,8 @@ KoTextEditor *KoTextEditor::getTextEditorFromCanvas(KoCanvasBase *canvas)
 {
     KoSelection *selection = canvas->shapeManager()->selection();
     if (selection) {
-        foreach (KoShape *shape, selection->selectedShapes()) {
+        const auto allSelectedShapes = selection->selectedShapes();
+        for (KoShape *shape : allSelectedShapes) {
             if (KoTextShapeDataBase *textData = qobject_cast<KoTextShapeDataBase *>(shape->userData())) {
                 KoTextDocument doc(textData->document());
                 return doc.textEditor();
@@ -699,7 +700,7 @@ void KoTextEditor::setListProperties(const KoListLevelProperties &llp, ChangeLis
         KoListStyle *listStyle = list->style();
         if (KoStyleManager *styleManager = KoTextDocument(d->document).styleManager()) {
             QList<KoParagraphStyle *> paragraphStyles = styleManager->paragraphStyles();
-            foreach (KoParagraphStyle *paragraphStyle, paragraphStyles) {
+            for (KoParagraphStyle *paragraphStyle : std::as_const(paragraphStyles)) {
                 if (paragraphStyle->listStyle() == listStyle || (paragraphStyle->list() && paragraphStyle->list()->style() == listStyle)) {
                     flags = NoFlags;
                     break;

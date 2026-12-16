@@ -281,7 +281,7 @@ QVector<KoCharAreaInfo> KoTextLayoutArea::generateCharAreaInfos() const
     }
 
     qreal footNoteYOffset = bottom() - d->footNotesHeight;
-    foreach (KoTextLayoutNoteArea *footerArea, d->footNoteAreas) {
+    for (KoTextLayoutNoteArea *footerArea : std::as_const(d->footNoteAreas)) {
         QVector<KoCharAreaInfo> footNoteCharAreaInfos = footerArea->generateCharAreaInfos();
         QMutableVectorIterator<KoCharAreaInfo> it(footNoteCharAreaInfos);
         while (it.hasNext()) {
@@ -786,7 +786,7 @@ KoTextLayoutArea::Private::recreatePartialLayout(QTextBlock &block, const QVecto
     if (layout->lineCount() == 1) {
         blockData.setCounterPosition(stashedCounterPosition);
     }
-    foreach (const LineKeeper &lk, stashedLines) {
+    for (const LineKeeper &lk : stashedLines) {
         line.setLineWidth(lk.lineWidth);
         if (lk.columns != line.textLength()) {
             // As setNumColumns might break differently we only use it if setLineWidth doesn't give
@@ -1095,7 +1095,7 @@ bool KoTextLayoutArea::layoutBlock(FrameIterator *cursor)
     QList<QTextOption::Tab> qTabs;
     // Note: Converting to Qt tabs is needed as long as we use Qt for layout, but we
     // loose the possibility to do leader chars.
-    foreach (const KoText::Tab &kTab, tabs) {
+    for (const KoText::Tab &kTab : tabs) {
         qreal value = kTab.position;
         if (value == MaximumTabPos) { // MaximumTabPos is used in index generators
             // note: we subtract right margin as this is where the tab should be
@@ -1272,7 +1272,7 @@ bool KoTextLayoutArea::layoutBlock(FrameIterator *cursor)
             blockData.setCounterPosition(QPointF(d->x + labelBoxIndent, d->y));
             if (listFormat.intProperty(KoListStyle::LabelFollowedBy) == KoListStyle::ListTab
                 && !presentationListTabWorkaround(textIndent(block, textList, pStyle), labelBoxWidth, presentationListTabValue)) {
-                foreach (QTextOption::Tab tab, qTabs) {
+                for (QTextOption::Tab tab : std::as_const(qTabs)) {
                     qreal position = tab.position * 72. / qt_defaultDpiY();
                     if (position > 0.0) {
                         d->indent += position;

@@ -71,7 +71,8 @@ void SelectionDecorator::paint(QPainter &painter, const KoViewConverter &convert
     pen.setJoinStyle(Qt::RoundJoin);
     painter.setPen(pen);
     KoShape::AllowedInteractions interactions;
-    foreach (KoShape *shape, m_selection->selectedShapes(KoFlake::StrippedSelection)) {
+    const auto allSelectedShapes = m_selection->selectedShapes(KoFlake::StrippedSelection);
+    for (KoShape *shape : allSelectedShapes) {
         // apply the shape transformation on top of the old painter transformation
         painter.setWorldTransform(shape->absoluteTransformation(&converter) * painterMatrix);
         // apply the zoom factor

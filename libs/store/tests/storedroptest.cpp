@@ -81,7 +81,7 @@ void StoreDropTest::paste()
 
     const QString acceptMimeType("application/vnd.oasis.opendocument.");
     QStringList formats = m->formats();
-    foreach (QString fmt, formats) {
+    for (QString fmt : std::as_const(formats)) {
         bool oasis = fmt.startsWith(acceptMimeType);
         if (oasis || fmt == "application/x-kpresenter") {
             QByteArray data = m->data(fmt);
@@ -103,7 +103,8 @@ void StoreDropTest::contentsDropEvent(QDropEvent *ev)
 bool StoreDropTest::processMimeData(const QMimeData *mimeData)
 {
     const QString acceptMimeType("application/vnd.oasis.opendocument.");
-    foreach (const QString &format, mimeData->formats()) {
+    const auto allFormats = mimeData->formats();
+    for (const QString &format : allFormats) {
         bool oasis = format.startsWith(acceptMimeType);
         if (oasis || format == "application/x-kpresenter") {
             const QByteArray data = mimeData->data(format);

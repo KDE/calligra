@@ -622,7 +622,7 @@ void ExcelImport::Private::processSheetForFilters(Sheet *is, Calligra::Sheets::S
 {
     //    static int rangeId = 0; // not very nice to do this this way, but I only care about sort of unique names
     QList<QRect> filters = workbook->filterRanges(is);
-    foreach (const QRect &filter, filters) {
+    for (const QRect &filter : std::as_const(filters)) {
         Calligra::Sheets::Database db;
         //        db.setName(QString("excel-database-%1").arg(++rangeId));
         db.setDisplayFilterButtons(true);
@@ -677,7 +677,8 @@ void ExcelImport::Private::processSheetForConditionals(Sheet *is, Calligra::Shee
         for (QRect rect : cf->region().translated(1, 1))
             r.add(rect, os);
         QList<Calligra::Sheets::Conditional> conds;
-        foreach (const Conditional &c, cf->conditionals()) {
+        const auto allConditionals = cf->conditionals();
+        for (const Conditional &c : allConditionals) {
             Calligra::Sheets::Conditional kc;
             switch (c.cond) {
             case Conditional::None:
@@ -984,7 +985,8 @@ void ExcelImport::Private::processCellObjects(Cell *ic, Calligra::Sheets::Cell o
     bool hasObjects = false;
 
     // handle charts
-    foreach (ChartObject *chart, ic->charts()) {
+    const auto allCharts = ic->charts();
+    for (ChartObject *chart : allCharts) {
         Sheet *const sheet = ic->sheet();
         if (chart->m_chart->m_impl == nullptr) {
             qCDebug(lcExcelImport) << "Invalid chart to be created, no implementation.";
@@ -1052,7 +1054,7 @@ void ExcelImport::Private::processCellObjects(Cell *ic, Calligra::Sheets::Cell o
 
 void ExcelImport::Private::processCharts(KoXmlWriter *manifestWriter)
 {
-    foreach (KoOdfChartWriter *c, this->charts) {
+    for (KoOdfChartWriter *c : std::as_const(this->charts)) {
         c->set2003ColorPalette(workbook->colorTable());
         c->saveContent(this->storeout, manifestWriter);
     }

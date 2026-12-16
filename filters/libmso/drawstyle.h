@@ -284,7 +284,7 @@ public:
 template<typename A, typename B>
 const A *get(const B &b)
 {
-    foreach (const MSO::OfficeArtFOPTEChoice &a, b.fopt) {
+    for (const MSO::OfficeArtFOPTEChoice &a : std::as_const(b.fopt)) {
         const A *ptr = a.anon.get<A>();
         if (ptr)
             return ptr;
@@ -362,7 +362,7 @@ IMsoArray getComplexData(const B &b)
     const char *pData = b.complexData.data();
     uint offset = 0;
 
-    foreach (const MSO::OfficeArtFOPTEChoice &_c, b.fopt) {
+    for (const MSO::OfficeArtFOPTEChoice &_c : std::as_const(b.fopt)) {
         p = (MSO::OfficeArtFOPTE *)_c.anon.data();
         if (p->opid.fComplex) {
             // there is wrong offset inside PVertices
@@ -440,7 +440,7 @@ QString getComplexName(const B &b)
     uint offset = 0;
     QString a;
 
-    foreach (const MSO::OfficeArtFOPTEChoice &_c, b.fopt) {
+    for (const MSO::OfficeArtFOPTEChoice &_c : std::as_const(b.fopt)) {
         p = (MSO::OfficeArtFOPTE *)_c.anon.data();
         if (p->opid.fComplex) {
             if (_c.anon.get<A>()) {

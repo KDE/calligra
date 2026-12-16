@@ -59,7 +59,7 @@ void SimpleCitationBibliographyWidget::prepareTemplateMenu()
     m_chooser = widget.addBibliography->addItemChooser(1);
 
     int index = 0;
-    foreach (KoBibliographyInfo *info, m_templateList) {
+    for (KoBibliographyInfo *info : std::as_const(m_templateList)) {
         BibliographyPreview *preview = new BibliographyPreview();
         preview->setStyleManager(KoTextDocument(m_referenceTool->editor()->document()).styleManager());
         preview->setPreviewSize(QSize(200, 120));

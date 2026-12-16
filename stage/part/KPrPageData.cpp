@@ -28,7 +28,8 @@ KPrPageData::KPrPageData(KPrDocument *document)
 
 KPrPageData::~KPrPageData()
 {
-    foreach (KPrAnimationStep *step, m_animations.steps()) {
+    const auto allSteps = m_animations.steps();
+    for (KPrAnimationStep *step : allSteps) {
         delete step;
     }
 }

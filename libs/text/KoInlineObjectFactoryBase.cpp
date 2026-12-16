@@ -19,7 +19,8 @@ public:
 
     ~InlineObjectFactoryPrivate()
     {
-        foreach (const KoInlineObjectTemplate &t, templates)
+        const auto ts = templates;
+        for (const KoInlineObjectTemplate &t : ts)
             delete t.properties;
         templates.clear();
     }

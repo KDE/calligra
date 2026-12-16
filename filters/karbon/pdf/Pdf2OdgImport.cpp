@@ -180,7 +180,7 @@ void Pdf2OdgImport::buildDocument(const QList<KoShape *> &toplevelShapes, const 
     KoPAPageBase *page = m_document->pages().at(pageNumber - 1);
     // if we have only top level groups, make them layers
     bool onlyTopLevelGroups = true;
-    foreach (KoShape *shape, toplevelShapes) {
+    for (KoShape *shape : toplevelShapes) {
         if (!dynamic_cast<KoShapeGroup *>(shape) || shape->filterEffectStack()) {
             onlyTopLevelGroups = false;
             break;
@@ -191,7 +191,7 @@ void Pdf2OdgImport::buildDocument(const QList<KoShape *> &toplevelShapes, const 
         oldLayer = dynamic_cast<KoShapeLayer *>(page->shapes().first());
     }
     if (onlyTopLevelGroups) {
-        foreach (KoShape *shape, toplevelShapes) {
+        for (KoShape *shape : toplevelShapes) {
             // ungroup toplevel groups
             KoShapeGroup *group = dynamic_cast<KoShapeGroup *>(shape);
             // NOTE:
@@ -203,7 +203,7 @@ void Pdf2OdgImport::buildDocument(const QList<KoShape *> &toplevelShapes, const 
             cmd.redo();
 
             KoShapeLayer *layer = new KoShapeLayer();
-            foreach (KoShape *child, children) {
+            for (KoShape *child : std::as_const(children)) {
                 layer->addShape(child);
             }
             if (!group->name().isEmpty()) {
@@ -216,7 +216,7 @@ void Pdf2OdgImport::buildDocument(const QList<KoShape *> &toplevelShapes, const 
         }
     } else {
         KoShapeLayer *layer = new KoShapeLayer();
-        foreach (KoShape *shape, toplevelShapes) {
+        for (KoShape *shape : toplevelShapes) {
             shape->setVisible(true);
             layer->addShape(shape);
         }

@@ -25,7 +25,8 @@
 KoFilter::ConversionStatus MSOOXML_CURRENT_CLASS::parseCSS(const QString &style)
 {
     m_currentVMLProperties.vmlStyle.clear();
-    foreach (const QString &pair, style.split(';', Qt::SkipEmptyParts)) {
+    const auto pairs = style.split(';', Qt::SkipEmptyParts);
+    for (const QString &pair : pairs) {
         const int splitIndex = pair.indexOf(':');
         if (splitIndex < 1) {
             continue;

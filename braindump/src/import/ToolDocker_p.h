@@ -58,7 +58,7 @@ public:
 
     void recreateLayout(const QList<QPointer<QWidget>> &optionWidgetList)
     {
-        foreach (QPointer<QWidget> widget, currentWidgetList) {
+        for (QPointer<QWidget> widget : std::as_const(currentWidgetList)) {
             widget->setParent(hiderWidget);
         }
         qDeleteAll(currentAuxWidgets);
@@ -70,7 +70,7 @@ public:
             QTabWidget *t;
             housekeeperLayout->addWidget(t = new QTabWidget(), 0, 0);
             currentAuxWidgets.insert(t);
-            foreach (QWidget *widget, currentWidgetList) {
+            for (QWidget *widget : std::as_const(currentWidgetList)) {
                 if (widget->objectName().isEmpty()) {
                     Q_ASSERT(!(widget->objectName().isEmpty()));
                     continue; // skip this docker in release build when assert don't crash
@@ -84,7 +84,7 @@ public:
             case Qt::BottomDockWidgetArea:
                 housekeeperLayout->setHorizontalSpacing(2);
                 housekeeperLayout->setVerticalSpacing(0);
-                foreach (QWidget *widget, currentWidgetList) {
+                for (QWidget *widget : std::as_const(currentWidgetList)) {
                     QFrame *s;
                     QLabel *l;
                     if (widget->objectName().isEmpty()) {
@@ -107,7 +107,7 @@ public:
                 housekeeperLayout->setHorizontalSpacing(0);
                 housekeeperLayout->setVerticalSpacing(2);
                 cnt = 0;
-                foreach (QWidget *widget, currentWidgetList) {
+                for (QWidget *widget : std::as_const(currentWidgetList)) {
                     QFrame *s;
                     QLabel *l;
                     if (widget->objectName().isEmpty()) {

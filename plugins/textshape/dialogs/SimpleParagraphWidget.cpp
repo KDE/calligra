@@ -121,7 +121,7 @@ SimpleParagraphWidget::~SimpleParagraphWidget()
     KoShapeSavingContext savingContext(writer, genStyles, mainStyles);
 
     writer.startElement("templates:templates");
-    foreach (const KoListLevelProperties &llp, m_levelLibrary) {
+    for (const KoListLevelProperties &llp : std::as_const(m_levelLibrary)) {
         llp.saveOdf(&writer, savingContext);
     }
     writer.endElement(); // list-level-properties
@@ -296,7 +296,7 @@ void SimpleParagraphWidget::fillListButtons()
 
     m_libraryChooserAction = widget.bulletListButton->addItemChooser(5, i18n("Library of Level Formats"));
     id = 1000;
-    foreach (const KoListLevelProperties &llp, m_levelLibrary) {
+    for (const KoListLevelProperties &llp : std::as_const(m_levelLibrary)) {
         widget.bulletListButton->addItem(m_libraryChooserAction, generateListLevelPixmap(llp), id);
         QAction *a = widget.bulletListButton->addItemMenuItem(m_libraryChooserAction, id, i18n("Delete"));
         a->setData(id);
@@ -397,7 +397,8 @@ void SimpleParagraphWidget::setCurrentFormat(const QTextBlockFormat &format)
     if (style) {
         bool unchanged = true;
 
-        foreach (int property, m_currentBlockFormat.properties().keys()) {
+        const auto allKeys = m_currentBlockFormat.properties().keys();
+        for (int property : allKeys) {
             switch (property) {
             case QTextFormat::ObjectIndex:
             case KoParagraphStyle::ListStyleId:

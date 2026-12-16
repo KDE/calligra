@@ -40,10 +40,10 @@ SetTimeSignatureCommand::SetTimeSignatureCommand(MusicShape *shape, Bar *bar, in
 
 void SetTimeSignatureCommand::redo()
 {
-    foreach (TimeSignature *ts, m_oldSigs) {
+    for (TimeSignature *ts : std::as_const(m_oldSigs)) {
         m_bar->removeStaffElement(ts, false);
     }
-    foreach (TimeSignature *ts, m_newSigs) {
+    for (TimeSignature *ts : std::as_const(m_newSigs)) {
         m_bar->addStaffElement(ts);
     }
     m_shape->engrave();
@@ -52,10 +52,10 @@ void SetTimeSignatureCommand::redo()
 
 void SetTimeSignatureCommand::undo()
 {
-    foreach (TimeSignature *ts, m_newSigs) {
+    for (TimeSignature *ts : std::as_const(m_newSigs)) {
         m_bar->removeStaffElement(ts, false);
     }
-    foreach (TimeSignature *ts, m_oldSigs) {
+    for (TimeSignature *ts : std::as_const(m_oldSigs)) {
         m_bar->addStaffElement(ts);
     }
     m_shape->engrave();

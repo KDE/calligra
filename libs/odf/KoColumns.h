@@ -106,7 +106,7 @@ struct KoColumns {
     qreal totalRelativeWidth() const
     {
         qreal result = 0.0;
-        foreach (const ColumnDatum &c, columnData) {
+        for (const ColumnDatum &c : std::as_const(columnData)) {
             result += c.relativeWidth;
         }
         return result;

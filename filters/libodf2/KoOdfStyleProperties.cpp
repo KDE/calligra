@@ -92,7 +92,8 @@ bool KoOdfStyleProperties::readAttributes(KoXmlStreamReader &reader)
 
 bool KoOdfStyleProperties::saveAttributes(KoXmlWriter *writer)
 {
-    foreach (const QString &property, d->attributes.keys()) {
+    const auto allKeys = d->attributes.keys();
+    for (const QString &property : allKeys) {
         writer->addAttribute(property.toLatin1(), d->attributes[property]);
     }
 
@@ -111,7 +112,8 @@ void copyAttributes(KoXmlStreamReader &reader, AttributeSet &attributes)
 
 void saveAttributes(AttributeSet &attributes, KoXmlWriter *writer)
 {
-    foreach (const QString &property, attributes.keys()) {
+    const auto allKeys = attributes.keys();
+    for (const QString &property : allKeys) {
         writer->addAttribute(property.toLatin1(), attributes[property]);
     }
 }

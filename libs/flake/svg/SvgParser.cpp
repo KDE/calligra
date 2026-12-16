@@ -753,7 +753,8 @@ void SvgParser::applyFilter(KoShape *shape)
                 bool hasStdInput = false;
                 bool isFirstEffect = filterStack == nullptr;
                 // check if one of the inputs is a standard input
-                foreach (const QString &input, filterEffect->inputs()) {
+                const auto allAllInputs = filterEffect->inputs();
+                for (const QString &input : allAllInputs) {
                     if ((isFirstEffect && input.isEmpty()) || stdInputs.contains(input)) {
                         hasStdInput = true;
                         break;
@@ -765,7 +766,8 @@ void SvgParser::applyFilter(KoShape *shape)
                     subRegion.setSize(QSizeF(1, 1));
                 } else {
                     // defaults to bounding rect of all referenced nodes
-                    foreach (const QString &input, filterEffect->inputs()) {
+                    const auto allInputs = filterEffect->inputs();
+                    for (const QString &input : allInputs) {
                         if (!inputs.contains(input))
                             continue;
 
@@ -1224,7 +1226,7 @@ KoShape *SvgParser::createShapeFromElement(const KoXmlElement &element, SvgLoadi
     KoShape *object = nullptr;
 
     QList<KoShapeFactoryBase *> factories = KoShapeRegistry::instance()->factoriesForElement(KoXmlNS::svg, element.tagName());
-    foreach (KoShapeFactoryBase *f, factories) {
+    for (KoShapeFactoryBase *f : std::as_const(factories)) {
         KoShape *shape = f->createDefaultShape(m_documentResourceManager);
         if (!shape)
             continue;

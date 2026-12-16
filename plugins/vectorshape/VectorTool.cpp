@@ -34,7 +34,7 @@ void VectorTool::activate(ToolActivation toolActivation, const QSet<KoShape *> &
 {
     Q_UNUSED(toolActivation);
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         m_shape = dynamic_cast<VectorShape *>(shape);
         if (m_shape)
             break;

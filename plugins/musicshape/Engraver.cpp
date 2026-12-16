@@ -236,7 +236,7 @@ static void collectSimultanities(Sheet *sheet, int barIdx, QList<Simultanity> &s
     }
 
     QMultiMap<Staff *, VoiceBar *> staffVoices;
-    foreach (VoiceBar *vb, voices) {
+    for (VoiceBar *vb : std::as_const(voices)) {
         for (int e = 0; e < vb->elementCount(); e++) {
             Staff *s = vb->element(e)->staff();
             if (!staffVoices.contains(s, vb))
@@ -326,7 +326,7 @@ void Engraver::engraveBar(Bar *bar, qreal sizeFactor)
     qreal curx = 15.0;
     for (int s = 0; s < simultanities.size(); s++) {
         Simultanity &sim = simultanities[s];
-        foreach (VoiceElement *ve, sim.voiceElements) {
+        for (VoiceElement *ve : std::as_const(sim.voiceElements)) {
             ve->setX(curx - ve->beatline());
         }
         curx += sim.space * noteHeadSize;
@@ -371,7 +371,7 @@ void Engraver::engraveBar(Bar *bar, qreal sizeFactor)
     }
 
     QMultiMap<Staff *, VoiceBar *> staffVoices;
-    foreach (VoiceBar *vb, voices) {
+    for (VoiceBar *vb : std::as_const(voices)) {
         for (int e = 0; e < vb->elementCount(); e++) {
             Staff *s = vb->element(e)->staff();
             if (!staffVoices.contains(s, vb))
@@ -413,7 +413,7 @@ void Engraver::engraveBar(Bar *bar, qreal sizeFactor)
             if (prefix.size() > 0) {
                 qreal prefixSize = x + 5;
                 bar->setPrefix(prefixSize);
-                foreach (StaffElement *se, prefix) {
+                for (StaffElement *se : std::as_const(prefix)) {
                     se->setX(se->x() - prefixSize);
                 }
                 x = 0;
@@ -513,7 +513,7 @@ void Engraver::engraveBar(Bar *bar, qreal sizeFactor)
     bar->setSize(curx);
 
     // finally calculate correct stem lengths for all beamed groups of notes
-    foreach (VoiceBar *vb, voices) {
+    for (VoiceBar *vb : std::as_const(voices)) {
         for (int i = 0; i < vb->elementCount(); i++) {
             Chord *c = dynamic_cast<Chord *>(vb->element(i));
             if (!c)

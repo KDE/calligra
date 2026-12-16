@@ -31,7 +31,7 @@
 
 void Utils::containerBoundRec(QList<KoShape *> shapes, QRectF &b)
 {
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         containerBoundRec(shape, b);
     }
 }
@@ -47,7 +47,8 @@ void Utils::containerBoundRec(KoShape *shape, QRectF &b)
 
 Section *Utils::sectionForLayer(KoShapeLayer *_layer, SectionGroup *_sectionGroup)
 {
-    foreach (Section *section, _sectionGroup->sections()) {
+    const auto allSections = _sectionGroup->sections();
+    for (Section *section : allSections) {
         if (section->sectionContainer()->layer() == _layer) {
             return section;
         }

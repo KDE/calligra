@@ -102,14 +102,16 @@ void KoRdfSemanticTreeWidgetItem::addApplyStylesheetActions(QWidget *parent, QLi
     actions.append(topMenu);
     KActionMenu *subMenu = new KActionMenu(i18n("System"), topMenu);
     topMenu->addAction(subMenu);
-    foreach (hKoSemanticStylesheet ss, semanticItem()->stylesheets()) {
+    const auto allStylesheets = semanticItem()->stylesheets();
+    for (hKoSemanticStylesheet ss : allStylesheets) {
         kDebug(30015) << "format(), sheet:" << ss->name() << " xmlid:" << xmlid;
         QAction *action = new RdfSemanticTreeWidgetApplyStylesheet(parent, host, ss->name(), semanticItem(), ss);
         subMenu->addAction(action);
     }
     subMenu = new KActionMenu(i18n("User"), topMenu);
     topMenu->addAction(subMenu);
-    foreach (hKoSemanticStylesheet ss, semanticItem()->userStylesheets()) {
+    const auto allUserStylesheets = semanticItem()->userStylesheets();
+    for (hKoSemanticStylesheet ss : allUserStylesheets) {
         kDebug(30015) << "format(), sheet:" << ss->name() << " xmlid:" << xmlid;
         QAction *action = new RdfSemanticTreeWidgetApplyStylesheet(parent, host, ss->name(), semanticItem(), ss);
         subMenu->addAction(action);

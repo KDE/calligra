@@ -45,9 +45,8 @@ static void load(BasicElement *element, const QString &input)
 
 static int count(const QList<BasicElement *> &list)
 {
-    BasicElement *element;
     int counter = list.count();
-    foreach (element, list)
+    for (BasicElement *element : list)
         counter += count(element->childElements());
 
     return counter;
@@ -55,14 +54,13 @@ static int count(const QList<BasicElement *> &list)
 
 static QString dumpRecurse(const QList<BasicElement *> &list)
 {
-    BasicElement *element;
     QString result = "[ ";
 
     if (list.count() > 0) {
         result.append(QString::number(list.count()));
         result.append(' ');
 
-        foreach (element, list)
+        for (BasicElement *element : list)
             result.append(dumpRecurse(element->childElements()));
     }
     return result + " ]";

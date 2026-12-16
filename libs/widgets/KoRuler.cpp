@@ -154,7 +154,7 @@ void HorizontalPaintingStrategy::drawTabs(const KoRulerPrivate *d, QPainter &pai
 
     qreal position = -10000;
 
-    foreach (const KoRuler::Tab &t, d->tabs) {
+    for (const KoRuler::Tab &t : std::as_const(d->tabs)) {
         qreal x;
         if (d->rightToLeft) {
             x = d->viewConverter->documentToViewX(d->effectiveActiveRangeEnd() - (d->relativeTabs ? d->paragraphIndent : 0) - t.position) + d->offset;
@@ -322,7 +322,7 @@ void HorizontalPaintingStrategy::drawMeasurements(const KoRulerPrivate *d, QPain
         const qreal bottom = rectangle.bottom() - 1;
         if (d->selected == KoRulerPrivate::None && d->showMousePosition && mouseCoord > 0 && mouseCoord < rectangle.width())
             painter.drawLine(QPointF(mouseCoord, top), QPointF(mouseCoord, bottom));
-        foreach (const KoRulerPrivate::HotSpotData &hp, d->hotspots) {
+        for (const KoRulerPrivate::HotSpotData &hp : std::as_const(d->hotspots)) {
             const qreal x = d->viewConverter->documentToViewX(hp.position) + d->offset;
             painter.drawLine(QPointF(x, top), QPointF(x, bottom));
         }
@@ -513,7 +513,7 @@ void VerticalPaintingStrategy::drawMeasurements(const KoRulerPrivate *d, QPainte
         const qreal right = rectangle.right() - 1;
         if (d->selected == KoRulerPrivate::None && d->showMousePosition && mouseCoord > 0 && mouseCoord < rectangle.height())
             painter.drawLine(QPointF(left, mouseCoord), QPointF(right, mouseCoord));
-        foreach (const KoRulerPrivate::HotSpotData &hp, d->hotspots) {
+        for (const KoRulerPrivate::HotSpotData &hp : std::as_const(d->hotspots)) {
             const qreal y = d->viewConverter->documentToViewY(hp.position) + d->offset;
             painter.drawLine(QPointF(left, y), QPointF(right, y));
         }
@@ -986,7 +986,7 @@ void KoRuler::mousePressEvent(QMouseEvent *ev)
     if (d->showTabs) {
         int i = 0;
         int x;
-        foreach (const Tab &t, d->tabs) {
+        for (const Tab &t : std::as_const(d->tabs)) {
             if (d->rightToLeft) {
                 x = d->viewConverter->documentToViewX(d->effectiveActiveRangeEnd() - (d->relativeTabs ? d->paragraphIndent : 0) - t.position) + d->offset;
             } else {

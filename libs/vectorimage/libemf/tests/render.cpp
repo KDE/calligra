@@ -44,7 +44,7 @@ int main(int argc, char **argv)
                 << "snp-3.emf";
     filesToTest << "visio-1.emf";
 
-    foreach (const QString &fileToTest, filesToTest) {
+    for (const QString &fileToTest : std::as_const(filesToTest)) {
         if (testOneFile(fileToTest) == false) {
             return -1;
         }

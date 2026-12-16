@@ -23,7 +23,7 @@ class Q_DECL_HIDDEN KoImageCollection::Private
 public:
     ~Private()
     {
-        foreach (KoImageDataPrivate *id, images)
+        for (KoImageDataPrivate *id : std::as_const(images))
             id->collection = nullptr;
     }
 

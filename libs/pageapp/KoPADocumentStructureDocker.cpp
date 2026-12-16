@@ -143,7 +143,7 @@ KoPADocumentStructureDocker::KoPADocumentStructureDocker(KoDocumentSectionView::
     m_viewModeActions.insert(KoDocumentSectionView::ThumbnailMode,
                              menu->addAction(koIcon("view-preview"), i18n("Thumbnail View"), this, &KoPADocumentStructureDocker::thumbnailView));
 
-    foreach (QAction *action, m_viewModeActions) {
+    for (QAction *action : std::as_const(m_viewModeActions)) {
         action->setCheckable(true);
         action->setActionGroup(group);
     }
@@ -267,11 +267,12 @@ void KoPADocumentStructureDocker::itemClicked(const QModelIndex &index)
 
                 // XXX: Do stuff with the selected pages!
 
-                foreach (KoShape *shape, selection->selectedShapes()) {
+                const auto allSelectedShapes = selection->selectedShapes();
+                for (KoShape *shape : allSelectedShapes) {
                     shape->update();
                 }
                 selection->deselectAll();
-                foreach (KoShape *shape, selectedShapes) {
+                for (KoShape *shape : std::as_const(selectedShapes)) {
                     if (shape) {
                         selection->select(shape);
                         shape->update();
@@ -333,7 +334,7 @@ void KoPADocumentStructureDocker::deleteItem()
     if (selectedLayers.count()) {
         if (m_doc->pages().count() > selectedPages.count()) {
             QList<KoShape *> deleteShapes;
-            foreach (KoPAPageBase *page, selectedPages) {
+            for (KoPAPageBase *page : std::as_const(selectedPages)) {
                 deleteShapes += page->shapes();
                 deleteShapes.append(page);
             }
@@ -643,7 +644,8 @@ void KoPADocumentStructureDocker::editCopy()
     // separate selected layers and selected shapes
     extractSelectedLayersAndShapes(pages, layers, shapes);
 
-    foreach (KoShape *shape, layers) {
+    const auto allShapes = layers;
+    for (KoShape *shape : allShapes) {
         // Add layers to shapes
         shapes.append(shape);
     }

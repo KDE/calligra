@@ -36,12 +36,14 @@ void KoInlineObjectRegistry::Private::init(KoInlineObjectRegistry *q)
     config.group = "calligra";
     KoPluginLoader::load(QStringLiteral("calligra/textinlineobjects"), config);
 
-    foreach (KoInlineObjectFactoryBase *factory, q->values()) {
+    const auto allValues = q->values();
+    for (KoInlineObjectFactoryBase *factory : allValues) {
         QString nameSpace = factory->odfNameSpace();
         if (nameSpace.isEmpty() || factory->odfElementNames().isEmpty()) {
             debugText << "Variable factory" << factory->id() << " does not have odfNameSpace defined, ignoring";
         } else {
-            foreach (const QString &elementName, factory->odfElementNames()) {
+            const auto allOdfElementNames = factory->odfElementNames();
+            for (const QString &elementName : allOdfElementNames) {
                 factories.insert(QPair<QString, QString>(nameSpace, elementName), factory);
 
                 debugText << "Inserting variable factory" << factory->id() << " for" << nameSpace << ":" << elementName;
@@ -61,10 +63,12 @@ KoInlineObjectRegistry *KoInlineObjectRegistry::instance()
 QList<QAction *> KoInlineObjectRegistry::createInsertVariableActions(KoCanvasBase *host) const
 {
     QList<QAction *> answer;
-    foreach (const QString &key, keys()) {
+    const auto allKeys = keys();
+    for (const QString &key : allKeys) {
         KoInlineObjectFactoryBase *factory = value(key);
         if (factory->type() == KoInlineObjectFactoryBase::TextVariable) {
-            foreach (const KoInlineObjectTemplate &templ, factory->templates()) {
+            const auto allTemplates = factory->templates();
+            for (const KoInlineObjectTemplate &templ : allTemplates) {
                 answer.append(new InsertVariableAction(host, factory, templ));
             }
 #ifndef NDEBUG

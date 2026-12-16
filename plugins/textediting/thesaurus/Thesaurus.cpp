@@ -434,7 +434,7 @@ void Thesaurus::findTermThesaurus(const QString &searchTerm)
     QString stdoutString(byteArray);
     const QStringList lines = stdoutString.split(QChar('\n'));
 
-    foreach (const QString &line, lines) {
+    for (const QString &line : lines) {
         if (line.startsWith(QLatin1String("  "))) { // ignore license (two spaces)
             continue;
         }
@@ -447,13 +447,13 @@ void Thesaurus::findTermThesaurus(const QString &searchTerm)
 
         if (synTmp.filter(searchTerm, Qt::CaseInsensitive).size() > 0) {
             // match on the left side of the '#' -- synonyms
-            foreach (const QString &term, synTmp) {
+            for (const QString &term : synTmp) {
                 // add if it's not the searchTerm itself and if it's not yet in the list
                 if (term.toLower() != searchTerm.toLower() && syn.contains(term) == 0 && !term.isEmpty()) {
                     syn.append(term);
                 }
             }
-            foreach (const QString &term, hyperTmp) {
+            for (const QString &term : hyperTmp) {
                 if (term.toLower() != searchTerm.toLower() && hyper.contains(term) == 0 && !term.isEmpty()) {
                     hyper.append(term);
                 }
@@ -461,7 +461,7 @@ void Thesaurus::findTermThesaurus(const QString &searchTerm)
         }
         if (hyperTmp.filter(searchTerm, Qt::CaseInsensitive).size() > 0) {
             // match on the right side of the '#' -- hypernyms
-            foreach (const QString &term, synTmp) {
+            for (const QString &term : synTmp) {
                 if (term.toLower() != searchTerm && hypo.contains(term) == 0 && !term.isEmpty()) {
                     hypo.append(term);
                 }

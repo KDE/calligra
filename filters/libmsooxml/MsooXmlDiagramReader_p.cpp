@@ -220,13 +220,15 @@ AbstractNode::~AbstractNode()
 
 void AbstractNode::dump(Context *context, int level)
 {
-    foreach (AbstractNode *node, children())
+    const auto nodes = children();
+    for (AbstractNode *node : nodes)
         node->dump(context, level + 1);
 }
 
 void AbstractNode::dump(QTextStream &device)
 {
-    foreach (AbstractNode *node, children())
+    const auto nodes = children();
+    for (AbstractNode *node : nodes)
         node->dump(device);
 }
 
@@ -257,7 +259,8 @@ QList<AbstractNode *> AbstractNode::children() const
         const int count = m_appendedChildren.size() + m_orderedChildren.size();
         for (int i = 0, k = -1; i < count; ++i) {
             if (m_orderedChildren.contains(i)) {
-                foreach (AbstractNode *n, m_orderedChildren[i])
+                const auto ns = m_orderedChildren[i];
+                for (AbstractNode *n : ns)
                     m_cachedChildren.append(n);
             } else {
                 m_cachedChildren.append(m_appendedChildren[++k]);
@@ -311,9 +314,12 @@ void AbstractNode::removeChild(AbstractNode *node)
 QList<AbstractNode *> AbstractNode::descendant() const
 {
     QList<AbstractNode *> list = children();
-    foreach (AbstractNode *node, children())
-        foreach (AbstractNode *n, node->descendant())
+    const auto nodes = children();
+    for (AbstractNode *node : nodes) {
+        const auto ns = node->descendant();
+        for (AbstractNode *n : ns)
             list.append(n);
+    }
     return list;
 }
 
@@ -321,7 +327,8 @@ QList<AbstractNode *> AbstractNode::peers() const
 {
     QList<AbstractNode *> list;
     if (m_parent) {
-        foreach (AbstractNode *node, m_parent->children()) {
+        const auto nodes = m_parent->children();
+        for (AbstractNode *node : nodes) {
             if (node != this) {
                 list.append(node);
             }
@@ -353,7 +360,8 @@ void PointNode::readElement(Context *context, MsooXmlDiagramReader *reader)
 
 void MSOOXML::Diagram::ConnectionNode::dump(QTextStream &device)
 {
-    foreach (AbstractNode *node, peers()) {
+    const auto allPeers = peers();
+    for (AbstractNode *node : allPeers) {
         ConnectionNode *connNode = dynamic_cast<ConnectionNode *>(node);
         PointNode *pointNode = dynamic_cast<PointNode *>(node);
         if (connNode)
@@ -361,7 +369,8 @@ void MSOOXML::Diagram::ConnectionNode::dump(QTextStream &device)
         else if (pointNode)
             device << "\"" << m_tagName << m_modelId << "\" -> \"" << pointNode->m_tagName << pointNode->m_modelId << "\"\n";
     }
-    foreach (AbstractNode *node, children()) {
+    const auto nodes = children();
+    for (AbstractNode *node : nodes) {
         ConnectionNode *connNode = dynamic_cast<ConnectionNode *>(node);
         PointNode *pointNode = dynamic_cast<PointNode *>(node);
         if (connNode)
@@ -458,7 +467,8 @@ void ConnectionNode::dump(Context *, int level)
 
 void MSOOXML::Diagram::PointNode::dump(QTextStream &device)
 {
-    foreach (AbstractNode *node, peers()) {
+    const auto allPeers = peers();
+    for (AbstractNode *node : allPeers) {
         ConnectionNode *connNode = dynamic_cast<ConnectionNode *>(node);
         PointNode *pointNode = dynamic_cast<PointNode *>(node);
         if (connNode)
@@ -468,7 +478,8 @@ void MSOOXML::Diagram::PointNode::dump(QTextStream &device)
             device << "\"" << m_tagName << m_modelId << "\" -> \"" << pointNode->m_tagName << pointNode->m_modelId << "\"[label=\""
                    << /*m_tagName << m_modelId << " " <<*/ m_text << "\"]\n";
     }
-    foreach (AbstractNode *node, children()) {
+    const auto nodes = children();
+    for (AbstractNode *node : nodes) {
         ConnectionNode *connNode = dynamic_cast<ConnectionNode *>(node);
         PointNode *pointNode = dynamic_cast<PointNode *>(node);
         if (connNode)
@@ -548,7 +559,7 @@ AbstractAtom::~AbstractAtom() = default;
 void AbstractAtom::dump(Context *context, int level)
 {
     // DEBUG_DUMP;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children) {
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children)) {
         atom->dump(context, level + 1);
     }
 }
@@ -619,21 +630,21 @@ void AbstractAtom::build(Context *context)
 {
     // typedef QList< QExplicitlySharedDataPointer< AbstractAtom > > SharedAtomList;
     // for( int i = 0; i < m_children.size(); ++i ) m_children[ i ]->build( context );
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children) {
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children)) {
         atom->build(context);
     }
 }
 
 void AbstractAtom::finishBuild(Context *context)
 {
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children) {
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children)) {
         atom->finishBuild(context);
     }
 }
 
 void AbstractAtom::layoutAtom(Context *context)
 {
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children) {
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children)) {
         if (LayoutNodeAtom *layAtom = dynamic_cast<LayoutNodeAtom *>(atom.data()))
             layAtom->setNeedsRelayout(true);
         atom->layoutAtom(context);
@@ -642,7 +653,7 @@ void AbstractAtom::layoutAtom(Context *context)
 
 void AbstractAtom::writeAtom(Context *context, KoXmlWriter *xmlWriter, KoGenStyles *styles)
 {
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children))
         atom->writeAtom(context, xmlWriter, styles);
 }
 
@@ -737,7 +748,7 @@ QList<AbstractNode *> AbstractAtom::fetchAxis(Context *context,
     QList<AbstractNode *> result;
 
     // fill the result-list according to the defined axis value
-    foreach (AbstractNode *node, list) {
+    for (AbstractNode *node : std::as_const(list)) {
         if (axis == QLatin1String("ancst")) { // Ancestor
             for (AbstractNode *n = node; n; n = n->parent())
                 result.append(n);
@@ -746,23 +757,29 @@ QList<AbstractNode *> AbstractAtom::fetchAxis(Context *context,
                 result.append(n);
             result.append(node);
         } else if (axis == QLatin1String("ch")) { // Children
-            foreach (AbstractNode *n, node->children())
+            const auto ns = node->children();
+            for (AbstractNode *n : ns)
                 result.append(n);
         } else if (axis == QLatin1String("des")) { // Descendant
-            foreach (AbstractNode *n, node->descendant())
+            const auto allNs = node->descendant();
+            for (AbstractNode *n : allNs)
                 result.append(n);
         } else if (axis == QLatin1String("desOrSelf")) { // Descendant Or Self
-            foreach (AbstractNode *n, node->descendant())
+            const auto nsCopy = node->descendant();
+            for (AbstractNode *n : nsCopy)
                 result.append(n);
             result.append(node);
         } else if (axis == QLatin1String("follow")) { // Follow
-            foreach (AbstractNode *peer, node->peers()) {
+            const auto allPeers = node->peers();
+            for (AbstractNode *peer : allPeers) {
                 result.append(peer);
-                foreach (AbstractNode *n, peer->descendant())
+                const auto items = peer->descendant();
+                for (AbstractNode *n : items)
                     result.append(n);
             }
         } else if (axis == QLatin1String("followSib")) { // Follow Sibling
-            foreach (AbstractNode *n, node->peers())
+            const auto allAllPeers = node->peers();
+            for (AbstractNode *n : allAllPeers)
                 result.append(n);
         } else if (axis == QLatin1String("par")) { // Parent
             if (AbstractNode *n = node->parent())
@@ -784,7 +801,7 @@ QList<AbstractNode *> AbstractAtom::fetchAxis(Context *context,
     if (!ptType.isEmpty()) {
         QList<AbstractNode *> list = result;
         result.clear();
-        foreach (AbstractNode *node, list) {
+        for (AbstractNode *node : std::as_const(list)) {
             if (PointNode *pt = dynamic_cast<PointNode *>(node)) {
                 if (ptType == pt->m_type || ptType == "all" || (ptType == "nonAsst" && pt->m_type != "asst") || (ptType == "nonNorm" && pt->m_type != "norm")) {
                     result.append(pt);
@@ -824,7 +841,7 @@ AlgorithmAtom *AlgorithmAtom::clone(Context *context)
     AlgorithmAtom *atom = new AlgorithmAtom;
     atom->m_type = m_type;
     atom->m_params = m_params;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> a, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(m_children))
         atom->addChild(a->clone(context));
     return atom;
 }
@@ -926,7 +943,7 @@ LayoutNodeAtom *LayoutNodeAtom::clone(Context *context)
     atom->m_values = m_values;
     atom->m_factors = m_factors;
     atom->m_countFactors = m_countFactors;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> a, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(m_children))
         atom->addChild(a->clone(context));
     atom->m_rotateAngle = m_rotateAngle;
     atom->m_needsReinit = m_needsReinit;
@@ -941,7 +958,8 @@ LayoutNodeAtom *LayoutNodeAtom::clone(Context *context)
 void LayoutNodeAtom::dump(Context *context, int level)
 {
     QStringList list;
-    foreach (AbstractNode *n, axis(context))
+    const auto allAxis = axis(context);
+    for (AbstractNode *n : allAxis)
         if (PointNode *p = dynamic_cast<PointNode *>(n))
             list.append(QString("modelId=%1 type=%2 cxnId=%3").arg(p->m_modelId).arg(p->m_type).arg(p->m_cxnId));
         else
@@ -990,7 +1008,7 @@ void LayoutNodeAtom::build(Context *context)
     std::copy( it, m_children.end(), std::back_inserter( m_constraintsToBuild ) );
     m_children.erase( it, m_children.end() );
     AbstractAtom::build(context);
-    foreach( QExplicitlySharedDataPointer<AbstractAtom> constr, m_constraintsToBuild )
+    for (QExplicitlySharedDataPointer<AbstractAtom> constr : std::as_const(m_constraintsToBuild))
         constr->build( context );
     m_constraintsToBuild.clear();
     context->m_parentLayout = oldLayout;
@@ -1081,12 +1099,13 @@ void LayoutNodeAtom::writeAtom(Context *context, KoXmlWriter *xmlWriter, KoGenSt
 QList<QExplicitlySharedDataPointer<ConstraintAtom>> LayoutNodeAtom::constraints() const
 {
     QList<QExplicitlySharedDataPointer<ConstraintAtom>> result;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children) {
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children)) {
         ConstraintAtom *constraintAtom = dynamic_cast<ConstraintAtom *>(atom.data());
         if (constraintAtom) {
             result.append(QExplicitlySharedDataPointer<ConstraintAtom>(constraintAtom));
         } else if (ListAtom *list = dynamic_cast<ListAtom *>(atom.data())) {
-            foreach (QExplicitlySharedDataPointer<AbstractAtom> val, list->children()) {
+            const auto vals = list->children();
+            for (QExplicitlySharedDataPointer<AbstractAtom> val : vals) {
                 constraintAtom = dynamic_cast<ConstraintAtom *>(val.data());
                 if (constraintAtom)
                     result.append(QExplicitlySharedDataPointer<ConstraintAtom>(constraintAtom));
@@ -1099,12 +1118,13 @@ QList<QExplicitlySharedDataPointer<ConstraintAtom>> LayoutNodeAtom::constraints(
 QList<QExplicitlySharedDataPointer<ShapeAtom>> LayoutNodeAtom::shapes() const
 {
     QList<QExplicitlySharedDataPointer<ShapeAtom>> result;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children) {
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children)) {
         ShapeAtom *shapeAtom = dynamic_cast<ShapeAtom *>(atom.data());
         if (shapeAtom) {
             result.append(QExplicitlySharedDataPointer<ShapeAtom>(dynamic_cast<ShapeAtom *>(atom.data())));
         } else if (ListAtom *list = dynamic_cast<ListAtom *>(atom.data())) {
-            foreach (QExplicitlySharedDataPointer<AbstractAtom> val, list->children()) {
+            const auto vals = list->children();
+            for (QExplicitlySharedDataPointer<AbstractAtom> val : vals) {
                 shapeAtom = dynamic_cast<ShapeAtom *>(val.data());
                 if (shapeAtom)
                     result.append(QExplicitlySharedDataPointer<ShapeAtom>(shapeAtom));
@@ -1121,7 +1141,8 @@ AbstractAlgorithm *LayoutNodeAtom::algorithmImpl() const
 
 QExplicitlySharedDataPointer<AlgorithmAtom> LayoutNodeAtom::algorithm() const
 {
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> child, children())
+    const auto childs = children();
+    for (QExplicitlySharedDataPointer<AbstractAtom> child : childs)
         if (AlgorithmAtom *alg = dynamic_cast<AlgorithmAtom *>(child.data()))
             return QExplicitlySharedDataPointer<AlgorithmAtom>(alg);
     return QExplicitlySharedDataPointer<AlgorithmAtom>();
@@ -1136,14 +1157,15 @@ void LayoutNodeAtom::setAxis(Context *context, const QList<AbstractNode *> &axis
 {
     Q_UNUSED(context);
     // first remove the previous axis
-    foreach (AbstractNode *node, context->m_layoutPointMap.values(this)) {
+    const auto allValues = context->m_layoutPointMap.values(this);
+    for (AbstractNode *node : allValues) {
         context->m_pointLayoutMap.remove(node, this);
     }
     context->m_layoutPointMap.remove(this);
     Q_ASSERT(!context->m_pointLayoutMap.values().contains(this));
     Q_ASSERT(!context->m_layoutPointMap.keys().contains(this));
     // then set the new axis
-    foreach (AbstractNode *node, axis) {
+    for (AbstractNode *node : axis) {
         context->m_layoutPointMap.insert(this, node);
         context->m_pointLayoutMap.insert(node, this);
     }
@@ -1162,7 +1184,8 @@ void LayoutNodeAtom::setNeedsReinit(bool needsReinit)
         return;
     m_needsReinit = needsReinit;
     if (m_needsReinit) { // if we need to be re-initialized then our children need to be too
-        foreach (QExplicitlySharedDataPointer<AbstractAtom> child, children()) {
+        const auto childs = children();
+        for (QExplicitlySharedDataPointer<AbstractAtom> child : childs) {
             if (LayoutNodeAtom *childLayoutAtom = dynamic_cast<LayoutNodeAtom *>(child.data())) {
                 childLayoutAtom->setNeedsReinit(true);
             }
@@ -1251,13 +1274,14 @@ LayoutNodeAtom::fetchLayouts(Context *context, const QString &forAxis, const QSt
         }
     }
     QVector<QExplicitlySharedDataPointer<LayoutNodeAtom>> result;
-    foreach (const QExplicitlySharedDataPointer<LayoutNodeAtom> &l, list) {
+    for (const QExplicitlySharedDataPointer<LayoutNodeAtom> &l : std::as_const(list)) {
         if (!forName.isEmpty() && forName != l->m_name) {
             continue;
         }
         if (!ptType.isEmpty()) {
             bool ptTypeMatches = false;
-            foreach (AbstractNode *node, l->axis(context)) {
+            const auto allAxis = l->axis(context);
+            for (AbstractNode *node : allAxis) {
                 if (PointNode *ptNode = dynamic_cast<PointNode *>(node)) {
                     if (ptType != ptNode->m_type)
                         continue;
@@ -1280,7 +1304,8 @@ LayoutNodeAtom::fetchLayouts(Context *context, const QString &forAxis, const QSt
 QVector<QExplicitlySharedDataPointer<LayoutNodeAtom>> LayoutNodeAtom::childrenLayouts() const
 {
     QVector<QExplicitlySharedDataPointer<LayoutNodeAtom>> result;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, children())
+    const auto atoms = children();
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : atoms)
         if (LayoutNodeAtom *l = dynamic_cast<LayoutNodeAtom *>(atom.data()))
             result.append(QExplicitlySharedDataPointer<LayoutNodeAtom>(l));
     return result;
@@ -1289,9 +1314,11 @@ QVector<QExplicitlySharedDataPointer<LayoutNodeAtom>> LayoutNodeAtom::childrenLa
 QVector<QExplicitlySharedDataPointer<LayoutNodeAtom>> LayoutNodeAtom::descendantLayouts() const
 {
     QVector<QExplicitlySharedDataPointer<LayoutNodeAtom>> result = childrenLayouts();
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, children()) {
+    const auto atoms = children();
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : atoms) {
         if (LayoutNodeAtom *l = dynamic_cast<LayoutNodeAtom *>(atom.data())) {
-            foreach (QExplicitlySharedDataPointer<LayoutNodeAtom> atom, l->descendantLayouts()) {
+            const auto allDescendantLayouts = l->descendantLayouts();
+            for (QExplicitlySharedDataPointer<LayoutNodeAtom> atom : allDescendantLayouts) {
                 result.append(atom);
             }
         }
@@ -1305,7 +1332,8 @@ QPair<LayoutNodeAtom *, LayoutNodeAtom *> LayoutNodeAtom::neighbors() const
     Q_ASSERT(parentlayout);
     QList<LayoutNodeAtom *> siblingLayouts;
     int myindex = -1;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, parent()->children()) {
+    const auto atoms = parent()->children();
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : atoms) {
         if (LayoutNodeAtom *l = dynamic_cast<LayoutNodeAtom *>(atom.data())) {
             if (l == this)
                 myindex = siblingLayouts.size();
@@ -1342,7 +1370,8 @@ QSizeF LayoutNodeAtom::childrenUsedSize() const
 {
     qreal w = 0;
     qreal h = 0;
-    foreach (const QExplicitlySharedDataPointer<LayoutNodeAtom> &l, childrenLayouts()) {
+    const auto allChildrenLayouts = childrenLayouts();
+    for (const QExplicitlySharedDataPointer<LayoutNodeAtom> &l : allChildrenLayouts) {
         QMap<QString, qreal> vals = l->finalValues();
         if (l->algorithmType() != AlgorithmAtom::SpaceAlg) {
             h += vals["h"];
@@ -1356,7 +1385,8 @@ QSizeF LayoutNodeAtom::childrenTotalSize() const
 {
     qreal w = 0;
     qreal h = 0;
-    foreach (const QExplicitlySharedDataPointer<LayoutNodeAtom> &l, childrenLayouts()) {
+    const auto allChildrenLayouts = childrenLayouts();
+    for (const QExplicitlySharedDataPointer<LayoutNodeAtom> &l : allChildrenLayouts) {
         QMap<QString, qreal> vals = l->finalValues();
         h += vals["h"];
         w += vals["w"];
@@ -1409,7 +1439,7 @@ ConstraintAtom *ConstraintAtom::clone(Context *context)
     atom->m_refForName = m_refForName;
     atom->m_type = m_type;
     atom->m_value = m_value;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> a, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(m_children))
         atom->addChild(a->clone(context));
     return atom;
 }
@@ -1492,7 +1522,7 @@ void ConstraintAtom::finishBuild(Context *context)
         }
 
         QVector< AbstractNode* > childDataPoints;
-        foreach( AbstractNode* node, nodes ) {
+        for (AbstractNode* node : std::as_const(nodes)) {
             if ( !m_ptType.isEmpty() ) {
                 if ( PointNode *ptNode = dynamic_cast< PointNode* >( node ) ) {
                     if (m_ptType != ptNode->m_type)
@@ -1515,8 +1545,9 @@ void ConstraintAtom::finishBuild(Context *context)
         Q_ASSERT( !childDataPoints.isEmpty() );
 
         bool constraintedWasApplied = false;
-        foreach(AbstractNode* node, childDataPoints) {
-            foreach(LayoutNodeAtom* a, context->m_pointLayoutMap.values(node)) {
+        for (AbstractNode* node : std::as_const(childDataPoints)) {
+            const auto allValues = context->m_pointLayoutMap.values(node);
+            for (LayoutNodeAtom* a : allValues) {
                 if ( !m_forName.isEmpty() && a->m_name != m_forName )
                     continue;
 
@@ -1551,7 +1582,7 @@ void ConstraintAtom::finishBuild(Context *context)
         }
 
         QVector< AbstractNode* > childDataPoints;
-        foreach( AbstractNode* node, nodes ) {
+        for (AbstractNode* node : std::as_const(nodes)) {
             if ( !m_refPtType.isEmpty() ) {
                 if ( PointNode *ptNode = dynamic_cast< PointNode* >( node ) ) {
                     if (m_refPtType != ptNode->m_type)
@@ -1567,14 +1598,15 @@ void ConstraintAtom::finishBuild(Context *context)
         Q_ASSERT( !childDataPoints.isEmpty() );
 
         bool referenceWasApplied = false;
-        foreach(AbstractNode* node, childDataPoints) {
+        for (AbstractNode* node : std::as_const(childDataPoints)) {
             Q_ASSERT(context->m_pointLayoutMap.contains(node));
-            foreach(LayoutNodeAtom* a, context->m_pointLayoutMap.values(node)) {
+            const auto allAllValues = context->m_pointLayoutMap.values(node);
+            for (LayoutNodeAtom* a : allAllValues) {
                 if ( !m_refForName.isEmpty() && a->m_name != m_refForName )
                     continue;
 
                 QExplicitlySharedDataPointer<LayoutNodeAtom> aPtr( a );
-                foreach(QExplicitlySharedDataPointer<ConstraintAtom> constraint, addedConstraints) {
+                for (QExplicitlySharedDataPointer<ConstraintAtom> constraint : std::as_const(addedConstraints)) {
                     constraint->m_referencedLayouts.append( aPtr );
                 }
                 referenceWasApplied = true;
@@ -1608,7 +1640,7 @@ void ConstraintAtom::applyConstraint(Context *context, LayoutNodeAtom *atom)
             Q_ASSERT_X(false, __FUNCTION__, QString("Constraint with unhandled 'for' %1").arg( dump() ).toLocal8Bit());
         }
         QVector< AbstractNode* > childDataPoints;
-        foreach( AbstractNode* node, nodes ) {
+        for (AbstractNode* node : std::as_const(nodes)) {
             if ( !m_ptType.isEmpty() ) {
                 if ( PointNode *ptNode = dynamic_cast< PointNode* >( node ) ) {
                     if (m_ptType != ptNode->m_type)
@@ -1623,8 +1655,9 @@ void ConstraintAtom::applyConstraint(Context *context, LayoutNodeAtom *atom)
             childDataPoints.append( node );
         }
         Q_ASSERT_X(!childDataPoints.isEmpty(), __FUNCTION__, QString("No data-points selected for constraint %1").arg(dump()).toLocal8Bit());
-        foreach(AbstractNode* node, childDataPoints) {
-            foreach(LayoutNodeAtom* a, context->m_pointLayoutMap.values(node)) {
+        for (AbstractNode* node : std::as_const(childDataPoints)) {
+            const auto allValues = context->m_pointLayoutMap.values(node);
+            for (LayoutNodeAtom* a : allValues) {
                 if ( m_forName.isEmpty() || a->m_name == m_forName )
                     applyLayouts.append( a );
             }
@@ -1643,7 +1676,7 @@ void ConstraintAtom::applyConstraint(Context *context, LayoutNodeAtom *atom)
             Q_ASSERT_X(false, __FUNCTION__, QString("Constraint with unhandled 'refFor' %1").arg( dump() ).toLocal8Bit());
         }
         QVector< AbstractNode* > childDataPoints;
-        foreach( AbstractNode* node, nodes ) {
+        for (AbstractNode* node : std::as_const(nodes)) {
             if ( !m_refPtType.isEmpty() ) {
                 if ( PointNode *ptNode = dynamic_cast< PointNode* >( node ) ) {
                     if (m_refPtType != ptNode->m_type)
@@ -1658,10 +1691,12 @@ void ConstraintAtom::applyConstraint(Context *context, LayoutNodeAtom *atom)
             childDataPoints.append( node );
         }
         Q_ASSERT_X(!childDataPoints.isEmpty(), __FUNCTION__, QString("No data-points selected for constraint %1").arg(dump()).toLocal8Bit());
-        foreach(AbstractNode* node, childDataPoints)
-            foreach(LayoutNodeAtom* a, context->m_pointLayoutMap.values(node))
+        for (AbstractNode* node : std::as_const(childDataPoints)) {
+            const auto allValues = context->m_pointLayoutMap.values(node);
+            for (LayoutNodeAtom* a : allValues)
                 if ( m_refForName.isEmpty() || a->m_name == m_refForName )
                     referencedLayouts.append(a);
+        }
         Q_ASSERT_X(!referencedLayouts.isEmpty(), __FUNCTION__, QString("Failed to determinate the referenced layouts for the constraint %1").arg( dump() ).toLocal8Bit());
     }
 #else
@@ -1672,7 +1707,7 @@ void ConstraintAtom::applyConstraint(Context *context, LayoutNodeAtom *atom)
     ASSERT_X(!referencedLayouts.isEmpty(), QString("Failed to determinate the referenced layouts for the constraint %1").arg(dump()).toLocal8Bit());
     debugMsooXml << dump();
 
-    foreach (const QExplicitlySharedDataPointer<LayoutNodeAtom> &applyLayout, applyLayouts) {
+    for (const QExplicitlySharedDataPointer<LayoutNodeAtom> &applyLayout : std::as_const(applyLayouts)) {
         debugMsooXml << "AppLayout: " << applyLayout->m_name;
         if (!m_value.isEmpty()) {
             bool ok;
@@ -1815,7 +1850,7 @@ void RuleAtom::readAll(Context *, MsooXmlDiagramReader *reader)
 ListAtom *ListAtom::clone(Context *context)
 {
     ListAtom *atom = new ListAtom(m_tagName);
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> a, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(m_children))
         atom->addChild(a->clone(context));
     return atom;
 }
@@ -1852,7 +1887,7 @@ ShapeAtom *ShapeAtom::clone(Context *context)
     atom->m_type = m_type;
     atom->m_blip = m_blip;
     atom->m_hideGeom = m_hideGeom;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> a, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(m_children))
         atom->addChild(a->clone(context));
     return atom;
 }
@@ -1860,12 +1895,13 @@ ShapeAtom *ShapeAtom::clone(Context *context)
 QList<QExplicitlySharedDataPointer<AdjustAtom>> ShapeAtom::adjustments() const
 {
     QList<QExplicitlySharedDataPointer<AdjustAtom>> result;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children) {
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children)) {
         AdjustAtom *adjustedAtom = dynamic_cast<AdjustAtom *>(atom.data());
         if (adjustedAtom) {
             result.append(QExplicitlySharedDataPointer<AdjustAtom>(adjustedAtom));
         } else if (ListAtom *list = dynamic_cast<ListAtom *>(atom.data())) {
-            foreach (QExplicitlySharedDataPointer<AbstractAtom> val, list->children()) {
+            const auto vals = list->children();
+            for (QExplicitlySharedDataPointer<AbstractAtom> val : vals) {
                 adjustedAtom = dynamic_cast<AdjustAtom *>(val.data());
                 if (adjustedAtom)
                     result.append(QExplicitlySharedDataPointer<AdjustAtom>(adjustedAtom));
@@ -2037,14 +2073,15 @@ void ShapeAtom::writeAtom(Context *context, KoXmlWriter *xmlWriter, KoGenStyles 
     // xmlWriter->endElement();
 
     QList<PointNode *> textlist;
-    foreach (AbstractNode *n, context->m_parentLayout->axis(context)) {
+    const auto allAxis = context->m_parentLayout->axis(context);
+    for (AbstractNode *n : allAxis) {
         if (PointNode *pn = dynamic_cast<PointNode *>(n))
             if (!pn->m_text.isEmpty())
                 textlist.prepend(pn);
     }
 
     if (!textlist.isEmpty()) {
-        foreach (PointNode *pn, textlist) {
+        for (PointNode *pn : std::as_const(textlist)) {
             bool bulletEnabled = QVariant(context->m_parentLayout->variable("bulletEnabled", false)).toBool();
             if (bulletEnabled) {
                 int level = 0;
@@ -2261,7 +2298,7 @@ PresentationOfAtom *PresentationOfAtom::clone(Context *context)
     atom->m_step = m_step;
     atom->m_count = m_count;
     atom->m_hideLastTrans = m_hideLastTrans;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> a, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(m_children))
         atom->addChild(a->clone(context));
     return atom;
 }
@@ -2346,7 +2383,7 @@ IfAtom *IfAtom::clone(Context *context)
     atom->m_step = m_step;
     atom->m_count = m_count;
     atom->m_value = m_value;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> a, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(m_children))
         atom->addChild(a->clone(context));
     return atom;
 }
@@ -2473,7 +2510,7 @@ ChooseAtom *ChooseAtom::clone(Context *context)
 {
     ChooseAtom *atom = new ChooseAtom;
     atom->m_name = m_name;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> a, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(m_children))
         atom->addChild(a->clone(context));
     return atom;
 }
@@ -2529,14 +2566,15 @@ void ChooseAtom::build(Context *context)
     int index = m_parent->indexOfChild(this);
     Q_ASSERT(index >= 0);
     typedef QVector< QExplicitlySharedDataPointer< AbstractAtom > > AtomPList;
-    foreach( QExplicitlySharedDataPointer<AbstractAtom> atom, ifResult.isEmpty() ? elseResult : ifResult ) {
+    const auto atomsCopy = ifResult.isEmpty() ? elseResult : ifResult;
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : atomsCopy) {
         AtomPList listResult = atom->children();
         // move the constraints to the parent's m_constraintsToBuild
         AtomPList::iterator it = std::stable_partition( listResult.begin(), listResult.end(), ConstraintPredicate() );    
         std::copy( it, listResult.end(), std::back_inserter( context->m_parentLayout->m_constraintsToBuild ) );
         listResult.erase( it, listResult.end() );
         // and move the remaining atom's to the parent
-        foreach( QExplicitlySharedDataPointer<AbstractAtom> a, listResult ) {
+        for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(listResult)) {
             atom->removeChild( a );
             m_parent->insertChild( ++index, a );
             a->build( context );
@@ -2549,11 +2587,13 @@ void ChooseAtom::build(Context *context)
     int index = m_parent->indexOfChild(this);
     Q_ASSERT(index >= 0);
     QVector<QExplicitlySharedDataPointer<AbstractAtom>> atoms;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, ifResult.isEmpty() ? elseResult : ifResult) {
+    const auto allAtoms = ifResult.isEmpty() ? elseResult : ifResult;
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : allAtoms) {
         IfAtom *ifAtom = dynamic_cast<IfAtom *>(atom.data());
         if (ifAtom)
             debugMsooXml << "atomNameChosen" << ifAtom->m_name;
-        foreach (QExplicitlySharedDataPointer<AbstractAtom> a, atom->children()) {
+        const auto as = atom->children();
+        for (QExplicitlySharedDataPointer<AbstractAtom> a : as) {
             atom->removeChild(a);
             m_parent->insertChild(++index, a);
             atoms.append(a);
@@ -2565,7 +2605,7 @@ void ChooseAtom::build(Context *context)
     m_parent->removeChild(ptr);
 
     // and start building the moved children
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, atoms) {
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(atoms)) {
         atom->build(context);
     }
 #endif
@@ -2584,7 +2624,7 @@ ForEachAtom *ForEachAtom::clone(Context *context)
     atom->m_start = m_start;
     atom->m_step = m_step;
     atom->m_count = m_count;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> a, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> a : std::as_const(m_children))
         atom->addChild(a->clone(context));
     return atom;
 }
@@ -2614,7 +2654,7 @@ QString ForEachAtom::dump() const
 void ForEachAtom::dump(Context *context, int level)
 {
     DEBUG_DUMP << dump();
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children)
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children))
         atom->dump(context, level + 1);
 }
 
@@ -2638,9 +2678,10 @@ void ForEachAtom::build(Context *context)
     QList<AbstractNode *> axis = fetchAxis(context, m_axis, m_ptType, m_start, m_count, m_step);
     typedef QPair<AbstractNode *, QList<QExplicitlySharedDataPointer<AbstractAtom>>> NodePair;
     QList<NodePair> newChildren;
-    foreach (AbstractNode *node, axis) {
+    const auto nodes = axis;
+    for (AbstractNode *node : nodes) {
         QList<QExplicitlySharedDataPointer<AbstractAtom>> list;
-        foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_children) {
+        for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(m_children)) {
             QExplicitlySharedDataPointer<AbstractAtom> atomCopy(atom->clone(context));
             /*
             if ( LayoutNodeAtom* layoutAtom = dynamic_cast< LayoutNodeAtom* >( atomCopy.data() ) ) {
@@ -2656,8 +2697,8 @@ void ForEachAtom::build(Context *context)
     // move the selected children to our parent
     int index = m_parent->indexOfChild(this);
     Q_ASSERT(index >= 0);
-    foreach (NodePair p, newChildren) {
-        foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, p.second) {
+    for (NodePair p : std::as_const(newChildren)) {
+        for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(p.second)) {
             m_parent->insertChild(++index, atom);
         }
     }
@@ -2669,9 +2710,9 @@ void ForEachAtom::build(Context *context)
     // and finally build the selected children which needs to be done here cause our own parent will deal
     // with a copy of it's children-list and will not know about it's new children during the build.
     AbstractNode *oldCurrentNode = context->currentNode();
-    foreach (NodePair p, newChildren) {
+    for (NodePair p : std::as_const(newChildren)) {
         context->setCurrentNode(p.first); // move on to the next node
-        foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, p.second) {
+        for (QExplicitlySharedDataPointer<AbstractAtom> atom : std::as_const(p.second)) {
             atom->build(context);
         }
     }
@@ -2711,7 +2752,8 @@ LayoutNodeAtom *AbstractAlgorithm::parentLayout() const
 QList<LayoutNodeAtom *> AbstractAlgorithm::childLayouts() const
 {
     QList<LayoutNodeAtom *> result;
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, m_layout->children())
+    const auto atoms = m_layout->children();
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : atoms)
         if (LayoutNodeAtom *l = dynamic_cast<LayoutNodeAtom *>(atom.data()))
             result.append(l);
     return result;
@@ -2841,13 +2883,17 @@ void AbstractAlgorithm::virtualDoLayout()
     //     setNodePosition( curChild.data(), layout()->finalValues()[ "l" ], layout()->finalValues()[ "t" ], layout()->finalValues()[ "w" ],
     //     layout()->finalValues()[ "h" ] );
 
-    foreach (QExplicitlySharedDataPointer<ConstraintAtom> constr, layout()->constraints())
+    const auto allConstraints = layout()->constraints();
+    for (QExplicitlySharedDataPointer<ConstraintAtom> constr : allConstraints)
         constr->applyConstraint(context(), layout());
 
-    foreach (QExplicitlySharedDataPointer<ShapeAtom> shape, layout()->shapes())
-        foreach (QExplicitlySharedDataPointer<AdjustAtom> adj, shape->adjustments()) {
+    const auto allShapes = layout()->shapes();
+    for (QExplicitlySharedDataPointer<ShapeAtom> shape : allShapes) {
+        const auto allAdjustments = shape->adjustments();
+        for (QExplicitlySharedDataPointer<AdjustAtom> adj : allAdjustments) {
             adj->applyAdjustment(context(), layout());
         }
+    }
 
     // foreach( QExplicitlySharedDataPointer< LayoutNodeAtom > curChild, allChilds )
     //     setNodePosition( curChild.data(), layout()->finalValues()[ "l" ], layout()->finalValues()[ "t" ], layout()->finalValues()[ "w" ],
@@ -2856,7 +2902,8 @@ void AbstractAlgorithm::virtualDoLayout()
 
 void AbstractAlgorithm::virtualDoLayoutChildren()
 {
-    foreach (QExplicitlySharedDataPointer<AbstractAtom> atom, layout()->children()) {
+    const auto atoms = layout()->children();
+    for (QExplicitlySharedDataPointer<AbstractAtom> atom : atoms) {
         if (LayoutNodeAtom *layAtom = dynamic_cast<LayoutNodeAtom *>(atom.data()))
             layAtom->setNeedsRelayout(true);
         atom->layoutAtom(context());
@@ -3177,7 +3224,7 @@ void LinearAlgorithm::virtualDoLayout()
     qreal currentHeight = 0;
     const int xFactor = mx >= 0 ? 1 : -1;
     const int yFactor = my >= 0 ? 1 : -1;
-    foreach(LayoutNodeAtom* l, childs) {		
+    for (LayoutNodeAtom* l : std::as_const(childs)) {		
         QMap< QString, qreal > values = l->finalValues();
         if ( l->algorithmType() != AlgorithmAtom::SpaceAlg ) {
 			debugMsooXml << "NODETYPE: SPACE";
@@ -3262,7 +3309,7 @@ void SnakeAlgorithm::virtualDoLayout()
     qreal dw = 100;
     qreal dh = 100;
     // TODO use direction
-    foreach (LayoutNodeAtom *l, childs) {
+    for (LayoutNodeAtom *l : std::as_const(childs)) {
         if (l->algorithmType() == AlgorithmAtom::SpaceAlg)
             continue; // specs says 'or does nothing' but not under which conditions :-/
         setNodePosition(l, x, y, dw, dh);

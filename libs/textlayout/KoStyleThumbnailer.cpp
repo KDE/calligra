@@ -289,7 +289,7 @@ void KoStyleThumbnailer::setText(const QString &text)
 void KoStyleThumbnailer::removeFromCache(const QString &expr)
 {
     QList<QString> keys = d->thumbnailCache.keys();
-    foreach (const QString &key, keys) {
+    for (const QString &key : std::as_const(keys)) {
         if (key.contains(expr)) {
             d->thumbnailCache.remove(key);
         }

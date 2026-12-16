@@ -75,7 +75,8 @@ public:
         configSelector->blockSignals(true);
 
         int index = 0;
-        foreach (KoFilterEffect *effect, shape->filterEffectStack()->filterEffects()) {
+        const auto effects = shape->filterEffectStack()->filterEffects();
+        for (KoFilterEffect *effect : effects) {
             configSelector->addItem(QString("%1 - ").arg(index) + effect->name());
             index++;
         }

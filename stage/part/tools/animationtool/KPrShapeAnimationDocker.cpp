@@ -322,7 +322,8 @@ void KPrShapeAnimationDocker::syncCanvasWithIndex(const QModelIndex &index)
         return;
     }
 
-    foreach (KoShape *shape, selection->selectedShapes()) {
+    const auto allSelectedShapes = selection->selectedShapes();
+    for (KoShape *shape : allSelectedShapes) {
         shape->update();
     }
 
@@ -451,7 +452,8 @@ KoShape *KPrShapeAnimationDocker::getSelectedShape()
     }
     // Restore last selected shape after an animation preview
     else if (m_lastSelectedShape) {
-        foreach (KoShape *shape, selection->selectedShapes()) {
+        const auto allSelectedShapes = selection->selectedShapes();
+        for (KoShape *shape : allSelectedShapes) {
             shape->update();
         }
         selection->deselectAll();
@@ -465,7 +467,8 @@ KoShape *KPrShapeAnimationDocker::getSelectedShape()
         }
         m_lastSelectedShape = nullptr;
     } else if (!(canvasController->canvas()->shapeManager()->shapes().isEmpty())) {
-        foreach (KoShape *shape, selection->selectedShapes()) {
+        const auto allAllSelectedShapes = selection->selectedShapes();
+        for (KoShape *shape : allAllSelectedShapes) {
             shape->update();
         }
         selection->deselectAll();

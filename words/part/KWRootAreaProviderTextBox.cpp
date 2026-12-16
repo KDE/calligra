@@ -39,7 +39,7 @@ void KWRootAreaProviderTextBox::clearPages(int /*pageNumber*/)
 {
     KoTextDocumentLayout *lay = dynamic_cast<KoTextDocumentLayout *>(frameSet()->document()->documentLayout());
     Q_ASSERT(lay);
-    foreach (KoTextLayoutRootArea *area, m_rootAreaCache) {
+    for (KoTextLayoutRootArea *area : std::as_const(m_rootAreaCache)) {
         releaseAllAfter(area);
         lay->removeRootArea(area);
     }
@@ -47,7 +47,7 @@ void KWRootAreaProviderTextBox::clearPages(int /*pageNumber*/)
 
 void KWRootAreaProviderTextBox::setPageDirty(int /*pageNumber*/)
 {
-    foreach (KoTextLayoutRootArea *rootArea, m_rootAreaCache) {
+    for (KoTextLayoutRootArea *rootArea : std::as_const(m_rootAreaCache)) {
         rootArea->setDirty(); // be sure the root-areas are relayouted
     }
 }
@@ -167,7 +167,8 @@ void KWRootAreaProviderTextBox::doPostLayout(KoTextLayoutRootArea *rootArea, boo
         rootArea->associatedShape()->setSize(newSize);
 
         // transfer the new size to the copy-shapes
-        foreach (KWCopyShape *cs, frameSet()->copyShapes()) {
+        const auto allCopyShapes = frameSet()->copyShapes();
+        for (KWCopyShape *cs : allCopyShapes) {
             cs->setSize(newSize);
         }
     }

@@ -272,7 +272,7 @@ public:
             block = block.next();
         }
         QVector<QTextCharFormat>::Iterator iter = formats.begin();
-        foreach (QTextCursor cursor, cursors) {
+        for (QTextCursor cursor : std::as_const(cursors)) {
             cursor.setCharFormat(*iter);
             ++iter;
         }

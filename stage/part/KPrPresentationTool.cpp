@@ -106,7 +106,7 @@ void KPrPresentationTool::mousePressEvent(KoPointerEvent *event)
 
             m_eventActions = shapeClicked->eventActions();
             if (!m_eventActions.isEmpty()) {
-                foreach (KoEventAction *eventAction, m_eventActions) {
+                for (KoEventAction *eventAction : std::as_const(m_eventActions)) {
                     eventAction->start();
                 }
                 // don't do next step if a action was executed
@@ -212,7 +212,7 @@ void KPrPresentationTool::deactivate()
 
 void KPrPresentationTool::finishEventActions()
 {
-    foreach (KoEventAction *eventAction, m_eventActions) {
+    for (KoEventAction *eventAction : std::as_const(m_eventActions)) {
         eventAction->finish();
     }
 }

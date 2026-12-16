@@ -41,7 +41,8 @@ KoShapeBackgroundCommand::KoShapeBackgroundCommand(const QList<KoShape *> &shape
     , d(new Private())
 {
     d->shapes = shapes;
-    foreach (KoShape *shape, d->shapes) {
+    const auto allShapes = d->shapes;
+    for (KoShape *shape : allShapes) {
         d->addOldFill(shape->background());
         d->addNewFill(fill);
     }
@@ -65,10 +66,11 @@ KoShapeBackgroundCommand::KoShapeBackgroundCommand(const QList<KoShape *> &shape
     , d(new Private())
 {
     d->shapes = shapes;
-    foreach (KoShape *shape, d->shapes) {
+    const auto allShapes = d->shapes;
+    for (KoShape *shape : allShapes) {
         d->addOldFill(shape->background());
     }
-    foreach (QSharedPointer<KoShapeBackground> fill, fills) {
+    for (QSharedPointer<KoShapeBackground> fill : fills) {
         d->addNewFill(fill);
     }
 
@@ -79,7 +81,7 @@ void KoShapeBackgroundCommand::redo()
 {
     KUndo2Command::redo();
     QList<QSharedPointer<KoShapeBackground>>::ConstIterator brushIt = d->newFills.constBegin();
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->setBackground(*brushIt);
         shape->update();
         ++brushIt;
@@ -90,7 +92,7 @@ void KoShapeBackgroundCommand::undo()
 {
     KUndo2Command::undo();
     QList<QSharedPointer<KoShapeBackground>>::ConstIterator brushIt = d->oldFills.constBegin();
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->setBackground(*brushIt);
         shape->update();
         ++brushIt;

@@ -137,7 +137,8 @@ void XFigOdgWriter::storePixelImageFiles()
     // TODO: as mManifestWriter needs full rel path, perhaps drop enterDirectory/leaveDirectory
     mOutputStore->enterDirectory( QLatin1String("Pictures") );
 
-    foreach( const XFigPixelImage* image, mDocument->pixelImages() )
+    const auto allPixelImages = mDocument->pixelImages();
+    for (const XFigPixelImage* image : allPixelImages)
     {
         mOutputStore->open( fileName );
         mOutputStore->write( *image );
@@ -176,7 +177,8 @@ void XFigOdgWriter::storeContentXml()
 
     writeMasterPage();
 
-    foreach (const XFigPage *page, m_Document->pages())
+    const auto allPages = m_Document->pages();
+    for (const XFigPage *page : allPages)
         writePage(page);
 
     m_BodyWriter->endElement(); // office:drawing
@@ -231,7 +233,8 @@ void XFigOdgWriter::writePage(const XFigPage *page)
     m_BodyWriter->addAttribute("draw:master-page-name", m_MasterPageStyleName);
 
     // objects
-    foreach (const XFigAbstractObject *object, page->objects()) {
+    const auto allObjects = page->objects();
+    for (const XFigAbstractObject *object : allObjects) {
         writeObject(object);
     }
 
@@ -273,7 +276,8 @@ void XFigOdgWriter::writeCompoundObject(const XFigCompoundObject *groupObject)
 
     //     writeComment(groupObject);
 
-    foreach (const XFigAbstractObject *object, groupObject->objects()) {
+    const auto allObjects = groupObject->objects();
+    for (const XFigAbstractObject *object : allObjects) {
         writeObject(object);
     }
 

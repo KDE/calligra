@@ -301,7 +301,8 @@ void MusicXmlReader::loadPart(const KoXmlElement &partElement, Part *part)
                         } else if (type == "end") {
                             beams[number].append(lastNote);
                             Chord *startNote = beams[number][0];
-                            foreach (Chord *c, beams[number]) {
+                            const auto cs = beams[number];
+                            for (Chord *c : cs) {
                                 c->setBeam(number, startNote, lastNote);
                             }
                             beams[number].clear();

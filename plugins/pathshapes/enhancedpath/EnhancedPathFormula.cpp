@@ -861,7 +861,7 @@ void EnhancedPathFormula::debugTokens(const TokenList &tokens)
 void EnhancedPathFormula::debugOpcodes()
 {
 #ifndef NDEBUG
-    foreach (const Opcode &c, m_codes) {
+    for (const Opcode &c : std::as_const(m_codes)) {
         QString ctext;
         switch (c.type) {
         case Opcode::Load:

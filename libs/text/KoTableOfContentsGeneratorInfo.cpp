@@ -88,7 +88,7 @@ KoTableOfContentsGeneratorInfo::KoTableOfContentsGeneratorInfo(bool generateEntr
 
 KoTableOfContentsGeneratorInfo::~KoTableOfContentsGeneratorInfo()
 {
-    foreach (const TocEntryTemplate &entryTemplate, m_entryTemplate) {
+    for (const TocEntryTemplate &entryTemplate : std::as_const(m_entryTemplate)) {
         qDeleteAll(entryTemplate.indexEntries);
     }
 }
@@ -97,7 +97,7 @@ void KoTableOfContentsGeneratorInfo::loadOdf(KoTextSharedLoadingData *sharedLoad
 {
     Q_ASSERT(element.localName() == "table-of-content-source" && element.namespaceURI() == KoXmlNS::text);
 
-    foreach (const TocEntryTemplate &entryTemplate, m_entryTemplate) {
+    for (const TocEntryTemplate &entryTemplate : std::as_const(m_entryTemplate)) {
         qDeleteAll(entryTemplate.indexEntries);
     }
     m_entryTemplate.clear();
@@ -214,11 +214,11 @@ void KoTableOfContentsGeneratorInfo::saveOdf(KoXmlWriter *writer) const
 
     m_indexTitleTemplate.saveOdf(writer);
 
-    foreach (const TocEntryTemplate &entry, m_entryTemplate) {
+    for (const TocEntryTemplate &entry : std::as_const(m_entryTemplate)) {
         entry.saveOdf(writer);
     }
 
-    foreach (const IndexSourceStyles &sourceStyle, m_indexSourceStyles) {
+    for (const IndexSourceStyles &sourceStyle : std::as_const(m_indexSourceStyles)) {
         sourceStyle.saveOdf(writer);
     }
 
@@ -239,11 +239,13 @@ KoTableOfContentsGeneratorInfo *KoTableOfContentsGeneratorInfo::clone()
     newToCInfo->m_useOutlineLevel = m_useOutlineLevel;
     newToCInfo->m_indexTitleTemplate = m_indexTitleTemplate;
 
-    foreach (const TocEntryTemplate &tocTemplate, m_entryTemplate) {
+    const auto entryTemplate = m_entryTemplate;
+    for (const TocEntryTemplate &tocTemplate : entryTemplate) {
         newToCInfo->m_entryTemplate.append(tocTemplate);
     }
 
-    foreach (const IndexSourceStyles &indexSourceStyles, m_indexSourceStyles) {
+    const auto allIndexSourceStyles = m_indexSourceStyles;
+    for (const IndexSourceStyles &indexSourceStyles : allIndexSourceStyles) {
         newToCInfo->m_indexSourceStyles.append(indexSourceStyles);
     }
 

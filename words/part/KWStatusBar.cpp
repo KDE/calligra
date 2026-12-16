@@ -235,7 +235,8 @@ KWStatusBar::~KWStatusBar()
     delete m_pageLabel;
     delete m_mousePosLabel;
     delete m_statusLabel;
-    foreach (QWidget *widget, m_zoomWidgets)
+    const auto zoomWidgets = m_zoomWidgets;
+    for (QWidget *widget : zoomWidgets)
         widget->deleteLater();
 
     m_statusbar->setProperty(KWSTATUSBAR, QVariant());

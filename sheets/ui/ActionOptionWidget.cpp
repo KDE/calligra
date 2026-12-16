@@ -196,8 +196,7 @@ QSize GroupFlowLayout::sizeHint() const
 QSize GroupFlowLayout::minimumSize() const
 {
     QSize size;
-    QLayoutItem *item;
-    foreach (item, itemList)
+    for (QLayoutItem *item : std::as_const(itemList))
         size = size.expandedTo(item->minimumSize());
 
     size += QSize(contentsMargins().left() + contentsMargins().right(), contentsMargins().top() + contentsMargins().bottom());
@@ -213,8 +212,7 @@ int GroupFlowLayout::doLayout(const QRect &rect, bool testOnly) const
     int y = effectiveRect.y();
     int lineHeight = 0;
 
-    QLayoutItem *item;
-    foreach (item, itemList) {
+    for (QLayoutItem *item : std::as_const(itemList)) {
         QWidget *wid = item->widget();
         int spaceX = horizontalSpacing();
         if (wid && spaceX == -1)

@@ -25,7 +25,7 @@ MakeRestCommand::MakeRestCommand(MusicShape *shape, Chord *chord)
 
 void MakeRestCommand::redo()
 {
-    foreach (Note *n, m_notes) {
+    for (Note *n : std::as_const(m_notes)) {
         m_chord->removeNote(n, false);
     }
     m_chord->voiceBar()->updateAccidentals();
@@ -35,7 +35,7 @@ void MakeRestCommand::redo()
 
 void MakeRestCommand::undo()
 {
-    foreach (Note *n, m_notes) {
+    for (Note *n : std::as_const(m_notes)) {
         m_chord->addNote(n);
     }
     m_chord->voiceBar()->updateAccidentals();

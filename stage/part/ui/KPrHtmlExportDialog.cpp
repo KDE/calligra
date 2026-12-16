@@ -291,7 +291,7 @@ bool KPrHtmlExportDialog::selectedTemplateIsSystemFavorite()
     const QString writablePath = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation);
     const QStringList paths =
         QStandardPaths::locateAll(QStandardPaths::GenericDataLocation, QStringLiteral("calligrastage/templates/exportHTML"), QStandardPaths::LocateDirectory);
-    foreach (const QString &path, paths) {
+    for (const QString &path : paths) {
         if (!path.startsWith(writablePath)) {
             dir = path;
         }

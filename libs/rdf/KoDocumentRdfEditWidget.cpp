@@ -153,7 +153,8 @@ public:
         int activeSheetIndex = 0;
         kDebug(30015) << "format(), activeSheet:" << activeSheet->name();
 
-        foreach (hKoSemanticStylesheet ss, si->stylesheets()) {
+        const auto allStylesheets = si->stylesheets();
+        for (hKoSemanticStylesheet ss : allStylesheets) {
             m_stylesheets << ss;
             QVariant ud = QVariant::fromValue(ss.data());
             w->addItem(ss->name(), ud);
@@ -161,7 +162,8 @@ public:
                 activeSheetIndex = w->count() - 1;
             }
         }
-        foreach (hKoSemanticStylesheet ss, si->userStylesheets()) {
+        const auto allUserStylesheets = si->userStylesheets();
+        for (hKoSemanticStylesheet ss : allUserStylesheets) {
             m_stylesheets << ss;
             QVariant ud = QVariant::fromValue(ss.data());
             w->addItem(ss->name(), ud);
@@ -191,7 +193,7 @@ public:
     void selectTriples(const QModelIndexList &ml, QItemSelectionModel::SelectionFlags command = QItemSelectionModel::Select)
     {
         Q_UNUSED(command);
-        foreach (const QModelIndex &mi, ml) {
+        for (const QModelIndex &mi : ml) {
             selectTriples(mi);
         }
     }
@@ -199,7 +201,7 @@ public:
     QModelIndexList mapFromSource(QModelIndexList mil) const
     {
         QModelIndexList ret;
-        foreach (const QModelIndex &idx, mil) {
+        for (const QModelIndex &idx : std::as_const(mil)) {
             QModelIndex pidx = m_tripleProxyModel->mapFromSource(idx);
             ret << pidx;
         }
@@ -221,7 +223,7 @@ public:
     QModelIndexList mapToSource(const QModelIndexList proxyList) const
     {
         QModelIndexList ret;
-        foreach (const QModelIndex &idx, proxyList) {
+        for (const QModelIndex &idx : proxyList) {
             QModelIndex sidx = m_tripleProxyModel->mapToSource(idx);
             ret << sidx;
         }
@@ -238,7 +240,8 @@ KoDocumentRdfEditWidget::KoDocumentRdfEditWidget(KoDocumentRdf *docRdf)
     const QString buttonText = i18n("Set For All Existing");
     QGridLayout *styleSheetsGridLayout = d->m_ui->m_styleSheetsGridLayout;
     int row = 0;
-    foreach (const QString &semanticItemName, KoRdfSemanticItemRegistry::instance()->classNames()) {
+    const auto allClassNames = KoRdfSemanticItemRegistry::instance()->classNames();
+    for (const QString &semanticItemName : allClassNames) {
         if (KoRdfSemanticItemRegistry::instance()->isBasic(semanticItemName)) {
             continue;
         }
@@ -309,7 +312,7 @@ bool KoDocumentRdfEditWidget::shouldDialogCloseBeVetoed()
             QModelIndexList invalidList = d->m_tripleModel->invalidStatementList();
             if (!invalidList.isEmpty()) {
                 d->m_ui->m_tripleView->selectionModel()->clear();
-                foreach (QModelIndex idx, invalidList) {
+                for (QModelIndex idx : std::as_const(invalidList)) {
                     QModelIndex pidx = d->mapFromSource(idx);
                     d->m_ui->m_tripleView->selectionModel()->select(pidx, QItemSelectionModel::Select);
                 }
@@ -364,7 +367,7 @@ void KoDocumentRdfEditWidget::showSemanticViewContextMenu(const QPoint &position
         }
     }
     if (actions.count() > 0) {
-        foreach (QAction *a, actions) {
+        for (QAction *a : std::as_const(actions)) {
             menu->addAction(a);
         }
         menu->exec(d->m_ui->m_semanticView->mapToGlobal(position));
@@ -431,7 +434,7 @@ void KoDocumentRdfEditWidget::deleteNamespace()
     QTreeWidget *v = d->m_ui->m_namespaceView;
     QList<QTreeWidgetItem *> sel = v->selectedItems();
     kDebug(30015) << "selection.sz:" << sel.size();
-    foreach (QTreeWidgetItem *item, sel) {
+    for (QTreeWidgetItem *item : std::as_const(sel)) {
         if (KoRdfPrefixMappingTreeWidgetItem *ritem = dynamic_cast<KoRdfPrefixMappingTreeWidgetItem *>(item)) {
             ritem->removeFromMapping();
         }
@@ -461,7 +464,7 @@ void KoDocumentRdfEditWidget::sparqlExecute()
             tableWidget->setColumnCount(bindingNames.size());
             tableWidget->setHorizontalHeaderLabels(bindingNames);
         }
-        foreach (const QString &b, bindingNames) {
+        for (const QString &b : std::as_const(bindingNames)) {
             QString cellText = bs[b].toString();
             QTableWidgetItem *newItem = new QTableWidgetItem(cellText);
             tableWidget->setItem(row, column, newItem);
@@ -496,7 +499,7 @@ void KoDocumentRdfEditWidget::applyStylesheetFromComboBox(QComboBox *comboBox) c
 
     QMap<int, KoDocumentRdf::reflowItem> reflowCol;
     const QList<hKoRdfSemanticItem> semanticItems = KoRdfSemanticItem::fromList(rdf->semanticItems(semanticItemClass));
-    foreach (hKoRdfSemanticItem semanticItem, semanticItems) {
+    for (hKoRdfSemanticItem semanticItem : semanticItems) {
         rdf->insertReflow(reflowCol, semanticItem, ss);
     }
     rdf->applyReflow(reflowCol);
@@ -518,7 +521,7 @@ void KoDocumentRdfEditWidget::onDefaultSheetButtonClicked()
 
 void KoDocumentRdfEditWidget::onDefaultAllSheetButtonClicked()
 {
-    foreach (QComboBox *comboBox, d->m_defaultStylesheetComboBoxMap) {
+    for (QComboBox *comboBox : std::as_const(d->m_defaultStylesheetComboBoxMap)) {
         applyStylesheetFromComboBox(comboBox);
     }
 }

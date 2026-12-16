@@ -57,7 +57,8 @@ KoFormulaTool::~KoFormulaTool()
         m_cursorList.removeAll(m_formulaEditor);
         delete m_formulaEditor;
     }
-    foreach (FormulaEditor *tmp, m_cursorList) {
+    const auto cursorList = m_cursorList;
+    for (FormulaEditor *tmp : cursorList) {
         delete tmp;
     }
 }

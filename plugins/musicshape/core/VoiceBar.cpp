@@ -31,7 +31,8 @@ VoiceBar::VoiceBar(Bar *bar)
 
 VoiceBar::~VoiceBar()
 {
-    Q_FOREACH (VoiceElement *me, d->elements)
+    const auto allElements = d->elements;
+    for (VoiceElement *me : allElements)
         delete me;
     delete d;
 }

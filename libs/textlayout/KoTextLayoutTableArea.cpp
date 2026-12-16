@@ -513,7 +513,7 @@ void KoTextLayoutTableArea::layoutColumns()
             // If not table width was defined then we need to scale down the fixed size columns so they match
             // into the width of the table.
             qreal diff = (-availableWidth) / qreal(fixedWidthColumns.count());
-            foreach (int col, fixedWidthColumns) {
+            for (int col : std::as_const(fixedWidthColumns)) {
                 d->columnWidths[col] = qMax(qreal(0.0), d->columnWidths[col] - diff);
             }
         }
@@ -528,7 +528,7 @@ void KoTextLayoutTableArea::layoutColumns()
     }
 
     // Relative column widths have now been summed up and can be distributed.
-    foreach (int col, relativeWidthColumns) {
+    for (int col : std::as_const(relativeWidthColumns)) {
         KoTableColumnStyle columnStyle = d->carsManager.columnStyle(col);
         if (columnStyle.hasProperty(KoTableColumnStyle::RelativeColumnWidth) || columnStyle.hasProperty(KoTableColumnStyle::ColumnWidth)) {
             d->columnWidths[col] = qMax<qreal>(columnStyle.relativeColumnWidth() * availableWidth / relativeWidthSum, 0.0);
@@ -1013,7 +1013,7 @@ void KoTextLayoutTableArea::paintCell(QPainter *painter,
 
     // Possibly paint the selection of the entire cell
     if (context.showSelections) {
-        foreach (const QAbstractTextDocumentLayout::Selection &selection, context.textContext.selections) {
+        for (const QAbstractTextDocumentLayout::Selection &selection : std::as_const(context.textContext.selections)) {
             QTextTableCell startTableCell = d->table->cellAt(selection.cursor.selectionStart());
             QTextTableCell endTableCell = d->table->cellAt(selection.cursor.selectionEnd());
 

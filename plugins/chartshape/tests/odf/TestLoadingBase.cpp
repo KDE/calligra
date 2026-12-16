@@ -87,10 +87,10 @@ void LoadingTests::testLegendElements(QStringList labels)
     QCOMPARE(m_chart->legend()->kdLegend()->datasetCount(), (unsigned int)labels.count());
 
     QList<KChart::AbstractDiagram *> diagrams = m_chart->legend()->kdLegend()->diagrams();
-    foreach (KChart::AbstractDiagram *diagram, diagrams) {
+    for (KChart::AbstractDiagram *diagram : std::as_const(diagrams)) {
         QVERIFY(diagram);
         QStringList diagramLabels = diagram->datasetLabels();
-        foreach (const QString &diagramLabel, diagramLabels) {
+        for (const QString &diagramLabel : std::as_const(diagramLabels)) {
             QVERIFY(!labels.isEmpty());
             QCOMPARE(diagramLabel, labels.takeFirst());
         }

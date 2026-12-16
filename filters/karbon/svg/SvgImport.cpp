@@ -148,7 +148,7 @@ void SvgImport::buildDocument(const QList<KoShape *> &toplevelShapes, const QLis
     KoPAPageBase *page = m_document->pages().first();
     // if we have only top level groups, make them layers
     bool onlyTopLevelGroups = true;
-    foreach (KoShape *shape, toplevelShapes) {
+    for (KoShape *shape : toplevelShapes) {
         if (!dynamic_cast<KoShapeGroup *>(shape) || shape->filterEffectStack()) {
             onlyTopLevelGroups = false;
             break;
@@ -159,7 +159,7 @@ void SvgImport::buildDocument(const QList<KoShape *> &toplevelShapes, const QLis
         oldLayer = dynamic_cast<KoShapeLayer *>(page->shapes().first());
     }
     if (onlyTopLevelGroups) {
-        foreach (KoShape *shape, toplevelShapes) {
+        for (KoShape *shape : toplevelShapes) {
             // ungroup toplevel groups
             KoShapeGroup *group = dynamic_cast<KoShapeGroup *>(shape);
             QList<KoShape *> children = group->shapes();
@@ -167,7 +167,7 @@ void SvgImport::buildDocument(const QList<KoShape *> &toplevelShapes, const QLis
             cmd.redo();
 
             KoShapeLayer *layer = new KoShapeLayer();
-            foreach (KoShape *child, children) {
+            for (KoShape *child : std::as_const(children)) {
                 layer->addShape(child);
             }
             if (!group->name().isEmpty()) {
@@ -180,7 +180,7 @@ void SvgImport::buildDocument(const QList<KoShape *> &toplevelShapes, const QLis
         }
     } else {
         KoShapeLayer *layer = new KoShapeLayer();
-        foreach (KoShape *shape, toplevelShapes) {
+        for (KoShape *shape : toplevelShapes) {
             layer->addShape(shape);
         }
         page->addShape(layer);

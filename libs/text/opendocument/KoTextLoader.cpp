@@ -708,12 +708,12 @@ void KoTextLoader::loadList(const KoXmlElement &element, QTextCursor &cursor)
 
     // Iterate over list items and add them to the textlist
     bool firstTime = true;
-    foreach (e, childElementsList) {
-        if (e.localName() != "removed-content") {
+    for (const KoXmlElement &item : std::as_const(childElementsList)) {
+        if (item.localName() != "removed-content") {
             if (!firstTime && !numberedParagraph)
                 cursor.insertBlock(d->defaultBlockFormat, d->defaultCharFormat);
             firstTime = false;
-            loadListItem(e, cursor, level);
+            loadListItem(item, cursor, level);
         }
     }
 
@@ -1278,7 +1278,7 @@ void KoTextLoader::loadTable(const KoXmlElement &tableElem, QTextCursor &cursor)
     }
 
     // Finally create spans
-    foreach (const QRect &span, spanStore) {
+    for (const QRect &span : std::as_const(spanStore)) {
         tbl->mergeCells(span.y(), span.x(), span.height(), span.width()); // for some reason Qt takes row, column
     }
     cursor = tbl->lastCursorPosition();

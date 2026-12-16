@@ -29,7 +29,7 @@ ShapeRotateStrategy::ShapeRotateStrategy(KoToolBase *tool, const QPointF &clicke
 
     // FIXME: This test is also done in DefaultTool, so it should also be responsible for setting the shapes to operate on
     QList<KoShape *> selectedShapes = tool->canvas()->shapeManager()->selection()->selectedShapes(KoFlake::StrippedSelection);
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (shape->allowedInteraction(KoShape::RotationAllowed, false)) {
             m_selectedShapes << shape;
             if (m_selectedShapes.count() == 1) {
@@ -71,7 +71,7 @@ void ShapeRotateStrategy::handleMouseMove(const QPointF &point, Qt::KeyboardModi
 
     QTransform applyMatrix = matrix * m_rotationMatrix.inverted();
     m_rotationMatrix = matrix;
-    foreach (KoShape *shape, m_selectedShapes) {
+    for (KoShape *shape : std::as_const(m_selectedShapes)) {
         shape->update();
         shape->applyAbsoluteTransformation(applyMatrix);
         shape->update();
@@ -87,7 +87,7 @@ void ShapeRotateStrategy::handleCustomEvent(KoPointerEvent *event)
     matrix.translate(-m_rotationCenter.x(), -m_rotationCenter.y());
 
     m_rotationMatrix *= matrix;
-    foreach (KoShape *shape, m_selectedShapes) {
+    for (KoShape *shape : std::as_const(m_selectedShapes)) {
         shape->update();
         shape->applyAbsoluteTransformation(matrix);
         shape->update();
@@ -104,7 +104,7 @@ void ShapeRotateStrategy::rotateBy(qreal angle)
 
     QTransform applyMatrix = matrix * m_rotationMatrix.inverted();
     m_rotationMatrix = matrix;
-    foreach (KoShape *shape, m_selectedShapes) {
+    for (KoShape *shape : std::as_const(m_selectedShapes)) {
         shape->update();
         shape->applyAbsoluteTransformation(applyMatrix);
         shape->update();
@@ -132,7 +132,7 @@ KUndo2Command *ShapeRotateStrategy::createCommand()
 {
     QVector<QTransform> newTransforms;
     newTransforms.reserve(m_selectedShapes.count());
-    foreach (KoShape *shape, m_selectedShapes)
+    for (KoShape *shape : std::as_const(m_selectedShapes))
         newTransforms << shape->transformation();
 
     qInfo() << Q_FUNC_INFO << m_rotationMatrix;

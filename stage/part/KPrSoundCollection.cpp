@@ -39,7 +39,8 @@ void KPrSoundCollection::addSound(KPrSoundData *image)
 
 void KPrSoundCollection::removeSound(KPrSoundData *image)
 {
-    foreach (KPrSoundData *data, d->sounds) {
+    const auto allSounds = d->sounds;
+    for (KPrSoundData *data : allSounds) {
         if (data->operator==(*image)) {
             d->sounds.removeAll(data);
             delete data;
@@ -49,7 +50,7 @@ void KPrSoundCollection::removeSound(KPrSoundData *image)
 
 KPrSoundData *KPrSoundCollection::findSound(const QString &title)
 {
-    foreach (KPrSoundData *sound, d->sounds) {
+    for (KPrSoundData *sound : std::as_const(d->sounds)) {
         if (sound->title() == title) {
             return sound;
         }
@@ -62,7 +63,7 @@ QStringList KPrSoundCollection::titles()
     QStringList list;
     list.reserve(d->sounds.size());
 
-    foreach (KPrSoundData *sound, d->sounds) {
+    for (KPrSoundData *sound : std::as_const(d->sounds)) {
         list << sound->title();
     }
     return list;
@@ -71,7 +72,7 @@ QStringList KPrSoundCollection::titles()
 // TODO move to loading of the actual element using the sound
 bool KPrSoundCollection::completeLoading(KoStore *store)
 {
-    foreach (KPrSoundData *sound, d->sounds) {
+    for (KPrSoundData *sound : std::as_const(d->sounds)) {
         if (!store->open(sound->storeHref()))
             return false;
         bool ok = sound->loadFromFile(new KoStoreDevice(store));
@@ -87,7 +88,7 @@ bool KPrSoundCollection::completeLoading(KoStore *store)
 bool KPrSoundCollection::completeSaving(KoStore *store, KoXmlWriter *manifestWriter, KoShapeSavingContext *context)
 {
     Q_UNUSED(context);
-    foreach (KPrSoundData *sound, d->sounds) {
+    for (KPrSoundData *sound : std::as_const(d->sounds)) {
         if (sound->isTaggedForSaving()) {
             if (!store->open(sound->storeHref()))
                 return false;

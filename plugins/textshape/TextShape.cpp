@@ -223,7 +223,8 @@ void TextShape::saveOdf(KoShapeSavingContext &context) const
     int index = -1;
     if (lay) {
         int i = 0;
-        foreach (KoShape *shape, lay->shapes()) {
+        const auto allShapes = lay->shapes();
+        for (KoShape *shape : allShapes) {
             if (shape == this) {
                 index = i;
             } else if (index >= 0) {

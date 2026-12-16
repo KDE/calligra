@@ -321,7 +321,8 @@ QImage KWPage::thumbnail(const QSize &size, KoShapeManager *shapeManager, bool a
 
     zoomHandler.setZoom(zoom);
 
-    foreach (KoShape *shape, shapeManager->shapes()) {
+    const auto allShapes = shapeManager->shapes();
+    for (KoShape *shape : allShapes) {
         shape->waitUntilReady(zoomHandler, false);
     }
 

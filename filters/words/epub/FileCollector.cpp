@@ -129,7 +129,7 @@ QList<FileCollector::FileInfo *> FileCollector::files() const
 KoFilter::ConversionStatus FileCollector::writeFiles(KoStore *store)
 {
     // Write contents of added files.
-    foreach (FileInfo *file, d->m_files) {
+    for (FileInfo *file : std::as_const(d->m_files)) {
         if (!store->open(file->m_fileName)) {
             debugSharedExport << "Can not create" << file->m_fileName;
             return KoFilter::CreationError;

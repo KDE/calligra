@@ -187,14 +187,16 @@ void KWViewModeNormal::updatePageCache()
     }
 
     m_pageSpreadMode = false;
-    foreach (const KWPage &page, m_pageManager->pages()) {
+    const auto allAllPages = m_pageManager->pages();
+    for (const KWPage &page : allAllPages) {
         Q_UNUSED(page);
     }
     m_pageTops.clear();
     qreal width = 0.0, bottom = 0.0;
     if (m_pageSpreadMode) { // two pages next to each other per row
         qreal top = 0.0, last = 0.0, halfWidth = 0.0;
-        foreach (const KWPage &page, m_pageManager->pages()) {
+        const auto allPages = m_pageManager->pages();
+        for (const KWPage &page : allPages) {
             switch (page.pageSide()) {
             case KWPage::Left:
                 m_pageTops.append(top);
@@ -219,7 +221,8 @@ void KWViewModeNormal::updatePageCache()
         }
     } else { // each page on a row
         qreal top = 0.0;
-        foreach (const KWPage &page, m_pageManager->pages()) {
+        const auto allPagesCopy = m_pageManager->pages();
+        for (const KWPage &page : allPagesCopy) {
             m_pageTops.append(top);
             top += page.height() + GAP;
             width = qMax(width, page.width());
@@ -262,7 +265,7 @@ QPointF KWViewModeNormal::viewToDocument(const QPointF &point, KoViewConverter *
     QPointF clippedPoint(qMax(qreal(0.0), point.x()), qMax(qreal(0.0), point.y()));
     QPointF translated = viewConverter->viewToDocument(clippedPoint);
     int pageNumber = 0;
-    foreach (qreal top, m_pageTops) {
+    for (qreal top : std::as_const(m_pageTops)) {
         if (translated.y() < top)
             break;
         pageNumber++;

@@ -277,7 +277,7 @@ Axis::Private::~Private()
 
     delete kdAxis;
 
-    foreach (DataSet *dataSet, dataSets)
+    for (DataSet *dataSet : std::as_const(dataSets))
         dataSet->setAttachedAxis(nullptr);
 }
 
@@ -448,7 +448,8 @@ void Axis::Private::createBarDiagram()
     kdPlane->addDiagram(kdBarDiagram);
 
     Q_ASSERT(plotArea);
-    foreach (Axis *axis, plotArea->axes()) {
+    const auto allAxes = plotArea->axes();
+    for (Axis *axis : allAxes) {
         if (axis->isVisible() && axis->dimension() == XAxisDimension) {
             kdBarDiagram->addAxis(axis->kdAxis());
             axis->registerDiagram(kdBarDiagram);
@@ -493,7 +494,8 @@ void Axis::Private::createLineDiagram()
     kdPlane->addDiagram(kdLineDiagram);
 
     Q_ASSERT(plotArea);
-    foreach (Axis *axis, plotArea->axes()) {
+    const auto allAxes = plotArea->axes();
+    for (Axis *axis : allAxes) {
         if (axis->isVisible() && axis->dimension() == XAxisDimension) {
             kdLineDiagram->addAxis(axis->kdAxis());
             axis->registerDiagram(kdLineDiagram);
@@ -546,7 +548,8 @@ void Axis::Private::createAreaDiagram()
     kdPlane->addDiagram(kdAreaDiagram);
 
     Q_ASSERT(plotArea);
-    foreach (Axis *axis, plotArea->axes()) {
+    const auto allAxes = plotArea->axes();
+    for (Axis *axis : allAxes) {
         if (axis->isVisible() && axis->dimension() == XAxisDimension) {
             kdAreaDiagram->addAxis(axis->kdAxis());
             axis->registerDiagram(kdAreaDiagram);
@@ -664,7 +667,8 @@ void Axis::Private::createScatterDiagram()
     }
     kdPlane->addDiagram(kdScatterDiagram);
 
-    foreach (Axis *axis, plotArea->axes()) {
+    const auto allAxes = plotArea->axes();
+    for (Axis *axis : allAxes) {
         if (axis->isVisible() && axis->dimension() == XAxisDimension) {
             kdScatterDiagram->addAxis(axis->kdAxis());
             axis->registerDiagram(kdScatterDiagram);
@@ -716,7 +720,8 @@ void Axis::Private::createStockDiagram()
     kdPlane->addDiagram(kdStockDiagram);
 
     Q_ASSERT(plotArea);
-    foreach (Axis *axis, plotArea->axes()) {
+    const auto allAxes = plotArea->axes();
+    for (Axis *axis : allAxes) {
         if (axis->isVisible() && axis->dimension() == XAxisDimension) {
             kdStockDiagram->addAxis(axis->kdAxis());
             axis->registerDiagram(kdStockDiagram);
@@ -741,7 +746,8 @@ void Axis::Private::createBubbleDiagram()
 
     kdPlane->addDiagram(kdBubbleDiagram);
 
-    foreach (Axis *axis, plotArea->axes()) {
+    const auto allAxes = plotArea->axes();
+    for (Axis *axis : allAxes) {
         // if (axis->dimension() == XAxisDimension)
         if (axis->isVisible() && axis->dimension() == XAxisDimension) {
             kdBubbleDiagram->addAxis(axis->kdAxis());
@@ -992,7 +998,7 @@ bool Axis::detachDataSet(DataSet *dataSet, bool silent)
 void Axis::clearDataSets()
 {
     QList<DataSet *> list = d->dataSets;
-    foreach (DataSet *dataSet, list)
+    for (DataSet *dataSet : std::as_const(list))
         detachDataSet(dataSet, true);
 }
 
@@ -1557,7 +1563,8 @@ QString Axis::name() const
         break;
     }
     int i = 1;
-    foreach (Axis *axis, d->plotArea->axes()) {
+    const auto allAxes = d->plotArea->axes();
+    for (Axis *axis : allAxes) {
         if (axis == this)
             break;
         if (axis->dimension() == dimension())
@@ -1747,7 +1754,7 @@ void Axis::plotAreaChartTypeChanged(ChartType newChartType)
         //        handle that in some other way.
         Q_ASSERT(newModel);
 
-        foreach (DataSet *dataSet, d->dataSets) {
+        for (DataSet *dataSet : std::as_const(d->dataSets)) {
             // if (dataSet->chartType() != LastChartType) {
             dataSet->setChartType(LastChartType);
             dataSet->setChartSubType(NoChartSubtype);
@@ -1761,7 +1768,7 @@ void Axis::plotAreaChartTypeChanged(ChartType newChartType)
         KChartModel *oldModel = dynamic_cast<KChartModel *>(oldDiagram->model());
         Q_ASSERT(oldModel);
 
-        foreach (DataSet *dataSet, d->dataSets) {
+        for (DataSet *dataSet : std::as_const(d->dataSets)) {
             if (dataSet->chartType() != LastChartType) {
                 continue;
             }
@@ -1877,7 +1884,7 @@ void Axis::plotAreaChartSubTypeChanged(ChartSubtype subType)
     default:;
         // FIXME: Implement more chart types
     }
-    Q_FOREACH (DataSet *set, d->dataSets) {
+    for (DataSet *set : std::as_const(d->dataSets)) {
         set->setChartType(d->plotAreaChartType);
         set->setChartSubType(subType);
     }

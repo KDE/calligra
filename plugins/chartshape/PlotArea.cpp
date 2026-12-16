@@ -312,16 +312,17 @@ void PlotArea::proxyModelStructureChanged()
     QList<DataSet *> dataSets = proxyModel()->dataSets();
 
     // Remember to what y axis each data set belongs
-    foreach (DataSet *dataSet, dataSets)
+    for (DataSet *dataSet : std::as_const(dataSets))
         attachedAxes.insert(dataSet, dataSet->attachedAxis());
 
     // Proxy structure and thus data sets changed, drop old state and
     // clear all axes of data sets
-    foreach (Axis *axis, axes())
+    const auto allAxes = axes();
+    for (Axis *axis : allAxes)
         axis->clearDataSets();
 
     // Now add the new list of data sets to the axis they belong to
-    foreach (DataSet *dataSet, dataSets) {
+    for (DataSet *dataSet : std::as_const(dataSets)) {
         xAxis()->attachDataSet(dataSet);
         // If they weren't assigned to a y axis before, use default y axis
         if (attachedAxes[dataSet])
@@ -348,7 +349,7 @@ QList<DataSet *> PlotArea::dataSets() const
 
 Axis *PlotArea::xAxis() const
 {
-    foreach (Axis *axis, d->axes) {
+    for (Axis *axis : std::as_const(d->axes)) {
         if (axis->dimension() == XAxisDimension)
             return axis;
     }
@@ -358,7 +359,7 @@ Axis *PlotArea::xAxis() const
 
 Axis *PlotArea::yAxis() const
 {
-    foreach (Axis *axis, d->axes) {
+    for (Axis *axis : std::as_const(d->axes)) {
         if (axis->dimension() == YAxisDimension)
             return axis;
     }
@@ -370,7 +371,7 @@ Axis *PlotArea::secondaryXAxis() const
 {
     bool firstXAxisFound = false;
 
-    foreach (Axis *axis, d->axes) {
+    for (Axis *axis : std::as_const(d->axes)) {
         if (axis->dimension() == XAxisDimension) {
             if (firstXAxisFound)
                 return axis;
@@ -386,7 +387,7 @@ Axis *PlotArea::secondaryYAxis() const
 {
     bool firstYAxisFound = false;
 
-    foreach (Axis *axis, d->axes) {
+    for (Axis *axis : std::as_const(d->axes)) {
         if (axis->dimension() == YAxisDimension) {
             if (firstYAxisFound)
                 return axis;
@@ -454,7 +455,7 @@ bool PlotArea::addAxis(Axis *axis)
 
     if (axis->dimension() == XAxisDimension) {
         // let each axis know about the other axis
-        foreach (Axis *_axis, d->axes) {
+        for (Axis *_axis : std::as_const(d->axes)) {
             if (_axis->isVisible())
                 _axis->registerAxis(axis);
         }
@@ -530,7 +531,7 @@ CoordinatePlaneList PlotArea::Private::coordinatePlanesForChartType(ChartType ty
 void PlotArea::Private::autoHideAxisTitles()
 {
     automaticallyHiddenAxisTitles.clear();
-    foreach (Axis *axis, axes) {
+    for (Axis *axis : std::as_const(axes)) {
         if (axis->title()->isVisible()) {
             axis->title()->setVisible(false);
             automaticallyHiddenAxisTitles.append(axis->title());
@@ -548,7 +549,7 @@ void PlotArea::setChartType(ChartType type)
     if (!isPolar(d->chartType) && isPolar(type)) {
         d->autoHideAxisTitles();
     } else if (isPolar(d->chartType) && !isPolar(type)) {
-        foreach (KoShape *title, d->automaticallyHiddenAxisTitles) {
+        for (KoShape *title : std::as_const(d->automaticallyHiddenAxisTitles)) {
             title->setVisible(true);
         }
         d->automaticallyHiddenAxisTitles.clear();
@@ -570,16 +571,16 @@ void PlotArea::setChartType(ChartType type)
     // plane, otherwise KChart will come down crashing on us. Note that
     // removing a plane that's not in the chart is not a problem.
     planesToRemove << d->kdCartesianPlaneSecondary << d->kdCartesianPlanePrimary << d->kdPolarPlane << d->kdRadarPlane;
-    foreach (KChart::AbstractCoordinatePlane *plane, planesToRemove)
+    for (KChart::AbstractCoordinatePlane *plane : std::as_const(planesToRemove))
         d->kdChart->takeCoordinatePlane(plane);
     CoordinatePlaneList newPlanes = d->coordinatePlanesForChartType(type);
-    foreach (KChart::AbstractCoordinatePlane *plane, newPlanes)
+    for (KChart::AbstractCoordinatePlane *plane : std::as_const(newPlanes))
         d->kdChart->addCoordinatePlane(plane);
     Q_ASSERT(d->kdChart->coordinatePlanes() == newPlanes);
 
     d->chartType = type;
 
-    foreach (Axis *axis, d->axes) {
+    for (Axis *axis : std::as_const(d->axes)) {
         axis->plotAreaChartTypeChanged(type);
     }
     if (type == CircleChartType || type == RingChartType) {
@@ -595,7 +596,7 @@ void PlotArea::setChartSubType(ChartSubtype subType)
 {
     d->chartSubtype = subType;
 
-    foreach (Axis *axis, d->axes) {
+    for (Axis *axis : std::as_const(d->axes)) {
         axis->plotAreaChartSubTypeChanged(subType);
     }
 }
@@ -604,7 +605,7 @@ void PlotArea::setThreeD(bool threeD)
 {
     d->threeD = threeD;
 
-    foreach (Axis *axis, d->axes)
+    for (Axis *axis : std::as_const(d->axes))
         axis->setThreeD(threeD);
 
     requestRepaint();
@@ -613,7 +614,7 @@ void PlotArea::setThreeD(bool threeD)
 void PlotArea::setVertical(bool vertical)
 {
     d->vertical = vertical;
-    foreach (Axis *axis, d->axes)
+    for (Axis *axis : std::as_const(d->axes))
         axis->plotAreaIsVerticalChanged();
 }
 
@@ -855,8 +856,9 @@ bool PlotArea::loadOdf(const KoXmlElement &plotAreaElement, KoShapeLoadingContex
     }
 
     // Connect axes to datasets and cleanup
-    foreach (DataSet *ds, d->shape->proxyModel()->dataSets()) {
-        foreach (Axis *axis, d->axes) {
+    const auto allDataSets = d->shape->proxyModel()->dataSets();
+    for (DataSet *ds : allDataSets) {
+        for (Axis *axis : std::as_const(d->axes)) {
             if (axis->name() == ds->axisName()) {
                 axis->attachDataSet(ds);
             }
@@ -866,7 +868,7 @@ bool PlotArea::loadOdf(const KoXmlElement &plotAreaElement, KoShapeLoadingContex
     if (isPolar(d->chartType)) {
         d->autoHideAxisTitles();
     }
-    foreach (Axis *axis, d->axes) {
+    for (Axis *axis : std::as_const(d->axes)) {
         axis->setName(QString());
     }
 
@@ -961,7 +963,7 @@ void PlotArea::saveOdf(KoShapeSavingContext &context) const
     // Done with the attributes, start writing the children.
 
     // Save the axes.
-    foreach (Axis *axis, d->axes) {
+    for (Axis *axis : std::as_const(d->axes)) {
         axis->saveOdf(context);
     }
 
@@ -1182,7 +1184,7 @@ void PlotArea::plotAreaUpdate()
         updateKChartStockAttributes();
     }
     requestRepaint();
-    foreach (Axis *axis, d->axes)
+    for (Axis *axis : std::as_const(d->axes))
         axis->update();
 
     KoShape::update();

@@ -143,7 +143,7 @@ QList<QPair<QString, bool>> KPrPageEffectFactory::tags() const
 QMultiMap<QString, int> KPrPageEffectFactory::subTypesByName() const
 {
     QMultiMap<QString, int> nameToType;
-    foreach (const int subType, d->subTypes) {
+    for (const int subType : std::as_const(d->subTypes)) {
         nameToType.insert(subTypeName(subType), subType);
     }
     return nameToType;

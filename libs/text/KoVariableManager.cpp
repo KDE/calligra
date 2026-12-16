@@ -169,7 +169,8 @@ void KoVariableManager::saveOdf(KoXmlWriter *bodyWriter)
         return;
     }
     bodyWriter->startElement("text:user-field-decls");
-    foreach (const QString &name, userVariables()) {
+    const auto allUserVariables = userVariables();
+    for (const QString &name : allUserVariables) {
         bodyWriter->startElement("text:user-field-decl");
         bodyWriter->addAttribute("text:name", name);
         QByteArray tag;

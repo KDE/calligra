@@ -28,7 +28,8 @@ public:
         if (m_tree) {
             tree->sortItems(1, Qt::DescendingOrder);
 
-            foreach (const QString &semanticClass, KoRdfSemanticItemRegistry::instance()->classNames()) {
+            const auto allClassNames = KoRdfSemanticItemRegistry::instance()->classNames();
+            for (const QString &semanticClass : allClassNames) {
                 QTreeWidgetItem *treeWidgetItem = new QTreeWidgetItem(tree);
                 treeWidgetItem->setText(0, KoRdfSemanticItemRegistry::instance()->classDisplayName(semanticClass));
                 tree->expandItem(treeWidgetItem);
@@ -122,7 +123,7 @@ void KoRdfSemanticTreePrivate::update(KoDocumentRdf *rdf, QSharedPointer<Soprano
         }
 
         const QList<hKoRdfSemanticItem> semanticItems = KoRdfSemanticItem::fromList(rdf->semanticItems(semanticClass, model));
-        foreach (hKoRdfSemanticItem semanticItem, semanticItems) {
+        for (hKoRdfSemanticItem semanticItem : semanticItems) {
             KoRdfSemanticTreeWidgetItem *item = semanticItem->createQTreeWidgetItem(treeWidgetItem);
             if (!item) { // FIXME: add this cuz rdf info dialog is crashing. I don't want to implement QTreeWidgetItem for AuthorSection
                 continue;

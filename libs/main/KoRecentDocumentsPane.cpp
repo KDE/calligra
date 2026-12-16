@@ -51,7 +51,7 @@ public:
 
     ~KoRecentDocumentsPanePrivate()
     {
-        foreach (KJob *job, m_previewJobs)
+        for (KJob *job : std::as_const(m_previewJobs))
             job->kill();
     }
 

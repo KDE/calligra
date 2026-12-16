@@ -393,7 +393,7 @@ void TestShapeAnimations::createAnimationTree(KPrShapeAnimations *animations)
     subStep4->addAnimation(m_animation[6]);
     subStep5->addAnimation(m_animation[7]);
     subStep5->addAnimation(m_animation[8]);
-    foreach (MockShapeAnimation *animation, m_animation) {
+    for (MockShapeAnimation *animation : std::as_const(m_animation)) {
         animation->setBeginTime(0);
         animation->setGlobalDuration(1);
     }
@@ -422,7 +422,7 @@ void TestShapeAnimations::createAnimationTree(KPrShapeAnimations *animations)
 
 void TestShapeAnimations::cleanStepSubStepData()
 {
-    foreach (MockShapeAnimation *animation, m_animation) {
+    for (MockShapeAnimation *animation : std::as_const(m_animation)) {
         animation->setStep(nullptr);
         animation->setSubStep(nullptr);
         animation->setStepIndex(-1);

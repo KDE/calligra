@@ -44,7 +44,7 @@ public:
         cursor.mergeBlockCharFormat(m_deltaCharFormat);
 
         QList<QTextCharFormat>::ConstIterator it = m_formats.constBegin();
-        foreach (QTextCursor cursor, m_cursors) {
+        for (QTextCursor cursor : std::as_const(m_cursors)) {
             cursor.setCharFormat(*it);
             ++it;
         }

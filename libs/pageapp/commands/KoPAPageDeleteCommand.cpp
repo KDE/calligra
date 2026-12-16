@@ -38,7 +38,7 @@ KoPAPageDeleteCommand::KoPAPageDeleteCommand(KoPADocument *document, const QList
     Q_ASSERT(m_document->pages().count() > pages.count());
     int index = -1;
 
-    foreach (KoPAPageBase *page, pages) {
+    for (KoPAPageBase *page : pages) {
         Q_ASSERT(page);
         index = m_document->pageIndex(page);
         Q_ASSERT(index != -1);
@@ -65,7 +65,7 @@ void KoPAPageDeleteCommand::redo()
     KUndo2Command::redo();
     int index = -1;
 
-    foreach (KoPAPageBase *page, m_pages) {
+    for (KoPAPageBase *page : std::as_const(m_pages)) {
         index = m_document->takePage(page);
         Q_ASSERT(index != -1);
     }

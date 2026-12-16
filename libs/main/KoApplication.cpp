@@ -106,7 +106,8 @@ public:
                 QRect r(QPoint(), m_splash->size());
                 m_splash->move(QGuiApplication::screens().at(0)->geometry().center() - r.center());
                 m_splash->setWindowTitle(qAppName());
-                foreach (QObject *o, m_splash->children()) {
+                const auto os = m_splash->children();
+                for (QObject *o : os) {
                     QWidget *w = qobject_cast<QWidget *>(o);
                     if (w && w->isHidden()) {
                         w->setVisible(true);
@@ -345,7 +346,8 @@ bool KoApplication::start()
         // all running instances of our application -- bit hackish, but we cannot get at the dbus name here, for some reason
         QDBusReply<QStringList> reply = QDBusConnection::sessionBus().interface()->registeredServiceNames();
 
-        foreach (const QString &name, reply.value()) {
+        const auto names = reply.value();
+        for (const QString &name : names) {
             if (name.contains(part->componentData().componentName())) {
                 // we got another instance of ourselves running, let's get the pid
                 QString pid = name.split('-').last();
@@ -357,7 +359,8 @@ bool KoApplication::start()
 #endif
 
         // remove the autosave files that are saved for other, open instances of ourselves
-        foreach (const QString &autoSaveFileName, autoSaveFiles) {
+        const auto autoSaveFileNames = autoSaveFiles;
+        for (const QString &autoSaveFileName : autoSaveFileNames) {
             if (!QFile::exists(autosaveDir.absolutePath() + QDir::separator() + autoSaveFileName)) {
                 autoSaveFiles.removeAll(autoSaveFileName);
                 continue;
@@ -376,7 +379,7 @@ bool KoApplication::start()
             KoAutoSaveRecoveryDialog dlg(autoSaveFiles);
             if (dlg.exec() == QDialog::Accepted) {
                 QStringList filesToRecover = dlg.recoverableFiles();
-                foreach (const QString &autoSaveFileName, autoSaveFiles) {
+                for (const QString &autoSaveFileName : std::as_const(autoSaveFiles)) {
                     if (!filesToRecover.contains(autoSaveFileName)) {
                         // remove the files the user didn't want to recover
                         QFile::remove(autosaveDir.absolutePath() + QDir::separator() + autoSaveFileName);
@@ -403,7 +406,7 @@ bool KoApplication::start()
 
             // And then for the other autosave files, we copy & paste the code
             // and loop through them.
-            foreach (const QString &autoSaveFile, autoSaveFiles) {
+            for (const QString &autoSaveFile : std::as_const(autoSaveFiles)) {
                 // For now create an empty document
                 QString errorMsg;
                 KoPart *part = entry.createKoPart(&errorMsg);

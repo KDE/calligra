@@ -92,13 +92,15 @@ void KoTextWriter::Private::writeBlocks(QTextDocument *document,
     cur.setPosition(from);
     while (to == -1 || cur.position() <= to) {
         if (cur.block().position() >= from) { // Begin of the block is inside selection.
-            foreach (const KoSection *sec, KoSectionUtils::sectionStartings(cur.blockFormat())) {
+            const auto secs = KoSectionUtils::sectionStartings(cur.blockFormat());
+            for (const KoSection *sec : secs) {
                 sectionNamesStack.push_back(sec->name());
             }
         }
 
         if (to == -1 || cur.block().position() + cur.block().length() - 1 <= to) { // End of the block is inside selection.
-            foreach (const KoSectionEnd *sec, KoSectionUtils::sectionEndings(cur.blockFormat())) {
+            const auto allSecs = KoSectionUtils::sectionEndings(cur.blockFormat());
+            for (const KoSectionEnd *sec : allSecs) {
                 if (!sectionNamesStack.empty() && sectionNamesStack.top() == sec->name()) {
                     sectionNamesStack.pop();
                     entireWithinSectionNames.insert(sec->name());
@@ -123,7 +125,8 @@ void KoTextWriter::Private::writeBlocks(QTextDocument *document,
 
         QTextBlockFormat format = block.blockFormat();
 
-        foreach (const KoSection *section, KoSectionUtils::sectionStartings(format)) {
+        const auto allSectionStartings = KoSectionUtils::sectionStartings(format);
+        for (const KoSection *section : allSectionStartings) {
             // We are writing in only sections, that are completely inside selection.
             if (entireWithinSectionNames.contains(section->name())) {
                 section->saveOdf(context);
@@ -165,7 +168,8 @@ void KoTextWriter::Private::writeBlocks(QTextDocument *document,
 
         saveParagraph(block, from, to);
 
-        foreach (const KoSectionEnd *sectionEnd, KoSectionUtils::sectionEndings(format)) {
+        const auto allSectionEndings = KoSectionUtils::sectionEndings(format);
+        for (const KoSectionEnd *sectionEnd : allSectionEndings) {
             // We are writing in only sections, that are completely inside selection.
             if (entireWithinSectionNames.contains(sectionEnd->name())) {
                 sectionEnd->saveOdf(context);
@@ -238,7 +242,8 @@ void KoTextWriter::Private::openTagRegion(ElementType elementType, TagInformatio
     // debugText << "tag:" << tagInformation.name() << openedTagStack.size();
     if (tagInformation.name()) {
         writer->startElement(tagInformation.name(), elementType != ParagraphOrHeader);
-        foreach (const Attribute &attribute, tagInformation.attributes()) {
+        const auto allAttributes = tagInformation.attributes();
+        for (const Attribute &attribute : allAttributes) {
             writer->addAttribute(attribute.first.toLocal8Bit(), attribute.second);
         }
     }
@@ -391,7 +396,8 @@ void KoTextWriter::Private::saveInlineRdf(KoTextInlineRdf *rdf, TagInformation *
     KoXmlDocument xmlReader;
     xmlReader.setContent(rdfXmlData.data(), true);
     KoXmlElement mainElement = xmlReader.documentElement();
-    foreach (const Attribute &attributeNameNS, mainElement.attributeFullNames()) {
+    const auto allAttributeFullNames = mainElement.attributeFullNames();
+    for (const Attribute &attributeNameNS : allAttributeFullNames) {
         QString attributeName = QString("%1:%2").arg(KoXmlNS::nsURI2NS(attributeNameNS.first), attributeNameNS.second);
         if (attributeName.startsWith(':'))
             attributeName.prepend("xml");
@@ -473,7 +479,7 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
         // write tags for ranges which end at the first position of the block
         const QMultiHash<int, KoTextRange *> endingTextRangesAtStart =
             textRangeManager->textRangesChangingWithin(block.document(), block.position(), block.position(), globalFrom, globalTo);
-        foreach (const KoTextRange *range, endingTextRangesAtStart) {
+        for (const KoTextRange *range : endingTextRangesAtStart) {
             range->saveOdf(context, block.position(), KoTextRange::EndTag);
         }
     }
@@ -556,7 +562,7 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
                 // get all text ranges which start before this
                 const QList<KoTextRange *> textRangesBefore = textRanges.values(currentFragment.position());
                 // write tags for ranges which start before this content or at positioned at it
-                foreach (const KoTextRange *range, textRangesBefore) {
+                for (const KoTextRange *range : textRangesBefore) {
                     range->saveOdf(context, currentFragment.position(), KoTextRange::StartTag);
                 }
 
@@ -582,7 +588,7 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
 
                 // write tags for ranges which end after this inline object
                 const QList<KoTextRange *> textRangesAfter = textRanges.values(currentFragment.position() + 1);
-                foreach (const KoTextRange *range, textRangesAfter) {
+                for (const KoTextRange *range : textRangesAfter) {
                     range->saveOdf(context, currentFragment.position() + 1, KoTextRange::EndTag);
                 }
 
@@ -641,10 +647,10 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
                         }
                         int subSpanFrom = spanFrom;
                         // for all subspans
-                        foreach (int subSpanTo, subSpanTos) {
+                        for (int subSpanTo : std::as_const(subSpanTos)) {
                             // write tags for text ranges which start before this subspan or are positioned at it
                             const QList<KoTextRange *> textRangesStartingBefore = textRanges.values(subSpanFrom);
-                            foreach (const KoTextRange *range, textRangesStartingBefore) {
+                            for (const KoTextRange *range : textRangesStartingBefore) {
                                 range->saveOdf(context, subSpanFrom, KoTextRange::StartTag);
                             }
 
@@ -653,7 +659,7 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
 
                             // write tags for text ranges which end behind this subspan
                             const QList<KoTextRange *> textRangesEndingBehind = textRanges.values(subSpanTo);
-                            foreach (const KoTextRange *range, textRangesEndingBehind) {
+                            for (const KoTextRange *range : textRangesEndingBehind) {
                                 range->saveOdf(context, subSpanTo, KoTextRange::EndTag);
                             }
 
@@ -681,7 +687,7 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
         // i.e. at the position after the last (text) fragment
         const QMultiHash<int, KoTextRange *> startingTextRangesAtEnd =
             textRangeManager->textRangesChangingWithin(block.document(), lastEndPosition, lastEndPosition, globalFrom, globalTo);
-        foreach (const KoTextRange *range, startingTextRangesAtEnd) {
+        for (const KoTextRange *range : startingTextRangesAtEnd) {
             range->saveOdf(context, lastEndPosition, KoTextRange::StartTag);
         }
     }
@@ -707,7 +713,8 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
     }
 
     if (to != -1 && to < block.position() + block.length()) {
-        foreach (KoInlineObject *inlineObject, *currentPairedInlineObjectsStack) {
+        const auto inlineObjects = *currentPairedInlineObjectsStack;
+        for (KoInlineObject *inlineObject : inlineObjects) {
             inlineObject->saveOdf(context);
         }
     }
@@ -1071,7 +1078,7 @@ void KoTextWriter::Private::writeAttributes(QTextStream &outputXmlStream, KoXmlE
 {
     QList<QPair<QString, QString>> attributes = element.attributeFullNames();
 
-    foreach (const Attribute &attributeNamePair, attributes) {
+    for (const Attribute &attributeNamePair : std::as_const(attributes)) {
         if (attributeNamePair.first == KoXmlNS::text) {
             outputXmlStream << " text:" << attributeNamePair.second << "=";
             outputXmlStream << "\"" << element.attributeNS(KoXmlNS::text, attributeNamePair.second) << "\"";

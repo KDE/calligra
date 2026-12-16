@@ -57,7 +57,7 @@ bool KPrPredefinedAnimationsLoader::populateMainView(QListWidget *view)
     if (m_mainItemsCollection.isEmpty()) {
         return false;
     }
-    foreach (QListWidgetItem *item, m_mainItemsCollection) {
+    for (QListWidgetItem *item : std::as_const(m_mainItemsCollection)) {
         QListWidgetItem *collectionChooserItem = new QListWidgetItem(item->icon(), item->text());
         collectionChooserItem->setData(Qt::UserRole, item->data(Qt::UserRole).toString());
         view->addItem(collectionChooserItem);
@@ -101,7 +101,7 @@ void KPrPredefinedAnimationsLoader::loadDefaultAnimations()
 
     QMap<QString, QVector<KPrCollectionItem>> subModelList;
     int row = -1;
-    foreach (KPrShapeAnimation *animation, m_animations) {
+    for (KPrShapeAnimation *animation : std::as_const(m_animations)) {
         row++;
         bool isSubItem = true;
         QString animId = animation->id();

@@ -239,7 +239,8 @@ Okular::TextPage *OkularOdtGenerator::textPage(Okular::Page *page)
     KoTextDocumentLayout *textDocumentLayout = static_cast<KoTextDocumentLayout *>(textDocument->documentLayout());
 
     KoTextLayoutRootArea *rootArea = nullptr;
-    foreach (KoTextLayoutRootArea *area, textDocumentLayout->rootAreas()) {
+    const auto allRootAreas = textDocumentLayout->rootAreas();
+    for (KoTextLayoutRootArea *area : allRootAreas) {
         if (area->page()->pageNumber() == page->number() + 1) {
             rootArea = area;
             break;
@@ -267,7 +268,7 @@ Okular::TextPage *OkularOdtGenerator::textPage(Okular::Page *page)
     const double pageWidth = wpage->width();
 
     Okular::TextPage *textPage = new Okular::TextPage;
-    foreach (const KoCharAreaInfo &charAreaInfo, charAreaInfos) {
+    for (const KoCharAreaInfo &charAreaInfo : charAreaInfos) {
         const QRectF rect = charAreaInfo.rect.translated(offset);
         const double left = static_cast<double>(rect.left()) / pageWidth;
         const double top = static_cast<double>(rect.top()) / pageHeight;

@@ -43,14 +43,14 @@ void KoShapeManager::Private::updateTree()
     DetectCollision detector;
     bool selectionModified = false;
     bool anyModified = false;
-    foreach (KoShape *shape, aggregate4update) {
+    for (KoShape *shape : std::as_const(aggregate4update)) {
         if (shapeIndexesBeforeUpdate.contains(shape))
             detector.detect(tree, shape, shapeIndexesBeforeUpdate[shape]);
         selectionModified = selectionModified || selection->isSelected(shape);
         anyModified = true;
     }
 
-    foreach (KoShape *shape, aggregate4update) {
+    for (KoShape *shape : std::as_const(aggregate4update)) {
         tree.remove(shape);
         QRectF br(shape->boundingRect());
         strategy->adapt(shape, br);
@@ -58,7 +58,7 @@ void KoShapeManager::Private::updateTree()
     }
 
     // do it again to see which shapes we intersect with _after_ moving.
-    foreach (KoShape *shape, aggregate4update)
+    for (KoShape *shape : std::as_const(aggregate4update))
         detector.detect(tree, shape, shapeIndexesBeforeUpdate[shape]);
     aggregate4update.clear();
     shapeIndexesBeforeUpdate.clear();
@@ -77,7 +77,7 @@ void KoShapeManager::Private::paintGroup(KoShapeGroup *group, QPainter &painter,
 {
     QList<KoShape *> shapes = group->shapes();
     std::sort(shapes.begin(), shapes.end(), KoShape::compareShapeZIndex);
-    foreach (KoShape *child, shapes) {
+    for (KoShape *child : std::as_const(shapes)) {
         // we paint recursively here, so we do not have to check recursively for visibility
         if (!child->isVisible())
             continue;
@@ -109,10 +109,10 @@ KoShapeManager::KoShapeManager(KoCanvasBase *canvas)
 
 KoShapeManager::~KoShapeManager()
 {
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->priv()->removeShapeManager(this);
     }
-    foreach (KoShape *shape, d->additionalShapes) {
+    for (KoShape *shape : std::as_const(d->additionalShapes)) {
         shape->priv()->removeShapeManager(this);
     }
     delete d;
@@ -122,13 +122,13 @@ void KoShapeManager::setShapes(const QList<KoShape *> &shapes, Repaint repaint)
 {
     // clear selection
     d->selection->deselectAll();
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->priv()->removeShapeManager(this);
     }
     d->aggregate4update.clear();
     d->tree.clear();
     d->shapes.clear();
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         addShape(shape, repaint);
     }
 }
@@ -151,7 +151,8 @@ void KoShapeManager::addShape(KoShape *shape, Repaint repaint)
     KoShapeContainer *container = dynamic_cast<KoShapeContainer *>(shape);
 
     if (container) {
-        foreach (KoShape *containerShape, container->shapes()) {
+        const auto allShapes = container->shapes();
+        for (KoShape *containerShape : allShapes) {
             addShape(containerShape, repaint);
         }
     }
@@ -188,7 +189,8 @@ void KoShapeManager::remove(KoShape *shape)
     // remove the children of a KoShapeContainer
     KoShapeContainer *container = dynamic_cast<KoShapeContainer *>(shape);
     if (container) {
-        foreach (KoShape *containerShape, container->shapes()) {
+        const auto allShapes = container->shapes();
+        for (KoShape *containerShape : allShapes) {
             remove(containerShape);
         }
     }
@@ -224,7 +226,7 @@ void KoShapeManager::paint(QPainter &painter, const KoViewConverter &converter, 
     // filter all hidden shapes from the list
     // also filter shapes with a parent which has filter effects applied
     QList<KoShape *> sortedShapes;
-    foreach (KoShape *shape, unsortedShapes) {
+    for (KoShape *shape : std::as_const(unsortedShapes)) {
         if (!shape->isVisible(true))
             continue;
         bool addShapeToList = true;
@@ -249,7 +251,7 @@ void KoShapeManager::paint(QPainter &painter, const KoViewConverter &converter, 
 
     std::sort(sortedShapes.begin(), sortedShapes.end(), KoShape::compareShapeZIndex);
 
-    foreach (KoShape *shape, sortedShapes) {
+    for (KoShape *shape : std::as_const(sortedShapes)) {
         if (shape->parent() != nullptr && shape->parent()->isClipped(shape))
             continue;
 
@@ -375,7 +377,7 @@ void KoShapeManager::paintShape(KoShape *shape, QPainter &painter, const KoViewC
         QImage result;
         QList<KoFilterEffect *> filterEffects = shape->filterEffectStack()->filterEffects();
         // Filter
-        foreach (KoFilterEffect *filterEffect, filterEffects) {
+        for (KoFilterEffect *filterEffect : std::as_const(filterEffects)) {
             QRectF filterRegion = filterEffect->filterRectForBoundingRect(shapeBound);
             filterRegion = converter.documentToView(filterRegion);
             QRect subRegion = filterRegion.translated(-clippingOffset).toRect();
@@ -392,7 +394,8 @@ void KoShapeManager::paintShape(KoShape *shape, QPainter &painter, const KoViewC
                 }
             } else {
                 QVector<QImage> inputImages;
-                foreach (const QString &input, filterEffect->inputs()) {
+                const auto allInputs = filterEffect->inputs();
+                for (const QString &input : allInputs) {
                     QImage image = imageBuffers.value(input);
                     if (!image.isNull())
                         inputImages.append(imageBuffers.value(input));
@@ -505,7 +508,8 @@ void KoShapeManager::notifyShapeChanged(KoShape *shape)
 
     KoShapeContainer *container = dynamic_cast<KoShapeContainer *>(shape);
     if (container) {
-        foreach (KoShape *child, container->shapes())
+        const auto allShapes = container->shapes();
+        for (KoShape *child : allShapes)
             notifyShapeChanged(child);
     }
     if (wasEmpty && !d->aggregate4update.isEmpty())
@@ -524,7 +528,8 @@ QList<KoShape *> KoShapeManager::topLevelShapes() const
 {
     QList<KoShape *> shapes;
     // get all toplevel shapes
-    foreach (KoShape *shape, d->shapes) {
+    const auto allShapes = d->shapes;
+    for (KoShape *shape : allShapes) {
         if (shape->parent() == nullptr) {
             shapes.append(shape);
         }
@@ -551,12 +556,12 @@ void KoShapeManager::suggestChangeTool(KoPointerEvent *event)
     }
 
     QList<KoShape *> shapes2;
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         QSet<KoShape *> delegates = shape->toolDelegates();
         if (delegates.isEmpty()) {
             shapes2.append(shape);
         } else {
-            foreach (KoShape *delegatedShape, delegates) {
+            for (KoShape *delegatedShape : std::as_const(delegates)) {
                 shapes2.append(delegatedShape);
             }
         }

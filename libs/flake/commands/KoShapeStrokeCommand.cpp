@@ -19,7 +19,8 @@ public:
     Private() = default;
     ~Private()
     {
-        foreach (KoShapeStrokeModel *stroke, oldStrokes) {
+        const auto strokes = oldStrokes;
+        for (KoShapeStrokeModel *stroke : strokes) {
             if (stroke && !stroke->deref())
                 delete stroke;
         }
@@ -55,7 +56,8 @@ KoShapeStrokeCommand::KoShapeStrokeCommand(const QList<KoShape *> &shapes, KoSha
     d->shapes = shapes;
 
     // save old strokes
-    foreach (KoShape *shape, d->shapes) {
+    const auto allShapes = d->shapes;
+    for (KoShape *shape : allShapes) {
         d->addOldStroke(shape->stroke());
         d->addNewStroke(stroke);
     }
@@ -72,9 +74,9 @@ KoShapeStrokeCommand::KoShapeStrokeCommand(const QList<KoShape *> &shapes, const
     d->shapes = shapes;
 
     // save old strokes
-    foreach (KoShape *shape, shapes)
+    for (KoShape *shape : shapes)
         d->addOldStroke(shape->stroke());
-    foreach (KoShapeStrokeModel *stroke, strokes)
+    for (KoShapeStrokeModel *stroke : strokes)
         d->addNewStroke(stroke);
 
     setText(kundo2_i18n("Set stroke"));
@@ -100,7 +102,7 @@ void KoShapeStrokeCommand::redo()
 {
     KUndo2Command::redo();
     QList<KoShapeStrokeModel *>::ConstIterator strokeIt = d->newStrokes.constBegin();
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->update();
         shape->setStroke(*strokeIt);
         shape->update();
@@ -112,7 +114,7 @@ void KoShapeStrokeCommand::undo()
 {
     KUndo2Command::undo();
     QList<KoShapeStrokeModel *>::ConstIterator strokeIt = d->oldStrokes.constBegin();
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->update();
         shape->setStroke(*strokeIt);
         shape->update();

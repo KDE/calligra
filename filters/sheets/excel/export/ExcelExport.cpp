@@ -154,7 +154,7 @@ KoFilter::ConversionStatus ExcelExport::convert(const QByteArray &from, const QB
         collectStyles(sheet, xfs, fonts);
     }
 
-    foreach (const FontRecord &fnt, d->fontRecords) {
+    for (const FontRecord &fnt : std::as_const(d->fontRecords)) {
         o.writeRecord(fnt);
     }
 
@@ -184,7 +184,7 @@ KoFilter::ConversionStatus ExcelExport::convert(const QByteArray &from, const QB
         xf.setParentStyle(0);
         o.writeRecord(xf);
     }
-    foreach (const XFRecord &xf, xfs) {
+    for (const XFRecord &xf : std::as_const(xfs)) {
         o.writeRecord(xf);
     }
 
@@ -442,7 +442,7 @@ void ExcelExport::convertSheet(Calligra::Sheets::Sheet *sheet, const QHash<QStri
                     }
                     Calligra::Sheets::Formula f = cell.formula();
                     QList<FormulaToken> tokens = compileFormula(f.tokens(), sheet);
-                    foreach (const FormulaToken &t, tokens) {
+                    for (const FormulaToken &t : std::as_const(tokens)) {
                         fr.addToken(t);
                     }
 

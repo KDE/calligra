@@ -210,10 +210,10 @@ void KoStyleManager::saveReferredStylesToOdf(KoShapeSavingContext &context)
     QSet<KoParagraphStyle *> savedParaStyles;
     QVector<KoGenStyles::NamedStyle> namedStyles = context.mainStyles().styles(KoGenStyle::ParagraphAutoStyle);
     namedStyles += context.mainStyles().styles(KoGenStyle::ParagraphStyle);
-    foreach (const KoGenStyles::NamedStyle &namedStyle, namedStyles) {
+    for (const KoGenStyles::NamedStyle &namedStyle : std::as_const(namedStyles)) {
         KoParagraphStyle *paraStyle = nullptr;
         // first find the parent style
-        foreach (KoParagraphStyle *p, d->paragStyles) {
+        for (KoParagraphStyle *p : std::as_const(d->paragStyles)) {
             QString name(QString(QUrl::toPercentEncoding(p->name(), "", " ")).replace('%', '_'));
 
             if (name == namedStyle.style->parentName()) {
@@ -238,10 +238,10 @@ void KoStyleManager::saveReferredStylesToOdf(KoShapeSavingContext &context)
     namedStyles = context.mainStyles().styles(KoGenStyle::TextAutoStyle);
     namedStyles += context.mainStyles().styles(KoGenStyle::TextStyle);
 
-    foreach (const KoGenStyles::NamedStyle &namedStyle, namedStyles) {
+    for (const KoGenStyles::NamedStyle &namedStyle : std::as_const(namedStyles)) {
         KoCharacterStyle *charStyle = nullptr;
         // first find the parent style
-        foreach (KoCharacterStyle *c, d->charStyles) {
+        for (KoCharacterStyle *c : std::as_const(d->charStyles)) {
             QString name(QString(QUrl::toPercentEncoding(c->name(), "", " ")).replace('%', '_'));
 
             if (name == namedStyle.style->parentName()) {
@@ -275,7 +275,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
 
     // don't save character styles that are already saved as part of a paragraph style
     QHash<KoParagraphStyle *, QString> savedNames;
-    foreach (KoParagraphStyle *paragraphStyle, d->paragStyles) {
+    for (KoParagraphStyle *paragraphStyle : std::as_const(d->paragStyles)) {
         if (paragraphStyle == d->defaultParagraphStyle)
             continue;
 
@@ -291,7 +291,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         savedNames.insert(paragraphStyle, newName);
     }
 
-    foreach (KoParagraphStyle *p, d->paragStyles) {
+    for (KoParagraphStyle *p : std::as_const(d->paragStyles)) {
         if (p->nextStyle() > 0 && savedNames.contains(p) && paragraphStyle(p->nextStyle())) {
             KoParagraphStyle *next = paragraphStyle(p->nextStyle());
             if (next == p) // this is the default
@@ -300,7 +300,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         }
     }
 
-    foreach (KoCharacterStyle *characterStyle, d->charStyles) {
+    for (KoCharacterStyle *characterStyle : std::as_const(d->charStyles)) {
         if (characterStyle == d->defaultCharacterStyle)
             continue;
 
@@ -315,7 +315,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         textSharedSavingData->setStyleName(characterStyle->styleId(), newName);
     }
 
-    foreach (KoListStyle *listStyle, d->listStyles) {
+    for (KoListStyle *listStyle : std::as_const(d->listStyles)) {
         if (listStyle == d->defaultListStyle)
             continue;
         QString name(QString(QUrl::toPercentEncoding(listStyle->name(), "", " ")).replace('%', '_'));
@@ -329,7 +329,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         textSharedSavingData->setStyleName(listStyle->styleId(), newName);
     }
 
-    foreach (KoTableStyle *tableStyle, d->tableStyles) {
+    for (KoTableStyle *tableStyle : std::as_const(d->tableStyles)) {
         QString name(QString(QUrl::toPercentEncoding(tableStyle->name(), "", " ")).replace('%', '_'));
         if (name.isEmpty())
             name = 'T'; // TODO is this correct?
@@ -339,7 +339,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         context.mainStyles().insert(style, name, KoGenStyles::DontAddNumberToName);
     }
 
-    foreach (KoTableColumnStyle *tableColumnStyle, d->tableColumnStyles) {
+    for (KoTableColumnStyle *tableColumnStyle : std::as_const(d->tableColumnStyles)) {
         QString name(QString(QUrl::toPercentEncoding(tableColumnStyle->name(), "", " ")).replace('%', '_'));
         if (name.isEmpty())
             name = 'T'; // TODO is this correct?
@@ -349,7 +349,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         context.mainStyles().insert(style, name, KoGenStyles::DontAddNumberToName);
     }
 
-    foreach (KoTableRowStyle *tableRowStyle, d->tableRowStyles) {
+    for (KoTableRowStyle *tableRowStyle : std::as_const(d->tableRowStyles)) {
         QString name(QString(QUrl::toPercentEncoding(tableRowStyle->name(), "", " ")).replace('%', '_'));
         if (name.isEmpty())
             name = 'T'; // TODO is this correct?
@@ -359,7 +359,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         context.mainStyles().insert(style, name, KoGenStyles::DontAddNumberToName);
     }
 
-    foreach (KoTableCellStyle *tableCellStyle, d->tableCellStyles) {
+    for (KoTableCellStyle *tableCellStyle : std::as_const(d->tableCellStyles)) {
         QString name(QString(QUrl::toPercentEncoding(tableCellStyle->name(), "", " ")).replace('%', '_'));
         if (name.isEmpty())
             name = "T."; // TODO is this correct?
@@ -370,7 +370,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         textSharedSavingData->setStyleName(tableCellStyle->styleId(), newName);
     }
 
-    foreach (KoSectionStyle *sectionStyle, d->sectionStyles) {
+    for (KoSectionStyle *sectionStyle : std::as_const(d->sectionStyles)) {
         QString name(QString(QUrl::toPercentEncoding(sectionStyle->name(), "", " ")).replace('%', '_'));
         if (name.isEmpty())
             name = "T."; // TODO is this correct?
@@ -412,7 +412,7 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         context.mainStyles().insert(style, name, KoGenStyles::DontAddNumberToName);
     }
 
-    foreach (KoTextTableTemplate *textTableTemplate, d->tableTemplates) {
+    for (KoTextTableTemplate *textTableTemplate : std::as_const(d->tableTemplates)) {
         QBuffer xmlBufferTableTemplate;
         KoXmlWriter xmlWriter(&xmlBufferTableTemplate);
         textTableTemplate->saveOdf(&xmlWriter, textSharedSavingData);
@@ -697,7 +697,7 @@ void KoStyleManager::alteredStyle(const KoParagraphStyle *newStyle)
     Q_EMIT paragraphStyleHasChanged(id, style, newStyle);
 
     // check if anyone that uses 'style' as a parent needs to be flagged as changed as well.
-    foreach (const KoParagraphStyle *ps, d->paragStyles) {
+    for (const KoParagraphStyle *ps : std::as_const(d->paragStyles)) {
         if (ps->parentStyle() == style)
             alteredStyle(ps); // since it's our own copy it will only be flagged
     }
@@ -719,7 +719,7 @@ void KoStyleManager::alteredStyle(const KoCharacterStyle *newStyle)
     Q_EMIT characterStyleHasChanged(id, style, newStyle);
 
     // check if anyone that uses 'style' as a parent needs to be flagged as changed as well.
-    foreach (const KoCharacterStyle *cs, d->charStyles) {
+    for (const KoCharacterStyle *cs : std::as_const(d->charStyles)) {
         if (cs->parentStyle() == style)
             alteredStyle(cs); // since it's our own copy it will only be flagged
     }
@@ -880,7 +880,7 @@ KoSectionStyle *KoStyleManager::sectionStyle(int id) const
 
 KoCharacterStyle *KoStyleManager::characterStyle(const QString &name) const
 {
-    foreach (KoCharacterStyle *style, d->charStyles) {
+    for (KoCharacterStyle *style : std::as_const(d->charStyles)) {
         if (style->name() == name)
             return style;
     }
@@ -889,7 +889,7 @@ KoCharacterStyle *KoStyleManager::characterStyle(const QString &name) const
 
 KoParagraphStyle *KoStyleManager::paragraphStyle(const QString &name) const
 {
-    foreach (KoParagraphStyle *style, d->paragStyles) {
+    for (KoParagraphStyle *style : std::as_const(d->paragStyles)) {
         if (style->name() == name)
             return style;
     }
@@ -898,7 +898,7 @@ KoParagraphStyle *KoStyleManager::paragraphStyle(const QString &name) const
 
 KoListStyle *KoStyleManager::listStyle(const QString &name) const
 {
-    foreach (KoListStyle *style, d->listStyles) {
+    for (KoListStyle *style : std::as_const(d->listStyles)) {
         if (style->name() == name)
             return style;
     }
@@ -907,7 +907,7 @@ KoListStyle *KoStyleManager::listStyle(const QString &name) const
 
 KoTableStyle *KoStyleManager::tableStyle(const QString &name) const
 {
-    foreach (KoTableStyle *style, d->tableStyles) {
+    for (KoTableStyle *style : std::as_const(d->tableStyles)) {
         if (style->name() == name)
             return style;
     }
@@ -916,7 +916,7 @@ KoTableStyle *KoStyleManager::tableStyle(const QString &name) const
 
 KoTableColumnStyle *KoStyleManager::tableColumnStyle(const QString &name) const
 {
-    foreach (KoTableColumnStyle *style, d->tableColumnStyles) {
+    for (KoTableColumnStyle *style : std::as_const(d->tableColumnStyles)) {
         if (style->name() == name)
             return style;
     }
@@ -925,7 +925,7 @@ KoTableColumnStyle *KoStyleManager::tableColumnStyle(const QString &name) const
 
 KoTableRowStyle *KoStyleManager::tableRowStyle(const QString &name) const
 {
-    foreach (KoTableRowStyle *style, d->tableRowStyles) {
+    for (KoTableRowStyle *style : std::as_const(d->tableRowStyles)) {
         if (style->name() == name)
             return style;
     }
@@ -934,7 +934,7 @@ KoTableRowStyle *KoStyleManager::tableRowStyle(const QString &name) const
 
 KoTableCellStyle *KoStyleManager::tableCellStyle(const QString &name) const
 {
-    foreach (KoTableCellStyle *style, d->tableCellStyles) {
+    for (KoTableCellStyle *style : std::as_const(d->tableCellStyles)) {
         if (style->name() == name)
             return style;
     }
@@ -943,7 +943,7 @@ KoTableCellStyle *KoStyleManager::tableCellStyle(const QString &name) const
 
 KoSectionStyle *KoStyleManager::sectionStyle(const QString &name) const
 {
-    foreach (KoSectionStyle *style, d->sectionStyles) {
+    for (KoSectionStyle *style : std::as_const(d->sectionStyles)) {
         if (style->name() == name)
             return style;
     }
@@ -987,7 +987,7 @@ KoListStyle *KoStyleManager::defaultOutlineStyle() const
         d->defaultOutlineStyle = d->defaultListStyle->clone();
 
         QList<int> levels = d->defaultOutlineStyle->listLevels();
-        foreach (int level, levels) {
+        for (int level : std::as_const(levels)) {
             KoListLevelProperties llp = d->defaultOutlineStyle->levelProperties(level);
             llp.setOutlineList(true);
             llp.setDisplayLevel(level);
@@ -1142,7 +1142,7 @@ QVector<int> KoStyleManager::usedParagraphStyles() const
 
 KoTextTableTemplate *KoStyleManager::tableTemplate(const QString &name) const
 {
-    foreach (KoTextTableTemplate *tableTemplate, d->tableTemplates) {
+    for (KoTextTableTemplate *tableTemplate : std::as_const(d->tableTemplates)) {
         if (tableTemplate->name() == name)
             return tableTemplate;
     }

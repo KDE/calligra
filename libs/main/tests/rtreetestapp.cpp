@@ -78,7 +78,8 @@ void Canvas::remove(QRectF &rect)
     m_out << "r " << rect.left() << " " << rect.top() << " " << rect.width() << " " << rect.height() << Qt::endl;
     m_found = QList<Data *>();
     QList<Data *> remove = m_rtree.intersects(rect);
-    foreach (Data *data, remove) {
+    const auto datas = remove;
+    for (Data *data : datas) {
         m_rtree.remove(data);
         m_rects.remove(data);
         delete data;
@@ -166,7 +167,7 @@ void Canvas::paintEvent(QPaintEvent *e)
 
     QPen pen(Qt::black);
     p.setPen(pen);
-    foreach (Data *data, m_rects) {
+    for (Data *data : std::as_const(m_rects)) {
         data->paint(p);
     }
 
@@ -174,7 +175,7 @@ void Canvas::paintEvent(QPaintEvent *e)
         m_rtree.paint(p);
     }
 
-    foreach (Data *data, m_found) {
+    for (Data *data : std::as_const(m_found)) {
         QColor c(Qt::yellow);
         c.setAlphaF(0.1);
         QBrush brush(c);

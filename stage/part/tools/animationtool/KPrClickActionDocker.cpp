@@ -70,7 +70,7 @@ void KPrClickActionDocker::selectionChanged()
     if (shape) {
         QSet<KoEventAction *> eventActions = shape->eventActions();
         QMap<QString, KoEventAction *> eventActionMap;
-        foreach (KoEventAction *eventAction, eventActions) {
+        for (KoEventAction *eventAction : std::as_const(eventActions)) {
             eventActionMap.insert(eventAction->id(), eventAction);
         }
 
@@ -85,7 +85,7 @@ void KPrClickActionDocker::selectionChanged()
             }
         }
     } else {
-        foreach (QWidget *widget, m_eventActionWidgets) {
+        for (QWidget *widget : std::as_const(m_eventActionWidgets)) {
             KPrEventActionWidget *actionWidget = dynamic_cast<KPrEventActionWidget *>(widget);
             if (actionWidget) {
                 KPrEventActionData data(nullptr, nullptr, m_soundCollection);

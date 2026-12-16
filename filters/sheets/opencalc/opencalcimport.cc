@@ -87,9 +87,15 @@ OpenCalcImport::OpenCalcImport(QObject* parent, const QVariantList &)
 
 OpenCalcImport::~OpenCalcImport()
 {
-    foreach(KoXmlElement* style, m_styles) delete style;
-    foreach(Calligra::Sheets::Style* style, m_defaultStyles) delete style;
-    foreach(QString* format, m_formats) delete format;
+    const auto styles = m_styles;
+    for (KoXmlElement *style : styles)
+        delete style;
+    const auto defaultStyles = m_defaultStyles;
+    for (Calligra::Sheets::Style *style : defaultStyles)
+        delete style;
+    const auto formats = m_formats;
+    for (QString *format : formats)
+        delete format;
 }
 
 double timeToNum(int h, int m, int s)

@@ -52,7 +52,7 @@ void KoPathConnectionPointStrategy::handleMouseMove(const QPointF &mouseLocation
         KoShape *nearestShape = nullptr;
         int nearestPointId = InvalidConnectionPointId;
 
-        foreach (KoShape *shape, shapes) {
+        for (KoShape *shape : std::as_const(shapes)) {
             // we do not want to connect to ourself
             if (shape == d->connectionShape)
                 continue;

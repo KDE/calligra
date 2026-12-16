@@ -98,7 +98,7 @@ void SpellCheck::checkSection(QTextDocument *document, int startPosition, int en
         return;
     }
 
-    foreach (const SpellSections &ss, m_documentsQueue) {
+    for (const SpellSections &ss : std::as_const(m_documentsQueue)) {
         if (ss.from <= startPosition && ss.to >= endPosition) {
             runQueue();
             m_spellCheckMenu->setVisible(true);

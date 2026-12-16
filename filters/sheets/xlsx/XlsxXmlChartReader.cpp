@@ -616,7 +616,7 @@ KoFilter::ConversionStatus XlsxXmlChartReader::read_valAx()
     // This sounds hacky (and it certainly is) but that's how OO.org does it too.
     bool xAxisAlreadyDefined = !m_context->m_chart->m_verticalCellRangeAddress.isEmpty();
     if (!xAxisAlreadyDefined) {
-        foreach (KoChart::Axis *axis, m_context->m_chart->m_axes) {
+        for (KoChart::Axis *axis : std::as_const(m_context->m_chart->m_axes)) {
             if (axis->m_type == KoChart::Axis::HorizontalValueAxis) {
                 xAxisAlreadyDefined = true;
                 break;

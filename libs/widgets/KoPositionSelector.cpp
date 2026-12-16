@@ -53,7 +53,8 @@ public:
 
     ~RadioLayout() override
     {
-        foreach (const Item &item, items)
+        const auto allItems = items;
+        for (const Item &item : allItems)
             delete item.child;
         items.clear();
     }
@@ -77,7 +78,7 @@ public:
         qreal offsetX = 0.5 * (geom.width() - static_cast<qreal>(maxCol) * columnWidth);
         qreal offsetY = 0.5 * (geom.height() - static_cast<qreal>(maxRow) * rowHeight);
         QPoint offset(qRound(offsetX), qRound(offsetY));
-        foreach (const Item &item, items) {
+        for (const Item &item : std::as_const(items)) {
             QPoint point(qRound(item.column * columnWidth), qRound(item.row * rowHeight));
             QRect rect(point + offset + padding + geom.topLeft(), prefSize);
             item.child->setGeometry(rect);
@@ -89,7 +90,7 @@ public:
         QSize prefSize;
         maxRow = 0;
         maxCol = 0;
-        foreach (const Item &item, items) {
+        for (const Item &item : std::as_const(items)) {
             if (prefSize.isEmpty()) {
                 QAbstractButton *but = dynamic_cast<QAbstractButton *>(item.child->widget());
                 Q_ASSERT(but);

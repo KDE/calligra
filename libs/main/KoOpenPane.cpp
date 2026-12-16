@@ -185,7 +185,8 @@ void KoOpenPane::initTemplates(const QString &templatesResourcePath)
     if (!templatesResourcePath.isEmpty()) {
         KoTemplateTree templateTree(templatesResourcePath, true);
 
-        foreach (KoTemplateGroup *group, templateTree.groups()) {
+        const auto allGroups = templateTree.groups();
+        for (KoTemplateGroup *group : allGroups) {
             if (group->isHidden()) {
                 continue;
             }

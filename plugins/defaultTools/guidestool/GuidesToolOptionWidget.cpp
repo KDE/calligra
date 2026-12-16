@@ -84,10 +84,10 @@ void GuidesToolOptionWidget::updateList(int orientation)
 {
     widget.positionList->clear();
     if (orientation == (int)Qt::Horizontal - 1) {
-        foreach (qreal p, m_hGuides)
+        for (qreal p : std::as_const(m_hGuides))
             widget.positionList->addItem(m_unit.toUserStringValue(p));
     } else {
-        foreach (qreal p, m_vGuides)
+        for (qreal p : std::as_const(m_vGuides))
             widget.positionList->addItem(m_unit.toUserStringValue(p));
     }
 

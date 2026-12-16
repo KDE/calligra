@@ -42,7 +42,7 @@ const QTextDocument *KoTextDebug::document = nullptr;
     }
 #define dumpList(T)                                                                                                                                            \
     {                                                                                                                                                          \
-        foreach (const QString &x, T)                                                                                                                          \
+        for (const QString &x : T)                                                                                                                             \
             out << x << ' ';                                                                                                                                   \
     }
 
@@ -53,7 +53,8 @@ static QString fontProperties(const QTextCharFormat &textFormat)
     QMap<int, QVariant> properties = textFormat.properties();
     QStringList fontProps;
     // add only font properties here
-    foreach (int id, properties.keys()) {
+    const auto allKeys = properties.keys();
+    for (int id : allKeys) {
         switch (id) {
         case QTextFormat::FontFamily:
             fontProps.append(properties[id].toString());
@@ -316,7 +317,8 @@ QString KoTextDebug::paraAttributes(const QTextBlockFormat &blockFormat)
     }
 
     QMap<int, QVariant> properties = blockFormat.properties();
-    foreach (int id, properties.keys()) {
+    const auto allKeys = properties.keys();
+    for (int id : allKeys) {
         QString key, value;
         switch (id) {
         // the following are 'todo'
@@ -399,10 +401,11 @@ QString KoTextDebug::paraAttributes(const QTextBlockFormat &blockFormat)
             key = "tab-stop-distance";
             value = QString::number(properties[id].toDouble());
             break;
-        case KoParagraphStyle::TabPositions:
+        case KoParagraphStyle::TabPositions: {
             key = "tab-stops";
             value.clear();
-            foreach (const QVariant &qvtab, qvariant_cast<QList<QVariant>>(properties[id])) {
+            const auto qvtabs = qvariant_cast<QList<QVariant>>(properties[id]);
+            for (const QVariant &qvtab : qvtabs) {
                 KoText::Tab tab = qvtab.value<KoText::Tab>();
                 value.append("{");
                 value.append(" pos:").append(QString::number(tab.position));
@@ -419,6 +422,7 @@ QString KoTextDebug::paraAttributes(const QTextBlockFormat &blockFormat)
                 value.append("}, ");
             }
             break;
+        }
         case KoParagraphStyle::DropCaps:
             key = "drop-caps";
             value = QString::number(properties[id].toBool());
@@ -490,7 +494,8 @@ QString KoTextDebug::listAttributes(const QTextListFormat &listFormat)
     }
 
     QMap<int, QVariant> properties = listFormat.properties();
-    foreach (int id, properties.keys()) {
+    const auto allKeys = properties.keys();
+    for (int id : allKeys) {
         QString key, value;
         switch (id) {
         case QTextListFormat::ListStyle:
@@ -623,7 +628,8 @@ QString KoTextDebug::tableAttributes(const QTextTableFormat &tableFormat)
     }
 
     QMap<int, QVariant> properties = tableFormat.properties();
-    foreach (int id, properties.keys()) {
+    const auto allKeys = properties.keys();
+    for (int id : allKeys) {
         QString key, value;
         switch (id) {
         case QTextTableFormat::TableColumnWidthConstraints:
@@ -697,7 +703,8 @@ QString KoTextDebug::frameAttributes(const QTextFrameFormat &frameFormat)
     QString attrs;
 
     QMap<int, QVariant> properties = frameFormat.properties();
-    foreach (int id, properties.keys()) {
+    const auto allKeys = properties.keys();
+    for (int id : allKeys) {
         QString key, value;
         switch (id) {
         case QTextFrameFormat::FrameBorderBrush:
@@ -810,7 +817,8 @@ QString KoTextDebug::tableCellAttributes(const QTextTableCellFormat &tableCellFo
     }
 
     QMap<int, QVariant> properties = tableCellFormat.properties();
-    foreach (int id, properties.keys()) {
+    const auto allKeys = properties.keys();
+    for (int id : allKeys) {
         QString key, value;
         switch (id) {
         case QTextTableCellFormat::TableCellRowSpan:

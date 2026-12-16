@@ -139,7 +139,8 @@ KoFilter::ConversionStatus ExportEpub2::extractImages(KoStore *odfStore, EpubFil
     // Extract images and add them to epubFile one by one
     QByteArray imgContent;
     int imgId = 1;
-    foreach (const QString &imgSrc, m_imagesSrcList.keys()) {
+    const auto allKeys = m_imagesSrcList.keys();
+    for (const QString &imgSrc : allKeys) {
         debugEpub << imgSrc;
         if (!odfStore->hasFile(imgSrc)) {
             warnEpub << "Can not to extract this image, image " << imgSrc << "is an external image";
@@ -377,7 +378,8 @@ bool ExportEpub2::isWmf(QByteArray &content)
 KoFilter::ConversionStatus ExportEpub2::extractMediaFiles(EpubFile *epubFile)
 {
     QByteArray mediaContent;
-    foreach (const QString &mediaId, m_mediaFilesList.keys()) {
+    const auto allKeys = m_mediaFilesList.keys();
+    for (const QString &mediaId : allKeys) {
         QString mediaSrc = m_mediaFilesList.value(mediaId);
         // Remove scheme (file://) from the path
         QUrl mediaPath(mediaSrc);
@@ -400,7 +402,8 @@ KoFilter::ConversionStatus ExportEpub2::extractCoverImage(KoStore *odfStore, Epu
 {
     // Find Cover from manifest
     QString coverPath;
-    foreach (const QString &path, m_manifest.keys()) {
+    const auto allKeys = m_manifest.keys();
+    for (const QString &path : allKeys) {
         if (path.contains("coverImage.")) {
             coverPath = path;
             break;

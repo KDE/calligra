@@ -123,7 +123,7 @@ public:
     void dump(std::ostream &out) const override
     {
         QStringList tokens;
-        foreach (XmlTk *t, m_tokens)
+        for (XmlTk *t : std::as_const(m_tokens))
             tokens.append(QString("%1(%2)=%3").arg(QString::fromUtf8(xmlTkTagName(XmlTkTags(t->m_xmlTkTag))), t->type(), t->value()));
         out << qPrintable(QString("[%1]").arg(tokens.join(", ")));
     }
@@ -173,7 +173,7 @@ public:
         QString cellRegion = m_cellRegion.isNull() ? QString() : Swinder::encodeAddress("local", m_cellRegion);
         bool isBubble = dynamic_cast<KoChart::BubbleImpl *>(m_chartSubStreamHandler->m_chart->m_impl);
         bool isScatter = dynamic_cast<KoChart::ScatterImpl *>(m_chartSubStreamHandler->m_chart->m_impl);
-        foreach (KoChart::Series *series, m_chartSubStreamHandler->m_chart->m_series) {
+        for (KoChart::Series *series : std::as_const(m_chartSubStreamHandler->m_chart->m_series)) {
             switch (m_siIndex) {
             case 0x0001: { // Series values or vertical values (for scatter or bubble chart groups)
                 if (isBubble || isScatter) {
@@ -1186,7 +1186,7 @@ void ChartSubStreamHandler::handleScatter(ScatterRecord *record)
         x = m_currentSeries->m_datasetValue[KoChart::Value::VerticalValues]->m_formula;
     if (m_currentSeries->m_datasetValue.contains(KoChart::Value::HorizontalValues))
         y = m_currentSeries->m_datasetValue[KoChart::Value::HorizontalValues]->m_formula;
-    foreach (KoChart::Series *series, m_chart->m_series) {
+    for (KoChart::Series *series : std::as_const(m_chart->m_series)) {
         Q_ASSERT(series->m_domainValuesCellRangeAddress.isEmpty()); // what should we do if that happens?
         if (!series->m_domainValuesCellRangeAddress.isEmpty())
             continue;

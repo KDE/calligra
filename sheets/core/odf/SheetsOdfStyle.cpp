@@ -181,7 +181,7 @@ void Odf::loadStyleTemplate(StyleManager *styles, KoOdfStylesReader &stylesReade
     // replace all OpenDocument internal parent names by Calligra Sheets' style names
     QStringList styleNames = styles->styleNames(false);
 
-    foreach (QString name, styleNames) {
+    for (QString name : std::as_const(styleNames)) {
         CustomStyle *style = styles->style(name);
 
         if (!style->parentName().isNull()) {
@@ -203,7 +203,8 @@ void Odf::loadStyleTemplate(StyleManager *styles, KoOdfStylesReader &stylesReade
 Styles Odf::loadAutoStyles(StyleManager *styles, KoOdfStylesReader &stylesReader, QHash<QString, Conditions> &conditionalStyles, const Localization *locale)
 {
     Styles autoStyles;
-    foreach (KoXmlElement *element, stylesReader.autoStyles("table-cell")) {
+    const auto allAutoStyles = stylesReader.autoStyles("table-cell");
+    for (KoXmlElement *element : allAutoStyles) {
         if (element->hasAttributeNS(KoXmlNS::style, "name")) {
             QString name = element->attributeNS(KoXmlNS::style, "name", QString());
             debugSheetsODF << "StyleManager: Preloading automatic cell style:" << name;
@@ -239,7 +240,7 @@ void Odf::saveStyles(StyleManager *manager, KoGenStyles &mainStyles, Localizatio
     manager->clearOasisStyles();
     QStringList styleNames = manager->styleNames(false);
 
-    foreach (QString name, styleNames) {
+    for (QString name : std::as_const(styleNames)) {
         CustomStyle *style = manager->style(name);
         debugSheetsODF << "StyleManager: Saving common cell style" << name;
         KoGenStyle customStyle = KoGenStyle(KoGenStyle::TableCellStyle, "table-cell");

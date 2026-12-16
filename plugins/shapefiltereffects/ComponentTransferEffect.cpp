@@ -214,7 +214,7 @@ void ComponentTransferEffect::loadChannel(Channel channel, const KoXmlElement &e
         d.function = typeStr == "table" ? Table : Discrete;
         QString valueStr = element.attribute("tableValues");
         QStringList values = valueStr.split(QRegularExpression("(\\s+|,)"), Qt::SkipEmptyParts);
-        foreach (const QString &v, values) {
+        for (const QString &v : std::as_const(values)) {
             d.tableValues.append(v.toDouble());
         }
     } else if (typeStr == "linear") {
@@ -298,7 +298,7 @@ void ComponentTransferEffect::saveChannel(Channel channel, KoXmlWriter &writer)
         writer.addAttribute("type", function == Table ? "table" : "discrete");
         if (currentData.tableValues.count()) {
             QString tableStr;
-            foreach (qreal v, currentData.tableValues) {
+            for (qreal v : std::as_const(currentData.tableValues)) {
                 tableStr += QString("%1 ").arg(v);
             }
             writer.addAttribute("tableValues", tableStr.trimmed());

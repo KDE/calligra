@@ -472,7 +472,8 @@ void MusicRenderer::renderChord(QPainter &painter, Chord *chord, Voice *voice, c
     // calculate correct positioning of dots
     // render dots of notes
     painter.setPen(m_style->noteDotPen(color));
-    foreach (Staff *s, dots.keys()) {
+    const auto allKeys = dots.keys();
+    for (Staff *s : allKeys) {
         QList<int> lines = dots.values(s);
         std::sort(lines.begin(), lines.end());
 
@@ -502,7 +503,7 @@ void MusicRenderer::renderChord(QPainter &painter, Chord *chord, Voice *voice, c
             lastLine = line;
         }
 
-        foreach (int line, lines) {
+        for (int line : std::as_const(lines)) {
             qreal dotX = maxNoteX + 11;
             for (int i = 0; i < chord->dots(); i++) {
                 painter.drawPoint(ref + QPointF(dotX, s->top() + line * s->lineSpacing() / 2));

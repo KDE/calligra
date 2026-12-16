@@ -481,7 +481,8 @@ bool KoOdfChartWriter::saveContent(KoStore *store, KoXmlWriter *manifestWriter)
     const bool definesCategories = chart()->m_impl->name() != "scatter"; // scatter charts are using domains
     int countXAxis = 0;
     int countYAxis = 0;
-    foreach (KoChart::Axis *axis, chart()->m_axes) {
+    const auto axises = chart()->m_axes;
+    for (KoChart::Axis *axis : axises) {
         // TODO handle series-axis
         if (axis->m_type == KoChart::Axis::SeriesAxis)
             continue;
@@ -587,8 +588,9 @@ bool KoOdfChartWriter::saveContent(KoStore *store, KoXmlWriter *manifestWriter)
     //       all the other factors accordingly.
     // see 2.4.195 PieFormat
     int maxExplode = 100;
-    foreach (KoChart::Series *series, chart()->m_series) {
-        foreach (KoChart::Format *f, series->m_datasetFormat) {
+    const auto serieses = chart()->m_series;
+    for (KoChart::Series *series : serieses) {
+        for (KoChart::Format *f : std::as_const(series->m_datasetFormat)) {
             if (KoChart::PieFormat *pieformat = dynamic_cast<KoChart::PieFormat *>(f)) {
                 if (pieformat->m_pcExplode > 0) {
                     maxExplode = qMax(maxExplode, pieformat->m_pcExplode);
@@ -678,7 +680,8 @@ bool KoOdfChartWriter::saveSeries(KoGenStyles &styles, KoGenStyles &mainStyles, 
     int curSerNum = 0;
     bool lines = true;
     bool marker = false;
-    Q_FOREACH (KoChart::Series *series, chart()->m_series) {
+    const auto serieses = chart()->m_series;
+    for (KoChart::Series *series : serieses) {
         lines = true;
         if (chart()->m_impl->name() == QByteArrayView("scatter") && !paletteIsSet) {
             KoChart::ScatterImpl *impl = static_cast<KoChart::ScatterImpl *>(chart()->m_impl);
@@ -728,7 +731,7 @@ bool KoOdfChartWriter::saveSeries(KoGenStyles &styles, KoGenStyles &mainStyles, 
         // seriesstyle.addProperty("draw:stroke", "solid");
         // seriesstyle.addProperty("draw:fill-color", "#ff0000");
 
-        foreach (KoChart::Format *f, series->m_datasetFormat) {
+        for (KoChart::Format *f : std::as_const(series->m_datasetFormat)) {
             if (KoChart::PieFormat *pieformat = dynamic_cast<KoChart::PieFormat *>(f)) {
                 if (pieformat->m_pcExplode > 0) {
                     // Note that 100.0/maxExplode will yield 1.0 most of the
@@ -802,7 +805,7 @@ bool KoOdfChartWriter::saveSeries(KoGenStyles &styles, KoGenStyles &mainStyles, 
         //         } else if (chart()->m_impl->name() == QLatin1StringView("bubble")) {
 
         QString domainRange;
-        Q_FOREACH (const QString &curRange, series->m_domainValuesCellRangeAddress) {
+        for (const QString &curRange : std::as_const(series->m_domainValuesCellRangeAddress)) {
             bodyWriter->startElement("chart:domain");
             if (sheetReplacement)
                 domainRange = normalizeCellRange(replaceSheet(curRange, QString::fromLatin1("local")));
@@ -862,7 +865,7 @@ bool KoOdfChartWriter::saveSeries(KoGenStyles &styles, KoGenStyles &mainStyles, 
             //               KoGenStyle::GraphicType);
             bodyWriter->addAttribute("chart:style-name", styles.insert(gs, "ch"));
 
-            Q_FOREACH (KoChart::Text *t, series->m_texts) {
+            for (KoChart::Text *t : std::as_const(series->m_texts)) {
                 bodyWriter->startElement("chart:data-label");
                 bodyWriter->startElement("text:p");
                 bodyWriter->addTextNode(t->m_text);

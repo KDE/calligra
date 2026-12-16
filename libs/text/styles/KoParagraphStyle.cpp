@@ -1292,7 +1292,7 @@ static ParagraphBorderData parseParagraphBorderData(const QString &dataString, c
     ParagraphBorderData borderData = defaultParagraphBorderData;
     int parsedValues = 0; ///< used to track what is read from the given string
 
-    foreach (const QString &v, bv) {
+    for (const QString &v : bv) {
         // try style
         if (!(parsedValues & ParagraphBorderData::Style)) {
             bool success = false;
@@ -1884,7 +1884,7 @@ void KoParagraphStyle::setTabPositions(const QVector<KoText::Tab> &tabs)
     QVector<KoText::Tab> newTabs = tabs;
     std::sort(newTabs.begin(), newTabs.end(), compareTabs);
     QList<QVariant> list;
-    foreach (const KoText::Tab &tab, tabs) {
+    for (const KoText::Tab &tab : tabs) {
         QVariant v;
         v.setValue(tab);
         list.append(v);
@@ -1904,7 +1904,7 @@ QVector<KoText::Tab> KoParagraphStyle::tabPositions() const
     // TODO: why is this stored as QList<QVariant> and not as QVector<KoText::Tab> variant?
     const QList<QVariant> tabPositions = qvariant_cast<QList<QVariant>>(variant);
     answer.reserve(tabPositions.size());
-    foreach (const QVariant &tab, tabPositions) {
+    for (const QVariant &tab : tabPositions) {
         answer.append(tab.value<KoText::Tab>());
     }
     return answer;
@@ -2045,7 +2045,7 @@ void KoParagraphStyle::saveOdf(KoGenStyle &style, KoShapeSavingContext &context)
         }
     }
 
-    foreach (int key, keys) {
+    for (int key : std::as_const(keys)) {
         if (key == QTextFormat::BlockAlignment) {
             int alignValue = 0;
             bool ok = false;
@@ -2295,7 +2295,8 @@ void KoParagraphStyle::saveOdf(KoGenStyle &style, KoShapeSavingContext &context)
         buf.open(QIODevice::WriteOnly);
         KoXmlWriter elementWriter(&buf, indentation);
         elementWriter.startElement("style:tab-stops");
-        foreach (const KoText::Tab &tab, tabPositions()) {
+        const auto allTabPositions = tabPositions();
+        for (const KoText::Tab &tab : allTabPositions) {
             elementWriter.startElement("style:tab-stop");
             elementWriter.addAttributePt("style:position", tab.position);
             if (!tabTypeMap[tab.type].isEmpty())

@@ -26,7 +26,7 @@ DeleteAnchorsCommand::DeleteAnchorsCommand(const QList<KoShapeAnchor *> &anchorO
     , m_first(true)
     , m_deleteAnchors(false)
 {
-    foreach (KoShapeAnchor *anchor, anchorObjects) {
+    for (KoShapeAnchor *anchor : anchorObjects) {
         KoAnchorInlineObject *anchorObject = dynamic_cast<KoAnchorInlineObject *>(anchor->textLocation());
         KoAnchorTextRange *anchorRange = dynamic_cast<KoAnchorTextRange *>(anchor->textLocation());
         if (anchorObject && anchorObject->document() == document) {
@@ -51,7 +51,7 @@ void DeleteAnchorsCommand::redo()
     m_deleteAnchors = true;
     if (m_first) {
         m_first = false;
-        foreach (KoAnchorInlineObject *anchorObject, m_anchorObjects) {
+        for (KoAnchorInlineObject *anchorObject : std::as_const(m_anchorObjects)) {
             QTextCursor cursor(m_document);
             cursor.setPosition(anchorObject->position());
             cursor.deleteChar();
@@ -60,13 +60,13 @@ void DeleteAnchorsCommand::redo()
     KoInlineTextObjectManager *manager = KoTextDocument(m_document).inlineTextObjectManager();
     Q_ASSERT(manager);
     if (manager) {
-        foreach (KoAnchorInlineObject *anchorObject, m_anchorObjects) {
+        for (KoAnchorInlineObject *anchorObject : std::as_const(m_anchorObjects)) {
             manager->removeInlineObject(anchorObject);
         }
     }
     KoTextRangeManager *rangeManager = KoTextDocument(m_document).textRangeManager();
     if (rangeManager) {
-        foreach (KoAnchorTextRange *anchorRange, m_anchorRanges) {
+        for (KoAnchorTextRange *anchorRange : std::as_const(m_anchorRanges)) {
             rangeManager->remove(anchorRange);
             m_document->markContentsDirty(anchorRange->position(), 0);
         }
@@ -78,14 +78,14 @@ void DeleteAnchorsCommand::undo()
     KoInlineTextObjectManager *manager = KoTextDocument(m_document).inlineTextObjectManager();
     Q_ASSERT(manager);
     if (manager) {
-        foreach (KoAnchorInlineObject *anchorObject, m_anchorObjects) {
+        for (KoAnchorInlineObject *anchorObject : std::as_const(m_anchorObjects)) {
             manager->addInlineObject(anchorObject);
         }
     }
     KUndo2Command::undo();
     KoTextRangeManager *rangeManager = KoTextDocument(m_document).textRangeManager();
     if (rangeManager) {
-        foreach (KoAnchorTextRange *anchorRange, m_anchorRanges) {
+        for (KoAnchorTextRange *anchorRange : std::as_const(m_anchorRanges)) {
             rangeManager->insert(anchorRange);
             m_document->markContentsDirty(anchorRange->position(), 0);
         }

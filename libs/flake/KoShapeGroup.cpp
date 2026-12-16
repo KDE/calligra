@@ -111,7 +111,8 @@ QSizeF KoShapeGroup::size() const
     // debugFlake << "size" << d->size;
     if (!d->sizeCached) {
         QRectF bound;
-        foreach (KoShape *shape, shapes()) {
+        const auto allShapes = shapes();
+        for (KoShape *shape : allShapes) {
             if (bound.isEmpty())
                 bound = shape->transformation().mapRect(shape->outlineRect());
             else
@@ -129,7 +130,8 @@ QRectF KoShapeGroup::boundingRect() const
 {
     bool first = true;
     QRectF groupBound;
-    foreach (KoShape *shape, shapes()) {
+    const auto allShapes = shapes();
+    for (KoShape *shape : allShapes) {
         if (first) {
             groupBound = shape->boundingRect();
             first = false;
@@ -155,7 +157,7 @@ void KoShapeGroup::saveOdf(KoShapeSavingContext &context) const
     QList<KoShape *> shapes = this->shapes();
     std::sort(shapes.begin(), shapes.end(), KoShape::compareShapeZIndex);
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         shape->saveOdf(context);
     }
 
@@ -194,7 +196,8 @@ bool KoShapeGroup::loadOdf(const KoXmlElement &element, KoShapeLoadingContext &c
 
     QRectF bound;
     bool boundInitialized = false;
-    foreach (KoShape *shape, shapes()) {
+    const auto allAllShapes = shapes();
+    for (KoShape *shape : allAllShapes) {
         if (!boundInitialized) {
             bound = shape->boundingRect();
             boundInitialized = true;
@@ -206,7 +209,8 @@ bool KoShapeGroup::loadOdf(const KoXmlElement &element, KoShapeLoadingContext &c
     d->sizeCached = true;
     setPosition(bound.topLeft());
 
-    foreach (KoShape *shape, shapes())
+    const auto allShapes = shapes();
+    for (KoShape *shape : allShapes)
         shape->setAbsolutePosition(shape->absolutePosition() - bound.topLeft());
 
     return true;

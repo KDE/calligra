@@ -27,10 +27,10 @@ SectionsSplitDialog::SectionsSplitDialog(QWidget *parent, KoTextEditor *editor)
 
     QList<KoSection *> secStartings = KoSectionUtils::sectionStartings(editor->blockFormat());
     QList<KoSectionEnd *> secEndings = KoSectionUtils::sectionEndings(editor->blockFormat());
-    foreach (KoSection *sec, secStartings) {
+    for (KoSection *sec : std::as_const(secStartings)) {
         m_widget.beforeList->addItem(sec->name());
     }
-    foreach (KoSectionEnd *secEnd, secEndings) {
+    for (KoSectionEnd *secEnd : std::as_const(secEndings)) {
         m_widget.afterList->addItem(secEnd->name());
     }
 

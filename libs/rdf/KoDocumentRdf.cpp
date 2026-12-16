@@ -127,7 +127,7 @@ void KoDocumentRdf::freshenBNodes(QSharedPointer<Soprano::Model> m)
 
     RDEBUG << "freshening model.sz:" << allStatements.size();
 
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         Soprano::Node subj = s.subject();
         Soprano::Node obj = s.object();
         Soprano::Statement news;
@@ -193,7 +193,7 @@ bool KoDocumentRdf::loadRdf(KoStore *store, const Soprano::Parser *parser, const
     Soprano::StatementIterator it = parser->parseString(rdfxmlData, BaseURI, Soprano::SerializationRdfXml);
     QList<Statement> allStatements = it.allElements();
     RDEBUG << "Found " << allStatements.size() << " triples..." << Qt::endl;
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         Soprano::Node subj = s.subject();
         Soprano::Node pred = s.predicate();
         Soprano::Node obj = s.object();
@@ -220,7 +220,8 @@ bool KoDocumentRdf::loadRdf(KoStore *store, const Soprano::Parser *parser, const
     if (fileName == "manifest.rdf" && d->prefixMapping) {
         d->prefixMapping->load(d->model);
 
-        foreach (const QString &semanticClass, KoRdfSemanticItemRegistry::instance()->classNames()) {
+        const auto allClassNames = KoRdfSemanticItemRegistry::instance()->classNames();
+        for (const QString &semanticClass : allClassNames) {
             if (!KoRdfSemanticItemRegistry::instance()->isBasic(semanticClass)) {
                 hKoRdfSemanticItem si(
                     static_cast<KoRdfSemanticItem *>(KoRdfSemanticItemRegistry::instance()->createSemanticItem(semanticClass, this, this).data()));
@@ -270,7 +271,7 @@ bool KoDocumentRdf::loadOasis(KoStore *store)
             externalRdfFiles << fileName;
         }
 
-        foreach (const QString &fileName, externalRdfFiles) {
+        for (const QString &fileName : std::as_const(externalRdfFiles)) {
             ok = loadRdf(store, parser, fileName);
             if (!ok) {
                 break;
@@ -311,7 +312,8 @@ bool KoDocumentRdf::saveRdf(KoStore *store, KoXmlWriter *manifestWriter, const S
     if (fileName == "manifest.rdf" && d->prefixMapping) {
         d->prefixMapping->save(d->model, context);
 
-        foreach (const QString &semanticClass, KoRdfSemanticItemRegistry::instance()->classNames()) {
+        const auto allClassNames = KoRdfSemanticItemRegistry::instance()->classNames();
+        for (const QString &semanticClass : allClassNames) {
             if (!KoRdfSemanticItemRegistry::instance()->isBasic(semanticClass)) {
                 hKoRdfSemanticItem si(static_cast<KoRdfSemanticItem *>(
                     KoRdfSemanticItemRegistry::instance()->createSemanticItem(semanticClass, this, const_cast<KoDocumentRdf *>(this)).data()));
@@ -352,7 +354,7 @@ bool KoDocumentRdf::saveOasis(KoStore *store, KoXmlWriter *manifestWriter)
     bool ok = true;
     NodeIterator contextIter = model()->listContexts();
     QList<Node> contexts = contextIter.allElements();
-    foreach (const Soprano::Node &node, contexts) {
+    for (const Soprano::Node &node : std::as_const(contexts)) {
         if (!saveRdf(store, manifestWriter, node)) {
             ok = false;
         }
@@ -374,7 +376,7 @@ void KoDocumentRdf::updateXmlIdReferences(const QMap<QString, QString> &m)
     QMap<QString, QWeakPointer<KoTextInlineRdf>> inlineRdfObjects;
 
     QList<Statement> allStatements = it.allElements();
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         RDEBUG << "seeking obj:" << s.object();
         QMap<QString, QString>::const_iterator mi = m.find(s.object().toString());
         if (mi != m.end()) {
@@ -431,7 +433,7 @@ void KoDocumentRdf::dumpModel(const QString &msg, QSharedPointer<Soprano::Model>
 
     QList<Soprano::Statement> allStatements = m->listStatements().allElements();
     RDEBUG << "----- " << msg << " ----- model size:" << allStatements.size();
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         RDEBUG << s;
     }
 }
@@ -506,7 +508,7 @@ void KoDocumentRdf::expandStatementsReferencingSubject(QSharedPointer<Soprano::M
     QList<Statement> addList;
     QList<Statement> allStatements = _model->listStatements().allElements();
 
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         QList<Statement> all = d->model->listStatements(Node(), Node(), s.subject()).allElements();
         addList.append(all);
     }
@@ -520,7 +522,7 @@ void KoDocumentRdf::expandStatementsSubjectPointsTo(QSharedPointer<Soprano::Mode
     QList<Statement> addList;
     QList<Statement> allStatements = _model->listStatements().allElements();
 
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         QList<Statement> all = d->model->listStatements(s.object(), Node(), Node()).allElements();
         addList.append(all);
     }
@@ -548,7 +550,7 @@ void KoDocumentRdf::expandStatementsToIncludeRdfListsRecurse(QSharedPointer<Sopr
     addList << all;
     all = model()->listStatements(n, rdfRest, Node()).allElements();
     addList << all;
-    foreach (const Soprano::Statement &s, all) {
+    for (const Soprano::Statement &s : std::as_const(all)) {
         expandStatementsToIncludeRdfListsRecurse(_model, addList, s.object());
     }
 }
@@ -560,7 +562,7 @@ void KoDocumentRdf::expandStatementsToIncludeRdfLists(QSharedPointer<Soprano::Mo
     QList<Statement> addList;
     QList<Statement> allStatements = model->listStatements().allElements();
 
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         expandStatementsToIncludeRdfListsRecurse(model, addList, s.subject());
     }
     RDEBUG << "model.sz:" << model->statementCount();
@@ -575,7 +577,7 @@ void KoDocumentRdf::expandStatementsToIncludeOtherPredicates(QSharedPointer<Sopr
     QList<Statement> addList;
     QList<Statement> allStatements = _model->listStatements().allElements();
 
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         QList<Statement> all = model()->listStatements(s.subject(), Node(), Node()).allElements();
         addList.append(all);
     }
@@ -599,7 +601,8 @@ QAction *KoDocumentRdf::createInsertSemanticObjectReferenceAction(KoCanvasBase *
 QList<QAction *> KoDocumentRdf::createInsertSemanticObjectNewActions(KoCanvasBase *host)
 {
     QList<QAction *> ret;
-    foreach (const QString &semanticClass, KoRdfSemanticItemRegistry::instance()->classNames()) {
+    const auto allClassNames = KoRdfSemanticItemRegistry::instance()->classNames();
+    for (const QString &semanticClass : allClassNames) {
         if (!KoRdfSemanticItemRegistry::instance()->isBasic(semanticClass)) {
             ret.append(new InsertSemanticObjectCreateAction(host, this, semanticClass));
         }
@@ -629,7 +632,7 @@ QPair<int, int> KoDocumentRdf::findExtent(KoTextEditor *handler) const
     KoTextRangeManager *mgr = KoTextDocument(document).textRangeManager();
     Q_ASSERT(mgr);
     QHash<int, KoTextRange *> textRanges = mgr->textRangesChangingWithin(handler->document(), 0, handler->selectionEnd(), handler->selectionStart(), -1);
-    foreach (const KoTextRange *range, textRanges) {
+    for (const KoTextRange *range : std::as_const(textRanges)) {
         return QPair<int, int>(range->rangeStart(), range->rangeEnd());
     }
     /*
@@ -677,7 +680,7 @@ QString KoDocumentRdf::findXmlId(KoTextEditor *handler) const
     KoTextRangeManager *mgr = KoTextDocument(document).textRangeManager();
     Q_ASSERT(mgr);
     QHash<int, KoTextRange *> textRanges = mgr->textRangesChangingWithin(document, 0, handler->selectionEnd(), handler->selectionStart(), -1);
-    foreach (const KoTextRange *range, textRanges) {
+    for (const KoTextRange *range : std::as_const(textRanges)) {
         inlineRdf = range->inlineRdf();
         if (inlineRdf) {
             return inlineRdf->xmlId();
@@ -826,7 +829,7 @@ void KoDocumentRdf::updateInlineRdfStatements(const QTextDocument *qdoc)
     // Rdf from inline objects
     //
     QList<KoInlineObject *> kiocol = textObjectManager->inlineTextObjects();
-    foreach (KoInlineObject *kio, kiocol) {
+    for (KoInlineObject *kio : std::as_const(kiocol)) {
         if (KoTextInlineRdf *inlineRdf = kio->inlineRdf()) {
             rememberNewInlineRdfObject(inlineRdf);
         }
@@ -835,7 +838,7 @@ void KoDocumentRdf::updateInlineRdfStatements(const QTextDocument *qdoc)
     // Rdf from textranges
     //
     QList<KoTextRange *> rangelist = textRangeManager->textRanges();
-    foreach (KoTextRange *range, rangelist) {
+    for (KoTextRange *range : std::as_const(rangelist)) {
         if (KoTextInlineRdf *inlineRdf = range->inlineRdf()) {
             rememberNewInlineRdfObject(inlineRdf);
         }
@@ -844,7 +847,7 @@ void KoDocumentRdf::updateInlineRdfStatements(const QTextDocument *qdoc)
     // Browse the blocks and see if any of them have Rdf attached
     //
     QVector<QTextFormat> formats = qdoc->allFormats();
-    foreach (const QTextFormat &tf, formats) {
+    for (const QTextFormat &tf : std::as_const(formats)) {
         if (KoTextInlineRdf *inlineRdf = KoTextInlineRdf::tryToGetInlineRdf(tf)) {
             rememberNewInlineRdfObject(inlineRdf);
         }
@@ -859,7 +862,8 @@ void KoDocumentRdf::updateInlineRdfStatements(const QTextDocument *qdoc)
     RDEBUG << "adding, count:" << d->inlineRdfObjects.size();
 
     // add statements from inlineRdfObjects to model
-    foreach (const QString &xmlid, d->inlineRdfObjects.keys()) {
+    const auto allKeys = d->inlineRdfObjects.keys();
+    for (const QString &xmlid : allKeys) {
         QWeakPointer<KoTextInlineRdf> sp = d->inlineRdfObjects[xmlid];
         if (sp.isNull()) {
             d->inlineRdfObjects.remove(xmlid);
@@ -933,7 +937,7 @@ void KoDocumentRdf::insertReflow(QMap<int, reflowItem> &col, hKoRdfSemanticItem 
 {
     RDEBUG << "reflowing object:" << obj->name();
     QStringList xmlidlist = obj->xmlIdList();
-    foreach (const QString &xmlid, xmlidlist) {
+    for (const QString &xmlid : std::as_const(xmlidlist)) {
         QPair<int, int> extent = findExtent(xmlid);
         RDEBUG << "format(), adding reflow xmlid location:" << xmlid << " extent:" << extent;
         reflowItem item(obj, xmlid, ss, extent);
@@ -950,7 +954,8 @@ void KoDocumentRdf::insertReflow(QMap<int, reflowItem> &col, hKoRdfSemanticItem 
 void KoDocumentRdf::insertReflow(QMap<int, reflowItem> &col, hKoRdfSemanticItem obj)
 {
     RDEBUG << "reflowing object:" << obj->name();
-    foreach (const QString &xmlid, obj->xmlIdList()) {
+    const auto allXmlIdList = obj->xmlIdList();
+    for (const QString &xmlid : allXmlIdList) {
         QPair<int, int> extent = findExtent(xmlid);
         RDEBUG << "format(), adding reflow xmlid location:" << xmlid << " extent:" << extent;
         reflowItem item(obj, xmlid, hKoSemanticStylesheet(0), extent);
@@ -1039,7 +1044,7 @@ QStringList KoDocumentRdf::idrefList() const
     }
 
     QList<Statement> allStatements = it.allElements();
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         idrefs << s.object().toString();
     }
     return idrefs;

@@ -70,7 +70,7 @@ void ReplaceTextRangeCommand::redo()
 
     if (m_tool) {
         int length = 0;
-        foreach (const ArtisticTextRange &range, m_newFormattedText) {
+        for (const ArtisticTextRange &range : std::as_const(m_newFormattedText)) {
             length += range.text().length();
         }
         m_tool->setTextCursor(m_shape, m_from + length);
@@ -85,7 +85,7 @@ void ReplaceTextRangeCommand::undo()
         return;
 
     m_shape->clear();
-    foreach (const ArtisticTextRange &range, m_oldFormattedText) {
+    for (const ArtisticTextRange &range : std::as_const(m_oldFormattedText)) {
         m_shape->appendText(range);
     }
     if (m_tool) {

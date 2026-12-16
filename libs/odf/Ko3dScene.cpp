@@ -639,26 +639,26 @@ void Ko3dScene::saveOdfAttributes(KoXmlWriter &writer) const
 void Ko3dScene::saveOdfChildren(KoXmlWriter &writer) const
 {
     // Write light sources.
-    foreach (const Lightsource &light, d->lights) {
+    for (const Lightsource &light : std::as_const(d->lights)) {
         light.saveOdf(writer);
     }
 
     // Write 3d primitive shapes.
-    foreach (const Cube &cube, d->cubes) {
+    for (const Cube &cube : std::as_const(d->cubes)) {
         cube.saveOdf(writer);
     }
-    foreach (const Sphere &sphere, d->spheres) {
+    for (const Sphere &sphere : std::as_const(d->spheres)) {
         sphere.saveOdf(writer);
     }
-    foreach (const Extrude &extrude, d->extrudes) {
+    for (const Extrude &extrude : std::as_const(d->extrudes)) {
         extrude.saveOdf(writer);
     }
-    foreach (const Rotate &rotate, d->rotates) {
+    for (const Rotate &rotate : std::as_const(d->rotates)) {
         rotate.saveOdf(writer);
     }
 
     // Write nested scenes.
-    foreach (Ko3dScene *childScene, d->childScenes) {
+    for (Ko3dScene *childScene : std::as_const(d->childScenes)) {
         writer.startElement("dr3d:scene");
         childScene->saveOdfAttributes(writer);
         childScene->saveOdfChildren(writer);

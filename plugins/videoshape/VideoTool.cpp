@@ -48,7 +48,7 @@ void VideoTool::activate(ToolActivation toolActivation, const QSet<KoShape *> &s
 {
     Q_UNUSED(toolActivation);
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         if ((m_videoShape = dynamic_cast<VideoShape *>(shape)))
             break;
     }

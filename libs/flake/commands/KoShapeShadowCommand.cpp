@@ -16,7 +16,8 @@ public:
     Private() = default;
     ~Private()
     {
-        foreach (KoShapeShadow *shadow, oldShadows) {
+        const auto shadows = oldShadows;
+        for (KoShapeShadow *shadow : shadows) {
             if (shadow && !shadow->deref())
                 delete shadow;
         }
@@ -51,7 +52,8 @@ KoShapeShadowCommand::KoShapeShadowCommand(const QList<KoShape *> &shapes, KoSha
 {
     d->shapes = shapes;
     // save old shadows
-    foreach (KoShape *shape, d->shapes) {
+    const auto allShapes = d->shapes;
+    for (KoShape *shape : allShapes) {
         d->addOldShadow(shape->shadow());
         d->addNewShadow(shadow);
     }
@@ -68,9 +70,9 @@ KoShapeShadowCommand::KoShapeShadowCommand(const QList<KoShape *> &shapes, const
     d->shapes = shapes;
 
     // save old shadows
-    foreach (KoShape *shape, shapes)
+    for (KoShape *shape : shapes)
         d->addOldShadow(shape->shadow());
-    foreach (KoShapeShadow *shadow, shadows)
+    for (KoShapeShadow *shadow : shadows)
         d->addNewShadow(shadow);
 
     setText(kundo2_i18n("Set Shadow"));

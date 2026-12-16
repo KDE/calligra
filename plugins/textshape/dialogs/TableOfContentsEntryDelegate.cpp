@@ -42,7 +42,7 @@ void TableOfContentsEntryDelegate::setEditorData(QWidget *editor, const QModelIn
     QList<KoParagraphStyle *> paragraphStyles = m_styleManager->paragraphStyles();
     int count = 0;
     int indexCount = 0;
-    foreach (const KoParagraphStyle *style, paragraphStyles) {
+    for (const KoParagraphStyle *style : std::as_const(paragraphStyles)) {
         comboBox->addItem(style->name());
         comboBox->setItemData(count, style->styleId());
 

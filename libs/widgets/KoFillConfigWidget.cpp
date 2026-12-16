@@ -296,7 +296,7 @@ void KoFillConfigWidget::colorChanged()
 
     QSharedPointer<KoShapeBackground> fill(new KoColorBackground(d->colorAction->currentColor()));
     KUndo2Command *firstCommand = nullptr;
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (!firstCommand) {
             firstCommand = new KoShapeBackgroundCommand(shape, fill);
         } else {
@@ -324,7 +324,7 @@ void KoFillConfigWidget::gradientChanged(QSharedPointer<KoShapeBackground> backg
     gradientBackground.clear();
 
     KUndo2Command *firstCommand = nullptr;
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         QSharedPointer<KoShapeBackground> fill = d->applyFillGradientStops(shape, newStops);
         if (!fill) {
             continue;

@@ -578,7 +578,7 @@ void ExcelImport::Private::processWorkbookForBody(Workbook* workbook, KoXmlWrite
         QList<QRect> filters = workbook->filterRanges(i);
         QString sheetName = workbook->sheet(i)->name();
         if (filters.size()) {
-            foreach (const QRect& filter, filters) {
+            for (const QRect &filter : std::as_const(filters)) {
                 QString sRange(encodeAddress(sheetName, filter.left(), filter.top()));
                 sRange.append(":");
                 sRange.append(encodeAddress(sheetName, filter.right(), workbook->sheet(i)->maxRow()));
@@ -747,7 +747,7 @@ void ExcelImport::Private::processSheetForStyle(Sheet* sheet, KoXmlWriter* xmlWr
         QBuffer b;
         KoXmlWriter xml(&b);
         Writer writer(xml, *styles, false);
-        foreach (const OfficeArtObject* o, objects) {
+        for (const OfficeArtObject *o : std::as_const(objects)) {
             client.setShapeText(o->text());
             odraw.processDrawingObject(o->object(), writer);
         }
@@ -760,12 +760,14 @@ void ExcelImport::Private::processSheetForStyle(Sheet* sheet, KoXmlWriter* xmlWr
                 QRectF oldCoords = client.getGlobalRect(*first->clientAnchor);
                 QRectF newCoords = getRect(*first->shapeGroup);
                 Writer transw = writer.transform(oldCoords, newCoords);
-                foreach (const OfficeArtObject* o, sheet->drawObjects(i)) {
+                const auto allDrawObjects = sheet->drawObjects(i);
+                for (const OfficeArtObject *o : allDrawObjects) {
                     client.setShapeText(o->text());
                     odraw.processDrawingObject(o->object(), transw);
                 }
             } else {
-                foreach (const OfficeArtObject* o, sheet->drawObjects(i)) {
+                const auto allAllDrawObjects = sheet->drawObjects(i);
+                for (const OfficeArtObject *o : allAllDrawObjects) {
                     client.setShapeText(o->text());
                     odraw.processDrawingObject(o->object(), writer);
                 }
@@ -1318,7 +1320,8 @@ void ExcelImport::Private::processCellContentForBody(Cell* cell,
 
 
     // handle charts
-    foreach(ChartObject *chart, cell->charts()) {
+    const auto allCharts = cell->charts();
+    for (ChartObject *chart : allCharts) {
         Sheet* const sheet = cell->sheet();
         if(chart->m_chart->m_impl==nullptr) {
             qCDebug(lcExcelImport) << "Invalid chart to be created, no implementation.";
@@ -1359,7 +1362,7 @@ void ExcelImport::Private::processCellContentForBody(Cell* cell,
 
 void ExcelImport::Private::processCharts(KoXmlWriter* manifestWriter)
 {
-    foreach(KoOdfChartWriter *c, this->charts) {
+    for (KoOdfChartWriter *c : std::as_const(this->charts)) {
         c->saveContent(this->storeout, manifestWriter);
     }
 }
@@ -1404,7 +1407,7 @@ void ExcelImport::Private::processCellForStyle(Cell* cell, KoXmlWriter* xmlWrite
         QBuffer b;
         KoXmlWriter xml(&b);
         Writer writer(xml, *styles, false);
-        foreach (OfficeArtObject* o, objects) {
+        for (OfficeArtObject *o : std::as_const(objects)) {
             client.setShapeText(o->text());
             odraw.processDrawingObject(o->object(), writer);
         }

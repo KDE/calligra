@@ -121,7 +121,8 @@ public:
 
 static bool hit(const QKeySequence &input, KStandardShortcut::StandardShortcut shortcut)
 {
-    foreach (const QKeySequence &ks, KStandardShortcut::shortcut(shortcut)) {
+    const auto kses = KStandardShortcut::shortcut(shortcut);
+    for (const QKeySequence &ks : kses) {
         if (input == ks)
             return true;
     }
@@ -158,7 +159,8 @@ TextTool::TextTool(KoCanvasBase *canvas)
 
     m_unit = canvas->resourceManager()->unitResource(KoCanvasResourceManager::Unit);
 
-    foreach (KoTextEditingPlugin *plugin, textEditingPluginContainer()->values()) {
+    const auto allValues = textEditingPluginContainer()->values();
+    for (KoTextEditingPlugin *plugin : allValues) {
         connect(plugin, &KoTextEditingPlugin::startMacro, this, &TextTool::startMacro);
         connect(plugin, &KoTextEditingPlugin::stopMacro, this, &TextTool::stopMacro);
         const QHash<QString, QAction *> actions = plugin->actions();
@@ -172,7 +174,8 @@ TextTool::TextTool(KoCanvasBase *canvas)
     // setup the context list.
     QList<QAction *> list;
     list.append(this->action("format_font"));
-    foreach (const QString &key, KoTextEditingRegistry::instance()->keys()) {
+    const auto allKeys = KoTextEditingRegistry::instance()->keys();
+    for (const QString &key : allKeys) {
         KoTextEditingFactory *factory = KoTextEditingRegistry::instance()->value(key);
         if (factory && factory->showInMenu()) {
             QAction *a = new QAction(factory->title(), this);
@@ -628,7 +631,8 @@ void TextTool::relayoutContent()
 {
     KoTextDocumentLayout *lay = qobject_cast<KoTextDocumentLayout *>(m_textShapeData->document()->documentLayout());
     Q_ASSERT(lay);
-    foreach (KoTextLayoutRootArea *rootArea, lay->rootAreas()) {
+    const auto allRootAreas = lay->rootAreas();
+    for (KoTextLayoutRootArea *rootArea : allRootAreas) {
         rootArea->setDirty();
     }
     lay->emitLayoutIsDirty();
@@ -1021,7 +1025,8 @@ void TextTool::setShapeData(KoTextShapeData *data)
 
         m_variableMenu->menu()->clear();
         KoTextDocument document(m_textShapeData->document());
-        foreach (QAction *action, document.inlineTextObjectManager()->createInsertVariableActions(canvas())) {
+        const auto actions = document.inlineTextObjectManager()->createInsertVariableActions(canvas());
+        for (QAction *action : actions) {
             m_variableMenu->addAction(action);
             connect(action, &QAction::triggered, this, &TextTool::returnFocusToCanvas);
         }
@@ -1097,7 +1102,8 @@ TextEditingPluginContainer *TextTool::textEditingPluginContainer()
         variant.setValue(m_textEditingPlugins.data());
         canvas()->resourceManager()->setResource(TextEditingPluginContainer::ResourceId, variant);
 
-        foreach (KoTextEditingPlugin *plugin, m_textEditingPlugins->values()) {
+        const auto allValues = m_textEditingPlugins->values();
+        for (KoTextEditingPlugin *plugin : allValues) {
             connect(plugin, &KoTextEditingPlugin::startMacro, this, &TextTool::startMacro);
             connect(plugin, &KoTextEditingPlugin::stopMacro, this, &TextTool::stopMacro);
             const QHash<QString, QAction *> actions = plugin->actions();
@@ -2015,7 +2021,7 @@ void TextTool::activate(ToolActivation toolActivation, const QSet<KoShape *> &sh
     Q_UNUSED(toolActivation);
     m_caretTimer.start();
     m_caretTimerState = true;
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         TextShape *textShape = dynamic_cast<TextShape *>(shape);
         if (textShape) {
             if (!m_textEditor) {
@@ -2138,7 +2144,8 @@ void TextTool::repaintSelection()
     QList<TextShape *> shapes;
     KoTextDocumentLayout *lay = qobject_cast<KoTextDocumentLayout *>(textEditor->document()->documentLayout());
     Q_ASSERT(lay);
-    foreach (KoShape *shape, lay->shapes()) {
+    const auto allShapes = lay->shapes();
+    for (KoShape *shape : allShapes) {
         TextShape *textShape = dynamic_cast<TextShape *>(shape);
         if (textShape == nullptr) // when the shape is being deleted its no longer a TextShape but a KoShape
             continue;
@@ -2151,7 +2158,7 @@ void TextTool::repaintSelection()
 
     // loop over all shapes that contain the text and update per shape.
     QRectF repaintRect = textRect(cursor);
-    foreach (TextShape *ts, shapes) {
+    for (TextShape *ts : std::as_const(shapes)) {
         QRectF rect = repaintRect;
         rect.moveTop(rect.y() - ts->textShapeData()->documentOffset());
         rect = ts->absoluteTransformation(nullptr).mapRect(rect);
@@ -2869,7 +2876,8 @@ void TextTool::editingPluginEvents()
 void TextTool::finishedWord()
 {
     if (m_textShapeData && textEditingPluginContainer()) {
-        foreach (KoTextEditingPlugin *plugin, textEditingPluginContainer()->values()) {
+        const auto allValues = textEditingPluginContainer()->values();
+        for (KoTextEditingPlugin *plugin : allValues) {
             plugin->finishedWord(m_textShapeData->document(), m_prevCursorPosition);
         }
     }
@@ -2878,7 +2886,8 @@ void TextTool::finishedWord()
 void TextTool::finishedParagraph()
 {
     if (m_textShapeData && textEditingPluginContainer()) {
-        foreach (KoTextEditingPlugin *plugin, textEditingPluginContainer()->values()) {
+        const auto allValues = textEditingPluginContainer()->values();
+        for (KoTextEditingPlugin *plugin : allValues) {
             plugin->finishedParagraph(m_textShapeData->document(), m_prevCursorPosition);
         }
     }
@@ -2887,7 +2896,8 @@ void TextTool::finishedParagraph()
 void TextTool::startingSimpleEdit()
 {
     if (m_textShapeData && textEditingPluginContainer()) {
-        foreach (KoTextEditingPlugin *plugin, textEditingPluginContainer()->values()) {
+        const auto allValues = textEditingPluginContainer()->values();
+        for (KoTextEditingPlugin *plugin : allValues) {
             plugin->startingSimpleEdit(m_textShapeData->document(), m_prevCursorPosition);
         }
     }
@@ -3051,7 +3061,7 @@ void TextTool::debugTextDocument()
         } else if (block.length() == 1) { // no actual tet
             debugTextShape << "\\n";
         }
-        foreach (const QTextCharFormat &cf, inlineCharacters) {
+        for (const QTextCharFormat &cf : std::as_const(inlineCharacters)) {
             KoInlineObject *object = inlineManager->inlineTextObject(cf);
             debugTextShape << "At pos:" << cf.intProperty(CHARPOSITION) << object;
             // debugTextShape << "-> id:" << cf.intProperty(577297549);
@@ -3078,12 +3088,14 @@ void TextTool::debugTextStyles()
 
     QSet<int> seenStyles;
 
-    foreach (KoParagraphStyle *style, styleManager->paragraphStyles()) {
+    const auto allParagraphStyles = styleManager->paragraphStyles();
+    for (KoParagraphStyle *style : allParagraphStyles) {
         debugTextShape << style->styleId() << style->name() << (styleManager->defaultParagraphStyle() == style ? "[Default]" : "");
         KoListStyle *ls = style->listStyle();
         if (ls) { // optional ;)
             debugTextShape << "  +- ListStyle: " << ls->styleId() << ls->name() << (ls == styleManager->defaultListStyle() ? "[Default]" : "");
-            foreach (int level, ls->listLevels()) {
+            const auto allListLevels = ls->listLevels();
+            for (int level : allListLevels) {
                 KoListLevelProperties llp = ls->levelProperties(level);
                 debugTextShape << "  |  level" << llp.level() << " style (enum):" << llp.labelType();
                 if (llp.bulletCharacter().unicode() != 0) {
@@ -3095,7 +3107,8 @@ void TextTool::debugTextStyles()
     }
 
     bool first = true;
-    foreach (KoCharacterStyle *style, styleManager->characterStyles()) {
+    const auto allCharacterStyles = styleManager->characterStyles();
+    for (KoCharacterStyle *style : allCharacterStyles) {
         if (seenStyles.contains(style->styleId()))
             continue;
         if (first) {
@@ -3107,7 +3120,8 @@ void TextTool::debugTextStyles()
     }
 
     first = true;
-    foreach (KoListStyle *style, styleManager->listStyles()) {
+    const auto allListStyles = styleManager->listStyles();
+    for (KoListStyle *style : allListStyles) {
         if (seenStyles.contains(style->styleId()))
             continue;
         if (first) {

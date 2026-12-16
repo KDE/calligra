@@ -150,7 +150,7 @@ bool KWAnchoringProperties::open(const QList<KoShape *> &shapes)
 
     bool atLeastOne = false;
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         KWFrameSet *fs = KWFrameSet::from(shape);
         if (fs && fs->type() == Words::TextFrameSet) {
             if (static_cast<KWTextFrameSet *>(fs)->textFrameSetType() != Words::OtherTextFrameSet) {
@@ -486,7 +486,7 @@ void KWAnchoringProperties::save(KUndo2Command *macro, KWCanvas *canvas)
     Q_ASSERT(m_shapes.count() > 0);
 
     if (m_anchorTypeGroup->checkedId() != -1) {
-        foreach (KoShape *shape, m_shapes) {
+        for (KoShape *shape : std::as_const(m_shapes)) {
             KWFrameSet *fs = KWFrameSet::from(shape);
             if (fs && fs->type() == Words::TextFrameSet) {
                 if (static_cast<KWTextFrameSet *>(fs)->textFrameSetType() != Words::OtherTextFrameSet) {

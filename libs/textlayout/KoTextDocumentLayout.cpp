@@ -233,7 +233,7 @@ QSizeF KoTextDocumentLayout::documentSize() const
 QRectF KoTextDocumentLayout::selectionBoundingBox(QTextCursor &cursor) const
 {
     QRectF retval;
-    foreach (const KoTextLayoutRootArea *rootArea, d->rootAreaList) {
+    for (const KoTextLayoutRootArea *rootArea : std::as_const(d->rootAreaList)) {
         if (!rootArea->isDirty()) {
             QRectF areaBB = rootArea->selectionBoundingBox(cursor);
             if (areaBB.isValid()) {
@@ -356,7 +356,7 @@ KoTextLayoutRootArea *KoTextDocumentLayout::rootAreaForPosition(int position) co
     if (!line.isValid())
         return nullptr;
 
-    foreach (KoTextLayoutRootArea *rootArea, d->rootAreaList) {
+    for (KoTextLayoutRootArea *rootArea : std::as_const(d->rootAreaList)) {
         QRectF rect = rootArea->boundingRect(); // should already be normalized()
         if (rect.width() <= 0.0 && rect.height() <= 0.0) // ignore the rootArea if it has a size of QSizeF(0,0)
             continue;
@@ -374,7 +374,7 @@ KoTextLayoutRootArea *KoTextDocumentLayout::rootAreaForPosition(int position) co
 
 KoTextLayoutRootArea *KoTextDocumentLayout::rootAreaForPoint(const QPointF &point) const
 {
-    foreach (KoTextLayoutRootArea *rootArea, d->rootAreaList) {
+    for (KoTextLayoutRootArea *rootArea : std::as_const(d->rootAreaList)) {
         if (!rootArea->isDirty()) {
             if (rootArea->boundingRect().contains(point)) {
                 return rootArea;
@@ -563,7 +563,7 @@ void KoTextDocumentLayout::positionAnchorTextRanges(int pos, int length, const Q
                                                      pos + length,
                                                      pos,
                                                      pos + length);
-    foreach (KoTextRange *range, ranges) {
+    for (KoTextRange *range : std::as_const(ranges)) {
         KoAnchorTextRange *anchorRange = qobject_cast<KoAnchorTextRange *>(range);
         if (anchorRange) {
             // We need some special treatment for anchors as they need to position their object during
@@ -1008,7 +1008,7 @@ void KoTextDocumentLayout::removeRootArea(KoTextLayoutRootArea *rootArea)
 QList<KoShape *> KoTextDocumentLayout::shapes() const
 {
     QList<KoShape *> listOfShapes;
-    foreach (KoTextLayoutRootArea *rootArea, d->rootAreaList) {
+    for (KoTextLayoutRootArea *rootArea : std::as_const(d->rootAreaList)) {
         if (rootArea->associatedShape())
             listOfShapes.append(rootArea->associatedShape());
     }

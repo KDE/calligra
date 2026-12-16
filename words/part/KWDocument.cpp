@@ -100,7 +100,8 @@ KWDocument::KWDocument(KoPart *part)
 
     // Init shape Factories with our frame based configuration panels.
     m_panelFactories = KWFrameDialog::panels(this);
-    foreach (const QString &id, KoShapeRegistry::instance()->keys()) {
+    const auto allKeys = KoShapeRegistry::instance()->keys();
+    for (const QString &id : allKeys) {
         KoShapeFactoryBase *shapeFactory = KoShapeRegistry::instance()->value(id);
         if (shapeFactory) {
             shapeFactory->setOptionPanels(m_panelFactories);
@@ -212,7 +213,7 @@ void KWDocument::shapesRemoved(const QList<KoShape *> &shapes, KUndo2Command *co
     QHash<KoTextEditor *, QList<KoShapeAnchor *>> anchors;
     QHash<KoTextEditor *, QList<KoAnnotation *>> annotations;
     const KoAnnotationManager *annotationManager = textRangeManager()->annotationManager();
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         KoShapeAnchor *anchor = shape->anchor();
         if (anchor && anchor->textLocation()) {
             const QTextDocument *document = anchor->textLocation()->document();
@@ -222,7 +223,8 @@ void KWDocument::shapesRemoved(const QList<KoShape *> &shapes, KUndo2Command *co
             }
             break;
         }
-        foreach (const QString &name, annotationManager->annotationNameList()) {
+        const auto allAnnotationNameList = annotationManager->annotationNameList();
+        for (const QString &name : allAnnotationNameList) {
             KoAnnotation *annotation = annotationManager->annotation(name);
             if (annotation->annotationShape() == shape) {
                 // Remove From annotation layout manager.
@@ -318,7 +320,8 @@ void KWDocument::removeFrameSet(KWFrameSet *fs)
     debugWords << "frameSet=" << fs;
     m_frameSets.removeAt(m_frameSets.indexOf(fs));
     setModified(true);
-    foreach (KoShape *shape, fs->shapes())
+    const auto allShapes = fs->shapes();
+    for (KoShape *shape : allShapes)
         removeSequencedShape(shape);
 
     disconnect(fs, &KWFrameSet::shapeAdded, this, &KWDocument::addSequencedShape);
@@ -339,12 +342,13 @@ void KWDocument::relayout(QList<KWFrameSet *> framesets)
     // m_frameLayout.cleanupHeadersFooters();
 
     // create new frames and lay them out on the pages
-    foreach (const KWPage &page, m_pageManager.pages()) {
+    const auto allPages = m_pageManager.pages();
+    for (const KWPage &page : allPages) {
         m_frameLayout.createNewFramesForPage(page.pageNumber());
     }
 
     // re-layout the content displayed within the pages
-    foreach (KWFrameSet *fs, framesets) {
+    for (KWFrameSet *fs : std::as_const(framesets)) {
         KWTextFrameSet *tfs = dynamic_cast<KWTextFrameSet *>(fs);
         if (!tfs)
             continue;
@@ -402,7 +406,8 @@ void KWDocument::addFrameSet(KWFrameSet *fs)
     }
     m_frameSets.insert(insertAt, fs);
 
-    foreach (KoShape *shape, fs->shapes())
+    const auto allShapes = fs->shapes();
+    for (KoShape *shape : allShapes)
         addSequencedShape(shape);
 
     if (KWTextFrameSet *tfs = dynamic_cast<KWTextFrameSet *>(fs)) {
@@ -437,8 +442,9 @@ void KWDocument::removeSequencedShape(KoShape *shape)
         return;
     if (page != pageManager()->last() || page == pageManager()->begin())
         return; // can only delete last page.
-    foreach (KWFrameSet *fs, m_frameSets) {
-        foreach (KoShape *s, fs->shapes()) {
+    for (KWFrameSet *fs : std::as_const(m_frameSets)) {
+        const auto allShapes = fs->shapes();
+        for (KoShape *s : allShapes) {
             if (page == pageManager()->page(s))
                 return;
         }
@@ -456,7 +462,7 @@ void KWDocument::mainTextFrameSetLayoutDone()
 
 KWFrameSet *KWDocument::frameSetByName(const QString &name)
 {
-    foreach (KWFrameSet *fs, m_frameSets) {
+    for (KWFrameSet *fs : std::as_const(m_frameSets)) {
         if (fs->name() == name)
             return fs;
     }
@@ -589,12 +595,14 @@ void KWDocument::initEmpty()
 void KWDocument::clear()
 {
     // document defaults
-    foreach (const KWPage &page, m_pageManager.pages())
+    const auto allPages = m_pageManager.pages();
+    for (const KWPage &page : allPages)
         m_pageManager.removePage(page);
     m_pageManager.clearPageStyles();
 
     m_config.load(this); // re-load values
-    foreach (KWFrameSet *fs, m_frameSets) {
+    const auto frameSets = m_frameSets;
+    for (KWFrameSet *fs : frameSets) {
         removeFrameSet(fs);
         delete fs;
     }
@@ -668,13 +676,15 @@ void KWDocument::updatePagesForStyle(const KWPageStyle &style)
 {
     debugWords << "pageStyleName=" << style.name();
     QList<KWFrameSet *> framesets;
-    foreach (KWFrameSet *fs, frameLayout()->getFrameSets(style)) {
+    const auto frameSets = frameLayout()->getFrameSets(style);
+    for (KWFrameSet *fs : frameSets) {
         KWTextFrameSet *tfs = dynamic_cast<KWTextFrameSet *>(fs);
         if (tfs)
             framesets.append(tfs);
     }
     int pageNumber = -1;
-    foreach (const KWPage &page, pageManager()->pages()) {
+    const auto allPages = pageManager()->pages();
+    for (const KWPage &page : allPages) {
         if (page.pageStyle() == style) {
             pageNumber = page.pageNumber();
             break;
@@ -683,7 +693,7 @@ void KWDocument::updatePagesForStyle(const KWPageStyle &style)
     // Q_ASSERT(pageNumber >= 1);
     if (pageNumber < 1)
         return;
-    foreach (KWFrameSet *fs, framesets) {
+    for (KWFrameSet *fs : std::as_const(framesets)) {
         static_cast<KWTextFrameSet *>(fs)->rootAreaProvider()->clearPages(pageNumber);
     }
     relayout(framesets);
@@ -708,7 +718,8 @@ KoShape *KWDocument::findTargetTextShape(KoShape *shape) const
     QRectF br = shape->boundingRect();
 
     // now find the frame that is closest to the frame we want to inline.
-    foreach (KoShape *shape, mainFrameSet()->shapes()) {
+    const auto allShapes = mainFrameSet()->shapes();
+    for (KoShape *shape : allShapes) {
         QRectF intersection = br.intersected(shape->boundingRect());
         int intersectArea = qRound(intersection.width() * intersection.height());
 

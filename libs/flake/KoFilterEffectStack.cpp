@@ -121,7 +121,7 @@ void KoFilterEffectStack::save(KoXmlWriter &writer, const QString &filterId)
     writer.addAttribute("width", d->clipRect.width());
     writer.addAttribute("height", d->clipRect.height());
 
-    foreach (KoFilterEffect *effect, d->filterEffects) {
+    for (KoFilterEffect *effect : std::as_const(d->filterEffects)) {
         effect->save(writer);
     }
 
@@ -144,8 +144,9 @@ QSet<QString> KoFilterEffectStack::requiredStandarsInputs() const
     if (d->filterEffects.first()->inputs().contains(""))
         requiredInputs.insert("SourceGraphic");
 
-    foreach (KoFilterEffect *effect, d->filterEffects) {
-        foreach (const QString &input, effect->inputs()) {
+    for (KoFilterEffect *effect : std::as_const(d->filterEffects)) {
+        const auto allInputs = effect->inputs();
+        for (const QString &input : allInputs) {
             if (stdInputs.contains(input))
                 requiredInputs.insert(input);
         }

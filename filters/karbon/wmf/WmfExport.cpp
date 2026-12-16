@@ -96,7 +96,7 @@ void WmfExport::paintDocument(KarbonDocument *document)
     std::sort(shapes.begin(), shapes.end(), KoShape::compareShapeZIndex);
 
     // Export layers.
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         if (dynamic_cast<KoShapeContainer *>(shape))
             continue;
         paintShape(shape);
@@ -111,7 +111,7 @@ void WmfExport::paintShape(KoShape *shape)
         return;
 
     QList<QPolygon> polygons;
-    foreach (const QPolygonF &subpath, subpaths) {
+    for (const QPolygonF &subpath : std::as_const(subpaths)) {
         QPolygon p;
         uint pointCount = subpath.count();
         for (uint i = 0; i < pointCount; ++i)

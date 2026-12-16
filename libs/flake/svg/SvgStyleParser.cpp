@@ -75,7 +75,7 @@ void SvgStyleParser::parseStyle(const SvgStyles &styles)
         return;
 
     // make sure we parse the style attributes in the right order
-    foreach (const QString &command, d->styleAttributes) {
+    for (const QString &command : std::as_const(d->styleAttributes)) {
         const QString &params = styles.value(command);
         if (params.isEmpty())
             continue;
@@ -90,7 +90,7 @@ void SvgStyleParser::parseFont(const SvgStyles &styles)
         return;
 
     // make sure to only parse font attributes here
-    foreach (const QString &command, d->fontAttributes) {
+    for (const QString &command : std::as_const(d->fontAttributes)) {
         const QString &params = styles.value(command);
         if (params.isEmpty())
             continue;
@@ -351,12 +351,12 @@ SvgStyles SvgStyleParser::collectStyles(const KoXmlElement &e)
     SvgStyles styleMap;
 
     // collect individual presentation style attributes which have the priority 0
-    foreach (const QString &command, d->styleAttributes) {
+    for (const QString &command : std::as_const(d->styleAttributes)) {
         const QString attribute = e.attribute(command);
         if (!attribute.isEmpty())
             styleMap[command] = attribute;
     }
-    foreach (const QString &command, d->fontAttributes) {
+    for (const QString &command : std::as_const(d->fontAttributes)) {
         const QString attribute = e.attribute(command);
         if (!attribute.isEmpty())
             styleMap[command] = attribute;
@@ -366,7 +366,7 @@ SvgStyles SvgStyleParser::collectStyles(const KoXmlElement &e)
     QStringList cssStyles = d->context.matchingStyles(e);
 
     // collect all css style attributes
-    foreach (const QString &style, cssStyles) {
+    for (const QString &style : std::as_const(cssStyles)) {
         const QStringList substyles = style.split(';', Qt::SkipEmptyParts);
         if (!substyles.size())
             continue;

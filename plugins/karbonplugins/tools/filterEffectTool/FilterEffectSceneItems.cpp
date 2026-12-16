@@ -196,7 +196,8 @@ void EffectItemBase::dropEvent(QGraphicsSceneDragDropEvent *event)
 
 ConnectorItem *EffectItemBase::connectorAtPosition(const QPointF &scenePosition)
 {
-    foreach (QGraphicsItem *childItem, childItems()) {
+    const auto allChildItems = childItems();
+    for (QGraphicsItem *childItem : allChildItems) {
         ConnectorItem *connector = dynamic_cast<ConnectorItem *>(childItem);
         if (!connector)
             continue;

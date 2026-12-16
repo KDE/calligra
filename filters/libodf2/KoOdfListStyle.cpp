@@ -199,7 +199,8 @@ bool KoOdfListStyle::saveOdf(KoXmlWriter *writer)
     // Write child element
     writer->startElement(listLevelStyleType().toUtf8());
     // Write properties
-    foreach (const QString &propertySet, d->properties.keys()) {
+    const auto allKeys = d->properties.keys();
+    for (const QString &propertySet : allKeys) {
         d->properties.value(propertySet)->saveOdf(propertySet, writer);
     }
     writer->endElement();

@@ -87,7 +87,7 @@ public:
 
     void moveToolBarsBack()
     {
-        foreach (KToolBar *toolBar, toolBarList) {
+        for (KToolBar *toolBar : std::as_const(toolBarList)) {
             mainWindow->addToolBar(toolBar);
         }
         toolBarList.clear();
@@ -102,7 +102,7 @@ public:
         if (toolBarsDocker->isVisible()) {
             QList<KToolBar *> tmpList = mainWindow->toolBars();
             toolBarList.append(tmpList);
-            foreach (KToolBar *toolBar, tmpList) {
+            for (KToolBar *toolBar : std::as_const(tmpList)) {
                 dockedToolBarsLayout->addWidget(toolBar);
             }
         } else {

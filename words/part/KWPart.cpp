@@ -71,10 +71,12 @@ void KWPart::setupViewInstance(KWDocument *document, KWView *view)
             QOverload<int, const QVariant &>::of(&KoCanvasResourceManager::setResource));
 
     bool switchToolCalled = false;
-    foreach (KWFrameSet *fs, qobject_cast<KWDocument *>(document)->frameSets()) {
+    const auto allFrameSets = qobject_cast<KWDocument *>(document)->frameSets();
+    for (KWFrameSet *fs : allFrameSets) {
         if (fs->shapeCount() == 0)
             continue;
-        foreach (KoShape *shape, fs->shapes())
+        const auto allShapes = fs->shapes();
+        for (KoShape *shape : allShapes)
             view->canvasBase()->shapeManager()->addShape(shape, KoShapeManager::AddWithoutRepaint);
         if (switchToolCalled)
             continue;
@@ -95,11 +97,13 @@ QGraphicsItem *KWPart::createCanvasItem(KoDocument *document)
 {
     // caller owns the canvas item
     KWCanvasItem *item = new KWCanvasItem(QString(), qobject_cast<KWDocument *>(document));
-    foreach (KWFrameSet *fs, qobject_cast<KWDocument *>(document)->frameSets()) {
+    const auto allFrameSets = qobject_cast<KWDocument *>(document)->frameSets();
+    for (KWFrameSet *fs : allFrameSets) {
         if (fs->shapeCount() == 0) {
             continue;
         }
-        foreach (KoShape *shape, fs->shapes()) {
+        const auto allShapes = fs->shapes();
+        for (KoShape *shape : allShapes) {
             item->shapeManager()->addShape(shape, KoShapeManager::AddWithoutRepaint);
         }
     }

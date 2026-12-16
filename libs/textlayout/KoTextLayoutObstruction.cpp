@@ -86,7 +86,8 @@ QPainterPath KoTextLayoutObstruction::decoratedOutline(const KoShape *shape, qre
     if (shapeGroup) {
         QPainterPath groupPath;
 
-        foreach (const KoShape *child, shapeGroup->shapes()) {
+        const auto allShapes = shapeGroup->shapes();
+        for (const KoShape *child : allShapes) {
             groupPath += decoratedOutline(child, borderHalfWidth);
         }
         return groupPath;

@@ -748,13 +748,13 @@ KoFilter::ConversionStatus XlsxXmlWorksheetReader::read_sheetHelper(const QStrin
 
                     // handle drawing objects like e.g. charts, diagrams and pictures
                     if (cell->embedded) {
-                        foreach (XlsxDrawingObject *drawing, cell->embedded->drawings) {
+                        for (XlsxDrawingObject *drawing : std::as_const(cell->embedded->drawings)) {
                             drawing->save(body);
                         }
 
                         typedef QPair<QString, QString> OleObject;
                         int listIndex = 0;
-                        foreach (const OleObject &oleObject, cell->embedded->oleObjects) {
+                        for (const OleObject &oleObject : std::as_const(cell->embedded->oleObjects)) {
                             const QString olePath = oleObject.first;
                             const QString previewPath = oleObject.second;
                             body->addCompleteElement(cell->embedded->oleFrameBegins.at(listIndex).toUtf8());

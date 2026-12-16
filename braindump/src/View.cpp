@@ -117,7 +117,8 @@ Section *View::activeSection() const
 void View::initGUI()
 {
     // add all plugins.
-    foreach (const QString &docker, KoDockRegistry::instance()->keys()) {
+    const auto allKeys = KoDockRegistry::instance()->keys();
+    for (const QString &docker : allKeys) {
         qDebug() << "Creating docker: " << docker;
         KoDockFactoryBase *factory = KoDockRegistry::instance()->value(docker);
         m_mainWindow->createDockWidget(factory);
@@ -206,7 +207,7 @@ void View::loadExtensions()
 {
     const QList<KPluginFactory *> pluginFactories = KoPluginLoader::instantiatePluginFactories(QStringLiteral("braindump/extensions"));
 
-    foreach (KPluginFactory *factory, pluginFactories) {
+    for (KPluginFactory *factory : pluginFactories) {
         QObject *object = factory->create<QObject>(this, QVariantList());
         KXMLGUIClient *clientPlugin = dynamic_cast<KXMLGUIClient *>(object);
         if (clientPlugin) {
@@ -237,7 +238,7 @@ void View::editSelectAll()
     KoShapeLayer *layer = activeSection()->sectionContainer()->layer();
 
     QList<KoShape *> layerShapes(layer->shapes());
-    foreach (KoShape *layerShape, layerShapes) {
+    for (KoShape *layerShape : std::as_const(layerShapes)) {
         selection->select(layerShape);
         layerShape->update();
     }
@@ -317,7 +318,7 @@ void View::clipboardDataChanged()
         mimeTypes << KoOdf::mimeType(KoOdf::Graphics);
         mimeTypes << KoOdf::mimeType(KoOdf::Presentation);
 
-        foreach (const QString &mimeType, mimeTypes) {
+        for (const QString &mimeType : std::as_const(mimeTypes)) {
             if (data->hasFormat(mimeType)) {
                 paste = true;
                 break;
@@ -366,7 +367,7 @@ void View::groupSelection()
     QList<KoShape *> groupedShapes;
 
     // only group shapes with an unselected parent
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (selectedShapes.contains(shape->parent()))
             continue;
         groupedShapes << shape;
@@ -390,7 +391,7 @@ void View::ungroupSelection()
     QList<KoShape *> containerSet;
 
     // only ungroup shape containers with an unselected parent
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (selectedShapes.contains(shape->parent()))
             continue;
         containerSet << shape;
@@ -399,7 +400,7 @@ void View::ungroupSelection()
     KUndo2Command *cmd = new KUndo2Command(kundo2_i18n("Ungroup shapes"));
 
     // add a ungroup command for each found shape container to the macro command
-    foreach (KoShape *shape, containerSet) {
+    for (KoShape *shape : std::as_const(containerSet)) {
         KoShapeContainer *container = dynamic_cast<KoShapeContainer *>(shape);
         if (container) {
             new KoShapeUngroupCommand(container, container->shapes(), QList<KoShape *>(), cmd);

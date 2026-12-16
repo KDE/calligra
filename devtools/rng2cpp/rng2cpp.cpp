@@ -336,12 +336,12 @@ void merge(RNGItemPtr &a, const RNGItemPtr &b)
     }
     Q_ASSERT(a->allowedItems.contains(b));
     if (a->requiredItems.contains(b)) {
-        foreach (RNGItemPtr i, b->requiredItems) {
+        for (RNGItemPtr i : std::as_const(b->requiredItems)) {
             a->requiredItems.insert(i);
         }
         a->requiredItems.remove(b);
     }
-    foreach (RNGItemPtr i, b->allowedItems) {
+    for (RNGItemPtr i : std::as_const(b->allowedItems)) {
         a->allowedItems.insert(i);
     }
     a->allowedItems.remove(b);
@@ -412,8 +412,8 @@ public:
     ~Files()
     {
         typedef const QMap<QString, QTextStream *> map;
-        foreach (map &m, files) {
-            foreach (QTextStream *out, m) {
+        for (map &m : std::as_const(files)) {
+            for (QTextStream *out : std::as_const(m)) {
                 *out << "#endif\n";
                 out->device()->close();
                 delete out->device();
@@ -504,7 +504,7 @@ QStringList getNames(const QDomElement &e)
 void parseElement(const QDomElement &e, RNGItem &parent, bool required)
 {
     QStringList names = getNames(e);
-    foreach (const QString &name, names) {
+    for (const QString &name : std::as_const(names)) {
         RNGItemPtr element = RNGItemPtr(new Element(name));
         parseContent(e, *element, true);
         parent.allowedItems.insert(element);
@@ -520,7 +520,7 @@ void parseElement(const QDomElement &e, RNGItem &parent, bool required)
 void parseAttribute(const QDomElement &e, RNGItem &parent, bool required)
 {
     QStringList names = getNames(e);
-    foreach (const QString &name, names) {
+    for (const QString &name : std::as_const(names)) {
         RNGItemPtr attribute = RNGItemPtr(new Attribute(name));
         parseContent(e, *attribute, true);
         parent.allowedItems.insert(attribute);
@@ -638,7 +638,7 @@ QDomDocument loadDOM(const QString &url)
  */
 RNGItemPtr findEqualItem(const RNGItemPtr &i, const RNGItems &items)
 {
-    foreach (const RNGItemPtr &j, items) {
+    for (const RNGItemPtr &j : items) {
         if (*i == *j) {
             return j;
         }
@@ -657,13 +657,15 @@ bool RNGItem::operator==(const RNGItem &a) const
     if (unequal) {
         return false;
     }
-    foreach (const RNGItemPtr &i, allowedItems) {
+    const auto allIs = allowedItems;
+    for (const RNGItemPtr &i : allIs) {
         RNGItemPtr j = findEqualItem(i, a.allowedItems);
         if (!j) {
             return false;
         }
     }
-    foreach (const RNGItemPtr &i, requiredItems) {
+    const auto is = requiredItems;
+    for (const RNGItemPtr &i : is) {
         RNGItemPtr j = findEqualItem(i, a.requiredItems);
         if (!j) {
             return false;
@@ -680,7 +682,7 @@ void collect(RNGItem &item, RNGItems &collected)
 {
     typedef QPair<RNGItemPtr, RNGItemPtr> Pair;
     QList<Pair> toSwap;
-    foreach (const RNGItemPtr &i, item.allowedItems) {
+    for (const RNGItemPtr &i : std::as_const(item.allowedItems)) {
         RNGItemPtr j = findEqualItem(i, collected);
         if (!j) {
             collected.insert(i);
@@ -689,7 +691,7 @@ void collect(RNGItem &item, RNGItems &collected)
             toSwap.append(qMakePair(i, j));
         }
     }
-    foreach (const Pair &i, toSwap) {
+    for (const Pair &i : std::as_const(toSwap)) {
         RNGItemPtr toRemove = i.first;
         RNGItemPtr toAdd = i.second;
         if (item.requiredItems.contains(toRemove)) {
@@ -707,7 +709,7 @@ void collect(RNGItem &item, RNGItems &collected)
  */
 void collect(const RNGItems &items, RNGItems &collected)
 {
-    foreach (const RNGItemPtr &item, items) {
+    for (const RNGItemPtr &item : items) {
         collect(*item, collected);
     }
 }
@@ -717,7 +719,7 @@ void collect(const RNGItems &items, RNGItems &collected)
  */
 void countUsage(RNGItem &item, QHash<RNGItemPtr, int> &usageCount)
 {
-    foreach (const RNGItemPtr &i, item.allowedItems) {
+    for (const RNGItemPtr &i : std::as_const(item.allowedItems)) {
         if (usageCount.contains(i)) {
             usageCount[i]++;
         } else {
@@ -734,14 +736,14 @@ void countUsage(RNGItem &item, QHash<RNGItemPtr, int> &usageCount)
 int reduce(RNGItems &items)
 {
     QHash<RNGItemPtr, int> usageCount;
-    foreach (const RNGItemPtr &item, items) {
+    for (const RNGItemPtr &item : std::as_const(items)) {
         countUsage(*item, usageCount);
     }
     RNGItems toRemove;
-    foreach (RNGItemPtr item, items) {
+    for (RNGItemPtr item : std::as_const(items)) {
         if (usageCount[item] <= 1 && !item->isStart() && item->isDefine()) {
             RNGItemPtr user = RNGItemPtr(nullptr);
-            foreach (const RNGItemPtr &i, items) {
+            for (const RNGItemPtr &i : std::as_const(items)) {
                 if (i->allowedItems.contains(item)) {
                     Q_ASSERT(!user);
                     user = i;
@@ -754,7 +756,7 @@ int reduce(RNGItems &items)
             break;
         }
     }
-    foreach (const RNGItemPtr &item, toRemove) {
+    for (const RNGItemPtr &item : std::as_const(toRemove)) {
         items.remove(item);
     }
     return toRemove.size();
@@ -769,14 +771,14 @@ int reduce(RNGItems &items)
 int expand(RNGItems &items)
 {
     RNGItems toAdd;
-    foreach (RNGItemPtr item, items) {
-        foreach (const RNGItemPtr &i, item->allowedItems) {
+    for (RNGItemPtr item : std::as_const(items)) {
+        for (const RNGItemPtr &i : std::as_const(item->allowedItems)) {
             if (!items.contains(i)) {
                 toAdd.insert(i);
             }
         }
     }
-    foreach (RNGItemPtr item, toAdd) {
+    for (RNGItemPtr item : std::as_const(toAdd)) {
         items.insert(item);
     }
     return toAdd.size();
@@ -788,7 +790,7 @@ int expand(RNGItems &items)
 RNGItemPtr getDefine(const QString &name, const RNGItems &items)
 {
     RNGItemPtr item = RNGItemPtr(nullptr);
-    foreach (RNGItemPtr i, items) {
+    for (RNGItemPtr i : items) {
         if (i->name() == name) {
             Q_ASSERT_X(!item, "getDefine", qPrintable("Doubly defined element" + name + "."));
             item = i;
@@ -809,7 +811,7 @@ void resolveDefines(RNGItemPtr start, const RNGItems &items, RNGItems &resolved)
         return;
     }
     resolved.insert(start);
-    foreach (const QString &name, start->referencedDeclares) {
+    for (const QString &name : std::as_const(start->referencedDeclares)) {
         RNGItemPtr i = getDefine(name, items);
         if (start->requiredReferencedDeclares.contains(name)) {
             start->requiredItems.insert(i);
@@ -819,7 +821,7 @@ void resolveDefines(RNGItemPtr start, const RNGItems &items, RNGItems &resolved)
     start->referencedDeclares.clear();
     start->requiredReferencedDeclares.clear();
 
-    foreach (RNGItemPtr item, start->allowedItems) {
+    for (RNGItemPtr item : std::as_const(start->allowedItems)) {
         resolveDefines(item, items, resolved);
     }
 }
@@ -863,19 +865,19 @@ void makeCppNames(RNGItemList &items)
 {
     QSet<QString> cppnames;
     // handle elements first so they have the nicest names
-    foreach (RNGItemPtr item, items) {
+    for (RNGItemPtr item : std::as_const(items)) {
         if (item->isElement()) {
             item->cppName = makeUniqueCppName(item, cppnames);
         }
     }
     // next handle the attributes
-    foreach (RNGItemPtr item, items) {
+    for (RNGItemPtr item : std::as_const(items)) {
         if (item->isAttribute()) {
             item->cppName = makeUniqueCppName(item, cppnames);
         }
     }
     // give the remaining declares names
-    foreach (RNGItemPtr item, items) {
+    for (RNGItemPtr item : std::as_const(items)) {
         if (item->isDefine()) {
             item->cppName = makeUniqueCppName(item, cppnames);
         }
@@ -890,7 +892,7 @@ bool hasElementOrAttribute(const RNGItemPtr &item, RNGItems &items)
     if (items.contains(item)) {
         return false;
     }
-    foreach (const RNGItemPtr &i, item->allowedItems) {
+    for (const RNGItemPtr &i : std::as_const(item->allowedItems)) {
         if (!i->isDefine() || hasElementOrAttribute(i, items)) {
             return true;
         }
@@ -924,10 +926,10 @@ RNGItemList getBasesList(RNGItemPtr item)
 {
     RNGItems list;
     RNGItems antilist;
-    foreach (RNGItemPtr i, item->allowedItems) {
+    for (RNGItemPtr i : std::as_const(item->allowedItems)) {
         if (i->isDefine() && hasElementOrAttribute(i)) {
             list.insert(i);
-            foreach (RNGItemPtr j, i->allowedItems) {
+            for (RNGItemPtr j : std::as_const(i->allowedItems)) {
                 if (j->isDefine() && j != i) {
                     antilist.insert(j);
                 }
@@ -957,7 +959,7 @@ RNGItemList list(const RNGItems &items)
 void resolveType(const RNGItemPtr &item, QSet<Datatype> &type)
 {
     type.unite(item->datatype);
-    foreach (const RNGItemPtr &i, item->allowedItems) {
+    for (const RNGItemPtr &i : std::as_const(item->allowedItems)) {
         resolveType(i, type);
     }
 }
@@ -967,7 +969,7 @@ void resolveType(const RNGItemPtr &item, QSet<Datatype> &type)
  */
 void resolveAttributeDataTypes(const RNGItems &items)
 {
-    foreach (const RNGItemPtr &i, items) {
+    for (const RNGItemPtr &i : items) {
         if (i->isAttribute()) {
             resolveType(i, i->datatype);
         }
@@ -986,7 +988,8 @@ void addInOrder(RNGItemList &undefined, RNGItemList &defined)
         for (int i = 0; i < undefined.size(); ++i) {
             const RNGItemPtr &ii = undefined[i];
             bool missingDependency = false;
-            foreach (const RNGItemPtr &j, list(ii->allowedItems)) {
+            const auto js = list(ii->allowedItems);
+            for (const RNGItemPtr &j : js) {
                 if (j->isDefine() && !defined.contains(j) && j != ii) {
                     if (undefined.contains(j)) {
                         missingDependency = true;
@@ -1028,7 +1031,8 @@ RequiredArgsList makeRequiredArgsList(const RNGItemPtr &item)
 {
     RequiredArgsList r;
     r.length = 0;
-    foreach (RNGItemPtr i, list(item->requiredItems)) {
+    const auto is = list(item->requiredItems);
+    for (RNGItemPtr i : is) {
         if (i->isAttribute() && i->singleConstant().isNull()) {
             QString name = makeCppName(i);
             QString type = i->singleType();
@@ -1052,7 +1056,7 @@ RNGItemList getAllRequiredAttributes(const RNGItemPtr &item, RNGItemList &list, 
     if (depth > 10) {
         return list;
     }
-    foreach (RNGItemPtr i, item->allowedItems) {
+    for (RNGItemPtr i : std::as_const(item->allowedItems)) {
         if (item->requiredItems.contains(i)) {
             if (i->isAttribute() && i->singleConstant().isNull()) {
                 list.append(i);
@@ -1074,7 +1078,7 @@ RequiredArgsList makeFullRequiredArgsList(const RNGItemPtr &item)
     RNGItemList list;
     getAllRequiredAttributes(item, list);
     std::stable_sort(list.begin(), list.end(), rngItemPtrLessThan);
-    foreach (RNGItemPtr i, list) {
+    for (RNGItemPtr i : std::as_const(list)) {
         QString name = makeCppName(i);
         QString type = i->singleType();
         if (type.isNull()) {
@@ -1097,7 +1101,8 @@ void setRequiredAttributes(QTextStream &out, const RNGItemPtr &item)
     if (!item->isElement()) {
         o = "xml.";
     }
-    foreach (RNGItemPtr i, list(item->requiredItems)) {
+    const auto is = list(item->requiredItems);
+    for (RNGItemPtr i : is) {
         if (i->isAttribute()) {
             out << "        " << o << "addAttribute(\"" + i->name() + "\", ";
             QString constant = i->singleConstant();
@@ -1153,7 +1158,8 @@ void defineElement(QTextStream &out, const RNGItemPtr &item)
     out << "    }\n";
     QSet<QString> doneA;
     QSet<QString> doneE;
-    foreach (RNGItemPtr i, list(item->allowedItems)) {
+    const auto is = list(item->allowedItems);
+    for (RNGItemPtr i : is) {
         QString name = makeCppName(i);
         if (i->isAttribute() && !item->requiredItems.contains(i) && !doneA.contains(name)) {
             QString type = i->singleType();
@@ -1206,7 +1212,7 @@ void defineGroup(QTextStream &out, const RNGItemPtr &item)
         r.args = ", " + r.args;
     }
     out << "    " << item->cppName << "(OdfWriter& x" + r.args + ") :";
-    foreach (const RNGItemPtr &i, bases) {
+    for (const RNGItemPtr &i : bases) {
         RequiredArgsList r;
         if (item->requiredItems.contains(i)) {
             r = makeFullRequiredArgsList(i);
@@ -1218,13 +1224,14 @@ void defineGroup(QTextStream &out, const RNGItemPtr &item)
     out << "    }\n";
     if (r.length) {
         out << "    " << item->cppName << "(OdfWriter& x) :";
-        foreach (const RNGItemPtr &i, bases) {
+        for (const RNGItemPtr &i : bases) {
             out << i->cppName << "(x), ";
         }
         out << "xml(x) {}\n";
     }
     QSet<QString> done;
-    foreach (RNGItemPtr i, list(item->allowedItems)) {
+    const auto allIs = list(item->allowedItems);
+    for (RNGItemPtr i : allIs) {
         QString name = makeCppName(i);
         // also allow setting of required elements, because the might need to be
         // set in elements where the group is optional
@@ -1286,7 +1293,8 @@ void writeAdderDefinition(const RNGItemPtr &item, const RNGItemPtr &i, QTextStre
 void writeAdderDefinitions(const RNGItemPtr &item, Files &files)
 {
     QSet<QString> done;
-    foreach (RNGItemPtr i, list(item->allowedItems)) {
+    const auto is = list(item->allowedItems);
+    for (RNGItemPtr i : is) {
         QString name = makeCppName(i);
         if (i->isElement() && !done.contains(name)) {
             QString tag1 = (item->isElement()) ? item->name() : QString();
@@ -1303,7 +1311,7 @@ void writeAdderDefinitions(const RNGItemPtr &item, Files &files)
  */
 void writeAdderDefinitions(const RNGItemList &items, Files &files)
 {
-    foreach (RNGItemPtr item, items) {
+    for (RNGItemPtr item : items) {
         writeAdderDefinitions(item, files);
     }
 }
@@ -1372,7 +1380,7 @@ QTextStream &Files::getFile(const QString &tag1, const QString &tag2 = QString()
 void Files::closeNamespace()
 {
     typedef const QMap<QString, QTextStream *> map;
-    foreach (map &m, files) {
+    for (map &m : std::as_const(files)) {
         map::ConstIterator i = m.begin();
         while (i != m.end()) {
             if (!i.key().isNull() && !ns().isEmpty()) {
@@ -1395,12 +1403,12 @@ void write(const RNGItemList &items, const QString &outdir)
     RNGItemList defined;
     addInOrder(undefined, defined);
     // declare all classes
-    foreach (RNGItemPtr item, defined) {
+    for (RNGItemPtr item : std::as_const(defined)) {
         if (item->isElement() || (item->isDefine() && hasElementOrAttribute(item))) {
             out << "class " << item->cppName << ";\n";
         }
     }
-    foreach (RNGItemPtr item, defined) {
+    for (RNGItemPtr item : std::as_const(defined)) {
         if (item->isElement()) {
             defineElement(files.getFile(item->name()), item);
         } else if (item->isDefine()) {

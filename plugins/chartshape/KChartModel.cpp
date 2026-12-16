@@ -139,7 +139,7 @@ int KChartModel::Private::maxDataSetSize() const
 int KChartModel::Private::calcMaxDataSetSize(QList<DataSet *> list) const
 {
     int maxSize = 0;
-    foreach (DataSet *dataSet, list)
+    for (DataSet *dataSet : std::as_const(list))
         maxSize = qMax(maxSize, dataSet->size());
     return maxSize;
 }

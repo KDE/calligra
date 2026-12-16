@@ -78,7 +78,8 @@ hKoRdfBasicSemanticItem KoRdfSemanticItemRegistry::createSemanticItem(const QStr
 hKoRdfBasicSemanticItem
 KoRdfSemanticItemRegistry::createSemanticItemFromMimeData(const QMimeData *mimeData, KoCanvasBase *host, const KoDocumentRdf *docRdf, QObject *parent) const
 {
-    foreach (const QString &key, keys()) {
+    const auto allKeys = keys();
+    for (const QString &key : allKeys) {
         KoRdfSemanticItemFactoryBase *factory = value(key);
         if (factory->canCreateSemanticItemFromMimeData(mimeData)) {
             return factory->createSemanticItemFromMimeData(mimeData, host, docRdf, parent);
@@ -89,7 +90,8 @@ KoRdfSemanticItemRegistry::createSemanticItemFromMimeData(const QMimeData *mimeD
 
 bool KoRdfSemanticItemRegistry::canCreateSemanticItemFromMimeData(const QMimeData *mimeData) const
 {
-    foreach (const QString &key, keys()) {
+    const auto allKeys = keys();
+    for (const QString &key : allKeys) {
         KoRdfSemanticItemFactoryBase *factory = value(key);
         if (factory->canCreateSemanticItemFromMimeData(mimeData)) {
             return true;

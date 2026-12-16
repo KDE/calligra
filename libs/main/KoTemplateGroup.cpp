@@ -36,7 +36,7 @@ bool KoTemplateGroup::isHidden() const
 
 void KoTemplateGroup::setHidden(bool hidden) const
 {
-    foreach (KoTemplate *t, m_templates)
+    for (KoTemplate *t : std::as_const(m_templates))
         t->setHidden(hidden);
 
     m_touched = true;

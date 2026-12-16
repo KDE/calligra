@@ -37,7 +37,8 @@ void KoSubpathRemoveCommand::redo()
 
         QTransform matrix;
         matrix.translate(-offset.x(), -offset.y());
-        foreach (KoPathPoint *point, *m_subpath) {
+        const auto points = *m_subpath;
+        for (KoPathPoint *point : points) {
             point->map(matrix);
         }
         m_pathShape->update();

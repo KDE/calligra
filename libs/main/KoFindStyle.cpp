@@ -64,7 +64,7 @@ void KoFindStyle::setDocuments(const QList<QTextDocument *> &list)
 void KoFindStyle::clearMatches()
 {
     d->selections.clear();
-    foreach (QTextDocument *doc, d->documents) {
+    for (QTextDocument *doc : std::as_const(d->documents)) {
         d->selections.insert(doc, QVector<QAbstractTextDocumentLayout::Selection>());
     }
     d->updateSelections();
@@ -79,7 +79,7 @@ void KoFindStyle::findImplementation(const QString & /*pattern*/, KoFindBase::Ko
     int charStyle = options()->option("characterStyle")->value().toInt();
     int parStyle = options()->option("paragraphStyle")->value().toInt();
 
-    foreach (QTextDocument *document, d->documents) {
+    for (QTextDocument *document : std::as_const(d->documents)) {
         QTextBlock block = document->firstBlock();
         QVector<QAbstractTextDocumentLayout::Selection> selections;
         while (block.isValid()) {

@@ -290,7 +290,7 @@ void KPrAnimationDirector::updatePageAnimation()
     m_zoomHandler.zoom(&zoom, &zoom);
     m_animationCache->setZoom(zoom);
     int i = 0;
-    foreach (KPrAnimationStep *step, m_animations) {
+    for (KPrAnimationStep *step : std::as_const(m_animations)) {
         step->init(m_animationCache, i);
         i++;
     }
@@ -366,13 +366,15 @@ void KPrAnimationDirector::paintStep(QPainter &painter)
     m_view->activePage()->paintBackground(painter, m_zoomHandler, context);
 
     if (m_view->activePage()->displayMasterShapes()) {
-        foreach (KoShape *shape, m_canvas->masterShapeManager()->shapes()) {
+        const auto allShapes = m_canvas->masterShapeManager()->shapes();
+        for (KoShape *shape : allShapes) {
             shape->waitUntilReady(m_zoomHandler, false);
         }
 
         m_canvas->masterShapeManager()->paint(painter, m_zoomHandler, true);
     }
-    foreach (KoShape *shape, m_canvas->shapeManager()->shapes()) {
+    const auto allAllShapes = m_canvas->shapeManager()->shapes();
+    for (KoShape *shape : allAllShapes) {
         shape->waitUntilReady(m_zoomHandler, false);
     }
     m_canvas->shapeManager()->paint(painter, m_zoomHandler, true);
@@ -568,7 +570,7 @@ void KPrAnimationDirector::deactivate()
 {
     m_state = PresentationState;
     m_autoTransitionTimer.stop();
-    foreach (KPrAnimationStep *step, m_animations) {
+    for (KPrAnimationStep *step : std::as_const(m_animations)) {
         step->deactivate();
     }
 }

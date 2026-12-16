@@ -145,7 +145,7 @@ void BibliographyEntryTemplate::saveOdf(KoXmlWriter *writer) const
     writer->startElement("text:bibliography-entry-template");
     writer->addAttribute("text:style-name", styleName);
     writer->addAttribute("text:bibliography-type", bibliographyType);
-    foreach (IndexEntry *e, indexEntries) {
+    for (IndexEntry *e : std::as_const(indexEntries)) {
         e->saveOdf(writer);
     }
 
@@ -177,7 +177,7 @@ IndexSourceStyles::IndexSourceStyles(const IndexSourceStyles &indexSourceStyles)
 {
     outlineLevel = indexSourceStyles.outlineLevel;
 
-    foreach (const IndexSourceStyle &style, indexSourceStyles.styles) {
+    for (const IndexSourceStyle &style : std::as_const(indexSourceStyles.styles)) {
         styles.append(style);
     }
 }
@@ -186,7 +186,7 @@ IndexSourceStyles &IndexSourceStyles::operator=(const IndexSourceStyles &indexSo
 {
     outlineLevel = indexSourceStyles.outlineLevel;
 
-    foreach (const IndexSourceStyle &style, indexSourceStyles.styles) {
+    for (const IndexSourceStyle &style : std::as_const(indexSourceStyles.styles)) {
         styles.append(style);
     }
     return *this;
@@ -196,7 +196,7 @@ void IndexSourceStyles::saveOdf(KoXmlWriter *writer) const
 {
     writer->startElement("text:index-source-styles");
     writer->addAttribute("text:outline-level", outlineLevel);
-    foreach (const IndexSourceStyle &s, styles) {
+    for (const IndexSourceStyle &s : std::as_const(styles)) {
         s.saveOdf(writer);
     }
     writer->endElement();
@@ -230,7 +230,7 @@ TocEntryTemplate::TocEntryTemplate(const TocEntryTemplate &entryTemplate)
     styleName = entryTemplate.styleName;
     styleId = entryTemplate.styleId;
 
-    foreach (IndexEntry *entry, entryTemplate.indexEntries) {
+    for (IndexEntry *entry : std::as_const(entryTemplate.indexEntries)) {
         indexEntries.append(entry->clone());
     }
 }
@@ -241,7 +241,7 @@ TocEntryTemplate &TocEntryTemplate::operator=(const TocEntryTemplate &entryTempl
     styleName = entryTemplate.styleName;
     styleId = entryTemplate.styleId;
 
-    foreach (IndexEntry *entry, entryTemplate.indexEntries) {
+    for (IndexEntry *entry : std::as_const(entryTemplate.indexEntries)) {
         indexEntries.append(entry->clone());
     }
     return *this;
@@ -253,7 +253,7 @@ void TocEntryTemplate::saveOdf(KoXmlWriter *writer) const
     writer->addAttribute("text:outline-level", outlineLevel);
     writer->addAttribute("text:style-name", styleName);
 
-    foreach (IndexEntry *e, indexEntries) {
+    for (IndexEntry *e : std::as_const(indexEntries)) {
         e->saveOdf(writer);
     }
 
@@ -317,7 +317,7 @@ BibliographyEntryTemplate::BibliographyEntryTemplate(const BibliographyEntryTemp
     styleName = entryTemplate.styleName;
     styleId = entryTemplate.styleId;
 
-    foreach (IndexEntry *entry, entryTemplate.indexEntries) {
+    for (IndexEntry *entry : std::as_const(entryTemplate.indexEntries)) {
         indexEntries.append(entry->clone());
     }
 
@@ -329,7 +329,7 @@ BibliographyEntryTemplate &BibliographyEntryTemplate::operator=(const Bibliograp
     styleName = entryTemplate.styleName;
     styleId = entryTemplate.styleId;
 
-    foreach (IndexEntry *entry, entryTemplate.indexEntries) {
+    for (IndexEntry *entry : std::as_const(entryTemplate.indexEntries)) {
         indexEntries.append(entry->clone());
     }
 

@@ -128,7 +128,8 @@ void MobiFile::writeRecord0(QDataStream &out, MobiHeaderGenerator &headers)
 
     out << qint32(headers.m_exthHeader->headerLength);
     out << headers.m_exthHeader->exthRecordCount;
-    foreach (qint32 type, headers.m_exthHeader->exthRecord.keys()) {
+    const auto allKeys = headers.m_exthHeader->exthRecord.keys();
+    for (qint32 type : allKeys) {
         out << type;
         out << qint32((8 + headers.m_exthHeader->exthRecord.value(type).size()));
         out.device()->write(headers.m_exthHeader->exthRecord.value(type));

@@ -34,7 +34,7 @@ bool Object::applyDrawing(const MSO::OfficeArtDgContainer &container)
 {
     bool ok = false;
 
-    foreach (const MSO::OfficeArtSpgrContainerFileBlock &b, container.groupShape->rgfb) {
+    for (const MSO::OfficeArtSpgrContainerFileBlock &b : std::as_const(container.groupShape->rgfb)) {
         qCDebug(lcSidewinder) << "Object(" << m_type << ") isOfficeArtSpContainer=" << b.anon.is<MSO::OfficeArtSpContainer>()
                               << "isOfficeArtSpgrContainer=" << b.anon.is<MSO::OfficeArtSpgrContainer>() << "isOfficeArtFSP=" << b.anon.is<MSO::OfficeArtFSP>()
                               << "isOfficeArtFSPGR=" << b.anon.is<MSO::OfficeArtFSPGR>()
@@ -43,7 +43,7 @@ bool Object::applyDrawing(const MSO::OfficeArtDgContainer &container)
         const MSO::OfficeArtSpContainer *spc = b.anon.get<MSO::OfficeArtSpContainer>();
         if (spc && spc->shapePrimaryOptions) {
             // Extract the unique identifier for the drawing to be able to access the drawing again from outside.
-            foreach (const MSO::OfficeArtFOPTEChoice &c, spc->shapePrimaryOptions->fopt) {
+            for (const MSO::OfficeArtFOPTEChoice &c : std::as_const(spc->shapePrimaryOptions->fopt)) {
                 if (c.anon.is<MSO::Pib>())
                     m_id = c.anon.get<MSO::Pib>()->pib;
                 else if (c.anon.is<MSO::ITxid>())
@@ -69,7 +69,7 @@ bool Object::applyDrawing(const MSO::OfficeArtDgContainer &container)
 
         const MSO::OfficeArtSpgrContainer *spgr = b.anon.get<MSO::OfficeArtSpgrContainer>();
         if (spgr) {
-            foreach (const MSO::OfficeArtSpgrContainerFileBlock &b, spgr->rgfb) {
+            for (const MSO::OfficeArtSpgrContainerFileBlock &b : std::as_const(spgr->rgfb)) {
                 qCDebug(lcSidewinder) << "  spgr isOfficeArtSpContainer=" << b.anon.is<MSO::OfficeArtSpContainer>()
                                       << "isOfficeArtSpgrContainer=" << b.anon.is<MSO::OfficeArtSpgrContainer>()
                                       << "isOfficeArtFSP=" << b.anon.is<MSO::OfficeArtFSP>() << "isOfficeArtFSPGR=" << b.anon.is<MSO::OfficeArtFSPGR>()

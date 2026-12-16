@@ -140,7 +140,7 @@ void KoPrintingDialog::startPrinting(RemovePolicy removePolicy)
                     d->pages.append(oldPages);
             } else {
                 d->pages.clear();
-                foreach (int page, oldPages) {
+                for (int page : std::as_const(oldPages)) {
                     for (int count = 1; count < d->printer->copyCount(); ++count)
                         d->pages.append(page);
                 }
@@ -157,7 +157,7 @@ void KoPrintingDialog::startPrinting(RemovePolicy removePolicy)
         }
 
         d->resetValues();
-        foreach (int page, d->pages) {
+        for (int page : std::as_const(d->pages)) {
             d->index++;
             d->updaters.append(d->progress->startSubtask()); // one per page
             d->preparePage(page);

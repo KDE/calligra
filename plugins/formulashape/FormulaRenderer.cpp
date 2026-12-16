@@ -34,7 +34,8 @@ void FormulaRenderer::paintElement(QPainter &p, BasicElement *element, bool hint
 
     // eventually paint all its children
     if (!element->childElements().isEmpty() && element->elementType() != Phantom) {
-        foreach (BasicElement *tmpElement, element->childElements()) {
+        const auto allChildElements = element->childElements();
+        for (BasicElement *tmpElement : allChildElements) {
             paintElement(p, tmpElement, hints);
         }
     }
@@ -46,7 +47,8 @@ void FormulaRenderer::layoutElement(BasicElement *element)
 {
     int i = 0;
     element->setDisplayStyle(m_attributeManager->boolOf("displaystyle", element));
-    foreach (BasicElement *tmp, element->childElements()) {
+    const auto allChildElements = element->childElements();
+    for (BasicElement *tmp : allChildElements) {
         int scale = m_attributeManager->scriptLevel(element, i++);
         tmp->setScaleLevel(scale);
         layoutElement(tmp); // first layout all children

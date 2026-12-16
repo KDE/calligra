@@ -47,7 +47,7 @@ QRectF ColumnLayout::boundingBox() const
 
 void ColumnLayout::shapesAdded(QList<KoShape *> _shapes)
 {
-    foreach (KoShape *shape, _shapes) {
+    for (KoShape *shape : std::as_const(_shapes)) {
         m_shapes.push_back(shape);
     }
 }
@@ -64,7 +64,7 @@ void ColumnLayout::shapeRemoved(KoShape *_shape)
 
 bool contains(const QList<KoShape *> list1, const QList<KoShape *> list2)
 {
-    foreach (KoShape *shape, list2) {
+    for (KoShape *shape : list2) {
         if (list1.contains(shape)) {
             return true;
         }
@@ -90,7 +90,7 @@ void ColumnLayout::relayout()
     m_isUpdating = true;
     // First sort them
     qDebug() << "<moh>";
-    foreach (KoShape *_shape, m_shapes) {
+    for (KoShape *_shape : std::as_const(m_shapes)) {
         qDebug() << _shape << _shape->absolutePosition(KoFlake::TopLeftCorner).y() << " " << _shape->position().y();
     }
     qDebug() << "</moh>";
@@ -98,9 +98,9 @@ void ColumnLayout::relayout()
     // Update position
     qreal y = 0;
     qDebug() << "<Updating>";
-    foreach (KoShape *shape, m_shapes) {
+    for (KoShape *shape : std::as_const(m_shapes)) {
         bool dependOnOtherShape = false;
-        foreach (KoShape *otherShape, m_shapes) {
+        for (KoShape *otherShape : std::as_const(m_shapes)) {
             if (otherShape->hasDependee(shape)) {
                 qDebug() << shape << " depends on " << otherShape;
                 dependOnOtherShape = true;

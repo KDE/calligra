@@ -61,20 +61,21 @@ KoOdfStylesReader::KoOdfStylesReader()
 KoOdfStylesReader::~KoOdfStylesReader()
 {
     typedef QHash<QString, KoXmlElement *> AutoStylesMap;
-    foreach (const AutoStylesMap &map, d->customStyles)
+    for (const AutoStylesMap &map : std::as_const(d->customStyles))
         qDeleteAll(map);
-    foreach (const AutoStylesMap &map, d->contentAutoStyles)
+    for (const AutoStylesMap &map : std::as_const(d->contentAutoStyles))
         qDeleteAll(map);
-    foreach (const AutoStylesMap &map, d->stylesAutoStyles)
+    for (const AutoStylesMap &map : std::as_const(d->stylesAutoStyles))
         qDeleteAll(map);
-    foreach (const DataFormatsMap::mapped_type &dataFormat, d->dataFormats)
+    const auto allDataFormats = d->dataFormats;
+    for (const DataFormatsMap::mapped_type &dataFormat : allDataFormats)
         delete dataFormat.second;
     qDeleteAll(d->defaultStyles);
     qDeleteAll(d->styles);
     qDeleteAll(d->masterPages);
     qDeleteAll(d->presentationPageLayouts);
     qDeleteAll(d->tableTemplates);
-    foreach (const AutoStylesMap &map, d->drawStyles) {
+    for (const AutoStylesMap &map : std::as_const(d->drawStyles)) {
         qDeleteAll(map);
     }
     delete d;

@@ -102,7 +102,7 @@ void KoMarkerCollection::loadOdfMarkers(const QHash<QString, KoXmlElement *> &ma
 QList<KoMarker *> KoMarkerCollection::markers() const
 {
     QMap<QString, KoMarker *> markerMap;
-    foreach (const QExplicitlySharedDataPointer<KoMarker> &m, d->markers) {
+    for (const QExplicitlySharedDataPointer<KoMarker> &m : std::as_const(d->markers)) {
         const auto name = m ? m->name() : QString();
         markerMap[name] = m.data();
     }
@@ -111,7 +111,7 @@ QList<KoMarker *> KoMarkerCollection::markers() const
 
 KoMarker *KoMarkerCollection::addMarker(KoMarker *marker)
 {
-    foreach (const QExplicitlySharedDataPointer<KoMarker> &m, d->markers) {
+    for (const QExplicitlySharedDataPointer<KoMarker> &m : std::as_const(d->markers)) {
         if (marker == m.data()) {
             return marker;
         }

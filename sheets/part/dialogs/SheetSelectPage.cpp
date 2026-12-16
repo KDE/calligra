@@ -92,7 +92,7 @@ void SheetSelectPage::setOptions( const QMap<QString,QString>& opts )
 
 void SheetSelectPage::setAvailableSheets(const QStringList &sheetlist)
 {
-    foreach (const QString &sname, sheetlist) {
+    for (const QString &sname : sheetlist) {
         debugSheets << " adding sheet to list of printed sheets:" << sname;
         this->prependSelectedSheet(sname);
     }

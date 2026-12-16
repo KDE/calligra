@@ -132,7 +132,7 @@ QList<KoDocumentEntry> KoDocumentEntry::query(const QString &mimetype)
 
     if (lst.count() > 1 && !mimetype.isEmpty()) {
         warnMain << "KoDocumentEntry::query " << mimetype << " got " << lst.count() << " offers!";
-        foreach (const KoDocumentEntry &entry, lst) {
+        for (const KoDocumentEntry &entry : std::as_const(lst)) {
             warnMain << entry.name();
         }
     }

@@ -59,15 +59,17 @@ public:
         if (!tree)
             return;
 
-        Q_FOREACH (const KoTemplateGroup *group, tree->groups()) {
-            Q_FOREACH (const KoTemplate *tmplate, group->templates()) {
+        const auto allGroups = tree->groups();
+        for (const KoTemplateGroup *group : allGroups) {
+            const auto allTemplates = group->templates();
+            for (const KoTemplate *tmplate : allTemplates) {
                 if (tmplate->wide() != showWide)
                     continue;
 
                 QString title = tmplate->name();
 
                 TemplateEntry *found(nullptr);
-                Q_FOREACH (TemplateEntry *otherEntry, entries) {
+                for (TemplateEntry *otherEntry : std::as_const(entries)) {
                     if (otherEntry->title == title) {
                         found = otherEntry;
                         break;

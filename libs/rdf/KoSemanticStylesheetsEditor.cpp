@@ -105,7 +105,7 @@ KoSemanticStylesheetsEditor::KoSemanticStylesheetsEditor(QWidget *parent, KoDocu
     QTreeWidgetItem *treewidget = 0;
     treewidget = d->m_systemSheetsParentItem;
     const QStringList classNames = KoRdfSemanticItemRegistry::instance()->classNames();
-    foreach (const QString &semanticClass, classNames) {
+    for (const QString &semanticClass : classNames) {
         hKoRdfSemanticItem si(static_cast<KoRdfSemanticItem *>(rdf->createSemanticItem(semanticClass, this).data()));
         KoSemanticStylesheetWidgetItem *item = new KoSemanticStylesheetWidgetItem(rdf, si, treewidget);
         item->setText(ColName, semanticClass);
@@ -118,7 +118,7 @@ KoSemanticStylesheetsEditor::KoSemanticStylesheetsEditor(QWidget *parent, KoDocu
     d->m_ui->stylesheets->expandItem(d->m_userSheetsParentItem);
 
     treewidget = d->m_userSheetsParentItem;
-    foreach (const QString &semanticClass, classNames) {
+    for (const QString &semanticClass : classNames) {
         hKoRdfSemanticItem si(static_cast<KoRdfSemanticItem *>(rdf->createSemanticItem(semanticClass, this).data()));
         KoSemanticStylesheetWidgetItem *item = new KoSemanticStylesheetWidgetItem(rdf, si, treewidget);
         item->setText(ColName, semanticClass);
@@ -127,7 +127,7 @@ KoSemanticStylesheetsEditor::KoSemanticStylesheetsEditor(QWidget *parent, KoDocu
     }
 
     // initialize stylesheets tree
-    foreach (const QString &semanticClass, classNames) {
+    for (const QString &semanticClass : classNames) {
         kDebug(30015) << "semanticClass:" << semanticClass;
         hKoRdfSemanticItem p(static_cast<KoRdfSemanticItem *>(rdf->createSemanticItem(semanticClass, this).data()));
         setupStylesheetsItems(semanticClass, p, p->stylesheets(), d->m_systemSheetsItems);
@@ -148,7 +148,7 @@ void KoSemanticStylesheetsEditor::setupStylesheetsItems(const QString &semanticC
                                                         const QMap<QString, QTreeWidgetItem *> &m,
                                                         bool editable)
 {
-    foreach (hKoSemanticStylesheet ss, ssl) {
+    for (hKoSemanticStylesheet ss : ssl) {
         kDebug(30015) << "ss:" << ss->name();
         QTreeWidgetItem *parent = m[semanticClass];
         KoSemanticStylesheetWidgetItem *item = new KoSemanticStylesheetWidgetItem(d->m_rdf, ss, si, parent);

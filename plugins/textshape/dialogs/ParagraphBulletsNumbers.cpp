@@ -83,7 +83,8 @@ void ParagraphBulletsNumbers::setDisplay(KoParagraphStyle *style, int level, boo
     widget.suffix->setText(llp.listItemSuffix());
     widget.letterSynchronization->setChecked(llp.letterSynchronization());
     KoListStyle::LabelType labelType = llp.labelType();
-    foreach (int row, m_mapping.keys()) {
+    const auto allKeys = m_mapping.keys();
+    for (int row : allKeys) {
         if (m_mapping[row] == labelType) {
             widget.listTypes->setCurrentRow(row);
             break;
@@ -309,7 +310,8 @@ void ParagraphBulletsNumbers::customCharButtonPressed()
         widget.customCharacter->setText(character);
 
         // also switch to the custom list style.
-        foreach (int row, m_mapping.keys()) {
+        const auto allKeys = m_mapping.keys();
+        for (int row : allKeys) {
             if (m_mapping[row] == KoListStyle::BulletCharLabelType) {
                 widget.listTypes->setCurrentRow(row);
                 break;

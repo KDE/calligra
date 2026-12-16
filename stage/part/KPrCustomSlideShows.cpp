@@ -131,7 +131,7 @@ void KPrCustomSlideShows::saveOdf(KoPASavingContext &context)
         context.xmlWriter().startElement("presentation:show");
         context.xmlWriter().addAttribute("presentation:name", name);
         QString pages;
-        foreach (KoPAPageBase *page, slideList) {
+        for (KoPAPageBase *page : slideList) {
             KoPAPage *p = dynamic_cast<KoPAPage *>(page);
             if (p) {
                 pages += context.pageName(p) + ',';
@@ -159,7 +159,7 @@ void KPrCustomSlideShows::loadOdf(const KoXmlElement &presentationSettings, KoPA
 
                 QStringList splitedPages = pages.split(',');
                 QList<KoPAPageBase *> slideShow;
-                foreach (const QString &pageName, splitedPages) {
+                for (const QString &pageName : std::as_const(splitedPages)) {
                     KoPAPage *page = context.pageByName(pageName);
                     if (page) {
                         slideShow.append(page);

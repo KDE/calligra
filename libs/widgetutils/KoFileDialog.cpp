@@ -116,7 +116,8 @@ void KoFileDialog::setOverrideDir(const QString &overrideDir)
 void KoFileDialog::setImageFilters()
 {
     QStringList imageMimeTypes;
-    foreach (const QByteArray &mimeType, QImageReader::supportedMimeTypes()) {
+    const auto allSupportedMimeTypes = QImageReader::supportedMimeTypes();
+    for (const QByteArray &mimeType : allSupportedMimeTypes) {
         imageMimeTypes << QLatin1String(mimeType);
     }
     setMimeTypeFilters(imageMimeTypes);
@@ -140,7 +141,8 @@ void KoFileDialog::setNameFilters(const QStringList &filterList, QString default
 
     if (d->type == KoFileDialog::SaveFile) {
         QStringList mimeList;
-        foreach (const QString &filter, filterList) {
+        const auto filters = filterList;
+        for (const QString &filter : filters) {
             d->filterList << splitNameFilter(filter, &mimeList);
         }
 
@@ -333,7 +335,7 @@ QStringList KoFileDialog::splitNameFilter(const QString &nameFilter, QStringList
 
     QStringList entries = nameFilter.mid(nameFilter.indexOf(QLatin1String(QLatin1String("("))) + 1).split(QStringLiteral(" "), Qt::SkipEmptyParts);
 
-    foreach (QString entry, entries) {
+    for (QString entry : std::as_const(entries)) {
         entry = entry.remove(QStringLiteral("*"));
         entry = entry.remove(QStringLiteral(")"));
 

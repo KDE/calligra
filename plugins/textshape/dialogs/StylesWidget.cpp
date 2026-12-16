@@ -76,7 +76,8 @@ void StylesWidget::setCurrentFormat(const QTextBlockFormat &format)
     if (m_styleManager)
         usedStyle = m_styleManager->paragraphStyle(id);
     if (usedStyle) {
-        foreach (int property, m_currentBlockFormat.properties().keys()) {
+        const auto allKeys = m_currentBlockFormat.properties().keys();
+        for (int property : allKeys) {
             if (property == QTextFormat::ObjectIndex)
                 continue;
             if (property == KoParagraphStyle::ListStyleId)
@@ -108,7 +109,8 @@ void StylesWidget::setCurrentFormat(const QTextCharFormat &format)
     if (usedStyle) {
         QTextCharFormat defaultFormat;
         usedStyle->unapplyStyle(defaultFormat); // sets the default properties.
-        foreach (int property, m_currentCharFormat.properties().keys()) {
+        const auto allKeys = m_currentCharFormat.properties().keys();
+        for (int property : allKeys) {
             if (property == QTextFormat::ObjectIndex)
                 continue;
             if (m_currentCharFormat.property(property) != usedStyle->value(property)

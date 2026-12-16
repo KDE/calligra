@@ -60,7 +60,7 @@ protected:
     {
         QString ret;
 
-        foreach (const QString &b, m_bindingsThatMakeID) {
+        for (const QString &b : std::as_const(m_bindingsThatMakeID)) {
             ret += it.binding(b).toString();
         }
 
@@ -144,10 +144,10 @@ void KoLocationSemanticItemFactory::updateSemanticItems(QList<hKoRdfBasicSemanti
     // at the expense of this little mess to merge the new and old with explicit pointer
     // and object lifetime handling
     QList<hKoRdfBasicSemanticItem> removeSet;
-    foreach (hKoRdfBasicSemanticItem oldItem, semanticItems) {
+    for (hKoRdfBasicSemanticItem oldItem : std::as_const(semanticItems)) {
         const QString oldItemLs = oldItem->linkingSubject().toString();
         bool found = false;
-        foreach (hKoRdfBasicSemanticItem newItem, currentKoRdfLocations) {
+        for (hKoRdfBasicSemanticItem newItem : std::as_const(currentKoRdfLocations)) {
             if (oldItemLs == newItem->linkingSubject().toString()) {
                 found = true;
                 break;
@@ -158,14 +158,14 @@ void KoLocationSemanticItemFactory::updateSemanticItems(QList<hKoRdfBasicSemanti
         }
     }
 
-    foreach (hKoRdfBasicSemanticItem item, removeSet) {
+    for (hKoRdfBasicSemanticItem item : std::as_const(removeSet)) {
         semanticItems.removeAll(item);
     }
 
-    foreach (hKoRdfBasicSemanticItem newItem, currentKoRdfLocations) {
+    for (hKoRdfBasicSemanticItem newItem : std::as_const(currentKoRdfLocations)) {
         const QString newItemLs = newItem->linkingSubject().toString();
         bool found = false;
-        foreach (hKoRdfBasicSemanticItem oldItem, semanticItems) {
+        for (hKoRdfBasicSemanticItem oldItem : std::as_const(semanticItems)) {
             if (newItemLs == oldItem->linkingSubject().toString()) {
                 found = true;
                 break;

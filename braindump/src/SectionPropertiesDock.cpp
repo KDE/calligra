@@ -35,7 +35,8 @@ SectionPropertiesDock::SectionPropertiesDock()
     m_wdgSectionProperties.setupUi(mainWidget);
 
     typedef QPair<QString, QString> PairType;
-    foreach (const PairType &pair, LayoutFactoryRegistry::instance()->factories()) {
+    const auto allFactories = LayoutFactoryRegistry::instance()->factories();
+    for (const PairType &pair : allFactories) {
         m_wdgSectionProperties.comboBoxLayout->addItem(pair.second, pair.first);
     }
     connect(m_wdgSectionProperties.comboBoxLayout, SIGNAL(currentIndexChanged(int)), SLOT(layoutChanged(int)));

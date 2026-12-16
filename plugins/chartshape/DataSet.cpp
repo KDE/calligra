@@ -780,7 +780,7 @@ qreal DataSet::Private::maxBubbleSize() const
     qreal max = 0.0;
     Q_ASSERT(kdChartModel);
     QList<DataSet *> dataSets = kdChartModel->dataSets();
-    foreach (DataSet *dataSet, dataSets)
+    for (DataSet *dataSet : std::as_const(dataSets))
         for (int i = 0; i < dataSet->size(); i++)
             max = qMax(max, dataSet->customData(i).toReal());
     return max;
@@ -1145,7 +1145,8 @@ QVariant DataSet::categoryData(int index, int role) const
         return QString::number(index + 1);
     }
 
-    foreach (const QRect &rect, d->categoryDataRegion.rects()) {
+    const auto allRects = d->categoryDataRegion.rects();
+    for (const QRect &rect : allRects) {
         if (rect.width() == 1 || rect.height() == 1) {
             // Handle the clear case of either horizontal or vertical
             // ranges with only one row/column.

@@ -21,7 +21,8 @@ void KoCellValue::saveOdf(KoXmlWriter &writer) const
     }
 
     typedef QPair<QString, QString> Attribute;
-    foreach (const Attribute &attribute, attributes()) {
+    const auto allAttributes = attributes();
+    for (const Attribute &attribute : allAttributes) {
         // TODO is this safe? I think that it didn't use to be
         writer.addAttribute(attribute.first.toLatin1(), attribute.second);
     }

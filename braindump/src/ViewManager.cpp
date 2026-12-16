@@ -42,7 +42,7 @@ void ViewManager::addShape(Section *section, KoShape *shape)
     if (!section) {
         return;
     }
-    foreach (View *view, m_views) {
+    for (View *view : std::as_const(m_views)) {
         if (section == view->activeSection()) {
             view->canvas()->shapeManager()->addShape(shape);
         }
@@ -56,7 +56,7 @@ void ViewManager::removeShape(Section *section, KoShape *shape)
     if (!section) {
         return;
     }
-    foreach (View *view, m_views) {
+    for (View *view : std::as_const(m_views)) {
         if (section == view->activeSection()) {
             view->canvas()->shapeManager()->remove(shape);
         }

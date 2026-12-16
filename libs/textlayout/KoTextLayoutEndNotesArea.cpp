@@ -116,7 +116,7 @@ QVector<KoCharAreaInfo> KoTextLayoutEndNotesArea::generateCharAreaInfos() const
         return result;
     }
 
-    foreach (KoTextLayoutNoteArea *area, d->endNoteAreas) {
+    for (KoTextLayoutNoteArea *area : std::as_const(d->endNoteAreas)) {
         result.append(area->generateCharAreaInfos());
     }
 
@@ -150,7 +150,7 @@ void KoTextLayoutEndNotesArea::paint(QPainter *painter, const KoTextDocumentLayo
         int shiftDown = 10;
         painter->drawLine(left, top() + shiftDown, right, top() + shiftDown);
     }
-    foreach (KoTextLayoutNoteArea *area, d->endNoteAreas) {
+    for (KoTextLayoutNoteArea *area : std::as_const(d->endNoteAreas)) {
         area->paint(painter, context);
     }
 }

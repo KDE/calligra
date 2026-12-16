@@ -435,7 +435,7 @@ void TestKoTextEditor::checkSectionModelLevel(TestDocument *doc)
         QList<KoSection *> secStartings = KoSectionUtils::sectionStartings(curBlock.blockFormat());
         QList<KoSectionEnd *> secEndings = KoSectionUtils::sectionEndings(curBlock.blockFormat());
 
-        foreach (KoSection *sec, secStartings) {
+        for (KoSection *sec : std::as_const(secStartings)) {
             SectionHandle *handle = new SectionHandle(sec);
             if (sectionStack.empty()) {
                 rootSections.push_back(handle);
@@ -461,7 +461,7 @@ void TestKoTextEditor::checkSectionModelLevel(TestDocument *doc)
         checkSectionModelLevelRecursive(model->index(i, 0), rootSections[i]);
     }
 
-    foreach (SectionHandle *handle, allSections) {
+    for (SectionHandle *handle : std::as_const(allSections)) {
         delete handle;
     }
 }
@@ -477,7 +477,7 @@ void TestKoTextEditor::dumpSectionFormattingLevel(TestDocument *doc)
     while (curBlock.isValid()) {
         result += "    << (QVector<QString>()";
         QList<KoSection *> l = KoSectionUtils::sectionStartings(curBlock.blockFormat());
-        foreach (KoSection *s, l) {
+        for (KoSection *s : std::as_const(l)) {
             result += QString(" << \"%1\"").arg(s->name());
         }
         result += ")";
@@ -494,7 +494,7 @@ void TestKoTextEditor::dumpSectionFormattingLevel(TestDocument *doc)
     while (curBlock.isValid()) {
         result += "    << (QVector<QString>()";
         QList<KoSectionEnd *> l = KoSectionUtils::sectionEndings(curBlock.blockFormat());
-        foreach (KoSectionEnd *e, l) {
+        for (KoSectionEnd *e : std::as_const(l)) {
             result += QString(" << \"%1\"").arg(e->correspondingSection()->name());
         }
         result += ")";

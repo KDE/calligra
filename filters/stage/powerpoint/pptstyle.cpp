@@ -19,7 +19,7 @@ const TextMasterStyleAtom *getTextMasterStyleAtom(const MasterOrSlideContainer *
     if (!mm)
         return nullptr;
     const TextMasterStyleAtom *textstyle = nullptr;
-    foreach (const TextMasterStyleAtom &ma, mm->rgTextMasterStyle) {
+    for (const TextMasterStyleAtom &ma : std::as_const(mm->rgTextMasterStyle)) {
         if (ma.rh.recInstance == textType) {
             textstyle = &ma;
         }
@@ -305,7 +305,7 @@ const TextMasterStyle9Atom *getTextMasterStyle9Atom(const PP9SlideBinaryTagExten
     if (!m)
         return nullptr;
     const TextMasterStyle9Atom *textstyle = nullptr;
-    foreach (const TextMasterStyle9Atom &ma, m->rgTextMasterStyleAtom) {
+    for (const TextMasterStyle9Atom &ma : std::as_const(m->rgTextMasterStyleAtom)) {
         if (ma.rh.recInstance == texttype) {
             textstyle = &ma;
         }
@@ -317,7 +317,7 @@ const TextMasterStyle9Atom *getTextMasterStyle9Atom(const PP9DocBinaryTagExtensi
     if (!m)
         return nullptr;
     const TextMasterStyle9Atom *textstyle = nullptr;
-    foreach (const TextMasterStyle9Atom &ma, m->rgTextMasterStyle9) {
+    for (const TextMasterStyle9Atom &ma : std::as_const(m->rgTextMasterStyle9)) {
         if (ma.rh.recInstance == texttype) {
             textstyle = &ma;
         }
@@ -329,7 +329,7 @@ const MSO::StyleTextProp9 *getStyleTextProp9(const MSO::DocumentContainer *d, qu
 {
     const PP9DocBinaryTagExtension *pp9 = getPP<PP9DocBinaryTagExtension>(d);
     if (pp9 && pp9->outlineTextPropsContainer) {
-        foreach (const OutlineTextProps9Entry &o, pp9->outlineTextPropsContainer->rgOutlineTextProps9Entry) {
+        for (const OutlineTextProps9Entry &o : std::as_const(pp9->outlineTextPropsContainer->rgOutlineTextProps9Entry)) {
             if (o.outlineTextHeaderAtom.slideIdRef == slideIdRef && o.outlineTextHeaderAtom.txType == textType) {
                 // we assume that pp9rt is the index in this array
                 if (o.styleTextProp9Atom.rgStyleTextProp9.size() > pp9rt) {

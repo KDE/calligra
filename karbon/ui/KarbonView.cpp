@@ -332,7 +332,7 @@ void KarbonView::dropEvent(QDropEvent *e)
         if (resourceManager()->intResource(KoCanvasResourceManager::ActiveStyleType) == KoFlake::Foreground) {
             QList<KoShapeStrokeModel *> strokes;
             QList<KoShape *> selectedShapes = selection->selectedShapes();
-            foreach (KoShape *shape, selectedShapes) {
+            for (KoShape *shape : std::as_const(selectedShapes)) {
                 KoShapeStroke *stroke = dynamic_cast<KoShapeStroke *>(shape->stroke());
                 KoShapeStroke *newStroke = nullptr;
                 if (stroke) {
@@ -360,7 +360,8 @@ void KarbonView::fileImportGraphic()
 
     QStringList imageFilter;
     // add filters for all formats supported by QImage
-    foreach (const QByteArray &mimeType, QImageReader::supportedMimeTypes()) {
+    const auto allSupportedMimeTypes = QImageReader::supportedMimeTypes();
+    for (const QByteArray &mimeType : allSupportedMimeTypes) {
         imageFilter << QLatin1String(mimeType);
     }
     filter.append(imageFilter);
@@ -389,7 +390,7 @@ void KarbonView::fileImportGraphic()
         if (mime == nativeMimeType) {
             currentMimeFilter = nativeMimeType;
         } else {
-            foreach (const QString &filter, imageFilter) {
+            for (const QString &filter : std::as_const(imageFilter)) {
                 if (mime == filter) {
                     currentMimeFilter = filter;
                     break;
@@ -551,7 +552,7 @@ void KarbonView::clipObjects()
     selectedShapes.removeOne(shapeToClip);
 
     QList<KoPathShape *> clipPaths;
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         KoPathShape *path = dynamic_cast<KoPathShape *>(shape);
         if (path)
             clipPaths.append(path);
@@ -575,7 +576,7 @@ void KarbonView::unclipObjects()
         return;
 
     QList<KoShape *> shapesToUnclip;
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (shape->clipPath())
             shapesToUnclip.append(shape);
     }
@@ -622,7 +623,7 @@ void KarbonView::selectionFlip(bool horizontally, bool vertically)
     oldState.reserve(selectedShapesCount);
     newState.reserve(selectedShapesCount);
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         shape->update();
         oldState << shape->transformation();
         // apply the mirror transformation
@@ -655,7 +656,7 @@ void KarbonView::combinePath()
     QList<KoShape *> selectedShapes = selection->selectedShapes();
     QList<KoPathShape *> paths;
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         KoPathShape *path = dynamic_cast<KoPathShape *>(shape);
         if (path) {
             KoParameterShape *paramShape = dynamic_cast<KoParameterShape *>(path);
@@ -679,7 +680,7 @@ void KarbonView::separatePath()
     QList<KoShape *> selectedShapes = selection->selectedShapes();
     QList<KoPathShape *> paths;
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         KoPathShape *path = dynamic_cast<KoPathShape *>(shape);
         if (path) {
             paths << path;
@@ -694,11 +695,11 @@ void KarbonView::separatePath()
     KUndo2Command *cmd = new KUndo2Command;
     cmd->setText(kundo2_i18n("Separate paths"));
 
-    foreach (KoPathShape *p, paths) {
+    for (KoPathShape *p : std::as_const(paths)) {
         QList<KoPathShape *> separatedPaths;
         QList<KoShape *> newShapes;
         if (p->separate(separatedPaths)) {
-            foreach (KoPathShape *subPath, separatedPaths) {
+            for (KoPathShape *subPath : std::as_const(separatedPaths)) {
                 new KoShapeCreateCommand(kopaDocument(), subPath, cmd);
                 newShapes << subPath;
             }
@@ -750,7 +751,7 @@ void KarbonView::booleanOperation(KarbonBooleanCommand::BooleanOperation operati
     QList<KoShape *> selectedShapes = selection->selectedShapes();
     QList<KoPathShape *> paths;
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         KoPathShape *path = dynamic_cast<KoPathShape *>(shape);
         if (path) {
             paths << path;
@@ -792,7 +793,7 @@ void KarbonView::pathSnapToGrid()
     snapGuide.enableSnapStrategies(KoSnapGuide::GridSnapping);
     snapGuide.setSnapDistance(INT_MAX);
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         KoParameterShape *paramShape = dynamic_cast<KoParameterShape *>(shape);
         if (paramShape && paramShape->isParametricShape())
             continue;
@@ -1114,7 +1115,7 @@ void KarbonView::selectionChanged()
         uint selectedPaths = 0;
         uint selectedParametrics = 0;
         // check for different shape types for enabling specific actions
-        foreach (KoShape *shape, selectedShapes) {
+        for (KoShape *shape : std::as_const(selectedShapes)) {
             if (dynamic_cast<KoPathShape *>(shape)) {
                 KoParameterShape *ps = dynamic_cast<KoParameterShape *>(shape);
                 if (ps && ps->isParametricShape())
@@ -1172,7 +1173,7 @@ QList<KoPathShape *> KarbonView::selectedPathShapes()
     QList<KoShape *> selectedShapes = selection->selectedShapes();
     QList<KoPathShape *> paths;
 
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         KoPathShape *path = dynamic_cast<KoPathShape *>(shape);
         if (path) {
             paths << path;
@@ -1212,7 +1213,8 @@ void KarbonView::applyPaletteColor(const QColor &color)
     int style = resourceManager()->intResource(KoCanvasResourceManager::ActiveStyleType);
     if (style == KoFlake::Foreground) {
         QList<KoShapeStrokeModel *> newStrokes;
-        foreach (KoShape *shape, selection->selectedShapes()) {
+        const auto allSelectedShapes = selection->selectedShapes();
+        for (KoShape *shape : allSelectedShapes) {
             KoShapeStroke *stroke = dynamic_cast<KoShapeStroke *>(shape->stroke());
             if (stroke) {
                 // preserve stroke properties

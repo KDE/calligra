@@ -514,7 +514,8 @@ bool MultiscriptElement::setCursorTo(FormulaCursor &cursor, QPointF point)
     if (cursor.isSelecting()) {
         return false;
     }
-    foreach (BasicElement *tmp, childElements()) {
+    const auto allChildElements = childElements();
+    for (BasicElement *tmp : allChildElements) {
         if (tmp->boundingRect().contains(point)) {
             return tmp->setCursorTo(cursor, point - tmp->origin());
         }

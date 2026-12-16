@@ -46,7 +46,7 @@ KarbonLayerReorderCommand::~KarbonLayerReorderCommand()
 
 void KarbonLayerReorderCommand::redo()
 {
-    foreach (KoShapeLayer *layer, m_layers) {
+    for (KoShapeLayer *layer : std::as_const(m_layers)) {
         if (m_cmdType == RaiseLayer)
             m_document->raiseLayer(layer);
         else
@@ -56,7 +56,7 @@ void KarbonLayerReorderCommand::redo()
 
 void KarbonLayerReorderCommand::undo()
 {
-    foreach (KoShapeLayer *layer, m_layers) {
+    for (KoShapeLayer *layer : std::as_const(m_layers)) {
         if (m_cmdType == RaiseLayer)
             m_document->lowerLayer(layer);
         else

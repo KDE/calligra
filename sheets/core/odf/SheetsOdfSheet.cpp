@@ -381,7 +381,7 @@ bool Odf::loadSheet(Sheet *sheet,
     }
 
     // now recalculate the size for embedded shapes that had sizes specified relative to a bottom-right corner cell
-    foreach (const ShapeLoadingData &sd, shapeData) {
+    for (const ShapeLoadingData &sd : std::as_const(shapeData)) {
         // subtract offset because the accumulated width and height we calculate below starts
         // at the top-left corner of this cell, but the shape can have an offset to that corner
         QRect end = sd.endCell.firstRange();
@@ -1063,7 +1063,8 @@ bool Odf::saveSheet(Sheet *sheet, OdfSavingContext &tableContext)
     // flake
     // Create a dict of cell anchored shapes with the cell as key.
     int sheetAnchoredCount = 0;
-    foreach (KoShape *shape, sheet->shapes()) {
+    const auto allAllShapes = sheet->shapes();
+    for (KoShape *shape : allAllShapes) {
         if (dynamic_cast<ShapeApplicationData *>(shape->applicationData())->isAnchoredToCell()) {
             qreal dummy;
             const QPointF position = shape->position();
@@ -1079,7 +1080,8 @@ bool Odf::saveSheet(Sheet *sheet, OdfSavingContext &tableContext)
     // Save the remaining shapes, those that are anchored in the page.
     if (sheetAnchoredCount) {
         xmlWriter.startElement("table:shapes");
-        foreach (KoShape *shape, sheet->shapes()) {
+        const auto allShapes = sheet->shapes();
+        for (KoShape *shape : allShapes) {
             if (dynamic_cast<ShapeApplicationData *>(shape->applicationData())->isAnchoredToCell())
                 continue;
             shape->saveOdf(tableContext.shapeContext);

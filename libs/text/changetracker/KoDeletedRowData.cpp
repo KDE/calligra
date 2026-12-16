@@ -20,8 +20,7 @@ KoDeletedRowData::KoDeletedRowData(int rowNumber)
 
 KoDeletedRowData::~KoDeletedRowData()
 {
-    KoDeletedCellData *cellData;
-    foreach (cellData, deleted_cells) {
+    for (KoDeletedCellData *cellData : std::as_const(deleted_cells)) {
         delete cellData;
     }
 }

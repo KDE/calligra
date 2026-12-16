@@ -69,7 +69,7 @@ KoProperties PathShape::parameters() const
     }
 
     QString modifiers;
-    foreach (qreal modifier, m_modifiers) {
+    for (qreal modifier : std::as_const(m_modifiers)) {
         modifiers += QString::number(modifier) + ' ';
     }
     params.setProperty("modifiers", modifiers.trimmed());
@@ -79,7 +79,7 @@ KoProperties PathShape::parameters() const
     }
 
     QStringList path;
-    foreach (EnhancedPathCommand *c, m_commands) {
+    for (EnhancedPathCommand *c : std::as_const(m_commands)) {
         path << c->toString();
     }
     params.setProperty("commands", path);
@@ -93,7 +93,7 @@ KoProperties PathShape::parameters() const
 
     CalloutShapeFactory::ListType handles;
     CalloutShapeFactory::ComplexType handle;
-    foreach (EnhancedPathHandle *h, m_enhancedHandles) {
+    for (EnhancedPathHandle *h : std::as_const(m_enhancedHandles)) {
         QString pos = h->positionX() + ' ' + h->positionY();
         handle["draw:handle-position"] = pos;
     }
@@ -149,7 +149,8 @@ void PathShape::setParameters(const KoProperties &params)
     setStroke(new KoShapeStroke(1.0));
 
     CalloutShapeFactory::ListType handles = params.property("handles").toList();
-    foreach (const QVariant &v, handles) {
+    const auto vs = handles;
+    for (const QVariant &v : vs) {
         addHandle(v.toMap());
         //         qInfo()<<Q_FUNC_INFO<<"handle:"<<v.toMap();
     }
@@ -161,7 +162,7 @@ void PathShape::setParameters(const KoProperties &params)
         //         qInfo()<<Q_FUNC_INFO<<"formula:"<<formula.key()<<formula.value().toString();
     }
     QStringList commands = params.property("commands").toStringList();
-    foreach (const QString &cmd, commands) {
+    for (const QString &cmd : std::as_const(commands)) {
         addCommand(cmd);
         //         qInfo()<<Q_FUNC_INFO<<"command:"<<cmd;
     }

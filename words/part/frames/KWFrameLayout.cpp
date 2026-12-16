@@ -59,7 +59,7 @@ public:
         if (!m_separatorPositions.isEmpty()) {
             QPen separatorPen(QBrush(m_separatorColor), m_separatorWidth, Qt::PenStyle(m_separatorStyle), Qt::FlatCap);
             painter.setPen(separatorPen);
-            foreach (qreal separatorPos, m_separatorPositions) {
+            for (qreal separatorPos : std::as_const(m_separatorPositions)) {
                 QLineF line(separatorPos, m_separatorY, separatorPos, m_separatorY + m_separatorHeight);
                 painter.drawLine(line);
             }
@@ -153,7 +153,8 @@ void KWFrameLayout::createNewFramesForPage(int pageNumber)
     // debugWords <<"createNewFramesForPage" << pageNumber << "TextFrameSetType=" << Words::frameSetTypeName(origin);
 
     // delete headers/footer frames that are not needed on this page
-    foreach (KoShape *shape, sequencedShapesOnPage(page.rect())) {
+    const auto allShapes = sequencedShapesOnPage(page.rect());
+    for (KoShape *shape : allShapes) {
         if (KWFrameSet::from(shape)->type() != Words::TextFrameSet)
             continue;
         KWTextFrameSet *tfs = qobject_cast<KWTextFrameSet *>(KWFrameSet::from(shape));
@@ -176,7 +177,8 @@ void KWFrameLayout::createNewFramesForPage(int pageNumber)
     debugWords << "MainTextFrame" << fs << "pageRect=" << rect << "columnsCount=" << columnsCount;
     int neededColumnsCount = columnsCount;
     // Check existing column shapes
-    foreach (KoShape *shape, sequencedShapesOnPage(fs, rect)) {
+    const auto shapesCopy = sequencedShapesOnPage(fs, rect);
+    for (KoShape *shape : shapesCopy) {
         --neededColumnsCount;
         if (neededColumnsCount < 0) {
             debugWords << "Deleting KWFrame from MainTextFrame";
@@ -275,7 +277,8 @@ void KWFrameLayout::layoutFramesOnPage(KWPage page, int pageNumber)
     QList<KoShape *> shapes = sequencedShapesOnPage(pageRect);
 
     debugWords << "pageNumber=" << pageNumber << "columns=" << columns.count << "shapeCount=" << shapes.count();
-    foreach (KoShape *shape, shapes) {
+    const auto allShapes = shapes;
+    for (KoShape *shape : allShapes) {
         KWTextFrameSet *textFrameSet = nullptr;
         switch (KWFrameSet::from(shape)->type()) {
         case Words::BackgroundFrameSet:
@@ -625,8 +628,9 @@ QList<KoShape *> KWFrameLayout::sequencedShapesOnPage(const QRectF &page) const
 {
     // hopefully replaced with a tree
     QList<KoShape *> answer;
-    foreach (KWFrameSet *fs, m_frameSets) {
-        foreach (KoShape *shape, fs->shapes()) {
+    for (KWFrameSet *fs : std::as_const(m_frameSets)) {
+        const auto allShapes = fs->shapes();
+        for (KoShape *shape : allShapes) {
             // use TopLeftCorner as main,header,footer are not rotated, also see bug 275288
             if (page.contains(shape->absolutePosition(KoFlake::TopLeftCorner)))
                 answer.append(shape);
@@ -646,7 +650,8 @@ QList<KoShape *> KWFrameLayout::sequencedShapesOnPage(KWFrameSet *fs, const QRec
 {
     // hopefully replaced with a tree
     QList<KoShape *> answer;
-    foreach (KoShape *shape, fs->shapes()) {
+    const auto allShapes = fs->shapes();
+    for (KoShape *shape : allShapes) {
         // use TopLeftCorner as main,header,footer are not rotated, also see bug 275288
         if (page.contains(shape->absolutePosition(KoFlake::TopLeftCorner)))
             answer.append(shape);
@@ -710,7 +715,7 @@ void KWFrameLayout::setup()
     m_maintext = nullptr;
     m_backgroundFrameSet = nullptr;
     m_pageStyles.clear();
-    foreach (KWFrameSet *fs, m_frameSets) {
+    for (KWFrameSet *fs : std::as_const(m_frameSets)) {
         if (fs->type() == Words::BackgroundFrameSet) {
             m_backgroundFrameSet = fs;
         } else if (fs->type() == Words::TextFrameSet) {
@@ -771,11 +776,13 @@ KoShape *KWFrameLayout::sequencedShapeOn(KWFrameSet *fs, int pageNumber) const
 KoShape *KWFrameLayout::sequencedShapeOn(KWFrameSet *fs, KWPage page) const
 {
     if (fs) {
-        foreach (KoShape *shape, sequencedShapesOnPage(fs, page.rect())) {
+        const auto shapes = sequencedShapesOnPage(fs, page.rect());
+        for (KoShape *shape : shapes) {
             return shape;
         }
     } else {
-        foreach (KoShape *shape, sequencedShapesOnPage(page.rect())) {
+        const auto allShapes = sequencedShapesOnPage(page.rect());
+        for (KoShape *shape : allShapes) {
             if (KWFrameSet::from(shape) == fs)
                 return shape;
         }
@@ -788,7 +795,8 @@ QList<KoShape *> KWFrameLayout::sequencedShapesOn(KWFrameSet *fs, int pageNumber
     KWPage page = m_pageManager->page(pageNumber);
     Q_ASSERT(page.isValid());
     QList<KoShape *> shapes;
-    foreach (KoShape *shape, sequencedShapesOnPage(fs, page.rect())) {
+    const auto allShapes = sequencedShapesOnPage(fs, page.rect());
+    for (KoShape *shape : allShapes) {
         shapes.append(shape);
     }
     return shapes;
@@ -801,7 +809,8 @@ void KWFrameLayout::cleanFrameSet(KWTextFrameSet *fs)
         return;
     if (fs->shapeCount() == 0)
         return;
-    foreach (KWFrame *frame, fs->frames()) {
+    const auto allFrames = fs->frames();
+    for (KWFrame *frame : allFrames) {
         fs->removeShape(frame->shape());
         delete frame->shape();
     }
@@ -888,12 +897,13 @@ void KWFrameLayout::mainShapeRemoved(KoShape *shape)
     debugWords << "shape=" << shape << "pageNumber=" << page.pageNumber();
 
     QList<KoShape *> shapesToDelete;
-    foreach (KWFrameSet *fs, m_frameSets) {
+    for (KWFrameSet *fs : std::as_const(m_frameSets)) {
         KWTextFrameSet *tfs = dynamic_cast<KWTextFrameSet *>(fs);
         if (!tfs || !Words::isAutoGenerated(tfs))
             continue;
         const bool isMainFs = fs == m_maintext;
-        foreach (KoShape *s, fs->shapes()) {
+        const auto allShapes = fs->shapes();
+        for (KoShape *s : allShapes) {
             if (s == shape)
                 continue;
             if (page == m_pageManager->page(s)) {
@@ -905,7 +915,7 @@ void KWFrameLayout::mainShapeRemoved(KoShape *shape)
     }
 
     // delete them!
-    foreach (KoShape *s, shapesToDelete) {
+    for (KoShape *s : std::as_const(shapesToDelete)) {
         // first remove if from the frameset to make sure the doc gets a signal and removes the page if needed
         // frame->frameSet()->removeFrame(frame);
         // then actually delete the frame itself.

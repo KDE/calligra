@@ -75,7 +75,7 @@ public:
     const QList<KWFrame *> frames() const
     {
         QList<KWFrame *> frms;
-        foreach (KoShape *shape, m_shapes) {
+        for (KoShape *shape : std::as_const(m_shapes)) {
             frms.append(dynamic_cast<KWFrame *>(shape->applicationData()));
         }
 

@@ -39,7 +39,7 @@ VideoCollection::VideoCollection(QObject *parent)
 
 VideoCollection::~VideoCollection()
 {
-    foreach (VideoData *id, d->videos) {
+    for (VideoData *id : std::as_const(d->videos)) {
         id->setCollection(nullptr);
     }
     delete d;

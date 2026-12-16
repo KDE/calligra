@@ -96,7 +96,7 @@ public:
 
         QTransform transformToShape = initialTransformToShape * scaleToPercent(initialShapeSize);
 
-        foreach (KoPathShape *path, clipShapes) {
+        for (KoPathShape *path : std::as_const(clipShapes)) {
             if (!path)
                 continue;
             // map clip path to shape coordinates of clipped shape

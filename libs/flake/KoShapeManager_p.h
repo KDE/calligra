@@ -71,7 +71,8 @@ public:
         DetectCollision() = default;
         void detect(KoRTree<KoShape *> &tree, KoShape *s, int prevZIndex)
         {
-            foreach (KoShape *shape, tree.intersects(s->boundingRect())) {
+            const auto allShapes = tree.intersects(s->boundingRect());
+            for (KoShape *shape : allShapes) {
                 bool isChild = false;
                 KoShapeContainer *parent = s->parent();
                 while (parent && !isChild) {
@@ -91,7 +92,7 @@ public:
 
         void fireSignals()
         {
-            foreach (KoShape *shape, shapesWithCollisionDetection)
+            for (KoShape *shape : std::as_const(shapesWithCollisionDetection))
                 shape->priv()->shapeChanged(KoShape::CollisionDetected);
         }
 

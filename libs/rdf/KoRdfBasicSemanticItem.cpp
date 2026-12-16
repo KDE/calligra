@@ -56,7 +56,7 @@ QStringList KoRdfBasicSemanticItem::xmlIdList() const
                                                                   Node(),
                                                                   documentRdf()->manifestRdfNode());
     QList<Statement> allStatements = it.allElements();
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         QString xmlid = s.object().toString();
         ret << xmlid;
     }
@@ -82,7 +82,7 @@ void KoRdfBasicSemanticItem::updateTriple_remove(const Soprano::LiteralValue &to
     StatementIterator it = m->listStatements(explicitLinkingSubject, pred, Node());
     QList<Statement> removeList;
     QList<Statement> allStatements = it.allElements();
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         kDebug(30015) << "typeless remove,  s:" << s.object().toString();
         kDebug(30015) << "typeless remove, tm:" << Node::createLiteralNode(toModify).toString();
 

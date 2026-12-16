@@ -246,7 +246,8 @@ KoList *KoTextDocument::list(QTextList *textList) const
         return nullptr;
     }
     // FIXME: this is horrible.
-    foreach (KoList *l, lists()) {
+    const auto allLists = lists();
+    for (KoList *l : allLists) {
         if (l->textLists().contains(textList))
             return l;
     }
@@ -255,7 +256,8 @@ KoList *KoTextDocument::list(QTextList *textList) const
 
 KoList *KoTextDocument::list(KoListStyle::ListIdType listId) const
 {
-    foreach (KoList *l, lists()) {
+    const auto allLists = lists();
+    for (KoList *l : allLists) {
         if (l->textListIds().contains(listId))
             return l;
     }
@@ -275,7 +277,7 @@ QVector<QAbstractTextDocumentLayout::Selection> KoTextDocument::selections() con
     QVariantList variants = resource.toList();
 
     QVector<QAbstractTextDocumentLayout::Selection> selections;
-    foreach (const QVariant &variant, variants) {
+    for (const QVariant &variant : std::as_const(variants)) {
         selections.append(variant.value<QAbstractTextDocumentLayout::Selection>());
     }
 
@@ -285,7 +287,7 @@ QVector<QAbstractTextDocumentLayout::Selection> KoTextDocument::selections() con
 void KoTextDocument::setSelections(const QVector<QAbstractTextDocumentLayout::Selection> &selections)
 {
     QVariantList variants;
-    foreach (const QAbstractTextDocumentLayout::Selection &selection, selections) {
+    for (const QAbstractTextDocumentLayout::Selection &selection : selections) {
         variants.append(QVariant::fromValue<QAbstractTextDocumentLayout::Selection>(selection));
     }
 

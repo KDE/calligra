@@ -13,7 +13,8 @@ KoSectionModel::KoSectionModel(QTextDocument *doc)
 
 KoSectionModel::~KoSectionModel()
 {
-    foreach (KoSection *sec, m_registeredSections) {
+    const auto registeredSections = m_registeredSections;
+    for (KoSection *sec : registeredSections) {
         delete sec; // This will delete associated KoSectionEnd in KoSection destructor
     }
 }

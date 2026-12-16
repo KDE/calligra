@@ -77,14 +77,16 @@ void KWDebugWidget::updateData()
     QTextBlockFormat fmt = curBlock.blockFormat();
 
     QString willShow = "This sections starts here :";
-    foreach (const KoSection *sec, KoSectionUtils::sectionStartings(fmt)) {
+    const auto allSectionStartings = KoSectionUtils::sectionStartings(fmt);
+    for (const KoSection *sec : allSectionStartings) {
         QPair<int, int> bnds = sec->bounds();
         willShow += " \"" + sec->name() + "\"(" + QString::number(bnds.first) + "; " + QString::number(bnds.second) + ")";
     }
     willShow.append("\n");
 
     willShow += "This sections end here :";
-    foreach (const KoSectionEnd *sec, KoSectionUtils::sectionEndings(fmt)) {
+    const auto allSectionEndings = KoSectionUtils::sectionEndings(fmt);
+    for (const KoSectionEnd *sec : allSectionEndings) {
         willShow += " \"" + sec->name() + "\"";
     }
     willShow.append("\n");

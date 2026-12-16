@@ -110,7 +110,7 @@ bool KoTextRdfCore::loadManifest(KoStore *store, QSharedPointer<Soprano::Model> 
     Soprano::StatementIterator it = parser->parseString(rdfxmlData, BaseURI, Soprano::SerializationRdfXml);
     QList<Statement> allStatements = it.allElements();
     debugText << "Found " << allStatements.size() << " triples...";
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         Error::ErrorCode err = model->addStatement(s.subject(), s.predicate(), s.object(), context);
         if (err != Error::ErrorNone) {
             debugText << "Error adding triple! s:" << s.subject() << " p:" << s.predicate() << " o:" << s.object();
@@ -127,7 +127,7 @@ void KoTextRdfCore::dumpModel(const QString &msg, QSharedPointer<Soprano::Model>
 #ifndef NDEBUG
     QList<Soprano::Statement> allStatements = m->listStatements().allElements();
     debugText << "----- " << msg << " ----- model size:" << allStatements.size() << Qt::endl;
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         debugText << s;
     }
 #else
@@ -195,7 +195,7 @@ void KoTextRdfCore::saveList(QSharedPointer<Soprano::Model> model, Soprano::Node
     Soprano::Node listBNode = ListHeadSubject;
     Soprano::Node prevListBNode;
 
-    foreach (const Soprano::Node &dataBNode, dataBNodeList) {
+    for (const Soprano::Node &dataBNode : std::as_const(dataBNodeList)) {
         // Link the list in Rdf
         model->addStatement(listBNode, rdfFirst, dataBNode, context);
         if (prevListBNode.isValid()) {
@@ -215,10 +215,10 @@ void KoTextRdfCore::saveList(QSharedPointer<Soprano::Model> model, Soprano::Node
 
 void KoTextRdfCore::removeStatementsIfTheyExist(QSharedPointer<Soprano::Model> m, const QList<Soprano::Statement> &removeList)
 {
-    foreach (const Soprano::Statement &s, removeList) {
+    for (const Soprano::Statement &s : removeList) {
         StatementIterator it = m->listStatements(s.subject(), s.predicate(), s.object(), s.context());
         QList<Statement> allStatements = it.allElements();
-        foreach (const Soprano::Statement &z, allStatements) {
+        for (const Soprano::Statement &z : std::as_const(allStatements)) {
             debugText << "found:" << z;
             m->removeStatement(z);
         }
@@ -246,7 +246,7 @@ QString KoTextRdfCore::getProperty(QSharedPointer<Soprano::Model> m, Soprano::No
 {
     StatementIterator it = m->listStatements(subj, pred, Node());
     QList<Statement> allStatements = it.allElements();
-    foreach (const Soprano::Statement &s, allStatements) {
+    for (const Soprano::Statement &s : std::as_const(allStatements)) {
         return s.object().toString();
     }
     return defval;

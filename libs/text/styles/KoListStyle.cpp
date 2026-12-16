@@ -44,13 +44,15 @@ KoListStyle::~KoListStyle()
 
 bool KoListStyle::operator==(const KoListStyle &other) const
 {
-    foreach (int level, d->levels.keys()) {
+    const auto allAllKeys = d->levels.keys();
+    for (int level : allAllKeys) {
         if (!other.hasLevelProperties(level))
             return false;
         if (!(other.levelProperties(level) == d->levels[level]))
             return false;
     }
-    foreach (int level, other.d->levels.keys()) {
+    const auto allKeys = other.d->levels.keys();
+    for (int level : allKeys) {
         if (!hasLevelProperties(level))
             return false;
     }
@@ -97,7 +99,8 @@ int KoListStyle::styleId() const
 void KoListStyle::setStyleId(int id)
 {
     d->styleId = id;
-    foreach (int level, d->levels.keys()) {
+    const auto allKeys = d->levels.keys();
+    for (int level : allKeys) {
         d->levels[level].setStyleId(id);
     }
 }

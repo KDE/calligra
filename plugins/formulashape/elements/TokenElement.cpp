@@ -33,7 +33,7 @@ const QList<BasicElement *> TokenElement::childElements() const
 {
     // only return the mglyph elements
     QList<BasicElement *> tmpList;
-    foreach (GlyphElement *tmp, m_glyphs)
+    for (GlyphElement *tmp : std::as_const(m_glyphs))
         tmpList << tmp;
 
     return tmpList;

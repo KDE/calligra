@@ -106,7 +106,7 @@ void TestRdf::basicload()
     it = m->listStatements(Node::createResourceNode(QUrl("uri:james")), Node::createResourceNode(QUrl("http://xmlns.com/foaf/0.1/name")), Node());
     allStatements = it.allElements();
     QCOMPARE(allStatements.size(), 1);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         // RDEBUG << "HAVE:" << s;
         QVERIFY(s.object().toString() == "James Smith");
     }
@@ -119,7 +119,7 @@ void TestRdf::basicload()
                            Node());
     allStatements = it.allElements();
     QCOMPARE(allStatements.size(), 1);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         // RDEBUG << "HAVE:" << s;
         QVERIFY(s.object().toString() == "CDC474D4-1393-11D7-9A2C-000393914268");
         QVERIFY(s.context().toString() == rdf->RDF_PATH_CONTEXT_PREFIX + "geo1.rdf");
@@ -144,7 +144,7 @@ void TestRdf::findStatements()
     it = submodel->listStatements(Node::createResourceNode(QUrl("uri:james")), Node::createResourceNode(QUrl("http://xmlns.com/foaf/0.1/phone")), Node());
     allStatements = it.allElements();
     QCOMPARE(allStatements.size(), 1);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         QVERIFY(s.object().toString() == "tel:44 2324543");
     }
 }
@@ -169,7 +169,7 @@ void TestRdf::foaf()
 
     const QList<hKoRdfSemanticItem> semanticItems = rdf->semanticItems("Contact");
     QCOMPARE(semanticItems.size(), 10);
-    foreach (hKoRdfSemanticItem semanticItem, semanticItems) {
+    for (hKoRdfSemanticItem semanticItem : semanticItems) {
         KoRdfFoaF *f = static_cast<KoRdfFoaF *>(semanticItem);
         expectedNames.remove(f->name());
         if (f->name() == "Dan Brickley") {
@@ -186,7 +186,7 @@ void TestRdf::foaf()
             QList<hKoSemanticStylesheet> systemStylesheets = f->stylesheets();
             QVERIFY(systemStylesheets.size() >= 4);
             bool foundTextSystemStylesheet = false;
-            foreach (hKoSemanticStylesheet ss, systemStylesheets) {
+            for (hKoSemanticStylesheet ss : std::as_const(systemStylesheets)) {
                 if (ss->uuid() == "0dd5878d-95c5-47e5-a777-63ec36da3b9a") {
                     foundTextSystemStylesheet = true;
                     QVERIFY(ss->name() == "name, phone");
@@ -226,7 +226,7 @@ void TestRdf::calendarEvents()
 
     const QList<hKoRdfSemanticItem> semanticItems = rdf->semanticItems("Event");
     QCOMPARE(semanticItems.size(), 4);
-    foreach (hKoRdfSemanticItem semanticItem, semanticItems) {
+    for (hKoRdfSemanticItem semanticItem : semanticItems) {
         KoRdfCalendarEvent *f = static_cast<KoRdfCalendarEvent *>(semanticItem);
         expectedNames.remove(f->name());
 
@@ -246,7 +246,7 @@ void TestRdf::calendarEvents()
             QList<hKoSemanticStylesheet> systemStylesheets = f->stylesheets();
             QVERIFY(systemStylesheets.size() >= 4);
             bool foundTextSystemStylesheet = false;
-            foreach (hKoSemanticStylesheet ss, systemStylesheets) {
+            for (hKoSemanticStylesheet ss : std::as_const(systemStylesheets)) {
                 if (ss->uuid() == "853242eb-031c-4a36-abb2-7ef1881c777e") {
                     foundTextSystemStylesheet = true;
                     QVERIFY(ss->name() == "summary, location");
@@ -288,7 +288,7 @@ void TestRdf::locations()
 
     const QList<hKoRdfSemanticItem> semanticItems = rdf->semanticItems("Location");
     QCOMPARE(semanticItems.size(), 2);
-    foreach (hKoRdfSemanticItem semanticItem, semanticItems) {
+    for (hKoRdfSemanticItem semanticItem : semanticItems) {
         hKoRdfLocation *f = static_cast<hKoRdfLocation *>(semanticItem);
         expectedNames.remove(f->name());
 
@@ -306,7 +306,7 @@ void TestRdf::locations()
             QList<hKoSemanticStylesheet> systemStylesheets = f->stylesheets();
             QVERIFY(systemStylesheets.size() >= 2);
             bool foundTextSystemStylesheet = false;
-            foreach (hKoSemanticStylesheet ss, systemStylesheets) {
+            for (hKoSemanticStylesheet ss : std::as_const(systemStylesheets)) {
                 if (ss->uuid() == "34584133-52b0-449f-8b7b-7f1ef5097b9a") {
                     foundTextSystemStylesheet = true;
                     QVERIFY(ss->name() == "name, digital latitude, digital longitude");
@@ -364,7 +364,7 @@ static QSharedPointer<Soprano::Model> loadRDFXMLFromODT(const QString &odt)
 
     Soprano::StatementIterator it = parser->parseString(rdfxmlData, BaseURI, Soprano::SerializationRdfXml);
     QList<Statement> allStatements = it.allElements();
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         ret->addStatement(s.subject(), s.predicate(), s.object(), context);
     }
     RDEBUG << "ret.sz:" << ret->statementCount();
@@ -415,7 +415,7 @@ void TestRdf::addAndSave()
     it = m->listStatements(Node::createResourceNode(QUrl("uri:test1")), Node::createResourceNode(QUrl("uri:test2")), Node());
     allStatements = it.allElements();
     QCOMPARE(allStatements.size(), 1);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         RDEBUG << "HAVE:" << s;
         QVERIFY(s.object().toString() == "uri:test3");
     }
@@ -425,7 +425,7 @@ void TestRdf::addAndSave()
     it = m->listStatements(Node::createResourceNode(QUrl("uri:test4")), Node::createResourceNode(QUrl("uri:test5")), Node());
     allStatements = it.allElements();
     QCOMPARE(allStatements.size(), 1);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         RDEBUG << "HAVE:" << s;
         QVERIFY(s.object().toString() == "uri:test6");
     }
@@ -442,7 +442,7 @@ void TestRdf::semanticItemViewSite()
     QCOMPARE(234, m->statementCount());
 
     const QList<hKoRdfSemanticItem> semanticItems = rdf->semanticItems("Contact");
-    foreach (hKoRdfSemanticItem semanticItem, semanticItems) {
+    for (hKoRdfSemanticItem semanticItem : semanticItems) {
         hKoRdfFoaF f = static_cast<hKoRdfFoaF>(semanticItem);
         if (f->name() == "James Smith") {
             hKoSemanticStylesheet ss = f->findStylesheetByUuid("0dd5878d-95c5-47e5-a777-63ec36da3b9a");
@@ -491,7 +491,7 @@ void TestRdf::expandStatementsToIncludeRdfLists()
     it = m->listStatements(uuid, icaltz, Node());
     allStatements = it.allElements();
     QCOMPARE(allStatements.size(), 1);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         RDEBUG << "HAVE:" << s;
         localModel->addStatement(s);
     }
@@ -505,7 +505,7 @@ void TestRdf::expandStatementsToIncludeRdfLists()
     it = localModel->listStatements(Node(), rdfFirst, Node());
     allStatements = it.allElements();
     QVERIFY(allStatements.size() >= 2);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         //        RDEBUG << "HAVE:" << s;
         double v = s.object().toString().toDouble();
         QVERIFY(v == 40.442673 || v == -79.945815);
@@ -527,7 +527,7 @@ void TestRdf::expandStatementsToIncludeOtherPredicates()
     it = m->listStatements(Node::createResourceNode(QUrl("uri:1984-winston")), Node::createResourceNode(QUrl("http://xmlns.com/foaf/0.1/name")), Node());
     allStatements = it.allElements();
     QCOMPARE(allStatements.size(), 1);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         RDEBUG << "HAVE:" << s;
         localModel->addStatement(s);
     }
@@ -539,7 +539,7 @@ void TestRdf::expandStatementsToIncludeOtherPredicates()
     it = m->listStatements(Node::createResourceNode(QUrl("uri:1984-winston")), Node::createResourceNode(QUrl("http://xmlns.com/foaf/0.1/nick")), Node());
     allStatements = it.allElements();
     QCOMPARE(allStatements.size(), 1);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         RDEBUG << "HAVE:" << s;
         QVERIFY(s.object().toString() == "Winston");
     }
@@ -562,7 +562,7 @@ void TestRdf::expandStatementsReferencingSubject()
     it = m->listStatements(Node(), rdfFirst, Node());
     allStatements = it.allElements();
     QVERIFY(allStatements.size() >= 2);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         RDEBUG << "HAVE:" << s;
         localModel->addStatement(s);
     }
@@ -578,7 +578,7 @@ void TestRdf::expandStatementsReferencingSubject()
                                     Node());
     allStatements = it.allElements();
     QCOMPARE(allStatements.size(), 1);
-    foreach (Soprano::Statement s, allStatements) {
+    for (Soprano::Statement s : std::as_const(allStatements)) {
         // RDEBUG << "HAVE:" << s;
         QVERIFY(s.object().isBlank());
     }
@@ -601,7 +601,7 @@ void TestRdf::serializeRDFLists()
     // Is the reloaded data the same as what we sent out?
     QList<Soprano::Statement> slist = KoTextRdfCore::loadList(m, ListHeadSubject);
     QVERIFY(slist.size() == dataBNodeList.size());
-    foreach (Soprano::Statement s, slist) {
+    for (Soprano::Statement s : std::as_const(slist)) {
         QVERIFY(dataBNodeList.contains(s.object()));
     }
 
@@ -611,7 +611,7 @@ void TestRdf::serializeRDFLists()
     QCOMPARE(m->statementCount(), 9);
     slist = KoTextRdfCore::loadList(m, ListHeadSubject);
     QVERIFY(slist.size() == dataBNodeList.size());
-    foreach (Soprano::Statement s, slist) {
+    for (Soprano::Statement s : std::as_const(slist)) {
         QVERIFY(dataBNodeList.contains(s.object()));
     }
 }
@@ -731,7 +731,7 @@ void TestRdf::createUserStylesheet()
 
     bool found = false;
     QList<hKoSemanticStylesheet> slist = f->userStylesheets();
-    foreach (hKoSemanticStylesheet z, slist) {
+    for (hKoSemanticStylesheet z : std::as_const(slist)) {
         if (z->uuid() == ss->uuid()) {
             found = true;
         }
@@ -745,7 +745,7 @@ void TestRdf::createUserStylesheet()
     QVERIFY(ss->templateString() == "%NAME% and then %NICK%");
     found = false;
     slist = f->userStylesheets();
-    foreach (hKoSemanticStylesheet z, slist) {
+    for (hKoSemanticStylesheet z : std::as_const(slist)) {
         if (z->uuid() == ss->uuid()) {
             QVERIFY(z->name() == "new name");
             QVERIFY(z->templateString() == "%NAME% and then %NICK%");

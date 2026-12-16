@@ -52,7 +52,8 @@ private Q_SLOTS:
     {
         const int indexInList = unit.indexInListForUi(m_listOptions);
 
-        foreach (QAction *action, actions()) {
+        const auto allActions = actions();
+        for (QAction *action : allActions) {
             if (action->data().toInt() == indexInList) {
                 action->setChecked(true);
                 break;

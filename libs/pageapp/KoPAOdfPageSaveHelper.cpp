@@ -18,7 +18,7 @@ KoPAOdfPageSaveHelper::KoPAOdfPageSaveHelper(KoPADocument *doc, QList<KoPAPageBa
     : m_doc(doc)
     , m_context(nullptr)
 {
-    foreach (KoPAPageBase *page, pages) {
+    for (KoPAPageBase *page : std::as_const(pages)) {
         if (dynamic_cast<KoPAPage *>(page)) {
             m_pages.append(page);
         } else {
@@ -31,7 +31,7 @@ KoPAOdfPageSaveHelper::KoPAOdfPageSaveHelper(KoPADocument *doc, QList<KoPAPageBa
 
         // this might result in a different order of master pages when copying to a different document
         QSet<KoPAPageBase *> masterPages;
-        foreach (KoPAPageBase *page, m_pages) {
+        for (KoPAPageBase *page : std::as_const(m_pages)) {
             KoPAPage *p = static_cast<KoPAPage *>(page);
             masterPages.insert(p->masterPage());
         }

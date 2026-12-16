@@ -40,7 +40,7 @@ KoShapeDistributeCommand::KoShapeDistributeCommand(const QList<KoShape *> &shape
     QRectF bRect;
     qreal extent = 0.0;
     // sort by position and calculate sum of objects width/height
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         bRect = shape->boundingRect();
         switch (d->distribute) {
         case HorizontalCenterDistribution:

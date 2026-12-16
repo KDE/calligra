@@ -51,7 +51,8 @@ const int BlinkInterval = 500;
 
 static bool hit(const QKeySequence &input, KStandardShortcut::StandardShortcut shortcut)
 {
-    foreach (const QKeySequence &ks, KStandardShortcut::shortcut(shortcut)) {
+    const auto kses = KStandardShortcut::shortcut(shortcut);
+    for (const QKeySequence &ks : kses) {
         if (input == ks)
             return true;
     }
@@ -280,7 +281,7 @@ void ArtisticTextTool::mouseMoveEvent(KoPointerEvent *event)
         if (shapes.contains(m_currentShape)) {
             m_hoverText = m_currentShape;
         } else {
-            foreach (KoShape *shape, shapes) {
+            for (KoShape *shape : std::as_const(shapes)) {
                 ArtisticTextShape *text = dynamic_cast<ArtisticTextShape *>(shape);
                 if (text && !m_hoverText) {
                     m_hoverText = text;
@@ -474,7 +475,7 @@ void ArtisticTextTool::keyPressEvent(QKeyEvent *event)
 void ArtisticTextTool::activate(ToolActivation toolActivation, const QSet<KoShape *> &shapes)
 {
     Q_UNUSED(toolActivation);
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         ArtisticTextShape *text = dynamic_cast<ArtisticTextShape *>(shape);
         if (text) {
             setCurrentShape(text);
@@ -538,7 +539,8 @@ void ArtisticTextTool::updateActions()
         m_detachPath->setEnabled(m_currentShape->isOnPath());
         m_convertText->setEnabled(true);
         m_anchorGroup->blockSignals(true);
-        foreach (QAction *action, m_anchorGroup->actions()) {
+        const auto allActions = m_anchorGroup->actions();
+        for (QAction *action : allActions) {
             if (action->data().toInt() == m_currentShape->textAnchor())
                 action->setChecked(true);
         }
@@ -754,7 +756,8 @@ void ArtisticTextTool::shapeSelectionChanged()
     if (selection->isSelected(m_currentShape))
         return;
 
-    foreach (KoShape *shape, selection->selectedShapes()) {
+    const auto allSelectedShapes = selection->selectedShapes();
+    for (KoShape *shape : allSelectedShapes) {
         ArtisticTextShape *text = dynamic_cast<ArtisticTextShape *>(shape);
         if (text) {
             setCurrentShape(text);

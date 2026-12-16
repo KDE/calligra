@@ -360,7 +360,7 @@ bool KoPADocument::saveOdfPages(KoPASavingContext &paContext, QList<KoPAPageBase
     paContext.addOption(KoPASavingContext::AutoStyleInStyleXml);
 
     // save master pages
-    foreach (KoPAPageBase *page, masterPages) {
+    for (KoPAPageBase *page : std::as_const(masterPages)) {
         if (paContext.isSetClearDrawIds()) {
             paContext.clearXmlIds("shape");
         }
@@ -370,7 +370,7 @@ bool KoPADocument::saveOdfPages(KoPASavingContext &paContext, QList<KoPAPageBase
     paContext.removeOption(KoPASavingContext::AutoStyleInStyleXml);
 
     // save pages
-    foreach (KoPAPageBase *page, pages) {
+    for (KoPAPageBase *page : std::as_const(pages)) {
         page->saveOdf(paContext);
         paContext.incrementPage();
     }

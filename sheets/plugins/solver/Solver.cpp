@@ -135,7 +135,7 @@ void Solver::optimize()
     /* Initialize starting point */
     int index = 0;
     gsl_vector *x = gsl_vector_alloc(dimension);
-    foreach (const Cell &cell, parameters->cells) {
+    for (const Cell &cell : std::as_const(parameters->cells)) {
         gsl_vector_set(x, index++, numToDouble(cell.value().asFloat()));
     }
 

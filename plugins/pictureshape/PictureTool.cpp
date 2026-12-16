@@ -65,7 +65,7 @@ void PictureTool::activate(ToolActivation toolActivation, const QSet<KoShape *> 
 {
     Q_UNUSED(toolActivation);
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         if ((m_pictureshape = dynamic_cast<PictureShape *>(shape)))
             break;
     }
@@ -151,7 +151,8 @@ void PictureTool::changeUrlPressed()
     // TODO: think about using KoFileDialog everywhere, after extending it to support remote urls
     QFileDialog *dialog = new QFileDialog();
     QStringList imageMimeTypes;
-    foreach (const QByteArray &mimeType, QImageReader::supportedMimeTypes()) {
+    const auto allSupportedMimeTypes = QImageReader::supportedMimeTypes();
+    for (const QByteArray &mimeType : allSupportedMimeTypes) {
         imageMimeTypes << QLatin1String(mimeType);
     }
     dialog->setMimeTypeFilters(imageMimeTypes);

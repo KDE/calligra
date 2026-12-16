@@ -207,7 +207,8 @@ bool compareNodes(KoXmlNode &valid, KoXmlNode &result, QString path)
     KoXmlElement r = result.toElement();
     KoXmlElement v = valid.toElement();
     if (!r.isNull() && !v.isNull()) {
-        foreach (const QString &attr, KoXml::attributeNames(v)) {
+        const auto allAllAttributeNames = KoXml::attributeNames(v);
+        for (const QString &attr : allAllAttributeNames) {
             if (r.attribute(attr) != v.attribute(attr)) {
                 FAIL(QString("incorrect attribute %1 for %2; expected %3, received %4")
                          .arg(attr, path, v.attribute(attr), r.attribute(attr))
@@ -216,7 +217,8 @@ bool compareNodes(KoXmlNode &valid, KoXmlNode &result, QString path)
             }
         }
 
-        foreach (const QString &attr, KoXml::attributeNames(r)) {
+        const auto allAttributeNames = KoXml::attributeNames(r);
+        for (const QString &attr : allAttributeNames) {
             if (!v.hasAttribute(attr)) {
                 FAIL(QString("incorrect attribute %1 for %2; expected %3, received %4")
                          .arg(attr, path, v.attribute(attr), r.attribute(attr))

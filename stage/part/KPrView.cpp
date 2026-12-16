@@ -375,7 +375,7 @@ void KPrView::createAnimation()
     static int animationcount = 0;
     KoSelection *selection = kopaCanvas()->shapeManager()->selection();
     QList<KoShape *> selectedShapes = selection->selectedShapes();
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         Q_UNUSED(shape);
         /*KPrShapeAnimationOld * animation = new KPrAnimationMoveAppear( shape, animationcount );
         KPrDocument * doc = static_cast<KPrDocument *>( kopaDocument() );

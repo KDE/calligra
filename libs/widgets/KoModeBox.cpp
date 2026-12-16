@@ -190,7 +190,7 @@ void KoModeBox::setActiveTool(KoCanvasController *canvas, int id)
         d->activeId = id;
         d->tabBar->blockSignals(true);
         int i = 0;
-        foreach (KoToolAction *toolAction, d->addedToolActions) {
+        for (KoToolAction *toolAction : std::as_const(d->addedToolActions)) {
             if (toolAction->buttonGroupId() == d->activeId) {
                 d->tabBar->setCurrentIndex(i);
                 d->stack->setCurrentIndex(i);
@@ -345,7 +345,8 @@ void KoModeBox::updateShownTools(const QList<QString> &codes)
     d->addedToolActions.clear();
 
     int newIndex = -1;
-    foreach (KoToolAction *toolAction, d->toolActions) {
+    const auto allToolActions = d->toolActions;
+    for (KoToolAction *toolAction : allToolActions) {
         const QString toolCodes = toolAction->visibilityCode();
         if (d->hiddenToolIds.contains(toolAction->id()))
             continue;
@@ -370,7 +371,7 @@ void KoModeBox::updateShownTools(const QList<QString> &codes)
             addItem(toolAction);
             continue;
         } else {
-            foreach (const QString &shapeCode, codes) {
+            for (const QString &shapeCode : codes) {
                 if (toolCodes.contains(shapeCode)) {
                     addItem(toolAction);
                     break;

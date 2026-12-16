@@ -17,7 +17,7 @@
 template<typename C, typename T>
 void collectGlobalObjects(C &collector, const MSO::DrawingGroupContainer &c, const T &fopt)
 {
-    foreach (const MSO::OfficeArtFOPTEChoice &f, fopt.fopt) {
+    for (const MSO::OfficeArtFOPTEChoice &f : std::as_const(fopt.fopt)) {
         collector.add(c, f);
     }
 }
@@ -27,7 +27,7 @@ void collectGlobalObjects(C &collector, const MSO::DrawingGroupContainer &c, con
 template<typename C, typename T>
 void collectGlobalObjects(C &collector, const MSO::OfficeArtSpContainer &sp, const T &fopt)
 {
-    foreach (const MSO::OfficeArtFOPTEChoice &f, fopt.fopt) {
+    for (const MSO::OfficeArtFOPTEChoice &f : std::as_const(fopt.fopt)) {
         collector.add(sp, f);
     }
 }
@@ -50,7 +50,7 @@ void collectGlobalObjects(C &collector, const MSO::OfficeArtSpgrContainerFileBlo
 template<typename C>
 void collectGlobalObjects(C &collector, const MSO::OfficeArtSpgrContainer &spgr)
 {
-    foreach (const MSO::OfficeArtSpgrContainerFileBlock &o, spgr.rgfb) {
+    for (const MSO::OfficeArtSpgrContainerFileBlock &o : std::as_const(spgr.rgfb)) {
         collectGlobalObjects(collector, o);
     }
 }
@@ -63,7 +63,7 @@ void collectGlobalObjects(C &collector, const MSO::OfficeArtDgContainer &dg)
     if (dg.shape) {
         collectGlobalObjects(collector, *dg.shape);
     }
-    foreach (const MSO::OfficeArtSpgrContainerFileBlock &o, dg.deletedShapes) {
+    for (const MSO::OfficeArtSpgrContainerFileBlock &o : std::as_const(dg.deletedShapes)) {
         collectGlobalObjects(collector, o);
     }
 }
@@ -87,7 +87,7 @@ void collectGlobalObjects(C &collector, const ParsedPresentation &p)
     if (dg.OfficeArtDgg.drawingTertiaryOptions)
         collectGlobalObjects(collector, dg, *dg.OfficeArtDgg.drawingTertiaryOptions);
     // get objects from masters
-    foreach (const MSO::MasterOrSlideContainer *master, p.masters) {
+    for (const MSO::MasterOrSlideContainer *master : std::as_const(p.masters)) {
         const MSO::SlideContainer *sc = master->anon.get<MSO::SlideContainer>();
         const MSO::MainMasterContainer *sm = master->anon.get<MSO::MainMasterContainer>();
         if (sc) {
@@ -98,11 +98,11 @@ void collectGlobalObjects(C &collector, const ParsedPresentation &p)
         }
     }
     // get objects from slides
-    foreach (const MSO::SlideContainer *slide, p.slides) {
+    for (const MSO::SlideContainer *slide : std::as_const(p.slides)) {
         collectGlobalObjects(collector, slide->drawing.OfficeArtDg);
     }
     // get objects from notes
-    foreach (const MSO::NotesContainer *notes, p.notes) {
+    for (const MSO::NotesContainer *notes : std::as_const(p.notes)) {
         if (notes) {
             collectGlobalObjects(collector, notes->drawing.OfficeArtDg);
         }

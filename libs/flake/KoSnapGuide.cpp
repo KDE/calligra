@@ -128,7 +128,7 @@ QPointF KoSnapGuide::snap(const QPointF &mousePosition, Qt::KeyboardModifiers mo
 
     qreal maxSnapDistance = d->canvas->viewConverter()->viewToDocument(QSizeF(d->snapDistance, d->snapDistance)).width();
 
-    foreach (KoSnapStrategy *strategy, d->strategies) {
+    for (KoSnapStrategy *strategy : std::as_const(d->strategies)) {
         if (d->usedStrategies & strategy->type() || strategy->type() == GridSnapping || strategy->type() == CustomSnapping) {
             if (!strategy->snap(mousePosition, &proxy, maxSnapDistance))
                 continue;

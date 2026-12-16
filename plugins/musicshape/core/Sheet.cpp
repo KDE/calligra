@@ -236,7 +236,7 @@ int Sheet::staffSystemCount()
 
 void Sheet::updateAccidentals()
 {
-    foreach (Part *part, d->parts) {
+    for (Part *part : std::as_const(d->parts)) {
         for (int i = 0; i < part->staffCount(); i++) {
             part->staff(i)->updateAccidentals();
         }

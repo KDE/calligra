@@ -64,7 +64,8 @@ void StylePrivate::copyMissing(const QMap<int, QVariant> &other)
 
 void StylePrivate::removeDuplicates(const StylePrivate &other)
 {
-    foreach (int key, other.m_properties.keys()) {
+    const auto allKeys = other.m_properties.keys();
+    for (int key : allKeys) {
         if (m_properties.value(key) == other.value(key)) {
             m_properties.remove(key);
         }
@@ -73,7 +74,8 @@ void StylePrivate::removeDuplicates(const StylePrivate &other)
 
 void StylePrivate::removeDuplicates(const QMap<int, QVariant> &other)
 {
-    foreach (int key, other.keys()) {
+    const auto allKeys = other.keys();
+    for (int key : allKeys) {
         if (m_properties.value(key) == other.value(key))
             m_properties.remove(key);
     }
@@ -88,7 +90,8 @@ bool StylePrivate::operator==(const StylePrivate &other) const
 {
     if (other.m_properties.size() != m_properties.size())
         return false;
-    foreach (int key, m_properties.keys()) {
+    const auto allKeys = m_properties.keys();
+    for (int key : allKeys) {
         if (m_properties.value(key) != other.value(key))
             return false;
     }

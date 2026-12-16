@@ -133,7 +133,7 @@ void FilterEffectScene::initialize(KoFilterEffectStack *effectStack)
     if (!filterEffects.count())
         return;
 
-    foreach (KoFilterEffect *effect, filterEffects) {
+    for (KoFilterEffect *effect : std::as_const(filterEffects)) {
         createEffectItems(effect);
     }
 
@@ -152,7 +152,7 @@ void FilterEffectScene::createEffectItems(KoFilterEffect *effect)
     }
 
     QSet<QString> defaultItems;
-    foreach (const QString &currentInput, inputs) {
+    for (const QString &currentInput : std::as_const(inputs)) {
         const QString &input = currentInput.isEmpty() ? defaultInput : currentInput;
         if (m_defaultInputs.contains(input) && !defaultItems.contains(input)) {
             DefaultInputItem *item = new DefaultInputItem(input, effect);
@@ -166,7 +166,7 @@ void FilterEffectScene::createEffectItems(KoFilterEffect *effect)
 
     // create connections
     int index = 0;
-    foreach (const QString &currentInput, inputs) {
+    for (const QString &currentInput : std::as_const(inputs)) {
         const QString &input = currentInput.isEmpty() ? defaultInput : currentInput;
         EffectItemBase *outputItem = m_outputs.value(input, 0);
         if (outputItem) {
@@ -197,7 +197,7 @@ void FilterEffectScene::addSceneItem(QGraphicsItem *item)
 void FilterEffectScene::layoutEffects()
 {
     QPointF position(25, 25);
-    foreach (EffectItemBase *item, m_items) {
+    for (EffectItemBase *item : std::as_const(m_items)) {
         item->setPos(position);
         position.ry() += item->rect().height() + ItemSpacing;
     }
@@ -209,7 +209,7 @@ void FilterEffectScene::layoutConnections()
 
     // calculate connection sizes from item distances
     int connectionIndex = 0;
-    foreach (ConnectionItem *item, m_connectionItems) {
+    for (ConnectionItem *item : std::as_const(m_connectionItems)) {
         int sourceIndex = m_items.indexOf(item->sourceItem());
         int targetIndex = m_items.indexOf(item->targetItem());
         sortedConnections.append(QPair<int, int>(targetIndex - sourceIndex, connectionIndex));
@@ -252,7 +252,7 @@ void FilterEffectScene::layoutConnections()
 void FilterEffectScene::slotSelectionChanged()
 {
     if (selectedItems().count()) {
-        foreach (EffectItemBase *item, m_items) {
+        for (EffectItemBase *item : std::as_const(m_items)) {
             if (item->isSelected()) {
                 item->setOpacity(1.0);
             } else {
@@ -260,7 +260,7 @@ void FilterEffectScene::slotSelectionChanged()
             }
         }
     } else {
-        foreach (EffectItemBase *item, m_items) {
+        for (EffectItemBase *item : std::as_const(m_items)) {
             item->setOpacity(1);
         }
     }
@@ -276,7 +276,7 @@ QList<ConnectionSource> FilterEffectScene::selectedEffectItems() const
     if (!m_items.count())
         return effectItems;
 
-    foreach (QGraphicsItem *item, selectedGraphicsItems) {
+    for (QGraphicsItem *item : std::as_const(selectedGraphicsItems)) {
         EffectItemBase *effectItem = dynamic_cast<EffectItemBase *>(item);
         if (!item)
             continue;
@@ -298,7 +298,7 @@ void FilterEffectScene::dropEvent(QGraphicsSceneDragDropEvent *event)
 {
     ConnectorItem *dropTargetItem = nullptr;
     QList<QGraphicsItem *> itemsAtPositon = items(event->scenePos());
-    foreach (QGraphicsItem *item, itemsAtPositon) {
+    for (QGraphicsItem *item : std::as_const(itemsAtPositon)) {
         dropTargetItem = dynamic_cast<ConnectorItem *>(item);
         if (dropTargetItem)
             break;

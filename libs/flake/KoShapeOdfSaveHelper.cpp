@@ -39,7 +39,7 @@ bool KoShapeOdfSaveHelper::writeBody()
     bodyWriter.startElement(KoOdf::bodyContentElement(KoOdf::Text, true));
 
     std::sort(d->shapes.begin(), d->shapes.end(), KoShape::compareShapeZIndex);
-    foreach (KoShape *shape, d->shapes) {
+    for (KoShape *shape : std::as_const(d->shapes)) {
         shape->saveOdf(*d->context);
     }
 

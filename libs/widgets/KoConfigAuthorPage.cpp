@@ -80,7 +80,7 @@ KoConfigAuthorPage::KoConfigAuthorPage()
     KConfigGroup authorGroup(config, "Author");
     QStringList profiles = authorGroup.readEntry("profile-names", QStringList());
 
-    foreach (const QString &profile, profiles) {
+    for (const QString &profile : std::as_const(profiles)) {
         KConfigGroup cgs(&authorGroup, "Author-" + profile);
         aUi = new Ui::KoConfigAuthorPage();
         w = new QWidget;

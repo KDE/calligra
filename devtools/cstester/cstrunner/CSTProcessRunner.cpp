@@ -30,13 +30,13 @@ CSTProcessRunner::CSTProcessRunner(const QString &documentDir, const QString &re
     }
     QDir docDir(documentDir);
     QFileInfoList list = docDir.entryInfoList(QDir::Files, QDir::Name);
-    foreach (const QFileInfo &entry, list) {
+    for (const QFileInfo &entry : std::as_const(list)) {
         m_documents.append(entry.filePath());
     }
     if (pickup) {
         QDir resDir(resultDir);
         QFileInfoList resList = resDir.entryInfoList(QDir::Dirs | QDir::NoDotAndDotDot, QDir::Name);
-        foreach (const QFileInfo &entry, resList) {
+        for (const QFileInfo &entry : std::as_const(resList)) {
             QString fileName = entry.fileName();
             if (fileName.endsWith(".check")) {
                 fileName.resize(fileName.length() - 6);

@@ -348,7 +348,7 @@ QRectF GradientStrategy::boundingRect(const KoViewConverter &converter) const
         bbox.setBottom(qMax(handle.y(), bbox.bottom()));
     }
     QList<StopHandle> handles = stopHandles(converter);
-    foreach (const StopHandle &stopHandle, handles) {
+    for (const StopHandle &stopHandle : std::as_const(handles)) {
         QPointF handle = stopHandle.second;
         bbox.setLeft(qMin(handle.x(), bbox.left()));
         bbox.setRight(qMax(handle.x(), bbox.right()));
@@ -491,7 +491,7 @@ QList<GradientStrategy::StopHandle> GradientStrategy::stopHandles(const KoViewCo
     ortho = converter.viewToDocument(ortho);
 
     QList<StopHandle> handles;
-    foreach (const QGradientStop &stop, m_stops) {
+    for (const QGradientStop &stop : std::as_const(m_stops)) {
         QPointF base = start + stop.first * diff;
         handles.append(StopHandle(base, base + ortho));
     }

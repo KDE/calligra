@@ -30,7 +30,7 @@ ShapeMoveStrategy::ShapeMoveStrategy(KoToolBase *tool, const QPointF &clicked)
     // FIXME: This test is also done in DefaultTool, so it should also be responsible for setting the shapes to operate on
     QList<KoShape *> selectedShapes = m_canvas->shapeManager()->selection()->selectedShapes(KoFlake::StrippedSelection);
     QRectF boundingRect;
-    foreach (KoShape *shape, selectedShapes) {
+    for (KoShape *shape : std::as_const(selectedShapes)) {
         if (shape->allowedInteraction(KoShape::MoveAllowed, false)) {
             m_selectedShapes << shape;
             m_previousPositions << shape->position();
@@ -107,7 +107,7 @@ void ShapeMoveStrategy::moveSelection()
     Q_ASSERT(m_newPositions.count());
 
     int i = 0;
-    foreach (KoShape *shape, m_selectedShapes) {
+    for (KoShape *shape : std::as_const(m_selectedShapes)) {
         QPointF delta = m_previousPositions.at(i) + m_diff - shape->position();
         if (shape->parent()) {
             shape->parent()->model()->proposeMove(shape, delta);

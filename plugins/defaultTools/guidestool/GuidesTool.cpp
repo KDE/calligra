@@ -332,7 +332,8 @@ GuidesTool::GuideLine GuidesTool::guideLineAtPosition(const QPointF &position)
     if (guidesData && guidesData->showGuideLines()) {
         qreal minDistance = canvas()->viewConverter()->viewToDocumentX(handleRadius());
         int i = 0;
-        foreach (qreal guidePos, guidesData->horizontalGuideLines()) {
+        const auto allHorizontalGuideLines = guidesData->horizontalGuideLines();
+        for (qreal guidePos : allHorizontalGuideLines) {
             qreal distance = qAbs(guidePos - position.y());
             if (distance < minDistance) {
                 orientation = Qt::Horizontal;
@@ -342,7 +343,8 @@ GuidesTool::GuideLine GuidesTool::guideLineAtPosition(const QPointF &position)
             i++;
         }
         i = 0;
-        foreach (qreal guidePos, guidesData->verticalGuideLines()) {
+        const auto allVerticalGuideLines = guidesData->verticalGuideLines();
+        for (qreal guidePos : allVerticalGuideLines) {
             qreal distance = qAbs(guidePos - position.x());
             if (distance < minDistance) {
                 orientation = Qt::Vertical;
@@ -394,10 +396,12 @@ void GuidesTool::insertorCreateGuidesSlot(GuidesTransaction *result)
         horizontalLines.append(guidesData->horizontalGuideLines());
     } else {
         // trigger repaint at old guide positions
-        foreach (qreal pos, guidesData->verticalGuideLines()) {
+        const auto allVerticalGuideLines = guidesData->verticalGuideLines();
+        for (qreal pos : allVerticalGuideLines) {
             canvas()->updateCanvas(updateRectFromGuideLine(pos, Qt::Vertical));
         }
-        foreach (qreal pos, guidesData->horizontalGuideLines()) {
+        const auto allHorizontalGuideLines = guidesData->horizontalGuideLines();
+        for (qreal pos : allHorizontalGuideLines) {
             canvas()->updateCanvas(updateRectFromGuideLine(pos, Qt::Horizontal));
         }
     }
@@ -427,10 +431,12 @@ void GuidesTool::insertorCreateGuidesSlot(GuidesTransaction *result)
     guidesData->setHorizontalGuideLines(horizontalLines);
 
     // trigger repaint at new guide positions
-    foreach (qreal pos, guidesData->verticalGuideLines()) {
+    const auto allAllVerticalGuideLines = guidesData->verticalGuideLines();
+    for (qreal pos : allAllVerticalGuideLines) {
         canvas()->updateCanvas(updateRectFromGuideLine(pos, Qt::Vertical));
     }
-    foreach (qreal pos, guidesData->horizontalGuideLines()) {
+    const auto allAllHorizontalGuideLines = guidesData->horizontalGuideLines();
+    for (qreal pos : allAllHorizontalGuideLines) {
         canvas()->updateCanvas(updateRectFromGuideLine(pos, Qt::Horizontal));
     }
 

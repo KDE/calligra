@@ -190,7 +190,7 @@ static QVector<QRect> extractRow(const QVector<QRect> &rects, int colOffset, boo
     if (colOffset == 0)
         return extractLabel ? QVector<QRect>() : rects;
     QVector<QRect> result;
-    foreach (const QRect &rect, rects) {
+    for (const QRect &rect : rects) {
         if (extractLabel) {
             QRect r(rect.topLeft(), QSize(colOffset, rect.height()));
             result.append(r);
@@ -224,7 +224,7 @@ static QVector<QRect> extractColumn(const QVector<QRect> &rects, int rowOffset, 
     if (rowOffset == 0)
         return extractLabel ? QVector<QRect>() : rects;
     QVector<QRect> result;
-    foreach (const QRect &rect, rects) {
+    for (const QRect &rect : rects) {
         if (extractLabel) {
             QRect r(rect.topLeft(), QSize(rect.width(), rowOffset));
             result.append(r);
@@ -271,7 +271,7 @@ QMap<int, QVector<QRect>> sortDataRegions(Qt::Orientation dataDirection, QVector
     if (dataDirection == Qt::Horizontal) {
         // Split up region in horizontal rectangles that are sorted from top to bottom
         QMap<int, QVector<QRect>> rows;
-        foreach (const QRect &rect, dataRegions) {
+        for (const QRect &rect : std::as_const(dataRegions)) {
             int x = rect.topLeft().x();
             for (int y = rect.topLeft().y(); y <= rect.bottomLeft().y(); y++) {
                 QRect dataRect = QRect(QPoint(x, y), QSize(rect.width(), 1));
@@ -288,7 +288,7 @@ QMap<int, QVector<QRect>> sortDataRegions(Qt::Orientation dataDirection, QVector
             int row = i.key();
             QVector<QRect> unsortedRects = i.value();
             QVector<QRect> sortedRects;
-            foreach (const QRect &rect, unsortedRects) {
+            for (const QRect &rect : std::as_const(unsortedRects)) {
                 int index;
                 for (index = 0; index < sortedRects.size(); index++)
                     if (rect.topLeft().x() <= sortedRects[index].topLeft().x())
@@ -300,7 +300,7 @@ QMap<int, QVector<QRect>> sortDataRegions(Qt::Orientation dataDirection, QVector
     } else {
         // Split up region in horizontal rectangles that are sorted from top to bottom
         QMap<int, QVector<QRect>> columns;
-        foreach (const QRect &rect, dataRegions) {
+        for (const QRect &rect : std::as_const(dataRegions)) {
             int y = rect.topLeft().y();
             for (int x = rect.topLeft().x(); x <= rect.topRight().x(); ++x) {
                 QRect dataRect = QRect(QPoint(x, y), QSize(1, rect.height()));
@@ -317,7 +317,7 @@ QMap<int, QVector<QRect>> sortDataRegions(Qt::Orientation dataDirection, QVector
             int col = i.key();
             QVector<QRect> unsortedRects = i.value();
             QVector<QRect> sortedRects;
-            foreach (const QRect &rect, unsortedRects) {
+            for (const QRect &rect : std::as_const(unsortedRects)) {
                 int index;
                 for (index = 0; index < sortedRects.size(); ++index)
                     if (rect.topLeft().y() <= sortedRects[index].topLeft().y())
@@ -376,7 +376,8 @@ QList<DataSet *> ChartProxyModel::Private::createDataSetsFromRegion(QList<DataSe
     //       there x-values then this foreach-logic here is very likely the reason.
     int rows = 0;
     int cols = 0;
-    foreach (const QRect &rect, selection.rects()) {
+    const auto allRects = selection.rects();
+    for (const QRect &rect : allRects) {
         rows += rect.height();
         cols = qMax(cols, rect.width());
     }
@@ -400,7 +401,7 @@ QList<DataSet *> ChartProxyModel::Private::createDataSetsFromRegion(QList<DataSe
     Table *internalTable = shape ? shape->tableSource()->get(shape->internalModel()) : nullptr;
     QList<int> sortedDataKeys = sortedDataRegions.keys();
     std::sort(sortedDataKeys.begin(), sortedDataKeys.end());
-    foreach (int key, sortedDataKeys) {
+    for (int key : std::as_const(sortedDataKeys)) {
         QVector<QRect> rects = sortedDataRegions[key];
         QVector<QRect> dataRects;
         CellRegion labelRegion;
@@ -695,7 +696,7 @@ void ChartProxyModel::dataChanged(const QModelIndex &topLeft, const QModelIndex 
     Table *table = d->tableSource->get(topLeft.model());
     CellRegion dataChangedRegion(table, dataChangedRect);
 
-    foreach (DataSet *dataSet, d->dataSets) {
+    for (DataSet *dataSet : std::as_const(d->dataSets)) {
         if (dataSet->xDataRegion().intersects(dataChangedRegion))
             dataSet->xDataChanged(QRect());
 

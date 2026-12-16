@@ -162,7 +162,7 @@ void ODrawClient::processClientData(const MSO::OfficeArtClientTextBox *ct, const
         doc.setStyleManager(nullptr);
     } else { // plain-text
         QStringList lines = m_shapeText.text().split(QRegularExpression("[\n\r]"));
-        foreach (const QString &line, lines) {
+        for (const QString &line : std::as_const(lines)) {
             out.xml.startElement("text:p", false);
             int pos = 0;
             while (pos < line.length()) {

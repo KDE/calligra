@@ -88,7 +88,7 @@ bool KPrAnimationLoader::loadOdf(const KoXmlElement &element, KoShapeLoadingCont
 
 void KPrAnimationLoader::debug()
 {
-    foreach (KPrAnimationStep *step, m_animations) {
+    for (KPrAnimationStep *step : std::as_const(m_animations)) {
         debugStageAnimation << "step";
         debug(step, 1);
     }

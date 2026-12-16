@@ -82,7 +82,8 @@ KoPart::~KoPart()
 {
     // Tell our views that the document is already destroyed and
     // that they shouldn't try to access it.
-    foreach (KoView *view, views()) {
+    const auto allViews = views();
+    for (KoView *view : allViews) {
         view->setDocumentDeleted();
     }
 
@@ -257,7 +258,8 @@ void KoPart::openTemplate(const QUrl &url)
 void KoPart::addRecentURLToAllMainWindows(const QUrl &url)
 {
     // Add to recent actions list in our mainWindows
-    foreach (KoMainWindow *mainWindow, d->mainWindows) {
+    const auto allMainWindows = d->mainWindows;
+    for (KoMainWindow *mainWindow : allMainWindows) {
         mainWindow->addRecentURL(url);
     }
 }
@@ -350,7 +352,7 @@ KoOpenPane *KoPart::createOpenPane(QWidget *parent, const QString &templatesReso
 
     KoOpenPane *openPane = new KoOpenPane(parent, mimeFilter, templatesResourcePath);
     QList<CustomDocumentWidgetItem> widgetList = createCustomDocumentWidgets(openPane);
-    foreach (const CustomDocumentWidgetItem &item, widgetList) {
+    for (const CustomDocumentWidgetItem &item : std::as_const(widgetList)) {
         openPane->addCustomDocumentWidget(item.widget, item.title, item.icon);
         connect(item.widget, SIGNAL(documentSelected()), this, SLOT(startCustomDocument()));
     }

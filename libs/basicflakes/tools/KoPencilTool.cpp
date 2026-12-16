@@ -417,7 +417,7 @@ KoPathPoint *KoPencilTool::endPointAtPosition(const QPointF &position)
     qreal minDistance = HUGE_VAL;
     qreal maxDistance = canvas()->viewConverter()->viewToDocumentX(grabSensitivity());
 
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : std::as_const(shapes)) {
         KoPathShape *path = dynamic_cast<KoPathShape *>(shape);
         if (!path)
             continue;

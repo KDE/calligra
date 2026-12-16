@@ -39,7 +39,7 @@ KoShapeAlignCommand::KoShapeAlignCommand(const QList<KoShape *> &shapes, Align a
     const int shapesCount = shapes.count();
     previousPositions.reserve(shapesCount);
     newPositions.reserve(shapesCount);
-    foreach (KoShape *shape, shapes) {
+    for (KoShape *shape : shapes) {
         //   if (dynamic_cast<KoShapeGroup*> (shape))
         //       debugFlake <<"Found Group";
         //   else if (dynamic_cast<KoShapeContainer*> (shape))

@@ -68,7 +68,7 @@ void Map::analyze(const QDomNode node)
 void Map::generate(QTextStream &out)
 {
     debugLatex << "  MAP GENERATION";
-    foreach(Table* table, _tables) {
+    for (Table *table : std::as_const(_tables)) {
         table->generate(out);
     }
 

@@ -81,7 +81,7 @@ void KPrPageLayoutWidget::setView(KPrView *view)
 
     // TODO add empty layout
 
-    foreach (KPrPageLayout *layout, layoutMap) {
+    for (KPrPageLayout *layout : layoutMap) {
         if (layout->type() == KPrPageLayout::Page) {
             addLayout(layout);
         }
@@ -112,7 +112,7 @@ void KPrPageLayoutWidget::slotActivePageChanged()
             m_layoutsView->scrollToItem(item);
         } else {
             QList<QListWidgetItem *> items = m_layoutsView->selectedItems();
-            foreach (QListWidgetItem *i, items) {
+            for (QListWidgetItem *i : std::as_const(items)) {
                 m_layoutsView->blockSignals(true);
                 i->setSelected(false);
                 m_layoutsView->blockSignals(false);

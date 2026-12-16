@@ -258,7 +258,7 @@ public:
         uint grabSensitivity = q->grabSensitivity();
         qreal maxDistance = q->canvas()->viewConverter()->viewToDocumentX(grabSensitivity);
 
-        foreach (KoShape *s, shapes) {
+        for (KoShape *s : std::as_const(shapes)) {
             KoPathShape *path = dynamic_cast<KoPathShape *>(s);
             if (!path)
                 continue;

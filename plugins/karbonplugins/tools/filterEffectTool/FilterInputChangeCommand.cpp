@@ -27,7 +27,7 @@ void FilterInputChangeCommand::redo()
     if (m_shape)
         m_shape->update();
 
-    foreach (const InputChangeData &data, m_data) {
+    for (const InputChangeData &data : std::as_const(m_data)) {
         data.filterEffect->setInput(data.inputIndex, data.newInput);
     }
 
@@ -42,7 +42,7 @@ void FilterInputChangeCommand::undo()
     if (m_shape)
         m_shape->update();
 
-    foreach (const InputChangeData &data, m_data) {
+    for (const InputChangeData &data : std::as_const(m_data)) {
         data.filterEffect->setInput(data.inputIndex, data.oldInput);
     }
 

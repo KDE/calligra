@@ -46,7 +46,7 @@ void KoCell::saveOdf(KoXmlWriter &writer, KoGenStyles &styles)
         }
         writer.addAttribute("table:protected", m_protected ? "true" : "false");
 
-        foreach (KoCellChild *child, m_children) {
+        for (KoCellChild *child : std::as_const(m_children)) {
             child->saveOdf(writer, styles);
         }
 

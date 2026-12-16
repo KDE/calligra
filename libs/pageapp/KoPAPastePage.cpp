@@ -60,7 +60,7 @@ bool KoPAPastePage::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
 
         QMap<QString, KoPAMasterPage *> masterPageNames;
 
-        foreach (KoPAPageBase *page, existingMasterPages) {
+        for (KoPAPageBase *page : std::as_const(existingMasterPages)) {
             KoPAMasterPage *masterPage = dynamic_cast<KoPAMasterPage *>(page);
             Q_ASSERT(masterPage);
             if (masterPage) {
@@ -74,7 +74,7 @@ bool KoPAPastePage::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
         m_doc->saveOdfPages(savingContext, emptyList, newMasterPages);
 
         QHash<KoPAMasterPage *, KoPAMasterPage *> masterPagesToUpdate;
-        foreach (KoPAPageBase *page, newMasterPages) {
+        for (KoPAPageBase *page : std::as_const(newMasterPages)) {
             KoPAMasterPage *masterPage = dynamic_cast<KoPAMasterPage *>(page);
             Q_ASSERT(masterPage);
             if (masterPage) {
@@ -87,7 +87,7 @@ bool KoPAPastePage::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
         }
 
         // update pages which have a duplicate master page
-        foreach (KoPAPageBase *page, newPages) {
+        for (KoPAPageBase *page : std::as_const(newPages)) {
             KoPAPage *p = dynamic_cast<KoPAPage *>(page);
             Q_ASSERT(p);
             if (p) {
@@ -114,12 +114,12 @@ bool KoPAPastePage::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
         cmd = new KUndo2Command(kundo2_i18np("Paste Page", "Paste Pages", qMax(newMasterPages.size(), newPages.size())));
     }
 
-    foreach (KoPAPageBase *masterPage, newMasterPages) {
+    for (KoPAPageBase *masterPage : std::as_const(newMasterPages)) {
         new KoPAPageInsertCommand(m_doc, masterPage, insertAfterMasterPage, cmd);
         insertAfterMasterPage = masterPage;
     }
 
-    foreach (KoPAPageBase *page, newPages) {
+    for (KoPAPageBase *page : std::as_const(newPages)) {
         new KoPAPageInsertCommand(m_doc, page, insertAfterPage, cmd);
         insertAfterPage = page;
     }

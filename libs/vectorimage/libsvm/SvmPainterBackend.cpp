@@ -115,7 +115,7 @@ void SvmPainterBackend::polyPolygon(SvmGraphicsContext &context, const QList<QPo
 
     path.setFillRule(Qt::OddEvenFill);
     // path.setFillRule(Qt::WindingFill);
-    foreach (const QPolygon &polygon, polyPolygon) {
+    for (const QPolygon &polygon : polyPolygon) {
         path.addPolygon(polygon);
     }
     m_painter->drawPath(path);

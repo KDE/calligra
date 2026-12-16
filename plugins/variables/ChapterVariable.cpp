@@ -66,7 +66,8 @@ void ChapterVariable::resize(const QTextDocument *_document, QTextInlineObject &
             return; // should not happen
         }
         int pagenumber = page->pageNumber();
-        foreach (KoTextLayoutRootArea *a, ref->rootAreas()) {
+        const auto allRootAreas = ref->rootAreas();
+        for (KoTextLayoutRootArea *a : allRootAreas) {
             KoTextPage *p = a->page();
             if (!p || p->pageNumber() != pagenumber)
                 continue;

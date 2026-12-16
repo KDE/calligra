@@ -34,7 +34,7 @@ KoEditColorSetWidget::KoEditColorSetWidget(const QList<KoColorSet *> &palettes, 
     , m_activeColorSetRequested(false)
 {
     widget.setupUi(this);
-    foreach (KoColorSet *colorSet, m_colorSets) {
+    for (KoColorSet *colorSet : std::as_const(m_colorSets)) {
         colorSet->load();
         widget.selector->addItem(colorSet->name());
     }
@@ -45,7 +45,7 @@ KoEditColorSetWidget::KoEditColorSetWidget(const QList<KoColorSet *> &palettes, 
     m_scrollArea = new QScrollArea(widget.patchesFrame);
 
     int index = 0;
-    foreach (KoColorSet *set, m_colorSets) {
+    for (KoColorSet *set : std::as_const(m_colorSets)) {
         if (set->name() == activePalette) {
             m_activeColorSet = set;
             index = widget.selector->findText(set->name());

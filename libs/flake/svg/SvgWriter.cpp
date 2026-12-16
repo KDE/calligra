@@ -46,7 +46,7 @@ SvgWriter::SvgWriter(const QList<KoShapeLayer *> &layers, const QSizeF &pageSize
     : m_pageSize(pageSize)
     , m_writeInlineImages(true)
 {
-    foreach (KoShapeLayer *layer, layers)
+    for (KoShapeLayer *layer : layers)
         m_toplevelShapes.append(layer);
 }
 
@@ -99,7 +99,7 @@ bool SvgWriter::save(QIODevice &outputDevice)
         SvgSavingContext savingContext(outputDevice, m_writeInlineImages);
 
         // top level shapes
-        foreach (KoShape *shape, m_toplevelShapes) {
+        for (KoShape *shape : std::as_const(m_toplevelShapes)) {
             KoShapeLayer *layer = dynamic_cast<KoShapeLayer *>(shape);
             if (layer) {
                 saveLayer(layer, savingContext);
@@ -127,7 +127,7 @@ void SvgWriter::saveLayer(KoShapeLayer *layer, SvgSavingContext &context)
     QList<KoShape *> sortedShapes = layer->shapes();
     std::sort(sortedShapes.begin(), sortedShapes.end(), KoShape::compareShapeZIndex);
 
-    foreach (KoShape *shape, sortedShapes) {
+    for (KoShape *shape : std::as_const(sortedShapes)) {
         KoShapeGroup *group = dynamic_cast<KoShapeGroup *>(shape);
         if (group)
             saveGroup(group, context);
@@ -149,7 +149,7 @@ void SvgWriter::saveGroup(KoShapeGroup *group, SvgSavingContext &context)
     QList<KoShape *> sortedShapes = group->shapes();
     std::sort(sortedShapes.begin(), sortedShapes.end(), KoShape::compareShapeZIndex);
 
-    foreach (KoShape *shape, sortedShapes) {
+    for (KoShape *shape : std::as_const(sortedShapes)) {
         KoShapeGroup *childGroup = dynamic_cast<KoShapeGroup *>(shape);
         if (childGroup)
             saveGroup(childGroup, context);

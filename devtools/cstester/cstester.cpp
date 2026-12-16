@@ -280,7 +280,8 @@ int main(int argc, char *argv[])
 
     int successful = 0;
     int failed = 0;
-    foreach (const QString &filename, parser.positionalArguments()) {
+    const auto allPositionalArguments = parser.positionalArguments();
+    for (const QString &filename : allPositionalArguments) {
         QFileInfo file(filename);
         QString checkDir;
         if (!parser.isSet("indir")) {

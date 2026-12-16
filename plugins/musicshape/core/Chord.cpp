@@ -113,7 +113,7 @@ qreal Chord::width() const
     bool hasConflict = false;
     bool haveAccidentals = false;
 
-    foreach (Note *n, d->notes) {
+    for (Note *n : std::as_const(d->notes)) {
         int pitch = n->pitch();
         if (pitch == lastPitch + 1) {
             hasConflict = true;
@@ -147,7 +147,7 @@ qreal Chord::beatline() const
     bool hasConflict = false;
     bool haveAccidentals = false;
 
-    foreach (Note *n, d->notes) {
+    for (Note *n : std::as_const(d->notes)) {
         int pitch = n->pitch();
         if (pitch == lastPitch + 1) {
             hasConflict = true;
@@ -266,7 +266,7 @@ qreal Chord::y() const
     qreal top = 1e9;
     Clef *clef = staff()->lastClefChange(voiceBar()->bar(), 0);
 
-    foreach (Note *n, d->notes) {
+    for (Note *n : std::as_const(d->notes)) {
         int line = 10;
         if (clef)
             line = clef->pitchToLine(n->pitch());
@@ -292,7 +292,7 @@ qreal Chord::height() const
     qreal bottom = -1e9;
     Clef *clef = staff()->lastClefChange(voiceBar()->bar(), 0);
 
-    foreach (Note *n, d->notes) {
+    for (Note *n : std::as_const(d->notes)) {
         int line = 10;
         if (clef)
             line = clef->pitchToLine(n->pitch());
@@ -320,7 +320,7 @@ qreal Chord::stemX() const
     bool hasConflict = false;
     bool haveAccidentals = false;
 
-    foreach (Note *n, d->notes) {
+    for (Note *n : std::as_const(d->notes)) {
         int pitch = n->pitch();
         if (pitch == lastPitch + 1) {
             hasConflict = true;
@@ -353,7 +353,7 @@ qreal Chord::topNoteY() const
     qreal top = 1e9;
     Clef *clef = staff()->lastClefChange(voiceBar()->bar(), 0);
 
-    foreach (Note *n, d->notes) {
+    for (Note *n : std::as_const(d->notes)) {
         int line = 10;
         if (clef)
             line = clef->pitchToLine(n->pitch());
@@ -375,7 +375,7 @@ qreal Chord::bottomNoteY() const
     qreal bottom = -1e9;
     Clef *clef = staff()->lastClefChange(voiceBar()->bar(), 0);
 
-    foreach (Note *n, d->notes) {
+    for (Note *n : std::as_const(d->notes)) {
         int line = 10;
         if (clef)
             line = clef->pitchToLine(n->pitch());
@@ -407,7 +407,7 @@ qreal Chord::stemEndY(bool interpolateBeams) const
     qreal top = 1e9, bottom = -1e9;
     Clef *clef = staff()->lastClefChange(voiceBar()->bar(), 0);
 
-    foreach (Note *n, d->notes) {
+    for (Note *n : std::as_const(d->notes)) {
         int line = 10;
         if (clef)
             line = clef->pitchToLine(n->pitch());

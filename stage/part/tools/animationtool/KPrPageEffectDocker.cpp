@@ -53,7 +53,7 @@ KPrPageEffectDocker::KPrPageEffectDocker(QWidget *parent, Qt::WindowFlags flags)
 
     std::sort(factories.begin(), factories.end(), orderFactoryByName);
 
-    foreach (KPrPageEffectFactory *factory, factories) {
+    for (KPrPageEffectFactory *factory : std::as_const(factories)) {
         m_effectCombo->addItem(factory->name(), factory->id());
     }
     optionLayout->addWidget(m_effectCombo, 0, 0);
@@ -254,7 +254,8 @@ KUndo2Command *KPrPageEffectDocker::applyToAllSlidesCommand()
     const KPrPageEffectFactory *factory = m_effectId != "" ? KPrPageEffectRegistry::instance()->value(m_effectId) : 0;
 
     const KPrPageTransition &transition = KPrPage::pageData(m_view->activePage())->pageTransition();
-    foreach (KoPAPageBase *page, m_pages) {
+    const auto pages = m_pages;
+    for (KoPAPageBase *page : pages) {
         if (page != m_view->activePage()) {
             if (factory) {
                 KPrPageEffect *currentPageEffect(createPageEffect(factory, m_subType, m_duration));

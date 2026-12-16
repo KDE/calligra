@@ -106,7 +106,7 @@ KoFindToolbar::KoFindToolbar(KoFindBase *finder, KActionCollection *ac, QWidget 
     QMenu *menu = new QMenu(d->optionsButton);
 
     QList<KoFindOption *> options = finder->options()->options();
-    foreach (KoFindOption *option, options) {
+    for (KoFindOption *option : std::as_const(options)) {
         if (option->value().typeId() == QVariant::Bool) {
             QAction *action = new QAction(option->title(), menu);
             action->setStatusTip(option->description());

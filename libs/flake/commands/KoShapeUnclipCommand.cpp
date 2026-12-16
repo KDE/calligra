@@ -44,12 +44,13 @@ public:
         if (!clipPathShapes.isEmpty())
             return;
 
-        foreach (KoShape *shape, shapesToUnclip) {
+        for (KoShape *shape : std::as_const(shapesToUnclip)) {
             KoClipPath *clipPath = shape->clipPath();
             if (!clipPath)
                 continue;
             QList<KoShape *> shapes;
-            foreach (KoShape *clipShape, clipPath->clipPathShapes()) {
+            const auto allClipPathShapes = clipPath->clipPathShapes();
+            for (KoShape *clipShape : allClipPathShapes) {
                 shapes.append(clipShape);
             }
             KoShapeOdfSaveHelper saveHelper(shapes);
@@ -107,7 +108,7 @@ KoShapeUnclipCommand::KoShapeUnclipCommand(KoShapeBasedDocumentBase *controller,
     , d(new Private(controller))
 {
     d->shapesToUnclip = shapes;
-    foreach (KoShape *shape, d->shapesToUnclip) {
+    for (KoShape *shape : std::as_const(d->shapesToUnclip)) {
         d->oldClipPaths.append(shape->clipPath());
     }
 

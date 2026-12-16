@@ -74,7 +74,7 @@ MainWindow::MainWindow(RootSection *document)
 
     setAutoSaveSettings(qApp->applicationName());
 
-    foreach (QDockWidget *wdg, m_dockWidgets) {
+    for (QDockWidget *wdg : std::as_const(m_dockWidgets)) {
         if ((wdg->features() & QDockWidget::DockWidgetClosable) == 0) {
             wdg->setVisible(true);
         }
@@ -180,7 +180,8 @@ void MainWindow::activateView(View *view)
     // Deactivate previous view
     if (m_activeView) {
         factory()->removeClient(m_activeView);
-        foreach (StatusBarItem *item, m_statusBarItems[m_activeView]) {
+        const auto items = m_statusBarItems[m_activeView];
+        for (StatusBarItem *item : items) {
             item->ensureItemHidden(statusBar());
         }
     }
@@ -190,7 +191,8 @@ void MainWindow::activateView(View *view)
     if (m_activeView) {
         factory()->addClient(view);
         // Show the status widget for the current view
-        foreach (StatusBarItem *item, m_statusBarItems[m_activeView]) {
+        const auto allItems = m_statusBarItems[m_activeView];
+        for (StatusBarItem *item : allItems) {
             item->ensureItemShown(statusBar());
         }
     }
@@ -210,9 +212,11 @@ void MainWindow::addStatusBarItem(QWidget *_widget, int _stretch, View *_view)
 
 void MainWindow::removeStatusBarItem(QWidget *_widget)
 {
-    foreach (View *key, m_statusBarItems.keys()) {
+    const auto allKeys = m_statusBarItems.keys();
+    for (View *key : allKeys) {
         QList<StatusBarItem *> &list = m_statusBarItems[key];
-        foreach (StatusBarItem *item, list) {
+        const auto items = list;
+        for (StatusBarItem *item : items) {
             if (item->m_widget == _widget) {
                 list.removeAll(item);
                 item->ensureItemHidden(statusBar());
@@ -228,7 +232,7 @@ QList<KoCanvasObserverBase *> MainWindow::canvasObservers() const
 {
     QList<KoCanvasObserverBase *> observers;
 
-    foreach (QDockWidget *docker, m_dockWidgets) {
+    for (QDockWidget *docker : std::as_const(m_dockWidgets)) {
         KoCanvasObserverBase *observer = dynamic_cast<KoCanvasObserverBase *>(docker);
         if (observer) {
             observers << observer;

@@ -539,7 +539,7 @@ void KarbonCalligraphyOptionWidget::removeProfile(const QString &name)
 
     int lastN = -1;
     Profile *profile = nullptr; // profile to be moved, will be the last one
-    foreach (Profile *p, m_profiles) {
+    for (Profile *p : std::as_const(m_profiles)) {
         if (p->index > lastN) {
             lastN = p->index;
             profile = p;

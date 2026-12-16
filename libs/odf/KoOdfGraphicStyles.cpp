@@ -240,7 +240,7 @@ QString KoOdfGraphicStyles::saveOdfGradientStyle(KoGenStyles &mainStyles, const 
 
     // save stops
     QGradientStops stops = gradient->stops();
-    foreach (const QGradientStop &stop, stops) {
+    for (const QGradientStop &stop : std::as_const(stops)) {
         elementWriter.startElement("svg:stop");
         elementWriter.addAttribute("svg:offset", QString("%1").arg(stop.first));
         elementWriter.addAttribute("svg:stop-color", stop.second.name());
