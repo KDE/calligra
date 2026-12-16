@@ -47,6 +47,7 @@ include(ECMAddTests)
 include(ECMMarkAsTest)
 include(ECMMarkNonGuiExecutable)
 include(ECMGenerateHeaders)
+include(ECMDeprecationSettings)
 include(KDEClangFormat)
 include(KDEGitCommitHooks)
 # own macros
@@ -207,9 +208,12 @@ add_definitions(
     -DQT_NO_URL_CAST_FROM_STRING
     -DQT_NO_CAST_TO_ASCII
     -DQT_NO_FOREACH
-    -DKF_DISABLE_DEPRECATED_BEFORE_AND_AT=0x053000
-    -DQT_DISABLE_DEPRECATED_BEFORE=0x050600
     )
+
+ecm_set_disabled_deprecation_versions(
+    QT ${REQUIRED_QT_VERSION}
+    KF ${REQUIRED_KF6_VERSION}
+)
 
 if(UNIX AND NOT APPLE AND NOT ANDROID AND NOT CALLIGRA_FLATPAK)
     add_definitions(-DWITH_QTDBUS)

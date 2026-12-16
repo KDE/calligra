@@ -1143,17 +1143,17 @@ static void saveOdfDataRow(KoXmlWriter &bodyWriter, QAbstractItemModel *table, i
         QString valStr;
 
         switch (value.typeId()) {
-        case QVariant::Invalid:
+        case QMetaType::UnknownType:
             break;
-        case QVariant::String:
+        case QMetaType::QString:
             valType = "string";
             valStr = value.toString();
             break;
-        case QVariant::Double:
+        case QMetaType::Double:
             valType = "float";
             valStr = QString::number(value.toDouble(), 'g', DBL_DIG);
             break;
-        case QVariant::DateTime:
+        case QMetaType::QDateTime:
 
             valType = "date";
             valStr = ""; /* like in saveXML, but why? */
@@ -1166,7 +1166,7 @@ static void saveOdfDataRow(KoXmlWriter &bodyWriter, QAbstractItemModel *table, i
         bodyWriter.startElement("table:table-cell");
         if (!valType.isEmpty()) {
             bodyWriter.addAttribute("office:value-type", valType);
-            if (value.typeId() == QVariant::Double)
+            if (value.typeId() == QMetaType::Double)
                 bodyWriter.addAttribute("office:value", valStr);
 
             bodyWriter.startElement("text:p");

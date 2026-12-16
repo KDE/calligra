@@ -176,10 +176,7 @@ QString TextFormat::fontFamily() const
     if (!m_textEditor) {
         return {};
     }
-    // KoCharacterStyle uses the Qt 5 property, which QTextCharFormat::font() ignores
-    const QTextCharFormat format = m_textEditor->charFormat();
-    const QString family = format.stringProperty(QTextFormat::FontFamily);
-    return family.isEmpty() ? format.fontFamilies().toStringList().value(0) : family;
+    return m_textEditor->charFormat().fontFamilies().toStringList().value(0);
 }
 
 qreal TextFormat::fontSize() const

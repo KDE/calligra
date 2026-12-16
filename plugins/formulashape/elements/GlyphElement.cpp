@@ -27,11 +27,10 @@ QRectF GlyphElement::renderToPath(const QString &raw, QPainterPath &path) const
     // try to lookup the char in the font database
     AttributeManager am;
     QString fontFamily = am.stringOf("fontfamily", this);
-    QFontDatabase db;
     QFont tmpFont;
 
     // determine if the specified font and glyph can be found
-    if (db.families().contains(fontFamily)) {
+    if (QFontDatabase::families().contains(fontFamily)) {
         tmpFont.setFamily(fontFamily);
         path.addText(path.currentPosition(), tmpFont, QChar(am.stringOf("index", this).toInt()));
         QFontMetricsF fm(tmpFont);

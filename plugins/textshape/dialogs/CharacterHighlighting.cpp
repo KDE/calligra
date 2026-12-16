@@ -322,8 +322,7 @@ void CharacterHighlighting::setDisplay(KoCharacterStyle *style, bool directForma
         return;
 
     QFont font = style->font();
-    QFontDatabase dbase;
-    QStringList availableStyles = dbase.styles(font.family());
+    QStringList availableStyles = QFontDatabase::styles(font.family());
     if (font.italic() && !(availableStyles.contains(QString("Italic"))) && availableStyles.contains(QString("Oblique")))
         font.setStyle(QFont::StyleOblique);
     m_fontChooser->setFont(font);

@@ -238,8 +238,7 @@ public:
     FontResizer(Type type_)
         : type(type_)
     {
-        QFontDatabase fontDB;
-        defaultSizes = fontDB.standardSizes();
+        defaultSizes = QFontDatabase::standardSizes();
     }
     void visit(QTextCharFormat &format) const override
     {
@@ -293,7 +292,6 @@ void KoTextEditor::setFontFamily(const QString &font)
     d->updateState(KoTextEditor::Private::Format, kundo2_i18n("Set Font"));
     QTextCharFormat format;
     format.setFontFamilies({font});
-    format.setProperty(QTextFormat::FontFamily, font);
     mergeAutoStyle(format);
     d->updateState(KoTextEditor::Private::NoOp);
 }

@@ -739,13 +739,13 @@ void OutputPainterStrategy::selectObject(const quint32 ihObject)
         QVariant obj = m_objectTable.value(ihObject);
 
         switch (obj.typeId()) {
-        case QVariant::Pen:
+        case QMetaType::QPen:
             m_painter->setPen(obj.value<QPen>());
             break;
-        case QVariant::Brush:
+        case QMetaType::QBrush:
             m_painter->setBrush(obj.value<QBrush>());
             break;
-        case QVariant::Font:
+        case QMetaType::QFont:
             m_painter->setFont(obj.value<QFont>());
             break;
         default:

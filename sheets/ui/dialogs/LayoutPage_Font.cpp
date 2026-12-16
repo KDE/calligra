@@ -97,9 +97,8 @@ void LayoutPageFont::loadFrom(const Style &style, bool partial)
     // font family
     m_family = QString();
     family_combo->clear();
-    QFontDatabase fontDatabase;
     family_combo->addItem("");
-    family_combo->addItems(fontDatabase.families());
+    family_combo->addItems(QFontDatabase::families());
 
     if (partial && (!style.hasAttribute(Style::FontFamily))) {
         family_combo->setCurrentRow(0);

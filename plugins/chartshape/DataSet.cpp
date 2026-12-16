@@ -458,7 +458,7 @@ QString DataSet::Private::formatData(const CellRegion &region, int index, int ro
 {
     QVariant v = data(region, index, role);
     QString s;
-    if (v.typeId() == QVariant::Double) {
+    if (v.typeId() == QMetaType::Double) {
         // Don't use v.toString() else a double/float would lose precision
         // and something like "36.5207" would become "36.520660888888912".
         QTextStream ts(&s);

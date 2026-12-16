@@ -52,8 +52,8 @@ static QString fontProperties(const QTextCharFormat &textFormat)
     const auto allKeys = properties.keys();
     for (int id : allKeys) {
         switch (id) {
-        case QTextFormat::FontFamily:
-            fontProps.append(properties[id].toString());
+        case QTextFormat::FontFamilies:
+            fontProps.append(properties[id].toStringList().value(0));
             break;
         case QTextFormat::FontPointSize:
             fontProps.append(QString("%1pt").arg(properties[id].toDouble()));

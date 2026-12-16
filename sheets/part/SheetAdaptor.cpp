@@ -168,19 +168,19 @@ bool SheetAdaptor::setValue(int x, int y, const QVariant &value)
         return false;
     Calligra::Sheets::Value v = cell.value();
     switch (value.typeId()) {
-    case QVariant::Bool:
+    case QMetaType::Bool:
         v = Value(value.toBool());
         break;
-    case QVariant::ULongLong:
+    case QMetaType::ULongLong:
         v = Value((int64_t)value.toLongLong());
         break;
-    case QVariant::Int:
+    case QMetaType::Int:
         v = Value(value.toInt());
         break;
-    case QVariant::Double:
+    case QMetaType::Double:
         v = Value(value.toDouble());
         break;
-    case QVariant::String:
+    case QMetaType::QString:
         v = Value(value.toString());
         break;
         // case QVariant::Date: v = Value( value.toDate() ); break;

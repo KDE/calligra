@@ -279,7 +279,7 @@ qreal KoTableCellStyle::propertyDouble(int key) const
 QPen KoTableCellStyle::propertyPen(int key) const
 {
     const QVariant prop = value(key);
-    if (prop.userType() != QVariant::Pen)
+    if (prop.typeId() != QMetaType::QPen)
         return QPen(Qt::NoPen);
     return qvariant_cast<QPen>(prop);
 }

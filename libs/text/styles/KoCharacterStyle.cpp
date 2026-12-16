@@ -149,7 +149,7 @@ KoCharacterStyle::Private::Private()
     , m_inUse(false)
 {
     // set the minimal default properties
-    hardCodedDefaultStyle.add(QTextFormat::FontFamily, QString("Sans Serif"));
+    hardCodedDefaultStyle.add(QTextFormat::FontFamilies, QStringList{QStringLiteral("Sans Serif")});
     hardCodedDefaultStyle.add(QTextFormat::FontPointSize, 12.0);
     hardCodedDefaultStyle.add(QTextFormat::ForegroundBrush, QBrush(Qt::black));
     hardCodedDefaultStyle.add(KoCharacterStyle::FontYStretch, 1);
@@ -451,7 +451,7 @@ void KoCharacterStyle::applyStyle(QTextCharFormat &format, bool emitSignal) cons
                     size += 12.0;
                 }
                 format.setProperty(QTextFormat::FontPointSize, size);
-            } else if (it.key() == QTextFormat::FontFamily) {
+            } else if (it.key() == QTextFormat::FontFamilies) {
                 if (!props.contains(QTextFormat::FontStyleHint)) {
                     clearProperty.append(QTextFormat::FontStyleHint);
                 }
@@ -462,7 +462,6 @@ void KoCharacterStyle::applyStyle(QTextCharFormat &format, bool emitSignal) cons
                     clearProperty.append(KoCharacterStyle::FontCharset);
                 }
                 format.setProperty(it.key(), it.value());
-                format.setProperty(QTextFormat::FontFamilies, QStringList(it.value().toString()));
             } else {
                 format.setProperty(it.key(), it.value());
             }
@@ -795,12 +794,12 @@ static QString exportOdfFontStyleHint(QFont::StyleHint hint)
 
 void KoCharacterStyle::setFontFamily(const QString &family)
 {
-    d->setProperty(QTextFormat::FontFamily, family);
+    d->setProperty(QTextFormat::FontFamilies, QStringList{family});
     setFontYStretch(d->calculateFontYStretch(family));
 }
 QString KoCharacterStyle::fontFamily() const
 {
-    return d->propertyString(QTextFormat::FontFamily);
+    return value(QTextFormat::FontFamilies).toStringList().value(0);
 }
 void KoCharacterStyle::setFontPointSize(qreal size)
 {
@@ -912,8 +911,8 @@ void KoCharacterStyle::setStyleId(int id)
 QFont KoCharacterStyle::font() const
 {
     QFont font;
-    if (d->stylesPrivate.contains(QTextFormat::FontFamily))
-        font.setFamily(fontFamily());
+    if (d->stylesPrivate.contains(QTextFormat::FontFamilies))
+        font.setFamilies(d->stylesPrivate.value(QTextFormat::FontFamilies).toStringList());
     if (d->stylesPrivate.contains(QTextFormat::FontPointSize))
         font.setPointSizeF(fontPointSize());
     if (d->stylesPrivate.contains(QTextFormat::FontWeight))
@@ -1932,7 +1931,7 @@ void KoCharacterStyle::removeDuplicates(const KoCharacterStyle &other)
 
     // in case the char style has any of the following properties it also needs to have the fontFamily as otherwise
     // these values will be ignored when loading according to the odf spec
-    if (!hasProperty(QTextFormat::FontFamily)) {
+    if (!hasProperty(QTextFormat::FontFamilies)) {
         if (hasProperty(QTextFormat::FontStyleHint) || hasProperty(QTextFormat::FontFixedPitch) || hasProperty(KoCharacterStyle::FontCharset)) {
             QString fontFamily = other.fontFamily();
             if (!fontFamily.isEmpty()) {
@@ -1988,8 +1987,8 @@ void KoCharacterStyle::saveOdf(KoGenStyle &style) const
             } else {
                 style.addProperty("fo:font-style", "normal", KoGenStyle::TextType);
             }
-        } else if (key == QTextFormat::FontFamily) {
-            QString fontFamily = d->stylesPrivate.value(key).toString();
+        } else if (key == QTextFormat::FontFamilies) {
+            QString fontFamily = d->stylesPrivate.value(key).toStringList().value(0);
             style.addProperty("fo:font-family", fontFamily, KoGenStyle::TextType);
         } else if (key == QTextFormat::FontFixedPitch) {
             bool fixedPitch = d->stylesPrivate.value(key).toBool();
