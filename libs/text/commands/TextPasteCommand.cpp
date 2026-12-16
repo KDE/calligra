@@ -19,18 +19,6 @@
 #include <QTextDocument>
 
 #include "DeleteCommand.h"
-#include "KoDocumentRdfBase.h"
-
-#ifdef SHOULD_BUILD_RDF
-#include <Soprano/Soprano>
-#else
-namespace Soprano
-{
-class Model
-{
-};
-}
-#endif
 
 TextPasteCommand::TextPasteCommand(const QMimeData *mimeData,
                                    QTextDocument *document,
@@ -41,14 +29,11 @@ TextPasteCommand::TextPasteCommand(const QMimeData *mimeData,
     : KUndo2Command(parent)
     , m_mimeData(mimeData)
     , m_document(document)
-    , m_rdf(nullptr)
     , m_shapeController(shapeController)
     , m_canvas(canvas)
     , m_pasteAsText(pasteAsText)
     , m_first(true)
 {
-    m_rdf = qobject_cast<KoDocumentRdfBase *>(shapeController->resourceManager()->resource(KoText::DocumentRdf).value<QObject *>());
-
     if (m_pasteAsText)
         setText(kundo2_i18n("Paste As Text"));
     else
@@ -91,23 +76,8 @@ void TextPasteCommand::redo()
             if (m_pasteAsText) {
                 editor->insertText(m_mimeData->text());
             } else {
-                QSharedPointer<Soprano::Model> rdfModel;
-#ifdef SHOULD_BUILD_RDF
-                if (!m_rdf) {
-                    rdfModel = QSharedPointer<Soprano::Model>(Soprano::createModel());
-                } else {
-                    rdfModel = m_rdf->model();
-                }
-#endif
-
-                KoTextPaste paste(editor, m_shapeController, rdfModel, m_canvas, this);
+                KoTextPaste paste(editor, m_shapeController, m_canvas, this);
                 paste.paste(odfType, m_mimeData);
-
-#ifdef SHOULD_BUILD_RDF
-                if (m_rdf) {
-                    m_rdf->updateInlineRdfStatements(editor->document());
-                }
-#endif
             }
         } else if (m_pasteAsText || m_mimeData->hasText()) {
             editor->insertText(m_mimeData->text());

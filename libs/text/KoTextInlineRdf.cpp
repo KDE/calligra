@@ -27,22 +27,12 @@
 #include <QTextDocument>
 #include <QTextTableCell>
 
-#ifdef SHOULD_BUILD_RDF
-#include <Soprano/Soprano>
-enum Type {
-    EmptyNode = Soprano::Node::EmptyNode,
-    ResourceNode = Soprano::Node::ResourceNode,
-    LiteralNode = Soprano::Node::LiteralNode,
-    BlankNode = Soprano::Node::BlankNode
-};
-#else
 enum Type {
     EmptyNode,
     ResourceNode,
     LiteralNode,
     BlankNode
 };
-#endif
 
 class Q_DECL_HIDDEN KoTextInlineRdf::Private
 {

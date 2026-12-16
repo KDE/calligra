@@ -66,10 +66,6 @@ if (SHOULD_BUILD_PLUGIN_VIDEOSHAPE)
     add_subdirectory( videoshape )
 endif ()
 
-if(SHOULD_BUILD_PLUGIN_SEMANTICITEMS)
-    message(WARNING "--- semanicitems is not built. It needs to be ported from kdelibs4")
-    #add_subdirectory( semanticitems )
-endif()
 
 if(SHOULD_BUILD_PLUGIN_SHAPEFILTEREFFECTS)
     add_subdirectory( shapefiltereffects )

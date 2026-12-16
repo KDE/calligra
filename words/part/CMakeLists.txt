@@ -5,7 +5,7 @@ if(BUILD_TESTING)
     add_subdirectory( tests )
 endif()
 
-include_directories( ${KORDF_INCLUDES} ${KOTEXT_INCLUDES} ${TEXTLAYOUT_INCLUDES})
+include_directories( ${KOMAIN_INCLUDES} ${KOTEXT_INCLUDES} ${TEXTLAYOUT_INCLUDES})
 
 ########### WordsPrivate library ###############
 
@@ -83,14 +83,6 @@ set(wordsprivate_LIB_SRCS ${wordsprivate_LIB_SRCS}
     dockers/KWDebugWidget.cpp
 )
 
-if( SHOULD_BUILD_FEATURE_RDF )
-    set(wordsprivate_LIB_SRCS ${wordsprivate_LIB_SRCS}
-        dockers/KWRdfDocker.cpp
-        dockers/KWRdfDockerFactory.cpp
-        dockers/KWRdfDockerTree.cpp
-    )
-
-endif()
 
 ki18n_wrap_ui(wordsprivate_LIB_SRCS
     dialogs/KWFrameConnectSelector.ui
@@ -105,11 +97,6 @@ ki18n_wrap_ui(wordsprivate_LIB_SRCS
     pagetool/SimpleSetupWidget.ui
     pagetool/SimpleHeaderFooterWidget.ui
 )
-if( SHOULD_BUILD_FEATURE_RDF )
-    ki18n_wrap_ui(wordsprivate_LIB_SRCS
-        dockers/KWRdfDocker.ui
-    )
-endif()
 
 add_library(wordsprivate SHARED ${wordsprivate_LIB_SRCS})
 generate_export_header(wordsprivate
@@ -126,12 +113,6 @@ target_link_libraries(wordsprivate
         KF6::IconThemes
         KF6::Completion
 )
-if( SHOULD_BUILD_FEATURE_RDF )
-    target_link_libraries(wordsprivate
-        PRIVATE
-            kordf
-    )
-endif()
 
 set_target_properties(wordsprivate
     PROPERTIES VERSION ${CALLIGRA_VERSION} SOVERSION ${CALLIGRA_SOVERSION}

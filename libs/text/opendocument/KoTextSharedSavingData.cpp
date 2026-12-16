@@ -9,10 +9,6 @@ SPDX-License-Identifier: LGPL-2.0-or-later
 #include "KoDocumentRdfBase.h"
 #include "KoGenChanges.h"
 
-#ifdef SHOULD_BUILD_RDF
-#include <Soprano/Soprano>
-#endif
-
 #include <QMap>
 
 class Q_DECL_HIDDEN KoTextSharedSavingData::Private
@@ -26,9 +22,6 @@ public:
 
     KoGenChanges *changes;
     QMap<QString, QString> m_rdfIdMapping; //< This lets the RDF system know old->new xml:id
-#ifdef SHOULD_BUILD_RDF
-    QSharedPointer<Soprano::Model> m_rdfModel; //< This is so cut/paste can serialize the relevant RDF to the clipboard
-#endif
     QMap<int, QString> styleIdToName;
 };
 
@@ -58,18 +51,6 @@ QMap<QString, QString> KoTextSharedSavingData::getRdfIdMapping() const
 {
     return d->m_rdfIdMapping;
 }
-
-#ifdef SHOULD_BUILD_RDF
-void KoTextSharedSavingData::setRdfModel(QSharedPointer<Soprano::Model> m)
-{
-    d->m_rdfModel = m;
-}
-
-QSharedPointer<Soprano::Model> KoTextSharedSavingData::rdfModel() const
-{
-    return d->m_rdfModel;
-}
-#endif
 
 void KoTextSharedSavingData::setStyleName(int styleId, const QString &name)
 {

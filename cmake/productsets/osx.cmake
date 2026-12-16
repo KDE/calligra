@@ -11,7 +11,6 @@ calligra_define_productset(OSX "Calligra for OS X Desktop"
         WORDS
         # features
         FEATURE_SCRIPTING
-        FEATURE_RDF
         # extras
         APP_CALLIGRA
         APP_CONVERTER

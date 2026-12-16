@@ -25,10 +25,6 @@
 
 #include "KoTextOdfSaveHelper.h"
 
-#ifdef SHOULD_BUILD_RDF
-#include "KoTextRdfCore.h"
-#endif
-
 #include "TextDebug.h"
 
 KoTextDrag::KoTextDrag()
@@ -81,10 +77,6 @@ bool KoTextDrag::setOdf(const char *mimeType, KoTextOdfSaveHelper &helper)
             Q_ASSERT(false);
         }
     }
-#ifdef SHOULD_BUILD_RDF
-    debugText << "helper.model:" << helper.rdfModel();
-    textSharedData->setRdfModel(helper.rdfModel());
-#endif
     if (!helper.writeBody()) {
         return false;
     }
@@ -102,15 +94,6 @@ bool KoTextDrag::setOdf(const char *mimeType, KoTextOdfSaveHelper &helper)
     manifestWriter->addManifestEntry("content.xml", "text/xml");
 
     debugText << "testing to see if we should add rdf to odf file?";
-
-#ifdef SHOULD_BUILD_RDF
-    debugText << "helper has model" << (helper.rdfModel() != 0);
-    // RDF: Copy relevant RDF to output ODF
-    if (QSharedPointer<Soprano::Model> m = helper.rdfModel()) {
-        debugText << "rdf model size:" << m->statementCount();
-        KoTextRdfCore::createAndSaveManifest(m, textSharedData->getRdfIdMapping(), store.data(), manifestWriter);
-    }
-#endif
 
     if (!mainStyles.saveOdfStylesDotXml(store.data(), manifestWriter)) {
         return false;

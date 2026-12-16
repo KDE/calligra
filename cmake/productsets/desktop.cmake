@@ -10,7 +10,6 @@ calligra_define_productset(DESKTOP "Calligra for Desktop"
         WORDS
         # features
         FEATURE_SCRIPTING
-        FEATURE_RDF
         # extras
         APP_CALLIGRA
         APP_CONVERTER

@@ -26,7 +26,3 @@ endif ()
 if (SHOULD_BUILD_LIB_KOPAGEAPP)
     add_subdirectory( pageapp )
 endif ()
-
-if (SHOULD_BUILD_FEATURE_RDF)
-    add_subdirectory( rdf )
-endif ()

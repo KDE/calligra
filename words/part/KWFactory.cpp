@@ -18,13 +18,6 @@
 #include <KoMainWindow.h>
 #include <KoToolRegistry.h>
 
-#ifdef SHOULD_BUILD_RDF
-#include "dockers/KWRdfDocker.h"
-#include "dockers/KWRdfDockerFactory.h"
-#include <KoDocumentRdf.h>
-#include <KoSemanticStylesheetsEditor.h>
-#endif
-
 #include "dockers/KWNavigationDockerFactory.h"
 #include "dockers/KWStatisticsDocker.h"
 #include "pagetool/KWPageToolFactory.h"
@@ -74,11 +67,6 @@ const KoComponentData &KWFactory::componentData()
         dockRegistry->add(new KWNavigationDockerFactory());
 #ifndef NDEBUG
         dockRegistry->add(new KWDebugDockerFactory());
-#endif
-
-#ifdef SHOULD_BUILD_RDF
-        // TODO reenable after release
-        dockRegistry->add(new KWRdfDockerFactory());
 #endif
     }
     return *s_componentData;

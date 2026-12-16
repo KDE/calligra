@@ -21,9 +21,6 @@ struct Q_DECL_HIDDEN KoTextOdfSaveHelper::Private {
         , document(document)
         , from(from)
         , to(to)
-#ifdef SHOULD_BUILD_RDF
-        , rdfModel(0)
-#endif
     {
     }
 
@@ -32,10 +29,6 @@ struct Q_DECL_HIDDEN KoTextOdfSaveHelper::Private {
 
     int from;
     int to;
-
-#ifdef SHOULD_BUILD_RDF
-    QSharedPointer<Soprano::Model> rdfModel; //< This is so cut/paste can serialize the relevant RDF to the clipboard
-#endif
 };
 
 KoTextOdfSaveHelper::KoTextOdfSaveHelper(const QTextDocument *document, int from, int to)
@@ -71,18 +64,6 @@ KoShapeSavingContext *KoTextOdfSaveHelper::context(KoXmlWriter *bodyWriter, KoGe
     d->context = new KoShapeSavingContext(*bodyWriter, mainStyles, embeddedSaver);
     return d->context;
 }
-
-#ifdef SHOULD_BUILD_RDF
-void KoTextOdfSaveHelper::setRdfModel(QSharedPointer<Soprano::Model> m)
-{
-    d->rdfModel = m;
-}
-
-QSharedPointer<Soprano::Model> KoTextOdfSaveHelper::rdfModel() const
-{
-    return d->rdfModel;
-}
-#endif
 
 KoStyleManager *KoTextOdfSaveHelper::styleManager() const
 {

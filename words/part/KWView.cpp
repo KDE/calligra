@@ -73,11 +73,6 @@
 #include <KoToolProxy.h>
 #include <KoZoomController.h>
 
-#ifdef SHOULD_BUILD_RDF
-#include <KoDocumentRdf.h>
-#include <KoSemanticStylesheetsEditor.h>
-#endif
-
 #include <KoComponentData.h>
 #include <KoFindText.h>
 #include <KoIcon.h>
@@ -186,15 +181,6 @@ KWView::KWView(KoPart *part, KWDocument *document, QWidget *parent)
     addStatusBarItem(m_dfmExitButton, 0);
     m_dfmExitButton->setVisible(false);
     connect(m_dfmExitButton, &QAbstractButton::clicked, this, &KWView::exitFullscreenMode);
-
-#ifdef SHOULD_BUILD_RDF
-    if (KoDocumentRdf *rdf = dynamic_cast<KoDocumentRdf *>(m_document->documentRdf())) {
-        connect(rdf,
-                SIGNAL(semanticObjectViewSiteUpdated(hKoRdfBasicSemanticItem, QString)),
-                this,
-                SLOT(semanticObjectViewSiteUpdated(hKoRdfBasicSemanticItem, QString)));
-    }
-#endif
 }
 
 KWView::~KWView()
@@ -394,25 +380,6 @@ void KWView::setupActions()
         actionCollection()->addAction("view_fullscreen", tAction);
         connect(tAction, &QAction::toggled, this, &KWView::setFullscreenMode);
     }
-
-#ifdef SHOULD_BUILD_RDF
-    action = new QAction(i18n("Semantic Stylesheets..."), this);
-    actionCollection()->addAction("edit_semantic_stylesheets", action);
-    action->setToolTip(i18n("Modify and add semantic stylesheets"));
-    action->setWhatsThis(i18n("Stylesheets are used to format the display of information which is stored in RDF."));
-    connect(action, SIGNAL(triggered()), this, SLOT(editSemanticStylesheets()));
-
-    if (KoDocumentRdf *rdf = dynamic_cast<KoDocumentRdf *>(m_document->documentRdf())) {
-        QAction *createRef = rdf->createInsertSemanticObjectReferenceAction(canvasBase());
-        actionCollection()->addAction("insert_semanticobject_ref", createRef);
-        KActionMenu *subMenu = new KActionMenu(i18n("Create"), this);
-        actionCollection()->addAction("insert_semanticobject_new", subMenu);
-        const auto actions = rdf->createInsertSemanticObjectNewActions(canvasBase());
-        for (QAction *action : actions) {
-            subMenu->addAction(action);
-        }
-    }
-#endif
 
     // -------------- Settings menu
     action = new QAction(koIcon("configure"), i18n("Configure..."), this);
@@ -645,13 +612,6 @@ void KWView::pageSettingsDialogFinished()
 
 void KWView::editSemanticStylesheets()
 {
-#ifdef SHOULD_BUILD_RDF
-    if (KoDocumentRdf *rdf = dynamic_cast<KoDocumentRdf *>(m_document->documentRdf())) {
-        KoSemanticStylesheetsEditor *dia = new KoSemanticStylesheetsEditor(this, rdf);
-        dia->show();
-        // TODO this leaks memory
-    }
-#endif
 }
 
 void KWView::showRulers(bool visible)
@@ -1001,22 +961,6 @@ void KWView::offsetInDocumentMoved(int yOffset)
         Q_EMIT shownPagesChanged();
     }
 }
-
-#ifdef SHOULD_BUILD_RDF
-void KWView::semanticObjectViewSiteUpdated(hKoRdfBasicSemanticItem basicitem, const QString &xmlid)
-{
-    hKoRdfSemanticItem item(static_cast<KoRdfSemanticItem *>(basicitem.data()));
-    kDebug(30015) << "xmlid:" << xmlid << " reflow item:" << item->name();
-    KoTextEditor *editor = KoTextEditor::getTextEditorFromCanvas(canvasBase());
-    if (!editor) {
-        kDebug(30015) << "no editor, not reflowing rdf semantic item.";
-        return;
-    }
-    kDebug(30015) << "reflowing rdf semantic item.";
-    KoRdfSemanticItemViewSite vs(item, xmlid);
-    vs.reflowUsingCurrentStylesheet(editor);
-}
-#endif
 
 void KWView::findMatchFound(const KoFindMatch &match)
 {

@@ -20,18 +20,13 @@
 #include <opendocument/KoTextLoader.h>
 
 #include "TextDebug.h"
-#ifdef SHOULD_BUILD_RDF
-#include "KoTextRdfCore.h"
-#include <Soprano/Soprano>
-#endif
 
 class Q_DECL_HIDDEN KoTextPaste::Private
 {
 public:
-    Private(KoTextEditor *editor, KoShapeController *shapeCont, QSharedPointer<Soprano::Model> _rdfModel, KoCanvasBase *c, KUndo2Command *cmd)
+    Private(KoTextEditor *editor, KoShapeController *shapeCont, KoCanvasBase *c, KUndo2Command *cmd)
         : editor(editor)
         , resourceManager(shapeCont->resourceManager())
-        , rdfModel(_rdfModel)
         , shapeController(shapeCont)
         , command(cmd)
         , canvas(c)
@@ -40,14 +35,13 @@ public:
 
     KoTextEditor *editor;
     KoDocumentResourceManager *resourceManager;
-    QSharedPointer<Soprano::Model> rdfModel;
     KoShapeController *shapeController;
     KUndo2Command *command;
     KoCanvasBase *canvas;
 };
 
-KoTextPaste::KoTextPaste(KoTextEditor *editor, KoShapeController *shapeController, QSharedPointer<Soprano::Model> rdfModel, KoCanvasBase *c, KUndo2Command *cmd)
-    : d(new Private(editor, shapeController, rdfModel, c, cmd))
+KoTextPaste::KoTextPaste(KoTextEditor *editor, KoShapeController *shapeController, KoCanvasBase *c, KUndo2Command *cmd)
+    : d(new Private(editor, shapeController, c, cmd))
 {
 }
 
@@ -70,25 +64,6 @@ bool KoTextPaste::process(const KoXmlElement &body, KoOdfReadStore &odfStore)
     loader.loadBody(body, *d->editor->cursor(), KoTextLoader::PasteMode); // now let's load the body from the ODF KoXmlElement.
 
     //     context.sectionModel()->invalidate(); FIXME!!
-
-#ifdef SHOULD_BUILD_RDF
-    debugText << "text paste, rdf handling" << d->rdfModel;
-    // RDF: Grab RDF metadata from ODF file if present & load it into rdfModel
-    if (d->rdfModel) {
-        QSharedPointer<Soprano::Model> tmpmodel(Soprano::createModel());
-        ok = KoTextRdfCore::loadManifest(odfStore.store(), tmpmodel);
-        debugText << "ok:" << ok << " tmpmodel.sz:" << tmpmodel->statementCount();
-        debugText << "existing rdf model.sz:" << d->rdfModel->statementCount();
-#ifndef NDEBUG
-        KoTextRdfCore::dumpModel("RDF from C+P", tmpmodel);
-#endif
-        d->rdfModel->addStatements(tmpmodel->listStatements().allElements());
-        debugText << "done... existing rdf model.sz:" << d->rdfModel->statementCount();
-#ifndef NDEBUG
-        KoTextRdfCore::dumpModel("Imported RDF after C+P", d->rdfModel);
-#endif
-    }
-#endif
 
     KoTextSharedLoadingData *sharedData = static_cast<KoTextSharedLoadingData *>(context.sharedData(KOTEXT_SHARED_LOADING_ID));
 

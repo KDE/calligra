@@ -31,10 +31,6 @@ class KoZoomController;
 class KoFindText;
 
 class QPushButton;
-#ifdef SHOULD_BUILD_RDF
-class KoRdfBasicSemanticItem;
-typedef QExplicitlySharedDataPointer<KoRdfBasicSemanticItem> hKoRdfBasicSemanticItem;
-#endif
 
 class KToggleAction;
 /**
@@ -187,10 +183,6 @@ private Q_SLOTS:
     void setGuideVisibility(bool on);
     /// open the configure dialog.
     void configure();
-#ifdef SHOULD_BUILD_RDF
-    /// A semantic item was updated and should have it's text refreshed.
-    void semanticObjectViewSiteUpdated(hKoRdfBasicSemanticItem item, const QString &xmlid);
-#endif
     /// A match was found when searching.
     void findMatchFound(const KoFindMatch &match);
     /// This is used to update the text that can be searched.

@@ -9,10 +9,6 @@
 #include <KoDocumentResourceManager.h>
 #include <KoText.h>
 
-#ifdef SHOULD_BUILD_RDF
-#include <Soprano/Soprano>
-#endif
-
 #include "TextDebug.h"
 
 KoDocumentRdfBase::KoDocumentRdfBase(QObject *parent)
@@ -23,13 +19,6 @@ KoDocumentRdfBase::KoDocumentRdfBase(QObject *parent)
 KoDocumentRdfBase::~KoDocumentRdfBase()
 {
 }
-
-#ifdef SHOULD_BUILD_RDF
-QSharedPointer<Soprano::Model> KoDocumentRdfBase::model() const
-{
-    return QSharedPointer<Soprano::Model>(0);
-}
-#endif
 
 void KoDocumentRdfBase::linkToResourceManager(KoDocumentResourceManager *rm)
 {

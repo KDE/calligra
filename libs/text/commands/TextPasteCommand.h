@@ -10,7 +10,6 @@
 #include <kundo2command.h>
 
 class QTextDocument;
-class KoDocumentRdfBase;
 class KoShapeController;
 class QMimeData;
 class KoCanvasBase;
@@ -32,7 +31,6 @@ public:
 private:
     const QMimeData *m_mimeData;
     QPointer<QTextDocument> m_document;
-    KoDocumentRdfBase *m_rdf;
     KoShapeController *m_shapeController;
     KoCanvasBase *m_canvas;
     bool m_pasteAsText;

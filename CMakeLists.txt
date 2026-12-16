@@ -297,40 +297,6 @@ set_package_properties(Phonon4Qt6 PROPERTIES
     TYPE OPTIONAL
     )
 
-## PIM libraries detection disabled until semanticitems plugin is ported to Qt6
-##
-## Test for KF6CalendarCore
-##
-# find_package(KF6CalendarCore CONFIG QUIET)
-# set_package_properties(KF6CalendarCore PROPERTIES
-#     DESCRIPTION "KDE Calendar Library"
-#     URL "https://www.kde.org/"
-#     PURPOSE "Optionally used by semantic item Event"
-#     TYPE OPTIONAL
-#     )
-#
-##
-## Test for KF6Contacts
-##
-# find_package(KF6Contacts CONFIG QUIET)
-# set_package_properties(KF6Contacts PROPERTIES
-#     DESCRIPTION "KDE Address book Library"
-#     URL "https://www.kde.org/"
-#     PURPOSE "Optionally used by semantic item Contact"
-#     TYPE OPTIONAL
-#     )
-#
-##
-## Test for KPim6AkonadiCore
-##
-# find_package(KPim6Akonadi CONFIG QUIET)
-# set_package_properties(KFPimAkonadi PROPERTIES
-#     DESCRIPTION "Library for general Access to Akonadi"
-#     URL "https://www.kde.org/"
-#     PURPOSE "Optionally used by semantic items Event and Contact"
-#     TYPE OPTIONAL
-#     )
-#
 ##
 ## Test for KChart
 ##
@@ -363,40 +329,6 @@ set_package_properties(Qca-qt6 PROPERTIES
     PURPOSE "Required for encrypted OpenDocument files and encrypted xls files support (available as a module in kdesupport)"
     TYPE OPTIONAL
     )
-
-##
-## Test for soprano
-##
-# QT5TODO: push for released (and maintained) Qt6 version of Soprano, T462, T461
-# macro_optional_find_package(Soprano)
-set(Soprano_FOUND FALSE)
-set_package_properties(Soprano PROPERTIES
-    DESCRIPTION "RDF handling library"
-    URL "http://soprano.sourceforge.net/"
-    PURPOSE "Required to handle RDF metadata in ODF"
-    TYPE OPTIONAL
-    )
-if(NOT Soprano_FOUND)
-    set(SOPRANO_INCLUDE_DIR "")
-endif()
-
-##
-## Test for marble
-##
-# Temporary fix to avoid looking for Marble unnecessarily
-# Its only used in RDF so until soprano is ported there is no use for Marble
-if (Soprano_FOUND)
-    macro_optional_find_package(Marble CONFIG)
-    set(Marble_FOUND FALSE)
-    set_package_properties(Marble PROPERTIES
-        DESCRIPTION "World Globe Widget library"
-        URL "https://marble.kde.org/"
-        PURPOSE "Required by RDF to show locations on a map"
-        TYPE OPTIONAL
-    )
-else()
-    message(STATUS "Soprano not found. Skipped looking for Marble.")
-endif()
 
 if(WIN32)
     set(LIB_INSTALL_DIR ${KDE_INSTALL_LIBDIR}
@@ -629,7 +561,6 @@ set(KOTEXT_INCLUDES
     ${CMAKE_SOURCE_DIR}/libs/text/changetracker
     ${CMAKE_SOURCE_DIR}/libs/text/styles
     ${CMAKE_SOURCE_DIR}/libs/text/opendocument
-    ${SOPRANO_INCLUDE_DIR}
     ${FLAKE_INCLUDES}
     ${KOODF_INCLUDES})
 
@@ -659,11 +590,6 @@ set(KOMAIN_INCLUDES
     ${CMAKE_SOURCE_DIR}/libs/main
     ${CMAKE_BINARY_DIR}/libs/main
     ${CMAKE_SOURCE_DIR}/libs/main/config)
-
-set(KORDF_INCLUDES ${KOMAIN_INCLUDES}
-    ${CMAKE_SOURCE_DIR}/libs/rdf
-    )
-set(KORDF_LIBS kordf)
 
 # kopageapp
 set(KOPAGEAPP_INCLUDES ${TEXTLAYOUT_INCLUDES}
@@ -703,10 +629,6 @@ endif()
 if (KReport_FOUND AND KREPORT_SCRIPTING)
     set(KReport_WithScripting_FOUND TRUE)
 endif()
-
-calligra_drop_product_on_bad_condition( FEATURE_RDF
-    Soprano_FOUND "Soprano not found"
-    )
 
 calligra_drop_product_on_bad_condition( PART_SHEETS
     Eigen3_FOUND "Eigen devel not found"
@@ -834,10 +756,6 @@ calligra_drop_unbuildable_products()
 #############################################
 ####     Setup product-depending vars    ####
 #############################################
-
-if(SHOULD_BUILD_FEATURE_RDF)
-    add_definitions( -DSHOULD_BUILD_RDF )
-endif()
 
 ###################
 ####################

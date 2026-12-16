@@ -1072,19 +1072,6 @@ QMimeData *TextTool::generateMimeData() const
     KoTextOdfSaveHelper saveHelper(m_textShapeData->document(), from, to);
     KoTextDrag drag;
 
-#ifdef SHOULD_BUILD_RDF
-    KoDocumentResourceManager *rm = 0;
-    if (canvas()->shapeController()) {
-        rm = canvas()->shapeController()->resourceManager();
-    }
-
-    if (rm && rm->hasResource(KoText::DocumentRdf)) {
-        KoDocumentRdfBase *rdf = qobject_cast<KoDocumentRdfBase *>(rm->resource(KoText::DocumentRdf).value<QObject *>());
-        if (rdf) {
-            saveHelper.setRdfModel(rdf->model());
-        }
-    }
-#endif
     drag.setOdf(KoOdf::mimeType(KoOdf::Text), saveHelper);
     QTextDocumentFragment fragment = m_textEditor.data()->selection();
     drag.setData("text/plain", fragment.toPlainText().toUtf8());

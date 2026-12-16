@@ -37,10 +37,6 @@
 #include <KoXmlNS.h>
 #include <KoXmlReader.h>
 
-#ifdef SHOULD_BUILD_RDF
-#include <KoDocumentRdf.h>
-#endif
-
 // Qt includes
 #include <QTextCursor>
 

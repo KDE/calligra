@@ -130,11 +130,6 @@ set(kotext_LIB_SRCS
     TextDebug.cpp
 )
 
-if( SHOULD_BUILD_FEATURE_RDF )
-    set(kotext_LIB_SRCS ${kotext_LIB_SRCS}
-        KoTextRdfCore.cpp
-    )
-endif()
 
 add_library(kotext SHARED ${kotext_LIB_SRCS})
 generate_export_header(kotext BASE_NAME kotext)
@@ -147,9 +142,6 @@ target_link_libraries(kotext
         koplugin
         KF6::WindowSystem # KoFind to activate the window with content found
 )
-if( SHOULD_BUILD_FEATURE_RDF )
-    target_link_libraries(kotext PRIVATE ${SOPRANO_LIBRARIES})
-endif()
 
 if( FONTCONFIG_FOUND )
     target_link_libraries(kotext PRIVATE Fontconfig::Fontconfig)
@@ -200,7 +192,6 @@ install(
     KoTextPaste.h
     KoVariable.h
     KoVariableManager.h
-    KoTextRdfCore.h
     KoTextInlineRdf.h
     KoTextMeta.h
     KoTextSoftPageBreak.cpp

@@ -34,7 +34,6 @@ class QTextTableCell;
  * @short Store information from xhtml:property etc which are for inline Rdf
  *
  * @author Ben Martin <ben.martin@kogmbh.com>
- * @see KoDocumentRdf
  *
  * The easiest way to handle inline Rdf from content.xml is to attach these
  * objects to the document's C++ objects. As you can see from the constructors
@@ -52,9 +51,6 @@ class QTextTableCell;
  * <bookmark-start xml:id="foo" xhtml:property="uri:baba" ...>
  * the KoTextInlineRdf object will be attached to the KoBookmark
  * for the bookmark-start location and xmlId() will return foo.
- *
- * You can convert one of these to a Soprano::Statement using
- * KoDocumentRdf::toStatement().
  *
  * The attach() and tryToGetInlineRdf() are used by the ODF load and
  * save codepaths respectively. They associate an inlineRdf object
@@ -139,9 +135,6 @@ public:
     static QString createXmlId();
 
 private:
-    friend class KoRdfSemanticItem;
-    friend class KoDocumentRdf;
-
     class Private;
     Private *const d;
 };

@@ -192,8 +192,5 @@ target_link_libraries(calligra_shape_text
   Qt6::Network
 )
 
-if( SHOULD_BUILD_FEATURE_RDF )
-    target_link_libraries(calligra_shape_text ${SOPRANO_LIBRARIES})
-endif()
 
 install(TARGETS calligra_shape_text DESTINATION ${KDE_INSTALL_PLUGINDIR}/calligra/shapes)

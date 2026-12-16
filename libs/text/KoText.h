@@ -65,8 +65,7 @@ enum DocumentResource {
     TextRangeManager, ///< The KoText inline-text-object manager. KoInlineTextObjectManager
     StyleManager, ///< The KoStyleManager
     PageProvider, ///< The KoPageProvider
-    /** The KoDocumentRdf for the document,
-        this will be a KoDocumentRdfBase when Soprano support is not compiled in. */
+    /// The KoDocumentRdfBase for the document
     DocumentRdf
 };
 

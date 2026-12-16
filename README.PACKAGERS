@@ -15,13 +15,12 @@ Splitting Calligra into packages:
 Table Of Contents
 -----------------
 1. Recommended cmake flags
-2. Calligra plugins
-3. Calligra libraries
-4. Okular plugins
-5.1. Runtime dependency of the Okular ODP plugin
-5.2. Support for PPT, PPTX and more runtime dependency
-5.3. Support for DOC, DOCX, WPD and more runtime dependency
-5. Adding unmaintained applications/modules
+2. Calligra libraries
+3. Okular plugins
+3.1. Runtime dependency of the Okular ODP plugin
+3.2. Support for PPT, PPTX and more runtime dependency
+3.3. Support for DOC, DOCX, WPD and more runtime dependency
+4. Adding unmaintained applications/modules
 
 
 1. Recommended cmake flags
@@ -39,44 +38,7 @@ It is recommended to specify -DRELEASE_BUILD=true to exclude these modules.
 NOTE: If RELEASE_BUILD is not set, CMAKE_BUILD_TYPE is considered.
 If it is set to Release, RelWithDebInfo or MinSizeRel, the modules are also excluded.
 
-2. Calligra plugins
-===================
-
-Calligra applications can use plugins, placed in plugins/ subdirectory.
-Some of them are very special and/or have extra dependencies so should
-be packaged separately.
-
-
- Suggested Name            Details
- ------------------------------------------------------------------------
- calligra-semanticitems  Description: Calligra semantic item plugins
-                           Contents:
-                               calligra_semanticitem_contact.so
-                               calligra_semanticitem_contact.desktop
-                               calligra_semanticitem_event.so
-                               calligra_semanticitem_event.desktop
-                               calligra_semanticitem_location.so
-                               calligra_semanticitem_location.desktop
-                           Translation File:
-                               calligra_semanticitem_contact.mo
-                               calligra_semanticitem_contact.mo
-                               calligra_semanticitem_location.mo
-                           Dependencies:
-                               libkdepimlibs (kabc, kcalcore, akonadi)
-                               libmarblewidget-qt5 or marble
-                                                      (provides libmarblewidget)
-
-If Calligra is build with support for RDF enabled, it is STRONGLY RECOMMENDED to
-separate the semantic item plugins coming from "plugins/semanticitems" into
-their own package. That package should not be an automatic dependency on any
-other Calligra package, but only installed explicitly by the user. Reason are
-the external dependencies with these plugins, especially kdepimlibs.
-
-So if e.g. a user just installs the Braindump package, this should not pull in all
-the things that KDEPIM/Akonadi pulls in.
-
-
-3. Calligra libraries
+2. Calligra libraries
 =====================
 
 Calligra share common functionality within libraries, placed in libs/
@@ -94,19 +56,18 @@ koplugin                                                               NO
 kotext
 komain
 koodf
-kordf                                      Words/Author
 kowidgets
 
 
-4. Okular plugins
+3. Okular plugins
 =================
 
-5.1. Runtime dependency of the Okular ODP plugin
+3.1. Runtime dependency of the Okular ODP plugin
 ------------------------------------------------
 OKULAR_GENERATOR_ODP, the ODP plugin for Okular, in extras/okularodpgenerator,
 has a runtime dependency on the Stage engine, PART_STAGE.
 
-5.2. Support for PPT, PPTX and more runtime dependency
+3.2. Support for PPT, PPTX and more runtime dependency
 ------------------------------------------------------
 The Okular ODP plugin also supports the formats PPT and PPTX, if the respective
 filters FILTER_PPT_TO_ODP and FILTER_PPTX_TO_ODP are built, by the products
@@ -121,7 +82,7 @@ will be installed from the filters/stage/{powerpoint,pptx}.
 So with those desktop files and the Okular ODP plugin installed there is a
 runtime dependency on the Stage engine and the respective filters.
 
-5.3. Support for DOC, DOCX, WPD and more runtime dependency
+3.3. Support for DOC, DOCX, WPD and more runtime dependency
 -----------------------------------------------------------
 The Okular ODT plugin also supports the formats DOC, DOCX, RTF and WPD, if the
 respective filters FILTER_DOC_TO_ODT, FILTER_DOCX_TO_ODT, FILTER_RTF_TO_ODT 
@@ -138,7 +99,7 @@ So with those desktop files and the Okular ODT plugin installed there is a
 runtime dependency on the respective filters.
 
 
-5. Adding unmaintained applications/modules
+4. Adding unmaintained applications/modules
 ===========================================
 
 A few applications and modules do not have maintainers. So there is no one

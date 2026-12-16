@@ -63,11 +63,6 @@
 #include <KoUnit.h>
 #include <changetracker/KoChangeTracker.h>
 
-#ifdef SHOULD_BUILD_RDF
-#include <KoDocumentRdf.h>
-#include <KoDocumentRdfEditWidget.h>
-#endif
-
 #include <KoProgressUpdater.h>
 #include <KoUpdater.h>
 
@@ -112,14 +107,6 @@ KWDocument::KWDocument(KoPart *part)
     if (documentRdf()) {
         documentRdf()->linkToResourceManager(resourceManager());
     }
-
-#ifdef SHOULD_BUILD_RDF
-    {
-        KoDocumentRdf *rdf = new KoDocumentRdf(this);
-        setDocumentRdf(rdf);
-    }
-
-#endif
 
     /* TODO reenable after release
         QVariant variant;
@@ -782,9 +769,5 @@ KoDocumentInfoDlg *KWDocument::createDocumentInfoDialog(QWidget *parent, KoDocum
         connect(dlg, &KoDocumentInfoDlg::saveRequested, mainwin, &KoMainWindow::saveDocument);
     }
 
-#ifdef SHOULD_BUILD_RDF
-    KoPageWidgetItem *rdfEditWidget = new KoDocumentRdfEditWidget(static_cast<KoDocumentRdf *>(documentRdf()));
-    dlg->addPageItem(rdfEditWidget);
-#endif
     return dlg;
 }

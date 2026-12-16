@@ -86,9 +86,3 @@ words_part_add_unit_test(TestTextStatistics
 
 ########### next target ###############
 
-if( SHOULD_BUILD_FEATURE_RDF )
-# words_part_add_unit_test(TestRdf
-#     TestRdf.cpp
-#     LINK_LIBRARIES wordsprivate Qt6::Test
-# )
-endif()
