@@ -12,6 +12,7 @@
 
 #include "KoCharacterStyle.h"
 #include "KoText.h"
+#include "KoTextTab.h"
 #include "kotext_export.h"
 
 #include <KoBorder.h>

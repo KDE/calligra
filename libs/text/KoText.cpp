@@ -34,22 +34,6 @@ QStringList KoText::underlineStyleList()
     return lst;
 }
 
-KoText::Tab::Tab()
-    : position(0.)
-    , type(QTextOption::LeftTab)
-    , leaderType(KoCharacterStyle::NoLineType)
-    , leaderStyle(KoCharacterStyle::NoLineStyle)
-    , leaderWeight(KoCharacterStyle::AutoLineWeight)
-    , leaderWidth(0)
-{
-}
-
-bool KoText::Tab::operator==(const Tab &other) const
-{
-    return other.position == position && other.type == type && other.delimiter == delimiter && other.leaderStyle == leaderStyle
-        && other.leaderColor == leaderColor && other.leaderText == leaderText;
-}
-
 Qt::Alignment KoText::alignmentFromString(const QString &align)
 {
     Qt::Alignment alignment = Qt::AlignLeft;

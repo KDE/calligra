@@ -11,11 +11,9 @@
 #include "kotext_export.h"
 
 #include <KoDocumentResourceManager.h>
-#include <styles/KoCharacterStyle.h>
 
-#include <QChar>
-#include <QMetaType>
-#include <QTextOption>
+#include <QStringList>
+#include <QTextFormat>
 
 /**
  * Generic namespace of the Calligra Text library for helper methods and data.
@@ -37,22 +35,6 @@ enum CanvasResource {
     SelectedTextPosition = 21314576, ///<  used by the text plugin whenever the alternative selection is changed
     ///  used by the text plugin whenever the alternative selection anchor-position is changed
     SelectedTextAnchor = 3344189
-};
-
-/// For paragraphs each tab definition is represented by this struct.
-struct KOTEXT_EXPORT Tab {
-    Tab();
-    qreal position; ///< distance in ps-points from the edge of the text-shape
-    QTextOption::TabType type; ///< Determine which type is used.
-    QChar delimiter; ///< If type is DelimitorTab; tab until this char was found in the text.
-    KoCharacterStyle::LineType leaderType; // none/single/double
-    KoCharacterStyle::LineStyle leaderStyle; // solid/dotted/dash/...
-    KoCharacterStyle::LineWeight leaderWeight; // auto/bold/thin/length/percentage/...
-    qreal leaderWidth; // the width value if length/percentage
-    QColor leaderColor; ///< if color is valid, then use this instead of the (current) text color
-    QString leaderText; ///< character to print as the leader (filler of the tabbed space)
-
-    bool operator==(const Tab &tab) const;
 };
 
 /**
@@ -106,8 +88,5 @@ KOTEXT_EXPORT QString textBreakToString(KoTextBreakProperty textBreak);
 /// TODO: move to KoUnit ?
 KOTEXT_EXPORT QTextLength parseLength(const QString &length);
 }
-
-Q_DECLARE_TYPEINFO(KoText::Tab, Q_MOVABLE_TYPE);
-Q_DECLARE_METATYPE(KoText::Tab)
 
 #endif

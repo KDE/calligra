@@ -12,6 +12,7 @@
  */
 
 #include "KoListLevelProperties.h"
+#include "KoCharacterStyle.h"
 
 #include "KoTextSharedLoadingData.h"
 #include "Styles_p.h"

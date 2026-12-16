@@ -10,6 +10,7 @@ endif()
 ########### next target ###############
 set(kotext_LIB_SRCS
     KoText.cpp
+    KoTextTab.cpp
     KoTextBlockData.cpp
     KoTextBlockBorderData.cpp
     KoTextBlockPaintStrategyBase.cpp
@@ -182,6 +183,7 @@ install(
     KoTextBlockData.h
     KoTextDocument.h
     KoText.h
+    KoTextTab.h
     KoTextRange.h
     KoTextRangeManager.h
     KoList.h

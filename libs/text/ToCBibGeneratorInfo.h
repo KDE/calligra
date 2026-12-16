@@ -7,7 +7,7 @@
 #ifndef TOCBIBGENERATORINFO_H
 #define TOCBIBGENERATORINFO_H
 
-#include "KoText.h"
+#include "KoTextTab.h"
 
 const int INVALID_OUTLINE_LEVEL = 0;
 
