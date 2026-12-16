@@ -8,7 +8,6 @@
 #include "KoPathBreakAtPointCommand.h"
 
 #include "KoPathPoint.h"
-#include <KLocalizedString>
 
 #include <algorithm>
 

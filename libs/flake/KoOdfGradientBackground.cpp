@@ -21,7 +21,6 @@
 #include <QImage>
 #include <QPainter>
 #include <QPainterPath>
-#include <qmath.h>
 
 class KoOdfGradientBackgroundPrivate : public KoShapeBackgroundPrivate
 {

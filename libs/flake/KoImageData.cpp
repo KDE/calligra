@@ -20,7 +20,6 @@
 
 #include <QBuffer>
 #include <QCryptographicHash>
-#include <QPainter>
 #include <QTemporaryFile>
 
 /// the maximum amount of bytes the image can be while we store it in memory instead of

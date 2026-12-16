@@ -14,7 +14,6 @@
 #include <KoPathShape.h>
 #include <KoViewConverter.h>
 
-#include <QPainter>
 #include <QPainterPath>
 
 #include <cmath>

@@ -9,7 +9,8 @@
 
 #include "KoGenericRegistry.h"
 #include "flake_export.h"
-#include <KoInputDeviceHandler.h>
+
+class KoInputDeviceHandler;
 
 /**
  * This singleton class keeps a register of all custom input devices

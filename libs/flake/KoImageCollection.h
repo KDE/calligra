@@ -12,9 +12,9 @@
 #include <QObject>
 
 class QImage;
-class QUrl;
 class KoStore;
 class KoImageData;
+class QByteArray;
 
 /**
  * A collection of KoImageData objects to allow loading and saving them all together to the KoStore.

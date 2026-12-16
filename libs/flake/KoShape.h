@@ -13,7 +13,6 @@
 #include "KoConnectionPoint.h"
 #include "KoFlake.h"
 
-#include <QMetaType>
 #include <QSet>
 #include <QSharedPointer>
 #include <memory>

@@ -9,6 +9,8 @@
 #include "KoParameterShape.h"
 #include "commands/KoParameterHandleMoveCommand.h"
 
+class KoToolBase;
+
 KoParameterChangeStrategy::KoParameterChangeStrategy(KoToolBase *tool, KoParameterShape *parameterShape, int handleId)
     : KoInteractionStrategy(*(new KoParameterChangeStrategyPrivate(tool, parameterShape, handleId)))
 {

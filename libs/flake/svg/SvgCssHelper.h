@@ -7,8 +7,7 @@
 #ifndef SVGCSSHELPER_H
 #define SVGCSSHELPER_H
 
-#include <QMap>
-#include <QStringList>
+#include <QtContainerFwd>
 
 class KoXmlElement;
 

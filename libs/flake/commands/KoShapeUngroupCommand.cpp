@@ -9,9 +9,9 @@
 #include "KoShapeContainer.h"
 #include "KoShapeGroupCommand_p.h"
 
-#include <KLocalizedString>
-
 #include <algorithm>
+
+class KUndo2Command;
 
 KoShapeUngroupCommand::KoShapeUngroupCommand(KoShapeContainer *container,
                                              const QList<KoShape *> &shapes,

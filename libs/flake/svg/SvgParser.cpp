@@ -13,7 +13,11 @@
 #include "SvgParser.h"
 #include "KoFilterEffectLoadingContext.h"
 #include "KoFilterEffectStack.h"
+#include "SvgClipPathHelper.h"
+#include "SvgFilterHelper.h"
+#include "SvgGradientHelper.h"
 #include "SvgGraphicContext.h"
+#include "SvgPatternHelper.h"
 #include "SvgShape.h"
 #include "SvgUtil.h"
 #include <KoClipPath.h>
@@ -22,7 +26,6 @@
 #include <KoFilterEffect.h>
 #include <KoFilterEffectRegistry.h>
 #include <KoGradientBackground.h>
-#include <KoImageCollection.h>
 #include <KoPathShape.h>
 #include <KoPathShapeLoader.h>
 #include <KoPatternBackground.h>
@@ -39,6 +42,9 @@
 #include <QColor>
 #include <QLinearGradient>
 #include <QPainterPath>
+
+class KoImageCollection;
+class KoShapeBackground;
 
 SvgParser::SvgParser(KoDocumentResourceManager *documentResourceManager)
     : m_context(documentResourceManager)

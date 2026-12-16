@@ -14,6 +14,8 @@
 
 #include "flake_export.h"
 
+class KoDockFactoryBase;
+
 /**
  * This singleton class keeps a register of all available dockers,
  * or rather, of the factories that can create the QDockWidget instances

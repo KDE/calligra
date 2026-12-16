@@ -8,6 +8,7 @@
 #ifndef _KO_GENERIC_REGISTRY_MODEL_H_
 #define _KO_GENERIC_REGISTRY_MODEL_H_
 
+#include "KoFilterEffectFactoryBase.h"
 #include "KoGenericRegistry.h"
 #include <QAbstractListModel>
 

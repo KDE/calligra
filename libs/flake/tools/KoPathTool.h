@@ -10,19 +10,18 @@
 #ifndef KOPATHTOOL_H
 #define KOPATHTOOL_H
 
-#include "KoPathShape.h"
 #include "KoPathToolSelection.h"
 #include "KoToolBase.h"
 #include <QCursor>
-#include <QList>
 
 class QButtonGroup;
 class KoCanvasBase;
 class KoInteractionStrategy;
 class KoPathToolHandle;
-class KoParameterShape;
 
 class QAction;
+class KoPathShape;
+class KoToolBasePrivate;
 
 /// The tool for editing a KoPathShape or a KoParameterShape
 class FLAKE_EXPORT KoPathTool : public KoToolBase

@@ -28,6 +28,7 @@
 #include <QDebug>
 #include <QPainter>
 
+#include "KoViewConverter.h"
 #include <cmath>
 
 #undef M_PI

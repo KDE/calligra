@@ -10,6 +10,7 @@
 #include "KoShapeStrokeModel.h"
 #include <MockShapes.h>
 
+#include "KoInsets.h"
 #include <QTest>
 
 void TestShapeStrokeCommand::refCounting()

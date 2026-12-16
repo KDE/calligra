@@ -11,6 +11,8 @@
 #include "KoPathShape.h"
 #include "flake_export.h"
 
+class KoViewConverter;
+class QPainter;
 class KoParameterShapePrivate;
 
 /**

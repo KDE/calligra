@@ -5,7 +5,6 @@
  */
 
 #include "KoEventActionRemoveCommand.h"
-#include <KLocalizedString>
 
 #include "KoEventAction.h"
 #include "KoShape.h"

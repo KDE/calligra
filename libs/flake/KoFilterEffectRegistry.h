@@ -7,13 +7,14 @@
 #ifndef KOFILTEREFFECTREGISTRY_H
 #define KOFILTEREFFECTREGISTRY_H
 
-#include <KoFilterEffectFactoryBase.h>
 #include <KoGenericRegistry.h>
 
 #include "flake_export.h"
 
 class KoXmlElement;
 class KoFilterEffectLoadingContext;
+class KoFilterEffect;
+class KoFilterEffectFactoryBase;
 
 class FLAKE_EXPORT KoFilterEffectRegistry : public KoGenericRegistry<KoFilterEffectFactoryBase *>
 {

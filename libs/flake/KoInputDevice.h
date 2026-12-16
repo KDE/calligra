@@ -11,8 +11,8 @@
 #include "flake_export.h"
 
 #include <QDebug>
-#include <QHash>
-#include <QTabletEvent>
+#include <QInputDevice>
+#include <QPointingDevice>
 
 /**
  * This class represents an input device.

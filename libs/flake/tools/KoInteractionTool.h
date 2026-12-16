@@ -12,6 +12,8 @@
 #include "KoToolBase.h"
 #include "flake_export.h"
 
+class KoCanvasBase;
+class KoPointerEvent;
 class KoInteractionStrategy;
 class KoInteractionToolPrivate;
 

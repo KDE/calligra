@@ -8,8 +8,8 @@
 #define KOPATHSEGMENT_H
 
 #include "flake_export.h"
-#include <QList>
-#include <QPair>
+#include <QtContainerFwd>
+#include <QtGlobal>
 
 class KoPathPoint;
 class QTransform;

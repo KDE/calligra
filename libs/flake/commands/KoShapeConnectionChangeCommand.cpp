@@ -6,6 +6,8 @@
 
 #include "KoShapeConnectionChangeCommand.h"
 
+class KoShape;
+
 class Q_DECL_HIDDEN KoShapeConnectionChangeCommand::Private
 {
 public:

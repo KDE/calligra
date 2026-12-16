@@ -10,11 +10,12 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
 class QRectF;
+template<typename T>
+class QList;
 
 /// The undo / redo command for aligning shapes
 class FLAKE_EXPORT KoShapeAlignCommand : public KUndo2Command

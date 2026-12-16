@@ -16,6 +16,7 @@
 #include <memory>
 
 class KoPathTool;
+class KUndo2Command;
 
 /**
  * /internal

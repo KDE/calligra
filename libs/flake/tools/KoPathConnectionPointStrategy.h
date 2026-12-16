@@ -13,8 +13,8 @@
 #include "flake_export.h"
 
 class KoConnectionShape;
-class QPointF;
 class KoPathConnectionPointStrategyPrivate;
+class KoToolBase;
 
 /**
  * @brief Strategy for moving end points of a connection shape.

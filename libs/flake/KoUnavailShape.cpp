@@ -11,13 +11,11 @@
 // Qt
 #include <QBuffer>
 #include <QByteArray>
-#include <QDataStream>
 #include <QPainter>
 #include <QPainterPath>
 #include <QPen>
 #include <QPixmap>
 #include <QStandardPaths>
-#include <QStringList>
 #include <QSvgRenderer>
 
 // Calligra

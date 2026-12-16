@@ -9,10 +9,11 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <kundo2command.h>
 
 class KoPathShape;
+template<typename T>
+class QList;
 
 /// The undo / redo command for setting the fill rule of a path shape
 class FLAKE_EXPORT KoPathFillRuleCommand : public KUndo2Command

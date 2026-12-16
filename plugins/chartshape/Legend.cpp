@@ -44,6 +44,7 @@
 
 // KoChart
 #include "ChartLayout.h"
+#include "KoViewConverter.h"
 #include "OdfHelper.h"
 #include "OdfLoadingHelper.h"
 #include "PlotArea.h"

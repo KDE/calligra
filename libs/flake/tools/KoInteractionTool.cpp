@@ -10,7 +10,8 @@
 #include "KoInteractionTool_p.h"
 #include "KoPanTool.h"
 #include "KoPointerEvent.h"
-#include "KoToolBase_p.h"
+
+class KUndo2Command;
 
 KoInteractionTool::KoInteractionTool(KoCanvasBase *canvas)
     : KoToolBase(*(new KoInteractionToolPrivate(this, canvas)))

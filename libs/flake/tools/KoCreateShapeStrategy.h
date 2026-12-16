@@ -14,6 +14,7 @@
 #include <QPointF>
 
 class KoCreateShapesTool;
+class KoShapeRubberSelectStrategyPrivate;
 
 /**
  * A strategy for the KoCreateShapesTool.

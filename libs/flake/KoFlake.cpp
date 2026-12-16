@@ -8,10 +8,8 @@
  */
 
 #include "KoFlake.h"
-#include "KoShape.h"
 
 #include <QGradient>
-#include <math.h>
 
 QGradient *KoFlake::cloneGradient(const QGradient *gradient)
 {

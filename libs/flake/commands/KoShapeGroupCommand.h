@@ -10,13 +10,14 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
 class KoShapeGroup;
 class KoShapeContainer;
 class KoShapeGroupCommandPrivate;
+template<typename T>
+class QList;
 
 /// The undo / redo command for grouping shapes
 class FLAKE_EXPORT KoShapeGroupCommand : public KUndo2Command

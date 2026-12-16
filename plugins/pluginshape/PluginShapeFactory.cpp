@@ -16,6 +16,7 @@
 #include <KoShapeLoadingContext.h>
 #include <KoXmlNS.h>
 
+#include "KoXmlReader.h"
 #include <KLocalizedString>
 
 PluginShapeFactory::PluginShapeFactory()

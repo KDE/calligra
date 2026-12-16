@@ -8,12 +8,11 @@
 #ifndef KOCURVEFIT_H
 #define KOCURVEFIT_H
 
-#include <QList>
-#include <QPointF>
-
 #include "flake_export.h"
+#include <QtContainerFwd>
 
 class KoPathShape;
+class QPointF;
 
 /*
  * Fits bezier curve to given list of points.

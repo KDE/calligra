@@ -11,6 +11,8 @@
 #include <FlakeDebug.h>
 #include <QPainter>
 
+class KoViewConverter;
+
 KoParameterShape::KoParameterShape()
     : KoPathShape(*(new KoParameterShapePrivate(this)))
 {

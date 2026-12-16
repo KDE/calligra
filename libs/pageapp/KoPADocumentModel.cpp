@@ -38,6 +38,7 @@
 #include <QPainterPath>
 
 #include "commands/KoPAPageMoveCommand.h"
+#include <QIODevice>
 
 KoPADocumentModel::KoPADocumentModel(QObject *parent, KoPADocument *document)
     : KoDocumentSectionModel(parent)

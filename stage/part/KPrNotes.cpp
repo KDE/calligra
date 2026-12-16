@@ -17,6 +17,7 @@
 #include <KoShapeRegistry.h>
 #include <KoShapeSavingContext.h>
 #include <KoXmlNS.h>
+#include <KoXmlReader.h>
 #include <KoXmlWriter.h>
 
 #include "KPrDocument.h"

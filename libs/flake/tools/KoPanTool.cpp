@@ -14,7 +14,6 @@
 #include "KoToolBase_p.h"
 #include "KoViewConverter.h"
 
-#include <FlakeDebug.h>
 #include <QKeyEvent>
 #include <QScrollBar>
 

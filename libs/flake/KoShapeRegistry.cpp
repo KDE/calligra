@@ -16,7 +16,6 @@
 #include "KoShapeGroup.h"
 #include "KoShapeLayer.h"
 #include "KoShapeLoadingContext.h"
-#include "KoShapeSavingContext.h"
 #include "KoUnavailShape.h"
 #include "SvgShapeFactory.h"
 
@@ -28,8 +27,6 @@
 
 #include <QGlobalStatic>
 #include <QHash>
-#include <QMultiMap>
-#include <QPainter>
 #include <QString>
 
 #include <FlakeDebug.h>

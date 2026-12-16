@@ -12,7 +12,6 @@ class KoPathSegment;
 class KoCanvasBase;
 #include "flake_export.h"
 #include <QList>
-#include <QVector>
 
 class QPointF;
 class QRectF;

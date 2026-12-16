@@ -9,7 +9,6 @@
 #include "KoMarker.h"
 #include "KoMarkerSharedLoadingData.h"
 #include "KoShapeLoadingContext.h"
-#include <FlakeDebug.h>
 #include <KoGenStyle.h>
 #include <KoOdfLoadingContext.h>
 #include <KoStyleStack.h>

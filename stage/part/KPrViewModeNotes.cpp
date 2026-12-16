@@ -28,6 +28,7 @@
 
 #include "KPrNotes.h"
 #include "KPrPage.h"
+#include "KoViewConverter.h"
 #include "StageDebug.h"
 
 KPrViewModeNotes::KPrViewModeNotes(KoPAViewBase *view, KoPACanvasBase *canvas)

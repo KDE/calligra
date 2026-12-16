@@ -6,15 +6,15 @@
 
 #include "KoShapeLayer.h"
 #include "KoShapeLoadingContext.h"
-#include "KoShapeSavingContext.h"
 #include "SimpleShapeContainerModel.h"
 #include <KoXmlNS.h>
 #include <KoXmlReader.h>
-#include <KoXmlWriter.h>
 
 #include <QRectF>
 
 #include <algorithm>
+
+class KoShapeContainerModel;
 
 KoShapeLayer::KoShapeLayer()
     : KoShapeContainer(new SimpleShapeContainerModel())

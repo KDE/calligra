@@ -9,7 +9,6 @@
 #define KO_RESOURCEMANAGER_P_H
 
 #include <QHash>
-#include <QList>
 #include <QSizeF>
 #include <QVariant>
 

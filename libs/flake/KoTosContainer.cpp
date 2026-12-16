@@ -24,6 +24,8 @@
 #include <QTextCursor>
 #include <QTextDocument>
 
+class KoShapeSavingContext;
+
 KoTosContainerPrivate::KoTosContainerPrivate(KoShapeContainer *q)
     : KoShapeContainerPrivate(q)
     , resizeBehavior(KoTosContainer::IndependentSizes)

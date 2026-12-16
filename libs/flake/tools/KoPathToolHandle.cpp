@@ -18,9 +18,7 @@
 #include "KoPathPointMoveStrategy.h"
 #include "KoPathTool.h"
 #include "KoPointerEvent.h"
-#include "KoSelection.h"
 #include "KoShapeController.h"
-#include "KoViewConverter.h"
 #include "commands/KoPathPointTypeCommand.h"
 #include <QPainter>
 

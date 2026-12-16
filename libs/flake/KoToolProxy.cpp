@@ -7,7 +7,6 @@
 #include "KoToolProxy.h"
 #include "KoToolProxy_p.h"
 
-#include "FlakeDebug.h"
 #include "KoCanvasBase.h"
 #include "KoCanvasController.h"
 #include "KoInputDevice.h"
@@ -21,18 +20,19 @@
 #include "KoShapeRegistry.h"
 #include "KoToolBase.h"
 #include "KoToolManager_p.h"
-#include "KoToolSelection.h"
+#include "KoViewConverter.h"
 
 #include <KoNetAccess.h>
 #include <KoProperties.h>
 #include <kundo2command.h>
 
-#include <KLocalizedString>
 #include <KMessageBox>
 
 #include <QApplication>
 #include <QClipboard>
+#include <QInputDevice>
 #include <QMimeData>
+#include <QPointingDevice>
 #include <QTimer>
 #include <QTouchEvent>
 #include <QUrl>

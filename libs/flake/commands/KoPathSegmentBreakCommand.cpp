@@ -7,8 +7,6 @@
 
 #include "KoPathSegmentBreakCommand.h"
 #include "KoPathPoint.h"
-#include <KLocalizedString>
-#include <math.h>
 
 KoPathSegmentBreakCommand::KoPathSegmentBreakCommand(const KoPathPointData &pointData, KUndo2Command *parent)
     : KUndo2Command(parent)

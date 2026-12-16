@@ -9,6 +9,8 @@
 
 #include "KoCanvasControllerWidgetViewport_p.h"
 #include "KoCanvasBase.h"
+#include "KoCanvasController.h"
+#include "KoCanvasControllerWidget.h"
 #include "KoSelection.h"
 #include "KoShape.h"
 #include "KoShapeController.h"
@@ -20,6 +22,7 @@
 #include "KoShapeRegistry.h"
 #include "KoShape_p.h"
 #include "KoToolProxy.h"
+#include "KoViewConverter.h"
 
 #include <KoProperties.h>
 
@@ -29,8 +32,7 @@
 #include <QMimeData>
 #include <QPainter>
 
-#include <climits>
-#include <cstdlib>
+class KUndo2Command;
 
 // ********** Viewport **********
 Viewport::Viewport(KoCanvasControllerWidget *parent)

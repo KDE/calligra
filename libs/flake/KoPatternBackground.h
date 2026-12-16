@@ -9,9 +9,9 @@
 
 #include "KoShapeBackground.h"
 #include "flake_export.h"
+#include <QtGlobal>
 
 class KoImageCollection;
-class KoOdfLoadingContext;
 class KoPatternBackgroundPrivate;
 class KoImageData;
 

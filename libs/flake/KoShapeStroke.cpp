@@ -19,15 +19,13 @@
 #include <QPainterPath>
 
 // Calligra
-#include <KoGenStyles.h>
 #include <KoOdfGraphicStyles.h>
 
 // Flake
-#include "KoMarkerData.h"
+#include "KoInsets.h"
 #include "KoPathShape.h"
 #include "KoShape.h"
 #include "KoShapeSavingContext.h"
-#include "KoViewConverter.h"
 
 class Q_DECL_HIDDEN KoShapeStroke::Private
 {

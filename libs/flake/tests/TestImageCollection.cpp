@@ -11,11 +11,9 @@
 #include <KoImageData.h>
 #include <KoStore.h>
 
-#include <FlakeDebug.h>
 #include <QBuffer>
 #include <QImage>
 #include <QPixmap>
-#include <QUrl>
 
 #include <QTest>
 

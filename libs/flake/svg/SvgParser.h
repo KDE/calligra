@@ -9,11 +9,7 @@
 #ifndef SVGPARSER_H
 #define SVGPARSER_H
 
-#include "SvgClipPathHelper.h"
-#include "SvgFilterHelper.h"
-#include "SvgGradientHelper.h"
 #include "SvgLoadingContext.h"
-#include "SvgPatternHelper.h"
 #include "SvgStyleParser.h"
 #include "flake_export.h"
 
@@ -24,6 +20,10 @@
 class KoShape;
 class KoShapeGroup;
 class KoDocumentResourceManager;
+class SvgClipPathHelper;
+class SvgFilterHelper;
+class SvgGradientHelper;
+class SvgPatternHelper;
 
 class FLAKE_EXPORT SvgParser
 {

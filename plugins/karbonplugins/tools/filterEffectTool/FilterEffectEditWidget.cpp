@@ -25,6 +25,7 @@
 #include <QDebug>
 #include <QInputDialog>
 
+#include "KoFilterEffectFactoryBase.h"
 #include <QGraphicsItem>
 #include <QSet>
 

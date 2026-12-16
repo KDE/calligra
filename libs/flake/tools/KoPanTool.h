@@ -12,6 +12,8 @@
 #include <QPointF>
 
 class KoCanvasController;
+class KoCanvasBase;
+class KoToolBasePrivate;
 
 #define KoPanTool_ID "PanTool"
 

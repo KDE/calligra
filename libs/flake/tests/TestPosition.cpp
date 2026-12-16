@@ -8,7 +8,6 @@
 #include "TestPosition.h"
 
 #include <MockShapes.h>
-#include <QPointF>
 #include <QTest>
 
 TestPosition::TestPosition()

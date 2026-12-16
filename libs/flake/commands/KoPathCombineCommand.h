@@ -8,12 +8,13 @@
 #ifndef KOPATHCOMBINECOMMAND_H
 #define KOPATHCOMBINECOMMAND_H
 
-#include "KoPathShape.h"
 #include "flake_export.h"
-#include <QList>
 #include <kundo2command.h>
 
 class KoShapeBasedDocumentBase;
+class KoPathShape;
+template<typename T>
+class QList;
 
 /// The undo / redo command for combining two or more paths into one
 class FLAKE_EXPORT KoPathCombineCommand : public KUndo2Command

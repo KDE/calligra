@@ -10,10 +10,12 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
+class QSizeF;
+template<typename T>
+class QList;
 
 /// The undo / redo command for shape sizing.
 class FLAKE_EXPORT KoShapeSizeCommand : public KUndo2Command

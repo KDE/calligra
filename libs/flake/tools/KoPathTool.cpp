@@ -11,13 +11,10 @@
 #include "KoCanvasBase.h"
 #include "KoConnectionShape.h"
 #include "KoDocumentResourceManager.h"
-#include "KoParameterChangeStrategy.h"
 #include "KoParameterShape.h"
-#include "KoPathConnectionPointStrategy.h"
 #include "KoPathPoint.h"
 #include "KoPathPointRubberSelectStrategy.h"
 #include "KoPathSegmentChangeStrategy.h"
-#include "KoPathShape_p.h"
 #include "KoPathToolHandle.h"
 #include "KoPointerEvent.h"
 #include "KoSelection.h"
@@ -39,16 +36,16 @@
 
 #include <KoIcon.h>
 
-#include <FlakeDebug.h>
 #include <KLocalizedString>
 #include <QAction>
 #include <QActionGroup>
 #include <QBitmap>
 #include <QPainter>
 #include <QPainterPath>
-#include <QTabWidget>
 
+#include <kundo2command.h>
 #include <math.h>
+#include <memory>
 
 static const unsigned char needle_bits[] = {0x00, 0x00, 0x10, 0x00, 0x20, 0x00, 0x60, 0x00, 0xc0, 0x00, 0xc0, 0x01, 0x80, 0x03, 0x80, 0x07,
                                             0x00, 0x0f, 0x00, 0x1f, 0x00, 0x3e, 0x00, 0x7e, 0x00, 0x7c, 0x00, 0x1c, 0x00, 0x18, 0x00, 0x00};

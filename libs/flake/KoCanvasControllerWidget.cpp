@@ -21,18 +21,19 @@
 #include "KoToolManager_p.h"
 #include "KoViewConverter.h"
 
-#include <FlakeDebug.h>
-#include <QDockWidget>
 #include <QEvent>
 #include <QMouseEvent>
 #include <QPainter>
-#include <QPointer>
 #include <QScrollBar>
 #include <QTimer>
 
 #include <KoConfig.h>
 
 #include <math.h>
+
+class KActionCollection;
+template<typename T>
+class QPointer;
 
 void KoCanvasControllerWidget::Private::setDocumentOffset()
 {
@@ -116,8 +117,6 @@ void KoCanvasControllerWidget::Private::emitPointerPositionChangedSignals(QEvent
     q->proxyObject->emitDocumentMousePositionChanged(documentPos);
     q->proxyObject->emitCanvasMousePositionChanged(pointerPos);
 }
-
-#include <QTime>
 
 void KoCanvasControllerWidget::Private::activate()
 {

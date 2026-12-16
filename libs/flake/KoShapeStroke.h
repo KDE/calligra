@@ -11,7 +11,6 @@
 #ifndef KOSHAPESTROKE_H
 #define KOSHAPESTROKE_H
 
-#include "KoInsets.h"
 #include "KoShapeStrokeModel.h"
 
 #include "flake_export.h"
@@ -19,10 +18,7 @@
 #include <QColor>
 #include <QMetaType>
 
-class KoShape;
-class QPainter;
 class QBrush;
-class KoViewConverter;
 
 /**
  * A border for shapes that draws a single line around the object.

@@ -12,8 +12,6 @@
 #include "KoViewConverter.h"
 #include "KoZoomTool.h"
 
-#include <FlakeDebug.h>
-
 KoZoomStrategy::KoZoomStrategy(KoZoomTool *tool, KoCanvasController *controller, const QPointF &clicked)
     : KoShapeRubberSelectStrategy(tool, clicked, false)
     , m_controller(controller)

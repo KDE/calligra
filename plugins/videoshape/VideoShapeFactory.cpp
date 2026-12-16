@@ -18,6 +18,7 @@
 #include <KoShapeLoadingContext.h>
 #include <KoXmlNS.h>
 
+#include "KoXmlReader.h"
 #include <KLocalizedString>
 
 VideoShapeFactory::VideoShapeFactory()

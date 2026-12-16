@@ -7,7 +7,6 @@
 
 #include "KoPathSegmentTypeCommand.h"
 
-#include <KLocalizedString>
 #include <KoPathSegment.h>
 
 KoPathSegmentTypeCommand::KoPathSegmentTypeCommand(const KoPathPointData &pointData, SegmentType segmentType, KUndo2Command *parent)

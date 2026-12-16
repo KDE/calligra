@@ -5,9 +5,6 @@
  */
 #include "TestKoShapeRegistry.h"
 #include <QBuffer>
-#include <QDateTime>
-#include <QFile>
-#include <QProcess>
 #include <QString>
 #include <QTest>
 #include <QTextStream>
@@ -21,8 +18,6 @@
 #include "KoShapeRegistry.h"
 
 #include <KoXmlReader.h>
-
-#include <FlakeDebug.h>
 
 void TestKoShapeRegistry::testGetKoShapeRegistryInstance()
 {

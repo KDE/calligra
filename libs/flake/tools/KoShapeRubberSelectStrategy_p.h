@@ -9,6 +9,8 @@
 
 #include "KoInteractionStrategy_p.h"
 #include "KoSnapGuide.h"
+#include <QPointF>
+#include <QRectF>
 
 class KoShapeRubberSelectStrategyPrivate : public KoInteractionStrategyPrivate
 {

@@ -11,6 +11,8 @@
 #include "flake_export.h"
 #include <kundo2command.h>
 
+class KoShape;
+
 /// A command to add a connection between two shapes
 class FLAKE_EXPORT KoShapeConnectionChangeCommand : public KUndo2Command
 {

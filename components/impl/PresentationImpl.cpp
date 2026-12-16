@@ -18,6 +18,7 @@
 #include <QTextFrame>
 #include <QTextLayout>
 
+#include "KoViewConverter.h"
 #include <KoFindText.h>
 #include <KoPACanvasItem.h>
 #include <KoPAPageBase.h>

@@ -10,6 +10,8 @@
 
 #include "KoCopyController_p.h"
 
+class KoCanvasBase;
+
 KoCutController::KoCutController(KoCanvasBase *canvas, QAction *cutAction)
     : KoCopyController(canvas, cutAction)
 {

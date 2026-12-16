@@ -8,8 +8,6 @@
 #include "KoShapeShearCommand.h"
 #include "KoShape.h"
 
-#include <KLocalizedString>
-
 class KoShapeShearCommandPrivate
 {
 public:

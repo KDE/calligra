@@ -10,7 +10,6 @@
 #include <KoLoadingShapeUpdater.h>
 
 class KoConnectionShape;
-class KoShape;
 
 class KoConnectionShapeLoadingUpdater : public KoLoadingShapeUpdater
 {

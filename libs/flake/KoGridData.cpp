@@ -14,11 +14,12 @@
 
 #include <KoIcon.h>
 
-#include <FlakeDebug.h>
+#include "KoXmlReaderForward.h"
 #include <KLocalizedString>
+#include <KToggleAction>
 #include <QPainter>
 #include <QRectF>
-#include <ktoggleaction.h>
+#include <QWidget>
 
 #define DEFAULT_GRID_SIZE_MM 5.0
 

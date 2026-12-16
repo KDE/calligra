@@ -10,7 +10,6 @@
 #include "KoPathPointMergeCommand.h"
 #include "KoPathShape.h"
 
-#include <FlakeDebug.h>
 #include <QTest>
 
 void TestPointMergeCommand::closeSingleLinePath()

@@ -12,18 +12,17 @@
 #include "KoConnectionShapeLoadingUpdater.h"
 #include "KoPathPoint.h"
 #include "KoPathShapeLoader.h"
-#include "KoShapeBackground.h"
 #include "KoShapeLoadingContext.h"
 #include "KoShapeSavingContext.h"
-#include "KoViewConverter.h"
 #include <KoUnit.h>
 #include <KoXmlNS.h>
 #include <KoXmlReader.h>
 #include <KoXmlWriter.h>
-#include <QPainter>
 #include <QPainterPath>
 
 #include <FlakeDebug.h>
+
+class KoShapeBackground;
 
 KoConnectionShapePrivate::KoConnectionShapePrivate(KoConnectionShape *q)
     : KoParameterShapePrivate(q)

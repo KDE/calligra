@@ -7,7 +7,6 @@
 #include "KoShapeRenameCommand.h"
 
 #include "KoShape.h"
-#include <KLocalizedString>
 #include <QString>
 
 class Q_DECL_HIDDEN KoShapeRenameCommand::Private

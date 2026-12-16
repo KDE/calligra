@@ -11,10 +11,10 @@
 
 #include "KoConnectionShape.h"
 #include "KoConnectionShapeConfigWidget.h"
+#include "KoXmlReader.h"
 
 #include <KLocalizedString>
 #include <KoIcon.h>
-#include <KoShapeLoadingContext.h>
 #include <KoShapeStroke.h>
 #include <KoXmlNS.h>
 

@@ -23,12 +23,15 @@ class KoShapeManager;
 class KoCanvasBase;
 class KoToolBase;
 class KoShape;
-class KoToolManager;
 class KoCanvasController;
 class KoShapeLayer;
 class ToolHelper;
 class CanvasData;
 class KoToolProxy;
+class QCursor;
+class QEvent;
+class QKeyEvent;
+class QWidget;
 
 class Q_DECL_HIDDEN KoToolManager::Private
 {

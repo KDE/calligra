@@ -14,6 +14,8 @@
 
 #include "flake_export.h"
 
+class KoShape;
+
 #define KOCONNECTIONSHAPEID "KoConnectionShape"
 
 class KoConnectionShapePrivate;

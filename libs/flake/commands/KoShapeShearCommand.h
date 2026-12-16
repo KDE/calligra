@@ -10,11 +10,12 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
 class KoShapeShearCommandPrivate;
+template<typename T>
+class QList;
 
 /// The undo / redo command for shape shearing.
 class FLAKE_EXPORT KoShapeShearCommand : public KUndo2Command

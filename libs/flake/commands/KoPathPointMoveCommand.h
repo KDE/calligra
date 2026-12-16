@@ -13,10 +13,11 @@
 
 #include <kundo2command.h>
 
-#include "KoPathPointData.h"
-
 class KoPathPointMoveCommandPrivate;
 class QPointF;
+class KoPathPointData;
+template<typename T>
+class QList;
 
 /// The undo / redo command for path point moving.
 class FLAKE_EXPORT KoPathPointMoveCommand : public KUndo2Command

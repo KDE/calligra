@@ -7,8 +7,6 @@
 #include "KoPathFillRuleCommand.h"
 #include "KoPathShape.h"
 
-#include <KLocalizedString>
-
 class Q_DECL_HIDDEN KoPathFillRuleCommand::Private
 {
 public:

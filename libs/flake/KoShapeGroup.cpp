@@ -7,10 +7,8 @@
 
 #include "KoShapeGroup.h"
 #include "KoInsets.h"
-#include "KoShapeContainerModel.h"
 #include "KoShapeContainer_p.h"
 #include "KoShapeLayer.h"
-#include "KoShapeLoadingContext.h"
 #include "KoShapeRegistry.h"
 #include "KoShapeSavingContext.h"
 #include "KoShapeShadow.h"
@@ -20,8 +18,6 @@
 #include "SimpleShapeContainerModel.h"
 
 #include <FlakeDebug.h>
-
-#include <QPainter>
 
 #include <algorithm>
 

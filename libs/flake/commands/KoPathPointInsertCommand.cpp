@@ -8,7 +8,8 @@
 #include "KoPathPointInsertCommand.h"
 
 #include "KoPathPoint.h"
-#include <KLocalizedString>
+#include "KoPathPointData.h"
+#include "KoPathShape.h"
 #include <KoPathSegment.h>
 
 class KoPathPointInsertCommandPrivate

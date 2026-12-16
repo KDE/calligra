@@ -9,11 +9,12 @@
 #define KOSHAPEDELETECOMMAND_H
 
 #include "flake_export.h"
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
 class KoShapeBasedDocumentBase;
+template<typename T>
+class QList;
 
 /// The undo / redo command for deleting shapes
 class FLAKE_EXPORT KoShapeDeleteCommand : public KUndo2Command

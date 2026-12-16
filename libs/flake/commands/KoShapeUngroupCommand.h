@@ -12,7 +12,9 @@
 
 #include "flake_export.h"
 
-#include <kundo2command.h>
+class KUndo2Command;
+class KoShape;
+class KoShapeContainer;
 
 /// The undo / redo command for ungrouping shapes
 class FLAKE_EXPORT KoShapeUngroupCommand : public KoShapeGroupCommand

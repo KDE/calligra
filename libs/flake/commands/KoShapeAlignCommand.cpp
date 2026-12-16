@@ -7,10 +7,8 @@
 
 #include "KoShapeAlignCommand.h"
 #include "KoShape.h"
-#include "KoShapeGroup.h"
 #include "commands/KoShapeMoveCommand.h"
 
-#include <KLocalizedString>
 // #include <FlakeDebug.h>
 
 class Q_DECL_HIDDEN KoShapeAlignCommand::Private

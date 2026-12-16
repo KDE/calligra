@@ -24,7 +24,6 @@
 #include <QImage>
 #include <QMimeDatabase>
 #include <QMimeType>
-#include <QUuid>
 
 class KoShapeSavingContextPrivate
 {

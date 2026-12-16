@@ -8,7 +8,6 @@
  */
 #include "KoCanvasResourceManager.h"
 
-#include <FlakeDebug.h>
 #include <QVariant>
 
 #include "KoResourceManager_p.h"

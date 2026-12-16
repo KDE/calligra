@@ -24,6 +24,7 @@
 #include <KoIcon.h>
 #include <KoProperties.h>
 
+#include "KoXmlReader.h"
 #include "WebShape.h"
 
 WebShapeFactory::WebShapeFactory()

@@ -13,7 +13,6 @@
 #include "KoFilterEffectStack.h"
 #include "KoInsets.h"
 #include "KoMarker.h"
-#include "KoMarkerSharedLoadingData.h"
 #include "KoOdfWorkaround.h"
 #include "KoPathPoint.h"
 #include "KoPathSegment.h"
@@ -25,7 +24,6 @@
 #include "KoShapeShadow.h"
 #include "KoShapeStroke.h"
 #include "KoShapeStrokeModel.h"
-#include "KoViewConverter.h"
 
 #include <KoGenStyle.h>
 #include <KoOdfLoadingContext.h>
@@ -36,10 +34,12 @@
 #include <KoXmlWriter.h>
 
 #include <FlakeDebug.h>
-#include <QPainter>
 #include <QPainterPath>
+#include <QPen>
 
-#include <qnumeric.h> // for qIsNaN
+class KoViewConverter;
+class QPainter;
+
 static bool qIsNaNPoint(const QPointF &p)
 {
     return qIsNaN(p.x()) || qIsNaN(p.y());

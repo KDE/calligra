@@ -18,13 +18,14 @@
 
 #include "flake_export.h"
 #include <QGradientStops>
-#include <QSharedPointer>
+
+template<class T>
+class QSharedPointer;
 
 class SvgSavingContext;
 class KoShape;
 class KoPatternBackground;
 class QTransform;
-class QGradient;
 
 /// Helper class to save svg styles
 class FLAKE_EXPORT SvgStyleWriter

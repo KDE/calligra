@@ -12,7 +12,8 @@
 
 #include "flake_export.h"
 
-#include <QList>
+template<typename T>
+class QList;
 
 class KoShape;
 class KoShapeBasedDocumentBasePrivate;

@@ -12,9 +12,9 @@
 #include <KoShape.h>
 
 #include <QList>
-#include <QPointF>
 
 class KoShapeContainer;
+class QPointF;
 
 /**
  * The interface for the container model.

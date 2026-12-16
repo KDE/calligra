@@ -9,12 +9,8 @@
 
 #include "KoShapeContainer.h"
 
-#include <QList>
-
 #include "flake_export.h"
 
-class KoShapeSavingContext;
-class KoShapeLoadingContext;
 class KoShapeGroupPrivate;
 
 /**

@@ -8,11 +8,12 @@
 #define KOSHAPEUNCLIPCOMMAND_H
 
 #include "flake_export.h"
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
 class KoShapeBasedDocumentBase;
+template<typename T>
+class QList;
 
 /// The undo / redo command for removing the shape clip path
 class FLAKE_EXPORT KoShapeUnclipCommand : public KUndo2Command

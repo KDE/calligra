@@ -7,9 +7,11 @@
 
 #include "KoPathPointRemoveCommand.h"
 #include "KoPathPoint.h"
+#include "KoPathPointData.h"
 #include "KoShapeController.h"
 #include "KoSubpathRemoveCommand.h"
-#include <KLocalizedString>
+
+class KoShape;
 
 class KoPathPointRemoveCommandPrivate
 {

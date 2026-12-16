@@ -10,11 +10,9 @@
 
 #include "KoCanvasBase.h"
 #include "KoShape.h"
-#include "KoShapeContainer.h"
 #include "KoShapeGroup.h"
 #include "KoShapeManager.h"
 #include "KoShapeManagerPaintingStrategy.h"
-#include "KoShapeStrokeModel.h"
 #include "KoViewConverter.h"
 
 #include <KoUnit.h>

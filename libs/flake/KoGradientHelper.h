@@ -10,8 +10,6 @@
 #include <QBrush>
 #include <flake_export.h>
 
-class QGradient;
-
 namespace KoGradientHelper
 {
 /// creates default gradient

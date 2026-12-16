@@ -19,13 +19,10 @@
 #include <KoProperties.h>
 #include <KoStyleStack.h>
 
+#include "KoXmlReaderForward.h"
 #include <KPluginFactory>
 #include <QMutex>
-#include <QMutexLocker>
-#include <QPluginLoader>
 #include <QPointer>
-
-#include <FlakeDebug.h>
 
 class Q_DECL_HIDDEN KoShapeFactoryBase::Private
 {

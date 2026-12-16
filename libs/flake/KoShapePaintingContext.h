@@ -7,10 +7,6 @@
 #ifndef KOSHAPEPAINTINGCONTEXT_H
 #define KOSHAPEPAINTINGCONTEXT_H
 
-#include <QSet>
-#include <QString>
-#include <QVariant>
-
 #include "flake_export.h"
 
 class KoCanvasBase;

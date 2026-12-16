@@ -16,6 +16,8 @@
 
 #include <algorithm>
 
+class KoShapeContainer;
+
 TestShapeGroupCommand::TestShapeGroupCommand()
     : toplevelGroup(nullptr)
     , sublevelGroup(nullptr)

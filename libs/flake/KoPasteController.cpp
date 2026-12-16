@@ -7,10 +7,6 @@
 #include "KoPasteController.h"
 #include "KoPasteController_p.h"
 
-#include <KoCanvasBase.h>
-#include <KoToolProxy.h>
-
-#include <FlakeDebug.h>
 #include <QAction>
 
 KoPasteController::KoPasteController(KoCanvasBase *canvas, QAction *pasteAction)

@@ -5,6 +5,7 @@
  */
 
 #include "KoInputDeviceHandlerRegistry.h"
+#include "KoInputDeviceHandler.h"
 
 #include <QGlobalStatic>
 

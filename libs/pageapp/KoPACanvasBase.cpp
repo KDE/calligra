@@ -16,6 +16,7 @@
 #include "KoPAPageBase.h"
 #include "KoPAPageProvider.h"
 #include "KoPAViewBase.h"
+#include "KoViewConverter.h"
 
 class Q_DECL_HIDDEN KoPACanvasBase::Private
 {

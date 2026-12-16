@@ -10,6 +10,7 @@
 
 #include "KoShapeBackground.h"
 #include "flake_export.h"
+#include <QtGlobal>
 
 class QImage;
 

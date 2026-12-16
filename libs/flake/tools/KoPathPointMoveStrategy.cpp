@@ -10,10 +10,12 @@
 #include "KoInteractionStrategy_p.h"
 
 #include "KoCanvasBase.h"
+#include "KoPathPointData.h"
 #include "KoPathTool.h"
 #include "KoPathToolSelection.h"
 #include "KoSnapGuide.h"
 #include "commands/KoPathPointMoveCommand.h"
+#include <QPointF>
 #include <kundo2commandutils.h>
 
 KoPathPointMoveStrategy::KoPathPointMoveStrategy(KoPathTool *tool, const QPointF &pos)

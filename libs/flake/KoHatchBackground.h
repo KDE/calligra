@@ -11,6 +11,7 @@
 #include "KoColorBackground.h"
 
 class KoHatchBackgroundPrivate;
+class KoShapeSavingContext;
 
 /**
  * A hatch shape background

@@ -13,6 +13,8 @@
 
 class KoShape;
 class QTransform;
+template<typename T>
+class QList;
 
 /**
  * A command to transform a selection of shapes with the same transformation.

@@ -8,9 +8,6 @@
 #include "TestAllowedInteraction.h"
 #include <MockShapes.h>
 
-#include <FlakeDebug.h>
-#include <KoSelection.h>
-
 #include <QTest>
 
 void TestAllowedInteraction::testVisible()

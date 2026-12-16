@@ -8,10 +8,11 @@
 #define KOPATHREVERSECOMMAND_H
 
 #include "flake_export.h"
-#include <QList>
 #include <kundo2command.h>
 
 class KoPathShape;
+template<typename T>
+class QList;
 
 /// The undo / redo command for reversing path directions
 class FLAKE_EXPORT KoPathReverseCommand : public KUndo2Command

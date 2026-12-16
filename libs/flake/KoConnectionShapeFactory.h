@@ -11,8 +11,6 @@
 
 #include <KoShapeFactoryBase.h>
 
-class KoShape;
-
 class KoConnectionShapeFactory : public KoShapeFactoryBase
 {
     Q_OBJECT

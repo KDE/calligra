@@ -9,6 +9,9 @@
 #include "KoCopyController.h"
 #include "flake_export.h"
 
+class KoCanvasBase;
+class QAction;
+
 /**
  * This class takes care of the cut actions integration into flake.
  * Whenever the copy (KStandardAction::Cut) action is triggered the controller

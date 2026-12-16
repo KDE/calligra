@@ -8,12 +8,8 @@
 
 #include "KoShapeLoadingContext.h"
 #include "KoDocumentResourceManager.h"
-#include "KoImageCollection.h"
 #include "KoLoadingShapeUpdater.h"
 #include "KoMarkerCollection.h"
-#include "KoShape.h"
-#include "KoShapeBasedDocumentBase.h"
-#include "KoShapeContainer.h"
 #include "KoSharedLoadingData.h"
 
 #include <FlakeDebug.h>

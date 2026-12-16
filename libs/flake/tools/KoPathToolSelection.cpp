@@ -15,7 +15,6 @@
 #include <KoPathPoint.h>
 #include <KoPathPointData.h>
 #include <KoShapeController.h>
-#include <KoViewConverter.h>
 #include <QPainter>
 
 #include <algorithm>

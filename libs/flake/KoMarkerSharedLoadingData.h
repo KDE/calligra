@@ -9,7 +9,8 @@
 
 #include "KoSharedLoadingData.h"
 
-#include <QHash>
+template<typename Key, typename T>
+class QHash;
 
 #define MARKER_SHARED_LOADING_ID "KoMarkerShareadLoadingId"
 

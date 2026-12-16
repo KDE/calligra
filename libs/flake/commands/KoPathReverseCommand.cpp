@@ -6,7 +6,6 @@
 
 #include "KoPathReverseCommand.h"
 #include "KoPathShape.h"
-#include <KLocalizedString>
 
 class Q_DECL_HIDDEN KoPathReverseCommand::Private
 {

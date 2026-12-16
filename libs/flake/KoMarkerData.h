@@ -7,9 +7,8 @@
 #ifndef KOMARKERDATA_H
 #define KOMARKERDATA_H
 
-#include <QtGlobal>
-
 #include "flake_export.h"
+#include <QtGlobal>
 
 class KoGenStyle;
 class KoMarker;

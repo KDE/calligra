@@ -22,6 +22,8 @@
 
 #include <FlakeDebug.h>
 
+class KoProperties;
+
 KoCreateShapeStrategy::KoCreateShapeStrategy(KoCreateShapesTool *tool, const QPointF &clicked)
     : KoShapeRubberSelectStrategy(tool, clicked, tool->canvas()->snapToGrid())
 {

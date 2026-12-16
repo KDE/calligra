@@ -9,7 +9,6 @@
 #include "KoOdfWorkaround.h"
 #include "KoPathShape.h"
 #include "KoPathShapeLoader.h"
-#include "KoShapeLoadingContext.h"
 #include "KoShapeSavingContext.h"
 #include <KoGenStyle.h>
 #include <KoGenStyles.h>

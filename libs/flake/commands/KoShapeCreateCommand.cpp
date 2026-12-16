@@ -10,8 +10,6 @@
 #include "KoShapeBasedDocumentBase.h"
 #include "KoShapeContainer.h"
 
-#include <KLocalizedString>
-
 class Q_DECL_HIDDEN KoShapeCreateCommand::Private
 {
 public:

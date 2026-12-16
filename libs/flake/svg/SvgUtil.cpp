@@ -13,9 +13,6 @@
 #include <QRectF>
 #include <QRegularExpression>
 #include <QString>
-#include <QStringList>
-
-#include <math.h>
 
 #define DPI 72.0
 

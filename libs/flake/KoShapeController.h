@@ -11,7 +11,6 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <QMetaType>
 
 class KoCanvasBase;
@@ -19,6 +18,8 @@ class KoShape;
 class KoShapeBasedDocumentBase;
 class KUndo2Command;
 class KoDocumentResourceManager;
+template<typename T>
+class QList;
 
 /**
  * Class used by tools to maintain the list of shapes.

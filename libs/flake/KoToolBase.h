@@ -11,7 +11,6 @@
 #include <QList>
 #include <QObject>
 #include <QPointer>
-#include <QSet>
 
 #include "flake_export.h"
 
@@ -23,7 +22,6 @@ class KoToolSelection;
 class KoToolBasePrivate;
 class KoShapeBasedDocumentBase;
 
-class QAction;
 class QAction;
 class QKeyEvent;
 class QWidget;
@@ -37,6 +35,8 @@ class QDragMoveEvent;
 class QDragLeaveEvent;
 class QDropEvent;
 class QTouchEvent;
+template<class T>
+class QSet;
 
 /**
  * Abstract base class for all tools. Tools can create or manipulate

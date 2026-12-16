@@ -11,8 +11,6 @@
 #include <QList>
 #include <QTransform>
 
-#include <FlakeDebug.h>
-
 class Q_DECL_HIDDEN KoShapeTransformCommand::Private
 {
 public:

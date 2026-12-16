@@ -6,6 +6,8 @@
 
 #include "KoShapeConfigWidgetBase.h"
 
+class KoCanvasResourceManager;
+
 KoShapeConfigWidgetBase::KoShapeConfigWidgetBase()
     : m_resourceManager(nullptr)
 {

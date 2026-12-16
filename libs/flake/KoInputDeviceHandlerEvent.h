@@ -12,6 +12,7 @@
 #include <QInputEvent>
 
 class KoPointerEvent;
+class QInputDevice;
 
 /**
  * Base class for events from custom input devices.

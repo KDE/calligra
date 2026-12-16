@@ -6,7 +6,6 @@
  */
 
 #include "KoPathControlPointMoveCommand.h"
-#include <KLocalizedString>
 #include <math.h>
 
 namespace

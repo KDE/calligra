@@ -6,8 +6,6 @@
 
 #include "KoToolFactoryBase.h"
 
-#include "KoToolBase.h"
-
 #include <QKeySequence>
 
 class Q_DECL_HIDDEN KoToolFactoryBase::Private

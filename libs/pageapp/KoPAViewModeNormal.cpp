@@ -14,6 +14,7 @@
 #include "KoPAMasterPage.h"
 #include "KoPAPage.h"
 #include "KoPAViewBase.h"
+#include "KoViewConverter.h"
 #include "commands/KoPAChangePageLayoutCommand.h"
 #include <KoGridData.h>
 #include <KoGuidesData.h>

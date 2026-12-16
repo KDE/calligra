@@ -14,9 +14,8 @@
 
 #include <memory>
 
-#include <kundo2stack.h>
-
 #include "flake_export.h"
+#include <kundo2command.h>
 
 class QGraphicsObject;
 class KoUnit;
@@ -34,7 +33,6 @@ class KoGuidesData;
 class QWidget;
 class QCursor;
 class QObject;
-class QPointF;
 class QRectF;
 
 /**

@@ -9,7 +9,6 @@
 #include "KoToolBase_p.h"
 
 #include "KoCanvasBase.h"
-#include "KoCanvasResourceManager.h"
 #include "KoDocumentResourceManager.h"
 #include "KoPointerEvent.h"
 #include "KoShapeBasedDocumentBase.h"
@@ -17,13 +16,7 @@
 #include "KoToolSelection.h"
 #include "KoViewConverter.h"
 
-#include <KActionCollection>
-#include <KLocalizedString>
-
 #include <QAction>
-#include <QDomDocument>
-#include <QDomElement>
-#include <QFile>
 #include <QWidget>
 
 KoToolBase::KoToolBase(KoCanvasBase *canvas)

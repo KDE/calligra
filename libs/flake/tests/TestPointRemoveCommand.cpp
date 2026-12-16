@@ -11,7 +11,10 @@
 #include <MockShapes.h>
 #include <QPainterPath>
 
+#include "KoPathPointData.h"
 #include <QTest>
+
+class KoPathPoint;
 
 void TestPointRemoveCommand::redoUndoPointRemove()
 {

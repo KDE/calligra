@@ -8,12 +8,11 @@
 #include "KoShapeContainerDefaultModel.h"
 #include "KoShapeContainerModel.h"
 #include "KoShapeContainer_p.h"
-#include "KoShapeSavingContext.h"
 #include "KoShapeStrokeModel.h"
+#include "KoViewConverter.h"
 
 #include <QPainter>
 #include <QPainterPath>
-#include <QPointF>
 
 #include <algorithm>
 

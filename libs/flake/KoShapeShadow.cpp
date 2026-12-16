@@ -12,9 +12,7 @@
 #include "KoPathShape.h"
 #include "KoShape.h"
 #include "KoShapeGroup.h"
-#include "KoShapeSavingContext.h"
 #include "KoShapeStrokeModel.h"
-#include <FlakeDebug.h>
 #include <KoGenStyle.h>
 #include <KoViewConverter.h>
 #include <QAtomicInt>

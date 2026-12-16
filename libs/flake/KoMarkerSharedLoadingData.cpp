@@ -6,6 +6,7 @@
 
 #include "KoMarkerSharedLoadingData.h"
 
+#include <QHash>
 #include <QString>
 
 class KoMarkerSharedLoadingData::Private

@@ -11,7 +11,6 @@
 
 #include "KoTextShapeDataBase.h"
 #include "flake_export.h"
-#include <qnamespace.h>
 
 #include <QSharedPointer>
 

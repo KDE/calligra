@@ -17,6 +17,12 @@
 
 #include "KoMarkerData.h"
 #include "KoTosContainer.h"
+#include "KoXmlReaderForward.h"
+
+class KoShapeLoadingContext;
+class KoShapeSavingContext;
+class KoViewConverter;
+class QPainter;
 
 #define KoPathShapeId "KoPathShape"
 

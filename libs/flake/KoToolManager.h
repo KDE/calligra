@@ -27,8 +27,6 @@ class KoShapeLayer;
 class ToolHelper;
 class QKeySequence;
 
-class QCursor;
-
 /**
  * This class serves as a QAction-like control object for activation of a tool.
  *

@@ -8,6 +8,8 @@
 
 #include "KoShapeContainer.h"
 
+class QPointF;
+
 KoShapeContainerModel::KoShapeContainerModel() = default;
 
 KoShapeContainerModel::~KoShapeContainerModel() = default;

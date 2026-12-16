@@ -8,7 +8,9 @@
 
 #include "KoPathPointMoveCommand.h"
 #include "KoPathPoint.h"
-#include <KLocalizedString>
+#include "KoPathPointData.h"
+#include "KoPathShape.h"
+#include <QList>
 
 namespace
 {

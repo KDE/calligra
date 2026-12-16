@@ -10,13 +10,9 @@
 
 #include <QStandardPaths>
 
-#include "KoCanvasBase.h"
-#include "KoCanvasController.h"
 #include "KoPointerEvent.h"
 #include "KoZoomStrategy.h"
 #include "KoZoomToolWidget.h"
-
-#include <FlakeDebug.h>
 
 KoZoomTool::KoZoomTool(KoCanvasBase *canvas)
     : KoInteractionTool(canvas)

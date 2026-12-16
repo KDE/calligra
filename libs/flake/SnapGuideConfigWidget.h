@@ -12,7 +12,6 @@
 #include <QWidget>
 
 class KoSnapGuide;
-class QShowEvent;
 
 class SnapGuideConfigWidget : public QWidget
 {

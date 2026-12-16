@@ -7,9 +7,6 @@
 
 #include "KoShapeBackgroundCommand.h"
 #include "KoShape.h"
-#include "KoShapeBackground.h"
-
-#include <KLocalizedString>
 
 class Q_DECL_HIDDEN KoShapeBackgroundCommand::Private
 {

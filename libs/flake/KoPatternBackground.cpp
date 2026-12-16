@@ -11,7 +11,6 @@
 #include "KoShapeSavingContext.h"
 #include <KoGenStyle.h>
 #include <KoGenStyles.h>
-#include <KoOdfGraphicStyles.h>
 #include <KoOdfLoadingContext.h>
 #include <KoOdfStylesReader.h>
 #include <KoStyleStack.h>
@@ -19,9 +18,6 @@
 #include <KoViewConverter.h>
 #include <KoXmlNS.h>
 
-#include <FlakeDebug.h>
-
-#include <QBrush>
 #include <QPainter>
 #include <QPainterPath>
 

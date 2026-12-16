@@ -7,7 +7,6 @@
 #include "SvgPatternHelper.h"
 #include "SvgUtil.h"
 
-#include <KoShape.h>
 #include <KoShapePainter.h>
 #include <KoViewConverter.h>
 

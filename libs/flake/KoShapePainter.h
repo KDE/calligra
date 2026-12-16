@@ -10,7 +10,6 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <QRectF>
 
 class KoShape;
@@ -18,6 +17,8 @@ class KoViewConverter;
 class KoShapeManagerPaintingStrategy;
 class QPainter;
 class QImage;
+template<typename T>
+class QList;
 
 /**
  * A utility class to paint a subset of shapes onto a QPainter.

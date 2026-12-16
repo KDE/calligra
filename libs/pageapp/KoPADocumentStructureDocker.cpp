@@ -49,6 +49,7 @@
 #include <QToolButton>
 #include <QVBoxLayout>
 
+#include <QContextMenuEvent>
 #include <algorithm>
 
 enum ButtonIds {

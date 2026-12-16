@@ -11,17 +11,10 @@
 #include <KoShape.h>
 #include <KoShapeManager.h>
 #include <KoViewConverter.h>
-#include <QHash>
-#include <QLine>
-#include <QLineF>
 #include <QList>
-#include <QMap>
 #include <QPainter>
 #include <QPen>
 #include <QWidget>
-#include <QtAlgorithms>
-
-#include <FlakeDebug.h>
 
 int compare(const QPair<QPointF, KoShape *> &a, const QPair<QPointF, KoShape *> &b)
 {

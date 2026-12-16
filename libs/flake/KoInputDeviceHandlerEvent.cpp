@@ -8,6 +8,8 @@
 #include "KoPointerEvent.h"
 #include <QApplication>
 
+class QInputDevice;
+
 class Q_DECL_HIDDEN KoInputDeviceHandlerEvent::Private
 {
 public:

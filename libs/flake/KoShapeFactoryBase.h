@@ -12,11 +12,9 @@
 #include <QList>
 #include <QObject>
 #include <QString>
-#include <QStringList>
 
+#include "KoXmlReaderForward.h"
 #include "flake_export.h"
-
-#include <KoXmlReader.h>
 
 class KoShape;
 class KoProperties;

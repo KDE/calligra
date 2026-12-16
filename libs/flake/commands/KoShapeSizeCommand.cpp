@@ -7,7 +7,6 @@
 
 #include "KoShapeSizeCommand.h"
 
-#include <KLocalizedString>
 #include <KoShape.h>
 
 class Q_DECL_HIDDEN KoShapeSizeCommand::Private

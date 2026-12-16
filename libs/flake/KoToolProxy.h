@@ -14,7 +14,6 @@
 #include <QObject>
 
 class QAction;
-class QAction;
 class QMouseEvent;
 class QKeyEvent;
 class QWheelEvent;
@@ -31,6 +30,7 @@ class QDropEvent;
 class QTouchEvent;
 class QPainter;
 class QPointF;
+class QEvent;
 
 /**
  * Tool proxy object which allows an application to address the current tool.

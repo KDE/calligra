@@ -18,8 +18,6 @@
 #include <KoOdfPaste.h>
 #include <KoOdfReadStore.h>
 
-#include <KLocalizedString>
-
 class KoShapeUnclipCommand::Private : public KoOdfPaste
 {
 public:

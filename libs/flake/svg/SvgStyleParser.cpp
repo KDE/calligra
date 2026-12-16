@@ -17,7 +17,6 @@
 
 #include <QColor>
 #include <QGradientStops>
-#include <QStringList>
 
 class Q_DECL_HIDDEN SvgStyleParser::Private
 {

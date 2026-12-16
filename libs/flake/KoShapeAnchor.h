@@ -15,7 +15,6 @@ class KoShape;
 class KoXmlElement;
 class KoShapeLoadingContext;
 class KoShapeSavingContext;
-class KoShapeAnchorPrivate;
 
 class QTextDocument;
 class QPointF;

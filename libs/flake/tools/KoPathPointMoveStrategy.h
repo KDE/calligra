@@ -14,6 +14,7 @@
 #include <memory>
 
 class KoPathTool;
+class KUndo2Command;
 
 /**
  * @brief Strategy for moving points of a path shape.

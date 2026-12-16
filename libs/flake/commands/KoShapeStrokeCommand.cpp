@@ -11,8 +11,6 @@
 #include "KoShape.h"
 #include "KoShapeStrokeModel.h"
 
-#include <KLocalizedString>
-
 class Q_DECL_HIDDEN KoShapeStrokeCommand::Private
 {
 public:

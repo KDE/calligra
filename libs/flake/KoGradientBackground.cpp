@@ -13,11 +13,8 @@
 #include <KoStyleStack.h>
 #include <KoXmlNS.h>
 
-#include <FlakeDebug.h>
-
 #include <QBrush>
 #include <QPainter>
-#include <QSharedPointer>
 
 class KoGradientBackgroundPrivate : public KoShapeBackgroundPrivate
 {

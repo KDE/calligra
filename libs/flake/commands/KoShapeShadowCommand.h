@@ -8,11 +8,12 @@
 #define KOSHAPESHADOWCOMMAND_H
 
 #include "flake_export.h"
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
 class KoShapeShadow;
+template<typename T>
+class QList;
 
 /// The undo / redo command for setting the shape shadow
 class FLAKE_EXPORT KoShapeShadowCommand : public KUndo2Command

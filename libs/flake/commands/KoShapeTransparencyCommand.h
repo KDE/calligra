@@ -9,10 +9,11 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
+template<typename T>
+class QList;
 
 /// The undo / redo command for setting the shape transparency
 class FLAKE_EXPORT KoShapeTransparencyCommand : public KUndo2Command

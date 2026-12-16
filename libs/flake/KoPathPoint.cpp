@@ -9,13 +9,11 @@
 #include "KoPathPoint.h"
 #include "KoPathShape.h"
 
-#include <FlakeDebug.h>
 #include <QPainter>
 #include <QPointF>
 
 #include <math.h>
 
-#include <qnumeric.h> // for qIsNaN
 static bool qIsNaNPoint(const QPointF &p)
 {
     return qIsNaN(p.x()) || qIsNaN(p.y());

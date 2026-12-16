@@ -19,6 +19,7 @@
 #include "MusicToolFactory.h"
 #include "SimpleEntryToolFactory.h"
 
+#include "KoXmlReader.h"
 #include "MusicShapeFactory.h"
 
 K_PLUGIN_FACTORY_WITH_JSON(MusicShapePluginFactory, "calligra_shape_music.json", registerPlugin<MusicShapePlugin>();)

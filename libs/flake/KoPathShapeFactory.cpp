@@ -9,7 +9,6 @@
 #include "KoImageCollection.h"
 #include "KoMarkerCollection.h"
 #include "KoPathShape.h"
-#include "KoShapeLoadingContext.h"
 #include "KoShapeStroke.h"
 #include <KoIcon.h>
 

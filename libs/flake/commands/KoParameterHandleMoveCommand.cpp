@@ -8,7 +8,6 @@
 
 #include "KoParameterHandleMoveCommand.h"
 #include "KoParameterShape.h"
-#include <KLocalizedString>
 
 KoParameterHandleMoveCommand::KoParameterHandleMoveCommand(KoParameterShape *shape,
                                                            int handleId,

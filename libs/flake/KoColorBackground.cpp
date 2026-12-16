@@ -15,6 +15,8 @@
 #include <QColor>
 #include <QPainter>
 
+class KoShapeBackgroundPrivate;
+
 KoColorBackground::KoColorBackground()
     : KoShapeBackground(*(new KoColorBackgroundPrivate()))
 {

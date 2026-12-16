@@ -15,7 +15,6 @@
 #include <QObject>
 
 #include <QPoint>
-#include <QPointF>
 #include <QSize>
 
 class KActionCollection;

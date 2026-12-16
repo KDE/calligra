@@ -15,7 +15,6 @@
 #include "KoShapeManager.h"
 
 #include <float.h>
-#include <math.h>
 
 const int InvalidConnectionPointId = INT_MIN;
 

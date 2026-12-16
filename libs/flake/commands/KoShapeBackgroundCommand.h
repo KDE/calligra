@@ -10,12 +10,14 @@
 
 #include "flake_export.h"
 
-#include <QList>
-#include <QSharedPointer>
 #include <kundo2command.h>
 
 class KoShape;
 class KoShapeBackground;
+template<class T>
+class QSharedPointer;
+template<typename T>
+class QList;
 
 /// The undo / redo command for setting the shape background
 class FLAKE_EXPORT KoShapeBackgroundCommand : public KUndo2Command

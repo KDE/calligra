@@ -11,9 +11,9 @@
 #include "KoImageCollection.h"
 
 #include <FlakeDebug.h>
-#include <QApplication>
 #include <QBuffer>
 #include <QCryptographicHash>
+#include <QDir>
 #include <QFileInfo>
 #include <QImageWriter>
 #include <QTemporaryFile>

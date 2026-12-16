@@ -10,10 +10,11 @@
 #include "../tools/KoPathTool.h"
 #include "../tools/KoPathToolSelection.h"
 #include <MockShapes.h>
-#include <QPainterPath>
 #include <QTest>
 
 #include <algorithm>
+
+class KoPathPoint;
 
 void TestPathTool::koPathPointSelection_selectedSegmentsData()
 {

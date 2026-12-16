@@ -39,6 +39,7 @@
 #include <KoSelection.h>
 #include <KoShapeManager.h>
 #include <KoToolManager.h>
+#include <QKeyEvent>
 
 // This class is needed so that the menu returns a sizehint based on the layout and not on the number (0) of menu items
 class DialogMenu : public QMenu

@@ -10,11 +10,12 @@
 
 #include "flake_export.h"
 
-#include <QPointF>
-#include <QVector>
 #include <kundo2command.h>
 
 class KoShape;
+class QPointF;
+template<typename T>
+class QList;
 
 /// The undo / redo command for shape moving.
 class FLAKE_EXPORT KoShapeMoveCommand : public KUndo2Command

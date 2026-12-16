@@ -8,13 +8,15 @@
 #include "TestShapeAt.h"
 #include <MockShapes.h>
 
-#include <FlakeDebug.h>
 #include <KoSelection.h>
 #include <KoShapeManager.h>
 #include <KoShapeShadow.h>
 #include <KoShapeStroke.h>
 
+#include "KoInsets.h"
 #include <QTest>
+
+class KoShape;
 
 void TestShapeAt::test()
 {

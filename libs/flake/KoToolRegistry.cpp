@@ -7,17 +7,13 @@
 
 #include "KoToolRegistry.h"
 
-#include <FlakeDebug.h>
 #include <KConfigGroup>
 #include <KSharedConfig>
 
 #include "KoToolManager.h"
-#include "tools/KoCreateShapesTool.h"
 #include "tools/KoCreateShapesToolFactory.h"
-#include "tools/KoPanTool.h"
 #include "tools/KoPanToolFactory.h"
 #include "tools/KoPathToolFactory.h"
-#include "tools/KoZoomTool.h"
 #include "tools/KoZoomToolFactory.h"
 #include <KoPluginLoader.h>
 

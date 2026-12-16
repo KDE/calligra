@@ -8,9 +8,7 @@
  */
 #include "KoDocumentResourceManager.h"
 
-#include <FlakeDebug.h>
 #include <QVariant>
-#include <kundo2stack.h>
 
 #include "KoResourceManager_p.h"
 #include "KoShape.h"

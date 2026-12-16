@@ -12,7 +12,6 @@
 #include <QWidget>
 
 #include <FlakeDebug.h>
-#include <KLocalizedString>
 
 #include <KoOdfLoadingContext.h>
 #include <KoOdfReadStore.h>
@@ -21,13 +20,13 @@
 #include "KoCanvasController.h"
 #include "KoDocumentResourceManager.h"
 #include "KoShape.h"
-#include "KoShapeBasedDocumentBase.h"
 #include "KoShapeController.h"
 #include "KoShapeLayer.h"
 #include "KoShapeLoadingContext.h"
 #include "KoShapeManager.h"
 #include "KoShapeRegistry.h"
-#include "commands/KoShapeCreateCommand.h"
+#include "KoViewConverter.h"
+#include "kundo2magicstring.h"
 
 class Q_DECL_HIDDEN KoShapePaste::Private
 {

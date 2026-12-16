@@ -8,7 +8,6 @@
 
 #include "TestShapePainting.h"
 
-#include "KoShapeContainer.h"
 #include "KoShapeManager.h"
 #include "KoShapePaintingContext.h"
 
@@ -16,6 +15,7 @@
 
 #include <QTest>
 
+#include "KoViewConverter.h"
 #include <algorithm>
 
 void TestShapePainting::testPaintShape()

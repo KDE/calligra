@@ -44,6 +44,7 @@
 #include <QToolButton>
 #include <kundo2command.h>
 
+#include "KoViewConverter.h"
 #include <float.h>
 #include <math.h>
 

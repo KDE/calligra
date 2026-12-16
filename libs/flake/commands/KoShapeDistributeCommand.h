@@ -10,10 +10,11 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
+template<typename T>
+class QList;
 
 /// The undo / redo command for distributing shapes
 class FLAKE_EXPORT KoShapeDistributeCommand : public KUndo2Command

@@ -8,13 +8,14 @@
 #ifndef KOPATHPOINTREMOVECOMMAND_H
 #define KOPATHPOINTREMOVECOMMAND_H
 
-#include "KoPathPointData.h"
 #include "flake_export.h"
-#include <QList>
 #include <kundo2command.h>
 
 class KoShapeController;
 class KoPathPointRemoveCommandPrivate;
+class KoPathPointData;
+template<typename T>
+class QList;
 
 /// The undo / redo command for removing path points.
 class FLAKE_EXPORT KoPathPointRemoveCommand : public KUndo2Command

@@ -20,8 +20,6 @@
 #include "KoOdfWorkaround.h"
 #include "KoPathShape.h"
 #include "KoPatternBackground.h"
-#include "KoPointerEvent.h"
-#include "KoSelection.h"
 #include "KoShapeAnchor.h"
 #include "KoShapeApplicationData.h"
 #include "KoShapeBackground.h"
@@ -59,7 +57,6 @@
 #include <QPainter>
 #include <QPainterPath>
 #include <QRegularExpression>
-#include <QVariant>
 
 #include "KoOdfGradientBackground.h"
 #include <limits>

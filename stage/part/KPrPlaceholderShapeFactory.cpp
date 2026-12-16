@@ -26,6 +26,7 @@
 #include <KoXmlNS.h>
 
 #include "KPrPlaceholderShape.h"
+#include "KoXmlReader.h"
 #include "StageDebug.h"
 
 KPrPlaceholderShapeFactory::KPrPlaceholderShapeFactory()

@@ -6,7 +6,6 @@
 
 #include "KoDockRegistry.h"
 
-#include <QDebug>
 #include <QFontDatabase>
 #include <QGlobalStatic>
 

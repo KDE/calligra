@@ -35,6 +35,7 @@
 #include <QPainterPath>
 #include <QTimer>
 
+#include "KoViewConverter.h"
 #include <algorithm>
 
 void KoShapeManager::Private::updateTree()

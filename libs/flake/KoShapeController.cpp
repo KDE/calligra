@@ -25,11 +25,10 @@
 #include "commands/KoShapeDeleteCommand.h"
 #include <KoUnit.h>
 
-#include <QObject>
-
 #include <KLocalizedString>
-#include <kpagedialog.h>
 
+#include <KPageDialog>
+#include <QDialog>
 #include <algorithm>
 
 class KoShapeController::Private

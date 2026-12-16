@@ -10,9 +10,7 @@
 #include "KoSnapGuide.h"
 
 #include <QLineF>
-#include <QVector>
 
-class TestSnapStrategy;
 class KoPathPoint;
 class KoSnapProxy;
 class KoViewConverter;

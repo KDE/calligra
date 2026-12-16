@@ -8,7 +8,8 @@
 #define KOSNAPDATA_H
 
 #include <KoPathSegment.h>
-#include <QVector>
+#include <QList>
+#include <QtContainerFwd>
 #include <flake_export.h>
 
 /**

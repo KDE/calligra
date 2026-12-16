@@ -11,8 +11,6 @@
 #include "KoShapeBasedDocumentBase.h"
 #include "KoShapeContainer.h"
 
-#include <KLocalizedString>
-
 class Q_DECL_HIDDEN KoShapeClipCommand::Private
 {
 public:

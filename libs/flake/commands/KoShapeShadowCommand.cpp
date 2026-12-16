@@ -8,8 +8,6 @@
 #include "KoShape.h"
 #include "KoShapeShadow.h"
 
-#include <KLocalizedString>
-
 class Q_DECL_HIDDEN KoShapeShadowCommand::Private
 {
 public:

@@ -6,10 +6,7 @@
  */
 
 #include "KoPathShapeMarkerCommand.h"
-#include "KoMarker.h"
 #include "KoPathShape.h"
-
-#include <KLocalizedString>
 
 KoPathShapeMarkerCommand::KoPathShapeMarkerCommand(const QList<KoPathShape *> &shapes,
                                                    KoMarker *marker,

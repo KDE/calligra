@@ -8,11 +8,16 @@
 #ifndef KOCANVASCONTROLLERWIDGETVIEWPORT_P_H
 #define KOCANVASCONTROLLERWIDGETVIEWPORT_P_H
 
-#include "KoCanvasControllerWidget.h"
-
 #include <QWidget>
 
-class Viewport;
+class KoCanvasControllerWidget;
+class KoShape;
+class QDragEnterEvent;
+class QDragLeaveEvent;
+class QDragMoveEvent;
+class QDropEvent;
+class QPaintEvent;
+class QPainter;
 
 class Viewport : public QWidget
 {

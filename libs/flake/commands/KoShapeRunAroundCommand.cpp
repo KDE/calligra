@@ -7,8 +7,6 @@
 #include "KoShapeRunAroundCommand.h"
 
 #include "KoShape.h"
-#include <KLocalizedString>
-#include <QString>
 
 class Q_DECL_HIDDEN KoShapeRunAroundCommand::Private
 {

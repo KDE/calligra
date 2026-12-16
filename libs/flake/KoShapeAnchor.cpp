@@ -16,13 +16,8 @@
 #include <KoShapeSavingContext.h>
 #include <KoXmlNS.h>
 #include <KoXmlReader.h>
-#include <KoXmlWriter.h>
 
-#include <FlakeDebug.h>
-#include <QRectF>
 #include <QTransform>
-
-#include <KoGenChanges.h>
 
 class Q_DECL_HIDDEN KoShapeAnchor::Private
 {

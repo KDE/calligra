@@ -11,8 +11,6 @@
 #include "KoShapeGroup.h"
 #include "KoShapeGroupCommand_p.h"
 
-#include <KLocalizedString>
-
 #include <algorithm>
 
 // static

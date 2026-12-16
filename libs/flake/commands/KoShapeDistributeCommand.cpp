@@ -11,8 +11,6 @@
 #include "commands/KoShapeMoveCommand.h"
 #include <QMap>
 
-#include <KLocalizedString>
-
 class Q_DECL_HIDDEN KoShapeDistributeCommand::Private
 {
 public:

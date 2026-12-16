@@ -10,8 +10,6 @@
 #ifndef KOIMAGEDATA_P_H
 #define KOIMAGEDATA_P_H
 
-#include <QByteArray>
-#include <QDir>
 #include <QImage>
 #include <QPixmap>
 #include <QTimer>
@@ -21,6 +19,8 @@
 
 class KoImageCollection;
 class QTemporaryFile;
+class QByteArray;
+class QIODevice;
 
 class Q_DECL_HIDDEN KoImageDataPrivate
 {

@@ -13,9 +13,6 @@
 
 #include <QTouchEvent>
 
-class QTabletEvent;
-class QMouseEvent;
-class QWheelEvent;
 class KoInputDeviceHandlerEvent;
 class QGraphicsSceneMouseEvent;
 class QGraphicsSceneWheelEvent;

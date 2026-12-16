@@ -8,13 +8,14 @@
 #ifndef KOPARAMETERTOPATHCOMMAND_H
 #define KOPARAMETERTOPATHCOMMAND_H
 
-#include <QList>
 #include <kundo2command.h>
 
 #include "flake_export.h"
 
 class KoParameterShape;
 class KoParameterToPathCommandPrivate;
+template<typename T>
+class QList;
 
 /// The undo / redo command for changing a KoParameterShape into a KoPathShape
 class FLAKE_EXPORT KoParameterToPathCommand : public KUndo2Command

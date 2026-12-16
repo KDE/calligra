@@ -6,8 +6,6 @@
 
 #include "KoShapeKeepAspectRatioCommand.h"
 
-#include <KLocalizedString>
-
 #include <KoShape.h>
 
 KoShapeKeepAspectRatioCommand::KoShapeKeepAspectRatioCommand(const QList<KoShape *> &shapes,

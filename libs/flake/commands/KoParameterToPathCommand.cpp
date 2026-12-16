@@ -8,7 +8,6 @@
 #include "KoParameterToPathCommand.h"
 #include "KoParameterShape.h"
 #include "KoPathPoint.h"
-#include <KLocalizedString>
 
 class KoParameterToPathCommandPrivate
 {

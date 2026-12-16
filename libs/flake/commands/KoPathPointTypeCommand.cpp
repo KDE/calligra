@@ -7,7 +7,6 @@
 
 #include "KoPathPointTypeCommand.h"
 
-#include <KLocalizedString>
 #include <KoPathSegment.h>
 #include <math.h>
 

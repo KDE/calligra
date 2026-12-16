@@ -11,8 +11,6 @@
 
 #include "KoInteractionStrategy.h"
 
-#include <QRectF>
-
 #include "flake_export.h"
 
 class KoToolBase;

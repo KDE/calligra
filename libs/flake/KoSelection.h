@@ -18,7 +18,6 @@
 
 #include "flake_export.h"
 
-class KoViewConverter;
 class KoShapeLayer;
 class KoSelectionPrivate;
 

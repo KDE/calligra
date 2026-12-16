@@ -11,8 +11,8 @@
 #include "flake_export.h"
 #include <KoXmlReaderForward.h>
 #include <QColor>
-#include <QWidget>
 
+class QWidget;
 class QPainter;
 class QRectF;
 class KoViewConverter;

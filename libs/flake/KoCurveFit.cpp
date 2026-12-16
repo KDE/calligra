@@ -7,7 +7,6 @@
 
 #include "KoCurveFit.h"
 #include <KoPathShape.h>
-#include <QVector>
 #include <math.h>
 
 /// our equivalent to zero

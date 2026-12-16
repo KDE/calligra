@@ -11,6 +11,7 @@
 
 class KoCanvasController;
 class KoZoomTool;
+class KoShapeRubberSelectStrategyPrivate;
 
 /**
  * //internal

@@ -8,8 +8,6 @@
 #include "KoShapeLockCommand.h"
 #include "KoShape.h"
 
-#include <KLocalizedString>
-
 KoShapeLockCommand::KoShapeLockCommand(const QList<KoShape *> &shapes, const QList<bool> &oldLock, const QList<bool> &newLock, KUndo2Command *parent)
     : KUndo2Command(parent)
 {

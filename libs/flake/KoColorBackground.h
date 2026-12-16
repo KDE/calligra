@@ -13,6 +13,7 @@
 
 class KoColorBackgroundPrivate;
 class QColor;
+class KoShapeBackgroundPrivate;
 
 /// A simple solid color shape background
 class FLAKE_EXPORT KoColorBackground : public KoShapeBackground

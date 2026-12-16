@@ -47,6 +47,7 @@
 #include "MapAdaptor.h"
 #include "SheetAdaptor.h"
 #include <QDBusConnection>
+#include <QDomDocument>
 #endif
 
 using namespace std;

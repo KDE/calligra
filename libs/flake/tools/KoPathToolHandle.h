@@ -10,10 +10,8 @@
 #ifndef KOPATHTOOLHANDLE_H
 #define KOPATHTOOLHANDLE_H
 
-#include "KoInteractionStrategy.h"
 #include <KoPathPoint.h>
 
-#include <QList>
 #include <QRect>
 
 class KoPathTool;
@@ -22,6 +20,9 @@ class KoViewConverter;
 class KoPointerEvent;
 class QPainter;
 class KoPathShape;
+class KoInteractionStrategy;
+template<typename T>
+class QList;
 
 class KoPathToolHandle
 {

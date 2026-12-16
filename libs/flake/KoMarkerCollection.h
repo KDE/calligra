@@ -9,10 +9,13 @@
 
 #include "flake_export.h"
 
-#include <QHash>
 #include <QList>
 #include <QMetaType>
 #include <QObject>
+
+class QString;
+template<typename Key, typename T>
+class QHash;
 
 class KoMarker;
 class KoXmlElement;

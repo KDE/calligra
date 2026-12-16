@@ -26,7 +26,6 @@
 
 #include <KoClipPath.h>
 #include <KoColorBackground.h>
-#include <KoFilterEffect.h>
 #include <KoFilterEffectStack.h>
 #include <KoGradientBackground.h>
 #include <KoPathShape.h>
@@ -36,12 +35,12 @@
 #include <KoXmlWriter.h>
 
 #include <QBuffer>
-#include <QGradient>
-#include <QLinearGradient>
 #include <QMimeDatabase>
 #include <QMimeType>
 #include <QPainterPath>
 #include <QRadialGradient>
+
+class KoFilterEffect;
 
 void SvgStyleWriter::saveSvgStyle(KoShape *shape, SvgSavingContext &context)
 {

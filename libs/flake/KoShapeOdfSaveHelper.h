@@ -9,11 +9,12 @@
 
 #include "KoDragOdfSaveHelper.h"
 #include "flake_export.h"
-
-#include <QList>
+#include <QtGlobal>
 
 class KoShape;
 class KoShapeOdfSaveHelperPrivate;
+template<typename T>
+class QList;
 
 /**
  * Save helper for saving shapes to odf.

@@ -12,6 +12,8 @@
 #include <QTransform>
 
 class KoShape;
+template<typename T>
+class QList;
 
 class SvgPatternHelper
 {

@@ -5,6 +5,7 @@
  */
 
 #include "SvgShapeFactory.h"
+#include "FlakeDebug.h"
 #include "KoShapeGroup.h"
 #include "KoShapeGroupCommand.h"
 #include "KoShapeLoadingContext.h"

@@ -11,10 +11,14 @@
 
 #include "KoShapeContainer.h"
 
+#include "KoXmlReaderForward.h"
 #include "flake_export.h"
 
 class KoTosContainerPrivate;
 class KoDocumentResourceManager;
+class KoShape;
+class KoShapeLoadingContext;
+class KoShapeSavingContext;
 
 /**
  * Container that is used to wrap a shape with a text on top.

@@ -9,12 +9,13 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
 class KoShapeManager;
 class KoShapeReorderCommandPrivate;
+template<typename T>
+class QList;
 
 /// This command allows you to change the zIndex of a number of shapes.
 class FLAKE_EXPORT KoShapeReorderCommand : public KUndo2Command

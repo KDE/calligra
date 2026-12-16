@@ -10,9 +10,6 @@
 #include "KoPointerEvent.h"
 #include "KoInputDeviceHandlerEvent.h"
 #include <QGraphicsSceneMouseEvent>
-#include <QMouseEvent>
-#include <QTabletEvent>
-#include <QTouchEvent>
 #include <QWheelEvent>
 
 class Q_DECL_HIDDEN KoPointerEvent::Private

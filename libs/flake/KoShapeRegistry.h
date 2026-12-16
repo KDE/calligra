@@ -11,6 +11,7 @@
 #include <KoGenericRegistry.h>
 #include <KoShapeFactoryBase.h>
 
+#include "KoXmlReaderForward.h"
 #include "flake_export.h"
 
 class KoShape;

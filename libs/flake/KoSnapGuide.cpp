@@ -9,8 +9,6 @@
 #include "KoSnapStrategy.h"
 
 #include <KoCanvasBase.h>
-#include <KoPathPoint.h>
-#include <KoPathShape.h>
 #include <KoViewConverter.h>
 
 #include <QPainter>

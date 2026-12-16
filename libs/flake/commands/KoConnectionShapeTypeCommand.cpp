@@ -5,7 +5,6 @@
  */
 
 #include "KoConnectionShapeTypeCommand.h"
-#include <KLocalizedString>
 
 KoConnectionShapeTypeCommand::KoConnectionShapeTypeCommand(KoConnectionShape *connection, KoConnectionShape::Type type, KUndo2Command *parent)
     : KUndo2Command(parent)

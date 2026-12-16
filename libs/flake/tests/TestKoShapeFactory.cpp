@@ -7,7 +7,6 @@
 #include <QBuffer>
 #include <QTest>
 
-#include <FlakeDebug.h>
 #include <KoOdfLoadingContext.h>
 #include <KoOdfStylesReader.h>
 #include <KoPathShapeFactory.h>

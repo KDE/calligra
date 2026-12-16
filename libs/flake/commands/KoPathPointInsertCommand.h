@@ -8,13 +8,13 @@
 #ifndef KOPATHPOINTINSERTCOMMAND_H
 #define KOPATHPOINTINSERTCOMMAND_H
 
-#include "KoPathPointData.h"
 #include "flake_export.h"
 #include <QList>
 #include <kundo2command.h>
 
 class KoPathPointInsertCommandPrivate;
 class KoPathPoint;
+class KoPathPointData;
 
 /// The undo / redo command for inserting path points
 class FLAKE_EXPORT KoPathPointInsertCommand : public KUndo2Command

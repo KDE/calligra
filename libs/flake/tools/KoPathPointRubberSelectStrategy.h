@@ -11,6 +11,7 @@
 #include "KoShapeRubberSelectStrategy.h"
 
 class KoPathTool;
+class KoShapeRubberSelectStrategyPrivate;
 
 /**
  * @brief Strategy to rubber select points of a path shape

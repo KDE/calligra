@@ -11,6 +11,7 @@
 #include <KoUnit.h>
 #include <KoXmlWriter.h>
 
+#include "KoXmlReaderForward.h"
 #include <QPainter>
 
 class Q_DECL_HIDDEN KoGuidesData::Private

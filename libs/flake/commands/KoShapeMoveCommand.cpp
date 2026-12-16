@@ -9,10 +9,6 @@
 
 #include <KoShape.h>
 #include <KoShapeAnchor.h>
-#include <KoShapeContainer.h>
-#include <KoShapeContainerModel.h>
-
-#include <KLocalizedString>
 
 class Q_DECL_HIDDEN KoShapeMoveCommand::Private
 {

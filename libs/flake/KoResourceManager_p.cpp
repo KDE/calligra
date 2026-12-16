@@ -8,7 +8,6 @@
  */
 #include "KoResourceManager_p.h"
 
-#include <FlakeDebug.h>
 #include <QVariant>
 
 #include "KoShape.h"

@@ -6,7 +6,6 @@
 #ifndef FLAKE_DEBUG_H_
 #define FLAKE_DEBUG_H_
 
-#include <QDebug>
 #include <QLoggingCategory>
 #include <flake_export.h>
 

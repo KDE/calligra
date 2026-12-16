@@ -10,10 +10,7 @@
 #include "KoShapeManager.h"
 #include "KoShape_p.h"
 
-#include <FlakeDebug.h>
-#include <KLocalizedString>
 #include <algorithm>
-#include <limits.h>
 
 class KoShapeReorderCommandPrivate
 {

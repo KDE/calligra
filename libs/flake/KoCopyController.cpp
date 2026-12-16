@@ -8,12 +8,9 @@
 #include "KoCopyController.h"
 
 #include <KoCanvasBase.h>
-#include <KoToolBase.h>
 #include <KoToolProxy.h>
-#include <KoToolSelection.h>
 
 #include "KoCopyController_p.h"
-#include <FlakeDebug.h>
 #include <QAction>
 
 KoCopyControllerPrivate::KoCopyControllerPrivate(KoCopyController *p, KoCanvasBase *c, QAction *a)

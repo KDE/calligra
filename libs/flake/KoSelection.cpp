@@ -9,13 +9,10 @@
 */
 
 #include "KoSelection.h"
-#include "KoPointerEvent.h"
 #include "KoSelection_p.h"
 #include "KoShapeContainer.h"
 #include "KoShapeGroup.h"
-#include "KoShapePaintingContext.h"
 
-#include <QPainter>
 #include <QTimer>
 
 QRectF KoSelectionPrivate::sizeRect()

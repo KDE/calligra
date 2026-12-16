@@ -6,9 +6,9 @@
  */
 
 #include "KoPathCombineCommand.h"
+#include "KoPathShape.h"
 #include "KoShapeBasedDocumentBase.h"
 #include "KoShapeContainer.h"
-#include <KLocalizedString>
 
 class Q_DECL_HIDDEN KoPathCombineCommand::Private
 {

@@ -8,11 +8,9 @@
 #include "KoPathShape.h"
 #include "KoViewConverter.h"
 
-#include <QGraphicsItem>
 #include <QPainter>
 #include <QPainterPath>
 #include <QTransform>
-#include <QVarLengthArray>
 
 QTransform scaleToPercent(const QSizeF &size)
 {

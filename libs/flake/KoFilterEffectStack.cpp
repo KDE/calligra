@@ -9,7 +9,6 @@
 #include "KoXmlWriter.h"
 
 #include <QAtomicInt>
-#include <QDebug>
 #include <QRectF>
 #include <QSet>
 

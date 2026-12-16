@@ -95,6 +95,7 @@
 #include <KoAnnotation.h>
 #include <KoShapeRegistry.h>
 
+#include "KoViewConverter.h"
 #include <algorithm>
 
 class TextToolSelection : public KoToolSelection

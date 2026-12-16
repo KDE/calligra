@@ -32,6 +32,7 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 
+#include "KoXmlReader.h"
 #include <QCoreApplication>
 #include <QGlobalStatic>
 #include <QStandardPaths>

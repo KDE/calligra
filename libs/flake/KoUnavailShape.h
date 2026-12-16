@@ -12,8 +12,6 @@
 #include <KoFrameShape.h>
 #include <KoShapeContainer.h>
 
-class QPainter;
-
 #define KoUnavailShape_SHAPEID "UnavailShapeID"
 
 /**

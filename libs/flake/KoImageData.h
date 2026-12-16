@@ -18,8 +18,6 @@
 class QIODevice;
 class QPixmap;
 class QImage;
-class QSizeF;
-class QUrl;
 class KoImageCollection;
 class KoImageDataPrivate;
 class KoStore;

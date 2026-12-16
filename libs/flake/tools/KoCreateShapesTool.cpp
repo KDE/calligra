@@ -12,9 +12,6 @@
 #include "KoInteractionTool_p.h"
 #include "KoPointerEvent.h"
 
-#include <QMouseEvent>
-#include <QPainter>
-
 class KoCreateShapesToolPrivate : public KoInteractionToolPrivate
 {
 public:

@@ -10,6 +10,7 @@
 #include "KoShapeContainer.h"
 #include "flake_export.h"
 
+class KoShapeContainerModel;
 class KoShapeLayerPrivate;
 
 /**

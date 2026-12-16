@@ -10,7 +10,6 @@
 #include "flake_export.h"
 #include <QList>
 #include <QSharedData>
-#include <qnamespace.h>
 
 class KoShape;
 class KoPathShape;

@@ -12,11 +12,12 @@
 
 #include "flake_export.h"
 
-#include <QList>
 #include <kundo2command.h>
 
 class KoShape;
 class KoShapeStrokeModel;
+template<typename T>
+class QList;
 
 /// The undo / redo command for setting the shape stroke
 class FLAKE_EXPORT KoShapeStrokeCommand : public KUndo2Command

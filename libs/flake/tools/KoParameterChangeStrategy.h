@@ -9,8 +9,8 @@
 
 #include "KoInteractionStrategy.h"
 #include "flake_export.h"
-#include <QPointF>
 
+class KoToolBase;
 class KoParameterShape;
 class KoParameterChangeStrategyPrivate;
 

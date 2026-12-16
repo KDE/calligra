@@ -7,11 +7,9 @@
 
 #include "SvgGradientHelper.h"
 
-#include <QConicalGradient>
-#include <QLinearGradient>
-#include <QRadialGradient>
-
 #include <KoFlake.h>
+#include <QBrush>
+#include <QGradient>
 #include <cmath>
 
 SvgGradientHelper::SvgGradientHelper()

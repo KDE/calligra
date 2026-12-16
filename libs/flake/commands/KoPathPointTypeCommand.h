@@ -10,11 +10,12 @@
 
 #include "KoPathBaseCommand.h"
 #include <QList>
-#include <kundo2command.h>
 // #include "KoPathShape.h"
 #include "KoPathPoint.h"
 #include "KoPathPointData.h"
 #include "flake_export.h"
+
+class KUndo2Command;
 
 /// The undo / redo command for changing the path point type.
 class FLAKE_EXPORT KoPathPointTypeCommand : public KoPathBaseCommand

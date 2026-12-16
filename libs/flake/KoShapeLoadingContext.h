@@ -9,7 +9,6 @@
 #ifndef KOSHAPELOADINGCONTEXT_H
 #define KOSHAPELOADINGCONTEXT_H
 
-#include <QPair>
 #include <QSet>
 #include <QString>
 #include <QVariant>
@@ -19,7 +18,6 @@
 class KoOdfLoadingContext;
 class KoShapeLayer;
 class KoShape;
-class KoShapeBasedDocumentBase;
 class KoLoadingShapeUpdater;
 class KoImageCollection;
 class KoSharedLoadingData;

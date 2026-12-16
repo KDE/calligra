@@ -6,7 +6,6 @@
 
 #include "KoGradientHelper.h"
 
-#include <QGradient>
 #include <math.h>
 
 QGradient *KoGradientHelper::defaultGradient(QGradient::Type type, QGradient::Spread spread, const QGradientStops &stops)

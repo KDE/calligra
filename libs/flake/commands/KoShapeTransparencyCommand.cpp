@@ -7,8 +7,6 @@
 #include "KoShapeTransparencyCommand.h"
 #include "KoShape.h"
 
-#include <KLocalizedString>
-
 class Q_DECL_HIDDEN KoShapeTransparencyCommand::Private
 {
 public:

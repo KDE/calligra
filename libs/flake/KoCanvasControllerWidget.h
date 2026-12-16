@@ -15,10 +15,13 @@
 
 #include "KoCanvasController.h"
 #include <QAbstractScrollArea>
-#include <QPointer>
 
-class KoShape;
-class KoCanvasBase;
+class KActionCollection;
+class QWidget;
+template<class T>
+class QPointer;
+template<typename T>
+class QList;
 
 /**
  * KoCanvasController implementation for QWidget based canvases

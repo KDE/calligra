@@ -8,7 +8,6 @@
 #include "TestSnapStrategy.h"
 #include "KoPathPoint.h"
 #include "KoPathShape.h"
-#include "KoShapeBasedDocumentBase.h"
 #include "KoSnapProxy.h"
 #include "KoSnapStrategy.h"
 #include "MockShapes.h"
@@ -18,6 +17,7 @@
 #include <KoGuidesData.h>
 #include <KoSnapData.h>
 
+#include "KoViewConverter.h"
 #include <QPainterPath>
 
 void TestSnapStrategy::testOrthogonalSnap()
