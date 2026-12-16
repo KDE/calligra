@@ -17,7 +17,6 @@ class QTextDocument;
 class KoShapeLoadingContext;
 class KoShapeSavingContext;
 class KoTextShapeDataPrivate;
-class KoDocumentRdfBase;
 class KoTextLayoutRootArea;
 
 /**
@@ -79,7 +78,7 @@ public:
      * @see the @a KoTextLoader::loadBody() method which got called by this method
      * to load the ODF.
      */
-    bool loadOdf(const KoXmlElement &element, KoShapeLoadingContext &context, KoDocumentRdfBase *rdfData, KoShape *shape = nullptr);
+    bool loadOdf(const KoXmlElement &element, KoShapeLoadingContext &context, KoShape *shape);
 
     /**
      * Load the TextShape from ODF.
@@ -94,16 +93,7 @@ public:
      * Store the TextShape data as ODF.
      * @see TextShape::saveOdf()
      */
-    void saveOdf(KoShapeSavingContext &context, KoDocumentRdfBase *rdfData, int from = 0, int to = -1) const;
-
-    /**
-     * Store the TextShape data as ODF.
-     * Overloaded method provided for your convenience.
-     */
-    void saveOdf(KoShapeSavingContext &context, int from = 0, int to = -1) const override
-    {
-        saveOdf(context, nullptr, from, to);
-    }
+    void saveOdf(KoShapeSavingContext &context, int from = 0, int to = -1) const override;
 
     // reimplemented
     void loadStyle(const KoXmlElement &element, KoShapeLoadingContext &context) override;

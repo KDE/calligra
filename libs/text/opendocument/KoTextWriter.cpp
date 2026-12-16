@@ -25,10 +25,9 @@
 
 #include "TextDebug.h"
 
-KoTextWriter::KoTextWriter(KoShapeSavingContext &context, KoDocumentRdfBase *rdfData)
+KoTextWriter::KoTextWriter(KoShapeSavingContext &context)
     : d(new Private(context))
 {
-    d->rdfData = rdfData;
     KoSharedSavingData *sharedData = context.sharedData(KOTEXT_SHARED_SAVING_ID);
     if (sharedData) {
         d->sharedData = dynamic_cast<KoTextSharedSavingData *>(sharedData);
@@ -50,9 +49,9 @@ KoTextWriter::~KoTextWriter()
     delete d;
 }
 
-void KoTextWriter::saveOdf(KoShapeSavingContext &context, KoDocumentRdfBase *rdfData, QTextDocument *document, int from, int to)
+void KoTextWriter::saveOdf(KoShapeSavingContext &context, QTextDocument *document, int from, int to)
 {
-    KoTextWriter writer(context, rdfData);
+    KoTextWriter writer(context);
     writer.write(document, from, to);
 }
 

@@ -9,7 +9,6 @@ endif()
 
 ########### next target ###############
 set(kotext_LIB_SRCS
-    KoDocumentRdfBase.cpp
     KoText.cpp
     KoTextBlockData.cpp
     KoTextBlockBorderData.cpp
@@ -166,7 +165,6 @@ if (SHOULD_BUILD_DEVEL_HEADERS)
 
 install(
     FILES
-    KoDocumentRdfBase.h
     KoInlineObject.h
     KoTextEditor.h
     KoTextEditingFactory.h

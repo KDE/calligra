@@ -464,7 +464,7 @@ bool loadOdfTitle(KoShape *title, KoXmlElement &titleElement, KoShapeLoadingCont
     if (context.documentResourceManager()) {
         const KoXmlElement textElement = KoXml::namedItemNS(titleElement, KoXmlNS::calligra, "text");
         if (!textElement.isNull()) {
-            loaded = titleData->loadOdf(textElement, context, nullptr, title);
+            loaded = titleData->loadOdf(textElement, context, title);
             title->setVisible(true);
         }
     }

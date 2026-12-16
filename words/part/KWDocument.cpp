@@ -37,7 +37,6 @@
 #include <KoCharacterStyle.h>
 #include <KoDocumentInfo.h>
 #include <KoDocumentInfoDlg.h>
-#include <KoDocumentRdfBase.h>
 #include <KoDocumentResourceManager.h>
 #include <KoGridData.h>
 #include <KoInlineTextObjectManager.h>
@@ -104,9 +103,6 @@ KWDocument::KWDocument(KoPart *part)
     }
 
     resourceManager()->setUndoStack(undoStack());
-    if (documentRdf()) {
-        documentRdf()->linkToResourceManager(resourceManager());
-    }
 
     /* TODO reenable after release
         QVariant variant;

@@ -42,7 +42,6 @@
 #include <KoCopyController.h>
 #include <KoCutController.h>
 #include <KoDocumentInfo.h>
-#include <KoDocumentRdfBase.h>
 #include <KoFind.h>
 #include <KoGridData.h>
 #include <KoGuidesData.h>

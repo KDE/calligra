@@ -14,7 +14,6 @@
 #include "KoDocumentInfo.h"
 #include "KoGlobal.h"
 #include "KoPageWidgetItem.h"
-#include <KoDocumentRdfBase.h>
 #include <KoIcon.h>
 
 #include <KIconLoader>

@@ -95,8 +95,6 @@
 #include <KoAnnotation.h>
 #include <KoShapeRegistry.h>
 
-#include <KoDocumentRdfBase.h>
-
 #include <algorithm>
 
 class TextToolSelection : public KoToolSelection

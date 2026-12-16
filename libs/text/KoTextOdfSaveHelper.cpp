@@ -51,7 +51,7 @@ bool KoTextOdfSaveHelper::writeBody()
     bodyWriter.startElement("office:body");
     bodyWriter.startElement(KoOdf::bodyContentElement(KoOdf::Text, true));
 
-    KoTextWriter writer(*d->context, nullptr);
+    KoTextWriter writer(*d->context);
     writer.write(d->document, d->from, d->to);
 
     bodyWriter.endElement(); // office:element

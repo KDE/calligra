@@ -14,7 +14,6 @@
 #include <KWPart.h>
 #include <KoComponentData.h>
 #include <KoDockRegistry.h>
-#include <KoDocumentRdfBase.h>
 #include <KoMainWindow.h>
 #include <KoToolRegistry.h>
 

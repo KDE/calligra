@@ -32,7 +32,6 @@ public:
         : context(c)
         , zIndex(0)
         , documentResources(resourceManager)
-        , documentRdf(nullptr)
         , sectionModel(nullptr)
     {
     }
@@ -51,7 +50,6 @@ public:
     QMultiMap<QString, KoLoadingShapeUpdater *> updaterById;
     QMultiMap<KoShape *, KoLoadingShapeUpdater *> updaterByShape;
     KoDocumentResourceManager *documentResources;
-    QObject *documentRdf;
     KoSectionModel *sectionModel;
 };
 
@@ -182,16 +180,6 @@ QSet<KoShapeLoadingContext::AdditionalAttributeData> KoShapeLoadingContext::addi
 KoDocumentResourceManager *KoShapeLoadingContext::documentResourceManager() const
 {
     return d->documentResources;
-}
-
-QObject *KoShapeLoadingContext::documentRdf() const
-{
-    return d->documentRdf;
-}
-
-void KoShapeLoadingContext::setDocumentRdf(QObject *documentRdf)
-{
-    d->documentRdf = documentRdf;
 }
 
 KoSectionModel *KoShapeLoadingContext::sectionModel()

@@ -34,7 +34,6 @@
 #include <KoVariableManager.h>
 #include <changetracker/KoChangeTracker.h>
 
-#include <KoDocumentRdfBase.h>
 #include <KoStoreDevice.h>
 
 #include <QBuffer>
@@ -82,7 +81,7 @@ QByteArray KWOdfWriter::serializeHeaderFooter(KoShapeSavingContext &context, KWT
     Q_ASSERT(shapedata);
 
     writer.startElement(tag);
-    shapedata->saveOdf(context, m_document->documentRdf());
+    shapedata->saveOdf(context);
     writer.endElement();
 
     context.setOptions(options);
@@ -323,7 +322,7 @@ bool KWOdfWriter::save(KoOdfWriteStore &odfStore, KoEmbeddedDocumentSaver &embed
         if (!mainTextFrame->shapes().isEmpty() && mainTextFrame->shapes().first()) {
             KoTextShapeData *shapeData = qobject_cast<KoTextShapeData *>(mainTextFrame->shapes().first()->userData());
             if (shapeData) {
-                shapeData->saveOdf(context, m_document->documentRdf());
+                shapeData->saveOdf(context);
             }
         }
     }
@@ -378,12 +377,6 @@ bool KWOdfWriter::save(KoOdfWriteStore &odfStore, KoEmbeddedDocumentSaver &embed
     // add manifest line for content.xml
     manifestWriter->addManifestEntry("content.xml", "text/xml");
 
-    // update references to xml:id to be to new xml:id
-    // in the external Rdf
-    if (KoDocumentRdfBase *rdf = m_document->documentRdf()) {
-        QMap<QString, QString> m = sharedData->getRdfIdMapping();
-        rdf->updateXmlIdReferences(m);
-    }
     // save the styles.xml
     if (!mainStyles.saveOdfStylesDotXml(store, manifestWriter))
         return false;

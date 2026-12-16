@@ -40,8 +40,6 @@
 // Qt includes
 #include <QTextCursor>
 
-#include <KoDocumentRdfBase.h>
-
 KWOdfLoader::KWOdfLoader(KWDocument *document)
     : QObject(document)
     , m_document(document)
@@ -105,7 +103,6 @@ bool KWOdfLoader::load(KoOdfReadStore &odfStore)
 
     KoOdfLoadingContext odfContext(odfStore.styles(), odfStore.store(), QLatin1String("calligrawords/styles/"));
     KoShapeLoadingContext sc(odfContext, m_document->resourceManager());
-    sc.setDocumentRdf(m_document->documentRdf());
 
     // Load user defined variable declarations
     if (KoVariableManager *variableManager = m_document->inlineTextObjectManager()->variableManager()) {
@@ -236,11 +233,6 @@ bool KWOdfLoader::load(KoOdfReadStore &odfStore)
 
     if (updater)
         updater->setProgress(90);
-
-    // Grab weak references to all the Rdf stuff that was loaded
-    if (KoDocumentRdfBase *rdf = m_document->documentRdf()) {
-        rdf->updateInlineRdfStatements(textShapeData.document());
-    }
 
     if (updater)
         updater->setProgress(95);

@@ -24,7 +24,6 @@ class KUndo2Command;
 class KoPart;
 class KoStore;
 class KoDocumentInfo;
-class KoDocumentRdfBase;
 class KoProgressUpdater;
 class KoProgressProxy;
 class KoDocumentInfoDlg;
@@ -403,17 +402,6 @@ public:
      * @see KoDocumentInfo
      */
     KoDocumentInfo *documentInfo() const;
-
-    /**
-     * @return the Rdf metadata for this document.
-     */
-    KoDocumentRdfBase *documentRdf() const;
-
-    /**
-     * Replace the current rdf document with the given rdf document.
-     * The previous one is deleted.
-     */
-    void setDocumentRdf(KoDocumentRdfBase *rdfDocument);
 
     /**
      * @return the object to report progress to.

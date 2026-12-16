@@ -21,7 +21,6 @@
 #include "KoTextLoader.h"
 
 #include "KoBibliographyInfo.h"
-#include "KoDocumentRdfBase.h"
 #include "KoElementReference.h"
 #include "KoList.h"
 #include "KoSection.h"
@@ -134,8 +133,6 @@ public:
     QVector<KoList *> m_previousList;
 
     QMap<QString, KoList *> numberedParagraphListId;
-
-    QStringList rdfIdList;
 
     /// level is between 1 and 10
     void setCurrentList(KoList *currentList, int level);
@@ -266,10 +263,6 @@ KoTextLoader::KoTextLoader(KoShapeLoadingContext &context, KoShape *shape)
             warnText << "A different type of sharedData was found under the" << KOTEXT_SHARED_LOADING_ID;
             Q_ASSERT(false);
         }
-    }
-
-    if (context.documentRdf()) {
-        d->rdfIdList = qobject_cast<KoDocumentRdfBase *>(context.documentRdf())->idrefList();
     }
 }
 
@@ -468,7 +461,7 @@ void KoTextLoader::loadParagraph(const KoXmlElement &element, QTextCursor &curso
     // attach Rdf to cursor.block()
     // remember inline Rdf metadata -- if the xml-id is actually
     // about rdf.
-    if (element.hasAttributeNS(KoXmlNS::xhtml, "property") || d->rdfIdList.contains(id.toString())) {
+    if (element.hasAttributeNS(KoXmlNS::xhtml, "property")) {
         QTextBlock block = cursor.block();
         KoTextInlineRdf *inlineRdf = new KoTextInlineRdf((QTextDocument *)block.document(), block);
         if (inlineRdf->loadOdf(element)) {
@@ -586,10 +579,7 @@ void KoTextLoader::loadHeading(const KoXmlElement &element, QTextCursor &cursor)
 
     // attach Rdf to cursor.block()
     // remember inline Rdf metadata
-    KoElementReference id;
-    id.loadOdf(element);
-
-    if (element.hasAttributeNS(KoXmlNS::xhtml, "property") || d->rdfIdList.contains(id.toString())) {
+    if (element.hasAttributeNS(KoXmlNS::xhtml, "property")) {
         QTextBlock block = cursor.block();
         KoTextInlineRdf *inlineRdf = new KoTextInlineRdf((QTextDocument *)block.document(), block);
         if (inlineRdf->loadOdf(element)) {
@@ -993,10 +983,7 @@ void KoTextLoader::loadSpan(const KoXmlElement &element, QTextCursor &cursor, bo
                 textObjectManager->insertInlineObject(cursor, startmark);
 
                 // Add inline Rdf here.
-                KoElementReference id;
-                id.loadOdf(ts);
-
-                if (ts.hasAttributeNS(KoXmlNS::xhtml, "property") || (id.isValid() && d->rdfIdList.contains(id.toString()))) {
+                if (ts.hasAttributeNS(KoXmlNS::xhtml, "property")) {
                     KoTextInlineRdf *inlineRdf = new KoTextInlineRdf((QTextDocument *)document, startmark);
                     if (inlineRdf->loadOdf(ts)) {
                         startmark->setInlineRdf(inlineRdf);
@@ -1394,10 +1381,7 @@ void KoTextLoader::loadTableCell(const KoXmlElement &rowTag, QTextTable *tbl, QV
 
         // handle inline Rdf
         // rowTag is the current table cell.
-        KoElementReference id;
-        id.loadOdf(rowTag);
-
-        if (rowTag.hasAttributeNS(KoXmlNS::xhtml, "property") || d->rdfIdList.contains(id.toString())) {
+        if (rowTag.hasAttributeNS(KoXmlNS::xhtml, "property")) {
             KoTextInlineRdf *inlineRdf = new KoTextInlineRdf((QTextDocument *)cursor.block().document(), cell);
             if (inlineRdf->loadOdf(rowTag)) {
                 QTextTableCellFormat cellFormat = cell.format().toTableCellFormat();

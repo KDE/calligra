@@ -24,7 +24,6 @@ class KoXmlWriter;
 class KoTableColumnStyle;
 class KoTextSharedSavingData;
 class KoTableRowStyle;
-class KoDocumentRdfBase;
 
 class QTextDocument;
 class QTextTable;
@@ -138,7 +137,6 @@ private:
     QString createXmlId();
 
 public:
-    KoDocumentRdfBase *rdfData;
     KoTextSharedSavingData *sharedData;
     KoStyleManager *styleManager;
     QTextDocument *document;

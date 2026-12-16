@@ -58,8 +58,7 @@ static KoListStyle::ListIdType ListId(const QTextListFormat &format)
 typedef QPair<QString, QString> Attribute;
 
 KoTextWriter::Private::Private(KoShapeSavingContext &context)
-    : rdfData(nullptr)
-    , sharedData(nullptr)
+    : sharedData(nullptr)
     , styleManager(nullptr)
     , document(nullptr)
     , writer(nullptr)

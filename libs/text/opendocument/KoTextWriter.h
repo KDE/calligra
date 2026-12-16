@@ -17,8 +17,6 @@ class QTextBlockFormat;
 class QTextCharFormat;
 class QString;
 
-class KoDocumentRdfBase;
-
 /**
  * KoTextWriter saves the text ODF of a shape
  */
@@ -29,9 +27,8 @@ public:
      * Constructor.
      *
      * @param context The context the KoTextWriter is called in
-     * @param rdfData The RDF data of the document
      */
-    explicit KoTextWriter(KoShapeSavingContext &context, KoDocumentRdfBase *rdfData = nullptr);
+    explicit KoTextWriter(KoShapeSavingContext &context);
 
     /**
      * Destructor.
@@ -39,7 +36,7 @@ public:
     ~KoTextWriter();
 
     /// XXX: APIDOX!
-    static void saveOdf(KoShapeSavingContext &context, KoDocumentRdfBase *rdfData, QTextDocument *document, int from, int to);
+    static void saveOdf(KoShapeSavingContext &context, QTextDocument *document, int from, int to);
 
     /**
      * Save a paragraph style used in a text block

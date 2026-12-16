@@ -6,7 +6,6 @@ SPDX-License-Identifier: LGPL-2.0-or-later
 
 #include "KoTextSharedSavingData.h"
 
-#include "KoDocumentRdfBase.h"
 #include "KoGenChanges.h"
 
 #include <QMap>

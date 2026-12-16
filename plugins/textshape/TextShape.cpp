@@ -236,7 +236,7 @@ void TextShape::saveOdf(KoShapeSavingContext &context) const
     }
     const bool saveMyText = index == 0; // only save the text once.
 
-    m_textShapeData->saveOdf(context, nullptr, 0, saveMyText ? -1 : 0);
+    m_textShapeData->saveOdf(context, 0, saveMyText ? -1 : 0);
     writer.endElement(); // draw:text-box
     saveOdfCommonChildElements(context);
     writer.endElement(); // draw:frame
@@ -362,7 +362,7 @@ bool TextShape::loadOdfFrame(const KoXmlElement &element, KoShapeLoadingContext 
 
 bool TextShape::loadOdfFrameElement(const KoXmlElement &element, KoShapeLoadingContext &context)
 {
-    bool ok = m_textShapeData->loadOdf(element, context, nullptr, this);
+    bool ok = m_textShapeData->loadOdf(element, context, this);
     if (ok)
         ShrinkToFitShapeContainer::tryWrapShape(this, element, context);
     return ok;

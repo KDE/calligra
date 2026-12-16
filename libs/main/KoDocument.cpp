@@ -27,7 +27,6 @@
 #include "KoXmlNS.h"
 
 #include <KoDocumentInfoDlg.h>
-#include <KoDocumentRdfBase.h>
 #include <KoDpi.h>
 #include <KoGridData.h>
 #include <KoGuidesData.h>
@@ -149,7 +148,6 @@ public:
         : document(document)
         , parentPart(part)
         , docInfo(nullptr)
-        , docRdf(nullptr)
         , progressUpdater(nullptr)
         , progressProxy(nullptr)
         , profileStream(nullptr)
@@ -195,7 +193,6 @@ public:
     KoPart *const parentPart;
 
     KoDocumentInfo *docInfo;
-    KoDocumentRdfBase *docRdf;
 
     KoProgressUpdater *progressUpdater;
     KoProgressProxy *progressProxy;
@@ -762,17 +759,6 @@ KoDocumentInfo *KoDocument::documentInfo() const
     return d->docInfo;
 }
 
-KoDocumentRdfBase *KoDocument::documentRdf() const
-{
-    return d->docRdf;
-}
-
-void KoDocument::setDocumentRdf(KoDocumentRdfBase *rdfDocument)
-{
-    delete d->docRdf;
-    d->docRdf = rdfDocument;
-}
-
 bool KoDocument::isModified() const
 {
     return d->modified;
@@ -860,13 +846,6 @@ bool KoDocument::saveNativeFormatODF(KoStore *store, const QByteArray &mimeType)
         manifestWriter->addManifestEntry("meta.xml", "text/xml");
     } else {
         d->lastErrorMessage = i18n("Not able to write '%1'. Partition full?", QString("meta.xml"));
-        odfStore.closeManifestWriter(false);
-        delete store;
-        return false;
-    }
-
-    if (d->docRdf && !d->docRdf->saveOasis(store, manifestWriter)) {
-        d->lastErrorMessage = i18n("Not able to write RDF metadata. Partition full?");
         odfStore.closeManifestWriter(false);
         delete store;
         return false;
@@ -1810,10 +1789,6 @@ bool KoDocument::loadNativeFormatFromStore(QByteArray &data)
 bool KoDocument::loadNativeFormatFromStoreInternal(KoStore *store)
 {
     bool oasis = true;
-
-    if (oasis && store->hasFile("manifest.rdf") && d->docRdf) {
-        d->docRdf->loadOasis(store);
-    }
 
     // OASIS/OOo file format?
     if (store->hasFile("content.xml")) {

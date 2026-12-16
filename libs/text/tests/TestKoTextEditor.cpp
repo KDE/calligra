@@ -20,7 +20,6 @@
 #include <memory>
 
 #include <KoBookmark.h>
-#include <KoDocumentRdfBase.h>
 #include <KoDocumentResourceManager.h>
 #include <KoInlineTextObjectManager.h>
 #include <KoParagraphStyle.h>
@@ -92,7 +91,6 @@ public:
     QTextDocument *m_document;
     KoInlineTextObjectManager m_inlineObjectManager;
     KoTextRangeManager m_rangeManager;
-    KoDocumentRdfBase m_rdfBase;
 };
 
 class TestEditorCommand final : public KUndo2Command

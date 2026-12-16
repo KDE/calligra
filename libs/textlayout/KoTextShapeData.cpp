@@ -22,7 +22,6 @@
 #include <QTextCursor>
 #include <QTextDocument>
 
-#include <KoDocumentRdfBase.h>
 #include <KoGenStyle.h>
 #include <KoOdfLoadingContext.h>
 #include <KoShape.h>
@@ -235,9 +234,8 @@ void KoTextShapeData::setPadding(qreal padding)
     setBottomPadding(padding);
 }
 
-bool KoTextShapeData::loadOdf(const KoXmlElement &element, KoShapeLoadingContext &context, KoDocumentRdfBase *rdfData, KoShape *shape)
+bool KoTextShapeData::loadOdf(const KoXmlElement &element, KoShapeLoadingContext &context, KoShape *shape)
 {
-    Q_UNUSED(rdfData);
     KoTextLoader loader(context, shape);
 
     QTextCursor cursor(document());
@@ -250,11 +248,11 @@ bool KoTextShapeData::loadOdf(const KoXmlElement &element, KoShapeLoadingContext
     return true;
 }
 
-void KoTextShapeData::saveOdf(KoShapeSavingContext &context, KoDocumentRdfBase *rdfData, int from, int to) const
+void KoTextShapeData::saveOdf(KoShapeSavingContext &context, int from, int to) const
 {
     Q_D(const KoTextShapeData);
 
-    KoTextWriter::saveOdf(context, rdfData, d->document, from, to);
+    KoTextWriter::saveOdf(context, d->document, from, to);
 }
 
 void KoTextShapeData::loadStyle(const KoXmlElement &element, KoShapeLoadingContext &context)

@@ -64,9 +64,7 @@ enum DocumentResource {
     InlineTextObjectManager, ///< The KoText inline-text-object manager. KoInlineTextObjectManager
     TextRangeManager, ///< The KoText inline-text-object manager. KoInlineTextObjectManager
     StyleManager, ///< The KoStyleManager
-    PageProvider, ///< The KoPageProvider
-    /// The KoDocumentRdfBase for the document
-    DocumentRdf
+    PageProvider ///< The KoPageProvider
 };
 
 enum KoTextFrameProperty {
