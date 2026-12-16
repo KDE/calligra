@@ -12,12 +12,11 @@
 #include "KoShapeAnchor.h"
 
 #include <KoShape.h>
-#include <KoShapeLoadingContext.h>
-#include <KoShapeSavingContext.h>
 
-#include "TextDebug.h"
 #include <QFontMetricsF>
 #include <QTextInlineObject>
+
+class QTextDocument;
 
 // #define DEBUG_PAINTING
 

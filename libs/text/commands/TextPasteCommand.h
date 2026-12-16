@@ -5,7 +5,6 @@
 #ifndef TEXTPASTECOMMAND_H
 #define TEXTPASTECOMMAND_H
 
-#include <QClipboard>
 #include <QPointer>
 #include <kundo2command.h>
 

@@ -9,7 +9,6 @@
 
 #include <QHash>
 #include <QMap>
-#include <QPair>
 #include <QStack>
 #include <QString>
 
@@ -30,6 +29,10 @@ class QTextTable;
 class QTextTableCellFormat;
 class QTextList;
 class QTextStream;
+class KoStyleManager;
+class QTextBlock;
+class QTextBlockFormat;
+class QTextCharFormat;
 
 /**
  * XXX: Apidox!

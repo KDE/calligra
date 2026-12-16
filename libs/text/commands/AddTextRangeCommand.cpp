@@ -7,9 +7,6 @@
 
 #include "AddTextRangeCommand.h"
 
-#include "TextDebug.h"
-#include <KLocalizedString>
-
 #include <KoTextRange.h>
 #include <KoTextRangeManager.h>
 

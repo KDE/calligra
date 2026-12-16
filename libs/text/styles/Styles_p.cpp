@@ -7,8 +7,6 @@
 
 #include "Styles_p.h"
 
-#include "TextDebug.h"
-
 StylePrivate::StylePrivate() = default;
 
 StylePrivate::StylePrivate(const StylePrivate &other)

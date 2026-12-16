@@ -9,8 +9,6 @@
 #include "KoInlineTextObjectManager.h"
 #include "KoTextInlineRdf.h"
 
-#include "TextDebug.h"
-
 QDebug KoInlineObjectPrivate::printDebug(QDebug dbg) const
 {
     dbg.nospace() << "KoInlineObject ManagerId: " << id;

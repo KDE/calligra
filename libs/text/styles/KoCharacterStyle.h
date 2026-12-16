@@ -25,6 +25,7 @@ class KoGenStyle;
 class QString;
 class QChar;
 class QVariant;
+class QTextCursor;
 
 /**
  * A container for all properties for a character style.

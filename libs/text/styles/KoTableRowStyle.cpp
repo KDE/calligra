@@ -18,8 +18,6 @@
 #include <KoUnit.h>
 #include <KoXmlNS.h>
 
-#include "TextDebug.h"
-
 class Q_DECL_HIDDEN KoTableRowStyle::Private : public QSharedData
 {
 public:

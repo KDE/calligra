@@ -24,7 +24,6 @@
 #include "KoElementReference.h"
 #include "KoList.h"
 #include "KoSection.h"
-#include "KoSectionEnd.h"
 #include "KoTableOfContentsGeneratorInfo.h"
 #include "KoTextDebug.h"
 #include "KoTextDocument.h"
@@ -46,15 +45,12 @@
 #include <KoOdfLineNumberingConfiguration.h>
 #include <KoOdfLoadingContext.h>
 #include <KoOdfStylesReader.h>
-#include <KoShapeContainer.h>
-#include <KoShapeFactoryBase.h>
 #include <KoShapeLoadingContext.h>
 #include <KoShapeRegistry.h>
 #include <KoTableColumnAndRowStyleManager.h>
 #include <KoTextBlockData.h>
 #include <KoTextMeta.h>
 #include <KoTextRangeManager.h>
-#include <KoVariable.h>
 #include <KoVariableManager.h>
 #include <KoXmlNS.h>
 #include <KoXmlReader.h>
@@ -63,17 +59,15 @@
 #include "styles/KoListLevelProperties.h"
 #include "styles/KoListStyle.h"
 #include "styles/KoParagraphStyle.h"
-#include "styles/KoSectionStyle.h"
 #include "styles/KoStyleManager.h"
 #include "styles/KoTableCellStyle.h"
-#include "styles/KoTableColumnStyle.h"
 #include "styles/KoTableStyle.h"
 #include <KoSectionModel.h>
 #include <KoSectionUtils.h>
 
 #include "TextDebug.h"
-#include <KLocalizedString>
 
+#include "KoShape.h"
 #include <QElapsedTimer>
 #include <QList>
 #include <QMap>
@@ -82,12 +76,13 @@
 #include <QString>
 #include <QTextBlock>
 #include <QTextCursor>
-#include <QTextInlineObject>
-#include <QTextList>
-#include <QTextStream>
 #include <QTextTable>
-#include <QVector>
 #include <QXmlStreamReader>
+
+class KoInlineObject;
+class KoSectionEnd;
+class KoTableColumnStyle;
+class KoTableRowStyle;
 
 // if defined then debugging is enabled
 // #define KOOPENDOCUMENTLOADER_DEBUG

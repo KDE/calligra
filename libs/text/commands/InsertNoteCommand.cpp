@@ -4,8 +4,6 @@
 
 #include "InsertNoteCommand.h"
 
-#include <KLocalizedString>
-
 #include <KoInlineNote.h>
 #include <KoInlineTextObjectManager.h>
 #include <KoTextDocument.h>

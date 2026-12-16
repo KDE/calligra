@@ -6,13 +6,10 @@
  */
 
 #include "InsertInlineObjectActionBase_p.h"
-#include "KoInlineObject.h"
 #include "KoTextEditor.h"
 
 #include <KoCanvasBase.h>
 #include <QWidget>
-
-#include "TextDebug.h"
 
 InsertInlineObjectActionBase::InsertInlineObjectActionBase(KoCanvasBase *canvas, const QString &name)
     : QAction(name, canvas->canvasWidget())

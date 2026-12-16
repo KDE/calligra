@@ -11,7 +11,6 @@
 #include "KoListStyle.h"
 
 #include <KoOdfNumberDefinition.h>
-#include <KoXmlReader.h>
 
 class KoCharacterStyle;
 class KoShapeLoadingContext;
@@ -20,6 +19,7 @@ class KoXmlWriter;
 class KoImageData;
 
 class QTextList;
+class QTextListFormat;
 
 /**
  * Properties per list level.

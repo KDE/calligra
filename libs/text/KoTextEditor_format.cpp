@@ -16,17 +16,13 @@
 #include "styles/KoParagraphStyle.h"
 #include "styles/KoStyleManager.h"
 
-#include <KLocalizedString>
-
 #include <QFontDatabase>
 #include <QTextBlock>
-#include <QTextBlockFormat>
-#include <QTextCharFormat>
 #include <QTextFormat>
 #include <QTextList>
 
-#include "KoTextDebug.h"
-#include "TextDebug.h"
+class KoListLevelProperties;
+class QColor;
 
 void KoTextEditor::Private::clearCharFormatProperty(int property)
 {

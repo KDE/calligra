@@ -9,10 +9,6 @@
 #include <KoTextEditor.h>
 
 #include <QTextTable>
-#include <QTextTableCell>
-
-#include "TextDebug.h"
-#include <KLocalizedString>
 
 InsertTableColumnCommand::InsertTableColumnCommand(KoTextEditor *te, QTextTable *t, bool right, KUndo2Command *parent)
     : KUndo2Command(parent)

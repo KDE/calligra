@@ -21,6 +21,7 @@ class QAction;
 class QTextDocument;
 class QVariant;
 class QWidget;
+class KoFindStrategyBase;
 
 class KoFindPrivate
 {

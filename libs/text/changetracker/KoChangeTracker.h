@@ -12,7 +12,6 @@
 
 #include <QMetaType>
 #include <QObject>
-#include <QVector>
 
 #include <KoGenChange.h>
 

@@ -9,10 +9,10 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <QTextCursor>
-#include <kfind.h>
-#include <kreplacedialog.h>
 
 #include "FindDirection_p.h"
+#include <kfind.h>
+#include <kreplacedialog.h>
 
 KoReplaceStrategy::KoReplaceStrategy(QWidget *parent)
     : m_dialog(new KReplaceDialog(parent))

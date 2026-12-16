@@ -6,14 +6,9 @@
 #include "TextPasteCommand.h"
 
 #include <KoParagraphStyle.h>
-#include <KoShapeController.h>
-#include <KoText.h>
 #include <KoTextDocument.h>
 #include <KoTextEditor.h>
 #include <KoTextPaste.h>
-
-#include "TextDebug.h"
-#include <KLocalizedString>
 
 #include <QMimeData>
 #include <QTextDocument>

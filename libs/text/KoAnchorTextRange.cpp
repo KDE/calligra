@@ -11,9 +11,8 @@
 #include "KoShapeAnchor.h"
 
 #include <KoShape.h>
-#include <KoShapeSavingContext.h>
 
-#include "TextDebug.h"
+class QTextDocument;
 
 class KoAnchorTextRangePrivate
 {

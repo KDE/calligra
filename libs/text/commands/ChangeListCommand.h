@@ -18,6 +18,10 @@
 #include <QTextBlock>
 
 class KoList;
+class KUndo2Command;
+class KoListLevelProperties;
+class QTextCursor;
+class QTextListFormat;
 
 /**
  * This command is useful to alter the list-association of a single textBlock.

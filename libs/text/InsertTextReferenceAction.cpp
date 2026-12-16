@@ -16,8 +16,8 @@
 #include <QLabel>
 #include <QListWidget>
 #include <QVBoxLayout>
-#include <kpagedialog.h>
 
+#include <kpagedialog.h>
 InsertTextReferenceAction::InsertTextReferenceAction(KoCanvasBase *canvas, const KoInlineTextObjectManager *manager)
     : InsertInlineObjectActionBase(canvas, i18n("Text Reference"))
     , m_manager(manager)

@@ -11,8 +11,6 @@
 #include "KoTextRangeManager.h"
 #include <QTextCursor>
 
-#include "TextDebug.h"
-
 #include <algorithm>
 
 bool sortAnchor(KoAnchorInlineObject *a1, KoAnchorInlineObject *a2)

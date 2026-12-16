@@ -9,6 +9,7 @@
 
 class KoAnnotation;
 class KoShape;
+class KUndo2Command;
 
 class AddAnnotationCommand : public AddTextRangeCommand
 {

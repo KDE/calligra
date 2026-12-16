@@ -5,7 +5,7 @@
 
 #pragma once
 
-#include "kundo2stack.h"
+#include <kundo2stack.h>
 
 #include <functional>
 #include <memory>

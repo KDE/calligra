@@ -13,8 +13,6 @@
 #include "styles/KoParagraphStyle.h"
 #include "styles/KoStyleManager.h"
 
-#include "TextDebug.h"
-
 #include <QTextCursor>
 
 KoList::KoList(const QTextDocument *document, KoListStyle *style, KoList::Type type)

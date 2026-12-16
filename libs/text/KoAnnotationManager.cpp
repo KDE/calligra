@@ -9,7 +9,6 @@
 #include "KoAnnotationManager.h"
 #include "KoAnnotation.h"
 
-#include "TextDebug.h"
 #include <QHash>
 
 class KoAnnotationManagerPrivate

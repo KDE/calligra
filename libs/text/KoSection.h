@@ -11,19 +11,17 @@
 
 #include <QList>
 #include <QMetaType>
-#include <QPair>
 #include <QScopedPointer>
 #include <QString>
-#include <QTextCursor>
 
 class KoXmlElement;
 class KoShapeSavingContext;
 class KoTextSharedLoadingData;
 class KoSectionEnd;
-class KoElementReference;
 class KoTextInlineRdf;
 
 class KoSectionPrivate;
+class QTextCursor;
 /**
  * Contains the information about the current text:section.
  *

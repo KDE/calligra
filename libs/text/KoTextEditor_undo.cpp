@@ -14,8 +14,6 @@
 
 #include <kundo2command.h>
 
-#include <KLocalizedString>
-
 #include <QPointer>
 #include <QTextDocument>
 

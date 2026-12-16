@@ -10,19 +10,13 @@
 // Calligra includes
 #include "KoChangeTrackerElement.h"
 #include "styles/KoCharacterStyle.h"
-#include <KoFormatChangeInformation.h>
 #include <KoGenChanges.h>
-#include <KoInlineTextObjectManager.h>
 #include <KoList.h>
-#include <KoListStyle.h>
 #include <KoParagraphStyle.h>
 #include <KoTextDocument.h>
 #include <KoXmlNS.h>
 #include <KoXmlReader.h>
 #include <kundo2magicstring.h>
-
-// KF5
-#include <KLocalizedString>
 
 // Qt includes
 #include <QColor>
@@ -30,7 +24,6 @@
 #include <QHash>
 #include <QList>
 #include <QLocale>
-#include <QMultiHash>
 #include <QString>
 #include <QTextCursor>
 #include <QTextDocument>
@@ -38,6 +31,8 @@
 #include <QTextFormat>
 #include <QTextList>
 #include <QTextTable>
+
+class KoInlineTextObjectManager;
 
 class Q_DECL_HIDDEN KoChangeTracker::Private
 {

@@ -9,6 +9,9 @@
 
 #include "KoVariable.h"
 
+class KoCanvasBase;
+class QString;
+
 InsertNamedVariableAction::InsertNamedVariableAction(KoCanvasBase *canvas, const KoInlineTextObjectManager *manager, const QString &name)
     : InsertInlineObjectActionBase(canvas, name)
     , m_manager(manager)

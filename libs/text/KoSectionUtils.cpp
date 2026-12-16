@@ -6,6 +6,10 @@
 
 #include <KoParagraphStyle.h>
 #include <KoSectionUtils.h>
+#include <QTextCursor>
+
+class KoSection;
+class KoSectionEnd;
 
 bool KoSectionUtils::getNextBlock(QTextCursor &cur)
 {

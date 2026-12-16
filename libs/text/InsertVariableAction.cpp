@@ -14,10 +14,9 @@
 #include <KoInlineTextObjectManager.h>
 #include <KoShapeController.h>
 
-#include <kpagedialog.h>
-
 #include <KLocalizedString>
 #include <QLayout>
+#include <kpagedialog.h>
 
 InsertVariableAction::InsertVariableAction(KoCanvasBase *base, KoInlineObjectFactoryBase *factory, const KoInlineObjectTemplate &templ)
     : InsertInlineObjectActionBase(base, templ.name)

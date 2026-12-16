@@ -8,7 +8,6 @@
 #define DELETETABLEROWCOMMAND_H
 
 #include <KoTableRowStyle.h>
-#include <QVector>
 #include <kundo2command.h>
 
 class KoTextEditor;

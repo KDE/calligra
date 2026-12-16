@@ -8,16 +8,16 @@
 #ifndef CHANGEFOLLOWER_H
 #define CHANGEFOLLOWER_H
 
-#include "commands/ChangeStylesMacroCommand.h"
-
-#include <KoStyleManager.h>
-
 #include <QObject>
 #include <QPointer>
-#include <QSet>
-#include <QTextDocument>
 
 #include <memory>
+
+class ChangeStylesMacroCommand;
+class KoCharacterStyle;
+class KoParagraphStyle;
+class KoStyleManager;
+class QTextDocument;
 
 /**
  * OdfTextTrackStyles is used to update a list of qtextdocument with

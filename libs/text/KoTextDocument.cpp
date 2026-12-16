@@ -12,12 +12,6 @@
 
 #include <QTextCursor>
 #include <QVariant>
-#include <QVariantList>
-
-#include "TextDebug.h"
-#include <KoTextDebug.h>
-
-#include <kundo2stack.h>
 
 #include "KoInlineTextObjectManager.h"
 #include "KoList.h"

@@ -19,9 +19,7 @@
 #include "KoTableColumnStyle.h"
 #include "KoTableRowStyle.h"
 #include "KoTableStyle.h"
-#include "KoTextDocument.h"
 #include "KoTextTableTemplate.h"
-#include "commands/ChangeStylesMacroCommand.h"
 
 #include <KoGenStyle.h>
 #include <KoGenStyles.h>
@@ -30,8 +28,6 @@
 #include <KoShapeSavingContext.h>
 #include <KoTextSharedSavingData.h>
 #include <KoXmlWriter.h>
-
-#include <kundo2stack.h>
 
 #include "TextDebug.h"
 #include <KLocalizedString>

@@ -6,9 +6,8 @@
 
 #include "KoTextShapeSavingContext.h"
 
-#include <KoGenChanges.h>
-
-#include "TextDebug.h"
+class KoEmbeddedDocumentSaver;
+class KoGenStyles;
 
 KoTextShapeSavingContext::KoTextShapeSavingContext(KoXmlWriter &xmlWriter,
                                                    KoGenStyles &mainStyles,

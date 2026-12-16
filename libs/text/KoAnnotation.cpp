@@ -16,13 +16,12 @@
 #include <KoXmlReader.h>
 #include <KoXmlWriter.h>
 
-#include "TextDebug.h"
 #include <QTextBlock>
 #include <QTextCursor>
-#include <QTextDocument>
+
+class QTextDocument;
 
 // Include Q_UNSUSED classes, for building on Windows
-#include <KoShapeLoadingContext.h>
 
 class Q_DECL_HIDDEN KoAnnotation::Private
 {

@@ -13,7 +13,6 @@
 #include "kotext_export.h"
 
 #include <QTextFormat>
-#include <QTextListFormat>
 
 #include <KoXmlReader.h>
 

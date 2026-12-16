@@ -6,8 +6,7 @@
 #define RENAMESECTIONCOMMAND_H
 
 #include <QString>
-
-#include <kundo2qstack.h>
+#include <kundo2command.h>
 
 class QTextDocument;
 

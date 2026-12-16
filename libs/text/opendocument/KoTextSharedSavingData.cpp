@@ -6,8 +6,6 @@ SPDX-License-Identifier: LGPL-2.0-or-later
 
 #include "KoTextSharedSavingData.h"
 
-#include "KoGenChanges.h"
-
 #include <QMap>
 
 class Q_DECL_HIDDEN KoTextSharedSavingData::Private

@@ -6,17 +6,13 @@
 
 #include "ChangeStylesCommand.h"
 
-#include "KoList.h"
-
 #include <KoCharacterStyle.h>
 #include <KoParagraphStyle.h>
 #include <KoStyleManager.h>
 #include <KoTextDocument.h>
-#include <KoTextEditor.h>
 
 #include <QTextBlock>
 #include <QTextCursor>
-#include <QTextDocument>
 
 ChangeStylesCommand::ChangeStylesCommand(QTextDocument *qDoc,
                                          const QList<KoCharacterStyle *> &origCharacterStyles,

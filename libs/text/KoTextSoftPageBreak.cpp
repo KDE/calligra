@@ -7,14 +7,11 @@
 #include "KoTextSoftPageBreak.h"
 
 #include <KoShapeSavingContext.h>
-#include <KoXmlReader.h>
 #include <KoXmlWriter.h>
 
-#include <QPainter>
 #include <QTextInlineObject>
 
 // Include Q_UNSUSED classes, for building on Windows
-#include <KoShapeLoadingContext.h>
 
 KoTextSoftPageBreak::KoTextSoftPageBreak() = default;
 

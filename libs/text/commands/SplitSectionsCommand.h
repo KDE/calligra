@@ -7,7 +7,6 @@
 
 #include <kundo2command.h>
 
-class KoSection;
 class QTextDocument;
 
 // FIXME: why it is not going from KoTextCommandBase?

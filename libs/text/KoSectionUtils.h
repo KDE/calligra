@@ -9,9 +9,8 @@
 #include <KoSection.h>
 #include <KoSectionEnd.h>
 
-#include <QString>
-#include <QTextCursor>
-#include <QVariant>
+class QTextBlockFormat;
+class QTextCursor;
 
 namespace KoSectionUtils
 {

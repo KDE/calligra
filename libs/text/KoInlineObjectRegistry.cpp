@@ -8,7 +8,6 @@
 #include "InsertVariableAction_p.h"
 #include "KoInlineObjectFactoryBase.h"
 
-#include <KoCanvasBase.h>
 #include <KoInlineObject.h>
 #include <KoPluginLoader.h>
 #include <KoXmlReader.h>

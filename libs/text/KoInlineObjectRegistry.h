@@ -9,13 +9,14 @@
 
 #include "kotext_export.h"
 #include <KoGenericRegistry.h>
-#include <KoInlineObjectFactoryBase.h>
 #include <KoXmlReaderForward.h>
 #include <QList>
 
 class KoCanvasBase;
 class QAction;
 class KoShapeLoadingContext;
+class KoInlineObject;
+class KoInlineObjectFactoryBase;
 
 /**
  * This singleton class keeps a register of all available InlineObject factories.

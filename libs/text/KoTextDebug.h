@@ -9,6 +9,7 @@
 #define KOTEXTDEBUG_H
 
 #include "kotext_export.h"
+#include <QString>
 
 class QTextDocument;
 class QTextFrame;
@@ -27,9 +28,6 @@ class KoParagraphStyle;
 class KoCharacterStyle;
 class KoTableStyle;
 class KoTableCellStyle;
-
-#include <QMap>
-#include <QVariant>
 
 /**
  * @brief KoText debugging class.

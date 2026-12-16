@@ -6,16 +6,12 @@
 
 #include "KoTableColumnAndRowStyleManager.h"
 
-#include "styles/KoTableCellStyle.h"
 #include "styles/KoTableColumnStyle.h"
 #include "styles/KoTableRowStyle.h"
 #include "styles/KoTableStyle.h"
 
 #include <QTextTable>
 #include <QVariant>
-#include <QVector>
-
-#include "TextDebug.h"
 
 class Q_DECL_HIDDEN KoTableColumnAndRowStyleManager::Private : public QSharedData
 {

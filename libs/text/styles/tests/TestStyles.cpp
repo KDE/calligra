@@ -16,8 +16,6 @@
 #include <KoXmlWriter.h>
 #include <QBuffer>
 #include <QTextBlock>
-#include <QTextBlockFormat>
-#include <QTextCharFormat>
 #include <QTextCursor>
 #include <QTextDocument>
 #include <QTextLength>

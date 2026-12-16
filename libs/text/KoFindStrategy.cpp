@@ -8,10 +8,10 @@
 
 #include <KLocalizedString>
 #include <KMessageBox>
-#include <kfind.h>
-#include <kfinddialog.h>
 
 #include "FindDirection_p.h"
+#include <kfind.h>
+#include <kfinddialog.h>
 
 class NonClosingFindDialog : public KFindDialog
 {

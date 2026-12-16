@@ -15,6 +15,7 @@ class QTextDocument;
 class KoCanvasResourceManager;
 class KActionCollection;
 class KoFindPrivate;
+class QWidget;
 
 /**
  * This controller class allows you to get the relevant find actions

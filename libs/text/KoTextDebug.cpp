@@ -7,17 +7,13 @@
 
 #include "KoTextDebug.h"
 
-#include <QTextBlock>
 #include <QTextCursor>
 #include <QTextDocument>
-#include <QTextDocumentFragment>
-#include <QTextFragment>
 #include <QTextFrame>
 #include <QTextList>
 #include <QTextStream>
 #include <QTextTable>
 
-#include "KoTextBlockData.h"
 #include "KoTextDocument.h"
 #include "styles/KoCharacterStyle.h"
 #include "styles/KoListStyle.h"

@@ -47,9 +47,9 @@
 #define K_UNDO_2_MODEL
 #include <QAbstractItemModel>
 
-#include "kundo2stack.h"
 #include <QIcon>
 #include <QItemSelectionModel>
+#include <kundo2stack.h>
 
 class KUndo2Model : public QAbstractItemModel
 {

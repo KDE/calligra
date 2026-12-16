@@ -14,7 +14,6 @@
 #include <KoGenStyle.h>
 
 #include <QTextTable>
-#include <QTextTableFormat>
 
 #include <KoOdfLoadingContext.h>
 #include <KoShadowStyle.h>

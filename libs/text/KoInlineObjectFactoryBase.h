@@ -8,7 +8,6 @@
 #define KOINLINEOBJECTFACTORY_H
 
 #include <QString>
-#include <QVector>
 
 #include "kotext_export.h"
 

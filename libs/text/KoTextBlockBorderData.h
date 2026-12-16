@@ -12,6 +12,7 @@
 
 class QRectF;
 class QPainter;
+class QTextBlockFormat;
 
 /**
  * This class holds data for paragraph-borders.

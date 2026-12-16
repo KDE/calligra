@@ -15,7 +15,6 @@
 
 #include <QBuffer>
 #include <QTextFrame>
-#include <QTextFrameFormat>
 
 #include <KoColumns.h>
 #include <KoOdfLoadingContext.h>
@@ -23,8 +22,6 @@
 #include <KoUnit.h>
 #include <KoXmlNS.h>
 #include <KoXmlWriter.h>
-
-#include "TextDebug.h"
 
 Q_DECLARE_METATYPE(QVector<KoColumns::ColumnDatum>)
 

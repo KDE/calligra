@@ -12,9 +12,6 @@
 #include <QTextDocument>
 #include <QTextTable>
 
-#include "TextDebug.h"
-#include <KLocalizedString>
-
 ResizeTableCommand::ResizeTableCommand(QTextTable *t, bool horizontal, int band, qreal size, KUndo2Command *parent)
     : KUndo2Command(parent)
     , m_first(true)

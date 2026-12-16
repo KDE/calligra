@@ -14,7 +14,6 @@
 
 #include <KoBorder.h>
 #include <KoGenChange.h>
-#include <KoSection.h>
 #include <kundo2magicstring.h>
 
 #include <QMetaType>
@@ -36,18 +35,21 @@ class KoShapeAnchor;
 class KoShape;
 class KoBookmark;
 class KoAnnotation;
-class KoTextRangeManager;
 class KoTextVisitor;
 
 class KUndo2Command;
 
-class QTextBlock;
 class QTextCharFormat;
 class QTextBlockFormat;
 class QTextDocument;
 class QTextDocumentFragment;
-class QString;
 class QMimeData;
+class KoSection;
+class QTextFormat;
+class QTextList;
+class QTextTable;
+template<typename T>
+class QList;
 
 /**
  * KoTextEditor is a wrapper around QTextCursor. It handles undo/redo and change

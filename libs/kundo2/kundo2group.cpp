@@ -40,9 +40,9 @@
 ****************************************************************************/
 
 #include "kundo2group.h"
-#include "kundo2stack.h"
 #include "kundo2stack_p.h"
 #include <KLocalizedString>
+#include <kundo2stack.h>
 
 #ifndef QT_NO_UNDOGROUP
 

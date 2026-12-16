@@ -12,7 +12,6 @@
 #include "KoList.h"
 #include "KoListLevelProperties.h"
 
-#include "TextDebug.h"
 #include <KoGenStyle.h>
 #include <KoXmlNS.h>
 #include <KoXmlWriter.h>

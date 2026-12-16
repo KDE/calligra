@@ -11,6 +11,8 @@
 
 #include <QTextBlock>
 
+class QTextDocument;
+
 class KOTEXT_EXPORT BibliographyGenerator : public QObject, public BibliographyGeneratorInterface
 {
     Q_OBJECT

@@ -16,8 +16,6 @@
 #include "KoTextSharedLoadingData.h"
 #include "Styles_p.h"
 
-#include <float.h>
-
 #include "TextDebug.h"
 
 #include <KoGenStyle.h>
@@ -35,6 +33,8 @@
 #include <KoXmlWriter.h>
 
 #include <QTextList>
+
+class KoStore;
 
 class Q_DECL_HIDDEN KoListLevelProperties::Private
 {

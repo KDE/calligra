@@ -10,15 +10,8 @@
  */
 #include "KoTableColumnStyle.h"
 
-#include "KoTextDocument.h"
 #include "Styles_p.h"
 #include <KoGenStyle.h>
-#include <KoGenStyles.h>
-
-#include "TextDebug.h"
-
-#include <QTextTable>
-#include <QTextTableFormat>
 
 #include <KoOdfLoadingContext.h>
 #include <KoStyleStack.h>

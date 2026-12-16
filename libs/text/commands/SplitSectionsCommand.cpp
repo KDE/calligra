@@ -3,15 +3,13 @@
 // SPDX-License-Identifier: LGPL-2.0-or-later
 
 #include "SplitSectionsCommand.h"
-#include <KoParagraphStyle.h>
-#include <KoSection.h>
-#include <KoSectionEnd.h>
 #include <KoSectionUtils.h>
 #include <KoTextDocument.h>
 #include <KoTextEditor.h>
 
-#include <KLocalizedString>
 #include <kundo2command.h>
+
+class KoSectionEnd;
 
 SplitSectionsCommand::SplitSectionsCommand(QTextDocument *document, SplitType type, int splitPosition)
     : KUndo2Command()

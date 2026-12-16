@@ -6,13 +6,9 @@
 
 #include "KoTextLocator.h"
 
-#include "KoTextPage.h"
 #include "KoTextReference.h"
 #include "styles/KoListStyle.h"
 
-#include <KoShape.h>
-
-#include "TextDebug.h"
 #include <QTextBlock>
 #include <QTextCursor>
 #include <QTextDocument>
@@ -20,8 +16,6 @@
 #include <QTextList>
 
 // Include Q_UNSUSED classes, for building on Windows
-#include <KoShapeLoadingContext.h>
-#include <KoShapeSavingContext.h>
 
 class Q_DECL_HIDDEN KoTextLocator::Private
 {

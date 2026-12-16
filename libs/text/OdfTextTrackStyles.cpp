@@ -8,9 +8,10 @@
 #include "OdfTextTrackStyles.h"
 #include "KoCharacterStyle.h"
 #include "KoParagraphStyle.h"
+#include "KoStyleManager.h"
 #include "KoTextDocument.h"
+#include "commands/ChangeStylesMacroCommand.h"
 
-#include "TextDebug.h"
 #include <QTextDocument>
 
 #include <utility>

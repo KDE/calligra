@@ -11,6 +11,8 @@
 
 #include <QTextBlock>
 
+class KUndo2Command;
+
 /**
  * This command is useful to mark a block as numbered or unnumbered list-item.
  */

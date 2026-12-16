@@ -11,7 +11,7 @@
 #include "KoBookmark.h"
 #include <algorithm>
 
-#include "TextDebug.h"
+class QTextDocument;
 
 struct KoTextRangeManagerIndex {
     QList<KoTextRange *> singlePoints;

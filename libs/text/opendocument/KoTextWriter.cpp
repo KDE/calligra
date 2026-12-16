@@ -21,7 +21,6 @@
 #include <opendocument/KoTextSharedSavingData.h>
 
 #include <QTextList>
-#include <QTextTableCell>
 
 #include "TextDebug.h"
 

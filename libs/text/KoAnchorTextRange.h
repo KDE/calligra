@@ -17,6 +17,7 @@
 
 class KoAnchorTextRangePrivate;
 class QTextCursor;
+class QTextDocument;
 
 /**
  * This class connects KoShapeAnchor to a position in the text document.

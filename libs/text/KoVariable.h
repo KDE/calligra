@@ -13,8 +13,8 @@
 
 class KoProperties;
 class QWidget;
-class KoVariableManager;
 class KoVariablePrivate;
+class QTextDocument;
 
 /**
  * Base class for in-text variables.

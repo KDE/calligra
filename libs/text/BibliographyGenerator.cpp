@@ -7,7 +7,6 @@
 #include "BibliographyGenerator.h"
 #include "KoInlineCite.h"
 
-#include <KLocalizedString>
 #include <KoInlineTextObjectManager.h>
 #include <KoOdfBibliographyConfiguration.h>
 #include <KoParagraphStyle.h>

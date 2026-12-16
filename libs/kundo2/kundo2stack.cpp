@@ -45,7 +45,6 @@
 **
 ****************************************************************************/
 
-#include "kundo2stack.h"
 #include "kundo2group.h"
 #include "kundo2stack_p.h"
 #include <KActionCollection>
@@ -54,6 +53,7 @@
 #include <KoIcon.h>
 #include <QDebug>
 #include <QtGlobal>
+#include <kundo2stack.h>
 
 #include <algorithm>
 #include <utility>

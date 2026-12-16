@@ -10,7 +10,6 @@
 #include <KoCanvasBase.h>
 #include <KoOdfLoadingContext.h>
 #include <KoOdfReadStore.h>
-#include <KoSectionModel.h>
 #include <KoShape.h>
 #include <KoShapeController.h>
 #include <KoShapeLoadingContext.h>
@@ -20,6 +19,8 @@
 #include <opendocument/KoTextLoader.h>
 
 #include "TextDebug.h"
+
+class KoDocumentResourceManager;
 
 class Q_DECL_HIDDEN KoTextPaste::Private
 {

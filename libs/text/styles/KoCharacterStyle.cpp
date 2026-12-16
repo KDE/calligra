@@ -44,7 +44,6 @@
 #include FT_SFNT_NAMES_H
 #endif
 
-#include "KoTextDebug.h"
 #include "TextDebug.h"
 
 #ifdef SHOULD_BUILD_FONT_CONVERSION

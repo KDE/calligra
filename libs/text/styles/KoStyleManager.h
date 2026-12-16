@@ -16,7 +16,6 @@
 
 #include <QMetaType>
 #include <QObject>
-#include <QVector>
 
 class KoCharacterStyle;
 class KoParagraphStyle;
@@ -28,7 +27,6 @@ class KoTableRowStyle;
 class KoTableCellStyle;
 class KoSectionStyle;
 class KoShapeSavingContext;
-class KoTextShapeData;
 class KoTextTableTemplate;
 class KoOdfBibliographyConfiguration;
 

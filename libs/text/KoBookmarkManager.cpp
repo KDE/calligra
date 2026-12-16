@@ -8,7 +8,6 @@
 #include "KoBookmarkManager.h"
 #include "KoBookmark.h"
 
-#include "TextDebug.h"
 #include <QHash>
 
 class KoBookmarkManagerPrivate

@@ -12,6 +12,8 @@
 #include <KoShapeSavingContext.h>
 
 class KoGenChanges;
+class KoEmbeddedDocumentSaver;
+class KoGenStyles;
 
 /**
  * The set of data for the ODF file format used during saving of a shape.

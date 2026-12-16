@@ -11,8 +11,6 @@
 
 #include "KoDeletedCellData.h"
 
-#include <styles/KoTableColumnStyle.h>
-
 KoDeletedColumnData::KoDeletedColumnData(int columnNumber)
 {
     this->column_number = columnNumber;

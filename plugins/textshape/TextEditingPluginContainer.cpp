@@ -6,6 +6,7 @@
 
 #include "TextEditingPluginContainer.h"
 #include "TextTool.h"
+#include <KoTextEditingFactory.h>
 #include <KoTextEditingPlugin.h>
 #include <KoTextEditingRegistry.h>
 

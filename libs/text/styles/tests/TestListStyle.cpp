@@ -5,11 +5,9 @@
  */
 #include "TestListStyle.h"
 
-#include "KoTextBlockBorderData.h"
 #include "KoTextDocument.h"
 #include "styles/KoListLevelProperties.h"
 #include "styles/KoListStyle.h"
-#include "styles/KoParagraphStyle.h"
 #include "styles/KoStyleManager.h"
 
 #include <QTextBlock>

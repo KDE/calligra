@@ -3,11 +3,13 @@
 
 #include <QAbstractItemModel>
 #include <QSet>
-#include <QTextDocument>
-#include <QVector>
 
-#include <KoSection.h>
-#include <KoSectionEnd.h>
+#include "kotext_export.h"
+
+class KoSection;
+class KoSectionEnd;
+class QTextCursor;
+class QTextDocument;
 
 /**
  * Used to handle all the sections in the document

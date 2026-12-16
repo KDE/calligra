@@ -9,8 +9,6 @@
 
 #include "DeleteCommand.h"
 
-#include <KLocalizedString>
-
 #include <KoAnchorInlineObject.h>
 #include <KoAnchorTextRange.h>
 #include <KoAnnotation.h>
@@ -27,6 +25,8 @@
 #include <KoTextRangeManager.h>
 
 #include <algorithm>
+
+class KoShape;
 
 bool DeleteCommand::SectionDeleteInfo::operator<(const DeleteCommand::SectionDeleteInfo &other) const
 {

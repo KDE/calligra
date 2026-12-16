@@ -5,7 +5,7 @@
 
 #include "kundo2undostore.h"
 
-#include "kundo2stack.h"
+#include <kundo2stack.h>
 
 KUndo2StackUndoStore::KUndo2StackUndoStore(KUndo2QStack *stack)
     : m_stack(stack)

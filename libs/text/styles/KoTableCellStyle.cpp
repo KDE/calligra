@@ -18,19 +18,12 @@
 #include <KoOdfGraphicStyles.h>
 #include <KoShapeLoadingContext.h>
 
-#include <KoTextDebug.h>
-
 #include <QTextTableCell>
-#include <QTextTableFormat>
 
 #include <KoOdfLoadingContext.h>
 #include <KoStyleStack.h>
 #include <KoUnit.h>
 #include <KoXmlNS.h>
-
-#include "TextDebug.h"
-
-#include <cfloat>
 
 KoTableCellStyle::RotationAlignment rotationAlignmentFromString(const QString &align)
 {

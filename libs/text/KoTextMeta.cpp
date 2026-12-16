@@ -8,17 +8,16 @@
 
 #include <KoShapeSavingContext.h>
 #include <KoTextInlineRdf.h>
-#include <KoXmlReader.h>
 #include <KoXmlWriter.h>
 
 #include <QPointer>
-#include <QTextDocument>
 #include <QTextInlineObject>
 
 #include "TextDebug.h"
 
+class QTextDocument;
+
 // Include Q_UNSUSED classes, for building on Windows
-#include <KoShapeLoadingContext.h>
 
 class Q_DECL_HIDDEN KoTextMeta::Private
 {

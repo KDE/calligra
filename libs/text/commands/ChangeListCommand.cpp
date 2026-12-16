@@ -13,8 +13,7 @@
 #include <KoTextDocument.h>
 #include <QTextCursor>
 
-#include "TextDebug.h"
-#include <KLocalizedString>
+class KUndo2Command;
 
 #define MARGIN_DEFAULT 18 // we consider it the default value
 

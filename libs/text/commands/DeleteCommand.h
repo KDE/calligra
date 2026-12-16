@@ -22,6 +22,7 @@ class KoTextRange;
 class KoSection;
 
 class DeleteVisitor;
+class KUndo2Command;
 
 class DeleteCommand : public KoTextCommandBase
 {

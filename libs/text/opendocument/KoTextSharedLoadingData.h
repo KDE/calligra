@@ -14,7 +14,6 @@
 #include <KoXmlReaderForward.h>
 
 #include <QList>
-#include <QPair>
 #include <QString>
 
 class KoOdfLoadingContext;
@@ -29,7 +28,6 @@ class KoSectionStyle;
 class KoStyleManager;
 class KoShape;
 class KoShapeLoadingContext;
-class KoOdfNotesConfiguration;
 class KoOdfBibliographyConfiguration;
 class KoTextTableTemplate;
 

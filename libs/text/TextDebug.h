@@ -6,7 +6,6 @@
 #ifndef TEXT_DEBUG_H_
 #define TEXT_DEBUG_H_
 
-#include <QDebug>
 #include <QLoggingCategory>
 #include <kotext_export.h>
 

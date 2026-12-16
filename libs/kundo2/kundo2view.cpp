@@ -46,7 +46,7 @@
 #include "kundo2view.h"
 #include "kundo2group.h"
 #include "kundo2model.h"
-#include "kundo2stack.h"
+#include <kundo2stack.h>
 
 #ifndef QT_NO_UNDOVIEW
 

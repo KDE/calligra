@@ -8,12 +8,9 @@
 #define PARAGRAPHFORMATTINGCOMMAND_H
 
 #include <KoListLevelProperties.h>
-
-#include "kundo2command.h"
+#include <kundo2command.h>
 
 class KoTextEditor;
-class QTextCharFormat;
-class QTextBlockFormat;
 
 /**
  * This command is used to apply paragraph settings

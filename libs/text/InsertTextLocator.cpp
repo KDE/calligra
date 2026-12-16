@@ -7,7 +7,7 @@
 #include "InsertTextLocator_p.h"
 #include "KoTextEditor.h"
 
-#include <KoCanvasBase.h>
+class KoCanvasBase;
 
 InsertTextLocator::InsertTextLocator(KoCanvasBase *canvas)
     : InsertInlineObjectActionBase(canvas, i18n("Index Reference"))

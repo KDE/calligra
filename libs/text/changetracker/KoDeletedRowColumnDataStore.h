@@ -8,7 +8,6 @@
 #define __KODELETEDROWCOLUMNDATASTORE_H__
 
 #include <QMap>
-#include <QVector>
 
 class KoDeletedRowData;
 class KoDeletedColumnData;

@@ -12,9 +12,12 @@
 #include <QMetaType>
 #include <QPointer>
 #include <QTextList>
-#include <QVector>
 
 class KoListPrivate;
+class QTextBlock;
+class QTextDocument;
+template<typename T>
+class QList;
 
 /**
  * This class represents an ODF list. An ODF list may have upto 10 levels

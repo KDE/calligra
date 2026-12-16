@@ -21,6 +21,7 @@ class KoInlineCite;
 
 class QTextCharFormat;
 class QAction;
+class QTextCursor;
 
 /**
  * A container to register all the inlineTextObjects with.

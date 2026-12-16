@@ -28,7 +28,6 @@
 
 #include <QBuffer>
 #include <QTextBlock>
-#include <QTextBlockFormat>
 #include <QTextCursor>
 
 #include <KoBorder.h>
@@ -40,6 +39,8 @@
 #include <KoXmlWriter.h>
 
 #include <algorithm>
+
+class QObject;
 
 static int compareTabs(KoText::Tab &tab1, KoText::Tab &tab2)
 {

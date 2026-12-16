@@ -6,7 +6,6 @@
 
 #include "KoChangeTrackerElement.h"
 
-#include "TextDebug.h"
 #include <kundo2magicstring.h>
 
 #include <QTextDocumentFragment>

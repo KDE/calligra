@@ -10,14 +10,9 @@
 #include "KoCharacterStyle.h"
 #include "KoParagraphStyle.h"
 #include "KoStyleManager.h"
-#include "OdfTextTrackStyles.h"
 
 #include <KoTextDocument.h>
 #include <KoTextEditor.h>
-
-#include <KLocalizedString>
-
-#include <QTextDocument>
 
 ChangeStylesMacroCommand::ChangeStylesMacroCommand(const QList<QTextDocument *> &documents, KoStyleManager *styleManager)
     : KUndo2Command(kundo2_i18n("Change Styles"))

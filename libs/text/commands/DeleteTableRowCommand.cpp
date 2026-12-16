@@ -9,10 +9,6 @@
 #include <KoTextEditor.h>
 
 #include <QTextTable>
-#include <QTextTableCell>
-
-#include "TextDebug.h"
-#include <KLocalizedString>
 
 DeleteTableRowCommand::DeleteTableRowCommand(KoTextEditor *te, QTextTable *t, KUndo2Command *parent)
     : KUndo2Command(parent)

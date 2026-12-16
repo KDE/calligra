@@ -11,7 +11,6 @@
 
 #include <QList>
 #include <QSet>
-#include <QTextBlockFormat>
 #include <QTextCharFormat>
 
 class KoCharacterStyle;

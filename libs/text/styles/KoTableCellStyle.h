@@ -20,7 +20,6 @@
 
 #include <QObject>
 
-struct Property;
 class QTextTableCell;
 class QRectF;
 class KoStyleStack;

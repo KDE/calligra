@@ -3,16 +3,14 @@
 // SPDX-License-Identifier: LGPL-2.0-or-later
 
 #include "NewSectionCommand.h"
-#include <KoParagraphStyle.h>
-#include <KoSection.h>
-#include <KoSectionEnd.h>
 #include <KoSectionModel.h>
 #include <KoSectionUtils.h>
 #include <KoTextDocument.h>
 #include <KoTextEditor.h>
 
-#include <KLocalizedString>
 #include <kundo2command.h>
+
+class KoSectionEnd;
 
 NewSectionCommand::NewSectionCommand(QTextDocument *document)
     : KUndo2Command()

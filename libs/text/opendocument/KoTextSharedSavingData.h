@@ -12,7 +12,7 @@ SPDX-License-Identifier: LGPL-2.0-or-later
 #include <KoSharedSavingData.h>
 
 #include <QMap>
-#include <QSharedPointer>
+#include <QScopedPointer>
 
 #define KOTEXT_SHARED_SAVING_ID "KoTextSharedSavingId"
 

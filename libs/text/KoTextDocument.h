@@ -11,9 +11,7 @@
 #define KOTEXTDOCUMENT_H
 
 #include <QAbstractTextDocumentLayout>
-#include <QPointer>
 #include <QTextDocument>
-#include <QUrl>
 
 #include "KoListStyle.h"
 
@@ -27,8 +25,12 @@ class KoOdfLineNumberingConfiguration;
 class KoChangeTracker;
 class KoShapeController;
 class KoSectionModel;
-
-class QTextCharFormat;
+class QTextBlock;
+class QTextFrame;
+class QTextList;
+class QUrl;
+template<class T>
+class QPointer;
 
 /**
  * KoTextDocument provides an easy mechanism to set and access the

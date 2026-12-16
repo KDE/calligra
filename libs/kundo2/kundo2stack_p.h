@@ -49,7 +49,7 @@
 #include <memory>
 #include <vector>
 
-#include "kundo2stack.h"
+#include <kundo2stack.h>
 
 class KUndo2Command;
 

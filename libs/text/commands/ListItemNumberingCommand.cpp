@@ -6,8 +6,6 @@
 
 #include "ListItemNumberingCommand.h"
 
-#include <KLocalizedString>
-
 #include <KoParagraphStyle.h>
 #include <KoTextBlockData.h>
 #include <QTextCursor>

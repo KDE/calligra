@@ -7,11 +7,7 @@
 
 #include "KoInlineObject_p.h"
 
-#include <KoShape.h>
-
-#include "TextDebug.h"
 #include <QFontMetricsF>
-#include <QPainter>
 #include <QTextDocument>
 #include <QTextInlineObject>
 

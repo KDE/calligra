@@ -20,7 +20,6 @@
 #include "KoInlineNote.h"
 #include "KoInlineTextObjectManager.h"
 #include "KoList.h"
-#include "KoShapeAnchor.h"
 #include "KoTableColumnAndRowStyleManager.h"
 #include "KoTableOfContentsGeneratorInfo.h"
 #include "KoTextDocument.h"
@@ -53,28 +52,23 @@
 #include "styles/KoTableStyle.h"
 #include <KoCanvasBase.h>
 #include <KoSelection.h>
-#include <KoShapeController.h>
 #include <KoShapeManager.h>
 #include <KoTextShapeDataBase.h>
 
-#include <KLocalizedString>
-
 #include <QRegularExpression>
 #include <QTextBlock>
-#include <QTextBlockFormat>
-#include <QTextCharFormat>
 #include <QTextDocument>
 #include <QTextDocumentFragment>
 #include <QTextFormat>
 #include <QTextList>
 #include <QTextTable>
-#include <QTextTableCell>
 
 #include <kundo2command.h>
 #include <utility>
 
-#include "KoTextDebug.h"
-#include "TextDebug.h"
+class KoListStyle;
+class KoSection;
+class KoShapeController;
 
 Q_DECLARE_METATYPE(QTextFrame *)
 

@@ -20,6 +20,8 @@
 #include <QTextFormat>
 #include <QVariant>
 
+class QObject;
+
 extern QVariant val;
 class KoShadowStyle;
 class KoListStyle;

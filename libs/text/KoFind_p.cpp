@@ -10,17 +10,14 @@
 
 #include <KoCanvasResourceManager.h>
 
-#include <KLocalizedString>
-#include <kfind.h>
-#include <kfinddialog.h>
-#include <kwindowsystem.h>
-
-#include "TextDebug.h"
 #include <QAction>
 #include <QRegularExpression>
 #include <QTextCursor>
 #include <QTextDocument>
 #include <QTimer>
+#include <kfind.h>
+#include <kfinddialog.h>
+#include <kwindowsystem.h>
 
 #include "KoFind.h"
 #include "KoText.h"

@@ -7,10 +7,10 @@
 #include "ParagraphFormattingCommand.h"
 
 #include "KoTextEditor_p.h"
-#include <KoTextDocument.h>
 #include <KoTextEditor.h>
+#include <kundo2command.h>
 
-#include <KLocalizedString>
+class KoListLevelProperties;
 
 class MergeAutoParagraphStyleVisitor : public KoTextVisitor
 {

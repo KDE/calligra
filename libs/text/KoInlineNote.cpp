@@ -15,20 +15,18 @@
 #include <KoTextLoader.h>
 #include <KoTextWriter.h>
 #include <KoXmlNS.h>
-#include <KoXmlWriter.h>
 #include <writeodf/writeodfdc.h>
 #include <writeodf/writeodfoffice.h>
 #include <writeodf/writeodftext.h>
 
-#include "TextDebug.h"
-
 #include <QDateTime>
 #include <QFontMetricsF>
 #include <QTextCursor>
-#include <QTextDocument>
 #include <QTextFrame>
 #include <QTextInlineObject>
 #include <QTextOption>
+
+class QTextDocument;
 
 using namespace writeodf;
 

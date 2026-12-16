@@ -11,8 +11,6 @@
 
 #include "KoDeletedCellData.h"
 
-#include <styles/KoTableRowStyle.h>
-
 KoDeletedRowData::KoDeletedRowData(int rowNumber)
 {
     this->row_number = rowNumber;

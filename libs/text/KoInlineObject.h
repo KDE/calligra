@@ -10,7 +10,6 @@
 #include <KoXmlReaderForward.h>
 
 #include <QObject>
-#include <QTextInlineObject>
 
 class QVariant;
 class QTextDocument;
@@ -24,6 +23,7 @@ class KoInlineObjectPrivate;
 class KoShapeSavingContext;
 class KoTextInlineRdf;
 class KoShapeLoadingContext;
+class QTextInlineObject;
 
 /**
  * Base class for all inline-text-objects.

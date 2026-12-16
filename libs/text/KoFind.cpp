@@ -13,6 +13,8 @@
 #include <KoCanvasResourceManager.h>
 #include <QAction>
 
+class QVariant;
+
 KoFind::KoFind(QWidget *parent, KoCanvasResourceManager *canvasResourceManager, KActionCollection *ac)
     : QObject(parent)
     , d(new KoFindPrivate(this, canvasResourceManager, parent))

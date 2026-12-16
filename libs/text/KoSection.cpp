@@ -9,7 +9,6 @@
 
 #include <KoSectionEnd.h>
 #include <KoSectionModel.h>
-#include <KoSectionStyle.h>
 #include <KoShapeSavingContext.h>
 #include <KoTextDocument.h>
 #include <KoTextInlineRdf.h>
@@ -21,6 +20,9 @@
 #include <QTextBlock>
 
 #include "TextDebug.h"
+
+class KoSectionStyle;
+class QTextDocument;
 
 class KoSectionPrivate
 {

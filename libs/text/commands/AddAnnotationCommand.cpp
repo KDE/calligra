@@ -13,6 +13,8 @@
 #include <KoShapeController.h>
 #include <KoTextDocument.h>
 
+class KUndo2Command;
+
 AddAnnotationCommand::AddAnnotationCommand(KoAnnotation *annotation, KUndo2Command *parent)
     : AddTextRangeCommand(annotation, parent)
     , m_annotation(annotation)

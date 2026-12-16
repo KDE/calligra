@@ -9,8 +9,6 @@
 
 #include <QPainter>
 
-#include "TextDebug.h"
-
 struct Edge {
     Edge()
         : distance(0.0)

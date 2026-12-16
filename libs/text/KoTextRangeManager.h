@@ -15,8 +15,11 @@
 // Qt
 #include <QHash>
 #include <QMetaType>
-#include <QSet>
 #include <QTextCursor>
+
+class KoShapeLoadingContext;
+class QTextDocument;
+struct QMetaObject;
 
 /**
  * A container to register all the text ranges with.

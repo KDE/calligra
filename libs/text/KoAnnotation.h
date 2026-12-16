@@ -14,6 +14,8 @@
 
 class KoShape;
 class KoAnnotationManager;
+class QTextCursor;
+class QTextDocument;
 
 /**
  * An annotation is a note made by the user regarding a part of the

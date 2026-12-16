@@ -16,7 +16,6 @@
 
 #include <KoOdfLoadingContext.h>
 #include <KoOdfStylesReader.h>
-#include <KoOdfWorkaround.h>
 #include <KoShapeLoadingContext.h>
 #include <KoXmlNS.h>
 #include <KoXmlReader.h>
@@ -25,7 +24,6 @@
 #include "KoOdfNotesConfiguration.h"
 #include "KoTextTableTemplate.h"
 #include "styles/KoCharacterStyle.h"
-#include "styles/KoListLevelProperties.h"
 #include "styles/KoListStyle.h"
 #include "styles/KoParagraphStyle.h"
 #include "styles/KoSectionStyle.h"

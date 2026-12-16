@@ -14,7 +14,6 @@
 // Qt
 #include <QMetaType>
 #include <QObject>
-#include <QPair>
 
 class KoXmlWriter;
 class KoShapeSavingContext;

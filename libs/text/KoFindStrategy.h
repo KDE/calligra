@@ -10,6 +10,7 @@
 #include "KoFindStrategyBase.h"
 
 class QWidget;
+class KFindDialog;
 
 /**
  * Strategy used for implementing find

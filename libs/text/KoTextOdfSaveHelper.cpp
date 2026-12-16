@@ -13,8 +13,6 @@
 #include <KoTextDocument.h>
 #include <KoXmlWriter.h>
 
-#include <QTextDocument>
-
 struct Q_DECL_HIDDEN KoTextOdfSaveHelper::Private {
     Private(const QTextDocument *document, int from, int to)
         : context(nullptr)

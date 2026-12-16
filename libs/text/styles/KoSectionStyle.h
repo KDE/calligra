@@ -17,7 +17,6 @@
 #include <QTextFormat>
 
 class QTextFrame;
-class QTextFrameFormat;
 class KoGenStyle;
 class KoOdfLoadingContext;
 

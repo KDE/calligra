@@ -1,8 +1,9 @@
 #include "KoSectionModel.h"
 
 #include <KLocalizedString>
+#include <KoSection.h>
+#include <KoSectionEnd.h>
 #include <KoTextDocument.h>
-#include <climits>
 
 KoSectionModel::KoSectionModel(QTextDocument *doc)
     : QAbstractItemModel(doc)

@@ -7,7 +7,6 @@
 #define DELETETABLECOLUMNCOMMAND_H
 
 #include <KoTableColumnStyle.h>
-#include <QVector>
 #include <kundo2command.h>
 
 class KoTextEditor;

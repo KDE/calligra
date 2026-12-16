@@ -23,6 +23,7 @@
 // find out why and perhaps change the rather generic "errorText" & Co defines to something less conflict-prone
 #include "TextDebug.h"
 // Qt
+#include "KoSection.h"
 #include <QTextCursor>
 #include <QTextDocument>
 #include <QTextTableCell>

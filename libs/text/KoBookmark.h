@@ -13,6 +13,8 @@
 #include "kotext_export.h"
 
 class KoBookmarkManager;
+class QTextCursor;
+class QTextDocument;
 
 /**
  * A document can store a set of cursor positions/selected cursor locations which can be

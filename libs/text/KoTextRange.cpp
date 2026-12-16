@@ -9,7 +9,6 @@
 #include "KoTextInlineRdf.h"
 #include "KoTextRangeManager.h"
 
-#include "TextDebug.h"
 #include <QTextCursor>
 
 class KoTextRangePrivate
