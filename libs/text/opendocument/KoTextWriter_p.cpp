@@ -38,6 +38,8 @@
 #include "TextDebug.h"
 
 #include <QBuffer>
+#include <QDomDocument>
+#include <QTextStream>
 #include <QTextTable>
 
 #include <algorithm>
@@ -721,6 +723,85 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
     closeTagRegion();
 }
 
+namespace
+{
+void writePreservedCellContent(KoXmlWriter *writer, const QByteArray &data)
+{
+    QDomDocument xml;
+    if (!xml.setContent(data, QDomDocument::ParseOption::UseNamespaceProcessing)) {
+        return;
+    }
+    for (auto child = xml.documentElement().firstChildElement(); !child.isNull(); child = child.nextSiblingElement()) {
+        QString serialized;
+        QTextStream stream(&serialized);
+        child.save(stream, -1);
+        stream.flush();
+        writer->addCompleteElement(serialized.toUtf8().constData());
+    }
+}
+
+class TableStructureWriter
+{
+public:
+    using Structure = KoTableColumnAndRowStyleManager::Structure;
+    using Range = KoTableColumnAndRowStyleManager::StructureRange;
+
+    TableStructureWriter(KoXmlWriter *writer, const Structure &structure, const char *groupTag, const char *headerTag)
+        : m_writer(writer)
+        , m_structure(structure)
+        , m_groupTag(groupTag)
+        , m_headerTag(headerTag)
+    {
+    }
+
+    void advance(int position)
+    {
+        while (!m_ends.isEmpty() && m_ends.last() <= position) {
+            m_writer->endElement();
+            m_ends.removeLast();
+        }
+        while (m_next < m_structure.size() && m_structure[m_next].start <= position) {
+            const auto &range = m_structure[m_next++];
+            if (range.end <= position) {
+                continue;
+            }
+            m_writer->startElement(range.kind == Range::Header ? m_headerTag : m_groupTag);
+            if (range.kind == Range::HiddenGroup) {
+                m_writer->addAttribute("table:display", "false");
+            }
+            m_ends.append(range.end);
+        }
+    }
+
+    int nextBoundary(int end) const
+    {
+        if (!m_ends.isEmpty()) {
+            end = qMin(end, m_ends.last());
+        }
+        if (m_next < m_structure.size()) {
+            end = qMin(end, m_structure[m_next].start);
+        }
+        return end;
+    }
+
+    void close()
+    {
+        while (!m_ends.isEmpty()) {
+            m_writer->endElement();
+            m_ends.removeLast();
+        }
+    }
+
+private:
+    KoXmlWriter *m_writer;
+    const Structure &m_structure;
+    const char *m_groupTag;
+    const char *m_headerTag;
+    QList<int> m_ends;
+    qsizetype m_next = 0;
+};
+}
+
 void KoTextWriter::Private::saveTable(QTextTable *table, QHash<QTextList *, QString> &listStyles, int from, int to)
 {
     KoTableColumnAndRowStyleManager tcarManager = KoTableColumnAndRowStyleManager::getManager(table);
@@ -728,7 +809,15 @@ void KoTextWriter::Private::saveTable(QTextTable *table, QHash<QTextList *, QStr
     TagInformation tableTagInformation;
     QString tableStyleName = saveTableStyle(*table);
     tableTagInformation.setTagName("table:table");
-    tableTagInformation.addAttribute("table:style-name", tableStyleName);
+    if (table->format().hasProperty(KoTableStyle::TableName)) {
+        tableTagInformation.addAttribute("table:name", table->format().stringProperty(KoTableStyle::TableName));
+    }
+    const auto *parentTable = qobject_cast<const QTextTable *>(table->parentFrame());
+    const bool isSubTable = parentTable && table->format().boolProperty(KoTableStyle::IsSubTable)
+        && KoTableColumnAndRowStyleManager::subTable(parentTable->cellAt(table->firstPosition() - 1)) == table;
+    if (!isSubTable) {
+        tableTagInformation.addAttribute("table:style-name", tableStyleName);
+    }
     if (table->format().boolProperty(KoTableStyle::TableIsProtected)) {
         tableTagInformation.addAttribute("table:protected", "true");
     }
@@ -778,15 +867,25 @@ void KoTextWriter::Private::saveTable(QTextTable *table, QHash<QTextList *, QStr
         }
     }
 
+    if (isSubTable) {
+        tableTagInformation.addAttribute("table:is-sub-table", "true");
+    }
     openTagRegion(KoTextWriter::Private::Table, tableTagInformation);
 
-    for (int c = firstColumn; c <= lastColumn; c++) {
-        KoTableColumnStyle columnStyle = tcarManager.columnStyle(c);
-        int repetition = 0;
+    const auto source = table->format().property(KoTableStyle::TableSource).toByteArray();
+    if (!source.isEmpty()) {
+        writer->addCompleteElement(source.constData());
+    }
 
-        for (; repetition <= (lastColumn - c); repetition++) {
-            if (columnStyle != tcarManager.columnStyle(c + repetition + 1))
-                break;
+    const auto columnStructure = KoTableColumnAndRowStyleManager::structure(table, Qt::Horizontal);
+    TableStructureWriter columnGroups(writer, columnStructure, "table:table-column-group", "table:table-header-columns");
+    for (int c = firstColumn; c <= lastColumn; c++) {
+        columnGroups.advance(c);
+        KoTableColumnStyle columnStyle = tcarManager.columnStyle(c);
+        const int boundary = columnGroups.nextBoundary(lastColumn + 1);
+        int repetition = 0;
+        while (c + repetition + 1 < boundary && columnStyle == tcarManager.columnStyle(c + repetition + 1)) {
+            ++repetition;
         }
 
         TagInformation tableColumnInformation;
@@ -802,11 +901,23 @@ void KoTextWriter::Private::saveTable(QTextTable *table, QHash<QTextList *, QStr
         c += repetition;
     }
 
-    if (numberHeadingRows)
-        writer->startElement("table:table-header-rows");
+    columnGroups.close();
 
-    // TODO make work for copying part of table that has header rows - copy header rows additionally or not ?
+    const auto softPageBreakRows = table->format().property(KoTableStyle::SoftPageBreakRows).value<QList<int>>();
+    auto softBreak = std::lower_bound(softPageBreakRows.cbegin(), softPageBreakRows.cend(), firstRow);
+    const auto coveredCells = table->format().property(KoTableStyle::CoveredCellData).value<KoTableColumnAndRowStyleManager::CoveredCells>();
+    auto rowStructure = KoTableColumnAndRowStyleManager::structure(table, Qt::Vertical);
+    if (rowStructure.isEmpty() && numberHeadingRows > 0) {
+        rowStructure.append({0, numberHeadingRows, TableStructureWriter::Range::Header});
+    }
+    TableStructureWriter rowGroups(writer, rowStructure, "table:table-row-group", "table:table-header-rows");
     for (int r = firstRow; r <= lastRow; r++) {
+        rowGroups.advance(r);
+        while (softBreak != softPageBreakRows.cend() && *softBreak == r) {
+            writer->startElement("text:soft-page-break");
+            writer->endElement();
+            ++softBreak;
+        }
         TagInformation tableRowInformation;
         tableRowInformation.setTagName("table:table-row");
         KoTableRowStyle rowStyle = tcarManager.rowStyle(r);
@@ -839,9 +950,26 @@ void KoTextWriter::Private::saveTable(QTextTable *table, QHash<QTextList *, QStr
 
                 QString cellStyleName = saveTableCellStyle(cellFormat, c, tableStyleName);
                 tableCellInformation.addAttribute("table:style-name", cellStyleName);
+                const auto values = cellFormat.property(KoTableCellStyle::OdfCellValues).toMap();
+                for (auto it = values.cbegin(); it != values.cend(); ++it) {
+                    tableCellInformation.addAttribute(it.key(), it.value().toString());
+                }
                 openTagRegion(KoTextWriter::Private::TableCell, tableCellInformation);
-                writeBlocks(table->document(), cell.firstPosition(), cell.lastPosition(), listStyles, table);
+                const auto preserved = coveredCells.constFind({r, c});
+                if (preserved != coveredCells.cend()) {
+                    writePreservedCellContent(writer, preserved->xml);
+                }
+                if (auto *subTable = KoTableColumnAndRowStyleManager::subTable(cell)) {
+                    saveTable(subTable, listStyles, 0, -1);
+                } else if (preserved == coveredCells.cend() || cell.firstPosition() != cell.lastPosition()) {
+                    writeBlocks(table->document(), cell.firstPosition(), cell.lastPosition(), listStyles, table);
+                }
             } else {
+                const auto preserved = coveredCells.constFind({r, c});
+                if (preserved != coveredCells.cend()) {
+                    writer->addCompleteElement(preserved->xml.constData());
+                    continue;
+                }
                 tableCellInformation.setTagName("table:covered-table-cell");
                 if (cell.format().boolProperty(KoTableCellStyle::CellIsProtected)) {
                     tableCellInformation.addAttribute("table:protected", "true");
@@ -851,15 +979,9 @@ void KoTextWriter::Private::saveTable(QTextTable *table, QHash<QTextList *, QStr
             closeTagRegion();
         }
         closeTagRegion();
-
-        if (r + 1 == numberHeadingRows) {
-            writer->endElement(); // table:table-header-rows
-            writer->startElement("table:table-rows");
-        }
     }
 
-    if (numberHeadingRows)
-        writer->endElement(); // table:table-rows
+    rowGroups.close();
     closeTagRegion();
 }
 

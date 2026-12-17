@@ -1084,8 +1084,14 @@ void KoTextEditor::splitTableCells()
     QTextTable *table = d->caret.currentTable();
 
     if (table) {
-        QTextTableCell cell = table->cellAt(d->caret);
-        table->splitCell(cell.row(), cell.column(), 1, 1);
+        const QTextTableCell cell = table->cellAt(d->caret);
+        if (cell.rowSpan() > 1 || cell.columnSpan() > 1) {
+            const QRect range(cell.column(), cell.row(), cell.columnSpan(), cell.rowSpan());
+            d->caret.beginEditBlock();
+            table->splitCell(cell.row(), cell.column(), 1, 1);
+            KoTableColumnAndRowStyleManager::restoreCoveredCells(table, range);
+            d->caret.endEditBlock();
+        }
     }
 
     d->updateState(KoTextEditor::Private::NoOp);

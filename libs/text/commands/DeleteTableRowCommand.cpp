@@ -52,6 +52,9 @@ void DeleteTableRowCommand::redo()
         }
         carsManager.removeRows(m_selectionRow, m_selectionRowSpan);
 
+        if (m_selectionRowSpan < m_table->rows()) {
+            KoTableColumnAndRowStyleManager::adjustStructure(m_table, Qt::Vertical, m_selectionRow, -m_selectionRowSpan);
+        }
         m_table->removeRows(m_selectionRow, m_selectionRowSpan);
     }
 }

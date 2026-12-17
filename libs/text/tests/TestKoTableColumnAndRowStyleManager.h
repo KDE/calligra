@@ -21,6 +21,7 @@ private Q_SLOTS:
     void testColumns();
     // basic testing of the rows insertion and removal
     void testRows();
+    void testRestoreCoveredCells();
 };
 
 #endif // TESTKOTABLECOLUMNANDROWSTYLEMANAGER_H

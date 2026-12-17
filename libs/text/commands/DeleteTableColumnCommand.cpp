@@ -47,6 +47,9 @@ void DeleteTableColumnCommand::redo()
             m_selectionColumnSpan = 1;
         }
 
+        if (m_selectionColumnSpan < m_table->columns()) {
+            KoTableColumnAndRowStyleManager::adjustStructure(m_table, Qt::Horizontal, m_selectionColumn, -m_selectionColumnSpan);
+        }
         m_table->removeColumns(m_selectionColumn, m_selectionColumnSpan);
 
         m_deletedStyles.reserve(m_selectionColumnSpan);

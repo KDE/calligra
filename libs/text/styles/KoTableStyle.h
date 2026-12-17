@@ -61,7 +61,14 @@ public:
         UseFirstColumnStyles, ///< table:use-first-column-styles ODF 1.2 19.738
         UseFirstRowStyles, ///< table:use-first-row-styles ODF 1.2 19.739
         UseLastColumnStyles, ///< table:use-last-column-styles ODF 1.2 19.740
-        UseLastRowStyles ///< table:use-last-row-styles ODF 1.2 19.741
+        UseLastRowStyles, ///< table:use-last-row-styles ODF 1.2 19.741
+        RowStructure,
+        ColumnStructure,
+        SoftPageBreakRows,
+        CoveredCellData,
+        TableSource,
+        IsSubTable,
+        TableName
     };
 
     /// Constructor

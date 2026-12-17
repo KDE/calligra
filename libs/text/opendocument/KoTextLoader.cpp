@@ -68,6 +68,7 @@
 #include "TextDebug.h"
 
 #include "KoShape.h"
+#include <QDomDocument>
 #include <QElapsedTimer>
 #include <QList>
 #include <QMap>
@@ -1127,9 +1128,89 @@ void KoTextLoader::loadSpan(const KoXmlElement &element, QTextCursor &cursor, bo
     --d->loadSpanLevel;
 }
 
+namespace
+{
+QString formulaNamespace(const QString &prefix)
+{
+    if (prefix == "of") {
+        return QStringLiteral("urn:oasis:names:tc:opendocument:xmlns:of:1.2");
+    }
+    if (prefix == "ooow") {
+        return QStringLiteral("http://openoffice.org/2004/writer");
+    }
+    if (prefix == "oooc") {
+        return QStringLiteral("http://openoffice.org/2004/calc");
+    }
+    return {};
+}
+
+QVariantMap loadTableCellValues(const KoXmlElement &element)
+{
+    QVariantMap values;
+    for (const auto &[ns, name] : element.attributeFullNames()) {
+        if (ns == KoXmlNS::office || (ns == KoXmlNS::table && name == "formula")) {
+            const QString prefix = ns == KoXmlNS::office ? QStringLiteral("office:") : QStringLiteral("table:");
+            values.insert(prefix + name, element.attributeNS(ns, name));
+        }
+    }
+    const QString formula = values.value(QStringLiteral("table:formula")).toString();
+    const QString formulaPrefix = formula.section(QLatin1Char(':'), 0, 0);
+    const QString uri = formulaNamespace(formulaPrefix);
+    if (!uri.isEmpty()) {
+        values.insert(QStringLiteral("xmlns:") + formulaPrefix, uri);
+    }
+    return values;
+}
+
+bool hasPreservedCellIdentity(const KoXmlElement &element)
+{
+    return element.hasAttributeNS(KoXmlNS::xhtml, "property") || element.hasAttributeNS(KoXmlNS::xml, "id");
+}
+
+bool canRestoreCoveredInlineContent(const KoXmlElement &element)
+{
+    KoXmlElement child;
+    forEachElement(child, element)
+    {
+        const QString name = child.localName();
+        if (child.namespaceURI() != KoXmlNS::text || (name != "span" && name != "s" && name != "tab" && name != "line-break" && name != "a")
+            || hasPreservedCellIdentity(child) || !canRestoreCoveredInlineContent(child)) {
+            return false;
+        }
+    }
+    return true;
+}
+
+void preparePreservedTableXml(QDomElement element)
+{
+    // KoXml's QDom conversion also emits bare copies of namespaced attributes.
+    const auto attributes = element.attributes();
+    for (int i = attributes.size() - 1; i >= 0; --i) {
+        const auto attribute = attributes.item(i).toAttr();
+        if (!attribute.namespaceURI().isEmpty()) {
+            element.removeAttributeNS(QString(), attribute.localName());
+        }
+    }
+
+    const QString formula = element.attributeNS(KoXmlNS::table, QStringLiteral("formula"));
+    const QString prefix = formula.section(QLatin1Char(':'), 0, 0);
+    const QString uri = formulaNamespace(prefix);
+    if (!uri.isEmpty()) {
+        element.setAttribute(QStringLiteral("xmlns:") + prefix, uri);
+    }
+
+    for (auto child = element.firstChildElement(); !child.isNull(); child = child.nextSiblingElement()) {
+        preparePreservedTableXml(child);
+    }
+}
+}
+
 void KoTextLoader::loadTable(const KoXmlElement &tableElem, QTextCursor &cursor)
 {
     QTextTableFormat tableFormat;
+    if (tableElem.hasAttributeNS(KoXmlNS::table, "name")) {
+        tableFormat.setProperty(KoTableStyle::TableName, tableElem.attributeNS(KoXmlNS::table, "name"));
+    }
     QString tableStyleName = tableElem.attributeNS(KoXmlNS::table, "style-name", "");
     if (!tableStyleName.isEmpty()) {
         KoTableStyle *tblStyle = d->textSharedData->tableStyle(tableStyleName, d->stylesDotXml);
@@ -1187,6 +1268,30 @@ void KoTextLoader::loadTable(const KoXmlElement &tableElem, QTextCursor &cursor)
     if (tableElem.attributeNS(KoXmlNS::table, "protected", "false") == "true") {
         tableFormat.setProperty(KoTableStyle::TableIsProtected, true);
     }
+    const QString isSubTable = tableElem.attributeNS(KoXmlNS::table, "is-sub-table", "false");
+    if (isSubTable == "true" || isSubTable == "1") {
+        const auto container = tableElem.parentNode().toElement();
+        if (container.namespaceURI() == KoXmlNS::table && container.localName() == "table-cell") {
+            bool onlyTable = true;
+            KoXmlElement child;
+            forEachElement(child, container)
+            {
+                if (child != tableElem) {
+                    onlyTable = false;
+                    break;
+                }
+            }
+            tableFormat.setProperty(KoTableStyle::IsSubTable, onlyTable);
+        }
+    }
+    const auto source = KoXml::namedItemNS(tableElem, KoXmlNS::table, "table-source");
+    if (!source.isNull()) {
+        QDomDocument xml;
+        KoXml::asQDomElement(xml, source);
+        preparePreservedTableXml(xml.documentElement());
+        tableFormat.setProperty(KoTableStyle::TableSource, xml.toByteArray(-1));
+    }
+
     QTextTable *tbl = cursor.insertTable(1, 1, tableFormat);
 
     // 'Hide' the block before the table (possibly the extra block we just inserted)
@@ -1203,60 +1308,32 @@ void KoTextLoader::loadTable(const KoXmlElement &tableElem, QTextCursor &cursor)
     }
     tmpCursor.setBlockFormat(blockFormat);
 
-    KoTableColumnAndRowStyleManager tcarManager = KoTableColumnAndRowStyleManager::getManager(tbl);
     int rows = 0;
     int columns = 0;
-    QVector<QRect> spanStore; // temporary list to store spans until the entire table have been created
-    KoXmlElement tblTag;
-    int headingRowCounter = 0;
-
-    forEachElement(tblTag, tableElem)
-    {
-        if (!tblTag.isNull()) {
-            const QString tblLocalName = tblTag.localName();
-            if (tblTag.namespaceURI() == KoXmlNS::table) {
-                if (tblLocalName == "table-column") {
-                    loadTableColumn(tblTag, tbl, columns);
-                } else if (tblLocalName == "table-columns") {
-                    KoXmlElement e;
-                    forEachElement(e, tblTag)
-                    {
-                        if (e.localName() == "table-column") {
-                            loadTableColumn(e, tbl, columns);
-                        }
-                    }
-                } else if (tblLocalName == "table-row") {
-                    loadTableRow(tblTag, tbl, spanStore, cursor, rows);
-                } else if (tblLocalName == "table-rows") {
-                    KoXmlElement subTag;
-                    forEachElement(subTag, tblTag)
-                    {
-                        if (!subTag.isNull()) {
-                            if ((subTag.namespaceURI() == KoXmlNS::table) && (subTag.localName() == "table-row")) {
-                                loadTableRow(subTag, tbl, spanStore, cursor, rows);
-                            }
-                        }
-                    }
-                } else if (tblLocalName == "table-header-rows") {
-                    KoXmlElement subTag;
-                    forEachElement(subTag, tblTag)
-                    {
-                        if (!subTag.isNull()) {
-                            if ((subTag.namespaceURI() == KoXmlNS::table) && (subTag.localName() == "table-row")) {
-                                headingRowCounter++;
-                                loadTableRow(subTag, tbl, spanStore, cursor, rows);
-                            }
-                        }
-                    }
-                }
-            }
-        }
+    QVector<QRect> spanStore;
+    KoTableColumnAndRowStyleManager::Structure rowStructure;
+    KoTableColumnAndRowStyleManager::Structure columnStructure;
+    QList<int> softPageBreakRows;
+    KoTableColumnAndRowStyleManager::CoveredCells coveredCells;
+    loadTableElements(tableElem, tbl, spanStore, cursor, rows, columns, rowStructure, columnStructure, softPageBreakRows, coveredCells);
+    if (!softPageBreakRows.isEmpty() && softPageBreakRows.last() == rows) {
+        softPageBreakRows.removeLast();
     }
-
-    if (headingRowCounter > 0) {
-        QTextTableFormat fmt = tbl->format();
-        fmt.setProperty(KoTableStyle::NumberHeadingRows, headingRowCounter);
-        tbl->setFormat(fmt);
+    if (!softPageBreakRows.isEmpty() || !coveredCells.isEmpty()) {
+        QTextTableFormat format = tbl->format();
+        if (!softPageBreakRows.isEmpty()) {
+            format.setProperty(KoTableStyle::SoftPageBreakRows, QVariant::fromValue(softPageBreakRows));
+        }
+        if (!coveredCells.isEmpty()) {
+            format.setProperty(KoTableStyle::CoveredCellData, QVariant::fromValue(coveredCells));
+        }
+        tbl->setFormat(format);
+    }
+    if (!rowStructure.isEmpty()) {
+        KoTableColumnAndRowStyleManager::setStructure(tbl, Qt::Vertical, rowStructure);
+    }
+    if (!columnStructure.isEmpty()) {
+        KoTableColumnAndRowStyleManager::setStructure(tbl, Qt::Horizontal, columnStructure);
     }
 
     // Finally create spans
@@ -1265,6 +1342,60 @@ void KoTextLoader::loadTable(const KoXmlElement &tableElem, QTextCursor &cursor)
     }
     cursor = tbl->lastCursorPosition();
     cursor.movePosition(QTextCursor::Right, QTextCursor::MoveAnchor, 1);
+}
+
+void KoTextLoader::loadTableElements(const KoXmlElement &element,
+                                     QTextTable *table,
+                                     QVector<QRect> &spanStore,
+                                     QTextCursor &cursor,
+                                     int &rows,
+                                     int &columns,
+                                     KoTableColumnAndRowStyleManager::Structure &rowStructure,
+                                     KoTableColumnAndRowStyleManager::Structure &columnStructure,
+                                     QList<int> &softPageBreakRows,
+                                     KoTableColumnAndRowStyleManager::CoveredCells &coveredCells)
+{
+    KoXmlElement child;
+    forEachElement(child, element)
+    {
+        if (child.namespaceURI() == KoXmlNS::text && child.localName() == "soft-page-break") {
+            if (softPageBreakRows.isEmpty() || softPageBreakRows.last() != rows) {
+                softPageBreakRows.append(rows);
+            }
+        }
+        if (child.namespaceURI() != KoXmlNS::table) {
+            continue;
+        }
+
+        const QString name = child.localName();
+        if (name == "table-column") {
+            loadTableColumn(child, table, columns);
+        } else if (name == "table-row") {
+            const int repetitions = qMax(1, child.attributeNS(KoXmlNS::table, "number-rows-repeated", "1").toInt());
+            for (int repetition = 0; repetition < repetitions; ++repetition) {
+                loadTableRow(child, table, spanStore, cursor, rows, coveredCells);
+            }
+        } else if (name == "table-rows" || name == "table-columns") {
+            loadTableElements(child, table, spanStore, cursor, rows, columns, rowStructure, columnStructure, softPageBreakRows, coveredCells);
+        } else if (name == "table-row-group" || name == "table-column-group" || name == "table-header-rows" || name == "table-header-columns") {
+            using Range = KoTableColumnAndRowStyleManager::StructureRange;
+            const bool isRow = name == "table-row-group" || name == "table-header-rows";
+            const bool isHeader = name == "table-header-rows" || name == "table-header-columns";
+            auto &structure = isRow ? rowStructure : columnStructure;
+            const int &position = isRow ? rows : columns;
+            const int start = position;
+            const auto insertionIndex = structure.size();
+            const QString display = child.attributeNS(KoXmlNS::table, "display", "true");
+            const auto kind = isHeader ? Range::Header : (display == "false" || display == "0" ? Range::HiddenGroup : Range::Group);
+            structure.append({start, start, kind});
+            loadTableElements(child, table, spanStore, cursor, rows, columns, rowStructure, columnStructure, softPageBreakRows, coveredCells);
+            if (start == position) {
+                structure.removeAt(insertionIndex);
+            } else {
+                structure[insertionIndex].end = position;
+            }
+        }
+    }
 }
 
 void KoTextLoader::loadTableColumn(const KoXmlElement &tblTag, QTextTable *tbl, int &columns)
@@ -1297,11 +1428,15 @@ void KoTextLoader::loadTableColumn(const KoXmlElement &tblTag, QTextTable *tbl, 
         tbl->resize(1, columns);
 }
 
-void KoTextLoader::loadTableRow(const KoXmlElement &tblTag, QTextTable *tbl, QVector<QRect> &spanStore, QTextCursor &cursor, int &rows)
+void KoTextLoader::loadTableRow(const KoXmlElement &tblTag,
+                                QTextTable *tbl,
+                                QVector<QRect> &spanStore,
+                                QTextCursor &cursor,
+                                int &rows,
+                                KoTableColumnAndRowStyleManager::CoveredCells &coveredCells)
 {
     KoTableColumnAndRowStyleManager tcarManager = KoTableColumnAndRowStyleManager::getManager(tbl);
 
-    int columns = tbl->columns();
     QString rowStyleName = tblTag.attributeNS(KoXmlNS::table, "style-name", "");
     if (!rowStyleName.isEmpty()) {
         KoTableRowStyle *rowStyle = d->textSharedData->tableRowStyle(rowStyleName, d->stylesDotXml);
@@ -1316,32 +1451,108 @@ void KoTextLoader::loadTableRow(const KoXmlElement &tblTag, QTextTable *tbl, QVe
         tcarManager.setDefaultRowCellStyle(rows, cellStyle);
     }
 
-    rows++;
-    if (columns > 0)
-        tbl->resize(rows, columns);
-    else
-        tbl->resize(rows, 1);
+    tbl->resize(++rows, tbl->columns());
 
-    // Added a row
     int currentCell = 0;
     KoXmlElement rowTag;
     forEachElement(rowTag, tblTag)
     {
-        if (!rowTag.isNull()) {
-            const QString rowLocalName = rowTag.localName();
-            if (rowTag.namespaceURI() == KoXmlNS::table) {
-                if (rowLocalName == "table-cell") {
-                    loadTableCell(rowTag, tbl, spanStore, cursor, currentCell);
-                    currentCell++;
-                } else if (rowLocalName == "covered-table-cell") {
-                    currentCell++;
+        if (rowTag.namespaceURI() != KoXmlNS::table) {
+            continue;
+        }
+
+        const QString name = rowTag.localName();
+        if (name != "table-cell" && name != "covered-table-cell") {
+            continue;
+        }
+
+        const int repetitions = qMax(1, rowTag.attributeNS(KoXmlNS::table, "number-columns-repeated", "1").toInt());
+        const int endCell = currentCell + repetitions;
+        if (endCell > tbl->columns()) {
+            tbl->appendColumns(endCell - tbl->columns());
+        }
+
+        if (name == "table-cell") {
+            for (int column = currentCell; column < endCell; ++column) {
+                loadTableCell(rowTag, tbl, spanStore, cursor, column);
+            }
+        } else if (rowTag.hasChildNodes() || rowTag.attributeFullNames().size() > (rowTag.hasAttributeNS(KoXmlNS::table, "number-columns-repeated") ? 1 : 0)) {
+            const auto payload = loadCoveredTableCell(rowTag);
+            const bool useDefaultStyle = rowTag.attributeNS(KoXmlNS::table, "style-name").isEmpty();
+            for (int column = currentCell; column < endCell; ++column) {
+                auto cell = payload;
+                if (useDefaultStyle) {
+                    const auto *style = tcarManager.defaultRowCellStyle(rows - 1);
+                    if (!style) {
+                        style = tcarManager.defaultColumnCellStyle(column);
+                    }
+                    if (style) {
+                        QTextTableCellFormat format;
+                        style->applyStyle(format);
+                        format.merge(cell.format);
+                        cell.format = format;
+                    }
                 }
+                coveredCells.insert({rows - 1, column}, cell);
             }
         }
+        currentCell = endCell;
     }
 }
 
-void KoTextLoader::loadTableCell(const KoXmlElement &rowTag, QTextTable *tbl, QVector<QRect> &spanStore, QTextCursor &cursor, int &currentCell)
+KoTableColumnAndRowStyleManager::CoveredCell KoTextLoader::loadCoveredTableCell(const KoXmlElement &element)
+{
+    using CoveredCell = KoTableColumnAndRowStyleManager::CoveredCell;
+    CoveredCell payload;
+    QDomDocument xml;
+    KoXml::asQDomElement(xml, element);
+    preparePreservedTableXml(xml.documentElement());
+    xml.documentElement().removeAttributeNS(KoXmlNS::table, QStringLiteral("number-columns-repeated"));
+    payload.xml = xml.toByteArray(-1);
+
+    const QString styleName = element.attributeNS(KoXmlNS::table, "style-name");
+    const auto *cellStyle = styleName.isEmpty() ? nullptr : d->textSharedData->tableCellStyle(styleName, d->stylesDotXml);
+    if (cellStyle) {
+        cellStyle->applyStyle(payload.format);
+    }
+    const auto values = loadTableCellValues(element);
+    if (!values.isEmpty()) {
+        payload.format.setProperty(KoTableCellStyle::OdfCellValues, values);
+    }
+    const auto protection = element.attributeNS(KoXmlNS::table, "protected");
+    if (protection == "true" || protection == "1") {
+        payload.format.setProperty(KoTableCellStyle::CellIsProtected, true);
+    }
+
+    KoXmlElement child;
+    forEachElement(child, element)
+    {
+        if (child.namespaceURI() != KoXmlNS::text || child.localName() != "p" || hasPreservedCellIdentity(child) || !canRestoreCoveredInlineContent(child)) {
+            return payload;
+        }
+    }
+
+    QTextDocument scratch;
+    QTextCursor cursor(&scratch);
+    bool first = true;
+    forEachElement(child, element)
+    {
+        if (!first) {
+            cursor.insertBlock(d->defaultBlockFormat, d->defaultCharFormat);
+        }
+        loadParagraph(child, cursor);
+        first = false;
+    }
+
+    auto content = QSharedPointer<CoveredCell::Content>::create();
+    content->firstBlock = scratch.firstBlock().blockFormat();
+    content->firstBlockCharacters = scratch.firstBlock().charFormat();
+    content->fragment = QTextDocumentFragment(&scratch);
+    payload.content = content;
+    return payload;
+}
+
+void KoTextLoader::loadTableCell(const KoXmlElement &rowTag, QTextTable *tbl, QVector<QRect> &spanStore, QTextCursor &cursor, int currentCell)
 {
     KoTableColumnAndRowStyleManager tcarManager = KoTableColumnAndRowStyleManager::getManager(tbl);
     const int currentRow = tbl->rows() - 1;
@@ -1350,7 +1561,9 @@ void KoTextLoader::loadTableCell(const KoXmlElement &rowTag, QTextTable *tbl, QV
     // store spans until entire table have been loaded
     int rowsSpanned = rowTag.attributeNS(KoXmlNS::table, "number-rows-spanned", "1").toInt();
     int columnsSpanned = rowTag.attributeNS(KoXmlNS::table, "number-columns-spanned", "1").toInt();
-    spanStore.append(QRect(currentCell, currentRow, columnsSpanned, rowsSpanned));
+    if (rowsSpanned > 1 || columnsSpanned > 1) {
+        spanStore.append(QRect(currentCell, currentRow, columnsSpanned, rowsSpanned));
+    }
 
     if (cell.isValid()) {
         QString cellStyleName = rowTag.attributeNS(KoXmlNS::table, "style-name", "");
@@ -1370,6 +1583,11 @@ void KoTextLoader::loadTableCell(const KoXmlElement &rowTag, QTextTable *tbl, QV
 
         if (rowTag.attributeNS(KoXmlNS::table, "protected", "false") == "true") {
             cellFormat.setProperty(KoTableCellStyle::CellIsProtected, true);
+        }
+
+        const auto values = loadTableCellValues(rowTag);
+        if (!values.isEmpty()) {
+            cellFormat.setProperty(KoTableCellStyle::OdfCellValues, values);
         }
 
         cell.setFormat(cellFormat);

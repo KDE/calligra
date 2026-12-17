@@ -10,12 +10,19 @@
 #include "kotext_export.h"
 
 #include <QExplicitlySharedDataPointer>
+#include <QList>
+#include <QMap>
 #include <QMetaType>
+#include <QSharedPointer>
+#include <QTextDocumentFragment>
+#include <QTextTableCellFormat>
 
+class KoTableCellStyle;
 class KoTableColumnStyle;
 class KoTableRowStyle;
-class KoTableCellStyle;
+class QRect;
 class QTextTable;
+class QTextTableCell;
 
 /**
  * Manages all column and row styles for a single table.
@@ -33,6 +40,42 @@ class QTextTable;
 class KOTEXT_EXPORT KoTableColumnAndRowStyleManager
 {
 public:
+    struct StructureRange {
+        enum Kind {
+            Group,
+            HiddenGroup,
+            Header
+        };
+        int start;
+        int end; // Exclusive
+        Kind kind;
+        bool operator==(const StructureRange &) const = default;
+    };
+    // In document order, with enclosing groups preceding their children.
+    using Structure = QList<StructureRange>;
+    struct CoveredCell {
+        struct Content {
+            QTextDocumentFragment fragment;
+            QTextBlockFormat firstBlock;
+            QTextCharFormat firstBlockCharacters;
+        };
+        QByteArray xml;
+        QTextTableCellFormat format;
+        QSharedPointer<const Content> content;
+        bool operator==(const CoveredCell &) const = default;
+    };
+    using CoveredCells = QMap<QPair<int, int>, CoveredCell>;
+
+    // A subtable fills its containing cell only while it is the cell's sole content.
+    static QTextTable *subTable(const QTextTableCell &cell);
+
+    static void restoreCoveredCells(QTextTable *table, const QRect &splitRange);
+
+    static Structure structure(const QTextTable *table, Qt::Orientation orientation);
+    static void setStructure(QTextTable *table, Qt::Orientation orientation, const Structure &structure);
+    // For insertion, inherit the structure of the row or column the user inserted beside.
+    static void adjustStructure(QTextTable *table, Qt::Orientation orientation, int position, int count, int source = -1);
+
     /// constructor @see getManager for how to create a class the correct way
     explicit KoTableColumnAndRowStyleManager();
 

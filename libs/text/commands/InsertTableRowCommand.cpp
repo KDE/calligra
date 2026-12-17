@@ -45,6 +45,7 @@ void InsertTableRowCommand::redo()
         m_row = cell.row() + (m_below ? 1 : 0);
         m_style = carsManager.rowStyle(cell.row());
         m_table->insertRows(m_row, 1);
+        KoTableColumnAndRowStyleManager::adjustStructure(m_table, Qt::Vertical, m_row, 1, m_row - (m_below ? 1 : 0));
         carsManager.insertRows(m_row, 1, m_style);
 
         if (m_below && m_row == m_table->rows() - 1) {

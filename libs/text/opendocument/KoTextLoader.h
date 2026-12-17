@@ -17,6 +17,8 @@
 #ifndef KOTEXTLOADER_H
 #define KOTEXTLOADER_H
 
+#include "KoTableColumnAndRowStyleManager.h"
+
 #include <QObject>
 
 #include "kotext_export.h"
@@ -137,6 +139,17 @@ private:
      */
     void loadTable(const KoXmlElement &element, QTextCursor &cursor);
 
+    void loadTableElements(const KoXmlElement &element,
+                           QTextTable *table,
+                           QVector<QRect> &spanStore,
+                           QTextCursor &cursor,
+                           int &rows,
+                           int &columns,
+                           KoTableColumnAndRowStyleManager::Structure &rowStructure,
+                           KoTableColumnAndRowStyleManager::Structure &columnStructure,
+                           QList<int> &softPageBreakRows,
+                           KoTableColumnAndRowStyleManager::CoveredCells &coveredCells);
+
     /**
      * Loads a table column
      */
@@ -145,12 +158,19 @@ private:
     /**
      * Loads a table-row into the cursor
      */
-    void loadTableRow(const KoXmlElement &element, QTextTable *table, QVector<QRect> &spanStore, QTextCursor &cursor, int &rows);
+    void loadTableRow(const KoXmlElement &element,
+                      QTextTable *table,
+                      QVector<QRect> &spanStore,
+                      QTextCursor &cursor,
+                      int &rows,
+                      KoTableColumnAndRowStyleManager::CoveredCells &coveredCells);
+
+    KoTableColumnAndRowStyleManager::CoveredCell loadCoveredTableCell(const KoXmlElement &element);
 
     /**
      * Loads a table-cell into the cursor
      */
-    void loadTableCell(const KoXmlElement &element, QTextTable *table, QVector<QRect> &spanStore, QTextCursor &cursor, int &currentCell);
+    void loadTableCell(const KoXmlElement &element, QTextTable *table, QVector<QRect> &spanStore, QTextCursor &cursor, int currentCell);
 
     /**
      * Load a note \p element into the \p cursor.

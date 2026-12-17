@@ -6,12 +6,16 @@
 
 #include "KoTableColumnAndRowStyleManager.h"
 
+#include "styles/KoTableCellStyle.h"
 #include "styles/KoTableColumnStyle.h"
 #include "styles/KoTableRowStyle.h"
 #include "styles/KoTableStyle.h"
 
+#include <QTextBlock>
 #include <QTextTable>
 #include <QVariant>
+
+#include <algorithm>
 
 class Q_DECL_HIDDEN KoTableColumnAndRowStyleManager::Private : public QSharedData
 {
@@ -53,6 +57,161 @@ KoTableColumnAndRowStyleManager KoTableColumnAndRowStyleManager::getManager(QTex
         table->setFormat(tableFormat);
         return carsManager;
     }
+}
+
+QTextTable *KoTableColumnAndRowStyleManager::subTable(const QTextTableCell &cell)
+{
+    if (!cell.isValid()) {
+        return nullptr;
+    }
+
+    QTextTable *subTable = nullptr;
+    for (auto it = cell.begin(); it != cell.end(); ++it) {
+        if (auto *frame = it.currentFrame()) {
+            auto *nested = qobject_cast<QTextTable *>(frame);
+            if (subTable || !nested || !nested->format().boolProperty(KoTableStyle::IsSubTable)) {
+                return nullptr;
+            }
+            subTable = nested;
+        } else if (const auto block = it.currentBlock(); block.isValid() && !block.text().isEmpty()) {
+            return nullptr;
+        }
+    }
+    return subTable;
+}
+
+void KoTableColumnAndRowStyleManager::restoreCoveredCells(QTextTable *table, const QRect &splitRange)
+{
+    auto tableFormat = table->format();
+    auto coveredCells = tableFormat.property(KoTableStyle::CoveredCellData).value<CoveredCells>();
+    const auto originalCount = coveredCells.size();
+    for (int row = splitRange.top(); row <= splitRange.bottom(); ++row) {
+        for (int column = splitRange.left(); column <= splitRange.right(); ++column) {
+            if (row == splitRange.top() && column == splitRange.left()) {
+                continue;
+            }
+
+            auto cell = table->cellAt(row, column);
+            auto format = cell.format().toTableCellFormat();
+            // Qt copies the merged cell's format into the new cells.
+            format.clearProperty(KoTableCellStyle::OdfCellValues);
+            format.clearProperty(KoTableCellStyle::InlineRdf);
+
+            const auto payload = coveredCells.constFind({row, column});
+            if (payload != coveredCells.cend()) {
+                format = payload->format;
+            }
+            if (payload != coveredCells.cend() && payload->content) {
+                auto cursor = cell.firstCursorPosition();
+                cursor.setBlockFormat(payload->content->firstBlock);
+                cursor.setBlockCharFormat(payload->content->firstBlockCharacters);
+                cursor.insertFragment(payload->content->fragment);
+                coveredCells.remove({row, column});
+            }
+            // Inserting a fragment can change the cell's boundary character format.
+            table->cellAt(row, column).setFormat(format);
+        }
+    }
+
+    if (coveredCells.size() != originalCount) {
+        if (coveredCells.isEmpty()) {
+            tableFormat.clearProperty(KoTableStyle::CoveredCellData);
+        } else {
+            tableFormat.setProperty(KoTableStyle::CoveredCellData, QVariant::fromValue(coveredCells));
+        }
+        table->setFormat(tableFormat);
+    }
+}
+
+KoTableColumnAndRowStyleManager::Structure KoTableColumnAndRowStyleManager::structure(const QTextTable *table, Qt::Orientation orientation)
+{
+    const auto property = orientation == Qt::Vertical ? KoTableStyle::RowStructure : KoTableStyle::ColumnStructure;
+    return table->format().property(property).value<Structure>();
+}
+
+void KoTableColumnAndRowStyleManager::setStructure(QTextTable *table, Qt::Orientation orientation, const Structure &structure)
+{
+    const auto property = orientation == Qt::Vertical ? KoTableStyle::RowStructure : KoTableStyle::ColumnStructure;
+    QTextTableFormat format = table->format();
+    format.setProperty(property, QVariant::fromValue(structure));
+    if (orientation == Qt::Vertical) {
+        int headingRows = 0;
+        for (const auto &range : structure) {
+            if (range.kind == StructureRange::Header && range.start == headingRows) {
+                headingRows = range.end;
+            }
+        }
+        format.setProperty(KoTableStyle::NumberHeadingRows, headingRows);
+    }
+    table->setFormat(format);
+}
+
+void KoTableColumnAndRowStyleManager::adjustStructure(QTextTable *table, Qt::Orientation orientation, int position, int count, int source)
+{
+    QTextTableFormat format = table->format();
+    bool metadataChanged = false;
+    if (format.hasProperty(KoTableStyle::CoveredCellData)) {
+        const auto cells = format.property(KoTableStyle::CoveredCellData).value<CoveredCells>();
+        CoveredCells shifted;
+        for (auto it = cells.cbegin(); it != cells.cend(); ++it) {
+            auto coordinate = it.key();
+            int &index = orientation == Qt::Vertical ? coordinate.first : coordinate.second;
+            if (count < 0 && index >= position && index < position - count) {
+                continue;
+            }
+            if (index >= position) {
+                index += count;
+            }
+            shifted.insert(coordinate, it.value());
+        }
+        format.setProperty(KoTableStyle::CoveredCellData, QVariant::fromValue(shifted));
+        metadataChanged = true;
+    }
+    if (orientation == Qt::Vertical && format.hasProperty(KoTableStyle::SoftPageBreakRows)) {
+        auto breaks = format.property(KoTableStyle::SoftPageBreakRows).value<QList<int>>();
+        for (int &row : breaks) {
+            if (row >= position) {
+                row = count > 0 ? row + count : qMax(position, row + count);
+            }
+        }
+        const int rowCount = table->rows() + qMin(0, count);
+        breaks.removeIf([rowCount](int row) {
+            return row >= rowCount;
+        });
+        breaks.erase(std::unique(breaks.begin(), breaks.end()), breaks.end());
+        format.setProperty(KoTableStyle::SoftPageBreakRows, QVariant::fromValue(breaks));
+        metadataChanged = true;
+    }
+    if (metadataChanged) {
+        table->setFormat(format);
+    }
+
+    auto ranges = structure(table, orientation);
+    if (ranges.isEmpty()) {
+        return;
+    }
+
+    for (auto &range : ranges) {
+        if (count > 0) {
+            const bool inside = range.start <= source && source < range.end;
+            if (!inside && range.start >= position) {
+                range.start += count;
+                range.end += count;
+            } else if (inside) {
+                range.end += count;
+            }
+        } else {
+            const auto shift = [position, count](int boundary) {
+                return boundary - qBound(0, boundary - position, -count);
+            };
+            range.start = shift(range.start);
+            range.end = shift(range.end);
+        }
+    }
+    ranges.removeIf([](const StructureRange &range) {
+        return range.start == range.end;
+    });
+    setStructure(table, orientation, ranges);
 }
 
 void KoTableColumnAndRowStyleManager::setColumnStyle(int column, const KoTableColumnStyle &columnStyle)
