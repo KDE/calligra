@@ -25,6 +25,7 @@
 #include <KoShapeGroup.h>
 #include <KoShapeLayer.h>
 #include <KoStyleManager.h>
+#include <KoTableStyle.h>
 #include <KoTextDocument.h>
 #include <KoTextShapeData.h>
 
@@ -39,7 +40,23 @@
 #include <QBuffer>
 #include <QTemporaryFile>
 #include <QTextCursor>
+#include <QTextTable>
 #include <WordsDebug.h>
+
+#include <algorithm>
+
+static bool hasTableSoftPageBreaks(const QTextFrame *frame)
+{
+    if (const auto *table = qobject_cast<const QTextTable *>(frame)) {
+        const auto breaks = table->format().property(KoTableStyle::SoftPageBreakRows).value<QList<int>>();
+        if (!breaks.isEmpty() && breaks.first() < table->rows()) {
+            return true;
+        }
+    }
+
+    const auto children = frame->childFrames();
+    return std::any_of(children.cbegin(), children.cend(), hasTableSoftPageBreaks);
+}
 
 static const struct {
     const char *tag;
@@ -252,7 +269,10 @@ bool KWOdfWriter::save(KoOdfWriteStore &odfStore, KoEmbeddedDocumentSaver &embed
     if (m_document->isMasterDocument()) {
         bodyWriter->addAttribute("text:global", "true");
     }
-    // FIXME: text:use-soft-page-breaks
+    const auto *mainFrameSet = m_document->mainFrameSet();
+    if (mainFrameSet && hasTableSoftPageBreaks(mainFrameSet->document()->rootFrame())) {
+        bodyWriter->addAttribute("text:use-soft-page-breaks", true);
+    }
 
     calculateZindexOffsets();
 
