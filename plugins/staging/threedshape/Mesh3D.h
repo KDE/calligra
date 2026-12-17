@@ -26,6 +26,19 @@ struct Face3D {
     QVector3D centroid() const;
 };
 
+/// An axis-aligned box.
+struct Box3D {
+    QVector3D min;
+    QVector3D max;
+    bool empty = true;
+
+    void unite(const QVector3D &point);
+    void unite(const Box3D &other);
+    QList<QVector3D> corners() const;
+    /// The box around the transformed corners.
+    Box3D transformed(const QMatrix4x4 &matrix) const;
+};
+
 struct Mesh3D {
     QList<Face3D> faces;
 
@@ -33,6 +46,8 @@ struct Mesh3D {
     void append(const Mesh3D &other);
     void transform(const QMatrix4x4 &matrix);
     void setObject(const Object3D *object);
+
+    Box3D bounds() const;
 
     /// Signed volume, positive when all normals point outwards. Only meaningful for closed meshes.
     qreal volume() const;

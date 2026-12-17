@@ -84,6 +84,8 @@ public:
 
     /// The geometry in the object's own coordinates, before transformMatrix() is applied.
     virtual Mesh3D mesh() const;
+    /// The bounding box in the object's own coordinates.
+    virtual Box3D boundingBox() const;
 
 #if 0
     // reimplemented

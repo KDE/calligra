@@ -50,6 +50,11 @@ Mesh3D Object3D::mesh() const
     return {};
 }
 
+Box3D Object3D::boundingBox() const
+{
+    return mesh().bounds();
+}
+
 Object3D *Object3D::parent()
 {
     return m_parent;

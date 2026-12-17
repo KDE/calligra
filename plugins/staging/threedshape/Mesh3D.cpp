@@ -143,6 +143,60 @@ QVector3D Face3D::centroid() const
     return sum / contours.first().size();
 }
 
+void Box3D::unite(const QVector3D &point)
+{
+    if (empty) {
+        min = max = point;
+        empty = false;
+        return;
+    }
+    min = QVector3D(qMin(min.x(), point.x()), qMin(min.y(), point.y()), qMin(min.z(), point.z()));
+    max = QVector3D(qMax(max.x(), point.x()), qMax(max.y(), point.y()), qMax(max.z(), point.z()));
+}
+
+void Box3D::unite(const Box3D &other)
+{
+    if (!other.empty) {
+        unite(other.min);
+        unite(other.max);
+    }
+}
+
+QList<QVector3D> Box3D::corners() const
+{
+    if (empty) {
+        return {};
+    }
+    QList<QVector3D> result;
+    for (int i = 0; i < 8; ++i) {
+        result.append(QVector3D(i & 1 ? max.x() : min.x(), i & 2 ? max.y() : min.y(), i & 4 ? max.z() : min.z()));
+    }
+    return result;
+}
+
+Box3D Box3D::transformed(const QMatrix4x4 &matrix) const
+{
+    Box3D result;
+    const QList<QVector3D> points = corners();
+    for (const QVector3D &corner : points) {
+        result.unite(matrix.map(corner));
+    }
+    return result;
+}
+
+Box3D Mesh3D::bounds() const
+{
+    Box3D box;
+    for (const Face3D &face : faces) {
+        for (const QList<QVector3D> &contour : face.contours) {
+            for (const QVector3D &point : contour) {
+                box.unite(point);
+            }
+        }
+    }
+    return box;
+}
+
 void Mesh3D::addFace(const QList<QVector3D> &outline, const QList<QList<QVector3D>> &holes)
 {
     Face3D face;

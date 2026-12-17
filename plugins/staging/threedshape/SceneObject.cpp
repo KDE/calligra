@@ -15,6 +15,7 @@
 #include <QTimer>
 
 // Calligra
+#include <KoColorBackground.h>
 #include <KoFilterEffectStack.h>
 #include <KoImageCollection.h>
 #include <KoImageData.h>
@@ -58,31 +59,59 @@ void SceneObject::paint(QPainter &painter, const KoViewConverter &converter, KoS
 {
     Q_UNUSED(context);
 
-    // painter.setPen(QPen(QColor(172, 196, 206)));
-    painter.setPen(QPen(QColor(0, 0, 0), 0));
+    // Nested scenes are drawn as part of the top level one.
+    if (!m_topLevel) {
+        return;
+    }
 
-#if 1
-    painter.drawRect(converter.documentToView(QRectF(QPoint(0, 0), size())));
-#else
-    QRectF rect = converter.documentToView(boundingRect());
-    QRectF rect = converter.documentToView(QRectF(QPoint(0, 0), size()));
-    painter.drawRect(rect);
-#endif
-    debugThreed << "boundingRect: " << boundingRect();
-    debugThreed << "outlineRect: " << outlineRect();
+    applyConversion(painter, converter);
+    const bool wireframe = m_threeDParams && m_threeDParams->shadeMode() == Ko3dScene::Draft;
+    Renderer3D::paint(painter, projectedFaces(), wireframe);
+}
 
-#if 0 // Taken from the vector shape
-    QRectF  rect(QPointF(0,0), m_size);
-    painter.save();
+QList<ProjectedFace3D> SceneObject::projectedFaces() const
+{
+    if (m_projectedSize == size() && !m_projectedFaces.isEmpty()) {
+        return m_projectedFaces;
+    }
 
-    // Draw a simple cross in a rectangle just to indicate that there is something here.
-    painter.setPen(QPen(QColor(172, 196, 206), 0));
-    painter.drawRect(rect);
-    painter.drawLine(rect.topLeft(), rect.bottomRight());
-    painter.drawLine(rect.bottomLeft(), rect.topRight());
+    Camera3D camera;
+    Lighting3D lighting;
+    if (m_threeDParams) {
+        camera.vrp = m_threeDParams->vrp();
+        camera.vpn = m_threeDParams->vpn();
+        camera.vup = m_threeDParams->vup();
+        camera.perspective = m_threeDParams->projection() == Ko3dScene::Perspective;
 
-    painter.restore();
-#endif
+        lighting.ambient = m_threeDParams->ambientColor();
+        lighting.twoSided = m_threeDParams->lightingMode();
+        const auto lights = m_threeDParams->lights();
+        for (const Ko3dScene::Lightsource &light : lights) {
+            if (light.enabled()) {
+                lighting.lights.append({light.direction(), light.diffuseColor()});
+            }
+        }
+    } else {
+        lighting.lights.append({QVector3D(1, 1, 1), QColor(0xcc, 0xcc, 0xcc)});
+    }
+
+    Mesh3D sceneMesh = mesh();
+    sceneMesh.transform(transformMatrix());
+
+    // LibreOffice fits the projected corners of the scene's bounding box, not the outline of the geometry.
+    QList<QVector3D> fitPoints = boundingBox().corners();
+    for (QVector3D &corner : fitPoints) {
+        corner = transformMatrix().map(corner);
+    }
+
+    m_projectedFaces = Renderer3D::project(sceneMesh, camera, lighting, QRectF(QPointF(0, 0), size()), fitPoints, [](const Face3D &face) {
+        const auto *shape = dynamic_cast<const KoShape *>(face.object);
+        const auto background = shape ? shape->background().dynamicCast<KoColorBackground>() : nullptr;
+        // LibreOffice's default 3D object color.
+        return background ? background->color() : QColor(0x72, 0x9f, 0xcf);
+    });
+    m_projectedSize = size();
+    return m_projectedFaces;
 }
 
 Mesh3D SceneObject::mesh() const
@@ -92,6 +121,15 @@ Mesh3D SceneObject::mesh() const
         Mesh3D child = object->mesh();
         child.transform(object->transformMatrix());
         result.append(child);
+    }
+    return result;
+}
+
+Box3D SceneObject::boundingBox() const
+{
+    Box3D result;
+    for (const Object3D *object : std::as_const(m_objects)) {
+        result.unite(object->boundingBox().transformed(object->transformMatrix()));
     }
     return result;
 }

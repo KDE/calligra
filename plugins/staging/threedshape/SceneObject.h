@@ -18,6 +18,7 @@
 
 // Shape
 #include "Object3D.h"
+#include "Renderer3D.h"
 
 #define THREEDSHAPEID "ThreedShape"
 
@@ -57,16 +58,23 @@ public:
 
     /// The meshes of all child objects with their transformations applied.
     Mesh3D mesh() const override;
+    /// Like LibreOffice, the union of the children's boxes, each transformed with the child.
+    Box3D boundingBox() const override;
 
     // getters
     Ko3dScene *threeDParams() const;
 
 private:
+    QList<ProjectedFace3D> projectedFaces() const;
+
     // View attributes
     bool m_topLevel;
     Ko3dScene *m_threeDParams; // Camera and rendering parameters plus lightsources.
 
     QList<Object3D *> m_objects;
+
+    mutable QList<ProjectedFace3D> m_projectedFaces;
+    mutable QSizeF m_projectedSize;
 };
 
 #endif

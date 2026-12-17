@@ -271,12 +271,7 @@ void Extrude::loadStyle(const KoXmlElement &element, KoShapeLoadingContext &cont
     }
 
     if (styleStack.hasProperty(KoXmlNS::dr3d, "back-scale")) {
-        dummy = styleStack.property(KoXmlNS::dr3d, "back-scale");
-        bool ok;
-        qreal bs = dummy.toDouble(&ok);
-        if (ok) {
-            m_backScale = bs;
-        }
+        m_backScale = odfToFraction(styleStack.property(KoXmlNS::dr3d, "back-scale"), m_backScale);
     }
 }
 
@@ -290,7 +285,7 @@ QString Extrude::saveStyle(KoGenStyle &style, KoShapeSavingContext &context) con
     style.addProperty("dr3d:close-back", m_closeBack);
 
     if (m_backScale != 1.0) {
-        style.addProperty("dr3d:back-scale", QString("%1").arg(m_backScale));
+        style.addProperty("dr3d:back-scale", QStringLiteral("%1%").arg(m_backScale * 100));
     }
 
     return KoShape::saveStyle(style, context);
@@ -397,12 +392,7 @@ void Rotate::loadStyle(const KoXmlElement &element, KoShapeLoadingContext &conte
 
     // FIXME: Note that this can be a percentage (our test file has "80%").
     if (styleStack.hasProperty(KoXmlNS::dr3d, "back-scale")) {
-        dummy = styleStack.property(KoXmlNS::dr3d, "back-scale");
-        bool ok;
-        qreal bs = dummy.toDouble(&ok);
-        if (ok) {
-            m_backScale = bs;
-        }
+        m_backScale = odfToFraction(styleStack.property(KoXmlNS::dr3d, "back-scale"), m_backScale);
     }
 }
 
@@ -423,7 +413,7 @@ QString Rotate::saveStyle(KoGenStyle &style, KoShapeSavingContext &context) cons
     style.addProperty("dr3d:close-back", m_closeBack);
 
     if (m_backScale != 1.0) {
-        style.addProperty("dr3d:back-scale", QString("%1").arg(m_backScale));
+        style.addProperty("dr3d:back-scale", QStringLiteral("%1%").arg(m_backScale * 100));
     }
 
     return KoShape::saveStyle(style, context);
@@ -453,7 +443,7 @@ Mesh3D Extrude::mesh() const
 
 qreal Rotate::endAngle() const
 {
-    return odfToAngle(m_endAngle, true, 2 * M_PI);
+    return odfToAngle(m_endAngle, UnitlessAngle::TenthsOfDegree, 2 * M_PI);
 }
 
 Mesh3D Rotate::mesh() const

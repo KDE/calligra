@@ -46,12 +46,13 @@ private Q_SLOTS:
         QTest::newRow("translate") << u"translate(1 2 3)"_s << QVector3D(0, 0, 0) << QVector3D(1, 2, 3);
         QTest::newRow("scale") << u"scale(2 3 4)"_s << QVector3D(1, 1, 1) << QVector3D(2, 3, 4);
         QTest::newRow("uniform scale") << u"scale(2)"_s << QVector3D(1, 2, 3) << QVector3D(2, 4, 6);
-        QTest::newRow("rotatez radians") << u"rotatez(1.5707963268)"_s << QVector3D(1, 0, 0) << QVector3D(0, 1, 0);
-        QTest::newRow("rotatex degrees") << u"rotatex(90deg)"_s << QVector3D(0, 1, 0) << QVector3D(0, 0, 1);
-        QTest::newRow("rotatey") << u"rotatey(1.5707963268)"_s << QVector3D(0, 0, 1) << QVector3D(1, 0, 0);
-        QTest::newRow("in listed order") << u"rotatez(1.5707963268) translate(10 0 0)"_s << QVector3D(1, 0, 0) << QVector3D(10, 1, 0);
+        QTest::newRow("rotatez degrees") << u"rotatez(90)"_s << QVector3D(1, 0, 0) << QVector3D(0, 1, 0);
+        QTest::newRow("rotatex with unit") << u"rotatex(90deg)"_s << QVector3D(0, 1, 0) << QVector3D(0, 0, 1);
+        QTest::newRow("rotatey radians") << u"rotatey(1.5707963268rad)"_s << QVector3D(0, 0, 1) << QVector3D(1, 0, 0);
+        QTest::newRow("in listed order") << u"rotatez(90) translate(10 0 0)"_s << QVector3D(1, 0, 0) << QVector3D(10, 1, 0);
         QTest::newRow("matrix translation") << u"matrix(1 0 0 0 1 0 0 0 1 5 6 7)"_s << QVector3D(0, 0, 0) << QVector3D(5, 6, 7);
         QTest::newRow("matrix columns") << u"matrix(0 1 0 -1 0 0 0 0 1 0 0 0)"_s << QVector3D(1, 0, 0) << QVector3D(0, 1, 0);
+        QTest::newRow("matrix with lengths") << u"matrix (1 0 0 0 1 0 0 0 1 -1cm 2mm 0cm)"_s << QVector3D(0, 0, 0) << QVector3D(-1000, 200, 0);
         QTest::newRow("commas") << u"translate(1,2,3)"_s << QVector3D(0, 0, 0) << QVector3D(1, 2, 3);
     }
 
@@ -79,11 +80,18 @@ private Q_SLOTS:
 
     void testAngle()
     {
-        QCOMPARE(odfToAngle(u"3600"_s, true, 0), 2 * M_PI);
-        QCOMPARE(odfToAngle(u"1.5"_s, false, 0), 1.5);
-        QVERIFY(qFuzzyCompare(odfToAngle(u"90deg"_s, true, 0), M_PI_2));
-        QCOMPARE(odfToAngle(u"2rad"_s, true, 0), 2.0);
-        QCOMPARE(odfToAngle(QString(), true, 7), 7.0);
+        QCOMPARE(odfToAngle(u"3600"_s, UnitlessAngle::TenthsOfDegree, 0), 2 * M_PI);
+        QVERIFY(qFuzzyCompare(odfToAngle(u"180"_s, UnitlessAngle::Degrees, 0), M_PI));
+        QVERIFY(qFuzzyCompare(odfToAngle(u"90deg"_s, UnitlessAngle::TenthsOfDegree, 0), M_PI_2));
+        QCOMPARE(odfToAngle(u"2rad"_s, UnitlessAngle::TenthsOfDegree, 0), 2.0);
+        QCOMPARE(odfToAngle(QString(), UnitlessAngle::TenthsOfDegree, 7), 7.0);
+    }
+
+    void testFraction()
+    {
+        QCOMPARE(odfToFraction(u"50%"_s, 1), 0.5);
+        QCOMPARE(odfToFraction(u"0.25"_s, 1), 0.25);
+        QCOMPARE(odfToFraction(u"bogus"_s, 1), 1.0);
     }
 
     void testSceneLength()
@@ -100,6 +108,19 @@ private Q_SLOTS:
         QCOMPARE(mesh.faces.size(), 6);
         QVERIFY(qAbs(mesh.volume() - 48) < 1e-3);
         verifyOutwardNormals(mesh, {0, 0, 0});
+    }
+
+    void testBox()
+    {
+        const Box3D box = Geometry3D::cube({-1, -2, -3}, {1, 2, 3}).bounds();
+        QCOMPARE(box.min, QVector3D(-1, -2, -3));
+        QCOMPARE(box.max, QVector3D(1, 2, 3));
+        QCOMPARE(box.corners().size(), 8);
+
+        const Box3D rotated = box.transformed(odfToMatrix3D(u"rotatez(90)"_s));
+        QVERIFY(fuzzyEqual(rotated.min, {-2, -1, -3}));
+        QVERIFY(fuzzyEqual(rotated.max, {2, 1, 3}));
+        QVERIFY(Box3D().corners().isEmpty());
     }
 
     void testMeshTransform()

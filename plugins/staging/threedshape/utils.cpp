@@ -27,7 +27,7 @@ QVector3D odfToVector3D(QString &string)
         return QVector3D(elements[0].toDouble(), elements[1].toDouble(), elements[2].toDouble());
 }
 
-qreal odfToAngle(const QString &angle, bool tenthsOfDegree, qreal defaultValue)
+qreal odfToAngle(const QString &angle, UnitlessAngle unitless, qreal defaultValue)
 {
     const QString value = angle.trimmed();
     if (value.isEmpty()) {
@@ -36,12 +36,27 @@ qreal odfToAngle(const QString &angle, bool tenthsOfDegree, qreal defaultValue)
     bool ok;
     const qreal number = value.toDouble(&ok);
     if (ok) {
-        return tenthsOfDegree ? qDegreesToRadians(number / 10) : number;
+        return qDegreesToRadians(unitless == UnitlessAngle::TenthsOfDegree ? number / 10 : number);
     }
     if (value.endsWith(QLatin1String("rad"))) {
         return value.chopped(3).toDouble();
     }
     return qDegreesToRadians(KoUnit::parseAngle(value, qRadiansToDegrees(defaultValue)));
+}
+
+qreal odfToFraction(const QString &percent, qreal defaultValue)
+{
+    QString value = percent.trimmed();
+    const bool isPercent = value.endsWith(u'%');
+    if (isPercent) {
+        value.chop(1);
+    }
+    bool ok;
+    const qreal number = value.toDouble(&ok);
+    if (!ok) {
+        return defaultValue;
+    }
+    return isPercent ? number / 100 : number;
 }
 
 qreal odfToSceneLength(const QString &length, qreal defaultValue)
@@ -55,7 +70,8 @@ qreal odfToSceneLength(const QString &length, qreal defaultValue)
     if (ok) {
         return number;
     }
-    return POINT_TO_MM(KoUnit::parseValue(value)) * 100;
+    const qreal points = KoUnit::parseValue(value, qQNaN());
+    return qIsNaN(points) ? defaultValue : POINT_TO_MM(points) * 100;
 }
 
 QMatrix4x4 odfToMatrix3D(const QString &transform, bool *ok)
@@ -73,9 +89,10 @@ QMatrix4x4 odfToMatrix3D(const QString &transform, bool *ok)
 
         QList<qreal> numbers;
         for (const QString &arg : args) {
-            bool numberOk;
-            numbers.append(arg.toDouble(&numberOk));
-            valid = valid && (numberOk || name.startsWith(QLatin1String("rotate")));
+            // LibreOffice writes translations as lengths, e.g. "-7.1cm".
+            const qreal number = odfToSceneLength(arg, qQNaN());
+            valid = valid && (!qIsNaN(number) || name.startsWith(QLatin1String("rotate")));
+            numbers.append(qIsNaN(number) ? 0 : number);
         }
 
         QMatrix4x4 step;
@@ -104,7 +121,7 @@ QMatrix4x4 odfToMatrix3D(const QString &transform, bool *ok)
         } else if (name == QLatin1String("scale") && numbers.size() == 1) {
             step.scale(numbers[0]);
         } else if (name.size() == 7 && name.startsWith(QLatin1String("rotate")) && args.size() == 1) {
-            const qreal degrees = qRadiansToDegrees(odfToAngle(args.first(), false, 0));
+            const qreal degrees = qRadiansToDegrees(odfToAngle(args.first(), UnitlessAngle::Degrees, 0));
             const QChar axis = name.at(6);
             step.rotate(degrees, axis == u'x' ? 1 : 0, axis == u'y' ? 1 : 0, axis == u'z' ? 1 : 0);
             valid = valid && (axis == u'x' || axis == u'y' || axis == u'z');
