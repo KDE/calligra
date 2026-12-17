@@ -125,7 +125,8 @@ public:
 
     void setViewSize(const QSize &size);
 public Q_SLOTS:
-    void updateAccessedCellRange(const QPoint &location = QPoint());
+    void updateAccessedCellRange();
+    void updateAccessedCellRange(const QPoint &location);
 
 Q_SIGNALS:
     void visibleSizeChanged(const QSizeF &);

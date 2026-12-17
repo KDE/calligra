@@ -170,9 +170,6 @@ protected:
     KoCanvasBase *canvas() const;
 
 private:
-    Q_PRIVATE_SLOT(d, void timeout())
-    Q_PRIVATE_SLOT(d, void selectionChanged(bool))
-
     friend class KoToolProxyPrivate;
     KoToolProxyPrivate *const d;
 };

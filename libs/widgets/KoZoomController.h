@@ -204,9 +204,6 @@ protected:
     virtual QSize documentToViewport(const QSizeF &size);
 
 private:
-    Q_PRIVATE_SLOT(d, void setAvailableSize())
-    Q_PRIVATE_SLOT(d, void requestZoomRelative(const qreal, const QPointF &))
-    Q_PRIVATE_SLOT(d, void setZoom(KoZoomMode::Mode, qreal))
     Q_DISABLE_COPY(KoZoomController)
 
     class Private;

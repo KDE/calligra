@@ -542,8 +542,6 @@ protected:
     void recursivelyVisitSelection(QTextFrame::iterator it, KoTextVisitor &visitor) const;
 
 private:
-    Q_PRIVATE_SLOT(d, void documentCommandAdded())
-
     class Private;
     friend class Private;
     Private *const d;

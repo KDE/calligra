@@ -143,9 +143,9 @@ SlideView::SlideView(SlideLoader *l, QWidget *parent)
     // listen to resize and wheel events
     view.viewport()->installEventFilter(this);
 
-    connect(loader, SIGNAL(slidesChanged()), this, SLOT(slotUpdateSlides()));
-    connect(view.verticalScrollBar(), SIGNAL(valueChanged(int)), this, SLOT(slotViewChanged()));
-    connect(view.horizontalScrollBar(), SIGNAL(valueChanged(int)), this, SLOT(slotViewChanged()));
+    connect(loader, &SlideLoader::slidesChanged, this, &SlideView::slotUpdateSlides);
+    connect(view.verticalScrollBar(), &QScrollBar::valueChanged, this, &SlideView::slotViewChanged);
+    connect(view.horizontalScrollBar(), &QScrollBar::valueChanged, this, &SlideView::slotViewChanged);
 
     QVBoxLayout *layout = new QVBoxLayout();
     layout->setContentsMargins(0, 0, 0, 0);

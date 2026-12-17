@@ -8,9 +8,10 @@
 
 #include <KActionCollection>
 #include <KLocalizedString>
+#include <QMetaMethod>
 #include <ktoggleaction.h>
 
-QAction *KoStandardAction::create(StandardAction id, const QObject *recvr, const char *slot, QObject *parent)
+QAction *KoStandardAction::create(StandardAction id, QObject *parent)
 {
     QAction *newAction = nullptr;
 
@@ -28,14 +29,24 @@ QAction *KoStandardAction::create(StandardAction id, const QObject *recvr, const
     Q_ASSERT(newAction);
     newAction->setObjectName(name(id));
 
-    if (recvr && slot)
-        QObject::connect(newAction, SIGNAL(triggered(bool)), recvr, slot);
-
     KActionCollection *collection = qobject_cast<KActionCollection *>(parent);
     if (collection)
         collection->addAction(newAction->objectName(), newAction);
 
     return newAction;
+}
+
+QAction *KoStandardAction::create(StandardAction id, const QObject *receiver, const char *slot, QObject *parent)
+{
+    QAction *action = create(id, parent);
+    if (action && receiver && slot && (slot[0] == '1' || slot[0] == '2')) {
+        const auto *metaObject = receiver->metaObject();
+        const int memberIndex = metaObject->indexOfMethod(QMetaObject::normalizedSignature(slot + 1));
+        if (memberIndex >= 0) {
+            QObject::connect(action, QMetaMethod::fromSignal(&QAction::triggered), receiver, metaObject->method(memberIndex));
+        }
+    }
+    return action;
 }
 
 const char *KoStandardAction::name(StandardAction id)
@@ -46,6 +57,11 @@ const char *KoStandardAction::name(StandardAction id)
     default:
         return nullptr;
     };
+}
+
+KToggleAction *KoStandardAction::showGuides(QObject *parent)
+{
+    return static_cast<KToggleAction *>(create(ShowGuides, parent));
 }
 
 KToggleAction *KoStandardAction::showGuides(const QObject *receiver, const char *slot, QObject *parent)

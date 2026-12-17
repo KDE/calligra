@@ -808,8 +808,6 @@ private:
 
 private:
     Q_DISABLE_COPY(KoDialog)
-    Q_PRIVATE_SLOT(d_ptr, void queuedLayoutUpdate())
-    Q_PRIVATE_SLOT(d_ptr, void helpLinkClicked())
 };
 
 Q_DECLARE_OPERATORS_FOR_FLAGS(KoDialog::ButtonCodes)

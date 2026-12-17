@@ -88,7 +88,6 @@ public:
     QSize sizeHint() const override; ///< reimplemented from QComboBox
 
 public Q_SLOTS:
-
     /**
      * Sets the value.
      * The value actually set is forced to be within the legal range: minimum <= value <= maximum
@@ -115,10 +114,6 @@ protected:
     void wheelEvent(QWheelEvent *e) override; ///< reimplemented from QComboBox
 
 private:
-    Q_PRIVATE_SLOT(d, void sliderValueChanged(int value))
-    Q_PRIVATE_SLOT(d, void sliderReleased())
-    Q_PRIVATE_SLOT(d, void lineEditFinished())
-
     class KoSliderComboPrivate;
     KoSliderComboPrivate *const d;
 };

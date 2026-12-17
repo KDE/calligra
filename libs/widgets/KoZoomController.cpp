@@ -31,8 +31,8 @@ void KoZoomController::Private::init(KoCanvasController *co, KoZoomHandler *zh, 
     actionCollection->addAction(QStringLiteral("view_zoom"), action);
 
     if (createZoomShortcuts) {
-        actionCollection->addAction(KStandardAction::ZoomIn, QStringLiteral("zoom_in"), action, SLOT(zoomIn()));
-        actionCollection->addAction(KStandardAction::ZoomOut, QStringLiteral("zoom_out"), action, SLOT(zoomOut()));
+        actionCollection->addAction(KStandardAction::ZoomIn, QStringLiteral("zoom_in"), action, &KoZoomAction::zoomIn);
+        actionCollection->addAction(KStandardAction::ZoomOut, QStringLiteral("zoom_out"), action, &KoZoomAction::zoomOut);
     }
 
     connect(canvasController->proxyObject, &KoCanvasControllerProxyObject::sizeChanged, parent, [this](const QSize sz) {
@@ -245,5 +245,4 @@ void KoZoomController::setAspectMode(bool status)
         d->action->setAspectMode(status);
     }
 }
-// have to include this because of Q_PRIVATE_SLOT
 #include <moc_KoZoomController.cpp>

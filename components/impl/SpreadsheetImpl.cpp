@@ -16,6 +16,7 @@
 
 #include <KoToolManager.h>
 
+#include <KoCanvasController.h>
 #include <KoFindText.h>
 #include <KoShape.h>
 #include <KoShapeContainer.h>
@@ -185,6 +186,7 @@ bool SpreadsheetImpl::load(const QUrl &url)
 
     createAndSetCanvasController(d->canvas);
     createAndSetZoomController(d->canvas);
+    connect(canvasController()->proxyObject, &KoCanvasControllerProxyObject::moveDocumentOffset, d->canvas, &Calligra::Sheets::CanvasItem::setDocumentOffset);
     connect(d->canvas, &Calligra::Sheets::CanvasItem::documentSizeChanged, this, &SpreadsheetImpl::updateDocumentSize);
 
     Calligra::Sheets::SheetBase *bsheet = d->document->map()->sheet(0);

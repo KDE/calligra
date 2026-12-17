@@ -126,7 +126,8 @@ private:
     class Private;
     Private *const d;
 
-    Q_PRIVATE_SLOT(d, void documentDestroyed(QObject *object))
+private Q_SLOTS:
+    void documentDestroyed(QObject *object);
 };
 
 Q_DECLARE_METATYPE(QTextDocument *)

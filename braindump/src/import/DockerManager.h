@@ -33,7 +33,6 @@ public Q_SLOTS:
     void newOptionWidgets(const QList<QPointer<QWidget>> &optionWidgetMap);
 
 private:
-    Q_PRIVATE_SLOT(d, void moveToolBars())
     class Private;
     Private *const d;
 };

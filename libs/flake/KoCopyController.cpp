@@ -69,5 +69,4 @@ void KoCopyController::hasSelection(bool selection)
     d->action->setEnabled(d->appHasSelection || d->canvas->toolProxy()->hasSelection());
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_KoCopyController.cpp"

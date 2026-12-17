@@ -211,7 +211,7 @@ SheetView *CanvasItem::sheetView(Sheet *sheet) const
         connect(d->sheetViews[sheet], &SheetView::obscuredRangeChanged, this, &CanvasItem::setObscuredRange);
         // connect(d->sheetViews[ sheet ], SIGNAL(visibleSizeChanged(QSizeF)),
         // d->zoomController, SLOT(setDocumentSize(QSizeF)));
-        connect(sheet, SIGNAL(visibleSizeChanged()), d->sheetViews[sheet], SLOT(updateAccessedCellRange()));
+        connect(sheet, &Sheet::visibleSizeChanged, d->sheetViews[sheet], qOverload<>(&SheetView::updateAccessedCellRange));
     }
     return d->sheetViews[sheet];
 }
@@ -224,7 +224,7 @@ void CanvasItem::refreshSheetViews()
         disconnect(sheetViews[i], &SheetView::obscuredRangeChanged, this, &CanvasItem::setObscuredRange);
         // disconnect(sheetViews[i], SIGNAL(visibleSizeChanged(QSizeF)),
         // d->zoomController, SLOT(setDocumentSize(QSizeF)));
-        disconnect(sheetViews[i]->sheet(), SIGNAL(visibleSizeChanged()), sheetViews[i], SLOT(updateAccessedCellRange()));
+        disconnect(sheetViews[i]->sheet(), &Sheet::visibleSizeChanged, sheetViews[i], qOverload<>(&SheetView::updateAccessedCellRange));
     }
     qDeleteAll(d->sheetViews);
     d->sheetViews.clear();

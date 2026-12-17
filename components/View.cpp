@@ -113,16 +113,14 @@ void View::setDocument(Document *newValue)
 {
     if (newValue != d->document) {
         if (d->document) {
-            disconnect(d->document, SIGNAL(requestViewUpdate()), this, SLOT(update()));
+            disconnect(d->document, &Document::requestViewUpdate, this, &QQuickItem::update);
         }
 
         d->document = newValue;
         connect(d->document, &Document::statusChanged, this, [&]() {
             d->updateCanvas();
         });
-        connect(d->document, &Document::requestViewUpdate, this, [&]() {
-            update();
-        });
+        connect(d->document, &Document::requestViewUpdate, this, &QQuickItem::update);
 
         d->updateCanvas();
         Q_EMIT documentChanged();

@@ -48,8 +48,6 @@ public:
 private:
     class KoFontFamilyActionPrivate;
     KoFontFamilyActionPrivate *const d;
-
-    Q_PRIVATE_SLOT(d, void _ko_slotFontChanged(const QFont &))
 };
 
 #endif

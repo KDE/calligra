@@ -31,6 +31,7 @@
 #include <QFileInfo>
 #include <QGraphicsProxyWidget>
 #include <QGraphicsScene>
+#include <QMetaMethod>
 #include <QMimeDatabase>
 
 #ifdef WITH_QTDBUS
@@ -354,7 +355,13 @@ KoOpenPane *KoPart::createOpenPane(QWidget *parent, const QString &templatesReso
     QList<CustomDocumentWidgetItem> widgetList = createCustomDocumentWidgets(openPane);
     for (const CustomDocumentWidgetItem &item : std::as_const(widgetList)) {
         openPane->addCustomDocumentWidget(item.widget, item.title, item.icon);
-        connect(item.widget, SIGNAL(documentSelected()), this, SLOT(startCustomDocument()));
+        // Custom document widgets are supplied by the part at runtime.
+        const auto *metaObject = item.widget->metaObject();
+        const int signalIndex = metaObject->indexOfSignal("documentSelected()");
+        if (signalIndex >= 0) {
+            const int slotIndex = staticMetaObject.indexOfSlot("startCustomDocument()");
+            connect(item.widget, metaObject->method(signalIndex), this, staticMetaObject.method(slotIndex));
+        }
     }
     openPane->show();
 

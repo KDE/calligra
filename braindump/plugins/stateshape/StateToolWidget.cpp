@@ -42,8 +42,8 @@ StateToolWidget::StateToolWidget(StateTool *_stateTool)
     : m_tool(_stateTool)
 {
     m_widget.setupUi(this);
-    connect(m_widget.stateComboBox, SIGNAL(activated(int)), SLOT(save()));
-    connect(m_tool, SIGNAL(shapeChanged(StateShape *)), SLOT(open(StateShape *)));
+    connect(m_widget.stateComboBox, &QComboBox::activated, this, &StateToolWidget::save);
+    connect(m_tool, &StateTool::shapeChanged, this, &StateToolWidget::open);
     m_model = new StatesModel();
     m_proxyModel = new KCategorizedSortFilterProxyModel();
     m_proxyModel->setSourceModel(m_model);

@@ -68,7 +68,7 @@ void LocationComboBox::slotActiveSheetChanged(Sheet *sheet)
 {
     if (!sheet)
         return;
-    disconnect(this, SLOT(slotActiveSheetChanged(Sheet *)));
+    disconnect(m_selection.data(), &Selection::activeSheetChanged, this, &LocationComboBox::slotActiveSheetChanged);
 
     NamedAreaManager *manager = sheet->map()->namedAreaManager();
     const QList<QString> areaNames = manager->areaNames();

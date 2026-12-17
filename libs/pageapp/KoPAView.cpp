@@ -340,12 +340,12 @@ void KoPAView::initActions()
     d->cutController = new KoCutController(kopaCanvas(), action);
     action = actionCollection()->addAction(KStandardAction::Copy, "edit_copy", nullptr, nullptr);
     d->copyController = new KoCopyController(kopaCanvas(), action);
-    d->editPaste = actionCollection()->addAction(KStandardAction::Paste, "edit_paste", proxyObject, SLOT(editPaste()));
+    d->editPaste = actionCollection()->addAction(KStandardAction::Paste, "edit_paste", proxyObject, &KoPAViewProxyObject::editPaste);
     connect(QApplication::clipboard(), &QClipboard::dataChanged, this, &KoPAView::clipboardDataChanged);
     connect(d->canvas->toolProxy(), &KoToolProxy::toolChanged, this, &KoPAView::clipboardDataChanged);
     clipboardDataChanged();
-    actionCollection()->addAction(KStandardAction::SelectAll, "edit_select_all", this, SLOT(editSelectAll()));
-    actionCollection()->addAction(KStandardAction::Deselect, "edit_deselect_all", this, SLOT(editDeselectAll()));
+    actionCollection()->addAction(KStandardAction::SelectAll, "edit_select_all", this, &KoPAView::editSelectAll);
+    actionCollection()->addAction(KStandardAction::Deselect, "edit_deselect_all", this, &KoPAView::editDeselectAll);
 
     d->deleteSelectionAction = new QAction(koIcon("edit-delete"), i18n("D&elete"), this);
     actionCollection()->addAction("edit_delete", d->deleteSelectionAction);
@@ -362,7 +362,8 @@ void KoPAView::initActions()
     actionCollection()->addAction("view_snaptogrid", d->actionViewSnapToGrid);
     connect(d->actionViewSnapToGrid, &QAction::triggered, this, &KoPAView::viewSnapToGrid);
 
-    KToggleAction *actionViewShowGuides = KoStandardAction::showGuides(this, SLOT(viewGuides(bool)), this);
+    KToggleAction *actionViewShowGuides = KoStandardAction::showGuides(this);
+    connect(actionViewShowGuides, &QAction::triggered, this, &KoPAView::viewGuides);
     actionViewShowGuides->setChecked(d->doc->guidesData().showGuideLines());
     actionCollection()->addAction(KoStandardAction::name(KoStandardAction::ShowGuides), actionViewShowGuides);
 
@@ -409,10 +410,10 @@ void KoPAView::initActions()
     actionCollection()->addAction("format_pagelayout", d->actionPageLayout);
     connect(d->actionPageLayout, &QAction::triggered, this, &KoPAView::formatPageLayout);
 
-    actionCollection()->addAction(KStandardAction::Prior, "page_previous", this, SLOT(goToPreviousPage()));
-    actionCollection()->addAction(KStandardAction::Next, "page_next", this, SLOT(goToNextPage()));
-    actionCollection()->addAction(KStandardAction::FirstPage, "page_first", this, SLOT(goToFirstPage()));
-    actionCollection()->addAction(KStandardAction::LastPage, "page_last", this, SLOT(goToLastPage()));
+    actionCollection()->addAction(KStandardAction::Prior, "page_previous", this, &KoPAView::goToPreviousPage);
+    actionCollection()->addAction(KStandardAction::Next, "page_next", this, &KoPAView::goToNextPage);
+    actionCollection()->addAction(KStandardAction::FirstPage, "page_first", this, &KoPAView::goToFirstPage);
+    actionCollection()->addAction(KStandardAction::LastPage, "page_last", this, &KoPAView::goToLastPage);
     d->pageNavigator->initActions();
 
     KActionMenu *actionMenu = new KActionMenu(i18n("Variable"), this);

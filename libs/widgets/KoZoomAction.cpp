@@ -110,7 +110,7 @@ KoZoomAction::KoZoomAction(KoZoomMode::Modes zoomModes, const QString &text, QOb
     d->effectiveZoom = 1.0;
     regenerateItems(d->effectiveZoom, true);
 
-    connect(this, SIGNAL(triggered(QString)), SLOT(triggered(QString)));
+    connect(this, &KSelectAction::textTriggered, this, &KoZoomAction::triggered);
 }
 
 KoZoomAction::~KoZoomAction()
@@ -261,7 +261,7 @@ QWidget *KoZoomAction::createWidget(QWidget *parent)
     connect(this, &KoZoomAction::sliderChanged, zoomWidget, &KoZoomWidget::setSliderValue);
     connect(this, &KoZoomAction::aspectModeChanged, zoomWidget, &KoZoomWidget::setAspectMode);
     connect(zoomWidget, &KoZoomWidget::sliderValueChanged, this, &KoZoomAction::sliderValueChanged);
-    connect(zoomWidget, SIGNAL(zoomLevelChanged(QString)), this, SLOT(triggered(QString)));
+    connect(zoomWidget, &KoZoomWidget::zoomLevelChanged, this, &KoZoomAction::triggered);
     connect(zoomWidget, &KoZoomWidget::aspectModeChanged, this, &KoZoomAction::aspectModeChanged);
     connect(zoomWidget, &KoZoomWidget::zoomedToSelection, this, &KoZoomAction::zoomedToSelection);
     connect(zoomWidget, &KoZoomWidget::zoomedToAll, this, &KoZoomAction::zoomedToAll);

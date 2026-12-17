@@ -35,11 +35,6 @@ public:
 private:
     class Private;
     Private *const d;
-
-    Q_PRIVATE_SLOT(d, void canvasResourceChanged(int))
-    Q_PRIVATE_SLOT(d, void indentsChanged())
-    Q_PRIVATE_SLOT(d, void tabChanged(int, KoRuler::Tab *tab))
-    Q_PRIVATE_SLOT(d, void tabChangeInitiated())
 };
 
 #endif

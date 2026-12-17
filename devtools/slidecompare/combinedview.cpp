@@ -48,8 +48,8 @@ CombinedView::CombinedView(QWidget *parent)
     layout->setContentsMargins(0, 0, 0, 0);
     setLayout(layout);
 
-    connect(oothread, SIGNAL(toOdpDone(QString)), this, SLOT(slotHandleOoOdp(QString)));
-    connect(oothread, SIGNAL(toPngDone(QString)), this, SLOT(slotHandleOoPng(QString)));
+    connect(oothread, &OoThread::toOdpDone, this, &CombinedView::slotHandleOoOdp);
+    connect(oothread, &OoThread::toPngDone, this, &CombinedView::slotHandleOoPng);
     setAcceptDrops(true);
 }
 
@@ -68,7 +68,7 @@ void CombinedView::slotSetView(qreal zoomFactor, int h, int v)
 void CombinedView::addSlideView(SlideView *slideview)
 {
     slideViews.push_back(slideview);
-    connect(slideview, SIGNAL(viewChanged(qreal, int, int)), this, SLOT(slotSetView(qreal, int, int)));
+    connect(slideview, &SlideView::viewChanged, this, &CombinedView::slotSetView);
 }
 QString koppttoodp(const QString &from)
 {

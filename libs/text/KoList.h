@@ -79,8 +79,6 @@ public:
 
 private:
     KoListPrivate *const d;
-
-    Q_PRIVATE_SLOT(d, void styleChanged(int))
 };
 
 Q_DECLARE_METATYPE(KoList *)

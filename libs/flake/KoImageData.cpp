@@ -355,5 +355,4 @@ bool KoImageData::saveData(QIODevice &device)
     return d->saveData(device);
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_KoImageData.cpp"

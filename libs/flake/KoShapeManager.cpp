@@ -581,5 +581,4 @@ KoCanvasBase *KoShapeManager::canvas()
     return d->canvas;
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_KoShapeManager.cpp"

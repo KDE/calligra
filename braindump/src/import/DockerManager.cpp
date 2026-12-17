@@ -40,7 +40,9 @@ DockerManager::DockerManager(MainWindow *mainWindow)
     d->toolBarsDocker->setTitleBarWidget(new QWidget());
     d->toolBarsDocker->setVisible(false);
 
-    connect(d->toolBarsDocker, SIGNAL(visibilityChanged(bool)), this, SLOT(moveToolBars()));
+    connect(d->toolBarsDocker, &QDockWidget::visibilityChanged, this, [this]() {
+        d->moveToolBars();
+    });
 }
 
 DockerManager::~DockerManager()

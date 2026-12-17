@@ -87,5 +87,4 @@ void KoDockerManager::resetToolDockerWidgets()
     d->toolOptionsDocker->resetWidgets();
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include <moc_KoDockerManager.cpp>

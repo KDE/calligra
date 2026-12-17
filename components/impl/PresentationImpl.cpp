@@ -19,6 +19,7 @@
 #include <QTextLayout>
 
 #include "KoViewConverter.h"
+#include <KoCanvasController.h>
 #include <KoFindText.h>
 #include <KoPACanvasItem.h>
 #include <KoPAPageBase.h>
@@ -192,6 +193,8 @@ bool PresentationImpl::load(const QUrl &url)
     canvas->setView(d->koPaView);
 
     createAndSetZoomController(canvas);
+    connect(canvasController()->proxyObject, &KoCanvasControllerProxyObject::moveDocumentOffset, canvas, &KoPACanvasItem::slotSetDocumentOffset);
+    connect(canvas, &KoPACanvasItem::canvasUpdated, this, &DocumentImpl::requestViewUpdate);
     d->koPaView->setZoomController(zoomController());
     d->koPaView->connectToZoomController();
 

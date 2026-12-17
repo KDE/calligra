@@ -172,5 +172,4 @@ void KoFontFamilyAction::setFont(const QString &family)
     debugTextShape << "Font not found " << family.toLower();
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_FontFamilyAction.cpp"

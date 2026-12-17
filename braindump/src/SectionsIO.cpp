@@ -52,7 +52,7 @@ SectionsIO::SectionsIO(RootSection *rootSection)
     , m_nextNumber(0)
 {
     m_timer->start(60 * 1000); // Every minute
-    connect(m_timer, SIGNAL(timeout()), SLOT(save()));
+    connect(m_timer, &QTimer::timeout, this, &SectionsIO::save);
     m_directory = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + "/sections/";
     QDir().mkdir(m_directory);
 

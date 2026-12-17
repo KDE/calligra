@@ -16,6 +16,7 @@
 #include <KWCanvasItem.h>
 #include <KWDocument.h>
 #include <KWPart.h>
+#include <KoCanvasController.h>
 #include <KoColumns.h>
 #include <KoFindText.h>
 #include <KoShape.h>
@@ -240,8 +241,13 @@ bool TextDocumentImpl::load(const QUrl &url)
 
     createAndSetCanvasController(d->canvas);
     createAndSetZoomController(d->canvas);
-    zoomController()->setPageSize(d->document->pageManager()->begin().rect().size());
-    connect(d->canvas, SIGNAL(documentSize(QSizeF)), zoomController(), SLOT(setDocumentSize(QSizeF)));
+    connect(canvasController()->proxyObject, &KoCanvasControllerProxyObject::moveDocumentOffset, d->canvas.data(), &KWCanvasItem::setDocumentOffset);
+    connect(d->canvas.data(), &KWCanvasItem::canvasUpdated, this, &DocumentImpl::requestViewUpdate);
+    auto *controller = zoomController();
+    controller->setPageSize(d->document->pageManager()->begin().rect().size());
+    connect(d->canvas.data(), &KWCanvasItem::documentSize, controller, [controller](const QSizeF &size) {
+        controller->setDocumentSize(size);
+    });
 
     d->canvas->updateSize();
 

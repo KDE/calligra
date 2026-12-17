@@ -22,12 +22,20 @@ KoFind::KoFind(QWidget *parent, KoCanvasResourceManager *canvasResourceManager, 
     connect(canvasResourceManager, &KoCanvasResourceManager::canvasResourceChanged, this, [this](int a, const QVariant &b) {
         d->resourceChanged(a, b);
     });
-    ac->addAction(KStandardAction::Find, "edit_find", this, SLOT(findActivated()));
-    d->findNext = ac->addAction(KStandardAction::FindNext, "edit_findnext", this, SLOT(findNextActivated()));
+    ac->addAction(KStandardAction::Find, "edit_find", this, [this] {
+        d->findActivated();
+    });
+    d->findNext = ac->addAction(KStandardAction::FindNext, "edit_findnext", this, [this] {
+        d->findNextActivated();
+    });
     d->findNext->setEnabled(false);
-    d->findPrev = ac->addAction(KStandardAction::FindPrev, "edit_findprevious", this, SLOT(findPreviousActivated()));
+    d->findPrev = ac->addAction(KStandardAction::FindPrev, "edit_findprevious", this, [this] {
+        d->findPreviousActivated();
+    });
     d->findPrev->setEnabled(false);
-    ac->addAction(KStandardAction::Replace, "edit_replace", this, SLOT(replaceActivated()));
+    ac->addAction(KStandardAction::Replace, "edit_replace", this, [this] {
+        d->replaceActivated();
+    });
 }
 
 KoFind::~KoFind()
@@ -35,5 +43,4 @@ KoFind::~KoFind()
     delete d;
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_KoFind.cpp"

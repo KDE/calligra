@@ -35,7 +35,6 @@ public Q_SLOTS:
     void newOptionWidgets(const QList<QPointer<QWidget>> &optionWidgetList);
 
 private:
-    Q_PRIVATE_SLOT(d, void restoringDone())
     class Private;
     std::unique_ptr<Private> const d;
 };

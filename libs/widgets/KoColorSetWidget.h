@@ -73,9 +73,6 @@ Q_SIGNALS:
     void widgetSizeChanged(const QSize &size);
 
 private:
-    Q_PRIVATE_SLOT(d, void colorTriggered(KoColorPatch *))
-    Q_PRIVATE_SLOT(d, void addRemoveColors())
-
     class KoColorSetWidgetPrivate;
     KoColorSetWidgetPrivate *const d;
 };

@@ -49,7 +49,7 @@ Canvas::Canvas(View *view, RootSection *doc, Section *currentSection)
     , m_doc(doc)
 {
     m_shapeManager = new KoShapeManager(this);
-    connect(m_shapeManager, SIGNAL(selectionChanged()), SLOT(updateOriginAndSize()));
+    connect(m_shapeManager, &KoShapeManager::selectionChanged, this, &Canvas::updateOriginAndSize);
     m_toolProxy = new KoToolProxy(this);
     setFocusPolicy(Qt::StrongFocus);
     // this is much faster than painting it in the paintevent

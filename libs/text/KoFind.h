@@ -63,14 +63,6 @@ Q_SIGNALS:
 private:
     KoFindPrivate *const d;
     friend class KoFindPrivate;
-
-    Q_PRIVATE_SLOT(d, void resourceChanged(int, const QVariant &))
-    Q_PRIVATE_SLOT(d, void findActivated())
-    Q_PRIVATE_SLOT(d, void findNextActivated())
-    Q_PRIVATE_SLOT(d, void findPreviousActivated())
-    Q_PRIVATE_SLOT(d, void replaceActivated())
-    Q_PRIVATE_SLOT(d, void startFind())
-    Q_PRIVATE_SLOT(d, void startReplace())
 };
 
 #endif

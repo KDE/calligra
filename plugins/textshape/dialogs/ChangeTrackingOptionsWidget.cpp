@@ -12,9 +12,9 @@ ChangeTrackingOptionsWidget::ChangeTrackingOptionsWidget(TextTool *tool, QWidget
     , m_tool(tool)
 {
     widget.setupUi(this);
-    connect(widget.recordChangesCheckBox, SIGNAL(stateChanged(int)), this, SLOT(recordChangesChanged(int)));
-    connect(widget.showChangesCheckBox, SIGNAL(stateChanged(int)), this, SLOT(showChangesChanged(int)));
-    connect(widget.configureChangeTrackingButton, SIGNAL(clicked(bool)), this, SLOT(configureSettingsPressed()));
+    connect(widget.recordChangesCheckBox, &QCheckBox::stateChanged, this, &ChangeTrackingOptionsWidget::recordChangesChanged);
+    connect(widget.showChangesCheckBox, &QCheckBox::stateChanged, this, &ChangeTrackingOptionsWidget::showChangesChanged);
+    connect(widget.configureChangeTrackingButton, &QPushButton::clicked, this, &ChangeTrackingOptionsWidget::configureSettingsPressed);
 }
 
 void ChangeTrackingOptionsWidget::toggleShowChanges(bool isChecked)

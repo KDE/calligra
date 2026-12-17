@@ -649,6 +649,11 @@ const CellView &SheetView::defaultCellView() const
     return *d->defaultCellView;
 }
 
+void SheetView::updateAccessedCellRange()
+{
+    updateAccessedCellRange(QPoint());
+}
+
 void SheetView::updateAccessedCellRange(const QPoint &location)
 {
     QPoint loc = location.isNull() ? QPoint(1, 1) : location;

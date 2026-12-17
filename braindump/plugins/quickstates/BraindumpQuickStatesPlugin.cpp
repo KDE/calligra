@@ -55,7 +55,7 @@ BraindumpQuickStatesPlugin::BraindumpQuickStatesPlugin(QObject *parent, const QS
             actionCollection()->addAction(QString("State_%1_%2").arg(catId).arg(stateId), action);
             actionMenu->addAction(action);
             QuickStateHandler *handler = new QuickStateHandler(catId, stateId, this);
-            connect(action, SIGNAL(triggered()), handler, SLOT(activate()));
+            connect(action, &QAction::triggered, handler, &QuickStateHandler::activate);
             QPixmap image(32, 32);
             QPainter p(&image);
             state->renderer()->render(&p, QRectF(0, 0, 32, 32));

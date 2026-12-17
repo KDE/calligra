@@ -310,7 +310,7 @@ void KoToolBox::setupIconSizeMenu(QMenu *menu)
         QActionGroup *sizeGroup = new QActionGroup(menu);
         QList<int> sizes{12, 14, 16, 22, 32, 48, 64}; //<< 96, 128, 192, 256;
         for (int i : sizes) {
-            QAction *action = menu->addAction(i18n("%1x%2", i, i), this, SLOT(slotContextIconSize()));
+            QAction *action = menu->addAction(i18n("%1x%2", i, i), this, &KoToolBox::slotContextIconSize);
             d->contextIconSizes.insert(action, i);
             action->setActionGroup(sizeGroup);
             action->setCheckable(true);

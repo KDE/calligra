@@ -84,9 +84,9 @@ WebToolWidget::WebToolWidget(WebTool *_tool)
     , m_shape(nullptr)
 {
     m_widget.setupUi(this);
-    connect(m_widget.urlEdit, SIGNAL(editingFinished()), SLOT(save()));
-    connect(m_widget.useCache, SIGNAL(stateChanged(int)), SLOT(save()));
-    connect(m_tool, SIGNAL(shapeChanged(WebShape *)), SLOT(open(WebShape *)));
+    connect(m_widget.urlEdit, &QLineEdit::editingFinished, this, &WebToolWidget::save);
+    connect(m_widget.useCache, &QCheckBox::stateChanged, this, &WebToolWidget::save);
+    connect(m_tool, &WebTool::shapeChanged, this, &WebToolWidget::open);
 }
 
 void WebToolWidget::blockChildSignals(bool block)

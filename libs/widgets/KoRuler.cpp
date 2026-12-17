@@ -1240,5 +1240,7 @@ void KoRuler::createGuideToolConnection(KoCanvasBase *canvas)
     KoToolBase *tool = KoToolManager::instance()->toolById(canvas, QLatin1String("GuidesTool_ID"));
     if (!tool)
         return; // It's perfectly fine to have no guides tool, we don't have to warn the user about it
-    connect(this, SIGNAL(guideLineCreated(Qt::Orientation, qreal)), tool, SLOT(createGuideLine(Qt::Orientation, qreal)));
+    connect(this, &KoRuler::guideLineCreated, tool, [tool](Qt::Orientation orientation, qreal position) {
+        QMetaObject::invokeMethod(tool, "createGuideLine", Qt::DirectConnection, orientation, position);
+    });
 }

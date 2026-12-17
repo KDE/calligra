@@ -164,7 +164,7 @@ ItemChooserAction *FormattingButton::addItemChooser(int columns, const QString &
 
     m_menu->addAction(styleAction);
     connect(m_menu, &QMenu::aboutToShow, this, &FormattingButton::recalcMenuSize);
-    connect(styleAction->defaultWidget(), SIGNAL(readyAfterResize()), this, SLOT(recalcMenuSize()));
+    connect(static_cast<ContentWidget *>(styleAction->defaultWidget()), &ContentWidget::readyAfterResize, this, &FormattingButton::recalcMenuSize);
     return styleAction;
 }
 

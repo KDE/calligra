@@ -31,6 +31,7 @@ enum StandardAction {
  * Creates an action corresponding to the
  * KoStandardAction::StandardAction enum.
  */
+KOMAIN_EXPORT QAction *create(StandardAction id, QObject *parent);
 KOMAIN_EXPORT QAction *create(StandardAction id, const QObject *receiver, const char *slot, QObject *parent);
 
 /**
@@ -41,6 +42,7 @@ KOMAIN_EXPORT const char *name(StandardAction id);
 /**
  * Show or hide guide lines
  */
+KOMAIN_EXPORT KToggleAction *showGuides(QObject *parent);
 KOMAIN_EXPORT KToggleAction *showGuides(const QObject *receiver, const char *slot, QObject *parent);
 }
 

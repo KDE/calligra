@@ -295,5 +295,4 @@ void KoSliderComboContainer::mousePressEvent(QMouseEvent *e)
     QMenu::mousePressEvent(e);
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include <moc_KoSliderCombo.cpp>

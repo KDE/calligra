@@ -38,10 +38,6 @@ public Q_SLOTS:
     bool hasOptionWidget();
 
 private:
-    Q_PRIVATE_SLOT(d, void toggleLock())
-    Q_PRIVATE_SLOT(d, void toggleTab())
-    Q_PRIVATE_SLOT(d, void locationChanged(Qt::DockWidgetArea area))
-
     class Private;
     Private *const d;
 };

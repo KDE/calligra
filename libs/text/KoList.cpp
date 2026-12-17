@@ -235,5 +235,4 @@ void KoList::setListContinuedFrom(KoList *list)
     d->listToBeContinuedFrom = list;
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_KoList.cpp"

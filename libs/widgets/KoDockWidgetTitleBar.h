@@ -45,11 +45,6 @@ protected:
     void paintEvent(QPaintEvent *event) override; ///< reimplemented from QWidget
     void resizeEvent(QResizeEvent *event) override; ///< reimplemented from QWidget
 private:
-    Q_PRIVATE_SLOT(d, void toggleFloating())
-    Q_PRIVATE_SLOT(d, void toggleCollapsed())
-    Q_PRIVATE_SLOT(d, void topLevelChanged(bool topLevel))
-    Q_PRIVATE_SLOT(d, void featuresChanged(QDockWidget::DockWidgetFeatures))
-
     class Private;
     Private *const d;
 };

@@ -37,7 +37,12 @@ void KoDialogPrivate::setupLayout()
 {
     Q_Q(KoDialog);
     if (!dirty) {
-        QMetaObject::invokeMethod(q, "queuedLayoutUpdate", Qt::QueuedConnection);
+        QMetaObject::invokeMethod(
+            q,
+            [this]() {
+                queuedLayoutUpdate();
+            },
+            Qt::QueuedConnection);
         dirty = true;
     }
 }

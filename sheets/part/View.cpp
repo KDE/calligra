@@ -377,11 +377,11 @@ void View::Private::initActions()
     ac->addAction("showTabBar", actions->showTabBar);
     connect(actions->showTabBar, &QAction::toggled, view, &View::showTabBar);
 
-    actions->preference = KStandardAction::preferences(view, SLOT(preference()), view);
+    actions->preference = KStandardAction::preferences(view, &View::preference, view);
     actions->preference->setToolTip(i18n("Set various Calligra Sheets options"));
     ac->addAction("preference", actions->preference);
 
-    QAction *notifyAction = KStandardAction::configureNotifications(view, SLOT(optionsNotifications()), view);
+    QAction *notifyAction = KStandardAction::configureNotifications(view, &View::optionsNotifications, view);
     ac->addAction("configureNotifications", notifyAction);
 
     // -- calculation actions --
@@ -771,7 +771,7 @@ void View::initView()
     d->calcLabel = nullptr;
     d->vertScrollBar = new QScrollBar(this);
     canvasController->setVerticalScrollBar(d->vertScrollBar);
-    connect(d->vertScrollBar, SIGNAL(valueChanged(int)), canvasController, SLOT(updateCanvasOffsetY()));
+    connect(d->vertScrollBar, &QScrollBar::valueChanged, canvasController, &SheetsCanvasControllerWidget::updateCanvasOffsetY);
     d->vertScrollBar->setOrientation(Qt::Vertical);
     d->vertScrollBar->setSingleStep(60); // just random guess based on what feels okay
     d->vertScrollBar->setPageStep(60); // This should be controlled dynamically, depending on how many rows are shown
@@ -785,7 +785,7 @@ void View::initView()
     d->tabScrollBarLayout->addWidget(d->tabBar, 0, 0);
     d->horzScrollBar = new QScrollBar(nullptr);
     canvasController->setHorizontalScrollBar(d->horzScrollBar);
-    connect(d->horzScrollBar, SIGNAL(valueChanged(int)), canvasController, SLOT(updateCanvasOffsetX()));
+    connect(d->horzScrollBar, &QScrollBar::valueChanged, canvasController, &SheetsCanvasControllerWidget::updateCanvasOffsetX);
     d->tabScrollBarLayout->addWidget(d->horzScrollBar, 0, 1, 2, 1, Qt::AlignVCenter);
 
     d->horzScrollBar->setOrientation(Qt::Horizontal);

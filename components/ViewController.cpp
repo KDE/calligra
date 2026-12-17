@@ -11,6 +11,7 @@
 #include <KoToolManager.h>
 
 #include <QDebug>
+#include <QMetaProperty>
 #include <QPainter>
 #include <QQuickWindow>
 #include <QSGSimpleTextureNode>
@@ -148,8 +149,17 @@ void ViewController::setFlickable(QQuickItem *item)
 
         if (item) {
             documentSizeChanged();
-            connect(d->flickable, SIGNAL(contentXChanged()), this, SLOT(contentPositionChanged()));
-            connect(d->flickable, SIGNAL(contentYChanged()), this, SLOT(contentPositionChanged()));
+            const auto *metaObject = item->metaObject();
+            const auto slot = staticMetaObject.method(staticMetaObject.indexOfSlot("contentPositionChanged()"));
+            for (const char *name : {"contentX", "contentY"}) {
+                const int index = metaObject->indexOfProperty(name);
+                if (index >= 0) {
+                    const auto property = metaObject->property(index);
+                    if (property.hasNotifySignal()) {
+                        connect(item, property.notifySignal(), this, slot);
+                    }
+                }
+            }
             connect(d->flickable, &QQuickItem::widthChanged, this, &ViewController::flickableWidthChanged);
         }
         Q_EMIT flickableChanged();

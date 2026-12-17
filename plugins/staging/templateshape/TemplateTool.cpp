@@ -75,7 +75,7 @@ QWidget *TemplateTool::createOptionWidget()
     button->setIcon(koIcon("document-open"));
     button->setToolTip(i18n("Open"));
     layout->addWidget(button, 0, 0);
-    connect(button, SIGNAL(clicked(bool)), this, SLOT(openPressed()));
+    connect(button, &QToolButton::clicked, this, &TemplateTool::openPressed);
 
     return optionWidget;
 }

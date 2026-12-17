@@ -120,7 +120,6 @@ private:
 
 private:
     KoImageDataPrivate *d;
-    Q_PRIVATE_SLOT(d, void cleanupImageCache())
 };
 
 Q_DECLARE_METATYPE(KoImageData *)

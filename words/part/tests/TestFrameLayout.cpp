@@ -50,7 +50,7 @@ void TestFrameLayout::testGetOrCreateFrameSet()
     m_frames.clear();
     KWPage page = helper.pageManager->page(1);
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     KWTextFrameSet *fs = bfl.getOrCreate(Words::OddPagesHeaderTextFrameSet, page);
     QVERIFY(fs);
@@ -76,7 +76,7 @@ void TestFrameLayout::testCopyShapes()
     m_frames.clear();
     KWPage page = helper.pageManager->page(1);
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     KWTextFrameSet *fs = bfl.getOrCreate(Words::OddPagesHeaderTextFrameSet, page);
     m_frames.append(fs);
@@ -105,7 +105,7 @@ void TestFrameLayout::testCreateNewFramesForPage()
     QVERIFY(m_frames.count() == 0);
     KWFrameLayout bfl(helper.pageManager, m_frames);
     KWPage page = helper.pageManager->page(1);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     KWTextFrameSet *main = bfl.getOrCreate(Words::MainTextFrameSet, page);
     QVERIFY(main);
@@ -126,7 +126,7 @@ void TestFrameLayout::testShouldHaveHeaderOrFooter()
     Helper helper;
     m_frames.clear();
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     // test the first page
     helper.pageStyle.setHeaderPolicy(Words::HFTypeNone);
@@ -196,7 +196,7 @@ void TestFrameLayout::headerPerPage()
     m_frames.clear();
     KWPage page = helper.pageManager->begin();
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     KWPageStyle myStyle("myStyle");
     myStyle.setHeaderPolicy(Words::HFTypeUniform);
@@ -245,7 +245,7 @@ void TestFrameLayout::testFrameCreation()
     Helper helper;
     m_frames.clear();
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     KWPageStyle style = helper.pageManager->defaultPageStyle();
     style.setHeaderPolicy(Words::HFTypeUniform);
@@ -372,7 +372,7 @@ void TestFrameLayout::testCreateNewFrameForPage()
     KWTextFrameSet tfs(0, (Words::TextFrameSetType)frameSetType);
     m_frames << &tfs;
     KWFrameLayout frameLayout(&manager, m_frames);
-    connect(&frameLayout, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&frameLayout, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     KWPage page = manager.page(pageNumber);
     QVERIFY(page.isValid());
@@ -455,7 +455,7 @@ void TestFrameLayout::testCopyFramesForPage()
 
     // layouter
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
     // new page
     KWPage page2 = helper.pageManager->appendPage();
     bfl.createNewFramesForPage(page2.pageNumber());
@@ -523,7 +523,7 @@ void TestFrameLayout::testLargeHeaders()
     helper.pageStyle.setHeaderPolicy(Words::HFTypeUniform);
 
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     KWTextFrameSet *fs = bfl.getOrCreate(Words::OddPagesHeaderTextFrameSet, page);
     QVERIFY(fs);
@@ -564,7 +564,7 @@ void TestFrameLayout::testLayoutPageSpread()
     QCOMPARE(spread.pageNumber(), 2);
 
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     bfl.createNewFramesForPage(spread.pageNumber());
     KWTextFrameSet *fs = bfl.getOrCreate(Words::MainTextFrameSet, spread);
@@ -586,7 +586,7 @@ void TestFrameLayout::testPageStyle()
     Helper helper;
     m_frames.clear();
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     KWPage page1 = helper.pageManager->page(1);
     page1.pageStyle().setHeaderPolicy(Words::HFTypeUniform);
@@ -677,7 +677,7 @@ void TestFrameLayout::testPageBackground()
     Helper helper;
     m_frames.clear();
     KWFrameLayout bfl(helper.pageManager, m_frames);
-    connect(&bfl, SIGNAL(newFrameSet(KWFrameSet *)), this, SLOT(addFS(KWFrameSet *)));
+    connect(&bfl, &KWFrameLayout::newFrameSet, this, &TestFrameLayout::addFS);
 
     KWPage page1 = helper.pageManager->page(1);
     page1.pageStyle().setBackground(new KoColorBackground(Qt::red));

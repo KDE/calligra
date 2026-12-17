@@ -247,14 +247,14 @@ KoMainWindow::KoMainWindow(const QByteArray &nativeMimeType, const KoComponentDa
     setXMLFile(findMostRecentXMLFile(allFiles, doc));
     setLocalXMLFile(KoResourcePaths::locateLocal("data", "calligra/calligra_shell.rc"));
 
-    actionCollection()->addAction(KStandardAction::New, "file_new", this, SLOT(slotFileNew()));
-    actionCollection()->addAction(KStandardAction::Open, "file_open", this, SLOT(slotFileOpen()));
-    d->recent = KStandardAction::openRecent(this, SLOT(slotFileOpenRecent(QUrl)), actionCollection());
+    actionCollection()->addAction(KStandardAction::New, "file_new", this, &KoMainWindow::slotFileNew);
+    actionCollection()->addAction(KStandardAction::Open, "file_open", this, &KoMainWindow::slotFileOpen);
+    d->recent = KStandardAction::openRecent(this, &KoMainWindow::slotFileOpenRecent, actionCollection());
     connect(d->recent, &KRecentFilesAction::recentListCleared, this, &KoMainWindow::saveRecentFiles);
-    d->saveAction = actionCollection()->addAction(KStandardAction::Save, "file_save", this, SLOT(slotFileSave()));
-    d->saveActionAs = actionCollection()->addAction(KStandardAction::SaveAs, "file_save_as", this, SLOT(slotFileSaveAs()));
-    d->printAction = actionCollection()->addAction(KStandardAction::Print, "file_print", this, SLOT(slotFilePrint()));
-    d->printActionPreview = actionCollection()->addAction(KStandardAction::PrintPreview, "file_print_preview", this, SLOT(slotFilePrintPreview()));
+    d->saveAction = actionCollection()->addAction(KStandardAction::Save, "file_save", this, &KoMainWindow::slotFileSave);
+    d->saveActionAs = actionCollection()->addAction(KStandardAction::SaveAs, "file_save_as", this, &KoMainWindow::slotFileSaveAs);
+    d->printAction = actionCollection()->addAction(KStandardAction::Print, "file_print", this, &KoMainWindow::slotFilePrint);
+    d->printActionPreview = actionCollection()->addAction(KStandardAction::PrintPreview, "file_print_preview", this, &KoMainWindow::slotFilePrintPreview);
 
     d->exportPdf = new QAction(i18n("Export as PDF..."), this);
     d->exportPdf->setIcon(koIcon("application-pdf"));
@@ -263,10 +263,10 @@ KoMainWindow::KoMainWindow(const QByteArray &nativeMimeType, const KoComponentDa
         exportToPdf();
     });
 
-    d->sendFileAction = actionCollection()->addAction(KStandardAction::Mail, "file_send_file", this, SLOT(slotEmailFile()));
+    d->sendFileAction = actionCollection()->addAction(KStandardAction::Mail, "file_send_file", this, &KoMainWindow::slotEmailFile);
 
-    d->closeFile = actionCollection()->addAction(KStandardAction::Close, "file_close", this, SLOT(slotFileClose()));
-    actionCollection()->addAction(KStandardAction::Quit, "file_quit", this, SLOT(slotFileQuit()));
+    d->closeFile = actionCollection()->addAction(KStandardAction::Close, "file_close", this, &KoMainWindow::slotFileClose);
+    actionCollection()->addAction(KStandardAction::Quit, "file_quit", this, &KoMainWindow::slotFileQuit);
 
     d->reloadFile = new QAction(i18n("Reload"), this);
     actionCollection()->addAction("file_reload_file", d->reloadFile);
@@ -304,8 +304,8 @@ KoMainWindow::KoMainWindow(const QByteArray &nativeMimeType, const KoComponentDa
     actionCollection()->addAction("file_documentinfo", d->showDocumentInfo);
     connect(d->showDocumentInfo, &QAction::triggered, this, &KoMainWindow::slotDocumentInfo);
 
-    KStandardAction::keyBindings(this, SLOT(slotConfigureKeys()), actionCollection());
-    KStandardAction::configureToolbars(this, SLOT(slotConfigureToolbars()), actionCollection());
+    KStandardAction::keyBindings(this, &KoMainWindow::slotConfigureKeys, actionCollection());
+    KStandardAction::configureToolbars(this, &KoMainWindow::slotConfigureToolbars, actionCollection());
 
     d->showDocumentInfo->setEnabled(false);
     d->saveActionAs->setEnabled(false);

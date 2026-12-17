@@ -191,5 +191,4 @@ QRectF KoPrintingDialog::preparePage(int)
     return QRectF();
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include <moc_KoPrintingDialog.cpp>

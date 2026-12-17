@@ -471,7 +471,7 @@ void TextTool::createActions()
     addAction("format_stylist", action);
     connect(action, &QAction::triggered, this, &TextTool::showStyleManager);
 
-    action = KStandardAction::selectAll(this, SLOT(selectAll()), this);
+    action = KStandardAction::selectAll(this, &TextTool::selectAll, this);
     addAction("edit_select_all", action);
 
     action = new QAction(i18n("Special Character..."), this);

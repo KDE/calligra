@@ -265,9 +265,13 @@ void KWView::setupActions()
     m_actionFormatFrameSet->setEnabled(false);
     connect(m_actionFormatFrameSet, &QAction::triggered, this, &KWView::editFrameProperties);
 
-    QAction *action = actionCollection()->addAction(KStandardAction::Prior, "page_previous", this, SLOT(goToPreviousPage()));
+    QAction *action = actionCollection()->addAction(KStandardAction::Prior, "page_previous", this, [this] {
+        goToPreviousPage();
+    });
 
-    action = actionCollection()->addAction(KStandardAction::Next, "page_next", this, SLOT(goToNextPage()));
+    action = actionCollection()->addAction(KStandardAction::Next, "page_next", this, [this] {
+        goToNextPage();
+    });
 
     // -------------- File menu
     m_actionCreateTemplate = new QAction(i18n("Create Template From Document..."), this);
@@ -363,7 +367,8 @@ void KWView::setupActions()
     m_actionViewSnapToGrid->setChecked(m_snapToGrid);
     connect(m_actionViewSnapToGrid, &QAction::triggered, this, &KWView::toggleSnapToGrid);
 
-    KToggleAction *guides = KoStandardAction::showGuides(this, SLOT(setGuideVisibility(bool)), actionCollection());
+    KToggleAction *guides = KoStandardAction::showGuides(actionCollection());
+    connect(guides, &QAction::triggered, this, &KWView::setGuideVisibility);
     guides->setChecked(m_document->guidesData().showGuideLines());
 
     KToggleAction *tAction = new KToggleAction(i18n("Show Status Bar"), this);

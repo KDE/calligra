@@ -126,8 +126,8 @@ ArtisticTextTool::ArtisticTextTool(KoCanvasBase *canvas)
     KoShapeManager *manager = canvas->shapeManager();
     connect(manager, &KoShapeManager::selectionContentChanged, this, &ArtisticTextTool::textChanged);
 
-    addAction("edit_select_all", KStandardAction::selectAll(this, SLOT(selectAll()), this));
-    addAction("edit_deselect_all", KStandardAction::deselect(this, SLOT(deselectAll()), this));
+    addAction("edit_select_all", KStandardAction::selectAll(this, &ArtisticTextTool::selectAll, this));
+    addAction("edit_deselect_all", KStandardAction::deselect(this, &ArtisticTextTool::deselectAll, this));
 
     setTextMode(true);
 }

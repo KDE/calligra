@@ -47,11 +47,6 @@ public Q_SLOTS:
      */
     void hasSelection(bool selection);
 
-private:
-    Q_PRIVATE_SLOT(d, void copy())
-    Q_PRIVATE_SLOT(d, void cut())
-    Q_PRIVATE_SLOT(d, void selectionChanged(bool))
-
 protected:
     friend class KoCopyControllerPrivate;
     KoCopyControllerPrivate *const d;

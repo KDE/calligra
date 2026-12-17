@@ -241,16 +241,16 @@ void KoFindText::Private::updateDocumentList()
 {
     const auto allDocuments = documents;
     for (QTextDocument *document : allDocuments) {
-        connect(document, SIGNAL(destroyed(QObject *)), q, SLOT(documentDestroyed(QObject *)), Qt::UniqueConnection);
+        connect(document, &QObject::destroyed, q, &KoFindText::documentDestroyed, Qt::UniqueConnection);
     }
 }
 
-void KoFindText::Private::documentDestroyed(QObject *document)
+void KoFindText::documentDestroyed(QObject *document)
 {
     QTextDocument *doc = qobject_cast<QTextDocument *>(document);
     if (doc) {
-        selections.remove(doc);
-        documents.removeOne(doc);
+        d->selections.remove(doc);
+        d->documents.removeOne(doc);
     }
 }
 
@@ -315,5 +315,4 @@ void KoFindText::setFormat(FormatType formatType, const QTextCharFormat &format)
     }
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_KoFindText.cpp"

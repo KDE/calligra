@@ -160,17 +160,17 @@ KoFindToolbar::KoFindToolbar(KoFindBase *finder, KActionCollection *ac, QWidget 
 
     setLayout(layout);
 
-    ac->addAction(KStandardAction::Find, "edit_find", this, SLOT(activateSearch()));
+    ac->addAction(KStandardAction::Find, "edit_find", this, &KoFindToolbar::activateSearch);
     QAction *replaceAction = new QAction(i18n("Replace"), this);
     ac->addAction("edit_replace", replaceAction);
     replaceAction->setShortcut(Qt::CTRL | Qt::Key_H);
     connect(replaceAction, &QAction::triggered, this, &KoFindToolbar::activateReplace);
 
-    QAction *findNextAction = ac->addAction(KStandardAction::FindNext, "edit_findnext", d->nextButton, SIGNAL(clicked(bool)));
+    QAction *findNextAction = ac->addAction(KStandardAction::FindNext, "edit_findnext", d->nextButton, &QToolButton::clicked);
     connect(finder, &KoFindBase::hasMatchesChanged, findNextAction, &QAction::setEnabled);
     connect(findNextAction, &QAction::triggered, this, &KoFindToolbar::activateSearch);
     findNextAction->setEnabled(false);
-    QAction *findPrevAction = ac->addAction(KStandardAction::FindPrev, "edit_findprevious", d->previousButton, SIGNAL(clicked(bool)));
+    QAction *findPrevAction = ac->addAction(KStandardAction::FindPrev, "edit_findprevious", d->previousButton, &QToolButton::clicked);
     connect(finder, &KoFindBase::hasMatchesChanged, findPrevAction, &QAction::setEnabled);
     connect(findPrevAction, &QAction::triggered, this, &KoFindToolbar::activateSearch);
     findPrevAction->setEnabled(false);
@@ -300,5 +300,4 @@ void KoFindToolbar::Private::returnPressed()
     }
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_KoFindToolbar.cpp"

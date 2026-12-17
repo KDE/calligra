@@ -146,8 +146,7 @@ Q_SIGNALS:
      */
     void toolOptionWidgetsChanged(const QList<QPointer<QWidget>> &widgets);
 
-private Q_SLOTS:
-
+protected Q_SLOTS:
     /// Called by the horizontal scrollbar when its value changes
     void updateCanvasOffsetX();
 
@@ -177,8 +176,6 @@ protected:
     bool focusNextPrevChild(bool next) override;
 
 private:
-    Q_PRIVATE_SLOT(d, void activate())
-
     Private *const d;
 };
 

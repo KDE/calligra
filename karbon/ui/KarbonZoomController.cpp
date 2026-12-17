@@ -54,22 +54,22 @@ KarbonZoomController::KarbonZoomController(KoCanvasController *controller, KActi
 
     d->action = new KoZoomAction(KoZoomMode::ZOOM_WIDTH | KoZoomMode::ZOOM_PAGE, i18n("Zoom"), this);
     d->action->setSpecialButtons(KoZoomAction::ZoomToSelection | KoZoomAction::ZoomToAll);
-    connect(d->action, SIGNAL(zoomChanged(KoZoomMode::Mode, qreal)), this, SLOT(setZoom(KoZoomMode::Mode, qreal)));
-    connect(d->action, SIGNAL(zoomedToSelection()), this, SIGNAL(zoomedToSelection()));
-    connect(d->action, SIGNAL(zoomedToAll()), this, SIGNAL(zoomedToAll()));
+    connect(d->action, &KoZoomAction::zoomChanged, this, qOverload<KoZoomMode::Mode, qreal>(&KarbonZoomController::setZoom));
+    connect(d->action, &KoZoomAction::zoomedToSelection, this, &KarbonZoomController::zoomedToSelection);
+    connect(d->action, &KoZoomAction::zoomedToAll, this, &KarbonZoomController::zoomedToAll);
 
     actionCollection->addAction("view_zoom", d->action);
-    actionCollection->addAction(KStandardAction::ZoomIn, "zoom_in", this, SLOT(zoomInRelative()));
-    actionCollection->addAction(KStandardAction::ZoomOut, "zoom_out", this, SLOT(zoomOutRelative()));
+    actionCollection->addAction(KStandardAction::ZoomIn, "zoom_in", this, &KarbonZoomController::zoomInRelative);
+    actionCollection->addAction(KStandardAction::ZoomOut, "zoom_out", this, &KarbonZoomController::zoomOutRelative);
 
     d->canvas = dynamic_cast<KarbonCanvas *>(d->canvasController->canvas());
     d->zoomHandler = dynamic_cast<KoZoomHandler *>(const_cast<KoViewConverter *>(d->canvas->viewConverter()));
 
-    connect(d->canvasController->proxyObject, SIGNAL(sizeChanged(QSize)), this, SLOT(setAvailableSize()));
-    connect(d->canvasController->proxyObject, SIGNAL(zoomRelative(qreal, QPointF)), this, SLOT(requestZoomRelative(qreal, QPointF)));
-    connect(d->canvasController->proxyObject, SIGNAL(moveDocumentOffset(QPoint)), d->canvas, SLOT(setDocumentOffset(QPoint)));
+    connect(d->canvasController->proxyObject, &KoCanvasControllerProxyObject::sizeChanged, this, &KarbonZoomController::setAvailableSize);
+    connect(d->canvasController->proxyObject, &KoCanvasControllerProxyObject::zoomRelative, this, &KarbonZoomController::requestZoomRelative);
+    connect(d->canvasController->proxyObject, &KoCanvasControllerProxyObject::moveDocumentOffset, d->canvas, &KarbonCanvas::setDocumentOffset);
 
-    connect(d->canvas->resourceManager(), SIGNAL(canvasResourceChanged(int, QVariant)), this, SLOT(canvasResourceChanged(int, QVariant)));
+    connect(d->canvas->resourceManager(), &KoCanvasResourceManager::canvasResourceChanged, this, &KarbonZoomController::canvasResourceChanged);
 }
 
 KarbonZoomController::~KarbonZoomController()

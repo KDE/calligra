@@ -364,5 +364,4 @@ void KoDockWidgetTitleBar::Private::updateIcons()
     thePublic->resizeEvent(nullptr);
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_KoDockWidgetTitleBar.cpp"

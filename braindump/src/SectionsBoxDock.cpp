@@ -46,7 +46,7 @@ SectionsBoxDock::SectionsBoxDock()
     m_wdgSectionsBox.setupUi(mainWidget);
 
     // Setup list sections
-    connect(m_wdgSectionsBox.listSections, SIGNAL(clicked(QModelIndex)), SLOT(slotSectionActivated(QModelIndex)));
+    connect(m_wdgSectionsBox.listSections, &QAbstractItemView::clicked, this, qOverload<const QModelIndex &>(&SectionsBoxDock::slotSectionActivated));
     m_wdgSectionsBox.listSections->setModel(m_proxy);
 
     // Setup the view mode button
@@ -54,9 +54,9 @@ SectionsBoxDock::SectionsBoxDock()
     QActionGroup *group = new QActionGroup(this);
     QList<QAction *> actions;
 
-    actions << m_viewModeMenu->addAction(koIcon("view-list-text"), i18n("Minimal View"), this, SLOT(slotMinimalView()));
-    actions << m_viewModeMenu->addAction(koIcon("view-list-details"), i18n("Detailed View"), this, SLOT(slotDetailedView()));
-    actions << m_viewModeMenu->addAction(koIcon("view-preview"), i18n("Thumbnail View"), this, SLOT(slotThumbnailView()));
+    actions << m_viewModeMenu->addAction(koIcon("view-list-text"), i18n("Minimal View"), this, &SectionsBoxDock::slotMinimalView);
+    actions << m_viewModeMenu->addAction(koIcon("view-list-details"), i18n("Detailed View"), this, &SectionsBoxDock::slotDetailedView);
+    actions << m_viewModeMenu->addAction(koIcon("view-preview"), i18n("Thumbnail View"), this, &SectionsBoxDock::slotThumbnailView);
 
     for (int i = 0, n = actions.count(); i < n; ++i) {
         actions[i]->setCheckable(true);
@@ -70,7 +70,7 @@ SectionsBoxDock::SectionsBoxDock()
     m_wdgSectionsBox.bnViewMode->setText(i18n("View mode"));
 
     // Setup the search box
-    connect(m_wdgSectionsBox.searchLine, SIGNAL(textChanged(QString)), m_proxy, SLOT(setFilterWildcard(QString)));
+    connect(m_wdgSectionsBox.searchLine, &QLineEdit::textChanged, m_proxy, &QSortFilterProxyModel::setFilterWildcard);
 
     // Setup the add button
     m_wdgSectionsBox.bnAdd->setIcon(koIcon("list-add"));
@@ -78,28 +78,28 @@ SectionsBoxDock::SectionsBoxDock()
     QMenu *newSectionMenu = new QMenu(this);
     m_wdgSectionsBox.bnAdd->setMenu(newSectionMenu);
     m_wdgSectionsBox.bnAdd->setPopupMode(QToolButton::MenuButtonPopup);
-    connect(m_wdgSectionsBox.bnAdd, SIGNAL(clicked()), SLOT(slotNewSectionBellowCurrent()));
-    newSectionMenu->addAction(i18n("Add new whiteboard below current."), this, SLOT(slotNewSectionBellowCurrent()));
-    newSectionMenu->addAction(i18n("Add new whiteboard above current."), this, SLOT(slotNewSectionAboveCurrent()));
-    m_newSectionAsChild = newSectionMenu->addAction(i18n("Add new whiteboard as child of current."), this, SLOT(slotNewSectionAsChildOfCurrent()));
+    connect(m_wdgSectionsBox.bnAdd, &QToolButton::clicked, this, &SectionsBoxDock::slotNewSectionBellowCurrent);
+    newSectionMenu->addAction(i18n("Add new whiteboard below current."), this, &SectionsBoxDock::slotNewSectionBellowCurrent);
+    newSectionMenu->addAction(i18n("Add new whiteboard above current."), this, &SectionsBoxDock::slotNewSectionAboveCurrent);
+    m_newSectionAsChild = newSectionMenu->addAction(i18n("Add new whiteboard as child of current."), this, &SectionsBoxDock::slotNewSectionAsChildOfCurrent);
 
     // Setup the delete button
     m_wdgSectionsBox.bnDelete->setIcon(koIcon("list-remove"));
-    connect(m_wdgSectionsBox.bnDelete, SIGNAL(clicked()), SLOT(slotRmClicked()));
+    connect(m_wdgSectionsBox.bnDelete, &QToolButton::clicked, this, &SectionsBoxDock::slotRmClicked);
 
     // Setup the raise button
     m_wdgSectionsBox.bnRaise->setEnabled(false);
     m_wdgSectionsBox.bnRaise->setIcon(koIcon("go-up"));
-    connect(m_wdgSectionsBox.bnRaise, SIGNAL(clicked()), SLOT(slotRaiseClicked()));
+    connect(m_wdgSectionsBox.bnRaise, &QToolButton::clicked, this, &SectionsBoxDock::slotRaiseClicked);
 
     // Setup the lower button
     m_wdgSectionsBox.bnLower->setEnabled(false);
     m_wdgSectionsBox.bnLower->setIcon(koIcon("go-down"));
-    connect(m_wdgSectionsBox.bnLower, SIGNAL(clicked()), SLOT(slotLowerClicked()));
+    connect(m_wdgSectionsBox.bnLower, &QToolButton::clicked, this, &SectionsBoxDock::slotLowerClicked);
 
     // Setup the duplicate button
     m_wdgSectionsBox.bnDuplicate->setIcon(koIcon("edit-copy"));
-    connect(m_wdgSectionsBox.bnDuplicate, SIGNAL(clicked()), SLOT(slotDuplicateClicked()));
+    connect(m_wdgSectionsBox.bnDuplicate, &QToolButton::clicked, this, &SectionsBoxDock::slotDuplicateClicked);
 }
 
 SectionsBoxDock::~SectionsBoxDock() = default;
@@ -118,9 +118,9 @@ void SectionsBoxDock::setup(RootSection *document, View *view)
     delete m_model;
     m_model = model;
 
-    connect(m_model, SIGNAL(activeSectionChanged(Section *)), SLOT(slotSectionActivated(Section *)));
-    connect(m_model, SIGNAL(rowsInserted(QModelIndex, int, int)), SLOT(insertedSection(QModelIndex, int)));
-    connect(m_model, SIGNAL(rowsRemoved(QModelIndex, int, int)), SLOT(removedSection()));
+    connect(m_model, &DocumentModel::activeSectionChanged, this, qOverload<Section *>(&SectionsBoxDock::slotSectionActivated));
+    connect(m_model, &DocumentModel::rowsInserted, this, &SectionsBoxDock::insertedSection);
+    connect(m_model, &DocumentModel::rowsRemoved, this, &SectionsBoxDock::removedSection);
 
     updateGUI();
 }

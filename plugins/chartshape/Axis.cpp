@@ -283,10 +283,9 @@ Axis::Private::~Private()
 
 void Axis::Private::registerDiagram(KChart::AbstractDiagram *diagram)
 {
-    QObject::connect(plotArea->proxyModel(),
-                     SIGNAL(columnsInserted(QModelIndex, int, int)),
-                     diagram->model(),
-                     SLOT(slotColumnsInserted(QModelIndex, int, int)));
+    if (auto *model = qobject_cast<KChartModel *>(diagram->model())) {
+        QObject::connect(plotArea->proxyModel(), &QAbstractItemModel::columnsInserted, model, &KChartModel::slotColumnsInserted);
+    }
 
     QObject::connect(diagram, &KChart::AbstractDiagram::propertiesChanged, plotArea, &PlotArea::plotAreaUpdate);
     QObject::connect(diagram, &KChart::AbstractDiagram::layoutChanged, plotArea, &PlotArea::plotAreaUpdate);

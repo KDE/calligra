@@ -138,9 +138,6 @@ protected:
 private:
     KoPrintingDialogPrivate *const d;
     friend class KoPrintingDialogPrivate;
-    Q_PRIVATE_SLOT(d, void preparePage(const QVariant &page))
-    Q_PRIVATE_SLOT(d, void printPage(const QVariant &page))
-    Q_PRIVATE_SLOT(d, void stopPressed())
 };
 
 #endif

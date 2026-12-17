@@ -49,7 +49,7 @@ KoShape *TableDeferredShapeFactory::createDefaultShape(KoDocumentResourceManager
             Map *map = new Map();
             // Make the KoDocumentResourceManager manage this Map, since we cannot delete it ourselves
             map->setParent(documentResources);
-            QObject::connect(documentResources, SIGNAL(destroyed()), map, SLOT(deleteLater()));
+            QObject::connect(documentResources, &QObject::destroyed, map, &QObject::deleteLater);
             variant.setValue<void *>(map);
             documentResources->setResource(MapResourceId, variant);
         }

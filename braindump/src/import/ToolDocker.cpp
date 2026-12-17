@@ -44,7 +44,9 @@ ToolDocker::ToolDocker(QWidget *parent)
     } else {
         setTitleBarWidget(new QWidget());
     }
-    connect(this, SIGNAL(dockLocationChanged(Qt::DockWidgetArea)), this, SLOT(locationChanged(Qt::DockWidgetArea)));
+    connect(this, &QDockWidget::dockLocationChanged, this, [this](Qt::DockWidgetArea area) {
+        d->locationChanged(area);
+    });
 
     d->housekeeperWidget = new QWidget();
     d->housekeeperLayout = new QGridLayout();
@@ -69,7 +71,9 @@ ToolDocker::ToolDocker(QWidget *parent)
     }
     d->lockButton->setToolTip(i18n("Toggles showing a title bar"));
     d->lockButton->setAutoRaise(true);
-    connect(d->lockButton, SIGNAL(clicked()), SLOT(toggleLock()));
+    connect(d->lockButton, &QToolButton::clicked, this, [this]() {
+        d->toggleLock();
+    });
     d->lockButton->setVisible(true);
     d->lockButton->resize(d->lockButton->sizeHint());
 
@@ -77,7 +81,9 @@ ToolDocker::ToolDocker(QWidget *parent)
     d->tabButton->setIcon(d->tabIcon);
     d->tabButton->setToolTip(i18n("Toggles organising the options in tabs or not"));
     d->tabButton->setAutoRaise(true);
-    connect(d->tabButton, SIGNAL(clicked()), SLOT(toggleTab()));
+    connect(d->tabButton, &QToolButton::clicked, this, [this]() {
+        d->toggleTab();
+    });
     d->tabButton->resize(d->tabButton->sizeHint());
     d->tabButton->setVisible(d->hasTitle);
 }

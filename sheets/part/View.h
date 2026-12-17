@@ -429,6 +429,9 @@ public:
     explicit SheetsCanvasControllerWidget(KActionCollection *actionCollection, View *parent = nullptr);
     ~SheetsCanvasControllerWidget() override;
 
+    using KoCanvasControllerWidget::updateCanvasOffsetX;
+    using KoCanvasControllerWidget::updateCanvasOffsetY;
+
 protected:
     void wheelEvent(QWheelEvent *ev) override;
     void recenterPreferred() override;

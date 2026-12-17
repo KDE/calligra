@@ -307,14 +307,6 @@ private:
     KoToolManager(const KoToolManager &) = delete;
     KoToolManager operator=(const KoToolManager &) = delete;
 
-    Q_PRIVATE_SLOT(d, void toolActivated(ToolHelper *tool))
-    Q_PRIVATE_SLOT(d, void detachCanvas(KoCanvasController *controller))
-    Q_PRIVATE_SLOT(d, void attachCanvas(KoCanvasController *controller))
-    Q_PRIVATE_SLOT(d, void movedFocus(QWidget *from, QWidget *to))
-    Q_PRIVATE_SLOT(d, void updateCursor(const QCursor &cursor))
-    Q_PRIVATE_SLOT(d, void selectionChanged(const QList<KoShape *> &shapes))
-    Q_PRIVATE_SLOT(d, void currentLayerChanged(const KoShapeLayer *layer))
-
     QPair<QString, KoToolBase *> createTools(KoCanvasController *controller, ToolHelper *tool);
 
     Private *const d;

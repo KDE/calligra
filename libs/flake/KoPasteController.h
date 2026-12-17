@@ -34,8 +34,6 @@ public:
     ~KoPasteController() override;
 
 private:
-    Q_PRIVATE_SLOT(d, void paste())
-
     class Private;
     Private *const d;
 };

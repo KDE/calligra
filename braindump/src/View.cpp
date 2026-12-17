@@ -86,7 +86,7 @@ View::View(RootSection *document, MainWindow *parent)
 
     m_doc->viewManager()->addView(this);
 
-    m_editPaste = actionCollection()->addAction(KStandardAction::Paste, "edit_paste", this, SLOT(editPaste()));
+    m_editPaste = actionCollection()->addAction(KStandardAction::Paste, "edit_paste", this, &View::editPaste);
     m_editCut = actionCollection()->addAction(KStandardAction::Cut, "edit_cut", nullptr, nullptr);
     m_editCopy = actionCollection()->addAction(KStandardAction::Copy, "edit_copy", nullptr, nullptr);
     initGUI();
@@ -139,7 +139,7 @@ void View::initGUI()
     KoToolManager::instance()->registerTools(actionCollection(), m_canvasController);
 
     m_zoomController = new KoZoomController(m_canvasController, &m_zoomHandler, actionCollection());
-    connect(m_zoomController, SIGNAL(zoomChanged(KoZoomMode::Mode, qreal)), this, SLOT(slotZoomChanged(KoZoomMode::Mode, qreal)));
+    connect(m_zoomController, &KoZoomController::zoomChanged, this, &View::slotZoomChanged);
 
     m_zoomAction = m_zoomController->zoomAction();
     m_mainWindow->addStatusBarItem(m_zoomAction->createWidget(m_mainWindow->statusBar()), 0, this);
@@ -148,15 +148,12 @@ void View::initGUI()
 
     gridLayout->addWidget(m_canvasController, 1, 1);
 
-    connect(m_canvasController->proxyObject, SIGNAL(canvasMousePositionChanged(QPoint)), this, SLOT(updateMousePosition(QPoint)));
+    connect(m_canvasController->proxyObject, &KoCanvasControllerProxyObject::canvasMousePositionChanged, this, &View::updateMousePosition);
 
     KoToolBoxFactory toolBoxFactory;
     m_mainWindow->createDockWidget(&toolBoxFactory);
 
-    connect(m_canvasController,
-            SIGNAL(toolOptionWidgetsChanged(QList<QPointer<QWidget>>)),
-            m_mainWindow->dockerManager(),
-            SLOT(newOptionWidgets(QList<QPointer<QWidget>>)));
+    connect(m_canvasController, &KoCanvasControllerWidget::toolOptionWidgetsChanged, m_mainWindow->dockerManager(), &DockerManager::newOptionWidgets);
 
     SectionsBoxDockFactory structureDockerFactory;
     m_sectionsBoxDock = qobject_cast<SectionsBoxDock *>(m_mainWindow->createDockWidget(&structureDockerFactory));
@@ -175,32 +172,32 @@ void View::initGUI()
 
 void View::initActions()
 {
-    connect(QApplication::clipboard(), SIGNAL(dataChanged()), this, SLOT(clipboardDataChanged()));
+    connect(QApplication::clipboard(), &QClipboard::dataChanged, this, &View::clipboardDataChanged);
     clipboardDataChanged();
-    actionCollection()->addAction(KStandardAction::SelectAll, "edit_select_all", this, SLOT(editSelectAll()));
-    actionCollection()->addAction(KStandardAction::Deselect, "edit_deselect_all", this, SLOT(editDeselectAll()));
+    actionCollection()->addAction(KStandardAction::SelectAll, "edit_select_all", this, &View::editSelectAll);
+    actionCollection()->addAction(KStandardAction::Deselect, "edit_deselect_all", this, &View::editDeselectAll);
 
     m_deleteSelectionAction = new QAction(koIcon("edit-delete"), i18n("D&elete"), this);
     actionCollection()->addAction("edit_delete", m_deleteSelectionAction);
     actionCollection()->setDefaultShortcut(m_deleteSelectionAction, QKeySequence("Del"));
-    connect(m_deleteSelectionAction, SIGNAL(triggered()), this, SLOT(editDeleteSelection()));
+    connect(m_deleteSelectionAction, &QAction::triggered, this, &View::editDeleteSelection);
 
     // Shapes menu
     // TODO: get an icon "edit-duplicate"
     QAction *actionDuplicate = new QAction(i18nc("Duplicate selection", "&Duplicate"), this);
     actionCollection()->addAction("shapes_duplicate", actionDuplicate);
     actionCollection()->setDefaultShortcut(actionDuplicate, QKeySequence("Ctrl+D"));
-    connect(actionDuplicate, SIGNAL(triggered()), this, SLOT(selectionDuplicate()));
+    connect(actionDuplicate, &QAction::triggered, this, &View::selectionDuplicate);
 
     m_groupShapes = new QAction(koIcon("object-group"), i18n("Group Shapes"), this);
     actionCollection()->addAction("shapes_group", m_groupShapes);
     actionCollection()->setDefaultShortcut(m_groupShapes, QKeySequence("Ctrl+G"));
-    connect(m_groupShapes, SIGNAL(triggered()), this, SLOT(groupSelection()));
+    connect(m_groupShapes, &QAction::triggered, this, &View::groupSelection);
 
     m_ungroupShapes = new QAction(koIcon("object-ungroup"), i18n("Ungroup Shapes"), this);
     actionCollection()->addAction("shapes_ungroup", m_ungroupShapes);
     actionCollection()->setDefaultShortcut(m_ungroupShapes, QKeySequence("Ctrl+Shift+G"));
-    connect(m_ungroupShapes, SIGNAL(triggered()), this, SLOT(ungroupSelection()));
+    connect(m_ungroupShapes, &QAction::triggered, this, &View::ungroupSelection);
 }
 
 void View::loadExtensions()
@@ -273,10 +270,10 @@ void View::createCanvas(Section *_currentSection)
     delete m_copyController;
     m_copyController = new KoCopyController(m_canvas, m_editCopy);
 
-    connect(m_canvas, SIGNAL(canvasReceivedFocus()), SLOT(canvasReceivedFocus()));
-    connect(m_canvas, SIGNAL(documentRect(QRectF)), SLOT(documentRectChanged(QRectF)));
-    connect(m_canvasController->proxyObject, SIGNAL(moveDocumentOffset(QPoint)), m_canvas, SLOT(setDocumentOffset(QPoint)));
-    connect(m_canvas->toolProxy(), SIGNAL(toolChanged(QString)), this, SLOT(clipboardDataChanged()));
+    connect(m_canvas, &Canvas::canvasReceivedFocus, this, &View::canvasReceivedFocus);
+    connect(m_canvas, &Canvas::documentRect, this, &View::documentRectChanged);
+    connect(m_canvasController->proxyObject, &KoCanvasControllerProxyObject::moveDocumentOffset, m_canvas, &Canvas::setDocumentOffset);
+    connect(m_canvas->toolProxy(), &KoToolProxy::toolChanged, this, &View::clipboardDataChanged);
 
     m_canvas->updateOriginAndSize();
 

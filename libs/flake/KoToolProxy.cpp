@@ -667,5 +667,4 @@ KoToolProxyPrivate *KoToolProxy::priv()
     return d;
 }
 
-// have to include this because of Q_PRIVATE_SLOT
 #include "moc_KoToolProxy.cpp"

@@ -110,7 +110,7 @@ private Q_SLOTS:
         if (!fileSystemDelay.isActive()) {
             fileSystemDelay.setSingleShot(true);
             fileSystemDelay.start(100);
-            connect(&fileSystemDelay, SIGNAL(timeout()), this, SLOT(slotUpdateSlides()));
+            connect(&fileSystemDelay, &QTimer::timeout, this, &DirSlideLoader::slotUpdateSlides);
         }
     }
     void slotUpdateSlides()
@@ -154,7 +154,7 @@ public:
         , watcher(this)
     {
         numberofslides = -1;
-        connect(&watcher, SIGNAL(directoryChanged(QString)), this, SLOT(slotDirectoryChanged(QString)));
+        connect(&watcher, &QFileSystemWatcher::directoryChanged, this, &DirSlideLoader::slotDirectoryChanged);
     }
     void setSlideDir(const QString &path)
     {

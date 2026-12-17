@@ -42,7 +42,6 @@ public:
 
     void updateSelections();
     void updateDocumentList();
-    void documentDestroyed(QObject *document);
     void updateCurrentMatch(int position);
     static void initializeFormats();
 

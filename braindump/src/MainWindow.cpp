@@ -91,7 +91,7 @@ MainWindow::~MainWindow()
 
 void MainWindow::setupActions()
 {
-    KStandardAction::quit(qApp, SLOT(closeAllWindows()), actionCollection());
+    KStandardAction::quit(qApp, &QApplication::closeAllWindows, actionCollection());
     m_doc->createActions(actionCollection());
     m_dockWidgetMenu = new KActionMenu(i18n("Dockers"), this);
     actionCollection()->addAction("settings_dockers_menu", m_dockWidgetMenu);
@@ -154,7 +154,7 @@ QDockWidget *MainWindow::createDockWidget(KoDockFactoryBase *factory)
         dockWidget = m_dockWidgetMap[factory->id()];
     }
 
-    connect(dockWidget, SIGNAL(dockLocationChanged(Qt::DockWidgetArea)), this, SLOT(forceDockTabFonts()));
+    connect(dockWidget, &QDockWidget::dockLocationChanged, this, &MainWindow::forceDockTabFonts);
 
     return dockWidget;
 }

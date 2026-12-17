@@ -39,7 +39,7 @@ SectionPropertiesDock::SectionPropertiesDock()
     for (const PairType &pair : allFactories) {
         m_wdgSectionProperties.comboBoxLayout->addItem(pair.second, pair.first);
     }
-    connect(m_wdgSectionProperties.comboBoxLayout, SIGNAL(currentIndexChanged(int)), SLOT(layoutChanged(int)));
+    connect(m_wdgSectionProperties.comboBoxLayout, &QComboBox::currentIndexChanged, this, &SectionPropertiesDock::layoutChanged);
 }
 
 SectionPropertiesDock::~SectionPropertiesDock() = default;
@@ -48,7 +48,7 @@ void SectionPropertiesDock::setRootSection(RootSection *_rootSection)
 {
     Q_ASSERT(m_rootSection == nullptr);
     m_rootSection = _rootSection;
-    connect(m_rootSection, SIGNAL(commandExecuted()), SLOT(reload()));
+    connect(m_rootSection, &RootSection::commandExecuted, this, &SectionPropertiesDock::reload);
 }
 
 void SectionPropertiesDock::setSection(Section *_section)

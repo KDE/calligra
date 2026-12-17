@@ -35,8 +35,8 @@ RootSection::RootSection()
     , m_sectionsSaver(new SectionsIO(this))
     , m_currentSection(nullptr)
 {
-    connect(m_undoStack, SIGNAL(indexChanged(int)), SIGNAL(commandExecuted()));
-    connect(m_undoStack, SIGNAL(indexChanged(int)), SLOT(undoIndexChanged(int)));
+    connect(m_undoStack, &KUndo2Stack::indexChanged, this, &RootSection::commandExecuted);
+    connect(m_undoStack, &KUndo2Stack::indexChanged, this, &RootSection::undoIndexChanged);
     if (sections().isEmpty()) {
         newSection(nullptr);
     }
