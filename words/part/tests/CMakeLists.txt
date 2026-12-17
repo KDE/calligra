@@ -86,3 +86,8 @@ words_part_add_unit_test(TestTextStatistics
 
 ########### next target ###############
 
+
+words_part_add_unit_test(TestOdfTableRoundTrip
+    TestOdfTableRoundTrip.cpp
+    LINK_LIBRARIES wordsprivate Qt6::Test Qt6::Xml
+)
