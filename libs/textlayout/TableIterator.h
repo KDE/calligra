@@ -49,20 +49,34 @@ public:
      */
     FrameIterator *frameIterator(int column);
 
+    /// Header rows repeated on later pages while the rows of their group continue.
+    struct HeaderRun {
+        int start;
+        int end; // Exclusive
+        int scopeEnd; // End of the innermost enclosing group
+        /// Geometry from the area that laid the rows out; empty until then.
+        qreal positionX = 0;
+        QVector<qreal> rowPositions;
+        QVector<QVector<KoTextLayoutArea *>> cellAreas;
+
+        bool isLaidOut() const
+        {
+            return !rowPositions.isEmpty();
+        }
+        bool repeatsBefore(int row) const
+        {
+            return isLaidOut() && end <= row && row < scopeEnd;
+        }
+    };
+
     /// Table being iterated over.
     QTextTable *table;
     /// Current row.
     int row;
-    /// Number of header rows.
-    int headerRows;
-    /// X position of header.
-    qreal headerPositionX;
     /// Frame iterators, one for each column.
     QVector<FrameIterator *> frameIterators;
-    /// Header row positions.
-    QVector<qreal> headerRowPositions; // we will only fill those of header rows
-    /// Rows of header cell areas.
-    QVector<QVector<KoTextLayoutArea *>> headerCellAreas;
+    /// Repeatable header rows, in document order.
+    QVector<HeaderRun> headerRuns;
     /// The name of the master-page that is used for this table.
     QString masterPageName;
 };

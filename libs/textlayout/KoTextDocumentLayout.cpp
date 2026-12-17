@@ -626,6 +626,14 @@ void KoTextDocumentLayout::positionAnchorTextRanges(int pos, int length, const Q
     }
 }
 
+void KoTextDocumentLayout::discardAnchorsInRange(int start, int end)
+{
+    d->foundAnchors.removeIf([start, end](const KoShapeAnchor *anchor) {
+        const int position = anchor->textLocation()->position();
+        return start <= position && position <= end;
+    });
+}
+
 void KoTextDocumentLayout::beginAnchorCollecting(KoTextLayoutRootArea *rootArea)
 {
     for (int i = 0; i < d->textAnchors.size(); i++) {

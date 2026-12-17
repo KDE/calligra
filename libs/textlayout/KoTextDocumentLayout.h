@@ -185,6 +185,8 @@ public:
     /// the paragraphRect should be in textDocument coords and not global/document coords
     void positionAnchoredObstructions();
 
+    void discardAnchorsInRange(int start, int end);
+
     /// remove inline object
     void removeInlineObject(KoShapeAnchor *textAnchor);
 

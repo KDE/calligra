@@ -7,9 +7,26 @@
 
 #include "FrameIterator.h"
 
+#include <KoTableColumnAndRowStyleManager.h>
 #include <KoTableStyle.h>
 
 #include <QTextTable>
+
+namespace
+{
+bool containsWholeCells(const QTextTable *table, int start, int end)
+{
+    for (int row = start; row < end; ++row) {
+        for (int column = 0; column < table->columns(); ++column) {
+            const auto cell = table->cellAt(row, column);
+            if (cell.row() < start || cell.row() + cell.rowSpan() > end) {
+                return false;
+            }
+        }
+    }
+    return true;
+}
+}
 
 TableIterator::TableIterator(QTextTable *t)
 {
@@ -19,14 +36,29 @@ TableIterator::TableIterator(QTextTable *t)
         frameIterators[col] = 0;
     }
     row = 0;
-    headerRows = table->format().property(KoTableStyle::NumberHeadingRows).toInt();
-    headerRowPositions.resize(headerRows + 1);
-    headerCellAreas.resize(headerRows);
-    for (int row = 0; row < headerRows; ++row) {
-        headerCellAreas[row].resize(table->columns());
-        for (int col = 0; col < table->columns(); ++col) {
-            headerCellAreas[row][col] = 0;
+
+    using Range = KoTableColumnAndRowStyleManager::StructureRange;
+    const int rows = table->rows();
+    const auto structure = KoTableColumnAndRowStyleManager::structure(table, Qt::Vertical);
+    const auto addRun = [&](int start, int end) {
+        if (start < 0 || end > rows || start >= end || !containsWholeCells(table, start, end)) {
+            return;
         }
+        int scopeEnd = rows;
+        for (const auto &group : structure) {
+            if (group.kind != Range::Header && group.start <= start && end <= group.end) {
+                scopeEnd = qMin(scopeEnd, group.end);
+            }
+        }
+        headerRuns.append({start, end, scopeEnd});
+    };
+    for (const auto &range : structure) {
+        if (range.kind == Range::Header) {
+            addRun(range.start, range.end);
+        }
+    }
+    if (headerRuns.isEmpty()) {
+        addRun(0, table->format().property(KoTableStyle::NumberHeadingRows).toInt());
     }
 }
 
@@ -42,18 +74,7 @@ TableIterator::TableIterator(TableIterator *other)
         }
     }
     row = other->row;
-    headerRows = other->headerRows;
-    headerPositionX = other->headerPositionX;
-    headerRowPositions.resize(headerRows + 1);
-    headerCellAreas.resize(headerRows);
-    for (int row = 0; row < headerRows; ++row) {
-        headerCellAreas[row].resize(table->columns());
-        for (int col = 0; col < table->columns(); ++col) {
-            headerCellAreas[row][col] = other->headerCellAreas[row][col];
-        }
-        headerRowPositions[row] = other->headerRowPositions[row];
-    }
-    headerRowPositions[headerRows] = other->headerRowPositions[headerRows];
+    headerRuns = other->headerRuns;
 }
 
 TableIterator::~TableIterator()
@@ -71,14 +92,12 @@ bool TableIterator::operator==(const TableIterator &other) const
     if (row != other.row)
         return false;
 
-    if (headerRows != other.headerRows)
+    if (headerRuns.size() != other.headerRuns.size())
         return false;
 
-    for (int row = 0; row < headerRows; ++row) {
-        for (int col = 0; col < table->columns(); ++col) {
-            if (headerCellAreas[row][col] != other.headerCellAreas[row][col])
-                return false;
-        }
+    for (int i = 0; i < headerRuns.size(); ++i) {
+        if (headerRuns[i].cellAreas != other.headerRuns[i].cellAreas)
+            return false;
     }
 
     for (int col = 0; col < table->columns(); ++col) {

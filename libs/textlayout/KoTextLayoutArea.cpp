@@ -34,6 +34,7 @@
 #include <KoListStyle.h>
 #include <KoParagraphStyle.h>
 #include <KoStyleManager.h>
+#include <KoTableColumnAndRowStyleManager.h>
 #include <KoTableStyle.h>
 #include <KoText.h>
 #include <KoTextBlockData.h>
@@ -219,6 +220,10 @@ QVector<KoCharAreaInfo> KoTextLayoutArea::generateCharAreaInfos() const
 
     QTextFrame::iterator it = d->startOfArea->it;
     QTextFrame::iterator stop = d->endOfArea->it;
+    if (!stop.atEnd() && (!stop.currentBlock().isValid() || d->endOfArea->lineTextStart >= 0)) {
+        // Also include the table or paragraph that continues in the next area
+        ++stop;
+    }
 
     int tableAreaIndex = 0;
     int tocIndex = 0;
@@ -543,9 +548,12 @@ bool KoTextLayoutArea::layout(FrameIterator *cursor)
             }
 
             if (!virginPage()) {
-                int breaktype = table->frameFormat().intProperty(KoTableStyle::BreakBefore);
-                if ((acceptsPageBreak() && (masterPageNameChanged || (breaktype == KoText::PageBreak)))
-                    || (acceptsColumnBreak() && (breaktype == KoText::ColumnBreak))) {
+                const auto format = table->format();
+                const int breaktype = format.intProperty(KoTableStyle::BreakBefore);
+                const auto softPageBreaks = format.property(KoTableStyle::SoftPageBreakRows).value<QList<int>>();
+                const bool startsWithSoftBreak = !cursor->currentTableIterator && !softPageBreaks.isEmpty() && softPageBreaks.first() == 0;
+                if ((acceptsPageBreak() && (masterPageNameChanged || breaktype == KoText::PageBreak || startsWithSoftBreak))
+                    || (acceptsColumnBreak() && breaktype == KoText::ColumnBreak)) {
                     d->endOfArea = new FrameIterator(cursor);
                     setBottom(d->y + d->footNotesHeight);
                     if (!d->blockRects.isEmpty()) {
@@ -555,6 +563,19 @@ bool KoTextLayoutArea::layout(FrameIterator *cursor)
                 }
             }
 
+            const auto format = table->format();
+            const bool keepTogether = acceptsPageBreak() && !virginPage() && !cursor->currentTableIterator
+                && format.hasProperty(KoTableStyle::MayBreakBetweenRows) && !format.boolProperty(KoTableStyle::MayBreakBetweenRows);
+            const qreal beforeTable = d->y;
+            const auto noteAreas = keepTogether ? d->footNoteAreas : QList<KoTextLayoutNoteArea *>();
+            const auto pendingNoteAreas = keepTogether ? d->preregisteredFootNoteAreas : QList<KoTextLayoutNoteArea *>();
+            const auto noteFrames = keepTogether ? d->footNoteFrames : QList<QTextFrame *>();
+            const auto pendingNoteFrames = keepTogether ? d->preregisteredFootNoteFrames : QList<QTextFrame *>();
+            const qreal noteHeight = d->footNotesHeight;
+            const qreal pendingNoteHeight = d->preregisteredFootNotesHeight;
+            const int noteCount = d->footNoteAutoCount;
+            auto *noteBeforeTable = d->continuedNoteToNext;
+            auto *noteCursorBeforeTable = d->footNoteCursorToNext;
             // Let's create KoTextLayoutTableArea and let that handle the table
             KoTextLayoutTableArea *tableArea = new KoTextLayoutTableArea(table, this, d->documentLayout);
             d->tableAreas.append(tableArea);
@@ -565,6 +586,41 @@ bool KoTextLayoutArea::layout(FrameIterator *cursor)
             tableArea->setVirginPage(virginPage());
             tableArea->setReferenceRect(left(), right(), d->y, maximumAllowedBottom());
             if (tableArea->layoutTable(cursor->tableIterator(table)) == false) {
+                if (keepTogether) {
+                    // Retry at the top of the next page. A table taller than a page can
+                    // still split once it starts on an empty page.
+                    delete d->tableAreas.takeLast();
+                    cursor->tableIterator(nullptr);
+                    const auto discardNewNotes = [&](const QList<KoTextLayoutNoteArea *> &areas) {
+                        for (auto *area : areas) {
+                            if (!noteAreas.contains(area) && !pendingNoteAreas.contains(area)) {
+                                delete area;
+                            }
+                        }
+                    };
+                    discardNewNotes(d->footNoteAreas);
+                    discardNewNotes(d->preregisteredFootNoteAreas);
+                    d->footNoteAreas = noteAreas;
+                    d->preregisteredFootNoteAreas = pendingNoteAreas;
+                    d->footNoteFrames = noteFrames;
+                    d->preregisteredFootNoteFrames = pendingNoteFrames;
+                    d->footNotesHeight = noteHeight;
+                    d->preregisteredFootNotesHeight = pendingNoteHeight;
+                    d->footNoteAutoCount = noteCount;
+                    if (d->footNoteCursorToNext != noteCursorBeforeTable) {
+                        delete d->footNoteCursorToNext;
+                        d->footNoteCursorToNext = noteCursorBeforeTable;
+                    }
+                    d->continuedNoteToNext = noteBeforeTable;
+                    d->documentLayout->discardAnchorsInRange(table->firstPosition(), table->lastPosition());
+                    d->y = beforeTable;
+                    d->endOfArea = new FrameIterator(cursor);
+                    setBottom(d->y + d->footNotesHeight);
+                    if (!d->blockRects.isEmpty()) {
+                        d->blockRects.last().setBottom(d->y);
+                    }
+                    return false;
+                }
                 d->endOfArea = new FrameIterator(cursor);
                 d->y = tableArea->bottom();
                 setBottom(d->y + d->footNotesHeight);
@@ -1303,7 +1359,13 @@ bool KoTextLayoutArea::layoutBlock(FrameIterator *cursor)
     // ==============
     // Now once we know the physical context we can work on the borders of the paragraph
     // ==============
-    if (block.blockFormat().hasProperty(KoParagraphStyle::HiddenByTable)) {
+    bool hiddenByTable = block.blockFormat().hasProperty(KoParagraphStyle::HiddenByTable);
+    if (!hiddenByTable && block.text().isEmpty()) {
+        if (const auto *table = QTextCursor(block).currentTable()) {
+            hiddenByTable = KoTableColumnAndRowStyleManager::subTable(table->cellAt(block.position()));
+        }
+    }
+    if (hiddenByTable) {
         if (!d->blockRects.isEmpty()) {
             d->blockRects.last().setBottom(d->y);
         }
@@ -1430,7 +1492,7 @@ bool KoTextLayoutArea::layoutBlock(FrameIterator *cursor)
 
         d->neededWidth = qMax(d->neededWidth, line.naturalTextWidth() + d->indent);
 
-        if (!runAroundHelper.stayOnBaseline() && !(block.blockFormat().hasProperty(KoParagraphStyle::HiddenByTable) && block.length() <= 1)) {
+        if (!runAroundHelper.stayOnBaseline() && !(hiddenByTable && block.length() <= 1)) {
             d->y += maxLineHeight;
             maxLineHeight = 0;
             d->indent = 0;

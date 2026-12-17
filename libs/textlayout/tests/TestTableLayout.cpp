@@ -10,6 +10,7 @@
 #include "MockRootAreaProvider.h"
 
 #include <FrameIterator.h>
+#include <KoCharAreaInfo.h>
 #include <KoInlineTextObjectManager.h>
 #include <KoListLevelProperties.h>
 #include <KoListStyle.h>
@@ -25,7 +26,9 @@
 #include <KoTextDebug.h>
 #include <KoTextDocument.h>
 #include <KoTextPage.h>
+#include <TableIterator.h>
 
+#include <QRegularExpression>
 #include <QTest>
 #include <QTextCursor>
 #include <QTextTable>
@@ -40,6 +43,48 @@
 #define TABLE_OFFSET 10.
 #define BLOCK_HEIGHT 13.2
 #define TABLE_OFFSET_FIRST_AREA BLOCK_HEIGHT + 6
+
+namespace
+{
+struct Token {
+    QString text;
+    QRectF rect;
+};
+
+// Words such as "R12" in each area, in the order the area reports them.
+QList<QList<Token>> areaTokens(const MockRootAreaProvider *provider)
+{
+    static const QRegularExpression word(QStringLiteral("[A-Z]\\d+"));
+    QList<QList<Token>> areas;
+    for (const auto *area : provider->m_areas) {
+        const auto infos = area->generateCharAreaInfos();
+        QString text;
+        for (const auto &info : infos) {
+            text.append(info.character.isLetterOrNumber() ? info.character : QLatin1Char(' '));
+        }
+        QList<Token> tokens;
+        for (const auto &match : word.globalMatch(text)) {
+            tokens.append({match.captured(), infos[match.capturedStart()].rect.united(infos[match.capturedEnd() - 1].rect)});
+        }
+        areas.append(tokens);
+    }
+    return areas;
+}
+
+QStringList texts(const QList<Token> &tokens)
+{
+    QStringList result;
+    for (const auto &token : tokens) {
+        result.append(token.text);
+    }
+    return result;
+}
+
+int rowOf(const Token &token)
+{
+    return token.text.mid(1).toInt();
+}
+}
 
 void TestTableLayout::initTestCase()
 {
@@ -848,6 +893,238 @@ void TestTableLayout::testHeaderRowHeightLargerThanAreaHeight()
     KoPointedAt p = provider->area(0)->hitTest(point, Qt::FuzzyHit);
     QEXPECT_FAIL("", "TODO: Table shall be placed in area 0 & 1", Continue);
     QVERIFY2(table1 == p.table, "table1 not found in area 0");
+}
+
+void TestTableLayout::testHiddenGroups()
+{
+    auto cursor = setupTest();
+    auto *table = cursor.insertTable(4, 4);
+    table->mergeCells(1, 0, 2, 1);
+    table->mergeCells(3, 1, 1, 2);
+    using Manager = KoTableColumnAndRowStyleManager;
+    using Range = Manager::StructureRange;
+    Manager::setStructure(table, Qt::Vertical, {{1, 2, Range::HiddenGroup}});
+    Manager::setStructure(table, Qt::Horizontal, {{1, 2, Range::HiddenGroup}});
+    table->cellAt(1, 0).firstCursorPosition().insertText(QStringLiteral("Vertical span"));
+    table->cellAt(3, 1).firstCursorPosition().insertText(QStringLiteral("Horizontal span"));
+    table->cellAt(1, 3).firstCursorPosition().insertText(QStringLiteral("Hidden row"));
+    table->cellAt(0, 1).firstCursorPosition().insertText(QStringLiteral("Hidden column"));
+
+    m_provider->setSuggestedRect(QRectF(0, 0, 400, 500));
+    m_layout->layout();
+    const auto *area = m_provider->area();
+    QVERIFY(area);
+
+    QString visibleText;
+    const auto characters = area->generateCharAreaInfos();
+    for (const auto &info : characters) {
+        if (info.character.isLetter()) {
+            QCOMPARE(area->hitTest(info.rect.center(), Qt::FuzzyHit).table, table);
+        }
+        visibleText.append(info.character);
+    }
+    QVERIFY(visibleText.contains(QStringLiteral("Vertical span")));
+    QVERIFY(visibleText.contains(QStringLiteral("Horizontal span")));
+    QVERIFY(!visibleText.contains(QStringLiteral("Hidden")));
+
+    Manager::setStructure(table, Qt::Vertical, {{0, 4, Range::HiddenGroup}});
+    m_layout->layout();
+    const auto hiddenCharacters = m_provider->area()->generateCharAreaInfos();
+    for (const auto &info : hiddenCharacters) {
+        QVERIFY(!info.character.isLetter());
+    }
+}
+
+void TestTableLayout::testKeepTableTogether()
+{
+    auto cursor = setupTest();
+    cursor.insertText(QStringLiteral("Before table"));
+    QTextTableFormat format;
+    format.setProperty(KoTableStyle::MayBreakBetweenRows, false);
+    auto *table = cursor.insertTable(2, 1, format);
+    table->cellAt(0, 0).firstCursorPosition().insertText(QStringLiteral("First row"));
+    table->cellAt(1, 0).firstCursorPosition().insertText(QStringLiteral("Second row"));
+
+    m_provider->setSuggestedRect(QRectF(0, 0, 400, 32));
+    m_provider->maxPosition = 10;
+    bool newArea = false;
+    auto *page = m_provider->provide(m_layout, RootAreaConstraint(), 0, &newArea);
+    page->setAcceptsPageBreak(true);
+    m_layout->layout();
+    const auto *next = page->nextStartOfArea();
+    QVERIFY(next);
+    QCOMPARE(next->it.currentFrame(), static_cast<QTextFrame *>(table));
+    QVERIFY(!next->currentTableIterator);
+    QVERIFY(m_provider->area(1));
+
+    format = table->format();
+    format.setProperty(KoTableStyle::MayBreakBetweenRows, true);
+    table->setFormat(format);
+    m_layout->layout();
+    next = page->nextStartOfArea();
+    QVERIFY(next->currentTableIterator);
+    QCOMPARE(next->currentTableIterator->row, 1);
+}
+
+void TestTableLayout::testRepeatedGroupHeaders()
+{
+    using Manager = KoTableColumnAndRowStyleManager;
+    using Range = Manager::StructureRange;
+    const int rows = 15;
+
+    for (int height = 70; height <= 160; height += 9) {
+        auto cursor = setupTest();
+        auto *table = cursor.insertTable(rows, 2);
+        auto manager = Manager::getManager(table);
+        KoTableRowStyle rowStyle;
+        rowStyle.setRowHeight(20);
+        for (int row = 0; row < rows; ++row) {
+            manager.setRowStyle(row, rowStyle);
+            table->cellAt(row, 0).firstCursorPosition().insertText(QStringLiteral("R%1").arg(row));
+        }
+        Manager::setStructure(table, Qt::Vertical, {{0, 1, Range::Header}, {3, 12, Range::Group}, {3, 4, Range::Header}});
+
+        m_provider->setSuggestedRect(QRectF(0, 0, 200, height));
+        m_provider->maxPosition = 30;
+        m_layout->layout();
+        QVERIFY(m_provider->m_areas.count() > 2);
+
+        int nextRow = 0;
+        const auto areas = areaTokens(m_provider);
+        for (int i = 0; i < areas.size(); ++i) {
+            const auto &tokens = areas[i];
+            if (tokens.isEmpty()) {
+                QCOMPARE(nextRow, rows);
+                continue;
+            }
+            int bodyStart = 0;
+            if (i > 0) {
+                QCOMPARE(tokens.first().text, QStringLiteral("R0"));
+                bodyStart = 1;
+                if (tokens.size() > 2 && tokens[1].text == QStringLiteral("R3") && rowOf(tokens[2]) == nextRow) {
+                    bodyStart = 2;
+                }
+                const bool inGroup = nextRow > 3 && nextRow < 12;
+                QVERIFY2(inGroup == (bodyStart == 2), qPrintable(QStringLiteral("height %1, area %2: %3").arg(height).arg(i).arg(texts(tokens).join(u' '))));
+
+                // Repeated rows are stacked above the first row of the area and hit test to their own cells.
+                for (int j = 0; j < bodyStart; ++j) {
+                    QVERIFY(tokens[j].rect.bottom() <= tokens[bodyStart].rect.top());
+                    const auto pointedAt = m_provider->area(i)->hitTest(tokens[j].rect.center(), Qt::FuzzyHit);
+                    QCOMPARE(table->cellAt(pointedAt.position).row(), rowOf(tokens[j]));
+                }
+            }
+            for (int j = bodyStart; j < tokens.size(); ++j) {
+                QCOMPARE(rowOf(tokens[j]), nextRow++);
+            }
+            // A header row never ends an area without the row that follows it.
+            if (nextRow < rows) {
+                QVERIFY2(nextRow - 1 != 0 && nextRow - 1 != 3,
+                         qPrintable(QStringLiteral("height %1, area %2: %3").arg(height).arg(i).arg(texts(tokens).join(u' '))));
+            }
+        }
+        QCOMPARE(nextRow, rows);
+    }
+}
+
+void TestTableLayout::testSoftPageBreakAcrossMergedCells()
+{
+    auto cursor = setupTest();
+    cursor.insertText(QStringLiteral("Before table"));
+    QTextTableFormat format;
+    format.setProperty(KoTableStyle::SoftPageBreakRows, QVariant::fromValue(QList<int>{2}));
+    auto *table = cursor.insertTable(4, 2, format);
+    table->mergeCells(1, 0, 3, 1);
+    for (int row = 0; row < 4; ++row) {
+        table->cellAt(row, 1).firstCursorPosition().insertText(QStringLiteral("R%1").arg(row));
+    }
+    auto tall = table->cellAt(1, 1).lastCursorPosition();
+    tall.insertBlock();
+    tall.insertText(QStringLiteral("X1"));
+    auto merged = table->cellAt(1, 0).firstCursorPosition();
+    merged.insertText(QStringLiteral("M1"));
+    for (int i = 2; i <= 6; ++i) {
+        merged.insertBlock();
+        merged.insertText(QStringLiteral("M%1").arg(i));
+    }
+
+    m_provider->setSuggestedRect(QRectF(0, 0, 400, 500));
+    m_provider->maxPosition = 10;
+    bool newArea = false;
+    m_provider->provide(m_layout, RootAreaConstraint(), 0, &newArea)->setAcceptsPageBreak(true);
+    m_layout->layout();
+
+    const auto areas = areaTokens(m_provider);
+    QVERIFY(areas.size() >= 2);
+    const auto first = texts(areas[0]);
+    const auto second = texts(areas[1]);
+    QVERIFY2(first.contains(QStringLiteral("R1")) && !first.contains(QStringLiteral("R2")), qPrintable(first.join(u' ')));
+    QVERIFY2(second.contains(QStringLiteral("R2")) && second.contains(QStringLiteral("R3")), qPrintable(second.join(u' ')));
+    QVERIFY2(first.contains(QStringLiteral("M1")), qPrintable(first.join(u' ') + QLatin1String(" / ") + second.join(u' ')));
+    QVERIFY(second.contains(QStringLiteral("M6")));
+    QCOMPARE((first + second).filter(QRegularExpression(QStringLiteral("^M"))).size(), 6);
+}
+
+void TestTableLayout::testRowTallerThanArea()
+{
+    auto cursor = setupTest();
+    auto *table = cursor.insertTable(3, 1);
+    for (int row = 0; row < 3; ++row) {
+        table->cellAt(row, 0).firstCursorPosition().insertText(QStringLiteral("R%1").arg(row));
+    }
+    KoTableRowStyle tall;
+    tall.setMinimumRowHeight(500);
+    KoTableColumnAndRowStyleManager::getManager(table).setRowStyle(1, tall);
+
+    m_provider->setSuggestedRect(QRectF(0, 0, 200, 200));
+    m_provider->maxPosition = 10;
+    m_layout->layout();
+
+    QStringList found;
+    for (const auto &tokens : areaTokens(m_provider)) {
+        found += texts(tokens);
+    }
+    QCOMPARE(found, QStringList({QStringLiteral("R0"), QStringLiteral("R1"), QStringLiteral("R2")}));
+    QVERIFY(m_provider->m_areas.count() <= 3);
+}
+
+void TestTableLayout::testKeepRowTogether()
+{
+    for (const bool keepTogether : {false, true}) {
+        bool split = false;
+        // From 140 on the row fits on a page of its own.
+        for (int height = 140; height <= 240; height += 5) {
+            auto cursor = setupTest();
+            cursor.insertText(QStringLiteral("Before table"));
+            auto *table = cursor.insertTable(3, 1);
+            for (int row = 0; row < 3; ++row) {
+                table->cellAt(row, 0).firstCursorPosition().insertText(QStringLiteral("R%1").arg(row));
+            }
+            auto cell = table->cellAt(1, 0).lastCursorPosition();
+            for (int i = 1; i <= 8; ++i) {
+                cell.insertBlock();
+                cell.insertText(QStringLiteral("K%1").arg(i));
+            }
+            KoTableRowStyle rowStyle;
+            rowStyle.setKeepTogether(keepTogether);
+            KoTableColumnAndRowStyleManager::getManager(table).setRowStyle(1, rowStyle);
+
+            m_provider->setSuggestedRect(QRectF(0, 0, 200, height));
+            m_provider->maxPosition = 20;
+            m_layout->layout();
+
+            int rowAreas = 0;
+            for (const auto &tokens : areaTokens(m_provider)) {
+                const auto words = texts(tokens);
+                rowAreas += words.contains(QStringLiteral("R1")) || words.contains(QStringLiteral("K8"));
+                if (keepTogether && words.contains(QStringLiteral("R1"))) {
+                    QVERIFY2(words.contains(QStringLiteral("K8")), qPrintable(QStringLiteral("height %1: %2").arg(height).arg(words.join(u' '))));
+                }
+            }
+            split |= rowAreas > 1;
+        }
+        QCOMPARE(split, !keepTogether);
+    }
 }
 
 QTEST_MAIN(TestTableLayout)

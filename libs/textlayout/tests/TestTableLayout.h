@@ -94,6 +94,13 @@ private Q_SLOTS:
     void testTwoTablesMergedRowsSpansThreeAreas();
     void testRowHeightLargerThanAreaHeight();
 
+    void testHiddenGroups();
+    void testKeepTableTogether();
+    void testRepeatedGroupHeaders();
+    void testSoftPageBreakAcrossMergedCells();
+    void testRowTallerThanArea();
+    void testKeepRowTogether();
+
     // With header rows
     /// Table consisting of a single header row
     void testSingleHeaderRow();
