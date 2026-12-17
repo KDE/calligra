@@ -13,6 +13,8 @@
 #include "TextTool.h"
 #include "TableTool.h"
 
+#include <KoTableColumnAndRowStyleManager.h>
+
 #include "FontFamilyAction.h"
 #include "FontSizeAction.h"
 #include "TextEditingPluginContainer.h"
@@ -452,6 +454,15 @@ void TextTool::createActions()
         addAction("split_tablecells", action);
         connect(action, &QAction::triggered, this, &TextTool::splitTableCells);
 
+        action = new QAction(koIcon("object-locked"), i18nc("@action", "Protect Cells"), this);
+        action->setCheckable(true);
+        action->setToolTip(i18nc("@info:tooltip", "Prevent the selected cells from being edited"));
+        addAction("protect_tablecells", action);
+        connect(action, &QAction::triggered, this, [this](bool checked) {
+            m_textEditor.data()->setTableCellsProtected(checked);
+            updateActions();
+        });
+
         auto *separator = new QAction(this);
         separator->setSeparator(true);
         m_tablePopupActions = {separator,
@@ -462,7 +473,8 @@ void TextTool::createActions()
                                this->action("delete_tablerow"),
                                this->action("delete_tablecolumn"),
                                this->action("merge_tablecells"),
-                               this->action("split_tablecells")};
+                               this->action("split_tablecells"),
+                               this->action("protect_tablecells")};
 
         action = new QAction(koIcon("borderpainter"), "", this);
         action->setToolTip(i18n("Select a border style and paint that style onto a table"));
@@ -1987,16 +1999,22 @@ void TextTool::updateActions()
     if (useAdvancedText) {
         action("insert_table")->setEnabled(notInAnnotation);
 
-        bool hasTable = textEditor->currentTable();
-        action("insert_tablerow_above")->setEnabled(hasTable && notInAnnotation);
-        action("insert_tablerow_below")->setEnabled(hasTable && notInAnnotation);
-        action("insert_tablecolumn_left")->setEnabled(hasTable && notInAnnotation);
-        action("insert_tablecolumn_right")->setEnabled(hasTable && notInAnnotation);
-        action("delete_tablerow")->setEnabled(hasTable && notInAnnotation);
-        action("delete_tablecolumn")->setEnabled(hasTable && notInAnnotation);
-        action("merge_tablecells")->setEnabled(hasTable && notInAnnotation);
-        action("split_tablecells")->setEnabled(hasTable && notInAnnotation);
-        action("activate_borderpainter")->setEnabled(hasTable && notInAnnotation);
+        const QTextTable *table = textEditor->currentTable();
+        const bool hasTable = table;
+        const bool cellProtected = hasTable && KoTableColumnAndRowStyleManager::isProtected(table, table->cellAt(textEditor->position()));
+        // A protected table or cell only lets cells be protected or unprotected.
+        const bool canEditTable = hasTable && notInAnnotation && !cellProtected && !KoTableColumnAndRowStyleManager::isProtected(table);
+        action("insert_tablerow_above")->setEnabled(canEditTable);
+        action("insert_tablerow_below")->setEnabled(canEditTable);
+        action("insert_tablecolumn_left")->setEnabled(canEditTable);
+        action("insert_tablecolumn_right")->setEnabled(canEditTable);
+        action("delete_tablerow")->setEnabled(canEditTable);
+        action("delete_tablecolumn")->setEnabled(canEditTable);
+        action("merge_tablecells")->setEnabled(canEditTable);
+        action("split_tablecells")->setEnabled(canEditTable);
+        action("activate_borderpainter")->setEnabled(canEditTable);
+        action("protect_tablecells")->setEnabled(hasTable && notInAnnotation);
+        action("protect_tablecells")->setChecked(cellProtected);
         setPopupActionList(hasTable && notInAnnotation ? m_popupActions + m_tablePopupActions : m_popupActions);
     }
     action("insert_annotation")->setEnabled(notInAnnotation);

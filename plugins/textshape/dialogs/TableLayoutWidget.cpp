@@ -57,7 +57,7 @@ void TableLayoutWidget::updateFromTable()
 {
     KoTextEditor *editor = m_tool->editor();
     const QTextTable *table = editor ? editor->currentTable() : nullptr;
-    setEnabled(table);
+    setEnabled(table && !KoTableColumnAndRowStyleManager::isProtected(table));
     if (!table) {
         return;
     }

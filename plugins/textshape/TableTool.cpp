@@ -9,6 +9,9 @@
 
 #include <KLocalizedString>
 
+#include <QHBoxLayout>
+#include <QToolButton>
+
 namespace
 {
 const auto tableToolType = QStringLiteral("calligrawords,calligraauthor");
@@ -31,7 +34,19 @@ QList<QPointer<QWidget>> TableTool::createOptionWidgets()
     connect(layout, &TableLayoutWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
     layout->setWindowTitle(i18nc("@title:group table sidebar", "Pages"));
 
-    return {structure, layout};
+    auto *protection = new QWidget;
+    auto *protectionLayout = new QHBoxLayout(protection);
+    protectionLayout->setContentsMargins({});
+    auto *protect = new QToolButton(protection);
+    protect->setDefaultAction(action(QStringLiteral("protect_tablecells")));
+    protect->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
+    protect->setAutoRaise(true);
+    connect(protect, &QToolButton::clicked, this, &TableTool::returnFocusToCanvas);
+    protectionLayout->addWidget(protect);
+    protectionLayout->addStretch();
+    protection->setWindowTitle(i18nc("@title:group table sidebar", "Protection"));
+
+    return {structure, layout, protection};
 }
 
 TableToolFactory::TableToolFactory()
