@@ -422,7 +422,13 @@ void KoModeBox::setOptionWidgets(const QList<QPointer<QWidget>> &optionWidgetLis
     }
 
     auto title = new KTitleWidget;
-    title->setText(d->tabBar->tabToolTip(d->tabBar->currentIndex()));
+    // The tab index can lag behind while tabs are shown or hidden, so look the tool up.
+    for (const KoToolAction *toolAction : std::as_const(d->toolActions)) {
+        if (toolAction->buttonGroupId() == d->activeId) {
+            title->setText(toolAction->toolTip());
+            break;
+        }
+    }
     layout->addWidget(title);
     d->currentAuxWidgets.insert(title);
 
