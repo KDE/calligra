@@ -623,7 +623,9 @@ bool KoTextLayoutTableArea::layoutTable(TableIterator *cursor)
                     while (softBreak != softPageBreakRows.cend() && *softBreak == cursor->row) {
                         ++softBreak;
                     }
-                    if (!virginPage() && !isHeaderRow(cursor->row - 1) && d->rows.contains(cursor->row)) {
+                    // Like paragraphs, only follow saved breaks near the page bottom; edits may have made them stale.
+                    const bool nearBottom = bottom() > maximumAllowedBottom() - 150;
+                    if (nearBottom && !virginPage() && !isHeaderRow(cursor->row - 1) && d->rows.contains(cursor->row)) {
                         // Cells merged across the break continue on the next page.
                         cursor->row--;
                         layoutMergedCellsNotEnding(cursor, d->rowPositions[cursor->row + 1]);

@@ -551,7 +551,8 @@ bool KoTextLayoutArea::layout(FrameIterator *cursor)
                 const auto format = table->format();
                 const int breaktype = format.intProperty(KoTableStyle::BreakBefore);
                 const auto softPageBreaks = format.property(KoTableStyle::SoftPageBreakRows).value<QList<int>>();
-                const bool startsWithSoftBreak = !cursor->currentTableIterator && !softPageBreaks.isEmpty() && softPageBreaks.first() == 0;
+                const bool startsWithSoftBreak =
+                    !cursor->currentTableIterator && !softPageBreaks.isEmpty() && softPageBreaks.first() == 0 && d->y > maximumAllowedBottom() - 150;
                 if ((acceptsPageBreak() && (masterPageNameChanged || breaktype == KoText::PageBreak || startsWithSoftBreak))
                     || (acceptsColumnBreak() && breaktype == KoText::ColumnBreak)) {
                     d->endOfArea = new FrameIterator(cursor);

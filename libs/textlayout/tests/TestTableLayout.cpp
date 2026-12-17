@@ -1048,7 +1048,7 @@ void TestTableLayout::testSoftPageBreakAcrossMergedCells()
         merged.insertText(QStringLiteral("M%1").arg(i));
     }
 
-    m_provider->setSuggestedRect(QRectF(0, 0, 400, 500));
+    m_provider->setSuggestedRect(QRectF(0, 0, 400, 170));
     m_provider->maxPosition = 10;
     bool newArea = false;
     m_provider->provide(m_layout, RootAreaConstraint(), 0, &newArea)->setAcceptsPageBreak(true);
@@ -1063,6 +1063,29 @@ void TestTableLayout::testSoftPageBreakAcrossMergedCells()
     QVERIFY2(first.contains(QStringLiteral("M1")), qPrintable(first.join(u' ') + QLatin1String(" / ") + second.join(u' ')));
     QVERIFY(second.contains(QStringLiteral("M6")));
     QCOMPARE((first + second).filter(QRegularExpression(QStringLiteral("^M"))).size(), 6);
+}
+
+void TestTableLayout::testStaleSoftPageBreak()
+{
+    auto cursor = setupTest();
+    cursor.insertText(QStringLiteral("Before table"));
+    QTextTableFormat format;
+    format.setProperty(KoTableStyle::SoftPageBreakRows, QVariant::fromValue(QList<int>{0, 2}));
+    auto *table = cursor.insertTable(4, 1, format);
+    for (int row = 0; row < 4; ++row) {
+        table->cellAt(row, 0).firstCursorPosition().insertText(QStringLiteral("R%1").arg(row));
+    }
+
+    // Saved breaks far above the bottom of the page come from an older layout.
+    m_provider->setSuggestedRect(QRectF(0, 0, 400, 500));
+    m_provider->maxPosition = 10;
+    bool newArea = false;
+    m_provider->provide(m_layout, RootAreaConstraint(), 0, &newArea)->setAcceptsPageBreak(true);
+    m_layout->layout();
+
+    const auto areas = areaTokens(m_provider);
+    QCOMPARE(areas.size(), 1);
+    QCOMPARE(texts(areas[0]), (QStringList{QStringLiteral("R0"), QStringLiteral("R1"), QStringLiteral("R2"), QStringLiteral("R3")}));
 }
 
 void TestTableLayout::testRowTallerThanArea()

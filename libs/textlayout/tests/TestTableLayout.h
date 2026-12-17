@@ -98,6 +98,7 @@ private Q_SLOTS:
     void testKeepTableTogether();
     void testRepeatedGroupHeaders();
     void testSoftPageBreakAcrossMergedCells();
+    void testStaleSoftPageBreak();
     void testRowTallerThanArea();
     void testKeepRowTogether();
 
