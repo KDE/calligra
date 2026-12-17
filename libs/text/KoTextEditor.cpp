@@ -50,6 +50,7 @@
 #include "styles/KoParagraphStyle.h"
 #include "styles/KoStyleManager.h"
 #include "styles/KoTableCellStyle.h"
+#include "styles/KoTableRowStyle.h"
 #include "styles/KoTableStyle.h"
 #include <KoCanvasBase.h>
 #include <KoSelection.h>
@@ -1110,6 +1111,128 @@ void KoTextEditor::adjustTableRowHeight(QTextTable *table, int column, qreal hei
 {
     auto cmd = std::make_unique<ResizeTableCommand>(table, false, column, height, parentCommand);
     addCommand(std::move(cmd));
+}
+
+namespace
+{
+class RowsKeepTogetherCommand : public KUndo2Command
+{
+public:
+    RowsKeepTogetherCommand(QTextTable *table, int firstRow, int rowCount, bool keepTogether)
+        : KUndo2Command(kundo2_i18nc("Table undo action", "Keep Rows Together"))
+        , m_document(table->document())
+        , m_tablePosition(table->firstPosition())
+        , m_firstRow(firstRow)
+        , m_keepTogether(keepTogether)
+    {
+        const auto manager = KoTableColumnAndRowStyleManager::getManager(table);
+        for (int row = firstRow; row < firstRow + rowCount; ++row) {
+            m_oldStyles.append(manager.rowStyle(row));
+        }
+    }
+
+    void redo() override
+    {
+        apply([this](int) {
+            return m_keepTogether;
+        });
+    }
+
+    void undo() override
+    {
+        apply([this](int index) {
+            return m_oldStyles[index].keepTogether();
+        });
+    }
+
+private:
+    template<typename F>
+    void apply(F &&keepTogether)
+    {
+        QTextCursor cursor(m_document);
+        cursor.setPosition(m_tablePosition);
+        QTextTable *table = cursor.currentTable();
+        if (!table) {
+            return;
+        }
+        auto manager = KoTableColumnAndRowStyleManager::getManager(table);
+        for (int i = 0; i < m_oldStyles.size(); ++i) {
+            KoTableRowStyle style = m_oldStyles[i];
+            style.setKeepTogether(keepTogether(i));
+            manager.setRowStyle(m_firstRow + i, style);
+        }
+        m_document->markContentsDirty(table->firstPosition(), table->lastPosition() - table->firstPosition());
+    }
+
+    QTextDocument *m_document;
+    int m_tablePosition;
+    int m_firstRow;
+    bool m_keepTogether;
+    QList<KoTableRowStyle> m_oldStyles;
+};
+}
+
+void KoTextEditor::setTableHeadingRows(int rows)
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected()) {
+        return;
+    }
+    rows = std::clamp(rows, 0, table->rows());
+
+    // Heading rows replace a header at the top of the table; refuse to cut through a group.
+    auto structure = KoTableColumnAndRowStyleManager::structure(table, Qt::Vertical);
+    structure.removeIf([](const auto &range) {
+        return range.kind == KoTableColumnAndRowStyleManager::StructureRange::Header && range.start == 0;
+    });
+    for (const auto &range : std::as_const(structure)) {
+        if (range.start > 0 && range.start < rows && range.end > rows) {
+            return;
+        }
+    }
+    if (rows > 0) {
+        structure.prepend({0, rows, KoTableColumnAndRowStyleManager::StructureRange::Header});
+    }
+
+    d->updateState(KoTextEditor::Private::Custom, kundo2_i18nc("Table undo action", "Set Heading Rows"));
+    d->caret.beginEditBlock();
+    KoTableColumnAndRowStyleManager::setStructure(table, Qt::Vertical, structure);
+    d->caret.endEditBlock();
+    d->updateState(KoTextEditor::Private::NoOp);
+}
+
+void KoTextEditor::setTableMayBreakBetweenRows(bool mayBreak)
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected()) {
+        return;
+    }
+    d->updateState(KoTextEditor::Private::Custom, kundo2_i18nc("Table undo action", "Allow Table to Split"));
+    d->caret.beginEditBlock();
+    QTextTableFormat format = table->format();
+    format.setProperty(KoTableStyle::MayBreakBetweenRows, mayBreak);
+    table->setFormat(format);
+    d->caret.endEditBlock();
+    d->updateState(KoTextEditor::Private::NoOp);
+}
+
+void KoTextEditor::setTableRowsKeepTogether(bool keepTogether)
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected()) {
+        return;
+    }
+    int firstRow = table->cellAt(d->caret.position()).row();
+    int rowCount = 1;
+    if (d->caret.hasComplexSelection()) {
+        int firstColumn, columnCount;
+        d->caret.selectedTableCells(&firstRow, &rowCount, &firstColumn, &columnCount);
+    } else if (d->caret.hasSelection()) {
+        const int anchorRow = table->cellAt(d->caret.anchor()).row();
+        rowCount = std::abs(anchorRow - firstRow) + 1;
+        firstRow = std::min(firstRow, anchorRow);
+    }
+    addCommand(std::make_unique<RowsKeepTogetherCommand>(table, firstRow, rowCount, keepTogether));
 }
 
 void KoTextEditor::adjustTableWidth(QTextTable *table, qreal dLeft, qreal dRight)

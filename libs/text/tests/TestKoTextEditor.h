@@ -26,6 +26,7 @@ private Q_SLOTS:
     void testRemoveSelectedText();
     void testUniqueCommandOwnership();
     void testInsertVariableUndo();
+    void testTablePageFlowUndo();
     void testSplitTableCell();
     void testRenameSectionAnnihilation();
 

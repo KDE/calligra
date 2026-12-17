@@ -406,6 +406,15 @@ public:
      */
     void adjustTableWidth(QTextTable *table, qreal dLeft, qreal dRight);
 
+    /// Repeat the first @p rows rows of the current table at the top of each page.
+    void setTableHeadingRows(int rows);
+
+    /// Allow or prevent the current table from breaking across pages between rows.
+    void setTableMayBreakBetweenRows(bool mayBreak);
+
+    /// Keep the rows under the cursor on one page.
+    void setTableRowsKeepTogether(bool keepTogether);
+
     /**
      * Sets the border formatting of a side in a table cell.
      * @param table is the table to be adjusted.

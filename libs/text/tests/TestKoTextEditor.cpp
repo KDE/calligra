@@ -33,6 +33,7 @@
 #include <KoStyleManager.h>
 #include <KoTableColumnAndRowStyleManager.h>
 #include <KoTableColumnStyle.h>
+#include <KoTableRowStyle.h>
 #include <KoTableStyle.h>
 #include <KoTextDocument.h>
 #include <KoTextEditor.h>
@@ -275,6 +276,46 @@ void TestKoTextEditor::testInsertVariableUndo()
     QCOMPARE(doc.m_document->toPlainText(), QStringLiteral("Page "));
     undoStack->redo();
     QCOMPARE(doc.m_document->toPlainText(), QStringLiteral("Page ") + QChar::ObjectReplacementCharacter);
+}
+
+void TestKoTextEditor::testTablePageFlowUndo()
+{
+    TestDocument doc;
+    auto *editor = doc.textEditor();
+    editor->insertTable(4, 2);
+    auto *table = editor->currentTable();
+    QVERIFY(table);
+    editor->setPosition(table->cellAt(1, 0).firstPosition());
+
+    KUndo2QStack *undoStack = KoTextDocument(doc.m_document).undoStack();
+    const auto headingRows = [table] {
+        return table->format().intProperty(KoTableStyle::NumberHeadingRows);
+    };
+    const auto keepsRowTogether = [table](int row) {
+        return table->format().property(KoTableStyle::ColumnAndRowStyleManager).value<KoTableColumnAndRowStyleManager>().rowStyle(row).keepTogether();
+    };
+
+    editor->setTableHeadingRows(2);
+    QCOMPARE(headingRows(), 2);
+    using Range = KoTableColumnAndRowStyleManager::StructureRange;
+    QCOMPARE(KoTableColumnAndRowStyleManager::structure(table, Qt::Vertical), (KoTableColumnAndRowStyleManager::Structure{{0, 2, Range::Header}}));
+    editor->setTableHeadingRows(1);
+    QCOMPARE(KoTableColumnAndRowStyleManager::structure(table, Qt::Vertical), (KoTableColumnAndRowStyleManager::Structure{{0, 1, Range::Header}}));
+    undoStack->undo();
+    QCOMPARE(headingRows(), 2);
+
+    editor->setTableMayBreakBetweenRows(false);
+    QVERIFY(!table->format().boolProperty(KoTableStyle::MayBreakBetweenRows));
+    undoStack->undo();
+    QVERIFY(!table->format().hasProperty(KoTableStyle::MayBreakBetweenRows));
+
+    editor->setTableRowsKeepTogether(true);
+    QVERIFY(keepsRowTogether(1));
+    QVERIFY(!keepsRowTogether(0));
+    undoStack->undo();
+    QVERIFY(!keepsRowTogether(1));
+    undoStack->redo();
+    QVERIFY(keepsRowTogether(1));
 }
 
 void TestKoTextEditor::testSplitTableCell()
