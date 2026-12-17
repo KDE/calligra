@@ -23,6 +23,7 @@
 #include <QPainter>
 #include <QPair>
 #include <QRectF>
+#include <QSet>
 #include <QTextTable>
 #include <QTextTableFormat>
 
@@ -107,6 +108,9 @@ public:
     };
     // Header rows laid out on an earlier page and repeated at the top of this area.
     QList<RepeatedRun> repeated;
+    // Header cell areas shown here, owned jointly with the other areas showing them.
+    QList<std::shared_ptr<const TableIterator::HeaderCells>> headerCells;
+    QSet<int> sharedRows;
     KoTableColumnAndRowStyleManager carsManager;
     qreal tableWidth;
     QVector<qreal> rowPositions; // we will only fill those that this area covers
@@ -314,9 +318,8 @@ KoTextLayoutTableArea::KoTextLayoutTableArea(QTextTable *table, KoTextLayoutArea
 
 KoTextLayoutTableArea::~KoTextLayoutTableArea()
 {
-    // Repeated header rows belong to the area that first laid them out.
     for (int row = 0; row < d->cellAreas.size(); ++row) {
-        if (d->repeatedRun(row)) {
+        if (d->sharedRows.contains(row)) {
             continue;
         }
         for (int col = 0; col < d->cellAreas[row].size(); ++col) {
@@ -558,9 +561,11 @@ bool KoTextLayoutTableArea::layoutTable(TableIterator *cursor)
         for (const auto &run : std::as_const(d->repeated)) {
             for (int row = run.start; row < run.end; ++row) {
                 d->cellAreas[row].fill(nullptr);
+                d->sharedRows.remove(row);
             }
         }
         d->repeated.clear();
+        d->headerCells.clear();
         qreal y = top();
         if (first) {
             y += d->table->format().topMargin();
@@ -570,8 +575,10 @@ bool KoTextLayoutTableArea::layoutTable(TableIterator *cursor)
                     continue;
                 }
                 d->repeated.append({run.start, run.end, d->columnPositions[0] - run.positionX, y - run.rowPositions.first(), run.rowPositions});
+                d->headerCells.append(run.cells);
                 for (int row = run.start; row < run.end; ++row) {
-                    d->cellAreas[row] = run.cellAreas[row - run.start];
+                    d->cellAreas[row] = run.cells->cells[row - run.start];
+                    d->sharedRows.insert(row);
                 }
                 y += run.rowPositions.last() - run.rowPositions.first();
             }
@@ -683,7 +690,11 @@ bool KoTextLayoutTableArea::layoutTable(TableIterator *cursor)
         if (run.start >= d->startOfArea->row && run.end <= doneRows) {
             run.positionX = d->columnPositions[0];
             run.rowPositions = d->rowPositions.mid(run.start, run.end - run.start + 1);
-            run.cellAreas = d->cellAreas.mid(run.start, run.end - run.start);
+            run.cells = std::make_shared<const TableIterator::HeaderCells>(d->cellAreas.mid(run.start, run.end - run.start));
+            d->headerCells.append(run.cells);
+            for (int row = run.start; row < run.end; ++row) {
+                d->sharedRows.insert(row);
+            }
         }
     }
 

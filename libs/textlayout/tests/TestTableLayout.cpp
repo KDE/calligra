@@ -28,6 +28,8 @@
 #include <KoTextPage.h>
 #include <TableIterator.h>
 
+#include <QImage>
+#include <QPainter>
 #include <QRegularExpression>
 #include <QTest>
 #include <QTextCursor>
@@ -1025,6 +1027,37 @@ void TestTableLayout::testRepeatedGroupHeaders()
         }
         QCOMPARE(nextRow, rows);
     }
+}
+
+void TestTableLayout::testRepeatedHeaderOutlivesRelayout()
+{
+    auto cursor = setupTest();
+    auto *table = cursor.insertTable(10, 1);
+    auto manager = KoTableColumnAndRowStyleManager::getManager(table);
+    KoTableRowStyle rowStyle;
+    rowStyle.setRowHeight(20);
+    for (int row = 0; row < 10; ++row) {
+        manager.setRowStyle(row, rowStyle);
+        table->cellAt(row, 0).firstCursorPosition().insertText(QStringLiteral("R%1").arg(row));
+    }
+    KoTableColumnAndRowStyleManager::setStructure(table, Qt::Vertical, {{0, 1, KoTableColumnAndRowStyleManager::StructureRange::Header}});
+
+    m_provider->setSuggestedRect(QRectF(0, 0, 200, 100));
+    m_provider->maxPosition = 10;
+    m_layout->layout();
+    QVERIFY(m_provider->m_areas.count() > 1);
+    QCOMPARE(texts(areaTokens(m_provider)[1]).first(), QStringLiteral("R0"));
+
+    // Lay out only the first page again, as when the layout pauses: the second page must
+    // still be safe to paint with the header it repeats.
+    m_layout->setContinuousLayout(false);
+    m_provider->area(0)->setDirty();
+    m_layout->layout();
+    QImage image(200, 100, QImage::Format_ARGB32);
+    QPainter painter(&image);
+    KoTextDocumentLayout::PaintContext context;
+    m_provider->area(1)->paint(&painter, context);
+    QCOMPARE(texts(areaTokens(m_provider)[1]).first(), QStringLiteral("R0"));
 }
 
 void TestTableLayout::testSoftPageBreakAcrossMergedCells()

@@ -9,6 +9,8 @@
 #include <QString>
 #include <QVector>
 
+#include <memory>
+
 class FrameIterator;
 class KoTextLayoutArea;
 class QTextTable;
@@ -49,6 +51,16 @@ public:
      */
     FrameIterator *frameIterator(int column);
 
+    /// Cell areas of laid out header rows. Every area showing them holds a reference, so a
+    /// page painted before it is laid out again never sees freed areas.
+    class HeaderCells
+    {
+    public:
+        explicit HeaderCells(const QVector<QVector<KoTextLayoutArea *>> &cells);
+        ~HeaderCells();
+        const QVector<QVector<KoTextLayoutArea *>> cells;
+    };
+
     /// Header rows repeated on later pages while the rows of their group continue.
     struct HeaderRun {
         int start;
@@ -57,7 +69,7 @@ public:
         /// Geometry from the area that laid the rows out; empty until then.
         qreal positionX = 0;
         QVector<qreal> rowPositions;
-        QVector<QVector<KoTextLayoutArea *>> cellAreas;
+        std::shared_ptr<const HeaderCells> cells;
 
         bool isLaidOut() const
         {

@@ -97,6 +97,7 @@ private Q_SLOTS:
     void testHiddenGroups();
     void testKeepTableTogether();
     void testRepeatedGroupHeaders();
+    void testRepeatedHeaderOutlivesRelayout();
     void testSoftPageBreakAcrossMergedCells();
     void testStaleSoftPageBreak();
     void testRowTallerThanArea();

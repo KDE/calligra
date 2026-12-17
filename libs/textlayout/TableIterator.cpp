@@ -5,6 +5,8 @@
  */
 #include "TableIterator.h"
 
+#include "KoTextLayoutArea.h"
+
 #include "FrameIterator.h"
 
 #include <KoTableColumnAndRowStyleManager.h>
@@ -26,6 +28,18 @@ bool containsWholeCells(const QTextTable *table, int start, int end)
     }
     return true;
 }
+}
+
+TableIterator::HeaderCells::HeaderCells(const QVector<QVector<KoTextLayoutArea *>> &cells)
+    : cells(cells)
+{
+}
+
+TableIterator::HeaderCells::~HeaderCells()
+{
+    for (const auto &row : cells) {
+        qDeleteAll(row);
+    }
 }
 
 TableIterator::TableIterator(QTextTable *t)
@@ -96,7 +110,7 @@ bool TableIterator::operator==(const TableIterator &other) const
         return false;
 
     for (int i = 0; i < headerRuns.size(); ++i) {
-        if (headerRuns[i].cellAreas != other.headerRuns[i].cellAreas)
+        if (headerRuns[i].cells != other.headerRuns[i].cells)
             return false;
     }
 
