@@ -31,6 +31,9 @@
 #include <KoShapeBasedDocumentBase.h>
 #include <KoShapeController.h>
 #include <KoStyleManager.h>
+#include <KoTableColumnAndRowStyleManager.h>
+#include <KoTableColumnStyle.h>
+#include <KoTableStyle.h>
 #include <KoTextDocument.h>
 #include <KoTextEditor.h>
 #include <KoTextRangeManager.h>
@@ -260,10 +263,11 @@ public:
 void TestKoTextEditor::testInsertVariableUndo()
 {
     TestDocument doc;
+    // The document does not own inserted inline objects; drop it while its manager still exists.
+    auto variable = std::make_unique<TestInlineObject>();
     auto *editor = doc.textEditor();
     editor->insertText(QStringLiteral("Page "));
-    auto *variable = new TestInlineObject;
-    editor->insertInlineObject(variable);
+    editor->insertInlineObject(variable.get());
 
     KUndo2QStack *undoStack = KoTextDocument(doc.m_document).undoStack();
     QCOMPARE(doc.m_document->toPlainText(), QStringLiteral("Page ") + QChar::ObjectReplacementCharacter);
@@ -271,6 +275,48 @@ void TestKoTextEditor::testInsertVariableUndo()
     QCOMPARE(doc.m_document->toPlainText(), QStringLiteral("Page "));
     undoStack->redo();
     QCOMPARE(doc.m_document->toPlainText(), QStringLiteral("Page ") + QChar::ObjectReplacementCharacter);
+}
+
+void TestKoTextEditor::testSplitTableCell()
+{
+    TestDocument doc;
+    auto *editor = doc.textEditor();
+    editor->insertTable(2, 2);
+    auto *table = editor->currentTable();
+    QVERIFY(table);
+    KUndo2QStack *undoStack = KoTextDocument(doc.m_document).undoStack();
+    const auto relativeWidths = [table] {
+        const auto manager = table->format().property(KoTableStyle::ColumnAndRowStyleManager).value<KoTableColumnAndRowStyleManager>();
+        QList<qreal> widths;
+        for (int column = 0; column < table->columns(); ++column) {
+            const auto style = manager.columnStyle(column);
+            widths.append(style.hasProperty(KoTableColumnStyle::RelativeColumnWidth) ? style.relativeColumnWidth() : -1);
+        }
+        return widths;
+    };
+
+    // A plain cell becomes two, and the rest of its column stays one cell per row.
+    editor->setPosition(table->cellAt(0, 0).firstPosition());
+    editor->splitTableCells();
+    QCOMPARE(table->columns(), 3);
+    QCOMPARE(table->cellAt(0, 0).columnSpan(), 1);
+    QCOMPARE(table->cellAt(1, 0).columnSpan(), 2);
+    QCOMPARE(relativeWidths(), (QList<qreal>{0.5, 0.5, 1}));
+    undoStack->undo();
+    QCOMPARE(table->columns(), 2);
+    QCOMPARE(relativeWidths(), (QList<qreal>{-1, -1}));
+    undoStack->redo();
+    QCOMPARE(table->columns(), 3);
+    QCOMPARE(table->cellAt(1, 0).columnSpan(), 2);
+    QCOMPARE(relativeWidths(), (QList<qreal>{0.5, 0.5, 1}));
+
+    // A merged cell is unmerged.
+    editor->setPosition(table->cellAt(1, 0).firstPosition());
+    editor->splitTableCells();
+    QCOMPARE(table->columns(), 3);
+    QCOMPARE(table->cellAt(1, 0).columnSpan(), 1);
+    undoStack->undo();
+    QCOMPARE(table->cellAt(1, 0).columnSpan(), 2);
 }
 
 void TestKoTextEditor::testRenameSectionAnnihilation()

@@ -44,6 +44,7 @@
 #include "commands/RenameSectionCommand.h"
 #include "commands/ResizeTableCommand.h"
 #include "commands/SplitSectionsCommand.h"
+#include "commands/SplitTableCellCommand.h"
 #include "commands/TextPasteCommand.h"
 #include "styles/KoCharacterStyle.h"
 #include "styles/KoParagraphStyle.h"
@@ -1079,21 +1080,23 @@ void KoTextEditor::splitTableCells()
         return;
     }
 
-    d->updateState(KoTextEditor::Private::Custom, kundo2_i18n("Split Cells"));
-
     QTextTable *table = d->caret.currentTable();
-
-    if (table) {
-        const QTextTableCell cell = table->cellAt(d->caret);
-        if (cell.rowSpan() > 1 || cell.columnSpan() > 1) {
-            const QRect range(cell.column(), cell.row(), cell.columnSpan(), cell.rowSpan());
-            d->caret.beginEditBlock();
-            table->splitCell(cell.row(), cell.column(), 1, 1);
-            KoTableColumnAndRowStyleManager::restoreCoveredCells(table, range);
-            d->caret.endEditBlock();
-        }
+    if (!table) {
+        return;
     }
 
+    const QTextTableCell cell = table->cellAt(d->caret);
+    if (cell.rowSpan() == 1 && cell.columnSpan() == 1) {
+        addCommand(std::make_unique<SplitTableCellCommand>(table, cell.row(), cell.column()));
+        return;
+    }
+
+    d->updateState(KoTextEditor::Private::Custom, kundo2_i18n("Split Cells"));
+    const QRect range(cell.column(), cell.row(), cell.columnSpan(), cell.rowSpan());
+    d->caret.beginEditBlock();
+    table->splitCell(cell.row(), cell.column(), 1, 1);
+    KoTableColumnAndRowStyleManager::restoreCoveredCells(table, range);
+    d->caret.endEditBlock();
     d->updateState(KoTextEditor::Private::NoOp);
 }
 

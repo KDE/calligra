@@ -112,6 +112,7 @@ set(kotext_LIB_SRCS
     commands/DeleteTableRowCommand.cpp
     commands/InsertNoteCommand.cpp
     commands/InsertTableColumnCommand.cpp
+    commands/SplitTableCellCommand.cpp
     commands/InsertTableRowCommand.cpp
     commands/ResizeTableCommand.cpp
     commands/InsertInlineObjectCommand.cpp
