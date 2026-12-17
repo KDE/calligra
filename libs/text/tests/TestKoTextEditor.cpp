@@ -229,6 +229,50 @@ void TestKoTextEditor::testUniqueCommandOwnership()
     QCOMPARE(destroyed, 1);
 }
 
+namespace
+{
+class TestInlineObject : public KoInlineObject
+{
+public:
+    TestInlineObject()
+        : KoInlineObject(false)
+    {
+    }
+    void saveOdf(KoShapeSavingContext &) override
+    {
+    }
+    bool loadOdf(const KoXmlElement &, KoShapeLoadingContext &) override
+    {
+        return false;
+    }
+    void updatePosition(const QTextDocument *, int, const QTextCharFormat &) override
+    {
+    }
+    void resize(const QTextDocument *, QTextInlineObject &, int, const QTextCharFormat &, QPaintDevice *) override
+    {
+    }
+    void paint(QPainter &, QPaintDevice *, const QTextDocument *, const QRectF &, const QTextInlineObject &, int, const QTextCharFormat &) override
+    {
+    }
+};
+}
+
+void TestKoTextEditor::testInsertVariableUndo()
+{
+    TestDocument doc;
+    auto *editor = doc.textEditor();
+    editor->insertText(QStringLiteral("Page "));
+    auto *variable = new TestInlineObject;
+    editor->insertInlineObject(variable);
+
+    KUndo2QStack *undoStack = KoTextDocument(doc.m_document).undoStack();
+    QCOMPARE(doc.m_document->toPlainText(), QStringLiteral("Page ") + QChar::ObjectReplacementCharacter);
+    undoStack->undo();
+    QCOMPARE(doc.m_document->toPlainText(), QStringLiteral("Page "));
+    undoStack->redo();
+    QCOMPARE(doc.m_document->toPlainText(), QStringLiteral("Page ") + QChar::ObjectReplacementCharacter);
+}
+
 void TestKoTextEditor::testRenameSectionAnnihilation()
 {
     TestDocument doc;

@@ -216,7 +216,9 @@ void KoTextEditor::Private::updateState(KoTextEditor::Private::State newState, c
 /// to push several commands which are then going to be nested, provided these children are pushed from within the redo method of their parent.
 void KoTextEditor::addCommand(KUndo2Command *command)
 {
-    addCommand(std::unique_ptr<KUndo2Command>(command));
+    std::unique_ptr<KUndo2Command> owned(command);
+    addCommand(std::move(owned));
+    owned.release();
 }
 
 void KoTextEditor::addCommand(std::unique_ptr<KUndo2Command> &&command)
