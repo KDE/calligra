@@ -567,15 +567,7 @@ bool KoTextLayoutArea::layout(FrameIterator *cursor)
             const bool keepTogether = acceptsPageBreak() && !virginPage() && !cursor->currentTableIterator
                 && format.hasProperty(KoTableStyle::MayBreakBetweenRows) && !format.boolProperty(KoTableStyle::MayBreakBetweenRows);
             const qreal beforeTable = d->y;
-            const auto noteAreas = keepTogether ? d->footNoteAreas : QList<KoTextLayoutNoteArea *>();
-            const auto pendingNoteAreas = keepTogether ? d->preregisteredFootNoteAreas : QList<KoTextLayoutNoteArea *>();
-            const auto noteFrames = keepTogether ? d->footNoteFrames : QList<QTextFrame *>();
-            const auto pendingNoteFrames = keepTogether ? d->preregisteredFootNoteFrames : QList<QTextFrame *>();
-            const qreal noteHeight = d->footNotesHeight;
-            const qreal pendingNoteHeight = d->preregisteredFootNotesHeight;
-            const int noteCount = d->footNoteAutoCount;
-            auto *noteBeforeTable = d->continuedNoteToNext;
-            auto *noteCursorBeforeTable = d->footNoteCursorToNext;
+            const auto notesBeforeTable = keepTogether ? d->saveNotes() : Private::NoteState();
             // Let's create KoTextLayoutTableArea and let that handle the table
             KoTextLayoutTableArea *tableArea = new KoTextLayoutTableArea(table, this, d->documentLayout);
             d->tableAreas.append(tableArea);
@@ -591,27 +583,7 @@ bool KoTextLayoutArea::layout(FrameIterator *cursor)
                     // still split once it starts on an empty page.
                     delete d->tableAreas.takeLast();
                     cursor->tableIterator(nullptr);
-                    const auto discardNewNotes = [&](const QList<KoTextLayoutNoteArea *> &areas) {
-                        for (auto *area : areas) {
-                            if (!noteAreas.contains(area) && !pendingNoteAreas.contains(area)) {
-                                delete area;
-                            }
-                        }
-                    };
-                    discardNewNotes(d->footNoteAreas);
-                    discardNewNotes(d->preregisteredFootNoteAreas);
-                    d->footNoteAreas = noteAreas;
-                    d->preregisteredFootNoteAreas = pendingNoteAreas;
-                    d->footNoteFrames = noteFrames;
-                    d->preregisteredFootNoteFrames = pendingNoteFrames;
-                    d->footNotesHeight = noteHeight;
-                    d->preregisteredFootNotesHeight = pendingNoteHeight;
-                    d->footNoteAutoCount = noteCount;
-                    if (d->footNoteCursorToNext != noteCursorBeforeTable) {
-                        delete d->footNoteCursorToNext;
-                        d->footNoteCursorToNext = noteCursorBeforeTable;
-                    }
-                    d->continuedNoteToNext = noteBeforeTable;
+                    d->restoreNotes(notesBeforeTable);
                     d->documentLayout->discardAnchorsInRange(table->firstPosition(), table->lastPosition());
                     d->y = beforeTable;
                     d->endOfArea = new FrameIterator(cursor);
@@ -784,6 +756,44 @@ bool KoTextLayoutArea::layout(FrameIterator *cursor)
         KoTextLayoutArea::layout(&start);
     }
     return true; // we have layouted till the end of the frame
+}
+
+KoTextLayoutArea::Private::NoteState KoTextLayoutArea::Private::saveNotes() const
+{
+    return {footNoteAreas,
+            preregisteredFootNoteAreas,
+            footNoteFrames,
+            preregisteredFootNoteFrames,
+            footNotesHeight,
+            preregisteredFootNotesHeight,
+            footNoteAutoCount,
+            continuedNoteToNext,
+            footNoteCursorToNext};
+}
+
+void KoTextLayoutArea::Private::restoreNotes(const NoteState &state)
+{
+    const auto discardNewAreas = [&state](const QList<KoTextLayoutNoteArea *> &areas) {
+        for (auto *area : areas) {
+            if (!state.areas.contains(area) && !state.pendingAreas.contains(area)) {
+                delete area;
+            }
+        }
+    };
+    discardNewAreas(footNoteAreas);
+    discardNewAreas(preregisteredFootNoteAreas);
+    footNoteAreas = state.areas;
+    preregisteredFootNoteAreas = state.pendingAreas;
+    footNoteFrames = state.frames;
+    preregisteredFootNoteFrames = state.pendingFrames;
+    footNotesHeight = state.height;
+    preregisteredFootNotesHeight = state.pendingHeight;
+    footNoteAutoCount = state.autoCount;
+    continuedNoteToNext = state.continuedToNext;
+    if (footNoteCursorToNext != state.cursorToNext) {
+        delete footNoteCursorToNext;
+        footNoteCursorToNext = state.cursorToNext;
+    }
 }
 
 QTextLine KoTextLayoutArea::Private::restartLayout(QTextBlock &block, int lineTextStartOfLastKeep)

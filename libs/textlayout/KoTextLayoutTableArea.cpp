@@ -146,6 +146,29 @@ public:
         return rows.next(qMax(startOfArea->row, below));
     }
 
+    // Last row with content in this area.
+    int lastRow() const
+    {
+        return lastRowHasSomething ? endOfArea->row : endOfArea->row - 1;
+    }
+
+    // Calls f(cell, area) once per laid out cell in rows first to last, including cells continuing from above.
+    template<typename F>
+    void forEachCell(int first, int last, F &&f) const
+    {
+        for (int row = first; row <= last; ++row) {
+            for (int column = 0; column < table->columns(); ++column) {
+                const QTextTableCell cell = table->cellAt(row, column);
+                if (cell.column() != column || (cell.row() != row && row != first)) {
+                    continue;
+                }
+                if (auto *area = cellAreas[cell.row()][column]) {
+                    f(cell, area);
+                }
+            }
+        }
+    }
+
     bool hasVisibleCells() const
     {
         return rows.next(0) < table->rows() && columns.next(0) < table->columns();
@@ -312,12 +335,7 @@ KoPointedAt KoTextLayoutTableArea::hitTest(const QPointF &point, Qt::HitTestAccu
     }
 
     int firstRow = d->startOfArea->row;
-    int lastRow = d->endOfArea->row;
-
-    if (d->lastRowHasSomething == false) {
-        --lastRow;
-    }
-
+    const int lastRow = d->lastRow();
     if (lastRow < d->startOfArea->row) {
         return KoPointedAt(); // empty
     }
@@ -443,45 +461,24 @@ QVector<KoCharAreaInfo> KoTextLayoutTableArea::generateCharAreaInfos() const
         return result;
     }
 
-    int lastRow = d->endOfArea->row;
-    if (d->lastRowHasSomething == false) {
-        --lastRow;
-    }
+    const int lastRow = d->lastRow();
     if (lastRow < d->startOfArea->row) {
         return result; // empty
     }
 
     for (const auto &run : d->repeated) {
-        for (int row = run.start; row < run.end; ++row) {
-            for (int column = 0; column < d->table->columns(); ++column) {
-                const auto cell = d->table->cellAt(row, column);
-                if (cell.row() != row || cell.column() != column || !d->cellAreas[row][column]) {
-                    continue;
-                }
-                auto infos = d->cellAreas[row][column]->generateCharAreaInfos();
-                for (auto &info : infos) {
-                    info.rect.translate(run.offsetX, run.offsetY);
-                }
-                result.append(infos);
+        d->forEachCell(run.start, run.end - 1, [&](const QTextTableCell &, const KoTextLayoutArea *area) {
+            auto infos = area->generateCharAreaInfos();
+            for (auto &info : infos) {
+                info.rect.translate(run.offsetX, run.offsetY);
             }
-        }
+            result.append(infos);
+        });
     }
 
-    QSet<QPair<int, int>> visitedCells;
-    const int firstRow = d->startOfArea->row;
-    for (int row = firstRow; row <= lastRow; ++row) {
-        for (int column = 0; column < d->table->columns(); ++column) {
-            QTextTableCell tableCell = d->table->cellAt(row, column);
-
-            const int testRow = (row == firstRow ? tableCell.row() : row);
-            if (d->cellAreas[testRow][column] && !visitedCells.contains(QPair<int, int>(testRow, column))) {
-                const int column = tableCell.column();
-
-                result.append(d->cellAreas[testRow][column]->generateCharAreaInfos());
-                visitedCells.insert(QPair<int, int>(testRow, column));
-            }
-        }
-    }
+    d->forEachCell(d->startOfArea->row, lastRow, [&](const QTextTableCell &, const KoTextLayoutArea *area) {
+        result.append(area->generateCharAreaInfos());
+    });
 
     return result;
 }
@@ -492,10 +489,7 @@ QRectF KoTextLayoutTableArea::selectionBoundingBox(QTextCursor &cursor) const
         return QRectF();
     }
 
-    int lastRow = d->endOfArea->row;
-    if (d->lastRowHasSomething == false) {
-        --lastRow;
-    }
+    const int lastRow = d->lastRow();
     if (lastRow < d->startOfArea->row) {
         return QRectF(); // empty
     }
@@ -632,7 +626,7 @@ bool KoTextLayoutTableArea::layoutTable(TableIterator *cursor)
                     if (!virginPage() && !isHeaderRow(cursor->row - 1) && d->rows.contains(cursor->row)) {
                         // Cells merged across the break continue on the next page.
                         cursor->row--;
-                        layoutMergedCellsNotEnding(cursor, topBorderWidth, bottomBorderWidth, d->rowPositions[cursor->row + 1]);
+                        layoutMergedCellsNotEnding(cursor, d->rowPositions[cursor->row + 1]);
                         cursor->row++;
                         d->lastRowHasSomething = false;
                         complete = false;
@@ -910,13 +904,7 @@ bool KoTextLayoutTableArea::layoutRow(TableIterator *cursor, qreal topBorderWidt
         rowBottom = maximumAllowedBottom();
         rowHeight = rowBottom - d->rowPositions[row];
     } else if (rowBottom > maximumAllowedBottom()) {
-        d->rowPositions[row + 1] = d->rowPositions[row];
-        if (cursor->row > d->startOfArea->row) {
-            cursor->row--;
-            layoutMergedCellsNotEnding(cursor, topBorderWidth, bottomBorderWidth, d->rowPositions[row]);
-            cursor->row++;
-        }
-        return false; // we can't honour minimum or fixed height so don't even try
+        return abandonRow(cursor, false); // we can't honour minimum or fixed height so don't even try
     }
 
     bool allCellsFullyDone = true;
@@ -962,30 +950,11 @@ bool KoTextLayoutTableArea::layoutRow(TableIterator *cursor, qreal topBorderWidt
             }
 
             if (maxBottom < areaTop && !ignoreMisFittingCell) {
-                d->rowPositions[row + 1] = d->rowPositions[row];
-                nukeRow(cursor);
-                if (cursor->row > d->startOfArea->row) {
-                    cursor->row--;
-                    layoutMergedCellsNotEnding(cursor, topBorderWidth, bottomBorderWidth, d->rowPositions[row]);
-                    cursor->row++;
-                }
-                return false; // we can't honour the borders so give up doing row
+                return abandonRow(cursor, true); // we can't honour the borders so give up doing row
             }
 
-            KoTextLayoutArea *cellArea = new KoTextLayoutArea(this, documentLayout());
-            d->cellAreas[cell.row()][cell.column()] = cellArea;
-
-            qreal left = d->columnPositions[col] + cellStyle.leftPadding() + cellStyle.leftInnerBorderWidth();
-            qreal right = qMax(left, d->columnPositions[col + cell.columnSpan()] - cellStyle.rightPadding() - cellStyle.rightInnerBorderWidth());
-
-            cellArea->setReferenceRect(left, right, areaTop, maxBottom);
-
-            cellArea->setVirginPage(virginPage());
-            cellArea->setLayoutEnvironmentResctictions(true, true);
-
-            FrameIterator *cellCursor = cursor->frameIterator(col);
-
-            bool cellFully = cellArea->layout(cellCursor);
+            const bool cellFully = layoutCellArea(cursor, cell, cellStyle, areaTop, maxBottom);
+            const auto *cellArea = d->cellAreas[cell.row()][cell.column()];
             allCellsFullyDone = allCellsFullyDone && (cellFully || rowHasExactHeight);
 
             noCellsFitted = noCellsFitted && (cellArea->top() >= cellArea->bottom()) && !ignoreMisFittingCell;
@@ -1024,18 +993,11 @@ bool KoTextLayoutTableArea::layoutRow(TableIterator *cursor, qreal topBorderWidt
     // A row that must not split moves to the next page unless it already starts one.
     const bool keepRowTogether = rowStyle.keepTogether() && !virginPage();
     if ((anyCellTried && noCellsFitted && !rowHasExactHeight && !allCellsFullyDone) || (keepRowTogether && !allCellsFullyDone)) {
-        d->rowPositions[row + 1] = d->rowPositions[row];
-        nukeRow(cursor);
-        if (cursor->row > d->startOfArea->row) {
-            cursor->row--;
-            layoutMergedCellsNotEnding(cursor, topBorderWidth, bottomBorderWidth, d->rowPositions[row]);
-            cursor->row++;
-        }
-        return false; // we can't honour the anything inside so give up doing row
+        return abandonRow(cursor, true); // we can't honour the anything inside so give up doing row
     }
 
     if (!allCellsFullyDone) {
-        layoutMergedCellsNotEnding(cursor, topBorderWidth, bottomBorderWidth, rowBottom);
+        layoutMergedCellsNotEnding(cursor, rowBottom);
     } else {
         // Cells all ended naturally, so we can now do vertical alignment
         // Stop! Other odf implementors also only do it if all cells are fully done
@@ -1071,44 +1033,54 @@ bool KoTextLayoutTableArea::layoutRow(TableIterator *cursor, qreal topBorderWidt
     return allCellsFullyDone;
 }
 
-bool KoTextLayoutTableArea::layoutMergedCellsNotEnding(TableIterator *cursor, qreal topBorderWidth, qreal bottomBorderWidth, qreal rowBottom)
+bool KoTextLayoutTableArea::abandonRow(TableIterator *cursor, bool nuke)
 {
-    Q_UNUSED(topBorderWidth)
-    Q_UNUSED(bottomBorderWidth)
-
-    // Let's make sure all merged cells in this row, that don't end in this row get's a layout
-    int row = cursor->row;
-    int col = 0;
-    while (col < d->table->columns()) {
-        QTextTableCell cell = d->table->cellAt(row, col);
-        if (d->showsCell(cell) && row < d->lastVisibleRow(cell)) {
-            // TODO do all of the following like in layoutRow()
-            KoTableCellStyle cellStyle = d->cellContentStyle(cell);
-
-            KoTextLayoutArea *cellArea = new KoTextLayoutArea(this, documentLayout());
-
-            // Replace any partial area from an earlier row in this same table area.
-            delete d->cellAreas[cell.row()][cell.column()];
-            d->cellAreas[cell.row()][cell.column()] = cellArea;
-
-            qreal left = d->columnPositions[col] + cellStyle.leftPadding() + cellStyle.leftInnerBorderWidth();
-            qreal right = qMax(left, d->columnPositions[col + cell.columnSpan()] - cellStyle.rightPadding() - cellStyle.rightInnerBorderWidth());
-
-            cellArea->setReferenceRect(left,
-                                       right,
-                                       d->rowPositions[qMax(cell.row(), d->startOfArea->row)] + cellStyle.topPadding() + cellStyle.topBorderWidth(),
-                                       rowBottom - cellStyle.bottomPadding() - cellStyle.bottomBorderWidth());
-
-            cellArea->setVirginPage(virginPage());
-            cellArea->setLayoutEnvironmentResctictions(true, true);
-
-            FrameIterator *cellCursor = cursor->frameIterator(col);
-
-            cellArea->layout(cellCursor);
-        }
-        col += cell.columnSpan(); // Skip across column spans.
+    const int row = cursor->row;
+    d->rowPositions[row + 1] = d->rowPositions[row];
+    if (nuke) {
+        nukeRow(cursor);
     }
-    return true;
+    if (row > d->startOfArea->row) {
+        cursor->row--;
+        layoutMergedCellsNotEnding(cursor, d->rowPositions[row]);
+        cursor->row++;
+    }
+    return false;
+}
+
+bool KoTextLayoutTableArea::layoutCellArea(TableIterator *cursor, const QTextTableCell &cell, const KoTableCellStyle &style, qreal top, qreal bottom)
+{
+    auto *area = new KoTextLayoutArea(this, documentLayout());
+    // Replace any partial area from an earlier row in this same table area.
+    auto *&slot = d->cellAreas[cell.row()][cell.column()];
+    delete slot;
+    slot = area;
+
+    const int column = cell.column();
+    const qreal left = d->columnPositions[column] + style.leftPadding() + style.leftInnerBorderWidth();
+    const qreal right = qMax(left, d->columnPositions[column + cell.columnSpan()] - style.rightPadding() - style.rightInnerBorderWidth());
+    area->setReferenceRect(left, right, top, bottom);
+    area->setVirginPage(virginPage());
+    area->setLayoutEnvironmentResctictions(true, true);
+    return area->layout(cursor->frameIterator(column));
+}
+
+void KoTextLayoutTableArea::layoutMergedCellsNotEnding(TableIterator *cursor, qreal rowBottom)
+{
+    // Lay out the merged cells of this row that continue below it.
+    const int row = cursor->row;
+    for (int column = 0; column < d->table->columns();) {
+        const QTextTableCell cell = d->table->cellAt(row, column);
+        if (d->showsCell(cell) && row < d->lastVisibleRow(cell)) {
+            const KoTableCellStyle style = d->cellContentStyle(cell);
+            layoutCellArea(cursor,
+                           cell,
+                           style,
+                           d->rowPositions[qMax(cell.row(), d->startOfArea->row)] + style.topPadding() + style.topBorderWidth(),
+                           rowBottom - style.bottomPadding() - style.bottomBorderWidth());
+        }
+        column += cell.columnSpan();
+    }
 }
 
 void KoTextLayoutTableArea::paint(QPainter *painter, const KoTextDocumentLayout::PaintContext &context)
@@ -1120,10 +1092,7 @@ void KoTextLayoutTableArea::paint(QPainter *painter, const KoTextDocumentLayout:
     if (d->startOfArea == nullptr) // We have not been layouted yet
         return;
 
-    int lastRow = d->endOfArea->row;
-    if (d->lastRowHasSomething == false) {
-        --lastRow;
-    }
+    const int lastRow = d->lastRow();
     if (lastRow < d->startOfArea->row) {
         return; // empty
     }
@@ -1168,20 +1137,14 @@ void KoTextLayoutTableArea::paint(QPainter *painter, const KoTextDocumentLayout:
         }
     };
 
-    QSet<QPair<int, int>> visitedCells;
     // Draw cell backgrounds and contents.
-    for (int row = firstRow; row <= lastRow; ++row) {
-        for (int column = 0; column < d->table->columns(); ++column) {
-            QTextTableCell tableCell = d->table->cellAt(row, column);
-
-            int testRow = (row == firstRow ? tableCell.row() : row);
-            if (d->cellAreas[testRow][column] && !visitedCells.contains(QPair<int, int>(testRow, column))) {
-                cellBackground(tableCell);
-                paintCell(painter, cellContext, tableCell, d->cellAreas[testRow][column]);
-                visitedCells.insert(QPair<int, int>(testRow, column));
-            }
-        }
-    }
+    const auto paintCells = [&](int first, int last) {
+        d->forEachCell(first, last, [&](const QTextTableCell &cell, KoTextLayoutArea *area) {
+            cellBackground(cell);
+            paintCell(painter, cellContext, cell, area);
+        });
+    };
+    paintCells(firstRow, lastRow);
 
     QVector<QLineF> accuBlankBorders;
 
@@ -1191,25 +1154,12 @@ void KoTextLayoutTableArea::paint(QPainter *painter, const KoTextDocumentLayout:
     bool topRow = true;
     for (const auto &run : std::as_const(d->repeated)) {
         painter->translate(0, run.offsetY);
-        for (int row = run.start; row < run.end; ++row) {
-            for (int column = 0; column < d->table->columns(); ++column) {
-                QTextTableCell tableCell = d->table->cellAt(row, column);
-                if (tableCell.row() == row && tableCell.column() == column && d->cellAreas[row][column]) {
-                    cellBackground(tableCell);
-                    paintCell(painter, cellContext, tableCell, d->cellAreas[row][column]);
-                }
-            }
-        }
+        paintCells(run.start, run.end - 1);
         QVector<QLineF> runBlankBorders;
         painter->setRenderHint(QPainter::Antialiasing, true);
-        for (int row = run.start; row < run.end; ++row) {
-            for (int column = 0; column < d->table->columns(); ++column) {
-                QTextTableCell tableCell = d->table->cellAt(row, column);
-                if (tableCell.row() == row && tableCell.column() == column && d->cellAreas[row][column]) {
-                    paintCellBorders(painter, context, tableCell, topRow && row == run.start, lastRow, &runBlankBorders);
-                }
-            }
-        }
+        d->forEachCell(run.start, run.end - 1, [&](const QTextTableCell &cell, const KoTextLayoutArea *) {
+            paintCellBorders(painter, context, cell, topRow && cell.row() == run.start, lastRow, &runBlankBorders);
+        });
         painter->setRenderHint(QPainter::Antialiasing, hasAntialiasing);
         painter->translate(0, -run.offsetY);
         for (auto &line : runBlankBorders) {
@@ -1219,23 +1169,13 @@ void KoTextLayoutTableArea::paint(QPainter *painter, const KoTextDocumentLayout:
         topRow = false;
     }
 
-    // Draw cell borders.
-    topRow = d->repeated.isEmpty() && firstRow != 0; // are we top row in this area
+    // Draw cell borders. Cells starting the area also paint the border above them.
+    topRow = d->repeated.isEmpty() && firstRow != 0;
 
     painter->setRenderHint(QPainter::Antialiasing, true);
-    visitedCells.clear();
-    for (int row = firstRow; row <= lastRow; ++row) {
-        for (int column = 0; column < d->table->columns(); ++column) {
-            QTextTableCell tableCell = d->table->cellAt(row, column);
-
-            int testRow = row == firstRow ? tableCell.row() : row;
-            if (d->cellAreas[testRow][column] && !visitedCells.contains(QPair<int, int>(testRow, column))) {
-                paintCellBorders(painter, context, tableCell, topRow, lastRow, &accuBlankBorders);
-                visitedCells.insert(QPair<int, int>(testRow, column));
-            }
-        }
-        topRow = false;
-    }
+    d->forEachCell(firstRow, lastRow, [&](const QTextTableCell &cell, const KoTextLayoutArea *) {
+        paintCellBorders(painter, context, cell, topRow && cell.row() <= firstRow, lastRow, &accuBlankBorders);
+    });
 
     painter->setRenderHint(QPainter::Antialiasing, hasAntialiasing);
 
@@ -1399,10 +1339,7 @@ QRectF KoTextLayoutTableArea::cellBoundingRect(const QTextTableCell &cell) const
     if (const auto *run = d->repeatedRun(row)) {
         return QRectF(d->columnPositions[column], run->position(row), width, run->position(row + rowSpan) - run->position(row));
     } else {
-        int lastRow = d->endOfArea->row;
-        if (d->lastRowHasSomething == false) {
-            --lastRow;
-        }
+        const int lastRow = d->lastRow();
         if (lastRow < d->startOfArea->row) {
             return QRectF(); // empty
         }

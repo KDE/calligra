@@ -14,6 +14,7 @@
 #include <QVector>
 
 class KoPointedAt;
+class KoTableCellStyle;
 class TableIterator;
 class QTextTableCell;
 class QLineF;
@@ -46,7 +47,11 @@ private:
     void collectBorderThicknesss(int row, qreal &topBorderWidth, qreal &bottomBorderWidth);
     void nukeRow(TableIterator *cursor);
     bool layoutRow(TableIterator *cursor, qreal topBorderWidth, qreal bottomBorderWidth);
-    bool layoutMergedCellsNotEnding(TableIterator *cursor, qreal topBorderWidth, qreal bottomBorderWidth, qreal rowBottom);
+    /// Give up on the current row so that it starts the next area.
+    bool abandonRow(TableIterator *cursor, bool nuke);
+    /// Lay out the cell's content between @p top and @p bottom; returns whether it all fitted.
+    bool layoutCellArea(TableIterator *cursor, const QTextTableCell &cell, const KoTableCellStyle &style, qreal top, qreal bottom);
+    void layoutMergedCellsNotEnding(TableIterator *cursor, qreal rowBottom);
     QRectF cellBoundingRect(const QTextTableCell &cell) const;
     void paintCell(QPainter *painter, const KoTextDocumentLayout::PaintContext &context, const QTextTableCell &tableCell, KoTextLayoutArea *frameArea);
     void paintCellBorders(QPainter *painter,

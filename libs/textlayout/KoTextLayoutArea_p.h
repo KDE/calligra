@@ -122,6 +122,22 @@ public:
     KoTextLayoutEndNotesArea *endNotesArea;
     QList<KoTextLayoutArea *> generatedDocAreas;
 
+    /// Footnote bookkeeping, saved to undo content that moves to the next area
+    struct NoteState {
+        QList<KoTextLayoutNoteArea *> areas;
+        QList<KoTextLayoutNoteArea *> pendingAreas;
+        QList<QTextFrame *> frames;
+        QList<QTextFrame *> pendingFrames;
+        qreal height = 0;
+        qreal pendingHeight = 0;
+        int autoCount = 0;
+        KoInlineNote *continuedToNext = nullptr;
+        FrameIterator *cursorToNext = nullptr;
+    };
+    NoteState saveNotes() const;
+    /// Restore @p state, deleting what was created since
+    void restoreNotes(const NoteState &state);
+
     /// utility method to restart layout of a block
     QTextLine restartLayout(QTextBlock &block, int lineTextStartOfLastKeep);
     /// utility method to store remaining layout of a split block
