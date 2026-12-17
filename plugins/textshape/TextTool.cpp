@@ -11,6 +11,7 @@
  */
 
 #include "TextTool.h"
+#include "TableTool.h"
 
 #include "FontFamilyAction.h"
 #include "FontSizeAction.h"
@@ -186,6 +187,7 @@ TextTool::TextTool(KoCanvasBase *canvas)
             addAction(QString("apply_%1").arg(factory->id()), a);
         }
     }
+    m_popupActions = list;
     setPopupActionList(list);
 
     connect(canvas->shapeManager()->selection(), &KoSelection::selectionChanged, this, &TextTool::shapeAddedToCanvas);
@@ -412,32 +414,32 @@ void TextTool::createActions()
         action->setToolTip(i18n("Insert a table into the document."));
         connect(action, &QAction::triggered, this, &TextTool::insertTable);
 
-        action = new QAction(koIcon("edit-table-insert-row-above"), i18n("Row Above"), this);
+        action = new QAction(koIcon("edit-table-insert-row-above"), i18nc("@action", "Insert Row Above"), this);
         action->setToolTip(i18n("Insert Row Above"));
         addAction("insert_tablerow_above", action);
         connect(action, &QAction::triggered, this, &TextTool::insertTableRowAbove);
 
-        action = new QAction(koIcon("edit-table-insert-row-below"), i18n("Row Below"), this);
+        action = new QAction(koIcon("edit-table-insert-row-below"), i18nc("@action", "Insert Row Below"), this);
         action->setToolTip(i18n("Insert Row Below"));
         addAction("insert_tablerow_below", action);
         connect(action, &QAction::triggered, this, &TextTool::insertTableRowBelow);
 
-        action = new QAction(koIcon("edit-table-insert-column-left"), i18n("Column Left"), this);
+        action = new QAction(koIcon("edit-table-insert-column-left"), i18nc("@action", "Insert Column Left"), this);
         action->setToolTip(i18n("Insert Column Left"));
         addAction("insert_tablecolumn_left", action);
         connect(action, &QAction::triggered, this, &TextTool::insertTableColumnLeft);
 
-        action = new QAction(koIcon("edit-table-insert-column-right"), i18n("Column Right"), this);
+        action = new QAction(koIcon("edit-table-insert-column-right"), i18nc("@action", "Insert Column Right"), this);
         action->setToolTip(i18n("Insert Column Right"));
         addAction("insert_tablecolumn_right", action);
         connect(action, &QAction::triggered, this, &TextTool::insertTableColumnRight);
 
-        action = new QAction(koIcon("edit-table-delete-column"), i18n("Column"), this);
+        action = new QAction(koIcon("edit-table-delete-column"), i18nc("@action", "Delete Column"), this);
         action->setToolTip(i18n("Delete Column"));
         addAction("delete_tablecolumn", action);
         connect(action, &QAction::triggered, this, &TextTool::deleteTableColumn);
 
-        action = new QAction(koIcon("edit-table-delete-row"), i18n("Row"), this);
+        action = new QAction(koIcon("edit-table-delete-row"), i18nc("@action", "Delete Row"), this);
         action->setToolTip(i18n("Delete Row"));
         addAction("delete_tablerow", action);
         connect(action, &QAction::triggered, this, &TextTool::deleteTableRow);
@@ -449,6 +451,18 @@ void TextTool::createActions()
         action = new QAction(koIcon("edit-table-cell-split"), i18n("Split Cells"), this);
         addAction("split_tablecells", action);
         connect(action, &QAction::triggered, this, &TextTool::splitTableCells);
+
+        auto *separator = new QAction(this);
+        separator->setSeparator(true);
+        m_tablePopupActions = {separator,
+                               this->action("insert_tablerow_above"),
+                               this->action("insert_tablerow_below"),
+                               this->action("insert_tablecolumn_left"),
+                               this->action("insert_tablecolumn_right"),
+                               this->action("delete_tablerow"),
+                               this->action("delete_tablecolumn"),
+                               this->action("merge_tablecells"),
+                               this->action("split_tablecells")};
 
         action = new QAction(koIcon("borderpainter"), "", this);
         action->setToolTip(i18n("Select a border style and paint that style onto a table"));
@@ -1983,6 +1997,7 @@ void TextTool::updateActions()
         action("merge_tablecells")->setEnabled(hasTable && notInAnnotation);
         action("split_tablecells")->setEnabled(hasTable && notInAnnotation);
         action("activate_borderpainter")->setEnabled(hasTable && notInAnnotation);
+        setPopupActionList(hasTable && notInAnnotation ? m_popupActions + m_tablePopupActions : m_popupActions);
     }
     action("insert_annotation")->setEnabled(notInAnnotation);
 
@@ -2250,8 +2265,12 @@ QList<QPointer<QWidget>> TextTool::createOptionWidgets()
     bool useAdvancedText =
         !(canvas()->resourceManager()->intResource(KoCanvasResourceManager::ApplicationSpeciality) & KoCanvasResourceManager::NoAdvancedText);
     if (useAdvancedText) {
-        stw->setWindowTitle(i18n("Table"));
-        widgets.append(stw);
+        if (TableToolFactory::isUsedIn(qApp->applicationName())) {
+            delete stw;
+        } else {
+            stw->setWindowTitle(i18n("Table"));
+            widgets.append(stw);
+        }
         siw->setWindowTitle(i18n("Insert"));
         widgets.append(siw);
     }

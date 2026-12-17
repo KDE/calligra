@@ -6,6 +6,7 @@
 #include "TextPlugin.h"
 #include "ReferencesToolFactory.h"
 #include "ReviewToolFactory.h"
+#include "TableTool.h"
 #include "TextToolFactory.h"
 #ifdef CREATE_TEXTDOCUMENT_INSPECTOR
 #include "TextDocumentInspectionDockerFactory.h"
@@ -31,6 +32,7 @@ TextPlugin::TextPlugin(QObject *parent, const QVariantList &)
     KoToolRegistry::instance()->add(new TextToolFactory());
     KoToolRegistry::instance()->add(new ReviewToolFactory());
     KoToolRegistry::instance()->add(new ReferencesToolFactory());
+    KoToolRegistry::instance()->add(new TableToolFactory());
     KoShapeRegistry::instance()->add(new TextShapeFactory());
     KoShapeRegistry::instance()->add(new AnnotationTextShapeFactory());
 

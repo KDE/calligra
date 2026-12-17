@@ -22,6 +22,7 @@
 #include <KoSelection.h>
 #include <KoShape.h>
 #include <KoShapeManager.h>
+#include <KoText.h>
 #include <KoToolManager.h>
 #include <KoUnit.h>
 
@@ -29,6 +30,9 @@
 #include <QAction>
 #include <QGridLayout>
 #include <QScrollBar>
+#include <QTextCursor>
+#include <QTextDocument>
+#include <QTextTable>
 #include <QTimer>
 
 KWGui::KWGui(const QString &viewMode, KWView *parent)
@@ -69,6 +73,35 @@ KWGui::KWGui(const QString &viewMode, KWView *parent)
         QDockWidget *modeBox = m_view->mainWindow()->createDockWidget(&modeBoxFactory);
         m_view->mainWindow()->dockerManager()->removeToolOptionsDocker();
         dynamic_cast<KoCanvasObserverBase *>(modeBox)->setObservedCanvas(m_canvas);
+
+        // Offer the table tool only while the text cursor is in a table.
+        const auto updateTableTool = [this, modeBox] {
+            const QString tableTool = QStringLiteral("TextTableTool_ID");
+            auto *resources = m_canvas->resourceManager();
+            auto *document = static_cast<QTextDocument *>(resources->resource(KoText::CurrentTextDocument).value<void *>());
+            bool inTable = false;
+            if (document && resources->hasResource(KoText::CurrentTextPosition)) {
+                QTextCursor cursor(document);
+                cursor.setPosition(qBound(0, resources->intResource(KoText::CurrentTextPosition), document->characterCount() - 1));
+                inTable = cursor.currentTable();
+            }
+            auto *manager = KoToolManager::instance();
+            if (!inTable && manager->activeCanvasController() == m_canvasController && manager->activeToolId() == tableTool) {
+                manager->switchToolRequested(QStringLiteral("TextToolFactory_ID"));
+            }
+            KoModeBoxFactory::setToolVisible(modeBox, tableTool, inTable);
+        };
+        connect(
+            m_canvas->resourceManager(),
+            &KoCanvasResourceManager::canvasResourceChanged,
+            this,
+            [updateTableTool](int key) {
+                if (key == KoText::CurrentTextPosition || key == KoText::CurrentTextDocument) {
+                    updateTableTool();
+                }
+            },
+            Qt::QueuedConnection);
+        updateTableTool();
     }
 
     gridLayout->addWidget(m_horizontalRuler->tabChooser(), 0, 0);

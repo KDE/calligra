@@ -248,7 +248,6 @@ private Q_SLOTS:
     /// split previous merged table cells
     void splitTableCells();
     /// format the table border (enter table pen mode)
-    void setTableBorderData(const KoBorder::BorderData &data);
     /// shows a dialog to alter the paragraph properties
     void formatParagraph();
     /// select all text in the current document.
@@ -314,6 +313,7 @@ private Q_SLOTS:
     void updateActions();
 
 protected Q_SLOTS:
+    void setTableBorderData(const KoBorder::BorderData &data);
     /// returns the focus to canvas when styles are selected in the optionDocker
     void returnFocusToCanvas();
 
@@ -357,6 +357,8 @@ private:
     QTimer m_caretTimer;
     bool m_caretTimerState;
     QAction *m_actionPasteAsText;
+    QList<QAction *> m_popupActions;
+    QList<QAction *> m_tablePopupActions;
     QAction *m_actionFormatBold;
     QAction *m_actionFormatItalic;
     QAction *m_actionFormatUnderline;

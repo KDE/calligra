@@ -45,6 +45,7 @@ set ( textshape_SRCS
 
     ReferencesTool.cpp
     ReferencesToolFactory.cpp
+    TableTool.cpp
 
 #    dialogs/StylesWidget.cpp
 #    dialogs/SpecialButton.cpp
@@ -54,6 +55,7 @@ set ( textshape_SRCS
     dialogs/SimpleCharacterWidget.cpp
     dialogs/SimpleParagraphWidget.cpp
     dialogs/SimpleTableWidget.cpp
+    dialogs/TableLayoutWidget.cpp
     dialogs/SimpleInsertWidget.cpp
     dialogs/LinkInsertionDialog.cpp
     dialogs/SimpleTableOfContentsWidget.cpp
