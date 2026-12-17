@@ -513,7 +513,8 @@ void KoTableStyle::loadOdfProperties(KoStyleStack &styleStack)
     }
 
     if (styleStack.hasProperty(KoXmlNS::style, "may-break-between-rows")) {
-        setMayBreakBetweenRows(styleStack.property(KoXmlNS::style, "may-break-between-rows") == "true");
+        const auto value = styleStack.property(KoXmlNS::style, "may-break-between-rows");
+        setMayBreakBetweenRows(value == "true" || value == "1");
     }
 
     if (styleStack.hasProperty(KoXmlNS::style, "page-number")) {
