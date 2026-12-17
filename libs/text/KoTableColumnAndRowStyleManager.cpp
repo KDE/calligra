@@ -59,6 +59,28 @@ KoTableColumnAndRowStyleManager KoTableColumnAndRowStyleManager::getManager(QTex
     }
 }
 
+bool KoTableColumnAndRowStyleManager::isProtected(const QTextTable *table)
+{
+    return table->format().boolProperty(KoTableStyle::TableIsProtected);
+}
+
+bool KoTableColumnAndRowStyleManager::isProtected(const QTextTable *table, const QTextTableCell &cell)
+{
+    const QTextCharFormat format = cell.format();
+    if (format.boolProperty(KoTableCellStyle::CellIsProtected)) {
+        return true;
+    }
+    if (!isProtected(table)) {
+        return false;
+    }
+    // In a protected table, cells stay protected unless their style says otherwise (style:cell-protect).
+    if (!format.hasProperty(KoTableCellStyle::CellProtection)) {
+        return true;
+    }
+    const auto protection = static_cast<KoTableCellStyle::CellProtectionFlag>(format.intProperty(KoTableCellStyle::CellProtection));
+    return protection != KoTableCellStyle::NoProtection && protection != KoTableCellStyle::FormulaHidden;
+}
+
 QTextTable *KoTableColumnAndRowStyleManager::subTable(const QTextTableCell &cell)
 {
     if (!cell.isValid()) {

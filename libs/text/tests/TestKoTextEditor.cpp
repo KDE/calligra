@@ -360,6 +360,52 @@ void TestKoTextEditor::testSplitTableCell()
     QCOMPARE(table->cellAt(1, 0).columnSpan(), 2);
 }
 
+void TestKoTextEditor::testTableProtection()
+{
+    TestDocument doc;
+    auto *editor = doc.textEditor();
+    editor->insertTable(2, 2);
+    auto *table = editor->currentTable();
+    QVERIFY(table);
+    KUndo2QStack *undoStack = KoTextDocument(doc.m_document).undoStack();
+    const auto typeIn = [&](int row, int column) {
+        const QTextTableCell cell = table->cellAt(row, column);
+        editor->setPosition(cell.firstPosition());
+        editor->insertText(QStringLiteral("x"));
+        return table->cellAt(row, column).lastPosition() > table->cellAt(row, column).firstPosition();
+    };
+
+    // A protected cell rejects text and keeps its row from being deleted.
+    editor->setPosition(table->cellAt(0, 0).firstPosition());
+    editor->setTableCellsProtected(true);
+    QVERIFY(!typeIn(0, 0));
+    QVERIFY(typeIn(0, 1));
+    editor->deleteTableRow();
+    QCOMPARE(table->rows(), 2);
+    editor->setPosition(table->cellAt(0, 0).firstPosition());
+    editor->setTableCellsProtected(false);
+    QVERIFY(typeIn(0, 0));
+
+    // A protected table locks its structure and, by default, its cells.
+    QTextTableFormat format = table->format();
+    format.setProperty(KoTableStyle::TableIsProtected, true);
+    const_cast<QTextTable *>(table)->setFormat(format);
+    QVERIFY(!typeIn(1, 0));
+    editor->insertTableRowBelow();
+    editor->mergeTableCells();
+    editor->setTableHeadingRows(1);
+    QCOMPARE(table->rows(), 2);
+    QCOMPARE(table->format().intProperty(KoTableStyle::NumberHeadingRows), 0);
+
+    // Unprotecting a cell in a protected table opts it out.
+    editor->setPosition(table->cellAt(1, 0).firstPosition());
+    editor->setTableCellsProtected(false);
+    QVERIFY(typeIn(1, 0));
+    undoStack->undo();
+    undoStack->undo();
+    QVERIFY(!typeIn(1, 0));
+}
+
 void TestKoTextEditor::testRenameSectionAnnihilation()
 {
     TestDocument doc;

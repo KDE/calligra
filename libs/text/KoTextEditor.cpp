@@ -404,6 +404,10 @@ void KoTextEditor::recursivelyVisitSelection(QTextFrame::iterator it, KoTextVisi
                     int selectionColumnSpan;
                     if (!cell1.isValid() || !cell2.isValid()) {
                         // entire table
+                        if (KoTableColumnAndRowStyleManager::isProtected(table)) {
+                            visitor.nonVisit();
+                            return;
+                        }
                         visitor.visitTable(table, KoTextVisitor::Entirely);
                         selectionRow = selectionColumn = 0;
                         selectionRowSpan = table->rows();
@@ -416,7 +420,7 @@ void KoTextEditor::recursivelyVisitSelection(QTextFrame::iterator it, KoTextVisi
                     for (int r = selectionRow; r < selectionRow + selectionRowSpan; r++) {
                         for (int c = selectionColumn; c < selectionColumn + selectionColumnSpan; c++) {
                             QTextTableCell cell = table->cellAt(r, c);
-                            if (!cell.format().boolProperty(KoTableCellStyle::CellIsProtected)) {
+                            if (!KoTableColumnAndRowStyleManager::isProtected(table, cell)) {
                                 visitor.visitTableCell(&cell, KoTextVisitor::Partly);
                                 recursivelyVisitSelection(cell.begin(), visitor);
                             } else {
@@ -430,7 +434,7 @@ void KoTextEditor::recursivelyVisitSelection(QTextFrame::iterator it, KoTextVisi
                 } else {
                     visitor.visitTable(table, KoTextVisitor::Partly);
                     // And the selection is simple
-                    if (!cell1.format().boolProperty(KoTableCellStyle::CellIsProtected)) {
+                    if (!KoTableColumnAndRowStyleManager::isProtected(table, cell1)) {
                         visitor.visitTableCell(&cell1, KoTextVisitor::Entirely);
                         recursivelyVisitSelection(cell1.begin(), visitor);
                     } else {
@@ -899,6 +903,39 @@ bool KoTextEditor::isEditProtected(bool useCached) const
     return visitor.abortVisiting();
 }
 
+namespace
+{
+// The cells under the caret, as columns (x) and rows (y).
+QRect selectedTableCells(const QTextCursor &caret, const QTextTable *table)
+{
+    if (caret.hasComplexSelection()) {
+        int row, rowCount, column, columnCount;
+        caret.selectedTableCells(&row, &rowCount, &column, &columnCount);
+        return {column, row, columnCount, rowCount};
+    }
+    QRect cells;
+    for (const int position : {caret.anchor(), caret.position()}) {
+        const QTextTableCell cell = table->cellAt(position);
+        if (cell.isValid()) {
+            cells |= QRect(cell.column(), cell.row(), cell.columnSpan(), cell.rowSpan());
+        }
+    }
+    return cells;
+}
+
+bool hasProtectedCell(const QTextTable *table, const QRect &cells)
+{
+    for (int row = cells.top(); row <= cells.bottom(); ++row) {
+        for (int column = cells.left(); column <= cells.right(); ++column) {
+            if (KoTableColumnAndRowStyleManager::isProtected(table, table->cellAt(row, column))) {
+                return true;
+            }
+        }
+    }
+    return false;
+}
+}
+
 void KoTextEditor::insertTable(int rows, int columns)
 {
     if (isEditProtected() || rows <= 0 || columns <= 0) {
@@ -988,72 +1025,56 @@ void KoTextEditor::insertTable(int rows, int columns)
 
 void KoTextEditor::insertTableRowAbove()
 {
-    if (isEditProtected()) {
-        return;
-    }
-
     QTextTable *table = d->caret.currentTable();
-    if (table) {
+    if (table && !isEditProtected() && !KoTableColumnAndRowStyleManager::isProtected(table)) {
         addCommand(std::make_unique<InsertTableRowCommand>(this, table, false));
     }
 }
 
 void KoTextEditor::insertTableRowBelow()
 {
-    if (isEditProtected()) {
-        return;
-    }
-
     QTextTable *table = d->caret.currentTable();
-    if (table) {
+    if (table && !isEditProtected() && !KoTableColumnAndRowStyleManager::isProtected(table)) {
         addCommand(std::make_unique<InsertTableRowCommand>(this, table, true));
     }
 }
 
 void KoTextEditor::insertTableColumnLeft()
 {
-    if (isEditProtected()) {
-        return;
-    }
-
     QTextTable *table = d->caret.currentTable();
-    if (table) {
+    if (table && !isEditProtected() && !KoTableColumnAndRowStyleManager::isProtected(table)) {
         addCommand(std::make_unique<InsertTableColumnCommand>(this, table, false));
     }
 }
 
 void KoTextEditor::insertTableColumnRight()
 {
-    if (isEditProtected()) {
-        return;
-    }
-
     QTextTable *table = d->caret.currentTable();
-    if (table) {
+    if (table && !isEditProtected() && !KoTableColumnAndRowStyleManager::isProtected(table)) {
         addCommand(std::make_unique<InsertTableColumnCommand>(this, table, true));
     }
 }
 
 void KoTextEditor::deleteTableColumn()
 {
-    if (isEditProtected()) {
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
         return;
     }
-
-    QTextTable *table = d->caret.currentTable();
-    if (table) {
+    const QRect cells = selectedTableCells(d->caret, table);
+    if (!hasProtectedCell(table, QRect(cells.left(), 0, cells.width(), table->rows()))) {
         addCommand(std::make_unique<DeleteTableColumnCommand>(this, table));
     }
 }
 
 void KoTextEditor::deleteTableRow()
 {
-    if (isEditProtected()) {
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
         return;
     }
-
-    QTextTable *table = d->caret.currentTable();
-    if (table) {
+    const QRect cells = selectedTableCells(d->caret, table);
+    if (!hasProtectedCell(table, QRect(0, cells.top(), table->columns(), cells.height()))) {
         addCommand(std::make_unique<DeleteTableRowCommand>(this, table));
     }
 }
@@ -1064,14 +1085,13 @@ void KoTextEditor::mergeTableCells()
         return;
     }
 
-    d->updateState(KoTextEditor::Private::Custom, kundo2_i18n("Merge Cells"));
-
     QTextTable *table = d->caret.currentTable();
-
-    if (table) {
-        table->mergeCells(d->caret);
+    if (!table || KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
     }
 
+    d->updateState(KoTextEditor::Private::Custom, kundo2_i18n("Merge Cells"));
+    table->mergeCells(d->caret);
     d->updateState(KoTextEditor::Private::NoOp);
 }
 
@@ -1082,7 +1102,7 @@ void KoTextEditor::splitTableCells()
     }
 
     QTextTable *table = d->caret.currentTable();
-    if (!table) {
+    if (!table || KoTableColumnAndRowStyleManager::isProtected(table)) {
         return;
     }
 
@@ -1103,12 +1123,18 @@ void KoTextEditor::splitTableCells()
 
 void KoTextEditor::adjustTableColumnWidth(QTextTable *table, int column, qreal width, KUndo2Command *parentCommand)
 {
+    if (KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
     auto cmd = std::make_unique<ResizeTableCommand>(table, true, column, width, parentCommand);
     addCommand(std::move(cmd));
 }
 
 void KoTextEditor::adjustTableRowHeight(QTextTable *table, int column, qreal height, KUndo2Command *parentCommand)
 {
+    if (KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
     auto cmd = std::make_unique<ResizeTableCommand>(table, false, column, height, parentCommand);
     addCommand(std::move(cmd));
 }
@@ -1175,7 +1201,7 @@ private:
 void KoTextEditor::setTableHeadingRows(int rows)
 {
     QTextTable *table = d->caret.currentTable();
-    if (!table || isEditProtected()) {
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
         return;
     }
     rows = std::clamp(rows, 0, table->rows());
@@ -1204,7 +1230,7 @@ void KoTextEditor::setTableHeadingRows(int rows)
 void KoTextEditor::setTableMayBreakBetweenRows(bool mayBreak)
 {
     QTextTable *table = d->caret.currentTable();
-    if (!table || isEditProtected()) {
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
         return;
     }
     d->updateState(KoTextEditor::Private::Custom, kundo2_i18nc("Table undo action", "Allow Table to Split"));
@@ -1219,24 +1245,54 @@ void KoTextEditor::setTableMayBreakBetweenRows(bool mayBreak)
 void KoTextEditor::setTableRowsKeepTogether(bool keepTogether)
 {
     QTextTable *table = d->caret.currentTable();
-    if (!table || isEditProtected()) {
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
         return;
     }
-    int firstRow = table->cellAt(d->caret.position()).row();
-    int rowCount = 1;
-    if (d->caret.hasComplexSelection()) {
-        int firstColumn, columnCount;
-        d->caret.selectedTableCells(&firstRow, &rowCount, &firstColumn, &columnCount);
-    } else if (d->caret.hasSelection()) {
-        const int anchorRow = table->cellAt(d->caret.anchor()).row();
-        rowCount = std::abs(anchorRow - firstRow) + 1;
-        firstRow = std::min(firstRow, anchorRow);
+    const QRect cells = selectedTableCells(d->caret, table);
+    addCommand(std::make_unique<RowsKeepTogetherCommand>(table, cells.top(), cells.height(), keepTogether));
+}
+
+void KoTextEditor::setTableCellsProtected(bool isProtected)
+{
+    // Not guarded by isEditProtected(): unprotecting must work on protected cells.
+    QTextTable *table = d->caret.currentTable();
+    if (!table) {
+        return;
     }
-    addCommand(std::make_unique<RowsKeepTogetherCommand>(table, firstRow, rowCount, keepTogether));
+    const QRect cells = selectedTableCells(d->caret, table);
+    const bool tableProtected = KoTableColumnAndRowStyleManager::isProtected(table);
+
+    d->updateState(KoTextEditor::Private::Custom,
+                   isProtected ? kundo2_i18nc("Table undo action", "Protect Cells") : kundo2_i18nc("Table undo action", "Unprotect Cells"));
+    d->caret.beginEditBlock();
+    for (int row = cells.top(); row <= cells.bottom(); ++row) {
+        for (int column = cells.left(); column <= cells.right(); ++column) {
+            QTextTableCell cell = table->cellAt(row, column);
+            if (cell.row() != row || cell.column() != column) {
+                continue;
+            }
+            QTextCharFormat format = cell.format();
+            if (isProtected) {
+                format.setProperty(KoTableCellStyle::CellIsProtected, true);
+            } else {
+                format.clearProperty(KoTableCellStyle::CellIsProtected);
+                if (tableProtected) {
+                    format.setProperty(KoTableCellStyle::CellProtection, KoTableCellStyle::NoProtection);
+                }
+            }
+            cell.setFormat(format);
+        }
+    }
+    d->caret.endEditBlock();
+    d->updateState(KoTextEditor::Private::NoOp);
+    d->editProtectionCached = false;
 }
 
 void KoTextEditor::adjustTableWidth(QTextTable *table, qreal dLeft, qreal dRight)
 {
+    if (KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
     d->updateState(KoTextEditor::Private::Custom, kundo2_i18n("Adjust Table Width"));
     d->caret.beginEditBlock();
     QTextTableFormat fmt = table->format();
@@ -1253,6 +1309,9 @@ void KoTextEditor::adjustTableWidth(QTextTable *table, qreal dLeft, qreal dRight
 
 void KoTextEditor::setTableBorderData(QTextTable *table, int row, int column, KoBorder::BorderSide cellSide, const KoBorder::BorderData &data)
 {
+    if (KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
     d->updateState(KoTextEditor::Private::Custom, kundo2_i18n("Change Border Formatting"));
     d->caret.beginEditBlock();
     QTextTableCell cell = table->cellAt(row, column);

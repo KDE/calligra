@@ -68,6 +68,10 @@ public:
 
     // A subtable fills its containing cell only while it is the cell's sole content.
     static QTextTable *subTable(const QTextTableCell &cell);
+    /// Whether the table's structure is protected (table:protected).
+    static bool isProtected(const QTextTable *table);
+    /// Whether the cell's content is protected, by itself or by its protected table.
+    static bool isProtected(const QTextTable *table, const QTextTableCell &cell);
 
     static void restoreCoveredCells(QTextTable *table, const QRect &splitRange);
 

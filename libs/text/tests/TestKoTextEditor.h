@@ -28,6 +28,7 @@ private Q_SLOTS:
     void testInsertVariableUndo();
     void testTablePageFlowUndo();
     void testSplitTableCell();
+    void testTableProtection();
     void testRenameSectionAnnihilation();
 
     // Section tests

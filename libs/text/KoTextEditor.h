@@ -415,6 +415,9 @@ public:
     /// Keep the rows under the cursor on one page.
     void setTableRowsKeepTogether(bool keepTogether);
 
+    /// Protect or unprotect the table cells under the cursor against edits.
+    void setTableCellsProtected(bool isProtected);
+
     /**
      * Sets the border formatting of a side in a table cell.
      * @param table is the table to be adjusted.

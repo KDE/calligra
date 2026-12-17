@@ -1265,7 +1265,8 @@ void KoTextLoader::loadTable(const KoXmlElement &tableElem, QTextCursor &cursor)
         currentBlock = cursor.block();
     }
 
-    if (tableElem.attributeNS(KoXmlNS::table, "protected", "false") == "true") {
+    const QString isProtected = tableElem.attributeNS(KoXmlNS::table, "protected", "false");
+    if (isProtected == "true" || isProtected == "1") {
         tableFormat.setProperty(KoTableStyle::TableIsProtected, true);
     }
     const QString isSubTable = tableElem.attributeNS(KoXmlNS::table, "is-sub-table", "false");
@@ -1581,7 +1582,8 @@ void KoTextLoader::loadTableCell(const KoXmlElement &rowTag, QTextTable *tbl, QV
 
         QTextTableCellFormat cellFormat = cell.format().toTableCellFormat();
 
-        if (rowTag.attributeNS(KoXmlNS::table, "protected", "false") == "true") {
+        const QString cellProtected = rowTag.attributeNS(KoXmlNS::table, "protected", "false");
+        if (cellProtected == "true" || cellProtected == "1") {
             cellFormat.setProperty(KoTableCellStyle::CellIsProtected, true);
         }
 
