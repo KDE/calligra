@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ArtisticTextShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2009-04-22 00:13+0530\n"
 "Last-Translator: Sangeeta Kumari <sangeeta09@gmail.com>\n"
 "Language-Team: Maithili <maithili.sf.net>\n"
@@ -40,92 +40,92 @@ msgstr ""
 msgid "Artistic Text"
 msgstr ""
 
-#: ArtisticTextTool.cpp:72
+#: ArtisticTextTool.cpp:73
 #, kde-format
 msgid "Detach Path"
 msgstr ""
 
-#: ArtisticTextTool.cpp:77
+#: ArtisticTextTool.cpp:78
 #, kde-format
 msgid "Convert to Path"
 msgstr ""
 
-#: ArtisticTextTool.cpp:82
+#: ArtisticTextTool.cpp:83
 #, kde-format
 msgid "Bold text"
 msgstr ""
 
-#: ArtisticTextTool.cpp:87
+#: ArtisticTextTool.cpp:88
 #, kde-format
 msgid "Italic text"
 msgstr ""
 
-#: ArtisticTextTool.cpp:92
+#: ArtisticTextTool.cpp:93
 #, kde-format
 msgid "Superscript"
 msgstr ""
 
-#: ArtisticTextTool.cpp:97
+#: ArtisticTextTool.cpp:98
 #, kde-format
 msgid "Subscript"
 msgstr ""
 
-#: ArtisticTextTool.cpp:102
+#: ArtisticTextTool.cpp:103
 #, kde-format
 msgid "Anchor at Start"
 msgstr ""
 
-#: ArtisticTextTool.cpp:107
+#: ArtisticTextTool.cpp:108
 #, kde-format
 msgid "Anchor at Middle"
 msgstr ""
 
-#: ArtisticTextTool.cpp:112
+#: ArtisticTextTool.cpp:113
 #, kde-format
 msgid "Anchor at End"
 msgstr ""
 
-#: ArtisticTextTool.cpp:303
+#: ArtisticTextTool.cpp:304
 #, kde-format
 msgid "Click to change cursor position."
 msgstr ""
 
-#: ArtisticTextTool.cpp:305
+#: ArtisticTextTool.cpp:306
 #, kde-format
 msgid "Click to select text shape."
 msgstr ""
 
-#: ArtisticTextTool.cpp:308
+#: ArtisticTextTool.cpp:309
 #, kde-format
 msgid "Double click to put text on path."
 msgstr ""
 
-#: ArtisticTextTool.cpp:311
+#: ArtisticTextTool.cpp:312
 #, kde-format
 msgid "Drag handle to change start offset."
 msgstr ""
 
-#: ArtisticTextTool.cpp:315
+#: ArtisticTextTool.cpp:316
 #, kde-format
 msgid "Press escape to finish editing."
 msgstr ""
 
-#: ArtisticTextTool.cpp:494
+#: ArtisticTextTool.cpp:495
 #, kde-format
 msgid "Press return to finish editing."
 msgstr ""
 
-#: ArtisticTextTool.cpp:588
+#: ArtisticTextTool.cpp:590
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr ""
 
-#: ArtisticTextTool.cpp:601
+#: ArtisticTextTool.cpp:603
 #, kde-format
 msgid "Text Properties"
 msgstr ""
 
-#: ArtisticTextTool.cpp:610
+#: ArtisticTextTool.cpp:612
 #, kde-format
 msgid "Text On Path"
 msgstr ""

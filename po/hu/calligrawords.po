@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KOffice 1.4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-11-07 21:24+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -341,12 +341,12 @@ msgstr "Oszlopok:"
 msgid "Column spacing:"
 msgstr "Oszloptávolság:"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
 msgid "frameset"
 msgstr "keretcsoport"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, kde-format
 msgid "No framesets in document"
 msgstr "A dokumentumban nincs keretcsoport"
@@ -543,22 +543,22 @@ msgstr "Stílus"
 msgid "Clone"
 msgstr "Klónozás"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, kde-format
 msgid "Delete"
 msgstr "Törlés"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr "Oldalstílus megváltoztatása"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, kde-format
 msgid "Clone Page Style"
 msgstr "Oldalstílus klónozása"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr "Új oldalstílus hozzáadása ezzel a névvel:"
@@ -655,7 +655,7 @@ msgid "Page Size && Margins"
 msgstr "Oldalméret és margók"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, kde-format
 msgid "Create"
 msgstr "Létrehozás"
@@ -679,11 +679,6 @@ msgstr "Oldal #"
 #, kde-format
 msgid "Section"
 msgstr "Szakasz"
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr "RDF"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -1359,37 +1354,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Kiszel Kristóf,Úr Balázs"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, kde-format
 msgid "Copy"
 msgstr "Másolás"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Standard"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, kde-format
 msgid "Document Title"
 msgstr "Dokumentumcím"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, kde-format
 msgid "Head 1"
 msgstr "Fejléc 1"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 2"
 msgstr "Fejléc 2"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 3"
 msgstr "Fejléc 3"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
 msgstr "Felsorolásjeles lista"
@@ -1399,19 +1394,19 @@ msgstr "Felsorolásjeles lista"
 msgid "Tools"
 msgstr "Eszközök"
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr "Érvénytelen OASIS OpenDocument-fájl. Nem található office:body címke."
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr ""
 "Érvénytelen OASIS OpenDocument-fájl. Egy címke sincs az office:body címkén "
 "belül."
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
@@ -1419,18 +1414,18 @@ msgid ""
 msgstr ""
 "Ez nem szöveges dokumentum, hanem: %1. Más alkalmazással kell megnyitni."
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, kde-format
 msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Standard"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr "A szükséges szöveges komponens nem található. A Words kilép"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr "Telepítési hiba"
@@ -1500,32 +1495,32 @@ msgstr "Egérmutató: X:Y"
 msgid "Zoom Controller"
 msgstr "Nagyításvezérlő"
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Kilépés a teljes képernyős módból"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Alakzattulajdonságok…"
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Az alakzat viselkedésének módosítása"
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Sablon létrehozása dokumentumból…"
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "A dokumentum elmentése később felhasználható sablonként"
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1534,17 +1529,17 @@ msgstr ""
 "A dokumentum sablonként való elmentése nem sikerült.<br><br>A létrejött "
 "sablont új dokumentumok kiindulási mintájának lehet használni."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Formázókarakterek megjelenítése"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "A nem nyomtatható karakterek megjelenítésének ki- és bekapcsolása"
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1555,17 +1550,17 @@ msgstr ""
 ">Ha ez be van jelölve, a Words megjeleníti a tabulátorokat, szóközöket, "
 "sorvége jeleket és a többi nem nyomtatható karaktert."
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Mezőárnyékolók megjelenítése"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "A mezők árnyékolt hátterének átváltása"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1574,17 +1569,17 @@ msgstr ""
 "A mezők (változók, stb.) megjelenésének váltása a hátterük kontrasztos "
 "színnel való rajzolásával."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Szövegalakzat szegélyeinek megjelenítése"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "A szegélyek megjelenítésének ki- és bekapcsolása"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1595,17 +1590,17 @@ msgstr ""
 "jelennek lesznek kinyomtatva, tehát ez a beállítás csak a papír alakjának "
 "megjelenítését szolgálja."
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Táblázatszegélyek megjelenítése"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Táblázatszegélyek megjelenítésének bekapcsolása"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1615,17 +1610,17 @@ msgstr ""
 "van, a Words egy vékony szürke vonalként jeleníti meg a láthatatlan "
 "táblázatszegélyeket."
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Szakaszhatárok megjelenítése"
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Szakaszhatárok megjelenítésének be/kikapcsolása"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1634,17 +1629,17 @@ msgstr ""
 "Szakaszhatárok megjelenítésének be/kikapcsolása<br/><br/>Ha engedélyezve "
 "van, a szakaszhatárok vékony, szürke, vízszintes kapcsokkal lesznek jelölve."
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Show Rulers"
 msgstr "Vonalzók megjelenítése"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "A vonalzók ki- és bekapcsolása"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1657,66 +1652,47 @@ msgstr ""
 "pozícióját megmérni.<p>Ha nem szeretné használni a vonalzókat, szüntesse meg "
 "a kijelölést.</p>"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Rácshoz illesztés"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Az állapotsor megjelenítése"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Az állapotsor megjelenítése és elrejtése"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Teljes képernyős mód"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Nézet beállítása teljes képernyős módra"
 
-#: part/KWView.cpp:399
-#, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "Szemantikus stíluslapok…"
-
-#: part/KWView.cpp:401
-#, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "Szemantikus stíluslapok módosítása és hozzáadása"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr ""
-"A stíluslapok az RDF-fájlokban tárolt információk megjelenítésének "
-"formázásához használhatók."
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Configure..."
 msgstr "Beállítás…"
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Page Layout..."
 msgstr "Oldalelrendezés…"
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Az oldal tulajdonságainak megváltoztatása"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1726,32 +1702,32 @@ msgstr ""
 "fejléc illetve a lábléc méretét és az oszlopok beállításait lehet "
 "megváltoztatni.</p>"
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Create Header"
 msgstr "Fejléc létrehozása"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, kde-format
 msgid "Create Footer"
 msgstr "Lábléc létrehozása"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, kde-format
 msgid "Show Comments"
 msgstr "Megjegyzések megjelenítése"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Megjeleníti a megjegyzéseket a dokumentumban"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr "Szavak száma"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Megjeleníti vagy elrejti a szavak számát az állapotsoron"
@@ -1876,6 +1852,22 @@ msgstr "Egyszerű szöveg"
 #, kde-format
 msgid "Other text"
 msgstr "Egyéb szöveg"
+
+#~ msgid "RDF"
+#~ msgstr "RDF"
+
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "Szemantikus stíluslapok…"
+
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "Szemantikus stíluslapok módosítása és hozzáadása"
+
+#~ msgid ""
+#~ "Stylesheets are used to format the display of information which is stored "
+#~ "in RDF."
+#~ msgstr ""
+#~ "A stíluslapok az RDF-fájlokban tárolt információk megjelenítésének "
+#~ "formázásához használhatók."
 
 #~ msgid "Left by:"
 #~ msgstr "Balra:"

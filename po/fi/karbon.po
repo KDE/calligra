@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: artwork\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-02-06 11:42+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:762
+#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:763
 msgctxt "(qtundo-format)"
 msgid "Boolean Operation"
 msgstr "Boolen operaatio"
@@ -432,206 +432,206 @@ msgstr ""
 "com, translator@legisign.org, mikko.piippo@helsinki.fi, teemu.rytilahti@d5k."
 "net"
 
-#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:434
+#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
 msgstr ""
 "Liitä kuva\n"
 "kuvan liittäminen"
 
-#: ui/KarbonView.cpp:369
+#: ui/KarbonView.cpp:370
 #, kde-format
 msgid "Choose Graphic to Add"
 msgstr "Valitse lisättävä kuva"
 
-#: ui/KarbonView.cpp:405
+#: ui/KarbonView.cpp:406
 #, kde-format
 msgid "Could not load image."
 msgstr "Kuvaa ei voitu tuoda."
 
-#: ui/KarbonView.cpp:405 ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:406 ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Import graphic"
 msgstr "Tuo kuva"
 
-#: ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Could not create image shape."
 msgstr "Kuvamuotoa ei voitu luoda."
 
-#: ui/KarbonView.cpp:636
+#: ui/KarbonView.cpp:637
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally"
 msgstr ""
 "Peilaa vaakasuunnassa\n"
 "vaakasuunnassa peilaus"
 
-#: ui/KarbonView.cpp:638
+#: ui/KarbonView.cpp:639
 msgctxt "(qtundo-format)"
 msgid "Mirror Vertically"
 msgstr ""
 "Peilaa pystysuunnassa\n"
 "pystysuunnassa peilaus"
 
-#: ui/KarbonView.cpp:640
+#: ui/KarbonView.cpp:641
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally and Vertically"
 msgstr ""
 "Peilaa vaaka- tai pystysuunnassa\n"
 "vaaka- tai pystysuunnassa peilaus"
 
-#: ui/KarbonView.cpp:695
+#: ui/KarbonView.cpp:696
 msgctxt "(qtundo-format)"
 msgid "Separate paths"
 msgstr ""
 "Erota polut\n"
 "polkujen erotus"
 
-#: ui/KarbonView.cpp:876
+#: ui/KarbonView.cpp:877
 #, kde-format
 msgid "Outline &Mode"
 msgstr "&Ääriviivatila"
 
-#: ui/KarbonView.cpp:884
+#: ui/KarbonView.cpp:885
 #, kde-format
 msgid "&Import Graphic..."
 msgstr "&Tuo kuva…"
 
-#: ui/KarbonView.cpp:888
+#: ui/KarbonView.cpp:889
 #, kde-format
 msgid "Edit Guides"
 msgstr "Muokkaa apuviivoja"
 
-#: ui/KarbonView.cpp:894
+#: ui/KarbonView.cpp:895
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Monista"
 
-#: ui/KarbonView.cpp:899
+#: ui/KarbonView.cpp:900
 #, kde-format
 msgid "Distribute Center (Horizontal)"
 msgstr "Jaa keskus (vaakasuora)"
 
-#: ui/KarbonView.cpp:903
+#: ui/KarbonView.cpp:904
 #, kde-format
 msgid "Distribute Gaps (Horizontal)"
 msgstr "Jaa välit (vaakasuora)"
 
-#: ui/KarbonView.cpp:907
+#: ui/KarbonView.cpp:908
 #, kde-format
 msgid "Distribute Left Borders"
 msgstr "Jaa vasemmat reunat"
 
-#: ui/KarbonView.cpp:911
+#: ui/KarbonView.cpp:912
 #, kde-format
 msgid "Distribute Right Borders"
 msgstr "Jaa oikeat reunat"
 
-#: ui/KarbonView.cpp:915
+#: ui/KarbonView.cpp:916
 #, kde-format
 msgid "Distribute Center (Vertical)"
 msgstr "Jaa keskus (pystysuora)"
 
-#: ui/KarbonView.cpp:919
+#: ui/KarbonView.cpp:920
 #, kde-format
 msgid "Distribute Gaps (Vertical)"
 msgstr "Jaa välit (pystysuora)"
 
-#: ui/KarbonView.cpp:923
+#: ui/KarbonView.cpp:924
 #, kde-format
 msgid "Distribute Bottom Borders"
 msgstr "Jaa alareunat"
 
-#: ui/KarbonView.cpp:927
+#: ui/KarbonView.cpp:928
 #, kde-format
 msgid "Distribute Top Borders"
 msgstr "Jaa yläreunat"
 
-#: ui/KarbonView.cpp:931
+#: ui/KarbonView.cpp:932
 #, kde-format
 msgid "Show Color Palette"
 msgstr "Näytä väripaletti"
 
-#: ui/KarbonView.cpp:933
+#: ui/KarbonView.cpp:934
 #, kde-format
 msgid "Show or hide color palette"
 msgstr "Näytä tai piilota väripaletti"
 
-#: ui/KarbonView.cpp:937
+#: ui/KarbonView.cpp:938
 #, kde-format
 msgid "&Clip Object"
 msgstr "&Rajaa olio"
 
-#: ui/KarbonView.cpp:941
+#: ui/KarbonView.cpp:942
 #, kde-format
 msgid "&Unclip Objects"
 msgstr "P&oista olioiden rajaus"
 
-#: ui/KarbonView.cpp:945
+#: ui/KarbonView.cpp:946
 #, kde-format
 msgid "Mirror Vertically"
 msgstr "Peilaa pystysuunnassa"
 
-#: ui/KarbonView.cpp:949
+#: ui/KarbonView.cpp:950
 #, kde-format
 msgid "Mirror Horizontally"
 msgstr "Peilaa vaakasuunnassa"
 
-#: ui/KarbonView.cpp:956
+#: ui/KarbonView.cpp:957
 #, kde-format
 msgid "&Close Path"
 msgstr "&Sulje polku"
 
-#: ui/KarbonView.cpp:962
+#: ui/KarbonView.cpp:963
 #, kde-format
 msgid "Com&bine Path"
 msgstr "&Yhdistä polut"
 
-#: ui/KarbonView.cpp:968
+#: ui/KarbonView.cpp:969
 #, kde-format
 msgid "Se&parate Path"
 msgstr "&Erota polku"
 
-#: ui/KarbonView.cpp:974
+#: ui/KarbonView.cpp:975
 #, kde-format
 msgid "Re&verse Path"
 msgstr "K&äännä polku"
 
 # ”Leikkaa” on vaarallinen leikepöytätoimintojen takia: parempia ideoita?
-#: ui/KarbonView.cpp:980
+#: ui/KarbonView.cpp:981
 #, kde-format
 msgid "Intersect Paths"
 msgstr "Leikkaa polkuja toisillaan"
 
 # ”Vähennä”, jos separate = erota
-#: ui/KarbonView.cpp:986
+#: ui/KarbonView.cpp:987
 #, kde-format
 msgid "Subtract Paths"
 msgstr "Vähennä polkuja"
 
 # ”Liitä yhteen”, koska combine = yhdistä (ei voi olla pelkkä ”Liitä” leikepöytätoiminnon takia)
-#: ui/KarbonView.cpp:992
+#: ui/KarbonView.cpp:993
 #, kde-format
 msgid "Unite Paths"
 msgstr "Liitä yhteen polkuja"
 
-#: ui/KarbonView.cpp:998
+#: ui/KarbonView.cpp:999
 #, kde-format
 msgid "Exclude Paths"
 msgstr "Sulje ulos polkuja"
 
-#: ui/KarbonView.cpp:1004
+#: ui/KarbonView.cpp:1005
 #, kde-format
 msgid "Snap Path to Grid"
 msgstr "Kiinnitä polku ruudukkoon"
 
-#: ui/KarbonView.cpp:1012
+#: ui/KarbonView.cpp:1013
 #, kde-format
 msgid "Zoom to Selection"
 msgstr "Lähennä valintaan"
 
-#: ui/KarbonView.cpp:1016
+#: ui/KarbonView.cpp:1017
 #, kde-format
 msgid "Zoom to Drawing"
 msgstr "Lähennä kuvaan"
@@ -656,7 +656,7 @@ msgstr "Viimeaikaisten tiedostojen määrä:"
 msgid "Palette font size:"
 msgstr "Paletin fonttikoko:"
 
-#: ui/widgets/KarbonPaletteBarWidget.cpp:51
+#: ui/widgets/KarbonPaletteBarWidget.cpp:49
 #, kde-format
 msgid "Select palette"
 msgstr "Valitse paletti"

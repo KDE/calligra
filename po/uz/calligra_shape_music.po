@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra_shape_music\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -459,7 +459,7 @@ msgstr "4-ovoz"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
 #: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, kde-format
 msgid "Add measures"
 msgstr "Taktlar qöşiş"
@@ -516,23 +516,23 @@ msgstr "Ölçov"
 msgid "Key signature"
 msgstr "Kalit belgilari"
 
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, kde-format
 msgid "Add how many measures?"
 msgstr "Neçta takt qöşilsin?"
 
-#: SimpleEntryTool.cpp:743
+#: SimpleEntryTool.cpp:746
 #, kde-format
 msgctxt "@title:window"
 msgid "Import"
 msgstr "Import qiliş"
 
-#: SimpleEntryTool.cpp:743 SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:746 SimpleEntryTool.cpp:765
 #, kde-format
 msgid "MusicXML files (*.xml)"
 msgstr "MusicXML fayllari (*.xml)"
 
-#: SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:765
 #, kde-format
 msgctxt "@title:window"
 msgid "Export"

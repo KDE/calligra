@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice/FormulaShape.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-03-06 13:27+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish \n"
@@ -34,7 +34,7 @@ msgctxt "(qtundo-format)"
 msgid "Add text to formula"
 msgstr "Cuir téacs leis an bhfoirmle"
 
-#: FormulaCommand.cpp:218
+#: FormulaCommand.cpp:220
 msgctxt "(qtundo-format)"
 msgid "Change rows"
 msgstr "Athraigh sraitheanna"
@@ -182,92 +182,92 @@ msgstr "Foirmle"
 msgid "A formula"
 msgstr "Foirmle"
 
-#: KoFormulaTool.cpp:404
+#: KoFormulaTool.cpp:405
 #, kde-format
 msgid "Insert fenced element"
 msgstr "Ionsáigh eilimint fhálaithe"
 
-#: KoFormulaTool.cpp:405
+#: KoFormulaTool.cpp:406
 #, kde-format
 msgid "Insert enclosed element"
 msgstr "Ionsáigh eilimint iata"
 
-#: KoFormulaTool.cpp:407
+#: KoFormulaTool.cpp:408
 #, kde-format
 msgid "Insert root"
 msgstr "Ionsáigh fréamh"
 
-#: KoFormulaTool.cpp:408
+#: KoFormulaTool.cpp:409
 #, kde-format
 msgid "Insert square root"
 msgstr "Ionsáigh fréamh chearnach"
 
-#: KoFormulaTool.cpp:410
+#: KoFormulaTool.cpp:411
 #, kde-format
 msgid "Insert fraction"
 msgstr "Ionsáigh codán"
 
-#: KoFormulaTool.cpp:411
+#: KoFormulaTool.cpp:412
 #, kde-format
 msgid "Insert bevelled fraction"
 msgstr "Ionsáigh codán beibhealta"
 
-#: KoFormulaTool.cpp:416
+#: KoFormulaTool.cpp:417
 #, kde-format
 msgid "Insert 3x3 table"
 msgstr "Ionsáigh tábla 3×3"
 
-#: KoFormulaTool.cpp:422
+#: KoFormulaTool.cpp:423
 #, kde-format
 msgid "Insert 2 dimensional vector"
 msgstr "Ionsáigh veicteoir déthoiseach"
 
-#: KoFormulaTool.cpp:427
+#: KoFormulaTool.cpp:428
 #, kde-format
 msgid "Insert subscript"
 msgstr "Ionsáigh foscript"
 
-#: KoFormulaTool.cpp:428
+#: KoFormulaTool.cpp:429
 #, kde-format
 msgid "Insert superscript"
 msgstr "Ionsáigh forscript"
 
-#: KoFormulaTool.cpp:429
+#: KoFormulaTool.cpp:430
 #, kde-format
 msgid "Insert sub- and superscript"
 msgstr "Ionsáigh foscript agus forscript"
 
-#: KoFormulaTool.cpp:433
+#: KoFormulaTool.cpp:434
 #, kde-format
 msgid "Insert overscript"
 msgstr "Ionsáigh forscript"
 
-#: KoFormulaTool.cpp:434
+#: KoFormulaTool.cpp:435
 #, kde-format
 msgid "Insert underscript"
 msgstr "Ionsáigh foscript"
 
-#: KoFormulaTool.cpp:435
+#: KoFormulaTool.cpp:436
 #, kde-format
 msgid "Insert under- and overscript"
 msgstr "Ionsáigh foscript agus forscript"
 
-#: KoFormulaTool.cpp:446
+#: KoFormulaTool.cpp:447
 #, kde-format
 msgid "Insert row"
 msgstr "Ionsáigh ró"
 
-#: KoFormulaTool.cpp:453
+#: KoFormulaTool.cpp:454
 #, kde-format
 msgid "Insert column"
 msgstr "Ionsáigh colún"
 
-#: KoFormulaTool.cpp:460
+#: KoFormulaTool.cpp:461
 #, kde-format
 msgid "Remove row"
 msgstr "Bain ró"
 
-#: KoFormulaTool.cpp:467
+#: KoFormulaTool.cpp:468
 #, kde-format
 msgid "Remove column"
 msgstr "Bain colún"
@@ -277,32 +277,32 @@ msgstr "Bain colún"
 msgid "Formula editing"
 msgstr "Eagarthóireacht foirmle"
 
-#: KoM2MMLForumulaTool.cpp:98
+#: KoM2MMLForumulaTool.cpp:99
 #, kde-format
 msgid "Mode: "
 msgstr "Mód: "
 
-#: KoM2MMLForumulaTool.cpp:101
+#: KoM2MMLForumulaTool.cpp:102
 #, kde-format
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: KoM2MMLForumulaTool.cpp:103
+#: KoM2MMLForumulaTool.cpp:104
 #, kde-format
 msgid "Matlab"
 msgstr "Matlab"
 
-#: KoM2MMLForumulaTool.cpp:175
+#: KoM2MMLForumulaTool.cpp:176
 #, kde-format
 msgid "Parse error."
 msgstr "Earráid pharsála."
 
-#: KoM2MMLForumulaTool.cpp:204
+#: KoM2MMLForumulaTool.cpp:205
 #, kde-format
 msgid "Edit formula with LaTeX/Matlab syntax"
 msgstr "Cuir an fhoirmle in eagar le comhréir LaTeX/Matlab"
 
-#: KoM2MMLForumulaTool.cpp:206
+#: KoM2MMLForumulaTool.cpp:207
 #, kde-format
 msgid "Edit formula with LaTeX syntax"
 msgstr "Cuir an fhoirmle in eagar le comhréir LaTeX"

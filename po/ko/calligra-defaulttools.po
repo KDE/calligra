@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2022-04-16 21:38+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -120,22 +120,22 @@ msgctxt "(qtundo-format)"
 msgid "Create Connection"
 msgstr "연결 만들기"
 
-#: connectionTool/ConnectionTool.cpp:768 connectionTool/ConnectionTool.cpp:780
+#: connectionTool/ConnectionTool.cpp:771 connectionTool/ConnectionTool.cpp:783
 #, kde-format
 msgid "Drag to edit connection."
 msgstr "연결을 편집하려면 드래그하십시오."
 
-#: connectionTool/ConnectionTool.cpp:770 connectionTool/ConnectionTool.cpp:782
+#: connectionTool/ConnectionTool.cpp:773 connectionTool/ConnectionTool.cpp:785
 #, kde-format
 msgid "Double click connection or press delete to remove it."
 msgstr "연결을 두 번 클릭하거나 Delete 키를 누르면 삭제합니다."
 
-#: connectionTool/ConnectionTool.cpp:772
+#: connectionTool/ConnectionTool.cpp:775
 #, kde-format
 msgid "Click to edit connection points."
 msgstr "연결 점을 클릭해서 편집할 수 있습니다."
 
-#: connectionTool/ConnectionTool.cpp:786
+#: connectionTool/ConnectionTool.cpp:789
 #, kde-format
 msgid ""
 "Drag to move connection point. Double click connection or press delete to "
@@ -144,32 +144,32 @@ msgstr ""
 "드래그하면 연결 점을 이동합니다. 연결을 두 번 클릭하거나 Delete 키를 눌러 삭"
 "제하십시오."
 
-#: connectionTool/ConnectionTool.cpp:788
+#: connectionTool/ConnectionTool.cpp:791
 #, kde-format
 msgid "Double click connection point or press delete to remove it."
 msgstr "연결 점을 두 번 클릭하거나 Delete 키를 눌러 삭제할 수 있습니다."
 
-#: connectionTool/ConnectionTool.cpp:790
+#: connectionTool/ConnectionTool.cpp:793
 #, kde-format
 msgid "Double click to add connection point."
 msgstr "두 번 클릭하여 연결 점을 추가할 수 있습니다."
 
-#: connectionTool/ConnectionTool.cpp:793
+#: connectionTool/ConnectionTool.cpp:796
 #, kde-format
 msgid "Drag to create new connection."
 msgstr "드래그해서 새 연결을 만들 수 있습니다."
 
-#: connectionTool/ConnectionTool.cpp:821
+#: connectionTool/ConnectionTool.cpp:824
 #, kde-format
 msgid "Connection"
 msgstr "연결"
 
-#: connectionTool/ConnectionTool.cpp:826 defaulttool/DefaultTool.cpp:1175
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1180
 #, kde-format
 msgid "Line"
 msgstr "줄"
 
-#: connectionTool/ConnectionTool.cpp:831
+#: connectionTool/ConnectionTool.cpp:834
 #, kde-format
 msgid "Connection Point"
 msgstr "연결 점"
@@ -275,32 +275,32 @@ msgstr ""
 "선택 영역의 크기를 조절하려면 클릭하고 드래그하십시오. 가운데 단추로 클릭하"
 "면 위치를 강조 표시할 수 있습니다."
 
-#: defaulttool/DefaultTool.cpp:1044
+#: defaulttool/DefaultTool.cpp:1049
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "모양 그룹"
 
-#: defaulttool/DefaultTool.cpp:1076
+#: defaulttool/DefaultTool.cpp:1081
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "도형 그룹 해제"
 
-#: defaulttool/DefaultTool.cpp:1169
+#: defaulttool/DefaultTool.cpp:1174
 #, kde-format
 msgid "Arrange"
 msgstr "배열"
 
-#: defaulttool/DefaultTool.cpp:1172
+#: defaulttool/DefaultTool.cpp:1177
 #, kde-format
 msgid "Geometry"
 msgstr "크기"
 
-#: defaulttool/DefaultTool.cpp:1180
+#: defaulttool/DefaultTool.cpp:1185
 #, kde-format
 msgid "Fill"
 msgstr "채우기"
 
-#: defaulttool/DefaultTool.cpp:1185
+#: defaulttool/DefaultTool.cpp:1190
 #, kde-format
 msgid "Shadow"
 msgstr "그림자"
@@ -435,12 +435,12 @@ msgstr ""
 "안내선을 이동하려면 클릭한 후 드래그하십시오. 안내선을 삭제하려면 두 번 클릭"
 "하십시오."
 
-#: guidestool/GuidesTool.cpp:371
+#: guidestool/GuidesTool.cpp:373
 #, kde-format
 msgid "Guides Editor"
 msgstr "안내선 편집기"
 
-#: guidestool/GuidesTool.cpp:377
+#: guidestool/GuidesTool.cpp:379
 #, kde-format
 msgid "Guides Insertor"
 msgstr "안내선 삽입 도구"

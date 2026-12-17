@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2007-01-26 06:23+0100\n"
 "Last-Translator: Siarhei Liantsevich <serzh.by@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -343,12 +343,12 @@ msgstr "Слупкі"
 msgid "Column spacing:"
 msgstr "Адлегласць паміж слупкамі па змаўчанні:"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, fuzzy, kde-format
 msgid "frameset"
 msgstr "Урэзка"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, fuzzy, kde-format
 msgid "No framesets in document"
 msgstr "Паказваць толькі тэкст дакумента"
@@ -546,23 +546,23 @@ msgstr "Стыль:"
 msgid "Clone"
 msgstr "Развітанне"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, fuzzy, kde-format
 msgid "Delete"
 msgstr "Выдаліць радок"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr "Стыль урэзкі:"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, fuzzy, kde-format
 msgid "Clone Page Style"
 msgstr "Стыль урэзкі:"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr ""
@@ -659,7 +659,7 @@ msgid "Page Size && Margins"
 msgstr "Старонка"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, fuzzy, kde-format
 msgid "Create"
 msgstr "Стварыць"
@@ -683,11 +683,6 @@ msgstr "Нумар старонкі"
 #, fuzzy, kde-format
 msgid "Section"
 msgstr "Штампы"
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr ""
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, fuzzy, kde-format
@@ -1363,37 +1358,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Сяржук Лянцэвіч"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, fuzzy, kde-format
 msgid "Copy"
 msgstr "Копія%1-%2"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, fuzzy, kde-format
 msgid "Standard"
 msgstr "Звычайны"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, fuzzy, kde-format
 msgid "Document Title"
 msgstr "Назоў дакумента"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, fuzzy, kde-format
 msgid "Head 1"
 msgstr "Загаловак 1"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, fuzzy, kde-format
 msgid "Head 2"
 msgstr "Загаловак 2"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, fuzzy, kde-format
 msgid "Head 3"
 msgstr "Загаловак 3"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, fuzzy, kde-format
 msgid "Bullet List"
 msgstr "Маркіраваны спіс"
@@ -1403,17 +1398,17 @@ msgstr "Маркіраваны спіс"
 msgid "Tools"
 msgstr ""
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, fuzzy, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr "Памылка чытання дакумента OASIS. Не знойдзены тэг office:body."
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, fuzzy, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr "Памылка чытання дакумента OASIS. Не знойдзеныя тэгі ў office:body."
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, fuzzy, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
@@ -1422,18 +1417,18 @@ msgstr ""
 "Гэта не тэкставы дакумент, а %1. Паспрабуйце адкрыць гэты файл у адпаведным "
 "яго фармату прыкладанні."
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, fuzzy, kde-format
 msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Звычайны"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr ""
@@ -1503,32 +1498,32 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, fuzzy, kde-format
 msgid "Shape Properties..."
 msgstr "Уласцівасці ўрэзкі"
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, fuzzy, kde-format
 msgid "Create Template From Document..."
 msgstr "Стварыць шаблон з дакумента..."
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Захаваць дакумент і выкарыстаць яго пазней як шаблон"
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, fuzzy, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1537,17 +1532,17 @@ msgstr ""
 "Вы можаце захаваць гэты дакумент як шаблон. <br> <br>Вы можаце выкарыстаць "
 "новы шаблон пры стварэнні новага дакумента."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, fuzzy, kde-format
 msgid "Show Formatting Characters"
 msgstr "Недрукавальныя знакі"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, fuzzy, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Пераключэнне паказу недрукавальных знакаў"
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, fuzzy, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1558,34 +1553,34 @@ msgstr ""
 "недрукавальных знакаў у дакуменце будуць паказаныя знакі табуляцыі, прабелу, "
 "перакладу радкі і іншыя недрукавальныя знакі."
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, fuzzy, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Межы табліцы"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, fuzzy, kde-format
 msgid "Turns the border display on and off"
 msgstr "Перамыкае паказ меж урэзак"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, fuzzy, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1596,17 +1591,17 @@ msgstr ""
 "опцыя можа спатрэбіцца, калі вы жадаеце праглядзець, як будзе выглядаць "
 "дакумент пры друку."
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, fuzzy, kde-format
 msgid "Show Table Borders"
 msgstr "Межы табліцы"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, fuzzy, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Пераключэнне паказу недрукавальных знакаў"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, fuzzy, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1616,17 +1611,17 @@ msgstr ""
 "недрукавальных знакаў у дакуменце будуць паказаныя знакі табуляцыі, прабелу, "
 "перакладу радкі і іншыя недрукавальныя знакі."
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, fuzzy, kde-format
 msgid "Show Section Bounds"
 msgstr "Змена опцый аўтавыпраўлення"
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Пераключэнне паказу недрукавальных знакаў"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, fuzzy, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1636,17 +1631,17 @@ msgstr ""
 "недрукавальных знакаў у дакуменце будуць паказаныя знакі табуляцыі, прабелу, "
 "перакладу радкі і іншыя недрукавальныя знакі."
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, fuzzy, kde-format
 msgid "Show Rulers"
 msgstr "Паказаць лінейкі"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "Паказаць або схаваць лінейкі"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, fuzzy, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1659,64 +1654,47 @@ msgstr ""
 "могуць быць скарыстаныя для размяшчэння пазіцый табуляцыі. <p>Выключэнне "
 "гэтай опцыі выключыць паказ лінеек."
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "Прывязаць да сеткі"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, fuzzy, kde-format
 msgid "Show Status Bar"
 msgstr "Паказаць радок стану"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, fuzzy, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Паказаць радок стану"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:399
-#, fuzzy, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "Імпартаваць стылі..."
-
-#: part/KWView.cpp:401
-#, fuzzy, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "Імпартаваць стылі..."
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr ""
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, fuzzy, kde-format
 msgid "Configure..."
 msgstr "Налада..."
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, fuzzy, kde-format
 msgid "Page Layout..."
 msgstr "Старонка..."
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, fuzzy, kde-format
 msgid "Change properties of entire page"
 msgstr "Змена ўласцівасцяў старонкі"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, fuzzy, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1725,32 +1703,32 @@ msgstr ""
 "Змена ўласцівасцяў старонкі.<p> Вы можаце змяніць памер паперы, арыентацыю, "
 "памеры калантытулаў і калонак."
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, fuzzy, kde-format
 msgid "Create Header"
 msgstr "Стварыць тэкставую ўрэзку"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, fuzzy, kde-format
 msgid "Create Footer"
 msgstr "Стварыць тэкставую ўрэзку"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, fuzzy, kde-format
 msgid "Show Comments"
 msgstr "Выдаліць каментар"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, fuzzy, kde-format
 msgid "Shows comments in the document"
 msgstr "Паказваць толькі тэкст дакумента"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Паказаць радок стану"
@@ -1876,6 +1854,14 @@ msgstr "Толькі тэкст"
 #, fuzzy, kde-format
 msgid "Other text"
 msgstr "Уставіць старонку"
+
+#, fuzzy
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "Імпартаваць стылі..."
+
+#, fuzzy
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "Імпартаваць стылі..."
 
 #, fuzzy
 #~ msgid "Left by:"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-08-30 20:17+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -180,12 +180,12 @@ msgstr "\"%2\" atributuaren \"%1\" ustekabeko balioa"
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "\"%1\" elementuaren bigarren ustekabeko agerraldia"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "\"%1\" elementuaren itxiera espero zen"
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Espero ziren elementuetako bat ere ez da aurkitu: %1"
@@ -739,17 +739,17 @@ msgstr "Esportatu iruzkinetako oharrak"
 msgid "Page "
 msgstr "Orria"
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "Fitxategia hondatuta dagoela dirudi. Taula bat saltatzen."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "Taula bat saltatzen."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -762,7 +762,7 @@ msgstr ""
 "kraskadurak edo datuak oker bistaratzea eragin lezake. Dokumentua bihurtzen "
 "jarraitu nahi duzu?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Dokumentu-bertsioa ez da onartzen"
@@ -867,7 +867,7 @@ msgstr "E&saldia: lerro-amaiera esaldi baten amaiera bada"
 msgid "&Empty Line: If the line is empty"
 msgstr "Lerro &hutsa: lerroa hutsik badago"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "Amaiera-oharrak"

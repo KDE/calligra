@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VariablesPlugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2011-06-15 10:13+0200\n"
 "Last-Translator: Manfred Wiese <m.j.wiese@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -19,39 +19,39 @@ msgstr ""
 "X-Generator: Lokalize 1.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: ChapterVariable.cpp:195 UserVariableOptionsWidget.cpp:56
+#: ChapterVariable.cpp:196 UserVariableOptionsWidget.cpp:56
 #, kde-format
 msgid "Format:"
 msgstr ""
 
-#: ChapterVariable.cpp:200
+#: ChapterVariable.cpp:201
 #, fuzzy, kde-format
 #| msgid "Page Number"
 msgid "Number"
 msgstr "Sietnummer"
 
-#: ChapterVariable.cpp:200
+#: ChapterVariable.cpp:201
 #, fuzzy, kde-format
 #| msgid "Long Name"
 msgid "Name"
 msgstr "Lang Naam"
 
-#: ChapterVariable.cpp:200
+#: ChapterVariable.cpp:201
 #, kde-format
 msgid "Number and name"
 msgstr ""
 
-#: ChapterVariable.cpp:200
+#: ChapterVariable.cpp:201
 #, kde-format
 msgid "Number without separator"
 msgstr ""
 
-#: ChapterVariable.cpp:201
+#: ChapterVariable.cpp:202
 #, kde-format
 msgid "Number and name without separator"
 msgstr ""
 
-#: ChapterVariable.cpp:205
+#: ChapterVariable.cpp:206
 #, kde-format
 msgid "Level:"
 msgstr ""

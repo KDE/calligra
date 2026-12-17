@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-04-23 19:30\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -120,54 +120,54 @@ msgctxt "(qtundo-format)"
 msgid "Create Connection"
 msgstr "创建链接"
 
-#: connectionTool/ConnectionTool.cpp:768 connectionTool/ConnectionTool.cpp:780
+#: connectionTool/ConnectionTool.cpp:771 connectionTool/ConnectionTool.cpp:783
 #, kde-format
 msgid "Drag to edit connection."
 msgstr "拖拽以编辑连接。"
 
-#: connectionTool/ConnectionTool.cpp:770 connectionTool/ConnectionTool.cpp:782
+#: connectionTool/ConnectionTool.cpp:773 connectionTool/ConnectionTool.cpp:785
 #, kde-format
 msgid "Double click connection or press delete to remove it."
 msgstr "双击连接或按下 delete 删除。"
 
-#: connectionTool/ConnectionTool.cpp:772
+#: connectionTool/ConnectionTool.cpp:775
 #, kde-format
 msgid "Click to edit connection points."
 msgstr "点击以编辑连接点。"
 
-#: connectionTool/ConnectionTool.cpp:786
+#: connectionTool/ConnectionTool.cpp:789
 #, kde-format
 msgid ""
 "Drag to move connection point. Double click connection or press delete to "
 "remove it."
 msgstr "拖拽以移动连接点。双击连接或按下 delete 删除。"
 
-#: connectionTool/ConnectionTool.cpp:788
+#: connectionTool/ConnectionTool.cpp:791
 #, kde-format
 msgid "Double click connection point or press delete to remove it."
 msgstr "双击连接点或按下 delete 删除。"
 
-#: connectionTool/ConnectionTool.cpp:790
+#: connectionTool/ConnectionTool.cpp:793
 #, kde-format
 msgid "Double click to add connection point."
 msgstr "双击以添加连接点。"
 
-#: connectionTool/ConnectionTool.cpp:793
+#: connectionTool/ConnectionTool.cpp:796
 #, kde-format
 msgid "Drag to create new connection."
 msgstr "拖拽以创建新连接。"
 
-#: connectionTool/ConnectionTool.cpp:821
+#: connectionTool/ConnectionTool.cpp:824
 #, kde-format
 msgid "Connection"
 msgstr "连接"
 
-#: connectionTool/ConnectionTool.cpp:826 defaulttool/DefaultTool.cpp:1175
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1180
 #, kde-format
 msgid "Line"
 msgstr "直线"
 
-#: connectionTool/ConnectionTool.cpp:831
+#: connectionTool/ConnectionTool.cpp:834
 #, kde-format
 msgid "Connection Point"
 msgstr "连接点"
@@ -269,32 +269,32 @@ msgid ""
 "Click and drag to resize selection. Middle click to set highlighted position."
 msgstr "点击并拖拽以调整选择区大小。中键点击设定高亮显示的位置。"
 
-#: defaulttool/DefaultTool.cpp:1044
+#: defaulttool/DefaultTool.cpp:1049
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "组合形状"
 
-#: defaulttool/DefaultTool.cpp:1076
+#: defaulttool/DefaultTool.cpp:1081
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "拆散形状"
 
-#: defaulttool/DefaultTool.cpp:1169
+#: defaulttool/DefaultTool.cpp:1174
 #, kde-format
 msgid "Arrange"
 msgstr "重排"
 
-#: defaulttool/DefaultTool.cpp:1172
+#: defaulttool/DefaultTool.cpp:1177
 #, kde-format
 msgid "Geometry"
 msgstr "几何"
 
-#: defaulttool/DefaultTool.cpp:1180
+#: defaulttool/DefaultTool.cpp:1185
 #, kde-format
 msgid "Fill"
 msgstr "填充"
 
-#: defaulttool/DefaultTool.cpp:1185
+#: defaulttool/DefaultTool.cpp:1190
 #, kde-format
 msgid "Shadow"
 msgstr "阴影"
@@ -427,12 +427,12 @@ msgstr "双击以添加参考线。"
 msgid "Click and drag to move guide line. Double click to remove guide line."
 msgstr "点击并拖拽以移动参考线。双击以删除参考线。"
 
-#: guidestool/GuidesTool.cpp:371
+#: guidestool/GuidesTool.cpp:373
 #, kde-format
 msgid "Guides Editor"
 msgstr "参考线编辑器"
 
-#: guidestool/GuidesTool.cpp:377
+#: guidestool/GuidesTool.cpp:379
 #, kde-format
 msgid "Guides Insertor"
 msgstr "参考线插入器"

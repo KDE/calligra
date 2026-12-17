@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2020-10-12 08:09+0300\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -182,12 +182,12 @@ msgstr "Μη αναμενόμενη τιμή \"%1\" ιδιότητας \"%2\""
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "Μη αναμενόμενη δεύτερη εμφάνιση του \"%1\" στοιχείου"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "Αναμενόμενο κλείσιμο του στοιχείου \"%1\""
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Κανένα από τα αναμενόμενα στοιχεία δεν βρέθηκε: %1"
@@ -750,17 +750,17 @@ msgstr "Εξαγωγή σημειώσεων σε σχόλια"
 msgid "Page "
 msgstr "Σελίδα "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "Το αρχείο φαίνεται να είναι κατεστραμμένο. Παράλειψη ενός πίνακα."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "Παράλειψη ενός πίνακα."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -773,7 +773,7 @@ msgstr ""
 "προκαλέσει παράξενη συμπεριφορά, καταρρεύσεις ή λανθασμένη εμφάνιση των "
 "δεδομένων. Θέλετε να συνεχίσετε τη μετατροπή αυτού του εγγράφου;"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Μη υποστηριζόμενη έκδοση εγγράφου"
@@ -880,7 +880,7 @@ msgstr "Π&ρόταση: Αν το τέλος γραμμής είναι το τ�
 msgid "&Empty Line: If the line is empty"
 msgstr "&Κενή γραμμή: Αν η γραμμή είναι κενή"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "Τέλος σημειώσεων"

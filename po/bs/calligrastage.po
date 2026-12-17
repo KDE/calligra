@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2014-10-20 19:44+0000\n"
 "Last-Translator: Emrah Dautbegovic <edautbegov1@etf.unsa.ba>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -331,7 +331,7 @@ msgstr "Ne mogu da nađem slikovnu  komponentu. Calligra Stage će sada izaći."
 msgid "Installation Error"
 msgstr "Greška u instalaciji"
 
-#: part/KPrPicturesImport.cpp:59
+#: part/KPrPicturesImport.cpp:60
 msgctxt "(qtundo-format)"
 msgid "Insert Pictures"
 msgstr "Ubaci slike"
@@ -431,21 +431,21 @@ msgstr "Kraj slajd prezentacije"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:510
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
 #, kde-format
 msgid "start on mouse click"
 msgstr "pokreni na klik miša"
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
 #, kde-format
 msgid "start after previous animation"
 msgstr "pokreni nakon prethodne animacije"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
 #, kde-format
 msgid "start with previous animation"
 msgstr "pokreni sa prethodnom animacijom"
@@ -466,17 +466,17 @@ msgstr "Animacija"
 msgid "Shape"
 msgstr "Oblik"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:279
+#: part/KPrSlidesSorterDocumentModel.cpp:280
 #, kde-format
 msgid "&Move Here"
 msgstr "&Premjesti ovdje"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:283
+#: part/KPrSlidesSorterDocumentModel.cpp:284
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Kopiraj ovdje"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:287
+#: part/KPrSlidesSorterDocumentModel.cpp:288
 #, kde-format
 msgid "C&ancel"
 msgstr "&Odustani"
@@ -766,17 +766,17 @@ msgstr "Automatski pregled animacije"
 msgid "Preview animation"
 msgstr "Pregled animacije"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:215
+#: part/tools/animationtool/KPrAnimationTool.cpp:217
 #, kde-format
 msgid "Slide Transitions"
 msgstr "Prijelaz slajdova"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:217
+#: part/tools/animationtool/KPrAnimationTool.cpp:219
 #, kde-format
 msgid "Shape Click Actions"
 msgstr "Akcije na klik slajdova"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:219
+#: part/tools/animationtool/KPrAnimationTool.cpp:221
 #, kde-format
 msgid "Shape Animations"
 msgstr "Animacija likova"
@@ -895,7 +895,7 @@ msgstr "Medijski poziv"
 
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:505
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, kde-format
 msgid "Edit animation"
 msgstr "Izmijeni animaciju"
@@ -925,12 +925,12 @@ msgstr "Pomjeri animaciju gore"
 msgid "Move animation down"
 msgstr "Pomjeri animaciju dolje"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:503
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
 #, kde-format
 msgid "Add a new animation"
 msgstr "Dodaj novu animaciju"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:504
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, kde-format
 msgid "Delete current animation"
 msgstr "Obriši renutnu animaciju"

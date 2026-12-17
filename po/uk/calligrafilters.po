@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrafilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-08-23 09:13+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -182,12 +182,12 @@ msgstr "Неочікуване значення «%1» атрибута «%2»"
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "Неочікуване повторне входження елемента «%1»"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "Слід було завершити елемент «%1»"
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Не знайдено жодного з потрібних елементів: %1"
@@ -746,17 +746,17 @@ msgstr "Експортувати нотатки в коментарях"
 msgid "Page "
 msgstr "Сторінка "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "Здається, файл пошкоджено. Пропускається таблиця."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "Пропускається таблиця."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -769,7 +769,7 @@ msgstr ""
 "поведінку, крах або неправильне відображення даних. Хочете продовжити "
 "перетворення документа?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Версія документа, яка не підтримується"
@@ -876,7 +876,7 @@ msgstr "&Речення: якщо кінець рядка є кінцем реч
 msgid "&Empty Line: If the line is empty"
 msgstr "&Порожній рядок: якщо рядок порожній"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "Кінцева примітка"

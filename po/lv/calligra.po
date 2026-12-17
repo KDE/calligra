@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-08-10 16:08+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -122,7 +122,7 @@ msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "Lauzt apakšceļu pie punktiem"
 
-#: flake/commands/KoPathCombineCommand.cpp:47
+#: flake/commands/KoPathCombineCommand.cpp:48
 msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr "Kombinēt ceļus"
@@ -194,9 +194,9 @@ msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "Izlīdzināt laukus"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:49
-#: flake/commands/KoShapeBackgroundCommand.cpp:60
-#: flake/commands/KoShapeBackgroundCommand.cpp:75
+#: flake/commands/KoShapeBackgroundCommand.cpp:50
+#: flake/commands/KoShapeBackgroundCommand.cpp:61
+#: flake/commands/KoShapeBackgroundCommand.cpp:77
 msgctxt "(qtundo-format)"
 msgid "Set background"
 msgstr "Iestatīt fonu"
@@ -271,9 +271,9 @@ msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "Mainīt objektu izkārtojumu"
 
-#: flake/commands/KoShapeShadowCommand.cpp:59
-#: flake/commands/KoShapeShadowCommand.cpp:76
-#: flake/commands/KoShapeShadowCommand.cpp:87
+#: flake/commands/KoShapeShadowCommand.cpp:61
+#: flake/commands/KoShapeShadowCommand.cpp:78
+#: flake/commands/KoShapeShadowCommand.cpp:89
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
 msgstr "Iestatīt ēnu"
@@ -288,9 +288,9 @@ msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "Mainīt objektu izmēru"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:63
-#: flake/commands/KoShapeStrokeCommand.cpp:80
-#: flake/commands/KoShapeStrokeCommand.cpp:91
+#: flake/commands/KoShapeStrokeCommand.cpp:65
+#: flake/commands/KoShapeStrokeCommand.cpp:82
+#: flake/commands/KoShapeStrokeCommand.cpp:93
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr "Noteikt līniju"
@@ -302,12 +302,12 @@ msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "Noteikt caurspīdīgumu"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:114
+#: flake/commands/KoShapeUnclipCommand.cpp:115
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "Atspraust objektu"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:124
+#: flake/commands/KoShapeUnclipCommand.cpp:125
 msgctxt "(qtundo-format)"
 msgid "Unclip Shapes"
 msgstr "Atspraust objektus"
@@ -381,24 +381,23 @@ msgstr "Vienkārša ceļa objekts"
 msgid "A simple path shape"
 msgstr "Vienkārša ceļa objekts"
 
-#: flake/KoShapeController.cpp:60 rdf/InsertSemanticObjectCreateAction.cpp:42
-#: rdf/InsertSemanticObjectReferenceAction.cpp:48
-#: text/InsertTextReferenceAction.cpp:50 text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:46
 #, kde-format
 msgid "%1 Options"
 msgstr "%1 opcijas"
 
-#: flake/KoShapePaste.cpp:163
+#: flake/KoShapePaste.cpp:165
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "Ielīmēt objektus"
 
-#: flake/KoToolManager.cpp:442
+#: flake/KoToolManager.cpp:446
 #, kde-format
 msgid "Active tool: %1"
 msgstr "Aktīvais rīks: %1"
 
-#: flake/KoToolProxy.cpp:590
+#: flake/KoToolProxy.cpp:592
 msgctxt "(qtundo-format)"
 msgid "Paste Image"
 msgstr "Ielīmēt attēlu"
@@ -546,35 +545,35 @@ msgstr "Par ceļu"
 msgid "Line/Curve"
 msgstr "Līnija/līkne"
 
-#: flake/tools/KoPathTool.cpp:522
+#: flake/tools/KoPathTool.cpp:527
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Vilkt, lai pārvietotu turi"
 
-#: flake/tools/KoPathTool.cpp:586
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 "Vilkt, lai pārvietotu punktu. „Shift“ un vilkt, lai mainītu punkta tipu."
 
-#: flake/tools/KoPathTool.cpp:588
+#: flake/tools/KoPathTool.cpp:594
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Vilkt, lai pārvietotu kontrolpunktu."
 
-#: flake/tools/KoPathTool.cpp:613
+#: flake/tools/KoPathTool.cpp:619
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 "Vilkt, lai līkni mainītu tieši. Dubultklikšķis, lai ievietotu jaunu ceļa "
 "punktu."
 
-#: flake/tools/KoPathTool.cpp:620
+#: flake/tools/KoPathTool.cpp:626
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Spiediet „B“, lai lauztu ceļu pie atlasītā punkta."
 
-#: flake/tools/KoPathTool.cpp:622
+#: flake/tools/KoPathTool.cpp:628
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Spiediet „B“, lai lauztu ceļu pie atlasītajiem segmentiem."
@@ -673,13 +672,13 @@ msgstr "Atatsaukt „%1“"
 msgid "<empty>"
 msgstr "<tukšs>"
 
-#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1434
+#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1435
 #: main/KoUndoStackAction.cpp:33
 #, kde-format
 msgid "Redo"
 msgstr "Atatsaukt"
 
-#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1433
+#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1434
 #: main/KoUndoStackAction.cpp:25
 #, kde-format
 msgid "Undo"
@@ -784,63 +783,63 @@ msgctxt "@option:check"
 msgid "Paste at Cursor"
 msgstr "Ielīmēt pie kursora"
 
-#: main/KoApplication.cpp:194
+#: main/KoApplication.cpp:195
 #, kde-format
 msgid "Only print and exit"
 msgstr "Tikai izdrukāt un iziet"
 
-#: main/KoApplication.cpp:196
+#: main/KoApplication.cpp:197
 #, kde-format
 msgid "Open a new document based on the given template (desktopfile name)"
 msgstr ""
 "Atvērt jaunu dokumentu pēc norādītās veidnes (darbvirsmas datnes nosaukuma)"
 
-#: main/KoApplication.cpp:197
+#: main/KoApplication.cpp:198
 #, kde-format
 msgid "Open a new document based on the given template file"
 msgstr "Atvērt jaunu dokumentu pēc dotās veidnes datnes"
 
-#: main/KoApplication.cpp:198
+#: main/KoApplication.cpp:199
 #, kde-format
 msgid "Override display DPI"
 msgstr "Aizstāt ekrāna DPI"
 
-#: main/KoApplication.cpp:199
+#: main/KoApplication.cpp:200
 #, kde-format
 msgid "Only export to PDF and exit"
 msgstr "Tikai eksportēt uz PDF un iziet"
 
-#: main/KoApplication.cpp:200
+#: main/KoApplication.cpp:201
 #, kde-format
 msgid "Filename for export-pdf"
 msgstr "Datnes nosaukums PDF eksportam"
 
-#: main/KoApplication.cpp:201
+#: main/KoApplication.cpp:202
 #, kde-format
 msgid "just load the file and then exit"
 msgstr "tikai ielādēt datni un pēc tam iziet"
 
-#: main/KoApplication.cpp:203
+#: main/KoApplication.cpp:204
 #, kde-format
 msgid "load the file, show the window and progressbar and then exit"
 msgstr "ielādēt datni, parādīt logu un progresa joslu un pēc tam iziet"
 
-#: main/KoApplication.cpp:205
+#: main/KoApplication.cpp:206
 #, kde-format
 msgid "Filename to write profiling information into."
 msgstr "Datnes nosaukums informācijas profilēšanai."
 
-#: main/KoApplication.cpp:208
+#: main/KoApplication.cpp:209
 #, kde-format
 msgid "Load a file and save it as an ODF file. Meant for debugging."
 msgstr "Ielādēt datni un to saglabāt kā ODF datni. Paredzēts atkļūdošanai."
 
-#: main/KoApplication.cpp:210
+#: main/KoApplication.cpp:211
 #, kde-format
 msgid "File(s) or URL(s) to open"
 msgstr "Atveramā(-ās) datne(-es) vai adrese(-es)"
 
-#: main/KoApplication.cpp:220
+#: main/KoApplication.cpp:221
 #, kde-format
 msgid ""
 "You are running a 32 bits build on a 64 bits Windows.\n"
@@ -852,12 +851,12 @@ msgstr ""
 "To neiesakām.\n"
 "Lūdzu, lejupielādējiet un šīs instalācijas vietā instalējiet x64 būvējumu."
 
-#: main/KoApplication.cpp:260
+#: main/KoApplication.cpp:261
 #, kde-format
 msgid "%1: Critical Error"
 msgstr "%1: kritiska kļūda"
 
-#: main/KoApplication.cpp:261
+#: main/KoApplication.cpp:262
 #, kde-format
 msgid ""
 "Essential application components could not be found.\n"
@@ -868,22 +867,22 @@ msgstr ""
 "Iespējams, ir problēma ar instalāciju.\n"
 "Mēģiniet pārstartēt ierīci vai pārinstalēt programmu."
 
-#: main/KoApplication.cpp:498
+#: main/KoApplication.cpp:501
 #, kde-format
 msgid "No template found for: %1"
 msgstr "Nav atrasta %1 veidne"
 
-#: main/KoApplication.cpp:501
+#: main/KoApplication.cpp:504
 #, kde-format
 msgid "Too many templates found for: %1"
 msgstr "%1 atrastas pārāk daudzas veidnes"
 
-#: main/KoApplication.cpp:523 main/KoApplication.cpp:540
+#: main/KoApplication.cpp:526 main/KoApplication.cpp:543
 #, kde-format
 msgid "Template %1 failed to load."
 msgstr "Problēma ar veidnes „%1“ ielādēšanu."
 
-#: main/KoApplication.cpp:530
+#: main/KoApplication.cpp:533
 #, kde-format
 msgid "No template found at: %1"
 msgstr "Nav atrasta veidne: %1"
@@ -932,17 +931,17 @@ msgstr "Ieslēdzot programmu, vienmēr atvērt šo veidni"
 msgid "Always use this template"
 msgstr "Vienmēr lietot šo veidni"
 
-#: main/KoDocument.cpp:552
+#: main/KoDocument.cpp:549
 #, kde-format
 msgid "Making backup..."
 msgstr "Veido dublējumu..."
 
-#: main/KoDocument.cpp:567
+#: main/KoDocument.cpp:564
 #, kde-format
 msgid "Saving..."
 msgstr "Saglabā..."
 
-#: main/KoDocument.cpp:595
+#: main/KoDocument.cpp:592
 #, kde-format
 msgid ""
 "Could not save\n"
@@ -951,7 +950,7 @@ msgstr ""
 "Nevar saglabāt\n"
 "%1"
 
-#: main/KoDocument.cpp:597
+#: main/KoDocument.cpp:594
 #, kde-format
 msgid ""
 "Could not save %1\n"
@@ -960,12 +959,12 @@ msgstr ""
 "Nevar saglabāt %1\n"
 "Iemesls: %2"
 
-#: main/KoDocument.cpp:625
+#: main/KoDocument.cpp:622
 #, kde-format
 msgid "Document <i>%1</i> saved"
 msgstr "Dokuments <i>%1</i> ir saglabāts"
 
-#: main/KoDocument.cpp:713
+#: main/KoDocument.cpp:710
 #, kde-format
 msgid ""
 "The password of this encrypted document is not known. Autosave aborted! "
@@ -974,41 +973,35 @@ msgstr ""
 "Šī šifrētā dokumenta parole nav zināma. Automātiskā saglabāšana ir atcelta! "
 "Saglabājiet savu iesākto darbu manuāli."
 
-#: main/KoDocument.cpp:716
+#: main/KoDocument.cpp:713
 #, kde-format
 msgid "Autosaving..."
 msgstr "Automātiski saglabā..."
 
-#: main/KoDocument.cpp:728
+#: main/KoDocument.cpp:725
 #, kde-format
 msgid "Error during autosave! Partition full?"
 msgstr ""
 "Kļūda automātiskās saglabāšanas laikā! Iespējams, diskā trūkst brīvas vietas."
 
-#: main/KoDocument.cpp:816
+#: main/KoDocument.cpp:804
 #, kde-format
 msgid "Could not create the file for saving"
 msgstr "Neizdevās izveidot datni saglabāšanai"
 
-#: main/KoDocument.cpp:860 main/KoDocument.cpp:882 main/KoDocument.cpp:912
-#: main/KoDocument.cpp:946
+#: main/KoDocument.cpp:848 main/KoDocument.cpp:863 main/KoDocument.cpp:893
+#: main/KoDocument.cpp:927
 #, kde-format
 msgid "Not able to write '%1'. Partition full?"
 msgstr "Neizdevās rakstīt datnē „%1“. Iespējams, diskā trūkst brīvas vietas."
 
-#: main/KoDocument.cpp:867
-#, kde-format
-msgid "Not able to write RDF metadata. Partition full?"
-msgstr ""
-"Neizdevās rakstīt RDF metadatus. Iespējams, diskā trūkst brīvas vietas."
-
-#: main/KoDocument.cpp:875 main/KoDocument.cpp:921 main/KoDocument.cpp:1980
+#: main/KoDocument.cpp:856 main/KoDocument.cpp:902 main/KoDocument.cpp:1957
 #, kde-format
 msgid "Error while trying to write '%1'. Partition full?"
 msgstr ""
 "Kļūda, mēģinot rakstīt datnē „%1“. Iespējams, diskā trūkst brīvas vietas."
 
-#: main/KoDocument.cpp:1222
+#: main/KoDocument.cpp:1203
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -1017,7 +1010,7 @@ msgstr ""
 "Slikti formēts URL\n"
 "%1"
 
-#: main/KoDocument.cpp:1238
+#: main/KoDocument.cpp:1219
 #, kde-format
 msgid ""
 "An autosaved file exists for this document.\n"
@@ -1026,102 +1019,102 @@ msgstr ""
 "Šim dokumentam pastāv automātiskās saglabāšanas datne.\n"
 "Vai varbūt vēlaties atvērt to?"
 
-#: main/KoDocument.cpp:1314 main/KoDocument.cpp:1675 main/KoMainWindow.cpp:673
+#: main/KoDocument.cpp:1295 main/KoDocument.cpp:1656 main/KoMainWindow.cpp:674
 #, kde-format
 msgid "The file %1 does not exist."
 msgstr "Datne „%1“ nepastāv."
 
-#: main/KoDocument.cpp:1438
+#: main/KoDocument.cpp:1419
 #, kde-format
 msgid "Opening Document"
 msgstr "Atver dokumentu"
 
-#: main/KoDocument.cpp:1454
+#: main/KoDocument.cpp:1435
 #, kde-format
 msgid "Could not create the filter plugin"
 msgstr "Neizdevās izveidot filtra spraudni"
 
-#: main/KoDocument.cpp:1458
+#: main/KoDocument.cpp:1439
 #, kde-format
 msgid "Could not create the output document"
 msgstr "Neizdevās izveidot izvades dokumentu"
 
-#: main/KoDocument.cpp:1462
+#: main/KoDocument.cpp:1443
 #, kde-format
 msgid "File not found"
 msgstr "Datne nav atrasta"
 
-#: main/KoDocument.cpp:1466
+#: main/KoDocument.cpp:1447
 #, kde-format
 msgid "Cannot create storage"
 msgstr "Neizdevās izveidot krātuvi"
 
-#: main/KoDocument.cpp:1470
+#: main/KoDocument.cpp:1451
 #, kde-format
 msgid "Bad MIME type"
 msgstr "Slikts MIME tips"
 
-#: main/KoDocument.cpp:1474
+#: main/KoDocument.cpp:1455
 #, kde-format
 msgid "Error in embedded document"
 msgstr "Kļūda iegultajā dokumentā"
 
-#: main/KoDocument.cpp:1478
+#: main/KoDocument.cpp:1459
 #, kde-format
 msgid "Format not recognized"
 msgstr "Formāts nav atpazīts"
 
-#: main/KoDocument.cpp:1482
+#: main/KoDocument.cpp:1463
 #, kde-format
 msgid "Not implemented"
 msgstr "Nav realizēts"
 
-#: main/KoDocument.cpp:1486
+#: main/KoDocument.cpp:1467
 #, kde-format
 msgid "Parsing error"
 msgstr "Parsēšanas kļūda"
 
-#: main/KoDocument.cpp:1490
+#: main/KoDocument.cpp:1471
 #, kde-format
 msgid "Document is password protected"
 msgstr "Dokuments ir aizsargāts ar paroli"
 
-#: main/KoDocument.cpp:1494
+#: main/KoDocument.cpp:1475
 #, kde-format
 msgid "Invalid file format"
 msgstr "Nederīgs datnes formāts"
 
-#: main/KoDocument.cpp:1502
+#: main/KoDocument.cpp:1483
 #, kde-format
 msgid "Internal error"
 msgstr "Iekšēja kļūda"
 
-#: main/KoDocument.cpp:1506
+#: main/KoDocument.cpp:1487
 #, kde-format
 msgid "Out of memory"
 msgstr "Nepietiek operatīvās atmiņas"
 
-#: main/KoDocument.cpp:1510
+#: main/KoDocument.cpp:1491
 #, kde-format
 msgid "Empty Filter Plugin"
 msgstr "Tukšs filtra spraudnis"
 
-#: main/KoDocument.cpp:1514
+#: main/KoDocument.cpp:1495
 #, kde-format
 msgid "Trying to load into the wrong kind of document"
 msgstr "Mēģina ielādēt nepareiza tipa dokumentā"
 
-#: main/KoDocument.cpp:1518
+#: main/KoDocument.cpp:1499
 #, kde-format
 msgid "Failed to download remote file"
 msgstr "Neizdevās lejupielādēt attālinātu datni"
 
-#: main/KoDocument.cpp:1527
+#: main/KoDocument.cpp:1508
 #, kde-format
 msgid "Unknown error"
 msgstr "Nezināma kļūda"
 
-#: main/KoDocument.cpp:1532
+#: main/KoDocument.cpp:1513
 #, kde-format
 msgid ""
 "Could not open %2.\n"
@@ -1132,18 +1125,18 @@ msgstr ""
 "Iemesls: %1.\n"
 "%3"
 
-#: main/KoDocument.cpp:1590
+#: main/KoDocument.cpp:1571
 #, kde-format
 msgid "Document <i>%1</i> loaded"
 msgstr "Dokuments <i>%1</i> ir ielādēts"
 
-#: main/KoDocument.cpp:1647 odf/KoOdfReadStore.cpp:98
+#: main/KoDocument.cpp:1628 odf/KoOdfReadStore.cpp:98
 #: odf/KoOdfReadStore.cpp:143
 #, kde-format
 msgid "Could not find %1"
 msgstr "Nevar atrast „%1“"
 
-#: main/KoDocument.cpp:1659
+#: main/KoDocument.cpp:1640
 #, kde-format
 msgid ""
 "Parsing error in %1 at line %2, column %3\n"
@@ -1152,22 +1145,22 @@ msgstr ""
 "Parsēšanas kļūda %1. Rinda %2, kolonna %3\n"
 "Kļūdas paziņojums: %4"
 
-#: main/KoDocument.cpp:1682
+#: main/KoDocument.cpp:1663
 #, kde-format
 msgid "%1 is not a file."
 msgstr "%1 nav datne."
 
-#: main/KoDocument.cpp:1697
+#: main/KoDocument.cpp:1678
 #, kde-format
 msgid "Could not open the file for reading (check read permissions)."
 msgstr "Nevar atvērt datni lasīšanai (pārbaudiet lasīšanas tiesības)."
 
-#: main/KoDocument.cpp:1708
+#: main/KoDocument.cpp:1689
 #, kde-format
 msgid "Could not read the beginning of the file."
 msgstr "Nevar nolasīt datnes sākumu."
 
-#: main/KoDocument.cpp:1739
+#: main/KoDocument.cpp:1720
 #, kde-format
 msgid ""
 "parsing error in the main document at line %1, column %2\n"
@@ -1176,17 +1169,17 @@ msgstr ""
 "Parsēšanas kļūda galvenajā dokumentā. Rinda %1, kolonna %2\n"
 "Kļūdas paziņojums: %3"
 
-#: main/KoDocument.cpp:1760
+#: main/KoDocument.cpp:1741
 #, kde-format
 msgid "Not a valid Calligra file: %1"
 msgstr "Nekorekta „Calligra“ datne: %1"
 
-#: main/KoDocument.cpp:1841
+#: main/KoDocument.cpp:1818
 #, kde-format
 msgid "Invalid document: no file 'maindoc.xml'."
 msgstr "Nederīgs dokuments: trūkst datnes „maindoc.xml“."
 
-#: main/KoDocument.cpp:1866
+#: main/KoDocument.cpp:1843
 #, kde-format
 msgid ""
 "Document <i>%1</i> contains several versions. Go to File->Versions to open "
@@ -1195,13 +1188,13 @@ msgstr ""
 "Dokuments <i>%1</i> satur vairākas versijas. Ejiet uz „Datne“ —> „Versijas“, "
 "lai atvērtu vecāku versiju."
 
-#: main/KoDocument.cpp:2066 main/KoDocument.cpp:2526 main/KoDocument.cpp:2555
-#: pigment/resources/KoColorSet.cpp:316 pigment/resources/KoColorSet.cpp:412
+#: main/KoDocument.cpp:2043 main/KoDocument.cpp:2503 main/KoDocument.cpp:2532
+#: widgets/resources/KoColorSet.cpp:313 widgets/resources/KoColorSet.cpp:406
 #, kde-format
 msgid "Untitled"
 msgstr "Bez nosaukuma"
 
-#: main/KoDocument.cpp:2069 main/KoMainWindow.cpp:1136
+#: main/KoDocument.cpp:2046 main/KoMainWindow.cpp:1137
 #, kde-format
 msgid ""
 "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save it?"
@@ -1209,12 +1202,12 @@ msgid ""
 msgstr ""
 "<p>Dokuments <b>„%1“</b> ir izmainīts.</p><p>Vai vēlaties to saglabāt?</p>"
 
-#: main/KoDocument.cpp:2152
+#: main/KoDocument.cpp:2129
 #, kde-format
 msgid "Internal error: saveXML not implemented"
 msgstr "Iekšēja kļūda: „saveXML“ nav realizēts"
 
-#: main/KoDocument.cpp:2185
+#: main/KoDocument.cpp:2162
 #, kde-format
 msgid ""
 "Could not open\n"
@@ -1223,7 +1216,7 @@ msgstr ""
 "Nevar atvērt\n"
 "%1"
 
-#: main/KoDocument.cpp:2187
+#: main/KoDocument.cpp:2164
 #, kde-format
 msgid ""
 "Could not open %1\n"
@@ -1232,27 +1225,27 @@ msgstr ""
 "Nevar atvērt %1\n"
 "Iemesls: %2"
 
-#: main/KoDocument.cpp:2240
+#: main/KoDocument.cpp:2217
 msgid "a word processing"
 msgstr "teksta apstrāde"
 
-#: main/KoDocument.cpp:2241
+#: main/KoDocument.cpp:2218
 msgid "a spreadsheet"
 msgstr "izklājlapa"
 
-#: main/KoDocument.cpp:2242
+#: main/KoDocument.cpp:2219
 msgid "a presentation"
 msgstr "prezentācija"
 
-#: main/KoDocument.cpp:2243
+#: main/KoDocument.cpp:2220
 msgid "a chart"
 msgstr "diagramma"
 
-#: main/KoDocument.cpp:2244
+#: main/KoDocument.cpp:2221
 msgid "a drawing"
 msgstr "zīmējums"
 
-#: main/KoDocument.cpp:2558
+#: main/KoDocument.cpp:2535
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -1261,7 +1254,7 @@ msgstr ""
 "Dokuments „%1“ ir izmainīts.\n"
 "Vai vēlaties saglabāt izmaiņās vai tās izmest?"
 
-#: main/KoDocument.cpp:2561
+#: main/KoDocument.cpp:2538
 #, kde-format
 msgid "Close Document"
 msgstr "Aizvērt dokumentu"
@@ -1291,7 +1284,7 @@ msgstr "Neizdevās eksportēt datni."
 msgid "Missing Export Filter"
 msgstr "Trūkst eksporta filtra"
 
-#: main/KoFilterManager.cpp:546
+#: main/KoFilterManager.cpp:548
 #, kde-format
 msgid ""
 "Could not import file of type\n"
@@ -1300,7 +1293,7 @@ msgstr ""
 "Neizdevās importēt datni ar tipu\n"
 "%1"
 
-#: main/KoFilterManager.cpp:549
+#: main/KoFilterManager.cpp:551
 #, kde-format
 msgid "Missing Import Filter"
 msgstr "Trūkst importa filtra"
@@ -1385,7 +1378,7 @@ msgstr "&Atspiest uz mapi"
 msgid "&New View"
 msgstr "&Jauns skats"
 
-#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:87
+#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:86
 #, kde-format
 msgid "Document Information"
 msgstr "Dokumenta informācija"
@@ -1411,27 +1404,27 @@ msgstr "Rādīt dokeru virsrakstu joslas"
 msgid "Dockers"
 msgstr "Dokeri"
 
-#: main/KoMainWindow.cpp:628
+#: main/KoMainWindow.cpp:629
 #, kde-format
 msgid "(write protected)"
 msgstr "(rakstīšanas aizsargāts)"
 
-#: main/KoMainWindow.cpp:633
+#: main/KoMainWindow.cpp:634
 #, kde-format
 msgid "Save as %1"
 msgstr "Saglabāt kā „%1“"
 
-#: main/KoMainWindow.cpp:635
+#: main/KoMainWindow.cpp:636
 #, kde-format
 msgid "Save"
 msgstr "Saglabāt"
 
-#: main/KoMainWindow.cpp:815 widgets/KoDocumentInfoDlg.cpp:368
+#: main/KoMainWindow.cpp:816 widgets/KoDocumentInfoDlg.cpp:367
 #, kde-format
 msgid "%1 (unknown file type)"
 msgstr "%1 (nezināms datnes tips)"
 
-#: main/KoMainWindow.cpp:821
+#: main/KoMainWindow.cpp:822
 #, kde-format
 msgid ""
 "<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1440,12 +1433,12 @@ msgstr ""
 "<qt>Saglabājot kā %1 varat pazaudēt daļu formatējuma.<p>Vai tik un tā "
 "vēlaties saglabāt šajā formātā?</qt>"
 
-#: main/KoMainWindow.cpp:824
+#: main/KoMainWindow.cpp:825
 #, kde-format
 msgid "Confirm Save"
 msgstr "Apstiprināt saglabāšanu"
 
-#: main/KoMainWindow.cpp:830
+#: main/KoMainWindow.cpp:831
 #, kde-format
 msgid ""
 "<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1454,52 +1447,52 @@ msgstr ""
 "<qt>Eksportējot kā %1 varat pazaudēt daļu formatējuma.<p>Vai tik un tā "
 "vēlaties eksportēt?</qt>"
 
-#: main/KoMainWindow.cpp:833
+#: main/KoMainWindow.cpp:834
 #, kde-format
 msgid "Confirm Export"
 msgstr "Apstiprināt eksportēšanu"
 
-#: main/KoMainWindow.cpp:834
+#: main/KoMainWindow.cpp:835
 #, kde-format
 msgid "Export"
 msgstr "Eksportēt"
 
-#: main/KoMainWindow.cpp:934
+#: main/KoMainWindow.cpp:935
 #, kde-format
 msgid "untitled"
 msgstr "nenosaukts"
 
-#: main/KoMainWindow.cpp:1198
+#: main/KoMainWindow.cpp:1199
 #, kde-format
 msgid "Open Document"
 msgstr "Atvērt dokumentu"
 
-#: main/KoMainWindow.cpp:1206 pageapp/KoPAView.cpp:519
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
 #, kde-format
 msgid "Import Document"
 msgstr "Importēt dokumentu"
 
-#: main/KoMainWindow.cpp:1372
+#: main/KoMainWindow.cpp:1373
 #, kde-format
 msgid "Export as PDF"
 msgstr "Eksportēt kā PDF"
 
-#: main/KoMainWindow.cpp:1414
+#: main/KoMainWindow.cpp:1415
 #, kde-format
 msgid "Cannot export to the specified file"
 msgstr "Neizdevās eksportēt uz attiecīgo datni"
 
-#: main/KoMainWindow.cpp:1616 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
 #, kde-format
 msgid "Document"
 msgstr "Dokuments"
 
-#: main/KoMainWindow.cpp:1624
+#: main/KoMainWindow.cpp:1625
 #, kde-format
 msgid "Document - %1"
 msgstr "Dokuments — „%1“"
 
-#: main/KoMainWindow.cpp:1654
+#: main/KoMainWindow.cpp:1655
 #, kde-format
 msgid ""
 "You will lose all changes made since your last save\n"
@@ -1508,17 +1501,17 @@ msgstr ""
 "Zaudēsiet visas veiktās izmaiņas kopš pēdējās saglabāšanas!\n"
 "Vai tiešām vēlaties turpināt?"
 
-#: main/KoMainWindow.cpp:1656
+#: main/KoMainWindow.cpp:1657
 #, kde-format
 msgid "Warning"
 msgstr "Uzmanību"
 
-#: main/KoMainWindow.cpp:2019
+#: main/KoMainWindow.cpp:2023
 #, kde-format
 msgid "Show %1 Toolbar"
 msgstr "Rādīt %1 rīkjoslu"
 
-#: main/KoMainWindow.cpp:2021
+#: main/KoMainWindow.cpp:2025
 #, kde-format
 msgid "Hide %1 Toolbar"
 msgstr "Slēpt %1 rīkjoslu"
@@ -1534,7 +1527,7 @@ msgstr "Atvērt esošu dokumentu"
 msgid "Recent Documents"
 msgstr "Nesenie dokumenti"
 
-#: main/KoOpenPane.cpp:250
+#: main/KoOpenPane.cpp:251
 #, kde-format
 msgid "Custom Document"
 msgstr "Pielāgots dokuments"
@@ -2102,8 +2095,7 @@ msgid "Configure"
 msgstr "Konfigurēt"
 
 #: pageapp/dialogs/KoPAConfigureDialog.cpp:33
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:34 pigment/KoCompositeOp.cpp:59
-#: pigment/KoCompositeOpRegistry.cpp:25
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:34
 #, kde-format
 msgid "Misc"
 msgstr "Dažādi"
@@ -2131,7 +2123,7 @@ msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "Autors"
 
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:121
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:120
 #, kde-format
 msgid "Author"
 msgstr "Autors"
@@ -2219,17 +2211,17 @@ msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "Mainīt objekta vecākobjektu"
 
-#: pageapp/KoPADocumentModel.cpp:676
+#: pageapp/KoPADocumentModel.cpp:677
 #, kde-format
 msgid "&Move Here"
 msgstr "&Pārvietot te"
 
-#: pageapp/KoPADocumentModel.cpp:680
+#: pageapp/KoPADocumentModel.cpp:681
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Kopēt te"
 
-#: pageapp/KoPADocumentModel.cpp:684
+#: pageapp/KoPADocumentModel.cpp:685
 #, kde-format
 msgid "C&ancel"
 msgstr "&Atcelt"
@@ -2256,7 +2248,7 @@ msgid "Page"
 msgstr "Lapa"
 
 #: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:623
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Dzēst atlasītos objektus"
@@ -2291,65 +2283,62 @@ msgstr "Sīktēlu skats"
 msgid "View mode"
 msgstr "Skata režīms"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Ierakstiet jaunā slāņa nosaukumu:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "New Layer"
 msgstr "Jauns slānis"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "New layer"
 msgstr "Jauns slānis"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:315
+#: pageapp/KoPADocumentStructureDocker.cpp:316
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Izveidot slāni"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:341
+#: pageapp/KoPADocumentStructureDocker.cpp:342
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Dzēst slāni"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "Nevar izdzēst visus slāņus. Ir jāatstāj vismaz viens slānis."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Kļūda, dzēšot slāņus"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:618
+#: pageapp/KoPADocumentStructureDocker.cpp:619
 #, kde-format
 msgid "Add a new slide"
 msgstr "Pievienot jaunu slaidu"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:621
 #, kde-format
 msgid "Add a new page"
 msgstr "Pievienot jaunu lapu"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:625
 #, kde-format
 msgid "Cut"
 msgstr "Izgriezt"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
-#: pigment/compositeops/KoCompositeOpCopy.h:22
-#: pigment/compositeops/KoCompositeOpCopy2.h:32
-#: pigment/KoCompositeOpRegistry.cpp:78
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, kde-format
 msgid "Copy"
 msgstr "Kopēt"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, kde-format
 msgid "Paste"
 msgstr "Ielīmēt"
@@ -2455,28 +2444,27 @@ msgstr "Parauga lapa..."
 msgid "Page Layout..."
 msgstr "Lapas izkārtojumus..."
 
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: pageapp/KoPAView.cpp:418 rdf/KoSemanticStylesheetsEditor.ui:57
+#: pageapp/KoPAView.cpp:418
 #, kde-format
 msgid "Variable"
 msgstr "Mainīgais"
 
-#: pageapp/KoPAView.cpp:423
+#: pageapp/KoPAView.cpp:424
 #, kde-format
 msgid "Import Document..."
 msgstr "Importēt dokumentu..."
 
-#: pageapp/KoPAView.cpp:427
+#: pageapp/KoPAView.cpp:428
 #, kde-format
 msgid "Configure..."
 msgstr "Konfigurēt..."
 
-#: pageapp/KoPAView.cpp:517
+#: pageapp/KoPAView.cpp:518
 #, kde-format
 msgid "Import Slideshow"
 msgstr "Importēt slīdrādi"
 
-#: pageapp/KoPAView.cpp:536 pageapp/KoPAView.cpp:548 pageapp/KoPAView.cpp:551
+#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
 #, kde-format
 msgid ""
 "Could not import\n"
@@ -2485,7 +2473,7 @@ msgstr ""
 "Nevar importēt\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:663
+#: pageapp/KoPAView.cpp:665
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
 msgstr "Mainīt lapas izkārtojumu"
@@ -2567,997 +2555,6 @@ msgstr "%1. parauga lapa no %2"
 msgid "Page %1/%2"
 msgstr "%1. lapa no %2"
 
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:35
-#, kde-format
-msgid "Clear"
-msgstr "Notīrīt"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:102
-#: pigment/compositeops/KoCompositeOps.h:135
-#: pigment/KoCompositeOpRegistry.cpp:29
-#, kde-format
-msgid "Subtract"
-msgstr "Atņemt"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:167
-#: pigment/compositeops/KoCompositeOps.h:137
-#: pigment/KoCompositeOpRegistry.cpp:30
-#, kde-format
-msgid "Multiply"
-msgstr "Reizināt"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:227
-#: pigment/colorspaces/KoAlphaColorSpace.h:205
-#: pigment/KoColorModelStandardIds.cpp:11
-#, kde-format
-msgid "Alpha mask"
-msgstr "Alfa maska"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:229
-#: pigment/colorspaces/KoLabColorSpace.cpp:49
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:32
-#, kde-format
-msgid "Alpha"
-msgstr "Alfa"
-
-#: pigment/colorspaces/KoAlphaColorSpace.h:145
-#: pigment/colorspaces/KoAlphaColorSpace.h:151
-#: pigment/colorspaces/KoAlphaColorSpace.h:156
-#: pigment/colorspaces/KoAlphaColorSpace.h:161
-#: pigment/colorspaces/KoAlphaColorSpace.h:165
-#: pigment/colorspaces/KoAlphaColorSpace.h:169
-#: pigment/colorspaces/KoAlphaColorSpace.h:173
-#: pigment/colorspaces/KoAlphaColorSpace.h:177
-#: pigment/colorspaces/KoAlphaColorSpace.h:184
-#: pigment/colorspaces/KoAlphaColorSpace.h:188
-#, kde-format
-msgid "Undefined operation in the alpha color space"
-msgstr "Nedefinēta operācija alfa krāstelpā"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:26
-#: pigment/colorspaces/KoLabColorSpace.h:55
-#, kde-format
-msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-msgstr "L*a*b* (16 bitu vesels skaitlis/kanāls, nav pārvaldīts)"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:28
-#: pigment/compositeops/KoCompositeOps.h:207
-#: pigment/KoCompositeOpRegistry.cpp:102
-#, kde-format
-msgid "Lightness"
-msgstr "Gaišums"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:35
-#: pigment/KoBasicHistogramProducers.cpp:416
-#, kde-format
-msgid "a*"
-msgstr "a*"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:42
-#: pigment/KoBasicHistogramProducers.cpp:417
-#, kde-format
-msgid "b*"
-msgstr "b*"
-
-#: pigment/colorspaces/KoRgbU16ColorSpace.cpp:25
-#: pigment/colorspaces/KoRgbU16ColorSpace.h:47
-#, kde-format
-msgid "RGB (16-bit integer/channel, unmanaged)"
-msgstr "RGB (16 bitu vesels skaitlis/kanāls, nav pārvaldīts)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:27
-#: pigment/colorspaces/KoRgbU8ColorSpace.h:47
-#, kde-format
-msgid "RGB (8-bit integer/channel, unmanaged)"
-msgstr "RGB (8 bitu vesels skaitlis/kanāls, nav pārvaldīts)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:29
-#, kde-format
-msgid "Blue"
-msgstr "Zils"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:30
-#, kde-format
-msgid "Green"
-msgstr "Zaļš"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:31
-#, kde-format
-msgid "Red"
-msgstr "Sarkans"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:62
-#: pigment/colorspaces/KoSimpleColorSpace.h:70
-#, kde-format
-msgid "Undefined operation in the %1 space"
-msgstr "Nedefinēta operācija %1 telpā"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:91
-#: pigment/colorspaces/KoSimpleColorSpace.h:97
-#: pigment/colorspaces/KoSimpleColorSpace.h:103
-#: pigment/colorspaces/KoSimpleColorSpace.h:109
-#: pigment/colorspaces/KoSimpleColorSpace.h:115
-#: pigment/colorspaces/KoSimpleColorSpace.h:120
-#: pigment/colorspaces/KoSimpleColorSpace.h:125
-#: pigment/colorspaces/KoSimpleColorSpace.h:129
-#: pigment/colorspaces/KoSimpleColorSpace.h:133
-#: pigment/colorspaces/KoSimpleColorSpace.h:140
-#: pigment/colorspaces/KoSimpleColorSpace.h:144
-#, kde-format
-msgid "Undefined operation in the %1 color space"
-msgstr "Nedefinēta operācija %1 krāstelpā"
-
-#: pigment/colorspaces/KoSimpleColorSpaceEngine.cpp:56
-#, kde-format
-msgid "Simple Color Conversion Engine"
-msgstr "Vienkāršs krāsu pārveidošanas dzinis"
-
-#: pigment/compositeops/KoCompositeOpAlphaDarken.h:28
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken128.h:189
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken32.h:233
-#, kde-format
-msgid "Alpha darken"
-msgstr "Alfa aptumšot"
-
-#: pigment/compositeops/KoCompositeOpBehind.h:26
-#: pigment/KoCompositeOpRegistry.cpp:60
-#, kde-format
-msgid "Behind"
-msgstr "Aiz"
-
-#: pigment/compositeops/KoCompositeOpDissolve.h:42
-#: pigment/KoCompositeOpRegistry.cpp:74
-#, kde-format
-msgid "Dissolve"
-msgstr "Izšķīdināt"
-
-#: pigment/compositeops/KoCompositeOpErase.h:26
-#: pigment/KoCompositeOpRegistry.cpp:63
-#, kde-format
-msgid "Erase"
-msgstr "Izdzēst"
-
-#: pigment/compositeops/KoCompositeOpGreater.h:40
-#: pigment/KoCompositeOpRegistry.cpp:61
-#, kde-format
-msgid "Greater"
-msgstr "Lielāks"
-
-#: pigment/compositeops/KoCompositeOpOver.h:48
-#: pigment/compositeops/KoOptimizedCompositeOpOver128.h:244
-#: pigment/compositeops/KoOptimizedCompositeOpOver32.h:200
-#: pigment/KoCompositeOpRegistry.cpp:59 pigment/KoCompositeOpRegistry.cpp:125
-#, kde-format
-msgid "Normal"
-msgstr "Normāls"
-
-#: pigment/compositeops/KoCompositeOps.h:109
-#: pigment/KoCompositeOpRegistry.cpp:62
-#, kde-format
-msgid "Overlay"
-msgstr "Pārklāt"
-
-#: pigment/compositeops/KoCompositeOps.h:110
-#: pigment/KoCompositeOpRegistry.cpp:66
-#, kde-format
-msgid "Grain Merge"
-msgstr "Graudu apvienošana"
-
-#: pigment/compositeops/KoCompositeOps.h:111
-#: pigment/KoCompositeOpRegistry.cpp:67
-#, kde-format
-msgid "Grain Extract"
-msgstr "Graudu izvilkšana"
-
-#: pigment/compositeops/KoCompositeOps.h:112
-#: pigment/KoCompositeOpRegistry.cpp:65
-#, kde-format
-msgid "Hard Mix"
-msgstr "Ciets sajaukums"
-
-#: pigment/compositeops/KoCompositeOps.h:113
-#: pigment/KoCompositeOpRegistry.cpp:70
-#, kde-format
-msgid "Geometric Mean"
-msgstr "Ģeometriskais vidējais"
-
-#: pigment/compositeops/KoCompositeOps.h:114
-#: pigment/KoCompositeOpRegistry.cpp:68
-#, kde-format
-msgid "Parallel"
-msgstr "Paralēls"
-
-#: pigment/compositeops/KoCompositeOps.h:115
-#: pigment/KoCompositeOpRegistry.cpp:69
-#, kde-format
-msgid "Allanon"
-msgstr "Allanons"
-
-#: pigment/compositeops/KoCompositeOps.h:117
-#: pigment/KoCompositeOpRegistry.cpp:44
-#, kde-format
-msgid "Screen"
-msgstr "Ekrāns"
-
-#: pigment/compositeops/KoCompositeOps.h:118
-#: pigment/KoCompositeOpRegistry.cpp:40
-#, kde-format
-msgid "Color Dodge"
-msgstr "Krāsu izvairīšanās"
-
-#: pigment/compositeops/KoCompositeOps.h:119
-#: pigment/KoCompositeOpRegistry.cpp:41
-#, kde-format
-msgid "Linear Dodge"
-msgstr "Lineāra izvairīšanās"
-
-#: pigment/compositeops/KoCompositeOps.h:120 pigment/KoCompositeOp.cpp:31
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:42
-#, kde-format
-msgid "Lighten"
-msgstr "Padarīt gaišāku"
-
-#: pigment/compositeops/KoCompositeOps.h:121
-#: pigment/KoCompositeOpRegistry.cpp:47
-#, kde-format
-msgid "Hard Light"
-msgstr "Cieta gaisma"
-
-#: pigment/compositeops/KoCompositeOps.h:122
-#: pigment/KoCompositeOpRegistry.cpp:49
-#, kde-format
-msgid "Soft Light (SVG)"
-msgstr "Mīksta gaisma (SVG)"
-
-#: pigment/compositeops/KoCompositeOps.h:123
-#: pigment/KoCompositeOpRegistry.cpp:48
-#, kde-format
-msgid "Soft Light (Photoshop)"
-msgstr "Mīksta gaisma („Photoshop“)"
-
-#: pigment/compositeops/KoCompositeOps.h:124
-#: pigment/KoCompositeOpRegistry.cpp:50
-#, kde-format
-msgid "Gamma Light"
-msgstr "Gamma gaišs"
-
-#: pigment/compositeops/KoCompositeOps.h:125
-#: pigment/KoCompositeOpRegistry.cpp:46
-#, kde-format
-msgid "Vivid Light"
-msgstr "Dzīvīgi gaišs"
-
-#: pigment/compositeops/KoCompositeOps.h:126
-#: pigment/KoCompositeOpRegistry.cpp:45
-#, kde-format
-msgid "Pin Light"
-msgstr "Piespraust gaišumu"
-
-#: pigment/compositeops/KoCompositeOps.h:127
-#: pigment/KoCompositeOpRegistry.cpp:43
-#, kde-format
-msgid "Linear Light"
-msgstr "Lineāra gaisma"
-
-#: pigment/compositeops/KoCompositeOps.h:129
-#, kde-format
-msgid "Color Burn"
-msgstr "Krāsu iededzināšana"
-
-#: pigment/compositeops/KoCompositeOps.h:130
-#: pigment/KoCompositeOpRegistry.cpp:35
-#, kde-format
-msgid "Linear Burn"
-msgstr "Lineārā iededzināšana"
-
-#: pigment/compositeops/KoCompositeOps.h:131 pigment/KoCompositeOp.cpp:35
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:36
-#, kde-format
-msgid "Darken"
-msgstr "Aptumšot"
-
-#: pigment/compositeops/KoCompositeOps.h:132
-#: pigment/KoCompositeOpRegistry.cpp:37
-#, kde-format
-msgid "Gamma Dark"
-msgstr "Gamma aptumšot"
-
-#: pigment/compositeops/KoCompositeOps.h:134
-#: pigment/KoCompositeOpRegistry.cpp:28
-#, kde-format
-msgid "Addition"
-msgstr "Saskaitīšana"
-
-#: pigment/compositeops/KoCompositeOps.h:136
-#, kde-format
-msgid "Inversed-Subtract"
-msgstr "Invertēta atņemšana"
-
-#: pigment/compositeops/KoCompositeOps.h:138
-#: pigment/KoCompositeOpRegistry.cpp:31
-#, kde-format
-msgid "Divide"
-msgstr "Dalīt"
-
-#: pigment/compositeops/KoCompositeOps.h:140
-#: pigment/KoCompositeOpRegistry.cpp:57
-#, kde-format
-msgid "Arcus Tangent"
-msgstr "Arktangenss"
-
-#: pigment/compositeops/KoCompositeOps.h:141
-#: pigment/KoCompositeOpRegistry.cpp:53
-#, kde-format
-msgid "Difference"
-msgstr "Atšķirība"
-
-#: pigment/compositeops/KoCompositeOps.h:142
-#: pigment/KoCompositeOpRegistry.cpp:56
-#, kde-format
-msgid "Exclusion"
-msgstr "Izslēgšana"
-
-#: pigment/compositeops/KoCompositeOps.h:143
-#: pigment/KoCompositeOpRegistry.cpp:54
-#, kde-format
-msgid "Equivalence"
-msgstr "Ekvivalence"
-
-#: pigment/compositeops/KoCompositeOps.h:144
-#, kde-format
-msgid "Additive-Subtractive"
-msgstr "Pievienošana un atņemšana"
-
-#: pigment/compositeops/KoCompositeOps.h:175
-#: pigment/KoCompositeOpRegistry.cpp:75
-#, kde-format
-msgid "Copy Red"
-msgstr "Kopēt sarkano"
-
-#: pigment/compositeops/KoCompositeOps.h:176
-#: pigment/KoCompositeOpRegistry.cpp:76
-#, kde-format
-msgid "Copy Green"
-msgstr "Kopēt zaļo"
-
-#: pigment/compositeops/KoCompositeOps.h:177
-#: pigment/KoCompositeOpRegistry.cpp:77
-#, kde-format
-msgid "Copy Blue"
-msgstr "Kopēt zilo"
-
-#: pigment/compositeops/KoCompositeOps.h:178
-#: pigment/KoCompositeOpRegistry.cpp:79
-#, kde-format
-msgid "Tangent Normalmap"
-msgstr "Pieskares normālkarte"
-
-#: pigment/compositeops/KoCompositeOps.h:179
-#, kde-format
-msgid "Combine Normal Maps"
-msgstr "Kombinēt normālkartes"
-
-#: pigment/compositeops/KoCompositeOps.h:181 pigment/KoCompositeOp.cpp:18
-#: pigment/KoCompositeOpRegistry.cpp:81
-#, kde-format
-msgid "Color"
-msgstr "Krāsa"
-
-#: pigment/compositeops/KoCompositeOps.h:182
-#: pigment/KoCompositeOpRegistry.cpp:82
-#, kde-format
-msgid "Hue"
-msgstr "Nokrāsa"
-
-#: pigment/compositeops/KoCompositeOps.h:183
-#: pigment/KoCompositeOpRegistry.cpp:83
-#, kde-format
-msgid "Saturation"
-msgstr "Piesātinājums"
-
-#: pigment/compositeops/KoCompositeOps.h:184
-#: pigment/KoCompositeOpRegistry.cpp:86
-#, kde-format
-msgid "Increase Saturation"
-msgstr "Palielināt piesātinājumu"
-
-#: pigment/compositeops/KoCompositeOps.h:185
-#: pigment/KoCompositeOpRegistry.cpp:85
-#, kde-format
-msgid "Decrease Saturation"
-msgstr "Samazināt piesātinājumu"
-
-#: pigment/compositeops/KoCompositeOps.h:186
-#: pigment/KoCompositeOpRegistry.cpp:84
-#, kde-format
-msgid "Luminosity"
-msgstr "Spožums"
-
-#: pigment/compositeops/KoCompositeOps.h:187
-#: pigment/KoCompositeOpRegistry.cpp:88
-#, kde-format
-msgid "Increase Luminosity"
-msgstr "Palielināt spožumu"
-
-#: pigment/compositeops/KoCompositeOps.h:188
-#: pigment/KoCompositeOpRegistry.cpp:87
-#, kde-format
-msgid "Decrease Luminosity"
-msgstr "Samazināt spožumu"
-
-#: pigment/compositeops/KoCompositeOps.h:189
-#: pigment/KoCompositeOpRegistry.cpp:38
-#, kde-format
-msgid "Darker Color"
-msgstr "Tumšāka krāsa"
-
-#: pigment/compositeops/KoCompositeOps.h:190
-#: pigment/KoCompositeOpRegistry.cpp:51
-#, kde-format
-msgid "Lighter Color"
-msgstr "Gaišāka krāsa"
-
-#: pigment/compositeops/KoCompositeOps.h:193
-#: pigment/KoCompositeOpRegistry.cpp:90
-#, kde-format
-msgid "Color HSI"
-msgstr "Krāsas HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:194
-#: pigment/KoCompositeOpRegistry.cpp:91
-#, kde-format
-msgid "Hue HSI"
-msgstr "Nokrāsas HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:195
-#: pigment/KoCompositeOpRegistry.cpp:92
-#, kde-format
-msgid "Saturation HSI"
-msgstr "Piesātinājuma HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:196
-#: pigment/KoCompositeOpRegistry.cpp:95
-#, kde-format
-msgid "Increase Saturation HSI"
-msgstr "Palielināt piesātinājuma HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:197
-#: pigment/KoCompositeOpRegistry.cpp:94
-#, kde-format
-msgid "Decrease Saturation HSI"
-msgstr "Samazināt piesātinājuma HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:198
-#: pigment/KoCompositeOpRegistry.cpp:93
-#, kde-format
-msgid "Intensity"
-msgstr "Intensitāte"
-
-#: pigment/compositeops/KoCompositeOps.h:199
-#: pigment/KoCompositeOpRegistry.cpp:97
-#, kde-format
-msgid "Increase Intensity"
-msgstr "Palielināt intensitāti"
-
-#: pigment/compositeops/KoCompositeOps.h:200
-#: pigment/KoCompositeOpRegistry.cpp:96
-#, kde-format
-msgid "Decrease Intensity"
-msgstr "Samazināt intensitāti"
-
-#: pigment/compositeops/KoCompositeOps.h:202
-#: pigment/KoCompositeOpRegistry.cpp:99
-#, kde-format
-msgid "Color HSL"
-msgstr "Krāsas HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:203
-#: pigment/KoCompositeOpRegistry.cpp:100
-#, kde-format
-msgid "Hue HSL"
-msgstr "Nokrāsas HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:204
-#: pigment/KoCompositeOpRegistry.cpp:101
-#, kde-format
-msgid "Saturation HSL"
-msgstr "Piesātinājuma HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:205
-#: pigment/KoCompositeOpRegistry.cpp:104
-#, kde-format
-msgid "Increase Saturation HSL"
-msgstr "Palielināt piesātinājuma HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:206
-#: pigment/KoCompositeOpRegistry.cpp:103
-#, kde-format
-msgid "Decrease Saturation HSL"
-msgstr "Samazināt piesātinājuma HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:208
-#: pigment/KoCompositeOpRegistry.cpp:106
-#, kde-format
-msgid "Increase Lightness"
-msgstr "Palielināt gaišumu"
-
-#: pigment/compositeops/KoCompositeOps.h:209
-#: pigment/KoCompositeOpRegistry.cpp:105
-#, kde-format
-msgid "Decrease Lightness"
-msgstr "Samazināt gaišumu"
-
-#: pigment/compositeops/KoCompositeOps.h:211
-#: pigment/KoCompositeOpRegistry.cpp:108
-#, kde-format
-msgid "Color HSV"
-msgstr "Krāsas HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:212
-#: pigment/KoCompositeOpRegistry.cpp:109
-#, kde-format
-msgid "Hue HSV"
-msgstr "Nokrāsas HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:213
-#: pigment/KoCompositeOpRegistry.cpp:110
-#, kde-format
-msgid "Saturation HSV"
-msgstr "Piesātinājuma HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:214
-#: pigment/KoCompositeOpRegistry.cpp:113
-#, kde-format
-msgid "Increase Saturation HSV"
-msgstr "Palielināt piesātinājuma HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:215
-#: pigment/KoCompositeOpRegistry.cpp:112
-#, kde-format
-msgid "Decrease Saturation HSV"
-msgstr "Samazināt piesātinājuma HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:216
-#: pigment/KoCompositeOpRegistry.cpp:111
-#, kde-format
-msgid "Value"
-msgstr "Vērtība"
-
-#: pigment/compositeops/KoCompositeOps.h:217
-#: pigment/KoCompositeOpRegistry.cpp:115
-#, kde-format
-msgid "Increase Value"
-msgstr "Palielināt vērtību"
-
-#: pigment/compositeops/KoCompositeOps.h:218
-#: pigment/KoCompositeOpRegistry.cpp:114
-#, kde-format
-msgid "Decrease Value"
-msgstr "Samazināt vērtību"
-
-#: pigment/KoBasicHistogramProducers.cpp:340
-#: pigment/KoBasicHistogramProducers.cpp:405
-#, kde-format
-msgid "Generic RGB Histogram"
-msgstr "Vispārīga RGB histogramma"
-
-#: pigment/KoBasicHistogramProducers.cpp:344
-#, kde-format
-msgid "R"
-msgstr "R"
-
-#: pigment/KoBasicHistogramProducers.cpp:345
-#, kde-format
-msgid "G"
-msgstr "G"
-
-#: pigment/KoBasicHistogramProducers.cpp:346
-#, kde-format
-msgid "B"
-msgstr "B"
-
-#: pigment/KoBasicHistogramProducers.cpp:411
-#, kde-format
-msgid "L*a*b* Histogram"
-msgstr "L*a*b* histogramma"
-
-#: pigment/KoBasicHistogramProducers.cpp:415
-#, kde-format
-msgid "L*"
-msgstr "L*"
-
-#: pigment/KoBasicHistogramProducers.cpp:492
-#, kde-format
-msgid "Generic L*a*b* Histogram"
-msgstr "Vispārīga L*a*b* histogramma"
-
-#: pigment/KoColorModelStandardIds.cpp:12
-#, kde-format
-msgid "RGB"
-msgstr "RGB"
-
-#: pigment/KoColorModelStandardIds.cpp:13
-#, kde-format
-msgid "XYZ"
-msgstr "XYZ"
-
-#: pigment/KoColorModelStandardIds.cpp:14
-#, kde-format
-msgid "L*a*b*"
-msgstr "L*a*b*"
-
-#: pigment/KoColorModelStandardIds.cpp:15
-#, kde-format
-msgid "CMYK"
-msgstr "CMYK"
-
-#: pigment/KoColorModelStandardIds.cpp:16
-#, kde-format
-msgid "Grayscale"
-msgstr "Pelēktoņu"
-
-#: pigment/KoColorModelStandardIds.cpp:17
-#, kde-format
-msgid "Grayscale (without transparency)"
-msgstr "Pelēktoņu (bez caurspīdības)"
-
-#: pigment/KoColorModelStandardIds.cpp:18
-#, kde-format
-msgid "YCbCr"
-msgstr "YCbCr"
-
-#: pigment/KoColorModelStandardIds.cpp:20
-#, kde-format
-msgid "8 Bits"
-msgstr "8 bitu"
-
-#: pigment/KoColorModelStandardIds.cpp:21
-#, kde-format
-msgid "16 Bits"
-msgstr "16 bitu"
-
-#: pigment/KoColorModelStandardIds.cpp:22
-#, kde-format
-msgid "16 Bits Float"
-msgstr "16 bitu ar peldošo komatu"
-
-#: pigment/KoColorModelStandardIds.cpp:23
-#, kde-format
-msgid "32 Bits Float"
-msgstr "32 bitu ar peldošo komatu"
-
-#: pigment/KoColorModelStandardIds.cpp:24
-#, kde-format
-msgid "64 Bits Float"
-msgstr "64 bitu ar peldošo komatu"
-
-#: pigment/KoCompositeOp.cpp:23 pigment/KoCompositeOpRegistry.cpp:24
-#, kde-format
-msgid "Arithmetic"
-msgstr "Aritmētisks"
-
-#: pigment/KoCompositeOp.cpp:27 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Negative"
-msgstr "Negatīvs"
-
-#: pigment/KoCompositeOp.cpp:39 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "HSY"
-msgstr "HSY"
-
-#: pigment/KoCompositeOp.cpp:43 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSI"
-msgstr "HSI"
-
-#: pigment/KoCompositeOp.cpp:47 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSL"
-msgstr "HSL"
-
-#: pigment/KoCompositeOp.cpp:51 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSV"
-msgstr "HSV"
-
-#: pigment/KoCompositeOp.cpp:55 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Mix"
-msgstr "Jaukts"
-
-#: pigment/KoCompositeOpRegistry.cpp:32
-#, kde-format
-msgid "Inverse Subtract"
-msgstr "Inversā atņemšana"
-
-#: pigment/KoCompositeOpRegistry.cpp:34
-#, kde-format
-msgid "Burn"
-msgstr "Iededzināšana"
-
-#: pigment/KoCompositeOpRegistry.cpp:55
-#, kde-format
-msgid "Additive Subtractive"
-msgstr "Pievienošana un atņemšana"
-
-#: pigment/KoCompositeOpRegistry.cpp:64
-#, kde-format
-msgid "Alpha Darken"
-msgstr "Alfa tumšāks"
-
-#: pigment/KoCompositeOpRegistry.cpp:72
-#, kde-format
-msgid "Bumpmap"
-msgstr "Reljefa karte"
-
-#: pigment/KoCompositeOpRegistry.cpp:73
-#, kde-format
-msgid "Combine Normal Map"
-msgstr "Kombinēt normālkarti"
-
-#: pigment/resources/KoStopGradient.cpp:417
-#, kde-format
-msgid "SVG Gradient"
-msgstr "SVG gradients"
-
-#: rdf/InsertSemanticObjectReferenceAction.cpp:40
-#, kde-format
-msgid "Select the object you want to reference"
-msgstr "Atlasiet atsauces objektu"
-
-#: rdf/KoDocumentRdf.cpp:594
-#, kde-format
-msgid "Reference"
-msgstr "Atsauce"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:238
-#, kde-format
-msgid "Set For All Existing"
-msgstr "Iestatīt visiem pastāvošajiem"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:300
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
-msgid_plural ""
-"<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
-msgstr[0] "<qt>Rediģējumi būs zuduši.<p>Pastāv %1 nederīgs nosacījums.</qt>"
-msgstr[1] "<qt>Rediģējumi būs zuduši.<p>Pastāv %1 nederīgi nosacījumi.</qt>"
-msgstr[2] "<qt>Rediģējumi būs zuduši.<p>Pastāv %1 nederīgu nosacījumi.</qt>"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:303
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "Discard invalid statements?"
-msgstr "Vai noraidīt nederīgos nosacījumus?"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:342
-#, kde-format
-msgid "Rdf"
-msgstr "Rdf"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: rdf/KoDocumentRdfEditWidget.ui:21
-#, kde-format
-msgid "Triples"
-msgstr "Trīskārši"
-
-#. i18n: ectx: property (text), widget (QPushButton, newStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, newTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, newNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:39 rdf/KoDocumentRdfEditWidget.ui:84
-#: rdf/KoSemanticStylesheetsEditor.ui:77
-#, kde-format
-msgid "new"
-msgstr "jauns"
-
-#. i18n: ectx: property (text), widget (QPushButton, copyTripleButton)
-#: rdf/KoDocumentRdfEditWidget.ui:46
-#, kde-format
-msgid "copy"
-msgstr "kopēt"
-
-#. i18n: ectx: property (text), widget (QPushButton, deleteStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, deleteTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, deleteNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:53 rdf/KoDocumentRdfEditWidget.ui:91
-#: rdf/KoSemanticStylesheetsEditor.ui:84
-#, kde-format
-msgid "delete"
-msgstr "dzēst"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: rdf/KoDocumentRdfEditWidget.ui:76
-#, kde-format
-msgid "Namespaces"
-msgstr "Nosaukumvietas"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:123
-#, kde-format
-msgid "Prefix"
-msgstr "Prefikss"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:128
-#, kde-format
-msgid "Namespace"
-msgstr "Nosaukumvieta"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: rdf/KoDocumentRdfEditWidget.ui:137
-#, kde-format
-msgid "Semantic"
-msgstr "Semantika"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: rdf/KoDocumentRdfEditWidget.ui:156
-#, kde-format
-msgid "SPARQL"
-msgstr "SPARQL"
-
-#. i18n: ectx: property (plainText), widget (QTextEdit, m_sparqlQuery)
-#: rdf/KoDocumentRdfEditWidget.ui:172
-#, kde-format
-msgid ""
-"\n"
-"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-"pkg#>\n"
-"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-"\n"
-"            select ?s ?p ?o\n"
-"            where { ?s ?p ?o }"
-msgstr ""
-"\n"
-"            prefikss „rdf“: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-"            prefikss „foaf“: <http://xmlns.com/foaf/0.1/>\n"
-"            prefikss „pkg“: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-"pkg#>\n"
-"            prefikss „geo84“: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-"\n"
-"            atlasīt ?s ?p ?o\n"
-"            kur { ?s ?p ?o }"
-
-#. i18n: ectx: property (text), widget (QPushButton, m_sparqlExecute)
-#: rdf/KoDocumentRdfEditWidget.ui:181
-#, kde-format
-msgid "Execute"
-msgstr "Izpildīt"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_5)
-#: rdf/KoDocumentRdfEditWidget.ui:211
-#, kde-format
-msgid "Stylesheets"
-msgstr "Stilu lapas"
-
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: rdf/KoDocumentRdfEditWidget.ui:217
-#, kde-format
-msgid ""
-"Set the default stylesheet for Semantic objects in this document. New RDF "
-"objects will use this stylesheet automatically. The buttons allow you to set "
-"the stylesheet for all existing semantic objects to the new default "
-"stylesheet as well."
-msgstr ""
-"Iestatīt noklusējuma stilu lapu šī dokumenta semantiskajiem objektiem. "
-"Jaunie RDF objekti automātiski izmantos šo stilu lapu. Tāpat pogas ļauj "
-"iestatīt stilu lapu visiem pastāvošajiem semantiskajiem objektiem uz jaunu "
-"noklusējuma stilu lapu."
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:101
-#, kde-format
-msgid "Apply Stylesheet"
-msgstr "Pielietot stilu lapu"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:103
-#: rdf/KoSemanticStylesheetsEditor.cpp:101
-#, kde-format
-msgid "System"
-msgstr "Sistēmas"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:110
-#: rdf/KoSemanticStylesheetsEditor.cpp:116
-#, kde-format
-msgid "User"
-msgstr "Lietotāja"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:121
-#, kde-format
-msgid "Reapply Current"
-msgstr "No jauna pielietot pašreizējo"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:124
-#, kde-format
-msgid "Disassociate"
-msgstr "Noņemt asociāciju"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:143
-#, kde-format
-msgid "Edit %1"
-msgstr "Rediģēt „%1“"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: rdf/KoSemanticStylesheetsEditor.ui:17
-#, kde-format
-msgid "Stylesheet Definition"
-msgstr "Stilu lapas definīcija"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: rdf/KoSemanticStylesheetsEditor.ui:29
-#, kde-format
-msgid "Variables Available"
-msgstr "Pieejamie mainīgie"
-
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: rdf/KoSemanticStylesheetsEditor.ui:62
-#, kde-format
-msgid "Description"
-msgstr "Apraksts"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, stylesheets)
-#: rdf/KoSemanticStylesheetsEditor.ui:107
-#, kde-format
-msgid "Stylesheet Name"
-msgstr "Stilu lapas nosaukums"
-
-#: rdf/KoSopranoTableModel.cpp:71
-#, kde-format
-msgid "Empty"
-msgstr "Tukšs"
-
-#: rdf/KoSopranoTableModel.cpp:73 rdf/KoSopranoTableModelDelegate.cpp:28
-#, kde-format
-msgid "URI"
-msgstr "URI"
-
-#: rdf/KoSopranoTableModel.cpp:75 rdf/KoSopranoTableModelDelegate.cpp:29
-#, kde-format
-msgid "Literal"
-msgstr "Literālis"
-
-#: rdf/KoSopranoTableModel.cpp:77 rdf/KoSopranoTableModelDelegate.cpp:30
-#, kde-format
-msgid "Blank"
-msgstr "Tukšs"
-
-#: rdf/KoSopranoTableModel.cpp:119
-#, kde-format
-msgid "Valid"
-msgstr "Derīgs"
-
-#: rdf/KoSopranoTableModel.cpp:121
-#, kde-format
-msgid "Subject"
-msgstr "Temats"
-
-#: rdf/KoSopranoTableModel.cpp:123
-#, kde-format
-msgid "Predicate"
-msgstr "Predikāts"
-
-#: rdf/KoSopranoTableModel.cpp:125
-#, kde-format
-msgid "Object"
-msgstr "Objekts"
-
-#: rdf/KoSopranoTableModel.cpp:127
-#, kde-format
-msgid "Obj Type"
-msgstr "Objekta tips"
-
-#: rdf/KoSopranoTableModel.cpp:129
-#, kde-format
-msgid "DataType"
-msgstr "Datu tips"
-
-#: rdf/KoSopranoTableModel.cpp:131
-#, kde-format
-msgid "Stored In"
-msgstr "Saglabāts"
-
 #: store/KoEncryptedStore.cpp:383
 #, kde-format
 msgid ""
@@ -3618,17 +2615,17 @@ msgstr ""
 "Manifesta datnē nevar rakstīt. Dokuments paliks nenolasāms. Mēģiniet vēlreiz "
 "saglabāt dokumentu, lai novērstu datu zudumu."
 
-#: store/KoEncryptedStore.cpp:737
+#: store/KoEncryptedStore.cpp:738
 #, kde-format
 msgid "Please enter the password to open this file."
 msgstr "Ievadiet paroli datnes atvēršanai."
 
-#: store/KoEncryptedStore.cpp:943
+#: store/KoEncryptedStore.cpp:944
 #, kde-format
 msgid "Please enter the password to encrypt the document with."
 msgstr "Ierakstiet paroli, ar kuru šifrēt dokumentu."
 
-#: store/KoEncryptedStore.cpp:958
+#: store/KoEncryptedStore.cpp:959
 #, kde-format
 msgid "Do you want to save the password?"
 msgstr "Vai vēlaties saglabāt paroli?"
@@ -3665,23 +2662,17 @@ msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "Mainīt stilus"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:263
-#, kde-format
+#: text/commands/DeleteCommand.cpp:56
+msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Dzēst"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:318
 #: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
 #: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Teksts"
-
-#: text/commands/DeleteCommand.cpp:56
-msgctxt "(qtundo-format)"
-msgid "Delete"
-msgstr "Dzēst"
 
 #: text/commands/DeleteTableColumnCommand.cpp:23
 msgctxt "(qtundo-format)"
@@ -3763,12 +2754,12 @@ msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr "Sadalīt sadaļu beigas"
 
-#: text/commands/TextPasteCommand.cpp:53
+#: text/commands/TextPasteCommand.cpp:38
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "Ielīmēt kā tekstu"
 
-#: text/commands/TextPasteCommand.cpp:55
+#: text/commands/TextPasteCommand.cpp:40
 msgctxt "(qtundo-format)"
 msgid "Paste"
 msgstr "Ielīmēt"
@@ -3830,7 +2821,7 @@ msgstr[2] "Veikts %1 aizstāšanu"
 msgid "Replace %1 with %2?"
 msgstr "Vai aizvietot „%1“ ar „%2“?"
 
-#: text/KoSectionModel.cpp:87
+#: text/KoSectionModel.cpp:88
 #, kde-format
 msgctxt "new numbered section name"
 msgid "New section %1"
@@ -3854,87 +2845,87 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Dubulta"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1482
-#: text/KoTextEditor.cpp:1484
+#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
+#: text/KoTextEditor.cpp:1485
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Jauna rindkopa"
 
-#: text/KoTextEditor.cpp:476
+#: text/KoTextEditor.cpp:477
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "Pievienot grāmatzīmi"
 
-#: text/KoTextEditor.cpp:491
+#: text/KoTextEditor.cpp:492
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "Pievienot anotāciju"
 
-#: text/KoTextEditor.cpp:515
+#: text/KoTextEditor.cpp:516
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "Ievietot indeksu"
 
-#: text/KoTextEditor.cpp:541
+#: text/KoTextEditor.cpp:542
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "Ievietot mainīgo"
 
-#: text/KoTextEditor.cpp:605
+#: text/KoTextEditor.cpp:606
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "Ievietot atdalītāju"
 
-#: text/KoTextEditor.cpp:913 text/KoTextEditor.cpp:915
-#: text/KoTextEditor.cpp:930
+#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
+#: text/KoTextEditor.cpp:931
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "Ievietot tabulu"
 
-#: text/KoTextEditor.cpp:1070
+#: text/KoTextEditor.cpp:1071
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "Apvienot šūnas"
 
-#: text/KoTextEditor.cpp:1087
+#: text/KoTextEditor.cpp:1088
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "Sadalīt šūnas"
 
-#: text/KoTextEditor.cpp:1113
+#: text/KoTextEditor.cpp:1114
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "Mainīt tabulas platumu"
 
-#: text/KoTextEditor.cpp:1129
+#: text/KoTextEditor.cpp:1130
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Mainīt apmales formatējumu"
 
-#: text/KoTextEditor.cpp:1178 text/KoTextEditor.cpp:1180
-#: text/KoTextEditor.cpp:1198
+#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
+#: text/KoTextEditor.cpp:1199
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "Ievietot satura rādītāju"
 
-#: text/KoTextEditor.cpp:1237
+#: text/KoTextEditor.cpp:1238
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "Mainīt satura rādītāju"
 
-#: text/KoTextEditor.cpp:1254 text/KoTextEditor.cpp:1256
-#: text/KoTextEditor.cpp:1275
+#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
+#: text/KoTextEditor.cpp:1276
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "Ievietot bibliogrāfiju"
 
-#: text/KoTextEditor.cpp:1312 text/KoTextEditor.cpp:1314
+#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "Pievienot citātus"
 
-#: text/KoTextEditor.cpp:1341 text/KoTextEditor.cpp:1343
-#: text/KoTextEditor.cpp:1381
+#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
+#: text/KoTextEditor.cpp:1382
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "Rakstīšana"
@@ -4029,17 +3020,17 @@ msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Formatēt"
 
-#: widgets/KoColorPopupAction.cpp:82
+#: widgets/KoColorPopupAction.cpp:81
 #, kde-format
 msgid "Opacity"
 msgstr "Necaurspīdība"
 
-#: widgets/KoColorSetWidget.cpp:150
+#: widgets/KoColorSetWidget.cpp:149
 #, kde-format
 msgid "Recent:"
 msgstr "Nesenās"
 
-#: widgets/KoColorSetWidget.cpp:163
+#: widgets/KoColorSetWidget.cpp:161
 #, kde-format
 msgid "Add / Remove Colors..."
 msgstr "Pievienot / noņemt krāsas..."
@@ -4154,7 +3145,7 @@ msgid "Generic"
 msgstr "Pamata"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:498
+#: widgets/KoModeBox.cpp:517
 #, kde-format
 msgid "Text"
 msgstr "Teksts"
@@ -4369,8 +3360,8 @@ msgid "Lock Docker"
 msgstr "Slēgt dokeru"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbEncrypt)
-#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:217
-#: widgets/KoDocumentInfoDlg.cpp:312
+#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:216
+#: widgets/KoDocumentInfoDlg.cpp:311
 #, kde-format
 msgid "&Encrypt"
 msgstr "Š&ifrēt"
@@ -4454,74 +3445,74 @@ msgstr "&Atiestatīt"
 msgid "Language:"
 msgstr "Valoda:"
 
-#: widgets/KoDocumentInfoDlg.cpp:98 widgets/KoDocumentInfoDlg.cpp:99
+#: widgets/KoDocumentInfoDlg.cpp:97 widgets/KoDocumentInfoDlg.cpp:98
 #, kde-format
 msgid "General"
 msgstr "Pamata"
 
-#: widgets/KoDocumentInfoDlg.cpp:122
+#: widgets/KoDocumentInfoDlg.cpp:121
 #, kde-format
 msgid "Last saved by"
 msgstr "Pēdējo reizi saglabāja"
 
-#: widgets/KoDocumentInfoDlg.cpp:171
+#: widgets/KoDocumentInfoDlg.cpp:170
 #, kde-format
 msgid "Use ';' (Example: Office;KDE;Calligra)"
 msgstr "Izmantojiet ';' (Piemērs: Office;KDE;Calligra)"
 
-#: widgets/KoDocumentInfoDlg.cpp:201 widgets/KoDocumentInfoDlg.cpp:297
+#: widgets/KoDocumentInfoDlg.cpp:200 widgets/KoDocumentInfoDlg.cpp:296
 #, kde-format
 msgid "This document will be decrypted"
 msgstr "Dokuments tiks atšifrēts"
 
-#: widgets/KoDocumentInfoDlg.cpp:203 widgets/KoDocumentInfoDlg.cpp:299
+#: widgets/KoDocumentInfoDlg.cpp:202 widgets/KoDocumentInfoDlg.cpp:298
 #, kde-format
 msgid "Do not decrypt"
 msgstr "Neatšifrēt"
 
-#: widgets/KoDocumentInfoDlg.cpp:205 widgets/KoDocumentInfoDlg.cpp:301
+#: widgets/KoDocumentInfoDlg.cpp:204 widgets/KoDocumentInfoDlg.cpp:300
 #, kde-format
 msgid "This document is encrypted"
 msgstr "Šis dokuments ir šifrēts"
 
-#: widgets/KoDocumentInfoDlg.cpp:207 widgets/KoDocumentInfoDlg.cpp:303
+#: widgets/KoDocumentInfoDlg.cpp:206 widgets/KoDocumentInfoDlg.cpp:302
 #, kde-format
 msgid "D&ecrypt"
 msgstr "A&tšifrēt"
 
-#: widgets/KoDocumentInfoDlg.cpp:211 widgets/KoDocumentInfoDlg.cpp:306
+#: widgets/KoDocumentInfoDlg.cpp:210 widgets/KoDocumentInfoDlg.cpp:305
 #, kde-format
 msgid "This document will be encrypted."
 msgstr "Šis dokuments tiks šifrēts."
 
-#: widgets/KoDocumentInfoDlg.cpp:213 widgets/KoDocumentInfoDlg.cpp:308
+#: widgets/KoDocumentInfoDlg.cpp:212 widgets/KoDocumentInfoDlg.cpp:307
 #, kde-format
 msgid "Do not encrypt"
 msgstr "Nešifrēt"
 
-#: widgets/KoDocumentInfoDlg.cpp:215 widgets/KoDocumentInfoDlg.cpp:310
+#: widgets/KoDocumentInfoDlg.cpp:214 widgets/KoDocumentInfoDlg.cpp:309
 #, kde-format
 msgid "This document is not encrypted"
 msgstr "Šis dokuments nav šifrēts"
 
-#: widgets/KoDocumentInfoDlg.cpp:221
+#: widgets/KoDocumentInfoDlg.cpp:220
 #, kde-format
 msgid "This document does not support encryption"
 msgstr "Šis dokuments neatbalsta šifrēšanu"
 
-#: widgets/KoDocumentInfoDlg.cpp:231
+#: widgets/KoDocumentInfoDlg.cpp:230
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Not set"
 msgstr "Nav iestatīts"
 
-#: widgets/KoDocumentInfoDlg.cpp:274 widgets/KoDocumentInfoDlg.cpp:280
+#: widgets/KoDocumentInfoDlg.cpp:273 widgets/KoDocumentInfoDlg.cpp:279
 #, kde-format
 msgctxt "list separator"
 msgid ", "
 msgstr ", "
 
-#: widgets/KoDocumentInfoDlg.cpp:333
+#: widgets/KoDocumentInfoDlg.cpp:332
 #, kde-format
 msgid ""
 "<qt>Decrypting the document will remove the password protection from it."
@@ -4530,17 +3521,17 @@ msgstr ""
 "<qt>Šī dokumenta atšifrēšana tam noņems paroles aizsardzību.<p>Vai tik un tā "
 "vēlaties atšifrēt šo datni?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:335
+#: widgets/KoDocumentInfoDlg.cpp:334
 #, kde-format
 msgid "Confirm Decrypt"
 msgstr "Apstiprināt atšifrēšanu"
 
-#: widgets/KoDocumentInfoDlg.cpp:336
+#: widgets/KoDocumentInfoDlg.cpp:335
 #, kde-format
 msgid "Decrypt"
 msgstr "Atšifrēt"
 
-#: widgets/KoDocumentInfoDlg.cpp:345
+#: widgets/KoDocumentInfoDlg.cpp:344
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -4549,13 +3540,13 @@ msgstr ""
 "<qt>Dokumentu nevar automātiski saglabāt.<p>Lai pabeigtu atšifrēšanu, "
 "saglabājiet šo dokumentu.</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:347 widgets/KoDocumentInfoDlg.cpp:354
-#: widgets/KoDocumentInfoDlg.cpp:389 widgets/KoDocumentInfoDlg.cpp:397
+#: widgets/KoDocumentInfoDlg.cpp:346 widgets/KoDocumentInfoDlg.cpp:353
+#: widgets/KoDocumentInfoDlg.cpp:388 widgets/KoDocumentInfoDlg.cpp:396
 #, kde-format
 msgid "Save Document"
 msgstr "Saglabāt dokumentu"
 
-#: widgets/KoDocumentInfoDlg.cpp:352
+#: widgets/KoDocumentInfoDlg.cpp:351
 #, kde-format
 msgid ""
 "<qt>To complete the decryption the document needs to be saved.<p>Do you want "
@@ -4564,7 +3555,7 @@ msgstr ""
 "<qt>Lai pabeigtu atšifrēšanu, dokuments ir jāsaglabā.<p>Vai vēlaties "
 "dokumentu saglabāt tagad?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:371
+#: widgets/KoDocumentInfoDlg.cpp:370
 #, kde-format
 msgid ""
 "<qt>The document is currently saved as %1. The document needs to be changed "
@@ -4575,17 +3566,17 @@ msgstr ""
 "OpenDocument</b>, lai to varētu šifrēt.<p>Vai vēlaties datnes formātu mainīt "
 "uz„OASIS OpenDocument“?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:374
+#: widgets/KoDocumentInfoDlg.cpp:373
 #, kde-format
 msgid "Change Filetype"
 msgstr "Mainīt datnes tipu"
 
-#: widgets/KoDocumentInfoDlg.cpp:375
+#: widgets/KoDocumentInfoDlg.cpp:374
 #, kde-format
 msgid "Change"
 msgstr "Mainīt"
 
-#: widgets/KoDocumentInfoDlg.cpp:387
+#: widgets/KoDocumentInfoDlg.cpp:386
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -4594,7 +3585,7 @@ msgstr ""
 "<qt>Dokumentu nevar automātiski saglabāt.<p>Lai pabeigtu šifrēšanu, "
 "saglabājiet dokumentu.</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:395
+#: widgets/KoDocumentInfoDlg.cpp:394
 #, kde-format
 msgid ""
 "<qt>The document has been changed since it was opened. To complete the "
@@ -4628,69 +3619,69 @@ msgstr "Atvērt paleti"
 msgid "Save palette"
 msgstr "Saglabāt paleti"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Add Color To Palette"
 msgstr "Pievienot Paletei krāsu"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Color name:"
 msgstr "Krāsas nosaukums:"
 
-#: widgets/KoEditColorSetDialog.cpp:174
+#: widgets/KoEditColorSetDialog.cpp:173
 #, kde-format
 msgid "Gimp Color Palette (*.gpl)"
 msgstr "„Gimp“ krāsu palete (*.gpl)"
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Cannot write to palette file %1. Maybe it is read-only. "
 msgstr "Nevar rakstīt paletes datnē %1. Iespējams, tā ir tikai lasāma. "
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Palette"
 msgstr "Palete"
 
-#: widgets/KoEditColorSetDialog.cpp:201
+#: widgets/KoEditColorSetDialog.cpp:200
 #, kde-format
 msgid "Add/Remove Colors"
 msgstr "Pievienot/noņemt krāsas"
 
-#: widgets/KoFillConfigWidget.cpp:147
+#: widgets/KoFillConfigWidget.cpp:146
 #, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Nav"
 
-#: widgets/KoFillConfigWidget.cpp:155
+#: widgets/KoFillConfigWidget.cpp:154
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "Tīrtoņa"
 
-#: widgets/KoFillConfigWidget.cpp:163
+#: widgets/KoFillConfigWidget.cpp:162
 #, kde-format
 msgid "Gradient"
 msgstr "Gradients"
 
-#: widgets/KoFillConfigWidget.cpp:171
+#: widgets/KoFillConfigWidget.cpp:170
 #, kde-format
 msgid "Pattern"
 msgstr "Raksts"
 
-#: widgets/KoFillConfigWidget.cpp:185
+#: widgets/KoFillConfigWidget.cpp:184
 #, kde-format
 msgid "Change the filling color"
 msgstr "Mainīt aizpildījuma krāsu"
 
-#: widgets/KoFillConfigWidget.cpp:196
+#: widgets/KoFillConfigWidget.cpp:194
 #, kde-format
 msgid "Change the filling gradient"
 msgstr "Mainīt aizpildījuma gradientu"
 
-#: widgets/KoFillConfigWidget.cpp:203
+#: widgets/KoFillConfigWidget.cpp:200
 #, kde-format
 msgid "Change the filling pattern"
 msgstr "Mainīt aizpildījuma rakstu"
@@ -4764,27 +3755,27 @@ msgstr "Apturēt krāsu."
 msgid "&Add to Predefined Gradients"
 msgstr "&Pievienot iepriekš noteiktus gradientus"
 
-#: widgets/KoModeBox.cpp:501
+#: widgets/KoModeBox.cpp:520
 #, kde-format
 msgid "Icon and Text"
 msgstr "Ikona un teksts"
 
-#: widgets/KoModeBox.cpp:502
+#: widgets/KoModeBox.cpp:521
 #, kde-format
 msgid "Icon only"
 msgstr "Tikai ikona"
 
-#: widgets/KoModeBox.cpp:505
+#: widgets/KoModeBox.cpp:524
 #, kde-format
 msgid "Sidebar side"
 msgstr "Sānu joslas puse"
 
-#: widgets/KoModeBox.cpp:514
+#: widgets/KoModeBox.cpp:533
 #, kde-format
 msgid "Left side"
 msgstr "Kreisā puse"
 
-#: widgets/KoModeBox.cpp:515
+#: widgets/KoModeBox.cpp:534
 #, kde-format
 msgid "Right side"
 msgstr "Labā puse"
@@ -4938,68 +3929,23 @@ msgstr "Augšējā apmale:"
 msgid "Bottom Margin:"
 msgstr "Apakšējā apmale:"
 
-#: widgets/KoResourceItemChooser.cpp:138
+#: widgets/KoResourceItemChooser.cpp:65
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Import resource"
 msgstr "Importēt resursu"
 
-#: widgets/KoResourceItemChooser.cpp:145
+#: widgets/KoResourceItemChooser.cpp:70
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete resource"
 msgstr "Dzēst resursu"
 
-#: widgets/KoResourceItemChooser.cpp:191
+#: widgets/KoResourceItemChooser.cpp:100
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose File to Add"
 msgstr "Atlasiet pievienojamo datni"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:105
-#: widgets/KoTagToolButton.cpp:52
-#, kde-format
-msgid "New tag"
-msgstr "Jauna birka"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:140
-#, kde-format
-msgid "Assign to tag"
-msgstr "Piešķirt birkai"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:149
-#, kde-format
-msgid "Remove from this tag"
-msgstr "Noņemt no šīs birkas"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:159
-#, kde-format
-msgid "Remove from other tag"
-msgstr "Noņemt no citām birkām"
-
-#: widgets/KoResourceModel.cpp:69
-#, kde-format
-msgid "Tags"
-msgstr "Birkas"
-
-#: widgets/KoResourceTaggingManager.cpp:131
-#, kde-format
-msgid "Unable to undelete tag"
-msgstr "Neizdodas atsaukt birkas dzēšanu"
-
-#: widgets/KoResourceTaggingManager.cpp:132
-#, kde-format
-msgid ""
-"<qt>The tag you are trying to undelete already exists in tag list.<br>Please "
-"enter a new, unique name for it.</qt>"
-msgstr ""
-"<qt>Birka, kuras dzēšanu mēģināt atsaukt, jau eksistē birku sarakstā."
-"<br>Ievadiet tai jaunu un unikālu nosaukumu.</qt>"
-
-#: widgets/KoResourceTaggingManager.cpp:140
-#, kde-format
-msgid "Tag was not undeleted."
-msgstr "Birkas dzēšana nav atsaukta"
 
 #: widgets/KoRuler.cpp:1174
 #, kde-format
@@ -5094,103 +4040,6 @@ msgstr "Iestatiet faktiskās atlases līnijas platumu"
 #, kde-format
 msgid "Change the color of the line/border"
 msgstr "Mainīt rindas/malas krāsu"
-
-#: widgets/KoTagChooserWidget.cpp:42
-#, kde-format
-msgid "Tag"
-msgstr "Birka"
-
-#: widgets/KoTagFilterWidget.cpp:39
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Filter results cannot be saved for the <interface>All Presets</"
-"interface> view.<br>In this view, pressing <interface>Enter</interface> or "
-"clearing the filter box will restore all items.<br>Create and/or switch to a "
-"different tag if you want to save filtered resources into named sets.</qt>"
-msgstr ""
-"<qt>Meklēšanas tekst ierakstīšana pievienos vai noņems resursus no "
-"pašreizējā birku skata.<para>Lai filtrētu pēc daļēja, reģistrnejutīgu "
-"resursa nosaukumu:<br><icode>nosaukumadaļa</icode> vai <icode>!"
-"nosaukumadaļa</icode>.</para><para>Citu birku kopu iekļaušana/izņemšana:"
-"<br><icode>[BirkasNosaukums]</icode> vai <icode>![Birkas nosaukums]</icode>."
-"</para><para>Reģistrjutīga un pilna nosaukuma atbilsmes iekļaušana/izņemšana:"
-"<br><icode>\"PrecīzaAtbilsme\"</icode> vai <icode>!\"PrecīzaAtbilsme\"</"
-"icode>.</para>Filtra rezultātus nevar saglabāt <interface>Visu "
-"priekšiestatījumu</interface> skatā.<br>Šajā skatā <interface>„Enter“</"
-"interface> taustiņa nospiešana vai filtra kastes attīrīšana atjaunos visus "
-"vienumus.<br>Izveidojiet un/vai pārslēdzieties uz jaunu birku, ja vēlaties "
-"saglabāt filtrētos resursus nosaukumu kopā.</qt>"
-
-#: widgets/KoTagFilterWidget.cpp:52
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Pressing <interface>Enter</interface> or clicking the "
-"<interface>Save</interface> button will save the changes.</qt>"
-msgstr ""
-"<qt>Meklēšanas tekst ierakstīšana pievienos vai noņems resursus no "
-"pašreizējā birku skata.<para>Lai filtrētu pēc daļēja, reģistrnejutīgu "
-"resursa nosaukumu:<br><icode>nosaukumadaļa</icode> vai <icode>!"
-"nosaukumadaļa</icode>.</para><para>Citu birku kopu iekļaušana/izņemšana:"
-"<br><icode>[BirkasNosaukums]</icode> vai <icode>![Birkas nosaukums]</icode>."
-"</para><para>Reģistrjutīga un pilna nosaukuma atbilsmes iekļaušana/izņemšana:"
-"<br><icode>\"PrecīzaAtbilsme\"</icode> vai <icode>!\"PrecīzaAtbilsme\"</"
-"icode>.</para> <interface>„Enter“</interface> taustiņa nospiešana vai "
-"noklikšķināšana uz <interface>„Saglabāt“</interface> pogu saglabās izmaiņas."
-"</qt>"
-
-#: widgets/KoTagFilterWidget.cpp:65
-#, kde-format
-msgid "Enter resource filters here"
-msgstr "Ierakstiet resursa filtrus"
-
-#: widgets/KoTagFilterWidget.cpp:76
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Save the currently filtered set as the new members of the current tag.</"
-"qt>"
-msgstr ""
-"<qt>Saglabājiet filtrēto kopu kā jaunu pašreizējās birkas locekli.</qt>"
-
-#: widgets/KoTagToolButton.cpp:45
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "<qt>Show the tag box options.</qt>"
-msgstr "<qt>Rādīt birkas kastes opcijas.</qt>"
-
-#: widgets/KoTagToolButton.cpp:60
-#, kde-format
-msgid "Rename tag"
-msgstr "Pārdēvēt birku"
-
-#: widgets/KoTagToolButton.cpp:70
-#, kde-format
-msgid "Delete this tag"
-msgstr "Dzēst šo birku"
-
-#: widgets/KoTagToolButton.cpp:86
-#, kde-format
-msgid "Clear undelete list"
-msgstr "Notīrīt dzēšanas atsaukšanas sarakstu"
-
-#: widgets/KoTagToolButton.cpp:114
-#, kde-format
-msgid "Undelete"
-msgstr "Atsaukt dzēšanu"
 
 #: widgets/KoToolBox.cpp:308
 #, kde-format
@@ -5301,12 +4150,17 @@ msgstr "Tuvināt uz atlasi"
 msgid "Zoom to All"
 msgstr "Tuvināt uz visu"
 
-#: widgetutils/KoFileDialog.cpp:394
+#: widgets/resources/KoStopGradient.cpp:331
+#, kde-format
+msgid "SVG Gradient"
+msgstr "SVG gradients"
+
+#: widgetutils/KoFileDialog.cpp:396
 #, kde-format
 msgid "All files"
 msgstr "Visas datnes"
 
-#: widgetutils/KoFileDialog.cpp:397
+#: widgetutils/KoFileDialog.cpp:399
 #, kde-format
 msgid "All supported formats"
 msgstr "Visi atbalstītie formāti"
@@ -5316,6 +4170,646 @@ msgstr "Visi atbalstītie formāti"
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
 msgstr "%1"
+
+#~ msgid "Not able to write RDF metadata. Partition full?"
+#~ msgstr ""
+#~ "Neizdevās rakstīt RDF metadatus. Iespējams, diskā trūkst brīvas vietas."
+
+#~ msgid "Clear"
+#~ msgstr "Notīrīt"
+
+#~ msgid "Subtract"
+#~ msgstr "Atņemt"
+
+#~ msgid "Multiply"
+#~ msgstr "Reizināt"
+
+#~ msgid "Alpha mask"
+#~ msgstr "Alfa maska"
+
+#~ msgid "Alpha"
+#~ msgstr "Alfa"
+
+#~ msgid "Undefined operation in the alpha color space"
+#~ msgstr "Nedefinēta operācija alfa krāstelpā"
+
+#~ msgid "L*a*b* (16-bit integer/channel, unmanaged)"
+#~ msgstr "L*a*b* (16 bitu vesels skaitlis/kanāls, nav pārvaldīts)"
+
+#~ msgid "Lightness"
+#~ msgstr "Gaišums"
+
+#~ msgid "a*"
+#~ msgstr "a*"
+
+#~ msgid "b*"
+#~ msgstr "b*"
+
+#~ msgid "RGB (16-bit integer/channel, unmanaged)"
+#~ msgstr "RGB (16 bitu vesels skaitlis/kanāls, nav pārvaldīts)"
+
+#~ msgid "RGB (8-bit integer/channel, unmanaged)"
+#~ msgstr "RGB (8 bitu vesels skaitlis/kanāls, nav pārvaldīts)"
+
+#~ msgid "Blue"
+#~ msgstr "Zils"
+
+#~ msgid "Green"
+#~ msgstr "Zaļš"
+
+#~ msgid "Red"
+#~ msgstr "Sarkans"
+
+#~ msgid "Undefined operation in the %1 space"
+#~ msgstr "Nedefinēta operācija %1 telpā"
+
+#~ msgid "Undefined operation in the %1 color space"
+#~ msgstr "Nedefinēta operācija %1 krāstelpā"
+
+#~ msgid "Simple Color Conversion Engine"
+#~ msgstr "Vienkāršs krāsu pārveidošanas dzinis"
+
+#~ msgid "Alpha darken"
+#~ msgstr "Alfa aptumšot"
+
+#~ msgid "Behind"
+#~ msgstr "Aiz"
+
+#~ msgid "Dissolve"
+#~ msgstr "Izšķīdināt"
+
+#~ msgid "Erase"
+#~ msgstr "Izdzēst"
+
+#~ msgid "Greater"
+#~ msgstr "Lielāks"
+
+#~ msgid "Normal"
+#~ msgstr "Normāls"
+
+#~ msgid "Overlay"
+#~ msgstr "Pārklāt"
+
+#~ msgid "Grain Merge"
+#~ msgstr "Graudu apvienošana"
+
+#~ msgid "Grain Extract"
+#~ msgstr "Graudu izvilkšana"
+
+#~ msgid "Hard Mix"
+#~ msgstr "Ciets sajaukums"
+
+#~ msgid "Geometric Mean"
+#~ msgstr "Ģeometriskais vidējais"
+
+#~ msgid "Parallel"
+#~ msgstr "Paralēls"
+
+#~ msgid "Allanon"
+#~ msgstr "Allanons"
+
+#~ msgid "Screen"
+#~ msgstr "Ekrāns"
+
+#~ msgid "Color Dodge"
+#~ msgstr "Krāsu izvairīšanās"
+
+#~ msgid "Linear Dodge"
+#~ msgstr "Lineāra izvairīšanās"
+
+#~ msgid "Lighten"
+#~ msgstr "Padarīt gaišāku"
+
+#~ msgid "Hard Light"
+#~ msgstr "Cieta gaisma"
+
+#~ msgid "Soft Light (SVG)"
+#~ msgstr "Mīksta gaisma (SVG)"
+
+#~ msgid "Soft Light (Photoshop)"
+#~ msgstr "Mīksta gaisma („Photoshop“)"
+
+#~ msgid "Gamma Light"
+#~ msgstr "Gamma gaišs"
+
+#~ msgid "Vivid Light"
+#~ msgstr "Dzīvīgi gaišs"
+
+#~ msgid "Pin Light"
+#~ msgstr "Piespraust gaišumu"
+
+#~ msgid "Linear Light"
+#~ msgstr "Lineāra gaisma"
+
+#~ msgid "Color Burn"
+#~ msgstr "Krāsu iededzināšana"
+
+#~ msgid "Linear Burn"
+#~ msgstr "Lineārā iededzināšana"
+
+#~ msgid "Darken"
+#~ msgstr "Aptumšot"
+
+#~ msgid "Gamma Dark"
+#~ msgstr "Gamma aptumšot"
+
+#~ msgid "Addition"
+#~ msgstr "Saskaitīšana"
+
+#~ msgid "Inversed-Subtract"
+#~ msgstr "Invertēta atņemšana"
+
+#~ msgid "Divide"
+#~ msgstr "Dalīt"
+
+#~ msgid "Arcus Tangent"
+#~ msgstr "Arktangenss"
+
+#~ msgid "Difference"
+#~ msgstr "Atšķirība"
+
+#~ msgid "Exclusion"
+#~ msgstr "Izslēgšana"
+
+#~ msgid "Equivalence"
+#~ msgstr "Ekvivalence"
+
+#~ msgid "Additive-Subtractive"
+#~ msgstr "Pievienošana un atņemšana"
+
+#~ msgid "Copy Red"
+#~ msgstr "Kopēt sarkano"
+
+#~ msgid "Copy Green"
+#~ msgstr "Kopēt zaļo"
+
+#~ msgid "Copy Blue"
+#~ msgstr "Kopēt zilo"
+
+#~ msgid "Tangent Normalmap"
+#~ msgstr "Pieskares normālkarte"
+
+#~ msgid "Combine Normal Maps"
+#~ msgstr "Kombinēt normālkartes"
+
+#~ msgid "Color"
+#~ msgstr "Krāsa"
+
+#~ msgid "Hue"
+#~ msgstr "Nokrāsa"
+
+#~ msgid "Saturation"
+#~ msgstr "Piesātinājums"
+
+#~ msgid "Increase Saturation"
+#~ msgstr "Palielināt piesātinājumu"
+
+#~ msgid "Decrease Saturation"
+#~ msgstr "Samazināt piesātinājumu"
+
+#~ msgid "Luminosity"
+#~ msgstr "Spožums"
+
+#~ msgid "Increase Luminosity"
+#~ msgstr "Palielināt spožumu"
+
+#~ msgid "Decrease Luminosity"
+#~ msgstr "Samazināt spožumu"
+
+#~ msgid "Darker Color"
+#~ msgstr "Tumšāka krāsa"
+
+#~ msgid "Lighter Color"
+#~ msgstr "Gaišāka krāsa"
+
+#~ msgid "Color HSI"
+#~ msgstr "Krāsas HSI"
+
+#~ msgid "Hue HSI"
+#~ msgstr "Nokrāsas HSI"
+
+#~ msgid "Saturation HSI"
+#~ msgstr "Piesātinājuma HSI"
+
+#~ msgid "Increase Saturation HSI"
+#~ msgstr "Palielināt piesātinājuma HSI"
+
+#~ msgid "Decrease Saturation HSI"
+#~ msgstr "Samazināt piesātinājuma HSI"
+
+#~ msgid "Intensity"
+#~ msgstr "Intensitāte"
+
+#~ msgid "Increase Intensity"
+#~ msgstr "Palielināt intensitāti"
+
+#~ msgid "Decrease Intensity"
+#~ msgstr "Samazināt intensitāti"
+
+#~ msgid "Color HSL"
+#~ msgstr "Krāsas HSL"
+
+#~ msgid "Hue HSL"
+#~ msgstr "Nokrāsas HSL"
+
+#~ msgid "Saturation HSL"
+#~ msgstr "Piesātinājuma HSL"
+
+#~ msgid "Increase Saturation HSL"
+#~ msgstr "Palielināt piesātinājuma HSL"
+
+#~ msgid "Decrease Saturation HSL"
+#~ msgstr "Samazināt piesātinājuma HSL"
+
+#~ msgid "Increase Lightness"
+#~ msgstr "Palielināt gaišumu"
+
+#~ msgid "Decrease Lightness"
+#~ msgstr "Samazināt gaišumu"
+
+#~ msgid "Color HSV"
+#~ msgstr "Krāsas HSV"
+
+#~ msgid "Hue HSV"
+#~ msgstr "Nokrāsas HSV"
+
+#~ msgid "Saturation HSV"
+#~ msgstr "Piesātinājuma HSV"
+
+#~ msgid "Increase Saturation HSV"
+#~ msgstr "Palielināt piesātinājuma HSV"
+
+#~ msgid "Decrease Saturation HSV"
+#~ msgstr "Samazināt piesātinājuma HSV"
+
+#~ msgid "Value"
+#~ msgstr "Vērtība"
+
+#~ msgid "Increase Value"
+#~ msgstr "Palielināt vērtību"
+
+#~ msgid "Decrease Value"
+#~ msgstr "Samazināt vērtību"
+
+#~ msgid "Generic RGB Histogram"
+#~ msgstr "Vispārīga RGB histogramma"
+
+#~ msgid "R"
+#~ msgstr "R"
+
+#~ msgid "G"
+#~ msgstr "G"
+
+#~ msgid "B"
+#~ msgstr "B"
+
+#~ msgid "L*a*b* Histogram"
+#~ msgstr "L*a*b* histogramma"
+
+#~ msgid "L*"
+#~ msgstr "L*"
+
+#~ msgid "Generic L*a*b* Histogram"
+#~ msgstr "Vispārīga L*a*b* histogramma"
+
+#~ msgid "RGB"
+#~ msgstr "RGB"
+
+#~ msgid "XYZ"
+#~ msgstr "XYZ"
+
+#~ msgid "L*a*b*"
+#~ msgstr "L*a*b*"
+
+#~ msgid "CMYK"
+#~ msgstr "CMYK"
+
+#~ msgid "Grayscale"
+#~ msgstr "Pelēktoņu"
+
+#~ msgid "Grayscale (without transparency)"
+#~ msgstr "Pelēktoņu (bez caurspīdības)"
+
+#~ msgid "YCbCr"
+#~ msgstr "YCbCr"
+
+#~ msgid "8 Bits"
+#~ msgstr "8 bitu"
+
+#~ msgid "16 Bits"
+#~ msgstr "16 bitu"
+
+#~ msgid "16 Bits Float"
+#~ msgstr "16 bitu ar peldošo komatu"
+
+#~ msgid "32 Bits Float"
+#~ msgstr "32 bitu ar peldošo komatu"
+
+#~ msgid "64 Bits Float"
+#~ msgstr "64 bitu ar peldošo komatu"
+
+#~ msgid "Arithmetic"
+#~ msgstr "Aritmētisks"
+
+#~ msgid "Negative"
+#~ msgstr "Negatīvs"
+
+#~ msgid "HSY"
+#~ msgstr "HSY"
+
+#~ msgid "HSI"
+#~ msgstr "HSI"
+
+#~ msgid "HSL"
+#~ msgstr "HSL"
+
+#~ msgid "HSV"
+#~ msgstr "HSV"
+
+#~ msgid "Mix"
+#~ msgstr "Jaukts"
+
+#~ msgid "Inverse Subtract"
+#~ msgstr "Inversā atņemšana"
+
+#~ msgid "Burn"
+#~ msgstr "Iededzināšana"
+
+#~ msgid "Additive Subtractive"
+#~ msgstr "Pievienošana un atņemšana"
+
+#~ msgid "Alpha Darken"
+#~ msgstr "Alfa tumšāks"
+
+#~ msgid "Bumpmap"
+#~ msgstr "Reljefa karte"
+
+#~ msgid "Combine Normal Map"
+#~ msgstr "Kombinēt normālkarti"
+
+#~ msgid "Select the object you want to reference"
+#~ msgstr "Atlasiet atsauces objektu"
+
+#~ msgid "Reference"
+#~ msgstr "Atsauce"
+
+#~ msgid "Set For All Existing"
+#~ msgstr "Iestatīt visiem pastāvošajiem"
+
+#~ msgctxt "statement is an Rdf related term"
+#~ msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
+#~ msgid_plural ""
+#~ "<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
+#~ msgstr[0] "<qt>Rediģējumi būs zuduši.<p>Pastāv %1 nederīgs nosacījums.</qt>"
+#~ msgstr[1] "<qt>Rediģējumi būs zuduši.<p>Pastāv %1 nederīgi nosacījumi.</qt>"
+#~ msgstr[2] "<qt>Rediģējumi būs zuduši.<p>Pastāv %1 nederīgu nosacījumi.</qt>"
+
+#~ msgctxt "statement is an Rdf related term"
+#~ msgid "Discard invalid statements?"
+#~ msgstr "Vai noraidīt nederīgos nosacījumus?"
+
+#~ msgid "Rdf"
+#~ msgstr "Rdf"
+
+#~ msgid "Triples"
+#~ msgstr "Trīskārši"
+
+#~ msgid "new"
+#~ msgstr "jauns"
+
+#~ msgid "copy"
+#~ msgstr "kopēt"
+
+#~ msgid "delete"
+#~ msgstr "dzēst"
+
+#~ msgid "Namespaces"
+#~ msgstr "Nosaukumvietas"
+
+#~ msgid "Prefix"
+#~ msgstr "Prefikss"
+
+#~ msgid "Namespace"
+#~ msgstr "Nosaukumvieta"
+
+#~ msgid "Semantic"
+#~ msgstr "Semantika"
+
+#~ msgid "SPARQL"
+#~ msgstr "SPARQL"
+
+#~ msgid ""
+#~ "\n"
+#~ "            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
+#~ "            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
+#~ "            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
+#~ "pkg#>\n"
+#~ "            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
+#~ "\n"
+#~ "            select ?s ?p ?o\n"
+#~ "            where { ?s ?p ?o }"
+#~ msgstr ""
+#~ "\n"
+#~ "            prefikss „rdf“: <http://www.w3.org/1999/02/22-rdf-syntax-"
+#~ "ns#>\n"
+#~ "            prefikss „foaf“: <http://xmlns.com/foaf/0.1/>\n"
+#~ "            prefikss „pkg“: <http://docs.oasis-open.org/ns/office/1.2/"
+#~ "meta/pkg#>\n"
+#~ "            prefikss „geo84“: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
+#~ "\n"
+#~ "            atlasīt ?s ?p ?o\n"
+#~ "            kur { ?s ?p ?o }"
+
+#~ msgid "Execute"
+#~ msgstr "Izpildīt"
+
+#~ msgid "Stylesheets"
+#~ msgstr "Stilu lapas"
+
+#~ msgid ""
+#~ "Set the default stylesheet for Semantic objects in this document. New RDF "
+#~ "objects will use this stylesheet automatically. The buttons allow you to "
+#~ "set the stylesheet for all existing semantic objects to the new default "
+#~ "stylesheet as well."
+#~ msgstr ""
+#~ "Iestatīt noklusējuma stilu lapu šī dokumenta semantiskajiem objektiem. "
+#~ "Jaunie RDF objekti automātiski izmantos šo stilu lapu. Tāpat pogas ļauj "
+#~ "iestatīt stilu lapu visiem pastāvošajiem semantiskajiem objektiem uz "
+#~ "jaunu noklusējuma stilu lapu."
+
+#~ msgid "Apply Stylesheet"
+#~ msgstr "Pielietot stilu lapu"
+
+#~ msgid "System"
+#~ msgstr "Sistēmas"
+
+#~ msgid "User"
+#~ msgstr "Lietotāja"
+
+#~ msgid "Reapply Current"
+#~ msgstr "No jauna pielietot pašreizējo"
+
+#~ msgid "Disassociate"
+#~ msgstr "Noņemt asociāciju"
+
+#~ msgid "Edit %1"
+#~ msgstr "Rediģēt „%1“"
+
+#~ msgid "Stylesheet Definition"
+#~ msgstr "Stilu lapas definīcija"
+
+#~ msgid "Variables Available"
+#~ msgstr "Pieejamie mainīgie"
+
+#~ msgid "Description"
+#~ msgstr "Apraksts"
+
+#~ msgid "Stylesheet Name"
+#~ msgstr "Stilu lapas nosaukums"
+
+#~ msgid "Empty"
+#~ msgstr "Tukšs"
+
+#~ msgid "URI"
+#~ msgstr "URI"
+
+#~ msgid "Literal"
+#~ msgstr "Literālis"
+
+#~ msgid "Blank"
+#~ msgstr "Tukšs"
+
+#~ msgid "Valid"
+#~ msgstr "Derīgs"
+
+#~ msgid "Subject"
+#~ msgstr "Temats"
+
+#~ msgid "Predicate"
+#~ msgstr "Predikāts"
+
+#~ msgid "Object"
+#~ msgstr "Objekts"
+
+#~ msgid "Obj Type"
+#~ msgstr "Objekta tips"
+
+#~ msgid "DataType"
+#~ msgstr "Datu tips"
+
+#~ msgid "Stored In"
+#~ msgstr "Saglabāts"
+
+#~ msgid "Delete"
+#~ msgstr "Dzēst"
+
+#~ msgid "New tag"
+#~ msgstr "Jauna birka"
+
+#~ msgid "Assign to tag"
+#~ msgstr "Piešķirt birkai"
+
+#~ msgid "Remove from this tag"
+#~ msgstr "Noņemt no šīs birkas"
+
+#~ msgid "Remove from other tag"
+#~ msgstr "Noņemt no citām birkām"
+
+#~ msgid "Tags"
+#~ msgstr "Birkas"
+
+#~ msgid "Unable to undelete tag"
+#~ msgstr "Neizdodas atsaukt birkas dzēšanu"
+
+#~ msgid ""
+#~ "<qt>The tag you are trying to undelete already exists in tag list."
+#~ "<br>Please enter a new, unique name for it.</qt>"
+#~ msgstr ""
+#~ "<qt>Birka, kuras dzēšanu mēģināt atsaukt, jau eksistē birku sarakstā."
+#~ "<br>Ievadiet tai jaunu un unikālu nosaukumu.</qt>"
+
+#~ msgid "Tag was not undeleted."
+#~ msgstr "Birkas dzēšana nav atsaukta"
+
+#~ msgid "Tag"
+#~ msgstr "Birka"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "<qt>Entering search terms here will add to, or remove resources from the "
+#~ "current tag view.<para>To filter based on the partial, case insensitive "
+#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
+#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
+#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
+#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
+#~ "\"ExactMatch\"</icode>.</para>Filter results cannot be saved for the "
+#~ "<interface>All Presets</interface> view.<br>In this view, pressing "
+#~ "<interface>Enter</interface> or clearing the filter box will restore all "
+#~ "items.<br>Create and/or switch to a different tag if you want to save "
+#~ "filtered resources into named sets.</qt>"
+#~ msgstr ""
+#~ "<qt>Meklēšanas tekst ierakstīšana pievienos vai noņems resursus no "
+#~ "pašreizējā birku skata.<para>Lai filtrētu pēc daļēja, reģistrnejutīgu "
+#~ "resursa nosaukumu:<br><icode>nosaukumadaļa</icode> vai <icode>!"
+#~ "nosaukumadaļa</icode>.</para><para>Citu birku kopu iekļaušana/izņemšana:"
+#~ "<br><icode>[BirkasNosaukums]</icode> vai <icode>![Birkas nosaukums]</"
+#~ "icode>.</para><para>Reģistrjutīga un pilna nosaukuma atbilsmes iekļaušana/"
+#~ "izņemšana:<br><icode>\"PrecīzaAtbilsme\"</icode> vai <icode>!"
+#~ "\"PrecīzaAtbilsme\"</icode>.</para>Filtra rezultātus nevar saglabāt "
+#~ "<interface>Visu priekšiestatījumu</interface> skatā.<br>Šajā skatā "
+#~ "<interface>„Enter“</interface> taustiņa nospiešana vai filtra kastes "
+#~ "attīrīšana atjaunos visus vienumus.<br>Izveidojiet un/vai pārslēdzieties "
+#~ "uz jaunu birku, ja vēlaties saglabāt filtrētos resursus nosaukumu kopā.</"
+#~ "qt>"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "<qt>Entering search terms here will add to, or remove resources from the "
+#~ "current tag view.<para>To filter based on the partial, case insensitive "
+#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
+#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
+#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
+#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
+#~ "\"ExactMatch\"</icode>.</para>Pressing <interface>Enter</interface> or "
+#~ "clicking the <interface>Save</interface> button will save the changes.</"
+#~ "qt>"
+#~ msgstr ""
+#~ "<qt>Meklēšanas tekst ierakstīšana pievienos vai noņems resursus no "
+#~ "pašreizējā birku skata.<para>Lai filtrētu pēc daļēja, reģistrnejutīgu "
+#~ "resursa nosaukumu:<br><icode>nosaukumadaļa</icode> vai <icode>!"
+#~ "nosaukumadaļa</icode>.</para><para>Citu birku kopu iekļaušana/izņemšana:"
+#~ "<br><icode>[BirkasNosaukums]</icode> vai <icode>![Birkas nosaukums]</"
+#~ "icode>.</para><para>Reģistrjutīga un pilna nosaukuma atbilsmes iekļaušana/"
+#~ "izņemšana:<br><icode>\"PrecīzaAtbilsme\"</icode> vai <icode>!"
+#~ "\"PrecīzaAtbilsme\"</icode>.</para> <interface>„Enter“</interface> "
+#~ "taustiņa nospiešana vai noklikšķināšana uz <interface>„Saglabāt“</"
+#~ "interface> pogu saglabās izmaiņas.</qt>"
+
+#~ msgid "Enter resource filters here"
+#~ msgstr "Ierakstiet resursa filtrus"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "<qt>Save the currently filtered set as the new members of the current tag."
+#~ "</qt>"
+#~ msgstr ""
+#~ "<qt>Saglabājiet filtrēto kopu kā jaunu pašreizējās birkas locekli.</qt>"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "<qt>Show the tag box options.</qt>"
+#~ msgstr "<qt>Rādīt birkas kastes opcijas.</qt>"
+
+#~ msgid "Rename tag"
+#~ msgstr "Pārdēvēt birku"
+
+#~ msgid "Delete this tag"
+#~ msgstr "Dzēst šo birku"
+
+#~ msgid "Clear undelete list"
+#~ msgstr "Notīrīt dzēšanas atsaukšanas sarakstu"
+
+#~ msgid "Undelete"
+#~ msgstr "Atsaukt dzēšanu"
 
 #~ msgid ""
 #~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"

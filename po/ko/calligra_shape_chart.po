@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2020-04-08 01:36+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -49,7 +49,7 @@ msgstr "가까운 축"
 msgid "Other-side"
 msgstr "다른 쪽"
 
-#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:914
+#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:918
 #: DataSetConfigWidget.cpp:345
 #, kde-format
 msgid "Axistitle"
@@ -170,18 +170,18 @@ msgstr "보조 X축"
 msgid "Secondary Y Axis"
 msgstr "보조 Y축"
 
-#: ChartShape.cpp:299
+#: ChartShape.cpp:300
 #, kde-format
 msgid "Plugin Missing"
 msgstr "플러그인 없음"
 
-#: ChartShape.cpp:299
+#: ChartShape.cpp:300
 #, kde-format
 msgid ""
 "The plugin needed for displaying text labels in a chart is not available."
 msgstr "차트에 텍스트 이름표를 표시하는 플러그인이 없습니다."
 
-#: ChartShape.cpp:303
+#: ChartShape.cpp:304
 #, kde-format
 msgid ""
 "The plugin needed for displaying text labels is not compatible with the "
@@ -190,31 +190,31 @@ msgstr ""
 "현재 버전의 차트 Flake 도형과 텍스트 이름표 표시 플러그인이 호환되지 않습니"
 "다."
 
-#: ChartShape.cpp:304
+#: ChartShape.cpp:305
 #, kde-format
 msgid "Plugin Incompatible"
 msgstr "플러그인 호환되지 않음"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showTitle)
 #. i18n: ectx: property (text), widget (QLabel, label_8)
-#: ChartShape.cpp:322 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
+#: ChartShape.cpp:323 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
 #, kde-format
 msgid "Title"
 msgstr "제목"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showSubTitle)
-#: ChartShape.cpp:352 TitlesConfigWidget.ui:85
+#: ChartShape.cpp:353 TitlesConfigWidget.ui:85
 #, kde-format
 msgid "Subtitle"
 msgstr "부제목"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showFooter)
-#: ChartShape.cpp:382 TitlesConfigWidget.ui:126
+#: ChartShape.cpp:383 TitlesConfigWidget.ui:126
 #, kde-format
 msgid "Footer"
 msgstr "바닥글"
 
-#: ChartShape.cpp:754
+#: ChartShape.cpp:766
 #, kde-format
 msgid ""
 "This document contains an external link to a remote document\n"
@@ -223,17 +223,17 @@ msgstr ""
 "이 문서에는 다음 외부 문서로 향한 링크가 들어 있습니다\n"
 "%1"
 
-#: ChartShape.cpp:755
+#: ChartShape.cpp:767
 #, kde-format
 msgid "Confirmation Required"
 msgstr "확인 필요"
 
-#: ChartShape.cpp:756
+#: ChartShape.cpp:768
 #, kde-format
 msgid "Download"
 msgstr "다운로드"
 
-#: ChartShape.cpp:757
+#: ChartShape.cpp:769
 #, kde-format
 msgid "Skip"
 msgstr "건너뛰기"
@@ -525,27 +525,27 @@ msgstr "무언가 하기"
 msgid "Do something else"
 msgstr "다른 것 하기"
 
-#: ChartTool.cpp:269
+#: ChartTool.cpp:272
 #, kde-format
 msgid "Titles"
 msgstr "제목"
 
-#: ChartTool.cpp:284
+#: ChartTool.cpp:287
 #, kde-format
 msgid "Legend"
 msgstr "범례"
 
-#: ChartTool.cpp:297
+#: ChartTool.cpp:300
 #, kde-format
 msgid "Plot Area"
 msgstr "그리기 영역"
 
-#: ChartTool.cpp:1061
+#: ChartTool.cpp:1065
 msgctxt "(qtundo-format)"
 msgid "Show Legend"
 msgstr "범례 표시"
 
-#: ChartTool.cpp:1063
+#: ChartTool.cpp:1067
 msgctxt "(qtundo-format)"
 msgid "Hide Legend"
 msgstr "범례 숨기기"

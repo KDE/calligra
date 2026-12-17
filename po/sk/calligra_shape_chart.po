@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra_shape_chart\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2021-11-15 17:28+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -49,7 +49,7 @@ msgstr "Pri-osi"
 msgid "Other-side"
 msgstr "Druhá strana"
 
-#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:914
+#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:918
 #: DataSetConfigWidget.cpp:345
 #, kde-format
 msgid "Axistitle"
@@ -170,18 +170,18 @@ msgstr "Vedľajšia os X"
 msgid "Secondary Y Axis"
 msgstr "Vedľajšia os Y"
 
-#: ChartShape.cpp:299
+#: ChartShape.cpp:300
 #, kde-format
 msgid "Plugin Missing"
 msgstr "Chýbajúci plugin"
 
-#: ChartShape.cpp:299
+#: ChartShape.cpp:300
 #, kde-format
 msgid ""
 "The plugin needed for displaying text labels in a chart is not available."
 msgstr "Plugin potrebný na zobrazenie textových štítkov nie je dostupný."
 
-#: ChartShape.cpp:303
+#: ChartShape.cpp:304
 #, kde-format
 msgid ""
 "The plugin needed for displaying text labels is not compatible with the "
@@ -190,31 +190,31 @@ msgstr ""
 "Plugin potrebný na zobrazenie textových štítkov nie je kompatibilný s "
 "aktuálnou verziou tvaru grafu vločky."
 
-#: ChartShape.cpp:304
+#: ChartShape.cpp:305
 #, kde-format
 msgid "Plugin Incompatible"
 msgstr "Nekompatibilný plugin"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showTitle)
 #. i18n: ectx: property (text), widget (QLabel, label_8)
-#: ChartShape.cpp:322 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
+#: ChartShape.cpp:323 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
 #, kde-format
 msgid "Title"
 msgstr "Titulok"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showSubTitle)
-#: ChartShape.cpp:352 TitlesConfigWidget.ui:85
+#: ChartShape.cpp:353 TitlesConfigWidget.ui:85
 #, kde-format
 msgid "Subtitle"
 msgstr "Podtitulok"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showFooter)
-#: ChartShape.cpp:382 TitlesConfigWidget.ui:126
+#: ChartShape.cpp:383 TitlesConfigWidget.ui:126
 #, kde-format
 msgid "Footer"
 msgstr "Zápätie"
 
-#: ChartShape.cpp:754
+#: ChartShape.cpp:766
 #, kde-format
 msgid ""
 "This document contains an external link to a remote document\n"
@@ -223,17 +223,17 @@ msgstr ""
 "Tento dokument obsahuje externý odkaz na vzdialený dokument\n"
 "%1"
 
-#: ChartShape.cpp:755
+#: ChartShape.cpp:767
 #, kde-format
 msgid "Confirmation Required"
 msgstr "Vyžaduje sa potvrdenie"
 
-#: ChartShape.cpp:756
+#: ChartShape.cpp:768
 #, kde-format
 msgid "Download"
 msgstr "Stiahnuť"
 
-#: ChartShape.cpp:757
+#: ChartShape.cpp:769
 #, kde-format
 msgid "Skip"
 msgstr "Preskočiť"
@@ -523,27 +523,27 @@ msgstr "Robiť niečo"
 msgid "Do something else"
 msgstr "Robiť niečo iné"
 
-#: ChartTool.cpp:269
+#: ChartTool.cpp:272
 #, kde-format
 msgid "Titles"
 msgstr "Titulky"
 
-#: ChartTool.cpp:284
+#: ChartTool.cpp:287
 #, kde-format
 msgid "Legend"
 msgstr "Legenda"
 
-#: ChartTool.cpp:297
+#: ChartTool.cpp:300
 #, kde-format
 msgid "Plot Area"
 msgstr "Oblasť zákresu"
 
-#: ChartTool.cpp:1061
+#: ChartTool.cpp:1065
 msgctxt "(qtundo-format)"
 msgid "Show Legend"
 msgstr "Ukázať legendu"
 
-#: ChartTool.cpp:1063
+#: ChartTool.cpp:1067
 msgctxt "(qtundo-format)"
 msgid "Hide Legend"
 msgstr "Skryť legendu"

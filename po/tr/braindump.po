@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-03-07 23:28+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -248,7 +248,7 @@ msgstr "Serbest"
 msgid "Dockers"
 msgstr "Tutturucular"
 
-#: src/SectionGroup.cpp:86
+#: src/SectionGroup.cpp:87
 #, kde-format
 msgid "Untitled %1"
 msgstr "Adsız %1"
@@ -298,33 +298,33 @@ msgstr "Şimdikinin üstüne yeni bir beyaz tahta ekleyin."
 msgid "Add new whiteboard as child of current."
 msgstr "Şimdikine yeni bir alt beyaz tahta ekleyin."
 
-#: src/View.cpp:182
+#: src/View.cpp:183
 #, kde-format
 msgid "D&elete"
 msgstr "S&il"
 
-#: src/View.cpp:189
+#: src/View.cpp:190
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Çoğalt"
 
-#: src/View.cpp:194
+#: src/View.cpp:195
 #, kde-format
 msgid "Group Shapes"
 msgstr "Şekilleri Grupla"
 
-#: src/View.cpp:199
+#: src/View.cpp:200
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "Şekil Grubunu Çöz"
 
-#: src/View.cpp:377
+#: src/View.cpp:378
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Şekilleri grupla"
 
-#: src/View.cpp:399
+#: src/View.cpp:400
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Şekil grubunu çöz"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KOffice 1.6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-06-18 21:46+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -323,7 +323,7 @@ msgstr "A szükséges képi komponens nem található. A Calligra Stage kilép."
 msgid "Installation Error"
 msgstr "Telepítési hiba"
 
-#: part/KPrPicturesImport.cpp:59
+#: part/KPrPicturesImport.cpp:60
 msgctxt "(qtundo-format)"
 msgid "Insert Pictures"
 msgstr "Kép beszúrása"
@@ -423,21 +423,21 @@ msgstr "Diavetítés vége"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:510
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
 #, kde-format
 msgid "start on mouse click"
 msgstr "indítás egérkattintásra"
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
 #, kde-format
 msgid "start after previous animation"
 msgstr "indítás az előző animáció után"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
 #, kde-format
 msgid "start with previous animation"
 msgstr "indítás az előző animációval"
@@ -458,17 +458,17 @@ msgstr "Animáció"
 msgid "Shape"
 msgstr "Alakzat"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:279
+#: part/KPrSlidesSorterDocumentModel.cpp:280
 #, kde-format
 msgid "&Move Here"
 msgstr "&Mozgatás ide"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:283
+#: part/KPrSlidesSorterDocumentModel.cpp:284
 #, kde-format
 msgid "&Copy Here"
 msgstr "Másolás i&de"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:287
+#: part/KPrSlidesSorterDocumentModel.cpp:288
 #, kde-format
 msgid "C&ancel"
 msgstr "Mé&gse"
@@ -757,17 +757,17 @@ msgstr "Automatikus animáció előnézet"
 msgid "Preview animation"
 msgstr "Animáció előnézet"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:215
+#: part/tools/animationtool/KPrAnimationTool.cpp:217
 #, kde-format
 msgid "Slide Transitions"
 msgstr "Diaátmenetek"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:217
+#: part/tools/animationtool/KPrAnimationTool.cpp:219
 #, kde-format
 msgid "Shape Click Actions"
 msgstr "Alakzat kattintási műveletek"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:219
+#: part/tools/animationtool/KPrAnimationTool.cpp:221
 #, kde-format
 msgid "Shape Animations"
 msgstr "Alakzat animációk"
@@ -885,7 +885,7 @@ msgstr "Média hívás"
 
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:505
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, kde-format
 msgid "Edit animation"
 msgstr "Animáció szerkesztése"
@@ -915,12 +915,12 @@ msgstr "Animáció mozgatása fel"
 msgid "Move animation down"
 msgstr "Animáció mozgatása le"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:503
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
 #, kde-format
 msgid "Add a new animation"
 msgstr "Új animáció hozzáadása"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:504
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, kde-format
 msgid "Delete current animation"
 msgstr "A jelenlegi animáció törlése"

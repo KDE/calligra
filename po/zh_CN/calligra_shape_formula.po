@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-04-23 19:30\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -32,7 +32,7 @@ msgctxt "(qtundo-format)"
 msgid "Add text to formula"
 msgstr "向公式添加文本"
 
-#: FormulaCommand.cpp:218
+#: FormulaCommand.cpp:220
 msgctxt "(qtundo-format)"
 msgid "Change rows"
 msgstr "更改行"
@@ -180,92 +180,92 @@ msgstr "公式"
 msgid "A formula"
 msgstr "公式"
 
-#: KoFormulaTool.cpp:404
+#: KoFormulaTool.cpp:405
 #, kde-format
 msgid "Insert fenced element"
 msgstr "插入围栏元素"
 
-#: KoFormulaTool.cpp:405
+#: KoFormulaTool.cpp:406
 #, kde-format
 msgid "Insert enclosed element"
 msgstr "插入括号元素"
 
-#: KoFormulaTool.cpp:407
+#: KoFormulaTool.cpp:408
 #, kde-format
 msgid "Insert root"
 msgstr "插入根式"
 
-#: KoFormulaTool.cpp:408
+#: KoFormulaTool.cpp:409
 #, kde-format
 msgid "Insert square root"
 msgstr "插入平方根"
 
-#: KoFormulaTool.cpp:410
+#: KoFormulaTool.cpp:411
 #, kde-format
 msgid "Insert fraction"
 msgstr "插入分数"
 
-#: KoFormulaTool.cpp:411
+#: KoFormulaTool.cpp:412
 #, kde-format
 msgid "Insert bevelled fraction"
 msgstr "插入斜线分数"
 
-#: KoFormulaTool.cpp:416
+#: KoFormulaTool.cpp:417
 #, kde-format
 msgid "Insert 3x3 table"
 msgstr "插入 3x3 表"
 
-#: KoFormulaTool.cpp:422
+#: KoFormulaTool.cpp:423
 #, kde-format
 msgid "Insert 2 dimensional vector"
 msgstr "插入二维矩阵"
 
-#: KoFormulaTool.cpp:427
+#: KoFormulaTool.cpp:428
 #, kde-format
 msgid "Insert subscript"
 msgstr "插入下标"
 
-#: KoFormulaTool.cpp:428
+#: KoFormulaTool.cpp:429
 #, kde-format
 msgid "Insert superscript"
 msgstr "插入上标"
 
-#: KoFormulaTool.cpp:429
+#: KoFormulaTool.cpp:430
 #, kde-format
 msgid "Insert sub- and superscript"
 msgstr "插入上下标"
 
-#: KoFormulaTool.cpp:433
+#: KoFormulaTool.cpp:434
 #, kde-format
 msgid "Insert overscript"
 msgstr "插入顶标"
 
-#: KoFormulaTool.cpp:434
+#: KoFormulaTool.cpp:435
 #, kde-format
 msgid "Insert underscript"
 msgstr "插入底标"
 
-#: KoFormulaTool.cpp:435
+#: KoFormulaTool.cpp:436
 #, kde-format
 msgid "Insert under- and overscript"
 msgstr "插入顶底标"
 
-#: KoFormulaTool.cpp:446
+#: KoFormulaTool.cpp:447
 #, kde-format
 msgid "Insert row"
 msgstr "插入行"
 
-#: KoFormulaTool.cpp:453
+#: KoFormulaTool.cpp:454
 #, kde-format
 msgid "Insert column"
 msgstr "插入列"
 
-#: KoFormulaTool.cpp:460
+#: KoFormulaTool.cpp:461
 #, kde-format
 msgid "Remove row"
 msgstr "删除行"
 
-#: KoFormulaTool.cpp:467
+#: KoFormulaTool.cpp:468
 #, kde-format
 msgid "Remove column"
 msgstr "删除列"
@@ -275,32 +275,32 @@ msgstr "删除列"
 msgid "Formula editing"
 msgstr "公式编辑"
 
-#: KoM2MMLForumulaTool.cpp:98
+#: KoM2MMLForumulaTool.cpp:99
 #, kde-format
 msgid "Mode: "
 msgstr "模式："
 
-#: KoM2MMLForumulaTool.cpp:101
+#: KoM2MMLForumulaTool.cpp:102
 #, kde-format
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: KoM2MMLForumulaTool.cpp:103
+#: KoM2MMLForumulaTool.cpp:104
 #, kde-format
 msgid "Matlab"
 msgstr "Matlab"
 
-#: KoM2MMLForumulaTool.cpp:175
+#: KoM2MMLForumulaTool.cpp:176
 #, kde-format
 msgid "Parse error."
 msgstr "解析错误。"
 
-#: KoM2MMLForumulaTool.cpp:204
+#: KoM2MMLForumulaTool.cpp:205
 #, kde-format
 msgid "Edit formula with LaTeX/Matlab syntax"
 msgstr "使用 LaTeX/Matlab 语法编辑公式"
 
-#: KoM2MMLForumulaTool.cpp:206
+#: KoM2MMLForumulaTool.cpp:207
 #, kde-format
 msgid "Edit formula with LaTeX syntax"
 msgstr "使用 LaTeX 语法编辑公式"

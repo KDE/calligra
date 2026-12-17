@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-08-27 12:17+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -211,12 +211,12 @@ msgstr "Negaidīta atribūta „%2“ vērtība „%1“"
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "Negaidīts otrs „%1“ elements"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "Negaidīta „%1“ elementa aizvēršana"
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Nav atrasts neviens no gaidītajiem elementiem: %1"
@@ -769,17 +769,17 @@ msgstr "Eksportēt piezīmes komentāros"
 msgid "Page "
 msgstr "Lapa "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "Datne izskatās bojāta. Izlaiž tabulu."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "Izlaiž tabulu."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -792,7 +792,7 @@ msgstr ""
 "programmas avārijas vai kļūdainas datu atveides. Vai vēlaties turpināt "
 "dokumenta pārveidošanu?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Neatbalstīta dokumenta versija"
@@ -896,7 +896,7 @@ msgstr "&Teikums: ja rindas beigas ir teikuma beigas"
 msgid "&Empty Line: If the line is empty"
 msgstr "T&ukša rinda: ja rinda ir tukša"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "Beigu piezīmes"

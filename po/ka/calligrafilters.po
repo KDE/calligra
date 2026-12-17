@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-08-23 06:39+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -176,12 +176,12 @@ msgstr "მოულოდნელი მნიშვნელობა \"%1\" 
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "მოულოდნელი მეორე ვარიანტი \"%1\" ელემენტისთვის"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "მოველოდი დახურვას ელემენტისთვის \"%1\""
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "ვერ ვიპოვე ვერცერთი მოსალოდნელი ელემენტი: %1"
@@ -737,17 +737,17 @@ msgstr "შენიშვნების გატანა კომენტ�
 msgid "Page "
 msgstr "გვერდი "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "ფაილი, როგორც ჩანს, დაზიანებულია. ცხრილი გამოტოვებული იქნება."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "ცხრილის გამოტოვება."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -760,7 +760,7 @@ msgstr ""
 "ავარიებისა და მონაცემების არასწორად ჩვენების ჩათვლით. გნებავთ დოკუმენტის "
 "გადაყვანის გაგრძელება?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "დოკუმენტის მხარდაუჭერელი ვერსია"
@@ -865,7 +865,7 @@ msgstr "&წინადადება: თუ ხაზის ბოლო წ
 msgid "&Empty Line: If the line is empty"
 msgstr "&ცარიელი ხაზი: თუ ხაზი ცარიელია"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "ბოლო შენიშვნები"

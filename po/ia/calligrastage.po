@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-02-04 09:42+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -325,7 +325,7 @@ msgstr ""
 msgid "Installation Error"
 msgstr "Error de installation"
 
-#: part/KPrPicturesImport.cpp:59
+#: part/KPrPicturesImport.cpp:60
 msgctxt "(qtundo-format)"
 msgid "Insert Pictures"
 msgstr "Inserta photos"
@@ -425,21 +425,21 @@ msgstr "Fin de expostion de diapositiva"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:510
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
 #, kde-format
 msgid "start on mouse click"
 msgstr "Initia sur click de mus"
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
 #, kde-format
 msgid "start after previous animation"
 msgstr "initia postea previe animation"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
 #, kde-format
 msgid "start with previous animation"
 msgstr "initia con previe animation"
@@ -460,17 +460,17 @@ msgstr "Animation"
 msgid "Shape"
 msgstr "Forma"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:279
+#: part/KPrSlidesSorterDocumentModel.cpp:280
 #, kde-format
 msgid "&Move Here"
 msgstr "&Move ci"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:283
+#: part/KPrSlidesSorterDocumentModel.cpp:284
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Copia ci"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:287
+#: part/KPrSlidesSorterDocumentModel.cpp:288
 #, kde-format
 msgid "C&ancel"
 msgstr "C&ancella "
@@ -760,17 +760,17 @@ msgstr "Vista preliminar de animation automatic"
 msgid "Preview animation"
 msgstr "Vide preliminarmente animation"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:215
+#: part/tools/animationtool/KPrAnimationTool.cpp:217
 #, kde-format
 msgid "Slide Transitions"
 msgstr "Transitiones de diapositivas"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:217
+#: part/tools/animationtool/KPrAnimationTool.cpp:219
 #, kde-format
 msgid "Shape Click Actions"
 msgstr "Actiones de click de forma"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:219
+#: part/tools/animationtool/KPrAnimationTool.cpp:221
 #, kde-format
 msgid "Shape Animations"
 msgstr "Animationes de forma"
@@ -888,7 +888,7 @@ msgstr "Appello de media"
 
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:505
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, kde-format
 msgid "Edit animation"
 msgstr "Modifica animation"
@@ -918,12 +918,12 @@ msgstr "Move animation in alto"
 msgid "Move animation down"
 msgstr "Move animation a basso"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:503
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
 #, kde-format
 msgid "Add a new animation"
 msgstr "Adde un nove animation"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:504
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, kde-format
 msgid "Delete current animation"
 msgstr "Dele animation currente"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrawords\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-07-06 22:21+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -343,12 +343,12 @@ msgstr "Columnas:"
 msgid "Column spacing:"
 msgstr "Espacio entre columnas:"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
 msgid "frameset"
 msgstr "grupo de marcos"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, kde-format
 msgid "No framesets in document"
 msgstr "Ningún grupo de marcos en el documento"
@@ -545,22 +545,22 @@ msgstr "Estilo"
 msgid "Clone"
 msgstr "Clonar"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, kde-format
 msgid "Delete"
 msgstr "Borrar"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr "Cambiar el estilo de la página"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, kde-format
 msgid "Clone Page Style"
 msgstr "Clonar el estilo de la página"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr "Añadir un nuevo estilo de página con el nombre:"
@@ -658,7 +658,7 @@ msgid "Page Size && Margins"
 msgstr "Tamaño de página y márgenes"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, kde-format
 msgid "Create"
 msgstr "Crear"
@@ -682,11 +682,6 @@ msgstr "Página #"
 #, kde-format
 msgid "Section"
 msgstr "Sección"
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr "RDF"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -1362,37 +1357,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Sofía Priego,Raúl González,Enrique Matías Sánchez (Quique)"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, kde-format
 msgid "Copy"
 msgstr "Copiar"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Normal"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, kde-format
 msgid "Document Title"
 msgstr "Título del documento"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, kde-format
 msgid "Head 1"
 msgstr "Encabezado 1"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 2"
 msgstr "Encabezado 2"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 3"
 msgstr "Encabezado 3"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
 msgstr "Lista de topos"
@@ -1402,21 +1397,21 @@ msgstr "Lista de topos"
 msgid "Tools"
 msgstr "Herramientas"
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr ""
 "Archivo de OASIS OpenDocument no válido. No se ha encontrado la etiqueta "
 "«office:body»."
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr ""
 "Archivo de OASIS OpenDocument no válido. No se ha encontrado ninguna "
 "etiqueta dentro de «office:body»."
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
@@ -1425,19 +1420,19 @@ msgstr ""
 "Este no es un documento de procesador de textos, sino un %1. Intente abrirlo "
 "con la aplicación adecuada."
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, kde-format
 msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Estándar"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
 "No se encuentra el componente de texto necesario, Words finalizará ahora"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr "Error de instalación"
@@ -1507,32 +1502,32 @@ msgstr "Cursor del ratón X:Y"
 msgid "Zoom Controller"
 msgstr "Controlador del zum"
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Salir del modo a pantalla completa"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Propiedades de la forma…"
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Cambiar el comportamiento de la forma"
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Crear plantilla a partir del documento…"
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Guardar este documento y usarlo posteriormente como una plantilla"
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1541,17 +1536,17 @@ msgstr ""
 "Puede guardar este documento como una plantilla.<br><br>Podrá usar esta "
 "nueva plantilla como punto de partida para otro documento."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Mostrar los caracteres de formateo"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Conmuta la visualización de los caracteres no imprimibles"
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1562,17 +1557,17 @@ msgstr ""
 "esta opción está habilitada, Words le muestra los tabuladores, espacios, "
 "retornos de carro y otros caracteres no imprimibles."
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Mostrar las sombras de los campos"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Conmutar el fondo sombreado de los campos"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1581,17 +1576,17 @@ msgstr ""
 "Conmuta la visualización de los campos (variables, etc.) dibujando su fondo "
 "con un color que haga contraste."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Mostrar los bordes de la forma Texto"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Activa o desactiva la visualización del borde"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1602,17 +1597,17 @@ msgstr ""
 "imprimen. Esta opción es útil para ver como aparecerá el documento en la "
 "página imprimida."
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Mostrar los bordes de las tablas"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Conmuta la visualización de los bordes de las tablas"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1622,17 +1617,17 @@ msgstr ""
 "opción está habilitada, Words le muestra los bordes de tabla invisibles con "
 "una línea gris delgada."
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Mostrar los bordes de sección"
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Conmutar la visualización de los bordes de sección"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1642,17 +1637,17 @@ msgstr ""
 "opción está activada, se mostrarán los bordes de cualquier sección mediante "
 "una línea gris delgada."
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Show Rulers"
 msgstr "Mostrar las reglas"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Muestra u oculta las reglas"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1665,66 +1660,47 @@ msgstr ""
 "páginas y marcos, y se pueden usar para colocar tabuladores, entre otras "
 "cosas.<p>Desmarque esto para que no se muestren las reglas.</p>"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Ajustar a la cuadrícula"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Mostrar la barra de estado"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Muestra u oculta la barra de estado"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Modo a pantalla completa"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Establecer la vista en el modo a pantalla completa"
 
-#: part/KWView.cpp:399
-#, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "Hojas de estilo semánticas…"
-
-#: part/KWView.cpp:401
-#, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "Modificar y añadir hojas de estilo semánticas"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr ""
-"Las hojas de estilo se usan para formatear la visualización de la "
-"información almacenada en RDF."
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Configure..."
 msgstr "Configurar…"
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Page Layout..."
 msgstr "Disposición de la página…"
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Cambiar las propiedades de la página entera"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1734,32 +1710,32 @@ msgstr ""
 "tamaño de papel, orientación del papel, tamaño de las cabeceras y pies, y "
 "ajustes de las columnas.</p>"
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Create Header"
 msgstr "Crear encabezado"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, kde-format
 msgid "Create Footer"
 msgstr "Crear pie de página"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, kde-format
 msgid "Show Comments"
 msgstr "Mostrar comentarios"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Muestra comentarios en el documento"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr "Recuento de palabras"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Muestra u oculta el recuento de palabras en la barra de estado"
@@ -1884,3 +1860,19 @@ msgstr "Texto principal"
 #, kde-format
 msgid "Other text"
 msgstr "Otro texto"
+
+#~ msgid "RDF"
+#~ msgstr "RDF"
+
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "Hojas de estilo semánticas…"
+
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "Modificar y añadir hojas de estilo semánticas"
+
+#~ msgid ""
+#~ "Stylesheets are used to format the display of information which is stored "
+#~ "in RDF."
+#~ msgstr ""
+#~ "Las hojas de estilo se usan para formatear la visualización de la "
+#~ "información almacenada en RDF."

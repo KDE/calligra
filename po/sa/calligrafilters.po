@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-12-20 21:51+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -177,12 +177,12 @@ msgstr "\"%2\" विशेषतायाः अप्रत्याशित�
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "\"%1\" तत्त्वस्य अप्रत्याशितद्वितीयघटना"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "\"%1\" तत्त्वस्य अपेक्षितं समापनम् ।"
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "अपेक्षिततत्त्वेषु कश्चन अपि न प्राप्तः: %1"
@@ -732,17 +732,17 @@ msgstr "टिप्पण्यां टिप्पण्यानि नि�
 msgid "Page "
 msgstr "पृष्ठ "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "सञ्चिका दूषिता इव दृश्यते। एकं सारणीं त्यक्त्वा।"
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "एकं सारणीं त्यक्त्वा।"
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -754,7 +754,7 @@ msgstr ""
 "कृते लिखितम् आसीत् । एतां सञ्चिकां पठित्वा विचित्रव्यवहारः, दुर्घटना वा दत्तांशस्य "
 "अशुद्धप्रदर्शनं वा भवितुम् अर्हति । किं भवान् दस्तावेजस्य परिवर्तनं निरन्तरं कर्तुम् इच्छति ?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "असमर्थितं दस्तावेजसंस्करणम्"
@@ -859,7 +859,7 @@ msgstr "&Sentence: यदि पङ्क्तिसमाप्तिः व�
 msgid "&Empty Line: If the line is empty"
 msgstr "&Empty Line: यदि रेखा रिक्तं भवति"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "अन्त्यटिप्पणयः"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KarbonTools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2014-04-04 09:18+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
@@ -177,27 +177,27 @@ msgstr ""
 "Додати ефекти фільтрування\n"
 "додавання ефектів фільтрування"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:60
+#: filterEffectTool/FilterEffectEditWidget.cpp:58
 #, kde-format
 msgid "Add effect to current filter stack"
 msgstr "Додати ефект до поточного стосу фільтрів"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:70
+#: filterEffectTool/FilterEffectEditWidget.cpp:68
 #, kde-format
 msgid "Add to filter presets"
 msgstr "Додати до набору фільтрів"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:74
+#: filterEffectTool/FilterEffectEditWidget.cpp:72
 #, kde-format
 msgid "Remove filter preset"
 msgstr "Вилучити набір фільтрів"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:335
+#: filterEffectTool/FilterEffectEditWidget.cpp:334
 #, kde-format
 msgid "Effect name"
 msgstr "Назва ефекту"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:335
+#: filterEffectTool/FilterEffectEditWidget.cpp:334
 #, kde-format
 msgid "Please enter a name for the filter effect"
 msgstr "Будь ласка, введіть назву для ефекту фільтрування"
@@ -239,7 +239,7 @@ msgstr "Набори фільтрів"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: filterEffectTool/FilterEffectEditWidget.ui:116
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:474
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:473
 #, kde-format
 msgid "Effect Properties"
 msgstr "Властивості ефекту"
@@ -258,47 +258,47 @@ msgstr ""
 "Застосувати стос фільтрів\n"
 "застосування стосу фільтрів"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:439
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:438
 #, kde-format
 msgid "Effects"
 msgstr "Ефекти"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:447
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:446
 #, kde-format
 msgid "View and edit filter"
 msgstr "Переглянути і змінити фільтр"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:453
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:452
 #, kde-format
 msgid "Remove filter from object"
 msgstr "Вилучити ефект фільтрування з об’єкта"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:457
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:456
 #, kde-format
 msgid "Add Filter"
 msgstr "Додати фільтр"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:486
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:485
 #, kde-format
 msgid "X:"
 msgstr "X:"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:492
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:491
 #, kde-format
 msgid "Y:"
 msgstr "Y:"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:498
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:497
 #, kde-format
 msgid "W:"
 msgstr "Ш:"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:504
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:503
 #, kde-format
 msgid "H:"
 msgstr "В:"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:509
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:508
 #, kde-format
 msgid "Effect Region"
 msgstr "Застосувати ефект до області"
@@ -308,36 +308,36 @@ msgstr "Застосувати ефект до області"
 msgid "Filter effects editing"
 msgstr "Редагування ефектів фільтрування"
 
-#: KarbonGradientTool.cpp:199
+#: KarbonGradientTool.cpp:198
 #, kde-format
 msgid "Drag to move gradient position."
 msgstr "Перетягніть, щоб змінити позицію градієнта."
 
-#: KarbonGradientTool.cpp:208
+#: KarbonGradientTool.cpp:207
 #, kde-format
 msgid "Drag to move color stop. Double click to remove color stop."
 msgstr ""
 "Перетягніть, щоб пересунути контрольну точку кольору. Подвійне клацання "
 "вилучить контрольну точку кольору."
 
-#: KarbonGradientTool.cpp:210
+#: KarbonGradientTool.cpp:209
 #, kde-format
 msgid "Drag to move color stop."
 msgstr "Перетягніть, щоб пересунути контрольну точку кольору."
 
-#: KarbonGradientTool.cpp:217
+#: KarbonGradientTool.cpp:216
 #, kde-format
 msgid "Drag to move gradient position. Double click to insert color stop."
 msgstr ""
 "Перетягніть, щоб пересунути позицію градієнта. Подвійне клацання вставить "
 "контрольну точку кольору."
 
-#: KarbonGradientTool.cpp:493
+#: KarbonGradientTool.cpp:492
 #, kde-format
 msgid "Edit Gradient"
 msgstr "Змінити градієнт"
 
-#: KarbonGradientTool.cpp:495
+#: KarbonGradientTool.cpp:494
 #, kde-format
 msgid "Predefined Gradients"
 msgstr "Попередньо визначені градієнти"

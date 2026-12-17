@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-09-29 00:08+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -125,7 +125,7 @@ msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "Întrerupe cale eferentă la puncte"
 
-#: flake/commands/KoPathCombineCommand.cpp:47
+#: flake/commands/KoPathCombineCommand.cpp:48
 msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr "Combină căi"
@@ -200,9 +200,9 @@ msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "Aliniază forme"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:49
-#: flake/commands/KoShapeBackgroundCommand.cpp:60
-#: flake/commands/KoShapeBackgroundCommand.cpp:75
+#: flake/commands/KoShapeBackgroundCommand.cpp:50
+#: flake/commands/KoShapeBackgroundCommand.cpp:61
+#: flake/commands/KoShapeBackgroundCommand.cpp:77
 msgctxt "(qtundo-format)"
 msgid "Set background"
 msgstr "Setează fundal"
@@ -288,9 +288,9 @@ msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "Schimbă aspect pagină"
 
-#: flake/commands/KoShapeShadowCommand.cpp:59
-#: flake/commands/KoShapeShadowCommand.cpp:76
-#: flake/commands/KoShapeShadowCommand.cpp:87
+#: flake/commands/KoShapeShadowCommand.cpp:61
+#: flake/commands/KoShapeShadowCommand.cpp:78
+#: flake/commands/KoShapeShadowCommand.cpp:89
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
 msgstr "Setează umbră"
@@ -305,9 +305,9 @@ msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "Redimensionează forme"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:63
-#: flake/commands/KoShapeStrokeCommand.cpp:80
-#: flake/commands/KoShapeStrokeCommand.cpp:91
+#: flake/commands/KoShapeStrokeCommand.cpp:65
+#: flake/commands/KoShapeStrokeCommand.cpp:82
+#: flake/commands/KoShapeStrokeCommand.cpp:93
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Set border"
@@ -322,12 +322,12 @@ msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "Setează opacitatea"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:114
+#: flake/commands/KoShapeUnclipCommand.cpp:115
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "Anulează tăiere formă"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:124
+#: flake/commands/KoShapeUnclipCommand.cpp:125
 msgctxt "(qtundo-format)"
 msgid "Unclip Shapes"
 msgstr "Anulează tăiere forme"
@@ -401,24 +401,23 @@ msgstr "Contur simplu cale"
 msgid "A simple path shape"
 msgstr "Un contur simplu cale"
 
-#: flake/KoShapeController.cpp:60 rdf/InsertSemanticObjectCreateAction.cpp:42
-#: rdf/InsertSemanticObjectReferenceAction.cpp:48
-#: text/InsertTextReferenceAction.cpp:50 text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:46
 #, kde-format
 msgid "%1 Options"
 msgstr "Opțiuni %1"
 
-#: flake/KoShapePaste.cpp:163
+#: flake/KoShapePaste.cpp:165
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "Lipeşte forme"
 
-#: flake/KoToolManager.cpp:442
+#: flake/KoToolManager.cpp:446
 #, kde-format
 msgid "Active tool: %1"
 msgstr "Instrument activ: %1"
 
-#: flake/KoToolProxy.cpp:590
+#: flake/KoToolProxy.cpp:592
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Paste Page"
@@ -570,33 +569,33 @@ msgstr "În cale"
 msgid "Line/Curve"
 msgstr "Linie/curbă"
 
-#: flake/tools/KoPathTool.cpp:522
+#: flake/tools/KoPathTool.cpp:527
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Trageți pentru a mișca mânerul."
 
-#: flake/tools/KoPathTool.cpp:586
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 "Trageţi pentru a mişca punctul. Shift click pentru a schimba tipul punctului."
 
-#: flake/tools/KoPathTool.cpp:588
+#: flake/tools/KoPathTool.cpp:594
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Trageţi pentru a mişca punctul de control."
 
-#: flake/tools/KoPathTool.cpp:613
+#: flake/tools/KoPathTool.cpp:619
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:620
+#: flake/tools/KoPathTool.cpp:626
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Apăsaţi B pentru a întrerupe calea la punctul selectat."
 
-#: flake/tools/KoPathTool.cpp:622
+#: flake/tools/KoPathTool.cpp:628
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Apăsaţi B pentru a întrerupe calea la segmentul selectat."
@@ -697,13 +696,13 @@ msgstr "Refă %1"
 msgid "<empty>"
 msgstr "Gol"
 
-#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1434
+#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1435
 #: main/KoUndoStackAction.cpp:33
 #, kde-format
 msgid "Redo"
 msgstr "Refă"
 
-#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1433
+#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1434
 #: main/KoUndoStackAction.cpp:25
 #, kde-format
 msgid "Undo"
@@ -819,64 +818,64 @@ msgctxt "@option:check"
 msgid "Paste at Cursor"
 msgstr "Lipește la cursor:"
 
-#: main/KoApplication.cpp:194
+#: main/KoApplication.cpp:195
 #, kde-format
 msgid "Only print and exit"
 msgstr "Doar tipărește și închide"
 
-#: main/KoApplication.cpp:196
+#: main/KoApplication.cpp:197
 #, fuzzy, kde-format
 #| msgid "Open a new document with a template"
 msgid "Open a new document based on the given template (desktopfile name)"
 msgstr "Deschide un document nou cu un şablon"
 
-#: main/KoApplication.cpp:197
+#: main/KoApplication.cpp:198
 #, fuzzy, kde-format
 #| msgid "Open a new document with a template"
 msgid "Open a new document based on the given template file"
 msgstr "Deschide un document nou cu un şablon"
 
-#: main/KoApplication.cpp:198
+#: main/KoApplication.cpp:199
 #, kde-format
 msgid "Override display DPI"
 msgstr "Înlocuieşte DPI display"
 
-#: main/KoApplication.cpp:199
+#: main/KoApplication.cpp:200
 #, kde-format
 msgid "Only export to PDF and exit"
 msgstr "Exportă ca PDF şi închide"
 
-#: main/KoApplication.cpp:200
+#: main/KoApplication.cpp:201
 #, kde-format
 msgid "Filename for export-pdf"
 msgstr "Nume fişier pentru exportare-pdf"
 
-#: main/KoApplication.cpp:201
+#: main/KoApplication.cpp:202
 #, kde-format
 msgid "just load the file and then exit"
 msgstr "încarcă fişierul si închide"
 
-#: main/KoApplication.cpp:203
+#: main/KoApplication.cpp:204
 #, kde-format
 msgid "load the file, show the window and progressbar and then exit"
 msgstr "încarcă fişierul, afişează fereastra si bara de progres si închide"
 
-#: main/KoApplication.cpp:205
+#: main/KoApplication.cpp:206
 #, kde-format
 msgid "Filename to write profiling information into."
 msgstr "Numele fişierului în care să fie scrise informaţiile profilului."
 
-#: main/KoApplication.cpp:208
+#: main/KoApplication.cpp:209
 #, kde-format
 msgid "Load a file and save it as an ODF file. Meant for debugging."
 msgstr "Încarcaţi un fişier şi salvaţi-l ca un fişier ODF. Pentru depanare."
 
-#: main/KoApplication.cpp:210
+#: main/KoApplication.cpp:211
 #, kde-format
 msgid "File(s) or URL(s) to open"
 msgstr ""
 
-#: main/KoApplication.cpp:220
+#: main/KoApplication.cpp:221
 #, kde-format
 msgid ""
 "You are running a 32 bits build on a 64 bits Windows.\n"
@@ -884,13 +883,13 @@ msgid ""
 "Please download and install the x64 build instead."
 msgstr ""
 
-#: main/KoApplication.cpp:260
+#: main/KoApplication.cpp:261
 #, fuzzy, kde-format
 #| msgid "Creation error"
 msgid "%1: Critical Error"
 msgstr "Eroare creaţie"
 
-#: main/KoApplication.cpp:261
+#: main/KoApplication.cpp:262
 #, kde-format
 msgid ""
 "Essential application components could not be found.\n"
@@ -898,22 +897,22 @@ msgid ""
 "Try restarting or reinstalling."
 msgstr ""
 
-#: main/KoApplication.cpp:498
+#: main/KoApplication.cpp:501
 #, kde-format
 msgid "No template found for: %1"
 msgstr "Nu s-au găsit şabloane pentru: %1"
 
-#: main/KoApplication.cpp:501
+#: main/KoApplication.cpp:504
 #, kde-format
 msgid "Too many templates found for: %1"
 msgstr "S-au găsit prea multe şabloane pentru: %1"
 
-#: main/KoApplication.cpp:523 main/KoApplication.cpp:540
+#: main/KoApplication.cpp:526 main/KoApplication.cpp:543
 #, kde-format
 msgid "Template %1 failed to load."
 msgstr "Nu s-a putut încărca şablonul %1."
 
-#: main/KoApplication.cpp:530
+#: main/KoApplication.cpp:533
 #, fuzzy, kde-format
 #| msgid "No template found for: %1"
 msgid "No template found at: %1"
@@ -961,17 +960,17 @@ msgstr "Utilizează întotdeauna acest șablon la pornirea aplicației"
 msgid "Always use this template"
 msgstr "Utilizează întotdeauna acest șablon"
 
-#: main/KoDocument.cpp:552
+#: main/KoDocument.cpp:549
 #, kde-format
 msgid "Making backup..."
 msgstr "Creare copie de rezervă..."
 
-#: main/KoDocument.cpp:567
+#: main/KoDocument.cpp:564
 #, kde-format
 msgid "Saving..."
 msgstr "Se salvează..."
 
-#: main/KoDocument.cpp:595
+#: main/KoDocument.cpp:592
 #, kde-format
 msgid ""
 "Could not save\n"
@@ -980,7 +979,7 @@ msgstr ""
 "Nu s-a putut salva\n"
 "%1"
 
-#: main/KoDocument.cpp:597
+#: main/KoDocument.cpp:594
 #, kde-format
 msgid ""
 "Could not save %1\n"
@@ -989,12 +988,12 @@ msgstr ""
 "Nu s-a putut salva %1\n"
 "Motiv: %2"
 
-#: main/KoDocument.cpp:625
+#: main/KoDocument.cpp:622
 #, kde-format
 msgid "Document <i>%1</i> saved"
 msgstr "Documentul <i>%1</i> salvat"
 
-#: main/KoDocument.cpp:713
+#: main/KoDocument.cpp:710
 #, kde-format
 msgid ""
 "The password of this encrypted document is not known. Autosave aborted! "
@@ -1003,38 +1002,33 @@ msgstr ""
 "Parola acestui document criptat nu este cunoscută. Salvare automată oprită! "
 "Salvaţi-vă munca manual."
 
-#: main/KoDocument.cpp:716
+#: main/KoDocument.cpp:713
 #, kde-format
 msgid "Autosaving..."
 msgstr "Salvare automată..."
 
-#: main/KoDocument.cpp:728
+#: main/KoDocument.cpp:725
 #, kde-format
 msgid "Error during autosave! Partition full?"
 msgstr "Eroare în timpul salvării automate. Partiţie plină?"
 
-#: main/KoDocument.cpp:816
+#: main/KoDocument.cpp:804
 #, kde-format
 msgid "Could not create the file for saving"
 msgstr "Nu s-a putut crea fişierul pentru salvare "
 
-#: main/KoDocument.cpp:860 main/KoDocument.cpp:882 main/KoDocument.cpp:912
-#: main/KoDocument.cpp:946
+#: main/KoDocument.cpp:848 main/KoDocument.cpp:863 main/KoDocument.cpp:893
+#: main/KoDocument.cpp:927
 #, kde-format
 msgid "Not able to write '%1'. Partition full?"
 msgstr "Nu s-a putut scrie '%1'. Partiţie plină?"
 
-#: main/KoDocument.cpp:867
-#, kde-format
-msgid "Not able to write RDF metadata. Partition full?"
-msgstr "Nu s-a putut scrie RDF metadata. Partiţie plină?"
-
-#: main/KoDocument.cpp:875 main/KoDocument.cpp:921 main/KoDocument.cpp:1980
+#: main/KoDocument.cpp:856 main/KoDocument.cpp:902 main/KoDocument.cpp:1957
 #, kde-format
 msgid "Error while trying to write '%1'. Partition full?"
 msgstr "Eroare în timpul scrierii \"%1\". Partiţie plină?"
 
-#: main/KoDocument.cpp:1222
+#: main/KoDocument.cpp:1203
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -1043,7 +1037,7 @@ msgstr ""
 "URL eronat\n"
 "%1"
 
-#: main/KoDocument.cpp:1238
+#: main/KoDocument.cpp:1219
 #, kde-format
 msgid ""
 "An autosaved file exists for this document.\n"
@@ -1052,105 +1046,105 @@ msgstr ""
 "Există deja un fișier autosalvat pentru acest document. \n"
 "Doriți să îl deschideţi pe acesta?"
 
-#: main/KoDocument.cpp:1314 main/KoDocument.cpp:1675 main/KoMainWindow.cpp:673
+#: main/KoDocument.cpp:1295 main/KoDocument.cpp:1656 main/KoMainWindow.cpp:674
 #, kde-format
 msgid "The file %1 does not exist."
 msgstr "Fișierul %1 nu există."
 
-#: main/KoDocument.cpp:1438
+#: main/KoDocument.cpp:1419
 #, fuzzy, kde-format
 #| msgid "Open Document"
 msgid "Opening Document"
 msgstr "Deschide documentul"
 
-#: main/KoDocument.cpp:1454
+#: main/KoDocument.cpp:1435
 #, fuzzy, kde-format
 #| msgid "Could not create the file for saving"
 msgid "Could not create the filter plugin"
 msgstr "Nu s-a putut crea fişierul pentru salvare "
 
-#: main/KoDocument.cpp:1458
+#: main/KoDocument.cpp:1439
 #, fuzzy, kde-format
 #| msgid "Could not create the file for saving"
 msgid "Could not create the output document"
 msgstr "Nu s-a putut crea fişierul pentru salvare "
 
-#: main/KoDocument.cpp:1462
+#: main/KoDocument.cpp:1443
 #, kde-format
 msgid "File not found"
 msgstr "Fișierul nu a fost găsit"
 
-#: main/KoDocument.cpp:1466
+#: main/KoDocument.cpp:1447
 #, kde-format
 msgid "Cannot create storage"
 msgstr "Nu s-a putut crea spaţiul de stocare"
 
-#: main/KoDocument.cpp:1470
+#: main/KoDocument.cpp:1451
 #, kde-format
 msgid "Bad MIME type"
 msgstr "Tip MIME greșit"
 
-#: main/KoDocument.cpp:1474
+#: main/KoDocument.cpp:1455
 #, kde-format
 msgid "Error in embedded document"
 msgstr "Eroare in documentul încorporat"
 
-#: main/KoDocument.cpp:1478
+#: main/KoDocument.cpp:1459
 #, kde-format
 msgid "Format not recognized"
 msgstr "Format nerecunoscut"
 
-#: main/KoDocument.cpp:1482
+#: main/KoDocument.cpp:1463
 #, kde-format
 msgid "Not implemented"
 msgstr "Neimplementat"
 
-#: main/KoDocument.cpp:1486
+#: main/KoDocument.cpp:1467
 #, kde-format
 msgid "Parsing error"
 msgstr "Eroare de parcurgere"
 
-#: main/KoDocument.cpp:1490
+#: main/KoDocument.cpp:1471
 #, kde-format
 msgid "Document is password protected"
 msgstr "Documentul este protejat prin parolă"
 
-#: main/KoDocument.cpp:1494
+#: main/KoDocument.cpp:1475
 #, kde-format
 msgid "Invalid file format"
 msgstr "Format pagină invalid"
 
-#: main/KoDocument.cpp:1502
+#: main/KoDocument.cpp:1483
 #, kde-format
 msgid "Internal error"
 msgstr "Eroare internă"
 
-#: main/KoDocument.cpp:1506
+#: main/KoDocument.cpp:1487
 #, kde-format
 msgid "Out of memory"
 msgstr "Memorie insuficientă"
 
-#: main/KoDocument.cpp:1510
+#: main/KoDocument.cpp:1491
 #, kde-format
 msgid "Empty Filter Plugin"
 msgstr ""
 
-#: main/KoDocument.cpp:1514
+#: main/KoDocument.cpp:1495
 #, kde-format
 msgid "Trying to load into the wrong kind of document"
 msgstr ""
 
-#: main/KoDocument.cpp:1518
+#: main/KoDocument.cpp:1499
 #, fuzzy, kde-format
 msgid "Failed to download remote file"
 msgstr "Nu pot deschide fișierul %1"
 
-#: main/KoDocument.cpp:1527
+#: main/KoDocument.cpp:1508
 #, kde-format
 msgid "Unknown error"
 msgstr "Eroare necunoscută"
 
-#: main/KoDocument.cpp:1532
+#: main/KoDocument.cpp:1513
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not open\n"
@@ -1165,18 +1159,18 @@ msgstr ""
 "%2.\n"
 "Motiv: %1"
 
-#: main/KoDocument.cpp:1590
+#: main/KoDocument.cpp:1571
 #, kde-format
 msgid "Document <i>%1</i> loaded"
 msgstr "Documentul <i>%1</i> încărcat"
 
-#: main/KoDocument.cpp:1647 odf/KoOdfReadStore.cpp:98
+#: main/KoDocument.cpp:1628 odf/KoOdfReadStore.cpp:98
 #: odf/KoOdfReadStore.cpp:143
 #, kde-format
 msgid "Could not find %1"
 msgstr "%1 nu s-a găsit"
 
-#: main/KoDocument.cpp:1659
+#: main/KoDocument.cpp:1640
 #, kde-format
 msgid ""
 "Parsing error in %1 at line %2, column %3\n"
@@ -1185,23 +1179,23 @@ msgstr ""
 "Eroare de parcurgere în %1 linia %2, coloana %3\n"
 "Mesaj de eroare: %4"
 
-#: main/KoDocument.cpp:1682
+#: main/KoDocument.cpp:1663
 #, kde-format
 msgid "%1 is not a file."
 msgstr "%1 nu este un fișier."
 
-#: main/KoDocument.cpp:1697
+#: main/KoDocument.cpp:1678
 #, kde-format
 msgid "Could not open the file for reading (check read permissions)."
 msgstr ""
 "Nu s-a putut deschide fişierul pentru citire (verificaţi permisiune citire)."
 
-#: main/KoDocument.cpp:1708
+#: main/KoDocument.cpp:1689
 #, kde-format
 msgid "Could not read the beginning of the file."
 msgstr "Nu s-a putut citi inceputul fişierului."
 
-#: main/KoDocument.cpp:1739
+#: main/KoDocument.cpp:1720
 #, kde-format
 msgid ""
 "parsing error in the main document at line %1, column %2\n"
@@ -1210,17 +1204,17 @@ msgstr ""
 "eroare de parcurgere în documentul principal în linia %1, coloana %2\n"
 "Mesaj de eroare: %3"
 
-#: main/KoDocument.cpp:1760
+#: main/KoDocument.cpp:1741
 #, kde-format
 msgid "Not a valid Calligra file: %1"
 msgstr "Nu este un fişier Calligra valid: %1"
 
-#: main/KoDocument.cpp:1841
+#: main/KoDocument.cpp:1818
 #, kde-format
 msgid "Invalid document: no file 'maindoc.xml'."
 msgstr "Document invalid: nu există fişierul ,,maindoc.xml\"."
 
-#: main/KoDocument.cpp:1866
+#: main/KoDocument.cpp:1843
 #, kde-format
 msgid ""
 "Document <i>%1</i> contains several versions. Go to File->Versions to open "
@@ -1229,13 +1223,13 @@ msgstr ""
 "Documentul <i>%1</i> conţine mai multe versiuni. Mergeţi în fişierul-"
 ">Versiuni pentru a deschide o versiune veche."
 
-#: main/KoDocument.cpp:2066 main/KoDocument.cpp:2526 main/KoDocument.cpp:2555
-#: pigment/resources/KoColorSet.cpp:316 pigment/resources/KoColorSet.cpp:412
+#: main/KoDocument.cpp:2043 main/KoDocument.cpp:2503 main/KoDocument.cpp:2532
+#: widgets/resources/KoColorSet.cpp:313 widgets/resources/KoColorSet.cpp:406
 #, kde-format
 msgid "Untitled"
 msgstr "Fără titlu"
 
-#: main/KoDocument.cpp:2069 main/KoMainWindow.cpp:1136
+#: main/KoDocument.cpp:2046 main/KoMainWindow.cpp:1137
 #, kde-format
 msgid ""
 "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save it?"
@@ -1243,12 +1237,12 @@ msgid ""
 msgstr ""
 "<p>Documentul <b>\"%1\"</b> a fost modificat.</p><p>Doriţi să îl salvaţi?</p>"
 
-#: main/KoDocument.cpp:2152
+#: main/KoDocument.cpp:2129
 #, kde-format
 msgid "Internal error: saveXML not implemented"
 msgstr "Eroare internă: saveXML neimplementat"
 
-#: main/KoDocument.cpp:2185
+#: main/KoDocument.cpp:2162
 #, kde-format
 msgid ""
 "Could not open\n"
@@ -1257,7 +1251,7 @@ msgstr ""
 "Nu s-a putut deschide\n"
 "%1"
 
-#: main/KoDocument.cpp:2187
+#: main/KoDocument.cpp:2164
 #, kde-format
 msgid ""
 "Could not open %1\n"
@@ -1266,27 +1260,27 @@ msgstr ""
 "Nu s-a putut deschide %1\n"
 "Motiv: %2"
 
-#: main/KoDocument.cpp:2240
+#: main/KoDocument.cpp:2217
 msgid "a word processing"
 msgstr "o procesare de cuvânt"
 
-#: main/KoDocument.cpp:2241
+#: main/KoDocument.cpp:2218
 msgid "a spreadsheet"
 msgstr "o foaie de calcul"
 
-#: main/KoDocument.cpp:2242
+#: main/KoDocument.cpp:2219
 msgid "a presentation"
 msgstr "o prezentare"
 
-#: main/KoDocument.cpp:2243
+#: main/KoDocument.cpp:2220
 msgid "a chart"
 msgstr "un tabel"
 
-#: main/KoDocument.cpp:2244
+#: main/KoDocument.cpp:2221
 msgid "a drawing"
 msgstr "un desen"
 
-#: main/KoDocument.cpp:2558
+#: main/KoDocument.cpp:2535
 #, fuzzy, kde-format
 #| msgid ""
 #| "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save "
@@ -1297,7 +1291,7 @@ msgid ""
 msgstr ""
 "<p>Documentul <b>\"%1\"</b> a fost modificat.</p><p>Doriţi să îl salvaţi?</p>"
 
-#: main/KoDocument.cpp:2561
+#: main/KoDocument.cpp:2538
 #, fuzzy, kde-format
 msgid "Close Document"
 msgstr "Deschide document"
@@ -1327,7 +1321,7 @@ msgstr "Fișierul nu poate fi exportat."
 msgid "Missing Export Filter"
 msgstr "Lipsă filtru de export"
 
-#: main/KoFilterManager.cpp:546
+#: main/KoFilterManager.cpp:548
 #, kde-format
 msgid ""
 "Could not import file of type\n"
@@ -1336,7 +1330,7 @@ msgstr ""
 "Nu s-a putut importa fișierul de tip\n"
 "%1"
 
-#: main/KoFilterManager.cpp:549
+#: main/KoFilterManager.cpp:551
 #, kde-format
 msgid "Missing Import Filter"
 msgstr "Lipsă filtru de import"
@@ -1422,7 +1416,7 @@ msgstr "Importă resursă"
 msgid "&New View"
 msgstr "Vizualizare &nouă"
 
-#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:87
+#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:86
 #, kde-format
 msgid "Document Information"
 msgstr "Informații document"
@@ -1449,27 +1443,27 @@ msgstr "Afișează ataşamentele"
 msgid "Dockers"
 msgstr "Ataşamente"
 
-#: main/KoMainWindow.cpp:628
+#: main/KoMainWindow.cpp:629
 #, kde-format
 msgid "(write protected)"
 msgstr "(scris protejat)"
 
-#: main/KoMainWindow.cpp:633
+#: main/KoMainWindow.cpp:634
 #, kde-format
 msgid "Save as %1"
 msgstr "Salvează ca %1"
 
-#: main/KoMainWindow.cpp:635
+#: main/KoMainWindow.cpp:636
 #, kde-format
 msgid "Save"
 msgstr "Salvează"
 
-#: main/KoMainWindow.cpp:815 widgets/KoDocumentInfoDlg.cpp:368
+#: main/KoMainWindow.cpp:816 widgets/KoDocumentInfoDlg.cpp:367
 #, kde-format
 msgid "%1 (unknown file type)"
 msgstr "%1 (tip de fișier necunoscut)"
 
-#: main/KoMainWindow.cpp:821
+#: main/KoMainWindow.cpp:822
 #, kde-format
 msgid ""
 "<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1478,12 +1472,12 @@ msgstr ""
 "<qt>Salvând ca %1 poate duce la pierderea unor formatări.<p>Doriţi să "
 "salvaţi în acest format?</qt>"
 
-#: main/KoMainWindow.cpp:824
+#: main/KoMainWindow.cpp:825
 #, kde-format
 msgid "Confirm Save"
 msgstr "Confirmaţi salvarea"
 
-#: main/KoMainWindow.cpp:830
+#: main/KoMainWindow.cpp:831
 #, kde-format
 msgid ""
 "<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1492,54 +1486,54 @@ msgstr ""
 "<qt>Exportând ca %1 poate duce la pierderea unor formatări.<p>Doriţi să "
 "exportaţi în acest format?</qt>"
 
-#: main/KoMainWindow.cpp:833
+#: main/KoMainWindow.cpp:834
 #, kde-format
 msgid "Confirm Export"
 msgstr "Comfirmaţi exportarea"
 
-#: main/KoMainWindow.cpp:834
+#: main/KoMainWindow.cpp:835
 #, kde-format
 msgid "Export"
 msgstr "Exportă"
 
-#: main/KoMainWindow.cpp:934
+#: main/KoMainWindow.cpp:935
 #, fuzzy, kde-format
 #| msgid "Untitled"
 msgid "untitled"
 msgstr "Fără titlu"
 
-#: main/KoMainWindow.cpp:1198
+#: main/KoMainWindow.cpp:1199
 #, kde-format
 msgid "Open Document"
 msgstr "Deschide documentul"
 
-#: main/KoMainWindow.cpp:1206 pageapp/KoPAView.cpp:519
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
 #, kde-format
 msgid "Import Document"
 msgstr "Importă document"
 
-#: main/KoMainWindow.cpp:1372
+#: main/KoMainWindow.cpp:1373
 #, fuzzy, kde-format
 #| msgid "Export as PDF..."
 msgid "Export as PDF"
 msgstr "Exportă ca PDF..."
 
-#: main/KoMainWindow.cpp:1414
+#: main/KoMainWindow.cpp:1415
 #, kde-format
 msgid "Cannot export to the specified file"
 msgstr ""
 
-#: main/KoMainWindow.cpp:1616 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
 #, kde-format
 msgid "Document"
 msgstr "Document"
 
-#: main/KoMainWindow.cpp:1624
+#: main/KoMainWindow.cpp:1625
 #, kde-format
 msgid "Document - %1"
 msgstr "Document - %1"
 
-#: main/KoMainWindow.cpp:1654
+#: main/KoMainWindow.cpp:1655
 #, kde-format
 msgid ""
 "You will lose all changes made since your last save\n"
@@ -1548,17 +1542,17 @@ msgstr ""
 "Veți pierde toate modificările făcute de la ultima salvare\n"
 "Doriți să continuați?"
 
-#: main/KoMainWindow.cpp:1656
+#: main/KoMainWindow.cpp:1657
 #, kde-format
 msgid "Warning"
 msgstr "Avertizment"
 
-#: main/KoMainWindow.cpp:2019
+#: main/KoMainWindow.cpp:2023
 #, kde-format
 msgid "Show %1 Toolbar"
 msgstr "Arată bara de instrumente %1"
 
-#: main/KoMainWindow.cpp:2021
+#: main/KoMainWindow.cpp:2025
 #, kde-format
 msgid "Hide %1 Toolbar"
 msgstr "Ascunde bara de instrumente %1"
@@ -1574,7 +1568,7 @@ msgstr "Deschide un document existent"
 msgid "Recent Documents"
 msgstr "Documente recente"
 
-#: main/KoOpenPane.cpp:250
+#: main/KoOpenPane.cpp:251
 #, kde-format
 msgid "Custom Document"
 msgstr "Document personalizat"
@@ -2157,8 +2151,7 @@ msgid "Configure"
 msgstr "Configurează"
 
 #: pageapp/dialogs/KoPAConfigureDialog.cpp:33
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:34 pigment/KoCompositeOp.cpp:59
-#: pigment/KoCompositeOpRegistry.cpp:25
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:34
 #, kde-format
 msgid "Misc"
 msgstr "Diverse"
@@ -2187,7 +2180,7 @@ msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "Autor"
 
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:121
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:120
 #, kde-format
 msgid "Author"
 msgstr "Autor"
@@ -2281,17 +2274,17 @@ msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "Realege părinte forme "
 
-#: pageapp/KoPADocumentModel.cpp:676
+#: pageapp/KoPADocumentModel.cpp:677
 #, kde-format
 msgid "&Move Here"
 msgstr "&Mută aici"
 
-#: pageapp/KoPADocumentModel.cpp:680
+#: pageapp/KoPADocumentModel.cpp:681
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Copiază aici"
 
-#: pageapp/KoPADocumentModel.cpp:684
+#: pageapp/KoPADocumentModel.cpp:685
 #, kde-format
 msgid "C&ancel"
 msgstr "&Anulează"
@@ -2318,7 +2311,7 @@ msgid "Page"
 msgstr "Pagină"
 
 #: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:623
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Șterge obiecte selectate"
@@ -2353,65 +2346,62 @@ msgstr "Vizualizare în miniatură"
 msgid "View mode"
 msgstr "Vizualizează mod"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Introduceţi numele noului layer:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "New Layer"
 msgstr "Layer nou"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "New layer"
 msgstr "Layer nou"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:315
+#: pageapp/KoPADocumentStructureDocker.cpp:316
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Creează strat"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:341
+#: pageapp/KoPADocumentStructureDocker.cpp:342
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Şterge layer"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "Nu s-au putut şterge toate layerele. Este necesar cel puţin un layer."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Eroare ştergere layere"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:618
+#: pageapp/KoPADocumentStructureDocker.cpp:619
 #, kde-format
 msgid "Add a new slide"
 msgstr "Adaugă un slide nou"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:621
 #, kde-format
 msgid "Add a new page"
 msgstr "Adaugă o pagină nouă"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:625
 #, kde-format
 msgid "Cut"
 msgstr "Taie"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
-#: pigment/compositeops/KoCompositeOpCopy.h:22
-#: pigment/compositeops/KoCompositeOpCopy2.h:32
-#: pigment/KoCompositeOpRegistry.cpp:78
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, kde-format
 msgid "Copy"
 msgstr "Copiază"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, kde-format
 msgid "Paste"
 msgstr "Lipește"
@@ -2519,28 +2509,27 @@ msgstr "Pagină părinte..."
 msgid "Page Layout..."
 msgstr "Aspect pagină..."
 
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: pageapp/KoPAView.cpp:418 rdf/KoSemanticStylesheetsEditor.ui:57
+#: pageapp/KoPAView.cpp:418
 #, kde-format
 msgid "Variable"
 msgstr "Variabilă"
 
-#: pageapp/KoPAView.cpp:423
+#: pageapp/KoPAView.cpp:424
 #, kde-format
 msgid "Import Document..."
 msgstr "Se importă document..."
 
-#: pageapp/KoPAView.cpp:427
+#: pageapp/KoPAView.cpp:428
 #, kde-format
 msgid "Configure..."
 msgstr "Se configurează..."
 
-#: pageapp/KoPAView.cpp:517
+#: pageapp/KoPAView.cpp:518
 #, kde-format
 msgid "Import Slideshow"
 msgstr "Importă slideshow"
 
-#: pageapp/KoPAView.cpp:536 pageapp/KoPAView.cpp:548 pageapp/KoPAView.cpp:551
+#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
 #, kde-format
 msgid ""
 "Could not import\n"
@@ -2549,7 +2538,7 @@ msgstr ""
 "Nu s-a putut importa\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:663
+#: pageapp/KoPAView.cpp:665
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
 msgstr "Schimbă aspect pagină"
@@ -2653,1005 +2642,6 @@ msgstr "Pagină părinte"
 msgid "Page %1/%2"
 msgstr "Pagina %1"
 
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:35
-#, kde-format
-msgid "Clear"
-msgstr "Curăţă"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:102
-#: pigment/compositeops/KoCompositeOps.h:135
-#: pigment/KoCompositeOpRegistry.cpp:29
-#, kde-format
-msgid "Subtract"
-msgstr "Scade"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:167
-#: pigment/compositeops/KoCompositeOps.h:137
-#: pigment/KoCompositeOpRegistry.cpp:30
-#, kde-format
-msgid "Multiply"
-msgstr "Înmulţeşte"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:227
-#: pigment/colorspaces/KoAlphaColorSpace.h:205
-#: pigment/KoColorModelStandardIds.cpp:11
-#, kde-format
-msgid "Alpha mask"
-msgstr "Mască alpha"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:229
-#: pigment/colorspaces/KoLabColorSpace.cpp:49
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:32
-#, kde-format
-msgid "Alpha"
-msgstr "Alfa"
-
-#: pigment/colorspaces/KoAlphaColorSpace.h:145
-#: pigment/colorspaces/KoAlphaColorSpace.h:151
-#: pigment/colorspaces/KoAlphaColorSpace.h:156
-#: pigment/colorspaces/KoAlphaColorSpace.h:161
-#: pigment/colorspaces/KoAlphaColorSpace.h:165
-#: pigment/colorspaces/KoAlphaColorSpace.h:169
-#: pigment/colorspaces/KoAlphaColorSpace.h:173
-#: pigment/colorspaces/KoAlphaColorSpace.h:177
-#: pigment/colorspaces/KoAlphaColorSpace.h:184
-#: pigment/colorspaces/KoAlphaColorSpace.h:188
-#, kde-format
-msgid "Undefined operation in the alpha color space"
-msgstr "Operaţie nedefinită în spaţiu culoare alfa"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:26
-#: pigment/colorspaces/KoLabColorSpace.h:55
-#, kde-format
-msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-msgstr "L*a*b* (16-biţi întreg/canal, neadministrat)"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:28
-#: pigment/compositeops/KoCompositeOps.h:207
-#: pigment/KoCompositeOpRegistry.cpp:102
-#, kde-format
-msgid "Lightness"
-msgstr "Luminozitate"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:35
-#: pigment/KoBasicHistogramProducers.cpp:416
-#, kde-format
-msgid "a*"
-msgstr "a*"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:42
-#: pigment/KoBasicHistogramProducers.cpp:417
-#, kde-format
-msgid "b*"
-msgstr "b*"
-
-#: pigment/colorspaces/KoRgbU16ColorSpace.cpp:25
-#: pigment/colorspaces/KoRgbU16ColorSpace.h:47
-#, kde-format
-msgid "RGB (16-bit integer/channel, unmanaged)"
-msgstr "RGB (16-biţi întreg/canal, neadministrat)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:27
-#: pigment/colorspaces/KoRgbU8ColorSpace.h:47
-#, kde-format
-msgid "RGB (8-bit integer/channel, unmanaged)"
-msgstr "RGB (8-biţi întreg/canal, neadministrat)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:29
-#, kde-format
-msgid "Blue"
-msgstr "Albastru"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:30
-#, kde-format
-msgid "Green"
-msgstr "Verde"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:31
-#, kde-format
-msgid "Red"
-msgstr "Roșu"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:62
-#: pigment/colorspaces/KoSimpleColorSpace.h:70
-#, kde-format
-msgid "Undefined operation in the %1 space"
-msgstr "Operator nedefinit în spaţiul %1"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:91
-#: pigment/colorspaces/KoSimpleColorSpace.h:97
-#: pigment/colorspaces/KoSimpleColorSpace.h:103
-#: pigment/colorspaces/KoSimpleColorSpace.h:109
-#: pigment/colorspaces/KoSimpleColorSpace.h:115
-#: pigment/colorspaces/KoSimpleColorSpace.h:120
-#: pigment/colorspaces/KoSimpleColorSpace.h:125
-#: pigment/colorspaces/KoSimpleColorSpace.h:129
-#: pigment/colorspaces/KoSimpleColorSpace.h:133
-#: pigment/colorspaces/KoSimpleColorSpace.h:140
-#: pigment/colorspaces/KoSimpleColorSpace.h:144
-#, kde-format
-msgid "Undefined operation in the %1 color space"
-msgstr "Operaţie nedefinită in spaţiu culoare %1"
-
-#: pigment/colorspaces/KoSimpleColorSpaceEngine.cpp:56
-#, kde-format
-msgid "Simple Color Conversion Engine"
-msgstr "Motor simplu de conversie culori"
-
-#: pigment/compositeops/KoCompositeOpAlphaDarken.h:28
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken128.h:189
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken32.h:233
-#, kde-format
-msgid "Alpha darken"
-msgstr "Alfa întunecat"
-
-#: pigment/compositeops/KoCompositeOpBehind.h:26
-#: pigment/KoCompositeOpRegistry.cpp:60
-#, kde-format
-msgid "Behind"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOpDissolve.h:42
-#: pigment/KoCompositeOpRegistry.cpp:74
-#, kde-format
-msgid "Dissolve"
-msgstr "Dizolvă"
-
-#: pigment/compositeops/KoCompositeOpErase.h:26
-#: pigment/KoCompositeOpRegistry.cpp:63
-#, kde-format
-msgid "Erase"
-msgstr "Șterge"
-
-#: pigment/compositeops/KoCompositeOpGreater.h:40
-#: pigment/KoCompositeOpRegistry.cpp:61
-#, fuzzy, kde-format
-#| msgid "Created:"
-msgid "Greater"
-msgstr "Creat:"
-
-#: pigment/compositeops/KoCompositeOpOver.h:48
-#: pigment/compositeops/KoOptimizedCompositeOpOver128.h:244
-#: pigment/compositeops/KoOptimizedCompositeOpOver32.h:200
-#: pigment/KoCompositeOpRegistry.cpp:59 pigment/KoCompositeOpRegistry.cpp:125
-#, kde-format
-msgid "Normal"
-msgstr "Normal"
-
-#: pigment/compositeops/KoCompositeOps.h:109
-#: pigment/KoCompositeOpRegistry.cpp:62
-#, kde-format
-msgid "Overlay"
-msgstr "Suprapune"
-
-#: pigment/compositeops/KoCompositeOps.h:110
-#: pigment/KoCompositeOpRegistry.cpp:66
-#, kde-format
-msgid "Grain Merge"
-msgstr "Îmbină caracter"
-
-#: pigment/compositeops/KoCompositeOps.h:111
-#: pigment/KoCompositeOpRegistry.cpp:67
-#, kde-format
-msgid "Grain Extract"
-msgstr "Extragere cantitate redusă"
-
-#: pigment/compositeops/KoCompositeOps.h:112
-#: pigment/KoCompositeOpRegistry.cpp:65
-#, kde-format
-msgid "Hard Mix"
-msgstr "Amestec tare"
-
-#: pigment/compositeops/KoCompositeOps.h:113
-#: pigment/KoCompositeOpRegistry.cpp:70
-#, kde-format
-msgid "Geometric Mean"
-msgstr "Înţeles geometric"
-
-#: pigment/compositeops/KoCompositeOps.h:114
-#: pigment/KoCompositeOpRegistry.cpp:68
-#, kde-format
-msgid "Parallel"
-msgstr "Paralel"
-
-#: pigment/compositeops/KoCompositeOps.h:115
-#: pigment/KoCompositeOpRegistry.cpp:69
-#, kde-format
-msgid "Allanon"
-msgstr "Allanon"
-
-#: pigment/compositeops/KoCompositeOps.h:117
-#: pigment/KoCompositeOpRegistry.cpp:44
-#, kde-format
-msgid "Screen"
-msgstr "Ecran"
-
-#: pigment/compositeops/KoCompositeOps.h:118
-#: pigment/KoCompositeOpRegistry.cpp:40
-#, kde-format
-msgid "Color Dodge"
-msgstr "Ocolire culoare"
-
-#: pigment/compositeops/KoCompositeOps.h:119
-#: pigment/KoCompositeOpRegistry.cpp:41
-#, kde-format
-msgid "Linear Dodge"
-msgstr "Ocolire liniară"
-
-#: pigment/compositeops/KoCompositeOps.h:120 pigment/KoCompositeOp.cpp:31
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:42
-#, kde-format
-msgid "Lighten"
-msgstr "Iluminare"
-
-#: pigment/compositeops/KoCompositeOps.h:121
-#: pigment/KoCompositeOpRegistry.cpp:47
-#, kde-format
-msgid "Hard Light"
-msgstr "Lumină puternică"
-
-#: pigment/compositeops/KoCompositeOps.h:122
-#: pigment/KoCompositeOpRegistry.cpp:49
-#, fuzzy, kde-format
-#| msgid "Soft Light"
-msgid "Soft Light (SVG)"
-msgstr "Lumină blândă"
-
-#: pigment/compositeops/KoCompositeOps.h:123
-#: pigment/KoCompositeOpRegistry.cpp:48
-#, fuzzy, kde-format
-#| msgid "Soft Light"
-msgid "Soft Light (Photoshop)"
-msgstr "Lumină blândă"
-
-#: pigment/compositeops/KoCompositeOps.h:124
-#: pigment/KoCompositeOpRegistry.cpp:50
-#, kde-format
-msgid "Gamma Light"
-msgstr "Lumină gamă"
-
-#: pigment/compositeops/KoCompositeOps.h:125
-#: pigment/KoCompositeOpRegistry.cpp:46
-#, kde-format
-msgid "Vivid Light"
-msgstr "Lumină puternică"
-
-#: pigment/compositeops/KoCompositeOps.h:126
-#: pigment/KoCompositeOpRegistry.cpp:45
-#, kde-format
-msgid "Pin Light"
-msgstr "Lumină fixată"
-
-#: pigment/compositeops/KoCompositeOps.h:127
-#: pigment/KoCompositeOpRegistry.cpp:43
-#, kde-format
-msgid "Linear Light"
-msgstr "Lumină liniară"
-
-#: pigment/compositeops/KoCompositeOps.h:129
-#, kde-format
-msgid "Color Burn"
-msgstr "Ardere culoare"
-
-#: pigment/compositeops/KoCompositeOps.h:130
-#: pigment/KoCompositeOpRegistry.cpp:35
-#, kde-format
-msgid "Linear Burn"
-msgstr "Ardere liniară"
-
-#: pigment/compositeops/KoCompositeOps.h:131 pigment/KoCompositeOp.cpp:35
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:36
-#, kde-format
-msgid "Darken"
-msgstr "Întunecare"
-
-#: pigment/compositeops/KoCompositeOps.h:132
-#: pigment/KoCompositeOpRegistry.cpp:37
-#, kde-format
-msgid "Gamma Dark"
-msgstr "Gamă întunecată"
-
-#: pigment/compositeops/KoCompositeOps.h:134
-#: pigment/KoCompositeOpRegistry.cpp:28
-#, kde-format
-msgid "Addition"
-msgstr "Adăugare"
-
-#: pigment/compositeops/KoCompositeOps.h:136
-#, kde-format
-msgid "Inversed-Subtract"
-msgstr "Scădere-inversată"
-
-#: pigment/compositeops/KoCompositeOps.h:138
-#: pigment/KoCompositeOpRegistry.cpp:31
-#, kde-format
-msgid "Divide"
-msgstr "Împarte"
-
-#: pigment/compositeops/KoCompositeOps.h:140
-#: pigment/KoCompositeOpRegistry.cpp:57
-#, kde-format
-msgid "Arcus Tangent"
-msgstr "Arc tangentă"
-
-#: pigment/compositeops/KoCompositeOps.h:141
-#: pigment/KoCompositeOpRegistry.cpp:53
-#, kde-format
-msgid "Difference"
-msgstr "Diferenţă"
-
-#: pigment/compositeops/KoCompositeOps.h:142
-#: pigment/KoCompositeOpRegistry.cpp:56
-#, kde-format
-msgid "Exclusion"
-msgstr "Excludere"
-
-#: pigment/compositeops/KoCompositeOps.h:143
-#: pigment/KoCompositeOpRegistry.cpp:54
-#, kde-format
-msgid "Equivalence"
-msgstr "Echivalenţă"
-
-#: pigment/compositeops/KoCompositeOps.h:144
-#, fuzzy, kde-format
-#| msgid "Additive-Substractive"
-msgid "Additive-Subtractive"
-msgstr "Plus-minus"
-
-#: pigment/compositeops/KoCompositeOps.h:175
-#: pigment/KoCompositeOpRegistry.cpp:75
-#, kde-format
-msgid "Copy Red"
-msgstr "Copiază roşu"
-
-#: pigment/compositeops/KoCompositeOps.h:176
-#: pigment/KoCompositeOpRegistry.cpp:76
-#, kde-format
-msgid "Copy Green"
-msgstr "Copiază verde"
-
-#: pigment/compositeops/KoCompositeOps.h:177
-#: pigment/KoCompositeOpRegistry.cpp:77
-#, kde-format
-msgid "Copy Blue"
-msgstr "Copiază albastru"
-
-#: pigment/compositeops/KoCompositeOps.h:178
-#: pigment/KoCompositeOpRegistry.cpp:79
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Combine paths"
-msgid "Tangent Normalmap"
-msgstr "Combină căi"
-
-#: pigment/compositeops/KoCompositeOps.h:179
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Combine paths"
-msgid "Combine Normal Maps"
-msgstr "Combină căi"
-
-#: pigment/compositeops/KoCompositeOps.h:181 pigment/KoCompositeOp.cpp:18
-#: pigment/KoCompositeOpRegistry.cpp:81
-#, kde-format
-msgid "Color"
-msgstr "Culoare"
-
-#: pigment/compositeops/KoCompositeOps.h:182
-#: pigment/KoCompositeOpRegistry.cpp:82
-#, kde-format
-msgid "Hue"
-msgstr "Nuanță"
-
-#: pigment/compositeops/KoCompositeOps.h:183
-#: pigment/KoCompositeOpRegistry.cpp:83
-#, kde-format
-msgid "Saturation"
-msgstr "Saturare"
-
-#: pigment/compositeops/KoCompositeOps.h:184
-#: pigment/KoCompositeOpRegistry.cpp:86
-#, kde-format
-msgid "Increase Saturation"
-msgstr "Măreşte saturare"
-
-#: pigment/compositeops/KoCompositeOps.h:185
-#: pigment/KoCompositeOpRegistry.cpp:85
-#, kde-format
-msgid "Decrease Saturation"
-msgstr "Redu saturare"
-
-#: pigment/compositeops/KoCompositeOps.h:186
-#: pigment/KoCompositeOpRegistry.cpp:84
-#, kde-format
-msgid "Luminosity"
-msgstr "Luminozitate"
-
-#: pigment/compositeops/KoCompositeOps.h:187
-#: pigment/KoCompositeOpRegistry.cpp:88
-#, kde-format
-msgid "Increase Luminosity"
-msgstr "Măreşte luminozitate"
-
-#: pigment/compositeops/KoCompositeOps.h:188
-#: pigment/KoCompositeOpRegistry.cpp:87
-#, kde-format
-msgid "Decrease Luminosity"
-msgstr "Redu luminozitate"
-
-#: pigment/compositeops/KoCompositeOps.h:189
-#: pigment/KoCompositeOpRegistry.cpp:38
-#, fuzzy, kde-format
-#| msgid "Background Color"
-msgid "Darker Color"
-msgstr "Culoare fundal"
-
-#: pigment/compositeops/KoCompositeOps.h:190
-#: pigment/KoCompositeOpRegistry.cpp:51
-#, fuzzy, kde-format
-#| msgid "Line Color"
-msgid "Lighter Color"
-msgstr "Culoare linie"
-
-#: pigment/compositeops/KoCompositeOps.h:193
-#: pigment/KoCompositeOpRegistry.cpp:90
-#, kde-format
-msgid "Color HSI"
-msgstr "Culoare HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:194
-#: pigment/KoCompositeOpRegistry.cpp:91
-#, kde-format
-msgid "Hue HSI"
-msgstr "Nuanță HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:195
-#: pigment/KoCompositeOpRegistry.cpp:92
-#, kde-format
-msgid "Saturation HSI"
-msgstr "Saturare HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:196
-#: pigment/KoCompositeOpRegistry.cpp:95
-#, kde-format
-msgid "Increase Saturation HSI"
-msgstr "Măreşte saturare HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:197
-#: pigment/KoCompositeOpRegistry.cpp:94
-#, kde-format
-msgid "Decrease Saturation HSI"
-msgstr "Redu saturare HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:198
-#: pigment/KoCompositeOpRegistry.cpp:93
-#, kde-format
-msgid "Intensity"
-msgstr "Intensitate"
-
-#: pigment/compositeops/KoCompositeOps.h:199
-#: pigment/KoCompositeOpRegistry.cpp:97
-#, kde-format
-msgid "Increase Intensity"
-msgstr "Măreşte intensitate"
-
-#: pigment/compositeops/KoCompositeOps.h:200
-#: pigment/KoCompositeOpRegistry.cpp:96
-#, kde-format
-msgid "Decrease Intensity"
-msgstr "Redu intensitate"
-
-#: pigment/compositeops/KoCompositeOps.h:202
-#: pigment/KoCompositeOpRegistry.cpp:99
-#, kde-format
-msgid "Color HSL"
-msgstr "Culoare HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:203
-#: pigment/KoCompositeOpRegistry.cpp:100
-#, kde-format
-msgid "Hue HSL"
-msgstr "Nuanță HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:204
-#: pigment/KoCompositeOpRegistry.cpp:101
-#, kde-format
-msgid "Saturation HSL"
-msgstr "Saturare HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:205
-#: pigment/KoCompositeOpRegistry.cpp:104
-#, kde-format
-msgid "Increase Saturation HSL"
-msgstr "Măreşte saturare HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:206
-#: pigment/KoCompositeOpRegistry.cpp:103
-#, kde-format
-msgid "Decrease Saturation HSL"
-msgstr "Redu saturare HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:208
-#: pigment/KoCompositeOpRegistry.cpp:106
-#, kde-format
-msgid "Increase Lightness"
-msgstr "Măreşte luminozitate"
-
-#: pigment/compositeops/KoCompositeOps.h:209
-#: pigment/KoCompositeOpRegistry.cpp:105
-#, kde-format
-msgid "Decrease Lightness"
-msgstr "Redu luminozitate"
-
-#: pigment/compositeops/KoCompositeOps.h:211
-#: pigment/KoCompositeOpRegistry.cpp:108
-#, kde-format
-msgid "Color HSV"
-msgstr "Culoare HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:212
-#: pigment/KoCompositeOpRegistry.cpp:109
-#, kde-format
-msgid "Hue HSV"
-msgstr "Nuanță HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:213
-#: pigment/KoCompositeOpRegistry.cpp:110
-#, kde-format
-msgid "Saturation HSV"
-msgstr "Saturare HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:214
-#: pigment/KoCompositeOpRegistry.cpp:113
-#, kde-format
-msgid "Increase Saturation HSV"
-msgstr "Măreşte saturare HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:215
-#: pigment/KoCompositeOpRegistry.cpp:112
-#, kde-format
-msgid "Decrease Saturation HSV"
-msgstr "Redu saturare HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:216
-#: pigment/KoCompositeOpRegistry.cpp:111
-#, kde-format
-msgid "Value"
-msgstr "Valoare"
-
-#: pigment/compositeops/KoCompositeOps.h:217
-#: pigment/KoCompositeOpRegistry.cpp:115
-#, kde-format
-msgid "Increase Value"
-msgstr "Creşte valoare"
-
-#: pigment/compositeops/KoCompositeOps.h:218
-#: pigment/KoCompositeOpRegistry.cpp:114
-#, kde-format
-msgid "Decrease Value"
-msgstr "Descreşte valoare"
-
-#: pigment/KoBasicHistogramProducers.cpp:340
-#: pigment/KoBasicHistogramProducers.cpp:405
-#, kde-format
-msgid "Generic RGB Histogram"
-msgstr "Histogramă generică RGB"
-
-#: pigment/KoBasicHistogramProducers.cpp:344
-#, kde-format
-msgid "R"
-msgstr "R"
-
-#: pigment/KoBasicHistogramProducers.cpp:345
-#, kde-format
-msgid "G"
-msgstr "G"
-
-#: pigment/KoBasicHistogramProducers.cpp:346
-#, kde-format
-msgid "B"
-msgstr "B"
-
-#: pigment/KoBasicHistogramProducers.cpp:411
-#, kde-format
-msgid "L*a*b* Histogram"
-msgstr "Histrogramă L*a*b* "
-
-#: pigment/KoBasicHistogramProducers.cpp:415
-#, kde-format
-msgid "L*"
-msgstr "L*"
-
-#: pigment/KoBasicHistogramProducers.cpp:492
-#, kde-format
-msgid "Generic L*a*b* Histogram"
-msgstr "Histogramă generică L*a*b"
-
-#: pigment/KoColorModelStandardIds.cpp:12
-#, kde-format
-msgid "RGB"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:13
-#, kde-format
-msgid "XYZ"
-msgstr "XYZ"
-
-#: pigment/KoColorModelStandardIds.cpp:14
-#, kde-format
-msgid "L*a*b*"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:15
-#, kde-format
-msgid "CMYK"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:16
-#, kde-format
-msgid "Grayscale"
-msgstr "Scală gri"
-
-#: pigment/KoColorModelStandardIds.cpp:17
-#, kde-format
-msgid "Grayscale (without transparency)"
-msgstr "Scală gri (fără transparenţă)"
-
-#: pigment/KoColorModelStandardIds.cpp:18
-#, kde-format
-msgid "YCbCr"
-msgstr "YCbCr"
-
-#: pigment/KoColorModelStandardIds.cpp:20
-#, kde-format
-msgid "8 Bits"
-msgstr "8 biți"
-
-#: pigment/KoColorModelStandardIds.cpp:21
-#, kde-format
-msgid "16 Bits"
-msgstr "16 biţi"
-
-#: pigment/KoColorModelStandardIds.cpp:22
-#, kde-format
-msgid "16 Bits Float"
-msgstr "16 biţi flotant"
-
-#: pigment/KoColorModelStandardIds.cpp:23
-#, kde-format
-msgid "32 Bits Float"
-msgstr "32 biţi flotant"
-
-#: pigment/KoColorModelStandardIds.cpp:24
-#, fuzzy, kde-format
-#| msgid "16 Bits Float"
-msgid "64 Bits Float"
-msgstr "16 biţi flotant"
-
-#: pigment/KoCompositeOp.cpp:23 pigment/KoCompositeOpRegistry.cpp:24
-#, kde-format
-msgid "Arithmetic"
-msgstr "Aritmetic"
-
-#: pigment/KoCompositeOp.cpp:27 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Negative"
-msgstr "Negativ"
-
-#: pigment/KoCompositeOp.cpp:39 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "HSY"
-msgstr "HSY"
-
-#: pigment/KoCompositeOp.cpp:43 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSI"
-msgstr "HSI"
-
-#: pigment/KoCompositeOp.cpp:47 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSL"
-msgstr "HSL"
-
-#: pigment/KoCompositeOp.cpp:51 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSV"
-msgstr "HSV"
-
-#: pigment/KoCompositeOp.cpp:55 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Mix"
-msgstr "Amestec"
-
-#: pigment/KoCompositeOpRegistry.cpp:32
-#, kde-format
-msgid "Inverse Subtract"
-msgstr "Inversează scădere"
-
-#: pigment/KoCompositeOpRegistry.cpp:34
-#, kde-format
-msgid "Burn"
-msgstr "Arde"
-
-#: pigment/KoCompositeOpRegistry.cpp:55
-#, fuzzy, kde-format
-#| msgid "Additive Substractive"
-msgid "Additive Subtractive"
-msgstr "Plus minus"
-
-#: pigment/KoCompositeOpRegistry.cpp:64
-#, kde-format
-msgid "Alpha Darken"
-msgstr "Alfa Darken"
-
-#: pigment/KoCompositeOpRegistry.cpp:72
-#, kde-format
-msgid "Bumpmap"
-msgstr "Hartă în relief"
-
-#: pigment/KoCompositeOpRegistry.cpp:73
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Combine paths"
-msgid "Combine Normal Map"
-msgstr "Combină căi"
-
-#: pigment/resources/KoStopGradient.cpp:417
-#, kde-format
-msgid "SVG Gradient"
-msgstr "Degrade SVG"
-
-#: rdf/InsertSemanticObjectReferenceAction.cpp:40
-#, kde-format
-msgid "Select the object you want to reference"
-msgstr "Selectaţi obiectul pe care doriţi să-l indicaţi"
-
-#: rdf/KoDocumentRdf.cpp:594
-#, kde-format
-msgid "Reference"
-msgstr "Referinţă"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:238
-#, kde-format
-msgid "Set For All Existing"
-msgstr "Setează pentru toate"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:300
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
-msgid_plural ""
-"<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
-msgstr[0] ""
-"<qt>Editările vor fi pierdute.<p>A rămas %1 instrucţiune invalidă</qt>"
-msgstr[1] ""
-"<qt>Editările vor fi pierdute.<p>Au rămas %1 instrucţiuni invalide</qt>"
-msgstr[2] ""
-"<qt>Editările vor fi pierdute.<p>Au rămas %1 de instrucţiuni invalide</qt>"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:303
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "Discard invalid statements?"
-msgstr "Anulaţi propoziţiile invalide?"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:342
-#, kde-format
-msgid "Rdf"
-msgstr "Rdf"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: rdf/KoDocumentRdfEditWidget.ui:21
-#, kde-format
-msgid "Triples"
-msgstr "Triple"
-
-#. i18n: ectx: property (text), widget (QPushButton, newStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, newTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, newNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:39 rdf/KoDocumentRdfEditWidget.ui:84
-#: rdf/KoSemanticStylesheetsEditor.ui:77
-#, kde-format
-msgid "new"
-msgstr "nou"
-
-#. i18n: ectx: property (text), widget (QPushButton, copyTripleButton)
-#: rdf/KoDocumentRdfEditWidget.ui:46
-#, kde-format
-msgid "copy"
-msgstr "copiază"
-
-#. i18n: ectx: property (text), widget (QPushButton, deleteStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, deleteTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, deleteNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:53 rdf/KoDocumentRdfEditWidget.ui:91
-#: rdf/KoSemanticStylesheetsEditor.ui:84
-#, kde-format
-msgid "delete"
-msgstr "şterge"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: rdf/KoDocumentRdfEditWidget.ui:76
-#, kde-format
-msgid "Namespaces"
-msgstr "Spaţii de nume"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:123
-#, kde-format
-msgid "Prefix"
-msgstr "Prefix"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:128
-#, kde-format
-msgid "Namespace"
-msgstr "Spaţiu de nume"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: rdf/KoDocumentRdfEditWidget.ui:137
-#, kde-format
-msgid "Semantic"
-msgstr "Semantic"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: rdf/KoDocumentRdfEditWidget.ui:156
-#, kde-format
-msgid "SPARQL"
-msgstr "SPARQL"
-
-#. i18n: ectx: property (plainText), widget (QTextEdit, m_sparqlQuery)
-#: rdf/KoDocumentRdfEditWidget.ui:172
-#, kde-format
-msgid ""
-"\n"
-"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-"pkg#>\n"
-"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-"\n"
-"            select ?s ?p ?o\n"
-"            where { ?s ?p ?o }"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QPushButton, m_sparqlExecute)
-#: rdf/KoDocumentRdfEditWidget.ui:181
-#, kde-format
-msgid "Execute"
-msgstr "Execută"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_5)
-#: rdf/KoDocumentRdfEditWidget.ui:211
-#, kde-format
-msgid "Stylesheets"
-msgstr "Foi de stil"
-
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: rdf/KoDocumentRdfEditWidget.ui:217
-#, kde-format
-msgid ""
-"Set the default stylesheet for Semantic objects in this document. New RDF "
-"objects will use this stylesheet automatically. The buttons allow you to set "
-"the stylesheet for all existing semantic objects to the new default "
-"stylesheet as well."
-msgstr ""
-"Setaţi foaia de stil implicită în acest document. Noile obiecte RDF vor "
-"folosi automat această foaie de stil. Butoanele vă permit să setaţi foaia de "
-"stil pentru toate obiectele semantice existente şi în noua foaie de stil "
-"implicită."
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:101
-#, kde-format
-msgid "Apply Stylesheet"
-msgstr "Aplică foaie de stiluri"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:103
-#: rdf/KoSemanticStylesheetsEditor.cpp:101
-#, kde-format
-msgid "System"
-msgstr "Sistem"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:110
-#: rdf/KoSemanticStylesheetsEditor.cpp:116
-#, kde-format
-msgid "User"
-msgstr "Utilizator"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:121
-#, kde-format
-msgid "Reapply Current"
-msgstr "Aplică din nou curent"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:124
-#, kde-format
-msgid "Disassociate"
-msgstr "Dezasociază"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:143
-#, kde-format
-msgid "Edit %1"
-msgstr "Editează %1"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: rdf/KoSemanticStylesheetsEditor.ui:17
-#, kde-format
-msgid "Stylesheet Definition"
-msgstr "Definiţie foaie stiluri"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: rdf/KoSemanticStylesheetsEditor.ui:29
-#, kde-format
-msgid "Variables Available"
-msgstr "Variabile disponibile"
-
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: rdf/KoSemanticStylesheetsEditor.ui:62
-#, kde-format
-msgid "Description"
-msgstr "Descriere"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, stylesheets)
-#: rdf/KoSemanticStylesheetsEditor.ui:107
-#, kde-format
-msgid "Stylesheet Name"
-msgstr "Nume foaie stiluri"
-
-#: rdf/KoSopranoTableModel.cpp:71
-#, kde-format
-msgid "Empty"
-msgstr "Gol"
-
-#: rdf/KoSopranoTableModel.cpp:73 rdf/KoSopranoTableModelDelegate.cpp:28
-#, kde-format
-msgid "URI"
-msgstr "URI"
-
-#: rdf/KoSopranoTableModel.cpp:75 rdf/KoSopranoTableModelDelegate.cpp:29
-#, kde-format
-msgid "Literal"
-msgstr "Literal"
-
-#: rdf/KoSopranoTableModel.cpp:77 rdf/KoSopranoTableModelDelegate.cpp:30
-#, kde-format
-msgid "Blank"
-msgstr "Alb"
-
-#: rdf/KoSopranoTableModel.cpp:119
-#, kde-format
-msgid "Valid"
-msgstr "Valid"
-
-#: rdf/KoSopranoTableModel.cpp:121
-#, kde-format
-msgid "Subject"
-msgstr "Subiect"
-
-#: rdf/KoSopranoTableModel.cpp:123
-#, kde-format
-msgid "Predicate"
-msgstr "Predicat"
-
-#: rdf/KoSopranoTableModel.cpp:125
-#, kde-format
-msgid "Object"
-msgstr "Obiect"
-
-#: rdf/KoSopranoTableModel.cpp:127
-#, kde-format
-msgid "Obj Type"
-msgstr "Obj Type"
-
-#: rdf/KoSopranoTableModel.cpp:129
-#, kde-format
-msgid "DataType"
-msgstr "Tip dată"
-
-#: rdf/KoSopranoTableModel.cpp:131
-#, kde-format
-msgid "Stored In"
-msgstr "Stocat în"
-
 #: store/KoEncryptedStore.cpp:383
 #, kde-format
 msgid ""
@@ -3716,17 +2706,17 @@ msgstr ""
 "Încercaţi încă odată să salvaţi documentul pentru a preveni pierderea muncii "
 "dumneavoastră."
 
-#: store/KoEncryptedStore.cpp:737
+#: store/KoEncryptedStore.cpp:738
 #, kde-format
 msgid "Please enter the password to open this file."
 msgstr "Introduceţi parola pentru a deschide acest fişier."
 
-#: store/KoEncryptedStore.cpp:943
+#: store/KoEncryptedStore.cpp:944
 #, kde-format
 msgid "Please enter the password to encrypt the document with."
 msgstr "Introduceţi parola cu care documentul să fie criptat."
 
-#: store/KoEncryptedStore.cpp:958
+#: store/KoEncryptedStore.cpp:959
 #, kde-format
 msgid "Do you want to save the password?"
 msgstr "Doriți să salvați parola?"
@@ -3765,23 +2755,17 @@ msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "Transformă caracterul în simbol"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:263
-#, kde-format
+#: text/commands/DeleteCommand.cpp:56
+msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Șterge"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:318
 #: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
 #: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Text"
-
-#: text/commands/DeleteCommand.cpp:56
-msgctxt "(qtundo-format)"
-msgid "Delete"
-msgstr "Șterge"
 
 #: text/commands/DeleteTableColumnCommand.cpp:23
 msgctxt "(qtundo-format)"
@@ -3875,14 +2859,14 @@ msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr ""
 
-#: text/commands/TextPasteCommand.cpp:53
+#: text/commands/TextPasteCommand.cpp:38
 #, fuzzy
 #| msgid "Paste As Text"
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "Lipeşte ca text"
 
-#: text/commands/TextPasteCommand.cpp:55
+#: text/commands/TextPasteCommand.cpp:40
 msgctxt "(qtundo-format)"
 msgid "Paste"
 msgstr "Lipeşte"
@@ -3944,7 +2928,7 @@ msgstr[2] "S-au făcut %1 de modificări"
 msgid "Replace %1 with %2?"
 msgstr "Înlocuiţi %1 cu %2?"
 
-#: text/KoSectionModel.cpp:87
+#: text/KoSectionModel.cpp:88
 #, fuzzy, kde-format
 #| msgid "Group Sections"
 msgctxt "new numbered section name"
@@ -3969,115 +2953,115 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Dublu"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1482
-#: text/KoTextEditor.cpp:1484
+#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
+#: text/KoTextEditor.cpp:1485
 #, fuzzy
 #| msgid "Set Paragraph Style"
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Setează stil paragraf"
 
-#: text/KoTextEditor.cpp:476
+#: text/KoTextEditor.cpp:477
 #, fuzzy
 #| msgid "Add Bookmark"
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "Adaugă semn de carte"
 
-#: text/KoTextEditor.cpp:491
+#: text/KoTextEditor.cpp:492
 #, fuzzy
 #| msgid "Add Citation"
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "Adaugă citaţie"
 
-#: text/KoTextEditor.cpp:515
+#: text/KoTextEditor.cpp:516
 #, fuzzy
 #| msgid "Insert Index"
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "Inserează index"
 
-#: text/KoTextEditor.cpp:541
+#: text/KoTextEditor.cpp:542
 #, fuzzy
 #| msgid "Insert Variable"
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "Inserează variabilă"
 
-#: text/KoTextEditor.cpp:605
+#: text/KoTextEditor.cpp:606
 #, fuzzy
 #| msgid "Insert Break"
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "Inserează întrerupător"
 
-#: text/KoTextEditor.cpp:913 text/KoTextEditor.cpp:915
-#: text/KoTextEditor.cpp:930
+#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
+#: text/KoTextEditor.cpp:931
 #, fuzzy
 #| msgid "Insert Table"
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "Inserează tabel"
 
-#: text/KoTextEditor.cpp:1070
+#: text/KoTextEditor.cpp:1071
 #, fuzzy
 #| msgid "Merge Cells"
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "Uneşte celule"
 
-#: text/KoTextEditor.cpp:1087
+#: text/KoTextEditor.cpp:1088
 #, fuzzy
 #| msgid "Split Cells"
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "Desparte celule"
 
-#: text/KoTextEditor.cpp:1113
+#: text/KoTextEditor.cpp:1114
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "Personalizat"
 
-#: text/KoTextEditor.cpp:1129
+#: text/KoTextEditor.cpp:1130
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Format pagină"
 
-#: text/KoTextEditor.cpp:1178 text/KoTextEditor.cpp:1180
-#: text/KoTextEditor.cpp:1198
+#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
+#: text/KoTextEditor.cpp:1199
 #, fuzzy
 #| msgid "Insert Table Of Contents"
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "Inserează tabel de cuprins"
 
-#: text/KoTextEditor.cpp:1237
+#: text/KoTextEditor.cpp:1238
 #, fuzzy
 #| msgid "Modify Table Of Contents"
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "Modifică tabel de cuprins"
 
-#: text/KoTextEditor.cpp:1254 text/KoTextEditor.cpp:1256
-#: text/KoTextEditor.cpp:1275
+#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
+#: text/KoTextEditor.cpp:1276
 #, fuzzy
 #| msgid "Insert Bibliography"
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "Inserează bibliografie"
 
-#: text/KoTextEditor.cpp:1312 text/KoTextEditor.cpp:1314
+#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
 #, fuzzy
 #| msgid "Add Citation"
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "Adaugă citaţie"
 
-#: text/KoTextEditor.cpp:1341 text/KoTextEditor.cpp:1343
-#: text/KoTextEditor.cpp:1381
+#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
+#: text/KoTextEditor.cpp:1382
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr ""
@@ -4209,17 +3193,17 @@ msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Format"
 
-#: widgets/KoColorPopupAction.cpp:82
+#: widgets/KoColorPopupAction.cpp:81
 #, kde-format
 msgid "Opacity"
 msgstr "Opacitate"
 
-#: widgets/KoColorSetWidget.cpp:150
+#: widgets/KoColorSetWidget.cpp:149
 #, kde-format
 msgid "Recent:"
 msgstr "Recent:"
 
-#: widgets/KoColorSetWidget.cpp:163
+#: widgets/KoColorSetWidget.cpp:161
 #, kde-format
 msgid "Add / Remove Colors..."
 msgstr "Adaugă/şterge culori..."
@@ -4335,7 +3319,7 @@ msgid "Generic"
 msgstr "Generic"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:498
+#: widgets/KoModeBox.cpp:517
 #, kde-format
 msgid "Text"
 msgstr "Text"
@@ -4555,8 +3539,8 @@ msgid "Lock Docker"
 msgstr "Afișează ataşamentele"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbEncrypt)
-#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:217
-#: widgets/KoDocumentInfoDlg.cpp:312
+#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:216
+#: widgets/KoDocumentInfoDlg.cpp:311
 #, kde-format
 msgid "&Encrypt"
 msgstr "Cript&ează"
@@ -4642,75 +3626,75 @@ msgstr "&Resetează"
 msgid "Language:"
 msgstr "Ultima pagină"
 
-#: widgets/KoDocumentInfoDlg.cpp:98 widgets/KoDocumentInfoDlg.cpp:99
+#: widgets/KoDocumentInfoDlg.cpp:97 widgets/KoDocumentInfoDlg.cpp:98
 #, kde-format
 msgid "General"
 msgstr "General"
 
-#: widgets/KoDocumentInfoDlg.cpp:122
+#: widgets/KoDocumentInfoDlg.cpp:121
 #, fuzzy, kde-format
 #| msgid "Last Page"
 msgid "Last saved by"
 msgstr "Ultima pagină"
 
-#: widgets/KoDocumentInfoDlg.cpp:171
+#: widgets/KoDocumentInfoDlg.cpp:170
 #, kde-format
 msgid "Use ';' (Example: Office;KDE;Calligra)"
 msgstr "Folosiţi ';' (exemplu: birou;KDE;Calligra)"
 
-#: widgets/KoDocumentInfoDlg.cpp:201 widgets/KoDocumentInfoDlg.cpp:297
+#: widgets/KoDocumentInfoDlg.cpp:200 widgets/KoDocumentInfoDlg.cpp:296
 #, kde-format
 msgid "This document will be decrypted"
 msgstr "Acest document va fi decriptat"
 
-#: widgets/KoDocumentInfoDlg.cpp:203 widgets/KoDocumentInfoDlg.cpp:299
+#: widgets/KoDocumentInfoDlg.cpp:202 widgets/KoDocumentInfoDlg.cpp:298
 #, kde-format
 msgid "Do not decrypt"
 msgstr "Nu decriptaţi"
 
-#: widgets/KoDocumentInfoDlg.cpp:205 widgets/KoDocumentInfoDlg.cpp:301
+#: widgets/KoDocumentInfoDlg.cpp:204 widgets/KoDocumentInfoDlg.cpp:300
 #, kde-format
 msgid "This document is encrypted"
 msgstr "Acest document este criptat"
 
-#: widgets/KoDocumentInfoDlg.cpp:207 widgets/KoDocumentInfoDlg.cpp:303
+#: widgets/KoDocumentInfoDlg.cpp:206 widgets/KoDocumentInfoDlg.cpp:302
 #, kde-format
 msgid "D&ecrypt"
 msgstr "D&ecriptează"
 
-#: widgets/KoDocumentInfoDlg.cpp:211 widgets/KoDocumentInfoDlg.cpp:306
+#: widgets/KoDocumentInfoDlg.cpp:210 widgets/KoDocumentInfoDlg.cpp:305
 #, kde-format
 msgid "This document will be encrypted."
 msgstr "Acest document va fi criptat."
 
-#: widgets/KoDocumentInfoDlg.cpp:213 widgets/KoDocumentInfoDlg.cpp:308
+#: widgets/KoDocumentInfoDlg.cpp:212 widgets/KoDocumentInfoDlg.cpp:307
 #, kde-format
 msgid "Do not encrypt"
 msgstr "Nu criptaţi"
 
-#: widgets/KoDocumentInfoDlg.cpp:215 widgets/KoDocumentInfoDlg.cpp:310
+#: widgets/KoDocumentInfoDlg.cpp:214 widgets/KoDocumentInfoDlg.cpp:309
 #, kde-format
 msgid "This document is not encrypted"
 msgstr "Acest document nu este criptat"
 
-#: widgets/KoDocumentInfoDlg.cpp:221
+#: widgets/KoDocumentInfoDlg.cpp:220
 #, kde-format
 msgid "This document does not support encryption"
 msgstr "Acest document nu suportă criptare"
 
-#: widgets/KoDocumentInfoDlg.cpp:231
+#: widgets/KoDocumentInfoDlg.cpp:230
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Not set"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:274 widgets/KoDocumentInfoDlg.cpp:280
+#: widgets/KoDocumentInfoDlg.cpp:273 widgets/KoDocumentInfoDlg.cpp:279
 #, kde-format
 msgctxt "list separator"
 msgid ", "
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:333
+#: widgets/KoDocumentInfoDlg.cpp:332
 #, kde-format
 msgid ""
 "<qt>Decrypting the document will remove the password protection from it."
@@ -4719,17 +3703,17 @@ msgstr ""
 "<qt>Decriptarea documentului va şterge parola care îl protejează.<p>Doriţi "
 "să decriptaţi fişierul?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:335
+#: widgets/KoDocumentInfoDlg.cpp:334
 #, kde-format
 msgid "Confirm Decrypt"
 msgstr "Confirmă decriptarea"
 
-#: widgets/KoDocumentInfoDlg.cpp:336
+#: widgets/KoDocumentInfoDlg.cpp:335
 #, kde-format
 msgid "Decrypt"
 msgstr "Decriptează"
 
-#: widgets/KoDocumentInfoDlg.cpp:345
+#: widgets/KoDocumentInfoDlg.cpp:344
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -4738,13 +3722,13 @@ msgstr ""
 "<qt>Documentul dumneavoastră nu s-a putut salva automat.<p>Pentru a finaliza "
 "decriptarea, salvaţi documentul.</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:347 widgets/KoDocumentInfoDlg.cpp:354
-#: widgets/KoDocumentInfoDlg.cpp:389 widgets/KoDocumentInfoDlg.cpp:397
+#: widgets/KoDocumentInfoDlg.cpp:346 widgets/KoDocumentInfoDlg.cpp:353
+#: widgets/KoDocumentInfoDlg.cpp:388 widgets/KoDocumentInfoDlg.cpp:396
 #, kde-format
 msgid "Save Document"
 msgstr "Salvează documentul"
 
-#: widgets/KoDocumentInfoDlg.cpp:352
+#: widgets/KoDocumentInfoDlg.cpp:351
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt>The document has been changed since it was opened. To complete the "
@@ -4758,7 +3742,7 @@ msgstr ""
 "decriptarea documentul trebuie salvat.<p>Doriţi să salvaţi acum documentul?</"
 "qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:371
+#: widgets/KoDocumentInfoDlg.cpp:370
 #, kde-format
 msgid ""
 "<qt>The document is currently saved as %1. The document needs to be changed "
@@ -4769,17 +3753,17 @@ msgstr ""
 "modificat în <b>OASIS DeschidereDocument</b> pentru a fi criptat.<p>Doriţi "
 "să modificaţi fişierul în OASIS DeschidereDocument</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:374
+#: widgets/KoDocumentInfoDlg.cpp:373
 #, kde-format
 msgid "Change Filetype"
 msgstr "Schimbă tipul fișierului"
 
-#: widgets/KoDocumentInfoDlg.cpp:375
+#: widgets/KoDocumentInfoDlg.cpp:374
 #, kde-format
 msgid "Change"
 msgstr "Schimbă"
 
-#: widgets/KoDocumentInfoDlg.cpp:387
+#: widgets/KoDocumentInfoDlg.cpp:386
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -4788,7 +3772,7 @@ msgstr ""
 "<qt>Documentul dumneavoastră nu s-a putut salva automat.<p>Pentru a finaliza "
 "criptarea, salvaţi documentul.</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:395
+#: widgets/KoDocumentInfoDlg.cpp:394
 #, kde-format
 msgid ""
 "<qt>The document has been changed since it was opened. To complete the "
@@ -4823,77 +3807,77 @@ msgstr "Deschide paletă"
 msgid "Save palette"
 msgstr "Salvează paletă"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Add Color To Palette"
 msgstr "Adaugă culoare la paletă"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Color name:"
 msgstr "Nume culoare:"
 
-#: widgets/KoEditColorSetDialog.cpp:174
+#: widgets/KoEditColorSetDialog.cpp:173
 #, fuzzy, kde-format
 #| msgid "Add Color To Palette"
 msgid "Gimp Color Palette (*.gpl)"
 msgstr "Adaugă culoare la paletă"
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Cannot write to palette file %1. Maybe it is read-only. "
 msgstr ""
 "Nu s-a putut scrie în paletă fişierul %1. Poate este protejat la scriere."
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Palette"
 msgstr "Paletă"
 
-#: widgets/KoEditColorSetDialog.cpp:201
+#: widgets/KoEditColorSetDialog.cpp:200
 #, kde-format
 msgid "Add/Remove Colors"
 msgstr "Adaugă/Șterge culori"
 
-#: widgets/KoFillConfigWidget.cpp:147
+#: widgets/KoFillConfigWidget.cpp:146
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Nimic"
 
-#: widgets/KoFillConfigWidget.cpp:155
+#: widgets/KoFillConfigWidget.cpp:154
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:163
+#: widgets/KoFillConfigWidget.cpp:162
 #, fuzzy, kde-format
 #| msgid "SVG Gradient"
 msgid "Gradient"
 msgstr "Degrade SVG"
 
-#: widgets/KoFillConfigWidget.cpp:171
+#: widgets/KoFillConfigWidget.cpp:170
 #, kde-format
 msgid "Pattern"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:185
+#: widgets/KoFillConfigWidget.cpp:184
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Change master slide"
 msgid "Change the filling color"
 msgstr "Schimbă slide părinte"
 
-#: widgets/KoFillConfigWidget.cpp:196
+#: widgets/KoFillConfigWidget.cpp:194
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Change master slide"
 msgid "Change the filling gradient"
 msgstr "Schimbă slide părinte"
 
-#: widgets/KoFillConfigWidget.cpp:203
+#: widgets/KoFillConfigWidget.cpp:200
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Change master slide"
@@ -4972,30 +3956,30 @@ msgstr ""
 msgid "&Add to Predefined Gradients"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:501
+#: widgets/KoModeBox.cpp:520
 #, fuzzy, kde-format
 #| msgid "Text"
 msgid "Icon and Text"
 msgstr "Text"
 
-#: widgets/KoModeBox.cpp:502
+#: widgets/KoModeBox.cpp:521
 #, kde-format
 msgid "Icon only"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:505
+#: widgets/KoModeBox.cpp:524
 #, fuzzy, kde-format
 #| msgid "Single sided"
 msgid "Sidebar side"
 msgstr "O singură parte"
 
-#: widgets/KoModeBox.cpp:514
+#: widgets/KoModeBox.cpp:533
 #, fuzzy, kde-format
 #| msgid "Left indent"
 msgid "Left side"
 msgstr "Ident stânga"
 
-#: widgets/KoModeBox.cpp:515
+#: widgets/KoModeBox.cpp:534
 #, fuzzy, kde-format
 #| msgid "Right indent"
 msgid "Right side"
@@ -5156,71 +4140,26 @@ msgstr "Margini"
 msgid "Bottom Margin:"
 msgstr "Jos:"
 
-#: widgets/KoResourceItemChooser.cpp:138
+#: widgets/KoResourceItemChooser.cpp:65
 #, fuzzy, kde-format
 #| msgid "Import Resource"
 msgctxt "@info:tooltip"
 msgid "Import resource"
 msgstr "Importă resursă"
 
-#: widgets/KoResourceItemChooser.cpp:145
+#: widgets/KoResourceItemChooser.cpp:70
 #, fuzzy, kde-format
 #| msgid "Delete Resource"
 msgctxt "@info:tooltip"
 msgid "Delete resource"
 msgstr "Șterge resursă"
 
-#: widgets/KoResourceItemChooser.cpp:191
+#: widgets/KoResourceItemChooser.cpp:100
 #, fuzzy, kde-format
 #| msgid "Choose File to Add"
 msgctxt "@title:window"
 msgid "Choose File to Add"
 msgstr "Alege fişierul de adăugat"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:105
-#: widgets/KoTagToolButton.cpp:52
-#, fuzzy, kde-format
-#| msgid "New Layer"
-msgid "New tag"
-msgstr "Layer nou"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:140
-#, fuzzy, kde-format
-msgid "Assign to tag"
-msgstr "Adaugă text"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:149
-#, fuzzy, kde-format
-#| msgid "Remove point"
-msgid "Remove from this tag"
-msgstr "Elimină punct"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:159
-#, fuzzy, kde-format
-msgid "Remove from other tag"
-msgstr "Eliminare grup"
-
-#: widgets/KoResourceModel.cpp:69
-#, kde-format
-msgid "Tags"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:131
-#, kde-format
-msgid "Unable to undelete tag"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:132
-#, kde-format
-msgid ""
-"<qt>The tag you are trying to undelete already exists in tag list.<br>Please "
-"enter a new, unique name for it.</qt>"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:140
-#, kde-format
-msgid "Tag was not undeleted."
-msgstr ""
 
 #: widgets/KoRuler.cpp:1174
 #, kde-format
@@ -5317,83 +4256,6 @@ msgstr "Setează laţimea liniei pentru selecţia actuală"
 #, kde-format
 msgid "Change the color of the line/border"
 msgstr ""
-
-#: widgets/KoTagChooserWidget.cpp:42
-#, kde-format
-msgid "Tag"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:39
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Filter results cannot be saved for the <interface>All Presets</"
-"interface> view.<br>In this view, pressing <interface>Enter</interface> or "
-"clearing the filter box will restore all items.<br>Create and/or switch to a "
-"different tag if you want to save filtered resources into named sets.</qt>"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:52
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Pressing <interface>Enter</interface> or clicking the "
-"<interface>Save</interface> button will save the changes.</qt>"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:65
-#, kde-format
-msgid "Enter resource filters here"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:76
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Save the currently filtered set as the new members of the current tag.</"
-"qt>"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:45
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "<qt>Show the tag box options.</qt>"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:60
-#, fuzzy, kde-format
-#| msgid "Rename Page"
-msgid "Rename tag"
-msgstr "Redenumeşte pagină"
-
-#: widgets/KoTagToolButton.cpp:70
-#, fuzzy, kde-format
-#| msgid "Delete Page"
-msgid "Delete this tag"
-msgstr "Șterge pagină"
-
-#: widgets/KoTagToolButton.cpp:86
-#, kde-format
-msgid "Clear undelete list"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:114
-#, fuzzy, kde-format
-#| msgid "delete"
-msgid "Undelete"
-msgstr "şterge"
 
 #: widgets/KoToolBox.cpp:308
 #, fuzzy, kde-format
@@ -5518,13 +4380,18 @@ msgstr "Apropie selecţia"
 msgid "Zoom to All"
 msgstr "Apropie tot"
 
-#: widgetutils/KoFileDialog.cpp:394
+#: widgets/resources/KoStopGradient.cpp:331
+#, kde-format
+msgid "SVG Gradient"
+msgstr "Degrade SVG"
+
+#: widgetutils/KoFileDialog.cpp:396
 #, fuzzy, kde-format
 #| msgid "Key Press"
 msgid "All files"
 msgstr "Apăsare buton"
 
-#: widgetutils/KoFileDialog.cpp:397
+#: widgetutils/KoFileDialog.cpp:399
 #, kde-format
 msgid "All supported formats"
 msgstr ""
@@ -5535,6 +4402,564 @@ msgstr ""
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
 msgstr "%1%"
+
+#~ msgid "Not able to write RDF metadata. Partition full?"
+#~ msgstr "Nu s-a putut scrie RDF metadata. Partiţie plină?"
+
+#~ msgid "Clear"
+#~ msgstr "Curăţă"
+
+#~ msgid "Subtract"
+#~ msgstr "Scade"
+
+#~ msgid "Multiply"
+#~ msgstr "Înmulţeşte"
+
+#~ msgid "Alpha mask"
+#~ msgstr "Mască alpha"
+
+#~ msgid "Alpha"
+#~ msgstr "Alfa"
+
+#~ msgid "Undefined operation in the alpha color space"
+#~ msgstr "Operaţie nedefinită în spaţiu culoare alfa"
+
+#~ msgid "L*a*b* (16-bit integer/channel, unmanaged)"
+#~ msgstr "L*a*b* (16-biţi întreg/canal, neadministrat)"
+
+#~ msgid "Lightness"
+#~ msgstr "Luminozitate"
+
+#~ msgid "a*"
+#~ msgstr "a*"
+
+#~ msgid "b*"
+#~ msgstr "b*"
+
+#~ msgid "RGB (16-bit integer/channel, unmanaged)"
+#~ msgstr "RGB (16-biţi întreg/canal, neadministrat)"
+
+#~ msgid "RGB (8-bit integer/channel, unmanaged)"
+#~ msgstr "RGB (8-biţi întreg/canal, neadministrat)"
+
+#~ msgid "Blue"
+#~ msgstr "Albastru"
+
+#~ msgid "Green"
+#~ msgstr "Verde"
+
+#~ msgid "Red"
+#~ msgstr "Roșu"
+
+#~ msgid "Undefined operation in the %1 space"
+#~ msgstr "Operator nedefinit în spaţiul %1"
+
+#~ msgid "Undefined operation in the %1 color space"
+#~ msgstr "Operaţie nedefinită in spaţiu culoare %1"
+
+#~ msgid "Simple Color Conversion Engine"
+#~ msgstr "Motor simplu de conversie culori"
+
+#~ msgid "Alpha darken"
+#~ msgstr "Alfa întunecat"
+
+#~ msgid "Dissolve"
+#~ msgstr "Dizolvă"
+
+#~ msgid "Erase"
+#~ msgstr "Șterge"
+
+#, fuzzy
+#~| msgid "Created:"
+#~ msgid "Greater"
+#~ msgstr "Creat:"
+
+#~ msgid "Normal"
+#~ msgstr "Normal"
+
+#~ msgid "Overlay"
+#~ msgstr "Suprapune"
+
+#~ msgid "Grain Merge"
+#~ msgstr "Îmbină caracter"
+
+#~ msgid "Grain Extract"
+#~ msgstr "Extragere cantitate redusă"
+
+#~ msgid "Hard Mix"
+#~ msgstr "Amestec tare"
+
+#~ msgid "Geometric Mean"
+#~ msgstr "Înţeles geometric"
+
+#~ msgid "Parallel"
+#~ msgstr "Paralel"
+
+#~ msgid "Allanon"
+#~ msgstr "Allanon"
+
+#~ msgid "Screen"
+#~ msgstr "Ecran"
+
+#~ msgid "Color Dodge"
+#~ msgstr "Ocolire culoare"
+
+#~ msgid "Linear Dodge"
+#~ msgstr "Ocolire liniară"
+
+#~ msgid "Lighten"
+#~ msgstr "Iluminare"
+
+#~ msgid "Hard Light"
+#~ msgstr "Lumină puternică"
+
+#, fuzzy
+#~| msgid "Soft Light"
+#~ msgid "Soft Light (SVG)"
+#~ msgstr "Lumină blândă"
+
+#, fuzzy
+#~| msgid "Soft Light"
+#~ msgid "Soft Light (Photoshop)"
+#~ msgstr "Lumină blândă"
+
+#~ msgid "Gamma Light"
+#~ msgstr "Lumină gamă"
+
+#~ msgid "Vivid Light"
+#~ msgstr "Lumină puternică"
+
+#~ msgid "Pin Light"
+#~ msgstr "Lumină fixată"
+
+#~ msgid "Linear Light"
+#~ msgstr "Lumină liniară"
+
+#~ msgid "Color Burn"
+#~ msgstr "Ardere culoare"
+
+#~ msgid "Linear Burn"
+#~ msgstr "Ardere liniară"
+
+#~ msgid "Darken"
+#~ msgstr "Întunecare"
+
+#~ msgid "Gamma Dark"
+#~ msgstr "Gamă întunecată"
+
+#~ msgid "Addition"
+#~ msgstr "Adăugare"
+
+#~ msgid "Inversed-Subtract"
+#~ msgstr "Scădere-inversată"
+
+#~ msgid "Divide"
+#~ msgstr "Împarte"
+
+#~ msgid "Arcus Tangent"
+#~ msgstr "Arc tangentă"
+
+#~ msgid "Difference"
+#~ msgstr "Diferenţă"
+
+#~ msgid "Exclusion"
+#~ msgstr "Excludere"
+
+#~ msgid "Equivalence"
+#~ msgstr "Echivalenţă"
+
+#, fuzzy
+#~| msgid "Additive-Substractive"
+#~ msgid "Additive-Subtractive"
+#~ msgstr "Plus-minus"
+
+#~ msgid "Copy Red"
+#~ msgstr "Copiază roşu"
+
+#~ msgid "Copy Green"
+#~ msgstr "Copiază verde"
+
+#~ msgid "Copy Blue"
+#~ msgstr "Copiază albastru"
+
+#, fuzzy
+#~| msgctxt "(qtundo-format)"
+#~| msgid "Combine paths"
+#~ msgid "Tangent Normalmap"
+#~ msgstr "Combină căi"
+
+#, fuzzy
+#~| msgctxt "(qtundo-format)"
+#~| msgid "Combine paths"
+#~ msgid "Combine Normal Maps"
+#~ msgstr "Combină căi"
+
+#~ msgid "Color"
+#~ msgstr "Culoare"
+
+#~ msgid "Hue"
+#~ msgstr "Nuanță"
+
+#~ msgid "Saturation"
+#~ msgstr "Saturare"
+
+#~ msgid "Increase Saturation"
+#~ msgstr "Măreşte saturare"
+
+#~ msgid "Decrease Saturation"
+#~ msgstr "Redu saturare"
+
+#~ msgid "Luminosity"
+#~ msgstr "Luminozitate"
+
+#~ msgid "Increase Luminosity"
+#~ msgstr "Măreşte luminozitate"
+
+#~ msgid "Decrease Luminosity"
+#~ msgstr "Redu luminozitate"
+
+#, fuzzy
+#~| msgid "Background Color"
+#~ msgid "Darker Color"
+#~ msgstr "Culoare fundal"
+
+#, fuzzy
+#~| msgid "Line Color"
+#~ msgid "Lighter Color"
+#~ msgstr "Culoare linie"
+
+#~ msgid "Color HSI"
+#~ msgstr "Culoare HSI"
+
+#~ msgid "Hue HSI"
+#~ msgstr "Nuanță HSI"
+
+#~ msgid "Saturation HSI"
+#~ msgstr "Saturare HSI"
+
+#~ msgid "Increase Saturation HSI"
+#~ msgstr "Măreşte saturare HSI"
+
+#~ msgid "Decrease Saturation HSI"
+#~ msgstr "Redu saturare HSI"
+
+#~ msgid "Intensity"
+#~ msgstr "Intensitate"
+
+#~ msgid "Increase Intensity"
+#~ msgstr "Măreşte intensitate"
+
+#~ msgid "Decrease Intensity"
+#~ msgstr "Redu intensitate"
+
+#~ msgid "Color HSL"
+#~ msgstr "Culoare HSL"
+
+#~ msgid "Hue HSL"
+#~ msgstr "Nuanță HSL"
+
+#~ msgid "Saturation HSL"
+#~ msgstr "Saturare HSL"
+
+#~ msgid "Increase Saturation HSL"
+#~ msgstr "Măreşte saturare HSL"
+
+#~ msgid "Decrease Saturation HSL"
+#~ msgstr "Redu saturare HSL"
+
+#~ msgid "Increase Lightness"
+#~ msgstr "Măreşte luminozitate"
+
+#~ msgid "Decrease Lightness"
+#~ msgstr "Redu luminozitate"
+
+#~ msgid "Color HSV"
+#~ msgstr "Culoare HSV"
+
+#~ msgid "Hue HSV"
+#~ msgstr "Nuanță HSV"
+
+#~ msgid "Saturation HSV"
+#~ msgstr "Saturare HSV"
+
+#~ msgid "Increase Saturation HSV"
+#~ msgstr "Măreşte saturare HSV"
+
+#~ msgid "Decrease Saturation HSV"
+#~ msgstr "Redu saturare HSV"
+
+#~ msgid "Value"
+#~ msgstr "Valoare"
+
+#~ msgid "Increase Value"
+#~ msgstr "Creşte valoare"
+
+#~ msgid "Decrease Value"
+#~ msgstr "Descreşte valoare"
+
+#~ msgid "Generic RGB Histogram"
+#~ msgstr "Histogramă generică RGB"
+
+#~ msgid "R"
+#~ msgstr "R"
+
+#~ msgid "G"
+#~ msgstr "G"
+
+#~ msgid "B"
+#~ msgstr "B"
+
+#~ msgid "L*a*b* Histogram"
+#~ msgstr "Histrogramă L*a*b* "
+
+#~ msgid "L*"
+#~ msgstr "L*"
+
+#~ msgid "Generic L*a*b* Histogram"
+#~ msgstr "Histogramă generică L*a*b"
+
+#~ msgid "XYZ"
+#~ msgstr "XYZ"
+
+#~ msgid "Grayscale"
+#~ msgstr "Scală gri"
+
+#~ msgid "Grayscale (without transparency)"
+#~ msgstr "Scală gri (fără transparenţă)"
+
+#~ msgid "YCbCr"
+#~ msgstr "YCbCr"
+
+#~ msgid "8 Bits"
+#~ msgstr "8 biți"
+
+#~ msgid "16 Bits"
+#~ msgstr "16 biţi"
+
+#~ msgid "16 Bits Float"
+#~ msgstr "16 biţi flotant"
+
+#~ msgid "32 Bits Float"
+#~ msgstr "32 biţi flotant"
+
+#, fuzzy
+#~| msgid "16 Bits Float"
+#~ msgid "64 Bits Float"
+#~ msgstr "16 biţi flotant"
+
+#~ msgid "Arithmetic"
+#~ msgstr "Aritmetic"
+
+#~ msgid "Negative"
+#~ msgstr "Negativ"
+
+#~ msgid "HSY"
+#~ msgstr "HSY"
+
+#~ msgid "HSI"
+#~ msgstr "HSI"
+
+#~ msgid "HSL"
+#~ msgstr "HSL"
+
+#~ msgid "HSV"
+#~ msgstr "HSV"
+
+#~ msgid "Mix"
+#~ msgstr "Amestec"
+
+#~ msgid "Inverse Subtract"
+#~ msgstr "Inversează scădere"
+
+#~ msgid "Burn"
+#~ msgstr "Arde"
+
+#, fuzzy
+#~| msgid "Additive Substractive"
+#~ msgid "Additive Subtractive"
+#~ msgstr "Plus minus"
+
+#~ msgid "Alpha Darken"
+#~ msgstr "Alfa Darken"
+
+#~ msgid "Bumpmap"
+#~ msgstr "Hartă în relief"
+
+#, fuzzy
+#~| msgctxt "(qtundo-format)"
+#~| msgid "Combine paths"
+#~ msgid "Combine Normal Map"
+#~ msgstr "Combină căi"
+
+#~ msgid "Select the object you want to reference"
+#~ msgstr "Selectaţi obiectul pe care doriţi să-l indicaţi"
+
+#~ msgid "Reference"
+#~ msgstr "Referinţă"
+
+#~ msgid "Set For All Existing"
+#~ msgstr "Setează pentru toate"
+
+#~ msgctxt "statement is an Rdf related term"
+#~ msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
+#~ msgid_plural ""
+#~ "<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
+#~ msgstr[0] ""
+#~ "<qt>Editările vor fi pierdute.<p>A rămas %1 instrucţiune invalidă</qt>"
+#~ msgstr[1] ""
+#~ "<qt>Editările vor fi pierdute.<p>Au rămas %1 instrucţiuni invalide</qt>"
+#~ msgstr[2] ""
+#~ "<qt>Editările vor fi pierdute.<p>Au rămas %1 de instrucţiuni invalide</qt>"
+
+#~ msgctxt "statement is an Rdf related term"
+#~ msgid "Discard invalid statements?"
+#~ msgstr "Anulaţi propoziţiile invalide?"
+
+#~ msgid "Rdf"
+#~ msgstr "Rdf"
+
+#~ msgid "Triples"
+#~ msgstr "Triple"
+
+#~ msgid "new"
+#~ msgstr "nou"
+
+#~ msgid "copy"
+#~ msgstr "copiază"
+
+#~ msgid "delete"
+#~ msgstr "şterge"
+
+#~ msgid "Namespaces"
+#~ msgstr "Spaţii de nume"
+
+#~ msgid "Prefix"
+#~ msgstr "Prefix"
+
+#~ msgid "Namespace"
+#~ msgstr "Spaţiu de nume"
+
+#~ msgid "Semantic"
+#~ msgstr "Semantic"
+
+#~ msgid "SPARQL"
+#~ msgstr "SPARQL"
+
+#~ msgid "Execute"
+#~ msgstr "Execută"
+
+#~ msgid "Stylesheets"
+#~ msgstr "Foi de stil"
+
+#~ msgid ""
+#~ "Set the default stylesheet for Semantic objects in this document. New RDF "
+#~ "objects will use this stylesheet automatically. The buttons allow you to "
+#~ "set the stylesheet for all existing semantic objects to the new default "
+#~ "stylesheet as well."
+#~ msgstr ""
+#~ "Setaţi foaia de stil implicită în acest document. Noile obiecte RDF vor "
+#~ "folosi automat această foaie de stil. Butoanele vă permit să setaţi foaia "
+#~ "de stil pentru toate obiectele semantice existente şi în noua foaie de "
+#~ "stil implicită."
+
+#~ msgid "Apply Stylesheet"
+#~ msgstr "Aplică foaie de stiluri"
+
+#~ msgid "System"
+#~ msgstr "Sistem"
+
+#~ msgid "User"
+#~ msgstr "Utilizator"
+
+#~ msgid "Reapply Current"
+#~ msgstr "Aplică din nou curent"
+
+#~ msgid "Disassociate"
+#~ msgstr "Dezasociază"
+
+#~ msgid "Edit %1"
+#~ msgstr "Editează %1"
+
+#~ msgid "Stylesheet Definition"
+#~ msgstr "Definiţie foaie stiluri"
+
+#~ msgid "Variables Available"
+#~ msgstr "Variabile disponibile"
+
+#~ msgid "Description"
+#~ msgstr "Descriere"
+
+#~ msgid "Stylesheet Name"
+#~ msgstr "Nume foaie stiluri"
+
+#~ msgid "Empty"
+#~ msgstr "Gol"
+
+#~ msgid "URI"
+#~ msgstr "URI"
+
+#~ msgid "Literal"
+#~ msgstr "Literal"
+
+#~ msgid "Blank"
+#~ msgstr "Alb"
+
+#~ msgid "Valid"
+#~ msgstr "Valid"
+
+#~ msgid "Subject"
+#~ msgstr "Subiect"
+
+#~ msgid "Predicate"
+#~ msgstr "Predicat"
+
+#~ msgid "Object"
+#~ msgstr "Obiect"
+
+#~ msgid "Obj Type"
+#~ msgstr "Obj Type"
+
+#~ msgid "DataType"
+#~ msgstr "Tip dată"
+
+#~ msgid "Stored In"
+#~ msgstr "Stocat în"
+
+#~ msgid "Delete"
+#~ msgstr "Șterge"
+
+#, fuzzy
+#~| msgid "New Layer"
+#~ msgid "New tag"
+#~ msgstr "Layer nou"
+
+#, fuzzy
+#~ msgid "Assign to tag"
+#~ msgstr "Adaugă text"
+
+#, fuzzy
+#~| msgid "Remove point"
+#~ msgid "Remove from this tag"
+#~ msgstr "Elimină punct"
+
+#, fuzzy
+#~ msgid "Remove from other tag"
+#~ msgstr "Eliminare grup"
+
+#, fuzzy
+#~| msgid "Rename Page"
+#~ msgid "Rename tag"
+#~ msgstr "Redenumeşte pagină"
+
+#, fuzzy
+#~| msgid "Delete Page"
+#~ msgid "Delete this tag"
+#~ msgstr "Șterge pagină"
+
+#, fuzzy
+#~| msgid "delete"
+#~ msgid "Undelete"
+#~ msgstr "şterge"
 
 #, fuzzy
 #~| msgid ""

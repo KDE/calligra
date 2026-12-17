@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrafilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -176,12 +176,12 @@ msgstr "\"%2\" atributining kutilmagan \"%1\" qiymati"
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "\"%1\" elementining kutilmagan ikkinçi uçraşi"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "\"%1\" elementining yopilişi kutilgan edi"
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Kutilgan elementlarning heç biri topilmadi: %1"
@@ -738,17 +738,17 @@ msgstr "Eslatmalarni şarhlarda eksport qiliş"
 msgid "Page "
 msgstr "Sahifa "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "Fayl buzilganga öxşaydi. Jadval ötkazib yuborilmoqda."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "Jadval ötkazib yuborilmoqda."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -761,7 +761,7 @@ msgstr ""
 "halokatli yakunlanişga yoki maʼlumotlarning notöğri körsatilişiga olib "
 "kelişi mumkin. Hujjatni aylantirişni davom ettirişni xohlaysizmi?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Qöllab-quvvatlanmaydigan hujjat versiyasi"
@@ -866,7 +866,7 @@ msgstr "&Gap: agar satr oxiri gap oxiri bölsa"
 msgid "&Empty Line: If the line is empty"
 msgstr "&Böş satr: agar satr böş bölsa"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "Yakuniy izohlar"

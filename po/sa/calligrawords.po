@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -340,12 +340,12 @@ msgstr "स्तम्भाः :"
 msgid "Column spacing:"
 msgstr "स्तम्भान्तरम् :"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
 msgid "frameset"
 msgstr "frameset इति"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, kde-format
 msgid "No framesets in document"
 msgstr "दस्तावेजे फ्रेमसेट् नास्ति"
@@ -542,22 +542,22 @@ msgstr "शैली"
 msgid "Clone"
 msgstr "क्लोन"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, kde-format
 msgid "Delete"
 msgstr "लुप्"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr "पृष्ठशैलीं परिवर्तयन्तु"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, kde-format
 msgid "Clone Page Style"
 msgstr "क्लोन पृष्ठ शैली"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr "नामेन सह नूतनं पृष्ठशैलीं योजयन्तु:"
@@ -654,7 +654,7 @@ msgid "Page Size && Margins"
 msgstr "पृष्ठ आकार && मार्जिन"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, kde-format
 msgid "Create"
 msgstr "निर्मियताम्"
@@ -678,11 +678,6 @@ msgstr "पृष्ठहरू # 2019 ."
 #, kde-format
 msgid "Section"
 msgstr "खंड"
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr "आर डी एफ"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -1358,37 +1353,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "श्रीकान्त् कलवार्"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, kde-format
 msgid "Copy"
 msgstr "प्रतिलिपि"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "स्तरीय"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, kde-format
 msgid "Document Title"
 msgstr "दस्तावेज शीर्षक"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, kde-format
 msgid "Head 1"
 msgstr "शिरः १"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 2"
 msgstr "शिरः २"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 3"
 msgstr "शिरः ३"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
 msgstr "बुलेट सूची"
@@ -1398,18 +1393,18 @@ msgstr "बुलेट सूची"
 msgid "Tools"
 msgstr "उपकरणाः"
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr "अमान्य OASIS OpenDocument सञ्चिका । कार्यालय:शरीरस्य टैगः न प्राप्तः।"
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr ""
 "अमान्य OASIS OpenDocument सञ्चिका । office:body इत्यस्य अन्तः कोऽपि टैगः न प्राप्तः।"
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
@@ -1418,18 +1413,18 @@ msgstr ""
 "एतत् शब्दसंसाधनदस्तावेजं नास्ति, अपितु %1 अस्ति । कृपया समुचितेन अनुप्रयोगेन उद्घाटयितुं "
 "प्रयतध्वम्।"
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, kde-format
 msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "स्तरीय"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr "आवश्यकं पाठघटकं न प्राप्नुयात्, Words इदानीं त्यक्ष्यति"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr "संस्थापनदोषः"
@@ -1499,32 +1494,32 @@ msgstr "माउस कर्सर X:Y"
 msgid "Zoom Controller"
 msgstr "जूम नियंत्रक"
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Fullscreen Mode इत्यस्मात् निर्गच्छन्तु"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, kde-format
 msgid "Shape Properties..."
 msgstr "आकार गुण..."
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "आकारः कथं वर्तते इति परिवर्तयतु"
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "दस्तावेजात् टेम्पलेट् रचयन्तु..."
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "एतत् दस्तावेजं रक्षन्तु, पश्चात् टेम्पलेट् रूपेण तस्य उपयोगं कुर्वन्तु"
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1533,17 +1528,17 @@ msgstr ""
 "भवान् एतत् दस्तावेजं टेम्पलेट् रूपेण रक्षितुं शक्नोति ।<br><br> अन्यस्य दस्तावेजस्य आरम्भबिन्दुरूपेण "
 "एतत् नूतनं टेम्पलेट् उपयोक्तुं शक्नुवन्ति ।"
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "स्वरूपणवर्णान् दर्शयतु"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "अमुद्रणवर्णानां प्रदर्शनं टॉग्ल् कुर्वन्तु"
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1553,34 +1548,34 @@ msgstr ""
 "अमुद्रणवर्णानां प्रदर्शनं टॉग्ल् कुर्वन्तु ।<br/><br/> यदा एतत् सक्षमं भवति तदा Words भवन्तं "
 "ट्याब्, स्पेस, कैरिज रिटर्न् इत्यादीन् अमुद्रणवर्णान् दर्शयति ।"
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Field Shadings दर्शयतु"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "क्षेत्राणां छायाकृतपृष्ठभूमिं टॉग्ल् कुर्वन्तु"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr "क्षेत्राणां (चर इत्यादीनां) पृष्ठभूमिं विपरीतवर्णेन आकर्षयित्वा दृश्यीकरणं टॉगल कुर्वन्तु ।"
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "पाठ आकार सीमां दर्शयतु"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "सीमाप्रदर्शनं चालू-निष्क्रान्तं च करोति"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1590,17 +1585,17 @@ msgstr ""
 "सीमाप्रदर्शनं चालू-निष्क्रान्तं च करोति ।<br/><br/> सीमाः कदापि मुद्रिताः न भवन्ति। "
 "मुद्रितपृष्ठे दस्तावेजं कथं दृश्यते इति द्रष्टुं एषः विकल्पः उपयोगी भवति ।"
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, kde-format
 msgid "Show Table Borders"
 msgstr "सारणीसीमाः दर्शयतु"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "सारणीसीमानां प्रदर्शनं टॉग्ल् कुर्वन्तु"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1609,17 +1604,17 @@ msgstr ""
 "सारणीसीमानां प्रदर्शनं टॉग्ल् कुर्वन्तु ।<br/><br/> यदा एतत् सक्षमं भवति तदा Words भवन्तं "
 "कृशधूसररेखायाः सह किमपि अदृश्यं सारणीसीमा दर्शयति ।"
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "खण्ड सीमां दर्शयतु"
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "खण्डसीमानां प्रदर्शनं टॉग्ल् कुर्वन्तु"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1628,17 +1623,17 @@ msgstr ""
 "खण्डसीमानां प्रदर्शनं टॉग्ल् कुर्वन्तु ।<br/><br/> यदा एतत् सक्षमं भवति तदा कस्यापि "
 "खण्डसीमाः कृशधूसरेण क्षैतिजकोष्ठकैः सूचिताः भविष्यन्ति ।"
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Show Rulers"
 msgstr "शासकाः दर्शयतु"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "शासकान् दर्शयति वा गोपयति वा"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1650,65 +1645,47 @@ msgstr ""
 "विस्तारं च दर्शयन्ति, अन्येषां मध्ये सारणीकर्तृणां स्थापनार्थं च उपयोक्तुं शक्यन्ते ।<p> शासकानाम् "
 "प्रदर्शनं निष्क्रियं कर्तुं एतत् अनचेक् कुर्वन्तु ।</p>"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Snap to Grid"
 msgstr "ग्रिड् मध्ये स्नैप कुर्वन्तु"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, kde-format
 msgid "Show Status Bar"
 msgstr "स्थितिपट्टिकां दर्शयतु"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "स्थितिपट्टिकां दर्शयति वा गोपयति वा"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "पूर्णपर्दे मोड"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "पूर्णपर्दे दृश्यं सेट् कुर्वन्तु"
 
-#: part/KWView.cpp:399
-#, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "शब्दार्थ शैलीपत्रिकाएँ..."
-
-#: part/KWView.cpp:401
-#, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "शब्दार्थशैलीपत्राणि परिवर्त्य योजयन्तु"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr ""
-"सूचनायाः प्रदर्शनस्य स्वरूपणार्थं शैलीपत्राणां उपयोगः भवति यत् RDF मध्ये संगृहीतं भवति ।"
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Configure..."
 msgstr "विन्यस्तं कुर्वन्तु..."
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Page Layout..."
 msgstr "पृष्ठ विन्यास..."
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "सम्पूर्णपृष्ठस्य गुणाः परिवर्तयन्तु"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1717,32 +1694,32 @@ msgstr ""
 "सम्पूर्णस्य पृष्ठस्य गुणाः परिवर्तयन्तु ।<p> सम्प्रति भवान् कागदस्य आकारं, कागदस्य अभिमुखीकरणं, "
 "शीर्षकस्य पादलेखस्य च आकारं, स्तम्भसेटिंग्स् च परिवर्तयितुं शक्नोति ।</p>"
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Create Header"
 msgstr "शीर्षकं रचयन्तु"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, kde-format
 msgid "Create Footer"
 msgstr "पादलेखं रचयन्तु"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, kde-format
 msgid "Show Comments"
 msgstr "टिप्पणीं दर्शयतु"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "दस्तावेजे टिप्पण्यानि दर्शयति"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr "शब्दगणना"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "स्थितिपट्टिकायां शब्दगणनां दर्शयति वा गोपयति वा"
@@ -1867,3 +1844,18 @@ msgstr "मुख्य पाठ"
 #, kde-format
 msgid "Other text"
 msgstr "अन्यः पाठः"
+
+#~ msgid "RDF"
+#~ msgstr "आर डी एफ"
+
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "शब्दार्थ शैलीपत्रिकाएँ..."
+
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "शब्दार्थशैलीपत्राणि परिवर्त्य योजयन्तु"
+
+#~ msgid ""
+#~ "Stylesheets are used to format the display of information which is stored "
+#~ "in RDF."
+#~ msgstr ""
+#~ "सूचनायाः प्रदर्शनस्य स्वरूपणार्थं शैलीपत्राणां उपयोगः भवति यत् RDF मध्ये संगृहीतं भवति ।"

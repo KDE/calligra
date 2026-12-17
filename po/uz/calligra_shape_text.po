@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra_shape_text\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -138,12 +138,12 @@ msgstr "Sana"
 msgid "Type"
 msgstr "Turi"
 
-#: dialogs/BibliographyConfigureDialog.cpp:90
+#: dialogs/BibliographyConfigureDialog.cpp:92
 #, kde-format
 msgid "Ascending"
 msgstr "Ösiş tartibida"
 
-#: dialogs/BibliographyConfigureDialog.cpp:91
+#: dialogs/BibliographyConfigureDialog.cpp:93
 #, kde-format
 msgid "Descending"
 msgstr "Kamayiş tartibida"
@@ -226,7 +226,7 @@ msgstr "Alifbo-raqamli"
 msgid "Bibliography"
 msgstr "Bibliografiya"
 
-#: dialogs/BibliographyTemplate.cpp:42 ReferencesToolFactory.cpp:19
+#: dialogs/BibliographyTemplate.cpp:43 ReferencesToolFactory.cpp:19
 #, kde-format
 msgid "References"
 msgstr "Havolalar"
@@ -541,12 +541,12 @@ msgstr "Kiçik harflar"
 msgid "Capitalize"
 msgstr "Boş harf bilan"
 
-#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:280
+#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:281
 #, kde-format
 msgid "Superscript"
 msgstr "Yuqori indeks"
 
-#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:286
+#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:287
 #, kde-format
 msgid "Subscript"
 msgstr "Pastki indeks"
@@ -1157,7 +1157,7 @@ msgstr "Maxsus belgilar"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonInsert)
 #: dialogs/InsertCharacter.cpp:26 dialogs/ManageBookmark.ui:34
-#: ReferencesTool.cpp:114 TextTool.cpp:2261
+#: ReferencesTool.cpp:114 TextTool.cpp:2253
 #, kde-format
 msgid "Insert"
 msgstr "Insert"
@@ -1634,7 +1634,7 @@ msgctxt "None"
 msgid "Nothing"
 msgstr "Heç narsa"
 
-#: dialogs/ParagraphBulletsNumbers.cpp:347
+#: dialogs/ParagraphBulletsNumbers.cpp:349
 #, kde-format
 msgid "Select a list image"
 msgstr "Röyxat tasvirini tanlang"
@@ -2086,7 +2086,7 @@ msgstr "Daraja formatlari kutubxonasi"
 
 #. i18n: ectx: property (text), widget (QPushButton, bDelete)
 #: dialogs/SimpleParagraphWidget.cpp:301 dialogs/SimpleParagraphWidget.cpp:356
-#: dialogs/StyleManager.ui:104 TextTool.cpp:2640
+#: dialogs/StyleManager.ui:104 TextTool.cpp:2632
 #, kde-format
 msgid "Delete"
 msgstr "Öçiriş"
@@ -2111,7 +2111,7 @@ msgstr "Yangi belgi yoki raqamlaş formatini belgilaş"
 msgid "Define New List Level Format"
 msgstr "Yangi röyxat darajasi formatini belgilaş"
 
-#: dialogs/SimpleParagraphWidget.cpp:549
+#: dialogs/SimpleParagraphWidget.cpp:550
 #, kde-format
 msgid "Edit List Level Format"
 msgstr "Röyxat darajasi formatini tahrirlaş"
@@ -2155,13 +2155,13 @@ msgid "Another style named '%1' already exist. Please choose another name."
 msgstr "«%1» nomli boşqa uslub allaqaçon mavjud. Iltimos, boşqa nom tanlang."
 
 #. i18n: ectx: attribute (title), widget (QListView, paragraphStylesListView)
-#: dialogs/StyleManager.ui:52 TextTool.cpp:2253
+#: dialogs/StyleManager.ui:52 TextTool.cpp:2245
 #, kde-format
 msgid "Paragraph"
 msgstr "Xatboşi"
 
 #. i18n: ectx: attribute (title), widget (QListView, characterStylesListView)
-#: dialogs/StyleManager.ui:66 TextTool.cpp:2251
+#: dialogs/StyleManager.ui:66 TextTool.cpp:2243
 #, kde-format
 msgid "Character"
 msgstr "Belgi"
@@ -2321,7 +2321,7 @@ msgid "Index"
 msgstr "Index"
 
 #: dialogs/TableOfContentsConfigure.cpp:68
-#: dialogs/TableOfContentsStyleModel.cpp:229
+#: dialogs/TableOfContentsStyleModel.cpp:232
 #, kde-format
 msgid "Styles"
 msgstr "Uslublar"
@@ -2365,7 +2365,7 @@ msgid "Level %1"
 msgstr "%1-bosqiç"
 
 #: dialogs/TableOfContentsEntryModel.cpp:139
-#: dialogs/TableOfContentsStyleModel.cpp:231
+#: dialogs/TableOfContentsStyleModel.cpp:234
 #, kde-format
 msgid "Level"
 msgstr "Bosqiç"
@@ -2392,7 +2392,7 @@ msgid "TextLabel"
 msgstr "Matn yorliği"
 
 #: dialogs/TableOfContentsStyleDelegate.cpp:40
-#: dialogs/TableOfContentsStyleModel.cpp:95
+#: dialogs/TableOfContentsStyleModel.cpp:96
 #, kde-format
 msgid "Disabled"
 msgstr "Öçirilgan"
@@ -2407,7 +2407,7 @@ msgstr "Mundarija"
 msgid "Insert a Table of Contents into the document."
 msgstr "Hujjatga mundarija qöşiş."
 
-#: ReferencesTool.cpp:118 TextTool.cpp:407
+#: ReferencesTool.cpp:118 TextTool.cpp:408
 #, kde-format
 msgid "Insert Custom..."
 msgstr "Maxsusini qöşiş..."
@@ -2599,310 +2599,310 @@ msgstr "Matnni körsatuvçi şakl"
 msgid "Text Shape"
 msgstr "Matn şakli"
 
-#: TextTool.cpp:203
+#: TextTool.cpp:204
 #, kde-format
 msgid "Configure current section"
 msgstr "Joriy bölimni sozlaş"
 
-#: TextTool.cpp:207
+#: TextTool.cpp:208
 #, kde-format
 msgid "Insert new section"
 msgstr "Yangi bölim qöşiş"
 
-#: TextTool.cpp:211
+#: TextTool.cpp:212
 #, kde-format
 msgid "Insert paragraph between sections"
 msgstr "Bölimlar orasiga abzats qöşiş"
 
-#: TextTool.cpp:215
+#: TextTool.cpp:216
 #, kde-format
 msgid "Paste As Text"
 msgstr "Matn sifatida qöyiş"
 
-#: TextTool.cpp:220
+#: TextTool.cpp:221
 #, kde-format
 msgid "Bold"
 msgstr "Qalin (Bold)"
 
-#: TextTool.cpp:226
+#: TextTool.cpp:227
 #, kde-format
 msgid "Italic"
 msgstr "Kursiv (Italic)"
 
-#: TextTool.cpp:232
+#: TextTool.cpp:233
 #, kde-format
 msgctxt "Text formatting"
 msgid "Underline"
 msgstr "Tagini çiziş"
 
-#: TextTool.cpp:238
+#: TextTool.cpp:239
 #, kde-format
 msgid "Strikethrough"
 msgstr "Ustidan çiziş"
 
-#: TextTool.cpp:244
+#: TextTool.cpp:245
 #, kde-format
 msgid "Align Left"
 msgstr "Çapga tekislaş"
 
-#: TextTool.cpp:251
+#: TextTool.cpp:252
 #, kde-format
 msgid "Align Right"
 msgstr "Öngga tekislaş"
 
-#: TextTool.cpp:258
+#: TextTool.cpp:259
 #, kde-format
 msgid "Align Center"
 msgstr "Markazga tekislaş"
 
-#: TextTool.cpp:266
+#: TextTool.cpp:267
 #, kde-format
 msgid "Align Block"
 msgstr "Blokni tekislaş"
 
-#: TextTool.cpp:273
+#: TextTool.cpp:274
 #, kde-format
 msgid "Change text direction"
 msgstr "Matn yönalişini özgartiriş"
 
-#: TextTool.cpp:275
+#: TextTool.cpp:276
 #, kde-format
 msgid "Change writing direction"
 msgstr "Yoziş yönalişini özgartiriş"
 
-#: TextTool.cpp:294
+#: TextTool.cpp:295
 #, kde-format
 msgid "Increase Indent"
 msgstr "Çekinişni oşiriş"
 
-#: TextTool.cpp:300
+#: TextTool.cpp:301
 #, kde-format
 msgid "Decrease Indent"
 msgstr "Çekinişni kamaytiriş"
 
-#: TextTool.cpp:304
+#: TextTool.cpp:305
 #, kde-format
 msgid "Toggle List or List Level Formatting"
 msgstr "Röyxat yoki röyxat darajasi formatlaşini yoqiş/öçiriş"
 
-#: TextTool.cpp:305
+#: TextTool.cpp:306
 #, kde-format
 msgid "Toggle list on/off, or change format of current level"
 msgstr "Röyxatni yoqiş/öçiriş yoki joriy daraja formatini özgartiriş"
 
-#: TextTool.cpp:308
+#: TextTool.cpp:309
 #, kde-format
 msgid "Increase Font Size"
 msgstr "Şrift ölçamini kattalaştiriş"
 
-#: TextTool.cpp:313
+#: TextTool.cpp:314
 #, kde-format
 msgid "Decrease Font Size"
 msgstr "Şrift ölçamini kiçraytiriş"
 
-#: TextTool.cpp:319
+#: TextTool.cpp:320
 #, kde-format
 msgid "Font Family"
 msgstr "Şrift oilasi"
 
-#: TextTool.cpp:323
+#: TextTool.cpp:324
 #, kde-format
 msgid "Variable"
 msgstr "Özgaruvçi"
 
-#: TextTool.cpp:327
+#: TextTool.cpp:328
 #, kde-format
 msgid "Insert Non-Breaking Space"
 msgstr "Ajralmas böş joy qöşiş"
 
-#: TextTool.cpp:332
+#: TextTool.cpp:333
 #, kde-format
 msgid "Insert Non-Breaking Hyphen"
 msgstr "Ajralmas defis qöşiş"
 
-#: TextTool.cpp:337
+#: TextTool.cpp:338
 #, kde-format
 msgid "Insert Index"
 msgstr "Indeks qöşiş"
 
-#: TextTool.cpp:342
+#: TextTool.cpp:343
 #, kde-format
 msgid "Insert Soft Hyphen"
 msgstr "Yumşoq böğin köçiriş belgisini qöşiş"
 
-#: TextTool.cpp:348
+#: TextTool.cpp:349
 #, kde-format
 msgid "Line Break"
 msgstr "Satr uzilişi"
 
-#: TextTool.cpp:353
+#: TextTool.cpp:354
 #, kde-format
 msgid "Page Break"
 msgstr "Sahifa uzilişi"
 
-#: TextTool.cpp:357
+#: TextTool.cpp:358
 #, kde-format
 msgid "Insert a page break"
 msgstr "Sahifa uzilişini qöşiş"
 
-#: TextTool.cpp:358
+#: TextTool.cpp:359
 #, kde-format
 msgid "All text after this point will be moved into the next page."
 msgstr "Uşbu nuqtadan keyingi barça matn keyingi sahifaga ötkaziladi."
 
-#: TextTool.cpp:361
+#: TextTool.cpp:362
 #, kde-format
 msgid "Font..."
 msgstr "Şrift..."
 
-#: TextTool.cpp:364
+#: TextTool.cpp:365
 #, kde-format
 msgid "Change character size, font, boldface, italics etc."
 msgstr "Belgi ölçami, şrift, qalin, qiyşiq va boşqa xossalarini özgartiriş."
 
-#: TextTool.cpp:365
+#: TextTool.cpp:366
 #, kde-format
 msgid "Change the attributes of the currently selected characters."
 msgstr "Hozirda tanlangan belgilarning atributlarini özgartiriş."
 
-#: TextTool.cpp:368
+#: TextTool.cpp:369
 #, kde-format
 msgid "Font Size"
 msgstr "Şrift ölçami"
 
-#: TextTool.cpp:374
+#: TextTool.cpp:375
 #, kde-format
 msgid "Text Color..."
 msgstr "Matn rangi..."
 
-#: TextTool.cpp:375
+#: TextTool.cpp:376
 #, kde-format
 msgid "Text Color"
 msgstr "Matnning rangi"
 
-#: TextTool.cpp:381
+#: TextTool.cpp:382
 #, kde-format
 msgid "Background Color..."
 msgstr "Orqa fon rangi..."
 
-#: TextTool.cpp:382
+#: TextTool.cpp:383
 #, kde-format
 msgid "Background"
 msgstr "Orqa fon"
 
-#: TextTool.cpp:386
+#: TextTool.cpp:387
 #, kde-format
 msgid "Auto Resize To Content"
 msgstr "Tarkibga avtomatik moslaştiriş"
 
-#: TextTool.cpp:391
+#: TextTool.cpp:392
 #, kde-format
 msgid "Grow To Fit Width"
 msgstr "Eniga moslaş uçun ösiş"
 
-#: TextTool.cpp:396
+#: TextTool.cpp:397
 #, kde-format
 msgid "Grow To Fit Height"
 msgstr "Balandlikka moslaş uçun ösiş"
 
-#: TextTool.cpp:401
+#: TextTool.cpp:402
 #, kde-format
 msgid "Shrink To Fit"
 msgstr "Moslaş uçun kiçrayiş"
 
-#: TextTool.cpp:409
+#: TextTool.cpp:410
 #, kde-format
 msgid "Insert a table into the document."
 msgstr "Hujjatga jadval qöşiş."
 
-#: TextTool.cpp:412
+#: TextTool.cpp:413
 #, kde-format
 msgid "Row Above"
 msgstr "Yuqoridan qator"
 
-#: TextTool.cpp:413
+#: TextTool.cpp:414
 #, kde-format
 msgid "Insert Row Above"
 msgstr "Yuqoriga satr qöşiş"
 
-#: TextTool.cpp:417
+#: TextTool.cpp:418
 #, kde-format
 msgid "Row Below"
 msgstr "Pastdan qator"
 
-#: TextTool.cpp:418
+#: TextTool.cpp:419
 #, kde-format
 msgid "Insert Row Below"
 msgstr "Pastga satr qöşiş"
 
-#: TextTool.cpp:422
+#: TextTool.cpp:423
 #, kde-format
 msgid "Column Left"
 msgstr "Çapga ustun"
 
-#: TextTool.cpp:423
+#: TextTool.cpp:424
 #, kde-format
 msgid "Insert Column Left"
 msgstr "Çapga ustun qöşiş"
 
-#: TextTool.cpp:427
+#: TextTool.cpp:428
 #, kde-format
 msgid "Column Right"
 msgstr "Öngga ustun"
 
-#: TextTool.cpp:428
+#: TextTool.cpp:429
 #, kde-format
 msgid "Insert Column Right"
 msgstr "Öngga ustun qöşiş"
 
-#: TextTool.cpp:432
+#: TextTool.cpp:433
 #, kde-format
 msgid "Column"
 msgstr "Ustun"
 
-#: TextTool.cpp:433
+#: TextTool.cpp:434
 #, kde-format
 msgid "Delete Column"
 msgstr "Ustunni öçiriş"
 
-#: TextTool.cpp:437
+#: TextTool.cpp:438
 #, kde-format
 msgid "Row"
 msgstr "Satr"
 
-#: TextTool.cpp:438
+#: TextTool.cpp:439
 #, kde-format
 msgid "Delete Row"
 msgstr "Satrni öçiriş"
 
-#: TextTool.cpp:442
+#: TextTool.cpp:443
 #, kde-format
 msgid "Merge Cells"
 msgstr "Katakçalarni birlaştiriş"
 
-#: TextTool.cpp:446
+#: TextTool.cpp:447
 #, kde-format
 msgid "Split Cells"
 msgstr "Katakçalarni böliş"
 
-#: TextTool.cpp:451
+#: TextTool.cpp:452
 #, kde-format
 msgid "Select a border style and paint that style onto a table"
 msgstr "Çegara uslubini tanlang va uşbu uslubni jadvalga böyang"
 
-#: TextTool.cpp:455
+#: TextTool.cpp:456
 #, kde-format
 msgid "Paragraph..."
 msgstr "Abzats..."
 
-#: TextTool.cpp:458
+#: TextTool.cpp:459
 #, kde-format
 msgid "Change paragraph margins, text flow, borders, bullets, numbering etc."
 msgstr ""
 "Abzats hoşiyalari, matn oqimi, çegaralar, belgilar, raqamlaş va hokazolarni "
 "özgartiriş."
 
-#: TextTool.cpp:460
+#: TextTool.cpp:461
 #, kde-format
 msgid ""
 "<p>Change paragraph margins, text flow, borders, bullets, numbering etc.</"
@@ -2915,17 +2915,17 @@ msgstr ""
 "özgartiriş uçun bir neçta abzatsdagi matnni tanlang.</p><p>Agar heç qanday "
 "matn tanlanmagan bölsa, kursor joylaşgan abzats özgartiriladi.</p>"
 
-#: TextTool.cpp:464
+#: TextTool.cpp:465
 #, kde-format
 msgid "Style Manager..."
 msgstr "Uslublar menejeri..."
 
-#: TextTool.cpp:466
+#: TextTool.cpp:467
 #, kde-format
 msgid "Change attributes of styles"
 msgstr "Uslublar atributlarini özgartiriş"
 
-#: TextTool.cpp:467
+#: TextTool.cpp:468
 #, kde-format
 msgid ""
 "<p>Change font and paragraph attributes of styles.</p><p>Multiple styles can "
@@ -2934,104 +2934,104 @@ msgstr ""
 "<p>Uslublarning şrift va abzats atributlarini özgartiriş.</p><p>Muloqot "
 "oynasi yordamida bir neçta uslubni özgartiriş mumkin.</p>"
 
-#: TextTool.cpp:474
+#: TextTool.cpp:475
 #, kde-format
 msgid "Special Character..."
 msgstr "Maxsus belgi..."
 
-#: TextTool.cpp:478
+#: TextTool.cpp:479
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard"
 msgstr ""
 "Klaviaturada topilmaydigan bir yoki bir neçta simvol yoki belgilarni qöşiş"
 
-#: TextTool.cpp:479
+#: TextTool.cpp:480
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard."
 msgstr ""
 "Klaviaturada topilmaydigan bir yoki bir neçta simvol yoki belgilarni qöşiş."
 
-#: TextTool.cpp:482
+#: TextTool.cpp:483
 #, kde-format
 msgid "Repaint"
 msgstr "Qayta çiziş"
 
-#: TextTool.cpp:487
+#: TextTool.cpp:488
 #, kde-format
 msgid "Insert Comment"
 msgstr "Izoh qöşiş"
 
-#: TextTool.cpp:571
+#: TextTool.cpp:572
 #, kde-format
 msgid "Insertion"
 msgstr "Qöşiş"
 
-#: TextTool.cpp:573
+#: TextTool.cpp:574
 #, kde-format
 msgid "Deletion"
 msgstr "Öçiriş"
 
-#: TextTool.cpp:575
+#: TextTool.cpp:576
 #, kde-format
 msgid "Formatting"
 msgstr "Sanani körinişi"
 
-#: TextTool.cpp:590
+#: TextTool.cpp:591
 #, kde-format
 msgid "Ctrl+click to go to link "
 msgstr "Havolaga ötiş uçun Ctrl+bosing "
 
-#: TextTool.cpp:597
+#: TextTool.cpp:598
 #, kde-format
 msgid "Ctrl+click to go to the note "
 msgstr "Izohga ötiş uçun Ctrl+bosing "
 
-#: TextTool.cpp:603
+#: TextTool.cpp:604
 #, kde-format
 msgid "Ctrl+click to go to the note reference"
 msgstr "Izoh havolasiga ötiş uçun Ctrl+bosing"
 
-#: TextTool.cpp:699
+#: TextTool.cpp:701
 #, kde-format
 msgid "follows along"
 msgstr "birga ergaşadi"
 
-#: TextTool.cpp:729
+#: TextTool.cpp:731
 #, kde-format
 msgid "Press shift to not resize this"
 msgstr "Buning ölçamini özgartirmaslik uçun Shift tugmasini bosing"
 
-#: TextTool.cpp:930
+#: TextTool.cpp:932
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Çegara formatlaşini özgartiriş"
 
-#: TextTool.cpp:1154
+#: TextTool.cpp:1145
 msgctxt "(qtundo-format)"
 msgid "Cut"
 msgstr "Kesiş"
 
-#: TextTool.cpp:1414
+#: TextTool.cpp:1405
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Ustun enini moslaştiriş"
 
-#: TextTool.cpp:1458
+#: TextTool.cpp:1449
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Satr balandligini moslaştiriş"
 
-#: TextTool.cpp:2259
+#: TextTool.cpp:2251
 #, kde-format
 msgid "Table"
 msgstr "Jadval"
 
-#: TextTool.cpp:2635 TextTool.cpp:2640
+#: TextTool.cpp:2627 TextTool.cpp:2632
 #, kde-format
 msgid "Autocorrection"
 msgstr "Avtotuzatiş"
 
-#: TextTool.cpp:2635
+#: TextTool.cpp:2627
 #, kde-format
 msgid "Key Press"
 msgstr "Tugmani bosiş"

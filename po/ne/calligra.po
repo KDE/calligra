@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2007-08-08 15:46+0545\n"
 "Last-Translator: Manisha Sharma <manisha@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -140,7 +140,7 @@ msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "सहायक मार्गलाई विन्दुमा विच्छेद गर्नुहोस्"
 
-#: flake/commands/KoPathCombineCommand.cpp:47
+#: flake/commands/KoPathCombineCommand.cpp:48
 #, fuzzy
 #| msgid "Combine paths"
 msgctxt "(qtundo-format)"
@@ -238,9 +238,9 @@ msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "आकारलाई पङत्तिबद्ध्द्ध गर्नुहोस्।"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:49
-#: flake/commands/KoShapeBackgroundCommand.cpp:60
-#: flake/commands/KoShapeBackgroundCommand.cpp:75
+#: flake/commands/KoShapeBackgroundCommand.cpp:50
+#: flake/commands/KoShapeBackgroundCommand.cpp:61
+#: flake/commands/KoShapeBackgroundCommand.cpp:77
 #, fuzzy
 #| msgid "Set background"
 msgctxt "(qtundo-format)"
@@ -340,9 +340,9 @@ msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr " परिमितिर परिवर्तन गर्नुहोस्"
 
-#: flake/commands/KoShapeShadowCommand.cpp:59
-#: flake/commands/KoShapeShadowCommand.cpp:76
-#: flake/commands/KoShapeShadowCommand.cpp:87
+#: flake/commands/KoShapeShadowCommand.cpp:61
+#: flake/commands/KoShapeShadowCommand.cpp:78
+#: flake/commands/KoShapeShadowCommand.cpp:89
 #, fuzzy
 #| msgid "Text Shadow"
 msgctxt "(qtundo-format)"
@@ -363,9 +363,9 @@ msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "आकारलाई रिसाइज गर्नुहोस्।"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:63
-#: flake/commands/KoShapeStrokeCommand.cpp:80
-#: flake/commands/KoShapeStrokeCommand.cpp:91
+#: flake/commands/KoShapeStrokeCommand.cpp:65
+#: flake/commands/KoShapeStrokeCommand.cpp:82
+#: flake/commands/KoShapeStrokeCommand.cpp:93
 #, fuzzy
 #| msgid "Set border"
 msgctxt "(qtundo-format)"
@@ -381,14 +381,14 @@ msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "अस्पष्टता"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:114
+#: flake/commands/KoShapeUnclipCommand.cpp:115
 #, fuzzy
 #| msgid "Create Shapes"
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "आकारप्लेट सिर्जन गर्।नुहोस्"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:124
+#: flake/commands/KoShapeUnclipCommand.cpp:125
 #, fuzzy
 #| msgid "Ungroup shapes"
 msgctxt "(qtundo-format)"
@@ -477,26 +477,25 @@ msgstr "साधारण मार्ग आकार"
 msgid "A simple path shape"
 msgstr "साधारण मार्ग आकार"
 
-#: flake/KoShapeController.cpp:60 rdf/InsertSemanticObjectCreateAction.cpp:42
-#: rdf/InsertSemanticObjectReferenceAction.cpp:48
-#: text/InsertTextReferenceAction.cpp:50 text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:46
 #, kde-format
 msgid "%1 Options"
 msgstr "%1 विकल्प"
 
-#: flake/KoShapePaste.cpp:163
+#: flake/KoShapePaste.cpp:165
 #, fuzzy
 #| msgid "Create Shapes"
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "आकारप्लेट सिर्जन गर्।नुहोस्"
 
-#: flake/KoToolManager.cpp:442
+#: flake/KoToolManager.cpp:446
 #, kde-format
 msgid "Active tool: %1"
 msgstr " उपकरण सक्रिय बनाउनुहोस्: %1"
 
-#: flake/KoToolProxy.cpp:590
+#: flake/KoToolProxy.cpp:592
 #, fuzzy
 #| msgid "Paste Text"
 msgctxt "(qtundo-format)"
@@ -658,36 +657,36 @@ msgstr "गोलभेडा रङ"
 msgid "Line/Curve"
 msgstr "मुद्रा"
 
-#: flake/tools/KoPathTool.cpp:522
+#: flake/tools/KoPathTool.cpp:527
 #, fuzzy, kde-format
 #| msgid "Move control point"
 msgid "Drag to move handle."
 msgstr "नियन्त्रण बिन्दुलाई सार्नुहोस्।"
 
-#: flake/tools/KoPathTool.cpp:586
+#: flake/tools/KoPathTool.cpp:592
 #, fuzzy, kde-format
 #| msgid "Move control point"
 msgid "Drag to move point. Shift click to change point type."
 msgstr "नियन्त्रण बिन्दुलाई सार्नुहोस्।"
 
-#: flake/tools/KoPathTool.cpp:588
+#: flake/tools/KoPathTool.cpp:594
 #, fuzzy, kde-format
 #| msgid "Move control point"
 msgid "Drag to move control point."
 msgstr "नियन्त्रण बिन्दुलाई सार्नुहोस्।"
 
-#: flake/tools/KoPathTool.cpp:613
+#: flake/tools/KoPathTool.cpp:619
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:620
+#: flake/tools/KoPathTool.cpp:626
 #, fuzzy, kde-format
 #| msgid "Break subpath at points"
 msgid "Press B to break path at selected point."
 msgstr "सहायक मार्गलाई विन्दुमा विच्छेद गर्नुहोस्"
 
-#: flake/tools/KoPathTool.cpp:622
+#: flake/tools/KoPathTool.cpp:628
 #, fuzzy, kde-format
 #| msgid "Break subpath at points"
 msgid "Press B to break path at selected segments."
@@ -795,14 +794,14 @@ msgstr "रातो"
 msgid "<empty>"
 msgstr ""
 
-#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1434
+#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1435
 #: main/KoUndoStackAction.cpp:33
 #, fuzzy, kde-format
 #| msgid "Red"
 msgid "Redo"
 msgstr "रातो"
 
-#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1433
+#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1434
 #: main/KoUndoStackAction.cpp:25
 #, fuzzy, kde-format
 #| msgid "Red"
@@ -919,65 +918,65 @@ msgctxt "@option:check"
 msgid "Paste at Cursor"
 msgstr ""
 
-#: main/KoApplication.cpp:194
+#: main/KoApplication.cpp:195
 #, kde-format
 msgid "Only print and exit"
 msgstr "मात्र मुद्रण गर्नुहोस् र बाहिर निस्किनुहोस्"
 
-#: main/KoApplication.cpp:196
+#: main/KoApplication.cpp:197
 #, fuzzy, kde-format
 #| msgid "Open a new document with a template"
 msgid "Open a new document based on the given template (desktopfile name)"
 msgstr "टेम्प्लेट सहितको नयाँ कागजात खोल्नुहोस्"
 
-#: main/KoApplication.cpp:197
+#: main/KoApplication.cpp:198
 #, fuzzy, kde-format
 #| msgid "Open a new document with a template"
 msgid "Open a new document based on the given template file"
 msgstr "टेम्प्लेट सहितको नयाँ कागजात खोल्नुहोस्"
 
-#: main/KoApplication.cpp:198
+#: main/KoApplication.cpp:199
 #, kde-format
 msgid "Override display DPI"
 msgstr "प्रदर्शन डी पी आई अधिरोहण गर्नुहोस्"
 
-#: main/KoApplication.cpp:199
+#: main/KoApplication.cpp:200
 #, fuzzy, kde-format
 #| msgid "Only print and exit"
 msgid "Only export to PDF and exit"
 msgstr "मात्र मुद्रण गर्नुहोस् र बाहिर निस्किनुहोस्"
 
-#: main/KoApplication.cpp:200
+#: main/KoApplication.cpp:201
 #, kde-format
 msgid "Filename for export-pdf"
 msgstr ""
 
-#: main/KoApplication.cpp:201
+#: main/KoApplication.cpp:202
 #, kde-format
 msgid "just load the file and then exit"
 msgstr ""
 
-#: main/KoApplication.cpp:203
+#: main/KoApplication.cpp:204
 #, kde-format
 msgid "load the file, show the window and progressbar and then exit"
 msgstr ""
 
-#: main/KoApplication.cpp:205
+#: main/KoApplication.cpp:206
 #, kde-format
 msgid "Filename to write profiling information into."
 msgstr ""
 
-#: main/KoApplication.cpp:208
+#: main/KoApplication.cpp:209
 #, kde-format
 msgid "Load a file and save it as an ODF file. Meant for debugging."
 msgstr ""
 
-#: main/KoApplication.cpp:210
+#: main/KoApplication.cpp:211
 #, kde-format
 msgid "File(s) or URL(s) to open"
 msgstr ""
 
-#: main/KoApplication.cpp:220
+#: main/KoApplication.cpp:221
 #, kde-format
 msgid ""
 "You are running a 32 bits build on a 64 bits Windows.\n"
@@ -985,13 +984,13 @@ msgid ""
 "Please download and install the x64 build instead."
 msgstr ""
 
-#: main/KoApplication.cpp:260
+#: main/KoApplication.cpp:261
 #, fuzzy, kde-format
 #| msgid "Creation error"
 msgid "%1: Critical Error"
 msgstr "सिर्जना त्रुटि"
 
-#: main/KoApplication.cpp:261
+#: main/KoApplication.cpp:262
 #, kde-format
 msgid ""
 "Essential application components could not be found.\n"
@@ -999,23 +998,23 @@ msgid ""
 "Try restarting or reinstalling."
 msgstr ""
 
-#: main/KoApplication.cpp:498
+#: main/KoApplication.cpp:501
 #, fuzzy, kde-format
 #| msgid "No template found for: %1 "
 msgid "No template found for: %1"
 msgstr "यसका लागि टेम्प्लेट फेला परेन: %1"
 
-#: main/KoApplication.cpp:501
+#: main/KoApplication.cpp:504
 #, kde-format
 msgid "Too many templates found for: %1"
 msgstr "यसका लागि अति धेरै टेम्प्लेटहरू: %1"
 
-#: main/KoApplication.cpp:523 main/KoApplication.cpp:540
+#: main/KoApplication.cpp:526 main/KoApplication.cpp:543
 #, kde-format
 msgid "Template %1 failed to load."
 msgstr "टेम्प्लेट %1 लोड गर्न असफल भयो ।"
 
-#: main/KoApplication.cpp:530
+#: main/KoApplication.cpp:533
 #, fuzzy, kde-format
 #| msgid "No template found for: %1 "
 msgid "No template found at: %1"
@@ -1065,17 +1064,17 @@ msgstr "अनुप्रयोग सुरुआतमा सधै यो �
 msgid "Always use this template"
 msgstr "सधै यो टेम्प्लेट प्रयोग गर्नुहोस्"
 
-#: main/KoDocument.cpp:552
+#: main/KoDocument.cpp:549
 #, kde-format
 msgid "Making backup..."
 msgstr "जगेडा बनाइदैछ..."
 
-#: main/KoDocument.cpp:567
+#: main/KoDocument.cpp:564
 #, kde-format
 msgid "Saving..."
 msgstr "बचत हुँदैछ..."
 
-#: main/KoDocument.cpp:595
+#: main/KoDocument.cpp:592
 #, kde-format
 msgid ""
 "Could not save\n"
@@ -1084,7 +1083,7 @@ msgstr ""
 "बचत गर्न सकिएन\n"
 "%1"
 
-#: main/KoDocument.cpp:597
+#: main/KoDocument.cpp:594
 #, kde-format
 msgid ""
 "Could not save %1\n"
@@ -1093,13 +1092,13 @@ msgstr ""
 "%1 बचत गर्न सकिएन\n"
 "कारण: %2"
 
-#: main/KoDocument.cpp:625
+#: main/KoDocument.cpp:622
 #, fuzzy, kde-format
 #| msgid "Document Title"
 msgid "Document <i>%1</i> saved"
 msgstr "कागजात शीर्षक"
 
-#: main/KoDocument.cpp:713
+#: main/KoDocument.cpp:710
 #, kde-format
 msgid ""
 "The password of this encrypted document is not known. Autosave aborted! "
@@ -1108,39 +1107,33 @@ msgstr ""
 "यो गुप्तिकरण गरिएको कागजातको पसवर्ड अज्ञात छ। स्वत: वचत परित्याग गरियो! कृपया आफ्नो "
 "काम म्यानुअल तरीकाले बचत गर्नुहोस्।"
 
-#: main/KoDocument.cpp:716
+#: main/KoDocument.cpp:713
 #, kde-format
 msgid "Autosaving..."
 msgstr "स्वत: बचत हुँदैछ..."
 
-#: main/KoDocument.cpp:728
+#: main/KoDocument.cpp:725
 #, kde-format
 msgid "Error during autosave! Partition full?"
 msgstr "स्वत: बचत गर्दा त्रुटि! विभाजन पूरा छ ?"
 
-#: main/KoDocument.cpp:816
+#: main/KoDocument.cpp:804
 #, kde-format
 msgid "Could not create the file for saving"
 msgstr "बचत गर्नका लागि फाइल सिर्जना गर्न सकिएन"
 
-#: main/KoDocument.cpp:860 main/KoDocument.cpp:882 main/KoDocument.cpp:912
-#: main/KoDocument.cpp:946
+#: main/KoDocument.cpp:848 main/KoDocument.cpp:863 main/KoDocument.cpp:893
+#: main/KoDocument.cpp:927
 #, kde-format
 msgid "Not able to write '%1'. Partition full?"
 msgstr "'%1' लेख्न सकिएन । विभाजन पूरा छ ?"
 
-#: main/KoDocument.cpp:867
-#, fuzzy, kde-format
-#| msgid "Not able to write '%1'. Partition full?"
-msgid "Not able to write RDF metadata. Partition full?"
-msgstr "'%1' लेख्न सकिएन । विभाजन पूरा छ ?"
-
-#: main/KoDocument.cpp:875 main/KoDocument.cpp:921 main/KoDocument.cpp:1980
+#: main/KoDocument.cpp:856 main/KoDocument.cpp:902 main/KoDocument.cpp:1957
 #, kde-format
 msgid "Error while trying to write '%1'. Partition full?"
 msgstr "'%1' लेख्ने प्रयास गर्दा त्रुटि । विभाजन पूरा छ ?"
 
-#: main/KoDocument.cpp:1222
+#: main/KoDocument.cpp:1203
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -1149,7 +1142,7 @@ msgstr ""
 "विकृत यूआरएल\n"
 "%1"
 
-#: main/KoDocument.cpp:1238
+#: main/KoDocument.cpp:1219
 #, kde-format
 msgid ""
 "An autosaved file exists for this document.\n"
@@ -1158,106 +1151,106 @@ msgstr ""
 "यो कागजातका लागि एउटा स्वत: बचत गरिएको फाइल अवस्थित छ ।\n"
 "तपाईँ यसलाई सट्टामा खोल्न चाहनुहुन्छ ?"
 
-#: main/KoDocument.cpp:1314 main/KoDocument.cpp:1675 main/KoMainWindow.cpp:673
+#: main/KoDocument.cpp:1295 main/KoDocument.cpp:1656 main/KoMainWindow.cpp:674
 #, kde-format
 msgid "The file %1 does not exist."
 msgstr "फाइल %1 अवस्थित छैन ।"
 
-#: main/KoDocument.cpp:1438
+#: main/KoDocument.cpp:1419
 #, fuzzy, kde-format
 #| msgid "Open Document"
 msgid "Opening Document"
 msgstr "कागजात खोल्नुहोस्।"
 
-#: main/KoDocument.cpp:1454
+#: main/KoDocument.cpp:1435
 #, fuzzy, kde-format
 #| msgid "Could not create the file for saving"
 msgid "Could not create the filter plugin"
 msgstr "बचत गर्नका लागि फाइल सिर्जना गर्न सकिएन"
 
-#: main/KoDocument.cpp:1458
+#: main/KoDocument.cpp:1439
 #, fuzzy, kde-format
 #| msgid "Could not create the file for saving"
 msgid "Could not create the output document"
 msgstr "बचत गर्नका लागि फाइल सिर्जना गर्न सकिएन"
 
-#: main/KoDocument.cpp:1462
+#: main/KoDocument.cpp:1443
 #, kde-format
 msgid "File not found"
 msgstr "फाइल फेला परेन"
 
-#: main/KoDocument.cpp:1466
+#: main/KoDocument.cpp:1447
 #, kde-format
 msgid "Cannot create storage"
 msgstr "भण्डारण सिर्जना गर्न सकिएन"
 
-#: main/KoDocument.cpp:1470
+#: main/KoDocument.cpp:1451
 #, kde-format
 msgid "Bad MIME type"
 msgstr "खराब माइम प्रकार"
 
-#: main/KoDocument.cpp:1474
+#: main/KoDocument.cpp:1455
 #, kde-format
 msgid "Error in embedded document"
 msgstr "सम्मिलित कागजातमा त्रुटि"
 
-#: main/KoDocument.cpp:1478
+#: main/KoDocument.cpp:1459
 #, kde-format
 msgid "Format not recognized"
 msgstr "परिचित ढाँचा होइन"
 
-#: main/KoDocument.cpp:1482
+#: main/KoDocument.cpp:1463
 #, kde-format
 msgid "Not implemented"
 msgstr "कार्यान्वयन भएन"
 
-#: main/KoDocument.cpp:1486
+#: main/KoDocument.cpp:1467
 #, kde-format
 msgid "Parsing error"
 msgstr "पद वर्णन त्रुटि"
 
-#: main/KoDocument.cpp:1490
+#: main/KoDocument.cpp:1471
 #, kde-format
 msgid "Document is password protected"
 msgstr "कागजात पासवर्ड सुरक्षित छ।"
 
-#: main/KoDocument.cpp:1494
+#: main/KoDocument.cpp:1475
 #, fuzzy, kde-format
 #| msgid "Locale format"
 msgid "Invalid file format"
 msgstr "लोकेलय ढाँचा"
 
-#: main/KoDocument.cpp:1502
+#: main/KoDocument.cpp:1483
 #, kde-format
 msgid "Internal error"
 msgstr "आन्तरिक त्रुटि"
 
-#: main/KoDocument.cpp:1506
+#: main/KoDocument.cpp:1487
 #, kde-format
 msgid "Out of memory"
 msgstr "स्मृतिभन्दा बाहिर"
 
-#: main/KoDocument.cpp:1510
+#: main/KoDocument.cpp:1491
 #, kde-format
 msgid "Empty Filter Plugin"
 msgstr ""
 
-#: main/KoDocument.cpp:1514
+#: main/KoDocument.cpp:1495
 #, kde-format
 msgid "Trying to load into the wrong kind of document"
 msgstr ""
 
-#: main/KoDocument.cpp:1518
+#: main/KoDocument.cpp:1499
 #, kde-format
 msgid "Failed to download remote file"
 msgstr ""
 
-#: main/KoDocument.cpp:1527
+#: main/KoDocument.cpp:1508
 #, kde-format
 msgid "Unknown error"
 msgstr "अज्ञात त्रुटि"
 
-#: main/KoDocument.cpp:1532
+#: main/KoDocument.cpp:1513
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not open\n"
@@ -1272,19 +1265,19 @@ msgstr ""
 "%2 ।\n"
 "कारण: %1"
 
-#: main/KoDocument.cpp:1590
+#: main/KoDocument.cpp:1571
 #, fuzzy, kde-format
 #| msgid "Document Title"
 msgid "Document <i>%1</i> loaded"
 msgstr "कागजात शीर्षक"
 
-#: main/KoDocument.cpp:1647 odf/KoOdfReadStore.cpp:98
+#: main/KoDocument.cpp:1628 odf/KoOdfReadStore.cpp:98
 #: odf/KoOdfReadStore.cpp:143
 #, kde-format
 msgid "Could not find %1"
 msgstr "%1 फेला पार्न सकिएन"
 
-#: main/KoDocument.cpp:1659
+#: main/KoDocument.cpp:1640
 #, kde-format
 msgid ""
 "Parsing error in %1 at line %2, column %3\n"
@@ -1293,22 +1286,22 @@ msgstr ""
 "%1 भित्र रेखा %2, स्तम्भ %3 मा पद वर्णन त्रुटि\n"
 "त्रुटि सन्देश: %4"
 
-#: main/KoDocument.cpp:1682
+#: main/KoDocument.cpp:1663
 #, kde-format
 msgid "%1 is not a file."
 msgstr "%1 फाइल होइन ।"
 
-#: main/KoDocument.cpp:1697
+#: main/KoDocument.cpp:1678
 #, kde-format
 msgid "Could not open the file for reading (check read permissions)."
 msgstr "पढ्नका लागि फाइल खोल्न सकिएन (पढ्ने अनुमति जाँच गर्नुहोस्)।"
 
-#: main/KoDocument.cpp:1708
+#: main/KoDocument.cpp:1689
 #, kde-format
 msgid "Could not read the beginning of the file."
 msgstr "फाइलको सुरुआत पढ्न सकिएन ।"
 
-#: main/KoDocument.cpp:1739
+#: main/KoDocument.cpp:1720
 #, kde-format
 msgid ""
 "parsing error in the main document at line %1, column %2\n"
@@ -1317,18 +1310,18 @@ msgstr ""
 "रेखा %1, स्तम्भ %2 मा मुख्य कागजातमा पद वर्णन त्रुटि\n"
 "त्रुटि सन्देश: %3"
 
-#: main/KoDocument.cpp:1760
+#: main/KoDocument.cpp:1741
 #, fuzzy, kde-format
 #| msgid "Not a valid KOffice file: %1"
 msgid "Not a valid Calligra file: %1"
 msgstr "वैध कडीई कार्यालय फाइल होइन: %1"
 
-#: main/KoDocument.cpp:1841
+#: main/KoDocument.cpp:1818
 #, kde-format
 msgid "Invalid document: no file 'maindoc.xml'."
 msgstr "अवैध कागजात: 'maindoc.xml' फाइल होइन ।"
 
-#: main/KoDocument.cpp:1866
+#: main/KoDocument.cpp:1843
 #, fuzzy, kde-format
 #| msgid ""
 #| "This document contains several versions. Go to File->Versions to open an "
@@ -1338,13 +1331,13 @@ msgid ""
 "an old version."
 msgstr "यो कागजातले धेरै संस्करण लिएको छ।पुरानो संस्करण खोल्न फाइल->संस्करणमा जानुहोस् ।"
 
-#: main/KoDocument.cpp:2066 main/KoDocument.cpp:2526 main/KoDocument.cpp:2555
-#: pigment/resources/KoColorSet.cpp:316 pigment/resources/KoColorSet.cpp:412
+#: main/KoDocument.cpp:2043 main/KoDocument.cpp:2503 main/KoDocument.cpp:2532
+#: widgets/resources/KoColorSet.cpp:313 widgets/resources/KoColorSet.cpp:406
 #, kde-format
 msgid "Untitled"
 msgstr "शीर्षक नभएको।"
 
-#: main/KoDocument.cpp:2069 main/KoMainWindow.cpp:1136
+#: main/KoDocument.cpp:2046 main/KoMainWindow.cpp:1137
 #, kde-format
 msgid ""
 "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save it?"
@@ -1352,12 +1345,12 @@ msgid ""
 msgstr ""
 "<p>कागजात <b>'%1'</b> परिमार्जन गरियो ।</p><p>तपाईँ यसलाई बचत गर्न चाहनुहुन्छ ?</p>"
 
-#: main/KoDocument.cpp:2152
+#: main/KoDocument.cpp:2129
 #, kde-format
 msgid "Internal error: saveXML not implemented"
 msgstr "आन्तरीक त्रुटि: बचत एक्सएमएल कार्यान्वयन भएन।"
 
-#: main/KoDocument.cpp:2185
+#: main/KoDocument.cpp:2162
 #, kde-format
 msgid ""
 "Could not open\n"
@@ -1366,7 +1359,7 @@ msgstr ""
 "खोल्न सकिएन\n"
 "%1"
 
-#: main/KoDocument.cpp:2187
+#: main/KoDocument.cpp:2164
 #, kde-format
 msgid ""
 "Could not open %1\n"
@@ -1375,27 +1368,27 @@ msgstr ""
 "%1 खोल्न सकिएन\n"
 "कारण: %2"
 
-#: main/KoDocument.cpp:2240
+#: main/KoDocument.cpp:2217
 msgid "a word processing"
 msgstr "वर्ड प्रोसेसिङ"
 
-#: main/KoDocument.cpp:2241
+#: main/KoDocument.cpp:2218
 msgid "a spreadsheet"
 msgstr "स्प्रेडसिट"
 
-#: main/KoDocument.cpp:2242
+#: main/KoDocument.cpp:2219
 msgid "a presentation"
 msgstr "प्रस्तुतिकरण"
 
-#: main/KoDocument.cpp:2243
+#: main/KoDocument.cpp:2220
 msgid "a chart"
 msgstr "चित्रपट"
 
-#: main/KoDocument.cpp:2244
+#: main/KoDocument.cpp:2221
 msgid "a drawing"
 msgstr "रेखाचित्र"
 
-#: main/KoDocument.cpp:2558
+#: main/KoDocument.cpp:2535
 #, fuzzy, kde-format
 #| msgid ""
 #| "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save "
@@ -1406,7 +1399,7 @@ msgid ""
 msgstr ""
 "<p>कागजात <b>'%1'</b> परिमार्जन गरियो ।</p><p>तपाईँ यसलाई बचत गर्न चाहनुहुन्छ ?</p>"
 
-#: main/KoDocument.cpp:2561
+#: main/KoDocument.cpp:2538
 #, fuzzy, kde-format
 #| msgid "Custom Document"
 msgid "Close Document"
@@ -1438,7 +1431,7 @@ msgstr "फाइल निर्यात गर्न सकिएन ।"
 msgid "Missing Export Filter"
 msgstr "निर्यात फाइल हराइरहेको छ"
 
-#: main/KoFilterManager.cpp:546
+#: main/KoFilterManager.cpp:548
 #, kde-format
 msgid ""
 "Could not import file of type\n"
@@ -1447,7 +1440,7 @@ msgstr ""
 "यसप्रकारको फाइल आयात गर्न सकिएन\n"
 "%1"
 
-#: main/KoFilterManager.cpp:549
+#: main/KoFilterManager.cpp:551
 #, kde-format
 msgid "Missing Import Filter"
 msgstr "आयात फिल्टर हराइरहेको छ"
@@ -1536,7 +1529,7 @@ msgstr "कागजात आयात गर्नुहोस्।"
 msgid "&New View"
 msgstr " नयाँ दृश्य"
 
-#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:87
+#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:86
 #, kde-format
 msgid "Document Information"
 msgstr "कागजात सूचना"
@@ -1564,27 +1557,27 @@ msgstr "डकर्स"
 msgid "Dockers"
 msgstr "डकर्स"
 
-#: main/KoMainWindow.cpp:628
+#: main/KoMainWindow.cpp:629
 #, kde-format
 msgid "(write protected)"
 msgstr "(लेखन सुरक्षा)"
 
-#: main/KoMainWindow.cpp:633
+#: main/KoMainWindow.cpp:634
 #, kde-format
 msgid "Save as %1"
 msgstr "%1 रूपमा बचत गर्नुहोस्।"
 
-#: main/KoMainWindow.cpp:635
+#: main/KoMainWindow.cpp:636
 #, kde-format
 msgid "Save"
 msgstr "बचत"
 
-#: main/KoMainWindow.cpp:815 widgets/KoDocumentInfoDlg.cpp:368
+#: main/KoMainWindow.cpp:816 widgets/KoDocumentInfoDlg.cpp:367
 #, kde-format
 msgid "%1 (unknown file type)"
 msgstr "%1 (अज्ञात फाइल प्रकार)"
 
-#: main/KoMainWindow.cpp:821
+#: main/KoMainWindow.cpp:822
 #, kde-format
 msgid ""
 "<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1593,12 +1586,12 @@ msgstr ""
 "<qt>यस %1 रूपमा बचत गर्दा ढाँचामा केही नोक्सान पर्न सक्छ ।<p>तपाईँ अझै यो ढाँचामा बचत "
 "गर्न चाहनुहुन्छ ?</qt>"
 
-#: main/KoMainWindow.cpp:824
+#: main/KoMainWindow.cpp:825
 #, kde-format
 msgid "Confirm Save"
 msgstr "बचत यकीन गर्नुहोस्।"
 
-#: main/KoMainWindow.cpp:830
+#: main/KoMainWindow.cpp:831
 #, kde-format
 msgid ""
 "<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1607,54 +1600,54 @@ msgstr ""
 "<qt>यस %1 रूपमा निर्यात गर्दा ढाँचामा केही नोक्सानी पर्न सक्छ ।<p>तपाईँ अझै यो ढाँचामा "
 "निर्यात गर्न चाहनुहुन्छ ?</qt>"
 
-#: main/KoMainWindow.cpp:833
+#: main/KoMainWindow.cpp:834
 #, kde-format
 msgid "Confirm Export"
 msgstr "निर्यात यकीन गर्नुहोस्।"
 
-#: main/KoMainWindow.cpp:834
+#: main/KoMainWindow.cpp:835
 #, kde-format
 msgid "Export"
 msgstr "निर्यात"
 
-#: main/KoMainWindow.cpp:934
+#: main/KoMainWindow.cpp:935
 #, fuzzy, kde-format
 #| msgid "Untitled"
 msgid "untitled"
 msgstr "शीर्षक नभएको।"
 
-#: main/KoMainWindow.cpp:1198
+#: main/KoMainWindow.cpp:1199
 #, kde-format
 msgid "Open Document"
 msgstr "कागजात खोल्नुहोस्।"
 
-#: main/KoMainWindow.cpp:1206 pageapp/KoPAView.cpp:519
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
 #, kde-format
 msgid "Import Document"
 msgstr "कागजात आयात गर्नुहोस्।"
 
-#: main/KoMainWindow.cpp:1372
+#: main/KoMainWindow.cpp:1373
 #, fuzzy, kde-format
 #| msgid "E&xport..."
 msgid "Export as PDF"
 msgstr "निर्यात..."
 
-#: main/KoMainWindow.cpp:1414
+#: main/KoMainWindow.cpp:1415
 #, kde-format
 msgid "Cannot export to the specified file"
 msgstr ""
 
-#: main/KoMainWindow.cpp:1616 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
 #, kde-format
 msgid "Document"
 msgstr "कागजात"
 
-#: main/KoMainWindow.cpp:1624
+#: main/KoMainWindow.cpp:1625
 #, kde-format
 msgid "Document - %1"
 msgstr "कागजात - %1"
 
-#: main/KoMainWindow.cpp:1654
+#: main/KoMainWindow.cpp:1655
 #, kde-format
 msgid ""
 "You will lose all changes made since your last save\n"
@@ -1663,17 +1656,17 @@ msgstr ""
 "तपाईँले तपाईँको सबै वचत गरिएका परिवर्तनहरू हराउनुहुनेछ!\n"
 "तपाईँ यसलाई निरन्तरता दिन चाहनुहुन्छ ?"
 
-#: main/KoMainWindow.cpp:1656
+#: main/KoMainWindow.cpp:1657
 #, kde-format
 msgid "Warning"
 msgstr "चेतावनी"
 
-#: main/KoMainWindow.cpp:2019
+#: main/KoMainWindow.cpp:2023
 #, kde-format
 msgid "Show %1 Toolbar"
 msgstr "%1 उपकरणपट्टी देखाउनुहोस्।"
 
-#: main/KoMainWindow.cpp:2021
+#: main/KoMainWindow.cpp:2025
 #, kde-format
 msgid "Hide %1 Toolbar"
 msgstr "%1 उपकरणपट्टी लुकाउनुहोस्"
@@ -1690,7 +1683,7 @@ msgstr "यो कागजात खोल्नुहोस्"
 msgid "Recent Documents"
 msgstr "हालका कागजात"
 
-#: main/KoOpenPane.cpp:250
+#: main/KoOpenPane.cpp:251
 #, kde-format
 msgid "Custom Document"
 msgstr "कागजात अनकूल गर्नुहोस्"
@@ -2359,8 +2352,7 @@ msgid "Configure"
 msgstr "बचत यकीन गर्नुहोस्।"
 
 #: pageapp/dialogs/KoPAConfigureDialog.cpp:33
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:34 pigment/KoCompositeOp.cpp:59
-#: pigment/KoCompositeOpRegistry.cpp:25
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:34
 #, kde-format
 msgid "Misc"
 msgstr ""
@@ -2392,7 +2384,7 @@ msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "लेखक"
 
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:121
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:120
 #, kde-format
 msgid "Author"
 msgstr "लेखक"
@@ -2499,19 +2491,19 @@ msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "आकारलाई पून:आदेश गर्नुहोस्।"
 
-#: pageapp/KoPADocumentModel.cpp:676
+#: pageapp/KoPADocumentModel.cpp:677
 #, fuzzy, kde-format
 #| msgid "Move page"
 msgid "&Move Here"
 msgstr "पृष्ठ सार्नुहोस्"
 
-#: pageapp/KoPADocumentModel.cpp:680
+#: pageapp/KoPADocumentModel.cpp:681
 #, fuzzy, kde-format
 #| msgid "Green"
 msgid "&Copy Here"
 msgstr "हरियो"
 
-#: pageapp/KoPADocumentModel.cpp:684
+#: pageapp/KoPADocumentModel.cpp:685
 #, fuzzy, kde-format
 #| msgid "Change"
 msgid "C&ancel"
@@ -2541,7 +2533,7 @@ msgid "Page"
 msgstr "पृष्ठ ठीक गर्नुहोस्"
 
 #: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:623
 #, fuzzy, kde-format
 #| msgid "Remove Selected Text"
 msgid "Delete selected objects"
@@ -2580,76 +2572,73 @@ msgstr ""
 msgid "View mode"
 msgstr "किनारा परिवर्तन गर्नुहोस्"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, fuzzy, kde-format
 #| msgctxt "color"
 #| msgid "Lavender"
 msgid "New Layer"
 msgstr "ल्याभेन्डर"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, fuzzy, kde-format
 #| msgctxt "color"
 #| msgid "Lavender"
 msgid "New layer"
 msgstr "ल्याभेन्डर"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:315
+#: pageapp/KoPADocumentStructureDocker.cpp:316
 #, fuzzy
 #| msgid "Create shape"
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "आकार सिर्जना गर्नुहोस्।"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:341
+#: pageapp/KoPADocumentStructureDocker.cpp:342
 #, fuzzy
 #| msgid "Delete page"
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "पृष्ठठ मेट्नुहोस्"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, fuzzy, kde-format
 #| msgid "Create shape"
 msgid "Error deleting layers"
 msgstr "आकार सिर्जना गर्नुहोस्।"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:618
+#: pageapp/KoPADocumentStructureDocker.cpp:619
 #, kde-format
 msgid "Add a new slide"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:621
 #, kde-format
 msgid "Add a new page"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:625
 #, fuzzy, kde-format
 #| msgid "Custom"
 msgid "Cut"
 msgstr "अनुकूल"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
-#: pigment/compositeops/KoCompositeOpCopy.h:22
-#: pigment/compositeops/KoCompositeOpCopy2.h:32
-#: pigment/KoCompositeOpRegistry.cpp:78
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, fuzzy, kde-format
 #| msgid "Company"
 msgid "Copy"
 msgstr "कम्पनी"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, fuzzy, kde-format
 #| msgid "Date"
 msgid "Paste"
@@ -2770,31 +2759,30 @@ msgstr "पाठ टाँस्नुहोस्"
 msgid "Page Layout..."
 msgstr "पृष्ठ सजावट"
 
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: pageapp/KoPAView.cpp:418 rdf/KoSemanticStylesheetsEditor.ui:57
+#: pageapp/KoPAView.cpp:418
 #, kde-format
 msgid "Variable"
 msgstr "चल"
 
-#: pageapp/KoPAView.cpp:423
+#: pageapp/KoPAView.cpp:424
 #, fuzzy, kde-format
 #| msgid "Import Document"
 msgid "Import Document..."
 msgstr "कागजात आयात गर्नुहोस्।"
 
-#: pageapp/KoPAView.cpp:427
+#: pageapp/KoPAView.cpp:428
 #, fuzzy, kde-format
 #| msgid "Snap to Grid"
 msgid "Configure..."
 msgstr "ग्रिडमा सटाउनुहोस्"
 
-#: pageapp/KoPAView.cpp:517
+#: pageapp/KoPAView.cpp:518
 #, fuzzy, kde-format
 #| msgid "Import lines:"
 msgid "Import Slideshow"
 msgstr "यी रेखाहरू आयात गर्नुहोस्:"
 
-#: pageapp/KoPAView.cpp:536 pageapp/KoPAView.cpp:548 pageapp/KoPAView.cpp:551
+#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not open\n"
@@ -2806,7 +2794,7 @@ msgstr ""
 "खोल्न सकिएन\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:663
+#: pageapp/KoPAView.cpp:665
 #, fuzzy
 #| msgid "Change parameter"
 msgctxt "(qtundo-format)"
@@ -2907,1083 +2895,6 @@ msgstr "पाठ टाँस्नुहोस्"
 msgid "Page %1/%2"
 msgstr "पृष्ठ ठीक गर्नुहोस्"
 
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:35
-#, kde-format
-msgid "Clear"
-msgstr "सफा"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:102
-#: pigment/compositeops/KoCompositeOps.h:135
-#: pigment/KoCompositeOpRegistry.cpp:29
-#, kde-format
-msgid "Subtract"
-msgstr "घटाउनुहोस्"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:167
-#: pigment/compositeops/KoCompositeOps.h:137
-#: pigment/KoCompositeOpRegistry.cpp:30
-#, kde-format
-msgid "Multiply"
-msgstr ""
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:227
-#: pigment/colorspaces/KoAlphaColorSpace.h:205
-#: pigment/KoColorModelStandardIds.cpp:11
-#, kde-format
-msgid "Alpha mask"
-msgstr "अल्फा मास्क"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:229
-#: pigment/colorspaces/KoLabColorSpace.cpp:49
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:32
-#, kde-format
-msgid "Alpha"
-msgstr "अल्फा"
-
-#: pigment/colorspaces/KoAlphaColorSpace.h:145
-#: pigment/colorspaces/KoAlphaColorSpace.h:151
-#: pigment/colorspaces/KoAlphaColorSpace.h:156
-#: pigment/colorspaces/KoAlphaColorSpace.h:161
-#: pigment/colorspaces/KoAlphaColorSpace.h:165
-#: pigment/colorspaces/KoAlphaColorSpace.h:169
-#: pigment/colorspaces/KoAlphaColorSpace.h:173
-#: pigment/colorspaces/KoAlphaColorSpace.h:177
-#: pigment/colorspaces/KoAlphaColorSpace.h:184
-#: pigment/colorspaces/KoAlphaColorSpace.h:188
-#, kde-format
-msgid "Undefined operation in the alpha color space"
-msgstr ""
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:26
-#: pigment/colorspaces/KoLabColorSpace.h:55
-#, fuzzy, kde-format
-#| msgid "L*a*b* (16-bit integer/channel)"
-msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-msgstr "एल*ए*बी* (१६-बीट इन्टिजर/च्यानल)"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:28
-#: pigment/compositeops/KoCompositeOps.h:207
-#: pigment/KoCompositeOpRegistry.cpp:102
-#, kde-format
-msgid "Lightness"
-msgstr "हल्कापन"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:35
-#: pigment/KoBasicHistogramProducers.cpp:416
-#, kde-format
-msgid "a*"
-msgstr "ए*"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:42
-#: pigment/KoBasicHistogramProducers.cpp:417
-#, kde-format
-msgid "b*"
-msgstr "बी*"
-
-#: pigment/colorspaces/KoRgbU16ColorSpace.cpp:25
-#: pigment/colorspaces/KoRgbU16ColorSpace.h:47
-#, fuzzy, kde-format
-#| msgid "RGB 16-bit integer/channel)"
-msgid "RGB (16-bit integer/channel, unmanaged)"
-msgstr "आरजीबी १६-बीट इन्टिजर/च्यानल)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:27
-#: pigment/colorspaces/KoRgbU8ColorSpace.h:47
-#, fuzzy, kde-format
-#| msgid "RGB 8-bit integer/channel)"
-msgid "RGB (8-bit integer/channel, unmanaged)"
-msgstr "आरजीबी ८-बीट इन्टिजर/च्यानल)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:29
-#, kde-format
-msgid "Blue"
-msgstr "नीलो"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:30
-#, kde-format
-msgid "Green"
-msgstr "हरियो"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:31
-#, kde-format
-msgid "Red"
-msgstr "रातो"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:62
-#: pigment/colorspaces/KoSimpleColorSpace.h:70
-#, kde-format
-msgid "Undefined operation in the %1 space"
-msgstr ""
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:91
-#: pigment/colorspaces/KoSimpleColorSpace.h:97
-#: pigment/colorspaces/KoSimpleColorSpace.h:103
-#: pigment/colorspaces/KoSimpleColorSpace.h:109
-#: pigment/colorspaces/KoSimpleColorSpace.h:115
-#: pigment/colorspaces/KoSimpleColorSpace.h:120
-#: pigment/colorspaces/KoSimpleColorSpace.h:125
-#: pigment/colorspaces/KoSimpleColorSpace.h:129
-#: pigment/colorspaces/KoSimpleColorSpace.h:133
-#: pigment/colorspaces/KoSimpleColorSpace.h:140
-#: pigment/colorspaces/KoSimpleColorSpace.h:144
-#, kde-format
-msgid "Undefined operation in the %1 color space"
-msgstr ""
-
-#: pigment/colorspaces/KoSimpleColorSpaceEngine.cpp:56
-#, kde-format
-msgid "Simple Color Conversion Engine"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOpAlphaDarken.h:28
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken128.h:189
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken32.h:233
-#, fuzzy, kde-format
-#| msgid "Alpha mask"
-msgid "Alpha darken"
-msgstr "अल्फा मास्क"
-
-#: pigment/compositeops/KoCompositeOpBehind.h:26
-#: pigment/KoCompositeOpRegistry.cpp:60
-#, kde-format
-msgid "Behind"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOpDissolve.h:42
-#: pigment/KoCompositeOpRegistry.cpp:74
-#, kde-format
-msgid "Dissolve"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOpErase.h:26
-#: pigment/KoCompositeOpRegistry.cpp:63
-#, kde-format
-msgid "Erase"
-msgstr "मेट्नुहोस्"
-
-#: pigment/compositeops/KoCompositeOpGreater.h:40
-#: pigment/KoCompositeOpRegistry.cpp:61
-#, fuzzy, kde-format
-#| msgid "Created:"
-msgid "Greater"
-msgstr "सिर्जना गरिएको:"
-
-#: pigment/compositeops/KoCompositeOpOver.h:48
-#: pigment/compositeops/KoOptimizedCompositeOpOver128.h:244
-#: pigment/compositeops/KoOptimizedCompositeOpOver32.h:200
-#: pigment/KoCompositeOpRegistry.cpp:59 pigment/KoCompositeOpRegistry.cpp:125
-#, kde-format
-msgid "Normal"
-msgstr "सामान्य"
-
-#: pigment/compositeops/KoCompositeOps.h:109
-#: pigment/KoCompositeOpRegistry.cpp:62
-#, fuzzy, kde-format
-#| msgctxt "color"
-#| msgid "OliveDrab"
-msgid "Overlay"
-msgstr "ओलिभड्रयाब"
-
-#: pigment/compositeops/KoCompositeOps.h:110
-#: pigment/KoCompositeOpRegistry.cpp:66
-#, fuzzy, kde-format
-#| msgid "Mail Merge"
-msgid "Grain Merge"
-msgstr "पत्र विस्तार"
-
-#: pigment/compositeops/KoCompositeOps.h:111
-#: pigment/KoCompositeOpRegistry.cpp:67
-#, kde-format
-msgid "Grain Extract"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:112
-#: pigment/KoCompositeOpRegistry.cpp:65
-#, fuzzy, kde-format
-#| msgid "Height:"
-msgid "Hard Mix"
-msgstr "उचाइ:"
-
-#: pigment/compositeops/KoCompositeOps.h:113
-#: pigment/KoCompositeOpRegistry.cpp:70
-#, fuzzy, kde-format
-#| msgid "Geometry"
-msgid "Geometric Mean"
-msgstr "ज्यामिति"
-
-#: pigment/compositeops/KoCompositeOps.h:114
-#: pigment/KoCompositeOpRegistry.cpp:68
-#, fuzzy, kde-format
-#| msgid "Variable"
-msgid "Parallel"
-msgstr "चल"
-
-#: pigment/compositeops/KoCompositeOps.h:115
-#: pigment/KoCompositeOpRegistry.cpp:69
-#, kde-format
-msgid "Allanon"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:117
-#: pigment/KoCompositeOpRegistry.cpp:44
-#, kde-format
-msgid "Screen"
-msgstr "पर्दा"
-
-#: pigment/compositeops/KoCompositeOps.h:118
-#: pigment/KoCompositeOpRegistry.cpp:40
-#, fuzzy, kde-format
-#| msgid "Color Chooser"
-msgid "Color Dodge"
-msgstr "रङ चयनकर्ता "
-
-#: pigment/compositeops/KoCompositeOps.h:119
-#: pigment/KoCompositeOpRegistry.cpp:41
-#, fuzzy, kde-format
-#| msgid "Change Borders"
-msgid "Linear Dodge"
-msgstr "किनारा परिवर्तन गर्नुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:120 pigment/KoCompositeOp.cpp:31
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:42
-#, kde-format
-msgid "Lighten"
-msgstr "हल्काो"
-
-#: pigment/compositeops/KoCompositeOps.h:121
-#: pigment/KoCompositeOpRegistry.cpp:47
-#, fuzzy, kde-format
-#| msgid "Height:"
-msgid "Hard Light"
-msgstr "उचाइ:"
-
-#: pigment/compositeops/KoCompositeOps.h:122
-#: pigment/KoCompositeOpRegistry.cpp:49
-#, fuzzy, kde-format
-#| msgid "String:"
-msgid "Soft Light (SVG)"
-msgstr "स्ट्रिङ:"
-
-#: pigment/compositeops/KoCompositeOps.h:123
-#: pigment/KoCompositeOpRegistry.cpp:48
-#, fuzzy, kde-format
-#| msgid "String:"
-msgid "Soft Light (Photoshop)"
-msgstr "स्ट्रिङ:"
-
-#: pigment/compositeops/KoCompositeOps.h:124
-#: pigment/KoCompositeOpRegistry.cpp:50
-#, fuzzy, kde-format
-#| msgid "Lighten"
-msgid "Gamma Light"
-msgstr "हल्काो"
-
-#: pigment/compositeops/KoCompositeOps.h:125
-#: pigment/KoCompositeOpRegistry.cpp:46
-#, fuzzy, kde-format
-#| msgid "Lighten"
-msgid "Vivid Light"
-msgstr "हल्काो"
-
-#: pigment/compositeops/KoCompositeOps.h:126
-#: pigment/KoCompositeOpRegistry.cpp:45
-#, fuzzy, kde-format
-#| msgid "Lighten"
-msgid "Pin Light"
-msgstr "हल्काो"
-
-#: pigment/compositeops/KoCompositeOps.h:127
-#: pigment/KoCompositeOpRegistry.cpp:43
-#, fuzzy, kde-format
-#| msgid "Line width:"
-msgid "Linear Light"
-msgstr "रेखाको चौडाइ:"
-
-#: pigment/compositeops/KoCompositeOps.h:129
-#, fuzzy, kde-format
-#| msgid "Color"
-msgid "Color Burn"
-msgstr "रङ"
-
-#: pigment/compositeops/KoCompositeOps.h:130
-#: pigment/KoCompositeOpRegistry.cpp:35
-#, fuzzy, kde-format
-#| msgid "Change Borders"
-msgid "Linear Burn"
-msgstr "किनारा परिवर्तन गर्नुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:131 pigment/KoCompositeOp.cpp:35
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:36
-#, kde-format
-msgid "Darken"
-msgstr "गाढा"
-
-#: pigment/compositeops/KoCompositeOps.h:132
-#: pigment/KoCompositeOpRegistry.cpp:37
-#, kde-format
-msgid "Gamma Dark"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:134
-#: pigment/KoCompositeOpRegistry.cpp:28
-#, fuzzy, kde-format
-#| msgid "Position"
-msgid "Addition"
-msgstr "स्थिति"
-
-#: pigment/compositeops/KoCompositeOps.h:136
-#, fuzzy, kde-format
-#| msgid "Subtract"
-msgid "Inversed-Subtract"
-msgstr "घटाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:138
-#: pigment/KoCompositeOpRegistry.cpp:31
-#, kde-format
-msgid "Divide"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:140
-#: pigment/KoCompositeOpRegistry.cpp:57
-#, kde-format
-msgid "Arcus Tangent"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:141
-#: pigment/KoCompositeOpRegistry.cpp:53
-#, fuzzy, kde-format
-#| msgid "Text Reference"
-msgid "Difference"
-msgstr "पाठ सन्दर्भ"
-
-#: pigment/compositeops/KoCompositeOps.h:142
-#: pigment/KoCompositeOpRegistry.cpp:56
-#, fuzzy, kde-format
-#| msgid "Exceptions"
-msgid "Exclusion"
-msgstr "अपवाद"
-
-#: pigment/compositeops/KoCompositeOps.h:143
-#: pigment/KoCompositeOpRegistry.cpp:54
-#, kde-format
-msgid "Equivalence"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:144
-#, fuzzy, kde-format
-#| msgid "Subtract"
-msgid "Additive-Subtractive"
-msgstr "घटाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:175
-#: pigment/KoCompositeOpRegistry.cpp:75
-#, fuzzy, kde-format
-#| msgid "Company Name"
-msgid "Copy Red"
-msgstr "कम्पनी नाम"
-
-#: pigment/compositeops/KoCompositeOps.h:176
-#: pigment/KoCompositeOpRegistry.cpp:76
-#, fuzzy, kde-format
-#| msgid "Green"
-msgid "Copy Green"
-msgstr "हरियो"
-
-#: pigment/compositeops/KoCompositeOps.h:177
-#: pigment/KoCompositeOpRegistry.cpp:77
-#, fuzzy, kde-format
-#| msgid "Company Name"
-msgid "Copy Blue"
-msgstr "कम्पनी नाम"
-
-#: pigment/compositeops/KoCompositeOps.h:178
-#: pigment/KoCompositeOpRegistry.cpp:79
-#, fuzzy, kde-format
-#| msgid "Combine paths"
-msgid "Tangent Normalmap"
-msgstr "मार्ग संयोजन गर्नुहोस्।"
-
-#: pigment/compositeops/KoCompositeOps.h:179
-#, fuzzy, kde-format
-#| msgid "Combine paths"
-msgid "Combine Normal Maps"
-msgstr "मार्ग संयोजन गर्नुहोस्।"
-
-#: pigment/compositeops/KoCompositeOps.h:181 pigment/KoCompositeOp.cpp:18
-#: pigment/KoCompositeOpRegistry.cpp:81
-#, kde-format
-msgid "Color"
-msgstr "रङ"
-
-#: pigment/compositeops/KoCompositeOps.h:182
-#: pigment/KoCompositeOpRegistry.cpp:82
-#, kde-format
-msgid "Hue"
-msgstr "ह्यु"
-
-#: pigment/compositeops/KoCompositeOps.h:183
-#: pigment/KoCompositeOpRegistry.cpp:83
-#, kde-format
-msgid "Saturation"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:184
-#: pigment/KoCompositeOpRegistry.cpp:86
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Increase Saturation"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:185
-#: pigment/KoCompositeOpRegistry.cpp:85
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Decrease Saturation"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:186
-#: pigment/KoCompositeOpRegistry.cpp:84
-#, fuzzy, kde-format
-#| msgid "Increase Indent"
-msgid "Luminosity"
-msgstr "इन्डेन्ट बढाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:187
-#: pigment/KoCompositeOpRegistry.cpp:88
-#, fuzzy, kde-format
-#| msgid "Increase Indent"
-msgid "Increase Luminosity"
-msgstr "इन्डेन्ट बढाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:188
-#: pigment/KoCompositeOpRegistry.cpp:87
-#, fuzzy, kde-format
-#| msgid "Decrease Indent"
-msgid "Decrease Luminosity"
-msgstr "इन्डेन्ट घटाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:189
-#: pigment/KoCompositeOpRegistry.cpp:38
-#, fuzzy, kde-format
-#| msgid "Set background"
-msgid "Darker Color"
-msgstr "पृष्टभुमि सेट गर्नुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:190
-#: pigment/KoCompositeOpRegistry.cpp:51
-#, fuzzy, kde-format
-#| msgid "Color"
-msgid "Lighter Color"
-msgstr "रङ"
-
-#: pigment/compositeops/KoCompositeOps.h:193
-#: pigment/KoCompositeOpRegistry.cpp:90
-#, fuzzy, kde-format
-#| msgid "Color"
-msgid "Color HSI"
-msgstr "रङ"
-
-#: pigment/compositeops/KoCompositeOps.h:194
-#: pigment/KoCompositeOpRegistry.cpp:91
-#, fuzzy, kde-format
-#| msgid "Hue"
-msgid "Hue HSI"
-msgstr "ह्यु"
-
-#: pigment/compositeops/KoCompositeOps.h:195
-#: pigment/KoCompositeOpRegistry.cpp:92
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Saturation HSI"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:196
-#: pigment/KoCompositeOpRegistry.cpp:95
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Increase Saturation HSI"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:197
-#: pigment/KoCompositeOpRegistry.cpp:94
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Decrease Saturation HSI"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:198
-#: pigment/KoCompositeOpRegistry.cpp:93
-#, fuzzy, kde-format
-#| msgid "Internet"
-msgid "Intensity"
-msgstr "इन्टरनेट"
-
-#: pigment/compositeops/KoCompositeOps.h:199
-#: pigment/KoCompositeOpRegistry.cpp:97
-#, fuzzy, kde-format
-#| msgid "Increase Indent"
-msgid "Increase Intensity"
-msgstr "इन्डेन्ट बढाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:200
-#: pigment/KoCompositeOpRegistry.cpp:96
-#, fuzzy, kde-format
-#| msgid "Decrease Indent"
-msgid "Decrease Intensity"
-msgstr "इन्डेन्ट घटाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:202
-#: pigment/KoCompositeOpRegistry.cpp:99
-#, fuzzy, kde-format
-#| msgid "Color"
-msgid "Color HSL"
-msgstr "रङ"
-
-#: pigment/compositeops/KoCompositeOps.h:203
-#: pigment/KoCompositeOpRegistry.cpp:100
-#, fuzzy, kde-format
-#| msgid "Hue"
-msgid "Hue HSL"
-msgstr "ह्यु"
-
-#: pigment/compositeops/KoCompositeOps.h:204
-#: pigment/KoCompositeOpRegistry.cpp:101
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Saturation HSL"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:205
-#: pigment/KoCompositeOpRegistry.cpp:104
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Increase Saturation HSL"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:206
-#: pigment/KoCompositeOpRegistry.cpp:103
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Decrease Saturation HSL"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:208
-#: pigment/KoCompositeOpRegistry.cpp:106
-#, fuzzy, kde-format
-#| msgid "Increase Indent"
-msgid "Increase Lightness"
-msgstr "इन्डेन्ट बढाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:209
-#: pigment/KoCompositeOpRegistry.cpp:105
-#, fuzzy, kde-format
-#| msgid "Decrease Indent"
-msgid "Decrease Lightness"
-msgstr "इन्डेन्ट घटाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:211
-#: pigment/KoCompositeOpRegistry.cpp:108
-#, fuzzy, kde-format
-#| msgid "Color"
-msgid "Color HSV"
-msgstr "रङ"
-
-#: pigment/compositeops/KoCompositeOps.h:212
-#: pigment/KoCompositeOpRegistry.cpp:109
-#, fuzzy, kde-format
-#| msgid "Hue"
-msgid "Hue HSV"
-msgstr "ह्यु"
-
-#: pigment/compositeops/KoCompositeOps.h:213
-#: pigment/KoCompositeOpRegistry.cpp:110
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Saturation HSV"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:214
-#: pigment/KoCompositeOpRegistry.cpp:113
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Increase Saturation HSV"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:215
-#: pigment/KoCompositeOpRegistry.cpp:112
-#, fuzzy, kde-format
-#| msgid "Saturation"
-msgid "Decrease Saturation HSV"
-msgstr "अभिवादन"
-
-#: pigment/compositeops/KoCompositeOps.h:216
-#: pigment/KoCompositeOpRegistry.cpp:111
-#, kde-format
-msgid "Value"
-msgstr "मान"
-
-#: pigment/compositeops/KoCompositeOps.h:217
-#: pigment/KoCompositeOpRegistry.cpp:115
-#, fuzzy, kde-format
-#| msgid "Increase Indent"
-msgid "Increase Value"
-msgstr "इन्डेन्ट बढाउनुहोस्"
-
-#: pigment/compositeops/KoCompositeOps.h:218
-#: pigment/KoCompositeOpRegistry.cpp:114
-#, fuzzy, kde-format
-#| msgid "Decrease Indent"
-msgid "Decrease Value"
-msgstr "इन्डेन्ट घटाउनुहोस्"
-
-#: pigment/KoBasicHistogramProducers.cpp:340
-#: pigment/KoBasicHistogramProducers.cpp:405
-#, kde-format
-msgid "Generic RGB Histogram"
-msgstr "जेनेरिक आरजीबी हिस्टोग्राम"
-
-#: pigment/KoBasicHistogramProducers.cpp:344
-#, kde-format
-msgid "R"
-msgstr "आर"
-
-#: pigment/KoBasicHistogramProducers.cpp:345
-#, kde-format
-msgid "G"
-msgstr "जी"
-
-#: pigment/KoBasicHistogramProducers.cpp:346
-#, kde-format
-msgid "B"
-msgstr "बी"
-
-#: pigment/KoBasicHistogramProducers.cpp:411
-#, kde-format
-msgid "L*a*b* Histogram"
-msgstr "एल*ए*बी* हिस्टोग्रामग्राम"
-
-#: pigment/KoBasicHistogramProducers.cpp:415
-#, kde-format
-msgid "L*"
-msgstr "एल*"
-
-#: pigment/KoBasicHistogramProducers.cpp:492
-#, fuzzy, kde-format
-#| msgid "Generic RGB Histogram"
-msgid "Generic L*a*b* Histogram"
-msgstr "जेनेरिक आरजीबी हिस्टोग्राम"
-
-#: pigment/KoColorModelStandardIds.cpp:12
-#, kde-format
-msgid "RGB"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:13
-#, kde-format
-msgid "XYZ"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:14
-#, kde-format
-msgid "L*a*b*"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:15
-#, kde-format
-msgid "CMYK"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:16
-#, fuzzy, kde-format
-#| msgctxt "color"
-#| msgid "Gray"
-msgid "Grayscale"
-msgstr "खैरोी रङ"
-
-#: pigment/KoColorModelStandardIds.cpp:17
-#, kde-format
-msgid "Grayscale (without transparency)"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:18
-#, kde-format
-msgid "YCbCr"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:20
-#, kde-format
-msgid "8 Bits"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:21
-#, kde-format
-msgid "16 Bits"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:22
-#, kde-format
-msgid "16 Bits Float"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:23
-#, kde-format
-msgid "32 Bits Float"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:24
-#, kde-format
-msgid "64 Bits Float"
-msgstr ""
-
-#: pigment/KoCompositeOp.cpp:23 pigment/KoCompositeOpRegistry.cpp:24
-#, fuzzy, kde-format
-#| msgid "Autoinclude"
-msgid "Arithmetic"
-msgstr "स्वत: समावेश गर्नुहोस्"
-
-#: pigment/KoCompositeOp.cpp:27 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Negative"
-msgstr ""
-
-#: pigment/KoCompositeOp.cpp:39 pigment/KoCompositeOpRegistry.cpp:25
-#, fuzzy, kde-format
-#| msgid "Hue"
-msgid "HSY"
-msgstr "ह्यु"
-
-#: pigment/KoCompositeOp.cpp:43 pigment/KoCompositeOpRegistry.cpp:26
-#, fuzzy, kde-format
-#| msgid "Hue"
-msgid "HSI"
-msgstr "ह्यु"
-
-#: pigment/KoCompositeOp.cpp:47 pigment/KoCompositeOpRegistry.cpp:26
-#, fuzzy, kde-format
-#| msgid "Hue"
-msgid "HSL"
-msgstr "ह्यु"
-
-#: pigment/KoCompositeOp.cpp:51 pigment/KoCompositeOpRegistry.cpp:26
-#, fuzzy, kde-format
-#| msgid "Hue"
-msgid "HSV"
-msgstr "ह्यु"
-
-#: pigment/KoCompositeOp.cpp:55 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Mix"
-msgstr ""
-
-#: pigment/KoCompositeOpRegistry.cpp:32
-#, fuzzy, kde-format
-#| msgid "Subtract"
-msgid "Inverse Subtract"
-msgstr "घटाउनुहोस्"
-
-#: pigment/KoCompositeOpRegistry.cpp:34
-#, fuzzy, kde-format
-#| msgctxt "color"
-#| msgid "Brown"
-msgid "Burn"
-msgstr "खैरो"
-
-#: pigment/KoCompositeOpRegistry.cpp:55
-#, fuzzy, kde-format
-#| msgid "Subtract"
-msgid "Additive Subtractive"
-msgstr "घटाउनुहोस्"
-
-#: pigment/KoCompositeOpRegistry.cpp:64
-#, fuzzy, kde-format
-#| msgid "Alpha mask"
-msgid "Alpha Darken"
-msgstr "अल्फा मास्क"
-
-#: pigment/KoCompositeOpRegistry.cpp:72
-#, kde-format
-msgid "Bumpmap"
-msgstr ""
-
-#: pigment/KoCompositeOpRegistry.cpp:73
-#, fuzzy, kde-format
-#| msgid "Combine paths"
-msgid "Combine Normal Map"
-msgstr "मार्ग संयोजन गर्नुहोस्।"
-
-#: pigment/resources/KoStopGradient.cpp:417
-#, kde-format
-msgid "SVG Gradient"
-msgstr ""
-
-#: rdf/InsertSemanticObjectReferenceAction.cpp:40
-#, fuzzy, kde-format
-#| msgid "Select the index you want to reference"
-msgid "Select the object you want to reference"
-msgstr "तपाईँले सन्दर्भका लागि चाहानुभएको अनुक्रमाणिका चयन गर्नुहोस् "
-
-#: rdf/KoDocumentRdf.cpp:594
-#, fuzzy, kde-format
-#| msgid "Text Reference"
-msgid "Reference"
-msgstr "पाठ सन्दर्भ"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:238
-#, kde-format
-msgid "Set For All Existing"
-msgstr ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:300
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
-msgid_plural ""
-"<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
-msgstr[0] ""
-msgstr[1] ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:303
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "Discard invalid statements?"
-msgstr ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:342
-#, fuzzy, kde-format
-#| msgid "Red"
-msgid "Rdf"
-msgstr "रातो"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: rdf/KoDocumentRdfEditWidget.ui:21
-#, fuzzy, kde-format
-#| msgid "Title"
-msgid "Triples"
-msgstr "शीर्षक"
-
-#. i18n: ectx: property (text), widget (QPushButton, newStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, newTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, newNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:39 rdf/KoDocumentRdfEditWidget.ui:84
-#: rdf/KoSemanticStylesheetsEditor.ui:77
-#, fuzzy, kde-format
-#| msgid "New"
-msgid "new"
-msgstr "नयाँ"
-
-#. i18n: ectx: property (text), widget (QPushButton, copyTripleButton)
-#: rdf/KoDocumentRdfEditWidget.ui:46
-#, fuzzy, kde-format
-#| msgid "Company"
-msgid "copy"
-msgstr "कम्पनी"
-
-#. i18n: ectx: property (text), widget (QPushButton, deleteStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, deleteTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, deleteNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:53 rdf/KoDocumentRdfEditWidget.ui:91
-#: rdf/KoSemanticStylesheetsEditor.ui:84
-#, fuzzy, kde-format
-#| msgid "Delete"
-msgid "delete"
-msgstr " मेट्नुहोस्"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: rdf/KoDocumentRdfEditWidget.ui:76
-#, fuzzy, kde-format
-#| msgid "Replace"
-msgid "Namespaces"
-msgstr "प्रतिस्थापन"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:123
-#, fuzzy, kde-format
-#| msgid "Pre&fix text:"
-msgid "Prefix"
-msgstr "उपसर्ग पाठ:"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:128
-#, fuzzy, kde-format
-#| msgid "Replace"
-msgid "Namespace"
-msgstr "प्रतिस्थापन"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: rdf/KoDocumentRdfEditWidget.ui:137
-#, kde-format
-msgid "Semantic"
-msgstr ""
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: rdf/KoDocumentRdfEditWidget.ui:156
-#, kde-format
-msgid "SPARQL"
-msgstr ""
-
-#. i18n: ectx: property (plainText), widget (QTextEdit, m_sparqlQuery)
-#: rdf/KoDocumentRdfEditWidget.ui:172
-#, kde-format
-msgid ""
-"\n"
-"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-"pkg#>\n"
-"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-"\n"
-"            select ?s ?p ?o\n"
-"            where { ?s ?p ?o }"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QPushButton, m_sparqlExecute)
-#: rdf/KoDocumentRdfEditWidget.ui:181
-#, fuzzy, kde-format
-#| msgid "US Executive"
-msgid "Execute"
-msgstr "US कार्यकारिणी"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_5)
-#: rdf/KoDocumentRdfEditWidget.ui:211
-#, fuzzy, kde-format
-#| msgid "St&yle"
-msgid "Stylesheets"
-msgstr "शैली"
-
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: rdf/KoDocumentRdfEditWidget.ui:217
-#, kde-format
-msgid ""
-"Set the default stylesheet for Semantic objects in this document. New RDF "
-"objects will use this stylesheet automatically. The buttons allow you to set "
-"the stylesheet for all existing semantic objects to the new default "
-"stylesheet as well."
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:101
-#, fuzzy, kde-format
-#| msgid "Apply Style %1"
-msgid "Apply Stylesheet"
-msgstr "शैली %1 लागू गर्नुहोस्"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:103
-#: rdf/KoSemanticStylesheetsEditor.cpp:101
-#, kde-format
-msgid "System"
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:110
-#: rdf/KoSemanticStylesheetsEditor.cpp:116
-#, fuzzy, kde-format
-#| msgid "Insert"
-msgid "User"
-msgstr "घुसाउनुहोस्"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:121
-#, kde-format
-msgid "Reapply Current"
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:124
-#, kde-format
-msgid "Disassociate"
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:143
-#, fuzzy, kde-format
-#| msgid "Add..."
-msgid "Edit %1"
-msgstr "थप्नुहोस्..."
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: rdf/KoSemanticStylesheetsEditor.ui:17
-#, fuzzy, kde-format
-#| msgid "St&yle"
-msgid "Stylesheet Definition"
-msgstr "शैली"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: rdf/KoSemanticStylesheetsEditor.ui:29
-#, fuzzy, kde-format
-#| msgid "Variable Name"
-msgid "Variables Available"
-msgstr "चल नाम"
-
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: rdf/KoSemanticStylesheetsEditor.ui:62
-#, fuzzy, kde-format
-#| msgid "Description:"
-msgid "Description"
-msgstr "वर्णन:"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, stylesheets)
-#: rdf/KoSemanticStylesheetsEditor.ui:107
-#, fuzzy, kde-format
-#| msgid "St&yle"
-msgid "Stylesheet Name"
-msgstr "शैली"
-
-#: rdf/KoSopranoTableModel.cpp:71
-#, kde-format
-msgid "Empty"
-msgstr ""
-
-#: rdf/KoSopranoTableModel.cpp:73 rdf/KoSopranoTableModelDelegate.cpp:28
-#, kde-format
-msgid "URI"
-msgstr ""
-
-#: rdf/KoSopranoTableModel.cpp:75 rdf/KoSopranoTableModelDelegate.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "color"
-#| msgid "LightCoral"
-msgid "Literal"
-msgstr "हल्का मूँगी"
-
-#: rdf/KoSopranoTableModel.cpp:77 rdf/KoSopranoTableModelDelegate.cpp:30
-#, kde-format
-msgid "Blank"
-msgstr "खाली"
-
-#: rdf/KoSopranoTableModel.cpp:119
-#, fuzzy, kde-format
-#| msgid "Size:"
-msgid "Valid"
-msgstr "साइज:"
-
-#: rdf/KoSopranoTableModel.cpp:121
-#, kde-format
-msgid "Subject"
-msgstr "विषय"
-
-#: rdf/KoSopranoTableModel.cpp:123
-#, fuzzy, kde-format
-#| msgid "Picture"
-msgid "Predicate"
-msgstr "तस्वीर"
-
-#: rdf/KoSopranoTableModel.cpp:125
-#, kde-format
-msgid "Object"
-msgstr "वस्तु"
-
-#: rdf/KoSopranoTableModel.cpp:127
-#, fuzzy, kde-format
-#| msgid "Type"
-msgid "Obj Type"
-msgstr "प्रकार"
-
-#: rdf/KoSopranoTableModel.cpp:129
-#, fuzzy, kde-format
-#| msgid "Data"
-msgid "DataType"
-msgstr "मिति"
-
-#: rdf/KoSopranoTableModel.cpp:131
-#, kde-format
-msgid "Stored In"
-msgstr ""
-
 #: store/KoEncryptedStore.cpp:383
 #, kde-format
 msgid ""
@@ -4043,17 +2954,17 @@ msgstr ""
 "देखिएको फाइल लेख्न सकिँदैन।उक्त कागजात पढ्न अयोग्य रहनेछ । कृपया तपाईँको कार्य हराउनबाट "
 "रोक्न फेरि प्रयास गर्नुहोस् र कागजात बचत गर्नुहोस् ।"
 
-#: store/KoEncryptedStore.cpp:737
+#: store/KoEncryptedStore.cpp:738
 #, kde-format
 msgid "Please enter the password to open this file."
 msgstr "कृपया, यो फइल खोल्नका लागि पासवर्ड प्रविष्ट गर्नुहोस् ।"
 
-#: store/KoEncryptedStore.cpp:943
+#: store/KoEncryptedStore.cpp:944
 #, kde-format
 msgid "Please enter the password to encrypt the document with."
 msgstr "कृपया कागजातसहित गुप्तिकरण गर्न पासवर्ड प्रविष्ट गर्नुहोस् ।"
 
-#: store/KoEncryptedStore.cpp:958
+#: store/KoEncryptedStore.cpp:959
 #, kde-format
 msgid "Do you want to save the password?"
 msgstr "तपाईँ पासवर्ड बचत गर्न  हटाउन चाहनुहुन्छ ?"
@@ -4095,12 +3006,13 @@ msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "फाइल प्रकार परिवर्तन गर्नुहोस्।"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:263
-#, kde-format
+#: text/commands/DeleteCommand.cpp:56
+#, fuzzy
+#| msgid "Delete"
+msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr " मेट्नुहोस्"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:318
 #: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
 #: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
@@ -4109,13 +3021,6 @@ msgstr " मेट्नुहोस्"
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "पाठ"
-
-#: text/commands/DeleteCommand.cpp:56
-#, fuzzy
-#| msgid "Delete"
-msgctxt "(qtundo-format)"
-msgid "Delete"
-msgstr " मेट्नुहोस्"
 
 #: text/commands/DeleteTableColumnCommand.cpp:23
 #, fuzzy
@@ -4225,14 +3130,14 @@ msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr ""
 
-#: text/commands/TextPasteCommand.cpp:53
+#: text/commands/TextPasteCommand.cpp:38
 #, fuzzy
 #| msgid "Offset:"
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "अफसेट:"
 
-#: text/commands/TextPasteCommand.cpp:55
+#: text/commands/TextPasteCommand.cpp:40
 #, fuzzy
 #| msgid "Date"
 msgctxt "(qtundo-format)"
@@ -4295,7 +3200,7 @@ msgstr[1] ""
 msgid "Replace %1 with %2?"
 msgstr "%1...सँग १/२...प्रतिस्थापन गर्नुहोस्"
 
-#: text/KoSectionModel.cpp:87
+#: text/KoSectionModel.cpp:88
 #, fuzzy, kde-format
 #| msgid "Current Section"
 msgctxt "new numbered section name"
@@ -4320,117 +3225,117 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "दोहोरो"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1482
-#: text/KoTextEditor.cpp:1484
+#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
+#: text/KoTextEditor.cpp:1485
 #, fuzzy
 #| msgid "Set Paragraph Style"
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "अनुच्छेद शैली सेट गर्नुहोस्"
 
-#: text/KoTextEditor.cpp:476
+#: text/KoTextEditor.cpp:477
 #, fuzzy
 #| msgid "Add Bookmark"
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "पुस्तकचिनो थप्नुहोस्"
 
-#: text/KoTextEditor.cpp:491
+#: text/KoTextEditor.cpp:492
 #, fuzzy
 #| msgid "Position"
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "स्थिति"
 
-#: text/KoTextEditor.cpp:515
+#: text/KoTextEditor.cpp:516
 #, fuzzy
 #| msgid "Insert Index"
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "अनुक्रमणिका  घुसाउनुहोस्"
 
-#: text/KoTextEditor.cpp:541
+#: text/KoTextEditor.cpp:542
 #, fuzzy
 #| msgid "Insert page"
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "पृष्ठ घुसाउनुहोस्"
 
-#: text/KoTextEditor.cpp:605
+#: text/KoTextEditor.cpp:606
 #, fuzzy
 #| msgid "Insert Break"
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "विच्छेदन घुसाउनुहोस्"
 
-#: text/KoTextEditor.cpp:913 text/KoTextEditor.cpp:915
-#: text/KoTextEditor.cpp:930
+#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
+#: text/KoTextEditor.cpp:931
 #, fuzzy
 #| msgid "Insert page"
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "पृष्ठ घुसाउनुहोस्"
 
-#: text/KoTextEditor.cpp:1070
+#: text/KoTextEditor.cpp:1071
 #, fuzzy
 #| msgid "Merge points"
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "बिन्दुहरु गाभ्नुहोस्"
 
-#: text/KoTextEditor.cpp:1087
+#: text/KoTextEditor.cpp:1088
 #, fuzzy
 #| msgid "Vertical"
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "ठाडो"
 
-#: text/KoTextEditor.cpp:1113
+#: text/KoTextEditor.cpp:1114
 #, fuzzy
 #| msgid "Custom Line Width"
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "अनुकूल रेखा चौडा"
 
-#: text/KoTextEditor.cpp:1129
+#: text/KoTextEditor.cpp:1130
 #, fuzzy
 #| msgid "Change Text Format"
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "पाठ ढाँचा परिवर्तन गर्नुहोस्"
 
-#: text/KoTextEditor.cpp:1178 text/KoTextEditor.cpp:1180
-#: text/KoTextEditor.cpp:1198
+#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
+#: text/KoTextEditor.cpp:1199
 #, fuzzy
 #| msgid "Include in table of contents"
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "विषयसूचीमा समावेश गर्नुहोस्"
 
-#: text/KoTextEditor.cpp:1237
+#: text/KoTextEditor.cpp:1238
 #, fuzzy
 #| msgid "Include in table of contents"
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "विषयसूचीमा समावेश गर्नुहोस्"
 
-#: text/KoTextEditor.cpp:1254 text/KoTextEditor.cpp:1256
-#: text/KoTextEditor.cpp:1275
+#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
+#: text/KoTextEditor.cpp:1276
 #, fuzzy
 #| msgid "Insert Break"
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "विच्छेदन घुसाउनुहोस्"
 
-#: text/KoTextEditor.cpp:1312 text/KoTextEditor.cpp:1314
+#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
 #, fuzzy
 #| msgid "Position"
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "स्थिति"
 
-#: text/KoTextEditor.cpp:1341 text/KoTextEditor.cpp:1343
-#: text/KoTextEditor.cpp:1381
+#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
+#: text/KoTextEditor.cpp:1382
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr ""
@@ -4561,18 +3466,18 @@ msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "ढाँचा"
 
-#: widgets/KoColorPopupAction.cpp:82
+#: widgets/KoColorPopupAction.cpp:81
 #, kde-format
 msgid "Opacity"
 msgstr "अस्पष्टता"
 
-#: widgets/KoColorSetWidget.cpp:150
+#: widgets/KoColorSetWidget.cpp:149
 #, fuzzy, kde-format
 #| msgid "Recent file:"
 msgid "Recent:"
 msgstr "हालको फाइल:"
 
-#: widgets/KoColorSetWidget.cpp:163
+#: widgets/KoColorSetWidget.cpp:161
 #, fuzzy, kde-format
 #| msgid "More Colors..."
 msgid "Add / Remove Colors..."
@@ -4691,7 +3596,7 @@ msgid "Generic"
 msgstr "साधारण"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:498
+#: widgets/KoModeBox.cpp:517
 #, kde-format
 msgid "Text"
 msgstr "पाठ"
@@ -4912,8 +3817,8 @@ msgid "Lock Docker"
 msgstr "डकर्स"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbEncrypt)
-#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:217
-#: widgets/KoDocumentInfoDlg.cpp:312
+#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:216
+#: widgets/KoDocumentInfoDlg.cpp:311
 #, kde-format
 msgid "&Encrypt"
 msgstr "गुप्तिकरण गर्नुहोस्"
@@ -5001,77 +3906,77 @@ msgstr "रिसेट गर्नुहोस्"
 msgid "Language:"
 msgstr "भाषा"
 
-#: widgets/KoDocumentInfoDlg.cpp:98 widgets/KoDocumentInfoDlg.cpp:99
+#: widgets/KoDocumentInfoDlg.cpp:97 widgets/KoDocumentInfoDlg.cpp:98
 #, kde-format
 msgid "General"
 msgstr "साधारण"
 
-#: widgets/KoDocumentInfoDlg.cpp:122
+#: widgets/KoDocumentInfoDlg.cpp:121
 #, fuzzy, kde-format
 #| msgid "Paste Text"
 msgid "Last saved by"
 msgstr "पाठ टाँस्नुहोस्"
 
-#: widgets/KoDocumentInfoDlg.cpp:171
+#: widgets/KoDocumentInfoDlg.cpp:170
 #, fuzzy, kde-format
 #| msgid "Use ';' (Example: Office;KDE;KOffice)"
 msgid "Use ';' (Example: Office;KDE;Calligra)"
 msgstr "';' प्रयोग गर्नुहोस् (जस्तै: अफिस;केडिइ;केअफिस)"
 
-#: widgets/KoDocumentInfoDlg.cpp:201 widgets/KoDocumentInfoDlg.cpp:297
+#: widgets/KoDocumentInfoDlg.cpp:200 widgets/KoDocumentInfoDlg.cpp:296
 #, kde-format
 msgid "This document will be decrypted"
 msgstr "यो कागजात गुप्तलिखित हुनेछ ।छ।ैछ"
 
-#: widgets/KoDocumentInfoDlg.cpp:203 widgets/KoDocumentInfoDlg.cpp:299
+#: widgets/KoDocumentInfoDlg.cpp:202 widgets/KoDocumentInfoDlg.cpp:298
 #, kde-format
 msgid "Do not decrypt"
 msgstr "गुप्तलेखन नउल्टाउनुहोस्नुहोस्।"
 
-#: widgets/KoDocumentInfoDlg.cpp:205 widgets/KoDocumentInfoDlg.cpp:301
+#: widgets/KoDocumentInfoDlg.cpp:204 widgets/KoDocumentInfoDlg.cpp:300
 #, kde-format
 msgid "This document is encrypted"
 msgstr "यो कागजात गुप्तिकरण गरिएको छ।"
 
-#: widgets/KoDocumentInfoDlg.cpp:207 widgets/KoDocumentInfoDlg.cpp:303
+#: widgets/KoDocumentInfoDlg.cpp:206 widgets/KoDocumentInfoDlg.cpp:302
 #, kde-format
 msgid "D&ecrypt"
 msgstr "गुप्तलेखन उल्टाउनुहोस्डट"
 
-#: widgets/KoDocumentInfoDlg.cpp:211 widgets/KoDocumentInfoDlg.cpp:306
+#: widgets/KoDocumentInfoDlg.cpp:210 widgets/KoDocumentInfoDlg.cpp:305
 #, kde-format
 msgid "This document will be encrypted."
 msgstr "यो कागजात गुप्तिकरण गरिने छ। "
 
-#: widgets/KoDocumentInfoDlg.cpp:213 widgets/KoDocumentInfoDlg.cpp:308
+#: widgets/KoDocumentInfoDlg.cpp:212 widgets/KoDocumentInfoDlg.cpp:307
 #, kde-format
 msgid "Do not encrypt"
 msgstr "गुप्तिकरण नगर्नुहोस्।"
 
-#: widgets/KoDocumentInfoDlg.cpp:215 widgets/KoDocumentInfoDlg.cpp:310
+#: widgets/KoDocumentInfoDlg.cpp:214 widgets/KoDocumentInfoDlg.cpp:309
 #, kde-format
 msgid "This document is not encrypted"
 msgstr "यो कागजात गुप्तिकरण गरिएको छैन।"
 
-#: widgets/KoDocumentInfoDlg.cpp:221
+#: widgets/KoDocumentInfoDlg.cpp:220
 #, fuzzy, kde-format
 #| msgid "This document is not encrypted"
 msgid "This document does not support encryption"
 msgstr "यो कागजात गुप्तिकरण गरिएको छैन।"
 
-#: widgets/KoDocumentInfoDlg.cpp:231
+#: widgets/KoDocumentInfoDlg.cpp:230
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Not set"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:274 widgets/KoDocumentInfoDlg.cpp:280
+#: widgets/KoDocumentInfoDlg.cpp:273 widgets/KoDocumentInfoDlg.cpp:279
 #, kde-format
 msgctxt "list separator"
 msgid ", "
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:333
+#: widgets/KoDocumentInfoDlg.cpp:332
 #, kde-format
 msgid ""
 "<qt>Decrypting the document will remove the password protection from it."
@@ -5080,17 +3985,17 @@ msgstr ""
 "<qt>कागजातलाई गुप्तिकरणबाटणबाट हटाउँदा यसबाट पासवर्ड सुरक्षा हटाउँछ ।<p>तपाईँ अझै "
 "फाइललाई गुप्तिकरणबाट हटाउन चाहानुहुन्छ ?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:335
+#: widgets/KoDocumentInfoDlg.cpp:334
 #, kde-format
 msgid "Confirm Decrypt"
 msgstr "गुप्तलेखनिकरण यकीन गर्नुहोस्।"
 
-#: widgets/KoDocumentInfoDlg.cpp:336
+#: widgets/KoDocumentInfoDlg.cpp:335
 #, kde-format
 msgid "Decrypt"
 msgstr "गुप्तलेखन उल्टाउनुहोस्"
 
-#: widgets/KoDocumentInfoDlg.cpp:345
+#: widgets/KoDocumentInfoDlg.cpp:344
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -5098,13 +4003,13 @@ msgid ""
 msgstr ""
 "<qt>तपाईँको कागजात स्वत बचत हुँदैन,<p>गुप्तलेखन पूर्ण गर्न कृपया कागजात बचत गर्नुहोस् </qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:347 widgets/KoDocumentInfoDlg.cpp:354
-#: widgets/KoDocumentInfoDlg.cpp:389 widgets/KoDocumentInfoDlg.cpp:397
+#: widgets/KoDocumentInfoDlg.cpp:346 widgets/KoDocumentInfoDlg.cpp:353
+#: widgets/KoDocumentInfoDlg.cpp:388 widgets/KoDocumentInfoDlg.cpp:396
 #, kde-format
 msgid "Save Document"
 msgstr "कागजात बचत गर्नुहोस्।"
 
-#: widgets/KoDocumentInfoDlg.cpp:352
+#: widgets/KoDocumentInfoDlg.cpp:351
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt>The document has been changed since it was opened. To complete the "
@@ -5117,7 +4022,7 @@ msgstr ""
 "<qt>यो खोले देखि कागजात परिवर्तन भएको छ । गुप्तलेखन पुर्ण गर्न कागजात बचत गर्न आवश्यक "
 "हुन्छ ।<p>तपाईँ अहिले कागजात बचत गर्न चाहानुहुनछ ?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:371
+#: widgets/KoDocumentInfoDlg.cpp:370
 #, kde-format
 msgid ""
 "<qt>The document is currently saved as %1. The document needs to be changed "
@@ -5128,17 +4033,17 @@ msgstr ""
 "गुप्तिकरण हुनका लागि.<pकागजात परिवर्तित हुन आवश्यक छ ।तपाईँ फाइल ओएएसआइएस खुल्ला "
 "कागजातमा परिवर्तन गर्न चाहानुहुन्छ ?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:374
+#: widgets/KoDocumentInfoDlg.cpp:373
 #, kde-format
 msgid "Change Filetype"
 msgstr "फाइल प्रकार परिवर्तन गर्नुहोस्।"
 
-#: widgets/KoDocumentInfoDlg.cpp:375
+#: widgets/KoDocumentInfoDlg.cpp:374
 #, kde-format
 msgid "Change"
 msgstr "परिवर्तन गर्नुहोस्।"
 
-#: widgets/KoDocumentInfoDlg.cpp:387
+#: widgets/KoDocumentInfoDlg.cpp:386
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -5147,7 +4052,7 @@ msgstr ""
 "<qt>तपाईँको कागजात स्वत बचत हुँदैन ।<p>गुप्तिकरण पूर्ण गर्न कृपया   कागजात बचत गर्नु।स् ।</"
 "qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:395
+#: widgets/KoDocumentInfoDlg.cpp:394
 #, kde-format
 msgid ""
 "<qt>The document has been changed since it was opened. To complete the "
@@ -5185,77 +4090,77 @@ msgstr "फिकाहरियो"
 msgid "Save palette"
 msgstr "फिकाहरियो"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Add Color To Palette"
 msgstr ""
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, fuzzy, kde-format
 #| msgid "Bookmark name:"
 msgid "Color name:"
 msgstr "पुस्तकचिनो नाम:"
 
-#: widgets/KoEditColorSetDialog.cpp:174
+#: widgets/KoEditColorSetDialog.cpp:173
 #, kde-format
 msgid "Gimp Color Palette (*.gpl)"
 msgstr ""
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, fuzzy, kde-format
 #| msgid "Do you want to save the password?"
 msgid "Cannot write to palette file %1. Maybe it is read-only. "
 msgstr "तपाईँ पासवर्ड बचत गर्न  हटाउन चाहनुहुन्छ ?"
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, fuzzy, kde-format
 #| msgctxt "color"
 #| msgid "PaleGreen"
 msgid "Palette"
 msgstr "फिकाहरियो"
 
-#: widgets/KoEditColorSetDialog.cpp:201
+#: widgets/KoEditColorSetDialog.cpp:200
 #, fuzzy, kde-format
 #| msgid "Remove Word"
 msgid "Add/Remove Colors"
 msgstr "शब्द हटाउनुहोस्"
 
-#: widgets/KoFillConfigWidget.cpp:147
+#: widgets/KoFillConfigWidget.cpp:146
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "कुनै पनि होइन"
 
-#: widgets/KoFillConfigWidget.cpp:155
+#: widgets/KoFillConfigWidget.cpp:154
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:163
+#: widgets/KoFillConfigWidget.cpp:162
 #, kde-format
 msgid "Gradient"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:171
+#: widgets/KoFillConfigWidget.cpp:170
 #, kde-format
 msgid "Pattern"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:185
+#: widgets/KoFillConfigWidget.cpp:184
 #, fuzzy, kde-format
 #| msgid "Change First Line Indent"
 msgid "Change the filling color"
 msgstr "पहिलो रेखा इन्डेन्ट परिवर्तन गर्नुहोस्"
 
-#: widgets/KoFillConfigWidget.cpp:196
+#: widgets/KoFillConfigWidget.cpp:194
 #, fuzzy, kde-format
 #| msgid "Change First Line Indent"
 msgid "Change the filling gradient"
 msgstr "पहिलो रेखा इन्डेन्ट परिवर्तन गर्नुहोस्"
 
-#: widgets/KoFillConfigWidget.cpp:203
+#: widgets/KoFillConfigWidget.cpp:200
 #, fuzzy, kde-format
 #| msgid "Change First Line Indent"
 msgid "Change the filling pattern"
@@ -5335,31 +4240,31 @@ msgstr ""
 msgid "&Add to Predefined Gradients"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:501
+#: widgets/KoModeBox.cpp:520
 #, fuzzy, kde-format
 #| msgid "Text"
 msgid "Icon and Text"
 msgstr "पाठ"
 
-#: widgets/KoModeBox.cpp:502
+#: widgets/KoModeBox.cpp:521
 #, kde-format
 msgid "Icon only"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:505
+#: widgets/KoModeBox.cpp:524
 #, fuzzy, kde-format
 #| msgid "Single"
 msgid "Sidebar side"
 msgstr "एकल"
 
-#: widgets/KoModeBox.cpp:514
+#: widgets/KoModeBox.cpp:533
 #, fuzzy, kde-format
 #| msgctxt "color"
 #| msgid "Linen"
 msgid "Left side"
 msgstr "लिनेन"
 
-#: widgets/KoModeBox.cpp:515
+#: widgets/KoModeBox.cpp:534
 #, fuzzy, kde-format
 #| msgid "Lighten"
 msgid "Right side"
@@ -5534,73 +4439,26 @@ msgstr "सीमान्त"
 msgid "Bottom Margin:"
 msgstr "सीमान्त"
 
-#: widgets/KoResourceItemChooser.cpp:138
+#: widgets/KoResourceItemChooser.cpp:65
 #, fuzzy, kde-format
 #| msgid "Import Document"
 msgctxt "@info:tooltip"
 msgid "Import resource"
 msgstr "कागजात आयात गर्नुहोस्।"
 
-#: widgets/KoResourceItemChooser.cpp:145
+#: widgets/KoResourceItemChooser.cpp:70
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgctxt "@info:tooltip"
 msgid "Delete resource"
 msgstr " मेट्नुहोस्"
 
-#: widgets/KoResourceItemChooser.cpp:191
+#: widgets/KoResourceItemChooser.cpp:100
 #, fuzzy, kde-format
 #| msgid "Choose Filter"
 msgctxt "@title:window"
 msgid "Choose File to Add"
 msgstr "फिल्टर रोज्नुहोस्"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:105
-#: widgets/KoTagToolButton.cpp:52
-#, fuzzy, kde-format
-#| msgid "Set Paragraph Style"
-msgid "New tag"
-msgstr "अनुच्छेद शैली सेट गर्नुहोस्"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:140
-#, fuzzy, kde-format
-#| msgid "Align Auto"
-msgid "Assign to tag"
-msgstr "स्वत: पङ्क्तिबद्ध गर्नुहोस्"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:149
-#, fuzzy, kde-format
-#| msgid "Remove point"
-msgid "Remove from this tag"
-msgstr "बिन्दु हटाउनुहोस्"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:159
-#, fuzzy, kde-format
-#| msgid "Remove Comment"
-msgid "Remove from other tag"
-msgstr "टिप्पणी हटाउनुहोस्"
-
-#: widgets/KoResourceModel.cpp:69
-#, kde-format
-msgid "Tags"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:131
-#, kde-format
-msgid "Unable to undelete tag"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:132
-#, kde-format
-msgid ""
-"<qt>The tag you are trying to undelete already exists in tag list.<br>Please "
-"enter a new, unique name for it.</qt>"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:140
-#, kde-format
-msgid "Tag was not undeleted."
-msgstr ""
 
 #: widgets/KoRuler.cpp:1174
 #, fuzzy, kde-format
@@ -5704,84 +4562,6 @@ msgstr ""
 #, kde-format
 msgid "Change the color of the line/border"
 msgstr ""
-
-#: widgets/KoTagChooserWidget.cpp:42
-#, fuzzy, kde-format
-#| msgid "Tab"
-msgid "Tag"
-msgstr "ट्याब"
-
-#: widgets/KoTagFilterWidget.cpp:39
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Filter results cannot be saved for the <interface>All Presets</"
-"interface> view.<br>In this view, pressing <interface>Enter</interface> or "
-"clearing the filter box will restore all items.<br>Create and/or switch to a "
-"different tag if you want to save filtered resources into named sets.</qt>"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:52
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Pressing <interface>Enter</interface> or clicking the "
-"<interface>Save</interface> button will save the changes.</qt>"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:65
-#, kde-format
-msgid "Enter resource filters here"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:76
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Save the currently filtered set as the new members of the current tag.</"
-"qt>"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:45
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "<qt>Show the tag box options.</qt>"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:60
-#, fuzzy, kde-format
-#| msgid "Move page"
-msgid "Rename tag"
-msgstr "पृष्ठ सार्नुहोस्"
-
-#: widgets/KoTagToolButton.cpp:70
-#, fuzzy, kde-format
-#| msgid "Delete page"
-msgid "Delete this tag"
-msgstr "पृष्ठठ मेट्नुहोस्"
-
-#: widgets/KoTagToolButton.cpp:86
-#, kde-format
-msgid "Clear undelete list"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:114
-#, fuzzy, kde-format
-#| msgid "Delete"
-msgid "Undelete"
-msgstr " मेट्नुहोस्"
 
 #: widgets/KoToolBox.cpp:308
 #, fuzzy, kde-format
@@ -5906,12 +4686,17 @@ msgstr "सङ्कलन"
 msgid "Zoom to All"
 msgstr "जुम उपकरण"
 
-#: widgetutils/KoFileDialog.cpp:394
+#: widgets/resources/KoStopGradient.cpp:331
+#, kde-format
+msgid "SVG Gradient"
+msgstr ""
+
+#: widgetutils/KoFileDialog.cpp:396
 #, kde-format
 msgid "All files"
 msgstr ""
 
-#: widgetutils/KoFileDialog.cpp:397
+#: widgetutils/KoFileDialog.cpp:399
 #, kde-format
 msgid "All supported formats"
 msgstr ""
@@ -5922,6 +4707,622 @@ msgstr ""
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
 msgstr "%1%"
+
+#, fuzzy
+#~| msgid "Not able to write '%1'. Partition full?"
+#~ msgid "Not able to write RDF metadata. Partition full?"
+#~ msgstr "'%1' लेख्न सकिएन । विभाजन पूरा छ ?"
+
+#~ msgid "Clear"
+#~ msgstr "सफा"
+
+#~ msgid "Subtract"
+#~ msgstr "घटाउनुहोस्"
+
+#~ msgid "Alpha mask"
+#~ msgstr "अल्फा मास्क"
+
+#~ msgid "Alpha"
+#~ msgstr "अल्फा"
+
+#, fuzzy
+#~| msgid "L*a*b* (16-bit integer/channel)"
+#~ msgid "L*a*b* (16-bit integer/channel, unmanaged)"
+#~ msgstr "एल*ए*बी* (१६-बीट इन्टिजर/च्यानल)"
+
+#~ msgid "Lightness"
+#~ msgstr "हल्कापन"
+
+#~ msgid "a*"
+#~ msgstr "ए*"
+
+#~ msgid "b*"
+#~ msgstr "बी*"
+
+#, fuzzy
+#~| msgid "RGB 16-bit integer/channel)"
+#~ msgid "RGB (16-bit integer/channel, unmanaged)"
+#~ msgstr "आरजीबी १६-बीट इन्टिजर/च्यानल)"
+
+#, fuzzy
+#~| msgid "RGB 8-bit integer/channel)"
+#~ msgid "RGB (8-bit integer/channel, unmanaged)"
+#~ msgstr "आरजीबी ८-बीट इन्टिजर/च्यानल)"
+
+#~ msgid "Blue"
+#~ msgstr "नीलो"
+
+#~ msgid "Green"
+#~ msgstr "हरियो"
+
+#~ msgid "Red"
+#~ msgstr "रातो"
+
+#, fuzzy
+#~| msgid "Alpha mask"
+#~ msgid "Alpha darken"
+#~ msgstr "अल्फा मास्क"
+
+#~ msgid "Erase"
+#~ msgstr "मेट्नुहोस्"
+
+#, fuzzy
+#~| msgid "Created:"
+#~ msgid "Greater"
+#~ msgstr "सिर्जना गरिएको:"
+
+#~ msgid "Normal"
+#~ msgstr "सामान्य"
+
+#, fuzzy
+#~| msgctxt "color"
+#~| msgid "OliveDrab"
+#~ msgid "Overlay"
+#~ msgstr "ओलिभड्रयाब"
+
+#, fuzzy
+#~| msgid "Mail Merge"
+#~ msgid "Grain Merge"
+#~ msgstr "पत्र विस्तार"
+
+#, fuzzy
+#~| msgid "Height:"
+#~ msgid "Hard Mix"
+#~ msgstr "उचाइ:"
+
+#, fuzzy
+#~| msgid "Geometry"
+#~ msgid "Geometric Mean"
+#~ msgstr "ज्यामिति"
+
+#, fuzzy
+#~| msgid "Variable"
+#~ msgid "Parallel"
+#~ msgstr "चल"
+
+#~ msgid "Screen"
+#~ msgstr "पर्दा"
+
+#, fuzzy
+#~| msgid "Color Chooser"
+#~ msgid "Color Dodge"
+#~ msgstr "रङ चयनकर्ता "
+
+#, fuzzy
+#~| msgid "Change Borders"
+#~ msgid "Linear Dodge"
+#~ msgstr "किनारा परिवर्तन गर्नुहोस्"
+
+#~ msgid "Lighten"
+#~ msgstr "हल्काो"
+
+#, fuzzy
+#~| msgid "Height:"
+#~ msgid "Hard Light"
+#~ msgstr "उचाइ:"
+
+#, fuzzy
+#~| msgid "String:"
+#~ msgid "Soft Light (SVG)"
+#~ msgstr "स्ट्रिङ:"
+
+#, fuzzy
+#~| msgid "String:"
+#~ msgid "Soft Light (Photoshop)"
+#~ msgstr "स्ट्रिङ:"
+
+#, fuzzy
+#~| msgid "Lighten"
+#~ msgid "Gamma Light"
+#~ msgstr "हल्काो"
+
+#, fuzzy
+#~| msgid "Lighten"
+#~ msgid "Vivid Light"
+#~ msgstr "हल्काो"
+
+#, fuzzy
+#~| msgid "Lighten"
+#~ msgid "Pin Light"
+#~ msgstr "हल्काो"
+
+#, fuzzy
+#~| msgid "Line width:"
+#~ msgid "Linear Light"
+#~ msgstr "रेखाको चौडाइ:"
+
+#, fuzzy
+#~| msgid "Color"
+#~ msgid "Color Burn"
+#~ msgstr "रङ"
+
+#, fuzzy
+#~| msgid "Change Borders"
+#~ msgid "Linear Burn"
+#~ msgstr "किनारा परिवर्तन गर्नुहोस्"
+
+#~ msgid "Darken"
+#~ msgstr "गाढा"
+
+#, fuzzy
+#~| msgid "Position"
+#~ msgid "Addition"
+#~ msgstr "स्थिति"
+
+#, fuzzy
+#~| msgid "Subtract"
+#~ msgid "Inversed-Subtract"
+#~ msgstr "घटाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Text Reference"
+#~ msgid "Difference"
+#~ msgstr "पाठ सन्दर्भ"
+
+#, fuzzy
+#~| msgid "Exceptions"
+#~ msgid "Exclusion"
+#~ msgstr "अपवाद"
+
+#, fuzzy
+#~| msgid "Subtract"
+#~ msgid "Additive-Subtractive"
+#~ msgstr "घटाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Company Name"
+#~ msgid "Copy Red"
+#~ msgstr "कम्पनी नाम"
+
+#, fuzzy
+#~| msgid "Green"
+#~ msgid "Copy Green"
+#~ msgstr "हरियो"
+
+#, fuzzy
+#~| msgid "Company Name"
+#~ msgid "Copy Blue"
+#~ msgstr "कम्पनी नाम"
+
+#, fuzzy
+#~| msgid "Combine paths"
+#~ msgid "Tangent Normalmap"
+#~ msgstr "मार्ग संयोजन गर्नुहोस्।"
+
+#, fuzzy
+#~| msgid "Combine paths"
+#~ msgid "Combine Normal Maps"
+#~ msgstr "मार्ग संयोजन गर्नुहोस्।"
+
+#~ msgid "Color"
+#~ msgstr "रङ"
+
+#~ msgid "Hue"
+#~ msgstr "ह्यु"
+
+#~ msgid "Saturation"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Increase Saturation"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Decrease Saturation"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Increase Indent"
+#~ msgid "Luminosity"
+#~ msgstr "इन्डेन्ट बढाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Increase Indent"
+#~ msgid "Increase Luminosity"
+#~ msgstr "इन्डेन्ट बढाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Decrease Indent"
+#~ msgid "Decrease Luminosity"
+#~ msgstr "इन्डेन्ट घटाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Set background"
+#~ msgid "Darker Color"
+#~ msgstr "पृष्टभुमि सेट गर्नुहोस्"
+
+#, fuzzy
+#~| msgid "Color"
+#~ msgid "Lighter Color"
+#~ msgstr "रङ"
+
+#, fuzzy
+#~| msgid "Color"
+#~ msgid "Color HSI"
+#~ msgstr "रङ"
+
+#, fuzzy
+#~| msgid "Hue"
+#~ msgid "Hue HSI"
+#~ msgstr "ह्यु"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Saturation HSI"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Increase Saturation HSI"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Decrease Saturation HSI"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Internet"
+#~ msgid "Intensity"
+#~ msgstr "इन्टरनेट"
+
+#, fuzzy
+#~| msgid "Increase Indent"
+#~ msgid "Increase Intensity"
+#~ msgstr "इन्डेन्ट बढाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Decrease Indent"
+#~ msgid "Decrease Intensity"
+#~ msgstr "इन्डेन्ट घटाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Color"
+#~ msgid "Color HSL"
+#~ msgstr "रङ"
+
+#, fuzzy
+#~| msgid "Hue"
+#~ msgid "Hue HSL"
+#~ msgstr "ह्यु"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Saturation HSL"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Increase Saturation HSL"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Decrease Saturation HSL"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Increase Indent"
+#~ msgid "Increase Lightness"
+#~ msgstr "इन्डेन्ट बढाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Decrease Indent"
+#~ msgid "Decrease Lightness"
+#~ msgstr "इन्डेन्ट घटाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Color"
+#~ msgid "Color HSV"
+#~ msgstr "रङ"
+
+#, fuzzy
+#~| msgid "Hue"
+#~ msgid "Hue HSV"
+#~ msgstr "ह्यु"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Saturation HSV"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Increase Saturation HSV"
+#~ msgstr "अभिवादन"
+
+#, fuzzy
+#~| msgid "Saturation"
+#~ msgid "Decrease Saturation HSV"
+#~ msgstr "अभिवादन"
+
+#~ msgid "Value"
+#~ msgstr "मान"
+
+#, fuzzy
+#~| msgid "Increase Indent"
+#~ msgid "Increase Value"
+#~ msgstr "इन्डेन्ट बढाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Decrease Indent"
+#~ msgid "Decrease Value"
+#~ msgstr "इन्डेन्ट घटाउनुहोस्"
+
+#~ msgid "Generic RGB Histogram"
+#~ msgstr "जेनेरिक आरजीबी हिस्टोग्राम"
+
+#~ msgid "R"
+#~ msgstr "आर"
+
+#~ msgid "G"
+#~ msgstr "जी"
+
+#~ msgid "B"
+#~ msgstr "बी"
+
+#~ msgid "L*a*b* Histogram"
+#~ msgstr "एल*ए*बी* हिस्टोग्रामग्राम"
+
+#~ msgid "L*"
+#~ msgstr "एल*"
+
+#, fuzzy
+#~| msgid "Generic RGB Histogram"
+#~ msgid "Generic L*a*b* Histogram"
+#~ msgstr "जेनेरिक आरजीबी हिस्टोग्राम"
+
+#, fuzzy
+#~| msgctxt "color"
+#~| msgid "Gray"
+#~ msgid "Grayscale"
+#~ msgstr "खैरोी रङ"
+
+#, fuzzy
+#~| msgid "Autoinclude"
+#~ msgid "Arithmetic"
+#~ msgstr "स्वत: समावेश गर्नुहोस्"
+
+#, fuzzy
+#~| msgid "Hue"
+#~ msgid "HSY"
+#~ msgstr "ह्यु"
+
+#, fuzzy
+#~| msgid "Hue"
+#~ msgid "HSI"
+#~ msgstr "ह्यु"
+
+#, fuzzy
+#~| msgid "Hue"
+#~ msgid "HSL"
+#~ msgstr "ह्यु"
+
+#, fuzzy
+#~| msgid "Hue"
+#~ msgid "HSV"
+#~ msgstr "ह्यु"
+
+#, fuzzy
+#~| msgid "Subtract"
+#~ msgid "Inverse Subtract"
+#~ msgstr "घटाउनुहोस्"
+
+#, fuzzy
+#~| msgctxt "color"
+#~| msgid "Brown"
+#~ msgid "Burn"
+#~ msgstr "खैरो"
+
+#, fuzzy
+#~| msgid "Subtract"
+#~ msgid "Additive Subtractive"
+#~ msgstr "घटाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Alpha mask"
+#~ msgid "Alpha Darken"
+#~ msgstr "अल्फा मास्क"
+
+#, fuzzy
+#~| msgid "Combine paths"
+#~ msgid "Combine Normal Map"
+#~ msgstr "मार्ग संयोजन गर्नुहोस्।"
+
+#, fuzzy
+#~| msgid "Select the index you want to reference"
+#~ msgid "Select the object you want to reference"
+#~ msgstr "तपाईँले सन्दर्भका लागि चाहानुभएको अनुक्रमाणिका चयन गर्नुहोस् "
+
+#, fuzzy
+#~| msgid "Text Reference"
+#~ msgid "Reference"
+#~ msgstr "पाठ सन्दर्भ"
+
+#, fuzzy
+#~| msgid "Red"
+#~ msgid "Rdf"
+#~ msgstr "रातो"
+
+#, fuzzy
+#~| msgid "Title"
+#~ msgid "Triples"
+#~ msgstr "शीर्षक"
+
+#, fuzzy
+#~| msgid "New"
+#~ msgid "new"
+#~ msgstr "नयाँ"
+
+#, fuzzy
+#~| msgid "Company"
+#~ msgid "copy"
+#~ msgstr "कम्पनी"
+
+#, fuzzy
+#~| msgid "Delete"
+#~ msgid "delete"
+#~ msgstr " मेट्नुहोस्"
+
+#, fuzzy
+#~| msgid "Replace"
+#~ msgid "Namespaces"
+#~ msgstr "प्रतिस्थापन"
+
+#, fuzzy
+#~| msgid "Pre&fix text:"
+#~ msgid "Prefix"
+#~ msgstr "उपसर्ग पाठ:"
+
+#, fuzzy
+#~| msgid "Replace"
+#~ msgid "Namespace"
+#~ msgstr "प्रतिस्थापन"
+
+#, fuzzy
+#~| msgid "US Executive"
+#~ msgid "Execute"
+#~ msgstr "US कार्यकारिणी"
+
+#, fuzzy
+#~| msgid "St&yle"
+#~ msgid "Stylesheets"
+#~ msgstr "शैली"
+
+#, fuzzy
+#~| msgid "Apply Style %1"
+#~ msgid "Apply Stylesheet"
+#~ msgstr "शैली %1 लागू गर्नुहोस्"
+
+#, fuzzy
+#~| msgid "Insert"
+#~ msgid "User"
+#~ msgstr "घुसाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Add..."
+#~ msgid "Edit %1"
+#~ msgstr "थप्नुहोस्..."
+
+#, fuzzy
+#~| msgid "St&yle"
+#~ msgid "Stylesheet Definition"
+#~ msgstr "शैली"
+
+#, fuzzy
+#~| msgid "Variable Name"
+#~ msgid "Variables Available"
+#~ msgstr "चल नाम"
+
+#, fuzzy
+#~| msgid "Description:"
+#~ msgid "Description"
+#~ msgstr "वर्णन:"
+
+#, fuzzy
+#~| msgid "St&yle"
+#~ msgid "Stylesheet Name"
+#~ msgstr "शैली"
+
+#, fuzzy
+#~| msgctxt "color"
+#~| msgid "LightCoral"
+#~ msgid "Literal"
+#~ msgstr "हल्का मूँगी"
+
+#~ msgid "Blank"
+#~ msgstr "खाली"
+
+#, fuzzy
+#~| msgid "Size:"
+#~ msgid "Valid"
+#~ msgstr "साइज:"
+
+#~ msgid "Subject"
+#~ msgstr "विषय"
+
+#, fuzzy
+#~| msgid "Picture"
+#~ msgid "Predicate"
+#~ msgstr "तस्वीर"
+
+#~ msgid "Object"
+#~ msgstr "वस्तु"
+
+#, fuzzy
+#~| msgid "Type"
+#~ msgid "Obj Type"
+#~ msgstr "प्रकार"
+
+#, fuzzy
+#~| msgid "Data"
+#~ msgid "DataType"
+#~ msgstr "मिति"
+
+#~ msgid "Delete"
+#~ msgstr " मेट्नुहोस्"
+
+#, fuzzy
+#~| msgid "Set Paragraph Style"
+#~ msgid "New tag"
+#~ msgstr "अनुच्छेद शैली सेट गर्नुहोस्"
+
+#, fuzzy
+#~| msgid "Align Auto"
+#~ msgid "Assign to tag"
+#~ msgstr "स्वत: पङ्क्तिबद्ध गर्नुहोस्"
+
+#, fuzzy
+#~| msgid "Remove point"
+#~ msgid "Remove from this tag"
+#~ msgstr "बिन्दु हटाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Remove Comment"
+#~ msgid "Remove from other tag"
+#~ msgstr "टिप्पणी हटाउनुहोस्"
+
+#, fuzzy
+#~| msgid "Tab"
+#~ msgid "Tag"
+#~ msgstr "ट्याब"
+
+#, fuzzy
+#~| msgid "Move page"
+#~ msgid "Rename tag"
+#~ msgstr "पृष्ठ सार्नुहोस्"
+
+#, fuzzy
+#~| msgid "Delete page"
+#~ msgid "Delete this tag"
+#~ msgstr "पृष्ठठ मेट्नुहोस्"
+
+#, fuzzy
+#~| msgid "Delete"
+#~ msgid "Undelete"
+#~ msgstr " मेट्नुहोस्"
 
 #, fuzzy
 #~| msgid "Left:"

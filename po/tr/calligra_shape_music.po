@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-08-30 12:20+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -465,7 +465,7 @@ msgstr "Ses 4"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
 #: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, kde-format
 msgid "Add measures"
 msgstr "Ölçüler ekle"
@@ -522,23 +522,23 @@ msgstr "Ölçü birimi"
 msgid "Key signature"
 msgstr "Tonalite"
 
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, kde-format
 msgid "Add how many measures?"
 msgstr "Kaç adet ölçü eklensin?"
 
-#: SimpleEntryTool.cpp:743
+#: SimpleEntryTool.cpp:746
 #, kde-format
 msgctxt "@title:window"
 msgid "Import"
 msgstr "İçe Aktar"
 
-#: SimpleEntryTool.cpp:743 SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:746 SimpleEntryTool.cpp:765
 #, kde-format
 msgid "MusicXML files (*.xml)"
 msgstr "MusicXML dosyaları (*.xml)"
 
-#: SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:765
 #, kde-format
 msgctxt "@title:window"
 msgid "Export"

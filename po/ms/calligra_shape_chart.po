@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ChartShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2011-05-24 19:58+0800\n"
 "Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@gmail.com>\n"
 "Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
@@ -50,7 +50,7 @@ msgstr ""
 msgid "Other-side"
 msgstr ""
 
-#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:914
+#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:918
 #: DataSetConfigWidget.cpp:345
 #, fuzzy, kde-format
 msgid "Axistitle"
@@ -161,66 +161,66 @@ msgstr ""
 msgid "Secondary Y Axis"
 msgstr ""
 
-#: ChartShape.cpp:299
+#: ChartShape.cpp:300
 #, kde-format
 msgid "Plugin Missing"
 msgstr ""
 
-#: ChartShape.cpp:299
+#: ChartShape.cpp:300
 #, kde-format
 msgid ""
 "The plugin needed for displaying text labels in a chart is not available."
 msgstr ""
 
-#: ChartShape.cpp:303
+#: ChartShape.cpp:304
 #, kde-format
 msgid ""
 "The plugin needed for displaying text labels is not compatible with the "
 "current version of the chart Flake shape."
 msgstr ""
 
-#: ChartShape.cpp:304
+#: ChartShape.cpp:305
 #, kde-format
 msgid "Plugin Incompatible"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, showTitle)
 #. i18n: ectx: property (text), widget (QLabel, label_8)
-#: ChartShape.cpp:322 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
+#: ChartShape.cpp:323 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
 #, fuzzy, kde-format
 msgid "Title"
 msgstr "Tajuk"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showSubTitle)
-#: ChartShape.cpp:352 TitlesConfigWidget.ui:85
+#: ChartShape.cpp:353 TitlesConfigWidget.ui:85
 #, fuzzy, kde-format
 msgid "Subtitle"
 msgstr "Tajuk"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showFooter)
-#: ChartShape.cpp:382 TitlesConfigWidget.ui:126
+#: ChartShape.cpp:383 TitlesConfigWidget.ui:126
 #, fuzzy, kde-format
 msgid "Footer"
 msgstr "Pengaki"
 
-#: ChartShape.cpp:754
+#: ChartShape.cpp:766
 #, kde-format
 msgid ""
 "This document contains an external link to a remote document\n"
 "%1"
 msgstr ""
 
-#: ChartShape.cpp:755
+#: ChartShape.cpp:767
 #, fuzzy, kde-format
 msgid "Confirmation Required"
 msgstr "Pengesahan Diperlukan"
 
-#: ChartShape.cpp:756
+#: ChartShape.cpp:768
 #, fuzzy, kde-format
 msgid "Download"
 msgstr "Muatturun"
 
-#: ChartShape.cpp:757
+#: ChartShape.cpp:769
 #, fuzzy, kde-format
 msgid "Skip"
 msgstr "Langkau"
@@ -536,28 +536,28 @@ msgstr ""
 msgid "Do something else"
 msgstr ""
 
-#: ChartTool.cpp:269
+#: ChartTool.cpp:272
 #, fuzzy, kde-format
 msgid "Titles"
 msgstr "Tajuk"
 
-#: ChartTool.cpp:284
+#: ChartTool.cpp:287
 #, fuzzy, kde-format
 msgid "Legend"
 msgstr "Orientasi"
 
-#: ChartTool.cpp:297
+#: ChartTool.cpp:300
 #, kde-format
 msgid "Plot Area"
 msgstr ""
 
-#: ChartTool.cpp:1061
+#: ChartTool.cpp:1065
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Show Legend"
 msgstr "Orientasi"
 
-#: ChartTool.cpp:1063
+#: ChartTool.cpp:1067
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Hide Legend"

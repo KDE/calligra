@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2009-04-22 00:18+0530\n"
 "Last-Translator: Sangeeta Kumari <sangeeta09@gmail.com>\n"
 "Language-Team: Maithili <maithili.sf.net>\n"
@@ -361,7 +361,7 @@ msgstr ""
 msgid "Installation Error"
 msgstr ""
 
-#: part/KPrPicturesImport.cpp:59
+#: part/KPrPicturesImport.cpp:60
 #, fuzzy
 #| msgid "Insert Slide"
 msgctxt "(qtundo-format)"
@@ -466,14 +466,14 @@ msgstr "स्लाइड शो"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:510
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
 #, kde-format
 msgid "start on mouse click"
 msgstr ""
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
 #, fuzzy, kde-format
 #| msgid "Presentation"
 msgid "start after previous animation"
@@ -481,7 +481,7 @@ msgstr "प्रस्तुति"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
 #, fuzzy, kde-format
 #| msgid "Presentation"
 msgid "start with previous animation"
@@ -504,17 +504,17 @@ msgstr "नेविगेशन"
 msgid "Shape"
 msgstr "आकार"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:279
+#: part/KPrSlidesSorterDocumentModel.cpp:280
 #, kde-format
 msgid "&Move Here"
 msgstr ""
 
-#: part/KPrSlidesSorterDocumentModel.cpp:283
+#: part/KPrSlidesSorterDocumentModel.cpp:284
 #, kde-format
 msgid "&Copy Here"
 msgstr ""
 
-#: part/KPrSlidesSorterDocumentModel.cpp:287
+#: part/KPrSlidesSorterDocumentModel.cpp:288
 #, kde-format
 msgid "C&ancel"
 msgstr ""
@@ -841,19 +841,19 @@ msgstr ""
 msgid "Preview animation"
 msgstr "प्रस्तुति"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:215
+#: part/tools/animationtool/KPrAnimationTool.cpp:217
 #, fuzzy, kde-format
 #| msgid "Transitions"
 msgid "Slide Transitions"
 msgstr "संक्रमण"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:217
+#: part/tools/animationtool/KPrAnimationTool.cpp:219
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Shape Click Actions"
 msgstr "नेविगेशन"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:219
+#: part/tools/animationtool/KPrAnimationTool.cpp:221
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Shape Animations"
@@ -979,7 +979,7 @@ msgstr ""
 
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:505
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Edit animation"
@@ -1014,13 +1014,13 @@ msgstr "नेविगेशन"
 msgid "Move animation down"
 msgstr "नेविगेशन"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:503
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Add a new animation"
 msgstr "नेविगेशन"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:504
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, fuzzy, kde-format
 #| msgid "Transitions"
 msgid "Delete current animation"

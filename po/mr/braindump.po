@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2013-03-25 17:16+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -245,7 +245,7 @@ msgstr "मोकळे"
 msgid "Dockers"
 msgstr "डॉकर्स"
 
-#: src/SectionGroup.cpp:86
+#: src/SectionGroup.cpp:87
 #, kde-format
 msgid "Untitled %1"
 msgstr "शिर्षकहीन %1"
@@ -295,33 +295,33 @@ msgstr "वर्तमान व्हाइटबोर्ड वर नवी
 msgid "Add new whiteboard as child of current."
 msgstr "वर्तमान व्हाइटबोर्ड चा बालक म्हणून नवीन व्हाइटबोर्ड जोडा."
 
-#: src/View.cpp:182
+#: src/View.cpp:183
 #, kde-format
 msgid "D&elete"
 msgstr "काढून टाका (&E)"
 
-#: src/View.cpp:189
+#: src/View.cpp:190
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "प्रतिकृती (&D)"
 
-#: src/View.cpp:194
+#: src/View.cpp:195
 #, kde-format
 msgid "Group Shapes"
 msgstr "आकारांचा समूह करा"
 
-#: src/View.cpp:199
+#: src/View.cpp:200
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "आकारांचा समूह काढून टाका"
 
-#: src/View.cpp:377
+#: src/View.cpp:378
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "आकारांचा समूह करा"
 
-#: src/View.cpp:399
+#: src/View.cpp:400
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "आकारांचा समूह काढून टाका"

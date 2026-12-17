@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2019-08-27 10:19+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -243,7 +243,7 @@ msgstr "Bebas"
 msgid "Dockers"
 msgstr "Docker"
 
-#: src/SectionGroup.cpp:86
+#: src/SectionGroup.cpp:87
 #, kde-format
 msgid "Untitled %1"
 msgstr "%1 tak berjudul"
@@ -293,33 +293,33 @@ msgstr "Tambahkan papan-putih baru di atas saat ini."
 msgid "Add new whiteboard as child of current."
 msgstr "Tambahkan papan-putih baru sebagai anak saat ini."
 
-#: src/View.cpp:182
+#: src/View.cpp:183
 #, kde-format
 msgid "D&elete"
 msgstr "&Hapus"
 
-#: src/View.cpp:189
+#: src/View.cpp:190
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Duplikatkan"
 
-#: src/View.cpp:194
+#: src/View.cpp:195
 #, kde-format
 msgid "Group Shapes"
 msgstr "Kelompokkan Bentuk-bentuk"
 
-#: src/View.cpp:199
+#: src/View.cpp:200
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "Lepas-kelompok Bentuk-bentuk"
 
-#: src/View.cpp:377
+#: src/View.cpp:378
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Kelompokkan bentuk-bentuk"
 
-#: src/View.cpp:399
+#: src/View.cpp:400
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Lepas-kelompok bentuk-bentuk"

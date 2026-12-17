@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrastage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-10-05 12:17+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -336,7 +336,7 @@ msgstr "לא ניתן למצוא את רכיב התמונה הנחוץ. Calligra
 msgid "Installation Error"
 msgstr "שגיאת התקנה"
 
-#: part/KPrPicturesImport.cpp:59
+#: part/KPrPicturesImport.cpp:60
 msgctxt "(qtundo-format)"
 msgid "Insert Pictures"
 msgstr "הוספת תמונות"
@@ -436,21 +436,21 @@ msgstr "סוף מצגת השקופיות"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:510
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
 #, kde-format
 msgid "start on mouse click"
 msgstr "התחלה בלחיצת עכבר"
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
 #, kde-format
 msgid "start after previous animation"
 msgstr "התחלה אחרי ההנפשה הקודמת"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
 #, kde-format
 msgid "start with previous animation"
 msgstr "התחלה עם ההנפשה הקודמת"
@@ -471,17 +471,17 @@ msgstr "הנפשה"
 msgid "Shape"
 msgstr "צורה"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:279
+#: part/KPrSlidesSorterDocumentModel.cpp:280
 #, kde-format
 msgid "&Move Here"
 msgstr "ה&עברה לכאן"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:283
+#: part/KPrSlidesSorterDocumentModel.cpp:284
 #, kde-format
 msgid "&Copy Here"
 msgstr "הע&תקה לכאן"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:287
+#: part/KPrSlidesSorterDocumentModel.cpp:288
 #, kde-format
 msgid "C&ancel"
 msgstr "&ביטול"
@@ -770,17 +770,17 @@ msgstr "תצוגה מקדימה אוטומטית להנפשות"
 msgid "Preview animation"
 msgstr "תצוגת הנפשות מקדימה"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:215
+#: part/tools/animationtool/KPrAnimationTool.cpp:217
 #, kde-format
 msgid "Slide Transitions"
 msgstr "מעברוני שקופיות"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:217
+#: part/tools/animationtool/KPrAnimationTool.cpp:219
 #, kde-format
 msgid "Shape Click Actions"
 msgstr "פעולות לחיצה על צורה"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:219
+#: part/tools/animationtool/KPrAnimationTool.cpp:221
 #, kde-format
 msgid "Shape Animations"
 msgstr "הנפשות צורות"
@@ -898,7 +898,7 @@ msgstr "קריאה למדיה"
 
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:505
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, kde-format
 msgid "Edit animation"
 msgstr "עריכת הנפשה"
@@ -928,12 +928,12 @@ msgstr "העלאת ההנפשה למעלה"
 msgid "Move animation down"
 msgstr "הורדת ההנפשה למטה"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:503
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
 #, kde-format
 msgid "Add a new animation"
 msgstr "הוספת הנפשה חדשה"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:504
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, kde-format
 msgid "Delete current animation"
 msgstr "מחיקת ההנפשה הנוכחית"

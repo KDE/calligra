@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-12-03 16:11+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -126,7 +126,7 @@ msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "Trenca el subcamí a punts"
 
-#: flake/commands/KoPathCombineCommand.cpp:47
+#: flake/commands/KoPathCombineCommand.cpp:48
 msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr "Combina els camins"
@@ -198,9 +198,9 @@ msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "Alinea les formes"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:49
-#: flake/commands/KoShapeBackgroundCommand.cpp:60
-#: flake/commands/KoShapeBackgroundCommand.cpp:75
+#: flake/commands/KoShapeBackgroundCommand.cpp:50
+#: flake/commands/KoShapeBackgroundCommand.cpp:61
+#: flake/commands/KoShapeBackgroundCommand.cpp:77
 msgctxt "(qtundo-format)"
 msgid "Set background"
 msgstr "Estableix el fons"
@@ -274,9 +274,9 @@ msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "Canvia la forma de la volta"
 
-#: flake/commands/KoShapeShadowCommand.cpp:59
-#: flake/commands/KoShapeShadowCommand.cpp:76
-#: flake/commands/KoShapeShadowCommand.cpp:87
+#: flake/commands/KoShapeShadowCommand.cpp:61
+#: flake/commands/KoShapeShadowCommand.cpp:78
+#: flake/commands/KoShapeShadowCommand.cpp:89
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
 msgstr "Estableix l'ombra"
@@ -291,9 +291,9 @@ msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "Redimensiona les formes"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:63
-#: flake/commands/KoShapeStrokeCommand.cpp:80
-#: flake/commands/KoShapeStrokeCommand.cpp:91
+#: flake/commands/KoShapeStrokeCommand.cpp:65
+#: flake/commands/KoShapeStrokeCommand.cpp:82
+#: flake/commands/KoShapeStrokeCommand.cpp:93
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr "Estableix el marcador"
@@ -305,12 +305,12 @@ msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "Estableix l'opacitat"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:114
+#: flake/commands/KoShapeUnclipCommand.cpp:115
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "Desfés el retall de la forma"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:124
+#: flake/commands/KoShapeUnclipCommand.cpp:125
 msgctxt "(qtundo-format)"
 msgid "Unclip Shapes"
 msgstr "Desfés el retall de les formes"
@@ -384,24 +384,23 @@ msgstr "Forma simple de camí"
 msgid "A simple path shape"
 msgstr "Una forma simple de camí"
 
-#: flake/KoShapeController.cpp:60 rdf/InsertSemanticObjectCreateAction.cpp:42
-#: rdf/InsertSemanticObjectReferenceAction.cpp:48
-#: text/InsertTextReferenceAction.cpp:50 text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:46
 #, kde-format
 msgid "%1 Options"
 msgstr "Opcions de %1"
 
-#: flake/KoShapePaste.cpp:163
+#: flake/KoShapePaste.cpp:165
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "Enganxa les formes"
 
-#: flake/KoToolManager.cpp:442
+#: flake/KoToolManager.cpp:446
 #, kde-format
 msgid "Active tool: %1"
 msgstr "Eina activa: %1"
 
-#: flake/KoToolProxy.cpp:590
+#: flake/KoToolProxy.cpp:592
 msgctxt "(qtundo-format)"
 msgid "Paste Image"
 msgstr "Enganxa imatge"
@@ -549,36 +548,36 @@ msgstr "Al camí"
 msgid "Line/Curve"
 msgstr "Línia/Corba"
 
-#: flake/tools/KoPathTool.cpp:522
+#: flake/tools/KoPathTool.cpp:527
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Arrossegueu per a moure el gestor."
 
-#: flake/tools/KoPathTool.cpp:586
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 "Arrossegueu per a moure el punt. Majúscules i clic per a canviar el tipus de "
 "punt."
 
-#: flake/tools/KoPathTool.cpp:588
+#: flake/tools/KoPathTool.cpp:594
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Arrossegueu per a moure el punt de control."
 
-#: flake/tools/KoPathTool.cpp:613
+#: flake/tools/KoPathTool.cpp:619
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 "Arrossegueu per a canviar directament la corba. Feu doble clic per a inserir "
 "un punt de camí nou."
 
-#: flake/tools/KoPathTool.cpp:620
+#: flake/tools/KoPathTool.cpp:626
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Premeu B per a trencar el traç al punt seleccionat."
 
-#: flake/tools/KoPathTool.cpp:622
+#: flake/tools/KoPathTool.cpp:628
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Teclegeu B per a trencar el traç als segments seleccionats."
@@ -677,13 +676,13 @@ msgstr "Refés %1"
 msgid "<empty>"
 msgstr "<buit>"
 
-#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1434
+#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1435
 #: main/KoUndoStackAction.cpp:33
 #, kde-format
 msgid "Redo"
 msgstr "Refés"
 
-#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1433
+#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1434
 #: main/KoUndoStackAction.cpp:25
 #, kde-format
 msgid "Undo"
@@ -788,65 +787,65 @@ msgctxt "@option:check"
 msgid "Paste at Cursor"
 msgstr "Enganxa en el cursor"
 
-#: main/KoApplication.cpp:194
+#: main/KoApplication.cpp:195
 #, kde-format
 msgid "Only print and exit"
 msgstr "Només imprimeix i surt"
 
-#: main/KoApplication.cpp:196
+#: main/KoApplication.cpp:197
 #, kde-format
 msgid "Open a new document based on the given template (desktopfile name)"
 msgstr ""
 "Obre un document nou basat en la plantilla indicada (nom del fitxer "
 "«desktop»)"
 
-#: main/KoApplication.cpp:197
+#: main/KoApplication.cpp:198
 #, kde-format
 msgid "Open a new document based on the given template file"
 msgstr "Obre un document nou basat en la plantilla indicada"
 
-#: main/KoApplication.cpp:198
+#: main/KoApplication.cpp:199
 #, kde-format
 msgid "Override display DPI"
 msgstr "Substitueix el PPP de la pantalla"
 
-#: main/KoApplication.cpp:199
+#: main/KoApplication.cpp:200
 #, kde-format
 msgid "Only export to PDF and exit"
 msgstr "Només exporta a PDF i surt"
 
-#: main/KoApplication.cpp:200
+#: main/KoApplication.cpp:201
 #, kde-format
 msgid "Filename for export-pdf"
 msgstr "Nom de fitxer per a l'exportació a pdf"
 
-#: main/KoApplication.cpp:201
+#: main/KoApplication.cpp:202
 #, kde-format
 msgid "just load the file and then exit"
 msgstr "carrega només el fitxer i llavors surt"
 
-#: main/KoApplication.cpp:203
+#: main/KoApplication.cpp:204
 #, kde-format
 msgid "load the file, show the window and progressbar and then exit"
 msgstr ""
 "carrega el fitxer, mostra la finestra i la barra de progrés i llavors surt"
 
-#: main/KoApplication.cpp:205
+#: main/KoApplication.cpp:206
 #, kde-format
 msgid "Filename to write profiling information into."
 msgstr "Nom de fitxer on escriure la informació de perfil."
 
-#: main/KoApplication.cpp:208
+#: main/KoApplication.cpp:209
 #, kde-format
 msgid "Load a file and save it as an ODF file. Meant for debugging."
 msgstr "Carrega un fitxer i el desa com a fitxer ODF. Pensat per a depuració."
 
-#: main/KoApplication.cpp:210
+#: main/KoApplication.cpp:211
 #, kde-format
 msgid "File(s) or URL(s) to open"
 msgstr "Fitxer(s) o URL(s) a obrir"
 
-#: main/KoApplication.cpp:220
+#: main/KoApplication.cpp:221
 #, kde-format
 msgid ""
 "You are running a 32 bits build on a 64 bits Windows.\n"
@@ -857,12 +856,12 @@ msgstr ""
 "Això no és recomanable.\n"
 "En el seu lloc, baixeu i instal·leu la compilació de x64."
 
-#: main/KoApplication.cpp:260
+#: main/KoApplication.cpp:261
 #, kde-format
 msgid "%1: Critical Error"
 msgstr "%1: Error crític"
 
-#: main/KoApplication.cpp:261
+#: main/KoApplication.cpp:262
 #, kde-format
 msgid ""
 "Essential application components could not be found.\n"
@@ -873,22 +872,22 @@ msgstr ""
 "Això podria ser un problema d'instal·lació.\n"
 "Intenteu reiniciar o reinstal·lar."
 
-#: main/KoApplication.cpp:498
+#: main/KoApplication.cpp:501
 #, kde-format
 msgid "No template found for: %1"
 msgstr "No s'ha trobat cap plantilla per a: %1"
 
-#: main/KoApplication.cpp:501
+#: main/KoApplication.cpp:504
 #, kde-format
 msgid "Too many templates found for: %1"
 msgstr "S'ha trobat massa plantilles per a: %1"
 
-#: main/KoApplication.cpp:523 main/KoApplication.cpp:540
+#: main/KoApplication.cpp:526 main/KoApplication.cpp:543
 #, kde-format
 msgid "Template %1 failed to load."
 msgstr "Hi ha hagut un error en carregar la plantilla %1."
 
-#: main/KoApplication.cpp:530
+#: main/KoApplication.cpp:533
 #, kde-format
 msgid "No template found at: %1"
 msgstr "No s'ha trobat cap plantilla a: %1"
@@ -937,17 +936,17 @@ msgstr "Usa sempre aquesta plantilla a l'inici de l'aplicació"
 msgid "Always use this template"
 msgstr "Usa sempre aquesta plantilla"
 
-#: main/KoDocument.cpp:552
+#: main/KoDocument.cpp:549
 #, kde-format
 msgid "Making backup..."
 msgstr "S'està fent la còpia de seguretat..."
 
-#: main/KoDocument.cpp:567
+#: main/KoDocument.cpp:564
 #, kde-format
 msgid "Saving..."
 msgstr "S'està desant..."
 
-#: main/KoDocument.cpp:595
+#: main/KoDocument.cpp:592
 #, kde-format
 msgid ""
 "Could not save\n"
@@ -956,7 +955,7 @@ msgstr ""
 "No s'ha pogut desar\n"
 "%1"
 
-#: main/KoDocument.cpp:597
+#: main/KoDocument.cpp:594
 #, kde-format
 msgid ""
 "Could not save %1\n"
@@ -965,12 +964,12 @@ msgstr ""
 "No s'ha pogut desar %1\n"
 "Raó: %2"
 
-#: main/KoDocument.cpp:625
+#: main/KoDocument.cpp:622
 #, kde-format
 msgid "Document <i>%1</i> saved"
 msgstr "S'ha desat el document <i>%1</i>"
 
-#: main/KoDocument.cpp:713
+#: main/KoDocument.cpp:710
 #, kde-format
 msgid ""
 "The password of this encrypted document is not known. Autosave aborted! "
@@ -979,39 +978,33 @@ msgstr ""
 "No es coneix la contrasenya d'aquest document encriptat. Autodesat "
 "interromput! Deseu el vostre treball manualment."
 
-#: main/KoDocument.cpp:716
+#: main/KoDocument.cpp:713
 #, kde-format
 msgid "Autosaving..."
 msgstr "S'està autodesant..."
 
-#: main/KoDocument.cpp:728
+#: main/KoDocument.cpp:725
 #, kde-format
 msgid "Error during autosave! Partition full?"
 msgstr "Error durant el desament automàtic! Partició plena?"
 
-#: main/KoDocument.cpp:816
+#: main/KoDocument.cpp:804
 #, kde-format
 msgid "Could not create the file for saving"
 msgstr "No s'ha pogut crear el fitxer per a desar-lo"
 
-#: main/KoDocument.cpp:860 main/KoDocument.cpp:882 main/KoDocument.cpp:912
-#: main/KoDocument.cpp:946
+#: main/KoDocument.cpp:848 main/KoDocument.cpp:863 main/KoDocument.cpp:893
+#: main/KoDocument.cpp:927
 #, kde-format
 msgid "Not able to write '%1'. Partition full?"
 msgstr "No s'ha pogut escriure «%1». La partició és plena?"
 
-#: main/KoDocument.cpp:867
-#, kde-format
-msgid "Not able to write RDF metadata. Partition full?"
-msgstr ""
-"No s'han pogut escriure les metadades RDF. Potser la partició és plena?"
-
-#: main/KoDocument.cpp:875 main/KoDocument.cpp:921 main/KoDocument.cpp:1980
+#: main/KoDocument.cpp:856 main/KoDocument.cpp:902 main/KoDocument.cpp:1957
 #, kde-format
 msgid "Error while trying to write '%1'. Partition full?"
 msgstr "Error mentre s'escrivia «%1». Potser la partició és plena?"
 
-#: main/KoDocument.cpp:1222
+#: main/KoDocument.cpp:1203
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -1020,7 +1013,7 @@ msgstr ""
 "URL amb format incorrecte\n"
 "%1"
 
-#: main/KoDocument.cpp:1238
+#: main/KoDocument.cpp:1219
 #, kde-format
 msgid ""
 "An autosaved file exists for this document.\n"
@@ -1029,102 +1022,102 @@ msgstr ""
 "Ja existeix un fitxer de desament automàtic per a aquest document.\n"
 "Voleu obrir-lo en comptes d'aquest?"
 
-#: main/KoDocument.cpp:1314 main/KoDocument.cpp:1675 main/KoMainWindow.cpp:673
+#: main/KoDocument.cpp:1295 main/KoDocument.cpp:1656 main/KoMainWindow.cpp:674
 #, kde-format
 msgid "The file %1 does not exist."
 msgstr "El fitxer %1 no existeix."
 
-#: main/KoDocument.cpp:1438
+#: main/KoDocument.cpp:1419
 #, kde-format
 msgid "Opening Document"
 msgstr "Obertura de document"
 
-#: main/KoDocument.cpp:1454
+#: main/KoDocument.cpp:1435
 #, kde-format
 msgid "Could not create the filter plugin"
 msgstr "No s'ha pogut crear el connector de filtre"
 
-#: main/KoDocument.cpp:1458
+#: main/KoDocument.cpp:1439
 #, kde-format
 msgid "Could not create the output document"
 msgstr "No s'ha pogut carregar el document de sortida"
 
-#: main/KoDocument.cpp:1462
+#: main/KoDocument.cpp:1443
 #, kde-format
 msgid "File not found"
 msgstr "No s'ha trobat el fitxer"
 
-#: main/KoDocument.cpp:1466
+#: main/KoDocument.cpp:1447
 #, kde-format
 msgid "Cannot create storage"
 msgstr "No s'ha pogut crear l'emmagatzematge"
 
-#: main/KoDocument.cpp:1470
+#: main/KoDocument.cpp:1451
 #, kde-format
 msgid "Bad MIME type"
 msgstr "Tipus MIME erroni"
 
-#: main/KoDocument.cpp:1474
+#: main/KoDocument.cpp:1455
 #, kde-format
 msgid "Error in embedded document"
 msgstr "Error al document incrustat"
 
-#: main/KoDocument.cpp:1478
+#: main/KoDocument.cpp:1459
 #, kde-format
 msgid "Format not recognized"
 msgstr "Format no reconegut"
 
-#: main/KoDocument.cpp:1482
+#: main/KoDocument.cpp:1463
 #, kde-format
 msgid "Not implemented"
 msgstr "Sense implementar"
 
-#: main/KoDocument.cpp:1486
+#: main/KoDocument.cpp:1467
 #, kde-format
 msgid "Parsing error"
 msgstr "Error d'anàlisi"
 
-#: main/KoDocument.cpp:1490
+#: main/KoDocument.cpp:1471
 #, kde-format
 msgid "Document is password protected"
 msgstr "El document està protegit amb contrasenya"
 
-#: main/KoDocument.cpp:1494
+#: main/KoDocument.cpp:1475
 #, kde-format
 msgid "Invalid file format"
 msgstr "Format de fitxer no vàlid"
 
-#: main/KoDocument.cpp:1502
+#: main/KoDocument.cpp:1483
 #, kde-format
 msgid "Internal error"
 msgstr "Error intern"
 
-#: main/KoDocument.cpp:1506
+#: main/KoDocument.cpp:1487
 #, kde-format
 msgid "Out of memory"
 msgstr "Memòria exhaurida"
 
-#: main/KoDocument.cpp:1510
+#: main/KoDocument.cpp:1491
 #, kde-format
 msgid "Empty Filter Plugin"
 msgstr "Connector de filtre buit"
 
-#: main/KoDocument.cpp:1514
+#: main/KoDocument.cpp:1495
 #, kde-format
 msgid "Trying to load into the wrong kind of document"
 msgstr "S'ha intentat carregar dins la classe de document incorrecta"
 
-#: main/KoDocument.cpp:1518
+#: main/KoDocument.cpp:1499
 #, kde-format
 msgid "Failed to download remote file"
 msgstr "Ha fallat en baixar el fitxer remot"
 
-#: main/KoDocument.cpp:1527
+#: main/KoDocument.cpp:1508
 #, kde-format
 msgid "Unknown error"
 msgstr "Error desconegut"
 
-#: main/KoDocument.cpp:1532
+#: main/KoDocument.cpp:1513
 #, kde-format
 msgid ""
 "Could not open %2.\n"
@@ -1135,18 +1128,18 @@ msgstr ""
 "Motiu: %1.\n"
 "%3"
 
-#: main/KoDocument.cpp:1590
+#: main/KoDocument.cpp:1571
 #, kde-format
 msgid "Document <i>%1</i> loaded"
 msgstr "S'ha carregat el document <i>%1</i>"
 
-#: main/KoDocument.cpp:1647 odf/KoOdfReadStore.cpp:98
+#: main/KoDocument.cpp:1628 odf/KoOdfReadStore.cpp:98
 #: odf/KoOdfReadStore.cpp:143
 #, kde-format
 msgid "Could not find %1"
 msgstr "No s'ha pogut trobar %1"
 
-#: main/KoDocument.cpp:1659
+#: main/KoDocument.cpp:1640
 #, kde-format
 msgid ""
 "Parsing error in %1 at line %2, column %3\n"
@@ -1155,24 +1148,24 @@ msgstr ""
 "Error d'anàlisi a %1, a la línia %2, columna %3\n"
 "Missatge d'error: %4"
 
-#: main/KoDocument.cpp:1682
+#: main/KoDocument.cpp:1663
 #, kde-format
 msgid "%1 is not a file."
 msgstr "%1 no és cap fitxer."
 
-#: main/KoDocument.cpp:1697
+#: main/KoDocument.cpp:1678
 #, kde-format
 msgid "Could not open the file for reading (check read permissions)."
 msgstr ""
 "No s'ha pogut obrir el fitxer per a llegir-lo (comproveu els permisos de "
 "lectura)."
 
-#: main/KoDocument.cpp:1708
+#: main/KoDocument.cpp:1689
 #, kde-format
 msgid "Could not read the beginning of the file."
 msgstr "No s'ha pogut llegir l'inici del fitxer."
 
-#: main/KoDocument.cpp:1739
+#: main/KoDocument.cpp:1720
 #, kde-format
 msgid ""
 "parsing error in the main document at line %1, column %2\n"
@@ -1181,17 +1174,17 @@ msgstr ""
 "Error d'anàlisi al document principal a la línia %1, columna %2\n"
 "Missatge d'error: %3"
 
-#: main/KoDocument.cpp:1760
+#: main/KoDocument.cpp:1741
 #, kde-format
 msgid "Not a valid Calligra file: %1"
 msgstr "No és un fitxer Calligra vàlid: %1"
 
-#: main/KoDocument.cpp:1841
+#: main/KoDocument.cpp:1818
 #, kde-format
 msgid "Invalid document: no file 'maindoc.xml'."
 msgstr "Document no vàlid, no existeix el fitxer «maindoc.xml»."
 
-#: main/KoDocument.cpp:1866
+#: main/KoDocument.cpp:1843
 #, kde-format
 msgid ""
 "Document <i>%1</i> contains several versions. Go to File->Versions to open "
@@ -1200,13 +1193,13 @@ msgstr ""
 "El document <i>%1</i> conté moltes versions. Aneu a «Fitxer -> Versions» per "
 "a obrir una versió anterior."
 
-#: main/KoDocument.cpp:2066 main/KoDocument.cpp:2526 main/KoDocument.cpp:2555
-#: pigment/resources/KoColorSet.cpp:316 pigment/resources/KoColorSet.cpp:412
+#: main/KoDocument.cpp:2043 main/KoDocument.cpp:2503 main/KoDocument.cpp:2532
+#: widgets/resources/KoColorSet.cpp:313 widgets/resources/KoColorSet.cpp:406
 #, kde-format
 msgid "Untitled"
 msgstr "Sense títol"
 
-#: main/KoDocument.cpp:2069 main/KoMainWindow.cpp:1136
+#: main/KoDocument.cpp:2046 main/KoMainWindow.cpp:1137
 #, kde-format
 msgid ""
 "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save it?"
@@ -1214,12 +1207,12 @@ msgid ""
 msgstr ""
 "<p>El document <b>«%1»</b> ha estat modificat.</p><p>El voleu desar?</p>"
 
-#: main/KoDocument.cpp:2152
+#: main/KoDocument.cpp:2129
 #, kde-format
 msgid "Internal error: saveXML not implemented"
 msgstr "Error intern: saveXML no està implementat"
 
-#: main/KoDocument.cpp:2185
+#: main/KoDocument.cpp:2162
 #, kde-format
 msgid ""
 "Could not open\n"
@@ -1228,7 +1221,7 @@ msgstr ""
 "No s'ha pogut obrir\n"
 "%1"
 
-#: main/KoDocument.cpp:2187
+#: main/KoDocument.cpp:2164
 #, kde-format
 msgid ""
 "Could not open %1\n"
@@ -1237,27 +1230,27 @@ msgstr ""
 "No s'ha pogut obrir %1\n"
 "Motiu: %2"
 
-#: main/KoDocument.cpp:2240
+#: main/KoDocument.cpp:2217
 msgid "a word processing"
 msgstr "un processador de textos"
 
-#: main/KoDocument.cpp:2241
+#: main/KoDocument.cpp:2218
 msgid "a spreadsheet"
 msgstr "un full de càlcul"
 
-#: main/KoDocument.cpp:2242
+#: main/KoDocument.cpp:2219
 msgid "a presentation"
 msgstr "una presentació"
 
-#: main/KoDocument.cpp:2243
+#: main/KoDocument.cpp:2220
 msgid "a chart"
 msgstr "un diagrama"
 
-#: main/KoDocument.cpp:2244
+#: main/KoDocument.cpp:2221
 msgid "a drawing"
 msgstr "un dibuix"
 
-#: main/KoDocument.cpp:2558
+#: main/KoDocument.cpp:2535
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -1266,7 +1259,7 @@ msgstr ""
 "El document «%1» ha estat modificat.\n"
 "Voleu desar els canvis o descartar-los?"
 
-#: main/KoDocument.cpp:2561
+#: main/KoDocument.cpp:2538
 #, kde-format
 msgid "Close Document"
 msgstr "Tanca el document"
@@ -1296,7 +1289,7 @@ msgstr "No s'ha pogut exportar el fitxer."
 msgid "Missing Export Filter"
 msgstr "Falta el filtre d'exportació"
 
-#: main/KoFilterManager.cpp:546
+#: main/KoFilterManager.cpp:548
 #, kde-format
 msgid ""
 "Could not import file of type\n"
@@ -1305,7 +1298,7 @@ msgstr ""
 "No s'ha pogut importar el fitxer de tipus\n"
 "%1"
 
-#: main/KoFilterManager.cpp:549
+#: main/KoFilterManager.cpp:551
 #, kde-format
 msgid "Missing Import Filter"
 msgstr "Falta el filtre d'importació"
@@ -1390,7 +1383,7 @@ msgstr "&Descomprimeix en un directori"
 msgid "&New View"
 msgstr "Vista &nova"
 
-#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:87
+#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:86
 #, kde-format
 msgid "Document Information"
 msgstr "Informació del document"
@@ -1416,27 +1409,27 @@ msgstr "Mostra les barres de títol dels acobladors"
 msgid "Dockers"
 msgstr "Acobladors"
 
-#: main/KoMainWindow.cpp:628
+#: main/KoMainWindow.cpp:629
 #, kde-format
 msgid "(write protected)"
 msgstr "(protegit contra escriptura)"
 
-#: main/KoMainWindow.cpp:633
+#: main/KoMainWindow.cpp:634
 #, kde-format
 msgid "Save as %1"
 msgstr "Desa com a %1"
 
-#: main/KoMainWindow.cpp:635
+#: main/KoMainWindow.cpp:636
 #, kde-format
 msgid "Save"
 msgstr "Desa"
 
-#: main/KoMainWindow.cpp:815 widgets/KoDocumentInfoDlg.cpp:368
+#: main/KoMainWindow.cpp:816 widgets/KoDocumentInfoDlg.cpp:367
 #, kde-format
 msgid "%1 (unknown file type)"
 msgstr "%1 (tipus de fitxer desconegut)"
 
-#: main/KoMainWindow.cpp:821
+#: main/KoMainWindow.cpp:822
 #, kde-format
 msgid ""
 "<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1445,12 +1438,12 @@ msgstr ""
 "<qt>Desar com a %1 pot provocar una pèrdua de format.<p> Segur que voleu "
 "desar en aquest format?</qt>"
 
-#: main/KoMainWindow.cpp:824
+#: main/KoMainWindow.cpp:825
 #, kde-format
 msgid "Confirm Save"
 msgstr "Confirmació del desament"
 
-#: main/KoMainWindow.cpp:830
+#: main/KoMainWindow.cpp:831
 #, kde-format
 msgid ""
 "<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1459,52 +1452,52 @@ msgstr ""
 "<qt>Exportar com a %1 pot provocar una pèrdua de format.<p>Segur que voleu "
 "exportar a aquest format?</qt>"
 
-#: main/KoMainWindow.cpp:833
+#: main/KoMainWindow.cpp:834
 #, kde-format
 msgid "Confirm Export"
 msgstr "Confirmació d'exportació"
 
-#: main/KoMainWindow.cpp:834
+#: main/KoMainWindow.cpp:835
 #, kde-format
 msgid "Export"
 msgstr "Exporta"
 
-#: main/KoMainWindow.cpp:934
+#: main/KoMainWindow.cpp:935
 #, kde-format
 msgid "untitled"
 msgstr "sense títol"
 
-#: main/KoMainWindow.cpp:1198
+#: main/KoMainWindow.cpp:1199
 #, kde-format
 msgid "Open Document"
 msgstr "Obre document"
 
-#: main/KoMainWindow.cpp:1206 pageapp/KoPAView.cpp:519
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
 #, kde-format
 msgid "Import Document"
 msgstr "Importa document"
 
-#: main/KoMainWindow.cpp:1372
+#: main/KoMainWindow.cpp:1373
 #, kde-format
 msgid "Export as PDF"
 msgstr "Exporta com a PDF"
 
-#: main/KoMainWindow.cpp:1414
+#: main/KoMainWindow.cpp:1415
 #, kde-format
 msgid "Cannot export to the specified file"
 msgstr "No s'ha pogut exportar al fitxer especificat"
 
-#: main/KoMainWindow.cpp:1616 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
 #, kde-format
 msgid "Document"
 msgstr "Document"
 
-#: main/KoMainWindow.cpp:1624
+#: main/KoMainWindow.cpp:1625
 #, kde-format
 msgid "Document - %1"
 msgstr "Document - %1"
 
-#: main/KoMainWindow.cpp:1654
+#: main/KoMainWindow.cpp:1655
 #, kde-format
 msgid ""
 "You will lose all changes made since your last save\n"
@@ -1513,17 +1506,17 @@ msgstr ""
 "Es perdran tots els canvis fets des de l'últim cop que vau desar.\n"
 "Esteu segur de voler continuar?"
 
-#: main/KoMainWindow.cpp:1656
+#: main/KoMainWindow.cpp:1657
 #, kde-format
 msgid "Warning"
 msgstr "Avís"
 
-#: main/KoMainWindow.cpp:2019
+#: main/KoMainWindow.cpp:2023
 #, kde-format
 msgid "Show %1 Toolbar"
 msgstr "Mostra la barra d'eines %1"
 
-#: main/KoMainWindow.cpp:2021
+#: main/KoMainWindow.cpp:2025
 #, kde-format
 msgid "Hide %1 Toolbar"
 msgstr "Oculta la barra d'eines %1"
@@ -1539,7 +1532,7 @@ msgstr "Obre un document existent"
 msgid "Recent Documents"
 msgstr "Documents recents"
 
-#: main/KoOpenPane.cpp:250
+#: main/KoOpenPane.cpp:251
 #, kde-format
 msgid "Custom Document"
 msgstr "Document personalitzat"
@@ -2098,8 +2091,7 @@ msgid "Configure"
 msgstr "Configura"
 
 #: pageapp/dialogs/KoPAConfigureDialog.cpp:33
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:34 pigment/KoCompositeOp.cpp:59
-#: pigment/KoCompositeOpRegistry.cpp:25
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:34
 #, kde-format
 msgid "Misc"
 msgstr "Miscel·lània"
@@ -2127,7 +2119,7 @@ msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "Autor"
 
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:121
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:120
 #, kde-format
 msgid "Author"
 msgstr "Autor"
@@ -2215,17 +2207,17 @@ msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "Reordena les formes"
 
-#: pageapp/KoPADocumentModel.cpp:676
+#: pageapp/KoPADocumentModel.cpp:677
 #, kde-format
 msgid "&Move Here"
 msgstr "&Mou aquí"
 
-#: pageapp/KoPADocumentModel.cpp:680
+#: pageapp/KoPADocumentModel.cpp:681
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Copia aquí"
 
-#: pageapp/KoPADocumentModel.cpp:684
+#: pageapp/KoPADocumentModel.cpp:685
 #, kde-format
 msgid "C&ancel"
 msgstr "C&ancel·la"
@@ -2252,7 +2244,7 @@ msgid "Page"
 msgstr "Pàgina"
 
 #: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:623
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Suprimeix els objectes seleccionats"
@@ -2287,65 +2279,62 @@ msgstr "Visualització de miniatures"
 msgid "View mode"
 msgstr "Mode de visualització"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Introduïu el nom de la capa nova:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "New Layer"
 msgstr "Capa nova"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "New layer"
 msgstr "Capa nova"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:315
+#: pageapp/KoPADocumentStructureDocker.cpp:316
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Crea una capa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:341
+#: pageapp/KoPADocumentStructureDocker.cpp:342
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Suprimeix la capa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "No es poden suprimir totes les capes. Cal almenys una capa."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Error eliminant les capes"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:618
+#: pageapp/KoPADocumentStructureDocker.cpp:619
 #, kde-format
 msgid "Add a new slide"
 msgstr "Afegeix una diapositiva nova"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:621
 #, kde-format
 msgid "Add a new page"
 msgstr "Afegeix una pàgina nova"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:625
 #, kde-format
 msgid "Cut"
 msgstr "Retalla"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
-#: pigment/compositeops/KoCompositeOpCopy.h:22
-#: pigment/compositeops/KoCompositeOpCopy2.h:32
-#: pigment/KoCompositeOpRegistry.cpp:78
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, kde-format
 msgid "Copy"
 msgstr "Copia"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, kde-format
 msgid "Paste"
 msgstr "Enganxa"
@@ -2449,28 +2438,27 @@ msgstr "Pàgina mestra..."
 msgid "Page Layout..."
 msgstr "Disposició de pàgina..."
 
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: pageapp/KoPAView.cpp:418 rdf/KoSemanticStylesheetsEditor.ui:57
+#: pageapp/KoPAView.cpp:418
 #, kde-format
 msgid "Variable"
 msgstr "Variable"
 
-#: pageapp/KoPAView.cpp:423
+#: pageapp/KoPAView.cpp:424
 #, kde-format
 msgid "Import Document..."
 msgstr "Importa el document..."
 
-#: pageapp/KoPAView.cpp:427
+#: pageapp/KoPAView.cpp:428
 #, kde-format
 msgid "Configure..."
 msgstr "Configura..."
 
-#: pageapp/KoPAView.cpp:517
+#: pageapp/KoPAView.cpp:518
 #, kde-format
 msgid "Import Slideshow"
 msgstr "Importa la presentació de diapositives"
 
-#: pageapp/KoPAView.cpp:536 pageapp/KoPAView.cpp:548 pageapp/KoPAView.cpp:551
+#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
 #, kde-format
 msgid ""
 "Could not import\n"
@@ -2479,7 +2467,7 @@ msgstr ""
 "No s'ha pogut importar\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:663
+#: pageapp/KoPAView.cpp:665
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
 msgstr "Canvia la disposició de la pàgina"
@@ -2561,998 +2549,6 @@ msgstr "Pàgina mestra %1/%2"
 msgid "Page %1/%2"
 msgstr "Pàgina %1/%2"
 
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:35
-#, kde-format
-msgid "Clear"
-msgstr "Neteja"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:102
-#: pigment/compositeops/KoCompositeOps.h:135
-#: pigment/KoCompositeOpRegistry.cpp:29
-#, kde-format
-msgid "Subtract"
-msgstr "Resta"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:167
-#: pigment/compositeops/KoCompositeOps.h:137
-#: pigment/KoCompositeOpRegistry.cpp:30
-#, kde-format
-msgid "Multiply"
-msgstr "Multiplica"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:227
-#: pigment/colorspaces/KoAlphaColorSpace.h:205
-#: pigment/KoColorModelStandardIds.cpp:11
-#, kde-format
-msgid "Alpha mask"
-msgstr "Màscara alfa"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:229
-#: pigment/colorspaces/KoLabColorSpace.cpp:49
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:32
-#, kde-format
-msgid "Alpha"
-msgstr "Alfa"
-
-#: pigment/colorspaces/KoAlphaColorSpace.h:145
-#: pigment/colorspaces/KoAlphaColorSpace.h:151
-#: pigment/colorspaces/KoAlphaColorSpace.h:156
-#: pigment/colorspaces/KoAlphaColorSpace.h:161
-#: pigment/colorspaces/KoAlphaColorSpace.h:165
-#: pigment/colorspaces/KoAlphaColorSpace.h:169
-#: pigment/colorspaces/KoAlphaColorSpace.h:173
-#: pigment/colorspaces/KoAlphaColorSpace.h:177
-#: pigment/colorspaces/KoAlphaColorSpace.h:184
-#: pigment/colorspaces/KoAlphaColorSpace.h:188
-#, kde-format
-msgid "Undefined operation in the alpha color space"
-msgstr "Operació no definida a l'espai de color alfa"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:26
-#: pigment/colorspaces/KoLabColorSpace.h:55
-#, kde-format
-msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-msgstr "L*a*b (enter/canal RGB de 18 bits. sense gestionar)"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:28
-#: pigment/compositeops/KoCompositeOps.h:207
-#: pigment/KoCompositeOpRegistry.cpp:102
-#, kde-format
-msgid "Lightness"
-msgstr "Lluminositat"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:35
-#: pigment/KoBasicHistogramProducers.cpp:416
-#, kde-format
-msgid "a*"
-msgstr "a*"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:42
-#: pigment/KoBasicHistogramProducers.cpp:417
-#, kde-format
-msgid "b*"
-msgstr "b*"
-
-#: pigment/colorspaces/KoRgbU16ColorSpace.cpp:25
-#: pigment/colorspaces/KoRgbU16ColorSpace.h:47
-#, kde-format
-msgid "RGB (16-bit integer/channel, unmanaged)"
-msgstr "RGB (enter/canal de 16 bits, sense gestionar)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:27
-#: pigment/colorspaces/KoRgbU8ColorSpace.h:47
-#, kde-format
-msgid "RGB (8-bit integer/channel, unmanaged)"
-msgstr "RGB (enter/canal de 8 bits, sense gestionar)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:29
-#, kde-format
-msgid "Blue"
-msgstr "Blau"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:30
-#, kde-format
-msgid "Green"
-msgstr "Verd"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:31
-#, kde-format
-msgid "Red"
-msgstr "Vermell"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:62
-#: pigment/colorspaces/KoSimpleColorSpace.h:70
-#, kde-format
-msgid "Undefined operation in the %1 space"
-msgstr "Operació no definida a l'espai %1"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:91
-#: pigment/colorspaces/KoSimpleColorSpace.h:97
-#: pigment/colorspaces/KoSimpleColorSpace.h:103
-#: pigment/colorspaces/KoSimpleColorSpace.h:109
-#: pigment/colorspaces/KoSimpleColorSpace.h:115
-#: pigment/colorspaces/KoSimpleColorSpace.h:120
-#: pigment/colorspaces/KoSimpleColorSpace.h:125
-#: pigment/colorspaces/KoSimpleColorSpace.h:129
-#: pigment/colorspaces/KoSimpleColorSpace.h:133
-#: pigment/colorspaces/KoSimpleColorSpace.h:140
-#: pigment/colorspaces/KoSimpleColorSpace.h:144
-#, kde-format
-msgid "Undefined operation in the %1 color space"
-msgstr "Operació no definida a l'espai de color %1"
-
-#: pigment/colorspaces/KoSimpleColorSpaceEngine.cpp:56
-#, kde-format
-msgid "Simple Color Conversion Engine"
-msgstr "Motor de conversió simple de color"
-
-#: pigment/compositeops/KoCompositeOpAlphaDarken.h:28
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken128.h:189
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken32.h:233
-#, kde-format
-msgid "Alpha darken"
-msgstr "Enfosquiment alfa"
-
-#: pigment/compositeops/KoCompositeOpBehind.h:26
-#: pigment/KoCompositeOpRegistry.cpp:60
-#, kde-format
-msgid "Behind"
-msgstr "Darrere"
-
-#: pigment/compositeops/KoCompositeOpDissolve.h:42
-#: pigment/KoCompositeOpRegistry.cpp:74
-#, kde-format
-msgid "Dissolve"
-msgstr "Dissol"
-
-#: pigment/compositeops/KoCompositeOpErase.h:26
-#: pigment/KoCompositeOpRegistry.cpp:63
-#, kde-format
-msgid "Erase"
-msgstr "Esborra"
-
-#: pigment/compositeops/KoCompositeOpGreater.h:40
-#: pigment/KoCompositeOpRegistry.cpp:61
-#, kde-format
-msgid "Greater"
-msgstr "Engrandeix"
-
-#: pigment/compositeops/KoCompositeOpOver.h:48
-#: pigment/compositeops/KoOptimizedCompositeOpOver128.h:244
-#: pigment/compositeops/KoOptimizedCompositeOpOver32.h:200
-#: pigment/KoCompositeOpRegistry.cpp:59 pigment/KoCompositeOpRegistry.cpp:125
-#, kde-format
-msgid "Normal"
-msgstr "Normal"
-
-#: pigment/compositeops/KoCompositeOps.h:109
-#: pigment/KoCompositeOpRegistry.cpp:62
-#, kde-format
-msgid "Overlay"
-msgstr "Superposició"
-
-#: pigment/compositeops/KoCompositeOps.h:110
-#: pigment/KoCompositeOpRegistry.cpp:66
-#, kde-format
-msgid "Grain Merge"
-msgstr "Fusió de gra"
-
-#: pigment/compositeops/KoCompositeOps.h:111
-#: pigment/KoCompositeOpRegistry.cpp:67
-#, kde-format
-msgid "Grain Extract"
-msgstr "Extracció de gra"
-
-#: pigment/compositeops/KoCompositeOps.h:112
-#: pigment/KoCompositeOpRegistry.cpp:65
-#, kde-format
-msgid "Hard Mix"
-msgstr "Barreja forta"
-
-#: pigment/compositeops/KoCompositeOps.h:113
-#: pigment/KoCompositeOpRegistry.cpp:70
-#, kde-format
-msgid "Geometric Mean"
-msgstr "Mitjana geomètrica"
-
-#: pigment/compositeops/KoCompositeOps.h:114
-#: pigment/KoCompositeOpRegistry.cpp:68
-#, kde-format
-msgid "Parallel"
-msgstr "Paral·lel"
-
-#: pigment/compositeops/KoCompositeOps.h:115
-#: pigment/KoCompositeOpRegistry.cpp:69
-#, kde-format
-msgid "Allanon"
-msgstr "Allanon"
-
-#: pigment/compositeops/KoCompositeOps.h:117
-#: pigment/KoCompositeOpRegistry.cpp:44
-#, kde-format
-msgid "Screen"
-msgstr "Pantalla"
-
-#: pigment/compositeops/KoCompositeOps.h:118
-#: pigment/KoCompositeOpRegistry.cpp:40
-#, kde-format
-msgid "Color Dodge"
-msgstr "Subexposició del color"
-
-#: pigment/compositeops/KoCompositeOps.h:119
-#: pigment/KoCompositeOpRegistry.cpp:41
-#, kde-format
-msgid "Linear Dodge"
-msgstr "Subexposició lineal"
-
-#: pigment/compositeops/KoCompositeOps.h:120 pigment/KoCompositeOp.cpp:31
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:42
-#, kde-format
-msgid "Lighten"
-msgstr "Aclarit"
-
-#: pigment/compositeops/KoCompositeOps.h:121
-#: pigment/KoCompositeOpRegistry.cpp:47
-#, kde-format
-msgid "Hard Light"
-msgstr "Llum forta"
-
-#: pigment/compositeops/KoCompositeOps.h:122
-#: pigment/KoCompositeOpRegistry.cpp:49
-#, kde-format
-msgid "Soft Light (SVG)"
-msgstr "Llum suau (SVG)"
-
-#: pigment/compositeops/KoCompositeOps.h:123
-#: pigment/KoCompositeOpRegistry.cpp:48
-#, kde-format
-msgid "Soft Light (Photoshop)"
-msgstr "Llum suau (Photoshop)"
-
-#: pigment/compositeops/KoCompositeOps.h:124
-#: pigment/KoCompositeOpRegistry.cpp:50
-#, kde-format
-msgid "Gamma Light"
-msgstr "Llum gamma"
-
-#: pigment/compositeops/KoCompositeOps.h:125
-#: pigment/KoCompositeOpRegistry.cpp:46
-#, kde-format
-msgid "Vivid Light"
-msgstr "Llum vívida"
-
-#: pigment/compositeops/KoCompositeOps.h:126
-#: pigment/KoCompositeOpRegistry.cpp:45
-#, kde-format
-msgid "Pin Light"
-msgstr "Llum focal"
-
-#: pigment/compositeops/KoCompositeOps.h:127
-#: pigment/KoCompositeOpRegistry.cpp:43
-#, kde-format
-msgid "Linear Light"
-msgstr "Llum lineal"
-
-#: pigment/compositeops/KoCompositeOps.h:129
-#, kde-format
-msgid "Color Burn"
-msgstr "Sobreexposició del color"
-
-#: pigment/compositeops/KoCompositeOps.h:130
-#: pigment/KoCompositeOpRegistry.cpp:35
-#, kde-format
-msgid "Linear Burn"
-msgstr "Sobreexposició lineal"
-
-#: pigment/compositeops/KoCompositeOps.h:131 pigment/KoCompositeOp.cpp:35
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:36
-#, kde-format
-msgid "Darken"
-msgstr "Enfosqueix"
-
-#: pigment/compositeops/KoCompositeOps.h:132
-#: pigment/KoCompositeOpRegistry.cpp:37
-#, kde-format
-msgid "Gamma Dark"
-msgstr "Gamma fosc"
-
-#: pigment/compositeops/KoCompositeOps.h:134
-#: pigment/KoCompositeOpRegistry.cpp:28
-#, kde-format
-msgid "Addition"
-msgstr "Addició"
-
-#: pigment/compositeops/KoCompositeOps.h:136
-#, kde-format
-msgid "Inversed-Subtract"
-msgstr "Resta invertida"
-
-#: pigment/compositeops/KoCompositeOps.h:138
-#: pigment/KoCompositeOpRegistry.cpp:31
-#, kde-format
-msgid "Divide"
-msgstr "Divideix"
-
-#: pigment/compositeops/KoCompositeOps.h:140
-#: pigment/KoCompositeOpRegistry.cpp:57
-#, kde-format
-msgid "Arcus Tangent"
-msgstr "Arctangent"
-
-#: pigment/compositeops/KoCompositeOps.h:141
-#: pigment/KoCompositeOpRegistry.cpp:53
-#, kde-format
-msgid "Difference"
-msgstr "Diferència"
-
-#: pigment/compositeops/KoCompositeOps.h:142
-#: pigment/KoCompositeOpRegistry.cpp:56
-#, kde-format
-msgid "Exclusion"
-msgstr "Exclusió"
-
-#: pigment/compositeops/KoCompositeOps.h:143
-#: pigment/KoCompositeOpRegistry.cpp:54
-#, kde-format
-msgid "Equivalence"
-msgstr "Equivalència"
-
-#: pigment/compositeops/KoCompositeOps.h:144
-#, kde-format
-msgid "Additive-Subtractive"
-msgstr "Additiu-subtractiu"
-
-#: pigment/compositeops/KoCompositeOps.h:175
-#: pigment/KoCompositeOpRegistry.cpp:75
-#, kde-format
-msgid "Copy Red"
-msgstr "Copia vermell"
-
-#: pigment/compositeops/KoCompositeOps.h:176
-#: pigment/KoCompositeOpRegistry.cpp:76
-#, kde-format
-msgid "Copy Green"
-msgstr "Copia verd"
-
-#: pigment/compositeops/KoCompositeOps.h:177
-#: pigment/KoCompositeOpRegistry.cpp:77
-#, kde-format
-msgid "Copy Blue"
-msgstr "Copia blau"
-
-#: pigment/compositeops/KoCompositeOps.h:178
-#: pigment/KoCompositeOpRegistry.cpp:79
-#, kde-format
-msgid "Tangent Normalmap"
-msgstr "Mapa de la normal de la tangent"
-
-#: pigment/compositeops/KoCompositeOps.h:179
-#, kde-format
-msgid "Combine Normal Maps"
-msgstr "Combina mapes normals"
-
-#: pigment/compositeops/KoCompositeOps.h:181 pigment/KoCompositeOp.cpp:18
-#: pigment/KoCompositeOpRegistry.cpp:81
-#, kde-format
-msgid "Color"
-msgstr "Color"
-
-#: pigment/compositeops/KoCompositeOps.h:182
-#: pigment/KoCompositeOpRegistry.cpp:82
-#, kde-format
-msgid "Hue"
-msgstr "To"
-
-#: pigment/compositeops/KoCompositeOps.h:183
-#: pigment/KoCompositeOpRegistry.cpp:83
-#, kde-format
-msgid "Saturation"
-msgstr "Saturació"
-
-#: pigment/compositeops/KoCompositeOps.h:184
-#: pigment/KoCompositeOpRegistry.cpp:86
-#, kde-format
-msgid "Increase Saturation"
-msgstr "Augmenta la saturació"
-
-#: pigment/compositeops/KoCompositeOps.h:185
-#: pigment/KoCompositeOpRegistry.cpp:85
-#, kde-format
-msgid "Decrease Saturation"
-msgstr "Disminueix la saturació"
-
-#: pigment/compositeops/KoCompositeOps.h:186
-#: pigment/KoCompositeOpRegistry.cpp:84
-#, kde-format
-msgid "Luminosity"
-msgstr "Lluminositat"
-
-#: pigment/compositeops/KoCompositeOps.h:187
-#: pigment/KoCompositeOpRegistry.cpp:88
-#, kde-format
-msgid "Increase Luminosity"
-msgstr "Augmenta la lluminositat"
-
-#: pigment/compositeops/KoCompositeOps.h:188
-#: pigment/KoCompositeOpRegistry.cpp:87
-#, kde-format
-msgid "Decrease Luminosity"
-msgstr "Disminueix la lluminositat"
-
-#: pigment/compositeops/KoCompositeOps.h:189
-#: pigment/KoCompositeOpRegistry.cpp:38
-#, kde-format
-msgid "Darker Color"
-msgstr "Color més fosc"
-
-#: pigment/compositeops/KoCompositeOps.h:190
-#: pigment/KoCompositeOpRegistry.cpp:51
-#, kde-format
-msgid "Lighter Color"
-msgstr "Color més clar"
-
-#: pigment/compositeops/KoCompositeOps.h:193
-#: pigment/KoCompositeOpRegistry.cpp:90
-#, kde-format
-msgid "Color HSI"
-msgstr "Color HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:194
-#: pigment/KoCompositeOpRegistry.cpp:91
-#, kde-format
-msgid "Hue HSI"
-msgstr "To HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:195
-#: pigment/KoCompositeOpRegistry.cpp:92
-#, kde-format
-msgid "Saturation HSI"
-msgstr "Saturació HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:196
-#: pigment/KoCompositeOpRegistry.cpp:95
-#, kde-format
-msgid "Increase Saturation HSI"
-msgstr "Augmenta la saturació HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:197
-#: pigment/KoCompositeOpRegistry.cpp:94
-#, kde-format
-msgid "Decrease Saturation HSI"
-msgstr "Disminueix la saturació HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:198
-#: pigment/KoCompositeOpRegistry.cpp:93
-#, kde-format
-msgid "Intensity"
-msgstr "Intensitat"
-
-#: pigment/compositeops/KoCompositeOps.h:199
-#: pigment/KoCompositeOpRegistry.cpp:97
-#, kde-format
-msgid "Increase Intensity"
-msgstr "Augmenta la intensitat"
-
-#: pigment/compositeops/KoCompositeOps.h:200
-#: pigment/KoCompositeOpRegistry.cpp:96
-#, kde-format
-msgid "Decrease Intensity"
-msgstr "Disminueix la intensitat"
-
-#: pigment/compositeops/KoCompositeOps.h:202
-#: pigment/KoCompositeOpRegistry.cpp:99
-#, kde-format
-msgid "Color HSL"
-msgstr "Color HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:203
-#: pigment/KoCompositeOpRegistry.cpp:100
-#, kde-format
-msgid "Hue HSL"
-msgstr "To HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:204
-#: pigment/KoCompositeOpRegistry.cpp:101
-#, kde-format
-msgid "Saturation HSL"
-msgstr "Saturació HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:205
-#: pigment/KoCompositeOpRegistry.cpp:104
-#, kde-format
-msgid "Increase Saturation HSL"
-msgstr "Augmenta la saturació HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:206
-#: pigment/KoCompositeOpRegistry.cpp:103
-#, kde-format
-msgid "Decrease Saturation HSL"
-msgstr "Disminueix la saturació HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:208
-#: pigment/KoCompositeOpRegistry.cpp:106
-#, kde-format
-msgid "Increase Lightness"
-msgstr "Augmenta la brillantor"
-
-#: pigment/compositeops/KoCompositeOps.h:209
-#: pigment/KoCompositeOpRegistry.cpp:105
-#, kde-format
-msgid "Decrease Lightness"
-msgstr "Disminueix la brillantor"
-
-#: pigment/compositeops/KoCompositeOps.h:211
-#: pigment/KoCompositeOpRegistry.cpp:108
-#, kde-format
-msgid "Color HSV"
-msgstr "Color HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:212
-#: pigment/KoCompositeOpRegistry.cpp:109
-#, kde-format
-msgid "Hue HSV"
-msgstr "To HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:213
-#: pigment/KoCompositeOpRegistry.cpp:110
-#, kde-format
-msgid "Saturation HSV"
-msgstr "Saturació HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:214
-#: pigment/KoCompositeOpRegistry.cpp:113
-#, kde-format
-msgid "Increase Saturation HSV"
-msgstr "Augmenta la saturació HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:215
-#: pigment/KoCompositeOpRegistry.cpp:112
-#, kde-format
-msgid "Decrease Saturation HSV"
-msgstr "Disminueix la saturació HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:216
-#: pigment/KoCompositeOpRegistry.cpp:111
-#, kde-format
-msgid "Value"
-msgstr "Valor"
-
-#: pigment/compositeops/KoCompositeOps.h:217
-#: pigment/KoCompositeOpRegistry.cpp:115
-#, kde-format
-msgid "Increase Value"
-msgstr "Augmenta el valor"
-
-#: pigment/compositeops/KoCompositeOps.h:218
-#: pigment/KoCompositeOpRegistry.cpp:114
-#, kde-format
-msgid "Decrease Value"
-msgstr "Disminueix el valor"
-
-#: pigment/KoBasicHistogramProducers.cpp:340
-#: pigment/KoBasicHistogramProducers.cpp:405
-#, kde-format
-msgid "Generic RGB Histogram"
-msgstr "Histograma RGB genèric"
-
-#: pigment/KoBasicHistogramProducers.cpp:344
-#, kde-format
-msgid "R"
-msgstr "R"
-
-#: pigment/KoBasicHistogramProducers.cpp:345
-#, kde-format
-msgid "G"
-msgstr "G"
-
-#: pigment/KoBasicHistogramProducers.cpp:346
-#, kde-format
-msgid "B"
-msgstr "B"
-
-#: pigment/KoBasicHistogramProducers.cpp:411
-#, kde-format
-msgid "L*a*b* Histogram"
-msgstr "Histograma L*a*b*"
-
-#: pigment/KoBasicHistogramProducers.cpp:415
-#, kde-format
-msgid "L*"
-msgstr "L*"
-
-#: pigment/KoBasicHistogramProducers.cpp:492
-#, kde-format
-msgid "Generic L*a*b* Histogram"
-msgstr "Histograma L*a*b* genèric"
-
-#: pigment/KoColorModelStandardIds.cpp:12
-#, kde-format
-msgid "RGB"
-msgstr "RGB"
-
-#: pigment/KoColorModelStandardIds.cpp:13
-#, kde-format
-msgid "XYZ"
-msgstr "XYZ"
-
-#: pigment/KoColorModelStandardIds.cpp:14
-#, kde-format
-msgid "L*a*b*"
-msgstr "L*a*b*"
-
-#: pigment/KoColorModelStandardIds.cpp:15
-#, kde-format
-msgid "CMYK"
-msgstr "CMYK"
-
-#: pigment/KoColorModelStandardIds.cpp:16
-#, kde-format
-msgid "Grayscale"
-msgstr "Escala de grisos"
-
-#: pigment/KoColorModelStandardIds.cpp:17
-#, kde-format
-msgid "Grayscale (without transparency)"
-msgstr "Escala de grisos (sense transparències)"
-
-#: pigment/KoColorModelStandardIds.cpp:18
-#, kde-format
-msgid "YCbCr"
-msgstr "YCbCr"
-
-#: pigment/KoColorModelStandardIds.cpp:20
-#, kde-format
-msgid "8 Bits"
-msgstr "8 bits"
-
-#: pigment/KoColorModelStandardIds.cpp:21
-#, kde-format
-msgid "16 Bits"
-msgstr "16 bits"
-
-#: pigment/KoColorModelStandardIds.cpp:22
-#, kde-format
-msgid "16 Bits Float"
-msgstr "16 bits flotant"
-
-#: pigment/KoColorModelStandardIds.cpp:23
-#, kde-format
-msgid "32 Bits Float"
-msgstr "32 bits flotant"
-
-#: pigment/KoColorModelStandardIds.cpp:24
-#, kde-format
-msgid "64 Bits Float"
-msgstr "64 bits flotant"
-
-#: pigment/KoCompositeOp.cpp:23 pigment/KoCompositeOpRegistry.cpp:24
-#, kde-format
-msgid "Arithmetic"
-msgstr "Aritmètic"
-
-#: pigment/KoCompositeOp.cpp:27 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Negative"
-msgstr "Negatiu"
-
-#: pigment/KoCompositeOp.cpp:39 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "HSY"
-msgstr "HSY"
-
-#: pigment/KoCompositeOp.cpp:43 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSI"
-msgstr "HSI"
-
-#: pigment/KoCompositeOp.cpp:47 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSL"
-msgstr "HSL"
-
-#: pigment/KoCompositeOp.cpp:51 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSV"
-msgstr "HSV"
-
-#: pigment/KoCompositeOp.cpp:55 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Mix"
-msgstr "Mescla"
-
-#: pigment/KoCompositeOpRegistry.cpp:32
-#, kde-format
-msgid "Inverse Subtract"
-msgstr "Resta inversa"
-
-#: pigment/KoCompositeOpRegistry.cpp:34
-#, kde-format
-msgid "Burn"
-msgstr "Crema"
-
-#: pigment/KoCompositeOpRegistry.cpp:55
-#, kde-format
-msgid "Additive Subtractive"
-msgstr "Additiu subtractiu"
-
-#: pigment/KoCompositeOpRegistry.cpp:64
-#, kde-format
-msgid "Alpha Darken"
-msgstr "Enfosquiment alfa"
-
-#: pigment/KoCompositeOpRegistry.cpp:72
-#, kde-format
-msgid "Bumpmap"
-msgstr "Mapa de relleu"
-
-#: pigment/KoCompositeOpRegistry.cpp:73
-#, kde-format
-msgid "Combine Normal Map"
-msgstr "Combina mapa normal"
-
-#: pigment/resources/KoStopGradient.cpp:417
-#, kde-format
-msgid "SVG Gradient"
-msgstr "Degradat SVG"
-
-#: rdf/InsertSemanticObjectReferenceAction.cpp:40
-#, kde-format
-msgid "Select the object you want to reference"
-msgstr "Seleccioneu l'objecte que voleu referenciar"
-
-#: rdf/KoDocumentRdf.cpp:594
-#, kde-format
-msgid "Reference"
-msgstr "Referència"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:238
-#, kde-format
-msgid "Set For All Existing"
-msgstr "Estableix per a tots els existents"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:300
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
-msgid_plural ""
-"<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
-msgstr[0] "<qt>Les edicions es perdran.<p>Queda %1 declaració no vàlida.</qt>"
-msgstr[1] ""
-"<qt>Les edicions es perdran.<p>Queden %1 declaracions no vàlides.</qt>"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:303
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "Discard invalid statements?"
-msgstr "Descarto les declaracions no vàlides?"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:342
-#, kde-format
-msgid "Rdf"
-msgstr "RDF"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: rdf/KoDocumentRdfEditWidget.ui:21
-#, kde-format
-msgid "Triples"
-msgstr "Triples"
-
-#. i18n: ectx: property (text), widget (QPushButton, newStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, newTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, newNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:39 rdf/KoDocumentRdfEditWidget.ui:84
-#: rdf/KoSemanticStylesheetsEditor.ui:77
-#, kde-format
-msgid "new"
-msgstr "nou"
-
-#. i18n: ectx: property (text), widget (QPushButton, copyTripleButton)
-#: rdf/KoDocumentRdfEditWidget.ui:46
-#, kde-format
-msgid "copy"
-msgstr "copia"
-
-#. i18n: ectx: property (text), widget (QPushButton, deleteStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, deleteTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, deleteNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:53 rdf/KoDocumentRdfEditWidget.ui:91
-#: rdf/KoSemanticStylesheetsEditor.ui:84
-#, kde-format
-msgid "delete"
-msgstr "suprimeix"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: rdf/KoDocumentRdfEditWidget.ui:76
-#, kde-format
-msgid "Namespaces"
-msgstr "Espais de nom"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:123
-#, kde-format
-msgid "Prefix"
-msgstr "Prefix"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:128
-#, kde-format
-msgid "Namespace"
-msgstr "Espai de noms"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: rdf/KoDocumentRdfEditWidget.ui:137
-#, kde-format
-msgid "Semantic"
-msgstr "Semàntic"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: rdf/KoDocumentRdfEditWidget.ui:156
-#, kde-format
-msgid "SPARQL"
-msgstr "SPARQL"
-
-# skip-rule: t-int_sp, t-sp_in
-#. i18n: ectx: property (plainText), widget (QTextEdit, m_sparqlQuery)
-#: rdf/KoDocumentRdfEditWidget.ui:172
-#, kde-format
-msgid ""
-"\n"
-"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-"pkg#>\n"
-"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-"\n"
-"            select ?s ?p ?o\n"
-"            where { ?s ?p ?o }"
-msgstr ""
-"\n"
-"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-"pkg#>\n"
-"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-"\n"
-"            select ?s ?p ?o\n"
-"            where { ?s ?p ?o }"
-
-#. i18n: ectx: property (text), widget (QPushButton, m_sparqlExecute)
-#: rdf/KoDocumentRdfEditWidget.ui:181
-#, kde-format
-msgid "Execute"
-msgstr "Executa"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_5)
-#: rdf/KoDocumentRdfEditWidget.ui:211
-#, kde-format
-msgid "Stylesheets"
-msgstr "Fulls d'estil"
-
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: rdf/KoDocumentRdfEditWidget.ui:217
-#, kde-format
-msgid ""
-"Set the default stylesheet for Semantic objects in this document. New RDF "
-"objects will use this stylesheet automatically. The buttons allow you to set "
-"the stylesheet for all existing semantic objects to the new default "
-"stylesheet as well."
-msgstr ""
-"Estableix el full d'estil predeterminat per a objectes semàntics en aquest "
-"document. Els objectes RDF nous usaran aquest full d'estil automàticament. "
-"Els botons també us permeten establir el full d'estil per a tots els "
-"objectes semàntics existents al full d'estil nou predeterminat."
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:101
-#, kde-format
-msgid "Apply Stylesheet"
-msgstr "Aplica el full d'estil"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:103
-#: rdf/KoSemanticStylesheetsEditor.cpp:101
-#, kde-format
-msgid "System"
-msgstr "Sistema"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:110
-#: rdf/KoSemanticStylesheetsEditor.cpp:116
-#, kde-format
-msgid "User"
-msgstr "Usuari"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:121
-#, kde-format
-msgid "Reapply Current"
-msgstr "Torna a aplicar l'actual"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:124
-#, kde-format
-msgid "Disassociate"
-msgstr "Desassocia"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:143
-#, kde-format
-msgid "Edit %1"
-msgstr "Edita %1"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: rdf/KoSemanticStylesheetsEditor.ui:17
-#, kde-format
-msgid "Stylesheet Definition"
-msgstr "Definició de full d'estil"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: rdf/KoSemanticStylesheetsEditor.ui:29
-#, kde-format
-msgid "Variables Available"
-msgstr "Variables disponibles"
-
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: rdf/KoSemanticStylesheetsEditor.ui:62
-#, kde-format
-msgid "Description"
-msgstr "Descripció"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, stylesheets)
-#: rdf/KoSemanticStylesheetsEditor.ui:107
-#, kde-format
-msgid "Stylesheet Name"
-msgstr "Nom del full d'estil"
-
-#: rdf/KoSopranoTableModel.cpp:71
-#, kde-format
-msgid "Empty"
-msgstr "Buit"
-
-#: rdf/KoSopranoTableModel.cpp:73 rdf/KoSopranoTableModelDelegate.cpp:28
-#, kde-format
-msgid "URI"
-msgstr "URI"
-
-#: rdf/KoSopranoTableModel.cpp:75 rdf/KoSopranoTableModelDelegate.cpp:29
-#, kde-format
-msgid "Literal"
-msgstr "Literal"
-
-#: rdf/KoSopranoTableModel.cpp:77 rdf/KoSopranoTableModelDelegate.cpp:30
-#, kde-format
-msgid "Blank"
-msgstr "Blanc"
-
-#: rdf/KoSopranoTableModel.cpp:119
-#, kde-format
-msgid "Valid"
-msgstr "Vàlid"
-
-#: rdf/KoSopranoTableModel.cpp:121
-#, kde-format
-msgid "Subject"
-msgstr "Subjecte"
-
-#: rdf/KoSopranoTableModel.cpp:123
-#, kde-format
-msgid "Predicate"
-msgstr "Predicat"
-
-#: rdf/KoSopranoTableModel.cpp:125
-#, kde-format
-msgid "Object"
-msgstr "Objecte"
-
-#: rdf/KoSopranoTableModel.cpp:127
-#, kde-format
-msgid "Obj Type"
-msgstr "Tipus d'objecte"
-
-#: rdf/KoSopranoTableModel.cpp:129
-#, kde-format
-msgid "DataType"
-msgstr "TipusDada"
-
-#: rdf/KoSopranoTableModel.cpp:131
-#, kde-format
-msgid "Stored In"
-msgstr "Emmagatzemat a"
-
 #: store/KoEncryptedStore.cpp:383
 #, kde-format
 msgid ""
@@ -3615,17 +2611,17 @@ msgstr ""
 "plau, proveu de desar el document per tal de preveure la pèrdua de la vostra "
 "feina."
 
-#: store/KoEncryptedStore.cpp:737
+#: store/KoEncryptedStore.cpp:738
 #, kde-format
 msgid "Please enter the password to open this file."
 msgstr "Introduïu la contrasenya per a obrir aquest fitxer."
 
-#: store/KoEncryptedStore.cpp:943
+#: store/KoEncryptedStore.cpp:944
 #, kde-format
 msgid "Please enter the password to encrypt the document with."
 msgstr "Introduïu la contrasenya per a encriptar el document."
 
-#: store/KoEncryptedStore.cpp:958
+#: store/KoEncryptedStore.cpp:959
 #, kde-format
 msgid "Do you want to save the password?"
 msgstr "Voleu desar la contrasenya?"
@@ -3662,23 +2658,17 @@ msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "Canvia els estils"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:263
-#, kde-format
+#: text/commands/DeleteCommand.cpp:56
+msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Suprimeix"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:318
 #: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
 #: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Text"
-
-#: text/commands/DeleteCommand.cpp:56
-msgctxt "(qtundo-format)"
-msgid "Delete"
-msgstr "Suprimeix"
 
 #: text/commands/DeleteTableColumnCommand.cpp:23
 msgctxt "(qtundo-format)"
@@ -3760,12 +2750,12 @@ msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr "Divideix els finals de les seccions"
 
-#: text/commands/TextPasteCommand.cpp:53
+#: text/commands/TextPasteCommand.cpp:38
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "Enganxa com a text"
 
-#: text/commands/TextPasteCommand.cpp:55
+#: text/commands/TextPasteCommand.cpp:40
 msgctxt "(qtundo-format)"
 msgid "Paste"
 msgstr "Enganxa"
@@ -3825,7 +2815,7 @@ msgstr[1] "S'han fet %1 substitucions"
 msgid "Replace %1 with %2?"
 msgstr "Substitueixo %1 per %2?"
 
-#: text/KoSectionModel.cpp:87
+#: text/KoSectionModel.cpp:88
 #, kde-format
 msgctxt "new numbered section name"
 msgid "New section %1"
@@ -3849,87 +2839,87 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Doble"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1482
-#: text/KoTextEditor.cpp:1484
+#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
+#: text/KoTextEditor.cpp:1485
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Paràgraf nou"
 
-#: text/KoTextEditor.cpp:476
+#: text/KoTextEditor.cpp:477
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "Afegeix una adreça d'interès"
 
-#: text/KoTextEditor.cpp:491
+#: text/KoTextEditor.cpp:492
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "Afegeix anotació"
 
-#: text/KoTextEditor.cpp:515
+#: text/KoTextEditor.cpp:516
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "Insereix un índex"
 
-#: text/KoTextEditor.cpp:541
+#: text/KoTextEditor.cpp:542
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "Insereix una variable"
 
-#: text/KoTextEditor.cpp:605
+#: text/KoTextEditor.cpp:606
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "Insereix un salt"
 
-#: text/KoTextEditor.cpp:913 text/KoTextEditor.cpp:915
-#: text/KoTextEditor.cpp:930
+#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
+#: text/KoTextEditor.cpp:931
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "Insereix una taula"
 
-#: text/KoTextEditor.cpp:1070
+#: text/KoTextEditor.cpp:1071
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "Fusiona les cel·les"
 
-#: text/KoTextEditor.cpp:1087
+#: text/KoTextEditor.cpp:1088
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "Divideix cel·les"
 
-#: text/KoTextEditor.cpp:1113
+#: text/KoTextEditor.cpp:1114
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "Ajusta l'amplada de la taula"
 
-#: text/KoTextEditor.cpp:1129
+#: text/KoTextEditor.cpp:1130
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Canvia el format de les vores"
 
-#: text/KoTextEditor.cpp:1178 text/KoTextEditor.cpp:1180
-#: text/KoTextEditor.cpp:1198
+#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
+#: text/KoTextEditor.cpp:1199
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "Insereix una taula de contingut"
 
-#: text/KoTextEditor.cpp:1237
+#: text/KoTextEditor.cpp:1238
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "Modifica la taula de contingut"
 
-#: text/KoTextEditor.cpp:1254 text/KoTextEditor.cpp:1256
-#: text/KoTextEditor.cpp:1275
+#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
+#: text/KoTextEditor.cpp:1276
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "Insereix la bibliografia"
 
-#: text/KoTextEditor.cpp:1312 text/KoTextEditor.cpp:1314
+#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "Afegeix una cita"
 
-#: text/KoTextEditor.cpp:1341 text/KoTextEditor.cpp:1343
-#: text/KoTextEditor.cpp:1381
+#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
+#: text/KoTextEditor.cpp:1382
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "Mecanografia"
@@ -4024,17 +3014,17 @@ msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Format"
 
-#: widgets/KoColorPopupAction.cpp:82
+#: widgets/KoColorPopupAction.cpp:81
 #, kde-format
 msgid "Opacity"
 msgstr "Opacitat"
 
-#: widgets/KoColorSetWidget.cpp:150
+#: widgets/KoColorSetWidget.cpp:149
 #, kde-format
 msgid "Recent:"
 msgstr "Recent:"
 
-#: widgets/KoColorSetWidget.cpp:163
+#: widgets/KoColorSetWidget.cpp:161
 #, kde-format
 msgid "Add / Remove Colors..."
 msgstr "Afegeix / Elimina colors..."
@@ -4149,7 +3139,7 @@ msgid "Generic"
 msgstr "Genèric"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:498
+#: widgets/KoModeBox.cpp:517
 #, kde-format
 msgid "Text"
 msgstr "Text"
@@ -4365,8 +3355,8 @@ msgid "Lock Docker"
 msgstr "Bloqueja l'acoblador"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbEncrypt)
-#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:217
-#: widgets/KoDocumentInfoDlg.cpp:312
+#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:216
+#: widgets/KoDocumentInfoDlg.cpp:311
 #, kde-format
 msgid "&Encrypt"
 msgstr "&Encripta"
@@ -4450,74 +3440,74 @@ msgstr "&Inicialitza"
 msgid "Language:"
 msgstr "Idioma:"
 
-#: widgets/KoDocumentInfoDlg.cpp:98 widgets/KoDocumentInfoDlg.cpp:99
+#: widgets/KoDocumentInfoDlg.cpp:97 widgets/KoDocumentInfoDlg.cpp:98
 #, kde-format
 msgid "General"
 msgstr "General"
 
-#: widgets/KoDocumentInfoDlg.cpp:122
+#: widgets/KoDocumentInfoDlg.cpp:121
 #, kde-format
 msgid "Last saved by"
 msgstr "Desat per darrer cop per"
 
-#: widgets/KoDocumentInfoDlg.cpp:171
+#: widgets/KoDocumentInfoDlg.cpp:170
 #, kde-format
 msgid "Use ';' (Example: Office;KDE;Calligra)"
 msgstr "Useu «;» (Exemple: Office;KDE;Calligra)"
 
-#: widgets/KoDocumentInfoDlg.cpp:201 widgets/KoDocumentInfoDlg.cpp:297
+#: widgets/KoDocumentInfoDlg.cpp:200 widgets/KoDocumentInfoDlg.cpp:296
 #, kde-format
 msgid "This document will be decrypted"
 msgstr "Aquest document es desencriptarà"
 
-#: widgets/KoDocumentInfoDlg.cpp:203 widgets/KoDocumentInfoDlg.cpp:299
+#: widgets/KoDocumentInfoDlg.cpp:202 widgets/KoDocumentInfoDlg.cpp:298
 #, kde-format
 msgid "Do not decrypt"
 msgstr "No el desencriptis"
 
-#: widgets/KoDocumentInfoDlg.cpp:205 widgets/KoDocumentInfoDlg.cpp:301
+#: widgets/KoDocumentInfoDlg.cpp:204 widgets/KoDocumentInfoDlg.cpp:300
 #, kde-format
 msgid "This document is encrypted"
 msgstr "Aquest document està encriptat"
 
-#: widgets/KoDocumentInfoDlg.cpp:207 widgets/KoDocumentInfoDlg.cpp:303
+#: widgets/KoDocumentInfoDlg.cpp:206 widgets/KoDocumentInfoDlg.cpp:302
 #, kde-format
 msgid "D&ecrypt"
 msgstr "D&esencripta"
 
-#: widgets/KoDocumentInfoDlg.cpp:211 widgets/KoDocumentInfoDlg.cpp:306
+#: widgets/KoDocumentInfoDlg.cpp:210 widgets/KoDocumentInfoDlg.cpp:305
 #, kde-format
 msgid "This document will be encrypted."
 msgstr "Aquest document s'encriptarà."
 
-#: widgets/KoDocumentInfoDlg.cpp:213 widgets/KoDocumentInfoDlg.cpp:308
+#: widgets/KoDocumentInfoDlg.cpp:212 widgets/KoDocumentInfoDlg.cpp:307
 #, kde-format
 msgid "Do not encrypt"
 msgstr "No l'encriptis"
 
-#: widgets/KoDocumentInfoDlg.cpp:215 widgets/KoDocumentInfoDlg.cpp:310
+#: widgets/KoDocumentInfoDlg.cpp:214 widgets/KoDocumentInfoDlg.cpp:309
 #, kde-format
 msgid "This document is not encrypted"
 msgstr "Aquest document no està encriptat"
 
-#: widgets/KoDocumentInfoDlg.cpp:221
+#: widgets/KoDocumentInfoDlg.cpp:220
 #, kde-format
 msgid "This document does not support encryption"
 msgstr "Aquest document no té compatibilitat amb l'encriptatge"
 
-#: widgets/KoDocumentInfoDlg.cpp:231
+#: widgets/KoDocumentInfoDlg.cpp:230
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Not set"
 msgstr "Sense definir"
 
-#: widgets/KoDocumentInfoDlg.cpp:274 widgets/KoDocumentInfoDlg.cpp:280
+#: widgets/KoDocumentInfoDlg.cpp:273 widgets/KoDocumentInfoDlg.cpp:279
 #, kde-format
 msgctxt "list separator"
 msgid ", "
 msgstr ", "
 
-#: widgets/KoDocumentInfoDlg.cpp:333
+#: widgets/KoDocumentInfoDlg.cpp:332
 #, kde-format
 msgid ""
 "<qt>Decrypting the document will remove the password protection from it."
@@ -4526,17 +3516,17 @@ msgstr ""
 "<qt>Desencriptar el document n'eliminarà la protecció amb contrasenya."
 "<p>Encara voleu desencriptar el fitxer?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:335
+#: widgets/KoDocumentInfoDlg.cpp:334
 #, kde-format
 msgid "Confirm Decrypt"
 msgstr "Confirmació de desencriptació"
 
-#: widgets/KoDocumentInfoDlg.cpp:336
+#: widgets/KoDocumentInfoDlg.cpp:335
 #, kde-format
 msgid "Decrypt"
 msgstr "Desencriptació"
 
-#: widgets/KoDocumentInfoDlg.cpp:345
+#: widgets/KoDocumentInfoDlg.cpp:344
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -4545,13 +3535,13 @@ msgstr ""
 "<qt>El vostre document no es pot desar automàticament.<p>Per a completar el "
 "desencriptatge, deseu el document.</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:347 widgets/KoDocumentInfoDlg.cpp:354
-#: widgets/KoDocumentInfoDlg.cpp:389 widgets/KoDocumentInfoDlg.cpp:397
+#: widgets/KoDocumentInfoDlg.cpp:346 widgets/KoDocumentInfoDlg.cpp:353
+#: widgets/KoDocumentInfoDlg.cpp:388 widgets/KoDocumentInfoDlg.cpp:396
 #, kde-format
 msgid "Save Document"
 msgstr "Desa el document"
 
-#: widgets/KoDocumentInfoDlg.cpp:352
+#: widgets/KoDocumentInfoDlg.cpp:351
 #, kde-format
 msgid ""
 "<qt>To complete the decryption the document needs to be saved.<p>Do you want "
@@ -4560,7 +3550,7 @@ msgstr ""
 "<qt>Per a completar el desencriptatge, cal desar el document.<p>El voleu "
 "desar ara?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:371
+#: widgets/KoDocumentInfoDlg.cpp:370
 #, kde-format
 msgid ""
 "<qt>The document is currently saved as %1. The document needs to be changed "
@@ -4571,17 +3561,17 @@ msgstr ""
 "OpenDocument</b> per tal d'encriptar-lo.<p>Voleu canviar el fitxer a OASIS "
 "OpenDocument?</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:374
+#: widgets/KoDocumentInfoDlg.cpp:373
 #, kde-format
 msgid "Change Filetype"
 msgstr "Canvia el tipus de fitxer"
 
-#: widgets/KoDocumentInfoDlg.cpp:375
+#: widgets/KoDocumentInfoDlg.cpp:374
 #, kde-format
 msgid "Change"
 msgstr "Canvia"
 
-#: widgets/KoDocumentInfoDlg.cpp:387
+#: widgets/KoDocumentInfoDlg.cpp:386
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -4590,7 +3580,7 @@ msgstr ""
 "<qt>El vostre document no es pot desar automàticament.<p>Per a completar "
 "l'encriptatge, deseu el document.</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:395
+#: widgets/KoDocumentInfoDlg.cpp:394
 #, kde-format
 msgid ""
 "<qt>The document has been changed since it was opened. To complete the "
@@ -4624,70 +3614,70 @@ msgstr "Obre la paleta"
 msgid "Save palette"
 msgstr "Desa la paleta"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Add Color To Palette"
 msgstr "Afegeix color a la paleta"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Color name:"
 msgstr "Nom del color:"
 
-#: widgets/KoEditColorSetDialog.cpp:174
+#: widgets/KoEditColorSetDialog.cpp:173
 #, kde-format
 msgid "Gimp Color Palette (*.gpl)"
 msgstr "Paleta de colors del Gimp (*.gpl)"
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Cannot write to palette file %1. Maybe it is read-only. "
 msgstr ""
 "No es pot escriure al fitxer de paleta %1. Potser només és de lectura. "
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Palette"
 msgstr "Paleta"
 
-#: widgets/KoEditColorSetDialog.cpp:201
+#: widgets/KoEditColorSetDialog.cpp:200
 #, kde-format
 msgid "Add/Remove Colors"
 msgstr "Afegeix/Elimina colors"
 
-#: widgets/KoFillConfigWidget.cpp:147
+#: widgets/KoFillConfigWidget.cpp:146
 #, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Sense"
 
-#: widgets/KoFillConfigWidget.cpp:155
+#: widgets/KoFillConfigWidget.cpp:154
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "Sòlid"
 
-#: widgets/KoFillConfigWidget.cpp:163
+#: widgets/KoFillConfigWidget.cpp:162
 #, kde-format
 msgid "Gradient"
 msgstr "Degradat"
 
-#: widgets/KoFillConfigWidget.cpp:171
+#: widgets/KoFillConfigWidget.cpp:170
 #, kde-format
 msgid "Pattern"
 msgstr "Patró"
 
-#: widgets/KoFillConfigWidget.cpp:185
+#: widgets/KoFillConfigWidget.cpp:184
 #, kde-format
 msgid "Change the filling color"
 msgstr "Canvia el color de farciment"
 
-#: widgets/KoFillConfigWidget.cpp:196
+#: widgets/KoFillConfigWidget.cpp:194
 #, kde-format
 msgid "Change the filling gradient"
 msgstr "Canvia el degradat de farciment"
 
-#: widgets/KoFillConfigWidget.cpp:203
+#: widgets/KoFillConfigWidget.cpp:200
 #, kde-format
 msgid "Change the filling pattern"
 msgstr "Canvia el patró de farciment"
@@ -4761,27 +3751,27 @@ msgstr "Atura el color."
 msgid "&Add to Predefined Gradients"
 msgstr "&Afegeix als degradats predefinits"
 
-#: widgets/KoModeBox.cpp:501
+#: widgets/KoModeBox.cpp:520
 #, kde-format
 msgid "Icon and Text"
 msgstr "Icona i text"
 
-#: widgets/KoModeBox.cpp:502
+#: widgets/KoModeBox.cpp:521
 #, kde-format
 msgid "Icon only"
 msgstr "Només icona"
 
-#: widgets/KoModeBox.cpp:505
+#: widgets/KoModeBox.cpp:524
 #, kde-format
 msgid "Sidebar side"
 msgstr "Costat de la barra lateral"
 
-#: widgets/KoModeBox.cpp:514
+#: widgets/KoModeBox.cpp:533
 #, kde-format
 msgid "Left side"
 msgstr "Costat esquerre"
 
-#: widgets/KoModeBox.cpp:515
+#: widgets/KoModeBox.cpp:534
 #, kde-format
 msgid "Right side"
 msgstr "Costat dret"
@@ -4935,68 +3925,23 @@ msgstr "Marge superior:"
 msgid "Bottom Margin:"
 msgstr "Marge inferior:"
 
-#: widgets/KoResourceItemChooser.cpp:138
+#: widgets/KoResourceItemChooser.cpp:65
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Import resource"
 msgstr "Importa el recurs"
 
-#: widgets/KoResourceItemChooser.cpp:145
+#: widgets/KoResourceItemChooser.cpp:70
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete resource"
 msgstr "Suprimeix el recurs"
 
-#: widgets/KoResourceItemChooser.cpp:191
+#: widgets/KoResourceItemChooser.cpp:100
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose File to Add"
 msgstr "Escull el fitxer a afegir"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:105
-#: widgets/KoTagToolButton.cpp:52
-#, kde-format
-msgid "New tag"
-msgstr "Etiqueta nova"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:140
-#, kde-format
-msgid "Assign to tag"
-msgstr "Assigna a l'etiqueta"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:149
-#, kde-format
-msgid "Remove from this tag"
-msgstr "Elimina d'aquesta etiqueta"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:159
-#, kde-format
-msgid "Remove from other tag"
-msgstr "Elimina d'una altra etiqueta"
-
-#: widgets/KoResourceModel.cpp:69
-#, kde-format
-msgid "Tags"
-msgstr "Etiquetes"
-
-#: widgets/KoResourceTaggingManager.cpp:131
-#, kde-format
-msgid "Unable to undelete tag"
-msgstr "No s'ha pogut desfer la supressió de l'etiqueta"
-
-#: widgets/KoResourceTaggingManager.cpp:132
-#, kde-format
-msgid ""
-"<qt>The tag you are trying to undelete already exists in tag list.<br>Please "
-"enter a new, unique name for it.</qt>"
-msgstr ""
-"<qt>L'etiqueta que esteu intentant recuperar ja existeix en la llista "
-"d'etiquetes.<br>Introduïu un nom nou i únic per a ella.</qt>"
-
-#: widgets/KoResourceTaggingManager.cpp:140
-#, kde-format
-msgid "Tag was not undeleted."
-msgstr "No s'ha desfet la supressió de l'etiqueta."
 
 #: widgets/KoRuler.cpp:1174
 #, kde-format
@@ -5091,105 +4036,6 @@ msgstr "Estableix l'amplada de la línia de la selecció real"
 #, kde-format
 msgid "Change the color of the line/border"
 msgstr "Canvia el color de la línia/vora"
-
-#: widgets/KoTagChooserWidget.cpp:42
-#, kde-format
-msgid "Tag"
-msgstr "Etiqueta"
-
-#: widgets/KoTagFilterWidget.cpp:39
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Filter results cannot be saved for the <interface>All Presets</"
-"interface> view.<br>In this view, pressing <interface>Enter</interface> or "
-"clearing the filter box will restore all items.<br>Create and/or switch to a "
-"different tag if you want to save filtered resources into named sets.</qt>"
-msgstr ""
-"<qt>En introduir aquí termes de cerca, s'afegiran o s'eliminaran recursos de "
-"la vista d'etiqueta actual.<para>Per a un filtre basat en el nom parcial "
-"d'un recurs sense distingir majúscules i minúscules:<br><icode>nom_parcial</"
-"icode> o <icode>!nom_parcial</icode>.</para><para>Incloure o excloure altres "
-"conjunts d'etiquetes:<br><icode>[Nom_etiqueta]</icode> o <icode>!"
-"[Nom_etiqueta]</icode>.</para><para>Inclusió o exclusió distingint "
-"majúscules i minúscules i coincidència exacta de nom:<br><icode>"
-"\"Coincidencia_Exacta\"</icode> o <icode>!\"Coincidencia_Exacta\"</icode>.</"
-"para>Els resultats filtrats no es poden desar des de la vista "
-"<interface>Totes les predefinicions</interface>.<br>En aquesta vista, "
-"prement <interface>Retorn</interface> o netejant el quadre de filtre es "
-"restauraran tots els elements.<br>Creeu i/o commuteu a una etiqueta diferent "
-"si voleu desar els recursos filtrats en conjunts de noms.</qt>"
-
-#: widgets/KoTagFilterWidget.cpp:52
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Pressing <interface>Enter</interface> or clicking the "
-"<interface>Save</interface> button will save the changes.</qt>"
-msgstr ""
-"<qt>En introduir aquí termes de cerca, s'afegiran o s'eliminaran recursos de "
-"la vista d'etiqueta actual.<para>Per a filtrar en base el nom parcial d'un "
-"recurs sense distingir majúscules i minúscules:<br><icode>nom_parcial</"
-"icode> o <icode>!nom_parcial</icode>.</para><para>Incloure o excloure altres "
-"conjunts d'etiquetes:<br><icode>[Nom_etiqueta]</icode> o <icode>!"
-"[Nom_etiqueta]</icode>.</para><para>Inclusió o exclusió distingint "
-"majúscules i minúscules i coincidència exacta de nom:<br><icode>"
-"\"Coincidencia_Exacta\"</icode> o <icode>!\"Coincidencia_Exacta\"</icode>.</"
-"para>Prement <interface>Retorn</interface> o fent clic al botó "
-"<interface>Desa</interface> es desaran tots els canvis.</qt>"
-
-#: widgets/KoTagFilterWidget.cpp:65
-#, kde-format
-msgid "Enter resource filters here"
-msgstr "Introduïu aquí els filtres de recurs"
-
-#: widgets/KoTagFilterWidget.cpp:76
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Save the currently filtered set as the new members of the current tag.</"
-"qt>"
-msgstr ""
-"<qt>Desa el conjunt filtrat actual com els membres nous de l'etiqueta actual."
-"</qt>"
-
-#: widgets/KoTagToolButton.cpp:45
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "<qt>Show the tag box options.</qt>"
-msgstr "<qt>Mostra les opcions del quadre d'etiquetes.</qt>"
-
-#: widgets/KoTagToolButton.cpp:60
-#, kde-format
-msgid "Rename tag"
-msgstr "Reanomena l'etiqueta"
-
-#: widgets/KoTagToolButton.cpp:70
-#, kde-format
-msgid "Delete this tag"
-msgstr "Suprimeix aquesta etiqueta"
-
-#: widgets/KoTagToolButton.cpp:86
-#, kde-format
-msgid "Clear undelete list"
-msgstr "Neteja la llista de desfer supressions"
-
-#: widgets/KoTagToolButton.cpp:114
-#, kde-format
-msgid "Undelete"
-msgstr "Desfés la supressió"
 
 #: widgets/KoToolBox.cpp:308
 #, kde-format
@@ -5300,12 +4146,17 @@ msgstr "Zoom a la selecció"
 msgid "Zoom to All"
 msgstr "Zoom a tot"
 
-#: widgetutils/KoFileDialog.cpp:394
+#: widgets/resources/KoStopGradient.cpp:331
+#, kde-format
+msgid "SVG Gradient"
+msgstr "Degradat SVG"
+
+#: widgetutils/KoFileDialog.cpp:396
 #, kde-format
 msgid "All files"
 msgstr "Tots els fitxers"
 
-#: widgetutils/KoFileDialog.cpp:397
+#: widgetutils/KoFileDialog.cpp:399
 #, kde-format
 msgid "All supported formats"
 msgstr "Tots els formats acceptats"
@@ -5315,6 +4166,650 @@ msgstr "Tots els formats acceptats"
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
 msgstr "%1"
+
+#~ msgid "Not able to write RDF metadata. Partition full?"
+#~ msgstr ""
+#~ "No s'han pogut escriure les metadades RDF. Potser la partició és plena?"
+
+#~ msgid "Clear"
+#~ msgstr "Neteja"
+
+#~ msgid "Subtract"
+#~ msgstr "Resta"
+
+#~ msgid "Multiply"
+#~ msgstr "Multiplica"
+
+#~ msgid "Alpha mask"
+#~ msgstr "Màscara alfa"
+
+#~ msgid "Alpha"
+#~ msgstr "Alfa"
+
+#~ msgid "Undefined operation in the alpha color space"
+#~ msgstr "Operació no definida a l'espai de color alfa"
+
+#~ msgid "L*a*b* (16-bit integer/channel, unmanaged)"
+#~ msgstr "L*a*b (enter/canal RGB de 18 bits. sense gestionar)"
+
+#~ msgid "Lightness"
+#~ msgstr "Lluminositat"
+
+#~ msgid "a*"
+#~ msgstr "a*"
+
+#~ msgid "b*"
+#~ msgstr "b*"
+
+#~ msgid "RGB (16-bit integer/channel, unmanaged)"
+#~ msgstr "RGB (enter/canal de 16 bits, sense gestionar)"
+
+#~ msgid "RGB (8-bit integer/channel, unmanaged)"
+#~ msgstr "RGB (enter/canal de 8 bits, sense gestionar)"
+
+#~ msgid "Blue"
+#~ msgstr "Blau"
+
+#~ msgid "Green"
+#~ msgstr "Verd"
+
+#~ msgid "Red"
+#~ msgstr "Vermell"
+
+#~ msgid "Undefined operation in the %1 space"
+#~ msgstr "Operació no definida a l'espai %1"
+
+#~ msgid "Undefined operation in the %1 color space"
+#~ msgstr "Operació no definida a l'espai de color %1"
+
+#~ msgid "Simple Color Conversion Engine"
+#~ msgstr "Motor de conversió simple de color"
+
+#~ msgid "Alpha darken"
+#~ msgstr "Enfosquiment alfa"
+
+#~ msgid "Behind"
+#~ msgstr "Darrere"
+
+#~ msgid "Dissolve"
+#~ msgstr "Dissol"
+
+#~ msgid "Erase"
+#~ msgstr "Esborra"
+
+#~ msgid "Greater"
+#~ msgstr "Engrandeix"
+
+#~ msgid "Normal"
+#~ msgstr "Normal"
+
+#~ msgid "Overlay"
+#~ msgstr "Superposició"
+
+#~ msgid "Grain Merge"
+#~ msgstr "Fusió de gra"
+
+#~ msgid "Grain Extract"
+#~ msgstr "Extracció de gra"
+
+#~ msgid "Hard Mix"
+#~ msgstr "Barreja forta"
+
+#~ msgid "Geometric Mean"
+#~ msgstr "Mitjana geomètrica"
+
+#~ msgid "Parallel"
+#~ msgstr "Paral·lel"
+
+#~ msgid "Allanon"
+#~ msgstr "Allanon"
+
+#~ msgid "Screen"
+#~ msgstr "Pantalla"
+
+#~ msgid "Color Dodge"
+#~ msgstr "Subexposició del color"
+
+#~ msgid "Linear Dodge"
+#~ msgstr "Subexposició lineal"
+
+#~ msgid "Lighten"
+#~ msgstr "Aclarit"
+
+#~ msgid "Hard Light"
+#~ msgstr "Llum forta"
+
+#~ msgid "Soft Light (SVG)"
+#~ msgstr "Llum suau (SVG)"
+
+#~ msgid "Soft Light (Photoshop)"
+#~ msgstr "Llum suau (Photoshop)"
+
+#~ msgid "Gamma Light"
+#~ msgstr "Llum gamma"
+
+#~ msgid "Vivid Light"
+#~ msgstr "Llum vívida"
+
+#~ msgid "Pin Light"
+#~ msgstr "Llum focal"
+
+#~ msgid "Linear Light"
+#~ msgstr "Llum lineal"
+
+#~ msgid "Color Burn"
+#~ msgstr "Sobreexposició del color"
+
+#~ msgid "Linear Burn"
+#~ msgstr "Sobreexposició lineal"
+
+#~ msgid "Darken"
+#~ msgstr "Enfosqueix"
+
+#~ msgid "Gamma Dark"
+#~ msgstr "Gamma fosc"
+
+#~ msgid "Addition"
+#~ msgstr "Addició"
+
+#~ msgid "Inversed-Subtract"
+#~ msgstr "Resta invertida"
+
+#~ msgid "Divide"
+#~ msgstr "Divideix"
+
+#~ msgid "Arcus Tangent"
+#~ msgstr "Arctangent"
+
+#~ msgid "Difference"
+#~ msgstr "Diferència"
+
+#~ msgid "Exclusion"
+#~ msgstr "Exclusió"
+
+#~ msgid "Equivalence"
+#~ msgstr "Equivalència"
+
+#~ msgid "Additive-Subtractive"
+#~ msgstr "Additiu-subtractiu"
+
+#~ msgid "Copy Red"
+#~ msgstr "Copia vermell"
+
+#~ msgid "Copy Green"
+#~ msgstr "Copia verd"
+
+#~ msgid "Copy Blue"
+#~ msgstr "Copia blau"
+
+#~ msgid "Tangent Normalmap"
+#~ msgstr "Mapa de la normal de la tangent"
+
+#~ msgid "Combine Normal Maps"
+#~ msgstr "Combina mapes normals"
+
+#~ msgid "Color"
+#~ msgstr "Color"
+
+#~ msgid "Hue"
+#~ msgstr "To"
+
+#~ msgid "Saturation"
+#~ msgstr "Saturació"
+
+#~ msgid "Increase Saturation"
+#~ msgstr "Augmenta la saturació"
+
+#~ msgid "Decrease Saturation"
+#~ msgstr "Disminueix la saturació"
+
+#~ msgid "Luminosity"
+#~ msgstr "Lluminositat"
+
+#~ msgid "Increase Luminosity"
+#~ msgstr "Augmenta la lluminositat"
+
+#~ msgid "Decrease Luminosity"
+#~ msgstr "Disminueix la lluminositat"
+
+#~ msgid "Darker Color"
+#~ msgstr "Color més fosc"
+
+#~ msgid "Lighter Color"
+#~ msgstr "Color més clar"
+
+#~ msgid "Color HSI"
+#~ msgstr "Color HSI"
+
+#~ msgid "Hue HSI"
+#~ msgstr "To HSI"
+
+#~ msgid "Saturation HSI"
+#~ msgstr "Saturació HSI"
+
+#~ msgid "Increase Saturation HSI"
+#~ msgstr "Augmenta la saturació HSI"
+
+#~ msgid "Decrease Saturation HSI"
+#~ msgstr "Disminueix la saturació HSI"
+
+#~ msgid "Intensity"
+#~ msgstr "Intensitat"
+
+#~ msgid "Increase Intensity"
+#~ msgstr "Augmenta la intensitat"
+
+#~ msgid "Decrease Intensity"
+#~ msgstr "Disminueix la intensitat"
+
+#~ msgid "Color HSL"
+#~ msgstr "Color HSL"
+
+#~ msgid "Hue HSL"
+#~ msgstr "To HSL"
+
+#~ msgid "Saturation HSL"
+#~ msgstr "Saturació HSL"
+
+#~ msgid "Increase Saturation HSL"
+#~ msgstr "Augmenta la saturació HSL"
+
+#~ msgid "Decrease Saturation HSL"
+#~ msgstr "Disminueix la saturació HSL"
+
+#~ msgid "Increase Lightness"
+#~ msgstr "Augmenta la brillantor"
+
+#~ msgid "Decrease Lightness"
+#~ msgstr "Disminueix la brillantor"
+
+#~ msgid "Color HSV"
+#~ msgstr "Color HSV"
+
+#~ msgid "Hue HSV"
+#~ msgstr "To HSV"
+
+#~ msgid "Saturation HSV"
+#~ msgstr "Saturació HSV"
+
+#~ msgid "Increase Saturation HSV"
+#~ msgstr "Augmenta la saturació HSV"
+
+#~ msgid "Decrease Saturation HSV"
+#~ msgstr "Disminueix la saturació HSV"
+
+#~ msgid "Value"
+#~ msgstr "Valor"
+
+#~ msgid "Increase Value"
+#~ msgstr "Augmenta el valor"
+
+#~ msgid "Decrease Value"
+#~ msgstr "Disminueix el valor"
+
+#~ msgid "Generic RGB Histogram"
+#~ msgstr "Histograma RGB genèric"
+
+#~ msgid "R"
+#~ msgstr "R"
+
+#~ msgid "G"
+#~ msgstr "G"
+
+#~ msgid "B"
+#~ msgstr "B"
+
+#~ msgid "L*a*b* Histogram"
+#~ msgstr "Histograma L*a*b*"
+
+#~ msgid "L*"
+#~ msgstr "L*"
+
+#~ msgid "Generic L*a*b* Histogram"
+#~ msgstr "Histograma L*a*b* genèric"
+
+#~ msgid "RGB"
+#~ msgstr "RGB"
+
+#~ msgid "XYZ"
+#~ msgstr "XYZ"
+
+#~ msgid "L*a*b*"
+#~ msgstr "L*a*b*"
+
+#~ msgid "CMYK"
+#~ msgstr "CMYK"
+
+#~ msgid "Grayscale"
+#~ msgstr "Escala de grisos"
+
+#~ msgid "Grayscale (without transparency)"
+#~ msgstr "Escala de grisos (sense transparències)"
+
+#~ msgid "YCbCr"
+#~ msgstr "YCbCr"
+
+#~ msgid "8 Bits"
+#~ msgstr "8 bits"
+
+#~ msgid "16 Bits"
+#~ msgstr "16 bits"
+
+#~ msgid "16 Bits Float"
+#~ msgstr "16 bits flotant"
+
+#~ msgid "32 Bits Float"
+#~ msgstr "32 bits flotant"
+
+#~ msgid "64 Bits Float"
+#~ msgstr "64 bits flotant"
+
+#~ msgid "Arithmetic"
+#~ msgstr "Aritmètic"
+
+#~ msgid "Negative"
+#~ msgstr "Negatiu"
+
+#~ msgid "HSY"
+#~ msgstr "HSY"
+
+#~ msgid "HSI"
+#~ msgstr "HSI"
+
+#~ msgid "HSL"
+#~ msgstr "HSL"
+
+#~ msgid "HSV"
+#~ msgstr "HSV"
+
+#~ msgid "Mix"
+#~ msgstr "Mescla"
+
+#~ msgid "Inverse Subtract"
+#~ msgstr "Resta inversa"
+
+#~ msgid "Burn"
+#~ msgstr "Crema"
+
+#~ msgid "Additive Subtractive"
+#~ msgstr "Additiu subtractiu"
+
+#~ msgid "Alpha Darken"
+#~ msgstr "Enfosquiment alfa"
+
+#~ msgid "Bumpmap"
+#~ msgstr "Mapa de relleu"
+
+#~ msgid "Combine Normal Map"
+#~ msgstr "Combina mapa normal"
+
+#~ msgid "Select the object you want to reference"
+#~ msgstr "Seleccioneu l'objecte que voleu referenciar"
+
+#~ msgid "Reference"
+#~ msgstr "Referència"
+
+#~ msgid "Set For All Existing"
+#~ msgstr "Estableix per a tots els existents"
+
+#~ msgctxt "statement is an Rdf related term"
+#~ msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
+#~ msgid_plural ""
+#~ "<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
+#~ msgstr[0] ""
+#~ "<qt>Les edicions es perdran.<p>Queda %1 declaració no vàlida.</qt>"
+#~ msgstr[1] ""
+#~ "<qt>Les edicions es perdran.<p>Queden %1 declaracions no vàlides.</qt>"
+
+#~ msgctxt "statement is an Rdf related term"
+#~ msgid "Discard invalid statements?"
+#~ msgstr "Descarto les declaracions no vàlides?"
+
+#~ msgid "Rdf"
+#~ msgstr "RDF"
+
+#~ msgid "Triples"
+#~ msgstr "Triples"
+
+#~ msgid "new"
+#~ msgstr "nou"
+
+#~ msgid "copy"
+#~ msgstr "copia"
+
+#~ msgid "delete"
+#~ msgstr "suprimeix"
+
+#~ msgid "Namespaces"
+#~ msgstr "Espais de nom"
+
+#~ msgid "Prefix"
+#~ msgstr "Prefix"
+
+#~ msgid "Namespace"
+#~ msgstr "Espai de noms"
+
+#~ msgid "Semantic"
+#~ msgstr "Semàntic"
+
+#~ msgid "SPARQL"
+#~ msgstr "SPARQL"
+
+# skip-rule: t-int_sp, t-sp_in
+#~ msgid ""
+#~ "\n"
+#~ "            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
+#~ "            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
+#~ "            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
+#~ "pkg#>\n"
+#~ "            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
+#~ "\n"
+#~ "            select ?s ?p ?o\n"
+#~ "            where { ?s ?p ?o }"
+#~ msgstr ""
+#~ "\n"
+#~ "            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
+#~ "            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
+#~ "            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
+#~ "pkg#>\n"
+#~ "            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
+#~ "\n"
+#~ "            select ?s ?p ?o\n"
+#~ "            where { ?s ?p ?o }"
+
+#~ msgid "Execute"
+#~ msgstr "Executa"
+
+#~ msgid "Stylesheets"
+#~ msgstr "Fulls d'estil"
+
+#~ msgid ""
+#~ "Set the default stylesheet for Semantic objects in this document. New RDF "
+#~ "objects will use this stylesheet automatically. The buttons allow you to "
+#~ "set the stylesheet for all existing semantic objects to the new default "
+#~ "stylesheet as well."
+#~ msgstr ""
+#~ "Estableix el full d'estil predeterminat per a objectes semàntics en "
+#~ "aquest document. Els objectes RDF nous usaran aquest full d'estil "
+#~ "automàticament. Els botons també us permeten establir el full d'estil per "
+#~ "a tots els objectes semàntics existents al full d'estil nou predeterminat."
+
+#~ msgid "Apply Stylesheet"
+#~ msgstr "Aplica el full d'estil"
+
+#~ msgid "System"
+#~ msgstr "Sistema"
+
+#~ msgid "User"
+#~ msgstr "Usuari"
+
+#~ msgid "Reapply Current"
+#~ msgstr "Torna a aplicar l'actual"
+
+#~ msgid "Disassociate"
+#~ msgstr "Desassocia"
+
+#~ msgid "Edit %1"
+#~ msgstr "Edita %1"
+
+#~ msgid "Stylesheet Definition"
+#~ msgstr "Definició de full d'estil"
+
+#~ msgid "Variables Available"
+#~ msgstr "Variables disponibles"
+
+#~ msgid "Description"
+#~ msgstr "Descripció"
+
+#~ msgid "Stylesheet Name"
+#~ msgstr "Nom del full d'estil"
+
+#~ msgid "Empty"
+#~ msgstr "Buit"
+
+#~ msgid "URI"
+#~ msgstr "URI"
+
+#~ msgid "Literal"
+#~ msgstr "Literal"
+
+#~ msgid "Blank"
+#~ msgstr "Blanc"
+
+#~ msgid "Valid"
+#~ msgstr "Vàlid"
+
+#~ msgid "Subject"
+#~ msgstr "Subjecte"
+
+#~ msgid "Predicate"
+#~ msgstr "Predicat"
+
+#~ msgid "Object"
+#~ msgstr "Objecte"
+
+#~ msgid "Obj Type"
+#~ msgstr "Tipus d'objecte"
+
+#~ msgid "DataType"
+#~ msgstr "TipusDada"
+
+#~ msgid "Stored In"
+#~ msgstr "Emmagatzemat a"
+
+#~ msgid "Delete"
+#~ msgstr "Suprimeix"
+
+#~ msgid "New tag"
+#~ msgstr "Etiqueta nova"
+
+#~ msgid "Assign to tag"
+#~ msgstr "Assigna a l'etiqueta"
+
+#~ msgid "Remove from this tag"
+#~ msgstr "Elimina d'aquesta etiqueta"
+
+#~ msgid "Remove from other tag"
+#~ msgstr "Elimina d'una altra etiqueta"
+
+#~ msgid "Tags"
+#~ msgstr "Etiquetes"
+
+#~ msgid "Unable to undelete tag"
+#~ msgstr "No s'ha pogut desfer la supressió de l'etiqueta"
+
+#~ msgid ""
+#~ "<qt>The tag you are trying to undelete already exists in tag list."
+#~ "<br>Please enter a new, unique name for it.</qt>"
+#~ msgstr ""
+#~ "<qt>L'etiqueta que esteu intentant recuperar ja existeix en la llista "
+#~ "d'etiquetes.<br>Introduïu un nom nou i únic per a ella.</qt>"
+
+#~ msgid "Tag was not undeleted."
+#~ msgstr "No s'ha desfet la supressió de l'etiqueta."
+
+#~ msgid "Tag"
+#~ msgstr "Etiqueta"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "<qt>Entering search terms here will add to, or remove resources from the "
+#~ "current tag view.<para>To filter based on the partial, case insensitive "
+#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
+#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
+#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
+#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
+#~ "\"ExactMatch\"</icode>.</para>Filter results cannot be saved for the "
+#~ "<interface>All Presets</interface> view.<br>In this view, pressing "
+#~ "<interface>Enter</interface> or clearing the filter box will restore all "
+#~ "items.<br>Create and/or switch to a different tag if you want to save "
+#~ "filtered resources into named sets.</qt>"
+#~ msgstr ""
+#~ "<qt>En introduir aquí termes de cerca, s'afegiran o s'eliminaran recursos "
+#~ "de la vista d'etiqueta actual.<para>Per a un filtre basat en el nom "
+#~ "parcial d'un recurs sense distingir majúscules i minúscules:"
+#~ "<br><icode>nom_parcial</icode> o <icode>!nom_parcial</icode>.</"
+#~ "para><para>Incloure o excloure altres conjunts d'etiquetes:"
+#~ "<br><icode>[Nom_etiqueta]</icode> o <icode>![Nom_etiqueta]</icode>.</"
+#~ "para><para>Inclusió o exclusió distingint majúscules i minúscules i "
+#~ "coincidència exacta de nom:<br><icode>\"Coincidencia_Exacta\"</icode> o "
+#~ "<icode>!\"Coincidencia_Exacta\"</icode>.</para>Els resultats filtrats no "
+#~ "es poden desar des de la vista <interface>Totes les predefinicions</"
+#~ "interface>.<br>En aquesta vista, prement <interface>Retorn</interface> o "
+#~ "netejant el quadre de filtre es restauraran tots els elements.<br>Creeu i/"
+#~ "o commuteu a una etiqueta diferent si voleu desar els recursos filtrats "
+#~ "en conjunts de noms.</qt>"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "<qt>Entering search terms here will add to, or remove resources from the "
+#~ "current tag view.<para>To filter based on the partial, case insensitive "
+#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
+#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
+#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
+#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
+#~ "\"ExactMatch\"</icode>.</para>Pressing <interface>Enter</interface> or "
+#~ "clicking the <interface>Save</interface> button will save the changes.</"
+#~ "qt>"
+#~ msgstr ""
+#~ "<qt>En introduir aquí termes de cerca, s'afegiran o s'eliminaran recursos "
+#~ "de la vista d'etiqueta actual.<para>Per a filtrar en base el nom parcial "
+#~ "d'un recurs sense distingir majúscules i minúscules:"
+#~ "<br><icode>nom_parcial</icode> o <icode>!nom_parcial</icode>.</"
+#~ "para><para>Incloure o excloure altres conjunts d'etiquetes:"
+#~ "<br><icode>[Nom_etiqueta]</icode> o <icode>![Nom_etiqueta]</icode>.</"
+#~ "para><para>Inclusió o exclusió distingint majúscules i minúscules i "
+#~ "coincidència exacta de nom:<br><icode>\"Coincidencia_Exacta\"</icode> o "
+#~ "<icode>!\"Coincidencia_Exacta\"</icode>.</para>Prement <interface>Retorn</"
+#~ "interface> o fent clic al botó <interface>Desa</interface> es desaran "
+#~ "tots els canvis.</qt>"
+
+#~ msgid "Enter resource filters here"
+#~ msgstr "Introduïu aquí els filtres de recurs"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "<qt>Save the currently filtered set as the new members of the current tag."
+#~ "</qt>"
+#~ msgstr ""
+#~ "<qt>Desa el conjunt filtrat actual com els membres nous de l'etiqueta "
+#~ "actual.</qt>"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "<qt>Show the tag box options.</qt>"
+#~ msgstr "<qt>Mostra les opcions del quadre d'etiquetes.</qt>"
+
+#~ msgid "Rename tag"
+#~ msgstr "Reanomena l'etiqueta"
+
+#~ msgid "Delete this tag"
+#~ msgstr "Suprimeix aquesta etiqueta"
+
+#~ msgid "Clear undelete list"
+#~ msgstr "Neteja la llista de desfer supressions"
+
+#~ msgid "Undelete"
+#~ msgstr "Desfés la supressió"
 
 # skip-rule: t-int_sp,t-sp_in
 #~ msgid ""

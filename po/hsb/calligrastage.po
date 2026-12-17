@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2005-05-09 17:30+0200\n"
 "Last-Translator:  <hertn@gmx.de>\n"
 "Language-Team: Hornjoserbšćina <hsb@li.org>\n"
@@ -354,7 +354,7 @@ msgstr ""
 msgid "Installation Error"
 msgstr "Zmylk při instalaciji"
 
-#: part/KPrPicturesImport.cpp:59
+#: part/KPrPicturesImport.cpp:60
 #, fuzzy
 #| msgid "Shade"
 msgctxt "(qtundo-format)"
@@ -460,14 +460,14 @@ msgstr "Sćin"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:510
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
 #, kde-format
 msgid "start on mouse click"
 msgstr ""
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "start after previous animation"
@@ -475,7 +475,7 @@ msgstr "Nawigacija"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "start with previous animation"
@@ -498,19 +498,19 @@ msgstr "Nawigacija"
 msgid "Shape"
 msgstr "Forma"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:279
+#: part/KPrSlidesSorterDocumentModel.cpp:280
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "&Move Here"
 msgstr "Sćin"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:283
+#: part/KPrSlidesSorterDocumentModel.cpp:284
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "&Copy Here"
 msgstr "Sćin"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:287
+#: part/KPrSlidesSorterDocumentModel.cpp:288
 #, kde-format
 msgid "C&ancel"
 msgstr ""
@@ -843,19 +843,19 @@ msgstr ""
 msgid "Preview animation"
 msgstr "Nawigacija"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:215
+#: part/tools/animationtool/KPrAnimationTool.cpp:217
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Slide Transitions"
 msgstr "Sćin"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:217
+#: part/tools/animationtool/KPrAnimationTool.cpp:219
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Shape Click Actions"
 msgstr "Nawigacija"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:219
+#: part/tools/animationtool/KPrAnimationTool.cpp:221
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Shape Animations"
@@ -981,7 +981,7 @@ msgstr ""
 
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:505
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Edit animation"
@@ -1016,13 +1016,13 @@ msgstr "Nawigacija"
 msgid "Move animation down"
 msgstr "Nawigacija"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:503
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Add a new animation"
 msgstr "Nawigacija"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:504
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, fuzzy, kde-format
 #| msgid "Shade"
 msgid "Delete current animation"

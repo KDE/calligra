@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ChartShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2018-10-05 12:25+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -46,7 +46,7 @@ msgstr "Perto do eixo"
 msgid "Other-side"
 msgstr "Outro lado"
 
-#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:914
+#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:918
 #: DataSetConfigWidget.cpp:345
 #, kde-format
 msgid "Axistitle"
@@ -167,12 +167,12 @@ msgstr "Eixo dos X Secundário"
 msgid "Secondary Y Axis"
 msgstr "Eixo dos Y Secundário"
 
-#: ChartShape.cpp:299
+#: ChartShape.cpp:300
 #, kde-format
 msgid "Plugin Missing"
 msgstr "Falta um 'Plugin'"
 
-#: ChartShape.cpp:299
+#: ChartShape.cpp:300
 #, kde-format
 msgid ""
 "The plugin needed for displaying text labels in a chart is not available."
@@ -180,7 +180,7 @@ msgstr ""
 "O 'plugin' necessário para a visualização das legendas de um gráfico não "
 "está disponível."
 
-#: ChartShape.cpp:303
+#: ChartShape.cpp:304
 #, kde-format
 msgid ""
 "The plugin needed for displaying text labels is not compatible with the "
@@ -189,31 +189,31 @@ msgstr ""
 "O 'plugin' necessário para mostrar as legendas de texto não é compatível com "
 "a versão actual da forma de gráfico do Flake."
 
-#: ChartShape.cpp:304
+#: ChartShape.cpp:305
 #, kde-format
 msgid "Plugin Incompatible"
 msgstr "'Plugin' Incompatível"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showTitle)
 #. i18n: ectx: property (text), widget (QLabel, label_8)
-#: ChartShape.cpp:322 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
+#: ChartShape.cpp:323 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
 #, kde-format
 msgid "Title"
 msgstr "Título"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showSubTitle)
-#: ChartShape.cpp:352 TitlesConfigWidget.ui:85
+#: ChartShape.cpp:353 TitlesConfigWidget.ui:85
 #, kde-format
 msgid "Subtitle"
 msgstr "Legenda"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showFooter)
-#: ChartShape.cpp:382 TitlesConfigWidget.ui:126
+#: ChartShape.cpp:383 TitlesConfigWidget.ui:126
 #, kde-format
 msgid "Footer"
 msgstr "Rodapé"
 
-#: ChartShape.cpp:754
+#: ChartShape.cpp:766
 #, kde-format
 msgid ""
 "This document contains an external link to a remote document\n"
@@ -222,17 +222,17 @@ msgstr ""
 "Este documento contém uma ligação para um documento remoto\n"
 "%1"
 
-#: ChartShape.cpp:755
+#: ChartShape.cpp:767
 #, kde-format
 msgid "Confirmation Required"
 msgstr "Confirmação Necessária"
 
-#: ChartShape.cpp:756
+#: ChartShape.cpp:768
 #, kde-format
 msgid "Download"
 msgstr "Obter"
 
-#: ChartShape.cpp:757
+#: ChartShape.cpp:769
 #, kde-format
 msgid "Skip"
 msgstr "Ignorar"
@@ -522,27 +522,27 @@ msgstr "Fazer uma coisa"
 msgid "Do something else"
 msgstr "Fazer outra coisa"
 
-#: ChartTool.cpp:269
+#: ChartTool.cpp:272
 #, kde-format
 msgid "Titles"
 msgstr "Títulos"
 
-#: ChartTool.cpp:284
+#: ChartTool.cpp:287
 #, kde-format
 msgid "Legend"
 msgstr "Legenda"
 
-#: ChartTool.cpp:297
+#: ChartTool.cpp:300
 #, kde-format
 msgid "Plot Area"
 msgstr "Área do Gráfico"
 
-#: ChartTool.cpp:1061
+#: ChartTool.cpp:1065
 msgctxt "(qtundo-format)"
 msgid "Show Legend"
 msgstr "Mostrar a Legenda"
 
-#: ChartTool.cpp:1063
+#: ChartTool.cpp:1067
 msgctxt "(qtundo-format)"
 msgid "Hide Legend"
 msgstr "Esconder a Legenda"

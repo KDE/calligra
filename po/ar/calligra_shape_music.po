@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MusicShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-10-05 12:46+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -462,7 +462,7 @@ msgstr "صوت 4"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
 #: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, kde-format
 msgid "Add measures"
 msgstr "أضف مقاييس"
@@ -519,23 +519,23 @@ msgstr "دليل الميزان"
 msgid "Key signature"
 msgstr "دليل المقام"
 
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, kde-format
 msgid "Add how many measures?"
 msgstr "كم عدد المقاييس لإضافة؟"
 
-#: SimpleEntryTool.cpp:743
+#: SimpleEntryTool.cpp:746
 #, kde-format
 msgctxt "@title:window"
 msgid "Import"
 msgstr "استورد"
 
-#: SimpleEntryTool.cpp:743 SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:746 SimpleEntryTool.cpp:765
 #, kde-format
 msgid "MusicXML files (*.xml)"
 msgstr "ملفات MusicXML‏ (*.xml)"
 
-#: SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:765
 #, kde-format
 msgctxt "@title:window"
 msgid "Export"

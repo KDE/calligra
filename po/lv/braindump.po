@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-05-11 11:11+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -245,7 +245,7 @@ msgstr "Brīvs"
 msgid "Dockers"
 msgstr "Dokeri"
 
-#: src/SectionGroup.cpp:86
+#: src/SectionGroup.cpp:87
 #, kde-format
 msgid "Untitled %1"
 msgstr "Nenosaukts %1"
@@ -295,33 +295,33 @@ msgstr "Pievienot jaunu tāfeli virs pašreizējās."
 msgid "Add new whiteboard as child of current."
 msgstr "Pievienot jaunu tāfeli kā pakārtoto pašreizējai."
 
-#: src/View.cpp:182
+#: src/View.cpp:183
 #, kde-format
 msgid "D&elete"
 msgstr "&Dzēst"
 
-#: src/View.cpp:189
+#: src/View.cpp:190
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "D&ublēt"
 
-#: src/View.cpp:194
+#: src/View.cpp:195
 #, kde-format
 msgid "Group Shapes"
 msgstr "Grupēt objektus"
 
-#: src/View.cpp:199
+#: src/View.cpp:200
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "Atgrupēt objektus"
 
-#: src/View.cpp:377
+#: src/View.cpp:378
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Grupēt objektus"
 
-#: src/View.cpp:399
+#: src/View.cpp:400
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Atgrupēt objektus"

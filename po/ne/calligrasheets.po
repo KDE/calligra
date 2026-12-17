@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2007-08-24 15:27+0545\n"
 "Last-Translator: Shyam Krishna Bal <shyamkrishna_bal@yahoo.com>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -124,12 +124,110 @@ msgstr "यो कागजातमा पाना छैन (तालिक�
 msgid "Invalid document. Sheet name is empty."
 msgstr "अवैद्य कागजात । पाना नाम खाली छ ।"
 
-#: core/Map.cpp:241 engine/MapBase.cpp:185
+#: core/Map.cpp:283 engine/MapBase.cpp:201
 #, kde-format
 msgid "Sheet%1"
 msgstr "पाना%1"
 
-#: core/Sheet.cpp:660
+#: core/PivotTable.cpp:25
+#, fuzzy, kde-format
+#| msgid "Sum"
+msgctxt "Pivot aggregation"
+msgid "Sum"
+msgstr "योगफल"
+
+#: core/PivotTable.cpp:27
+#, fuzzy, kde-format
+#| msgid "Count"
+msgctxt "Pivot aggregation"
+msgid "Count"
+msgstr "गणना"
+
+#: core/PivotTable.cpp:29
+#, fuzzy, kde-format
+#| msgid "Average"
+msgctxt "Pivot aggregation"
+msgid "Average"
+msgstr "औसत"
+
+#: core/PivotTable.cpp:31
+#, fuzzy, kde-format
+#| msgid "Minimum:"
+msgctxt "Pivot aggregation"
+msgid "Minimum"
+msgstr "न्यूनतम:"
+
+#: core/PivotTable.cpp:33
+#, fuzzy, kde-format
+#| msgid "Maximum:"
+msgctxt "Pivot aggregation"
+msgid "Maximum"
+msgstr "अधिकतम:"
+
+#: core/PivotTable.cpp:35
+#, fuzzy, kde-format
+#| msgid "Show column as &numbers"
+msgctxt "Pivot aggregation"
+msgid "Count Numbers"
+msgstr "सङ्ख्याको रुपमा स्तम्भ देखाउनुहोस्"
+
+#: core/PivotTable.cpp:37
+#, fuzzy, kde-format
+#| msgid "Product"
+msgctxt "Pivot aggregation"
+msgid "Product"
+msgstr "वस्तु"
+
+#: core/PivotTable.cpp:39
+#, fuzzy, kde-format
+#| msgid "Standard Deviation"
+msgctxt "Pivot aggregation"
+msgid "Standard Deviation (Sample)"
+msgstr "स्ट्यान्डर्ड डेभिएसन"
+
+#: core/PivotTable.cpp:41
+#, fuzzy, kde-format
+#| msgid "Standard Deviation"
+msgctxt "Pivot aggregation"
+msgid "Standard Deviation (Population)"
+msgstr "स्ट्यान्डर्ड डेभिएसन"
+
+#: core/PivotTable.cpp:43
+#, fuzzy, kde-format
+#| msgid "Variance"
+msgctxt "Pivot aggregation"
+msgid "Variance (Sample)"
+msgstr "भेरिएन्स"
+
+#: core/PivotTable.cpp:45
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgctxt "Pivot aggregation"
+msgid "Variance (Population)"
+msgstr "धेरै विकल्प"
+
+#: core/PivotTable.cpp:214
+#, fuzzy, kde-format
+#| msgid "&Data"
+msgctxt "Pivot table heading for value fields"
+msgid "Data"
+msgstr "डेटा"
+
+#: core/PivotTable.cpp:279
+#, fuzzy, kde-format
+#| msgid "Sort &Rows"
+msgctxt "Pivot table heading for totals"
+msgid "Total"
+msgstr "पङ्क्ति क्रमबद्ध गर्नुहोस्"
+
+#: core/PivotTable.cpp:280
+#, fuzzy, kde-format
+#| msgid "Empty"
+msgctxt "Pivot table heading for empty source cells"
+msgid "(empty)"
+msgstr "खाली"
+
+#: core/Sheet.cpp:727
 #, kde-format
 msgid "Validation for cell %1 failed"
 msgstr ""
@@ -299,61 +397,61 @@ msgstr "बेठीक"
 msgid "Dependency"
 msgstr "निर्भरता"
 
-#: engine/Value.cpp:675
+#: engine/Value.cpp:683
 #, kde-format
 msgctxt "Error: circular formula dependency"
 msgid "#CIRCLE!"
 msgstr "#CIRCLE!"
 
-#: engine/Value.cpp:683
+#: engine/Value.cpp:691
 #, kde-format
 msgctxt "Error: broken cell reference"
 msgid "#DEPEND!"
 msgstr "#DEPEND!"
 
-#: engine/Value.cpp:691
+#: engine/Value.cpp:699
 #, kde-format
 msgctxt "Error: division by zero"
 msgid "#DIV/0!"
 msgstr "#DIV/0!"
 
-#: engine/Value.cpp:699
+#: engine/Value.cpp:707
 #, kde-format
 msgctxt "Error: not available"
 msgid "#N/A"
 msgstr "#N/A"
 
-#: engine/Value.cpp:707
+#: engine/Value.cpp:715
 #, kde-format
 msgctxt "Error: unknown function name"
 msgid "#NAME?"
 msgstr "#NAME?"
 
-#: engine/Value.cpp:715
+#: engine/Value.cpp:723
 #, kde-format
 msgctxt "Error: number out of range"
 msgid "#NUM!"
 msgstr "#NUM!"
 
-#: engine/Value.cpp:723
+#: engine/Value.cpp:731
 #, kde-format
 msgctxt "Error: empty intersecting area"
 msgid "#NULL!"
 msgstr "#NULL!"
 
-#: engine/Value.cpp:731
+#: engine/Value.cpp:739
 #, kde-format
 msgctxt "Error: formula not parseable"
 msgid "#PARSE!"
 msgstr "#PARSE!"
 
-#: engine/Value.cpp:739
+#: engine/Value.cpp:747
 #, kde-format
 msgctxt "Error: invalid cell/array reference"
 msgid "#REF!"
 msgstr "#REF!"
 
-#: engine/Value.cpp:747
+#: engine/Value.cpp:755
 #, kde-format
 msgctxt "Error: wrong (number of) function argument(s)"
 msgid "#VALUE!"
@@ -922,7 +1020,7 @@ msgid "Number"
 msgstr "सङ्ख्या"
 
 #. i18n: ectx: ToolBar (formatToolBar)
-#: functions/conversion.xml:251 part/calligrasheets.rc:233
+#: functions/conversion.xml:251 part/calligrasheets.rc:234
 #: ui/actions/Style.cpp:70 ui/dialogs/LayoutPage_Float.cpp:52
 #, kde-format
 msgid "Format"
@@ -5381,12 +5479,12 @@ msgstr ""
 msgid "ZERO_COUPON(1000;.1;20) equals 148.64"
 msgstr "सन्दर्भ:"
 
-#: functions/information.cpp:193 part/dialogs/PreferenceDialog.cpp:433
+#: functions/information.cpp:215 part/dialogs/PreferenceDialog.cpp:433
 #, kde-format
 msgid "Manual"
 msgstr "म्यानुअल"
 
-#: functions/information.cpp:195 part/dialogs/PreferenceDialog.cpp:435
+#: functions/information.cpp:217 part/dialogs/PreferenceDialog.cpp:435
 #: ui/dialogs/LayoutPage_Float.cpp:216
 #, kde-format
 msgid "Automatic"
@@ -8207,6 +8305,75 @@ msgstr ""
 msgid "TRANSPOSE(A1:C3)"
 msgstr ""
 
+#: functions/math.xml:1300
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Rows (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/math.xml:1301 functions/math.xml:1315
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Columns (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/math.xml:1302
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Minimum (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/math.xml:1303
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Maximum (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/math.xml:1304
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Whole numbers (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/math.xml:1306
+#, kde-format
+msgid ""
+"Returns an array of random numbers between the specified bounds. All "
+"arguments are optional."
+msgstr ""
+
+#: functions/math.xml:1307
+#, kde-format
+msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
+msgstr ""
+
+#: functions/math.xml:1314
+#, kde-format
+msgid "Rows"
+msgstr "पङ्क्ति"
+
+#: functions/math.xml:1316
+#, fuzzy, kde-format
+#| msgid "Default page &orientation:"
+msgid "First value (optional)"
+msgstr "पूर्वनिर्धारित पृष्ठ अभिमुखिकरण:"
+
+#: functions/math.xml:1317
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Step (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/math.xml:1319
+#, kde-format
+msgid "Returns an array filled with a numeric sequence in row order."
+msgstr ""
+
+#: functions/math.xml:1320
+#, kde-format
+msgid "SEQUENCE(rows; columns; start; step)"
+msgstr ""
+
 #: functions/reference.xml:5
 #, fuzzy, kde-format
 #| msgid "Re&ference:"
@@ -8447,13 +8614,13 @@ msgstr "सन्दर्भ:"
 msgid "COLUMNS(D2) returns 1"
 msgstr "सन्दर्भ:"
 
-#: functions/reference.xml:137 functions/reference.xml:278
+#: functions/reference.xml:137 functions/reference.xml:280
 #, fuzzy, kde-format
 #| msgid "&Row"
 msgid "Row"
 msgstr "पङ्क्ति"
 
-#: functions/reference.xml:141 functions/reference.xml:304
+#: functions/reference.xml:141 functions/reference.xml:306
 #: ui/actions/dialogs/DatabaseDialog.cpp:188
 #, kde-format
 msgid "Column"
@@ -8600,7 +8767,8 @@ msgid "SHEETS(reference)"
 msgstr "सन्दर्भ:"
 
 #: functions/reference.xml:236 functions/reference.xml:256
-#: functions/reference.xml:270 functions/reference.xml:296
+#: functions/reference.xml:272 functions/reference.xml:298
+#: functions/reference.xml:517
 #, fuzzy, kde-format
 #| msgid "Stop value:"
 msgid "Lookup value"
@@ -8640,7 +8808,7 @@ msgstr ""
 msgid "LOOKUP(1.232; A1:A6; B1:B6) for A1 = 1, A2 = 2 returns the value of B1."
 msgstr ""
 
-#: functions/reference.xml:257
+#: functions/reference.xml:257 functions/reference.xml:518
 #, fuzzy, kde-format
 #| msgid "Stop value:"
 msgid "Lookup array"
@@ -8657,38 +8825,53 @@ msgstr ""
 msgid "If not found (optional)"
 msgstr "क्याल्कको विधि:"
 
-#: functions/reference.xml:261
+#: functions/reference.xml:260 functions/reference.xml:519
+#: functions/text.xml:855
+#, fuzzy, kde-format
+#| msgid "Text Option"
+msgid "Match mode (optional)"
+msgstr "पाठ विकल्प"
+
+#: functions/reference.xml:261 functions/reference.xml:520
+#, fuzzy, kde-format
+#| msgid "&Method of calc:"
+msgid "Search mode (optional)"
+msgstr "क्याल्कको विधि:"
+
+#: functions/reference.xml:263
 #, kde-format
 msgid ""
 "Searches an array for a value and returns the corresponding value from a "
 "result array."
 msgstr ""
 
-#: functions/reference.xml:262
+#: functions/reference.xml:264
 #, kde-format
-msgid "XLOOKUP(value; lookup array; return array; if not found)"
+msgid ""
+"XLOOKUP(value; lookup array; return array; if not found; match mode; search "
+"mode)"
 msgstr ""
 
-#: functions/reference.xml:274 functions/reference.xml:300
+#: functions/reference.xml:276 functions/reference.xml:302
 #, fuzzy, kde-format
 #| msgid "Database"
 msgid "Data source"
 msgstr "डाटाबेस"
 
-#: functions/reference.xml:282 functions/reference.xml:308
+#: functions/reference.xml:284 functions/reference.xml:310
 #, fuzzy, kde-format
 #| msgid "More Options"
 msgid "Sorted (optional)"
 msgstr "धेरै विकल्प"
 
-#: functions/reference.xml:286
+#: functions/reference.xml:288
 #, kde-format
 msgid ""
 "Look for a matching value in the first row of the given table, and return "
 "the value of the indicated row."
 msgstr ""
 
-#: functions/reference.xml:287
+#: functions/reference.xml:289
 #, kde-format
 msgid ""
 "Looks up the 'lookup value' in the first row of the 'data source'. If a "
@@ -8698,19 +8881,19 @@ msgid ""
 "value, currently compared to."
 msgstr ""
 
-#: functions/reference.xml:288
+#: functions/reference.xml:290
 #, kde-format
 msgid "HLOOKUP(Lookup value; data source; Row; Sorted)"
 msgstr ""
 
-#: functions/reference.xml:312
+#: functions/reference.xml:314
 #, kde-format
 msgid ""
 "Look for a matching value in the first column of the given table, and return "
 "the value of the indicated column."
 msgstr ""
 
-#: functions/reference.xml:313
+#: functions/reference.xml:315
 #, kde-format
 msgid ""
 "Looks up the 'lookup value' in the first column of the 'data source'. If a "
@@ -8720,42 +8903,42 @@ msgid ""
 "value, currently compared to."
 msgstr ""
 
-#: functions/reference.xml:314
+#: functions/reference.xml:316
 #, kde-format
 msgid "VLOOKUP(Lookup value; data source; Column; Sorted)"
 msgstr ""
 
-#: functions/reference.xml:322
+#: functions/reference.xml:324
 #, fuzzy, kde-format
 #| msgid "Formula Bar"
 msgid "Formula cell"
 msgstr "सूत्र पट्टी"
 
-#: functions/reference.xml:326
+#: functions/reference.xml:328
 #, fuzzy, kde-format
 #| msgid "Remove Cell"
 msgid "Row cell"
 msgstr "कक्ष हटाउनुहोस्"
 
-#: functions/reference.xml:330
+#: functions/reference.xml:332
 #, fuzzy, kde-format
 #| msgid "Replace Named Area"
 msgid "Row replacement"
 msgstr "नामाकरण गरिएको क्षेत्र प्रतिस्थापन गर्नुहोस्"
 
-#: functions/reference.xml:334
+#: functions/reference.xml:336
 #, fuzzy, kde-format
 #| msgid "More Options"
 msgid "Column cell (optional)"
 msgstr "धेरै विकल्प"
 
-#: functions/reference.xml:338
+#: functions/reference.xml:340
 #, fuzzy, kde-format
 #| msgid "More Options"
 msgid "Column replacement (optional)"
 msgstr "धेरै विकल्प"
 
-#: functions/reference.xml:342
+#: functions/reference.xml:344
 #, kde-format
 msgid ""
 "MULTIPLE.OPERATIONS executes the formula expression pointed to by "
@@ -8766,32 +8949,32 @@ msgid ""
 "parameters."
 msgstr ""
 
-#: functions/reference.xml:343
+#: functions/reference.xml:345
 #, kde-format
 msgid ""
 "MULTIPLE.OPERATIONS(Formula cell; Row cell; Row replacement; Column cell; "
 "Column replacement)"
 msgstr ""
 
-#: functions/reference.xml:351
+#: functions/reference.xml:353
 #, fuzzy, kde-format
 #| msgid "Start value:"
 msgid "Search value"
 msgstr "सुरुआत मान:"
 
-#: functions/reference.xml:355
+#: functions/reference.xml:357
 #, fuzzy, kde-format
 #| msgid "Search direction:"
 msgid "Search region"
 msgstr "दिशा खोज्नुहोस्:"
 
-#: functions/reference.xml:359
+#: functions/reference.xml:361
 #, fuzzy, kde-format
 #| msgid "Text Option"
 msgid "Match type (optional)"
 msgstr "पाठ विकल्प"
 
-#: functions/reference.xml:363
+#: functions/reference.xml:365
 #, kde-format
 msgid ""
 "Finds a search value in a search region, and returns its position (starting "
@@ -8804,74 +8987,74 @@ msgid ""
 "value is found, and the search region needs to be sorted in descending order."
 msgstr ""
 
-#: functions/reference.xml:364
+#: functions/reference.xml:366
 #, kde-format
 msgid "MATCH(Search value; Search region; Match type)"
 msgstr ""
 
-#: functions/reference.xml:372
+#: functions/reference.xml:374
 #, fuzzy, kde-format
 #| msgid "Re&ference:"
 msgid "Reference or range"
 msgstr "सन्दर्भ:"
 
-#: functions/reference.xml:376
+#: functions/reference.xml:378
 #, fuzzy, kde-format
 #| msgid "Number Format"
 msgid "Number of rows to offset"
 msgstr "सङ्ख्या ढाँचा"
 
-#: functions/reference.xml:380
+#: functions/reference.xml:382
 #, fuzzy, kde-format
 #| msgid "Number Format"
 msgid "Number of columns to offset"
 msgstr "सङ्ख्या ढाँचा"
 
-#: functions/reference.xml:384
+#: functions/reference.xml:386
 #, kde-format
 msgid "Height of the offset range (optional)"
 msgstr ""
 
-#: functions/reference.xml:388
+#: functions/reference.xml:390
 #, kde-format
 msgid "Width of the offset range (optional)"
 msgstr ""
 
-#: functions/reference.xml:392
+#: functions/reference.xml:394
 #, kde-format
 msgid "Modifies a reference's position and dimension."
 msgstr ""
 
-#: functions/reference.xml:393
+#: functions/reference.xml:395
 #, kde-format
 msgid ""
 "OFFSET(Reference reference; Integer rowOffset; Integer columnOffset; Integer "
 "newHeight; Integer newWidth)"
 msgstr ""
 
-#: functions/reference.xml:401
+#: functions/reference.xml:403
 #, fuzzy, kde-format
 #| msgid "KOffice Spreadsheet Application"
 msgid "Server application"
 msgstr "केडीई कार्यालय स्प्रेडसिट अनुप्रयोग"
 
-#: functions/reference.xml:405
+#: functions/reference.xml:407
 #, kde-format
 msgid "Topic"
 msgstr ""
 
-#: functions/reference.xml:409
+#: functions/reference.xml:411
 #, fuzzy, kde-format
 #| msgid "Bs"
 msgid "Item"
 msgstr "Bs"
 
-#: functions/reference.xml:413
+#: functions/reference.xml:415
 #, kde-format
 msgid "Mode"
 msgstr ""
 
-#: functions/reference.xml:417
+#: functions/reference.xml:419
 #, kde-format
 msgid ""
 "Requests data from another running application via Dynamic Data Exchange, a "
@@ -8880,23 +9063,23 @@ msgid ""
 "evaluates to an error."
 msgstr ""
 
-#: functions/reference.xml:418
+#: functions/reference.xml:420
 #, kde-format
 msgid "DDE(server; topic; item; mode)"
 msgstr ""
 
-#: functions/reference.xml:426
+#: functions/reference.xml:428
 #, fuzzy, kde-format
 #| msgid "EUR"
 msgid "URL"
 msgstr "EUR"
 
-#: functions/reference.xml:430
+#: functions/reference.xml:432
 #, kde-format
 msgid "Display text (defaults to the URL)"
 msgstr ""
 
-#: functions/reference.xml:434
+#: functions/reference.xml:436
 #, kde-format
 msgid ""
 "Returns the display text for a hyperlink, or the URL itself if no display "
@@ -8904,16 +9087,172 @@ msgid ""
 "formula evaluation."
 msgstr ""
 
-#: functions/reference.xml:435
+#: functions/reference.xml:437
 #, kde-format
 msgid "HYPERLINK(url; display text)"
 msgstr ""
 
-#: functions/reference.xml:436
+#: functions/reference.xml:438
 #, fuzzy, kde-format
 #| msgid "New value:"
 msgid "HYPERLINK(\"https://calligra.org\"; \"Calligra\") returns \"Calligra\""
 msgstr "नयाँ मान:"
+
+#: functions/reference.xml:444 functions/reference.xml:456
+#: functions/reference.xml:469 functions/reference.xml:481
+#: functions/reference.xml:493 functions/reference.xml:505
+#, fuzzy, kde-format
+#| msgid "Stop value:"
+msgid "Input array"
+msgstr "रोकिने मान:"
+
+#: functions/reference.xml:445
+#, kde-format
+msgid "Inclusion mask"
+msgstr ""
+
+#: functions/reference.xml:446
+#, kde-format
+msgid "Result when no records match (optional)"
+msgstr ""
+
+#: functions/reference.xml:448
+#, kde-format
+msgid ""
+"Returns the rows or columns selected by a Boolean array. Use the optional "
+"third argument when no records match."
+msgstr ""
+
+#: functions/reference.xml:449
+#, kde-format
+msgid "FILTER(array; include; if empty)"
+msgstr ""
+
+#: functions/reference.xml:457
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Sort indices (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/reference.xml:458
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Sort orders (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/reference.xml:459
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Sort by column (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/reference.xml:461
+#, kde-format
+msgid ""
+"Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
+"order is 1 for ascending and -1 for descending."
+msgstr ""
+
+#: functions/reference.xml:462
+#, kde-format
+msgid "SORT(array; sort index; sort order; by column)"
+msgstr ""
+
+#: functions/reference.xml:470
+#, fuzzy, kde-format
+#| msgid "Sort By"
+msgid "Sort key"
+msgstr "यस अनुरुप क्रमबद्ध गर्नुहोस्"
+
+#: functions/reference.xml:471
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Sort order (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/reference.xml:473
+#, kde-format
+msgid ""
+"Sorts an array by one or more matching key arrays. Each key can have an "
+"ascending or descending sort order."
+msgstr ""
+
+#: functions/reference.xml:474
+#, kde-format
+msgid "SORTBY(array; key; sort order; ...)"
+msgstr ""
+
+#: functions/reference.xml:482
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Compare columns (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/reference.xml:483
+#, fuzzy, kde-format
+#| msgid "Default page &orientation:"
+msgid "Return values occurring once (optional)"
+msgstr "पूर्वनिर्धारित पृष्ठ अभिमुखिकरण:"
+
+#: functions/reference.xml:485
+#, kde-format
+msgid ""
+"Returns distinct rows or columns in their original order. Set the last "
+"argument to TRUE to return only records that occur once."
+msgstr ""
+
+#: functions/reference.xml:486
+#, kde-format
+msgid "UNIQUE(array; by column; exactly once)"
+msgstr ""
+
+#: functions/reference.xml:494 functions/reference.xml:506
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Values to ignore (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/reference.xml:495 functions/reference.xml:507
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Scan by column (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/reference.xml:497
+#, kde-format
+msgid ""
+"Returns the values of an array in a single row. The ignore argument can be 1 "
+"for blank cells, 2 for errors, or 3 for both."
+msgstr ""
+
+#: functions/reference.xml:498
+#, kde-format
+msgid "TOROW(array; ignore; scan by column)"
+msgstr ""
+
+#: functions/reference.xml:509
+#, kde-format
+msgid ""
+"Returns the values of an array in a single column. The ignore argument can "
+"be 1 for blank cells, 2 for errors, or 3 for both."
+msgstr ""
+
+#: functions/reference.xml:510
+#, kde-format
+msgid "TOCOL(array; ignore; scan by column)"
+msgstr ""
+
+#: functions/reference.xml:522
+#, kde-format
+msgid ""
+"Returns the one-based position of a match in a single row or column. The "
+"optional modes control what counts as a match and how the array is searched."
+msgstr ""
+
+#: functions/reference.xml:523
+#, kde-format
+msgid "XMATCH(value; lookup array; match mode; search mode)"
+msgstr ""
 
 #: functions/statistical.xml:5
 #, fuzzy, kde-format
@@ -12710,6 +13049,50 @@ msgstr "सङ्ख्या"
 msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\""
 msgstr ""
 
+#: functions/text.xml:851
+#, fuzzy, kde-format
+#| msgid "Text to display:"
+msgid "Text to split"
+msgstr "प्रदर्शन गर्नुपर्ने पाठ:"
+
+#: functions/text.xml:852
+#, fuzzy, kde-format
+#| msgid "Show column as &numbers"
+msgid "Column delimiters"
+msgstr "सङ्ख्याको रुपमा स्तम्भ देखाउनुहोस्"
+
+#: functions/text.xml:853
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Row delimiters (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/text.xml:854
+#, fuzzy, kde-format
+#| msgid "More Options"
+msgid "Ignore empty fields (optional)"
+msgstr "धेरै विकल्प"
+
+#: functions/text.xml:856
+#, fuzzy, kde-format
+#| msgid "Default page &orientation:"
+msgid "Padding value (optional)"
+msgstr "पूर्वनिर्धारित पृष्ठ अभिमुखिकरण:"
+
+#: functions/text.xml:858
+#, kde-format
+msgid ""
+"Splits text into an array using column delimiters, row delimiters, or both. "
+"Ragged rows are padded with #N/A by default."
+msgstr ""
+
+#: functions/text.xml:859
+#, kde-format
+msgid ""
+"TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
+"pad with)"
+msgstr ""
+
 #: functions/trig.xml:4
 #, kde-format
 msgid "Trigonometric"
@@ -13446,7 +13829,7 @@ msgid "Clear"
 msgstr "खाली गर्नुहोस्"
 
 #. i18n: ectx: Menu (Delete)
-#: part/calligrasheets.rc:44 part/View.cpp:432
+#: part/calligrasheets.rc:44 part/View.cpp:433
 #, kde-format
 msgid "Delete"
 msgstr "मेट्नुहोस्"
@@ -13532,31 +13915,31 @@ msgid "Filter"
 msgstr "फिल्टर"
 
 #. i18n: ectx: Menu (tools)
-#: part/calligrasheets.rc:167
+#: part/calligrasheets.rc:168
 #, kde-format
 msgid "&Tools"
 msgstr "उपकरण"
 
 #. i18n: ectx: Menu (settings)
-#: part/calligrasheets.rc:180
+#: part/calligrasheets.rc:181
 #, kde-format
 msgid "&Settings"
 msgstr "सेटिङ"
 
 #. i18n: ectx: ToolBar (editToolBar)
-#: part/calligrasheets.rc:211
+#: part/calligrasheets.rc:212
 #, kde-format
 msgid "Edit"
 msgstr "सम्पादन गर्नुहोस्"
 
 #. i18n: ectx: ToolBar (navigationToolBar)
-#: part/calligrasheets.rc:217
+#: part/calligrasheets.rc:218
 #, kde-format
 msgid "Navigation"
 msgstr "नेभिगेसन"
 
 #. i18n: ectx: Menu
-#: part/calligrasheets.rc:223
+#: part/calligrasheets.rc:224
 #, fuzzy, kde-format
 #| msgid "Hide Sheet"
 msgid "Activate"
@@ -13564,7 +13947,7 @@ msgstr "पाना लुकाउनुहोस्"
 
 #. i18n: tag optionWidget attribute name
 #. i18n: ectx: ToolBar (fontPropertyToolBar)
-#: part/calligrasheets.rc:229 ui/actions/Font.cpp:40
+#: part/calligrasheets.rc:230 ui/actions/Font.cpp:40
 #: ui/CellToolOptionWidgets.xml:3 ui/dialogs/LayoutDialog.cpp:139
 #, fuzzy, kde-format
 #| msgid "&Font"
@@ -13572,7 +13955,7 @@ msgid "Font"
 msgstr "फन्ट"
 
 #. i18n: ectx: ToolBar (colorAndBorderToolBar)
-#: part/calligrasheets.rc:246
+#: part/calligrasheets.rc:247
 #, kde-format
 msgid "Color/Border"
 msgstr "रङ/किनारा"
@@ -13864,7 +14247,7 @@ msgstr "%1%"
 msgid "No Limit"
 msgstr "सीमा छैन"
 
-#: part/dialogs/PageLayoutDialog.cpp:130 part/View.cpp:232 part/View.cpp:243
+#: part/dialogs/PageLayoutDialog.cpp:130 part/View.cpp:233 part/View.cpp:244
 #, kde-format
 msgid "Sheet"
 msgstr "पाना"
@@ -14078,7 +14461,7 @@ msgid "Down, First Column"
 msgstr "तल, पहिलो स्तम्भ"
 
 #: part/dialogs/PreferenceDialog.cpp:299 part/dialogs/PreferenceDialog.cpp:307
-#: part/dialogs/PreferenceDialog.cpp:432 part/View.cpp:389
+#: part/dialogs/PreferenceDialog.cpp:432 part/View.cpp:390
 #: ui/actions/Border.cpp:189 ui/actions/dialogs/DatabaseDialog.cpp:741
 #: ui/actions/dialogs/DatabaseDialog.cpp:742
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:112
@@ -14086,42 +14469,42 @@ msgstr "तल, पहिलो स्तम्भ"
 msgid "None"
 msgstr "कुनै पनि होइन"
 
-#: part/dialogs/PreferenceDialog.cpp:301 part/View.cpp:395
+#: part/dialogs/PreferenceDialog.cpp:301 part/View.cpp:396
 #: ui/actions/dialogs/ConsolidateDialog.cpp:65
 #: ui/actions/dialogs/SubtotalDialog.cpp:91
 #, kde-format
 msgid "Sum"
 msgstr "योगफल"
 
-#: part/dialogs/PreferenceDialog.cpp:302 part/View.cpp:401
+#: part/dialogs/PreferenceDialog.cpp:302 part/View.cpp:402
 #: ui/actions/dialogs/ConsolidateDialog.cpp:69
 #: ui/actions/dialogs/SubtotalDialog.cpp:87
 #, kde-format
 msgid "Min"
 msgstr "न्यूनतम"
 
-#: part/dialogs/PreferenceDialog.cpp:303 part/View.cpp:407
+#: part/dialogs/PreferenceDialog.cpp:303 part/View.cpp:408
 #: ui/actions/dialogs/ConsolidateDialog.cpp:68
 #: ui/actions/dialogs/SubtotalDialog.cpp:86
 #, kde-format
 msgid "Max"
 msgstr "अधिकतम"
 
-#: part/dialogs/PreferenceDialog.cpp:304 part/View.cpp:413
+#: part/dialogs/PreferenceDialog.cpp:304 part/View.cpp:414
 #: ui/actions/dialogs/ConsolidateDialog.cpp:66
 #: ui/actions/dialogs/SubtotalDialog.cpp:83
 #, kde-format
 msgid "Average"
 msgstr "औसत"
 
-#: part/dialogs/PreferenceDialog.cpp:305 part/View.cpp:419
+#: part/dialogs/PreferenceDialog.cpp:305 part/View.cpp:420
 #: ui/actions/dialogs/ConsolidateDialog.cpp:67
 #: ui/actions/dialogs/SubtotalDialog.cpp:84
 #, kde-format
 msgid "Count"
 msgstr "गणना"
 
-#: part/dialogs/PreferenceDialog.cpp:306 part/View.cpp:425
+#: part/dialogs/PreferenceDialog.cpp:306 part/View.cpp:426
 #: ui/actions/dialogs/SubtotalDialog.cpp:85
 #, kde-format
 msgid "CountA"
@@ -14138,7 +14521,7 @@ msgstr ""
 msgid "Function Modules"
 msgstr "प्रकार्य"
 
-#: part/dialogs/PreferenceDialog.cpp:335 part/View.cpp:730
+#: part/dialogs/PreferenceDialog.cpp:335 part/View.cpp:731
 #, fuzzy, kde-format
 #| msgid "&Tools"
 msgid "Tools"
@@ -14582,6 +14965,176 @@ msgstr "स्तम्भ लुकाउनुहोस्"
 msgid "Area is too large."
 msgstr "क्षेत्र धेरै ठूलो छ ।"
 
+#: part/PivotTableTool.cpp:44
+#, fuzzy, kde-format
+#| msgid "Selects all cells in the current sheet"
+msgctxt "Pivot table tool prompt"
+msgid "Select a cell in a pivot table."
+msgstr "हालको पानामा सबै कक्ष चयन गर्नुहोस्"
+
+#: part/PivotTableTool.cpp:48
+#, kde-format
+msgctxt "Pivot table sidebar message"
+msgid "Editing and refreshing imported pivot tables is currently unavailable."
+msgstr ""
+
+#: part/PivotTableTool.cpp:72
+#, fuzzy, kde-format
+#| msgid "Sorting"
+msgctxt "Pivot table sidebar heading"
+msgid "Source"
+msgstr "क्रमबद्ध"
+
+#: part/PivotTableTool.cpp:79
+#, fuzzy, kde-format
+#| msgid "Rows"
+msgctxt "Pivot table sidebar heading"
+msgid "Rows"
+msgstr "पङ्क्ति"
+
+#: part/PivotTableTool.cpp:84
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "Pivot table sidebar heading"
+msgid "Columns"
+msgstr "स्तम्भ"
+
+#: part/PivotTableTool.cpp:90
+#, fuzzy, kde-format
+#| msgid "Set Values"
+msgctxt "Pivot table sidebar heading"
+msgid "Values"
+msgstr "मान सेट गर्नुहोस्"
+
+#: part/PivotTableTool.cpp:92
+#, fuzzy, kde-format
+#| msgid "Set Values"
+msgctxt "Pivot table value field list"
+msgid "Value fields"
+msgstr "मान सेट गर्नुहोस्"
+
+#: part/PivotTableTool.cpp:97
+#, fuzzy, kde-format
+#| msgid "&Add"
+msgctxt "Pivot table layout button"
+msgid "Add"
+msgstr "थप्नुहोस्"
+
+#: part/PivotTableTool.cpp:98
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgctxt "Pivot table layout button"
+msgid "Remove"
+msgstr "हटाउनुहोस्"
+
+#: part/PivotTableTool.cpp:105
+#, fuzzy, kde-format
+#| msgid "Grand Total"
+msgctxt "Pivot table sidebar heading"
+msgid "Grand Totals"
+msgstr "कूल जोड"
+
+#: part/PivotTableTool.cpp:107
+#, fuzzy, kde-format
+#| msgid "Rows"
+msgctxt "Pivot table layout option"
+msgid "Rows"
+msgstr "पङ्क्ति"
+
+#: part/PivotTableTool.cpp:108
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "Pivot table layout option"
+msgid "Columns"
+msgstr "स्तम्भ"
+
+#: part/PivotTableTool.cpp:114
+#, fuzzy, kde-format
+#| msgid "&Subtotals..."
+msgctxt "Pivot table sidebar button"
+msgid "Refresh Pivot Table"
+msgstr "उप-जोड..."
+
+#: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
+#, kde-format
+msgctxt "Column and header for a pivot field"
+msgid "%1 — %2"
+msgstr ""
+
+#: part/PivotTableTool.cpp:220
+#, fuzzy, kde-format
+#| msgid "Remove Cell"
+msgctxt "Pivot table grouping dropdown"
+msgid "Row field"
+msgstr "कक्ष हटाउनुहोस्"
+
+#: part/PivotTableTool.cpp:221
+#, fuzzy, kde-format
+#| msgid "Show column as &numbers"
+msgctxt "Pivot table grouping dropdown"
+msgid "Column field"
+msgstr "सङ्ख्याको रुपमा स्तम्भ देखाउनुहोस्"
+
+#: part/PivotTableTool.cpp:226
+#, kde-format
+msgctxt "Pivot measure with its aggregation"
+msgid "%1 (%2)"
+msgstr ""
+
+#: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
+#, fuzzy, kde-format
+#| msgid "None"
+msgctxt "No pivot grouping field"
+msgid "None"
+msgstr "कुनै पनि होइन"
+
+#: part/PivotTableTool.cpp:292
+#, fuzzy, kde-format
+#| msgid "Riel"
+msgctxt "Pivot measure dialog"
+msgid "Add Value Field"
+msgstr "रियल"
+
+#: part/PivotTableTool.cpp:292
+#, fuzzy, kde-format
+#| msgid "Riel"
+msgctxt "Pivot measure dialog"
+msgid "Edit Value Field"
+msgstr "रियल"
+
+#: part/PivotTableTool.cpp:300
+#, fuzzy, kde-format
+#| msgid "Riel"
+msgctxt "Pivot measure dialog label"
+msgid "Field:"
+msgstr "रियल"
+
+#: part/PivotTableTool.cpp:306
+#, fuzzy, kde-format
+#| msgid "Summary &only"
+msgctxt "Pivot measure dialog label"
+msgid "Summarize by:"
+msgstr "सारांश मात्र"
+
+#: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
+#, kde-format
+msgctxt "Pivot table error"
+msgid "The pivot table could not be calculated. Check its source range."
+msgstr ""
+
+#: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
+#, kde-format
+msgctxt "Pivot table error"
+msgid "The pivot table overlaps other cells, merged cells, or protected data."
+msgstr ""
+
+#: part/PivotTableTool.cpp:411
+#, fuzzy, kde-format
+#| msgid "&Subtotals..."
+msgctxt "Spreadsheet tool"
+msgid "Pivot Table"
+msgstr "उप-जोड..."
+
 #: part/PrintJob.cpp:88
 #, kde-format
 msgid "Sheet %1 could not be found for printing"
@@ -14593,418 +15146,418 @@ msgstr "मुद्रणका लागि पाना %1 फेला प�
 msgid "Nothing to print for sheet(s) %1."
 msgstr "पाना %1 का लागि मुद्रण गर्नुपर्ने केही छैन ।"
 
-#: part/View.cpp:227
+#: part/View.cpp:228
 #, fuzzy, kde-format
 #| msgid "Sheet Properties"
 msgid "Sheet Properties..."
 msgstr "पाना गुण"
 
-#: part/View.cpp:230
+#: part/View.cpp:231
 #, kde-format
 msgid "Modify current sheet's properties"
 msgstr "हालको पानाका विशेषता परिमार्जन गर्नुहोस्"
 
-#: part/View.cpp:233 part/View.cpp:2020
+#: part/View.cpp:234 part/View.cpp:2031
 #, kde-format
 msgid "Insert Sheet"
 msgstr "पाना घुसाउनुहोस्"
 
-#: part/View.cpp:234
+#: part/View.cpp:235
 #, kde-format
 msgid "Insert a new sheet"
 msgstr "नयाँ पाना घुसाउनुहोस्"
 
-#: part/View.cpp:238
+#: part/View.cpp:239
 #, fuzzy, kde-format
 #| msgid "Recalculate Sheet"
 msgid "Duplicate Sheet"
 msgstr "पाना पुन: गणना गर्नुहोस्"
 
-#: part/View.cpp:239
+#: part/View.cpp:240
 #, fuzzy, kde-format
 #| msgid "Hide the active sheet"
 msgid "Duplicate the selected sheet"
 msgstr "सक्रिय पाना लुकाउनुहोस्"
 
-#: part/View.cpp:244 part/View.cpp:1828 part/View.cpp:1833 part/View.cpp:2025
+#: part/View.cpp:245 part/View.cpp:1839 part/View.cpp:1844 part/View.cpp:2036
 #, kde-format
 msgid "Remove Sheet"
 msgstr "पाना हटाउनुहोस्"
 
-#: part/View.cpp:245 part/View.cpp:2021 part/View.cpp:2026
+#: part/View.cpp:246 part/View.cpp:2032 part/View.cpp:2037
 #, kde-format
 msgid "Remove the active sheet"
 msgstr "सक्रिय पाना हटाउनुहोस्"
 
-#: part/View.cpp:249
+#: part/View.cpp:250
 #, kde-format
 msgid "Rename Sheet..."
 msgstr "पाना पुन: नामकरण गर्नुहोस्..."
 
-#: part/View.cpp:252
+#: part/View.cpp:253
 #, kde-format
 msgid "Rename the active sheet"
 msgstr "सक्रिय पाना पुन: नामकरण गर्नुहोस्"
 
-#: part/View.cpp:254
+#: part/View.cpp:255
 #, kde-format
 msgid "Show Sheet..."
 msgstr "पाना देखाउनुहोस्..."
 
-#: part/View.cpp:257
+#: part/View.cpp:258
 #, kde-format
 msgid "Show a hidden sheet"
 msgstr "लुकेको पाना देखाउनुहोस्"
 
-#: part/View.cpp:259
+#: part/View.cpp:260
 #, kde-format
 msgid "Hide Sheet"
 msgstr "पाना लुकाउनुहोस्"
 
-#: part/View.cpp:262
+#: part/View.cpp:263
 #, kde-format
 msgid "Hide the active sheet"
 msgstr "सक्रिय पाना लुकाउनुहोस्"
 
-#: part/View.cpp:264
+#: part/View.cpp:265
 #, kde-format
 msgid "Page Layout..."
 msgstr "पृष्ठ सजावट..."
 
-#: part/View.cpp:267
+#: part/View.cpp:268
 #, kde-format
 msgid "Specify the layout of the spreadsheet for a printout"
 msgstr "मुद्रणका लागि स्प्रेडसिटका सजावट निर्दिष्ट गर्नुहोस्"
 
-#: part/View.cpp:269
+#: part/View.cpp:270
 #, kde-format
 msgid "Reset Print Range"
 msgstr "मुद्रण दायरा रिसेट गर्नुहोस्"
 
-#: part/View.cpp:272
+#: part/View.cpp:273
 #, fuzzy, kde-format
 #| msgid "Define the print range in the current sheet"
 msgid "Reset the print range in the current sheet"
 msgstr "हालको पानामा मुद्रण दायरा परिभाषित गर्नुहोस्"
 
-#: part/View.cpp:274
+#: part/View.cpp:275
 #, fuzzy, kde-format
 #| msgid "Border Outline"
 msgid "Page Outline"
 msgstr "किनारा रुपरेखा"
 
-#: part/View.cpp:275
+#: part/View.cpp:276
 #, fuzzy, kde-format
 #| msgid "Show on the spreadsheet where the page borders will be"
 msgid "Show on the spreadsheet where the page boundary will be"
 msgstr "पृष्ठ किनारा हुने ठाउको स्प्रेडसिटमा देखाउनुहोस्"
 
-#: part/View.cpp:279
+#: part/View.cpp:280
 #, kde-format
 msgid "Recalculate Sheet"
 msgstr "पाना पुन: गणना गर्नुहोस्"
 
-#: part/View.cpp:281 part/View.cpp:289
+#: part/View.cpp:282 part/View.cpp:290
 #, fuzzy, kde-format
 #| msgid "Recalculate Sheet"
 msgid "Recalculate"
 msgstr "पाना पुन: गणना गर्नुहोस्"
 
-#: part/View.cpp:285
+#: part/View.cpp:286
 #, kde-format
 msgid "Recalculate the value of every cell in the current worksheet"
 msgstr "हालको कार्यपानामा प्रत्येक कक्षको मान पुन: गणना गर्नुहोस्"
 
-#: part/View.cpp:287
+#: part/View.cpp:288
 #, kde-format
 msgid "Recalculate Document"
 msgstr "कागजात पुन: गणना गर्नुहोस्"
 
-#: part/View.cpp:293
+#: part/View.cpp:294
 #, kde-format
 msgid "Recalculate the value of every cell in all worksheets"
 msgstr "सबै कार्यपानामा प्रत्येक कक्षको मान पुन: गणना गर्नुहोस्"
 
-#: part/View.cpp:295
+#: part/View.cpp:296
 #, kde-format
 msgid "Protect &Sheet..."
 msgstr "पाना सुरक्षित गर्नुहोस्..."
 
-#: part/View.cpp:297
+#: part/View.cpp:298
 #, kde-format
 msgid "Protect the sheet from being modified"
 msgstr "परिमार्जीत हुनबाट पाना सुरक्षित गर्नुहोस्"
 
-#: part/View.cpp:300
+#: part/View.cpp:301
 #, kde-format
 msgid "Protect &Document..."
 msgstr "कागजात सुरक्षित गर्नुहोस्..."
 
-#: part/View.cpp:302
+#: part/View.cpp:303
 #, kde-format
 msgid "Protect the document from being modified"
 msgstr "परिमार्जीत हुनबाट कागजात सुरक्षित गर्नुहोस्"
 
-#: part/View.cpp:307
+#: part/View.cpp:308
 #, kde-format
 msgid "&Create Template From Document..."
 msgstr "कागजातबाट टेम्प्लेट सिर्जना गर्नुहोस्..."
 
-#: part/View.cpp:311
+#: part/View.cpp:312
 #, fuzzy, kde-format
 #| msgid "Andorra"
 msgid "Anchor"
 msgstr "एन्डोरा"
 
-#: part/View.cpp:312 part/View.cpp:1052 part/View.cpp:1517
+#: part/View.cpp:313 part/View.cpp:1063 part/View.cpp:1528
 #: ui/actions/dialogs/LinkDialog.cpp:138
 #, kde-format
 msgid "Cell"
 msgstr "कक्ष"
 
-#: part/View.cpp:313 part/View.cpp:1052
+#: part/View.cpp:314 part/View.cpp:1063
 #, fuzzy, kde-format
 #| msgid "page"
 msgid "Page"
 msgstr "पृष्ठ"
 
-#: part/View.cpp:315
+#: part/View.cpp:316
 #, kde-format
 msgid "Switch shape anchoring"
 msgstr ""
 
-#: part/View.cpp:321
+#: part/View.cpp:322
 #, kde-format
 msgid "Next Sheet"
 msgstr "पछिल्लो पाना"
 
-#: part/View.cpp:322 ui/actions/dialogs/DatabaseDialog.cpp:60
+#: part/View.cpp:323 ui/actions/dialogs/DatabaseDialog.cpp:60
 #, fuzzy, kde-format
 #| msgid "Text"
 msgid "Next"
 msgstr "पाठ"
 
-#: part/View.cpp:323
+#: part/View.cpp:324
 #, kde-format
 msgid "Move to the next sheet"
 msgstr "पछिल्लो पानामा सार्नुहोस्"
 
-#: part/View.cpp:328
+#: part/View.cpp:329
 #, kde-format
 msgid "Previous Sheet"
 msgstr "अघिल्लो पाना"
 
-#: part/View.cpp:329 ui/actions/dialogs/DatabaseDialog.cpp:61
+#: part/View.cpp:330 ui/actions/dialogs/DatabaseDialog.cpp:61
 #, fuzzy, kde-format
 #| msgid "Previous Sheet"
 msgid "Previous"
 msgstr "अघिल्लो पाना"
 
-#: part/View.cpp:330
+#: part/View.cpp:331
 #, kde-format
 msgid "Move to the previous sheet"
 msgstr "अघिल्लो पानामा सार्नुहोस्"
 
-#: part/View.cpp:335
+#: part/View.cpp:336
 #, kde-format
 msgid "First Sheet"
 msgstr "पहिलो पाना"
 
-#: part/View.cpp:336
+#: part/View.cpp:337
 #, fuzzy, kde-format
 #| msgid "First Key"
 msgid "First"
 msgstr "पहिलो कुञ्जी"
 
-#: part/View.cpp:337
+#: part/View.cpp:338
 #, kde-format
 msgid "Move to the first sheet"
 msgstr "पहिलो पानामा सार्नुहोस्"
 
-#: part/View.cpp:341
+#: part/View.cpp:342
 #, kde-format
 msgid "Last Sheet"
 msgstr "अन्तिम पाना"
 
-#: part/View.cpp:342
+#: part/View.cpp:343
 #, fuzzy, kde-format
 #| msgid "List"
 msgctxt "Move to the last sheet"
 msgid "Last"
 msgstr "सूची"
 
-#: part/View.cpp:343
+#: part/View.cpp:344
 #, kde-format
 msgid "Move to the last sheet"
 msgstr "अन्तिम पानामा सार्नुहोस्"
 
-#: part/View.cpp:349
+#: part/View.cpp:350
 #, fuzzy, kde-format
 #| msgid "Show column as &numbers"
 msgid "Column Header"
 msgstr "सङ्ख्याको रुपमा स्तम्भ देखाउनुहोस्"
 
-#: part/View.cpp:350
+#: part/View.cpp:351
 #, fuzzy, kde-format
 #| msgid "Show c&olumn header"
 msgid "Show the column header"
 msgstr "स्तम्भ हेडर देखाउनुहोस्"
 
-#: part/View.cpp:354
+#: part/View.cpp:355
 #, fuzzy, kde-format
 #| msgid "Header"
 msgid "Row Header"
 msgstr "हेडर"
 
-#: part/View.cpp:355
+#: part/View.cpp:356
 #, fuzzy, kde-format
 #| msgid "Show &row header"
 msgid "Show the row header"
 msgstr "पङ्क्ति हेडर देखाउनुहोस्"
 
-#: part/View.cpp:359
+#: part/View.cpp:360
 #, fuzzy, kde-format
 #| msgid "Show &horizontal scrollbar"
 msgid "Horizontal Scrollbar"
 msgstr "तेर्सो स्क्रोलपट्टी देखाउनुहोस्"
 
-#: part/View.cpp:360
+#: part/View.cpp:361
 #, fuzzy, kde-format
 #| msgid "Show &horizontal scrollbar"
 msgid "Show the horizontal scrollbar"
 msgstr "तेर्सो स्क्रोलपट्टी देखाउनुहोस्"
 
-#: part/View.cpp:364
+#: part/View.cpp:365
 #, fuzzy, kde-format
 #| msgid "Show &vertical scrollbar"
 msgid "Vertical Scrollbar"
 msgstr "ठाडो स्क्रोलपट्टी देखाउनुहोस्"
 
-#: part/View.cpp:365
+#: part/View.cpp:366
 #, fuzzy, kde-format
 #| msgid "Show &vertical scrollbar"
 msgid "Show the vertical scrollbar"
 msgstr "ठाडो स्क्रोलपट्टी देखाउनुहोस्"
 
-#: part/View.cpp:369
+#: part/View.cpp:370
 #, kde-format
 msgid "Status Bar"
 msgstr "स्थिति पट्टी"
 
-#: part/View.cpp:370
+#: part/View.cpp:371
 #, kde-format
 msgid "Show the status bar"
 msgstr "स्थिति पट्टी देखाउनुहोस्"
 
-#: part/View.cpp:374
+#: part/View.cpp:375
 #, kde-format
 msgid "Tab Bar"
 msgstr "ट्याब पट्टी"
 
-#: part/View.cpp:375
+#: part/View.cpp:376
 #, kde-format
 msgid "Show the tab bar"
 msgstr "ट्याब पट्टी देखाउनुहोस्"
 
-#: part/View.cpp:380
+#: part/View.cpp:381
 #, fuzzy, kde-format
 #| msgid "Set various KSpread options"
 msgid "Set various Calligra Sheets options"
 msgstr "विभिन्न केडीई स्प्रेड विकल्प सेट गर्नुहोस्"
 
-#: part/View.cpp:392
+#: part/View.cpp:393
 #, kde-format
 msgid "No calculation"
 msgstr "गणना रिएको छैन"
 
-#: part/View.cpp:398
+#: part/View.cpp:399
 #, kde-format
 msgid "Calculate using sum"
 msgstr "योगफल प्रयोग गरेर गणना गर्नुहोस्"
 
-#: part/View.cpp:404
+#: part/View.cpp:405
 #, kde-format
 msgid "Calculate using minimum"
 msgstr "न्यूनतम प्रयोग गरेर गणना गर्नुहोस्"
 
-#: part/View.cpp:410
+#: part/View.cpp:411
 #, kde-format
 msgid "Calculate using maximum"
 msgstr "अधिकतम प्रयोग गरेर गणना गर्नुहोस्"
 
-#: part/View.cpp:416
+#: part/View.cpp:417
 #, kde-format
 msgid "Calculate using average"
 msgstr "औसत प्रयोग गरेर गणना गर्नुहोस्"
 
-#: part/View.cpp:422
+#: part/View.cpp:423
 #, kde-format
 msgid "Calculate using the count"
 msgstr "गणना विधिद्वारा हिसाब गर्नुहोस्"
 
-#: part/View.cpp:428
+#: part/View.cpp:429
 #, kde-format
 msgid "Calculate using the countA"
 msgstr "गणना A विधिद्वारा हिसाब गर्नुहोस्"
 
-#: part/View.cpp:1404 part/View.cpp:1423 part/View.cpp:1850
+#: part/View.cpp:1415 part/View.cpp:1434 part/View.cpp:1861
 #, kde-format
 msgid "You cannot change a protected sheet."
 msgstr "तपाईँले सुरक्षण गरिएको पाना परिवर्तन गर्न सक्नुहुदैन ।"
 
-#: part/View.cpp:1443
+#: part/View.cpp:1454
 #, kde-format
 msgid "You cannot hide the last visible sheet."
 msgstr "तपाईँले अन्त्यमा देखिने पाना लुकाउन सक्नुहुन्न ।"
 
-#: part/View.cpp:1525
+#: part/View.cpp:1536
 #, kde-format
 msgid "Enter a password."
 msgstr "पासवर्ड प्रविष्ट गर्नुहोस् ।"
 
-#: part/View.cpp:1537
+#: part/View.cpp:1548
 #, kde-format
 msgid "Enter the password."
 msgstr "पासवर्ड प्रविष्ट गर्नुहोस् ।"
 
-#: part/View.cpp:1545
+#: part/View.cpp:1556
 #, kde-format
 msgid "Password is incorrect."
 msgstr "पासवर्ड गलत छ ।"
 
-#: part/View.cpp:1561
+#: part/View.cpp:1572
 #, kde-format
 msgid "Protect Document"
 msgstr "कागजात सुरक्षा गर्नुहोस्"
 
-#: part/View.cpp:1563
+#: part/View.cpp:1574
 #, kde-format
 msgid "Unprotect Document"
 msgstr "कागजातलाई सुरक्षाबाट हटाउनुहोस्"
 
-#: part/View.cpp:1582
+#: part/View.cpp:1593
 #, kde-format
 msgid "Protect Sheet"
 msgstr "पाना सुरक्षा गर्नुहोस्"
 
-#: part/View.cpp:1584
+#: part/View.cpp:1595
 #, kde-format
 msgid "Unprotect Sheet"
 msgstr "पानालाई सुरक्षाबाट हटाउनुहोस्"
 
-#: part/View.cpp:1819
+#: part/View.cpp:1830
 #, fuzzy
 #| msgid "Reset Print Range"
 msgctxt "(qtundo-format)"
 msgid "Reset Print Range"
 msgstr "मुद्रण दायरा रिसेट गर्नुहोस्"
 
-#: part/View.cpp:1828
+#: part/View.cpp:1839
 #, kde-format
 msgid "You cannot delete the only sheet."
 msgstr "तपाईँले पाना मात्र मेट्न सक्नुहुन्न ।"
 
-#: part/View.cpp:1832
+#: part/View.cpp:1843
 #, kde-format
 msgid ""
 "You are about to remove the active sheet.\n"
@@ -15013,62 +15566,62 @@ msgstr ""
 "तपाईँले सक्रिय पाना हटाउँदै हुनुहुन्छ ।\n"
 "तपाईँ जारी राख्न चाहनुहुन्छ?"
 
-#: part/View.cpp:1856 ui/actions/Styles.cpp:53
+#: part/View.cpp:1867 ui/actions/Styles.cpp:53
 #, kde-format
 msgid "Enter name:"
 msgstr "नाम प्रविष्ट गर्नुहोस्:"
 
-#: part/View.cpp:1856
+#: part/View.cpp:1867
 #, kde-format
 msgid "Rename Sheet"
 msgstr "पाना पुन: नामकरण गर्नुहोस्"
 
-#: part/View.cpp:1862 part/View.cpp:1868
+#: part/View.cpp:1873 part/View.cpp:1879
 #, kde-format
 msgid "Change Sheet Name"
 msgstr "पाना नाम परिवर्तन गर्नुहोस्"
 
-#: part/View.cpp:1862
+#: part/View.cpp:1873
 #, kde-format
 msgid "Sheet name cannot be empty."
 msgstr "पाना नाम खाली गर्न सकिँदैन ।"
 
-#: part/View.cpp:1868
+#: part/View.cpp:1879
 #, kde-format
 msgid "This name is already used."
 msgstr "यो नाम पहिले प्रयोग गरिएको छ ।"
 
-#: part/View.cpp:1936
+#: part/View.cpp:1947
 #, kde-format
 msgid "Sum: "
 msgstr "योगफल: "
 
-#: part/View.cpp:1940
+#: part/View.cpp:1951
 #, kde-format
 msgid "Average: "
 msgstr "औसत: "
 
-#: part/View.cpp:1944
+#: part/View.cpp:1955
 #, kde-format
 msgid "Min: "
 msgstr "न्यूनतम: "
 
-#: part/View.cpp:1948
+#: part/View.cpp:1959
 #, kde-format
 msgid "Max: "
 msgstr "अधिकतम: "
 
-#: part/View.cpp:1952
+#: part/View.cpp:1963
 #, kde-format
 msgid "Count: "
 msgstr "गणना: "
 
-#: part/View.cpp:1956
+#: part/View.cpp:1967
 #, kde-format
 msgid "CountA: "
 msgstr "गणनाA: "
 
-#: part/View.cpp:1963
+#: part/View.cpp:1974
 #, kde-format
 msgid "%1x%2"
 msgstr ""
@@ -17810,22 +18363,149 @@ msgstr "प्रवेशनसँग टाँस्नुहोस्"
 msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "क्लिपबोर्डबाट स्प्रेडसिटमा कक्ष घुसाउँदछ"
 
-#: ui/actions/Pivot.cpp:18
+#: ui/actions/Pivot.cpp:53
 #, fuzzy, kde-format
 #| msgid "&Subtotals..."
-msgid "&Pivot Tables..."
+msgctxt "Pivot table dialog title"
+msgid "Create Pivot Table"
 msgstr "उप-जोड..."
 
-#: ui/actions/Pivot.cpp:18
+#: ui/actions/Pivot.cpp:53
 #, fuzzy, kde-format
 #| msgid "&Subtotals..."
-msgid "Create Pivot Tables"
+msgctxt "Pivot table dialog title"
+msgid "Edit Pivot Table"
 msgstr "उप-जोड..."
 
-#: ui/actions/Pivot.cpp:29
+#: ui/actions/Pivot.cpp:58
+#, fuzzy, kde-format
+#| msgid "Sheet:"
+msgctxt "Pivot source range example"
+msgid "Sheet1!A1:D20"
+msgstr "पाना:"
+
+#: ui/actions/Pivot.cpp:59
+#, fuzzy, kde-format
+#| msgid "Sorting"
+msgctxt "Pivot configuration label"
+msgid "Source range:"
+msgstr "क्रमबद्ध"
+
+#: ui/actions/Pivot.cpp:63
+#, fuzzy, kde-format
+#| msgid "Move to the next sheet"
+msgctxt "Pivot destination placeholder"
+msgid "Leave blank to create a new sheet"
+msgstr "पछिल्लो पानामा सार्नुहोस्"
+
+#: ui/actions/Pivot.cpp:64
+#, fuzzy, kde-format
+#| msgid "Destination cell is empty"
+msgctxt "Pivot configuration label"
+msgid "Destination cell:"
+msgstr "गन्तव्य कक्ष खाली छ"
+
+#: ui/actions/Pivot.cpp:70
+#, fuzzy, kde-format
+#| msgid "Remove Cell"
+msgctxt "Pivot configuration label"
+msgid "Row field:"
+msgstr "कक्ष हटाउनुहोस्"
+
+#: ui/actions/Pivot.cpp:71
+#, fuzzy, kde-format
+#| msgid "Show column as &numbers"
+msgctxt "Pivot configuration label"
+msgid "Column field:"
+msgstr "सङ्ख्याको रुपमा स्तम्भ देखाउनुहोस्"
+
+#: ui/actions/Pivot.cpp:72
+#, fuzzy, kde-format
+#| msgid "Set Values"
+msgctxt "Pivot configuration label"
+msgid "Value field:"
+msgstr "मान सेट गर्नुहोस्"
+
+#: ui/actions/Pivot.cpp:73
+#, fuzzy, kde-format
+#| msgid "Summary &only"
+msgctxt "Pivot configuration label"
+msgid "Summarize by:"
+msgstr "सारांश मात्र"
+
+#: ui/actions/Pivot.cpp:126
 #, kde-format
-msgid "You must select multiple cells."
-msgstr "तपाईँले बहुविध कक्ष चयन गर्नुपर्छ ।"
+msgctxt "Pivot table error"
+msgid "Select a source range with a header row and at least one data row."
+msgstr ""
+
+#: ui/actions/Pivot.cpp:134
+#, kde-format
+msgctxt "Pivot table error"
+msgid "Choose a single cell outside an existing pivot table."
+msgstr ""
+
+#: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
+#, fuzzy, kde-format
+#| msgid "&Subtotals..."
+msgctxt "Data menu action"
+msgid "Create Pivot Table…"
+msgstr "उप-जोड..."
+
+#: ui/actions/Pivot.cpp:149
+#, fuzzy, kde-format
+#| msgid "&Subtotals..."
+msgctxt "Data action tooltip"
+msgid "Create or edit a pivot table"
+msgstr "उप-जोड..."
+
+#: ui/actions/Pivot.cpp:157
+#, fuzzy, kde-format
+#| msgid "&Subtotals..."
+msgctxt "Data menu action"
+msgid "Edit Pivot Table…"
+msgstr "उप-जोड..."
+
+#: ui/actions/Pivot.cpp:172
+#, kde-format
+msgctxt "Pivot table error"
+msgid "A pivot sheet cannot be added to a protected workbook."
+msgstr ""
+
+#: ui/actions/Pivot.cpp:197
+#, fuzzy, kde-format
+#| msgid "&Subtotals..."
+msgctxt "Default pivot result sheet name"
+msgid "Pivot Table"
+msgstr "उप-जोड..."
+
+#: ui/actions/Pivot.cpp:199
+#, fuzzy, kde-format
+#| msgid "&Subtotals..."
+msgctxt "Numbered pivot result sheet name"
+msgid "Pivot Table %1"
+msgstr "उप-जोड..."
+
+#: ui/actions/Pivot.cpp:208
+#, fuzzy
+#| msgid "&Subtotals..."
+msgctxt "(qtundo-format) Undo action"
+msgid "Create Pivot Table"
+msgstr "उप-जोड..."
+
+#: ui/actions/Pivot.cpp:216
+#, fuzzy, kde-format
+#| msgid "&Subtotals..."
+msgctxt "Data menu action"
+msgid "Refresh Pivot Table"
+msgstr "उप-जोड..."
+
+#: ui/actions/Pivot.cpp:218
+#, fuzzy, kde-format
+#| msgid "Recalculate the value of every cell in the current worksheet"
+msgctxt "Data action tooltip"
+msgid "Recalculate the pivot table from its source range"
+msgstr "हालको कार्यपानामा प्रत्येक कक्षको मान पुन: गणना गर्नुहोस्"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18637,6 +19317,13 @@ msgstr "नामाकरण गरिएको क्षेत्र थप्
 msgctxt "(qtundo-format)"
 msgid "Remove Named Area"
 msgstr "नामाकरण गरिएको क्षेत्र हटाउनुहोस्"
+
+#: ui/commands/PivotTableCommand.cpp:23
+#, fuzzy
+#| msgid "&Subtotals..."
+msgctxt "(qtundo-format) Undo action"
+msgid "Update Pivot Table"
+msgstr "उप-जोड..."
 
 #: ui/commands/RowColumnManipulators.cpp:35
 #, fuzzy
@@ -19721,6 +20408,9 @@ msgstr "बहुविध कक्ष चयन गर्नुहोस्"
 msgid "Link %1 activated"
 msgstr ""
 
+#~ msgid "You must select multiple cells."
+#~ msgstr "तपाईँले बहुविध कक्ष चयन गर्नुपर्छ ।"
+
 #, fuzzy
 #~| msgid "Color"
 #~ msgid "Colors"
@@ -19924,11 +20614,6 @@ msgstr ""
 #~ msgstr "थप्नुहोस्"
 
 #, fuzzy
-#~| msgid "Riel"
-#~ msgid "Field"
-#~ msgstr "रियल"
-
-#, fuzzy
 #~| msgid "TextLabel"
 #~ msgid "Labels"
 #~ msgstr "पाठ लेबुल"
@@ -19965,27 +20650,14 @@ msgstr ""
 #~ msgstr "गणना"
 
 #, fuzzy
-#~| msgid "Sort &Rows"
-#~ msgid "Total Rows"
-#~ msgstr "पङ्क्ति क्रमबद्ध गर्नुहोस्"
-
-#, fuzzy
 #~| msgid "Sort &Columns"
 #~ msgid "Total Columns"
 #~ msgstr "स्तम्भ क्रमबद्ध गर्नुहोस्"
-
-#~ msgid "Rows"
-#~ msgstr "पङ्क्ति"
 
 #, fuzzy
 #~| msgid "Set Values"
 #~ msgid "Value Type"
 #~ msgstr "मान सेट गर्नुहोस्"
-
-#, fuzzy
-#~| msgid "Riel"
-#~ msgid "Base Field"
-#~ msgstr "रियल"
 
 #, fuzzy
 #~| msgid "Bs"
@@ -19997,9 +20669,6 @@ msgstr ""
 #~ msgid "Manual Selection"
 #~ msgstr "चयन भर्नुहोस्"
 
-#~ msgid "Sort By"
-#~ msgstr "यस अनुरुप क्रमबद्ध गर्नुहोस्"
-
 #~ msgid "Cells..."
 #~ msgstr "कक्ष..."
 
@@ -20007,9 +20676,6 @@ msgstr ""
 #~| msgid "Insert Cells..."
 #~ msgid "Delete Cells..."
 #~ msgstr "कक्ष घुसाउनुहोस्..."
-
-#~ msgid "Grand Total"
-#~ msgstr "कूल जोड"
 
 #~ msgid "&Replace current Subtotals"
 #~ msgstr "हालको उप जोड प्रतिस्थापन गर्नुहोस्"
@@ -20019,9 +20685,6 @@ msgstr ""
 
 #~ msgid "&Summary below data"
 #~ msgstr "डेटा तलको सारांश"
-
-#~ msgid "Summary &only"
-#~ msgstr "सारांश मात्र"
 
 #~ msgid "&Ignore empty cells when looking for changes"
 #~ msgstr "परिवर्तनका लागि खोजी गर्दा खाली कक्ष उपेक्षा गर्नुहोस्"
@@ -22080,9 +22743,6 @@ msgstr ""
 
 #~ msgid "File name is empty"
 #~ msgstr "फाइल नाम खाली छ"
-
-#~ msgid "Destination cell is empty"
-#~ msgstr "गन्तव्य कक्ष खाली छ"
 
 #~ msgid "You cannot change a protected sheet"
 #~ msgstr "तपाईँले सुरक्षण गरिएको पाना परिवर्तन गर्न सक्नुहुदैन ।"

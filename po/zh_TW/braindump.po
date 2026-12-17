@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2016-12-08 08:22+0800\n"
 "Last-Translator: Jeff Huang <s8321414@gmail.com>\n"
 "Language-Team: Chinese <kde-i18n-doc@kde.org>\n"
@@ -244,7 +244,7 @@ msgstr "自由"
 msgid "Dockers"
 msgstr "嵌入元件"
 
-#: src/SectionGroup.cpp:86
+#: src/SectionGroup.cpp:87
 #, kde-format
 msgid "Untitled %1"
 msgstr "未命名 %1"
@@ -294,33 +294,33 @@ msgstr "在目前的白板上新增白板。"
 msgid "Add new whiteboard as child of current."
 msgstr "新增目前白板的子白板。"
 
-#: src/View.cpp:182
+#: src/View.cpp:183
 #, kde-format
 msgid "D&elete"
 msgstr "刪除(&E)"
 
-#: src/View.cpp:189
+#: src/View.cpp:190
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "複製(&D)"
 
-#: src/View.cpp:194
+#: src/View.cpp:195
 #, kde-format
 msgid "Group Shapes"
 msgstr "群組元件"
 
-#: src/View.cpp:199
+#: src/View.cpp:200
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "取消元件群組"
 
-#: src/View.cpp:377
+#: src/View.cpp:378
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "群組元件"
 
-#: src/View.cpp:399
+#: src/View.cpp:400
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "取消元件群組"

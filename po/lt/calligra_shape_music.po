@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MusicShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2013-04-12 18:36+0300\n"
 "Last-Translator: Liudas Ališauskas <liudas@akmc.lt>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -495,7 +495,7 @@ msgstr "Balsas 4"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
 #: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, fuzzy, kde-format
 #| msgid "Measure"
 msgid "Add measures"
@@ -554,25 +554,25 @@ msgstr ""
 msgid "Key signature"
 msgstr ""
 
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, fuzzy, kde-format
 #| msgid "Measure"
 msgid "Add how many measures?"
 msgstr "Matuoti"
 
-#: SimpleEntryTool.cpp:743
+#: SimpleEntryTool.cpp:746
 #, fuzzy, kde-format
 #| msgid "Import"
 msgctxt "@title:window"
 msgid "Import"
 msgstr "Importuoti"
 
-#: SimpleEntryTool.cpp:743 SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:746 SimpleEntryTool.cpp:765
 #, kde-format
 msgid "MusicXML files (*.xml)"
 msgstr ""
 
-#: SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:765
 #, fuzzy, kde-format
 #| msgid "Export"
 msgctxt "@title:window"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice-defaulttools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2019-03-20 01:12+0800\n"
 "Last-Translator: Simon Depiets <sdepiets@gmail.com>\n"
 "Language-Team: French <kde-francophone@kde.org>\n"
@@ -125,24 +125,24 @@ msgctxt "(qtundo-format)"
 msgid "Create Connection"
 msgstr "Créer une connexion"
 
-#: connectionTool/ConnectionTool.cpp:768 connectionTool/ConnectionTool.cpp:780
+#: connectionTool/ConnectionTool.cpp:771 connectionTool/ConnectionTool.cpp:783
 #, kde-format
 msgid "Drag to edit connection."
 msgstr "Faire glisser pour modifier des connexions."
 
-#: connectionTool/ConnectionTool.cpp:770 connectionTool/ConnectionTool.cpp:782
+#: connectionTool/ConnectionTool.cpp:773 connectionTool/ConnectionTool.cpp:785
 #, kde-format
 msgid "Double click connection or press delete to remove it."
 msgstr ""
 "Faites un double clic sur une connexion ou appuyez sur « Supprimer » pour "
 "l'enlever."
 
-#: connectionTool/ConnectionTool.cpp:772
+#: connectionTool/ConnectionTool.cpp:775
 #, kde-format
 msgid "Click to edit connection points."
 msgstr "Cliquez pour modifier des points de connexion."
 
-#: connectionTool/ConnectionTool.cpp:786
+#: connectionTool/ConnectionTool.cpp:789
 #, kde-format
 msgid ""
 "Drag to move connection point. Double click connection or press delete to "
@@ -151,34 +151,34 @@ msgstr ""
 "Faite glisser pour déplacer un point de connexion. Faites un double clic sur "
 "une connexion ou appuyez sur « Supprimer » pour l'enlever."
 
-#: connectionTool/ConnectionTool.cpp:788
+#: connectionTool/ConnectionTool.cpp:791
 #, kde-format
 msgid "Double click connection point or press delete to remove it."
 msgstr ""
 "Faites un double clic sur un point de connexion ou appuyez sur « Supprimer » "
 "pour l'enlever."
 
-#: connectionTool/ConnectionTool.cpp:790
+#: connectionTool/ConnectionTool.cpp:793
 #, kde-format
 msgid "Double click to add connection point."
 msgstr "Faites un double clic pour ajouter un point de connexion."
 
-#: connectionTool/ConnectionTool.cpp:793
+#: connectionTool/ConnectionTool.cpp:796
 #, kde-format
 msgid "Drag to create new connection."
 msgstr "Effectuez un glisser pour créer une nouvelle connexion."
 
-#: connectionTool/ConnectionTool.cpp:821
+#: connectionTool/ConnectionTool.cpp:824
 #, kde-format
 msgid "Connection"
 msgstr "Connexion"
 
-#: connectionTool/ConnectionTool.cpp:826 defaulttool/DefaultTool.cpp:1175
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1180
 #, kde-format
 msgid "Line"
 msgstr "Ligne"
 
-#: connectionTool/ConnectionTool.cpp:831
+#: connectionTool/ConnectionTool.cpp:834
 #, kde-format
 msgid "Connection Point"
 msgstr "Point de connexion"
@@ -284,32 +284,32 @@ msgstr ""
 "Cliquer et faire glisser pour re-dimensionner la sélection. Le clic du "
 "milieu permet de fixer la position mis en évidence."
 
-#: defaulttool/DefaultTool.cpp:1044
+#: defaulttool/DefaultTool.cpp:1049
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Grouper des formes"
 
-#: defaulttool/DefaultTool.cpp:1076
+#: defaulttool/DefaultTool.cpp:1081
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Dégrouper des formes"
 
-#: defaulttool/DefaultTool.cpp:1169
+#: defaulttool/DefaultTool.cpp:1174
 #, kde-format
 msgid "Arrange"
 msgstr "Organiser"
 
-#: defaulttool/DefaultTool.cpp:1172
+#: defaulttool/DefaultTool.cpp:1177
 #, kde-format
 msgid "Geometry"
 msgstr "Géométrie"
 
-#: defaulttool/DefaultTool.cpp:1180
+#: defaulttool/DefaultTool.cpp:1185
 #, kde-format
 msgid "Fill"
 msgstr "Remplir"
 
-#: defaulttool/DefaultTool.cpp:1185
+#: defaulttool/DefaultTool.cpp:1190
 #, kde-format
 msgid "Shadow"
 msgstr "Ombre"
@@ -444,12 +444,12 @@ msgstr ""
 "Cliquer et faire glisser pour déplacer la ligne de guidage. Faites un double "
 "clic pour l'effacer."
 
-#: guidestool/GuidesTool.cpp:371
+#: guidestool/GuidesTool.cpp:373
 #, kde-format
 msgid "Guides Editor"
 msgstr "Éditeur de guides"
 
-#: guidestool/GuidesTool.cpp:377
+#: guidestool/GuidesTool.cpp:379
 #, kde-format
 msgid "Guides Insertor"
 msgstr "Outil d'insertion de guides"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice/karbon.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-03-06 13:27+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish \n"
@@ -19,7 +19,7 @@ msgstr ""
 "3 : 4\n"
 "X-Generator: Weblate 5.16\n"
 
-#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:762
+#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:763
 msgctxt "(qtundo-format)"
 msgid "Boolean Operation"
 msgstr "Oibríocht Booleánach"
@@ -407,193 +407,193 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "seoc@iolfree.ie,kscanne@gmail.com,aindriu80@yahoo.com"
 
-#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:434
+#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
 msgstr "Cuir grafaicí isteach"
 
-#: ui/KarbonView.cpp:369
+#: ui/KarbonView.cpp:370
 #, kde-format
 msgid "Choose Graphic to Add"
 msgstr "Roghnaigh Grafaic le Cur Leis"
 
-#: ui/KarbonView.cpp:405
+#: ui/KarbonView.cpp:406
 #, kde-format
 msgid "Could not load image."
 msgstr "Níorbh fhéidir íomhá a luchtú."
 
-#: ui/KarbonView.cpp:405 ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:406 ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Import graphic"
 msgstr "Iompórtáil grafaic"
 
-#: ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Could not create image shape."
 msgstr "Níorbh fhéidir giuirléid íomhá a chruthú."
 
-#: ui/KarbonView.cpp:636
+#: ui/KarbonView.cpp:637
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally"
 msgstr "Scáthán go Cothrománach"
 
-#: ui/KarbonView.cpp:638
+#: ui/KarbonView.cpp:639
 msgctxt "(qtundo-format)"
 msgid "Mirror Vertically"
 msgstr "Scáthán go hIngearach"
 
-#: ui/KarbonView.cpp:640
+#: ui/KarbonView.cpp:641
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally and Vertically"
 msgstr "Scáthán go Cothrománach agus go hIngearach"
 
-#: ui/KarbonView.cpp:695
+#: ui/KarbonView.cpp:696
 msgctxt "(qtundo-format)"
 msgid "Separate paths"
 msgstr "Cosáin ar leithligh"
 
-#: ui/KarbonView.cpp:876
+#: ui/KarbonView.cpp:877
 #, kde-format
 msgid "Outline &Mode"
 msgstr "&Mód Imlíne"
 
-#: ui/KarbonView.cpp:884
+#: ui/KarbonView.cpp:885
 #, kde-format
 msgid "&Import Graphic..."
 msgstr "&Iompórtáil Grafaic..."
 
-#: ui/KarbonView.cpp:888
+#: ui/KarbonView.cpp:889
 #, kde-format
 msgid "Edit Guides"
 msgstr "Treoracha Eagarthóireachta"
 
-#: ui/KarbonView.cpp:894
+#: ui/KarbonView.cpp:895
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Dúblach"
 
-#: ui/KarbonView.cpp:899
+#: ui/KarbonView.cpp:900
 #, kde-format
 msgid "Distribute Center (Horizontal)"
 msgstr "Lárionad Dáilte (Cothrománach)"
 
-#: ui/KarbonView.cpp:903
+#: ui/KarbonView.cpp:904
 #, kde-format
 msgid "Distribute Gaps (Horizontal)"
 msgstr "Bearnaí a Dháileadh (Cothrománach)"
 
-#: ui/KarbonView.cpp:907
+#: ui/KarbonView.cpp:908
 #, kde-format
 msgid "Distribute Left Borders"
 msgstr "Dáileadh Teorainneacha Clé"
 
-#: ui/KarbonView.cpp:911
+#: ui/KarbonView.cpp:912
 #, kde-format
 msgid "Distribute Right Borders"
 msgstr "Dáileadh Teorainneacha ar Dheis"
 
-#: ui/KarbonView.cpp:915
+#: ui/KarbonView.cpp:916
 #, kde-format
 msgid "Distribute Center (Vertical)"
 msgstr "Lárionad Dáilte (Ingearach)"
 
-#: ui/KarbonView.cpp:919
+#: ui/KarbonView.cpp:920
 #, kde-format
 msgid "Distribute Gaps (Vertical)"
 msgstr "Bearnaí a Dháileadh (Ingearach)"
 
-#: ui/KarbonView.cpp:923
+#: ui/KarbonView.cpp:924
 #, kde-format
 msgid "Distribute Bottom Borders"
 msgstr "Dáileadh na Teorainneacha Bun"
 
-#: ui/KarbonView.cpp:927
+#: ui/KarbonView.cpp:928
 #, kde-format
 msgid "Distribute Top Borders"
 msgstr "Dáileadh na Teorainneacha Barr"
 
-#: ui/KarbonView.cpp:931
+#: ui/KarbonView.cpp:932
 #, kde-format
 msgid "Show Color Palette"
 msgstr "Taispeáin Pailéad Dathanna"
 
-#: ui/KarbonView.cpp:933
+#: ui/KarbonView.cpp:934
 #, kde-format
 msgid "Show or hide color palette"
 msgstr "Taispeáin nó folaigh pailéad dathanna"
 
-#: ui/KarbonView.cpp:937
+#: ui/KarbonView.cpp:938
 #, kde-format
 msgid "&Clip Object"
 msgstr "&Gearr Réad"
 
-#: ui/KarbonView.cpp:941
+#: ui/KarbonView.cpp:942
 #, kde-format
 msgid "&Unclip Objects"
 msgstr "&Díghlasáil Réada"
 
-#: ui/KarbonView.cpp:945
+#: ui/KarbonView.cpp:946
 #, kde-format
 msgid "Mirror Vertically"
 msgstr "Scáthánaigh go hIngearach"
 
-#: ui/KarbonView.cpp:949
+#: ui/KarbonView.cpp:950
 #, kde-format
 msgid "Mirror Horizontally"
 msgstr "Scáthán go Cothrománach"
 
-#: ui/KarbonView.cpp:956
+#: ui/KarbonView.cpp:957
 #, kde-format
 msgid "&Close Path"
 msgstr "&Dún Conair"
 
-#: ui/KarbonView.cpp:962
+#: ui/KarbonView.cpp:963
 #, kde-format
 msgid "Com&bine Path"
 msgstr "Comhchean&gail Conair"
 
-#: ui/KarbonView.cpp:968
+#: ui/KarbonView.cpp:969
 #, kde-format
 msgid "Se&parate Path"
 msgstr "Deighil Co&nair"
 
-#: ui/KarbonView.cpp:974
+#: ui/KarbonView.cpp:975
 #, kde-format
 msgid "Re&verse Path"
 msgstr "Iompaigh Conai&r"
 
-#: ui/KarbonView.cpp:980
+#: ui/KarbonView.cpp:981
 #, kde-format
 msgid "Intersect Paths"
 msgstr "Trasnaigh Conairí"
 
-#: ui/KarbonView.cpp:986
+#: ui/KarbonView.cpp:987
 #, kde-format
 msgid "Subtract Paths"
 msgstr "Dealaigh Conairí"
 
-#: ui/KarbonView.cpp:992
+#: ui/KarbonView.cpp:993
 #, kde-format
 msgid "Unite Paths"
 msgstr "Aontaigh Conairí"
 
-#: ui/KarbonView.cpp:998
+#: ui/KarbonView.cpp:999
 #, kde-format
 msgid "Exclude Paths"
 msgstr "Fág Conairí As"
 
-#: ui/KarbonView.cpp:1004
+#: ui/KarbonView.cpp:1005
 #, kde-format
 msgid "Snap Path to Grid"
 msgstr "Léim Conair go dtí an Greille"
 
-#: ui/KarbonView.cpp:1012
+#: ui/KarbonView.cpp:1013
 #, kde-format
 msgid "Zoom to Selection"
 msgstr "Súmáil go dtí an Roghnúchán"
 
-#: ui/KarbonView.cpp:1016
+#: ui/KarbonView.cpp:1017
 #, kde-format
 msgid "Zoom to Drawing"
 msgstr "Zúmáil go dtí an Líníocht"
@@ -618,7 +618,7 @@ msgstr "Líon na gcomhad le déanaí:"
 msgid "Palette font size:"
 msgstr "Clómhéid an phailéid:"
 
-#: ui/widgets/KarbonPaletteBarWidget.cpp:51
+#: ui/widgets/KarbonPaletteBarWidget.cpp:49
 #, kde-format
 msgid "Select palette"
 msgstr "Roghnaigh pailéad"

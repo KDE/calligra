@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: words\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-09-19 14:26+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -348,12 +348,12 @@ msgstr "Στήλες:"
 msgid "Column spacing:"
 msgstr "Απόσταση στηλών:"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
 msgid "frameset"
 msgstr "σύνολο πλαισίων"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, kde-format
 msgid "No framesets in document"
 msgstr "Δεν υπάρχουν σύνολα πλαισίων στο έγγραφο"
@@ -550,22 +550,22 @@ msgstr "Στιλ"
 msgid "Clone"
 msgstr "Κλώνος"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, kde-format
 msgid "Delete"
 msgstr "Διαγραφή"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr "Αλλαγή στιλ σελίδας"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, kde-format
 msgid "Clone Page Style"
 msgstr "Κλωνοποίηση στιλ σελίδας"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr "Προσθήκη νέου στιλ σελίδας με όνομα:"
@@ -663,7 +663,7 @@ msgid "Page Size && Margins"
 msgstr "Μέγεθος σελίδας && περιθώρια"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, kde-format
 msgid "Create"
 msgstr "Δημιουργία"
@@ -687,11 +687,6 @@ msgstr "Σελίδα #"
 #, kde-format
 msgid "Section"
 msgstr "Ενότητα"
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr "RDF"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -1368,37 +1363,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Σπύρος Γεωργαράς, Τούσης Μανώλης"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, kde-format
 msgid "Copy"
 msgstr "Αντιγραφή"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Τυπικό"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, kde-format
 msgid "Document Title"
 msgstr "Τίτλος εγγράφου"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, kde-format
 msgid "Head 1"
 msgstr "Κεφαλή 1"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 2"
 msgstr "Κεφαλή 2"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 3"
 msgstr "Κεφαλή 3"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
 msgstr "Λίστα κουκκίδων"
@@ -1408,20 +1403,20 @@ msgstr "Λίστα κουκκίδων"
 msgid "Tools"
 msgstr "Εργαλεία"
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr ""
 "Μη έγκυρο αρχείο OASIS OpenDocument. Δεν βρέθηκε η ετικέτα office:body."
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr ""
 "Μη έγκυρο αρχείο OASIS OpenDocument. Δεν βρέθηκε ετικέτα μέσα στο office:"
 "body."
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
@@ -1430,20 +1425,20 @@ msgstr ""
 "Αυτό δεν είναι ένα έγγραφο επεξεργασίας κειμένου, αλλά %1. Παρακαλώ "
 "δοκιμάστε να το ανοίξετε με την κατάλληλη εφαρμογή."
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, kde-format
 msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Τυπικό"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
 "Αδυναμία εύρεσης του απαιτούμενου συστατικού κειμένου. Το Words θα "
 "τερματίσει αμέσως"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr "Σφάλμα εγκατάστασης"
@@ -1513,33 +1508,33 @@ msgstr "Θέση ποντικιού X:Y"
 msgid "Zoom Controller"
 msgstr "Έλεγχος εστίασης"
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Έξοδος από τη λειτουργία πλήρους οθόνης"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Ιδιότητες σχήματος..."
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Τροποποίηση συμπεριφοράς σχήματος"
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Δημιουργία προτύπου από έγγραφο..."
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 "Να αποθηκευθεί αυτό το έγγραφο και να χρησιμοποιηθεί αργότερα ως πρότυπο"
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1548,17 +1543,17 @@ msgstr ""
 "Μπορείτε να αποθηκεύσετε αυτό το έγγραφο ως πρότυπο. <br><br>Μπορείτε να "
 "χρησιμοποιήσετε αυτό το νέο πρότυπο ως σημείο εκκίνησης για άλλο έγγραφο."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Εμφάνιση χαρακτήρων σχηματοποίησης"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Εναλλαγή της εμφάνισης μη εκτυπώσιμων χαρακτήρων"
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1569,17 +1564,17 @@ msgstr ""
 "το Words εμφανίζει τους στηλοθέτες, κενά, αλλαγές γραμμών και άλλους μη-"
 "εκτυπώσιμους χαρακτήρες."
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Εμφάνιση σκιάσεων πεδίων"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Εναλλαγή στο σκιασμένο φόντο των πεδίων"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1588,17 +1583,17 @@ msgstr ""
 "Εναλλαγή της οπτικοποίησης των πεδίων (μεταβλητές κτλ.) σχεδιάζοντας το "
 "φόντο τους με χρωματική αντίθεση."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Εμφάνιση περιγραμμάτων σχήματος κειμένου"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Εναλλαγή εμφάνισης των περιγραμμάτων"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1609,17 +1604,17 @@ msgstr ""
 "εκτυπώνονται ποτέ. Αυτή η επιλογή είναι χρήσιμη όταν επιθυμείτε να "
 "εμφανιστεί το έγγραφο με τη μορφή που θα εκτυπωθεί."
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Εμφάνιση περιγραμμάτων πίνακα"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Εναλλαγή της εμφάνισης περιγραμμάτων πίνακα"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1628,17 +1623,17 @@ msgstr ""
 "Εναλλαγή της εμφάνισης περιγραμμάτων πίνακα.<br/><br/>Αν είναι ενεργό, το "
 "Words εμφανίζει κάθε αόρατο περίγραμμα πίνακα με μια λεπτή γκρίζα γραμμή."
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Εμφάνιση περιγραμμάτων ενοτήτων"
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Εναλλαγή της εμφάνισης περιγραμμάτων ενοτήτων"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1647,17 +1642,17 @@ msgstr ""
 "Εναλλαγή της εμφάνισης περιγραμμάτων ενοτήτων.<br/><br/>Αν είναι ενεργό, τα "
 "περιγράμματα ενοτήτων θα δηλώνονται με με λεπτές γκρίζες οριζόντιες αγκύλες."
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Show Rulers"
 msgstr "Εμφάνιση κανόνων"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Εμφάνιση ή απόκρυψη κανόνων"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1670,66 +1665,47 @@ msgstr ""
 "και μπορούν να χρησιμοποιηθούν για την τοποθέτηση των στηλοθετών."
 "<p>Απενεργοποιήστε αυτήν την επιλογή για την απόκρυψη των κανόνων.</p>"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Προσαρμογή στον κάνναβο"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Εμφάνιση γραμμής κατάστασης"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Εμφάνιση ή απόκρυψη της γραμμής κατάστασης"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Λειτουργία πλήρους οθόνης"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Ορισμός προβολής σε λειτουργία πλήρους οθόνης"
 
-#: part/KWView.cpp:399
-#, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "Σημασιολογικά φύλλα αισθητικής επικάλυψης..."
-
-#: part/KWView.cpp:401
-#, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "Τροποποίηση και προσθήκη φύλλων αισθητικής επικάλυψης"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr ""
-"Τα φύλλα αισθητικής επικάλυψης χρησιμοποιούνται για τη μορφοποίηση της "
-"εμφάνισης της πληροφορίας που αποθηκεύεται σε RDF."
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Configure..."
 msgstr "Διαμόρφωση..."
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Page Layout..."
 msgstr "Σελιδοποίηση..."
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Τροποποίηση ιδιοτήτων ολόκληρης της σελίδας"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1739,32 +1715,32 @@ msgstr ""
 "τροποποιήσετε το μέγεθος χαρτιού, τον προσανατολισμό, τα μεγέθη κεφαλίδας "
 "και υποσέλιδου και τις ρυθμίσεις των στηλών.</p>"
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Create Header"
 msgstr "Δημιουργία κεφαλίδας"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, kde-format
 msgid "Create Footer"
 msgstr "Δημιουργία υποσέλιδου"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, kde-format
 msgid "Show Comments"
 msgstr "Εμφάνιση σχολίων"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Εμφάνιση σχολίων στο έγγραφο"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr "Καταμέτρηση λέξεων"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Εμφάνιση ή απόκρυψη της καταμέτρησης λέξεων στη γραμμή κατάστασης"
@@ -1889,6 +1865,22 @@ msgstr "Κύριο κείμενο"
 #, kde-format
 msgid "Other text"
 msgstr "Άλλο κείμενο"
+
+#~ msgid "RDF"
+#~ msgstr "RDF"
+
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "Σημασιολογικά φύλλα αισθητικής επικάλυψης..."
+
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "Τροποποίηση και προσθήκη φύλλων αισθητικής επικάλυψης"
+
+#~ msgid ""
+#~ "Stylesheets are used to format the display of information which is stored "
+#~ "in RDF."
+#~ msgstr ""
+#~ "Τα φύλλα αισθητικής επικάλυψης χρησιμοποιούνται για τη μορφοποίηση της "
+#~ "εμφάνισης της πληροφορίας που αποθηκεύεται σε RDF."
 
 #~ msgid "Left by:"
 #~ msgstr "Αριστερά με:"

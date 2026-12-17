@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KarbonTools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-07-06 22:04+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -177,27 +177,27 @@ msgctxt "(qtundo-format)"
 msgid "Add filter effect"
 msgstr "Añadir un filtro de efecto"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:60
+#: filterEffectTool/FilterEffectEditWidget.cpp:58
 #, kde-format
 msgid "Add effect to current filter stack"
 msgstr "Añadir un efecto a la pila de filtros actual"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:70
+#: filterEffectTool/FilterEffectEditWidget.cpp:68
 #, kde-format
 msgid "Add to filter presets"
 msgstr "Añadir a los ajustes predeterminados del filtro"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:74
+#: filterEffectTool/FilterEffectEditWidget.cpp:72
 #, kde-format
 msgid "Remove filter preset"
 msgstr "Eliminar el ajuste predeterminado del filtro"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:335
+#: filterEffectTool/FilterEffectEditWidget.cpp:334
 #, kde-format
 msgid "Effect name"
 msgstr "Nombre del efecto"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:335
+#: filterEffectTool/FilterEffectEditWidget.cpp:334
 #, kde-format
 msgid "Please enter a name for the filter effect"
 msgstr "Introduzca un nombre para el efecto del filtro"
@@ -239,7 +239,7 @@ msgstr "Ajustes predeterminados del filtro"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: filterEffectTool/FilterEffectEditWidget.ui:116
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:474
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:473
 #, kde-format
 msgid "Effect Properties"
 msgstr "Propiedades del efecto"
@@ -254,47 +254,47 @@ msgctxt "(qtundo-format)"
 msgid "Set filter stack"
 msgstr "Establecer la pila de filtros"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:439
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:438
 #, kde-format
 msgid "Effects"
 msgstr "Efectos"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:447
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:446
 #, kde-format
 msgid "View and edit filter"
 msgstr "Ver y editar el filtro"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:453
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:452
 #, kde-format
 msgid "Remove filter from object"
 msgstr "Eliminar filtro del objeto"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:457
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:456
 #, kde-format
 msgid "Add Filter"
 msgstr "Añadir un filtro"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:486
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:485
 #, kde-format
 msgid "X:"
 msgstr "X:"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:492
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:491
 #, kde-format
 msgid "Y:"
 msgstr "Y:"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:498
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:497
 #, kde-format
 msgid "W:"
 msgstr "An:"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:504
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:503
 #, kde-format
 msgid "H:"
 msgstr "Al:"
 
-#: filterEffectTool/KarbonFilterEffectsTool.cpp:509
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:508
 #, kde-format
 msgid "Effect Region"
 msgstr "Región del efecto"
@@ -304,36 +304,36 @@ msgstr "Región del efecto"
 msgid "Filter effects editing"
 msgstr "Edición de efectos de filtro"
 
-#: KarbonGradientTool.cpp:199
+#: KarbonGradientTool.cpp:198
 #, kde-format
 msgid "Drag to move gradient position."
 msgstr "Arrastre para mover la posición del degradado."
 
-#: KarbonGradientTool.cpp:208
+#: KarbonGradientTool.cpp:207
 #, kde-format
 msgid "Drag to move color stop. Double click to remove color stop."
 msgstr ""
 "Arrastre para mover la parada de color. Doble clic para eliminar la parada "
 "de color."
 
-#: KarbonGradientTool.cpp:210
+#: KarbonGradientTool.cpp:209
 #, kde-format
 msgid "Drag to move color stop."
 msgstr "Arrastre para mover la parada de color."
 
-#: KarbonGradientTool.cpp:217
+#: KarbonGradientTool.cpp:216
 #, kde-format
 msgid "Drag to move gradient position. Double click to insert color stop."
 msgstr ""
 "Arrastre para mover la posición del degradado. Doble clic para insertar una "
 "parada de color."
 
-#: KarbonGradientTool.cpp:493
+#: KarbonGradientTool.cpp:492
 #, kde-format
 msgid "Edit Gradient"
 msgstr "Editar el degradado"
 
-#: KarbonGradientTool.cpp:495
+#: KarbonGradientTool.cpp:494
 #, kde-format
 msgid "Predefined Gradients"
 msgstr "Degradados predefinidos"

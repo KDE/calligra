@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2013-01-12 05:09+0200\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -348,7 +348,7 @@ msgstr ""
 msgid "Installation Error"
 msgstr "Eroare de instalare"
 
-#: part/KPrPicturesImport.cpp:59
+#: part/KPrPicturesImport.cpp:60
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Pictures"
@@ -456,14 +456,14 @@ msgstr "Sfârșitul Prezentării"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:510
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
 #, kde-format
 msgid "start on mouse click"
 msgstr ""
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Create shape animation"
@@ -472,7 +472,7 @@ msgstr "Creează animație de apariție"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Create shape animation"
@@ -496,17 +496,17 @@ msgstr "Unealtă de animații"
 msgid "Shape"
 msgstr "Formă"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:279
+#: part/KPrSlidesSorterDocumentModel.cpp:280
 #, fuzzy, kde-format
 msgid "&Move Here"
 msgstr "&Mută aici"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:283
+#: part/KPrSlidesSorterDocumentModel.cpp:284
 #, fuzzy, kde-format
 msgid "&Copy Here"
 msgstr "&Copiază diapozitiv"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:287
+#: part/KPrSlidesSorterDocumentModel.cpp:288
 #, fuzzy, kde-format
 msgid "C&ancel"
 msgstr "Anulează"
@@ -799,18 +799,18 @@ msgstr "Afișează &previzualizare"
 msgid "Preview animation"
 msgstr "Prezentare"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:215
+#: part/tools/animationtool/KPrAnimationTool.cpp:217
 #, fuzzy, kde-format
 msgid "Slide Transitions"
 msgstr "Titlu slide"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:217
+#: part/tools/animationtool/KPrAnimationTool.cpp:219
 #, fuzzy, kde-format
 #| msgid "Click Actions"
 msgid "Shape Click Actions"
 msgstr "Acțiuni la apăsarea butoanelor mouseului"
 
-#: part/tools/animationtool/KPrAnimationTool.cpp:219
+#: part/tools/animationtool/KPrAnimationTool.cpp:221
 #, fuzzy, kde-format
 #| msgid "Shape Animation"
 msgid "Shape Animations"
@@ -935,7 +935,7 @@ msgstr ""
 
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:505
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, fuzzy, kde-format
 #| msgid "Animation tool"
 msgid "Edit animation"
@@ -969,13 +969,13 @@ msgstr "Forma Animației"
 msgid "Move animation down"
 msgstr "Unealtă de animații"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:503
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
 #, fuzzy, kde-format
 #| msgid "Add a new slide"
 msgid "Add a new animation"
 msgstr "Adaugă diapozitiv"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:504
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, fuzzy, kde-format
 #| msgid "Delete the current slide"
 msgid "Delete current animation"

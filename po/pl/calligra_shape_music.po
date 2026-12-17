@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MusicShape2\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2021-04-04 07:54+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
@@ -463,7 +463,7 @@ msgstr "Głos 4"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
 #: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, kde-format
 msgid "Add measures"
 msgstr "Dodaj takty"
@@ -520,23 +520,23 @@ msgstr "Metrum"
 msgid "Key signature"
 msgstr "Tonacja"
 
-#: SimpleEntryTool.cpp:681
+#: SimpleEntryTool.cpp:684
 #, kde-format
 msgid "Add how many measures?"
 msgstr "Ile taktów dodać?"
 
-#: SimpleEntryTool.cpp:743
+#: SimpleEntryTool.cpp:746
 #, kde-format
 msgctxt "@title:window"
 msgid "Import"
 msgstr "Importuj"
 
-#: SimpleEntryTool.cpp:743 SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:746 SimpleEntryTool.cpp:765
 #, kde-format
 msgid "MusicXML files (*.xml)"
 msgstr "Pliki MusicXML (*.xml)"
 
-#: SimpleEntryTool.cpp:762
+#: SimpleEntryTool.cpp:765
 #, kde-format
 msgctxt "@title:window"
 msgid "Export"

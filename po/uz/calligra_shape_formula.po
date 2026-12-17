@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra_shape_formula\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -33,7 +33,7 @@ msgctxt "(qtundo-format)"
 msgid "Add text to formula"
 msgstr "Formulaga matn qöşiş"
 
-#: FormulaCommand.cpp:218
+#: FormulaCommand.cpp:220
 msgctxt "(qtundo-format)"
 msgid "Change rows"
 msgstr "Satrlarni özgartiriş"
@@ -181,92 +181,92 @@ msgstr "Formula"
 msgid "A formula"
 msgstr "Formula"
 
-#: KoFormulaTool.cpp:404
+#: KoFormulaTool.cpp:405
 #, kde-format
 msgid "Insert fenced element"
 msgstr "Qavslangan element kiritiş"
 
-#: KoFormulaTool.cpp:405
+#: KoFormulaTool.cpp:406
 #, kde-format
 msgid "Insert enclosed element"
 msgstr "Öralgan element kiritiş"
 
-#: KoFormulaTool.cpp:407
+#: KoFormulaTool.cpp:408
 #, kde-format
 msgid "Insert root"
 msgstr "Ildiz kiritiş"
 
-#: KoFormulaTool.cpp:408
+#: KoFormulaTool.cpp:409
 #, kde-format
 msgid "Insert square root"
 msgstr "Kvadrat ildiz kiritiş"
 
-#: KoFormulaTool.cpp:410
+#: KoFormulaTool.cpp:411
 #, kde-format
 msgid "Insert fraction"
 msgstr "Kasr kiritiş"
 
-#: KoFormulaTool.cpp:411
+#: KoFormulaTool.cpp:412
 #, kde-format
 msgid "Insert bevelled fraction"
 msgstr "Qiya kasr kiritiş"
 
-#: KoFormulaTool.cpp:416
+#: KoFormulaTool.cpp:417
 #, kde-format
 msgid "Insert 3x3 table"
 msgstr "3x3 jadval kiritiş"
 
-#: KoFormulaTool.cpp:422
+#: KoFormulaTool.cpp:423
 #, kde-format
 msgid "Insert 2 dimensional vector"
 msgstr "2 ölçamli vektor kiritiş"
 
-#: KoFormulaTool.cpp:427
+#: KoFormulaTool.cpp:428
 #, kde-format
 msgid "Insert subscript"
 msgstr "Pastki indeks kiritiş"
 
-#: KoFormulaTool.cpp:428
+#: KoFormulaTool.cpp:429
 #, kde-format
 msgid "Insert superscript"
 msgstr "Yuqori indeks kiritiş"
 
-#: KoFormulaTool.cpp:429
+#: KoFormulaTool.cpp:430
 #, kde-format
 msgid "Insert sub- and superscript"
 msgstr "Pastki va yuqori indeks kiritiş"
 
-#: KoFormulaTool.cpp:433
+#: KoFormulaTool.cpp:434
 #, kde-format
 msgid "Insert overscript"
 msgstr "Ustki yozuv kiritiş"
 
-#: KoFormulaTool.cpp:434
+#: KoFormulaTool.cpp:435
 #, kde-format
 msgid "Insert underscript"
 msgstr "Ostki yozuv kiritiş"
 
-#: KoFormulaTool.cpp:435
+#: KoFormulaTool.cpp:436
 #, kde-format
 msgid "Insert under- and overscript"
 msgstr "Ostki va ustki yozuv kiritiş"
 
-#: KoFormulaTool.cpp:446
+#: KoFormulaTool.cpp:447
 #, kde-format
 msgid "Insert row"
 msgstr "Satr kiritiş"
 
-#: KoFormulaTool.cpp:453
+#: KoFormulaTool.cpp:454
 #, kde-format
 msgid "Insert column"
 msgstr "Ustun kiritiş"
 
-#: KoFormulaTool.cpp:460
+#: KoFormulaTool.cpp:461
 #, kde-format
 msgid "Remove row"
 msgstr "Qatorni olib taşlaş"
 
-#: KoFormulaTool.cpp:467
+#: KoFormulaTool.cpp:468
 #, kde-format
 msgid "Remove column"
 msgstr "Ustunni olib taşlaş"
@@ -276,32 +276,32 @@ msgstr "Ustunni olib taşlaş"
 msgid "Formula editing"
 msgstr "Formulani tahrirlaş"
 
-#: KoM2MMLForumulaTool.cpp:98
+#: KoM2MMLForumulaTool.cpp:99
 #, kde-format
 msgid "Mode: "
 msgstr "Rejim: "
 
-#: KoM2MMLForumulaTool.cpp:101
+#: KoM2MMLForumulaTool.cpp:102
 #, kde-format
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: KoM2MMLForumulaTool.cpp:103
+#: KoM2MMLForumulaTool.cpp:104
 #, kde-format
 msgid "Matlab"
 msgstr "Matlab"
 
-#: KoM2MMLForumulaTool.cpp:175
+#: KoM2MMLForumulaTool.cpp:176
 #, kde-format
 msgid "Parse error."
 msgstr "Tahlil xatosi."
 
-#: KoM2MMLForumulaTool.cpp:204
+#: KoM2MMLForumulaTool.cpp:205
 #, kde-format
 msgid "Edit formula with LaTeX/Matlab syntax"
 msgstr "Formulani LaTeX/Matlab sintaksisi bilan tahrirlaş"
 
-#: KoM2MMLForumulaTool.cpp:206
+#: KoM2MMLForumulaTool.cpp:207
 #, kde-format
 msgid "Edit formula with LaTeX syntax"
 msgstr "Formulani LaTeX sintaksisi bilan tahrirlaş"

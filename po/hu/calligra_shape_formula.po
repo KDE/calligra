@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-10-03 21:59+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -35,7 +35,7 @@ msgctxt "(qtundo-format)"
 msgid "Add text to formula"
 msgstr "Szöveg hozzáadása a képlethez"
 
-#: FormulaCommand.cpp:218
+#: FormulaCommand.cpp:220
 msgctxt "(qtundo-format)"
 msgid "Change rows"
 msgstr "Sorok megváltoztatása"
@@ -183,92 +183,92 @@ msgstr "Képlet"
 msgid "A formula"
 msgstr "Egy képlet"
 
-#: KoFormulaTool.cpp:404
+#: KoFormulaTool.cpp:405
 #, kde-format
 msgid "Insert fenced element"
 msgstr "Elkerített elem beszúrása"
 
-#: KoFormulaTool.cpp:405
+#: KoFormulaTool.cpp:406
 #, kde-format
 msgid "Insert enclosed element"
 msgstr "Elhatárolt elem beszúrása"
 
-#: KoFormulaTool.cpp:407
+#: KoFormulaTool.cpp:408
 #, kde-format
 msgid "Insert root"
 msgstr "Gyök beszúrása"
 
-#: KoFormulaTool.cpp:408
+#: KoFormulaTool.cpp:409
 #, kde-format
 msgid "Insert square root"
 msgstr "Négyzetgyök beszúrása"
 
-#: KoFormulaTool.cpp:410
+#: KoFormulaTool.cpp:411
 #, kde-format
 msgid "Insert fraction"
 msgstr "Hányados beszúrása"
 
-#: KoFormulaTool.cpp:411
+#: KoFormulaTool.cpp:412
 #, kde-format
 msgid "Insert bevelled fraction"
 msgstr "Ferde hányados beszúrása"
 
-#: KoFormulaTool.cpp:416
+#: KoFormulaTool.cpp:417
 #, kde-format
 msgid "Insert 3x3 table"
 msgstr "3x3-as táblázat beszúrása"
 
-#: KoFormulaTool.cpp:422
+#: KoFormulaTool.cpp:423
 #, kde-format
 msgid "Insert 2 dimensional vector"
 msgstr "2 dimenziós vektor beszúrása"
 
-#: KoFormulaTool.cpp:427
+#: KoFormulaTool.cpp:428
 #, kde-format
 msgid "Insert subscript"
 msgstr "Index beszúrása"
 
-#: KoFormulaTool.cpp:428
+#: KoFormulaTool.cpp:429
 #, kde-format
 msgid "Insert superscript"
 msgstr "Felirat beszúrása"
 
-#: KoFormulaTool.cpp:429
+#: KoFormulaTool.cpp:430
 #, kde-format
 msgid "Insert sub- and superscript"
 msgstr "Index és felirat beszúrása"
 
-#: KoFormulaTool.cpp:433
+#: KoFormulaTool.cpp:434
 #, kde-format
 msgid "Insert overscript"
 msgstr "Felső index beszúrása"
 
-#: KoFormulaTool.cpp:434
+#: KoFormulaTool.cpp:435
 #, kde-format
 msgid "Insert underscript"
 msgstr "Alsó index beszúrása"
 
-#: KoFormulaTool.cpp:435
+#: KoFormulaTool.cpp:436
 #, kde-format
 msgid "Insert under- and overscript"
 msgstr "Alsó- és felső index beszúrása"
 
-#: KoFormulaTool.cpp:446
+#: KoFormulaTool.cpp:447
 #, kde-format
 msgid "Insert row"
 msgstr "Sor beszúrása"
 
-#: KoFormulaTool.cpp:453
+#: KoFormulaTool.cpp:454
 #, kde-format
 msgid "Insert column"
 msgstr "Oszlop beszúrása"
 
-#: KoFormulaTool.cpp:460
+#: KoFormulaTool.cpp:461
 #, kde-format
 msgid "Remove row"
 msgstr "Sor eltávolítása"
 
-#: KoFormulaTool.cpp:467
+#: KoFormulaTool.cpp:468
 #, kde-format
 msgid "Remove column"
 msgstr "Oszlop eltávolítása"
@@ -278,32 +278,32 @@ msgstr "Oszlop eltávolítása"
 msgid "Formula editing"
 msgstr "Képlet szerkesztés"
 
-#: KoM2MMLForumulaTool.cpp:98
+#: KoM2MMLForumulaTool.cpp:99
 #, kde-format
 msgid "Mode: "
 msgstr "Mód: "
 
-#: KoM2MMLForumulaTool.cpp:101
+#: KoM2MMLForumulaTool.cpp:102
 #, kde-format
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: KoM2MMLForumulaTool.cpp:103
+#: KoM2MMLForumulaTool.cpp:104
 #, kde-format
 msgid "Matlab"
 msgstr "Matlab"
 
-#: KoM2MMLForumulaTool.cpp:175
+#: KoM2MMLForumulaTool.cpp:176
 #, kde-format
 msgid "Parse error."
 msgstr "Feldolgozási hiba."
 
-#: KoM2MMLForumulaTool.cpp:204
+#: KoM2MMLForumulaTool.cpp:205
 #, kde-format
 msgid "Edit formula with LaTeX/Matlab syntax"
 msgstr "Képlet szerkesztése LaTeX/Matlab szintaxissal"
 
-#: KoM2MMLForumulaTool.cpp:206
+#: KoM2MMLForumulaTool.cpp:207
 #, kde-format
 msgid "Edit formula with LaTeX syntax"
 msgstr "Képlet szerkesztése LaTeX szintaxissal"

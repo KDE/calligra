@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrafilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-08-14 20:56+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -183,12 +183,12 @@ msgstr "Unerwarteter Wert „%1“ von Attribut „%2“"
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "Unerwartetes zweites Vorkommen des Elements „%1“"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "Schließendes Element von „%1“ erwartet"
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Keines der erwarteten Elemente gefunden: %1"
@@ -748,17 +748,17 @@ msgstr "Anmerkungen in Kommentaren exportieren"
 msgid "Page "
 msgstr "Seite "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "Die Datei scheint beschädigt zu sein. Eine Tabelle wird übersprungen."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "Überspringen einer Tabelle"
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -772,7 +772,7 @@ msgstr ""
 "Darstellung der Daten führen. Möchten Sie mit dem Konvertieren dieses "
 "Dokuments fortfahren?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Nicht unterstützte Dokumentversion"
@@ -879,7 +879,7 @@ msgstr "&Satz: Falls Zeilen- und Satzende zusammenfallen"
 msgid "&Empty Line: If the line is empty"
 msgstr "&Leere Zeile: Wenn die Zeile leer ist"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "Endnoten"

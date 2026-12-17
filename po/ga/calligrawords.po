@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice/kword.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-03-06 13:27+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish \n"
@@ -340,12 +340,12 @@ msgstr "Colúin:"
 msgid "Column spacing:"
 msgstr "Spásáil na gcolún:"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
 msgid "frameset"
 msgstr "frámadán"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, kde-format
 msgid "No framesets in document"
 msgstr "Níl frámadáin sa cháipéis"
@@ -542,22 +542,22 @@ msgstr "Stíl"
 msgid "Clone"
 msgstr "Clónáil"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, kde-format
 msgid "Delete"
 msgstr "Scrios"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr "Athraigh Stíl Leathanaigh"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, kde-format
 msgid "Clone Page Style"
 msgstr "Stíl Leathanach Clónála"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr "Cuir stíl leathanaigh nua leis an ainm seo a leanas:"
@@ -654,7 +654,7 @@ msgid "Page Size && Margins"
 msgstr "Méid an Leathanaigh agus Imill"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, kde-format
 msgid "Create"
 msgstr "Cruthaigh"
@@ -678,11 +678,6 @@ msgstr "Leathanach #"
 #, kde-format
 msgid "Section"
 msgstr "Roinn"
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr "RDF"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -1358,37 +1353,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Séamus Ó Ciardhuáin,Kevin Scannell,Aindriú Mac Giolla Eoin"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, kde-format
 msgid "Copy"
 msgstr "Cóipeáil"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Caighdeánach"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, kde-format
 msgid "Document Title"
 msgstr "Teideal an Doiciméid"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, kde-format
 msgid "Head 1"
 msgstr "Ceann 1"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 2"
 msgstr "Ceann 2"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 3"
 msgstr "Ceann 3"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
 msgstr "Liosta le hUrchair"
@@ -1398,20 +1393,20 @@ msgstr "Liosta le hUrchair"
 msgid "Tools"
 msgstr "Uirlisí"
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr ""
 "Cáipéis neamhbhailí OASIS OpenDocument. Níor aimsíodh clib office:body."
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr ""
 "Cáipéis neamhbhailí OASIS OpenDocument. Níor aimsíodh aon chlib isteach i "
 "office:body."
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
@@ -1420,20 +1415,20 @@ msgstr ""
 "Ní cáipéis phróiseálaí focal é seo, ach %1. Ba chóir duit é a oscailt leis "
 "an bhfeidhmchlár oiriúnach."
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, kde-format
 msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Caighdeánach"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
 "Ní féidir an chomhpháirt téacs atá ag teastáil a aimsiú, scoirfidh Words "
 "anois"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr "Earráid Suiteála"
@@ -1503,32 +1498,32 @@ msgstr "Cúrsóir Luiche X:Y"
 msgid "Zoom Controller"
 msgstr "Rialaitheoir Súmáil"
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Scoir Mód Lánscáileáin"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Airíonna Crutha..."
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Athraigh an chaoi a n-iompraíonn an cruth"
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Cruthaigh Teimpléad Ó Dhoiciméad..."
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Sábháil an doiciméad seo agus bain úsáid as níos déanaí mar theimpléad"
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1537,17 +1532,17 @@ msgstr ""
 "Is féidir leat an doiciméad seo a shábháil mar theimpléad.<br><br>Is féidir "
 "leat an teimpléad nua seo a úsáid mar phointe tosaigh do dhoiciméad eile."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Taispeáin Carachtair Formáidithe"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Taispeáin carachtair neamhphriontála a athrú"
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1558,17 +1553,17 @@ msgstr ""
 "seo cumasaithe, taispeánann Words tabanna, spásanna, fillteáin iompair agus "
 "carachtair neamhphriontála eile duit."
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Taispeáin Scáthúcháin Réimse"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Scoránaigh an cúlra scáthaithe de réimsí"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1577,17 +1572,17 @@ msgstr ""
 "Athraigh léirshamhlú réimsí (athróga srl.) trína gcúlra a tharraingt i ndath "
 "codarsnachta."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Taispeáin Teorainneacha Cruth Téacs"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Casann sé an taispeáint teorann air agus as"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1598,17 +1593,17 @@ msgstr ""
 "phriontáiltear na himill choíche. Tá an rogha seo úsáideach chun a fheiceáil "
 "conas a bheidh an doiciméad le feiceáil ar an leathanach priontáilte."
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Taispeáin Teorainneacha an Tábla"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Scoránaigh taispeáint teorainneacha tábla"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1618,17 +1613,17 @@ msgstr ""
 "cumasaithe, taispeánann Words aon teorainneacha tábla dofheicthe le líne "
 "liath tanaí."
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Taispeáin Teorainneacha na Rannóige"
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Scoránaigh taispeáint theorainneacha na rannóige"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1638,17 +1633,17 @@ msgstr ""
 "seo cumasaithe, léireofar aon teorainneacha rannóige le lúibíní "
 "cothrománacha tanaí liatha."
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Show Rulers"
 msgstr "Taispeáin Rialóirí"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Taispeáin nó folaigh rialóirí"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1662,66 +1657,47 @@ msgstr ""
 "<p>Díthiceáil an rogha seo chun na rialóirí a dhíchumasú ó bheith á "
 "thaispeáint.</p>"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Léim go Greille"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Taispeáin Barra Stádais"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Taispeánann nó folaíonn sé an barra stádais"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Mód Lánscáileáin"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Socraigh an radharc i mód lánscáileáin"
 
-#: part/KWView.cpp:399
-#, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "Bileoga Stíl Seimeantacha..."
-
-#: part/KWView.cpp:401
-#, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "Bileoga stíle séimeantacha a mhodhnú agus a chur leis"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr ""
-"Úsáidtear bileoga stíle chun taispeáint faisnéise atá stóráilte in RDF a "
-"fhormáidiú."
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Configure..."
 msgstr "Cumraigh..."
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Page Layout..."
 msgstr "Leagan Amach Leathanaigh..."
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Athraigh airíonna an leathanaigh iomláin"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1731,32 +1707,32 @@ msgstr ""
 "an pháipéir, treoshuíomh an pháipéir, méideanna an cheanntásca agus an "
 "bhuntásca, agus socruithe na gcolún a athrú.</p>"
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Create Header"
 msgstr "Cruthaigh Ceanntásc"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, kde-format
 msgid "Create Footer"
 msgstr "Cruthaigh Buntásc"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, kde-format
 msgid "Show Comments"
 msgstr "Taispeáin Tráchtanna"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Taispeánann sé tuairimí sa cháipéis"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr "Líon na bhFocal"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Taispeánann nó folaíonn sé comhaireamh focal sa bharra stádais"
@@ -1885,3 +1861,19 @@ msgstr "Príomhthéacs"
 #, kde-format
 msgid "Other text"
 msgstr "Téacs eile"
+
+#~ msgid "RDF"
+#~ msgstr "RDF"
+
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "Bileoga Stíl Seimeantacha..."
+
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "Bileoga stíle séimeantacha a mhodhnú agus a chur leis"
+
+#~ msgid ""
+#~ "Stylesheets are used to format the display of information which is stored "
+#~ "in RDF."
+#~ msgstr ""
+#~ "Úsáidtear bileoga stíle chun taispeáint faisnéise atá stóráilte in RDF a "
+#~ "fhormáidiú."

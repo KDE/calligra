@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice-defaulttools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2009-10-20 18:39+0200\n"
 "Last-Translator: Jean Cayron <jean.cayron@gmail.com>\n"
 "Language-Team: Walloon <linux-wa@walon.org>\n"
@@ -130,61 +130,61 @@ msgctxt "(qtundo-format)"
 msgid "Create Connection"
 msgstr "Fôme di raloyaedje"
 
-#: connectionTool/ConnectionTool.cpp:768 connectionTool/ConnectionTool.cpp:780
+#: connectionTool/ConnectionTool.cpp:771 connectionTool/ConnectionTool.cpp:783
 #, fuzzy, kde-format
 #| msgid "Connection Shape"
 msgid "Drag to edit connection."
 msgstr "Fôme di raloyaedje"
 
-#: connectionTool/ConnectionTool.cpp:770 connectionTool/ConnectionTool.cpp:782
+#: connectionTool/ConnectionTool.cpp:773 connectionTool/ConnectionTool.cpp:785
 #, fuzzy, kde-format
 #| msgid "Click and drag to move guide line."
 msgid "Double click connection or press delete to remove it."
 msgstr "Clitchî, bodjî eyet saetchî po bodjî les royes di moennaedje."
 
-#: connectionTool/ConnectionTool.cpp:772
+#: connectionTool/ConnectionTool.cpp:775
 #, fuzzy, kde-format
 #| msgid "Connection Shape"
 msgid "Click to edit connection points."
 msgstr "Fôme di raloyaedje"
 
-#: connectionTool/ConnectionTool.cpp:786
+#: connectionTool/ConnectionTool.cpp:789
 #, kde-format
 msgid ""
 "Drag to move connection point. Double click connection or press delete to "
 "remove it."
 msgstr ""
 
-#: connectionTool/ConnectionTool.cpp:788
+#: connectionTool/ConnectionTool.cpp:791
 #, fuzzy, kde-format
 #| msgid "Click and drag to move guide line."
 msgid "Double click connection point or press delete to remove it."
 msgstr "Clitchî, bodjî eyet saetchî po bodjî les royes di moennaedje."
 
-#: connectionTool/ConnectionTool.cpp:790
+#: connectionTool/ConnectionTool.cpp:793
 #, fuzzy, kde-format
 #| msgid "Click and drag to move guide line."
 msgid "Double click to add connection point."
 msgstr "Clitchî, bodjî eyet saetchî po bodjî les royes di moennaedje."
 
-#: connectionTool/ConnectionTool.cpp:793
+#: connectionTool/ConnectionTool.cpp:796
 #, fuzzy, kde-format
 #| msgid "Connection Shape"
 msgid "Drag to create new connection."
 msgstr "Fôme di raloyaedje"
 
-#: connectionTool/ConnectionTool.cpp:821
+#: connectionTool/ConnectionTool.cpp:824
 #, fuzzy, kde-format
 #| msgid "Connection Shape"
 msgid "Connection"
 msgstr "Fôme di raloyaedje"
 
-#: connectionTool/ConnectionTool.cpp:826 defaulttool/DefaultTool.cpp:1175
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1180
 #, kde-format
 msgid "Line"
 msgstr ""
 
-#: connectionTool/ConnectionTool.cpp:831
+#: connectionTool/ConnectionTool.cpp:834
 #, fuzzy, kde-format
 #| msgid "Connection Shape"
 msgid "Connection Point"
@@ -291,36 +291,36 @@ msgstr ""
 "Clitchî, bodjî eyet saetchî po candjî l' grandeu do tchoes. Clitchî å mitan "
 "do defini l' eplaeçmint e sorbriyance."
 
-#: defaulttool/DefaultTool.cpp:1044
+#: defaulttool/DefaultTool.cpp:1049
 #, fuzzy
 #| msgid "Group shapes"
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Grouper fômes"
 
-#: defaulttool/DefaultTool.cpp:1076
+#: defaulttool/DefaultTool.cpp:1081
 #, fuzzy
 #| msgid "Ungroup shapes"
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Disgrouper fômes"
 
-#: defaulttool/DefaultTool.cpp:1169
+#: defaulttool/DefaultTool.cpp:1174
 #, kde-format
 msgid "Arrange"
 msgstr "Arindjî"
 
-#: defaulttool/DefaultTool.cpp:1172
+#: defaulttool/DefaultTool.cpp:1177
 #, kde-format
 msgid "Geometry"
 msgstr "Djeyometreye"
 
-#: defaulttool/DefaultTool.cpp:1180
+#: defaulttool/DefaultTool.cpp:1185
 #, kde-format
 msgid "Fill"
 msgstr ""
 
-#: defaulttool/DefaultTool.cpp:1185
+#: defaulttool/DefaultTool.cpp:1190
 #, kde-format
 msgid "Shadow"
 msgstr ""
@@ -469,12 +469,12 @@ msgstr "Clitchî, bodjî eyet saetchî po bodjî les royes di moennaedje."
 msgid "Click and drag to move guide line. Double click to remove guide line."
 msgstr "Clitchî, bodjî eyet saetchî po bodjî les royes di moennaedje."
 
-#: guidestool/GuidesTool.cpp:371
+#: guidestool/GuidesTool.cpp:373
 #, kde-format
 msgid "Guides Editor"
 msgstr ""
 
-#: guidestool/GuidesTool.cpp:377
+#: guidestool/GuidesTool.cpp:379
 #, kde-format
 msgid "Guides Insertor"
 msgstr ""

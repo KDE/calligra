@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-07-10 00:41+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -40,92 +40,92 @@ msgstr "Testu lerro bakar bat erakusten duen forma"
 msgid "Artistic Text"
 msgstr "Testu artistikoa"
 
-#: ArtisticTextTool.cpp:72
+#: ArtisticTextTool.cpp:73
 #, kde-format
 msgid "Detach Path"
 msgstr "Bereizi bidea"
 
-#: ArtisticTextTool.cpp:77
+#: ArtisticTextTool.cpp:78
 #, kde-format
 msgid "Convert to Path"
 msgstr "Bihurtu bide"
 
-#: ArtisticTextTool.cpp:82
+#: ArtisticTextTool.cpp:83
 #, kde-format
 msgid "Bold text"
 msgstr "Testu lodia"
 
-#: ArtisticTextTool.cpp:87
+#: ArtisticTextTool.cpp:88
 #, kde-format
 msgid "Italic text"
 msgstr "Testu etzana"
 
-#: ArtisticTextTool.cpp:92
+#: ArtisticTextTool.cpp:93
 #, kde-format
 msgid "Superscript"
 msgstr "Goi-indizea"
 
-#: ArtisticTextTool.cpp:97
+#: ArtisticTextTool.cpp:98
 #, kde-format
 msgid "Subscript"
 msgstr "Azpi-indizea"
 
-#: ArtisticTextTool.cpp:102
+#: ArtisticTextTool.cpp:103
 #, kde-format
 msgid "Anchor at Start"
 msgstr "Aingura hasieran"
 
-#: ArtisticTextTool.cpp:107
+#: ArtisticTextTool.cpp:108
 #, kde-format
 msgid "Anchor at Middle"
 msgstr "Aingura erdian"
 
-#: ArtisticTextTool.cpp:112
+#: ArtisticTextTool.cpp:113
 #, kde-format
 msgid "Anchor at End"
 msgstr "Aingura bukaeran"
 
-#: ArtisticTextTool.cpp:303
+#: ArtisticTextTool.cpp:304
 #, kde-format
 msgid "Click to change cursor position."
 msgstr "Egin klik kurtsorearen kokalekua aldatzeko."
 
-#: ArtisticTextTool.cpp:305
+#: ArtisticTextTool.cpp:306
 #, kde-format
 msgid "Click to select text shape."
 msgstr "Egin klik testu-forma hautatzeko."
 
-#: ArtisticTextTool.cpp:308
+#: ArtisticTextTool.cpp:309
 #, kde-format
 msgid "Double click to put text on path."
 msgstr "Klik bikoitza testua bidean ipintzeko."
 
-#: ArtisticTextTool.cpp:311
+#: ArtisticTextTool.cpp:312
 #, kde-format
 msgid "Drag handle to change start offset."
 msgstr "Arrastatu heldulekua hasieraren jatorri-aldaketa aldatzeko."
 
-#: ArtisticTextTool.cpp:315
+#: ArtisticTextTool.cpp:316
 #, kde-format
 msgid "Press escape to finish editing."
 msgstr "«Ihes» sakatu edizioa bukatzeko."
 
-#: ArtisticTextTool.cpp:494
+#: ArtisticTextTool.cpp:495
 #, kde-format
 msgid "Press return to finish editing."
 msgstr "«Itzuli» sakatu edizioa bukatzeko."
 
-#: ArtisticTextTool.cpp:588
+#: ArtisticTextTool.cpp:590
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Bihurtu bide"
 
-#: ArtisticTextTool.cpp:601
+#: ArtisticTextTool.cpp:603
 #, kde-format
 msgid "Text Properties"
 msgstr "Testuaren propietateak"
 
-#: ArtisticTextTool.cpp:610
+#: ArtisticTextTool.cpp:612
 #, kde-format
 msgid "Text On Path"
 msgstr "Testua bidean"

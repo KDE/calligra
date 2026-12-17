@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwordmswordfilter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2010-12-04 13:34+0100\n"
 "Last-Translator: Jean Cayron <jean.cayron@gmail.com>\n"
 "Language-Team: Walloon <linux@walon.org>\n"
@@ -186,12 +186,12 @@ msgstr "Valixhance « %1 » di l' atribut « %2 » nén ratindowe"
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "Deujhinme ocurince di l' elemint « %1 » nén ratindowe"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "Cloyaedje di l' elemint « %1 » ratindou"
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Nouk des elemints ratindous di trové : %1"
@@ -751,17 +751,17 @@ msgstr "Ebaguer les notes come des comintaires"
 msgid "Page "
 msgstr "Pådje"
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "I m' shonne kel fitchî est cron. Dji passe on tåvlea."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "Passaedje d' on tåvlea"
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -774,7 +774,7 @@ msgstr ""
 "spotchaedjes do programes ou co håyner nén comifåt les dnêyes. Voloz tcheryî "
 "pus lon et covierser l' documint?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Modêye do documint nén sopoirtêye"
@@ -882,7 +882,7 @@ msgstr "&Fråze: sel coron del roye est l' coron d' ene fråze"
 msgid "&Empty Line: If the line is empty"
 msgstr ""
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, fuzzy, kde-format
 #| msgid "End of Line"
 msgid "End notes"

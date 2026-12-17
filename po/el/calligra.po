@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2023-07-25 00:29+0300\n"
 "Last-Translator: George Stefanakis <george.stefanakis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-doc@kde.org>\n"
@@ -130,7 +130,7 @@ msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "Διακοπή υποδιαδρομής στα σημεία"
 
-#: flake/commands/KoPathCombineCommand.cpp:47
+#: flake/commands/KoPathCombineCommand.cpp:48
 msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr "Συνδυασμός διαδρομών"
@@ -202,9 +202,9 @@ msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "Στοίχιση σχημάτων"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:49
-#: flake/commands/KoShapeBackgroundCommand.cpp:60
-#: flake/commands/KoShapeBackgroundCommand.cpp:75
+#: flake/commands/KoShapeBackgroundCommand.cpp:50
+#: flake/commands/KoShapeBackgroundCommand.cpp:61
+#: flake/commands/KoShapeBackgroundCommand.cpp:77
 msgctxt "(qtundo-format)"
 msgid "Set background"
 msgstr "Ορισμός φόντου"
@@ -278,9 +278,9 @@ msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "Τροποποίηση σχήματος περικλειόμενου κειμένου"
 
-#: flake/commands/KoShapeShadowCommand.cpp:59
-#: flake/commands/KoShapeShadowCommand.cpp:76
-#: flake/commands/KoShapeShadowCommand.cpp:87
+#: flake/commands/KoShapeShadowCommand.cpp:61
+#: flake/commands/KoShapeShadowCommand.cpp:78
+#: flake/commands/KoShapeShadowCommand.cpp:89
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
 msgstr "Ορισμός σκιάς"
@@ -295,9 +295,9 @@ msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "Αλλαγή μεγέθους σχημάτων"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:63
-#: flake/commands/KoShapeStrokeCommand.cpp:80
-#: flake/commands/KoShapeStrokeCommand.cpp:91
+#: flake/commands/KoShapeStrokeCommand.cpp:65
+#: flake/commands/KoShapeStrokeCommand.cpp:82
+#: flake/commands/KoShapeStrokeCommand.cpp:93
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr "Ορισμός πινελιάς"
@@ -309,12 +309,12 @@ msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "Ορισμός αδιαφάνειας"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:114
+#: flake/commands/KoShapeUnclipCommand.cpp:115
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "Αποδέσμευση σχήματος"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:124
+#: flake/commands/KoShapeUnclipCommand.cpp:125
 msgctxt "(qtundo-format)"
 msgid "Unclip Shapes"
 msgstr "Αποδέσμευση σχημάτων"
@@ -388,24 +388,23 @@ msgstr "Απλό σχήμα διαδρομής"
 msgid "A simple path shape"
 msgstr "Ένα απλό σχήμα διαδρομής"
 
-#: flake/KoShapeController.cpp:60 rdf/InsertSemanticObjectCreateAction.cpp:42
-#: rdf/InsertSemanticObjectReferenceAction.cpp:48
-#: text/InsertTextReferenceAction.cpp:50 text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:46
 #, kde-format
 msgid "%1 Options"
 msgstr "Επιλογές %1"
 
-#: flake/KoShapePaste.cpp:163
+#: flake/KoShapePaste.cpp:165
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "Επικόλληση σχημάτων"
 
-#: flake/KoToolManager.cpp:442
+#: flake/KoToolManager.cpp:446
 #, kde-format
 msgid "Active tool: %1"
 msgstr "Ενεργό εργαλείο: %1"
 
-#: flake/KoToolProxy.cpp:590
+#: flake/KoToolProxy.cpp:592
 msgctxt "(qtundo-format)"
 msgid "Paste Image"
 msgstr "Επικόλληση εικόνας"
@@ -553,36 +552,36 @@ msgstr "Σε διαδρομή"
 msgid "Line/Curve"
 msgstr "Γραμμή/καμπύλη"
 
-#: flake/tools/KoPathTool.cpp:522
+#: flake/tools/KoPathTool.cpp:527
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Σύρετε για τη μετακίνηση του χειριστηρίου."
 
-#: flake/tools/KoPathTool.cpp:586
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 "Σύρετε για τη μετακίνηση του σημείου. Shift + κλικ για την τροποποίηση τύπου "
 "του σημείου."
 
-#: flake/tools/KoPathTool.cpp:588
+#: flake/tools/KoPathTool.cpp:594
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Σύρετε για τη μετακίνηση του σημείου ελέγχου."
 
-#: flake/tools/KoPathTool.cpp:613
+#: flake/tools/KoPathTool.cpp:619
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 "Σύρετε για απευθείας αλλαγή καμπύλης. Με διπλό κλικ γίνεται εισαγωγή νέου "
 "σημείου διαδρομής."
 
-#: flake/tools/KoPathTool.cpp:620
+#: flake/tools/KoPathTool.cpp:626
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Πιέστε το B για την διακοπή της διαδρομής στο επιλεγμένο σημείο."
 
-#: flake/tools/KoPathTool.cpp:622
+#: flake/tools/KoPathTool.cpp:628
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Πιέστε το Β για τη διακοπή της διαδρομής στα επιλεγμένα τμήματα."
@@ -681,13 +680,13 @@ msgstr "Επανάληψη %1"
 msgid "<empty>"
 msgstr "<κενό>"
 
-#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1434
+#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1435
 #: main/KoUndoStackAction.cpp:33
 #, kde-format
 msgid "Redo"
 msgstr "Επανάληψη"
 
-#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1433
+#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1434
 #: main/KoUndoStackAction.cpp:25
 #, kde-format
 msgid "Undo"
@@ -796,64 +795,64 @@ msgctxt "@option:check"
 msgid "Paste at Cursor"
 msgstr "Επικόλληση στο δρομέα"
 
-#: main/KoApplication.cpp:194
+#: main/KoApplication.cpp:195
 #, kde-format
 msgid "Only print and exit"
 msgstr "Μόνο εκτύπωση και έξοδος"
 
-#: main/KoApplication.cpp:196
+#: main/KoApplication.cpp:197
 #, kde-format
 msgid "Open a new document based on the given template (desktopfile name)"
 msgstr ""
 "Άνοιγμα ενός νέου εγγράφου με βάση ένα δοσμένο πρότυπο (όνομα αρχείου "
 "επιφάνειας εργασίας)"
 
-#: main/KoApplication.cpp:197
+#: main/KoApplication.cpp:198
 #, kde-format
 msgid "Open a new document based on the given template file"
 msgstr "Άνοιγμα ενός νέου εγγράφου με βάση ένα δοσμένο αρχείο προτύπου"
 
-#: main/KoApplication.cpp:198
+#: main/KoApplication.cpp:199
 #, kde-format
 msgid "Override display DPI"
 msgstr "Αντικατάσταση του DPI οθόνης"
 
-#: main/KoApplication.cpp:199
+#: main/KoApplication.cpp:200
 #, kde-format
 msgid "Only export to PDF and exit"
 msgstr "Μόνο εξαγωγή σε PDF και έξοδος"
 
-#: main/KoApplication.cpp:200
+#: main/KoApplication.cpp:201
 #, kde-format
 msgid "Filename for export-pdf"
 msgstr "Όνομα αρχείου για PDF εξαγωγή"
 
-#: main/KoApplication.cpp:201
+#: main/KoApplication.cpp:202
 #, kde-format
 msgid "just load the file and then exit"
 msgstr "μόνο φόρτωση αρχείου και έξοδος"
 
-#: main/KoApplication.cpp:203
+#: main/KoApplication.cpp:204
 #, kde-format
 msgid "load the file, show the window and progressbar and then exit"
 msgstr "φόρτωση αρχείου, εμφάνιση παραθύρου και γραμμής προόδου και έξοδος"
 
-#: main/KoApplication.cpp:205
+#: main/KoApplication.cpp:206
 #, kde-format
 msgid "Filename to write profiling information into."
 msgstr "Όνομα αρχείου για αποθήκευση πληροφοριών προφίλ."
 
-#: main/KoApplication.cpp:208
+#: main/KoApplication.cpp:209
 #, kde-format
 msgid "Load a file and save it as an ODF file. Meant for debugging."
 msgstr "Φόρτωση αρχείου και αποθήκευση ως ODF. Για διόρθωση σφαλμάτων."
 
-#: main/KoApplication.cpp:210
+#: main/KoApplication.cpp:211
 #, kde-format
 msgid "File(s) or URL(s) to open"
 msgstr "Αρχεία ή URL για άνοιγμα"
 
-#: main/KoApplication.cpp:220
+#: main/KoApplication.cpp:221
 #, kde-format
 msgid ""
 "You are running a 32 bits build on a 64 bits Windows.\n"
@@ -864,12 +863,12 @@ msgstr ""
 "Κάτι τέτοιο δε συνίσταται.\n"
 "Παρακαλούμε να λάβετε και να εγκαταστήσετε την κατασκευή x64."
 
-#: main/KoApplication.cpp:260
+#: main/KoApplication.cpp:261
 #, kde-format
 msgid "%1: Critical Error"
 msgstr "%1: Κρίσιμο σφάλμα"
 
-#: main/KoApplication.cpp:261
+#: main/KoApplication.cpp:262
 #, kde-format
 msgid ""
 "Essential application components could not be found.\n"
@@ -880,22 +879,22 @@ msgstr ""
 "Κάτι τέτοιο μπορεί να αποτελεί πρόβλημα στην εγκατάσταση.\n"
 "Δοκιμάστε επανεκκίνηση ή επανεγκατάσταση."
 
-#: main/KoApplication.cpp:498
+#: main/KoApplication.cpp:501
 #, kde-format
 msgid "No template found for: %1"
 msgstr "Δεν βρέθηκε πρότυπο για: %1"
 
-#: main/KoApplication.cpp:501
+#: main/KoApplication.cpp:504
 #, kde-format
 msgid "Too many templates found for: %1"
 msgstr "Βρέθηκαν πάρα πολλά πρότυπα για: %1"
 
-#: main/KoApplication.cpp:523 main/KoApplication.cpp:540
+#: main/KoApplication.cpp:526 main/KoApplication.cpp:543
 #, kde-format
 msgid "Template %1 failed to load."
 msgstr "Το πρότυπο %1 απέτυχε να φορτωθεί."
 
-#: main/KoApplication.cpp:530
+#: main/KoApplication.cpp:533
 #, kde-format
 msgid "No template found at: %1"
 msgstr "Δεν βρέθηκε πρότυπο στο: %1"
@@ -941,17 +940,17 @@ msgstr "Χρήση πάντα αυτού του προτύπου κατά την
 msgid "Always use this template"
 msgstr "Χρήση πάντα αυτού του προτύπου"
 
-#: main/KoDocument.cpp:552
+#: main/KoDocument.cpp:549
 #, kde-format
 msgid "Making backup..."
 msgstr "Δημιουργία εφεδρικού αντιγράφου..."
 
-#: main/KoDocument.cpp:567
+#: main/KoDocument.cpp:564
 #, kde-format
 msgid "Saving..."
 msgstr "Αποθήκευση..."
 
-#: main/KoDocument.cpp:595
+#: main/KoDocument.cpp:592
 #, kde-format
 msgid ""
 "Could not save\n"
@@ -960,7 +959,7 @@ msgstr ""
 "Αδυναμία αποθήκευσης του\n"
 "%1"
 
-#: main/KoDocument.cpp:597
+#: main/KoDocument.cpp:594
 #, kde-format
 msgid ""
 "Could not save %1\n"
@@ -969,12 +968,12 @@ msgstr ""
 "Αδυναμία αποθήκευσης του %1\n"
 "Αιτία: %2"
 
-#: main/KoDocument.cpp:625
+#: main/KoDocument.cpp:622
 #, kde-format
 msgid "Document <i>%1</i> saved"
 msgstr "Το έγγραφο <i>%1</i> αποθηκεύτηκε"
 
-#: main/KoDocument.cpp:713
+#: main/KoDocument.cpp:710
 #, kde-format
 msgid ""
 "The password of this encrypted document is not known. Autosave aborted! "
@@ -983,39 +982,34 @@ msgstr ""
 "Ο κωδικός αυτού του κρυπτογραφημένου εγγράφου δεν είναι γνωστός. Η αυτόματη "
 "αποθήκευση εγκαταλείφθηκε! Παρακαλώ αποθηκεύστε την εργασία σας χειροκίνητα."
 
-#: main/KoDocument.cpp:716
+#: main/KoDocument.cpp:713
 #, kde-format
 msgid "Autosaving..."
 msgstr "Αυτόματη αποθήκευση..."
 
-#: main/KoDocument.cpp:728
+#: main/KoDocument.cpp:725
 #, kde-format
 msgid "Error during autosave! Partition full?"
 msgstr "Σφάλμα κατά την αυτόματη αποθήκευση! Είναι η κατάτμηση πλήρης;"
 
-#: main/KoDocument.cpp:816
+#: main/KoDocument.cpp:804
 #, kde-format
 msgid "Could not create the file for saving"
 msgstr "Αδυναμία δημιουργίας του αρχείου για αποθήκευση"
 
-#: main/KoDocument.cpp:860 main/KoDocument.cpp:882 main/KoDocument.cpp:912
-#: main/KoDocument.cpp:946
+#: main/KoDocument.cpp:848 main/KoDocument.cpp:863 main/KoDocument.cpp:893
+#: main/KoDocument.cpp:927
 #, kde-format
 msgid "Not able to write '%1'. Partition full?"
 msgstr "Αδυναμία εγγραφής του '%1'. Είναι η κατάτμηση πλήρης;"
 
-#: main/KoDocument.cpp:867
-#, kde-format
-msgid "Not able to write RDF metadata. Partition full?"
-msgstr "Αδυναμία εγγραφής μεταδεδομένων RDF. Είναι η κατάτμηση πλήρης;"
-
-#: main/KoDocument.cpp:875 main/KoDocument.cpp:921 main/KoDocument.cpp:1980
+#: main/KoDocument.cpp:856 main/KoDocument.cpp:902 main/KoDocument.cpp:1957
 #, kde-format
 msgid "Error while trying to write '%1'. Partition full?"
 msgstr ""
 "Σφάλμα κατά την προσπάθεια εγγραφής του '%1'. Είναι η κατάτμηση πλήρης;"
 
-#: main/KoDocument.cpp:1222
+#: main/KoDocument.cpp:1203
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -1024,7 +1018,7 @@ msgstr ""
 "Λανθασμένο URL\n"
 "%1"
 
-#: main/KoDocument.cpp:1238
+#: main/KoDocument.cpp:1219
 #, kde-format
 msgid ""
 "An autosaved file exists for this document.\n"
@@ -1033,102 +1027,102 @@ msgstr ""
 "Ένα αρχείο αυτόματης αποθήκευσης υπάρχει γι' αυτό το έγγραφο.\n"
 "Θέλετε να ανοίξετε αυτό στη θέση του;"
 
-#: main/KoDocument.cpp:1314 main/KoDocument.cpp:1675 main/KoMainWindow.cpp:673
+#: main/KoDocument.cpp:1295 main/KoDocument.cpp:1656 main/KoMainWindow.cpp:674
 #, kde-format
 msgid "The file %1 does not exist."
 msgstr "Το αρχείο %1 δεν υπάρχει."
 
-#: main/KoDocument.cpp:1438
+#: main/KoDocument.cpp:1419
 #, kde-format
 msgid "Opening Document"
 msgstr "Άνοιγμα εγγράφου"
 
-#: main/KoDocument.cpp:1454
+#: main/KoDocument.cpp:1435
 #, kde-format
 msgid "Could not create the filter plugin"
 msgstr "Αδυναμία δημιουργίας του πρόσθετου για το φιλτράρισμα"
 
-#: main/KoDocument.cpp:1458
+#: main/KoDocument.cpp:1439
 #, kde-format
 msgid "Could not create the output document"
 msgstr "Αδυναμία δημιουργίας του αρχείου εξόδου"
 
-#: main/KoDocument.cpp:1462
+#: main/KoDocument.cpp:1443
 #, kde-format
 msgid "File not found"
 msgstr "Το αρχείο δε βρέθηκε"
 
-#: main/KoDocument.cpp:1466
+#: main/KoDocument.cpp:1447
 #, kde-format
 msgid "Cannot create storage"
 msgstr "Αδυναμία δημιουργίας αποθήκης"
 
-#: main/KoDocument.cpp:1470
+#: main/KoDocument.cpp:1451
 #, kde-format
 msgid "Bad MIME type"
 msgstr "Εσφαλμένος τύπος MIME"
 
-#: main/KoDocument.cpp:1474
+#: main/KoDocument.cpp:1455
 #, kde-format
 msgid "Error in embedded document"
 msgstr "Σφάλμα στο ενσωματωμένο έγγραφο"
 
-#: main/KoDocument.cpp:1478
+#: main/KoDocument.cpp:1459
 #, kde-format
 msgid "Format not recognized"
 msgstr "Μη αναγνωρίσιμος τύπος"
 
-#: main/KoDocument.cpp:1482
+#: main/KoDocument.cpp:1463
 #, kde-format
 msgid "Not implemented"
 msgstr "Δεν έχει υλοποιηθεί"
 
-#: main/KoDocument.cpp:1486
+#: main/KoDocument.cpp:1467
 #, kde-format
 msgid "Parsing error"
 msgstr "Σφάλμα ανάλυσης"
 
-#: main/KoDocument.cpp:1490
+#: main/KoDocument.cpp:1471
 #, kde-format
 msgid "Document is password protected"
 msgstr "Το έγγραφο είναι προστατευμένο με κωδικό πρόσβασης"
 
-#: main/KoDocument.cpp:1494
+#: main/KoDocument.cpp:1475
 #, kde-format
 msgid "Invalid file format"
 msgstr "Μη έγκυρος τύπος αρχειοθέτησης"
 
-#: main/KoDocument.cpp:1502
+#: main/KoDocument.cpp:1483
 #, kde-format
 msgid "Internal error"
 msgstr "Εσωτερικό σφάλμα"
 
-#: main/KoDocument.cpp:1506
+#: main/KoDocument.cpp:1487
 #, kde-format
 msgid "Out of memory"
 msgstr "Τέλος μνήμης"
 
-#: main/KoDocument.cpp:1510
+#: main/KoDocument.cpp:1491
 #, kde-format
 msgid "Empty Filter Plugin"
 msgstr "Κενό πρόσθετο φιλτραρίσματος"
 
-#: main/KoDocument.cpp:1514
+#: main/KoDocument.cpp:1495
 #, kde-format
 msgid "Trying to load into the wrong kind of document"
 msgstr "Προσπάθεια φόρτωσης στο λάθος τύπο εγγράφου"
 
-#: main/KoDocument.cpp:1518
+#: main/KoDocument.cpp:1499
 #, kde-format
 msgid "Failed to download remote file"
 msgstr "Αποτυχία λήψης απομακρυσμένου αρχείου"
 
-#: main/KoDocument.cpp:1527
+#: main/KoDocument.cpp:1508
 #, kde-format
 msgid "Unknown error"
 msgstr "Άγνωστο σφάλμα"
 
-#: main/KoDocument.cpp:1532
+#: main/KoDocument.cpp:1513
 #, kde-format
 msgid ""
 "Could not open %2.\n"
@@ -1139,18 +1133,18 @@ msgstr ""
 "Αιτία: %1.\n"
 "%3"
 
-#: main/KoDocument.cpp:1590
+#: main/KoDocument.cpp:1571
 #, kde-format
 msgid "Document <i>%1</i> loaded"
 msgstr "Το έγγραφο <i>%1</i> φορτώθηκε"
 
-#: main/KoDocument.cpp:1647 odf/KoOdfReadStore.cpp:98
+#: main/KoDocument.cpp:1628 odf/KoOdfReadStore.cpp:98
 #: odf/KoOdfReadStore.cpp:143
 #, kde-format
 msgid "Could not find %1"
 msgstr "Αδυναμία εύρεσης του %1"
 
-#: main/KoDocument.cpp:1659
+#: main/KoDocument.cpp:1640
 #, kde-format
 msgid ""
 "Parsing error in %1 at line %2, column %3\n"
@@ -1159,23 +1153,23 @@ msgstr ""
 "Σφάλμα ανάλυσης %1 στη γραμμή %2, στήλη %3\n"
 "Μήνυμα σφάλματος: %4"
 
-#: main/KoDocument.cpp:1682
+#: main/KoDocument.cpp:1663
 #, kde-format
 msgid "%1 is not a file."
 msgstr "Το %1 δεν είναι ένα αρχείο."
 
-#: main/KoDocument.cpp:1697
+#: main/KoDocument.cpp:1678
 #, kde-format
 msgid "Could not open the file for reading (check read permissions)."
 msgstr ""
 "Αδυναμία ανοίγματος του αρχείου για ανάγνωση (ελέγξτε τις άδειες ανάγνωσης)."
 
-#: main/KoDocument.cpp:1708
+#: main/KoDocument.cpp:1689
 #, kde-format
 msgid "Could not read the beginning of the file."
 msgstr "Αδυναμία ανάγνωσης της αρχής του αρχείου."
 
-#: main/KoDocument.cpp:1739
+#: main/KoDocument.cpp:1720
 #, kde-format
 msgid ""
 "parsing error in the main document at line %1, column %2\n"
@@ -1184,17 +1178,17 @@ msgstr ""
 "σφάλμα ανάλυσης στο κύριο έγγραφο στη γραμμή %1, στήλη %2\n"
 "Μήνυμα σφάλματος: %3"
 
-#: main/KoDocument.cpp:1760
+#: main/KoDocument.cpp:1741
 #, kde-format
 msgid "Not a valid Calligra file: %1"
 msgstr "Μη έγκυρο αρχείο του Calligra: %1"
 
-#: main/KoDocument.cpp:1841
+#: main/KoDocument.cpp:1818
 #, kde-format
 msgid "Invalid document: no file 'maindoc.xml'."
 msgstr "Μη έγκυρο έγγραφο: δεν υπάρχει αρχείο 'maindoc.xml'."
 
-#: main/KoDocument.cpp:1866
+#: main/KoDocument.cpp:1843
 #, kde-format
 msgid ""
 "Document <i>%1</i> contains several versions. Go to File->Versions to open "
@@ -1203,13 +1197,13 @@ msgstr ""
 "Το έγγραφο <i>%1</i> περιέχει πολλές εκδόσεις. Πηγαίνετε στο Αρχείο-"
 ">Εκδόσεις για το άνοιγμα μιας παλιάς έκδοσης."
 
-#: main/KoDocument.cpp:2066 main/KoDocument.cpp:2526 main/KoDocument.cpp:2555
-#: pigment/resources/KoColorSet.cpp:316 pigment/resources/KoColorSet.cpp:412
+#: main/KoDocument.cpp:2043 main/KoDocument.cpp:2503 main/KoDocument.cpp:2532
+#: widgets/resources/KoColorSet.cpp:313 widgets/resources/KoColorSet.cpp:406
 #, kde-format
 msgid "Untitled"
 msgstr "Χωρίς τίτλο"
 
-#: main/KoDocument.cpp:2069 main/KoMainWindow.cpp:1136
+#: main/KoDocument.cpp:2046 main/KoMainWindow.cpp:1137
 #, kde-format
 msgid ""
 "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save it?"
@@ -1218,12 +1212,12 @@ msgstr ""
 "<p>Το έγγραφο <b>'%1'</b> έχει τροποποιηθεί.</p><p>Θέλετε να το αποθηκεύσετε;"
 "</p>"
 
-#: main/KoDocument.cpp:2152
+#: main/KoDocument.cpp:2129
 #, kde-format
 msgid "Internal error: saveXML not implemented"
 msgstr "Εσωτερικό σφάλμα: saveXML δεν έχει υλοποιηθεί"
 
-#: main/KoDocument.cpp:2185
+#: main/KoDocument.cpp:2162
 #, kde-format
 msgid ""
 "Could not open\n"
@@ -1232,7 +1226,7 @@ msgstr ""
 "Αδυναμία ανοίγματος του\n"
 "%1"
 
-#: main/KoDocument.cpp:2187
+#: main/KoDocument.cpp:2164
 #, kde-format
 msgid ""
 "Could not open %1\n"
@@ -1241,27 +1235,27 @@ msgstr ""
 "Αδυναμία ανοίγματος του %1\n"
 "Αιτία: %2"
 
-#: main/KoDocument.cpp:2240
+#: main/KoDocument.cpp:2217
 msgid "a word processing"
 msgstr "μια επεξεργασία κειμένου"
 
-#: main/KoDocument.cpp:2241
+#: main/KoDocument.cpp:2218
 msgid "a spreadsheet"
 msgstr "ένα φύλλο εργασίας"
 
-#: main/KoDocument.cpp:2242
+#: main/KoDocument.cpp:2219
 msgid "a presentation"
 msgstr "μια παρουσίαση"
 
-#: main/KoDocument.cpp:2243
+#: main/KoDocument.cpp:2220
 msgid "a chart"
 msgstr "ένα γράφημα"
 
-#: main/KoDocument.cpp:2244
+#: main/KoDocument.cpp:2221
 msgid "a drawing"
 msgstr "ένα σχέδιο"
 
-#: main/KoDocument.cpp:2558
+#: main/KoDocument.cpp:2535
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
@@ -1270,7 +1264,7 @@ msgstr ""
 "Το έγγραφο \"%1\" έχει τροποποιηθεί.\n"
 "Επιθυμείτε την αποθήκευση των αλλαγών ή την απόρριψή τους;"
 
-#: main/KoDocument.cpp:2561
+#: main/KoDocument.cpp:2538
 #, kde-format
 msgid "Close Document"
 msgstr "Κλείσιμο εγγράφου"
@@ -1300,7 +1294,7 @@ msgstr "Δεν ήταν δυνατή η εξαγωγή του αρχείου."
 msgid "Missing Export Filter"
 msgstr "Λείπει το φίλτρο εξαγωγής"
 
-#: main/KoFilterManager.cpp:546
+#: main/KoFilterManager.cpp:548
 #, kde-format
 msgid ""
 "Could not import file of type\n"
@@ -1309,7 +1303,7 @@ msgstr ""
 "Αδυναμία εισαγωγής του αρχείου με τύπο\n"
 "%1"
 
-#: main/KoFilterManager.cpp:549
+#: main/KoFilterManager.cpp:551
 #, kde-format
 msgid "Missing Import Filter"
 msgstr "Λείπει το φίλτρο εισαγωγής"
@@ -1394,7 +1388,7 @@ msgstr "&Αποσυμπίεση σε φάκελο"
 msgid "&New View"
 msgstr "Νέα προ&βολή"
 
-#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:87
+#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:86
 #, kde-format
 msgid "Document Information"
 msgstr "Πληροφορίες εγγράφου"
@@ -1420,27 +1414,27 @@ msgstr "Εμφάνιση γραμμών τίτλου αρθρωμάτων προ
 msgid "Dockers"
 msgstr "Προσαρτήσεις"
 
-#: main/KoMainWindow.cpp:628
+#: main/KoMainWindow.cpp:629
 #, kde-format
 msgid "(write protected)"
 msgstr "(προστασία εγγραφής)"
 
-#: main/KoMainWindow.cpp:633
+#: main/KoMainWindow.cpp:634
 #, kde-format
 msgid "Save as %1"
 msgstr "Αποθήκευση ως %1"
 
-#: main/KoMainWindow.cpp:635
+#: main/KoMainWindow.cpp:636
 #, kde-format
 msgid "Save"
 msgstr "Αποθήκευση"
 
-#: main/KoMainWindow.cpp:815 widgets/KoDocumentInfoDlg.cpp:368
+#: main/KoMainWindow.cpp:816 widgets/KoDocumentInfoDlg.cpp:367
 #, kde-format
 msgid "%1 (unknown file type)"
 msgstr "%1 (άγνωστος τύπος αρχείου)"
 
-#: main/KoMainWindow.cpp:821
+#: main/KoMainWindow.cpp:822
 #, kde-format
 msgid ""
 "<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1449,12 +1443,12 @@ msgstr ""
 "<qt>Η αποθήκευση ως %1 μπορεί να οδηγήσει σε απώλεια διαμόρφωσης."
 "<p>Επιθυμείτε ακόμη την αποθήκευση σε αυτόν τον τύπο;</qt>"
 
-#: main/KoMainWindow.cpp:824
+#: main/KoMainWindow.cpp:825
 #, kde-format
 msgid "Confirm Save"
 msgstr "Επιβεβαίωση αποθήκευσης"
 
-#: main/KoMainWindow.cpp:830
+#: main/KoMainWindow.cpp:831
 #, kde-format
 msgid ""
 "<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1463,52 +1457,52 @@ msgstr ""
 "<qt>Η εξαγωγή ως %1 μπορεί να οδηγήσει σε απώλεια διαμόρφωσης.<p>Επιθυμείτε "
 "ακόμη την εξαγωγή σε αυτόν τον τύπο;</qt>"
 
-#: main/KoMainWindow.cpp:833
+#: main/KoMainWindow.cpp:834
 #, kde-format
 msgid "Confirm Export"
 msgstr "Επιβεβαίωση εξαγωγής"
 
-#: main/KoMainWindow.cpp:834
+#: main/KoMainWindow.cpp:835
 #, kde-format
 msgid "Export"
 msgstr "Εξαγωγή"
 
-#: main/KoMainWindow.cpp:934
+#: main/KoMainWindow.cpp:935
 #, kde-format
 msgid "untitled"
 msgstr "χωρίς τίτλο"
 
-#: main/KoMainWindow.cpp:1198
+#: main/KoMainWindow.cpp:1199
 #, kde-format
 msgid "Open Document"
 msgstr "Άνοιγμα εγγράφου"
 
-#: main/KoMainWindow.cpp:1206 pageapp/KoPAView.cpp:519
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
 #, kde-format
 msgid "Import Document"
 msgstr "Εισαγωγή εγγράφου"
 
-#: main/KoMainWindow.cpp:1372
+#: main/KoMainWindow.cpp:1373
 #, kde-format
 msgid "Export as PDF"
 msgstr "Εξαγωγή ως PDF..."
 
-#: main/KoMainWindow.cpp:1414
+#: main/KoMainWindow.cpp:1415
 #, kde-format
 msgid "Cannot export to the specified file"
 msgstr "Αδυναμία εξαγωγής στο ορισμένο αρχείο"
 
-#: main/KoMainWindow.cpp:1616 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
 #, kde-format
 msgid "Document"
 msgstr "Έγγραφο"
 
-#: main/KoMainWindow.cpp:1624
+#: main/KoMainWindow.cpp:1625
 #, kde-format
 msgid "Document - %1"
 msgstr "Έγγραφο - %1"
 
-#: main/KoMainWindow.cpp:1654
+#: main/KoMainWindow.cpp:1655
 #, kde-format
 msgid ""
 "You will lose all changes made since your last save\n"
@@ -1517,17 +1511,17 @@ msgstr ""
 "Θα χαθούν όλες οι τροποποιήσεις που έγιναν μετά την τελευταία αποθήκευση\n"
 "Επιθυμείτε τη συνέχεια;"
 
-#: main/KoMainWindow.cpp:1656
+#: main/KoMainWindow.cpp:1657
 #, kde-format
 msgid "Warning"
 msgstr "Προειδοποίηση"
 
-#: main/KoMainWindow.cpp:2019
+#: main/KoMainWindow.cpp:2023
 #, kde-format
 msgid "Show %1 Toolbar"
 msgstr "Εμφάνιση γραμμής εργαλείων %1"
 
-#: main/KoMainWindow.cpp:2021
+#: main/KoMainWindow.cpp:2025
 #, kde-format
 msgid "Hide %1 Toolbar"
 msgstr "Απόκρυψη της γραμμής εργαλείων %1"
@@ -1543,7 +1537,7 @@ msgstr "Άνοιγμα υπάρχοντος εγγράφου"
 msgid "Recent Documents"
 msgstr "Πρόσφατα έγγραφα"
 
-#: main/KoOpenPane.cpp:250
+#: main/KoOpenPane.cpp:251
 #, kde-format
 msgid "Custom Document"
 msgstr "Προσαρμοσμένο έγγραφο"
@@ -2108,8 +2102,7 @@ msgid "Configure"
 msgstr "Διαμόρφωση"
 
 #: pageapp/dialogs/KoPAConfigureDialog.cpp:33
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:34 pigment/KoCompositeOp.cpp:59
-#: pigment/KoCompositeOpRegistry.cpp:25
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:34
 #, kde-format
 msgid "Misc"
 msgstr "Διάφορα"
@@ -2137,7 +2130,7 @@ msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "Συγγραφέας"
 
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:121
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:120
 #, kde-format
 msgid "Author"
 msgstr "Συγγραφέας"
@@ -2225,17 +2218,17 @@ msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "Αναταξινόμηση σχημάτων"
 
-#: pageapp/KoPADocumentModel.cpp:676
+#: pageapp/KoPADocumentModel.cpp:677
 #, kde-format
 msgid "&Move Here"
 msgstr "&Μετακίνηση εδώ"
 
-#: pageapp/KoPADocumentModel.cpp:680
+#: pageapp/KoPADocumentModel.cpp:681
 #, kde-format
 msgid "&Copy Here"
 msgstr "Αντι&γραφή εδώ"
 
-#: pageapp/KoPADocumentModel.cpp:684
+#: pageapp/KoPADocumentModel.cpp:685
 #, kde-format
 msgid "C&ancel"
 msgstr "&Ακύρωση"
@@ -2262,7 +2255,7 @@ msgid "Page"
 msgstr "Σελίδα"
 
 #: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:623
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Διαγραφή επιλεγμένων αντικειμένων"
@@ -2297,66 +2290,63 @@ msgstr "Προβολή προεπισκόπησης"
 msgid "View mode"
 msgstr "Λειτουργία προβολής"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Εισαγάγετε το όνομα του νέου στρώματος:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "New Layer"
 msgstr "Νέο στρώμα"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "New layer"
 msgstr "Νέο στρώμα"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:315
+#: pageapp/KoPADocumentStructureDocker.cpp:316
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Δημιουργία στρώματος"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:341
+#: pageapp/KoPADocumentStructureDocker.cpp:342
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Διαγραφή στρώματος"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 "Αδυναμία διαγραφής όλων των στρωμάτων. Απαιτείται τουλάχιστον η ύπαρξη ενός."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Σφάλμα διαγραφής στρωμάτων"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:618
+#: pageapp/KoPADocumentStructureDocker.cpp:619
 #, kde-format
 msgid "Add a new slide"
 msgstr "Προσθήκη νέας διαφάνειας"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:621
 #, kde-format
 msgid "Add a new page"
 msgstr "Προσθήκη νέας σελίδας"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:625
 #, kde-format
 msgid "Cut"
 msgstr "Αποκοπή"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
-#: pigment/compositeops/KoCompositeOpCopy.h:22
-#: pigment/compositeops/KoCompositeOpCopy2.h:32
-#: pigment/KoCompositeOpRegistry.cpp:78
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, kde-format
 msgid "Copy"
 msgstr "Αντιγραφή"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, kde-format
 msgid "Paste"
 msgstr "Επικόλληση"
@@ -2460,28 +2450,27 @@ msgstr "Πρωτότυπη σελίδα..."
 msgid "Page Layout..."
 msgstr "Σελιδοποίηση..."
 
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: pageapp/KoPAView.cpp:418 rdf/KoSemanticStylesheetsEditor.ui:57
+#: pageapp/KoPAView.cpp:418
 #, kde-format
 msgid "Variable"
 msgstr "Μεταβλητή"
 
-#: pageapp/KoPAView.cpp:423
+#: pageapp/KoPAView.cpp:424
 #, kde-format
 msgid "Import Document..."
 msgstr "Εισαγωγή εγγράφου..."
 
-#: pageapp/KoPAView.cpp:427
+#: pageapp/KoPAView.cpp:428
 #, kde-format
 msgid "Configure..."
 msgstr "Διαμόρφωση..."
 
-#: pageapp/KoPAView.cpp:517
+#: pageapp/KoPAView.cpp:518
 #, kde-format
 msgid "Import Slideshow"
 msgstr "Εισαγωγή παρουσίασης διαφανειών"
 
-#: pageapp/KoPAView.cpp:536 pageapp/KoPAView.cpp:548 pageapp/KoPAView.cpp:551
+#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
 #, kde-format
 msgid ""
 "Could not import\n"
@@ -2490,7 +2479,7 @@ msgstr ""
 "Αδυναμία εισαγωγής\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:663
+#: pageapp/KoPAView.cpp:665
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
 msgstr "Τροποποίηση σελιδοποίησης"
@@ -2572,989 +2561,6 @@ msgstr "Κύρια σελίδα %1/%2"
 msgid "Page %1/%2"
 msgstr "Σελίδα %1/%2"
 
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:35
-#, kde-format
-msgid "Clear"
-msgstr "Καθαρισμός"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:102
-#: pigment/compositeops/KoCompositeOps.h:135
-#: pigment/KoCompositeOpRegistry.cpp:29
-#, kde-format
-msgid "Subtract"
-msgstr "Αφαίρεση"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:167
-#: pigment/compositeops/KoCompositeOps.h:137
-#: pigment/KoCompositeOpRegistry.cpp:30
-#, kde-format
-msgid "Multiply"
-msgstr "Πολλαπλασιασμός"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:227
-#: pigment/colorspaces/KoAlphaColorSpace.h:205
-#: pigment/KoColorModelStandardIds.cpp:11
-#, kde-format
-msgid "Alpha mask"
-msgstr "Μάσκα άλφα"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:229
-#: pigment/colorspaces/KoLabColorSpace.cpp:49
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:32
-#, kde-format
-msgid "Alpha"
-msgstr "Άλφα"
-
-#: pigment/colorspaces/KoAlphaColorSpace.h:145
-#: pigment/colorspaces/KoAlphaColorSpace.h:151
-#: pigment/colorspaces/KoAlphaColorSpace.h:156
-#: pigment/colorspaces/KoAlphaColorSpace.h:161
-#: pigment/colorspaces/KoAlphaColorSpace.h:165
-#: pigment/colorspaces/KoAlphaColorSpace.h:169
-#: pigment/colorspaces/KoAlphaColorSpace.h:173
-#: pigment/colorspaces/KoAlphaColorSpace.h:177
-#: pigment/colorspaces/KoAlphaColorSpace.h:184
-#: pigment/colorspaces/KoAlphaColorSpace.h:188
-#, kde-format
-msgid "Undefined operation in the alpha color space"
-msgstr "Ακαθόριστη λειτουργία στον άλφα χρωματικό χώρο"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:26
-#: pigment/colorspaces/KoLabColorSpace.h:55
-#, kde-format
-msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-msgstr "L*a*b* (16-bit ακέραιος/κανάλι, χωρίς διαχείριση)"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:28
-#: pigment/compositeops/KoCompositeOps.h:207
-#: pigment/KoCompositeOpRegistry.cpp:102
-#, kde-format
-msgid "Lightness"
-msgstr "Χρωματική έκταση"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:35
-#: pigment/KoBasicHistogramProducers.cpp:416
-#, kde-format
-msgid "a*"
-msgstr "a*"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:42
-#: pigment/KoBasicHistogramProducers.cpp:417
-#, kde-format
-msgid "b*"
-msgstr "b*"
-
-#: pigment/colorspaces/KoRgbU16ColorSpace.cpp:25
-#: pigment/colorspaces/KoRgbU16ColorSpace.h:47
-#, kde-format
-msgid "RGB (16-bit integer/channel, unmanaged)"
-msgstr "RGB 16-bit ακέραιος/κανάλι, χωρίς διαχείριση)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:27
-#: pigment/colorspaces/KoRgbU8ColorSpace.h:47
-#, kde-format
-msgid "RGB (8-bit integer/channel, unmanaged)"
-msgstr "RGB 8-bit ακέραιος/κανάλι, χωρίς διαχείριση)"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:29
-#, kde-format
-msgid "Blue"
-msgstr "Μπλε"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:30
-#, kde-format
-msgid "Green"
-msgstr "Πράσινο"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:31
-#, kde-format
-msgid "Red"
-msgstr "Κόκκινο"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:62
-#: pigment/colorspaces/KoSimpleColorSpace.h:70
-#, kde-format
-msgid "Undefined operation in the %1 space"
-msgstr "Ακαθόριστη λειτουργία στον %1 χώρο"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:91
-#: pigment/colorspaces/KoSimpleColorSpace.h:97
-#: pigment/colorspaces/KoSimpleColorSpace.h:103
-#: pigment/colorspaces/KoSimpleColorSpace.h:109
-#: pigment/colorspaces/KoSimpleColorSpace.h:115
-#: pigment/colorspaces/KoSimpleColorSpace.h:120
-#: pigment/colorspaces/KoSimpleColorSpace.h:125
-#: pigment/colorspaces/KoSimpleColorSpace.h:129
-#: pigment/colorspaces/KoSimpleColorSpace.h:133
-#: pigment/colorspaces/KoSimpleColorSpace.h:140
-#: pigment/colorspaces/KoSimpleColorSpace.h:144
-#, kde-format
-msgid "Undefined operation in the %1 color space"
-msgstr "Ακαθόριστη λειτουργία στον %1 χρωματικό χώρο"
-
-#: pigment/colorspaces/KoSimpleColorSpaceEngine.cpp:56
-#, kde-format
-msgid "Simple Color Conversion Engine"
-msgstr "Απλή μηχανή μετατροπών χρώματος"
-
-#: pigment/compositeops/KoCompositeOpAlphaDarken.h:28
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken128.h:189
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken32.h:233
-#, kde-format
-msgid "Alpha darken"
-msgstr "Σκοτεινό άλφα"
-
-#: pigment/compositeops/KoCompositeOpBehind.h:26
-#: pigment/KoCompositeOpRegistry.cpp:60
-#, kde-format
-msgid "Behind"
-msgstr "Πίσω"
-
-#: pigment/compositeops/KoCompositeOpDissolve.h:42
-#: pigment/KoCompositeOpRegistry.cpp:74
-#, kde-format
-msgid "Dissolve"
-msgstr "Διάλυση"
-
-#: pigment/compositeops/KoCompositeOpErase.h:26
-#: pigment/KoCompositeOpRegistry.cpp:63
-#, kde-format
-msgid "Erase"
-msgstr "Σβήσιμο"
-
-#: pigment/compositeops/KoCompositeOpGreater.h:40
-#: pigment/KoCompositeOpRegistry.cpp:61
-#, kde-format
-msgid "Greater"
-msgstr "Μεγαλύτερη"
-
-#: pigment/compositeops/KoCompositeOpOver.h:48
-#: pigment/compositeops/KoOptimizedCompositeOpOver128.h:244
-#: pigment/compositeops/KoOptimizedCompositeOpOver32.h:200
-#: pigment/KoCompositeOpRegistry.cpp:59 pigment/KoCompositeOpRegistry.cpp:125
-#, kde-format
-msgid "Normal"
-msgstr "Κανονική"
-
-#: pigment/compositeops/KoCompositeOps.h:109
-#: pigment/KoCompositeOpRegistry.cpp:62
-#, kde-format
-msgid "Overlay"
-msgstr "Επικάλυψη"
-
-#: pigment/compositeops/KoCompositeOps.h:110
-#: pigment/KoCompositeOpRegistry.cpp:66
-#, kde-format
-msgid "Grain Merge"
-msgstr "Συγχώνευση κόκκων"
-
-#: pigment/compositeops/KoCompositeOps.h:111
-#: pigment/KoCompositeOpRegistry.cpp:67
-#, kde-format
-msgid "Grain Extract"
-msgstr "Εξαγωγή κόκκων"
-
-#: pigment/compositeops/KoCompositeOps.h:112
-#: pigment/KoCompositeOpRegistry.cpp:65
-#, kde-format
-msgid "Hard Mix"
-msgstr "Σκληρή μίξη"
-
-#: pigment/compositeops/KoCompositeOps.h:113
-#: pigment/KoCompositeOpRegistry.cpp:70
-#, kde-format
-msgid "Geometric Mean"
-msgstr "Γεωμετρικός μέσος"
-
-#: pigment/compositeops/KoCompositeOps.h:114
-#: pigment/KoCompositeOpRegistry.cpp:68
-#, kde-format
-msgid "Parallel"
-msgstr "Παράλληλο"
-
-#: pigment/compositeops/KoCompositeOps.h:115
-#: pigment/KoCompositeOpRegistry.cpp:69
-#, kde-format
-msgid "Allanon"
-msgstr "Allanon"
-
-#: pigment/compositeops/KoCompositeOps.h:117
-#: pigment/KoCompositeOpRegistry.cpp:44
-#, kde-format
-msgid "Screen"
-msgstr "Οθόνη"
-
-#: pigment/compositeops/KoCompositeOps.h:118
-#: pigment/KoCompositeOpRegistry.cpp:40
-#, kde-format
-msgid "Color Dodge"
-msgstr "Ελιγμός χρώματος"
-
-#: pigment/compositeops/KoCompositeOps.h:119
-#: pigment/KoCompositeOpRegistry.cpp:41
-#, kde-format
-msgid "Linear Dodge"
-msgstr "Γραμμικός ελιγμός"
-
-#: pigment/compositeops/KoCompositeOps.h:120 pigment/KoCompositeOp.cpp:31
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:42
-#, kde-format
-msgid "Lighten"
-msgstr "Φωτεινότερο"
-
-#: pigment/compositeops/KoCompositeOps.h:121
-#: pigment/KoCompositeOpRegistry.cpp:47
-#, kde-format
-msgid "Hard Light"
-msgstr "Σκληρός φωτισμός"
-
-#: pigment/compositeops/KoCompositeOps.h:122
-#: pigment/KoCompositeOpRegistry.cpp:49
-#, kde-format
-msgid "Soft Light (SVG)"
-msgstr "Απαλός φωτισμός (SVG)"
-
-#: pigment/compositeops/KoCompositeOps.h:123
-#: pigment/KoCompositeOpRegistry.cpp:48
-#, kde-format
-msgid "Soft Light (Photoshop)"
-msgstr "Απαλός φωτισμός (Photoshop)"
-
-#: pigment/compositeops/KoCompositeOps.h:124
-#: pigment/KoCompositeOpRegistry.cpp:50
-#, kde-format
-msgid "Gamma Light"
-msgstr "Φωτισμός γάμμα"
-
-#: pigment/compositeops/KoCompositeOps.h:125
-#: pigment/KoCompositeOpRegistry.cpp:46
-#, kde-format
-msgid "Vivid Light"
-msgstr "Ζωηρός φωτισμός"
-
-#: pigment/compositeops/KoCompositeOps.h:126
-#: pigment/KoCompositeOpRegistry.cpp:45
-#, kde-format
-msgid "Pin Light"
-msgstr "Βελονωτός φωτισμός"
-
-#: pigment/compositeops/KoCompositeOps.h:127
-#: pigment/KoCompositeOpRegistry.cpp:43
-#, kde-format
-msgid "Linear Light"
-msgstr "Γραμμικός φωτισμός"
-
-#: pigment/compositeops/KoCompositeOps.h:129
-#, kde-format
-msgid "Color Burn"
-msgstr "Χρωματικό κάψιμο"
-
-#: pigment/compositeops/KoCompositeOps.h:130
-#: pigment/KoCompositeOpRegistry.cpp:35
-#, kde-format
-msgid "Linear Burn"
-msgstr "Γραμμικό κάψιμο"
-
-#: pigment/compositeops/KoCompositeOps.h:131 pigment/KoCompositeOp.cpp:35
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:36
-#, kde-format
-msgid "Darken"
-msgstr "Πιο σκοτεινό"
-
-#: pigment/compositeops/KoCompositeOps.h:132
-#: pigment/KoCompositeOpRegistry.cpp:37
-#, kde-format
-msgid "Gamma Dark"
-msgstr "Σκοτεινό γάμμα"
-
-#: pigment/compositeops/KoCompositeOps.h:134
-#: pigment/KoCompositeOpRegistry.cpp:28
-#, kde-format
-msgid "Addition"
-msgstr "Προσθήκη"
-
-#: pigment/compositeops/KoCompositeOps.h:136
-#, kde-format
-msgid "Inversed-Subtract"
-msgstr "Ανεστραμμένη-αφαίρεσης"
-
-#: pigment/compositeops/KoCompositeOps.h:138
-#: pigment/KoCompositeOpRegistry.cpp:31
-#, kde-format
-msgid "Divide"
-msgstr "Διαίρεση"
-
-#: pigment/compositeops/KoCompositeOps.h:140
-#: pigment/KoCompositeOpRegistry.cpp:57
-#, kde-format
-msgid "Arcus Tangent"
-msgstr "Εφαπτομένη"
-
-#: pigment/compositeops/KoCompositeOps.h:141
-#: pigment/KoCompositeOpRegistry.cpp:53
-#, kde-format
-msgid "Difference"
-msgstr "Διαφορά"
-
-#: pigment/compositeops/KoCompositeOps.h:142
-#: pigment/KoCompositeOpRegistry.cpp:56
-#, kde-format
-msgid "Exclusion"
-msgstr "Εξαίρεση"
-
-#: pigment/compositeops/KoCompositeOps.h:143
-#: pigment/KoCompositeOpRegistry.cpp:54
-#, kde-format
-msgid "Equivalence"
-msgstr "Ισοδυναμία"
-
-#: pigment/compositeops/KoCompositeOps.h:144
-#, kde-format
-msgid "Additive-Subtractive"
-msgstr "Προσθετικό-Αφαιρετικό"
-
-#: pigment/compositeops/KoCompositeOps.h:175
-#: pigment/KoCompositeOpRegistry.cpp:75
-#, kde-format
-msgid "Copy Red"
-msgstr "Αντιγραφή Κόκκινου"
-
-#: pigment/compositeops/KoCompositeOps.h:176
-#: pigment/KoCompositeOpRegistry.cpp:76
-#, kde-format
-msgid "Copy Green"
-msgstr "Αντιγραφή πράσινου"
-
-#: pigment/compositeops/KoCompositeOps.h:177
-#: pigment/KoCompositeOpRegistry.cpp:77
-#, kde-format
-msgid "Copy Blue"
-msgstr "Αντιγραφή μπλε"
-
-#: pigment/compositeops/KoCompositeOps.h:178
-#: pigment/KoCompositeOpRegistry.cpp:79
-#, kde-format
-msgid "Tangent Normalmap"
-msgstr "Εφαπτόμενο Normalmap"
-
-#: pigment/compositeops/KoCompositeOps.h:179
-#, kde-format
-msgid "Combine Normal Maps"
-msgstr "Συνδυασμός κανονικών χαρτών"
-
-#: pigment/compositeops/KoCompositeOps.h:181 pigment/KoCompositeOp.cpp:18
-#: pigment/KoCompositeOpRegistry.cpp:81
-#, kde-format
-msgid "Color"
-msgstr "Χρώμα"
-
-#: pigment/compositeops/KoCompositeOps.h:182
-#: pigment/KoCompositeOpRegistry.cpp:82
-#, kde-format
-msgid "Hue"
-msgstr "Απόχρωση"
-
-#: pigment/compositeops/KoCompositeOps.h:183
-#: pigment/KoCompositeOpRegistry.cpp:83
-#, kde-format
-msgid "Saturation"
-msgstr "Κορεσμός"
-
-#: pigment/compositeops/KoCompositeOps.h:184
-#: pigment/KoCompositeOpRegistry.cpp:86
-#, kde-format
-msgid "Increase Saturation"
-msgstr "Αύξηση κορεσμού"
-
-#: pigment/compositeops/KoCompositeOps.h:185
-#: pigment/KoCompositeOpRegistry.cpp:85
-#, kde-format
-msgid "Decrease Saturation"
-msgstr "Μείωση κορεσμού"
-
-#: pigment/compositeops/KoCompositeOps.h:186
-#: pigment/KoCompositeOpRegistry.cpp:84
-#, kde-format
-msgid "Luminosity"
-msgstr "Φωτεινότητα"
-
-#: pigment/compositeops/KoCompositeOps.h:187
-#: pigment/KoCompositeOpRegistry.cpp:88
-#, kde-format
-msgid "Increase Luminosity"
-msgstr "Αύξηση φωτεινότητας"
-
-#: pigment/compositeops/KoCompositeOps.h:188
-#: pigment/KoCompositeOpRegistry.cpp:87
-#, kde-format
-msgid "Decrease Luminosity"
-msgstr "Μείωση φωτεινότητας"
-
-#: pigment/compositeops/KoCompositeOps.h:189
-#: pigment/KoCompositeOpRegistry.cpp:38
-#, kde-format
-msgid "Darker Color"
-msgstr "Πιο σκούρο χρώμα"
-
-#: pigment/compositeops/KoCompositeOps.h:190
-#: pigment/KoCompositeOpRegistry.cpp:51
-#, kde-format
-msgid "Lighter Color"
-msgstr "Πιο ανοιχτό χρώμα"
-
-#: pigment/compositeops/KoCompositeOps.h:193
-#: pigment/KoCompositeOpRegistry.cpp:90
-#, kde-format
-msgid "Color HSI"
-msgstr "Χρώμα HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:194
-#: pigment/KoCompositeOpRegistry.cpp:91
-#, kde-format
-msgid "Hue HSI"
-msgstr "Απόχρωση HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:195
-#: pigment/KoCompositeOpRegistry.cpp:92
-#, kde-format
-msgid "Saturation HSI"
-msgstr "Κορεσμός HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:196
-#: pigment/KoCompositeOpRegistry.cpp:95
-#, kde-format
-msgid "Increase Saturation HSI"
-msgstr "Αύξηση κορεσμού HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:197
-#: pigment/KoCompositeOpRegistry.cpp:94
-#, kde-format
-msgid "Decrease Saturation HSI"
-msgstr "Μείωση κορεσμού HSI"
-
-#: pigment/compositeops/KoCompositeOps.h:198
-#: pigment/KoCompositeOpRegistry.cpp:93
-#, kde-format
-msgid "Intensity"
-msgstr "Ένταση"
-
-#: pigment/compositeops/KoCompositeOps.h:199
-#: pigment/KoCompositeOpRegistry.cpp:97
-#, kde-format
-msgid "Increase Intensity"
-msgstr "Αύξηση έντασης"
-
-#: pigment/compositeops/KoCompositeOps.h:200
-#: pigment/KoCompositeOpRegistry.cpp:96
-#, kde-format
-msgid "Decrease Intensity"
-msgstr "Μείωση έντασης"
-
-#: pigment/compositeops/KoCompositeOps.h:202
-#: pigment/KoCompositeOpRegistry.cpp:99
-#, kde-format
-msgid "Color HSL"
-msgstr "Χρώμα HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:203
-#: pigment/KoCompositeOpRegistry.cpp:100
-#, kde-format
-msgid "Hue HSL"
-msgstr "Απόχρωση HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:204
-#: pigment/KoCompositeOpRegistry.cpp:101
-#, kde-format
-msgid "Saturation HSL"
-msgstr "Κορεσμός HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:205
-#: pigment/KoCompositeOpRegistry.cpp:104
-#, kde-format
-msgid "Increase Saturation HSL"
-msgstr "Αύξηση κορεσμού HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:206
-#: pigment/KoCompositeOpRegistry.cpp:103
-#, kde-format
-msgid "Decrease Saturation HSL"
-msgstr "Μείωση κορεσμού HSL"
-
-#: pigment/compositeops/KoCompositeOps.h:208
-#: pigment/KoCompositeOpRegistry.cpp:106
-#, kde-format
-msgid "Increase Lightness"
-msgstr "Αύξηση χρωματικής έκτασης"
-
-#: pigment/compositeops/KoCompositeOps.h:209
-#: pigment/KoCompositeOpRegistry.cpp:105
-#, kde-format
-msgid "Decrease Lightness"
-msgstr "Μείωση χρωματικής έκτασης"
-
-#: pigment/compositeops/KoCompositeOps.h:211
-#: pigment/KoCompositeOpRegistry.cpp:108
-#, kde-format
-msgid "Color HSV"
-msgstr "Χρώμα HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:212
-#: pigment/KoCompositeOpRegistry.cpp:109
-#, kde-format
-msgid "Hue HSV"
-msgstr "Απόχρωση HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:213
-#: pigment/KoCompositeOpRegistry.cpp:110
-#, kde-format
-msgid "Saturation HSV"
-msgstr "Κορεσμός HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:214
-#: pigment/KoCompositeOpRegistry.cpp:113
-#, kde-format
-msgid "Increase Saturation HSV"
-msgstr "Αύξηση κορεσμού HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:215
-#: pigment/KoCompositeOpRegistry.cpp:112
-#, kde-format
-msgid "Decrease Saturation HSV"
-msgstr "Μείωση κορεσμού HSV"
-
-#: pigment/compositeops/KoCompositeOps.h:216
-#: pigment/KoCompositeOpRegistry.cpp:111
-#, kde-format
-msgid "Value"
-msgstr "Αξία"
-
-#: pigment/compositeops/KoCompositeOps.h:217
-#: pigment/KoCompositeOpRegistry.cpp:115
-#, kde-format
-msgid "Increase Value"
-msgstr "Αύξηση αξίας"
-
-#: pigment/compositeops/KoCompositeOps.h:218
-#: pigment/KoCompositeOpRegistry.cpp:114
-#, kde-format
-msgid "Decrease Value"
-msgstr "Μείωση αξίας"
-
-#: pigment/KoBasicHistogramProducers.cpp:340
-#: pigment/KoBasicHistogramProducers.cpp:405
-#, kde-format
-msgid "Generic RGB Histogram"
-msgstr "Γενικευμένο ιστόγραμμα RGB"
-
-#: pigment/KoBasicHistogramProducers.cpp:344
-#, kde-format
-msgid "R"
-msgstr "R"
-
-#: pigment/KoBasicHistogramProducers.cpp:345
-#, kde-format
-msgid "G"
-msgstr "G"
-
-#: pigment/KoBasicHistogramProducers.cpp:346
-#, kde-format
-msgid "B"
-msgstr "B"
-
-#: pigment/KoBasicHistogramProducers.cpp:411
-#, kde-format
-msgid "L*a*b* Histogram"
-msgstr "Ιστόγραμμα L*a*b*"
-
-#: pigment/KoBasicHistogramProducers.cpp:415
-#, kde-format
-msgid "L*"
-msgstr "L*"
-
-#: pigment/KoBasicHistogramProducers.cpp:492
-#, kde-format
-msgid "Generic L*a*b* Histogram"
-msgstr "Γενικευμένο ιστόγραμμα L*a*b*"
-
-#: pigment/KoColorModelStandardIds.cpp:12
-#, kde-format
-msgid "RGB"
-msgstr "RGB"
-
-#: pigment/KoColorModelStandardIds.cpp:13
-#, kde-format
-msgid "XYZ"
-msgstr "XYZ"
-
-#: pigment/KoColorModelStandardIds.cpp:14
-#, kde-format
-msgid "L*a*b*"
-msgstr "L*a*b*"
-
-#: pigment/KoColorModelStandardIds.cpp:15
-#, kde-format
-msgid "CMYK"
-msgstr "CMYK"
-
-#: pigment/KoColorModelStandardIds.cpp:16
-#, kde-format
-msgid "Grayscale"
-msgstr "Διαβάθμιση του γκρι"
-
-#: pigment/KoColorModelStandardIds.cpp:17
-#, kde-format
-msgid "Grayscale (without transparency)"
-msgstr "Διαβάθμιση του γκρι (χωρίς διαφάνεια)"
-
-#: pigment/KoColorModelStandardIds.cpp:18
-#, kde-format
-msgid "YCbCr"
-msgstr "YCbCr"
-
-#: pigment/KoColorModelStandardIds.cpp:20
-#, kde-format
-msgid "8 Bits"
-msgstr "8 Bit"
-
-#: pigment/KoColorModelStandardIds.cpp:21
-#, kde-format
-msgid "16 Bits"
-msgstr "16 Bit"
-
-#: pigment/KoColorModelStandardIds.cpp:22
-#, kde-format
-msgid "16 Bits Float"
-msgstr "16 Bits κινητής υποδιαστολής"
-
-#: pigment/KoColorModelStandardIds.cpp:23
-#, kde-format
-msgid "32 Bits Float"
-msgstr "32 Bits κινητής υποδιαστολής"
-
-#: pigment/KoColorModelStandardIds.cpp:24
-#, kde-format
-msgid "64 Bits Float"
-msgstr "64 Bits κινητής υποδιαστολής"
-
-#: pigment/KoCompositeOp.cpp:23 pigment/KoCompositeOpRegistry.cpp:24
-#, kde-format
-msgid "Arithmetic"
-msgstr "Αριθμητικό"
-
-#: pigment/KoCompositeOp.cpp:27 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Negative"
-msgstr "Αρνητικό"
-
-#: pigment/KoCompositeOp.cpp:39 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "HSY"
-msgstr "HSY"
-
-#: pigment/KoCompositeOp.cpp:43 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSI"
-msgstr "HSI"
-
-#: pigment/KoCompositeOp.cpp:47 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSL"
-msgstr "HSL"
-
-#: pigment/KoCompositeOp.cpp:51 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSV"
-msgstr "HSV"
-
-#: pigment/KoCompositeOp.cpp:55 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Mix"
-msgstr "Μίξη"
-
-#: pigment/KoCompositeOpRegistry.cpp:32
-#, kde-format
-msgid "Inverse Subtract"
-msgstr "Αντιστροφή αφαίρεσης"
-
-#: pigment/KoCompositeOpRegistry.cpp:34
-#, kde-format
-msgid "Burn"
-msgstr "Κάψιμο"
-
-#: pigment/KoCompositeOpRegistry.cpp:55
-#, kde-format
-msgid "Additive Subtractive"
-msgstr "Προσθετικό Αφαιρετικό"
-
-#: pigment/KoCompositeOpRegistry.cpp:64
-#, kde-format
-msgid "Alpha Darken"
-msgstr "Σκοτεινό άλφα"
-
-#: pigment/KoCompositeOpRegistry.cpp:72
-#, kde-format
-msgid "Bumpmap"
-msgstr "Bumpmap"
-
-#: pigment/KoCompositeOpRegistry.cpp:73
-#, kde-format
-msgid "Combine Normal Map"
-msgstr "Συνδυασμός κανονικού χάρτη"
-
-#: pigment/resources/KoStopGradient.cpp:417
-#, kde-format
-msgid "SVG Gradient"
-msgstr "Διαβάθμιση SVG"
-
-#: rdf/InsertSemanticObjectReferenceAction.cpp:40
-#, kde-format
-msgid "Select the object you want to reference"
-msgstr "Επιλέξτε το αντικείμενο που επιθυμείτε αναφορά"
-
-#: rdf/KoDocumentRdf.cpp:594
-#, kde-format
-msgid "Reference"
-msgstr "Αναφορά"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:238
-#, kde-format
-msgid "Set For All Existing"
-msgstr "Ορισμός για όλα τα υφιστάμενα"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:300
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
-msgid_plural ""
-"<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
-msgstr[0] ""
-"<qt>Οι αλλαγές θα χαθούν.<p>Έχει απομείνει %1 μη έγκυρη πρόταση.</qt>"
-msgstr[1] ""
-"<qt>Οι αλλαγές θα χαθούν.<p>Έχουν απομείνει %1 μη έγκυρες προτάσεις.</qt>"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:303
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "Discard invalid statements?"
-msgstr "Να απορριφθούν οι μη έγκυρες προτάσεις;"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:342
-#, kde-format
-msgid "Rdf"
-msgstr "Rdf"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: rdf/KoDocumentRdfEditWidget.ui:21
-#, kde-format
-msgid "Triples"
-msgstr "Τριπλά"
-
-#. i18n: ectx: property (text), widget (QPushButton, newStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, newTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, newNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:39 rdf/KoDocumentRdfEditWidget.ui:84
-#: rdf/KoSemanticStylesheetsEditor.ui:77
-#, kde-format
-msgid "new"
-msgstr "νέο"
-
-#. i18n: ectx: property (text), widget (QPushButton, copyTripleButton)
-#: rdf/KoDocumentRdfEditWidget.ui:46
-#, kde-format
-msgid "copy"
-msgstr "αντιγραφή"
-
-#. i18n: ectx: property (text), widget (QPushButton, deleteStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, deleteTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, deleteNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:53 rdf/KoDocumentRdfEditWidget.ui:91
-#: rdf/KoSemanticStylesheetsEditor.ui:84
-#, kde-format
-msgid "delete"
-msgstr "διαγραφή"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: rdf/KoDocumentRdfEditWidget.ui:76
-#, kde-format
-msgid "Namespaces"
-msgstr "Πεδία ορισμού ονομάτων"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:123
-#, kde-format
-msgid "Prefix"
-msgstr "Πρόθεμα"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:128
-#, kde-format
-msgid "Namespace"
-msgstr "Πεδίο ορισμού ονομάτων"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: rdf/KoDocumentRdfEditWidget.ui:137
-#, kde-format
-msgid "Semantic"
-msgstr "Σημασιολογικό"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: rdf/KoDocumentRdfEditWidget.ui:156
-#, kde-format
-msgid "SPARQL"
-msgstr "SPARQL"
-
-#. i18n: ectx: property (plainText), widget (QTextEdit, m_sparqlQuery)
-#: rdf/KoDocumentRdfEditWidget.ui:172
-#, kde-format
-msgid ""
-"\n"
-"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-"pkg#>\n"
-"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-"\n"
-"            select ?s ?p ?o\n"
-"            where { ?s ?p ?o }"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QPushButton, m_sparqlExecute)
-#: rdf/KoDocumentRdfEditWidget.ui:181
-#, kde-format
-msgid "Execute"
-msgstr "Εκτέλεση"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_5)
-#: rdf/KoDocumentRdfEditWidget.ui:211
-#, kde-format
-msgid "Stylesheets"
-msgstr "Φύλλα αισθητικής επικάλυψης"
-
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: rdf/KoDocumentRdfEditWidget.ui:217
-#, kde-format
-msgid ""
-"Set the default stylesheet for Semantic objects in this document. New RDF "
-"objects will use this stylesheet automatically. The buttons allow you to set "
-"the stylesheet for all existing semantic objects to the new default "
-"stylesheet as well."
-msgstr ""
-"Προσδιορίστε το προκαθορισμένο φύλλο αισθητικής επικάλυψης για σημασιολογικά "
-"αντικείμενα σε αυτό το έγγραφο. Νέα αντικείμενα RDF θα χρησιμοποιήσουν αυτό "
-"το φύλλο αυτόματα. Τα κουμπιά σάς επιτρέπουν να ορίσετε το φύλλο για όλα τα "
-"αντικείμενα σημασιολογίας στο νέο προκαθορισμένο."
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:101
-#, kde-format
-msgid "Apply Stylesheet"
-msgstr "Εφαρμογή φύλλου αισθητικής επικάλυψης"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:103
-#: rdf/KoSemanticStylesheetsEditor.cpp:101
-#, kde-format
-msgid "System"
-msgstr "Σύστημα"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:110
-#: rdf/KoSemanticStylesheetsEditor.cpp:116
-#, kde-format
-msgid "User"
-msgstr "Χρήστης"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:121
-#, kde-format
-msgid "Reapply Current"
-msgstr "Επανεφαρμογή τρέχοντος"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:124
-#, kde-format
-msgid "Disassociate"
-msgstr "Αποσύνδεση"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:143
-#, kde-format
-msgid "Edit %1"
-msgstr "Επεξεργασία %1"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: rdf/KoSemanticStylesheetsEditor.ui:17
-#, kde-format
-msgid "Stylesheet Definition"
-msgstr "Ορισμός φύλλου αισθητικής επικάλυψης"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: rdf/KoSemanticStylesheetsEditor.ui:29
-#, kde-format
-msgid "Variables Available"
-msgstr "Διαθέσιμες μεταβλητές"
-
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: rdf/KoSemanticStylesheetsEditor.ui:62
-#, kde-format
-msgid "Description"
-msgstr "Περιγραφή"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, stylesheets)
-#: rdf/KoSemanticStylesheetsEditor.ui:107
-#, kde-format
-msgid "Stylesheet Name"
-msgstr "Όνομα φύλλου αισθητικής επικάλυψης"
-
-#: rdf/KoSopranoTableModel.cpp:71
-#, kde-format
-msgid "Empty"
-msgstr "Κενό"
-
-#: rdf/KoSopranoTableModel.cpp:73 rdf/KoSopranoTableModelDelegate.cpp:28
-#, kde-format
-msgid "URI"
-msgstr "URI"
-
-#: rdf/KoSopranoTableModel.cpp:75 rdf/KoSopranoTableModelDelegate.cpp:29
-#, kde-format
-msgid "Literal"
-msgstr "Κυριόλεκτο"
-
-#: rdf/KoSopranoTableModel.cpp:77 rdf/KoSopranoTableModelDelegate.cpp:30
-#, kde-format
-msgid "Blank"
-msgstr "Κενό"
-
-#: rdf/KoSopranoTableModel.cpp:119
-#, kde-format
-msgid "Valid"
-msgstr "Έγκυρο"
-
-#: rdf/KoSopranoTableModel.cpp:121
-#, kde-format
-msgid "Subject"
-msgstr "Θέμα"
-
-#: rdf/KoSopranoTableModel.cpp:123
-#, kde-format
-msgid "Predicate"
-msgstr "Κατηγόρημα"
-
-#: rdf/KoSopranoTableModel.cpp:125
-#, kde-format
-msgid "Object"
-msgstr "Αντικείμενο"
-
-#: rdf/KoSopranoTableModel.cpp:127
-#, kde-format
-msgid "Obj Type"
-msgstr "Τύπος αντ"
-
-#: rdf/KoSopranoTableModel.cpp:129
-#, kde-format
-msgid "DataType"
-msgstr "DataType"
-
-#: rdf/KoSopranoTableModel.cpp:131
-#, kde-format
-msgid "Stored In"
-msgstr "Αποθηκευμένο στο"
-
 #: store/KoEncryptedStore.cpp:383
 #, kde-format
 msgid ""
@@ -3617,17 +2623,17 @@ msgstr ""
 "μη αναγνώσιμο. Παρακαλώ δοκιμάστε την αποθήκευση του εγγράφου ξανά για την "
 "αποφυγή απώλειας της εργασίας σας."
 
-#: store/KoEncryptedStore.cpp:737
+#: store/KoEncryptedStore.cpp:738
 #, kde-format
 msgid "Please enter the password to open this file."
 msgstr "Παρακαλώ εισάγετε των κωδικό για το άνοιγμα αυτού του αρχείου."
 
-#: store/KoEncryptedStore.cpp:943
+#: store/KoEncryptedStore.cpp:944
 #, kde-format
 msgid "Please enter the password to encrypt the document with."
 msgstr "Παρακαλώ εισάγετε τον κωδικό για την αποκρυπτογράφηση του εγγράφου."
 
-#: store/KoEncryptedStore.cpp:958
+#: store/KoEncryptedStore.cpp:959
 #, kde-format
 msgid "Do you want to save the password?"
 msgstr "Επιθυμείτε την αποθήκευση του κωδικού;"
@@ -3665,23 +2671,17 @@ msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "Αλλαγή στιλ"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:263
-#, kde-format
+#: text/commands/DeleteCommand.cpp:56
+msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Διαγραφή"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:318
 #: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
 #: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Κείμενο"
-
-#: text/commands/DeleteCommand.cpp:56
-msgctxt "(qtundo-format)"
-msgid "Delete"
-msgstr "Διαγραφή"
 
 #: text/commands/DeleteTableColumnCommand.cpp:23
 msgctxt "(qtundo-format)"
@@ -3763,12 +2763,12 @@ msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr "Διαίρεση τέλους ενοτήτων"
 
-#: text/commands/TextPasteCommand.cpp:53
+#: text/commands/TextPasteCommand.cpp:38
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "Επικόλληση ως κείμενο"
 
-#: text/commands/TextPasteCommand.cpp:55
+#: text/commands/TextPasteCommand.cpp:40
 msgctxt "(qtundo-format)"
 msgid "Paste"
 msgstr "Επικόλληση"
@@ -3828,7 +2828,7 @@ msgstr[1] "Έγιναν %1 αντικαταστάσεις"
 msgid "Replace %1 with %2?"
 msgstr "Αντικατάσταση %1 με %2;"
 
-#: text/KoSectionModel.cpp:87
+#: text/KoSectionModel.cpp:88
 #, kde-format
 msgctxt "new numbered section name"
 msgid "New section %1"
@@ -3852,87 +2852,87 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Διπλό"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1482
-#: text/KoTextEditor.cpp:1484
+#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
+#: text/KoTextEditor.cpp:1485
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Νέα παράγραφος"
 
-#: text/KoTextEditor.cpp:476
+#: text/KoTextEditor.cpp:477
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "Προσθήκη σελιδοδείκτη"
 
-#: text/KoTextEditor.cpp:491
+#: text/KoTextEditor.cpp:492
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "Προσθήκη σημείωσης"
 
-#: text/KoTextEditor.cpp:515
+#: text/KoTextEditor.cpp:516
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "Εισαγωγή ευρετηρίου"
 
-#: text/KoTextEditor.cpp:541
+#: text/KoTextEditor.cpp:542
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "Εισαγωγή μεταβλητής"
 
-#: text/KoTextEditor.cpp:605
+#: text/KoTextEditor.cpp:606
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "Εισαγωγή διακοπής"
 
-#: text/KoTextEditor.cpp:913 text/KoTextEditor.cpp:915
-#: text/KoTextEditor.cpp:930
+#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
+#: text/KoTextEditor.cpp:931
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "Εισαγωγή πίνακα"
 
-#: text/KoTextEditor.cpp:1070
+#: text/KoTextEditor.cpp:1071
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "Συγχώνευση κελιών"
 
-#: text/KoTextEditor.cpp:1087
+#: text/KoTextEditor.cpp:1088
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "Διαίρεση κελιών"
 
-#: text/KoTextEditor.cpp:1113
+#: text/KoTextEditor.cpp:1114
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "Προσαρμογή πλάτους πίνακα"
 
-#: text/KoTextEditor.cpp:1129
+#: text/KoTextEditor.cpp:1130
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Αλλαγή διαμόρφωσης ορίων"
 
-#: text/KoTextEditor.cpp:1178 text/KoTextEditor.cpp:1180
-#: text/KoTextEditor.cpp:1198
+#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
+#: text/KoTextEditor.cpp:1199
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "Εισαγωγή πίνακα περιεχομένων"
 
-#: text/KoTextEditor.cpp:1237
+#: text/KoTextEditor.cpp:1238
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "Τροποποίηση πίνακα περιεχομένων"
 
-#: text/KoTextEditor.cpp:1254 text/KoTextEditor.cpp:1256
-#: text/KoTextEditor.cpp:1275
+#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
+#: text/KoTextEditor.cpp:1276
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "Εισαγωγή βιβλιογραφίας"
 
-#: text/KoTextEditor.cpp:1312 text/KoTextEditor.cpp:1314
+#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "Προσθήκη παράθεσης"
 
-#: text/KoTextEditor.cpp:1341 text/KoTextEditor.cpp:1343
-#: text/KoTextEditor.cpp:1381
+#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
+#: text/KoTextEditor.cpp:1382
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "Πληκτρολόγηση"
@@ -4027,17 +3027,17 @@ msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Τύπος αποθήκευσης"
 
-#: widgets/KoColorPopupAction.cpp:82
+#: widgets/KoColorPopupAction.cpp:81
 #, kde-format
 msgid "Opacity"
 msgstr "Αδιαφάνεια"
 
-#: widgets/KoColorSetWidget.cpp:150
+#: widgets/KoColorSetWidget.cpp:149
 #, kde-format
 msgid "Recent:"
 msgstr "Πρόσφατο:"
 
-#: widgets/KoColorSetWidget.cpp:163
+#: widgets/KoColorSetWidget.cpp:161
 #, kde-format
 msgid "Add / Remove Colors..."
 msgstr "Προσθήκη / αφαίρεση χρωμάτων..."
@@ -4152,7 +3152,7 @@ msgid "Generic"
 msgstr "Γενικευμένο"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:498
+#: widgets/KoModeBox.cpp:517
 #, kde-format
 msgid "Text"
 msgstr "Κείμενο"
@@ -4367,8 +3367,8 @@ msgid "Lock Docker"
 msgstr "Κλείδωμα αρθρώματος προσάρτησης"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbEncrypt)
-#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:217
-#: widgets/KoDocumentInfoDlg.cpp:312
+#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:216
+#: widgets/KoDocumentInfoDlg.cpp:311
 #, kde-format
 msgid "&Encrypt"
 msgstr "&Κρυπτογράφηση"
@@ -4452,74 +3452,74 @@ msgstr "&Επαναφορά"
 msgid "Language:"
 msgstr "Γλώσσα:"
 
-#: widgets/KoDocumentInfoDlg.cpp:98 widgets/KoDocumentInfoDlg.cpp:99
+#: widgets/KoDocumentInfoDlg.cpp:97 widgets/KoDocumentInfoDlg.cpp:98
 #, kde-format
 msgid "General"
 msgstr "Γενικά"
 
-#: widgets/KoDocumentInfoDlg.cpp:122
+#: widgets/KoDocumentInfoDlg.cpp:121
 #, kde-format
 msgid "Last saved by"
 msgstr "Τελευταία αποθηκευμένο με"
 
-#: widgets/KoDocumentInfoDlg.cpp:171
+#: widgets/KoDocumentInfoDlg.cpp:170
 #, kde-format
 msgid "Use ';' (Example: Office;KDE;Calligra)"
 msgstr "Χρησιμοποιήστε το ';' (Παράδειγμα: Office;KDE;Calligra)"
 
-#: widgets/KoDocumentInfoDlg.cpp:201 widgets/KoDocumentInfoDlg.cpp:297
+#: widgets/KoDocumentInfoDlg.cpp:200 widgets/KoDocumentInfoDlg.cpp:296
 #, kde-format
 msgid "This document will be decrypted"
 msgstr "Το έγγραφο αυτό θα αποκρυπτογραφηθεί"
 
-#: widgets/KoDocumentInfoDlg.cpp:203 widgets/KoDocumentInfoDlg.cpp:299
+#: widgets/KoDocumentInfoDlg.cpp:202 widgets/KoDocumentInfoDlg.cpp:298
 #, kde-format
 msgid "Do not decrypt"
 msgstr "Να μην αποκρυπτογραφηθεί"
 
-#: widgets/KoDocumentInfoDlg.cpp:205 widgets/KoDocumentInfoDlg.cpp:301
+#: widgets/KoDocumentInfoDlg.cpp:204 widgets/KoDocumentInfoDlg.cpp:300
 #, kde-format
 msgid "This document is encrypted"
 msgstr "Το έγγραφο αυτό είναι κρυπτογραφημένο"
 
-#: widgets/KoDocumentInfoDlg.cpp:207 widgets/KoDocumentInfoDlg.cpp:303
+#: widgets/KoDocumentInfoDlg.cpp:206 widgets/KoDocumentInfoDlg.cpp:302
 #, kde-format
 msgid "D&ecrypt"
 msgstr "Α&ποκρυπτογράφηση"
 
-#: widgets/KoDocumentInfoDlg.cpp:211 widgets/KoDocumentInfoDlg.cpp:306
+#: widgets/KoDocumentInfoDlg.cpp:210 widgets/KoDocumentInfoDlg.cpp:305
 #, kde-format
 msgid "This document will be encrypted."
 msgstr "Το έγγραφο αυτό θα κρυπτογραφηθεί."
 
-#: widgets/KoDocumentInfoDlg.cpp:213 widgets/KoDocumentInfoDlg.cpp:308
+#: widgets/KoDocumentInfoDlg.cpp:212 widgets/KoDocumentInfoDlg.cpp:307
 #, kde-format
 msgid "Do not encrypt"
 msgstr "Να μην κρυπτογραφηθεί"
 
-#: widgets/KoDocumentInfoDlg.cpp:215 widgets/KoDocumentInfoDlg.cpp:310
+#: widgets/KoDocumentInfoDlg.cpp:214 widgets/KoDocumentInfoDlg.cpp:309
 #, kde-format
 msgid "This document is not encrypted"
 msgstr "Το έγγραφο αυτό δεν είναι κρυπτογραφημένο"
 
-#: widgets/KoDocumentInfoDlg.cpp:221
+#: widgets/KoDocumentInfoDlg.cpp:220
 #, kde-format
 msgid "This document does not support encryption"
 msgstr "Το έγγραφο αυτό δεν υποστηρίζει κρυπτογράφηση"
 
-#: widgets/KoDocumentInfoDlg.cpp:231
+#: widgets/KoDocumentInfoDlg.cpp:230
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Not set"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:274 widgets/KoDocumentInfoDlg.cpp:280
+#: widgets/KoDocumentInfoDlg.cpp:273 widgets/KoDocumentInfoDlg.cpp:279
 #, kde-format
 msgctxt "list separator"
 msgid ", "
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:333
+#: widgets/KoDocumentInfoDlg.cpp:332
 #, kde-format
 msgid ""
 "<qt>Decrypting the document will remove the password protection from it."
@@ -4528,17 +3528,17 @@ msgstr ""
 "<qt>Η αποκρυπτογράφηση του εγγράφου θα αφαιρέσει την προστασία κωδικού από "
 "αυτό.<p>Επιθυμείτε ακόμη την αποκρυπτογράφηση του αρχείου;</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:335
+#: widgets/KoDocumentInfoDlg.cpp:334
 #, kde-format
 msgid "Confirm Decrypt"
 msgstr "Επιβεβαίωση αποκρυπτογράφησης"
 
-#: widgets/KoDocumentInfoDlg.cpp:336
+#: widgets/KoDocumentInfoDlg.cpp:335
 #, kde-format
 msgid "Decrypt"
 msgstr "Αποκρυπτογράφηση"
 
-#: widgets/KoDocumentInfoDlg.cpp:345
+#: widgets/KoDocumentInfoDlg.cpp:344
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -4547,13 +3547,13 @@ msgstr ""
 "<qt>Το έγγραφό σας δεν μπορεί να αποθηκευτεί αυτόματα.<p> Για την ολοκλήρωση "
 "της αποκρυπτογράφησης, παρακαλώ αποθηκεύστε το έγγραφο.</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:347 widgets/KoDocumentInfoDlg.cpp:354
-#: widgets/KoDocumentInfoDlg.cpp:389 widgets/KoDocumentInfoDlg.cpp:397
+#: widgets/KoDocumentInfoDlg.cpp:346 widgets/KoDocumentInfoDlg.cpp:353
+#: widgets/KoDocumentInfoDlg.cpp:388 widgets/KoDocumentInfoDlg.cpp:396
 #, kde-format
 msgid "Save Document"
 msgstr "Αποθήκευση εγγράφου"
 
-#: widgets/KoDocumentInfoDlg.cpp:352
+#: widgets/KoDocumentInfoDlg.cpp:351
 #, kde-format
 msgid ""
 "<qt>To complete the decryption the document needs to be saved.<p>Do you want "
@@ -4562,7 +3562,7 @@ msgstr ""
 "<qt>Για την ολοκλήρωση της αποκρυπτογράφησης, το έγγραφο πρέπει να "
 "αποθηκευτεί.<p>Επιθυμείτε τώρα την αποθήκευση του εγγράφου;</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:371
+#: widgets/KoDocumentInfoDlg.cpp:370
 #, kde-format
 msgid ""
 "<qt>The document is currently saved as %1. The document needs to be changed "
@@ -4573,17 +3573,17 @@ msgstr ""
 "OpenDocument</b> για να κρυπτογραφηθεί.<p>Επιθυμείτε τη μετατροπή του σε "
 "αρχείο OASIS OpenDocument;</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:374
+#: widgets/KoDocumentInfoDlg.cpp:373
 #, kde-format
 msgid "Change Filetype"
 msgstr "Αλλαγή τύπου αρχείου"
 
-#: widgets/KoDocumentInfoDlg.cpp:375
+#: widgets/KoDocumentInfoDlg.cpp:374
 #, kde-format
 msgid "Change"
 msgstr "Αλλαγή"
 
-#: widgets/KoDocumentInfoDlg.cpp:387
+#: widgets/KoDocumentInfoDlg.cpp:386
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
@@ -4592,7 +3592,7 @@ msgstr ""
 "<qt>Το έγγραφό σας δεν μπορεί να αποθηκευτεί αυτόματα.<p> Για την ολοκλήρωση "
 "της κρυπτογράφησης, παρακαλώ αποθηκεύστε το έγγραφο.</qt>"
 
-#: widgets/KoDocumentInfoDlg.cpp:395
+#: widgets/KoDocumentInfoDlg.cpp:394
 #, kde-format
 msgid ""
 "<qt>The document has been changed since it was opened. To complete the "
@@ -4627,70 +3627,70 @@ msgstr "Άνοιγμα παλέτας"
 msgid "Save palette"
 msgstr "Αποθήκευση παλέτας"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Add Color To Palette"
 msgstr "Προσθήκη χρώματος στην παλέτα"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Color name:"
 msgstr "Όνομα χρώματος:"
 
-#: widgets/KoEditColorSetDialog.cpp:174
+#: widgets/KoEditColorSetDialog.cpp:173
 #, kde-format
 msgid "Gimp Color Palette (*.gpl)"
 msgstr "Παλέτα χρωμάτων του Gimp (*.gpl)"
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Cannot write to palette file %1. Maybe it is read-only. "
 msgstr ""
 "Αδυναμία εγγραφής του αρχείου παλέτας %1. Ίσως είναι μόνο για ανάγνωση. "
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Palette"
 msgstr "Παλέτα"
 
-#: widgets/KoEditColorSetDialog.cpp:201
+#: widgets/KoEditColorSetDialog.cpp:200
 #, kde-format
 msgid "Add/Remove Colors"
 msgstr "Προσθήκη/αφαίρεση χρωμάτων"
 
-#: widgets/KoFillConfigWidget.cpp:147
+#: widgets/KoFillConfigWidget.cpp:146
 #, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Κανένα"
 
-#: widgets/KoFillConfigWidget.cpp:155
+#: widgets/KoFillConfigWidget.cpp:154
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "Συμπαγές"
 
-#: widgets/KoFillConfigWidget.cpp:163
+#: widgets/KoFillConfigWidget.cpp:162
 #, kde-format
 msgid "Gradient"
 msgstr "Διαβάθμιση"
 
-#: widgets/KoFillConfigWidget.cpp:171
+#: widgets/KoFillConfigWidget.cpp:170
 #, kde-format
 msgid "Pattern"
 msgstr "Μοτίβο"
 
-#: widgets/KoFillConfigWidget.cpp:185
+#: widgets/KoFillConfigWidget.cpp:184
 #, kde-format
 msgid "Change the filling color"
 msgstr "Αλλαγή χρώματος γέμισης"
 
-#: widgets/KoFillConfigWidget.cpp:196
+#: widgets/KoFillConfigWidget.cpp:194
 #, kde-format
 msgid "Change the filling gradient"
 msgstr "Αλλαγή διαβάθμισης γέμισης"
 
-#: widgets/KoFillConfigWidget.cpp:203
+#: widgets/KoFillConfigWidget.cpp:200
 #, kde-format
 msgid "Change the filling pattern"
 msgstr "Αλλαγή μοτίβου γέμισης"
@@ -4764,28 +3764,28 @@ msgstr "Διακοπή χρώματος."
 msgid "&Add to Predefined Gradients"
 msgstr "Προσθήκη σε προκ&αθορισμένες διαβαθμίσεις"
 
-#: widgets/KoModeBox.cpp:501
+#: widgets/KoModeBox.cpp:520
 #, kde-format
 msgid "Icon and Text"
 msgstr "Εικονίδιο και κείμενο"
 
-#: widgets/KoModeBox.cpp:502
+#: widgets/KoModeBox.cpp:521
 #, kde-format
 msgid "Icon only"
 msgstr "Εικονίδιο μόνο"
 
-#: widgets/KoModeBox.cpp:505
+#: widgets/KoModeBox.cpp:524
 #, fuzzy, kde-format
 #| msgid "Single sided"
 msgid "Sidebar side"
 msgstr "Μονής πλευράς"
 
-#: widgets/KoModeBox.cpp:514
+#: widgets/KoModeBox.cpp:533
 #, kde-format
 msgid "Left side"
 msgstr "Αριστερή πλευρά"
 
-#: widgets/KoModeBox.cpp:515
+#: widgets/KoModeBox.cpp:534
 #, kde-format
 msgid "Right side"
 msgstr "Δεξιά πλευρά"
@@ -4943,69 +3943,23 @@ msgstr "Περιθώριο κορυφής:"
 msgid "Bottom Margin:"
 msgstr "Περιθώριο βάσης:"
 
-#: widgets/KoResourceItemChooser.cpp:138
+#: widgets/KoResourceItemChooser.cpp:65
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Import resource"
 msgstr "Εισαγωγή πόρου"
 
-#: widgets/KoResourceItemChooser.cpp:145
+#: widgets/KoResourceItemChooser.cpp:70
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete resource"
 msgstr "Διαγραφή πόρου"
 
-#: widgets/KoResourceItemChooser.cpp:191
+#: widgets/KoResourceItemChooser.cpp:100
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose File to Add"
 msgstr "Επιλογή αρχείου για προσθήκη"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:105
-#: widgets/KoTagToolButton.cpp:52
-#, kde-format
-msgid "New tag"
-msgstr "Νέα ετικέτα"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:140
-#, kde-format
-msgid "Assign to tag"
-msgstr "Ανάθεση σε ετικέτα"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:149
-#, kde-format
-msgid "Remove from this tag"
-msgstr "Αφαίρεση από αυτή την ετικέτα"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:159
-#, kde-format
-msgid "Remove from other tag"
-msgstr "Αφαίρεση από άλλη ετικέτα"
-
-#: widgets/KoResourceModel.cpp:69
-#, kde-format
-msgid "Tags"
-msgstr "Ετικέτες"
-
-#: widgets/KoResourceTaggingManager.cpp:131
-#, kde-format
-msgid "Unable to undelete tag"
-msgstr "Αδυναμία αναίρεσης διαγραφής ετικέτας"
-
-#: widgets/KoResourceTaggingManager.cpp:132
-#, kde-format
-msgid ""
-"<qt>The tag you are trying to undelete already exists in tag list.<br>Please "
-"enter a new, unique name for it.</qt>"
-msgstr ""
-"<qt>Η ετικέτα για την οποία επιχειρείτε την αναίρεση της διαγραφής υπάρχει "
-"ήδη στη λίστα ετικετών.<br>Καταχωρήστε παρακαλώ ένα νέο, μοναδικό όνομα για "
-"αυτή.</qt>"
-
-#: widgets/KoResourceTaggingManager.cpp:140
-#, kde-format
-msgid "Tag was not undeleted."
-msgstr "Η διαγραφή της ετικέτας δεν αναιρέθηκε."
 
 #: widgets/KoRuler.cpp:1174
 #, kde-format
@@ -5101,106 +4055,6 @@ msgstr "Ορισμός πλάτους γραμμής πραγματιστική�
 #, kde-format
 msgid "Change the color of the line/border"
 msgstr "Αλλαγή χρώματος (οριο)γραμμής"
-
-#: widgets/KoTagChooserWidget.cpp:42
-#, kde-format
-msgid "Tag"
-msgstr "Ετικέτα"
-
-#: widgets/KoTagFilterWidget.cpp:39
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Filter results cannot be saved for the <interface>All Presets</"
-"interface> view.<br>In this view, pressing <interface>Enter</interface> or "
-"clearing the filter box will restore all items.<br>Create and/or switch to a "
-"different tag if you want to save filtered resources into named sets.</qt>"
-msgstr ""
-"<qt>Η εισαγωγή όρων αναζήτησης εδώ θα προσθέσει ή θα αφαιρέσει πόρους από "
-"την τρέχουσα προβολή ετικετών.<para>Για φιλτράρισμα με βάση το μερικό και "
-"χωρίς διάκριση πεζών-κεφαλαίων όνομα πόρου:<br><icode>τμήμα-ονόματος</icode> "
-"ή <icode>!τμήμα-ονόματος</icode>.</para><para>Ενσωμάτωση/αποκλεισμός άλλων "
-"συνόλων ετικετών:<br><icode>[Όνομα ετικέτας]</icode> ή <Όνομα ετικέτας]</"
-"icode>.</para><para>Ενσωμάτωση/αποκλεισμός ταιριάσματος πλήρους ονόματος με "
-"διάκριση πεζών-κεφαλαίων:<br><icode>«Ακριβές ταίριασμα»</icode> ή "
-"<icode>!«ακριβές ταίριασμα»</icode>.</para>Το φιλτράρισμα αποτελεσμάτων δεν "
-"αποθηκεύεται για την προβολή του <interface>Όλα τα προκαθορισμένα</"
-"interface>.<br>Σε αυτήν την προβολή, με το πάτημα του <interface>Enter</"
-"interface> ή με τον καθαρισμό του πλαισίου φίλτρου θα γίνει επαναφορά όλων "
-"των αντικειμένων.<br>Δημιουργήστε ή/και αλλάξτε σε διαφορετική ετικέτα αν "
-"θέλετε να αποθηκεύσετε φιλτραρισμένους πόρους σε σύνολα με ονοματοδότηση.</"
-"qt>"
-
-#: widgets/KoTagFilterWidget.cpp:52
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Pressing <interface>Enter</interface> or clicking the "
-"<interface>Save</interface> button will save the changes.</qt>"
-msgstr ""
-"<qt>Η εισαγωγή όρων αναζήτησης εδώ θα προσθέσει ή θα αφαιρέσει πόρους από "
-"την τρέχουσα προβολή ετικετών.<para>Για φιλτράρισμα με βάση το μερικό και "
-"χωρίς διάκριση πεζών-κεφαλαίων όνομα πόρου:<br><icode>τμήμα-ονόματος</icode> "
-"ή <icode>!τμήμα-ονόματος</icode>.</para><para>Ενσωμάτωση/αποκλεισμός άλλων "
-"συνόλων ετικετών:<br><icode>[Όνομα ετικέτας]</icode> ή <Όνομα ετικέτας]</"
-"icode>.</para><para>Ενσωμάτωση/αποκλεισμός ταιριάσματος πλήρους ονόματος με "
-"διάκριση πεζών-κεφαλαίων:<br><icode>«Ακριβές ταίριασμα»</icode> ή "
-"<icode>!«ακριβές ταίριασμα»</icode>.</para>Πιέζοντας <interface>Enter</"
-"interface> ή με κλικ στο κουμπί <interface>Αποθήκευση</interface> όλες οι "
-"αλλαγές θα αποθηκευτούν.</qt>"
-
-#: widgets/KoTagFilterWidget.cpp:65
-#, kde-format
-msgid "Enter resource filters here"
-msgstr "Καταχωρήστε εδώ τα φίλτρα πόρων"
-
-#: widgets/KoTagFilterWidget.cpp:76
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Save the currently filtered set as the new members of the current tag.</"
-"qt>"
-msgstr ""
-"<qt>Αποθήκευση των τρεχόντων φιλτραρισμένων συνόλων ως τα νέα μέλη της "
-"τρέχουσας ετικέτας.</qt>"
-
-#: widgets/KoTagToolButton.cpp:45
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "<qt>Show the tag box options.</qt>"
-msgstr "<qt>Εμφάνιση του πλαισίου επιλογών ετικέτας.</qt>"
-
-#: widgets/KoTagToolButton.cpp:60
-#, kde-format
-msgid "Rename tag"
-msgstr "Μετονομασία σελίδας"
-
-#: widgets/KoTagToolButton.cpp:70
-#, kde-format
-msgid "Delete this tag"
-msgstr "Διαγραφή αυτής της ετικέτας"
-
-#: widgets/KoTagToolButton.cpp:86
-#, kde-format
-msgid "Clear undelete list"
-msgstr "Καθαρισμός λίστας αναίρεσης διαγραφής"
-
-#: widgets/KoTagToolButton.cpp:114
-#, kde-format
-msgid "Undelete"
-msgstr "Αναίρεση διαγραφής"
 
 #: widgets/KoToolBox.cpp:308
 #, kde-format
@@ -5312,12 +4166,17 @@ msgstr "Εστίαση στην επιλογή"
 msgid "Zoom to All"
 msgstr "Εστίαση όλων"
 
-#: widgetutils/KoFileDialog.cpp:394
+#: widgets/resources/KoStopGradient.cpp:331
+#, kde-format
+msgid "SVG Gradient"
+msgstr "Διαβάθμιση SVG"
+
+#: widgetutils/KoFileDialog.cpp:396
 #, kde-format
 msgid "All files"
 msgstr "Όλα τα αρχεία"
 
-#: widgetutils/KoFileDialog.cpp:397
+#: widgetutils/KoFileDialog.cpp:399
 #, kde-format
 msgid "All supported formats"
 msgstr "Όλοι οι υποστηριζόμενοι τύποι"
@@ -5327,6 +4186,628 @@ msgstr "Όλοι οι υποστηριζόμενοι τύποι"
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
 msgstr "%1"
+
+#~ msgid "Not able to write RDF metadata. Partition full?"
+#~ msgstr "Αδυναμία εγγραφής μεταδεδομένων RDF. Είναι η κατάτμηση πλήρης;"
+
+#~ msgid "Clear"
+#~ msgstr "Καθαρισμός"
+
+#~ msgid "Subtract"
+#~ msgstr "Αφαίρεση"
+
+#~ msgid "Multiply"
+#~ msgstr "Πολλαπλασιασμός"
+
+#~ msgid "Alpha mask"
+#~ msgstr "Μάσκα άλφα"
+
+#~ msgid "Alpha"
+#~ msgstr "Άλφα"
+
+#~ msgid "Undefined operation in the alpha color space"
+#~ msgstr "Ακαθόριστη λειτουργία στον άλφα χρωματικό χώρο"
+
+#~ msgid "L*a*b* (16-bit integer/channel, unmanaged)"
+#~ msgstr "L*a*b* (16-bit ακέραιος/κανάλι, χωρίς διαχείριση)"
+
+#~ msgid "Lightness"
+#~ msgstr "Χρωματική έκταση"
+
+#~ msgid "a*"
+#~ msgstr "a*"
+
+#~ msgid "b*"
+#~ msgstr "b*"
+
+#~ msgid "RGB (16-bit integer/channel, unmanaged)"
+#~ msgstr "RGB 16-bit ακέραιος/κανάλι, χωρίς διαχείριση)"
+
+#~ msgid "RGB (8-bit integer/channel, unmanaged)"
+#~ msgstr "RGB 8-bit ακέραιος/κανάλι, χωρίς διαχείριση)"
+
+#~ msgid "Blue"
+#~ msgstr "Μπλε"
+
+#~ msgid "Green"
+#~ msgstr "Πράσινο"
+
+#~ msgid "Red"
+#~ msgstr "Κόκκινο"
+
+#~ msgid "Undefined operation in the %1 space"
+#~ msgstr "Ακαθόριστη λειτουργία στον %1 χώρο"
+
+#~ msgid "Undefined operation in the %1 color space"
+#~ msgstr "Ακαθόριστη λειτουργία στον %1 χρωματικό χώρο"
+
+#~ msgid "Simple Color Conversion Engine"
+#~ msgstr "Απλή μηχανή μετατροπών χρώματος"
+
+#~ msgid "Alpha darken"
+#~ msgstr "Σκοτεινό άλφα"
+
+#~ msgid "Behind"
+#~ msgstr "Πίσω"
+
+#~ msgid "Dissolve"
+#~ msgstr "Διάλυση"
+
+#~ msgid "Erase"
+#~ msgstr "Σβήσιμο"
+
+#~ msgid "Greater"
+#~ msgstr "Μεγαλύτερη"
+
+#~ msgid "Normal"
+#~ msgstr "Κανονική"
+
+#~ msgid "Overlay"
+#~ msgstr "Επικάλυψη"
+
+#~ msgid "Grain Merge"
+#~ msgstr "Συγχώνευση κόκκων"
+
+#~ msgid "Grain Extract"
+#~ msgstr "Εξαγωγή κόκκων"
+
+#~ msgid "Hard Mix"
+#~ msgstr "Σκληρή μίξη"
+
+#~ msgid "Geometric Mean"
+#~ msgstr "Γεωμετρικός μέσος"
+
+#~ msgid "Parallel"
+#~ msgstr "Παράλληλο"
+
+#~ msgid "Allanon"
+#~ msgstr "Allanon"
+
+#~ msgid "Screen"
+#~ msgstr "Οθόνη"
+
+#~ msgid "Color Dodge"
+#~ msgstr "Ελιγμός χρώματος"
+
+#~ msgid "Linear Dodge"
+#~ msgstr "Γραμμικός ελιγμός"
+
+#~ msgid "Lighten"
+#~ msgstr "Φωτεινότερο"
+
+#~ msgid "Hard Light"
+#~ msgstr "Σκληρός φωτισμός"
+
+#~ msgid "Soft Light (SVG)"
+#~ msgstr "Απαλός φωτισμός (SVG)"
+
+#~ msgid "Soft Light (Photoshop)"
+#~ msgstr "Απαλός φωτισμός (Photoshop)"
+
+#~ msgid "Gamma Light"
+#~ msgstr "Φωτισμός γάμμα"
+
+#~ msgid "Vivid Light"
+#~ msgstr "Ζωηρός φωτισμός"
+
+#~ msgid "Pin Light"
+#~ msgstr "Βελονωτός φωτισμός"
+
+#~ msgid "Linear Light"
+#~ msgstr "Γραμμικός φωτισμός"
+
+#~ msgid "Color Burn"
+#~ msgstr "Χρωματικό κάψιμο"
+
+#~ msgid "Linear Burn"
+#~ msgstr "Γραμμικό κάψιμο"
+
+#~ msgid "Darken"
+#~ msgstr "Πιο σκοτεινό"
+
+#~ msgid "Gamma Dark"
+#~ msgstr "Σκοτεινό γάμμα"
+
+#~ msgid "Addition"
+#~ msgstr "Προσθήκη"
+
+#~ msgid "Inversed-Subtract"
+#~ msgstr "Ανεστραμμένη-αφαίρεσης"
+
+#~ msgid "Divide"
+#~ msgstr "Διαίρεση"
+
+#~ msgid "Arcus Tangent"
+#~ msgstr "Εφαπτομένη"
+
+#~ msgid "Difference"
+#~ msgstr "Διαφορά"
+
+#~ msgid "Exclusion"
+#~ msgstr "Εξαίρεση"
+
+#~ msgid "Equivalence"
+#~ msgstr "Ισοδυναμία"
+
+#~ msgid "Additive-Subtractive"
+#~ msgstr "Προσθετικό-Αφαιρετικό"
+
+#~ msgid "Copy Red"
+#~ msgstr "Αντιγραφή Κόκκινου"
+
+#~ msgid "Copy Green"
+#~ msgstr "Αντιγραφή πράσινου"
+
+#~ msgid "Copy Blue"
+#~ msgstr "Αντιγραφή μπλε"
+
+#~ msgid "Tangent Normalmap"
+#~ msgstr "Εφαπτόμενο Normalmap"
+
+#~ msgid "Combine Normal Maps"
+#~ msgstr "Συνδυασμός κανονικών χαρτών"
+
+#~ msgid "Color"
+#~ msgstr "Χρώμα"
+
+#~ msgid "Hue"
+#~ msgstr "Απόχρωση"
+
+#~ msgid "Saturation"
+#~ msgstr "Κορεσμός"
+
+#~ msgid "Increase Saturation"
+#~ msgstr "Αύξηση κορεσμού"
+
+#~ msgid "Decrease Saturation"
+#~ msgstr "Μείωση κορεσμού"
+
+#~ msgid "Luminosity"
+#~ msgstr "Φωτεινότητα"
+
+#~ msgid "Increase Luminosity"
+#~ msgstr "Αύξηση φωτεινότητας"
+
+#~ msgid "Decrease Luminosity"
+#~ msgstr "Μείωση φωτεινότητας"
+
+#~ msgid "Darker Color"
+#~ msgstr "Πιο σκούρο χρώμα"
+
+#~ msgid "Lighter Color"
+#~ msgstr "Πιο ανοιχτό χρώμα"
+
+#~ msgid "Color HSI"
+#~ msgstr "Χρώμα HSI"
+
+#~ msgid "Hue HSI"
+#~ msgstr "Απόχρωση HSI"
+
+#~ msgid "Saturation HSI"
+#~ msgstr "Κορεσμός HSI"
+
+#~ msgid "Increase Saturation HSI"
+#~ msgstr "Αύξηση κορεσμού HSI"
+
+#~ msgid "Decrease Saturation HSI"
+#~ msgstr "Μείωση κορεσμού HSI"
+
+#~ msgid "Intensity"
+#~ msgstr "Ένταση"
+
+#~ msgid "Increase Intensity"
+#~ msgstr "Αύξηση έντασης"
+
+#~ msgid "Decrease Intensity"
+#~ msgstr "Μείωση έντασης"
+
+#~ msgid "Color HSL"
+#~ msgstr "Χρώμα HSL"
+
+#~ msgid "Hue HSL"
+#~ msgstr "Απόχρωση HSL"
+
+#~ msgid "Saturation HSL"
+#~ msgstr "Κορεσμός HSL"
+
+#~ msgid "Increase Saturation HSL"
+#~ msgstr "Αύξηση κορεσμού HSL"
+
+#~ msgid "Decrease Saturation HSL"
+#~ msgstr "Μείωση κορεσμού HSL"
+
+#~ msgid "Increase Lightness"
+#~ msgstr "Αύξηση χρωματικής έκτασης"
+
+#~ msgid "Decrease Lightness"
+#~ msgstr "Μείωση χρωματικής έκτασης"
+
+#~ msgid "Color HSV"
+#~ msgstr "Χρώμα HSV"
+
+#~ msgid "Hue HSV"
+#~ msgstr "Απόχρωση HSV"
+
+#~ msgid "Saturation HSV"
+#~ msgstr "Κορεσμός HSV"
+
+#~ msgid "Increase Saturation HSV"
+#~ msgstr "Αύξηση κορεσμού HSV"
+
+#~ msgid "Decrease Saturation HSV"
+#~ msgstr "Μείωση κορεσμού HSV"
+
+#~ msgid "Value"
+#~ msgstr "Αξία"
+
+#~ msgid "Increase Value"
+#~ msgstr "Αύξηση αξίας"
+
+#~ msgid "Decrease Value"
+#~ msgstr "Μείωση αξίας"
+
+#~ msgid "Generic RGB Histogram"
+#~ msgstr "Γενικευμένο ιστόγραμμα RGB"
+
+#~ msgid "R"
+#~ msgstr "R"
+
+#~ msgid "G"
+#~ msgstr "G"
+
+#~ msgid "B"
+#~ msgstr "B"
+
+#~ msgid "L*a*b* Histogram"
+#~ msgstr "Ιστόγραμμα L*a*b*"
+
+#~ msgid "L*"
+#~ msgstr "L*"
+
+#~ msgid "Generic L*a*b* Histogram"
+#~ msgstr "Γενικευμένο ιστόγραμμα L*a*b*"
+
+#~ msgid "RGB"
+#~ msgstr "RGB"
+
+#~ msgid "XYZ"
+#~ msgstr "XYZ"
+
+#~ msgid "L*a*b*"
+#~ msgstr "L*a*b*"
+
+#~ msgid "CMYK"
+#~ msgstr "CMYK"
+
+#~ msgid "Grayscale"
+#~ msgstr "Διαβάθμιση του γκρι"
+
+#~ msgid "Grayscale (without transparency)"
+#~ msgstr "Διαβάθμιση του γκρι (χωρίς διαφάνεια)"
+
+#~ msgid "YCbCr"
+#~ msgstr "YCbCr"
+
+#~ msgid "8 Bits"
+#~ msgstr "8 Bit"
+
+#~ msgid "16 Bits"
+#~ msgstr "16 Bit"
+
+#~ msgid "16 Bits Float"
+#~ msgstr "16 Bits κινητής υποδιαστολής"
+
+#~ msgid "32 Bits Float"
+#~ msgstr "32 Bits κινητής υποδιαστολής"
+
+#~ msgid "64 Bits Float"
+#~ msgstr "64 Bits κινητής υποδιαστολής"
+
+#~ msgid "Arithmetic"
+#~ msgstr "Αριθμητικό"
+
+#~ msgid "Negative"
+#~ msgstr "Αρνητικό"
+
+#~ msgid "HSY"
+#~ msgstr "HSY"
+
+#~ msgid "HSI"
+#~ msgstr "HSI"
+
+#~ msgid "HSL"
+#~ msgstr "HSL"
+
+#~ msgid "HSV"
+#~ msgstr "HSV"
+
+#~ msgid "Mix"
+#~ msgstr "Μίξη"
+
+#~ msgid "Inverse Subtract"
+#~ msgstr "Αντιστροφή αφαίρεσης"
+
+#~ msgid "Burn"
+#~ msgstr "Κάψιμο"
+
+#~ msgid "Additive Subtractive"
+#~ msgstr "Προσθετικό Αφαιρετικό"
+
+#~ msgid "Alpha Darken"
+#~ msgstr "Σκοτεινό άλφα"
+
+#~ msgid "Bumpmap"
+#~ msgstr "Bumpmap"
+
+#~ msgid "Combine Normal Map"
+#~ msgstr "Συνδυασμός κανονικού χάρτη"
+
+#~ msgid "Select the object you want to reference"
+#~ msgstr "Επιλέξτε το αντικείμενο που επιθυμείτε αναφορά"
+
+#~ msgid "Reference"
+#~ msgstr "Αναφορά"
+
+#~ msgid "Set For All Existing"
+#~ msgstr "Ορισμός για όλα τα υφιστάμενα"
+
+#~ msgctxt "statement is an Rdf related term"
+#~ msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
+#~ msgid_plural ""
+#~ "<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
+#~ msgstr[0] ""
+#~ "<qt>Οι αλλαγές θα χαθούν.<p>Έχει απομείνει %1 μη έγκυρη πρόταση.</qt>"
+#~ msgstr[1] ""
+#~ "<qt>Οι αλλαγές θα χαθούν.<p>Έχουν απομείνει %1 μη έγκυρες προτάσεις.</qt>"
+
+#~ msgctxt "statement is an Rdf related term"
+#~ msgid "Discard invalid statements?"
+#~ msgstr "Να απορριφθούν οι μη έγκυρες προτάσεις;"
+
+#~ msgid "Rdf"
+#~ msgstr "Rdf"
+
+#~ msgid "Triples"
+#~ msgstr "Τριπλά"
+
+#~ msgid "new"
+#~ msgstr "νέο"
+
+#~ msgid "copy"
+#~ msgstr "αντιγραφή"
+
+#~ msgid "delete"
+#~ msgstr "διαγραφή"
+
+#~ msgid "Namespaces"
+#~ msgstr "Πεδία ορισμού ονομάτων"
+
+#~ msgid "Prefix"
+#~ msgstr "Πρόθεμα"
+
+#~ msgid "Namespace"
+#~ msgstr "Πεδίο ορισμού ονομάτων"
+
+#~ msgid "Semantic"
+#~ msgstr "Σημασιολογικό"
+
+#~ msgid "SPARQL"
+#~ msgstr "SPARQL"
+
+#~ msgid "Execute"
+#~ msgstr "Εκτέλεση"
+
+#~ msgid "Stylesheets"
+#~ msgstr "Φύλλα αισθητικής επικάλυψης"
+
+#~ msgid ""
+#~ "Set the default stylesheet for Semantic objects in this document. New RDF "
+#~ "objects will use this stylesheet automatically. The buttons allow you to "
+#~ "set the stylesheet for all existing semantic objects to the new default "
+#~ "stylesheet as well."
+#~ msgstr ""
+#~ "Προσδιορίστε το προκαθορισμένο φύλλο αισθητικής επικάλυψης για "
+#~ "σημασιολογικά αντικείμενα σε αυτό το έγγραφο. Νέα αντικείμενα RDF θα "
+#~ "χρησιμοποιήσουν αυτό το φύλλο αυτόματα. Τα κουμπιά σάς επιτρέπουν να "
+#~ "ορίσετε το φύλλο για όλα τα αντικείμενα σημασιολογίας στο νέο "
+#~ "προκαθορισμένο."
+
+#~ msgid "Apply Stylesheet"
+#~ msgstr "Εφαρμογή φύλλου αισθητικής επικάλυψης"
+
+#~ msgid "System"
+#~ msgstr "Σύστημα"
+
+#~ msgid "User"
+#~ msgstr "Χρήστης"
+
+#~ msgid "Reapply Current"
+#~ msgstr "Επανεφαρμογή τρέχοντος"
+
+#~ msgid "Disassociate"
+#~ msgstr "Αποσύνδεση"
+
+#~ msgid "Edit %1"
+#~ msgstr "Επεξεργασία %1"
+
+#~ msgid "Stylesheet Definition"
+#~ msgstr "Ορισμός φύλλου αισθητικής επικάλυψης"
+
+#~ msgid "Variables Available"
+#~ msgstr "Διαθέσιμες μεταβλητές"
+
+#~ msgid "Description"
+#~ msgstr "Περιγραφή"
+
+#~ msgid "Stylesheet Name"
+#~ msgstr "Όνομα φύλλου αισθητικής επικάλυψης"
+
+#~ msgid "Empty"
+#~ msgstr "Κενό"
+
+#~ msgid "URI"
+#~ msgstr "URI"
+
+#~ msgid "Literal"
+#~ msgstr "Κυριόλεκτο"
+
+#~ msgid "Blank"
+#~ msgstr "Κενό"
+
+#~ msgid "Valid"
+#~ msgstr "Έγκυρο"
+
+#~ msgid "Subject"
+#~ msgstr "Θέμα"
+
+#~ msgid "Predicate"
+#~ msgstr "Κατηγόρημα"
+
+#~ msgid "Object"
+#~ msgstr "Αντικείμενο"
+
+#~ msgid "Obj Type"
+#~ msgstr "Τύπος αντ"
+
+#~ msgid "DataType"
+#~ msgstr "DataType"
+
+#~ msgid "Stored In"
+#~ msgstr "Αποθηκευμένο στο"
+
+#~ msgid "Delete"
+#~ msgstr "Διαγραφή"
+
+#~ msgid "New tag"
+#~ msgstr "Νέα ετικέτα"
+
+#~ msgid "Assign to tag"
+#~ msgstr "Ανάθεση σε ετικέτα"
+
+#~ msgid "Remove from this tag"
+#~ msgstr "Αφαίρεση από αυτή την ετικέτα"
+
+#~ msgid "Remove from other tag"
+#~ msgstr "Αφαίρεση από άλλη ετικέτα"
+
+#~ msgid "Tags"
+#~ msgstr "Ετικέτες"
+
+#~ msgid "Unable to undelete tag"
+#~ msgstr "Αδυναμία αναίρεσης διαγραφής ετικέτας"
+
+#~ msgid ""
+#~ "<qt>The tag you are trying to undelete already exists in tag list."
+#~ "<br>Please enter a new, unique name for it.</qt>"
+#~ msgstr ""
+#~ "<qt>Η ετικέτα για την οποία επιχειρείτε την αναίρεση της διαγραφής "
+#~ "υπάρχει ήδη στη λίστα ετικετών.<br>Καταχωρήστε παρακαλώ ένα νέο, μοναδικό "
+#~ "όνομα για αυτή.</qt>"
+
+#~ msgid "Tag was not undeleted."
+#~ msgstr "Η διαγραφή της ετικέτας δεν αναιρέθηκε."
+
+#~ msgid "Tag"
+#~ msgstr "Ετικέτα"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "<qt>Entering search terms here will add to, or remove resources from the "
+#~ "current tag view.<para>To filter based on the partial, case insensitive "
+#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
+#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
+#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
+#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
+#~ "\"ExactMatch\"</icode>.</para>Filter results cannot be saved for the "
+#~ "<interface>All Presets</interface> view.<br>In this view, pressing "
+#~ "<interface>Enter</interface> or clearing the filter box will restore all "
+#~ "items.<br>Create and/or switch to a different tag if you want to save "
+#~ "filtered resources into named sets.</qt>"
+#~ msgstr ""
+#~ "<qt>Η εισαγωγή όρων αναζήτησης εδώ θα προσθέσει ή θα αφαιρέσει πόρους από "
+#~ "την τρέχουσα προβολή ετικετών.<para>Για φιλτράρισμα με βάση το μερικό και "
+#~ "χωρίς διάκριση πεζών-κεφαλαίων όνομα πόρου:<br><icode>τμήμα-ονόματος</"
+#~ "icode> ή <icode>!τμήμα-ονόματος</icode>.</para><para>Ενσωμάτωση/"
+#~ "αποκλεισμός άλλων συνόλων ετικετών:<br><icode>[Όνομα ετικέτας]</icode> ή "
+#~ "<Όνομα ετικέτας]</icode>.</para><para>Ενσωμάτωση/αποκλεισμός ταιριάσματος "
+#~ "πλήρους ονόματος με διάκριση πεζών-κεφαλαίων:<br><icode>«Ακριβές "
+#~ "ταίριασμα»</icode> ή <icode>!«ακριβές ταίριασμα»</icode>.</para>Το "
+#~ "φιλτράρισμα αποτελεσμάτων δεν αποθηκεύεται για την προβολή του "
+#~ "<interface>Όλα τα προκαθορισμένα</interface>.<br>Σε αυτήν την προβολή, με "
+#~ "το πάτημα του <interface>Enter</interface> ή με τον καθαρισμό του "
+#~ "πλαισίου φίλτρου θα γίνει επαναφορά όλων των αντικειμένων."
+#~ "<br>Δημιουργήστε ή/και αλλάξτε σε διαφορετική ετικέτα αν θέλετε να "
+#~ "αποθηκεύσετε φιλτραρισμένους πόρους σε σύνολα με ονοματοδότηση.</qt>"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "<qt>Entering search terms here will add to, or remove resources from the "
+#~ "current tag view.<para>To filter based on the partial, case insensitive "
+#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
+#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
+#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
+#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
+#~ "\"ExactMatch\"</icode>.</para>Pressing <interface>Enter</interface> or "
+#~ "clicking the <interface>Save</interface> button will save the changes.</"
+#~ "qt>"
+#~ msgstr ""
+#~ "<qt>Η εισαγωγή όρων αναζήτησης εδώ θα προσθέσει ή θα αφαιρέσει πόρους από "
+#~ "την τρέχουσα προβολή ετικετών.<para>Για φιλτράρισμα με βάση το μερικό και "
+#~ "χωρίς διάκριση πεζών-κεφαλαίων όνομα πόρου:<br><icode>τμήμα-ονόματος</"
+#~ "icode> ή <icode>!τμήμα-ονόματος</icode>.</para><para>Ενσωμάτωση/"
+#~ "αποκλεισμός άλλων συνόλων ετικετών:<br><icode>[Όνομα ετικέτας]</icode> ή "
+#~ "<Όνομα ετικέτας]</icode>.</para><para>Ενσωμάτωση/αποκλεισμός ταιριάσματος "
+#~ "πλήρους ονόματος με διάκριση πεζών-κεφαλαίων:<br><icode>«Ακριβές "
+#~ "ταίριασμα»</icode> ή <icode>!«ακριβές ταίριασμα»</icode>.</para>Πιέζοντας "
+#~ "<interface>Enter</interface> ή με κλικ στο κουμπί <interface>Αποθήκευση</"
+#~ "interface> όλες οι αλλαγές θα αποθηκευτούν.</qt>"
+
+#~ msgid "Enter resource filters here"
+#~ msgstr "Καταχωρήστε εδώ τα φίλτρα πόρων"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "<qt>Save the currently filtered set as the new members of the current tag."
+#~ "</qt>"
+#~ msgstr ""
+#~ "<qt>Αποθήκευση των τρεχόντων φιλτραρισμένων συνόλων ως τα νέα μέλη της "
+#~ "τρέχουσας ετικέτας.</qt>"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "<qt>Show the tag box options.</qt>"
+#~ msgstr "<qt>Εμφάνιση του πλαισίου επιλογών ετικέτας.</qt>"
+
+#~ msgid "Rename tag"
+#~ msgstr "Μετονομασία σελίδας"
+
+#~ msgid "Delete this tag"
+#~ msgstr "Διαγραφή αυτής της ετικέτας"
+
+#~ msgid "Clear undelete list"
+#~ msgstr "Καθαρισμός λίστας αναίρεσης διαγραφής"
+
+#~ msgid "Undelete"
+#~ msgstr "Αναίρεση διαγραφής"
 
 #~ msgid ""
 #~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"

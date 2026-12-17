@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-08-24 12:18+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
@@ -182,12 +182,12 @@ msgstr "Nieoczekiwana wartość \"%1\" atrybutu \"%2\""
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "Nieoczekiwane drugie wystąpienie elementu \"%1\""
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "Oczekiwano zamknięcia elementu \"%1\""
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Żaden z oczekiwanych elementów nie został znaleziony: %1"
@@ -741,17 +741,17 @@ msgstr "Wyeksportuj notatki jako komentarze"
 msgid "Page "
 msgstr "Strona "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "Plik wydaje się być uszkodzony. Pomijanie tabeli."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "Pomijanie tabeli."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -764,7 +764,7 @@ msgstr ""
 "zachowanie, uszkodzenie lub niepoprawne wyświetlanie danych. Czy chcesz "
 "kontynuować konwersję tego dokumentu?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Nieobsługiwana wersja dokumentu"
@@ -869,7 +869,7 @@ msgstr "&Zdanie: jeżeli koniec wiersza jest końcem zdania"
 msgid "&Empty Line: If the line is empty"
 msgstr "&Pusty wiersz: Jeżeli wiersz jest pusty"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "Notatki końcowe"

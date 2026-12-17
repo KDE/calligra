@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-08-23 06:42+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.3.2\n"
 
-#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:762
+#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:763
 msgctxt "(qtundo-format)"
 msgid "Boolean Operation"
 msgstr "ლოგიკური ოპერაცია"
@@ -406,193 +406,193 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "Temuri.doghonadze@gmail.com"
 
-#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:434
+#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
 msgstr "გრაფიკის ჩასმა"
 
-#: ui/KarbonView.cpp:369
+#: ui/KarbonView.cpp:370
 #, kde-format
 msgid "Choose Graphic to Add"
 msgstr "აირჩიეთ დასამატებელი გრაფიკა"
 
-#: ui/KarbonView.cpp:405
+#: ui/KarbonView.cpp:406
 #, kde-format
 msgid "Could not load image."
 msgstr "გამოსახულების ჩატვირთვის შეცდომა."
 
-#: ui/KarbonView.cpp:405 ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:406 ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Import graphic"
 msgstr "გრაფიკის შემოტანა"
 
-#: ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Could not create image shape."
 msgstr "გამოსახულების მოხაზულობის შექმნა შეუძლებელია."
 
-#: ui/KarbonView.cpp:636
+#: ui/KarbonView.cpp:637
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally"
 msgstr "ჰორიზონტალური ანარეკლი"
 
-#: ui/KarbonView.cpp:638
+#: ui/KarbonView.cpp:639
 msgctxt "(qtundo-format)"
 msgid "Mirror Vertically"
 msgstr "ვერტიკალურ ანარეკლი"
 
-#: ui/KarbonView.cpp:640
+#: ui/KarbonView.cpp:641
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally and Vertically"
 msgstr "ანარეკლი ჰორიზონტალურად და ვერტიკალურად"
 
-#: ui/KarbonView.cpp:695
+#: ui/KarbonView.cpp:696
 msgctxt "(qtundo-format)"
 msgid "Separate paths"
 msgstr "ბილიკების გაყოფა"
 
-#: ui/KarbonView.cpp:876
+#: ui/KarbonView.cpp:877
 #, kde-format
 msgid "Outline &Mode"
 msgstr "კონტურის &რეჟიმი"
 
-#: ui/KarbonView.cpp:884
+#: ui/KarbonView.cpp:885
 #, kde-format
 msgid "&Import Graphic..."
 msgstr "გრაფიკის &შემოტანა..."
 
-#: ui/KarbonView.cpp:888
+#: ui/KarbonView.cpp:889
 #, kde-format
 msgid "Edit Guides"
 msgstr "გიდების ჩასწორება"
 
-#: ui/KarbonView.cpp:894
+#: ui/KarbonView.cpp:895
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&დუბლირება"
 
-#: ui/KarbonView.cpp:899
+#: ui/KarbonView.cpp:900
 #, kde-format
 msgid "Distribute Center (Horizontal)"
 msgstr "ცენტრების განაწილება (ჰორიზონტალური)"
 
-#: ui/KarbonView.cpp:903
+#: ui/KarbonView.cpp:904
 #, kde-format
 msgid "Distribute Gaps (Horizontal)"
 msgstr "ინტერვალების განაწილება (ჰორიზონტალური)"
 
-#: ui/KarbonView.cpp:907
+#: ui/KarbonView.cpp:908
 #, kde-format
 msgid "Distribute Left Borders"
 msgstr "მარცხენა ნაპირების განაწილება"
 
-#: ui/KarbonView.cpp:911
+#: ui/KarbonView.cpp:912
 #, kde-format
 msgid "Distribute Right Borders"
 msgstr "მარჯვენა ნაპირების განაწილება"
 
-#: ui/KarbonView.cpp:915
+#: ui/KarbonView.cpp:916
 #, kde-format
 msgid "Distribute Center (Vertical)"
 msgstr "ცენტრების განაწილება (ვერტიკალურად)"
 
-#: ui/KarbonView.cpp:919
+#: ui/KarbonView.cpp:920
 #, kde-format
 msgid "Distribute Gaps (Vertical)"
 msgstr "ინტერვალების განაწილება (ვერტიკალურად)"
 
-#: ui/KarbonView.cpp:923
+#: ui/KarbonView.cpp:924
 #, kde-format
 msgid "Distribute Bottom Borders"
 msgstr "ქვედა ნაპირების განაწილება"
 
-#: ui/KarbonView.cpp:927
+#: ui/KarbonView.cpp:928
 #, kde-format
 msgid "Distribute Top Borders"
 msgstr "ზედა ნაპირების განაწილება"
 
-#: ui/KarbonView.cpp:931
+#: ui/KarbonView.cpp:932
 #, kde-format
 msgid "Show Color Palette"
 msgstr "ფერების პალიტრს ჩვენება"
 
-#: ui/KarbonView.cpp:933
+#: ui/KarbonView.cpp:934
 #, kde-format
 msgid "Show or hide color palette"
 msgstr "ვაჩვენო თუ დავმალო ფერების პალიტრა"
 
-#: ui/KarbonView.cpp:937
+#: ui/KarbonView.cpp:938
 #, kde-format
 msgid "&Clip Object"
 msgstr "ობიექტების &ფიქსაცია"
 
-#: ui/KarbonView.cpp:941
+#: ui/KarbonView.cpp:942
 #, kde-format
 msgid "&Unclip Objects"
 msgstr "&ობიექტის ფიქსაციის გაუქმება"
 
-#: ui/KarbonView.cpp:945
+#: ui/KarbonView.cpp:946
 #, kde-format
 msgid "Mirror Vertically"
 msgstr "ვერტიკალურ ანარეკლი"
 
-#: ui/KarbonView.cpp:949
+#: ui/KarbonView.cpp:950
 #, kde-format
 msgid "Mirror Horizontally"
 msgstr "ჰორიზონტალური ანარეკლი"
 
-#: ui/KarbonView.cpp:956
+#: ui/KarbonView.cpp:957
 #, kde-format
 msgid "&Close Path"
 msgstr "&კონტურის დახურვა"
 
-#: ui/KarbonView.cpp:962
+#: ui/KarbonView.cpp:963
 #, kde-format
 msgid "Com&bine Path"
 msgstr "კონტ&ურების გაერთიანება"
 
-#: ui/KarbonView.cpp:968
+#: ui/KarbonView.cpp:969
 #, kde-format
 msgid "Se&parate Path"
 msgstr "კონ&ტურების გაყოფა"
 
-#: ui/KarbonView.cpp:974
+#: ui/KarbonView.cpp:975
 #, kde-format
 msgid "Re&verse Path"
 msgstr "&კონტურების რევერსი"
 
-#: ui/KarbonView.cpp:980
+#: ui/KarbonView.cpp:981
 #, kde-format
 msgid "Intersect Paths"
 msgstr "კონტურების კვეთა"
 
-#: ui/KarbonView.cpp:986
+#: ui/KarbonView.cpp:987
 #, kde-format
 msgid "Subtract Paths"
 msgstr "კონტურების გამოკლება"
 
-#: ui/KarbonView.cpp:992
+#: ui/KarbonView.cpp:993
 #, kde-format
 msgid "Unite Paths"
 msgstr "კონტურების გაერთიანება"
 
-#: ui/KarbonView.cpp:998
+#: ui/KarbonView.cpp:999
 #, kde-format
 msgid "Exclude Paths"
 msgstr "კონტურების ამოღება"
 
-#: ui/KarbonView.cpp:1004
+#: ui/KarbonView.cpp:1005
 #, kde-format
 msgid "Snap Path to Grid"
 msgstr "კონტურის მიბმა ბადეზე"
 
-#: ui/KarbonView.cpp:1012
+#: ui/KarbonView.cpp:1013
 #, kde-format
 msgid "Zoom to Selection"
 msgstr "მონიშნულამდე გადიდება"
 
-#: ui/KarbonView.cpp:1016
+#: ui/KarbonView.cpp:1017
 #, kde-format
 msgid "Zoom to Drawing"
 msgstr "გადიდება ნახატამდე"
@@ -617,7 +617,7 @@ msgstr "უკანასკნელი ფაილების რაოდ�
 msgid "Palette font size:"
 msgstr "პალიტრის ფონტის ზომა:"
 
-#: ui/widgets/KarbonPaletteBarWidget.cpp:51
+#: ui/widgets/KarbonPaletteBarWidget.cpp:49
 #, kde-format
 msgid "Select palette"
 msgstr "აირჩიეთ პალიტრა"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karbon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2019-09-29 12:21+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -23,7 +23,7 @@ msgstr ""
 "X-Generator: Lokalize 19.04.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:762
+#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:763
 #, fuzzy
 #| msgid "Boolean Operation"
 msgctxt "(qtundo-format)"
@@ -430,215 +430,215 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr ",rkovacs@khujand.org,youth_opportunities@tajik.net,,,,"
 
-#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:434
+#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
 #, fuzzy
 #| msgid "Insert Sinus"
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
 msgstr "Синусро Монед"
 
-#: ui/KarbonView.cpp:369
+#: ui/KarbonView.cpp:370
 #, fuzzy, kde-format
 #| msgid "Choose Pattern to Add"
 msgid "Choose Graphic to Add"
 msgstr "Интихоби намуна барои илова"
 
-#: ui/KarbonView.cpp:405
+#: ui/KarbonView.cpp:406
 #, kde-format
 msgid "Could not load image."
 msgstr ""
 
-#: ui/KarbonView.cpp:405 ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:406 ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, fuzzy, kde-format
 #| msgid "&Import Graphic..."
 msgid "Import graphic"
 msgstr "&Воридоти график..."
 
-#: ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Could not create image shape."
 msgstr ""
 
-#: ui/KarbonView.cpp:636
+#: ui/KarbonView.cpp:637
 #, fuzzy
 #| msgid "H&orizontal:"
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally"
 msgstr "&Уфуқӣ:"
 
-#: ui/KarbonView.cpp:638
+#: ui/KarbonView.cpp:639
 #, fuzzy
 #| msgid "H&orizontal:"
 msgctxt "(qtundo-format)"
 msgid "Mirror Vertically"
 msgstr "&Уфуқӣ:"
 
-#: ui/KarbonView.cpp:640
+#: ui/KarbonView.cpp:641
 #, fuzzy
 #| msgid "H&orizontal:"
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally and Vertically"
 msgstr "&Уфуқӣ:"
 
-#: ui/KarbonView.cpp:695
+#: ui/KarbonView.cpp:696
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Separate paths"
 msgstr "Саф кашондани Роҳча"
 
-#: ui/KarbonView.cpp:876
+#: ui/KarbonView.cpp:877
 #, fuzzy, kde-format
 #| msgid "View &Mode"
 msgid "Outline &Mode"
 msgstr "Ҳолати &Намоиш"
 
-#: ui/KarbonView.cpp:884
+#: ui/KarbonView.cpp:885
 #, kde-format
 msgid "&Import Graphic..."
 msgstr "&Воридоти график..."
 
-#: ui/KarbonView.cpp:888
+#: ui/KarbonView.cpp:889
 #, fuzzy, kde-format
 #| msgid "Hide Grid"
 msgid "Edit Guides"
 msgstr "Пинҳони шабака"
 
-#: ui/KarbonView.cpp:894
+#: ui/KarbonView.cpp:895
 #, fuzzy, kde-format
 #| msgid "&Duplicate"
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Дучанда кардан"
 
-#: ui/KarbonView.cpp:899
+#: ui/KarbonView.cpp:900
 #, fuzzy, kde-format
 msgid "Distribute Center (Horizontal)"
 msgstr "Саф кашондани ба марказ (Уфуқӣ)"
 
-#: ui/KarbonView.cpp:903
+#: ui/KarbonView.cpp:904
 #, fuzzy, kde-format
 msgid "Distribute Gaps (Horizontal)"
 msgstr "Саф кашондани ба марказ (Уфуқӣ)"
 
-#: ui/KarbonView.cpp:907
+#: ui/KarbonView.cpp:908
 #, fuzzy, kde-format
 msgid "Distribute Left Borders"
 msgstr "Нобудкардани Мавзӯъҳо"
 
-#: ui/KarbonView.cpp:911
+#: ui/KarbonView.cpp:912
 #, fuzzy, kde-format
 msgid "Distribute Right Borders"
 msgstr "Нобудкардани Мавзӯъҳо"
 
-#: ui/KarbonView.cpp:915
+#: ui/KarbonView.cpp:916
 #, fuzzy, kde-format
 msgid "Distribute Center (Vertical)"
 msgstr "Саф кашондани ба марказ (Амудӣ)"
 
-#: ui/KarbonView.cpp:919
+#: ui/KarbonView.cpp:920
 #, fuzzy, kde-format
 msgid "Distribute Gaps (Vertical)"
 msgstr "Саф кашондани ба марказ (Уфуқӣ)"
 
-#: ui/KarbonView.cpp:923
+#: ui/KarbonView.cpp:924
 #, fuzzy, kde-format
 msgid "Distribute Bottom Borders"
 msgstr "Нобудкардани Мавзӯъҳо"
 
-#: ui/KarbonView.cpp:927
+#: ui/KarbonView.cpp:928
 #, fuzzy, kde-format
 msgid "Distribute Top Borders"
 msgstr "Нобудкардани Мавзӯъҳо"
 
-#: ui/KarbonView.cpp:931
+#: ui/KarbonView.cpp:932
 #, fuzzy, kde-format
 msgid "Show Color Palette"
 msgstr "Намоиши ҳама пинҳои кардани ҷадвалҳо."
 
-#: ui/KarbonView.cpp:933
+#: ui/KarbonView.cpp:934
 #, fuzzy, kde-format
 msgid "Show or hide color palette"
 msgstr "Намоиши ҳама пинҳои кардани ҷадвалҳо."
 
-#: ui/KarbonView.cpp:937
+#: ui/KarbonView.cpp:938
 #, fuzzy, kde-format
 #| msgid "&Object"
 msgid "&Clip Object"
 msgstr "&Мавзӯъ"
 
-#: ui/KarbonView.cpp:941
+#: ui/KarbonView.cpp:942
 #, fuzzy, kde-format
 #| msgid "&Ungroup Objects"
 msgid "&Unclip Objects"
 msgstr "&Ногурӯҳ кардани Мавзӯъҳо"
 
-#: ui/KarbonView.cpp:945
+#: ui/KarbonView.cpp:946
 #, fuzzy, kde-format
 #| msgid "H&orizontal:"
 msgid "Mirror Vertically"
 msgstr "&Уфуқӣ:"
 
-#: ui/KarbonView.cpp:949
+#: ui/KarbonView.cpp:950
 #, fuzzy, kde-format
 #| msgid "H&orizontal:"
 msgid "Mirror Horizontally"
 msgstr "&Уфуқӣ:"
 
-#: ui/KarbonView.cpp:956
+#: ui/KarbonView.cpp:957
 #, fuzzy, kde-format
 msgid "&Close Path"
 msgstr "Пӯшидани роҳча"
 
-#: ui/KarbonView.cpp:962
+#: ui/KarbonView.cpp:963
 #, fuzzy, kde-format
 msgid "Com&bine Path"
 msgstr "Пӯшидани роҳча"
 
-#: ui/KarbonView.cpp:968
+#: ui/KarbonView.cpp:969
 #, fuzzy, kde-format
 msgid "Se&parate Path"
 msgstr "Саф кашондани Роҳча"
 
-#: ui/KarbonView.cpp:974
+#: ui/KarbonView.cpp:975
 #, fuzzy, kde-format
 msgid "Re&verse Path"
 msgstr "Пӯшидани роҳча"
 
-#: ui/KarbonView.cpp:980
+#: ui/KarbonView.cpp:981
 #, fuzzy, kde-format
 #| msgid "Edit Base Path"
 msgid "Intersect Paths"
 msgstr "Муҳаррири роҳчаи база"
 
-#: ui/KarbonView.cpp:986
+#: ui/KarbonView.cpp:987
 #, fuzzy, kde-format
 msgid "Subtract Paths"
 msgstr "Саф кашондани Роҳча"
 
-#: ui/KarbonView.cpp:992
+#: ui/KarbonView.cpp:993
 #, fuzzy, kde-format
 #| msgid "Edit Base Path"
 msgid "Unite Paths"
 msgstr "Муҳаррири роҳчаи база"
 
-#: ui/KarbonView.cpp:998
+#: ui/KarbonView.cpp:999
 #, kde-format
 msgid "Exclude Paths"
 msgstr ""
 
-#: ui/KarbonView.cpp:1004
+#: ui/KarbonView.cpp:1005
 #, fuzzy, kde-format
 #| msgid "Snap to Grid"
 msgid "Snap Path to Grid"
 msgstr "Намоиши Шабака"
 
-#: ui/KarbonView.cpp:1012
+#: ui/KarbonView.cpp:1013
 #, fuzzy, kde-format
 #| msgid "Selection"
 msgid "Zoom to Selection"
 msgstr "Интихоб"
 
-#: ui/KarbonView.cpp:1016
+#: ui/KarbonView.cpp:1017
 #, fuzzy, kde-format
 #| msgid "Selection"
 msgid "Zoom to Drawing"
@@ -665,7 +665,7 @@ msgstr "Миқдори файлҳои ба наздикӣ рӯйдода:"
 msgid "Palette font size:"
 msgstr ""
 
-#: ui/widgets/KarbonPaletteBarWidget.cpp:51
+#: ui/widgets/KarbonPaletteBarWidget.cpp:49
 #, fuzzy, kde-format
 msgid "Select palette"
 msgstr "Дигаргуни кардани Гиреҳҳо"

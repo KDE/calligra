@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karbon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-10-05 12:21+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -20,7 +20,7 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Lokalize 23.08.5\n"
 
-#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:762
+#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:763
 msgctxt "(qtundo-format)"
 msgid "Boolean Operation"
 msgstr "عملية منطقية"
@@ -406,193 +406,193 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "aser@arabeyes.org"
 
-#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:434
+#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
 msgstr "إدراج رسومات"
 
-#: ui/KarbonView.cpp:369
+#: ui/KarbonView.cpp:370
 #, kde-format
 msgid "Choose Graphic to Add"
 msgstr "اختر رسمًا لإضافته"
 
-#: ui/KarbonView.cpp:405
+#: ui/KarbonView.cpp:406
 #, kde-format
 msgid "Could not load image."
 msgstr "تعذر تحميل الصورة."
 
-#: ui/KarbonView.cpp:405 ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:406 ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Import graphic"
 msgstr "استورد رسمًا"
 
-#: ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Could not create image shape."
 msgstr "تعذر إنشاء شكل الصورة."
 
-#: ui/KarbonView.cpp:636
+#: ui/KarbonView.cpp:637
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally"
 msgstr "اعكس أفقيًّا"
 
-#: ui/KarbonView.cpp:638
+#: ui/KarbonView.cpp:639
 msgctxt "(qtundo-format)"
 msgid "Mirror Vertically"
 msgstr "اعكس عموديًا"
 
-#: ui/KarbonView.cpp:640
+#: ui/KarbonView.cpp:641
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally and Vertically"
 msgstr "اعكس أفقيًا وعموديًا"
 
-#: ui/KarbonView.cpp:695
+#: ui/KarbonView.cpp:696
 msgctxt "(qtundo-format)"
 msgid "Separate paths"
 msgstr "افصل المسارات"
 
-#: ui/KarbonView.cpp:876
+#: ui/KarbonView.cpp:877
 #, kde-format
 msgid "Outline &Mode"
 msgstr "وضع &المحيط"
 
-#: ui/KarbonView.cpp:884
+#: ui/KarbonView.cpp:885
 #, kde-format
 msgid "&Import Graphic..."
 msgstr "&استورد رسمًا..."
 
-#: ui/KarbonView.cpp:888
+#: ui/KarbonView.cpp:889
 #, kde-format
 msgid "Edit Guides"
 msgstr "أدلة التحرير"
 
-#: ui/KarbonView.cpp:894
+#: ui/KarbonView.cpp:895
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&كرّر"
 
-#: ui/KarbonView.cpp:899
+#: ui/KarbonView.cpp:900
 #, kde-format
 msgid "Distribute Center (Horizontal)"
 msgstr "وزِّع المركز (أفقيًا)"
 
-#: ui/KarbonView.cpp:903
+#: ui/KarbonView.cpp:904
 #, kde-format
 msgid "Distribute Gaps (Horizontal)"
 msgstr "وزِّع الفجوات (أفقيًا)"
 
-#: ui/KarbonView.cpp:907
+#: ui/KarbonView.cpp:908
 #, kde-format
 msgid "Distribute Left Borders"
 msgstr "وزِّع الحدود اليسرى"
 
-#: ui/KarbonView.cpp:911
+#: ui/KarbonView.cpp:912
 #, kde-format
 msgid "Distribute Right Borders"
 msgstr "وزِّع الحدود اليمنى"
 
-#: ui/KarbonView.cpp:915
+#: ui/KarbonView.cpp:916
 #, kde-format
 msgid "Distribute Center (Vertical)"
 msgstr "وزِّع المركز (عموديًا)"
 
-#: ui/KarbonView.cpp:919
+#: ui/KarbonView.cpp:920
 #, kde-format
 msgid "Distribute Gaps (Vertical)"
 msgstr "وزِّع الفجوات (عموديًا)"
 
-#: ui/KarbonView.cpp:923
+#: ui/KarbonView.cpp:924
 #, kde-format
 msgid "Distribute Bottom Borders"
 msgstr "وزِّع الحدود السفلية"
 
-#: ui/KarbonView.cpp:927
+#: ui/KarbonView.cpp:928
 #, kde-format
 msgid "Distribute Top Borders"
 msgstr "وزِّع الحدود العلوية"
 
-#: ui/KarbonView.cpp:931
+#: ui/KarbonView.cpp:932
 #, kde-format
 msgid "Show Color Palette"
 msgstr "أظهر لوح الألوان"
 
-#: ui/KarbonView.cpp:933
+#: ui/KarbonView.cpp:934
 #, kde-format
 msgid "Show or hide color palette"
 msgstr "أظهر أو أخف لوح الألوان"
 
-#: ui/KarbonView.cpp:937
+#: ui/KarbonView.cpp:938
 #, kde-format
 msgid "&Clip Object"
 msgstr "&اقطع الكائن"
 
-#: ui/KarbonView.cpp:941
+#: ui/KarbonView.cpp:942
 #, kde-format
 msgid "&Unclip Objects"
 msgstr "&ألغِ قطع الكائنات"
 
-#: ui/KarbonView.cpp:945
+#: ui/KarbonView.cpp:946
 #, kde-format
 msgid "Mirror Vertically"
 msgstr "اعكس عموديًا"
 
-#: ui/KarbonView.cpp:949
+#: ui/KarbonView.cpp:950
 #, kde-format
 msgid "Mirror Horizontally"
 msgstr "اعكس أفقيًّا"
 
-#: ui/KarbonView.cpp:956
+#: ui/KarbonView.cpp:957
 #, kde-format
 msgid "&Close Path"
 msgstr "أ&غلق المسار"
 
-#: ui/KarbonView.cpp:962
+#: ui/KarbonView.cpp:963
 #, kde-format
 msgid "Com&bine Path"
 msgstr "ا&جمع المسار"
 
-#: ui/KarbonView.cpp:968
+#: ui/KarbonView.cpp:969
 #, kde-format
 msgid "Se&parate Path"
 msgstr "ا&فصل المسار"
 
-#: ui/KarbonView.cpp:974
+#: ui/KarbonView.cpp:975
 #, kde-format
 msgid "Re&verse Path"
 msgstr "ا&عكس المسار"
 
-#: ui/KarbonView.cpp:980
+#: ui/KarbonView.cpp:981
 #, kde-format
 msgid "Intersect Paths"
 msgstr "تقاطع المسارات"
 
-#: ui/KarbonView.cpp:986
+#: ui/KarbonView.cpp:987
 #, kde-format
 msgid "Subtract Paths"
 msgstr "اطرح المسارات"
 
-#: ui/KarbonView.cpp:992
+#: ui/KarbonView.cpp:993
 #, kde-format
 msgid "Unite Paths"
 msgstr "وحِّد المسارات"
 
-#: ui/KarbonView.cpp:998
+#: ui/KarbonView.cpp:999
 #, kde-format
 msgid "Exclude Paths"
 msgstr "استبعد المسارات"
 
-#: ui/KarbonView.cpp:1004
+#: ui/KarbonView.cpp:1005
 #, kde-format
 msgid "Snap Path to Grid"
 msgstr "التقط المسار للشبكة"
 
-#: ui/KarbonView.cpp:1012
+#: ui/KarbonView.cpp:1013
 #, kde-format
 msgid "Zoom to Selection"
 msgstr "كبر للتحديد"
 
-#: ui/KarbonView.cpp:1016
+#: ui/KarbonView.cpp:1017
 #, kde-format
 msgid "Zoom to Drawing"
 msgstr "كبِّر للرسم"
@@ -617,7 +617,7 @@ msgstr "عدد الملفات الأخيرة:"
 msgid "Palette font size:"
 msgstr "حجم خط لوح الألوان:"
 
-#: ui/widgets/KarbonPaletteBarWidget.cpp:51
+#: ui/widgets/KarbonPaletteBarWidget.cpp:49
 #, kde-format
 msgid "Select palette"
 msgstr "اختر لوح الألوان"

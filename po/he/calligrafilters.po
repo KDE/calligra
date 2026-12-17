@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrafilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-03-20 08:13+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -183,12 +183,12 @@ msgstr "הערך „%1” של המאפיין „%2” מפתיע"
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "מופע שני מפתיע של רכיב „%1”"
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "אמור להיות סוגר לרכיב „%1”"
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "אף אחד מהרכיבים הצפויים לא נמצא: %1"
@@ -739,17 +739,17 @@ msgstr "לייצא הערות"
 msgid "Page "
 msgstr "עמוד "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "נראה שהקובץ פגום. יתבצע דילוג על טבלה."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "דילוג על טבלה."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -761,7 +761,7 @@ msgstr ""
 "1.0. קריאת קובץ זה עלולה להוביל להתנהגות מפתיעה, התרסקויות והצגה שגויה של "
 "הנתונים. להמשיך להמיר את המסמך?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "גרסת מסמך לא נתמכת"
@@ -864,7 +864,7 @@ msgstr "&משפט: אם סוף השורה הוא גם סוף משפט"
 msgid "&Empty Line: If the line is empty"
 msgstr "שורה &ריקה: אם השורה ריקה"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "הערות סיום"

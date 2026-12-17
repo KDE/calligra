@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tables\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -113,12 +113,109 @@ msgstr ""
 msgid "Invalid document. Sheet name is empty."
 msgstr ""
 
-#: core/Map.cpp:241 engine/MapBase.cpp:185
+#: core/Map.cpp:283 engine/MapBase.cpp:201
 #, kde-format
 msgid "Sheet%1"
 msgstr ""
 
-#: core/Sheet.cpp:660
+#: core/PivotTable.cpp:25
+#, fuzzy, kde-format
+#| msgid "Sum"
+msgctxt "Pivot aggregation"
+msgid "Sum"
+msgstr "يىغىندا"
+
+#: core/PivotTable.cpp:27
+#, fuzzy, kde-format
+#| msgid "Count"
+msgctxt "Pivot aggregation"
+msgid "Count"
+msgstr "سانى"
+
+#: core/PivotTable.cpp:29
+#, fuzzy, kde-format
+#| msgid "Average"
+msgctxt "Pivot aggregation"
+msgid "Average"
+msgstr "ئوتتۇرىچە"
+
+#: core/PivotTable.cpp:31
+#, fuzzy, kde-format
+#| msgid "Minimum:"
+msgctxt "Pivot aggregation"
+msgid "Minimum"
+msgstr "ئەڭ كىچىك:"
+
+#: core/PivotTable.cpp:33
+#, fuzzy, kde-format
+#| msgid "Maximum:"
+msgctxt "Pivot aggregation"
+msgid "Maximum"
+msgstr "ئەڭ چوڭ:"
+
+#: core/PivotTable.cpp:35
+#, fuzzy, kde-format
+#| msgid "Number"
+msgctxt "Pivot aggregation"
+msgid "Count Numbers"
+msgstr "نومۇرى"
+
+#: core/PivotTable.cpp:37
+#, fuzzy, kde-format
+#| msgid "Product"
+msgctxt "Pivot aggregation"
+msgid "Product"
+msgstr "مەھسۇلات"
+
+#: core/PivotTable.cpp:39
+#, fuzzy, kde-format
+#| msgid "Standard Deviation"
+msgctxt "Pivot aggregation"
+msgid "Standard Deviation (Sample)"
+msgstr "ئۆلچەملىك ئېغىش"
+
+#: core/PivotTable.cpp:41
+#, fuzzy, kde-format
+#| msgid "Standard Deviation"
+msgctxt "Pivot aggregation"
+msgid "Standard Deviation (Population)"
+msgstr "ئۆلچەملىك ئېغىش"
+
+#: core/PivotTable.cpp:43
+#, fuzzy, kde-format
+#| msgid "Variance"
+msgctxt "Pivot aggregation"
+msgid "Variance (Sample)"
+msgstr "كىۋادراتلىق پەرق"
+
+#: core/PivotTable.cpp:45
+#, kde-format
+msgctxt "Pivot aggregation"
+msgid "Variance (Population)"
+msgstr ""
+
+#: core/PivotTable.cpp:214
+#, fuzzy, kde-format
+#| msgid "&Data"
+msgctxt "Pivot table heading for value fields"
+msgid "Data"
+msgstr "سانلىق مەلۇمات(&D)"
+
+#: core/PivotTable.cpp:279
+#, fuzzy, kde-format
+#| msgid "Total Rows"
+msgctxt "Pivot table heading for totals"
+msgid "Total"
+msgstr "قۇر كۆرسەت"
+
+#: core/PivotTable.cpp:280
+#, fuzzy, kde-format
+#| msgid "Empty"
+msgctxt "Pivot table heading for empty source cells"
+msgid "(empty)"
+msgstr "بوش"
+
+#: core/Sheet.cpp:727
 #, kde-format
 msgid "Validation for cell %1 failed"
 msgstr ""
@@ -284,61 +381,61 @@ msgstr "يالغان"
 msgid "Dependency"
 msgstr "بېقىنىشچانلىق"
 
-#: engine/Value.cpp:675
+#: engine/Value.cpp:683
 #, kde-format
 msgctxt "Error: circular formula dependency"
 msgid "#CIRCLE!"
 msgstr ""
 
-#: engine/Value.cpp:683
+#: engine/Value.cpp:691
 #, kde-format
 msgctxt "Error: broken cell reference"
 msgid "#DEPEND!"
 msgstr ""
 
-#: engine/Value.cpp:691
+#: engine/Value.cpp:699
 #, kde-format
 msgctxt "Error: division by zero"
 msgid "#DIV/0!"
 msgstr ""
 
-#: engine/Value.cpp:699
+#: engine/Value.cpp:707
 #, kde-format
 msgctxt "Error: not available"
 msgid "#N/A"
 msgstr ""
 
-#: engine/Value.cpp:707
+#: engine/Value.cpp:715
 #, kde-format
 msgctxt "Error: unknown function name"
 msgid "#NAME?"
 msgstr ""
 
-#: engine/Value.cpp:715
+#: engine/Value.cpp:723
 #, kde-format
 msgctxt "Error: number out of range"
 msgid "#NUM!"
 msgstr ""
 
-#: engine/Value.cpp:723
+#: engine/Value.cpp:731
 #, kde-format
 msgctxt "Error: empty intersecting area"
 msgid "#NULL!"
 msgstr ""
 
-#: engine/Value.cpp:731
+#: engine/Value.cpp:739
 #, kde-format
 msgctxt "Error: formula not parseable"
 msgid "#PARSE!"
 msgstr ""
 
-#: engine/Value.cpp:739
+#: engine/Value.cpp:747
 #, kde-format
 msgctxt "Error: invalid cell/array reference"
 msgid "#REF!"
 msgstr ""
 
-#: engine/Value.cpp:747
+#: engine/Value.cpp:755
 #, kde-format
 msgctxt "Error: wrong (number of) function argument(s)"
 msgid "#VALUE!"
@@ -846,7 +943,7 @@ msgid "Number"
 msgstr "نومۇرى"
 
 #. i18n: ectx: ToolBar (formatToolBar)
-#: functions/conversion.xml:251 part/calligrasheets.rc:233
+#: functions/conversion.xml:251 part/calligrasheets.rc:234
 #: ui/actions/Style.cpp:70 ui/dialogs/LayoutPage_Float.cpp:52
 #, kde-format
 msgid "Format"
@@ -4891,12 +4988,12 @@ msgstr ""
 msgid "ZERO_COUPON(1000;.1;20) equals 148.64"
 msgstr ""
 
-#: functions/information.cpp:193 part/dialogs/PreferenceDialog.cpp:433
+#: functions/information.cpp:215 part/dialogs/PreferenceDialog.cpp:433
 #, kde-format
 msgid "Manual"
 msgstr "قولدا"
 
-#: functions/information.cpp:195 part/dialogs/PreferenceDialog.cpp:435
+#: functions/information.cpp:217 part/dialogs/PreferenceDialog.cpp:435
 #: ui/dialogs/LayoutPage_Float.cpp:216
 #, kde-format
 msgid "Automatic"
@@ -7386,6 +7483,74 @@ msgstr ""
 msgid "TRANSPOSE(A1:C3)"
 msgstr ""
 
+#: functions/math.xml:1300
+#, fuzzy, kde-format
+#| msgid "A1 style (optional)"
+msgid "Rows (optional)"
+msgstr "A1 ئۇسلۇبى (ئىختىيارى)"
+
+#: functions/math.xml:1301 functions/math.xml:1315
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Columns (optional)"
+msgstr "مۇتلەق سان(ئىختىيارى)"
+
+#: functions/math.xml:1302
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Minimum (optional)"
+msgstr "مۇتلەق سان(ئىختىيارى)"
+
+#: functions/math.xml:1303
+#, kde-format
+msgid "Maximum (optional)"
+msgstr ""
+
+#: functions/math.xml:1304
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Whole numbers (optional)"
+msgstr "مۇتلەق سان(ئىختىيارى)"
+
+#: functions/math.xml:1306
+#, kde-format
+msgid ""
+"Returns an array of random numbers between the specified bounds. All "
+"arguments are optional."
+msgstr ""
+
+#: functions/math.xml:1307
+#, kde-format
+msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
+msgstr ""
+
+#: functions/math.xml:1314
+#, kde-format
+msgid "Rows"
+msgstr "قۇرلار"
+
+#: functions/math.xml:1316
+#, fuzzy, kde-format
+#| msgid "A1 style (optional)"
+msgid "First value (optional)"
+msgstr "A1 ئۇسلۇبى (ئىختىيارى)"
+
+#: functions/math.xml:1317
+#, fuzzy, kde-format
+#| msgid "A1 style (optional)"
+msgid "Step (optional)"
+msgstr "A1 ئۇسلۇبى (ئىختىيارى)"
+
+#: functions/math.xml:1319
+#, kde-format
+msgid "Returns an array filled with a numeric sequence in row order."
+msgstr ""
+
+#: functions/math.xml:1320
+#, kde-format
+msgid "SEQUENCE(rows; columns; start; step)"
+msgstr ""
+
 #: functions/reference.xml:5
 #, kde-format
 msgid "Lookup & Reference"
@@ -7594,12 +7759,12 @@ msgstr ""
 msgid "COLUMNS(D2) returns 1"
 msgstr ""
 
-#: functions/reference.xml:137 functions/reference.xml:278
+#: functions/reference.xml:137 functions/reference.xml:280
 #, kde-format
 msgid "Row"
 msgstr "قۇر"
 
-#: functions/reference.xml:141 functions/reference.xml:304
+#: functions/reference.xml:141 functions/reference.xml:306
 #: ui/actions/dialogs/DatabaseDialog.cpp:188
 #, kde-format
 msgid "Column"
@@ -7731,7 +7896,8 @@ msgid "SHEETS(reference)"
 msgstr ""
 
 #: functions/reference.xml:236 functions/reference.xml:256
-#: functions/reference.xml:270 functions/reference.xml:296
+#: functions/reference.xml:272 functions/reference.xml:298
+#: functions/reference.xml:517
 #, kde-format
 msgid "Lookup value"
 msgstr ""
@@ -7768,7 +7934,7 @@ msgstr ""
 msgid "LOOKUP(1.232; A1:A6; B1:B6) for A1 = 1, A2 = 2 returns the value of B1."
 msgstr ""
 
-#: functions/reference.xml:257
+#: functions/reference.xml:257 functions/reference.xml:518
 #, kde-format
 msgid "Lookup array"
 msgstr ""
@@ -7783,36 +7949,51 @@ msgstr ""
 msgid "If not found (optional)"
 msgstr ""
 
-#: functions/reference.xml:261
+#: functions/reference.xml:260 functions/reference.xml:519
+#: functions/text.xml:855
+#, fuzzy, kde-format
+#| msgid "A1 style (optional)"
+msgid "Match mode (optional)"
+msgstr "A1 ئۇسلۇبى (ئىختىيارى)"
+
+#: functions/reference.xml:261 functions/reference.xml:520
+#, fuzzy, kde-format
+#| msgid "Search direction:"
+msgid "Search mode (optional)"
+msgstr "ئىزدەش يۆنىلىشى:"
+
+#: functions/reference.xml:263
 #, kde-format
 msgid ""
 "Searches an array for a value and returns the corresponding value from a "
 "result array."
 msgstr ""
 
-#: functions/reference.xml:262
+#: functions/reference.xml:264
 #, kde-format
-msgid "XLOOKUP(value; lookup array; return array; if not found)"
+msgid ""
+"XLOOKUP(value; lookup array; return array; if not found; match mode; search "
+"mode)"
 msgstr ""
 
-#: functions/reference.xml:274 functions/reference.xml:300
+#: functions/reference.xml:276 functions/reference.xml:302
 #, kde-format
 msgid "Data source"
 msgstr "سانلىق مەلۇمات مەنبەسى"
 
-#: functions/reference.xml:282 functions/reference.xml:308
+#: functions/reference.xml:284 functions/reference.xml:310
 #, kde-format
 msgid "Sorted (optional)"
 msgstr ""
 
-#: functions/reference.xml:286
+#: functions/reference.xml:288
 #, kde-format
 msgid ""
 "Look for a matching value in the first row of the given table, and return "
 "the value of the indicated row."
 msgstr ""
 
-#: functions/reference.xml:287
+#: functions/reference.xml:289
 #, kde-format
 msgid ""
 "Looks up the 'lookup value' in the first row of the 'data source'. If a "
@@ -7822,19 +8003,19 @@ msgid ""
 "value, currently compared to."
 msgstr ""
 
-#: functions/reference.xml:288
+#: functions/reference.xml:290
 #, kde-format
 msgid "HLOOKUP(Lookup value; data source; Row; Sorted)"
 msgstr ""
 
-#: functions/reference.xml:312
+#: functions/reference.xml:314
 #, kde-format
 msgid ""
 "Look for a matching value in the first column of the given table, and return "
 "the value of the indicated column."
 msgstr ""
 
-#: functions/reference.xml:313
+#: functions/reference.xml:315
 #, kde-format
 msgid ""
 "Looks up the 'lookup value' in the first column of the 'data source'. If a "
@@ -7844,37 +8025,37 @@ msgid ""
 "value, currently compared to."
 msgstr ""
 
-#: functions/reference.xml:314
+#: functions/reference.xml:316
 #, kde-format
 msgid "VLOOKUP(Lookup value; data source; Column; Sorted)"
 msgstr ""
 
-#: functions/reference.xml:322
+#: functions/reference.xml:324
 #, kde-format
 msgid "Formula cell"
 msgstr "فورمۇلا كاتەكچە"
 
-#: functions/reference.xml:326
+#: functions/reference.xml:328
 #, kde-format
 msgid "Row cell"
 msgstr ""
 
-#: functions/reference.xml:330
+#: functions/reference.xml:332
 #, kde-format
 msgid "Row replacement"
 msgstr ""
 
-#: functions/reference.xml:334
+#: functions/reference.xml:336
 #, kde-format
 msgid "Column cell (optional)"
 msgstr ""
 
-#: functions/reference.xml:338
+#: functions/reference.xml:340
 #, kde-format
 msgid "Column replacement (optional)"
 msgstr ""
 
-#: functions/reference.xml:342
+#: functions/reference.xml:344
 #, kde-format
 msgid ""
 "MULTIPLE.OPERATIONS executes the formula expression pointed to by "
@@ -7885,29 +8066,29 @@ msgid ""
 "parameters."
 msgstr ""
 
-#: functions/reference.xml:343
+#: functions/reference.xml:345
 #, kde-format
 msgid ""
 "MULTIPLE.OPERATIONS(Formula cell; Row cell; Row replacement; Column cell; "
 "Column replacement)"
 msgstr ""
 
-#: functions/reference.xml:351
+#: functions/reference.xml:353
 #, kde-format
 msgid "Search value"
 msgstr ""
 
-#: functions/reference.xml:355
+#: functions/reference.xml:357
 #, kde-format
 msgid "Search region"
 msgstr ""
 
-#: functions/reference.xml:359
+#: functions/reference.xml:361
 #, kde-format
 msgid "Match type (optional)"
 msgstr ""
 
-#: functions/reference.xml:363
+#: functions/reference.xml:365
 #, kde-format
 msgid ""
 "Finds a search value in a search region, and returns its position (starting "
@@ -7920,69 +8101,69 @@ msgid ""
 "value is found, and the search region needs to be sorted in descending order."
 msgstr ""
 
-#: functions/reference.xml:364
+#: functions/reference.xml:366
 #, kde-format
 msgid "MATCH(Search value; Search region; Match type)"
 msgstr ""
 
-#: functions/reference.xml:372
+#: functions/reference.xml:374
 #, kde-format
 msgid "Reference or range"
 msgstr ""
 
-#: functions/reference.xml:376
+#: functions/reference.xml:378
 #, kde-format
 msgid "Number of rows to offset"
 msgstr ""
 
-#: functions/reference.xml:380
+#: functions/reference.xml:382
 #, kde-format
 msgid "Number of columns to offset"
 msgstr ""
 
-#: functions/reference.xml:384
+#: functions/reference.xml:386
 #, kde-format
 msgid "Height of the offset range (optional)"
 msgstr ""
 
-#: functions/reference.xml:388
+#: functions/reference.xml:390
 #, kde-format
 msgid "Width of the offset range (optional)"
 msgstr ""
 
-#: functions/reference.xml:392
+#: functions/reference.xml:394
 #, kde-format
 msgid "Modifies a reference's position and dimension."
 msgstr ""
 
-#: functions/reference.xml:393
+#: functions/reference.xml:395
 #, kde-format
 msgid ""
 "OFFSET(Reference reference; Integer rowOffset; Integer columnOffset; Integer "
 "newHeight; Integer newWidth)"
 msgstr ""
 
-#: functions/reference.xml:401
+#: functions/reference.xml:403
 #, kde-format
 msgid "Server application"
 msgstr ""
 
-#: functions/reference.xml:405
+#: functions/reference.xml:407
 #, kde-format
 msgid "Topic"
 msgstr "باش تېما"
 
-#: functions/reference.xml:409
+#: functions/reference.xml:411
 #, kde-format
 msgid "Item"
 msgstr "تۈرلەر"
 
-#: functions/reference.xml:413
+#: functions/reference.xml:415
 #, kde-format
 msgid "Mode"
 msgstr "ھالىتى"
 
-#: functions/reference.xml:417
+#: functions/reference.xml:419
 #, kde-format
 msgid ""
 "Requests data from another running application via Dynamic Data Exchange, a "
@@ -7991,22 +8172,22 @@ msgid ""
 "evaluates to an error."
 msgstr ""
 
-#: functions/reference.xml:418
+#: functions/reference.xml:420
 #, kde-format
 msgid "DDE(server; topic; item; mode)"
 msgstr ""
 
-#: functions/reference.xml:426
+#: functions/reference.xml:428
 #, kde-format
 msgid "URL"
 msgstr "تور ئادرېسى"
 
-#: functions/reference.xml:430
+#: functions/reference.xml:432
 #, kde-format
 msgid "Display text (defaults to the URL)"
 msgstr ""
 
-#: functions/reference.xml:434
+#: functions/reference.xml:436
 #, kde-format
 msgid ""
 "Returns the display text for a hyperlink, or the URL itself if no display "
@@ -8014,14 +8195,169 @@ msgid ""
 "formula evaluation."
 msgstr ""
 
-#: functions/reference.xml:435
+#: functions/reference.xml:437
 #, kde-format
 msgid "HYPERLINK(url; display text)"
 msgstr ""
 
-#: functions/reference.xml:436
+#: functions/reference.xml:438
 #, kde-format
 msgid "HYPERLINK(\"https://calligra.org\"; \"Calligra\") returns \"Calligra\""
+msgstr ""
+
+#: functions/reference.xml:444 functions/reference.xml:456
+#: functions/reference.xml:469 functions/reference.xml:481
+#: functions/reference.xml:493 functions/reference.xml:505
+#, fuzzy, kde-format
+#| msgid "x (array)"
+msgid "Input array"
+msgstr "x (تىزىق)"
+
+#: functions/reference.xml:445
+#, kde-format
+msgid "Inclusion mask"
+msgstr ""
+
+#: functions/reference.xml:446
+#, kde-format
+msgid "Result when no records match (optional)"
+msgstr ""
+
+#: functions/reference.xml:448
+#, kde-format
+msgid ""
+"Returns the rows or columns selected by a Boolean array. Use the optional "
+"third argument when no records match."
+msgstr ""
+
+#: functions/reference.xml:449
+#, kde-format
+msgid "FILTER(array; include; if empty)"
+msgstr ""
+
+#: functions/reference.xml:457
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Sort indices (optional)"
+msgstr "مۇتلەق سان(ئىختىيارى)"
+
+#: functions/reference.xml:458
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Sort orders (optional)"
+msgstr "مۇتلەق سان(ئىختىيارى)"
+
+#: functions/reference.xml:459
+#, fuzzy, kde-format
+#| msgid "A1 style (optional)"
+msgid "Sort by column (optional)"
+msgstr "A1 ئۇسلۇبى (ئىختىيارى)"
+
+#: functions/reference.xml:461
+#, kde-format
+msgid ""
+"Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
+"order is 1 for ascending and -1 for descending."
+msgstr ""
+
+#: functions/reference.xml:462
+#, kde-format
+msgid "SORT(array; sort index; sort order; by column)"
+msgstr ""
+
+#: functions/reference.xml:470
+#, fuzzy, kde-format
+#| msgid "Sort By"
+msgid "Sort key"
+msgstr "تەرتىپلە"
+
+#: functions/reference.xml:471
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Sort order (optional)"
+msgstr "مۇتلەق سان(ئىختىيارى)"
+
+#: functions/reference.xml:473
+#, kde-format
+msgid ""
+"Sorts an array by one or more matching key arrays. Each key can have an "
+"ascending or descending sort order."
+msgstr ""
+
+#: functions/reference.xml:474
+#, kde-format
+msgid "SORTBY(array; key; sort order; ...)"
+msgstr ""
+
+#: functions/reference.xml:482
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Compare columns (optional)"
+msgstr "مۇتلەق سان(ئىختىيارى)"
+
+#: functions/reference.xml:483
+#, kde-format
+msgid "Return values occurring once (optional)"
+msgstr ""
+
+#: functions/reference.xml:485
+#, kde-format
+msgid ""
+"Returns distinct rows or columns in their original order. Set the last "
+"argument to TRUE to return only records that occur once."
+msgstr ""
+
+#: functions/reference.xml:486
+#, kde-format
+msgid "UNIQUE(array; by column; exactly once)"
+msgstr ""
+
+#: functions/reference.xml:494 functions/reference.xml:506
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Values to ignore (optional)"
+msgstr "مۇتلەق سان(ئىختىيارى)"
+
+#: functions/reference.xml:495 functions/reference.xml:507
+#, fuzzy, kde-format
+#| msgid "A1 style (optional)"
+msgid "Scan by column (optional)"
+msgstr "A1 ئۇسلۇبى (ئىختىيارى)"
+
+#: functions/reference.xml:497
+#, kde-format
+msgid ""
+"Returns the values of an array in a single row. The ignore argument can be 1 "
+"for blank cells, 2 for errors, or 3 for both."
+msgstr ""
+
+#: functions/reference.xml:498
+#, kde-format
+msgid "TOROW(array; ignore; scan by column)"
+msgstr ""
+
+#: functions/reference.xml:509
+#, kde-format
+msgid ""
+"Returns the values of an array in a single column. The ignore argument can "
+"be 1 for blank cells, 2 for errors, or 3 for both."
+msgstr ""
+
+#: functions/reference.xml:510
+#, kde-format
+msgid "TOCOL(array; ignore; scan by column)"
+msgstr ""
+
+#: functions/reference.xml:522
+#, kde-format
+msgid ""
+"Returns the one-based position of a match in a single row or column. The "
+"optional modes control what counts as a match and how the array is searched."
+msgstr ""
+
+#: functions/reference.xml:523
+#, kde-format
+msgid "XMATCH(value; lookup array; match mode; search mode)"
 msgstr ""
 
 #: functions/statistical.xml:5
@@ -11454,6 +11790,50 @@ msgstr ""
 msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\""
 msgstr ""
 
+#: functions/text.xml:851
+#, fuzzy, kde-format
+#| msgid "Text to display:"
+msgid "Text to split"
+msgstr "كۆرسىتىدىغان تېكىست"
+
+#: functions/text.xml:852
+#, fuzzy, kde-format
+#| msgid "Column Header"
+msgid "Column delimiters"
+msgstr "رەت بەت قېشى"
+
+#: functions/text.xml:853
+#, fuzzy, kde-format
+#| msgid "A1 style (optional)"
+msgid "Row delimiters (optional)"
+msgstr "A1 ئۇسلۇبى (ئىختىيارى)"
+
+#: functions/text.xml:854
+#, fuzzy, kde-format
+#| msgid "A1 style (optional)"
+msgid "Ignore empty fields (optional)"
+msgstr "A1 ئۇسلۇبى (ئىختىيارى)"
+
+#: functions/text.xml:856
+#, fuzzy, kde-format
+#| msgid "A1 style (optional)"
+msgid "Padding value (optional)"
+msgstr "A1 ئۇسلۇبى (ئىختىيارى)"
+
+#: functions/text.xml:858
+#, kde-format
+msgid ""
+"Splits text into an array using column delimiters, row delimiters, or both. "
+"Ragged rows are padded with #N/A by default."
+msgstr ""
+
+#: functions/text.xml:859
+#, kde-format
+msgid ""
+"TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
+"pad with)"
+msgstr ""
+
 #: functions/trig.xml:4
 #, kde-format
 msgid "Trigonometric"
@@ -12112,7 +12492,7 @@ msgid "Clear"
 msgstr "تازىلا"
 
 #. i18n: ectx: Menu (Delete)
-#: part/calligrasheets.rc:44 part/View.cpp:432
+#: part/calligrasheets.rc:44 part/View.cpp:433
 #, kde-format
 msgid "Delete"
 msgstr "ئۆچۈر"
@@ -12197,45 +12577,45 @@ msgid "Filter"
 msgstr "سۈزگۈچ"
 
 #. i18n: ectx: Menu (tools)
-#: part/calligrasheets.rc:167
+#: part/calligrasheets.rc:168
 #, kde-format
 msgid "&Tools"
 msgstr "قورال(&T)"
 
 #. i18n: ectx: Menu (settings)
-#: part/calligrasheets.rc:180
+#: part/calligrasheets.rc:181
 #, kde-format
 msgid "&Settings"
 msgstr "تەڭشەك(&S)"
 
 #. i18n: ectx: ToolBar (editToolBar)
-#: part/calligrasheets.rc:211
+#: part/calligrasheets.rc:212
 #, kde-format
 msgid "Edit"
 msgstr "تەھرىر"
 
 #. i18n: ectx: ToolBar (navigationToolBar)
-#: part/calligrasheets.rc:217
+#: part/calligrasheets.rc:218
 #, kde-format
 msgid "Navigation"
 msgstr "يولباشچى"
 
 #. i18n: ectx: Menu
-#: part/calligrasheets.rc:223
+#: part/calligrasheets.rc:224
 #, kde-format
 msgid "Activate"
 msgstr "ئاكتىپلا"
 
 #. i18n: tag optionWidget attribute name
 #. i18n: ectx: ToolBar (fontPropertyToolBar)
-#: part/calligrasheets.rc:229 ui/actions/Font.cpp:40
+#: part/calligrasheets.rc:230 ui/actions/Font.cpp:40
 #: ui/CellToolOptionWidgets.xml:3 ui/dialogs/LayoutDialog.cpp:139
 #, kde-format
 msgid "Font"
 msgstr "خەت نۇسخا"
 
 #. i18n: ectx: ToolBar (colorAndBorderToolBar)
-#: part/calligrasheets.rc:246
+#: part/calligrasheets.rc:247
 #, kde-format
 msgid "Color/Border"
 msgstr ""
@@ -12482,7 +12862,7 @@ msgstr ""
 msgid "No Limit"
 msgstr "چەكلىمە يوق"
 
-#: part/dialogs/PageLayoutDialog.cpp:130 part/View.cpp:232 part/View.cpp:243
+#: part/dialogs/PageLayoutDialog.cpp:130 part/View.cpp:233 part/View.cpp:244
 #, kde-format
 msgid "Sheet"
 msgstr "ۋاراق"
@@ -12678,7 +13058,7 @@ msgid "Down, First Column"
 msgstr ""
 
 #: part/dialogs/PreferenceDialog.cpp:299 part/dialogs/PreferenceDialog.cpp:307
-#: part/dialogs/PreferenceDialog.cpp:432 part/View.cpp:389
+#: part/dialogs/PreferenceDialog.cpp:432 part/View.cpp:390
 #: ui/actions/Border.cpp:189 ui/actions/dialogs/DatabaseDialog.cpp:741
 #: ui/actions/dialogs/DatabaseDialog.cpp:742
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:112
@@ -12686,42 +13066,42 @@ msgstr ""
 msgid "None"
 msgstr "يوق"
 
-#: part/dialogs/PreferenceDialog.cpp:301 part/View.cpp:395
+#: part/dialogs/PreferenceDialog.cpp:301 part/View.cpp:396
 #: ui/actions/dialogs/ConsolidateDialog.cpp:65
 #: ui/actions/dialogs/SubtotalDialog.cpp:91
 #, kde-format
 msgid "Sum"
 msgstr "يىغىندا"
 
-#: part/dialogs/PreferenceDialog.cpp:302 part/View.cpp:401
+#: part/dialogs/PreferenceDialog.cpp:302 part/View.cpp:402
 #: ui/actions/dialogs/ConsolidateDialog.cpp:69
 #: ui/actions/dialogs/SubtotalDialog.cpp:87
 #, kde-format
 msgid "Min"
 msgstr "ئەڭ كىچىك قىممەت"
 
-#: part/dialogs/PreferenceDialog.cpp:303 part/View.cpp:407
+#: part/dialogs/PreferenceDialog.cpp:303 part/View.cpp:408
 #: ui/actions/dialogs/ConsolidateDialog.cpp:68
 #: ui/actions/dialogs/SubtotalDialog.cpp:86
 #, kde-format
 msgid "Max"
 msgstr "ئەڭ چوڭ قىممەت"
 
-#: part/dialogs/PreferenceDialog.cpp:304 part/View.cpp:413
+#: part/dialogs/PreferenceDialog.cpp:304 part/View.cpp:414
 #: ui/actions/dialogs/ConsolidateDialog.cpp:66
 #: ui/actions/dialogs/SubtotalDialog.cpp:83
 #, kde-format
 msgid "Average"
 msgstr "ئوتتۇرىچە"
 
-#: part/dialogs/PreferenceDialog.cpp:305 part/View.cpp:419
+#: part/dialogs/PreferenceDialog.cpp:305 part/View.cpp:420
 #: ui/actions/dialogs/ConsolidateDialog.cpp:67
 #: ui/actions/dialogs/SubtotalDialog.cpp:84
 #, kde-format
 msgid "Count"
 msgstr "سانى"
 
-#: part/dialogs/PreferenceDialog.cpp:306 part/View.cpp:425
+#: part/dialogs/PreferenceDialog.cpp:306 part/View.cpp:426
 #: ui/actions/dialogs/SubtotalDialog.cpp:85
 #, kde-format
 msgid "CountA"
@@ -12737,7 +13117,7 @@ msgstr "ئاچ/ساقلا"
 msgid "Function Modules"
 msgstr ""
 
-#: part/dialogs/PreferenceDialog.cpp:335 part/View.cpp:730
+#: part/dialogs/PreferenceDialog.cpp:335 part/View.cpp:731
 #, kde-format
 msgid "Tools"
 msgstr "قورال"
@@ -13126,6 +13506,173 @@ msgstr "رەت يوشۇر"
 msgid "Area is too large."
 msgstr "دائىرە بەك چوڭ."
 
+#: part/PivotTableTool.cpp:44
+#, kde-format
+msgctxt "Pivot table tool prompt"
+msgid "Select a cell in a pivot table."
+msgstr ""
+
+#: part/PivotTableTool.cpp:48
+#, kde-format
+msgctxt "Pivot table sidebar message"
+msgid "Editing and refreshing imported pivot tables is currently unavailable."
+msgstr ""
+
+#: part/PivotTableTool.cpp:72
+#, fuzzy, kde-format
+#| msgid "Select Source"
+msgctxt "Pivot table sidebar heading"
+msgid "Source"
+msgstr "مەنبە تاللا"
+
+#: part/PivotTableTool.cpp:79
+#, fuzzy, kde-format
+#| msgid "Rows"
+msgctxt "Pivot table sidebar heading"
+msgid "Rows"
+msgstr "قۇرلار"
+
+#: part/PivotTableTool.cpp:84
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "Pivot table sidebar heading"
+msgid "Columns"
+msgstr "رەت"
+
+#: part/PivotTableTool.cpp:90
+#, fuzzy, kde-format
+#| msgid "Values"
+msgctxt "Pivot table sidebar heading"
+msgid "Values"
+msgstr "قىممەتلەر"
+
+#: part/PivotTableTool.cpp:92
+#, fuzzy, kde-format
+#| msgid "Values"
+msgctxt "Pivot table value field list"
+msgid "Value fields"
+msgstr "قىممەتلەر"
+
+#: part/PivotTableTool.cpp:97
+#, fuzzy, kde-format
+#| msgid "Add"
+msgctxt "Pivot table layout button"
+msgid "Add"
+msgstr "قوش"
+
+#: part/PivotTableTool.cpp:98
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgctxt "Pivot table layout button"
+msgid "Remove"
+msgstr "چىقىرىۋەت"
+
+#: part/PivotTableTool.cpp:105
+#, fuzzy, kde-format
+#| msgid "Grand Total"
+msgctxt "Pivot table sidebar heading"
+msgid "Grand Totals"
+msgstr "ئومۇمىي نەتىجە"
+
+#: part/PivotTableTool.cpp:107
+#, fuzzy, kde-format
+#| msgid "Rows"
+msgctxt "Pivot table layout option"
+msgid "Rows"
+msgstr "قۇرلار"
+
+#: part/PivotTableTool.cpp:108
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "Pivot table layout option"
+msgid "Columns"
+msgstr "رەت"
+
+#: part/PivotTableTool.cpp:114
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Pivot table sidebar button"
+msgid "Refresh Pivot Table"
+msgstr "تۈرگە ئايرىپ خۇلاسىلە"
+
+#: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
+#, kde-format
+msgctxt "Column and header for a pivot field"
+msgid "%1 — %2"
+msgstr ""
+
+#: part/PivotTableTool.cpp:220
+#, kde-format
+msgctxt "Pivot table grouping dropdown"
+msgid "Row field"
+msgstr ""
+
+#: part/PivotTableTool.cpp:221
+#, fuzzy, kde-format
+#| msgid "Column Header"
+msgctxt "Pivot table grouping dropdown"
+msgid "Column field"
+msgstr "رەت بەت قېشى"
+
+#: part/PivotTableTool.cpp:226
+#, kde-format
+msgctxt "Pivot measure with its aggregation"
+msgid "%1 (%2)"
+msgstr ""
+
+#: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
+#, fuzzy, kde-format
+#| msgid "None"
+msgctxt "No pivot grouping field"
+msgid "None"
+msgstr "يوق"
+
+#: part/PivotTableTool.cpp:292
+#, fuzzy, kde-format
+#| msgid "Base Field"
+msgctxt "Pivot measure dialog"
+msgid "Add Value Field"
+msgstr "Yield"
+
+#: part/PivotTableTool.cpp:292
+#, fuzzy, kde-format
+#| msgid "Base Field"
+msgctxt "Pivot measure dialog"
+msgid "Edit Value Field"
+msgstr "Yield"
+
+#: part/PivotTableTool.cpp:300
+#, fuzzy, kde-format
+#| msgid "Field"
+msgctxt "Pivot measure dialog label"
+msgid "Field:"
+msgstr "Yield"
+
+#: part/PivotTableTool.cpp:306
+#, kde-format
+msgctxt "Pivot measure dialog label"
+msgid "Summarize by:"
+msgstr ""
+
+#: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
+#, kde-format
+msgctxt "Pivot table error"
+msgid "The pivot table could not be calculated. Check its source range."
+msgstr ""
+
+#: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
+#, kde-format
+msgctxt "Pivot table error"
+msgid "The pivot table overlaps other cells, merged cells, or protected data."
+msgstr ""
+
+#: part/PivotTableTool.cpp:411
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Spreadsheet tool"
+msgid "Pivot Table"
+msgstr "تۈرگە ئايرىپ خۇلاسىلە"
+
 #: part/PrintJob.cpp:88
 #, kde-format
 msgid "Sheet %1 could not be found for printing"
@@ -13136,456 +13683,456 @@ msgstr ""
 msgid "Nothing to print for sheet(s) %1."
 msgstr ""
 
-#: part/View.cpp:227
+#: part/View.cpp:228
 #, kde-format
 msgid "Sheet Properties..."
 msgstr ""
 
-#: part/View.cpp:230
+#: part/View.cpp:231
 #, kde-format
 msgid "Modify current sheet's properties"
 msgstr ""
 
-#: part/View.cpp:233 part/View.cpp:2020
+#: part/View.cpp:234 part/View.cpp:2031
 #, kde-format
 msgid "Insert Sheet"
 msgstr "ۋاراق قىستۇر"
 
-#: part/View.cpp:234
+#: part/View.cpp:235
 #, kde-format
 msgid "Insert a new sheet"
 msgstr ""
 
-#: part/View.cpp:238
+#: part/View.cpp:239
 #, kde-format
 msgid "Duplicate Sheet"
 msgstr ""
 
-#: part/View.cpp:239
+#: part/View.cpp:240
 #, kde-format
 msgid "Duplicate the selected sheet"
 msgstr ""
 
-#: part/View.cpp:244 part/View.cpp:1828 part/View.cpp:1833 part/View.cpp:2025
+#: part/View.cpp:245 part/View.cpp:1839 part/View.cpp:1844 part/View.cpp:2036
 #, kde-format
 msgid "Remove Sheet"
 msgstr "ۋاراقنى چىقىرىۋېتىش"
 
-#: part/View.cpp:245 part/View.cpp:2021 part/View.cpp:2026
+#: part/View.cpp:246 part/View.cpp:2032 part/View.cpp:2037
 #, kde-format
 msgid "Remove the active sheet"
 msgstr ""
 
-#: part/View.cpp:249
+#: part/View.cpp:250
 #, kde-format
 msgid "Rename Sheet..."
 msgstr "ۋاراق ئاتى ئۆزگەرت …"
 
-#: part/View.cpp:252
+#: part/View.cpp:253
 #, kde-format
 msgid "Rename the active sheet"
 msgstr ""
 
-#: part/View.cpp:254
+#: part/View.cpp:255
 #, kde-format
 msgid "Show Sheet..."
 msgstr ""
 
-#: part/View.cpp:257
+#: part/View.cpp:258
 #, kde-format
 msgid "Show a hidden sheet"
 msgstr ""
 
-#: part/View.cpp:259
+#: part/View.cpp:260
 #, kde-format
 msgid "Hide Sheet"
 msgstr ""
 
-#: part/View.cpp:262
+#: part/View.cpp:263
 #, kde-format
 msgid "Hide the active sheet"
 msgstr ""
 
-#: part/View.cpp:264
+#: part/View.cpp:265
 #, kde-format
 msgid "Page Layout..."
 msgstr "بەت ئۇسلۇبى …"
 
-#: part/View.cpp:267
+#: part/View.cpp:268
 #, kde-format
 msgid "Specify the layout of the spreadsheet for a printout"
 msgstr ""
 
-#: part/View.cpp:269
+#: part/View.cpp:270
 #, kde-format
 msgid "Reset Print Range"
 msgstr "بېسىش دائىرىسىنى ئەسلىگە قايتۇرۇش"
 
-#: part/View.cpp:272
+#: part/View.cpp:273
 #, kde-format
 msgid "Reset the print range in the current sheet"
 msgstr ""
 
-#: part/View.cpp:274
+#: part/View.cpp:275
 #, kde-format
 msgid "Page Outline"
 msgstr ""
 
-#: part/View.cpp:275
+#: part/View.cpp:276
 #, kde-format
 msgid "Show on the spreadsheet where the page boundary will be"
 msgstr ""
 
-#: part/View.cpp:279
+#: part/View.cpp:280
 #, kde-format
 msgid "Recalculate Sheet"
 msgstr ""
 
-#: part/View.cpp:281 part/View.cpp:289
+#: part/View.cpp:282 part/View.cpp:290
 #, kde-format
 msgid "Recalculate"
 msgstr "قايتا ھېسابلا"
 
-#: part/View.cpp:285
+#: part/View.cpp:286
 #, kde-format
 msgid "Recalculate the value of every cell in the current worksheet"
 msgstr ""
 
-#: part/View.cpp:287
+#: part/View.cpp:288
 #, kde-format
 msgid "Recalculate Document"
 msgstr ""
 
-#: part/View.cpp:293
+#: part/View.cpp:294
 #, kde-format
 msgid "Recalculate the value of every cell in all worksheets"
 msgstr ""
 
-#: part/View.cpp:295
+#: part/View.cpp:296
 #, kde-format
 msgid "Protect &Sheet..."
 msgstr ""
 
-#: part/View.cpp:297
+#: part/View.cpp:298
 #, kde-format
 msgid "Protect the sheet from being modified"
 msgstr ""
 
-#: part/View.cpp:300
+#: part/View.cpp:301
 #, kde-format
 msgid "Protect &Document..."
 msgstr ""
 
-#: part/View.cpp:302
+#: part/View.cpp:303
 #, kde-format
 msgid "Protect the document from being modified"
 msgstr ""
 
-#: part/View.cpp:307
+#: part/View.cpp:308
 #, kde-format
 msgid "&Create Template From Document..."
 msgstr "پۈتۈكتىن قېلىپ قۇر(&C)…"
 
-#: part/View.cpp:311
+#: part/View.cpp:312
 #, kde-format
 msgid "Anchor"
 msgstr "قۇلۇپلا"
 
-#: part/View.cpp:312 part/View.cpp:1052 part/View.cpp:1517
+#: part/View.cpp:313 part/View.cpp:1063 part/View.cpp:1528
 #: ui/actions/dialogs/LinkDialog.cpp:138
 #, kde-format
 msgid "Cell"
 msgstr "كاتەكچە"
 
-#: part/View.cpp:313 part/View.cpp:1052
+#: part/View.cpp:314 part/View.cpp:1063
 #, kde-format
 msgid "Page"
 msgstr "بەت"
 
-#: part/View.cpp:315
+#: part/View.cpp:316
 #, kde-format
 msgid "Switch shape anchoring"
 msgstr ""
 
-#: part/View.cpp:321
+#: part/View.cpp:322
 #, kde-format
 msgid "Next Sheet"
 msgstr ""
 
-#: part/View.cpp:322 ui/actions/dialogs/DatabaseDialog.cpp:60
+#: part/View.cpp:323 ui/actions/dialogs/DatabaseDialog.cpp:60
 #, kde-format
 msgid "Next"
 msgstr "كېيىنكى"
 
-#: part/View.cpp:323
+#: part/View.cpp:324
 #, kde-format
 msgid "Move to the next sheet"
 msgstr ""
 
-#: part/View.cpp:328
+#: part/View.cpp:329
 #, kde-format
 msgid "Previous Sheet"
 msgstr ""
 
-#: part/View.cpp:329 ui/actions/dialogs/DatabaseDialog.cpp:61
+#: part/View.cpp:330 ui/actions/dialogs/DatabaseDialog.cpp:61
 #, kde-format
 msgid "Previous"
 msgstr "ئالدىنقى"
 
-#: part/View.cpp:330
+#: part/View.cpp:331
 #, kde-format
 msgid "Move to the previous sheet"
 msgstr ""
 
-#: part/View.cpp:335
+#: part/View.cpp:336
 #, kde-format
 msgid "First Sheet"
 msgstr ""
 
-#: part/View.cpp:336
+#: part/View.cpp:337
 #, kde-format
 msgid "First"
 msgstr "بىرىنچى"
 
-#: part/View.cpp:337
+#: part/View.cpp:338
 #, kde-format
 msgid "Move to the first sheet"
 msgstr ""
 
-#: part/View.cpp:341
+#: part/View.cpp:342
 #, kde-format
 msgid "Last Sheet"
 msgstr ""
 
-#: part/View.cpp:342
+#: part/View.cpp:343
 #, kde-format
 msgctxt "Move to the last sheet"
 msgid "Last"
 msgstr "ئاخىرقى"
 
-#: part/View.cpp:343
+#: part/View.cpp:344
 #, kde-format
 msgid "Move to the last sheet"
 msgstr ""
 
-#: part/View.cpp:349
+#: part/View.cpp:350
 #, kde-format
 msgid "Column Header"
 msgstr "رەت بەت قېشى"
 
-#: part/View.cpp:350
+#: part/View.cpp:351
 #, kde-format
 msgid "Show the column header"
 msgstr ""
 
-#: part/View.cpp:354
+#: part/View.cpp:355
 #, kde-format
 msgid "Row Header"
 msgstr ""
 
-#: part/View.cpp:355
+#: part/View.cpp:356
 #, kde-format
 msgid "Show the row header"
 msgstr ""
 
-#: part/View.cpp:359
+#: part/View.cpp:360
 #, kde-format
 msgid "Horizontal Scrollbar"
 msgstr "توغرا سۈرگۈچ"
 
-#: part/View.cpp:360
+#: part/View.cpp:361
 #, kde-format
 msgid "Show the horizontal scrollbar"
 msgstr ""
 
-#: part/View.cpp:364
+#: part/View.cpp:365
 #, kde-format
 msgid "Vertical Scrollbar"
 msgstr "بوي سۈرگۈچ"
 
-#: part/View.cpp:365
+#: part/View.cpp:366
 #, kde-format
 msgid "Show the vertical scrollbar"
 msgstr ""
 
-#: part/View.cpp:369
+#: part/View.cpp:370
 #, kde-format
 msgid "Status Bar"
 msgstr "ھالەت بالدىقى"
 
-#: part/View.cpp:370
+#: part/View.cpp:371
 #, kde-format
 msgid "Show the status bar"
 msgstr "ھالەت بالداقنى كۆرسىتىدۇ"
 
-#: part/View.cpp:374
+#: part/View.cpp:375
 #, kde-format
 msgid "Tab Bar"
 msgstr "بەتكۈچ بالداق"
 
-#: part/View.cpp:375
+#: part/View.cpp:376
 #, kde-format
 msgid "Show the tab bar"
 msgstr ""
 
-#: part/View.cpp:380
+#: part/View.cpp:381
 #, kde-format
 msgid "Set various Calligra Sheets options"
 msgstr ""
 
-#: part/View.cpp:392
+#: part/View.cpp:393
 #, kde-format
 msgid "No calculation"
 msgstr ""
 
-#: part/View.cpp:398
+#: part/View.cpp:399
 #, kde-format
 msgid "Calculate using sum"
 msgstr ""
 
-#: part/View.cpp:404
+#: part/View.cpp:405
 #, kde-format
 msgid "Calculate using minimum"
 msgstr ""
 
-#: part/View.cpp:410
+#: part/View.cpp:411
 #, kde-format
 msgid "Calculate using maximum"
 msgstr ""
 
-#: part/View.cpp:416
+#: part/View.cpp:417
 #, kde-format
 msgid "Calculate using average"
 msgstr ""
 
-#: part/View.cpp:422
+#: part/View.cpp:423
 #, kde-format
 msgid "Calculate using the count"
 msgstr ""
 
-#: part/View.cpp:428
+#: part/View.cpp:429
 #, kde-format
 msgid "Calculate using the countA"
 msgstr ""
 
-#: part/View.cpp:1404 part/View.cpp:1423 part/View.cpp:1850
+#: part/View.cpp:1415 part/View.cpp:1434 part/View.cpp:1861
 #, kde-format
 msgid "You cannot change a protected sheet."
 msgstr ""
 
-#: part/View.cpp:1443
+#: part/View.cpp:1454
 #, kde-format
 msgid "You cannot hide the last visible sheet."
 msgstr ""
 
-#: part/View.cpp:1525
+#: part/View.cpp:1536
 #, kde-format
 msgid "Enter a password."
 msgstr ""
 
-#: part/View.cpp:1537
+#: part/View.cpp:1548
 #, kde-format
 msgid "Enter the password."
 msgstr ""
 
-#: part/View.cpp:1545
+#: part/View.cpp:1556
 #, kde-format
 msgid "Password is incorrect."
 msgstr ""
 
-#: part/View.cpp:1561
+#: part/View.cpp:1572
 #, kde-format
 msgid "Protect Document"
 msgstr "پۈتۈك قوغدا"
 
-#: part/View.cpp:1563
+#: part/View.cpp:1574
 #, kde-format
 msgid "Unprotect Document"
 msgstr ""
 
-#: part/View.cpp:1582
+#: part/View.cpp:1593
 #, kde-format
 msgid "Protect Sheet"
 msgstr "ۋاراق قوغدا"
 
-#: part/View.cpp:1584
+#: part/View.cpp:1595
 #, kde-format
 msgid "Unprotect Sheet"
 msgstr ""
 
-#: part/View.cpp:1819
+#: part/View.cpp:1830
 msgctxt "(qtundo-format)"
 msgid "Reset Print Range"
 msgstr "بېسىش دائىرىسىنى ئەسلىگە قايتۇرۇش"
 
-#: part/View.cpp:1828
+#: part/View.cpp:1839
 #, kde-format
 msgid "You cannot delete the only sheet."
 msgstr ""
 
-#: part/View.cpp:1832
+#: part/View.cpp:1843
 #, kde-format
 msgid ""
 "You are about to remove the active sheet.\n"
 "Do you want to continue?"
 msgstr ""
 
-#: part/View.cpp:1856 ui/actions/Styles.cpp:53
+#: part/View.cpp:1867 ui/actions/Styles.cpp:53
 #, kde-format
 msgid "Enter name:"
 msgstr "ئات كىرگۈزۈلىدۇ:"
 
-#: part/View.cpp:1856
+#: part/View.cpp:1867
 #, kde-format
 msgid "Rename Sheet"
 msgstr "ۋاراق ئىسمى ئۆزگەرت"
 
-#: part/View.cpp:1862 part/View.cpp:1868
+#: part/View.cpp:1873 part/View.cpp:1879
 #, kde-format
 msgid "Change Sheet Name"
 msgstr ""
 
-#: part/View.cpp:1862
+#: part/View.cpp:1873
 #, kde-format
 msgid "Sheet name cannot be empty."
 msgstr ""
 
-#: part/View.cpp:1868
+#: part/View.cpp:1879
 #, kde-format
 msgid "This name is already used."
 msgstr "بۇ ئات ئىشلىتىلگەن."
 
-#: part/View.cpp:1936
+#: part/View.cpp:1947
 #, kde-format
 msgid "Sum: "
 msgstr ""
 
-#: part/View.cpp:1940
+#: part/View.cpp:1951
 #, kde-format
 msgid "Average: "
 msgstr "ئوتتۇرىچە: "
 
-#: part/View.cpp:1944
+#: part/View.cpp:1955
 #, kde-format
 msgid "Min: "
 msgstr "ئەڭ كىچىك: "
 
-#: part/View.cpp:1948
+#: part/View.cpp:1959
 #, kde-format
 msgid "Max: "
 msgstr "ئەڭ چوڭ: "
 
-#: part/View.cpp:1952
+#: part/View.cpp:1963
 #, kde-format
 msgid "Count: "
 msgstr "سانى: "
 
-#: part/View.cpp:1956
+#: part/View.cpp:1967
 #, kde-format
 msgid "CountA: "
 msgstr ""
 
-#: part/View.cpp:1963
+#: part/View.cpp:1974
 #, kde-format
 msgid "%1x%2"
 msgstr ""
@@ -16159,20 +16706,143 @@ msgstr "كاتەكچە قىستۇر"
 msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr ""
 
-#: ui/actions/Pivot.cpp:18
-#, kde-format
-msgid "&Pivot Tables..."
+#: ui/actions/Pivot.cpp:53
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Pivot table dialog title"
+msgid "Create Pivot Table"
 msgstr "تۈرگە ئايرىپ خۇلاسىلە"
 
-#: ui/actions/Pivot.cpp:18
+#: ui/actions/Pivot.cpp:53
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Pivot table dialog title"
+msgid "Edit Pivot Table"
+msgstr "تۈرگە ئايرىپ خۇلاسىلە"
+
+#: ui/actions/Pivot.cpp:58
+#, fuzzy, kde-format
+#| msgid "Sheet:"
+msgctxt "Pivot source range example"
+msgid "Sheet1!A1:D20"
+msgstr "ۋاراق:"
+
+#: ui/actions/Pivot.cpp:59
+#, fuzzy, kde-format
+#| msgid "outside range"
+msgctxt "Pivot configuration label"
+msgid "Source range:"
+msgstr "كاتەكچە رايونى"
+
+#: ui/actions/Pivot.cpp:63
 #, kde-format
-msgid "Create Pivot Tables"
+msgctxt "Pivot destination placeholder"
+msgid "Leave blank to create a new sheet"
 msgstr ""
 
-#: ui/actions/Pivot.cpp:29
+#: ui/actions/Pivot.cpp:64
+#, fuzzy, kde-format
+#| msgid "Set cell:"
+msgctxt "Pivot configuration label"
+msgid "Destination cell:"
+msgstr "كاتەكچە بىرلەشتۈر"
+
+#: ui/actions/Pivot.cpp:70
 #, kde-format
-msgid "You must select multiple cells."
-msgstr "بىر قانچە كاتەكچىنى تاللىشىڭىز كېرەك."
+msgctxt "Pivot configuration label"
+msgid "Row field:"
+msgstr ""
+
+#: ui/actions/Pivot.cpp:71
+#, fuzzy, kde-format
+#| msgid "Column Header"
+msgctxt "Pivot configuration label"
+msgid "Column field:"
+msgstr "رەت بەت قېشى"
+
+#: ui/actions/Pivot.cpp:72
+#, fuzzy, kde-format
+#| msgid "Value Type"
+msgctxt "Pivot configuration label"
+msgid "Value field:"
+msgstr "قىممەت"
+
+#: ui/actions/Pivot.cpp:73
+#, kde-format
+msgctxt "Pivot configuration label"
+msgid "Summarize by:"
+msgstr ""
+
+#: ui/actions/Pivot.cpp:126
+#, kde-format
+msgctxt "Pivot table error"
+msgid "Select a source range with a header row and at least one data row."
+msgstr ""
+
+#: ui/actions/Pivot.cpp:134
+#, kde-format
+msgctxt "Pivot table error"
+msgid "Choose a single cell outside an existing pivot table."
+msgstr ""
+
+#: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
+#, kde-format
+msgctxt "Data menu action"
+msgid "Create Pivot Table…"
+msgstr ""
+
+#: ui/actions/Pivot.cpp:149
+#, kde-format
+msgctxt "Data action tooltip"
+msgid "Create or edit a pivot table"
+msgstr ""
+
+#: ui/actions/Pivot.cpp:157
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Data menu action"
+msgid "Edit Pivot Table…"
+msgstr "تۈرگە ئايرىپ خۇلاسىلە"
+
+#: ui/actions/Pivot.cpp:172
+#, kde-format
+msgctxt "Pivot table error"
+msgid "A pivot sheet cannot be added to a protected workbook."
+msgstr ""
+
+#: ui/actions/Pivot.cpp:197
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Default pivot result sheet name"
+msgid "Pivot Table"
+msgstr "تۈرگە ئايرىپ خۇلاسىلە"
+
+#: ui/actions/Pivot.cpp:199
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Numbered pivot result sheet name"
+msgid "Pivot Table %1"
+msgstr "تۈرگە ئايرىپ خۇلاسىلە"
+
+#: ui/actions/Pivot.cpp:208
+#, fuzzy
+#| msgid "&Pivot Tables..."
+msgctxt "(qtundo-format) Undo action"
+msgid "Create Pivot Table"
+msgstr "تۈرگە ئايرىپ خۇلاسىلە"
+
+#: ui/actions/Pivot.cpp:216
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Data menu action"
+msgid "Refresh Pivot Table"
+msgstr "تۈرگە ئايرىپ خۇلاسىلە"
+
+#: ui/actions/Pivot.cpp:218
+#, kde-format
+msgctxt "Data action tooltip"
+msgid "Recalculate the pivot table from its source range"
+msgstr ""
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -16902,6 +17572,13 @@ msgstr "ۋاراقنى چىقىرىۋېتىش"
 msgctxt "(qtundo-format)"
 msgid "Remove Named Area"
 msgstr "ۋاراقنى چىقىرىۋېتىش"
+
+#: ui/commands/PivotTableCommand.cpp:23
+#, fuzzy
+#| msgid "&Pivot Tables..."
+msgctxt "(qtundo-format) Undo action"
+msgid "Update Pivot Table"
+msgstr "تۈرگە ئايرىپ خۇلاسىلە"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"
@@ -17756,6 +18433,9 @@ msgstr ""
 msgid "Link %1 activated"
 msgstr ""
 
+#~ msgid "You must select multiple cells."
+#~ msgstr "بىر قانچە كاتەكچىنى تاللىشىڭىز كېرەك."
+
 #~ msgid "Colors"
 #~ msgstr "رەڭلەر"
 
@@ -17798,10 +18478,6 @@ msgstr ""
 #~| msgid "Zero values"
 #~ msgid "New value:"
 #~ msgstr "نۆل قىممەت"
-
-#~| msgid "Merge cells"
-#~ msgid "Set cell:"
-#~ msgstr "كاتەكچە بىرلەشتۈر"
 
 #~| msgid "value"
 #~ msgid "To value:"
@@ -17867,10 +18543,6 @@ msgstr ""
 #~ msgid "And"
 #~ msgstr "قوش"
 
-#~| msgid "Yield"
-#~ msgid "Field"
-#~ msgstr "Yield"
-
 #~| msgid "File Options"
 #~ msgid "Select Option"
 #~ msgstr "ھۆججەت تاللانمىلىرى"
@@ -17896,24 +18568,9 @@ msgstr ""
 #~ msgid "count"
 #~ msgstr "سانى"
 
-#~| msgid "Show Rows"
-#~ msgid "Total Rows"
-#~ msgstr "قۇر كۆرسەت"
-
 #~| msgid "Show Columns"
 #~ msgid "Total Columns"
 #~ msgstr "ئىستون كۆرسەت"
-
-#~ msgid "Rows"
-#~ msgstr "قۇرلار"
-
-#~| msgid "Value"
-#~ msgid "Value Type"
-#~ msgstr "قىممەت"
-
-#~| msgid "Yield"
-#~ msgid "Base Field"
-#~ msgstr "Yield"
 
 #~| msgid "Item"
 #~ msgid "Base Item"
@@ -17924,18 +18581,11 @@ msgstr ""
 #~ msgid "Manual Selection"
 #~ msgstr "تاللانغان رايوننى تولدۇر"
 
-#~| msgid "Sort"
-#~ msgid "Sort By"
-#~ msgstr "تەرتىپلە"
-
 #~ msgid "Cells..."
 #~ msgstr "كاتەكچە …"
 
 #~ msgid "Delete Cells..."
 #~ msgstr "كاتەكچە ئۆچۈر …"
-
-#~ msgid "Grand Total"
-#~ msgstr "ئومۇمىي نەتىجە"
 
 #~| msgid "Insert function"
 #~ msgid "Use function:"

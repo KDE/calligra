@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karbon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2009-03-02 21:39+0530\n"
 "Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>\n"
 "Language-Team: Hindi <kde-i18n-doc@lists.kde.org>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "X-Generator: Lokalize 0.3\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 
-#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:762
+#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:763
 #, fuzzy
 #| msgid "Boolean Operation"
 msgctxt "(qtundo-format)"
@@ -419,35 +419,35 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "raviratlami@aol.in,"
 
-#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:434
+#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
 #, fuzzy
 #| msgid "Intersect Paths"
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
 msgstr "रस्ता इंटरसेक्ट करव"
 
-#: ui/KarbonView.cpp:369
+#: ui/KarbonView.cpp:370
 #, fuzzy, kde-format
 msgid "Choose Graphic to Add"
 msgstr "जोड़े बर अनुपात चुनव"
 
-#: ui/KarbonView.cpp:405
+#: ui/KarbonView.cpp:406
 #, kde-format
 msgid "Could not load image."
 msgstr ""
 
-#: ui/KarbonView.cpp:405 ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:406 ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, fuzzy, kde-format
 #| msgid "Intersect Paths"
 msgid "Import graphic"
 msgstr "रस्ता इंटरसेक्ट करव"
 
-#: ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Could not create image shape."
 msgstr ""
 
-#: ui/KarbonView.cpp:636
+#: ui/KarbonView.cpp:637
 #, fuzzy
 #| msgctxt "Horizontal grid spacing"
 #| msgid "&Horizontal:"
@@ -455,7 +455,7 @@ msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally"
 msgstr "आड़ा: (&H)"
 
-#: ui/KarbonView.cpp:638
+#: ui/KarbonView.cpp:639
 #, fuzzy
 #| msgctxt "Horizontal grid spacing"
 #| msgid "&Horizontal:"
@@ -463,7 +463,7 @@ msgctxt "(qtundo-format)"
 msgid "Mirror Vertically"
 msgstr "आड़ा: (&H)"
 
-#: ui/KarbonView.cpp:640
+#: ui/KarbonView.cpp:641
 #, fuzzy
 #| msgctxt "Horizontal grid spacing"
 #| msgid "&Horizontal:"
@@ -471,173 +471,173 @@ msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally and Vertically"
 msgstr "आड़ा: (&H)"
 
-#: ui/KarbonView.cpp:695
+#: ui/KarbonView.cpp:696
 #, fuzzy
 #| msgid "Se&parate Path"
 msgctxt "(qtundo-format)"
 msgid "Separate paths"
 msgstr "रस्ता अलग करव (&p)"
 
-#: ui/KarbonView.cpp:876
+#: ui/KarbonView.cpp:877
 #, kde-format
 msgid "Outline &Mode"
 msgstr ""
 
-#: ui/KarbonView.cpp:884
+#: ui/KarbonView.cpp:885
 #, fuzzy, kde-format
 #| msgid "Intersect Paths"
 msgid "&Import Graphic..."
 msgstr "रस्ता इंटरसेक्ट करव"
 
-#: ui/KarbonView.cpp:888
+#: ui/KarbonView.cpp:889
 #, fuzzy, kde-format
 #| msgid "Edit Gradient"
 msgid "Edit Guides"
 msgstr "अनुपात संपादित करव"
 
-#: ui/KarbonView.cpp:894
+#: ui/KarbonView.cpp:895
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "दुहरी प्रति (&D)"
 
-#: ui/KarbonView.cpp:899
+#: ui/KarbonView.cpp:900
 #, fuzzy, kde-format
 #| msgid "Distribute Top Borders"
 msgid "Distribute Center (Horizontal)"
 msgstr "ऊपरी किनारा डिस्ट्रीब्यूट करव"
 
-#: ui/KarbonView.cpp:903
+#: ui/KarbonView.cpp:904
 #, fuzzy, kde-format
 #| msgid "Distribute Top Borders"
 msgid "Distribute Gaps (Horizontal)"
 msgstr "ऊपरी किनारा डिस्ट्रीब्यूट करव"
 
-#: ui/KarbonView.cpp:907
+#: ui/KarbonView.cpp:908
 #, fuzzy, kde-format
 #| msgid "Distribute Top Borders"
 msgid "Distribute Left Borders"
 msgstr "ऊपरी किनारा डिस्ट्रीब्यूट करव"
 
-#: ui/KarbonView.cpp:911
+#: ui/KarbonView.cpp:912
 #, fuzzy, kde-format
 #| msgid "Distribute Top Borders"
 msgid "Distribute Right Borders"
 msgstr "ऊपरी किनारा डिस्ट्रीब्यूट करव"
 
-#: ui/KarbonView.cpp:915
+#: ui/KarbonView.cpp:916
 #, fuzzy, kde-format
 #| msgid "Distribute Top Borders"
 msgid "Distribute Center (Vertical)"
 msgstr "ऊपरी किनारा डिस्ट्रीब्यूट करव"
 
-#: ui/KarbonView.cpp:919
+#: ui/KarbonView.cpp:920
 #, fuzzy, kde-format
 #| msgid "Distribute Top Borders"
 msgid "Distribute Gaps (Vertical)"
 msgstr "ऊपरी किनारा डिस्ट्रीब्यूट करव"
 
-#: ui/KarbonView.cpp:923
+#: ui/KarbonView.cpp:924
 #, fuzzy, kde-format
 #| msgid "Distribute Top Borders"
 msgid "Distribute Bottom Borders"
 msgstr "ऊपरी किनारा डिस्ट्रीब्यूट करव"
 
-#: ui/KarbonView.cpp:927
+#: ui/KarbonView.cpp:928
 #, kde-format
 msgid "Distribute Top Borders"
 msgstr "ऊपरी किनारा डिस्ट्रीब्यूट करव"
 
-#: ui/KarbonView.cpp:931
+#: ui/KarbonView.cpp:932
 #, fuzzy, kde-format
 #| msgid "Shows or hides grid"
 msgid "Show Color Palette"
 msgstr "ग्रिड देखाव या लुकाव"
 
-#: ui/KarbonView.cpp:933
+#: ui/KarbonView.cpp:934
 #, fuzzy, kde-format
 #| msgid "Shows or hides grid"
 msgid "Show or hide color palette"
 msgstr "ग्रिड देखाव या लुकाव"
 
-#: ui/KarbonView.cpp:937
+#: ui/KarbonView.cpp:938
 #, fuzzy, kde-format
 #| msgid "&Object"
 msgid "&Clip Object"
 msgstr "चीज (&O)"
 
-#: ui/KarbonView.cpp:941
+#: ui/KarbonView.cpp:942
 #, fuzzy, kde-format
 #| msgid "&Ungroup Objects"
 msgid "&Unclip Objects"
 msgstr "चीज मन से समूह हटाव (&U)"
 
-#: ui/KarbonView.cpp:945
+#: ui/KarbonView.cpp:946
 #, fuzzy, kde-format
 #| msgctxt "Horizontal grid spacing"
 #| msgid "&Horizontal:"
 msgid "Mirror Vertically"
 msgstr "आड़ा: (&H)"
 
-#: ui/KarbonView.cpp:949
+#: ui/KarbonView.cpp:950
 #, fuzzy, kde-format
 #| msgctxt "Horizontal grid spacing"
 #| msgid "&Horizontal:"
 msgid "Mirror Horizontally"
 msgstr "आड़ा: (&H)"
 
-#: ui/KarbonView.cpp:956
+#: ui/KarbonView.cpp:957
 #, kde-format
 msgid "&Close Path"
 msgstr "रस्ता बंद करव (&C)"
 
-#: ui/KarbonView.cpp:962
+#: ui/KarbonView.cpp:963
 #, kde-format
 msgid "Com&bine Path"
 msgstr "रस्ता कम्बाइन करव (&b)"
 
-#: ui/KarbonView.cpp:968
+#: ui/KarbonView.cpp:969
 #, kde-format
 msgid "Se&parate Path"
 msgstr "रस्ता अलग करव (&p)"
 
-#: ui/KarbonView.cpp:974
+#: ui/KarbonView.cpp:975
 #, kde-format
 msgid "Re&verse Path"
 msgstr "रस्ता उलटा करव (&v)"
 
-#: ui/KarbonView.cpp:980
+#: ui/KarbonView.cpp:981
 #, kde-format
 msgid "Intersect Paths"
 msgstr "रस्ता इंटरसेक्ट करव"
 
-#: ui/KarbonView.cpp:986
+#: ui/KarbonView.cpp:987
 #, kde-format
 msgid "Subtract Paths"
 msgstr "रस्ता सब्सट्रेक्ट करव"
 
-#: ui/KarbonView.cpp:992
+#: ui/KarbonView.cpp:993
 #, kde-format
 msgid "Unite Paths"
 msgstr "रस्ता यूनाइट करव"
 
-#: ui/KarbonView.cpp:998
+#: ui/KarbonView.cpp:999
 #, kde-format
 msgid "Exclude Paths"
 msgstr "रस्ता एक्सक्लूड"
 
-#: ui/KarbonView.cpp:1004
+#: ui/KarbonView.cpp:1005
 #, fuzzy, kde-format
 #| msgid "Snap to Grid"
 msgid "Snap Path to Grid"
 msgstr "ग्रिड मं स्नेप करव"
 
-#: ui/KarbonView.cpp:1012
+#: ui/KarbonView.cpp:1013
 #, kde-format
 msgid "Zoom to Selection"
 msgstr "चयन मं जूम करव"
 
-#: ui/KarbonView.cpp:1016
+#: ui/KarbonView.cpp:1017
 #, kde-format
 msgid "Zoom to Drawing"
 msgstr "ड्राइंग म जूम करव"
@@ -663,7 +663,7 @@ msgstr "हाल के फाइल मन के संख्या:"
 msgid "Palette font size:"
 msgstr "पैलेट फोंट आकार:"
 
-#: ui/widgets/KarbonPaletteBarWidget.cpp:51
+#: ui/widgets/KarbonPaletteBarWidget.cpp:49
 #, kde-format
 msgid "Select palette"
 msgstr ""

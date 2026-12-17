@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karbon VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2002-11-07 11:41+0200\n"
 "Last-Translator: WEB-Translator <http://kde.af.org.za>\n"
 "Language-Team: AFRIKAANS <AF@lia.org.za>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:762
+#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:763
 #, fuzzy
 #| msgid "Boolean Operation"
 msgctxt "(qtundo-format)"
@@ -413,201 +413,201 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "frix@expertron.co.za"
 
-#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:434
+#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
 #, fuzzy
 #| msgid "Insert Ellipse"
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
 msgstr "Voeg by Elipse"
 
-#: ui/KarbonView.cpp:369
+#: ui/KarbonView.cpp:370
 #, fuzzy, kde-format
 msgid "Choose Graphic to Add"
 msgstr "Kies kleur"
 
-#: ui/KarbonView.cpp:405
+#: ui/KarbonView.cpp:406
 #, kde-format
 msgid "Could not load image."
 msgstr ""
 
-#: ui/KarbonView.cpp:405 ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:406 ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, fuzzy, kde-format
 msgid "Import graphic"
 msgstr "In voer"
 
-#: ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Could not create image shape."
 msgstr ""
 
-#: ui/KarbonView.cpp:636
+#: ui/KarbonView.cpp:637
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally"
 msgstr ""
 
-#: ui/KarbonView.cpp:638
+#: ui/KarbonView.cpp:639
 msgctxt "(qtundo-format)"
 msgid "Mirror Vertically"
 msgstr ""
 
-#: ui/KarbonView.cpp:640
+#: ui/KarbonView.cpp:641
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally and Vertically"
 msgstr ""
 
-#: ui/KarbonView.cpp:695
+#: ui/KarbonView.cpp:696
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Separate paths"
 msgstr "Platheid:"
 
-#: ui/KarbonView.cpp:876
+#: ui/KarbonView.cpp:877
 #, fuzzy, kde-format
 #| msgid "View &Mode"
 msgid "Outline &Mode"
 msgstr "Besigtig Modus"
 
-#: ui/KarbonView.cpp:884
+#: ui/KarbonView.cpp:885
 #, fuzzy, kde-format
 msgid "&Import Graphic..."
 msgstr "In voer"
 
-#: ui/KarbonView.cpp:888
+#: ui/KarbonView.cpp:889
 #, fuzzy, kde-format
 #| msgid "Edit Gradient"
 msgid "Edit Guides"
 msgstr "Redigeer Gradiënt"
 
-#: ui/KarbonView.cpp:894
+#: ui/KarbonView.cpp:895
 #, fuzzy, kde-format
 #| msgid "&Duplicate"
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "Duplikaat"
 
-#: ui/KarbonView.cpp:899
+#: ui/KarbonView.cpp:900
 #, fuzzy, kde-format
 msgid "Distribute Center (Horizontal)"
 msgstr "Relatiewe sentrum"
 
-#: ui/KarbonView.cpp:903
+#: ui/KarbonView.cpp:904
 #, fuzzy, kde-format
 msgid "Distribute Gaps (Horizontal)"
 msgstr "Relatiewe sentrum"
 
-#: ui/KarbonView.cpp:907
+#: ui/KarbonView.cpp:908
 #, fuzzy, kde-format
 msgid "Distribute Left Borders"
 msgstr "Uitvee Objekte"
 
-#: ui/KarbonView.cpp:911
+#: ui/KarbonView.cpp:912
 #, fuzzy, kde-format
 msgid "Distribute Right Borders"
 msgstr "Uitvee Objekte"
 
-#: ui/KarbonView.cpp:915
+#: ui/KarbonView.cpp:916
 #, fuzzy, kde-format
 msgid "Distribute Center (Vertical)"
 msgstr "Relatiewe sentrum"
 
-#: ui/KarbonView.cpp:919
+#: ui/KarbonView.cpp:920
 #, fuzzy, kde-format
 msgid "Distribute Gaps (Vertical)"
 msgstr "Relatiewe sentrum"
 
-#: ui/KarbonView.cpp:923
+#: ui/KarbonView.cpp:924
 #, fuzzy, kde-format
 msgid "Distribute Bottom Borders"
 msgstr "Uitvee Objekte"
 
-#: ui/KarbonView.cpp:927
+#: ui/KarbonView.cpp:928
 #, fuzzy, kde-format
 msgid "Distribute Top Borders"
 msgstr "Uitvee Objekte"
 
-#: ui/KarbonView.cpp:931
+#: ui/KarbonView.cpp:932
 #, kde-format
 msgid "Show Color Palette"
 msgstr ""
 
-#: ui/KarbonView.cpp:933
+#: ui/KarbonView.cpp:934
 #, kde-format
 msgid "Show or hide color palette"
 msgstr ""
 
-#: ui/KarbonView.cpp:937
+#: ui/KarbonView.cpp:938
 #, fuzzy, kde-format
 #| msgid "&Object"
 msgid "&Clip Object"
 msgstr "Voorwerp"
 
-#: ui/KarbonView.cpp:941
+#: ui/KarbonView.cpp:942
 #, fuzzy, kde-format
 #| msgid "&Ungroup Objects"
 msgid "&Unclip Objects"
 msgstr "Ontgroep Objekte"
 
-#: ui/KarbonView.cpp:945
+#: ui/KarbonView.cpp:946
 #, kde-format
 msgid "Mirror Vertically"
 msgstr ""
 
-#: ui/KarbonView.cpp:949
+#: ui/KarbonView.cpp:950
 #, kde-format
 msgid "Mirror Horizontally"
 msgstr ""
 
-#: ui/KarbonView.cpp:956
+#: ui/KarbonView.cpp:957
 #, fuzzy, kde-format
 msgid "&Close Path"
 msgstr "Kies kleur"
 
-#: ui/KarbonView.cpp:962
+#: ui/KarbonView.cpp:963
 #, fuzzy, kde-format
 msgid "Com&bine Path"
 msgstr "Kies kleur"
 
-#: ui/KarbonView.cpp:968
+#: ui/KarbonView.cpp:969
 #, fuzzy, kde-format
 msgid "Se&parate Path"
 msgstr "Platheid:"
 
-#: ui/KarbonView.cpp:974
+#: ui/KarbonView.cpp:975
 #, fuzzy, kde-format
 msgid "Re&verse Path"
 msgstr "Kies kleur"
 
-#: ui/KarbonView.cpp:980
+#: ui/KarbonView.cpp:981
 #, fuzzy, kde-format
 msgid "Intersect Paths"
 msgstr "Platheid:"
 
-#: ui/KarbonView.cpp:986
+#: ui/KarbonView.cpp:987
 #, fuzzy, kde-format
 msgid "Subtract Paths"
 msgstr "Platheid:"
 
-#: ui/KarbonView.cpp:992
+#: ui/KarbonView.cpp:993
 #, fuzzy, kde-format
 msgid "Unite Paths"
 msgstr "Platheid:"
 
-#: ui/KarbonView.cpp:998
+#: ui/KarbonView.cpp:999
 #, kde-format
 msgid "Exclude Paths"
 msgstr ""
 
-#: ui/KarbonView.cpp:1004
+#: ui/KarbonView.cpp:1005
 #, kde-format
 msgid "Snap Path to Grid"
 msgstr ""
 
-#: ui/KarbonView.cpp:1012
+#: ui/KarbonView.cpp:1013
 #, fuzzy, kde-format
 msgid "Zoom to Selection"
 msgstr "Keuse Modus"
 
-#: ui/KarbonView.cpp:1016
+#: ui/KarbonView.cpp:1017
 #, fuzzy, kde-format
 msgid "Zoom to Drawing"
 msgstr "Keuse Modus"
@@ -633,7 +633,7 @@ msgstr "Nommer van onlangse lêer:"
 msgid "Palette font size:"
 msgstr ""
 
-#: ui/widgets/KarbonPaletteBarWidget.cpp:51
+#: ui/widgets/KarbonPaletteBarWidget.cpp:49
 #, fuzzy, kde-format
 msgid "Select palette"
 msgstr "Keuse Modus"

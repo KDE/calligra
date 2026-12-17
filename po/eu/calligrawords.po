@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-10-27 07:38+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -344,12 +344,12 @@ msgstr "Zutabeak:"
 msgid "Column spacing:"
 msgstr "Zutabeen arteko tartea:"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
 msgid "frameset"
 msgstr "Marko multzoa"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, kde-format
 msgid "No framesets in document"
 msgstr "Ez dago marko multzorik dokumentuan"
@@ -546,22 +546,22 @@ msgstr "Estiloa"
 msgid "Clone"
 msgstr "Klonatu"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, kde-format
 msgid "Delete"
 msgstr "Ezabatu"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr "Orri-estiloa aldatu"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, kde-format
 msgid "Clone Page Style"
 msgstr "Klonatu orri-estiloa"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr "Gehitu izen hau duen orri-estilo berri bat:"
@@ -658,7 +658,7 @@ msgid "Page Size && Margins"
 msgstr "Orriaren tamaina eta &marjinak"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, kde-format
 msgid "Create"
 msgstr "Sortu"
@@ -682,11 +682,6 @@ msgstr "Orrialde zk."
 #, kde-format
 msgid "Section"
 msgstr "Atala"
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr "RDF"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -1365,37 +1360,37 @@ msgstr ""
 "Ion Gaztañaga,Marcos Goyeneche,Hizkuntza Politikarako Sailburuordetza,Iñigo "
 "Salvador Azurmendi"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, kde-format
 msgid "Copy"
 msgstr "Kopiatu"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Estandarra"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, kde-format
 msgid "Document Title"
 msgstr "Dokumentuaren izenburua"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, kde-format
 msgid "Head 1"
 msgstr "Goiburua 1"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 2"
 msgstr "Goiburua 2"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 3"
 msgstr "Goiburua 3"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
 msgstr "Buletdun zerrenda"
@@ -1405,21 +1400,21 @@ msgstr "Buletdun zerrenda"
 msgid "Tools"
 msgstr "Tresnak"
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr ""
 "OASIS OpenDocument fitxategi baliogabea. Ez da office:body etiketarik "
 "aurkitu."
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr ""
 "OASIS OpenDocument fitxategi baliogabea. Ez da etiketarik aurkitu office:"
 "body-ren barruan."
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
@@ -1428,18 +1423,18 @@ msgstr ""
 "Hau ez da testu-tratamenduko dokumentu bat, %1 baizik. Saiatu dagokion "
 "aplikazioarekin irekitzen."
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, kde-format
 msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Estandarra"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr "Ezin da aurkitu behar den testu-osagaia. Words itxi egingo da orain."
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr "Instalazioko errorea"
@@ -1509,32 +1504,32 @@ msgstr "Saguaren kurtsorea X:Y"
 msgid "Zoom Controller"
 msgstr "Zoom-kontrolatzailea"
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Irten pantaila-beteko modutik"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Formaren propietateak..."
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Aldatu formaren portaera"
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Txantiloia sortu dokumentu batetik..."
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Gorde dokumentu hau eta erabili geroago txantiloi gisa"
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1543,17 +1538,17 @@ msgstr ""
 "Dokumentu hau txantiloi gisa gorde dezakezu.<br><br>Txantiloi berri hau "
 "beste dokumentu baten hasierako puntu gisa erabil dezakezu."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Erakutsi formatu-karaktereak"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Bistaratu/Ezkutatu karaktere ez-inprimagarriak"
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1564,17 +1559,17 @@ msgstr ""
 "dagoenean, Words-ek tabuladoreak, zuriuneak, orga-itzulerak eta beste "
 "karaktere ez-inprimagarriak erakusten ditu."
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Erakutsi eremu-itzaldurak"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Txandakatu eremuen hondo itzalduna"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1583,17 +1578,17 @@ msgstr ""
 "Txandakatu eremuen (aldagaiak etab) bistaratzea haien hondoa kontraste-"
 "kolore batekin marraztuz."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Erakutsi testu-formaren ertzak"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Ertzaren bistaratzea aktibatzen eta desaktibatzen du"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1604,17 +1599,17 @@ msgstr ""
 "dira inoiz inprimatzen. Aukera hau baliagarria da ikusteko dokumentua nola "
 "geratuko den inprimatuta."
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Erakutsi taularen ertzak"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Txandakatu taularen ertzen bistaratzea"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1623,17 +1618,17 @@ msgstr ""
 "Txandakatu taularen ertzen bistaratzea.<br/><br/>Hori gaituta dagoenean, "
 "Words-ek taula-ertz ikusezinak lerro gris mehe batez erakusten ditu."
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Erakutsi atalaren mugak"
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Txandakatu atalaren mugak azaltzea"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1642,17 +1637,17 @@ msgstr ""
 "Txandakatu atalaren mugak azaltzea.<br/><br/>Hori gaituta dagoenean, atalen "
 "muga guztiak kortxete horizontal gris mehe banarekin adieraziko da."
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Show Rulers"
 msgstr "Erakutsi erregelak"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Erregelak erakusten edo ezkutatzen ditu"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1665,66 +1660,47 @@ msgstr ""
 "erabil daitezke, besteak beste.<p>Desautatu hau, erregelak ez bistaratzeko.</"
 "p>"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Atxiki saretari"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Erakutsi egoera-barra"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Egoera-barra erakusten edo ezkutatzen du"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Pantaila-osoko modua"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Ezarri ikuspegia pantaila-beteko moduan"
 
-#: part/KWView.cpp:399
-#, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "Estilo-orri semantikoak..."
-
-#: part/KWView.cpp:401
-#, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "Aldatu eta gehitu estilo-orri semantikoak"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr ""
-"Estilo-orriak RDF gisa gordeta dagoen informazioaren bistaraketa "
-"formateatzeko erabiltzen dira."
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Configure..."
 msgstr "Konfiguratu..."
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Page Layout..."
 msgstr "Orri-diseinua..."
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Orri osoaren propietateak aldatu"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1734,32 +1710,32 @@ msgstr ""
 "paperaren orientazioa, goiburuen eta orri-oinen neurriak eta zutabe-"
 "ezarpenak alda ditzakezu.</p>"
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Create Header"
 msgstr "Sortu goiburua"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, kde-format
 msgid "Create Footer"
 msgstr "Sortu orri-oina"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, kde-format
 msgid "Show Comments"
 msgstr "Erakutsi iruzkinak"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Dokumentuko iruzkinak erakusten ditu"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr "Hitz zenbaketa"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Erakutsi edo ezkutatu hitz zenbaketa egoera-barran"
@@ -1884,6 +1860,22 @@ msgstr "Testu nagusia"
 #, kde-format
 msgid "Other text"
 msgstr "Beste testua"
+
+#~ msgid "RDF"
+#~ msgstr "RDF"
+
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "Estilo-orri semantikoak..."
+
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "Aldatu eta gehitu estilo-orri semantikoak"
+
+#~ msgid ""
+#~ "Stylesheets are used to format the display of information which is stored "
+#~ "in RDF."
+#~ msgstr ""
+#~ "Estilo-orriak RDF gisa gordeta dagoen informazioaren bistaraketa "
+#~ "formateatzeko erabiltzen dira."
 
 #~ msgid "Left by:"
 #~ msgstr "Ezkerrean:"

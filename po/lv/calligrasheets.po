@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-08-12 00:37+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -119,12 +119,109 @@ msgstr "Dokuments nesatur nevienu lapu (tabulu)."
 msgid "Invalid document. Sheet name is empty."
 msgstr "Nederīgs dokuments. Izklājlapas nosaukums ir tukšs."
 
-#: core/Map.cpp:241 engine/MapBase.cpp:185
+#: core/Map.cpp:283 engine/MapBase.cpp:201
 #, kde-format
 msgid "Sheet%1"
 msgstr "%1. loksne"
 
-#: core/Sheet.cpp:660
+#: core/PivotTable.cpp:25
+#, fuzzy, kde-format
+#| msgid "Sum"
+msgctxt "Pivot aggregation"
+msgid "Sum"
+msgstr "Summa"
+
+#: core/PivotTable.cpp:27
+#, fuzzy, kde-format
+#| msgid "Count"
+msgctxt "Pivot aggregation"
+msgid "Count"
+msgstr "Skaitīt"
+
+#: core/PivotTable.cpp:29
+#, fuzzy, kde-format
+#| msgid "Average"
+msgctxt "Pivot aggregation"
+msgid "Average"
+msgstr "Vidējais"
+
+#: core/PivotTable.cpp:31
+#, fuzzy, kde-format
+#| msgid "Minimum:"
+msgctxt "Pivot aggregation"
+msgid "Minimum"
+msgstr "Minimums:"
+
+#: core/PivotTable.cpp:33
+#, fuzzy, kde-format
+#| msgid "Maximum:"
+msgctxt "Pivot aggregation"
+msgid "Maximum"
+msgstr "Maksimums:"
+
+#: core/PivotTable.cpp:35
+#, fuzzy, kde-format
+#| msgid "Column number"
+msgctxt "Pivot aggregation"
+msgid "Count Numbers"
+msgstr "Kolonnas numurs"
+
+#: core/PivotTable.cpp:37
+#, fuzzy, kde-format
+#| msgid "Product"
+msgctxt "Pivot aggregation"
+msgid "Product"
+msgstr "Reizinājums"
+
+#: core/PivotTable.cpp:39
+#, fuzzy, kde-format
+#| msgid "Standard Deviation"
+msgctxt "Pivot aggregation"
+msgid "Standard Deviation (Sample)"
+msgstr "Standarta novirze"
+
+#: core/PivotTable.cpp:41
+#, fuzzy, kde-format
+#| msgid "Standard Deviation"
+msgctxt "Pivot aggregation"
+msgid "Standard Deviation (Population)"
+msgstr "Standarta novirze"
+
+#: core/PivotTable.cpp:43
+#, fuzzy, kde-format
+#| msgid "Variance"
+msgctxt "Pivot aggregation"
+msgid "Variance (Sample)"
+msgstr "Novirze"
+
+#: core/PivotTable.cpp:45
+#, fuzzy, kde-format
+#| msgid "Significance (optional)"
+msgctxt "Pivot aggregation"
+msgid "Variance (Population)"
+msgstr "Nozīmība (ne obligāti)"
+
+#: core/PivotTable.cpp:214
+#, fuzzy, kde-format
+#| msgid "&Data"
+msgctxt "Pivot table heading for value fields"
+msgid "Data"
+msgstr "&Dati"
+
+#: core/PivotTable.cpp:279
+#, fuzzy, kde-format
+msgctxt "Pivot table heading for totals"
+msgid "Total"
+msgstr "Rādīt Rindu(as)"
+
+#: core/PivotTable.cpp:280
+#, fuzzy, kde-format
+#| msgid "Empty"
+msgctxt "Pivot table heading for empty source cells"
+msgid "(empty)"
+msgstr "Tukšas"
+
+#: core/Sheet.cpp:727
 #, kde-format
 msgid "Validation for cell %1 failed"
 msgstr "Šūnas %1 validācija neizdevās"
@@ -291,61 +388,61 @@ msgstr "aplams"
 msgid "Dependency"
 msgstr "Atkarība"
 
-#: engine/Value.cpp:675
+#: engine/Value.cpp:683
 #, kde-format
 msgctxt "Error: circular formula dependency"
 msgid "#CIRCLE!"
 msgstr "#APLIS!"
 
-#: engine/Value.cpp:683
+#: engine/Value.cpp:691
 #, kde-format
 msgctxt "Error: broken cell reference"
 msgid "#DEPEND!"
 msgstr "#ATKAR!"
 
-#: engine/Value.cpp:691
+#: engine/Value.cpp:699
 #, kde-format
 msgctxt "Error: division by zero"
 msgid "#DIV/0!"
 msgstr "#DALĪTS/0!"
 
-#: engine/Value.cpp:699
+#: engine/Value.cpp:707
 #, kde-format
 msgctxt "Error: not available"
 msgid "#N/A"
 msgstr "#N/P"
 
-#: engine/Value.cpp:707
+#: engine/Value.cpp:715
 #, kde-format
 msgctxt "Error: unknown function name"
 msgid "#NAME?"
 msgstr "#NOSAUKUMS?"
 
-#: engine/Value.cpp:715
+#: engine/Value.cpp:723
 #, kde-format
 msgctxt "Error: number out of range"
 msgid "#NUM!"
 msgstr "#NUM!"
 
-#: engine/Value.cpp:723
+#: engine/Value.cpp:731
 #, kde-format
 msgctxt "Error: empty intersecting area"
 msgid "#NULL!"
 msgstr "#TUKŠS!"
 
-#: engine/Value.cpp:731
+#: engine/Value.cpp:739
 #, kde-format
 msgctxt "Error: formula not parseable"
 msgid "#PARSE!"
 msgstr "#PARSĒŠANA!"
 
-#: engine/Value.cpp:739
+#: engine/Value.cpp:747
 #, kde-format
 msgctxt "Error: invalid cell/array reference"
 msgid "#REF!"
 msgstr "#ATS!"
 
-#: engine/Value.cpp:747
+#: engine/Value.cpp:755
 #, kde-format
 msgctxt "Error: wrong (number of) function argument(s)"
 msgid "#VALUE!"
@@ -896,7 +993,7 @@ msgid "Number"
 msgstr "Skaitlis"
 
 #. i18n: ectx: ToolBar (formatToolBar)
-#: functions/conversion.xml:251 part/calligrasheets.rc:233
+#: functions/conversion.xml:251 part/calligrasheets.rc:234
 #: ui/actions/Style.cpp:70 ui/dialogs/LayoutPage_Float.cpp:52
 #, kde-format
 msgid "Format"
@@ -5333,12 +5430,12 @@ msgstr "ZERO_COUPON(pamatvērtība;koeficients;gadi)"
 msgid "ZERO_COUPON(1000;.1;20) equals 148.64"
 msgstr "ZERO_COUPON(1000;0,1;20) ir vienāds ar 148,64"
 
-#: functions/information.cpp:193 part/dialogs/PreferenceDialog.cpp:433
+#: functions/information.cpp:215 part/dialogs/PreferenceDialog.cpp:433
 #, kde-format
 msgid "Manual"
 msgstr "Manuāls"
 
-#: functions/information.cpp:195 part/dialogs/PreferenceDialog.cpp:435
+#: functions/information.cpp:217 part/dialogs/PreferenceDialog.cpp:435
 #: ui/dialogs/LayoutPage_Float.cpp:216
 #, kde-format
 msgid "Automatic"
@@ -8047,6 +8144,76 @@ msgstr "TRANSPOSE(matrica)"
 msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSE(A1:C3)"
 
+#: functions/math.xml:1300
+#, fuzzy, kde-format
+#| msgid "Mode (optional)"
+msgid "Rows (optional)"
+msgstr "Režīms (ne obligāti)"
+
+#: functions/math.xml:1301 functions/math.xml:1315
+#, fuzzy, kde-format
+#| msgid "Column cell (optional)"
+msgid "Columns (optional)"
+msgstr "Kolonnas šūna (neobligāti)"
+
+#: functions/math.xml:1302
+#, fuzzy, kde-format
+#| msgid "Mode (optional)"
+msgid "Minimum (optional)"
+msgstr "Režīms (ne obligāti)"
+
+#: functions/math.xml:1303
+#, fuzzy, kde-format
+#| msgid "Mode (optional)"
+msgid "Maximum (optional)"
+msgstr "Režīms (ne obligāti)"
+
+#: functions/math.xml:1304
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Whole numbers (optional)"
+msgstr "Absolūtais numurs (pēc izvēles)"
+
+#: functions/math.xml:1306
+#, kde-format
+msgid ""
+"Returns an array of random numbers between the specified bounds. All "
+"arguments are optional."
+msgstr ""
+
+#: functions/math.xml:1307
+#, kde-format
+msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
+msgstr ""
+
+#: functions/math.xml:1314
+#, fuzzy, kde-format
+#| msgid "Row"
+msgid "Rows"
+msgstr "Rinda"
+
+#: functions/math.xml:1316
+#, fuzzy, kde-format
+#| msgid "Future value (optional)"
+msgid "First value (optional)"
+msgstr "Nākotnes vērtības (pēc izvēles)"
+
+#: functions/math.xml:1317
+#, fuzzy, kde-format
+#| msgid "Sorted (optional)"
+msgid "Step (optional)"
+msgstr "Kārtots (neobligāts)"
+
+#: functions/math.xml:1319
+#, kde-format
+msgid "Returns an array filled with a numeric sequence in row order."
+msgstr ""
+
+#: functions/math.xml:1320
+#, kde-format
+msgid "SEQUENCE(rows; columns; start; step)"
+msgstr ""
+
 #: functions/reference.xml:5
 #, kde-format
 msgid "Lookup & Reference"
@@ -8267,12 +8434,12 @@ msgstr "COLUMNS(A1:C3) atgriež 3"
 msgid "COLUMNS(D2) returns 1"
 msgstr "COLUMNS(D2) atgriež 1"
 
-#: functions/reference.xml:137 functions/reference.xml:278
+#: functions/reference.xml:137 functions/reference.xml:280
 #, kde-format
 msgid "Row"
 msgstr "Rinda"
 
-#: functions/reference.xml:141 functions/reference.xml:304
+#: functions/reference.xml:141 functions/reference.xml:306
 #: ui/actions/dialogs/DatabaseDialog.cpp:188
 #, kde-format
 msgid "Column"
@@ -8413,7 +8580,8 @@ msgid "SHEETS(reference)"
 msgstr "SHEETS(atsauce)"
 
 #: functions/reference.xml:236 functions/reference.xml:256
-#: functions/reference.xml:270 functions/reference.xml:296
+#: functions/reference.xml:272 functions/reference.xml:298
+#: functions/reference.xml:517
 #, kde-format
 msgid "Lookup value"
 msgstr "Uzmeklēšanas vērtība"
@@ -8458,7 +8626,7 @@ msgstr "LOOKUP(vērtība; uzmeklēšanas vektors; rezultāta vektors)"
 msgid "LOOKUP(1.232; A1:A6; B1:B6) for A1 = 1, A2 = 2 returns the value of B1."
 msgstr "LOOKUP(1,232; A1:A6; B1:B6), ja A1 = 1, A2 = 2 atgriezīs B1 vērtību"
 
-#: functions/reference.xml:257
+#: functions/reference.xml:257 functions/reference.xml:518
 #, fuzzy, kde-format
 #| msgid "Lookup value"
 msgid "Lookup array"
@@ -8475,30 +8643,45 @@ msgstr ""
 msgid "If not found (optional)"
 msgstr "Metode (neobligāti)"
 
-#: functions/reference.xml:261
+#: functions/reference.xml:260 functions/reference.xml:519
+#: functions/text.xml:855
+#, fuzzy, kde-format
+#| msgid "Match type (optional)"
+msgid "Match mode (optional)"
+msgstr "Atbilsmes tips (neobligāti)"
+
+#: functions/reference.xml:261 functions/reference.xml:520
+#, fuzzy, kde-format
+#| msgid "Method (optional)"
+msgid "Search mode (optional)"
+msgstr "Metode (neobligāti)"
+
+#: functions/reference.xml:263
 #, kde-format
 msgid ""
 "Searches an array for a value and returns the corresponding value from a "
 "result array."
 msgstr ""
 
-#: functions/reference.xml:262
+#: functions/reference.xml:264
 #, fuzzy, kde-format
 #| msgid "LOOKUP(value; lookup vector; result vector)"
-msgid "XLOOKUP(value; lookup array; return array; if not found)"
+msgid ""
+"XLOOKUP(value; lookup array; return array; if not found; match mode; search "
+"mode)"
 msgstr "LOOKUP(vērtība; uzmeklēšanas vektors; rezultāta vektors)"
 
-#: functions/reference.xml:274 functions/reference.xml:300
+#: functions/reference.xml:276 functions/reference.xml:302
 #, kde-format
 msgid "Data source"
 msgstr "Datu avots"
 
-#: functions/reference.xml:282 functions/reference.xml:308
+#: functions/reference.xml:284 functions/reference.xml:310
 #, kde-format
 msgid "Sorted (optional)"
 msgstr "Kārtots (neobligāts)"
 
-#: functions/reference.xml:286
+#: functions/reference.xml:288
 #, kde-format
 msgid ""
 "Look for a matching value in the first row of the given table, and return "
@@ -8507,7 +8690,7 @@ msgstr ""
 "Meklēt atbilstošu vērtību dotās tabulas pirmajā rindā un atgriezt norādītās "
 "rindas vērtību."
 
-#: functions/reference.xml:287
+#: functions/reference.xml:289
 #, kde-format
 msgid ""
 "Looks up the 'lookup value' in the first row of the 'data source'. If a "
@@ -8522,12 +8705,12 @@ msgstr ""
 "rinda ir sakārtota. Meklēšana beigsies, ja „meklēšanas vērtība“ būs zemāka "
 "par vērtību, ar kuru attiecīgajā brīdī tiek salīdzināts."
 
-#: functions/reference.xml:288
+#: functions/reference.xml:290
 #, kde-format
 msgid "HLOOKUP(Lookup value; data source; Row; Sorted)"
 msgstr "HLOOKUP(Uzmeklēšanas vērtība; datu avots; Rinda; Kārtots)"
 
-#: functions/reference.xml:312
+#: functions/reference.xml:314
 #, kde-format
 msgid ""
 "Look for a matching value in the first column of the given table, and return "
@@ -8536,7 +8719,7 @@ msgstr ""
 "Meklēt atbilstošu vērtību dotās tabulas pirmajā kolonnā un atgriež norādītās "
 "kolonnas vērtību."
 
-#: functions/reference.xml:313
+#: functions/reference.xml:315
 #, kde-format
 msgid ""
 "Looks up the 'lookup value' in the first column of the 'data source'. If a "
@@ -8551,37 +8734,37 @@ msgstr ""
 "sakārtota. Meklēšana beigsies, ja „meklēšanas vērtība“ būs zemāka par "
 "vērtību, ar kuru attiecīgajā brīdī tiek salīdzināts."
 
-#: functions/reference.xml:314
+#: functions/reference.xml:316
 #, kde-format
 msgid "VLOOKUP(Lookup value; data source; Column; Sorted)"
 msgstr "VLOOKUP(Uzmeklēšanas vērtība; datu avots; Kolonna; Kārtots)"
 
-#: functions/reference.xml:322
+#: functions/reference.xml:324
 #, kde-format
 msgid "Formula cell"
 msgstr "Formulas šūna"
 
-#: functions/reference.xml:326
+#: functions/reference.xml:328
 #, kde-format
 msgid "Row cell"
 msgstr "Rindas šūna"
 
-#: functions/reference.xml:330
+#: functions/reference.xml:332
 #, kde-format
 msgid "Row replacement"
 msgstr "Rindas aizvietojums"
 
-#: functions/reference.xml:334
+#: functions/reference.xml:336
 #, kde-format
 msgid "Column cell (optional)"
 msgstr "Kolonnas šūna (neobligāti)"
 
-#: functions/reference.xml:338
+#: functions/reference.xml:340
 #, kde-format
 msgid "Column replacement (optional)"
 msgstr "Kolonnas aizvietojums (neobligāti)"
 
-#: functions/reference.xml:342
+#: functions/reference.xml:344
 #, kde-format
 msgid ""
 "MULTIPLE.OPERATIONS executes the formula expression pointed to by "
@@ -8598,7 +8781,7 @@ msgstr ""
 "aizvietojumu“. Funkciju varat izmantot, lai viegli izveidotu izteiksmju "
 "tabulu, kas ir atkarīga no diviem ievades parametriem."
 
-#: functions/reference.xml:343
+#: functions/reference.xml:345
 #, kde-format
 msgid ""
 "MULTIPLE.OPERATIONS(Formula cell; Row cell; Row replacement; Column cell; "
@@ -8607,22 +8790,22 @@ msgstr ""
 "MULTIPLE.OPERATIONS(Formulas šūna; Rindas šūna; Rindas aizvietojums; "
 "Kolonnas šūna; Kolonnas aizvietojums)"
 
-#: functions/reference.xml:351
+#: functions/reference.xml:353
 #, kde-format
 msgid "Search value"
 msgstr "Meklēšanas vērtība"
 
-#: functions/reference.xml:355
+#: functions/reference.xml:357
 #, kde-format
 msgid "Search region"
 msgstr "Meklēšanas apgabals"
 
-#: functions/reference.xml:359
+#: functions/reference.xml:361
 #, kde-format
 msgid "Match type (optional)"
 msgstr "Atbilsmes tips (neobligāti)"
 
-#: functions/reference.xml:363
+#: functions/reference.xml:365
 #, kde-format
 msgid ""
 "Finds a search value in a search region, and returns its position (starting "
@@ -8643,42 +8826,42 @@ msgstr ""
 "atrasta mazākā vērtība, kas ir lielāka vai vienāda ar meklēšanas vērtību, "
 "bet meklēšanas apgabalam jābūt kārtotam dilstošā kārtībā."
 
-#: functions/reference.xml:364
+#: functions/reference.xml:366
 #, kde-format
 msgid "MATCH(Search value; Search region; Match type)"
 msgstr "MATCH(Meklēšanas vērtība; Meklēšanas apgabals; Atbilsmes tips)"
 
-#: functions/reference.xml:372
+#: functions/reference.xml:374
 #, kde-format
 msgid "Reference or range"
 msgstr "Atsauce vai apgabals"
 
-#: functions/reference.xml:376
+#: functions/reference.xml:378
 #, kde-format
 msgid "Number of rows to offset"
 msgstr "Nobīdes rindu skaits"
 
-#: functions/reference.xml:380
+#: functions/reference.xml:382
 #, kde-format
 msgid "Number of columns to offset"
 msgstr "Nobīdes kolonnu skaits"
 
-#: functions/reference.xml:384
+#: functions/reference.xml:386
 #, kde-format
 msgid "Height of the offset range (optional)"
 msgstr "Nobīdes apgabala augstums (neobligāts)"
 
-#: functions/reference.xml:388
+#: functions/reference.xml:390
 #, kde-format
 msgid "Width of the offset range (optional)"
 msgstr "Nobīdes apgabala platums (neobligāts)"
 
-#: functions/reference.xml:392
+#: functions/reference.xml:394
 #, kde-format
 msgid "Modifies a reference's position and dimension."
 msgstr "Modificē atsaucas pozīciju un izmēru."
 
-#: functions/reference.xml:393
+#: functions/reference.xml:395
 #, kde-format
 msgid ""
 "OFFSET(Reference reference; Integer rowOffset; Integer columnOffset; Integer "
@@ -8687,28 +8870,28 @@ msgstr ""
 "OFFSET(Atsauce; Rindas nobīdes skaitlis; Kolonnas nobīdes skaitlis; Jaunā "
 "augstuma skaitlis; Jaunā platuma skaitlis)"
 
-#: functions/reference.xml:401
+#: functions/reference.xml:403
 #, fuzzy, kde-format
 #| msgid "Spreadsheet Application"
 msgid "Server application"
 msgstr "Izklājlapu programma"
 
-#: functions/reference.xml:405
+#: functions/reference.xml:407
 #, kde-format
 msgid "Topic"
 msgstr ""
 
-#: functions/reference.xml:409
+#: functions/reference.xml:411
 #, fuzzy, kde-format
 msgid "Item"
 msgstr "Bāze"
 
-#: functions/reference.xml:413
+#: functions/reference.xml:415
 #, kde-format
 msgid "Mode"
 msgstr ""
 
-#: functions/reference.xml:417
+#: functions/reference.xml:419
 #, kde-format
 msgid ""
 "Requests data from another running application via Dynamic Data Exchange, a "
@@ -8717,22 +8900,22 @@ msgid ""
 "evaluates to an error."
 msgstr ""
 
-#: functions/reference.xml:418
+#: functions/reference.xml:420
 #, kde-format
 msgid "DDE(server; topic; item; mode)"
 msgstr ""
 
-#: functions/reference.xml:426
+#: functions/reference.xml:428
 #, kde-format
 msgid "URL"
 msgstr ""
 
-#: functions/reference.xml:430
+#: functions/reference.xml:432
 #, kde-format
 msgid "Display text (defaults to the URL)"
 msgstr ""
 
-#: functions/reference.xml:434
+#: functions/reference.xml:436
 #, kde-format
 msgid ""
 "Returns the display text for a hyperlink, or the URL itself if no display "
@@ -8740,16 +8923,171 @@ msgid ""
 "formula evaluation."
 msgstr ""
 
-#: functions/reference.xml:435
+#: functions/reference.xml:437
 #, kde-format
 msgid "HYPERLINK(url; display text)"
 msgstr ""
 
-#: functions/reference.xml:436
+#: functions/reference.xml:438
 #, fuzzy, kde-format
 #| msgid "T(\"Calligra\") returns \"Calligra\""
 msgid "HYPERLINK(\"https://calligra.org\"; \"Calligra\") returns \"Calligra\""
 msgstr "T(\"Calligra\") atgriež „Calligra“"
+
+#: functions/reference.xml:444 functions/reference.xml:456
+#: functions/reference.xml:469 functions/reference.xml:481
+#: functions/reference.xml:493 functions/reference.xml:505
+#, fuzzy, kde-format
+#| msgid "Lookup value"
+msgid "Input array"
+msgstr "Uzmeklēšanas vērtība"
+
+#: functions/reference.xml:445
+#, kde-format
+msgid "Inclusion mask"
+msgstr ""
+
+#: functions/reference.xml:446
+#, kde-format
+msgid "Result when no records match (optional)"
+msgstr ""
+
+#: functions/reference.xml:448
+#, kde-format
+msgid ""
+"Returns the rows or columns selected by a Boolean array. Use the optional "
+"third argument when no records match."
+msgstr ""
+
+#: functions/reference.xml:449
+#, kde-format
+msgid "FILTER(array; include; if empty)"
+msgstr ""
+
+#: functions/reference.xml:457
+#, fuzzy, kde-format
+#| msgid "Sorted (optional)"
+msgid "Sort indices (optional)"
+msgstr "Kārtots (neobligāts)"
+
+#: functions/reference.xml:458
+#, fuzzy, kde-format
+#| msgid "Sorted (optional)"
+msgid "Sort orders (optional)"
+msgstr "Kārtots (neobligāts)"
+
+#: functions/reference.xml:459
+#, fuzzy, kde-format
+#| msgid "Sorted (optional)"
+msgid "Sort by column (optional)"
+msgstr "Kārtots (neobligāts)"
+
+#: functions/reference.xml:461
+#, kde-format
+msgid ""
+"Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
+"order is 1 for ascending and -1 for descending."
+msgstr ""
+
+#: functions/reference.xml:462
+#, kde-format
+msgid "SORT(array; sort index; sort order; by column)"
+msgstr ""
+
+#: functions/reference.xml:470
+#, fuzzy, kde-format
+msgid "Sort key"
+msgstr "Šķirot pēc"
+
+#: functions/reference.xml:471
+#, fuzzy, kde-format
+#| msgid "Sorted (optional)"
+msgid "Sort order (optional)"
+msgstr "Kārtots (neobligāts)"
+
+#: functions/reference.xml:473
+#, kde-format
+msgid ""
+"Sorts an array by one or more matching key arrays. Each key can have an "
+"ascending or descending sort order."
+msgstr ""
+
+#: functions/reference.xml:474
+#, kde-format
+msgid "SORTBY(array; key; sort order; ...)"
+msgstr ""
+
+#: functions/reference.xml:482
+#, fuzzy, kde-format
+#| msgid "Column cell (optional)"
+msgid "Compare columns (optional)"
+msgstr "Kolonnas šūna (neobligāti)"
+
+#: functions/reference.xml:483
+#, fuzzy, kde-format
+#| msgid "Future value (optional)"
+msgid "Return values occurring once (optional)"
+msgstr "Nākotnes vērtības (pēc izvēles)"
+
+#: functions/reference.xml:485
+#, kde-format
+msgid ""
+"Returns distinct rows or columns in their original order. Set the last "
+"argument to TRUE to return only records that occur once."
+msgstr ""
+
+#: functions/reference.xml:486
+#, kde-format
+msgid "UNIQUE(array; by column; exactly once)"
+msgstr ""
+
+#: functions/reference.xml:494 functions/reference.xml:506
+#, fuzzy, kde-format
+#| msgid "Absolute number (optional)"
+msgid "Values to ignore (optional)"
+msgstr "Absolūtais numurs (pēc izvēles)"
+
+#: functions/reference.xml:495 functions/reference.xml:507
+#, fuzzy, kde-format
+#| msgid "Column cell (optional)"
+msgid "Scan by column (optional)"
+msgstr "Kolonnas šūna (neobligāti)"
+
+#: functions/reference.xml:497
+#, kde-format
+msgid ""
+"Returns the values of an array in a single row. The ignore argument can be 1 "
+"for blank cells, 2 for errors, or 3 for both."
+msgstr ""
+
+#: functions/reference.xml:498
+#, kde-format
+msgid "TOROW(array; ignore; scan by column)"
+msgstr ""
+
+#: functions/reference.xml:509
+#, kde-format
+msgid ""
+"Returns the values of an array in a single column. The ignore argument can "
+"be 1 for blank cells, 2 for errors, or 3 for both."
+msgstr ""
+
+#: functions/reference.xml:510
+#, kde-format
+msgid "TOCOL(array; ignore; scan by column)"
+msgstr ""
+
+#: functions/reference.xml:522
+#, kde-format
+msgid ""
+"Returns the one-based position of a match in a single row or column. The "
+"optional modes control what counts as a match and how the array is searched."
+msgstr ""
+
+#: functions/reference.xml:523
+#, kde-format
+msgid "XMATCH(value; lookup array; match mode; search mode)"
+msgstr ""
 
 #: functions/statistical.xml:5
 #, kde-format
@@ -12523,6 +12861,50 @@ msgstr "BAHTTEXT(skaitis)"
 msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\""
 msgstr "BAHTTEXT(23) atgriež „ยี่สิบสามบาทถ้วน“"
 
+#: functions/text.xml:851
+#, fuzzy, kde-format
+#| msgid "Text to display:"
+msgid "Text to split"
+msgstr "Parādāmais teksts:"
+
+#: functions/text.xml:852
+#, fuzzy, kde-format
+#| msgid "Column number"
+msgid "Column delimiters"
+msgstr "Kolonnas numurs"
+
+#: functions/text.xml:853
+#, fuzzy, kde-format
+#| msgid "Mode (optional)"
+msgid "Row delimiters (optional)"
+msgstr "Režīms (ne obligāti)"
+
+#: functions/text.xml:854
+#, fuzzy, kde-format
+#| msgid "Sorted (optional)"
+msgid "Ignore empty fields (optional)"
+msgstr "Kārtots (neobligāts)"
+
+#: functions/text.xml:856
+#, fuzzy, kde-format
+#| msgid "Default value (optional)"
+msgid "Padding value (optional)"
+msgstr "Noklusējuma vērtība (neobligāti)"
+
+#: functions/text.xml:858
+#, kde-format
+msgid ""
+"Splits text into an array using column delimiters, row delimiters, or both. "
+"Ragged rows are padded with #N/A by default."
+msgstr ""
+
+#: functions/text.xml:859
+#, kde-format
+msgid ""
+"TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
+"pad with)"
+msgstr ""
+
 #: functions/trig.xml:4
 #, kde-format
 msgid "Trigonometric"
@@ -13206,7 +13588,7 @@ msgid "Clear"
 msgstr "Notīrīt"
 
 #. i18n: ectx: Menu (Delete)
-#: part/calligrasheets.rc:44 part/View.cpp:432
+#: part/calligrasheets.rc:44 part/View.cpp:433
 #, kde-format
 msgid "Delete"
 msgstr "Dzēst"
@@ -13291,45 +13673,45 @@ msgid "Filter"
 msgstr "Filtrs"
 
 #. i18n: ectx: Menu (tools)
-#: part/calligrasheets.rc:167
+#: part/calligrasheets.rc:168
 #, kde-format
 msgid "&Tools"
 msgstr "Rī&ki"
 
 #. i18n: ectx: Menu (settings)
-#: part/calligrasheets.rc:180
+#: part/calligrasheets.rc:181
 #, kde-format
 msgid "&Settings"
 msgstr "&Iestatījumi"
 
 #. i18n: ectx: ToolBar (editToolBar)
-#: part/calligrasheets.rc:211
+#: part/calligrasheets.rc:212
 #, kde-format
 msgid "Edit"
 msgstr "Rediģēt"
 
 #. i18n: ectx: ToolBar (navigationToolBar)
-#: part/calligrasheets.rc:217
+#: part/calligrasheets.rc:218
 #, kde-format
 msgid "Navigation"
 msgstr "Navigācija"
 
 #. i18n: ectx: Menu
-#: part/calligrasheets.rc:223
+#: part/calligrasheets.rc:224
 #, kde-format
 msgid "Activate"
 msgstr "Aktivizēt"
 
 #. i18n: tag optionWidget attribute name
 #. i18n: ectx: ToolBar (fontPropertyToolBar)
-#: part/calligrasheets.rc:229 ui/actions/Font.cpp:40
+#: part/calligrasheets.rc:230 ui/actions/Font.cpp:40
 #: ui/CellToolOptionWidgets.xml:3 ui/dialogs/LayoutDialog.cpp:139
 #, kde-format
 msgid "Font"
 msgstr "Fonts"
 
 #. i18n: ectx: ToolBar (colorAndBorderToolBar)
-#: part/calligrasheets.rc:246
+#: part/calligrasheets.rc:247
 #, kde-format
 msgid "Color/Border"
 msgstr "Krāsa/apmale"
@@ -13593,7 +13975,7 @@ msgstr "%1 %"
 msgid "No Limit"
 msgstr "Bez limita"
 
-#: part/dialogs/PageLayoutDialog.cpp:130 part/View.cpp:232 part/View.cpp:243
+#: part/dialogs/PageLayoutDialog.cpp:130 part/View.cpp:233 part/View.cpp:244
 #, kde-format
 msgid "Sheet"
 msgstr "Loksne"
@@ -13789,7 +14171,7 @@ msgid "Down, First Column"
 msgstr "Lejup, pirmā kolonna"
 
 #: part/dialogs/PreferenceDialog.cpp:299 part/dialogs/PreferenceDialog.cpp:307
-#: part/dialogs/PreferenceDialog.cpp:432 part/View.cpp:389
+#: part/dialogs/PreferenceDialog.cpp:432 part/View.cpp:390
 #: ui/actions/Border.cpp:189 ui/actions/dialogs/DatabaseDialog.cpp:741
 #: ui/actions/dialogs/DatabaseDialog.cpp:742
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:112
@@ -13797,42 +14179,42 @@ msgstr "Lejup, pirmā kolonna"
 msgid "None"
 msgstr "Nav"
 
-#: part/dialogs/PreferenceDialog.cpp:301 part/View.cpp:395
+#: part/dialogs/PreferenceDialog.cpp:301 part/View.cpp:396
 #: ui/actions/dialogs/ConsolidateDialog.cpp:65
 #: ui/actions/dialogs/SubtotalDialog.cpp:91
 #, kde-format
 msgid "Sum"
 msgstr "Summa"
 
-#: part/dialogs/PreferenceDialog.cpp:302 part/View.cpp:401
+#: part/dialogs/PreferenceDialog.cpp:302 part/View.cpp:402
 #: ui/actions/dialogs/ConsolidateDialog.cpp:69
 #: ui/actions/dialogs/SubtotalDialog.cpp:87
 #, kde-format
 msgid "Min"
 msgstr "Min."
 
-#: part/dialogs/PreferenceDialog.cpp:303 part/View.cpp:407
+#: part/dialogs/PreferenceDialog.cpp:303 part/View.cpp:408
 #: ui/actions/dialogs/ConsolidateDialog.cpp:68
 #: ui/actions/dialogs/SubtotalDialog.cpp:86
 #, kde-format
 msgid "Max"
 msgstr "Maks."
 
-#: part/dialogs/PreferenceDialog.cpp:304 part/View.cpp:413
+#: part/dialogs/PreferenceDialog.cpp:304 part/View.cpp:414
 #: ui/actions/dialogs/ConsolidateDialog.cpp:66
 #: ui/actions/dialogs/SubtotalDialog.cpp:83
 #, kde-format
 msgid "Average"
 msgstr "Vidējais"
 
-#: part/dialogs/PreferenceDialog.cpp:305 part/View.cpp:419
+#: part/dialogs/PreferenceDialog.cpp:305 part/View.cpp:420
 #: ui/actions/dialogs/ConsolidateDialog.cpp:67
 #: ui/actions/dialogs/SubtotalDialog.cpp:84
 #, kde-format
 msgid "Count"
 msgstr "Skaitīt"
 
-#: part/dialogs/PreferenceDialog.cpp:306 part/View.cpp:425
+#: part/dialogs/PreferenceDialog.cpp:306 part/View.cpp:426
 #: ui/actions/dialogs/SubtotalDialog.cpp:85
 #, kde-format
 msgid "CountA"
@@ -13848,7 +14230,7 @@ msgstr "Atvērt/saglabāt"
 msgid "Function Modules"
 msgstr "Funkciju moduļi"
 
-#: part/dialogs/PreferenceDialog.cpp:335 part/View.cpp:730
+#: part/dialogs/PreferenceDialog.cpp:335 part/View.cpp:731
 #, kde-format
 msgid "Tools"
 msgstr "Rīki"
@@ -14277,6 +14659,171 @@ msgstr "Slēpt kolonnu"
 msgid "Area is too large."
 msgstr "Apgabals ir par lielu."
 
+#: part/PivotTableTool.cpp:44
+#, fuzzy, kde-format
+#| msgid "Selects all cells in the current sheet"
+msgctxt "Pivot table tool prompt"
+msgid "Select a cell in a pivot table."
+msgstr "Atlasa visas šūnas pašreizējā loksnē"
+
+#: part/PivotTableTool.cpp:48
+#, kde-format
+msgctxt "Pivot table sidebar message"
+msgid "Editing and refreshing imported pivot tables is currently unavailable."
+msgstr ""
+
+#: part/PivotTableTool.cpp:72
+#, fuzzy, kde-format
+#| msgid "Source string"
+msgctxt "Pivot table sidebar heading"
+msgid "Source"
+msgstr "Avota virkne"
+
+#: part/PivotTableTool.cpp:79
+#, fuzzy, kde-format
+#| msgid "Row"
+msgctxt "Pivot table sidebar heading"
+msgid "Rows"
+msgstr "Rinda"
+
+#: part/PivotTableTool.cpp:84
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "Pivot table sidebar heading"
+msgid "Columns"
+msgstr "Kolonnas"
+
+#: part/PivotTableTool.cpp:90
+#, fuzzy, kde-format
+#| msgid "Values"
+msgctxt "Pivot table sidebar heading"
+msgid "Values"
+msgstr "Vērtības"
+
+#: part/PivotTableTool.cpp:92
+#, fuzzy, kde-format
+#| msgid "Values"
+msgctxt "Pivot table value field list"
+msgid "Value fields"
+msgstr "Vērtības"
+
+#: part/PivotTableTool.cpp:97
+#, fuzzy, kde-format
+#| msgid "Add"
+msgctxt "Pivot table layout button"
+msgid "Add"
+msgstr "Pievienot"
+
+#: part/PivotTableTool.cpp:98
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgctxt "Pivot table layout button"
+msgid "Remove"
+msgstr "Dzēst"
+
+#: part/PivotTableTool.cpp:105
+#, kde-format
+msgctxt "Pivot table sidebar heading"
+msgid "Grand Totals"
+msgstr ""
+
+#: part/PivotTableTool.cpp:107
+#, fuzzy, kde-format
+#| msgid "Row"
+msgctxt "Pivot table layout option"
+msgid "Rows"
+msgstr "Rinda"
+
+#: part/PivotTableTool.cpp:108
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "Pivot table layout option"
+msgid "Columns"
+msgstr "Kolonnas"
+
+#: part/PivotTableTool.cpp:114
+#, fuzzy, kde-format
+#| msgid "Create Pivot Tables"
+msgctxt "Pivot table sidebar button"
+msgid "Refresh Pivot Table"
+msgstr "Izveidot dinamiskās tabulas"
+
+#: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
+#, kde-format
+msgctxt "Column and header for a pivot field"
+msgid "%1 — %2"
+msgstr ""
+
+#: part/PivotTableTool.cpp:220
+#, fuzzy, kde-format
+#| msgid "Row cell"
+msgctxt "Pivot table grouping dropdown"
+msgid "Row field"
+msgstr "Rindas šūna"
+
+#: part/PivotTableTool.cpp:221
+#, fuzzy, kde-format
+#| msgid "Column Header"
+msgctxt "Pivot table grouping dropdown"
+msgid "Column field"
+msgstr "Kolonnas galvene"
+
+#: part/PivotTableTool.cpp:226
+#, kde-format
+msgctxt "Pivot measure with its aggregation"
+msgid "%1 (%2)"
+msgstr ""
+
+#: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
+#, fuzzy, kde-format
+#| msgid "None"
+msgctxt "No pivot grouping field"
+msgid "None"
+msgstr "Nav"
+
+#: part/PivotTableTool.cpp:292
+#, fuzzy, kde-format
+msgctxt "Pivot measure dialog"
+msgid "Add Value Field"
+msgstr "Mainīt izmēru"
+
+#: part/PivotTableTool.cpp:292
+#, fuzzy, kde-format
+msgctxt "Pivot measure dialog"
+msgid "Edit Value Field"
+msgstr "Mainīt izmēru"
+
+#: part/PivotTableTool.cpp:300
+#, fuzzy, kde-format
+msgctxt "Pivot measure dialog label"
+msgid "Field:"
+msgstr "Mainīt izmēru"
+
+#: part/PivotTableTool.cpp:306
+#, kde-format
+msgctxt "Pivot measure dialog label"
+msgid "Summarize by:"
+msgstr ""
+
+#: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
+#, kde-format
+msgctxt "Pivot table error"
+msgid "The pivot table could not be calculated. Check its source range."
+msgstr ""
+
+#: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
+#, kde-format
+msgctxt "Pivot table error"
+msgid "The pivot table overlaps other cells, merged cells, or protected data."
+msgstr ""
+
+#: part/PivotTableTool.cpp:411
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Spreadsheet tool"
+msgid "Pivot Table"
+msgstr "&Dinamiskās tabulas..."
+
 #: part/PrintJob.cpp:88
 #, kde-format
 msgid "Sheet %1 could not be found for printing"
@@ -14287,394 +14834,394 @@ msgstr "%1 loksni nevar atrast drukāšanai"
 msgid "Nothing to print for sheet(s) %1."
 msgstr "Loksnē(-ēs) %1 nav nekā drukājama."
 
-#: part/View.cpp:227
+#: part/View.cpp:228
 #, kde-format
 msgid "Sheet Properties..."
 msgstr "Loksnes īpašības..."
 
-#: part/View.cpp:230
+#: part/View.cpp:231
 #, kde-format
 msgid "Modify current sheet's properties"
 msgstr "Rediģēt pašreizējās loksnes īpašības"
 
-#: part/View.cpp:233 part/View.cpp:2020
+#: part/View.cpp:234 part/View.cpp:2031
 #, kde-format
 msgid "Insert Sheet"
 msgstr "Ievietot loksni"
 
-#: part/View.cpp:234
+#: part/View.cpp:235
 #, kde-format
 msgid "Insert a new sheet"
 msgstr "Ievietot jaunu loksni"
 
-#: part/View.cpp:238
+#: part/View.cpp:239
 #, kde-format
 msgid "Duplicate Sheet"
 msgstr "Dublēt loksni"
 
-#: part/View.cpp:239
+#: part/View.cpp:240
 #, kde-format
 msgid "Duplicate the selected sheet"
 msgstr "Dublēt atlasīto loksni"
 
-#: part/View.cpp:244 part/View.cpp:1828 part/View.cpp:1833 part/View.cpp:2025
+#: part/View.cpp:245 part/View.cpp:1839 part/View.cpp:1844 part/View.cpp:2036
 #, kde-format
 msgid "Remove Sheet"
 msgstr "Noņemt loksni"
 
-#: part/View.cpp:245 part/View.cpp:2021 part/View.cpp:2026
+#: part/View.cpp:246 part/View.cpp:2032 part/View.cpp:2037
 #, kde-format
 msgid "Remove the active sheet"
 msgstr "Noņemt aktīvo loksni"
 
-#: part/View.cpp:249
+#: part/View.cpp:250
 #, kde-format
 msgid "Rename Sheet..."
 msgstr "Pārdēvēt loksni..."
 
-#: part/View.cpp:252
+#: part/View.cpp:253
 #, kde-format
 msgid "Rename the active sheet"
 msgstr "Pārdēvēt aktīvo loksni"
 
-#: part/View.cpp:254
+#: part/View.cpp:255
 #, kde-format
 msgid "Show Sheet..."
 msgstr "Parādīt loksni..."
 
-#: part/View.cpp:257
+#: part/View.cpp:258
 #, kde-format
 msgid "Show a hidden sheet"
 msgstr "Parādīt slēpto loksni"
 
-#: part/View.cpp:259
+#: part/View.cpp:260
 #, kde-format
 msgid "Hide Sheet"
 msgstr "Slēpt loksni"
 
-#: part/View.cpp:262
+#: part/View.cpp:263
 #, kde-format
 msgid "Hide the active sheet"
 msgstr "Slēpt aktīvo loksni"
 
-#: part/View.cpp:264
+#: part/View.cpp:265
 #, kde-format
 msgid "Page Layout..."
 msgstr "Lapas izkārtojums..."
 
-#: part/View.cpp:267
+#: part/View.cpp:268
 #, kde-format
 msgid "Specify the layout of the spreadsheet for a printout"
 msgstr "Norādīt izklājlapas izkārtojumu izdrukai"
 
-#: part/View.cpp:269
+#: part/View.cpp:270
 #, kde-format
 msgid "Reset Print Range"
 msgstr "Atiestatīt izdrukas apgabalu"
 
-#: part/View.cpp:272
+#: part/View.cpp:273
 #, kde-format
 msgid "Reset the print range in the current sheet"
 msgstr "Atiestatīt izdrukas apgabalu pašreizējā loksnē"
 
-#: part/View.cpp:274
+#: part/View.cpp:275
 #, kde-format
 msgid "Page Outline"
 msgstr "Lapas apmales līnija"
 
-#: part/View.cpp:275
+#: part/View.cpp:276
 #, kde-format
 msgid "Show on the spreadsheet where the page boundary will be"
 msgstr "Izklājlapā rādīt, kur būs lapas robežas"
 
-#: part/View.cpp:279
+#: part/View.cpp:280
 #, kde-format
 msgid "Recalculate Sheet"
 msgstr "Pārrēķinā loksni"
 
-#: part/View.cpp:281 part/View.cpp:289
+#: part/View.cpp:282 part/View.cpp:290
 #, kde-format
 msgid "Recalculate"
 msgstr "Pārrēķināt"
 
-#: part/View.cpp:285
+#: part/View.cpp:286
 #, kde-format
 msgid "Recalculate the value of every cell in the current worksheet"
 msgstr "Pārrēķināt katras šūnas vērtību pašreizējā loksnē"
 
-#: part/View.cpp:287
+#: part/View.cpp:288
 #, kde-format
 msgid "Recalculate Document"
 msgstr "Pārrēķināt dokumentu"
 
-#: part/View.cpp:293
+#: part/View.cpp:294
 #, kde-format
 msgid "Recalculate the value of every cell in all worksheets"
 msgstr "Pārrēķināt vērtību katrā loksnes šūnā"
 
-#: part/View.cpp:295
+#: part/View.cpp:296
 #, kde-format
 msgid "Protect &Sheet..."
 msgstr "Aizsargāt &loksni..."
 
-#: part/View.cpp:297
+#: part/View.cpp:298
 #, kde-format
 msgid "Protect the sheet from being modified"
 msgstr "Aizsargāt loksni no modificēšanas"
 
-#: part/View.cpp:300
+#: part/View.cpp:301
 #, kde-format
 msgid "Protect &Document..."
 msgstr "Aizsargāt &dokumentu..."
 
-#: part/View.cpp:302
+#: part/View.cpp:303
 #, kde-format
 msgid "Protect the document from being modified"
 msgstr "Aizsargāt dokumentu pret izmaiņām"
 
-#: part/View.cpp:307
+#: part/View.cpp:308
 #, kde-format
 msgid "&Create Template From Document..."
 msgstr "&Izveidot veidni no dokumenta..."
 
-#: part/View.cpp:311
+#: part/View.cpp:312
 #, kde-format
 msgid "Anchor"
 msgstr "Enkurs"
 
-#: part/View.cpp:312 part/View.cpp:1052 part/View.cpp:1517
+#: part/View.cpp:313 part/View.cpp:1063 part/View.cpp:1528
 #: ui/actions/dialogs/LinkDialog.cpp:138
 #, kde-format
 msgid "Cell"
 msgstr "Šūna"
 
-#: part/View.cpp:313 part/View.cpp:1052
+#: part/View.cpp:314 part/View.cpp:1063
 #, kde-format
 msgid "Page"
 msgstr "Lapa"
 
-#: part/View.cpp:315
+#: part/View.cpp:316
 #, kde-format
 msgid "Switch shape anchoring"
 msgstr "Mainīt objekta enkurēšanu"
 
-#: part/View.cpp:321
+#: part/View.cpp:322
 #, kde-format
 msgid "Next Sheet"
 msgstr "Nākamā loksne"
 
-#: part/View.cpp:322 ui/actions/dialogs/DatabaseDialog.cpp:60
+#: part/View.cpp:323 ui/actions/dialogs/DatabaseDialog.cpp:60
 #, kde-format
 msgid "Next"
 msgstr "Nākamais"
 
-#: part/View.cpp:323
+#: part/View.cpp:324
 #, kde-format
 msgid "Move to the next sheet"
 msgstr "Pārvietot uz nākamo loksni"
 
-#: part/View.cpp:328
+#: part/View.cpp:329
 #, kde-format
 msgid "Previous Sheet"
 msgstr "Iepriekšējā loksne"
 
-#: part/View.cpp:329 ui/actions/dialogs/DatabaseDialog.cpp:61
+#: part/View.cpp:330 ui/actions/dialogs/DatabaseDialog.cpp:61
 #, kde-format
 msgid "Previous"
 msgstr "Iepriekšējā"
 
-#: part/View.cpp:330
+#: part/View.cpp:331
 #, kde-format
 msgid "Move to the previous sheet"
 msgstr "Pārvietot uz iepriekšējo loksni"
 
-#: part/View.cpp:335
+#: part/View.cpp:336
 #, kde-format
 msgid "First Sheet"
 msgstr "Pirmā loksne"
 
-#: part/View.cpp:336
+#: part/View.cpp:337
 #, kde-format
 msgid "First"
 msgstr "Pirmā"
 
-#: part/View.cpp:337
+#: part/View.cpp:338
 #, kde-format
 msgid "Move to the first sheet"
 msgstr "Pārvietot uz pirmo loksni"
 
-#: part/View.cpp:341
+#: part/View.cpp:342
 #, kde-format
 msgid "Last Sheet"
 msgstr "Pēdējā loksne"
 
-#: part/View.cpp:342
+#: part/View.cpp:343
 #, kde-format
 msgctxt "Move to the last sheet"
 msgid "Last"
 msgstr "Pēdējā"
 
-#: part/View.cpp:343
+#: part/View.cpp:344
 #, kde-format
 msgid "Move to the last sheet"
 msgstr "Pārvietot uz pēdējo loksni"
 
-#: part/View.cpp:349
+#: part/View.cpp:350
 #, kde-format
 msgid "Column Header"
 msgstr "Kolonnas galvene"
 
-#: part/View.cpp:350
+#: part/View.cpp:351
 #, kde-format
 msgid "Show the column header"
 msgstr "Rādīt kolonnas galveni"
 
-#: part/View.cpp:354
+#: part/View.cpp:355
 #, kde-format
 msgid "Row Header"
 msgstr "Rādīt galveni"
 
-#: part/View.cpp:355
+#: part/View.cpp:356
 #, kde-format
 msgid "Show the row header"
 msgstr "Rādīt rindas galveni"
 
-#: part/View.cpp:359
+#: part/View.cpp:360
 #, kde-format
 msgid "Horizontal Scrollbar"
 msgstr "Horizontālā ritjosla"
 
-#: part/View.cpp:360
+#: part/View.cpp:361
 #, kde-format
 msgid "Show the horizontal scrollbar"
 msgstr "Rādīt horizontālo ritjoslu"
 
-#: part/View.cpp:364
+#: part/View.cpp:365
 #, kde-format
 msgid "Vertical Scrollbar"
 msgstr "Vertikālā ritjosla"
 
-#: part/View.cpp:365
+#: part/View.cpp:366
 #, kde-format
 msgid "Show the vertical scrollbar"
 msgstr "Rādīt vertikālo ritjoslu"
 
-#: part/View.cpp:369
+#: part/View.cpp:370
 #, kde-format
 msgid "Status Bar"
 msgstr "Statusa josla"
 
-#: part/View.cpp:370
+#: part/View.cpp:371
 #, kde-format
 msgid "Show the status bar"
 msgstr "Rādīt statusa joslu"
 
-#: part/View.cpp:374
+#: part/View.cpp:375
 #, kde-format
 msgid "Tab Bar"
 msgstr "Ciļņu josla"
 
-#: part/View.cpp:375
+#: part/View.cpp:376
 #, kde-format
 msgid "Show the tab bar"
 msgstr "Rādīt ciļņu joslu"
 
-#: part/View.cpp:380
+#: part/View.cpp:381
 #, kde-format
 msgid "Set various Calligra Sheets options"
 msgstr "Mainīt dažādas „Calligra Sheets“ opcijas"
 
-#: part/View.cpp:392
+#: part/View.cpp:393
 #, kde-format
 msgid "No calculation"
 msgstr "Bez aprēķina"
 
-#: part/View.cpp:398
+#: part/View.cpp:399
 #, kde-format
 msgid "Calculate using sum"
 msgstr "Aprēķināt, izmantojot summu"
 
-#: part/View.cpp:404
+#: part/View.cpp:405
 #, kde-format
 msgid "Calculate using minimum"
 msgstr "Aprēķināt, izmantojot minimumu"
 
-#: part/View.cpp:410
+#: part/View.cpp:411
 #, kde-format
 msgid "Calculate using maximum"
 msgstr "Aprēķināt, izmantojot maksimumu"
 
-#: part/View.cpp:416
+#: part/View.cpp:417
 #, kde-format
 msgid "Calculate using average"
 msgstr "Aprēķināt, izmantojot vidējo"
 
-#: part/View.cpp:422
+#: part/View.cpp:423
 #, kde-format
 msgid "Calculate using the count"
 msgstr "Aprēķināt, izmantojot skaitu"
 
-#: part/View.cpp:428
+#: part/View.cpp:429
 #, kde-format
 msgid "Calculate using the countA"
 msgstr "Aprēķināt, izmantojot „Skaitīt visu“ (CountA)"
 
-#: part/View.cpp:1404 part/View.cpp:1423 part/View.cpp:1850
+#: part/View.cpp:1415 part/View.cpp:1434 part/View.cpp:1861
 #, kde-format
 msgid "You cannot change a protected sheet."
 msgstr "Nevarat mainīt šūnu, kad tā ir aizsargāta."
 
-#: part/View.cpp:1443
+#: part/View.cpp:1454
 #, kde-format
 msgid "You cannot hide the last visible sheet."
 msgstr "Jūs nevarat paslēpt pēdējo redzamo loksni."
 
-#: part/View.cpp:1525
+#: part/View.cpp:1536
 #, kde-format
 msgid "Enter a password."
 msgstr "Ierakstiet paroli."
 
-#: part/View.cpp:1537
+#: part/View.cpp:1548
 #, kde-format
 msgid "Enter the password."
 msgstr "Ierakstiet paroli."
 
-#: part/View.cpp:1545
+#: part/View.cpp:1556
 #, kde-format
 msgid "Password is incorrect."
 msgstr "Nepareiza parole."
 
-#: part/View.cpp:1561
+#: part/View.cpp:1572
 #, kde-format
 msgid "Protect Document"
 msgstr "Aizsargāt dokumentu"
 
-#: part/View.cpp:1563
+#: part/View.cpp:1574
 #, kde-format
 msgid "Unprotect Document"
 msgstr "Noņemt dokumenta aizsardzību"
 
-#: part/View.cpp:1582
+#: part/View.cpp:1593
 #, kde-format
 msgid "Protect Sheet"
 msgstr "Aizsargāt loksni"
 
-#: part/View.cpp:1584
+#: part/View.cpp:1595
 #, kde-format
 msgid "Unprotect Sheet"
 msgstr "Noņemt loksnes aizsardzību"
 
-#: part/View.cpp:1819
+#: part/View.cpp:1830
 msgctxt "(qtundo-format)"
 msgid "Reset Print Range"
 msgstr "Atiestatīt drukāšanas diapazonu"
 
-#: part/View.cpp:1828
+#: part/View.cpp:1839
 #, kde-format
 msgid "You cannot delete the only sheet."
 msgstr "Nevarat dzēst vienīgo loksni."
 
-#: part/View.cpp:1832
+#: part/View.cpp:1843
 #, kde-format
 msgid ""
 "You are about to remove the active sheet.\n"
@@ -14683,62 +15230,62 @@ msgstr ""
 "Jūs grasāties noņemt aktīvo loksni.\n"
 "Vai vēlaties turpināt?"
 
-#: part/View.cpp:1856 ui/actions/Styles.cpp:53
+#: part/View.cpp:1867 ui/actions/Styles.cpp:53
 #, kde-format
 msgid "Enter name:"
 msgstr "Ierakstiet nosaukumu:"
 
-#: part/View.cpp:1856
+#: part/View.cpp:1867
 #, kde-format
 msgid "Rename Sheet"
 msgstr "Pārdēvējiet loksni"
 
-#: part/View.cpp:1862 part/View.cpp:1868
+#: part/View.cpp:1873 part/View.cpp:1879
 #, kde-format
 msgid "Change Sheet Name"
 msgstr "Mainīt loksnes nosaukumu"
 
-#: part/View.cpp:1862
+#: part/View.cpp:1873
 #, kde-format
 msgid "Sheet name cannot be empty."
 msgstr "Loksnes nosaukums nevar būt tukšs."
 
-#: part/View.cpp:1868
+#: part/View.cpp:1879
 #, kde-format
 msgid "This name is already used."
 msgstr "Šis nosaukums jau ir izmantots."
 
-#: part/View.cpp:1936
+#: part/View.cpp:1947
 #, kde-format
 msgid "Sum: "
 msgstr "Summa: "
 
-#: part/View.cpp:1940
+#: part/View.cpp:1951
 #, kde-format
 msgid "Average: "
 msgstr "Vidējais: "
 
-#: part/View.cpp:1944
+#: part/View.cpp:1955
 #, kde-format
 msgid "Min: "
 msgstr "Min.: "
 
-#: part/View.cpp:1948
+#: part/View.cpp:1959
 #, kde-format
 msgid "Max: "
 msgstr "Maks.: "
 
-#: part/View.cpp:1952
+#: part/View.cpp:1963
 #, kde-format
 msgid "Count: "
 msgstr "Skaits: "
 
-#: part/View.cpp:1956
+#: part/View.cpp:1967
 #, kde-format
 msgid "CountA: "
 msgstr "Skaitīt visu: "
 
-#: part/View.cpp:1963
+#: part/View.cpp:1974
 #, kde-format
 msgid "%1x%2"
 msgstr "%1×%2"
@@ -17356,20 +17903,147 @@ msgstr "Ielīmēt ar ievietošanu"
 msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "Ievietot izklājlapā šūnu no starpliktuves"
 
-#: ui/actions/Pivot.cpp:18
-#, kde-format
-msgid "&Pivot Tables..."
-msgstr "&Dinamiskās tabulas..."
-
-#: ui/actions/Pivot.cpp:18
-#, kde-format
-msgid "Create Pivot Tables"
+#: ui/actions/Pivot.cpp:53
+#, fuzzy, kde-format
+#| msgid "Create Pivot Tables"
+msgctxt "Pivot table dialog title"
+msgid "Create Pivot Table"
 msgstr "Izveidot dinamiskās tabulas"
 
-#: ui/actions/Pivot.cpp:29
+#: ui/actions/Pivot.cpp:53
+#, fuzzy, kde-format
+#| msgid "Create Pivot Tables"
+msgctxt "Pivot table dialog title"
+msgid "Edit Pivot Table"
+msgstr "Izveidot dinamiskās tabulas"
+
+#: ui/actions/Pivot.cpp:58
+#, fuzzy, kde-format
+#| msgid "Sheet:"
+msgctxt "Pivot source range example"
+msgid "Sheet1!A1:D20"
+msgstr "Loksne:"
+
+#: ui/actions/Pivot.cpp:59
+#, fuzzy, kde-format
+#| msgid "Source string"
+msgctxt "Pivot configuration label"
+msgid "Source range:"
+msgstr "Avota virkne"
+
+#: ui/actions/Pivot.cpp:63
+#, fuzzy, kde-format
+#| msgid "Move to the next sheet"
+msgctxt "Pivot destination placeholder"
+msgid "Leave blank to create a new sheet"
+msgstr "Pārvietot uz nākamo loksni"
+
+#: ui/actions/Pivot.cpp:64
+#, fuzzy, kde-format
+msgctxt "Pivot configuration label"
+msgid "Destination cell:"
+msgstr "Teksts lauks vai rūtiņa ir tukši!"
+
+#: ui/actions/Pivot.cpp:70
+#, fuzzy, kde-format
+#| msgid "Row cell"
+msgctxt "Pivot configuration label"
+msgid "Row field:"
+msgstr "Rindas šūna"
+
+#: ui/actions/Pivot.cpp:71
+#, fuzzy, kde-format
+#| msgid "Column Header"
+msgctxt "Pivot configuration label"
+msgid "Column field:"
+msgstr "Kolonnas galvene"
+
+#: ui/actions/Pivot.cpp:72
+#, fuzzy, kde-format
+#| msgid "Value in X"
+msgctxt "Pivot configuration label"
+msgid "Value field:"
+msgstr "X vērtība"
+
+#: ui/actions/Pivot.cpp:73
 #, kde-format
-msgid "You must select multiple cells."
-msgstr "Jāiezīmē vairākas šūnas."
+msgctxt "Pivot configuration label"
+msgid "Summarize by:"
+msgstr ""
+
+#: ui/actions/Pivot.cpp:126
+#, kde-format
+msgctxt "Pivot table error"
+msgid "Select a source range with a header row and at least one data row."
+msgstr ""
+
+#: ui/actions/Pivot.cpp:134
+#, kde-format
+msgctxt "Pivot table error"
+msgid "Choose a single cell outside an existing pivot table."
+msgstr ""
+
+#: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
+#, fuzzy, kde-format
+#| msgid "Create Pivot Tables"
+msgctxt "Data menu action"
+msgid "Create Pivot Table…"
+msgstr "Izveidot dinamiskās tabulas"
+
+#: ui/actions/Pivot.cpp:149
+#, fuzzy, kde-format
+#| msgid "Create Pivot Tables"
+msgctxt "Data action tooltip"
+msgid "Create or edit a pivot table"
+msgstr "Izveidot dinamiskās tabulas"
+
+#: ui/actions/Pivot.cpp:157
+#, fuzzy, kde-format
+#| msgid "Create Pivot Tables"
+msgctxt "Data menu action"
+msgid "Edit Pivot Table…"
+msgstr "Izveidot dinamiskās tabulas"
+
+#: ui/actions/Pivot.cpp:172
+#, kde-format
+msgctxt "Pivot table error"
+msgid "A pivot sheet cannot be added to a protected workbook."
+msgstr ""
+
+#: ui/actions/Pivot.cpp:197
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Default pivot result sheet name"
+msgid "Pivot Table"
+msgstr "&Dinamiskās tabulas..."
+
+#: ui/actions/Pivot.cpp:199
+#, fuzzy, kde-format
+#| msgid "&Pivot Tables..."
+msgctxt "Numbered pivot result sheet name"
+msgid "Pivot Table %1"
+msgstr "&Dinamiskās tabulas..."
+
+#: ui/actions/Pivot.cpp:208
+#, fuzzy
+#| msgid "Create Pivot Tables"
+msgctxt "(qtundo-format) Undo action"
+msgid "Create Pivot Table"
+msgstr "Izveidot dinamiskās tabulas"
+
+#: ui/actions/Pivot.cpp:216
+#, fuzzy, kde-format
+#| msgid "Create Pivot Tables"
+msgctxt "Data menu action"
+msgid "Refresh Pivot Table"
+msgstr "Izveidot dinamiskās tabulas"
+
+#: ui/actions/Pivot.cpp:218
+#, fuzzy, kde-format
+#| msgid "Recalculate the value of every cell in the current worksheet"
+msgctxt "Data action tooltip"
+msgid "Recalculate the pivot table from its source range"
+msgstr "Pārrēķināt katras šūnas vērtību pašreizējā loksnē"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18099,6 +18773,13 @@ msgstr "Pievienot nosauktu apgabalu"
 msgctxt "(qtundo-format)"
 msgid "Remove Named Area"
 msgstr "Noņemt nosauktu apgabalu"
+
+#: ui/commands/PivotTableCommand.cpp:23
+#, fuzzy
+#| msgid "Create Pivot Tables"
+msgctxt "(qtundo-format) Undo action"
+msgid "Update Pivot Table"
+msgstr "Izveidot dinamiskās tabulas"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"
@@ -19075,6 +19756,9 @@ msgstr "Atlasīt vairākas šūnas"
 msgid "Link %1 activated"
 msgstr "Saite „%1“ ir aktivizēta"
 
+#~ msgid "You must select multiple cells."
+#~ msgstr "Jāiezīmē vairākas šūnas."
+
 #~ msgid "Colors"
 #~ msgstr "Krāsas"
 
@@ -19203,10 +19887,6 @@ msgstr "Saite „%1“ ir aktivizēta"
 #~ msgstr "Beigas"
 
 #, fuzzy
-#~ msgid "Field"
-#~ msgstr "Mainīt izmēru"
-
-#, fuzzy
 #~ msgid "Labels"
 #~ msgstr "Teksts"
 
@@ -19241,26 +19921,13 @@ msgstr "Saite „%1“ ir aktivizēta"
 #~ msgstr "Skaitīt"
 
 #, fuzzy
-#~ msgid "Total Rows"
-#~ msgstr "Rādīt Rindu(as)"
-
-#, fuzzy
 #~ msgid "Total Columns"
 #~ msgstr "Rādīt Kolonu(as)"
-
-#, fuzzy
-#~| msgid "Row"
-#~ msgid "Rows"
-#~ msgstr "Rinda"
 
 #, fuzzy
 #~| msgid "Value"
 #~ msgid "Value Type"
 #~ msgstr "Vērtība"
-
-#, fuzzy
-#~ msgid "Base Field"
-#~ msgstr "Mainīt izmēru"
 
 #, fuzzy
 #~ msgid "Base Item"
@@ -19269,10 +19936,6 @@ msgstr "Saite „%1“ ir aktivizēta"
 #, fuzzy
 #~ msgid "Manual Selection"
 #~ msgstr "Forrmulas Iezīmējums"
-
-#, fuzzy
-#~ msgid "Sort By"
-#~ msgstr "Šķirot pēc"
 
 #, fuzzy
 #~ msgid "Cells..."
@@ -20384,10 +21047,6 @@ msgstr "Saite „%1“ ir aktivizēta"
 #, fuzzy
 #~ msgid "File name is empty"
 #~ msgstr "Teksta lauks ir tukš!"
-
-#, fuzzy
-#~ msgid "Destination cell is empty"
-#~ msgstr "Teksts lauks vai rūtiņa ir tukši!"
 
 #, fuzzy
 #~ msgid "You cannot change a protected sheet"

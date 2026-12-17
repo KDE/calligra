@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2013-09-30 04:14+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -345,12 +345,12 @@ msgstr "Бағандар:"
 msgid "Column spacing:"
 msgstr "Бағандар аралығы:"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
 msgid "frameset"
 msgstr "фрейм жиыны"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, kde-format
 msgid "No framesets in document"
 msgstr "Құжатта фрейм жиындары жоқ"
@@ -547,22 +547,22 @@ msgstr "Стилі"
 msgid "Clone"
 msgstr "Егізін құру"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, kde-format
 msgid "Delete"
 msgstr "Өшіру"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr "Беттің стилін өзгерту"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, kde-format
 msgid "Clone Page Style"
 msgstr "Бет стилінің егізін құру"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr "Жаңа құрылатын бет стилінің атауы:"
@@ -660,7 +660,7 @@ msgid "Page Size && Margins"
 msgstr "Беттің өлшемі мен жиектері"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, kde-format
 msgid "Create"
 msgstr "Құру"
@@ -685,11 +685,6 @@ msgstr "&Бетті"
 #, kde-format
 msgid "Section"
 msgstr ""
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr "RDF"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -1367,37 +1362,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Сайран Киккарин"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, kde-format
 msgid "Copy"
 msgstr "Көшіріп алу"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Стандартты"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, kde-format
 msgid "Document Title"
 msgstr "Құжаттың атауы"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, kde-format
 msgid "Head 1"
 msgstr "Айдар 1"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 2"
 msgstr "Айдар 2"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 3"
 msgstr "Айдар 3"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
 msgstr "Таңбаланған тізім"
@@ -1407,37 +1402,37 @@ msgstr "Таңбаланған тізім"
 msgid "Tools"
 msgstr "Құралдар"
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr "Жарамсыз OASIS OpenDocument файлы. office:body деген тегі жоқ."
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr ""
 "Жарамсыз OASIS OpenDocument файлы. office:body дегеннің ішінде тегтер жоқ."
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
 "the appropriate application."
 msgstr "Бұл мәтін құжаты емес, бұл %1. Арналған қолданбасымен ашып көріңіз."
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, fuzzy, kde-format
 #| msgid "Standard"
 msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Стандартты"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr "Керек мәтін компоненті табылмады, Words енді жұмысын аяқтайды"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr "Орнату қатесі"
@@ -1509,33 +1504,33 @@ msgstr "Тышқан Меңзері: X:Y"
 msgid "Zoom Controller"
 msgstr "Ұлғайту/кішрейтуді қадағалау"
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, fuzzy, kde-format
 #| msgid "Exit Distraction-Free Mode"
 msgid "Exit Fullscreen Mode"
 msgstr "Зейін қоятын режімінен шығу"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Қалып қасиеттері..."
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Қалып амал тәртібін өзгерту"
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Құжаттан үлгі жасау..."
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Құжатты кейін үлгі ретінде пайдаланатындай сақтау"
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1544,17 +1539,17 @@ msgstr ""
 "Бұл құжатты үлгі қылып сақтауға болады.<br><br>Жаңа үлгіні басқа құжаттың "
 "бастапқы түрі ретінде қолдана аласыз."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Пішімдеу таңбаларды көрсету"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Басылып шығарылмайтын таңбаларды көрсету/жасыру"
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1565,34 +1560,34 @@ msgstr ""
 "Words кестелеу, бос_орын, күймешені_қайтару және басқа да басылмайтын "
 "таңбаларын көрсетеді."
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Өрістің көлеңкесі көрсетілсін"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Өрістің көлеңке аясын қосу/жасыру"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr "Өрістердің (айнымалы,т.б.) аясын контрасты түспен бояп салу - салмау."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Мәтін қалыпының шектері"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Шегін көрсетуді қосу/ажырату"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1603,17 +1598,17 @@ msgstr ""
 "шығарылмайды. Бұл параметр құжат басылымда қалай көрінетінін тексеруге "
 "арналған."
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Кестенің шегін көрсету"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Кестенің шектерін көрсету/жасыру"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1622,18 +1617,18 @@ msgstr ""
 "Кестенің шектерін көрсету/жасыру.<br/><br/>Көрсету режімінде Words "
 "көрінбейтін кесте шектерін жұқа сұр сызықпен көрсетеді."
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 #| msgid "Toggle the display of table borders"
 msgid "Toggle the display of section bounds"
 msgstr "Кестенің шектерін көрсету/жасыру"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1645,17 +1640,17 @@ msgstr ""
 "Кестенің шектерін көрсету/жасыру.<br/><br/>Көрсету режімінде Words "
 "көрінбейтін кесте шектерін жұқа сұр сызықпен көрсетеді."
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Show Rulers"
 msgstr "Өлшегіштерін көрсету"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Өлшегіштерін көрсету/жасыру"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1668,70 +1663,48 @@ msgstr ""
 "биіктігін бақылауға және кестелеу көрсеткіштерін орналастыруға арналған."
 "<p>Өлшегіштер көрсетілмесін десеңіз - бұның белгісін алып тастаңыз.</p>"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Торға келтіру"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Күй-жай жолағын көрсету "
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Күй-жай жолағын көрсету/жасыру"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, fuzzy, kde-format
 #| msgid "Set view in distraction free mode"
 msgid "Set view in fullscreen mode"
 msgstr "Зейін қоятын көрініс режімі"
 
-#: part/KWView.cpp:399
-#, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "Семантикалық стиль кестелер..."
-
-#: part/KWView.cpp:401
-#, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "Семантикалық стиль кестелерін қосу мен өзгерту"
-
-#: part/KWView.cpp:402
-#, fuzzy, kde-format
-#| msgid ""
-#| "Stylesheets are used to format contact, event, and location information "
-#| "which is stored in Rdf"
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr ""
-"Стиль кестелері RDF-те сақталатын контакт, оқиға, мекен-жай мәліметін "
-"пішімдеуге қолданылады"
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Configure..."
 msgstr "Баптау..."
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Page Layout..."
 msgstr "Беттің орналасуы..."
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Беттің тұтас бет қасиеттерін өзгерту"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1740,33 +1713,33 @@ msgstr ""
 "Беттің тұтас бет қасиеттерін өзгерту.<p>Әзірше өзгертуге болатыны: қағаз "
 "парақтың өлшемі, беттің бағдары, колонтитулдардың өлшемі, бағаналар саны.</p>"
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Create Header"
 msgstr "Колонтитулды құру"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, kde-format
 msgid "Create Footer"
 msgstr "Төменгі колонтитулды құруы"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, kde-format
 msgid "Show Comments"
 msgstr ""
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, fuzzy, kde-format
 #| msgid "No framesets in document"
 msgid "Shows comments in the document"
 msgstr "Құжатта фрейм жиындары жоқ"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr "Сөздер саны"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Күй-жай жолағында сөздер санын көрсету/жасыру"
@@ -1893,6 +1866,26 @@ msgstr "Негізгі мәтін"
 #, kde-format
 msgid "Other text"
 msgstr "Басқа мәтін"
+
+#~ msgid "RDF"
+#~ msgstr "RDF"
+
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "Семантикалық стиль кестелер..."
+
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "Семантикалық стиль кестелерін қосу мен өзгерту"
+
+#, fuzzy
+#~| msgid ""
+#~| "Stylesheets are used to format contact, event, and location information "
+#~| "which is stored in Rdf"
+#~ msgid ""
+#~ "Stylesheets are used to format the display of information which is stored "
+#~ "in RDF."
+#~ msgstr ""
+#~ "Стиль кестелері RDF-те сақталатын контакт, оқиға, мекен-жай мәліметін "
+#~ "пішімдеуге қолданылады"
 
 #~ msgid "Left by:"
 #~ msgstr "Сол жақта:"

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karbon 0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2007-01-08 01:49+0100\n"
 "Last-Translator: Renato Pavicic <renato@translator-shop.org>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:762
+#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:763
 #, fuzzy
 #| msgid "Section"
 msgctxt "(qtundo-format)"
@@ -411,209 +411,209 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "renato@translator-shop.org"
 
-#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:434
+#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
 msgstr "&Uvoz"
 
-#: ui/KarbonView.cpp:369
+#: ui/KarbonView.cpp:370
 #, fuzzy, kde-format
 msgid "Choose Graphic to Add"
 msgstr "Stupnjevitost"
 
-#: ui/KarbonView.cpp:405
+#: ui/KarbonView.cpp:406
 #, kde-format
 msgid "Could not load image."
 msgstr ""
 
-#: ui/KarbonView.cpp:405 ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:406 ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, fuzzy, kde-format
 msgid "Import graphic"
 msgstr "&Uvoz"
 
-#: ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#: ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
 #, kde-format
 msgid "Could not create image shape."
 msgstr ""
 
-#: ui/KarbonView.cpp:636
+#: ui/KarbonView.cpp:637
 #, fuzzy
 #| msgid "H&orizontal:"
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally"
 msgstr "&Vodoravno:"
 
-#: ui/KarbonView.cpp:638
+#: ui/KarbonView.cpp:639
 #, fuzzy
 #| msgid "H&orizontal:"
 msgctxt "(qtundo-format)"
 msgid "Mirror Vertically"
 msgstr "&Vodoravno:"
 
-#: ui/KarbonView.cpp:640
+#: ui/KarbonView.cpp:641
 #, fuzzy
 #| msgid "H&orizontal:"
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally and Vertically"
 msgstr "&Vodoravno:"
 
-#: ui/KarbonView.cpp:695
+#: ui/KarbonView.cpp:696
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Separate paths"
 msgstr "Uzorak"
 
-#: ui/KarbonView.cpp:876
+#: ui/KarbonView.cpp:877
 #, fuzzy, kde-format
 #| msgid "View &Mode"
 msgid "Outline &Mode"
 msgstr "&Način pogleda"
 
-#: ui/KarbonView.cpp:884
+#: ui/KarbonView.cpp:885
 #, fuzzy, kde-format
 msgid "&Import Graphic..."
 msgstr "&Uvoz"
 
-#: ui/KarbonView.cpp:888
+#: ui/KarbonView.cpp:889
 #, fuzzy, kde-format
 msgid "Edit Guides"
 msgstr "Mreža"
 
-#: ui/KarbonView.cpp:894
+#: ui/KarbonView.cpp:895
 #, fuzzy, kde-format
 #| msgid "&Duplicate"
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Udvostruči"
 
-#: ui/KarbonView.cpp:899
+#: ui/KarbonView.cpp:900
 #, fuzzy, kde-format
 msgid "Distribute Center (Horizontal)"
 msgstr "Obriši objekte"
 
-#: ui/KarbonView.cpp:903
+#: ui/KarbonView.cpp:904
 #, fuzzy, kde-format
 msgid "Distribute Gaps (Horizontal)"
 msgstr "Obriši objekte"
 
-#: ui/KarbonView.cpp:907
+#: ui/KarbonView.cpp:908
 #, fuzzy, kde-format
 msgid "Distribute Left Borders"
 msgstr "Obriši objekte"
 
-#: ui/KarbonView.cpp:911
+#: ui/KarbonView.cpp:912
 #, fuzzy, kde-format
 msgid "Distribute Right Borders"
 msgstr "Obriši objekte"
 
-#: ui/KarbonView.cpp:915
+#: ui/KarbonView.cpp:916
 #, fuzzy, kde-format
 msgid "Distribute Center (Vertical)"
 msgstr "Obriši objekte"
 
-#: ui/KarbonView.cpp:919
+#: ui/KarbonView.cpp:920
 #, fuzzy, kde-format
 msgid "Distribute Gaps (Vertical)"
 msgstr "Obriši objekte"
 
-#: ui/KarbonView.cpp:923
+#: ui/KarbonView.cpp:924
 #, fuzzy, kde-format
 msgid "Distribute Bottom Borders"
 msgstr "Obriši objekte"
 
-#: ui/KarbonView.cpp:927
+#: ui/KarbonView.cpp:928
 #, fuzzy, kde-format
 msgid "Distribute Top Borders"
 msgstr "Obriši objekte"
 
-#: ui/KarbonView.cpp:931
+#: ui/KarbonView.cpp:932
 #, fuzzy, kde-format
 msgid "Show Color Palette"
 msgstr "P&odnožje"
 
-#: ui/KarbonView.cpp:933
+#: ui/KarbonView.cpp:934
 #, fuzzy, kde-format
 msgid "Show or hide color palette"
 msgstr "P&odnožje"
 
-#: ui/KarbonView.cpp:937
+#: ui/KarbonView.cpp:938
 #, fuzzy, kde-format
 #| msgid "&Object"
 msgid "&Clip Object"
 msgstr "&Objekt …"
 
-#: ui/KarbonView.cpp:941
+#: ui/KarbonView.cpp:942
 #, fuzzy, kde-format
 #| msgid "&Group Objects"
 msgid "&Unclip Objects"
 msgstr "&Grupiraj objekte"
 
-#: ui/KarbonView.cpp:945
+#: ui/KarbonView.cpp:946
 #, fuzzy, kde-format
 #| msgid "H&orizontal:"
 msgid "Mirror Vertically"
 msgstr "&Vodoravno:"
 
-#: ui/KarbonView.cpp:949
+#: ui/KarbonView.cpp:950
 #, fuzzy, kde-format
 #| msgid "H&orizontal:"
 msgid "Mirror Horizontally"
 msgstr "&Vodoravno:"
 
-#: ui/KarbonView.cpp:956
+#: ui/KarbonView.cpp:957
 #, fuzzy, kde-format
 msgid "&Close Path"
 msgstr "Uzorak"
 
-#: ui/KarbonView.cpp:962
+#: ui/KarbonView.cpp:963
 #, fuzzy, kde-format
 msgid "Com&bine Path"
 msgstr "Uzorak"
 
-#: ui/KarbonView.cpp:968
+#: ui/KarbonView.cpp:969
 #, fuzzy, kde-format
 msgid "Se&parate Path"
 msgstr "Uzorak"
 
-#: ui/KarbonView.cpp:974
+#: ui/KarbonView.cpp:975
 #, fuzzy, kde-format
 msgid "Re&verse Path"
 msgstr "Uzorak"
 
-#: ui/KarbonView.cpp:980
+#: ui/KarbonView.cpp:981
 #, fuzzy, kde-format
 msgid "Intersect Paths"
 msgstr "Uzorak"
 
-#: ui/KarbonView.cpp:986
+#: ui/KarbonView.cpp:987
 #, fuzzy, kde-format
 msgid "Subtract Paths"
 msgstr "Uzorak"
 
-#: ui/KarbonView.cpp:992
+#: ui/KarbonView.cpp:993
 #, fuzzy, kde-format
 msgid "Unite Paths"
 msgstr "Uzorak"
 
-#: ui/KarbonView.cpp:998
+#: ui/KarbonView.cpp:999
 #, kde-format
 msgid "Exclude Paths"
 msgstr ""
 
-#: ui/KarbonView.cpp:1004
+#: ui/KarbonView.cpp:1005
 #, fuzzy, kde-format
 #| msgid "Snap to Grid"
 msgid "Snap Path to Grid"
 msgstr "Poravnaj s rešetkom"
 
-#: ui/KarbonView.cpp:1012
+#: ui/KarbonView.cpp:1013
 #, fuzzy, kde-format
 #| msgid "Selection"
 msgid "Zoom to Selection"
 msgstr "Odabir"
 
-#: ui/KarbonView.cpp:1016
+#: ui/KarbonView.cpp:1017
 #, fuzzy, kde-format
 #| msgid "Selection"
 msgid "Zoom to Drawing"
@@ -640,7 +640,7 @@ msgstr ""
 msgid "Palette font size:"
 msgstr ""
 
-#: ui/widgets/KarbonPaletteBarWidget.cpp:51
+#: ui/widgets/KarbonPaletteBarWidget.cpp:49
 #, fuzzy, kde-format
 msgid "Select palette"
 msgstr "Način odabira"

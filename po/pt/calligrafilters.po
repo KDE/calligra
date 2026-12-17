@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2019-11-12 10:19+0000\n"
 "Last-Translator: Pedro Morais <morais@kde.org>\n"
 "Language-Team: pt <kde-i18n-pt@kde.org>\n"
@@ -184,12 +184,12 @@ msgstr "O valor \"%1\" do atributo \"%2\" é inesperado"
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "Foi obtida uma segunda ocorrência inesperada do elemento \"%1\""
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "Era esperado o fecho do elemento \"%1\""
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Não foi encontrado nenhum dos elementos esperados: %1"
@@ -755,17 +755,17 @@ msgstr "Exportar notas em comentários"
 msgid "Page "
 msgstr "Página "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "O ficheiro parece estar corrompido. A ignorar a tabela."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "A ignorar a tabela."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -778,7 +778,7 @@ msgstr ""
 "estranhos, estoiros ou processamento errado dos dados. Deseja continuar a "
 "converter este documento?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Versão do documento não suportada"
@@ -885,7 +885,7 @@ msgstr "Fra&se: Se o fim da linha estiver no fim de uma frase"
 msgid "&Empty Line: If the line is empty"
 msgstr "Linha &em Branco: Se a linha estiver em branco"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "Notas finais"

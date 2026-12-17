@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2023-01-06 10:00+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: esperanto <kde-i18n-eo@kde.org>\n"
@@ -18,37 +18,37 @@ msgstr ""
 "X-Generator: pology\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: ChapterVariable.cpp:195 UserVariableOptionsWidget.cpp:56
+#: ChapterVariable.cpp:196 UserVariableOptionsWidget.cpp:56
 #, kde-format
 msgid "Format:"
 msgstr "Formato:"
 
-#: ChapterVariable.cpp:200
+#: ChapterVariable.cpp:201
 #, kde-format
 msgid "Number"
 msgstr "Nombro"
 
-#: ChapterVariable.cpp:200
+#: ChapterVariable.cpp:201
 #, kde-format
 msgid "Name"
 msgstr "Nomo"
 
-#: ChapterVariable.cpp:200
+#: ChapterVariable.cpp:201
 #, kde-format
 msgid "Number and name"
 msgstr "Numero kaj nomo"
 
-#: ChapterVariable.cpp:200
+#: ChapterVariable.cpp:201
 #, kde-format
 msgid "Number without separator"
 msgstr "Numero sen apartigilo"
 
-#: ChapterVariable.cpp:201
+#: ChapterVariable.cpp:202
 #, kde-format
 msgid "Number and name without separator"
 msgstr "Numero kaj nomo sen apartigilo"
 
-#: ChapterVariable.cpp:205
+#: ChapterVariable.cpp:206
 #, kde-format
 msgid "Level:"
 msgstr "Nivelo:"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice/kofficefilters.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-03-06 13:28+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish \n"
@@ -180,12 +180,12 @@ msgstr "Luach gan choinne \"%1\" den tréith \"%2\""
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "Dara tarlú gan choinne den eilimint \"%1\""
 
-#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:241
+#: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
 msgstr "Dúnadh ionchais ar eilimint \"%1\""
 
-#: libmsooxml/MsooXmlReader.cpp:232
+#: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
 msgid "None of expected elements found: %1"
 msgstr "Ní bhfuarthas aon cheann de na heilimintí a raibh súil leo: %1"
@@ -746,17 +746,17 @@ msgstr "Nótaí a onnmhairiú i dtuairimí"
 msgid "Page "
 msgstr "Leathanach "
 
-#: sheets/opencalc/opencalcimport.cc:1198
+#: sheets/opencalc/opencalcimport.cc:1204
 #, kde-format
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "Is cosúil go bhfuil an comhad truaillithe. Ag scipeáil tábla."
 
-#: sheets/opencalc/opencalcimport.cc:1210
+#: sheets/opencalc/opencalcimport.cc:1216
 #, kde-format
 msgid "Skipping a table."
 msgstr "Ag scipeáil boird."
 
-#: sheets/opencalc/opencalcimport.cc:1909
+#: sheets/opencalc/opencalcimport.cc:1915
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -769,7 +769,7 @@ msgstr ""
 "taispeáint mhícheart na sonraí a bheith mar thoradh ar an gcomhad seo a "
 "léamh. Ar mhaith leat leanúint ar aghaidh ag comhshó an doiciméid?"
 
-#: sheets/opencalc/opencalcimport.cc:1910
+#: sheets/opencalc/opencalcimport.cc:1916
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Leagan cáipéise gan tacaíocht"
@@ -876,7 +876,7 @@ msgstr "&Abairt: Más é deireadh líne deireadh abairte"
 msgid "&Empty Line: If the line is empty"
 msgstr "&Líne Fholamh: Má tá an líne folamh"
 
-#: words/epub/OdtHtmlConverter.cpp:259 words/mobi/OdtMobiHtmlConverter.cpp:284
+#: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
 #, kde-format
 msgid "End notes"
 msgstr "Nótaí deiridh"

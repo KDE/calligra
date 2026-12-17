@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-12-10 09:46+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -132,301 +132,317 @@ msgctxt "@action:button"
 msgid "Close"
 msgstr "أغلق"
 
-#: qml/MainPage.qml:114
+#: qml/MainPage.qml:115
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Slide %1"
+msgctxt "@action:intoolbar"
+msgid "Slides"
+msgstr "الشريحة %1"
+
+#: qml/MainPage.qml:116
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Pages:"
+msgctxt "@action:intoolbar"
+msgid "Pages"
+msgstr "صفحات:"
+
+#: qml/MainPage.qml:133
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Save"
 msgstr "احفظ"
 
-#: qml/MainPage.qml:122
+#: qml/MainPage.qml:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Undo"
 msgstr "تراجع"
 
-#: qml/MainPage.qml:132
+#: qml/MainPage.qml:151
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Redo"
 msgstr "كرّر"
 
-#: qml/MainPage.qml:142
+#: qml/MainPage.qml:161
 #, kde-format
 msgctxt "@action:intoolbar Stop editing the document"
 msgid "Done"
 msgstr "تمّ"
 
-#: qml/MainPage.qml:157
+#: qml/MainPage.qml:176
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Text Style"
 msgstr "نمط النص"
 
-#: qml/MainPage.qml:169
+#: qml/MainPage.qml:188
 #, kde-format
 msgctxt "@info:status font family and point size"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: qml/MainPage.qml:173
+#: qml/MainPage.qml:192
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Bold"
 msgstr "ثخين"
 
-#: qml/MainPage.qml:180
+#: qml/MainPage.qml:199
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Italic"
 msgstr "مائل"
 
-#: qml/MainPage.qml:187
+#: qml/MainPage.qml:206
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Underline"
 msgstr "تسطير"
 
-#: qml/MainPage.qml:194
+#: qml/MainPage.qml:213
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Bullet List"
 msgstr "قائمة نقطية"
 
-#: qml/MainPage.qml:201
+#: qml/MainPage.qml:220
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Alignment"
 msgstr "محاذاة"
 
-#: qml/MainPage.qml:207
+#: qml/MainPage.qml:226
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Align Left"
 msgstr "حاذِ يسارًا"
 
-#: qml/MainPage.qml:213
+#: qml/MainPage.qml:232
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Align Center"
 msgstr "حاذِ وسطًا"
 
-#: qml/MainPage.qml:219
+#: qml/MainPage.qml:238
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Align Right"
 msgstr "حاذِ يمينًا"
 
-#: qml/MainPage.qml:225
+#: qml/MainPage.qml:244
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Justify"
 msgstr "ضبط"
 
-#: qml/MainPage.qml:238
+#: qml/MainPage.qml:257
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Insert Image…"
 msgstr "أدرج صورة…"
 
-#: qml/MainPage.qml:248
+#: qml/MainPage.qml:267
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Fill"
 msgstr "الملء"
 
-#: qml/MainPage.qml:255
+#: qml/MainPage.qml:274
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Fill Color…"
 msgstr "لون التعبئة…"
 
-#: qml/MainPage.qml:257
+#: qml/MainPage.qml:276
 #, kde-format
 msgctxt "@title:window"
 msgid "Fill Color"
 msgstr "لون التعبئة"
 
-#: qml/MainPage.qml:260
+#: qml/MainPage.qml:279
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "No Fill"
 msgstr "بلا ملء"
 
-#: qml/MainPage.qml:266
+#: qml/MainPage.qml:285
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Outline"
 msgstr "مخطط"
 
-#: qml/MainPage.qml:273
+#: qml/MainPage.qml:292
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Outline Color…"
 msgstr "لون الحدود…"
 
-#: qml/MainPage.qml:275
+#: qml/MainPage.qml:294
 #, kde-format
 msgctxt "@title:window"
 msgid "Outline Color"
 msgstr "لون الحدود"
 
-#: qml/MainPage.qml:278
+#: qml/MainPage.qml:297
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "No Outline"
 msgstr "بلا مخطط تفصيلي"
 
-#: qml/MainPage.qml:284
+#: qml/MainPage.qml:303
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Shadow"
 msgstr "الظل"
 
-#: qml/MainPage.qml:294
+#: qml/MainPage.qml:313
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Arrange"
 msgstr "رتب"
 
-#: qml/MainPage.qml:301
+#: qml/MainPage.qml:320
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Bring to Front"
 msgstr "أحضر إلى الأمام"
 
-#: qml/MainPage.qml:306
+#: qml/MainPage.qml:325
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Raise"
 msgstr "ارفع"
 
-#: qml/MainPage.qml:311
+#: qml/MainPage.qml:330
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Lower"
 msgstr "أحرف صغيرة"
 
-#: qml/MainPage.qml:316
+#: qml/MainPage.qml:335
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send to Back"
 msgstr "أرسل إلى الخلف"
 
-#: qml/MainPage.qml:322
+#: qml/MainPage.qml:341
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Opacity"
 msgstr "الشّفافيّة"
 
-#: qml/MainPage.qml:333
+#: qml/MainPage.qml:352
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Delete"
 msgstr "احذف"
 
-#: qml/MainPage.qml:348
+#: qml/MainPage.qml:367
 #, kde-format
 msgctxt "@action:intoolbar %1 is the zoom level"
 msgid "%1%"
 msgstr "%1%"
 
-#: qml/MainPage.qml:349
+#: qml/MainPage.qml:368
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Zoom"
 msgstr "تكبير"
 
-#: qml/MainPage.qml:354
+#: qml/MainPage.qml:373
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Zoom In"
 msgstr "قرّب"
 
-#: qml/MainPage.qml:360
+#: qml/MainPage.qml:379
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Zoom Out"
 msgstr "بعّد"
 
-#: qml/MainPage.qml:369
+#: qml/MainPage.qml:388
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Actual Size"
 msgstr "الحجم الفعلي"
 
-#: qml/MainPage.qml:375
+#: qml/MainPage.qml:394
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Fit Slide"
 msgstr "لائم الشّريحة"
 
-#: qml/MainPage.qml:376
+#: qml/MainPage.qml:395
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Fit Width"
 msgstr "لائم العرض"
 
-#: qml/MainPage.qml:387
+#: qml/MainPage.qml:406
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Present"
 msgstr "موجود"
 
-#: qml/MainPage.qml:402
+#: qml/MainPage.qml:421
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save As…"
 msgstr "احفظ باسم…"
 
-#: qml/MainPage.qml:412
+#: qml/MainPage.qml:431
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export as PDF…"
 msgstr "صدر إلى بي دي اف…"
 
-#: qml/MainPage.qml:428
+#: qml/MainPage.qml:447
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Help"
 msgstr "مساعدة"
 
-#: qml/MainPage.qml:434
+#: qml/MainPage.qml:453
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Find…"
 msgstr "اعثر…"
 
-#: qml/MainPage.qml:441
+#: qml/MainPage.qml:460
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Check Spelling"
 msgstr "دقّق الهجاء"
 
-#: qml/MainPage.qml:483
+#: qml/MainPage.qml:502
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Image"
 msgstr "أدرج صورة"
 
-#: qml/MainPage.qml:485
+#: qml/MainPage.qml:504
 #, kde-format
 msgctxt "@item:inlistbox file dialog filter"
 msgid "Images (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
 msgstr "صور (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
 
-#: qml/MainPage.qml:515
+#: qml/MainPage.qml:534
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Loading document…"
 msgstr "تحميل المستند…"
 
-#: qml/MainPage.qml:587 qml/WelcomePage.qml:327
+#: qml/MainPage.qml:606 qml/WelcomePage.qml:331
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Changes"
 msgstr "احفظ التّغييرات"
 
-#: qml/MainPage.qml:591 qml/WelcomePage.qml:331
+#: qml/MainPage.qml:610 qml/WelcomePage.qml:335
 #, kde-format
 msgctxt "@info"
 msgid "The document was modified. Do you want to save it before closing?"
@@ -540,115 +556,115 @@ msgctxt "@label:textbox"
 msgid "Cell contents"
 msgstr "محتويات الخلية"
 
-#: qml/StageDocumentPage.qml:106
+#: qml/StageDocumentPage.qml:118
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Slide %1"
 msgstr "الشريحة %1"
 
-#: qml/WelcomePage.qml:65 qml/WelcomePage.qml:282
+#: qml/WelcomePage.qml:61 qml/WelcomePage.qml:286
 #, kde-format
 msgctxt "@info"
 msgid "Could not save the document."
 msgstr "تعذّر حفظ المستند."
 
-#: qml/WelcomePage.qml:90
+#: qml/WelcomePage.qml:86
 #, kde-format
 msgctxt "@info"
 msgid "The document is damaged or in an unsupported format."
 msgstr "المستند تالف أو بصيغة غير مدعومة."
 
-#: qml/WelcomePage.qml:136
+#: qml/WelcomePage.qml:138
 #, kde-format
 msgctxt "@title"
 msgid "Calligra Gemini"
 msgstr "كاليغرا Gemini"
 
-#: qml/WelcomePage.qml:176
+#: qml/WelcomePage.qml:190
 #, kde-format
 msgctxt "@title:group"
 msgid "Open"
 msgstr "افتح"
 
-#: qml/WelcomePage.qml:180
+#: qml/WelcomePage.qml:194
 #, kde-format
 msgctxt "@action:button"
 msgid "Recent Documents"
 msgstr "المستندات الأخيرة"
 
-#: qml/WelcomePage.qml:188
+#: qml/WelcomePage.qml:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Library"
 msgstr "المكتبة"
 
-#: qml/WelcomePage.qml:194
+#: qml/WelcomePage.qml:203
 #, kde-format
 msgctxt "@title:group"
 msgid "Create New"
 msgstr "أنشئ جديدًا"
 
-#: qml/WelcomePage.qml:198
+#: qml/WelcomePage.qml:207
 #, kde-format
 msgctxt "@action:button"
 msgid "Document"
 msgstr "مستند"
 
-#: qml/WelcomePage.qml:205
+#: qml/WelcomePage.qml:212
 #, kde-format
 msgctxt "@action:button"
 msgid "Presentation"
 msgstr "عرض تقديمي"
 
-#: qml/WelcomePage.qml:211
+#: qml/WelcomePage.qml:217
 #, kde-format
 msgctxt "@action:button"
 msgid "Spreadsheet"
 msgstr "ورقة عمل"
 
-#: qml/WelcomePage.qml:263
+#: qml/WelcomePage.qml:267
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Document"
 msgstr "افتح مستندًا"
 
-#: qml/WelcomePage.qml:273
+#: qml/WelcomePage.qml:277
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Document"
 msgstr "احفظ المستند"
 
-#: qml/WelcomePage.qml:291
+#: qml/WelcomePage.qml:295
 #, kde-format
 msgctxt "@title:window"
 msgid "Export as PDF"
 msgstr "صدر إلى بي دي اف"
 
-#: qml/WelcomePage.qml:294
+#: qml/WelcomePage.qml:298
 #, kde-format
 msgctxt "@item:inlistbox file dialog filter"
 msgid "PDF Documents (*.pdf)"
 msgstr "مستندات PDF (*.pdf)"
 
-#: qml/WelcomePage.qml:297
+#: qml/WelcomePage.qml:301
 #, kde-format
 msgctxt "@info"
 msgid "Exported to %1"
 msgstr "صُدّر إلى %1"
 
-#: qml/WelcomePage.qml:299
+#: qml/WelcomePage.qml:303
 #, kde-format
 msgctxt "@info"
 msgid "Could not export the document."
 msgstr "تعذر تصدير المستند."
 
-#: qml/WelcomePage.qml:309
+#: qml/WelcomePage.qml:313
 #, kde-format
 msgctxt "@title:dialog %1 is a file name"
 msgid "Could Not Open “%1”"
 msgstr "تعذر فتح «%1»"
 
-#: qml/WelcomePage.qml:312
+#: qml/WelcomePage.qml:316
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove from Recent Documents"
@@ -1135,7 +1151,7 @@ msgctxt "@action:button"
 msgid "Create Custom Document…"
 msgstr "أنشئ مستندًا مخصصًا…"
 
-#: qml/WordsDocumentPage.qml:101
+#: qml/WordsDocumentPage.qml:117
 #, kde-format
 msgctxt "@info:tooltip page number"
 msgid "Page %1"

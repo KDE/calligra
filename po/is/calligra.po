@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2015-01-29 09:07+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic <kde-isl@molar.is>\n"
@@ -124,7 +124,7 @@ msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "Sameina punkta"
 
-#: flake/commands/KoPathCombineCommand.cpp:47
+#: flake/commands/KoPathCombineCommand.cpp:48
 msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr ""
@@ -211,9 +211,9 @@ msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr ""
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:49
-#: flake/commands/KoShapeBackgroundCommand.cpp:60
-#: flake/commands/KoShapeBackgroundCommand.cpp:75
+#: flake/commands/KoShapeBackgroundCommand.cpp:50
+#: flake/commands/KoShapeBackgroundCommand.cpp:61
+#: flake/commands/KoShapeBackgroundCommand.cpp:77
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Set background"
@@ -296,9 +296,9 @@ msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr ""
 
-#: flake/commands/KoShapeShadowCommand.cpp:59
-#: flake/commands/KoShapeShadowCommand.cpp:76
-#: flake/commands/KoShapeShadowCommand.cpp:87
+#: flake/commands/KoShapeShadowCommand.cpp:61
+#: flake/commands/KoShapeShadowCommand.cpp:78
+#: flake/commands/KoShapeShadowCommand.cpp:89
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
@@ -315,9 +315,9 @@ msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "Heimasíða"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:63
-#: flake/commands/KoShapeStrokeCommand.cpp:80
-#: flake/commands/KoShapeStrokeCommand.cpp:91
+#: flake/commands/KoShapeStrokeCommand.cpp:65
+#: flake/commands/KoShapeStrokeCommand.cpp:82
+#: flake/commands/KoShapeStrokeCommand.cpp:93
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr ""
@@ -330,12 +330,12 @@ msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "Ógagnsæi:"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:114
+#: flake/commands/KoShapeUnclipCommand.cpp:115
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr ""
 
-#: flake/commands/KoShapeUnclipCommand.cpp:124
+#: flake/commands/KoShapeUnclipCommand.cpp:125
 msgctxt "(qtundo-format)"
 msgid "Unclip Shapes"
 msgstr ""
@@ -410,25 +410,24 @@ msgstr "Heimasíða"
 msgid "A simple path shape"
 msgstr ""
 
-#: flake/KoShapeController.cpp:60 rdf/InsertSemanticObjectCreateAction.cpp:42
-#: rdf/InsertSemanticObjectReferenceAction.cpp:48
-#: text/InsertTextReferenceAction.cpp:50 text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:46
 #, kde-format
 msgid "%1 Options"
 msgstr "Valmöguleikar %1"
 
-#: flake/KoShapePaste.cpp:163
+#: flake/KoShapePaste.cpp:165
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "Líma skyggnu"
 
-#: flake/KoToolManager.cpp:442
+#: flake/KoToolManager.cpp:446
 #, kde-format
 msgid "Active tool: %1"
 msgstr ""
 
-#: flake/KoToolProxy.cpp:590
+#: flake/KoToolProxy.cpp:592
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Paste Image"
@@ -595,36 +594,36 @@ msgstr "Slóð:"
 msgid "Line/Curve"
 msgstr "Boglína"
 
-#: flake/tools/KoPathTool.cpp:522
+#: flake/tools/KoPathTool.cpp:527
 #, kde-format
 msgid "Drag to move handle."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:586
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:588
+#: flake/tools/KoPathTool.cpp:594
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Merge points"
 msgid "Drag to move control point."
 msgstr "Sameina punkta"
 
-#: flake/tools/KoPathTool.cpp:613
+#: flake/tools/KoPathTool.cpp:619
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:620
+#: flake/tools/KoPathTool.cpp:626
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Merge points"
 msgid "Press B to break path at selected point."
 msgstr "Sameina punkta"
 
-#: flake/tools/KoPathTool.cpp:622
+#: flake/tools/KoPathTool.cpp:628
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr ""
@@ -725,13 +724,13 @@ msgstr "Endurtaka %1"
 msgid "<empty>"
 msgstr "Tómt"
 
-#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1434
+#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1435
 #: main/KoUndoStackAction.cpp:33
 #, fuzzy, kde-format
 msgid "Redo"
 msgstr "Endurtaka"
 
-#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1433
+#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1434
 #: main/KoUndoStackAction.cpp:25
 #, fuzzy, kde-format
 msgid "Undo"
@@ -836,62 +835,62 @@ msgctxt "@option:check"
 msgid "Paste at Cursor"
 msgstr ""
 
-#: main/KoApplication.cpp:194
+#: main/KoApplication.cpp:195
 #, fuzzy, kde-format
 msgid "Only print and exit"
 msgstr "Bara prenta og hætta"
 
-#: main/KoApplication.cpp:196
+#: main/KoApplication.cpp:197
 #, fuzzy, kde-format
 msgid "Open a new document based on the given template (desktopfile name)"
 msgstr "Búa til nýtt skjal út frá sniðskrá"
 
-#: main/KoApplication.cpp:197
+#: main/KoApplication.cpp:198
 #, fuzzy, kde-format
 msgid "Open a new document based on the given template file"
 msgstr "Búa til nýtt skjal út frá sniðskrá"
 
-#: main/KoApplication.cpp:198
+#: main/KoApplication.cpp:199
 #, fuzzy, kde-format
 msgid "Override display DPI"
 msgstr "Hunsa upplausn skjás"
 
-#: main/KoApplication.cpp:199
+#: main/KoApplication.cpp:200
 #, fuzzy, kde-format
 msgid "Only export to PDF and exit"
 msgstr "Bara prenta og hætta"
 
-#: main/KoApplication.cpp:200
+#: main/KoApplication.cpp:201
 #, kde-format
 msgid "Filename for export-pdf"
 msgstr ""
 
-#: main/KoApplication.cpp:201
+#: main/KoApplication.cpp:202
 #, kde-format
 msgid "just load the file and then exit"
 msgstr ""
 
-#: main/KoApplication.cpp:203
+#: main/KoApplication.cpp:204
 #, kde-format
 msgid "load the file, show the window and progressbar and then exit"
 msgstr ""
 
-#: main/KoApplication.cpp:205
+#: main/KoApplication.cpp:206
 #, kde-format
 msgid "Filename to write profiling information into."
 msgstr ""
 
-#: main/KoApplication.cpp:208
+#: main/KoApplication.cpp:209
 #, kde-format
 msgid "Load a file and save it as an ODF file. Meant for debugging."
 msgstr ""
 
-#: main/KoApplication.cpp:210
+#: main/KoApplication.cpp:211
 #, kde-format
 msgid "File(s) or URL(s) to open"
 msgstr ""
 
-#: main/KoApplication.cpp:220
+#: main/KoApplication.cpp:221
 #, kde-format
 msgid ""
 "You are running a 32 bits build on a 64 bits Windows.\n"
@@ -899,12 +898,12 @@ msgid ""
 "Please download and install the x64 build instead."
 msgstr ""
 
-#: main/KoApplication.cpp:260
+#: main/KoApplication.cpp:261
 #, fuzzy, kde-format
 msgid "%1: Critical Error"
 msgstr "Undirbúningsvilla"
 
-#: main/KoApplication.cpp:261
+#: main/KoApplication.cpp:262
 #, kde-format
 msgid ""
 "Essential application components could not be found.\n"
@@ -912,22 +911,22 @@ msgid ""
 "Try restarting or reinstalling."
 msgstr ""
 
-#: main/KoApplication.cpp:498
+#: main/KoApplication.cpp:501
 #, fuzzy, kde-format
 msgid "No template found for: %1"
 msgstr "Of mörg snið fundust fyrir: %1"
 
-#: main/KoApplication.cpp:501
+#: main/KoApplication.cpp:504
 #, fuzzy, kde-format
 msgid "Too many templates found for: %1"
 msgstr "Of mörg snið fundust fyrir: %1"
 
-#: main/KoApplication.cpp:523 main/KoApplication.cpp:540
+#: main/KoApplication.cpp:526 main/KoApplication.cpp:543
 #, fuzzy, kde-format
 msgid "Template %1 failed to load."
 msgstr "Mistókst að hlaða inn sniðinu %1."
 
-#: main/KoApplication.cpp:530
+#: main/KoApplication.cpp:533
 #, fuzzy, kde-format
 msgid "No template found at: %1"
 msgstr "Of mörg snið fundust fyrir: %1"
@@ -973,17 +972,17 @@ msgstr "Alltaf nota þetta snið þegar forrit ræsir sig"
 msgid "Always use this template"
 msgstr "Alltaf nota þetta snið"
 
-#: main/KoDocument.cpp:552
+#: main/KoDocument.cpp:549
 #, fuzzy, kde-format
 msgid "Making backup..."
 msgstr "Bý til afrit..."
 
-#: main/KoDocument.cpp:567
+#: main/KoDocument.cpp:564
 #, fuzzy, kde-format
 msgid "Saving..."
 msgstr "Vista..."
 
-#: main/KoDocument.cpp:595
+#: main/KoDocument.cpp:592
 #, fuzzy, kde-format
 msgid ""
 "Could not save\n"
@@ -992,7 +991,7 @@ msgstr ""
 "Gat ekki vistað\n"
 "%1"
 
-#: main/KoDocument.cpp:597
+#: main/KoDocument.cpp:594
 #, fuzzy, kde-format
 msgid ""
 "Could not save %1\n"
@@ -1001,50 +1000,45 @@ msgstr ""
 "Gat ekki vistað %1\n"
 "Ástæða: %2"
 
-#: main/KoDocument.cpp:625
+#: main/KoDocument.cpp:622
 #, kde-format
 msgid "Document <i>%1</i> saved"
 msgstr ""
 
-#: main/KoDocument.cpp:713
+#: main/KoDocument.cpp:710
 #, kde-format
 msgid ""
 "The password of this encrypted document is not known. Autosave aborted! "
 "Please save your work manually."
 msgstr ""
 
-#: main/KoDocument.cpp:716
+#: main/KoDocument.cpp:713
 #, fuzzy, kde-format
 msgid "Autosaving..."
 msgstr "Sjálfvirk vistun..."
 
-#: main/KoDocument.cpp:728
+#: main/KoDocument.cpp:725
 #, fuzzy, kde-format
 msgid "Error during autosave! Partition full?"
 msgstr "Villa við sjálfvirka vistun! Disksneið full?"
 
-#: main/KoDocument.cpp:816
+#: main/KoDocument.cpp:804
 #, fuzzy, kde-format
 msgid "Could not create the file for saving"
 msgstr "Gat ekki búið til skrá til vistunar"
 
-#: main/KoDocument.cpp:860 main/KoDocument.cpp:882 main/KoDocument.cpp:912
-#: main/KoDocument.cpp:946
+#: main/KoDocument.cpp:848 main/KoDocument.cpp:863 main/KoDocument.cpp:893
+#: main/KoDocument.cpp:927
 #, fuzzy, kde-format
 msgid "Not able to write '%1'. Partition full?"
 msgstr "Get ekki skrifað '%1'. Disksneið full?"
 
-#: main/KoDocument.cpp:867
-#, fuzzy, kde-format
-msgid "Not able to write RDF metadata. Partition full?"
-msgstr "Get ekki skrifað '%1'. Disksneið full?"
-
-#: main/KoDocument.cpp:875 main/KoDocument.cpp:921 main/KoDocument.cpp:1980
+#: main/KoDocument.cpp:856 main/KoDocument.cpp:902 main/KoDocument.cpp:1957
 #, fuzzy, kde-format
 msgid "Error while trying to write '%1'. Partition full?"
 msgstr "Villa við skrifun af '%1'. Disksneið full?"
 
-#: main/KoDocument.cpp:1222
+#: main/KoDocument.cpp:1203
 #, fuzzy, kde-format
 msgid ""
 "Malformed URL\n"
@@ -1053,7 +1047,7 @@ msgstr ""
 "Gölluð slóð\n"
 "%1"
 
-#: main/KoDocument.cpp:1238
+#: main/KoDocument.cpp:1219
 #, fuzzy, kde-format
 msgid ""
 "An autosaved file exists for this document.\n"
@@ -1062,102 +1056,102 @@ msgstr ""
 "Öryggisafrit er til fyrir þetta skjal.\n"
 "Viltu opna það í staðinn?"
 
-#: main/KoDocument.cpp:1314 main/KoDocument.cpp:1675 main/KoMainWindow.cpp:673
+#: main/KoDocument.cpp:1295 main/KoDocument.cpp:1656 main/KoMainWindow.cpp:674
 #, fuzzy, kde-format
 msgid "The file %1 does not exist."
 msgstr "Skráin %1 er ekki til."
 
-#: main/KoDocument.cpp:1438
+#: main/KoDocument.cpp:1419
 #, fuzzy, kde-format
 msgid "Opening Document"
 msgstr "Opna skjal"
 
-#: main/KoDocument.cpp:1454
+#: main/KoDocument.cpp:1435
 #, fuzzy, kde-format
 msgid "Could not create the filter plugin"
 msgstr "Gat ekki búið til skrá til vistunar"
 
-#: main/KoDocument.cpp:1458
+#: main/KoDocument.cpp:1439
 #, fuzzy, kde-format
 msgid "Could not create the output document"
 msgstr "Gat ekki búið til skrá til vistunar"
 
-#: main/KoDocument.cpp:1462
+#: main/KoDocument.cpp:1443
 #, fuzzy, kde-format
 msgid "File not found"
 msgstr "Skrá fannst ekki"
 
-#: main/KoDocument.cpp:1466
+#: main/KoDocument.cpp:1447
 #, fuzzy, kde-format
 msgid "Cannot create storage"
 msgstr "Get ekki búið til geymslu"
 
-#: main/KoDocument.cpp:1470
+#: main/KoDocument.cpp:1451
 #, fuzzy, kde-format
 msgid "Bad MIME type"
 msgstr "Ógild MIME tegund"
 
-#: main/KoDocument.cpp:1474
+#: main/KoDocument.cpp:1455
 #, fuzzy, kde-format
 msgid "Error in embedded document"
 msgstr "Villa í innbyggðu skjali"
 
-#: main/KoDocument.cpp:1478
+#: main/KoDocument.cpp:1459
 #, fuzzy, kde-format
 msgid "Format not recognized"
 msgstr "Óþekkt snið"
 
-#: main/KoDocument.cpp:1482
+#: main/KoDocument.cpp:1463
 #, fuzzy, kde-format
 msgid "Not implemented"
 msgstr "Ekki útfært enn"
 
-#: main/KoDocument.cpp:1486
+#: main/KoDocument.cpp:1467
 #, fuzzy, kde-format
 msgid "Parsing error"
 msgstr "Þáttunarvilla"
 
-#: main/KoDocument.cpp:1490
+#: main/KoDocument.cpp:1471
 #, fuzzy, kde-format
 msgid "Document is password protected"
 msgstr "Skjalið er lykilorðsvarið"
 
-#: main/KoDocument.cpp:1494
+#: main/KoDocument.cpp:1475
 #, kde-format
 msgid "Invalid file format"
 msgstr ""
 
-#: main/KoDocument.cpp:1502
+#: main/KoDocument.cpp:1483
 #, fuzzy, kde-format
 msgid "Internal error"
 msgstr "Innri villa"
 
-#: main/KoDocument.cpp:1506
+#: main/KoDocument.cpp:1487
 #, fuzzy, kde-format
 msgid "Out of memory"
 msgstr "Minnið er búið"
 
-#: main/KoDocument.cpp:1510
+#: main/KoDocument.cpp:1491
 #, kde-format
 msgid "Empty Filter Plugin"
 msgstr ""
 
-#: main/KoDocument.cpp:1514
+#: main/KoDocument.cpp:1495
 #, kde-format
 msgid "Trying to load into the wrong kind of document"
 msgstr ""
 
-#: main/KoDocument.cpp:1518
+#: main/KoDocument.cpp:1499
 #, kde-format
 msgid "Failed to download remote file"
 msgstr ""
 
-#: main/KoDocument.cpp:1527
+#: main/KoDocument.cpp:1508
 #, fuzzy, kde-format
 msgid "Unknown error"
 msgstr "Óþekkt villa"
 
-#: main/KoDocument.cpp:1532
+#: main/KoDocument.cpp:1513
 #, fuzzy, kde-format
 msgid ""
 "Could not open %2.\n"
@@ -1167,18 +1161,18 @@ msgstr ""
 "Gat ekki opnað %1\n"
 "Ástæða: %2"
 
-#: main/KoDocument.cpp:1590
+#: main/KoDocument.cpp:1571
 #, kde-format
 msgid "Document <i>%1</i> loaded"
 msgstr ""
 
-#: main/KoDocument.cpp:1647 odf/KoOdfReadStore.cpp:98
+#: main/KoDocument.cpp:1628 odf/KoOdfReadStore.cpp:98
 #: odf/KoOdfReadStore.cpp:143
 #, fuzzy, kde-format
 msgid "Could not find %1"
 msgstr "Gat ekki fundið %1"
 
-#: main/KoDocument.cpp:1659
+#: main/KoDocument.cpp:1640
 #, fuzzy, kde-format
 msgid ""
 "Parsing error in %1 at line %2, column %3\n"
@@ -1187,22 +1181,22 @@ msgstr ""
 "Þáttunarvilla í %1 á línu %2, dálki %3\n"
 "Villuboð: %4"
 
-#: main/KoDocument.cpp:1682
+#: main/KoDocument.cpp:1663
 #, fuzzy, kde-format
 msgid "%1 is not a file."
 msgstr "%1 er ekki skrá."
 
-#: main/KoDocument.cpp:1697
+#: main/KoDocument.cpp:1678
 #, fuzzy, kde-format
 msgid "Could not open the file for reading (check read permissions)."
 msgstr "Gat ekki opnað skrána til lesturs (athugaðu lesréttindi)."
 
-#: main/KoDocument.cpp:1708
+#: main/KoDocument.cpp:1689
 #, fuzzy, kde-format
 msgid "Could not read the beginning of the file."
 msgstr "Gat ekki lesið upphaf skráarinnar."
 
-#: main/KoDocument.cpp:1739
+#: main/KoDocument.cpp:1720
 #, fuzzy, kde-format
 msgid ""
 "parsing error in the main document at line %1, column %2\n"
@@ -1211,42 +1205,42 @@ msgstr ""
 "Þáttunarvilla í aðalskjali á línu %1, dálki %2\n"
 "Villuboð: %3"
 
-#: main/KoDocument.cpp:1760
+#: main/KoDocument.cpp:1741
 #, kde-format
 msgid "Not a valid Calligra file: %1"
 msgstr ""
 
-#: main/KoDocument.cpp:1841
+#: main/KoDocument.cpp:1818
 #, fuzzy, kde-format
 msgid "Invalid document: no file 'maindoc.xml'."
 msgstr "Ógilt skjal: 'maindoc.xml' er ekki til."
 
-#: main/KoDocument.cpp:1866
+#: main/KoDocument.cpp:1843
 #, kde-format
 msgid ""
 "Document <i>%1</i> contains several versions. Go to File->Versions to open "
 "an old version."
 msgstr ""
 
-#: main/KoDocument.cpp:2066 main/KoDocument.cpp:2526 main/KoDocument.cpp:2555
-#: pigment/resources/KoColorSet.cpp:316 pigment/resources/KoColorSet.cpp:412
+#: main/KoDocument.cpp:2043 main/KoDocument.cpp:2503 main/KoDocument.cpp:2532
+#: widgets/resources/KoColorSet.cpp:313 widgets/resources/KoColorSet.cpp:406
 #, fuzzy, kde-format
 msgid "Untitled"
 msgstr "Ónefnt"
 
-#: main/KoDocument.cpp:2069 main/KoMainWindow.cpp:1136
+#: main/KoDocument.cpp:2046 main/KoMainWindow.cpp:1137
 #, fuzzy, kde-format
 msgid ""
 "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save it?"
 "</p>"
 msgstr "<p>Skjalinu <b>'%1'</b> hefur verið breytt.</p><p>Viltu vista það?</p>"
 
-#: main/KoDocument.cpp:2152
+#: main/KoDocument.cpp:2129
 #, fuzzy, kde-format
 msgid "Internal error: saveXML not implemented"
 msgstr "Innri villa: vistun á XML hefur ekki verið útfærð"
 
-#: main/KoDocument.cpp:2185
+#: main/KoDocument.cpp:2162
 #, fuzzy, kde-format
 msgid ""
 "Could not open\n"
@@ -1255,7 +1249,7 @@ msgstr ""
 "Gat ekki opnað\n"
 "%1"
 
-#: main/KoDocument.cpp:2187
+#: main/KoDocument.cpp:2164
 #, fuzzy, kde-format
 msgid ""
 "Could not open %1\n"
@@ -1264,39 +1258,39 @@ msgstr ""
 "Gat ekki opnað %1\n"
 "Ástæða: %2"
 
-#: main/KoDocument.cpp:2240
+#: main/KoDocument.cpp:2217
 #, fuzzy
 msgid "a word processing"
 msgstr "ritvinnsla"
 
-#: main/KoDocument.cpp:2241
+#: main/KoDocument.cpp:2218
 #, fuzzy
 msgid "a spreadsheet"
 msgstr "töflureiknir"
 
-#: main/KoDocument.cpp:2242
+#: main/KoDocument.cpp:2219
 #, fuzzy
 msgid "a presentation"
 msgstr "kynning"
 
-#: main/KoDocument.cpp:2243
+#: main/KoDocument.cpp:2220
 #, fuzzy
 msgid "a chart"
 msgstr "graf"
 
-#: main/KoDocument.cpp:2244
+#: main/KoDocument.cpp:2221
 #, fuzzy
 msgid "a drawing"
 msgstr "teikning"
 
-#: main/KoDocument.cpp:2558
+#: main/KoDocument.cpp:2535
 #, fuzzy, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
 "Do you want to save your changes or discard them?"
 msgstr "<p>Skjalinu <b>'%1'</b> hefur verið breytt.</p><p>Viltu vista það?</p>"
 
-#: main/KoDocument.cpp:2561
+#: main/KoDocument.cpp:2538
 #, fuzzy, kde-format
 msgid "Close Document"
 msgstr "Sérsniðið skjal"
@@ -1326,7 +1320,7 @@ msgstr "Gat ekki flutt út skrá."
 msgid "Missing Export Filter"
 msgstr "Vantar útflutningssíu"
 
-#: main/KoFilterManager.cpp:546
+#: main/KoFilterManager.cpp:548
 #, fuzzy, kde-format
 msgid ""
 "Could not import file of type\n"
@@ -1335,7 +1329,7 @@ msgstr ""
 "Gat ekki flutt inn skrá af tegund\n"
 "%1"
 
-#: main/KoFilterManager.cpp:549
+#: main/KoFilterManager.cpp:551
 #, fuzzy, kde-format
 msgid "Missing Import Filter"
 msgstr "Vantar innflutningssíu"
@@ -1420,7 +1414,7 @@ msgstr "Flytja inn skjal"
 msgid "&New View"
 msgstr "&Ný sýn"
 
-#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:87
+#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:86
 #, fuzzy, kde-format
 msgid "Document Information"
 msgstr "Upplýsingar um skjal"
@@ -1446,27 +1440,27 @@ msgstr "Sýna %1 tækjaslá"
 msgid "Dockers"
 msgstr "Sérsniðið skjal"
 
-#: main/KoMainWindow.cpp:628
+#: main/KoMainWindow.cpp:629
 #, kde-format
 msgid "(write protected)"
 msgstr ""
 
-#: main/KoMainWindow.cpp:633
+#: main/KoMainWindow.cpp:634
 #, fuzzy, kde-format
 msgid "Save as %1"
 msgstr "Vista sem %1"
 
-#: main/KoMainWindow.cpp:635
+#: main/KoMainWindow.cpp:636
 #, kde-format
 msgid "Save"
 msgstr "Vista"
 
-#: main/KoMainWindow.cpp:815 widgets/KoDocumentInfoDlg.cpp:368
+#: main/KoMainWindow.cpp:816 widgets/KoDocumentInfoDlg.cpp:367
 #, fuzzy, kde-format
 msgid "%1 (unknown file type)"
 msgstr "%1 (óþekkt skráartegund)"
 
-#: main/KoMainWindow.cpp:821
+#: main/KoMainWindow.cpp:822
 #, fuzzy, kde-format
 msgid ""
 "<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1475,12 +1469,12 @@ msgstr ""
 "<qt>Vistun sem %1 gæti valdið tapi af uppsetningu. <p>Viltu eftir sem áður "
 "vista í þessu sniði?</qt>"
 
-#: main/KoMainWindow.cpp:824
+#: main/KoMainWindow.cpp:825
 #, fuzzy, kde-format
 msgid "Confirm Save"
 msgstr "Staðfesta vistun"
 
-#: main/KoMainWindow.cpp:830
+#: main/KoMainWindow.cpp:831
 #, fuzzy, kde-format
 msgid ""
 "<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you still "
@@ -1489,69 +1483,69 @@ msgstr ""
 "<qt>Að flytja út sem %1 gæti valdið tapi af uppsetningu. <p>Viltu eftir sem "
 "áður flytja út í þessu sniði?</qt>"
 
-#: main/KoMainWindow.cpp:833
+#: main/KoMainWindow.cpp:834
 #, fuzzy, kde-format
 msgid "Confirm Export"
 msgstr "Staðfesta útflutning"
 
-#: main/KoMainWindow.cpp:834
+#: main/KoMainWindow.cpp:835
 #, fuzzy, kde-format
 msgid "Export"
 msgstr "Flytja út"
 
-#: main/KoMainWindow.cpp:934
+#: main/KoMainWindow.cpp:935
 #, fuzzy, kde-format
 msgid "untitled"
 msgstr "Ónefnt"
 
-#: main/KoMainWindow.cpp:1198
+#: main/KoMainWindow.cpp:1199
 #, fuzzy, kde-format
 msgid "Open Document"
 msgstr "Opna skjal"
 
-#: main/KoMainWindow.cpp:1206 pageapp/KoPAView.cpp:519
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
 #, fuzzy, kde-format
 msgid "Import Document"
 msgstr "Flytja inn skjal"
 
-#: main/KoMainWindow.cpp:1372
+#: main/KoMainWindow.cpp:1373
 #, fuzzy, kde-format
 msgid "Export as PDF"
 msgstr "Flytja út sem PDF..."
 
-#: main/KoMainWindow.cpp:1414
+#: main/KoMainWindow.cpp:1415
 #, kde-format
 msgid "Cannot export to the specified file"
 msgstr ""
 
-#: main/KoMainWindow.cpp:1616 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
 #, fuzzy, kde-format
 msgid "Document"
 msgstr "Skjal"
 
-#: main/KoMainWindow.cpp:1624
+#: main/KoMainWindow.cpp:1625
 #, fuzzy, kde-format
 msgid "Document - %1"
 msgstr "Skjal - %1"
 
-#: main/KoMainWindow.cpp:1654
+#: main/KoMainWindow.cpp:1655
 #, kde-format
 msgid ""
 "You will lose all changes made since your last save\n"
 "Do you want to continue?"
 msgstr ""
 
-#: main/KoMainWindow.cpp:1656
+#: main/KoMainWindow.cpp:1657
 #, fuzzy, kde-format
 msgid "Warning"
 msgstr "Aðvörun"
 
-#: main/KoMainWindow.cpp:2019
+#: main/KoMainWindow.cpp:2023
 #, fuzzy, kde-format
 msgid "Show %1 Toolbar"
 msgstr "Sýna %1 tækjaslá"
 
-#: main/KoMainWindow.cpp:2021
+#: main/KoMainWindow.cpp:2025
 #, fuzzy, kde-format
 msgid "Hide %1 Toolbar"
 msgstr "Fela %1 tækjaslá"
@@ -1567,7 +1561,7 @@ msgstr "Opna þetta skjal"
 msgid "Recent Documents"
 msgstr "Nýleg skjöl"
 
-#: main/KoOpenPane.cpp:250
+#: main/KoOpenPane.cpp:251
 #, fuzzy, kde-format
 msgid "Custom Document"
 msgstr "Sérsniðið skjal"
@@ -2174,8 +2168,7 @@ msgid "Configure"
 msgstr "Stilla"
 
 #: pageapp/dialogs/KoPAConfigureDialog.cpp:33
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:34 pigment/KoCompositeOp.cpp:59
-#: pigment/KoCompositeOpRegistry.cpp:25
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:34
 #, fuzzy, kde-format
 msgid "Misc"
 msgstr "Ýmislegt"
@@ -2203,7 +2196,7 @@ msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "Höfundur"
 
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:121
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:120
 #, fuzzy, kde-format
 msgid "Author"
 msgstr "Höfundur"
@@ -2296,17 +2289,17 @@ msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "Heimasíða"
 
-#: pageapp/KoPADocumentModel.cpp:676
+#: pageapp/KoPADocumentModel.cpp:677
 #, fuzzy, kde-format
 msgid "&Move Here"
 msgstr "Flytja skyggnu"
 
-#: pageapp/KoPADocumentModel.cpp:680
+#: pageapp/KoPADocumentModel.cpp:681
 #, fuzzy, kde-format
 msgid "&Copy Here"
 msgstr "Flytja skyggnu"
 
-#: pageapp/KoPADocumentModel.cpp:684
+#: pageapp/KoPADocumentModel.cpp:685
 #, fuzzy, kde-format
 msgid "C&ancel"
 msgstr "&Hætta við"
@@ -2333,7 +2326,7 @@ msgid "Page"
 msgstr "Síða"
 
 #: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:623
 #, fuzzy, kde-format
 msgid "Delete selected objects"
 msgstr "Eyða síðu"
@@ -2368,67 +2361,64 @@ msgstr "Smámyndasýn"
 msgid "View mode"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, fuzzy, kde-format
 msgid "New Layer"
 msgstr "Nýtt lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, fuzzy, kde-format
 msgid "New layer"
 msgstr "Nýtt lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:315
+#: pageapp/KoPADocumentStructureDocker.cpp:316
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Eyða lagi"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:341
+#: pageapp/KoPADocumentStructureDocker.cpp:342
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Eyða lagi"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, fuzzy, kde-format
 msgid "Error deleting layers"
 msgstr "Búa til afrit"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:618
+#: pageapp/KoPADocumentStructureDocker.cpp:619
 #, kde-format
 msgid "Add a new slide"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:621
 #, kde-format
 msgid "Add a new page"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:625
 #, fuzzy, kde-format
 msgid "Cut"
 msgstr "Klippa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
-#: pigment/compositeops/KoCompositeOpCopy.h:22
-#: pigment/compositeops/KoCompositeOpCopy2.h:32
-#: pigment/KoCompositeOpRegistry.cpp:78
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, fuzzy, kde-format
 msgid "Copy"
 msgstr "Afrita"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, fuzzy, kde-format
 msgid "Paste"
 msgstr "Líma"
@@ -2534,28 +2524,27 @@ msgstr "Síðasta síða"
 msgid "Page Layout..."
 msgstr "Uppsetning á síðu..."
 
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: pageapp/KoPAView.cpp:418 rdf/KoSemanticStylesheetsEditor.ui:57
+#: pageapp/KoPAView.cpp:418
 #, fuzzy, kde-format
 msgid "Variable"
 msgstr "Breyta"
 
-#: pageapp/KoPAView.cpp:423
+#: pageapp/KoPAView.cpp:424
 #, fuzzy, kde-format
 msgid "Import Document..."
 msgstr "Flytja inn skjal"
 
-#: pageapp/KoPAView.cpp:427
+#: pageapp/KoPAView.cpp:428
 #, fuzzy, kde-format
 msgid "Configure..."
 msgstr "Stilla..."
 
-#: pageapp/KoPAView.cpp:517
+#: pageapp/KoPAView.cpp:518
 #, fuzzy, kde-format
 msgid "Import Slideshow"
 msgstr "Vantar innflutningssíu"
 
-#: pageapp/KoPAView.cpp:536 pageapp/KoPAView.cpp:548 pageapp/KoPAView.cpp:551
+#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
 #, fuzzy, kde-format
 msgid ""
 "Could not import\n"
@@ -2564,7 +2553,7 @@ msgstr ""
 "Gat ekki opnað\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:663
+#: pageapp/KoPAView.cpp:665
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
@@ -2652,985 +2641,6 @@ msgstr "Síðasta síða"
 msgid "Page %1/%2"
 msgstr "Síða %1"
 
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:35
-#, fuzzy, kde-format
-msgid "Clear"
-msgstr "Hreinsa"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:102
-#: pigment/compositeops/KoCompositeOps.h:135
-#: pigment/KoCompositeOpRegistry.cpp:29
-#, fuzzy, kde-format
-msgid "Subtract"
-msgstr "Draga frá"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:167
-#: pigment/compositeops/KoCompositeOps.h:137
-#: pigment/KoCompositeOpRegistry.cpp:30
-#, fuzzy, kde-format
-msgid "Multiply"
-msgstr "Margfalda"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:227
-#: pigment/colorspaces/KoAlphaColorSpace.h:205
-#: pigment/KoColorModelStandardIds.cpp:11
-#, fuzzy, kde-format
-msgid "Alpha mask"
-msgstr "Alfa"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:229
-#: pigment/colorspaces/KoLabColorSpace.cpp:49
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:32
-#, fuzzy, kde-format
-msgid "Alpha"
-msgstr "Alfa"
-
-#: pigment/colorspaces/KoAlphaColorSpace.h:145
-#: pigment/colorspaces/KoAlphaColorSpace.h:151
-#: pigment/colorspaces/KoAlphaColorSpace.h:156
-#: pigment/colorspaces/KoAlphaColorSpace.h:161
-#: pigment/colorspaces/KoAlphaColorSpace.h:165
-#: pigment/colorspaces/KoAlphaColorSpace.h:169
-#: pigment/colorspaces/KoAlphaColorSpace.h:173
-#: pigment/colorspaces/KoAlphaColorSpace.h:177
-#: pigment/colorspaces/KoAlphaColorSpace.h:184
-#: pigment/colorspaces/KoAlphaColorSpace.h:188
-#, kde-format
-msgid "Undefined operation in the alpha color space"
-msgstr ""
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:26
-#: pigment/colorspaces/KoLabColorSpace.h:55
-#, kde-format
-msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-msgstr ""
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:28
-#: pigment/compositeops/KoCompositeOps.h:207
-#: pigment/KoCompositeOpRegistry.cpp:102
-#, fuzzy, kde-format
-msgid "Lightness"
-msgstr "Ljósleiki"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:35
-#: pigment/KoBasicHistogramProducers.cpp:416
-#, kde-format
-msgid "a*"
-msgstr ""
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:42
-#: pigment/KoBasicHistogramProducers.cpp:417
-#, kde-format
-msgid "b*"
-msgstr ""
-
-#: pigment/colorspaces/KoRgbU16ColorSpace.cpp:25
-#: pigment/colorspaces/KoRgbU16ColorSpace.h:47
-#, kde-format
-msgid "RGB (16-bit integer/channel, unmanaged)"
-msgstr ""
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:27
-#: pigment/colorspaces/KoRgbU8ColorSpace.h:47
-#, kde-format
-msgid "RGB (8-bit integer/channel, unmanaged)"
-msgstr ""
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:29
-#, fuzzy, kde-format
-msgid "Blue"
-msgstr "Blár"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:30
-#, fuzzy, kde-format
-msgid "Green"
-msgstr "Grænn"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:31
-#, fuzzy, kde-format
-msgid "Red"
-msgstr "Rauður"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:62
-#: pigment/colorspaces/KoSimpleColorSpace.h:70
-#, kde-format
-msgid "Undefined operation in the %1 space"
-msgstr ""
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:91
-#: pigment/colorspaces/KoSimpleColorSpace.h:97
-#: pigment/colorspaces/KoSimpleColorSpace.h:103
-#: pigment/colorspaces/KoSimpleColorSpace.h:109
-#: pigment/colorspaces/KoSimpleColorSpace.h:115
-#: pigment/colorspaces/KoSimpleColorSpace.h:120
-#: pigment/colorspaces/KoSimpleColorSpace.h:125
-#: pigment/colorspaces/KoSimpleColorSpace.h:129
-#: pigment/colorspaces/KoSimpleColorSpace.h:133
-#: pigment/colorspaces/KoSimpleColorSpace.h:140
-#: pigment/colorspaces/KoSimpleColorSpace.h:144
-#, kde-format
-msgid "Undefined operation in the %1 color space"
-msgstr ""
-
-#: pigment/colorspaces/KoSimpleColorSpaceEngine.cpp:56
-#, kde-format
-msgid "Simple Color Conversion Engine"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOpAlphaDarken.h:28
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken128.h:189
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken32.h:233
-#, fuzzy, kde-format
-msgid "Alpha darken"
-msgstr "Dekkja"
-
-#: pigment/compositeops/KoCompositeOpBehind.h:26
-#: pigment/KoCompositeOpRegistry.cpp:60
-#, kde-format
-msgid "Behind"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOpDissolve.h:42
-#: pigment/KoCompositeOpRegistry.cpp:74
-#, fuzzy, kde-format
-msgid "Dissolve"
-msgstr "Leysa upp"
-
-#: pigment/compositeops/KoCompositeOpErase.h:26
-#: pigment/KoCompositeOpRegistry.cpp:63
-#, fuzzy, kde-format
-msgid "Erase"
-msgstr "Eyða"
-
-#: pigment/compositeops/KoCompositeOpGreater.h:40
-#: pigment/KoCompositeOpRegistry.cpp:61
-#, fuzzy, kde-format
-msgid "Greater"
-msgstr "Búið til:"
-
-#: pigment/compositeops/KoCompositeOpOver.h:48
-#: pigment/compositeops/KoOptimizedCompositeOpOver128.h:244
-#: pigment/compositeops/KoOptimizedCompositeOpOver32.h:200
-#: pigment/KoCompositeOpRegistry.cpp:59 pigment/KoCompositeOpRegistry.cpp:125
-#, fuzzy, kde-format
-msgid "Normal"
-msgstr "Venjulegt"
-
-#: pigment/compositeops/KoCompositeOps.h:109
-#: pigment/KoCompositeOpRegistry.cpp:62
-#, fuzzy, kde-format
-msgid "Overlay"
-msgstr "Leggja yfir"
-
-#: pigment/compositeops/KoCompositeOps.h:110
-#: pigment/KoCompositeOpRegistry.cpp:66
-#, fuzzy, kde-format
-msgid "Grain Merge"
-msgstr "Kornablöndun"
-
-#: pigment/compositeops/KoCompositeOps.h:111
-#: pigment/KoCompositeOpRegistry.cpp:67
-#, fuzzy, kde-format
-msgid "Grain Extract"
-msgstr "Kornaeimun"
-
-#: pigment/compositeops/KoCompositeOps.h:112
-#: pigment/KoCompositeOpRegistry.cpp:65
-#, fuzzy, kde-format
-msgid "Hard Mix"
-msgstr "Hart ljós"
-
-#: pigment/compositeops/KoCompositeOps.h:113
-#: pigment/KoCompositeOpRegistry.cpp:70
-#, kde-format
-msgid "Geometric Mean"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:114
-#: pigment/KoCompositeOpRegistry.cpp:68
-#, fuzzy, kde-format
-msgid "Parallel"
-msgstr "Samsíða"
-
-#: pigment/compositeops/KoCompositeOps.h:115
-#: pigment/KoCompositeOpRegistry.cpp:69
-#, kde-format
-msgid "Allanon"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:117
-#: pigment/KoCompositeOpRegistry.cpp:44
-#, fuzzy, kde-format
-msgid "Screen"
-msgstr "Skjár"
-
-#: pigment/compositeops/KoCompositeOps.h:118
-#: pigment/KoCompositeOpRegistry.cpp:40
-#, fuzzy, kde-format
-msgid "Color Dodge"
-msgstr "Litur"
-
-#: pigment/compositeops/KoCompositeOps.h:119
-#: pigment/KoCompositeOpRegistry.cpp:41
-#, fuzzy, kde-format
-#| msgid "Line"
-msgid "Linear Dodge"
-msgstr "Lína"
-
-#: pigment/compositeops/KoCompositeOps.h:120 pigment/KoCompositeOp.cpp:31
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:42
-#, fuzzy, kde-format
-msgid "Lighten"
-msgstr "Lýsa"
-
-#: pigment/compositeops/KoCompositeOps.h:121
-#: pigment/KoCompositeOpRegistry.cpp:47
-#, fuzzy, kde-format
-msgid "Hard Light"
-msgstr "Hart ljós"
-
-#: pigment/compositeops/KoCompositeOps.h:122
-#: pigment/KoCompositeOpRegistry.cpp:49
-#, fuzzy, kde-format
-msgid "Soft Light (SVG)"
-msgstr "Mjúkt ljós"
-
-#: pigment/compositeops/KoCompositeOps.h:123
-#: pigment/KoCompositeOpRegistry.cpp:48
-#, fuzzy, kde-format
-msgid "Soft Light (Photoshop)"
-msgstr "Mjúkt ljós"
-
-#: pigment/compositeops/KoCompositeOps.h:124
-#: pigment/KoCompositeOpRegistry.cpp:50
-#, fuzzy, kde-format
-msgid "Gamma Light"
-msgstr "Hart ljós"
-
-#: pigment/compositeops/KoCompositeOps.h:125
-#: pigment/KoCompositeOpRegistry.cpp:46
-#, fuzzy, kde-format
-msgid "Vivid Light"
-msgstr "Hart ljós"
-
-#: pigment/compositeops/KoCompositeOps.h:126
-#: pigment/KoCompositeOpRegistry.cpp:45
-#, fuzzy, kde-format
-msgid "Pin Light"
-msgstr "Hart ljós"
-
-#: pigment/compositeops/KoCompositeOps.h:127
-#: pigment/KoCompositeOpRegistry.cpp:43
-#, fuzzy, kde-format
-msgid "Linear Light"
-msgstr "Hart ljós"
-
-#: pigment/compositeops/KoCompositeOps.h:129
-#, fuzzy, kde-format
-msgid "Color Burn"
-msgstr "Litur"
-
-#: pigment/compositeops/KoCompositeOps.h:130
-#: pigment/KoCompositeOpRegistry.cpp:35
-#, fuzzy, kde-format
-#| msgid "Line"
-msgid "Linear Burn"
-msgstr "Lína"
-
-#: pigment/compositeops/KoCompositeOps.h:131 pigment/KoCompositeOp.cpp:35
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:36
-#, fuzzy, kde-format
-msgid "Darken"
-msgstr "Dekkja"
-
-#: pigment/compositeops/KoCompositeOps.h:132
-#: pigment/KoCompositeOpRegistry.cpp:37
-#, kde-format
-msgid "Gamma Dark"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:134
-#: pigment/KoCompositeOpRegistry.cpp:28
-#, fuzzy, kde-format
-msgid "Addition"
-msgstr "Bæta við"
-
-#: pigment/compositeops/KoCompositeOps.h:136
-#, fuzzy, kde-format
-msgid "Inversed-Subtract"
-msgstr "Draga frá"
-
-#: pigment/compositeops/KoCompositeOps.h:138
-#: pigment/KoCompositeOpRegistry.cpp:31
-#, fuzzy, kde-format
-msgid "Divide"
-msgstr "Deila"
-
-#: pigment/compositeops/KoCompositeOps.h:140
-#: pigment/KoCompositeOpRegistry.cpp:57
-#, kde-format
-msgid "Arcus Tangent"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:141
-#: pigment/KoCompositeOpRegistry.cpp:53
-#, fuzzy, kde-format
-msgid "Difference"
-msgstr "Mismunur"
-
-#: pigment/compositeops/KoCompositeOps.h:142
-#: pigment/KoCompositeOpRegistry.cpp:56
-#, kde-format
-msgid "Exclusion"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:143
-#: pigment/KoCompositeOpRegistry.cpp:54
-#, kde-format
-msgid "Equivalence"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:144
-#, kde-format
-msgid "Additive-Subtractive"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:175
-#: pigment/KoCompositeOpRegistry.cpp:75
-#, fuzzy, kde-format
-msgid "Copy Red"
-msgstr "Afrita"
-
-#: pigment/compositeops/KoCompositeOps.h:176
-#: pigment/KoCompositeOpRegistry.cpp:76
-#, fuzzy, kde-format
-msgid "Copy Green"
-msgstr "Grænn"
-
-#: pigment/compositeops/KoCompositeOps.h:177
-#: pigment/KoCompositeOpRegistry.cpp:77
-#, fuzzy, kde-format
-msgid "Copy Blue"
-msgstr "Afrita"
-
-#: pigment/compositeops/KoCompositeOps.h:178
-#: pigment/KoCompositeOpRegistry.cpp:79
-#, kde-format
-msgid "Tangent Normalmap"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:179
-#, kde-format
-msgid "Combine Normal Maps"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:181 pigment/KoCompositeOp.cpp:18
-#: pigment/KoCompositeOpRegistry.cpp:81
-#, fuzzy, kde-format
-msgid "Color"
-msgstr "Litur"
-
-#: pigment/compositeops/KoCompositeOps.h:182
-#: pigment/KoCompositeOpRegistry.cpp:82
-#, fuzzy, kde-format
-msgid "Hue"
-msgstr "Litblær"
-
-#: pigment/compositeops/KoCompositeOps.h:183
-#: pigment/KoCompositeOpRegistry.cpp:83
-#, fuzzy, kde-format
-msgid "Saturation"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:184
-#: pigment/KoCompositeOpRegistry.cpp:86
-#, fuzzy, kde-format
-msgid "Increase Saturation"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:185
-#: pigment/KoCompositeOpRegistry.cpp:85
-#, fuzzy, kde-format
-msgid "Decrease Saturation"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:186
-#: pigment/KoCompositeOpRegistry.cpp:84
-#, fuzzy, kde-format
-msgid "Luminosity"
-msgstr "Birtustig"
-
-#: pigment/compositeops/KoCompositeOps.h:187
-#: pigment/KoCompositeOpRegistry.cpp:88
-#, fuzzy, kde-format
-msgid "Increase Luminosity"
-msgstr "Birtustig"
-
-#: pigment/compositeops/KoCompositeOps.h:188
-#: pigment/KoCompositeOpRegistry.cpp:87
-#, fuzzy, kde-format
-msgid "Decrease Luminosity"
-msgstr "Birtustig"
-
-#: pigment/compositeops/KoCompositeOps.h:189
-#: pigment/KoCompositeOpRegistry.cpp:38
-#, fuzzy, kde-format
-msgid "Darker Color"
-msgstr "Bakgrunnslitur"
-
-#: pigment/compositeops/KoCompositeOps.h:190
-#: pigment/KoCompositeOpRegistry.cpp:51
-#, fuzzy, kde-format
-msgid "Lighter Color"
-msgstr "Litur línu"
-
-#: pigment/compositeops/KoCompositeOps.h:193
-#: pigment/KoCompositeOpRegistry.cpp:90
-#, fuzzy, kde-format
-msgid "Color HSI"
-msgstr "Litur"
-
-#: pigment/compositeops/KoCompositeOps.h:194
-#: pigment/KoCompositeOpRegistry.cpp:91
-#, kde-format
-msgid "Hue HSI"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:195
-#: pigment/KoCompositeOpRegistry.cpp:92
-#, fuzzy, kde-format
-msgid "Saturation HSI"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:196
-#: pigment/KoCompositeOpRegistry.cpp:95
-#, fuzzy, kde-format
-msgid "Increase Saturation HSI"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:197
-#: pigment/KoCompositeOpRegistry.cpp:94
-#, fuzzy, kde-format
-msgid "Decrease Saturation HSI"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:198
-#: pigment/KoCompositeOpRegistry.cpp:93
-#, fuzzy, kde-format
-msgid "Intensity"
-msgstr "Styrkur"
-
-#: pigment/compositeops/KoCompositeOps.h:199
-#: pigment/KoCompositeOpRegistry.cpp:97
-#, fuzzy, kde-format
-msgid "Increase Intensity"
-msgstr "Auka inndrátt"
-
-#: pigment/compositeops/KoCompositeOps.h:200
-#: pigment/KoCompositeOpRegistry.cpp:96
-#, fuzzy, kde-format
-msgid "Decrease Intensity"
-msgstr "Minnka inndrátt"
-
-#: pigment/compositeops/KoCompositeOps.h:202
-#: pigment/KoCompositeOpRegistry.cpp:99
-#, fuzzy, kde-format
-msgid "Color HSL"
-msgstr "Litur"
-
-#: pigment/compositeops/KoCompositeOps.h:203
-#: pigment/KoCompositeOpRegistry.cpp:100
-#, kde-format
-msgid "Hue HSL"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:204
-#: pigment/KoCompositeOpRegistry.cpp:101
-#, fuzzy, kde-format
-msgid "Saturation HSL"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:205
-#: pigment/KoCompositeOpRegistry.cpp:104
-#, fuzzy, kde-format
-msgid "Increase Saturation HSL"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:206
-#: pigment/KoCompositeOpRegistry.cpp:103
-#, fuzzy, kde-format
-msgid "Decrease Saturation HSL"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:208
-#: pigment/KoCompositeOpRegistry.cpp:106
-#, fuzzy, kde-format
-msgid "Increase Lightness"
-msgstr "Ljósleiki"
-
-#: pigment/compositeops/KoCompositeOps.h:209
-#: pigment/KoCompositeOpRegistry.cpp:105
-#, fuzzy, kde-format
-msgid "Decrease Lightness"
-msgstr "Ljósleiki"
-
-#: pigment/compositeops/KoCompositeOps.h:211
-#: pigment/KoCompositeOpRegistry.cpp:108
-#, fuzzy, kde-format
-msgid "Color HSV"
-msgstr "Litur"
-
-#: pigment/compositeops/KoCompositeOps.h:212
-#: pigment/KoCompositeOpRegistry.cpp:109
-#, kde-format
-msgid "Hue HSV"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:213
-#: pigment/KoCompositeOpRegistry.cpp:110
-#, fuzzy, kde-format
-msgid "Saturation HSV"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:214
-#: pigment/KoCompositeOpRegistry.cpp:113
-#, fuzzy, kde-format
-msgid "Increase Saturation HSV"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:215
-#: pigment/KoCompositeOpRegistry.cpp:112
-#, fuzzy, kde-format
-msgid "Decrease Saturation HSV"
-msgstr "Litmettun"
-
-#: pigment/compositeops/KoCompositeOps.h:216
-#: pigment/KoCompositeOpRegistry.cpp:111
-#, fuzzy, kde-format
-msgid "Value"
-msgstr "Gildi"
-
-#: pigment/compositeops/KoCompositeOps.h:217
-#: pigment/KoCompositeOpRegistry.cpp:115
-#, fuzzy, kde-format
-msgid "Increase Value"
-msgstr "Auka inndrátt"
-
-#: pigment/compositeops/KoCompositeOps.h:218
-#: pigment/KoCompositeOpRegistry.cpp:114
-#, fuzzy, kde-format
-msgid "Decrease Value"
-msgstr "Minnka inndrátt"
-
-#: pigment/KoBasicHistogramProducers.cpp:340
-#: pigment/KoBasicHistogramProducers.cpp:405
-#, kde-format
-msgid "Generic RGB Histogram"
-msgstr ""
-
-#: pigment/KoBasicHistogramProducers.cpp:344
-#, fuzzy, kde-format
-msgid "R"
-msgstr "R"
-
-#: pigment/KoBasicHistogramProducers.cpp:345
-#, fuzzy, kde-format
-msgid "G"
-msgstr "G"
-
-#: pigment/KoBasicHistogramProducers.cpp:346
-#, fuzzy, kde-format
-msgid "B"
-msgstr "B"
-
-#: pigment/KoBasicHistogramProducers.cpp:411
-#, kde-format
-msgid "L*a*b* Histogram"
-msgstr ""
-
-#: pigment/KoBasicHistogramProducers.cpp:415
-#, kde-format
-msgid "L*"
-msgstr ""
-
-#: pigment/KoBasicHistogramProducers.cpp:492
-#, kde-format
-msgid "Generic L*a*b* Histogram"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:12
-#, kde-format
-msgid "RGB"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:13
-#, kde-format
-msgid "XYZ"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:14
-#, kde-format
-msgid "L*a*b*"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:15
-#, kde-format
-msgid "CMYK"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:16
-#, fuzzy, kde-format
-msgid "Grayscale"
-msgstr "Grátóna"
-
-#: pigment/KoColorModelStandardIds.cpp:17
-#, kde-format
-msgid "Grayscale (without transparency)"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:18
-#, fuzzy, kde-format
-msgid "YCbCr"
-msgstr "YCbCr"
-
-#: pigment/KoColorModelStandardIds.cpp:20
-#, kde-format
-msgid "8 Bits"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:21
-#, kde-format
-msgid "16 Bits"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:22
-#, kde-format
-msgid "16 Bits Float"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:23
-#, kde-format
-msgid "32 Bits Float"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:24
-#, kde-format
-msgid "64 Bits Float"
-msgstr ""
-
-#: pigment/KoCompositeOp.cpp:23 pigment/KoCompositeOpRegistry.cpp:24
-#, kde-format
-msgid "Arithmetic"
-msgstr ""
-
-#: pigment/KoCompositeOp.cpp:27 pigment/KoCompositeOpRegistry.cpp:25
-#, fuzzy, kde-format
-msgid "Negative"
-msgstr "Neikvætt"
-
-#: pigment/KoCompositeOp.cpp:39 pigment/KoCompositeOpRegistry.cpp:25
-#, fuzzy, kde-format
-msgid "HSY"
-msgstr "HSL"
-
-#: pigment/KoCompositeOp.cpp:43 pigment/KoCompositeOpRegistry.cpp:26
-#, fuzzy, kde-format
-msgid "HSI"
-msgstr "HSL"
-
-#: pigment/KoCompositeOp.cpp:47 pigment/KoCompositeOpRegistry.cpp:26
-#, fuzzy, kde-format
-msgid "HSL"
-msgstr "HSL"
-
-#: pigment/KoCompositeOp.cpp:51 pigment/KoCompositeOpRegistry.cpp:26
-#, fuzzy, kde-format
-msgid "HSV"
-msgstr "HSV"
-
-#: pigment/KoCompositeOp.cpp:55 pigment/KoCompositeOpRegistry.cpp:25
-#, fuzzy, kde-format
-msgid "Mix"
-msgstr "Blöndun"
-
-#: pigment/KoCompositeOpRegistry.cpp:32
-#, fuzzy, kde-format
-msgid "Inverse Subtract"
-msgstr "Draga frá"
-
-#: pigment/KoCompositeOpRegistry.cpp:34
-#, fuzzy, kde-format
-msgid "Burn"
-msgstr "Brenna"
-
-#: pigment/KoCompositeOpRegistry.cpp:55
-#, fuzzy, kde-format
-msgid "Additive Subtractive"
-msgstr "Draga frá"
-
-#: pigment/KoCompositeOpRegistry.cpp:64
-#, fuzzy, kde-format
-msgid "Alpha Darken"
-msgstr "Dekkja"
-
-#: pigment/KoCompositeOpRegistry.cpp:72
-#, kde-format
-msgid "Bumpmap"
-msgstr ""
-
-#: pigment/KoCompositeOpRegistry.cpp:73
-#, kde-format
-msgid "Combine Normal Map"
-msgstr ""
-
-#: pigment/resources/KoStopGradient.cpp:417
-#, kde-format
-msgid "SVG Gradient"
-msgstr ""
-
-#: rdf/InsertSemanticObjectReferenceAction.cpp:40
-#, kde-format
-msgid "Select the object you want to reference"
-msgstr ""
-
-#: rdf/KoDocumentRdf.cpp:594
-#, fuzzy, kde-format
-msgid "Reference"
-msgstr "Tilvísun"
-
-#: rdf/KoDocumentRdfEditWidget.cpp:238
-#, kde-format
-msgid "Set For All Existing"
-msgstr ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:300
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
-msgid_plural ""
-"<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
-msgstr[0] ""
-msgstr[1] ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:303
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "Discard invalid statements?"
-msgstr ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:342
-#, fuzzy, kde-format
-msgid "Rdf"
-msgstr "Rauður"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: rdf/KoDocumentRdfEditWidget.ui:21
-#, kde-format
-msgid "Triples"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QPushButton, newStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, newTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, newNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:39 rdf/KoDocumentRdfEditWidget.ui:84
-#: rdf/KoSemanticStylesheetsEditor.ui:77
-#, fuzzy, kde-format
-msgid "new"
-msgstr "nýtt"
-
-#. i18n: ectx: property (text), widget (QPushButton, copyTripleButton)
-#: rdf/KoDocumentRdfEditWidget.ui:46
-#, fuzzy, kde-format
-msgid "copy"
-msgstr "afrita"
-
-#. i18n: ectx: property (text), widget (QPushButton, deleteStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, deleteTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, deleteNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:53 rdf/KoDocumentRdfEditWidget.ui:91
-#: rdf/KoSemanticStylesheetsEditor.ui:84
-#, fuzzy, kde-format
-msgid "delete"
-msgstr "eyða"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: rdf/KoDocumentRdfEditWidget.ui:76
-#, fuzzy, kde-format
-msgid "Namespaces"
-msgstr "Nafnasvið"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:123
-#, fuzzy, kde-format
-msgid "Prefix"
-msgstr "Forskeyti"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:128
-#, fuzzy, kde-format
-msgid "Namespace"
-msgstr "Nafnasvið"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: rdf/KoDocumentRdfEditWidget.ui:137
-#, kde-format
-msgid "Semantic"
-msgstr ""
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: rdf/KoDocumentRdfEditWidget.ui:156
-#, kde-format
-msgid "SPARQL"
-msgstr ""
-
-#. i18n: ectx: property (plainText), widget (QTextEdit, m_sparqlQuery)
-#: rdf/KoDocumentRdfEditWidget.ui:172
-#, kde-format
-msgid ""
-"\n"
-"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-"pkg#>\n"
-"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-"\n"
-"            select ?s ?p ?o\n"
-"            where { ?s ?p ?o }"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QPushButton, m_sparqlExecute)
-#: rdf/KoDocumentRdfEditWidget.ui:181
-#, fuzzy, kde-format
-msgid "Execute"
-msgstr "Keyra"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_5)
-#: rdf/KoDocumentRdfEditWidget.ui:211
-#, fuzzy, kde-format
-msgid "Stylesheets"
-msgstr "Stílblöð"
-
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: rdf/KoDocumentRdfEditWidget.ui:217
-#, kde-format
-msgid ""
-"Set the default stylesheet for Semantic objects in this document. New RDF "
-"objects will use this stylesheet automatically. The buttons allow you to set "
-"the stylesheet for all existing semantic objects to the new default "
-"stylesheet as well."
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:101
-#, fuzzy, kde-format
-msgid "Apply Stylesheet"
-msgstr "Stílblöð"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:103
-#: rdf/KoSemanticStylesheetsEditor.cpp:101
-#, fuzzy, kde-format
-msgid "System"
-msgstr "Kerfi"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:110
-#: rdf/KoSemanticStylesheetsEditor.cpp:116
-#, fuzzy, kde-format
-msgid "User"
-msgstr "Notandi"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:121
-#, kde-format
-msgid "Reapply Current"
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:124
-#, kde-format
-msgid "Disassociate"
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:143
-#, fuzzy, kde-format
-msgid "Edit %1"
-msgstr "Breyta %1"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: rdf/KoSemanticStylesheetsEditor.ui:17
-#, fuzzy, kde-format
-msgid "Stylesheet Definition"
-msgstr "Stílblöð"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: rdf/KoSemanticStylesheetsEditor.ui:29
-#, kde-format
-msgid "Variables Available"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: rdf/KoSemanticStylesheetsEditor.ui:62
-#, fuzzy, kde-format
-msgid "Description"
-msgstr "Lýsing"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, stylesheets)
-#: rdf/KoSemanticStylesheetsEditor.ui:107
-#, fuzzy, kde-format
-msgid "Stylesheet Name"
-msgstr "Stílblöð"
-
-#: rdf/KoSopranoTableModel.cpp:71
-#, fuzzy, kde-format
-msgid "Empty"
-msgstr "Tómt"
-
-#: rdf/KoSopranoTableModel.cpp:73 rdf/KoSopranoTableModelDelegate.cpp:28
-#, fuzzy, kde-format
-msgid "URI"
-msgstr "Slóð"
-
-#: rdf/KoSopranoTableModel.cpp:75 rdf/KoSopranoTableModelDelegate.cpp:29
-#, kde-format
-msgid "Literal"
-msgstr ""
-
-#: rdf/KoSopranoTableModel.cpp:77 rdf/KoSopranoTableModelDelegate.cpp:30
-#, fuzzy, kde-format
-msgid "Blank"
-msgstr "Tómt"
-
-#: rdf/KoSopranoTableModel.cpp:119
-#, fuzzy, kde-format
-msgid "Valid"
-msgstr "Gilt"
-
-#: rdf/KoSopranoTableModel.cpp:121
-#, fuzzy, kde-format
-msgid "Subject"
-msgstr "Efni"
-
-#: rdf/KoSopranoTableModel.cpp:123
-#, kde-format
-msgid "Predicate"
-msgstr ""
-
-#: rdf/KoSopranoTableModel.cpp:125
-#, fuzzy, kde-format
-msgid "Object"
-msgstr "Hlutur"
-
-#: rdf/KoSopranoTableModel.cpp:127
-#, fuzzy, kde-format
-msgid "Obj Type"
-msgstr "Tegund:"
-
-#: rdf/KoSopranoTableModel.cpp:129
-#, fuzzy, kde-format
-msgid "DataType"
-msgstr "Gögn"
-
-#: rdf/KoSopranoTableModel.cpp:131
-#, kde-format
-msgid "Stored In"
-msgstr ""
-
 #: store/KoEncryptedStore.cpp:383
 #, kde-format
 msgid ""
@@ -3681,17 +2691,17 @@ msgid ""
 "Please try and save the document again to prevent losing your work."
 msgstr ""
 
-#: store/KoEncryptedStore.cpp:737
+#: store/KoEncryptedStore.cpp:738
 #, kde-format
 msgid "Please enter the password to open this file."
 msgstr ""
 
-#: store/KoEncryptedStore.cpp:943
+#: store/KoEncryptedStore.cpp:944
 #, kde-format
 msgid "Please enter the password to encrypt the document with."
 msgstr ""
 
-#: store/KoEncryptedStore.cpp:958
+#: store/KoEncryptedStore.cpp:959
 #, fuzzy, kde-format
 msgid "Do you want to save the password?"
 msgstr "Viltu virkilega fjarlægja þetta snið?"
@@ -3730,12 +2740,12 @@ msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "Línustíll"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:263
-#, fuzzy, kde-format
+#: text/commands/DeleteCommand.cpp:56
+#, fuzzy
+msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Eyða"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:318
 #: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
 #: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
@@ -3743,12 +2753,6 @@ msgstr "Eyða"
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Texti"
-
-#: text/commands/DeleteCommand.cpp:56
-#, fuzzy
-msgctxt "(qtundo-format)"
-msgid "Delete"
-msgstr "Eyða"
 
 #: text/commands/DeleteTableColumnCommand.cpp:23
 #, fuzzy
@@ -3846,12 +2850,12 @@ msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr ""
 
-#: text/commands/TextPasteCommand.cpp:53
+#: text/commands/TextPasteCommand.cpp:38
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr ""
 
-#: text/commands/TextPasteCommand.cpp:55
+#: text/commands/TextPasteCommand.cpp:40
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Paste"
@@ -3909,7 +2913,7 @@ msgstr[1] ""
 msgid "Replace %1 with %2?"
 msgstr ""
 
-#: text/KoSectionModel.cpp:87
+#: text/KoSectionModel.cpp:88
 #, fuzzy, kde-format
 msgctxt "new numbered section name"
 msgid "New section %1"
@@ -3933,101 +2937,101 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Tvöföld"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1482
-#: text/KoTextEditor.cpp:1484
+#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
+#: text/KoTextEditor.cpp:1485
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Nýtt lag"
 
-#: text/KoTextEditor.cpp:476
+#: text/KoTextEditor.cpp:477
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "Setja inn bókamerki"
 
-#: text/KoTextEditor.cpp:491
+#: text/KoTextEditor.cpp:492
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "Bæta við"
 
-#: text/KoTextEditor.cpp:515
+#: text/KoTextEditor.cpp:516
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "Setja inn atriðaskrá"
 
-#: text/KoTextEditor.cpp:541
+#: text/KoTextEditor.cpp:542
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "Setja inn breytu"
 
-#: text/KoTextEditor.cpp:605
+#: text/KoTextEditor.cpp:606
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "Setja inn skil"
 
-#: text/KoTextEditor.cpp:913 text/KoTextEditor.cpp:915
-#: text/KoTextEditor.cpp:930
+#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
+#: text/KoTextEditor.cpp:931
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "Setja inn töflu"
 
-#: text/KoTextEditor.cpp:1070
+#: text/KoTextEditor.cpp:1071
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "Sameina reiti"
 
-#: text/KoTextEditor.cpp:1087
+#: text/KoTextEditor.cpp:1088
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "Kljúfa hólf"
 
-#: text/KoTextEditor.cpp:1113
+#: text/KoTextEditor.cpp:1114
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "Laga að breidd glugga"
 
-#: text/KoTextEditor.cpp:1129
+#: text/KoTextEditor.cpp:1130
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr ""
 
-#: text/KoTextEditor.cpp:1178 text/KoTextEditor.cpp:1180
-#: text/KoTextEditor.cpp:1198
+#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
+#: text/KoTextEditor.cpp:1199
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "Setja inn töflu"
 
-#: text/KoTextEditor.cpp:1237
+#: text/KoTextEditor.cpp:1238
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "Setja inn töflu"
 
-#: text/KoTextEditor.cpp:1254 text/KoTextEditor.cpp:1256
-#: text/KoTextEditor.cpp:1275
+#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
+#: text/KoTextEditor.cpp:1276
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "Setja inn skil"
 
-#: text/KoTextEditor.cpp:1312 text/KoTextEditor.cpp:1314
+#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "Bæta við"
 
-#: text/KoTextEditor.cpp:1341 text/KoTextEditor.cpp:1343
-#: text/KoTextEditor.cpp:1381
+#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
+#: text/KoTextEditor.cpp:1382
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr ""
@@ -4140,17 +3144,17 @@ msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Snið"
 
-#: widgets/KoColorPopupAction.cpp:82
+#: widgets/KoColorPopupAction.cpp:81
 #, fuzzy, kde-format
 msgid "Opacity"
 msgstr "Ógagnsæi"
 
-#: widgets/KoColorSetWidget.cpp:150
+#: widgets/KoColorSetWidget.cpp:149
 #, kde-format
 msgid "Recent:"
 msgstr ""
 
-#: widgets/KoColorSetWidget.cpp:163
+#: widgets/KoColorSetWidget.cpp:161
 #, kde-format
 msgid "Add / Remove Colors..."
 msgstr ""
@@ -4265,7 +3269,7 @@ msgid "Generic"
 msgstr "Almennt"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:498
+#: widgets/KoModeBox.cpp:517
 #, fuzzy, kde-format
 msgid "Text"
 msgstr "Texti"
@@ -4480,8 +3484,8 @@ msgid "Lock Docker"
 msgstr "Sérsniðið skjal"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbEncrypt)
-#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:217
-#: widgets/KoDocumentInfoDlg.cpp:312
+#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:216
+#: widgets/KoDocumentInfoDlg.cpp:311
 #, fuzzy, kde-format
 msgid "&Encrypt"
 msgstr "&Dulrita"
@@ -4565,111 +3569,111 @@ msgstr "F&rumstilla"
 msgid "Language:"
 msgstr "Síðasta síða"
 
-#: widgets/KoDocumentInfoDlg.cpp:98 widgets/KoDocumentInfoDlg.cpp:99
+#: widgets/KoDocumentInfoDlg.cpp:97 widgets/KoDocumentInfoDlg.cpp:98
 #, fuzzy, kde-format
 msgid "General"
 msgstr "Almennt"
 
-#: widgets/KoDocumentInfoDlg.cpp:122
+#: widgets/KoDocumentInfoDlg.cpp:121
 #, fuzzy, kde-format
 msgid "Last saved by"
 msgstr "Síðasta síða"
 
-#: widgets/KoDocumentInfoDlg.cpp:171
+#: widgets/KoDocumentInfoDlg.cpp:170
 #, kde-format
 msgid "Use ';' (Example: Office;KDE;Calligra)"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:201 widgets/KoDocumentInfoDlg.cpp:297
+#: widgets/KoDocumentInfoDlg.cpp:200 widgets/KoDocumentInfoDlg.cpp:296
 #, fuzzy, kde-format
 msgid "This document will be decrypted"
 msgstr "Skjalið er lykilorðsvarið"
 
-#: widgets/KoDocumentInfoDlg.cpp:203 widgets/KoDocumentInfoDlg.cpp:299
+#: widgets/KoDocumentInfoDlg.cpp:202 widgets/KoDocumentInfoDlg.cpp:298
 #, fuzzy, kde-format
 msgid "Do not decrypt"
 msgstr "&Dulrita"
 
-#: widgets/KoDocumentInfoDlg.cpp:205 widgets/KoDocumentInfoDlg.cpp:301
+#: widgets/KoDocumentInfoDlg.cpp:204 widgets/KoDocumentInfoDlg.cpp:300
 #, fuzzy, kde-format
 msgid "This document is encrypted"
 msgstr "Skjalið er lykilorðsvarið"
 
-#: widgets/KoDocumentInfoDlg.cpp:207 widgets/KoDocumentInfoDlg.cpp:303
+#: widgets/KoDocumentInfoDlg.cpp:206 widgets/KoDocumentInfoDlg.cpp:302
 #, fuzzy, kde-format
 msgid "D&ecrypt"
 msgstr "&Dulrita"
 
-#: widgets/KoDocumentInfoDlg.cpp:211 widgets/KoDocumentInfoDlg.cpp:306
+#: widgets/KoDocumentInfoDlg.cpp:210 widgets/KoDocumentInfoDlg.cpp:305
 #, fuzzy, kde-format
 msgid "This document will be encrypted."
 msgstr "Skjalið er lykilorðsvarið"
 
-#: widgets/KoDocumentInfoDlg.cpp:213 widgets/KoDocumentInfoDlg.cpp:308
+#: widgets/KoDocumentInfoDlg.cpp:212 widgets/KoDocumentInfoDlg.cpp:307
 #, fuzzy, kde-format
 msgid "Do not encrypt"
 msgstr "&Dulrita"
 
-#: widgets/KoDocumentInfoDlg.cpp:215 widgets/KoDocumentInfoDlg.cpp:310
+#: widgets/KoDocumentInfoDlg.cpp:214 widgets/KoDocumentInfoDlg.cpp:309
 #, fuzzy, kde-format
 msgid "This document is not encrypted"
 msgstr "Skjalið er lykilorðsvarið"
 
-#: widgets/KoDocumentInfoDlg.cpp:221
+#: widgets/KoDocumentInfoDlg.cpp:220
 #, fuzzy, kde-format
 msgid "This document does not support encryption"
 msgstr "Skjalið er lykilorðsvarið"
 
-#: widgets/KoDocumentInfoDlg.cpp:231
+#: widgets/KoDocumentInfoDlg.cpp:230
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Not set"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:274 widgets/KoDocumentInfoDlg.cpp:280
+#: widgets/KoDocumentInfoDlg.cpp:273 widgets/KoDocumentInfoDlg.cpp:279
 #, kde-format
 msgctxt "list separator"
 msgid ", "
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:333
+#: widgets/KoDocumentInfoDlg.cpp:332
 #, kde-format
 msgid ""
 "<qt>Decrypting the document will remove the password protection from it."
 "<p>Do you still want to decrypt the file?</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:335
+#: widgets/KoDocumentInfoDlg.cpp:334
 #, fuzzy, kde-format
 msgid "Confirm Decrypt"
 msgstr "Staðfesta útflutning"
 
-#: widgets/KoDocumentInfoDlg.cpp:336
+#: widgets/KoDocumentInfoDlg.cpp:335
 #, fuzzy, kde-format
 msgid "Decrypt"
 msgstr "&Dulrita"
 
-#: widgets/KoDocumentInfoDlg.cpp:345
+#: widgets/KoDocumentInfoDlg.cpp:344
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
 "decryption, please save the document.</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:347 widgets/KoDocumentInfoDlg.cpp:354
-#: widgets/KoDocumentInfoDlg.cpp:389 widgets/KoDocumentInfoDlg.cpp:397
+#: widgets/KoDocumentInfoDlg.cpp:346 widgets/KoDocumentInfoDlg.cpp:353
+#: widgets/KoDocumentInfoDlg.cpp:388 widgets/KoDocumentInfoDlg.cpp:396
 #, fuzzy, kde-format
 msgid "Save Document"
 msgstr "Vista skjal"
 
-#: widgets/KoDocumentInfoDlg.cpp:352
+#: widgets/KoDocumentInfoDlg.cpp:351
 #, kde-format
 msgid ""
 "<qt>To complete the decryption the document needs to be saved.<p>Do you want "
 "to save the document now?</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:371
+#: widgets/KoDocumentInfoDlg.cpp:370
 #, kde-format
 msgid ""
 "<qt>The document is currently saved as %1. The document needs to be changed "
@@ -4677,24 +3681,24 @@ msgid ""
 "file to OASIS OpenDocument?</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:374
+#: widgets/KoDocumentInfoDlg.cpp:373
 #, fuzzy, kde-format
 msgid "Change Filetype"
 msgstr "Línustíll"
 
-#: widgets/KoDocumentInfoDlg.cpp:375
+#: widgets/KoDocumentInfoDlg.cpp:374
 #, fuzzy, kde-format
 msgid "Change"
 msgstr "Breyta"
 
-#: widgets/KoDocumentInfoDlg.cpp:387
+#: widgets/KoDocumentInfoDlg.cpp:386
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
 "encryption, please save the document.</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:395
+#: widgets/KoDocumentInfoDlg.cpp:394
 #, kde-format
 msgid ""
 "<qt>The document has been changed since it was opened. To complete the "
@@ -4726,71 +3730,71 @@ msgstr "Litaspjald"
 msgid "Save palette"
 msgstr "Litaspjald"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Add Color To Palette"
 msgstr ""
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, fuzzy, kde-format
 #| msgctxt "NAME OF TRANSLATORS"
 #| msgid "Your names"
 msgid "Color name:"
 msgstr "Sveinn í Felli"
 
-#: widgets/KoEditColorSetDialog.cpp:174
+#: widgets/KoEditColorSetDialog.cpp:173
 #, kde-format
 msgid "Gimp Color Palette (*.gpl)"
 msgstr ""
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Cannot write to palette file %1. Maybe it is read-only. "
 msgstr ""
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, fuzzy, kde-format
 msgid "Palette"
 msgstr "Litaspjald"
 
-#: widgets/KoEditColorSetDialog.cpp:201
+#: widgets/KoEditColorSetDialog.cpp:200
 #, kde-format
 msgid "Add/Remove Colors"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:147
+#: widgets/KoFillConfigWidget.cpp:146
 #, fuzzy, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Ekkert"
 
-#: widgets/KoFillConfigWidget.cpp:155
+#: widgets/KoFillConfigWidget.cpp:154
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:163
+#: widgets/KoFillConfigWidget.cpp:162
 #, kde-format
 msgid "Gradient"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:171
+#: widgets/KoFillConfigWidget.cpp:170
 #, kde-format
 msgid "Pattern"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:185
+#: widgets/KoFillConfigWidget.cpp:184
 #, fuzzy, kde-format
 msgid "Change the filling color"
 msgstr "Breyta"
 
-#: widgets/KoFillConfigWidget.cpp:196
+#: widgets/KoFillConfigWidget.cpp:194
 #, fuzzy, kde-format
 msgid "Change the filling gradient"
 msgstr "Breyta"
 
-#: widgets/KoFillConfigWidget.cpp:203
+#: widgets/KoFillConfigWidget.cpp:200
 #, fuzzy, kde-format
 msgid "Change the filling pattern"
 msgstr "Breyta"
@@ -4865,27 +3869,27 @@ msgstr ""
 msgid "&Add to Predefined Gradients"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:501
+#: widgets/KoModeBox.cpp:520
 #, fuzzy, kde-format
 msgid "Icon and Text"
 msgstr "Texti"
 
-#: widgets/KoModeBox.cpp:502
+#: widgets/KoModeBox.cpp:521
 #, kde-format
 msgid "Icon only"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:505
+#: widgets/KoModeBox.cpp:524
 #, fuzzy, kde-format
 msgid "Sidebar side"
 msgstr "Einföld"
 
-#: widgets/KoModeBox.cpp:514
+#: widgets/KoModeBox.cpp:533
 #, fuzzy, kde-format
 msgid "Left side"
 msgstr "Vinstri inndráttur"
 
-#: widgets/KoModeBox.cpp:515
+#: widgets/KoModeBox.cpp:534
 #, fuzzy, kde-format
 msgid "Right side"
 msgstr "Hægri inndráttur"
@@ -5041,66 +4045,23 @@ msgstr "Efri spássía"
 msgid "Bottom Margin:"
 msgstr "Neðri spássía"
 
-#: widgets/KoResourceItemChooser.cpp:138
+#: widgets/KoResourceItemChooser.cpp:65
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Import resource"
 msgstr "Flytja inn skjal"
 
-#: widgets/KoResourceItemChooser.cpp:145
+#: widgets/KoResourceItemChooser.cpp:70
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete resource"
 msgstr "Eyða auðlind"
 
-#: widgets/KoResourceItemChooser.cpp:191
+#: widgets/KoResourceItemChooser.cpp:100
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Choose File to Add"
 msgstr "Velja síu"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:105
-#: widgets/KoTagToolButton.cpp:52
-#, fuzzy, kde-format
-msgid "New tag"
-msgstr "Nýtt lag"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:140
-#, kde-format
-msgid "Assign to tag"
-msgstr ""
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:149
-#, fuzzy, kde-format
-msgid "Remove from this tag"
-msgstr "Eyða síðu"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:159
-#, fuzzy, kde-format
-msgid "Remove from other tag"
-msgstr "Eyða síðu"
-
-#: widgets/KoResourceModel.cpp:69
-#, kde-format
-msgid "Tags"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:131
-#, kde-format
-msgid "Unable to undelete tag"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:132
-#, kde-format
-msgid ""
-"<qt>The tag you are trying to undelete already exists in tag list.<br>Please "
-"enter a new, unique name for it.</qt>"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:140
-#, kde-format
-msgid "Tag was not undeleted."
-msgstr ""
 
 #: widgets/KoRuler.cpp:1174
 #, fuzzy, kde-format
@@ -5195,80 +4156,6 @@ msgstr ""
 #, kde-format
 msgid "Change the color of the line/border"
 msgstr ""
-
-#: widgets/KoTagChooserWidget.cpp:42
-#, kde-format
-msgid "Tag"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:39
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Filter results cannot be saved for the <interface>All Presets</"
-"interface> view.<br>In this view, pressing <interface>Enter</interface> or "
-"clearing the filter box will restore all items.<br>Create and/or switch to a "
-"different tag if you want to save filtered resources into named sets.</qt>"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:52
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Pressing <interface>Enter</interface> or clicking the "
-"<interface>Save</interface> button will save the changes.</qt>"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:65
-#, kde-format
-msgid "Enter resource filters here"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:76
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Save the currently filtered set as the new members of the current tag.</"
-"qt>"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:45
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "<qt>Show the tag box options.</qt>"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:60
-#, fuzzy, kde-format
-msgid "Rename tag"
-msgstr "Heimasíða"
-
-#: widgets/KoTagToolButton.cpp:70
-#, fuzzy, kde-format
-msgid "Delete this tag"
-msgstr "Eyða síðu"
-
-#: widgets/KoTagToolButton.cpp:86
-#, kde-format
-msgid "Clear undelete list"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:114
-#, fuzzy, kde-format
-msgid "Undelete"
-msgstr "eyða"
 
 #: widgets/KoToolBox.cpp:308
 #, fuzzy, kde-format
@@ -5382,12 +4269,17 @@ msgstr "Aðdráttur að völdu"
 msgid "Zoom to All"
 msgstr "Aðdráttur að völdu"
 
-#: widgetutils/KoFileDialog.cpp:394
+#: widgets/resources/KoStopGradient.cpp:331
+#, kde-format
+msgid "SVG Gradient"
+msgstr ""
+
+#: widgetutils/KoFileDialog.cpp:396
 #, kde-format
 msgid "All files"
 msgstr ""
 
-#: widgetutils/KoFileDialog.cpp:397
+#: widgetutils/KoFileDialog.cpp:399
 #, kde-format
 msgid "All supported formats"
 msgstr ""
@@ -5397,6 +4289,480 @@ msgstr ""
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
 msgstr "%1%"
+
+#, fuzzy
+#~ msgid "Not able to write RDF metadata. Partition full?"
+#~ msgstr "Get ekki skrifað '%1'. Disksneið full?"
+
+#, fuzzy
+#~ msgid "Clear"
+#~ msgstr "Hreinsa"
+
+#, fuzzy
+#~ msgid "Subtract"
+#~ msgstr "Draga frá"
+
+#, fuzzy
+#~ msgid "Multiply"
+#~ msgstr "Margfalda"
+
+#, fuzzy
+#~ msgid "Alpha mask"
+#~ msgstr "Alfa"
+
+#, fuzzy
+#~ msgid "Alpha"
+#~ msgstr "Alfa"
+
+#, fuzzy
+#~ msgid "Lightness"
+#~ msgstr "Ljósleiki"
+
+#, fuzzy
+#~ msgid "Blue"
+#~ msgstr "Blár"
+
+#, fuzzy
+#~ msgid "Green"
+#~ msgstr "Grænn"
+
+#, fuzzy
+#~ msgid "Red"
+#~ msgstr "Rauður"
+
+#, fuzzy
+#~ msgid "Alpha darken"
+#~ msgstr "Dekkja"
+
+#, fuzzy
+#~ msgid "Dissolve"
+#~ msgstr "Leysa upp"
+
+#, fuzzy
+#~ msgid "Erase"
+#~ msgstr "Eyða"
+
+#, fuzzy
+#~ msgid "Greater"
+#~ msgstr "Búið til:"
+
+#, fuzzy
+#~ msgid "Normal"
+#~ msgstr "Venjulegt"
+
+#, fuzzy
+#~ msgid "Overlay"
+#~ msgstr "Leggja yfir"
+
+#, fuzzy
+#~ msgid "Grain Merge"
+#~ msgstr "Kornablöndun"
+
+#, fuzzy
+#~ msgid "Grain Extract"
+#~ msgstr "Kornaeimun"
+
+#, fuzzy
+#~ msgid "Hard Mix"
+#~ msgstr "Hart ljós"
+
+#, fuzzy
+#~ msgid "Parallel"
+#~ msgstr "Samsíða"
+
+#, fuzzy
+#~ msgid "Screen"
+#~ msgstr "Skjár"
+
+#, fuzzy
+#~ msgid "Color Dodge"
+#~ msgstr "Litur"
+
+#, fuzzy
+#~| msgid "Line"
+#~ msgid "Linear Dodge"
+#~ msgstr "Lína"
+
+#, fuzzy
+#~ msgid "Lighten"
+#~ msgstr "Lýsa"
+
+#, fuzzy
+#~ msgid "Hard Light"
+#~ msgstr "Hart ljós"
+
+#, fuzzy
+#~ msgid "Soft Light (SVG)"
+#~ msgstr "Mjúkt ljós"
+
+#, fuzzy
+#~ msgid "Soft Light (Photoshop)"
+#~ msgstr "Mjúkt ljós"
+
+#, fuzzy
+#~ msgid "Gamma Light"
+#~ msgstr "Hart ljós"
+
+#, fuzzy
+#~ msgid "Vivid Light"
+#~ msgstr "Hart ljós"
+
+#, fuzzy
+#~ msgid "Pin Light"
+#~ msgstr "Hart ljós"
+
+#, fuzzy
+#~ msgid "Linear Light"
+#~ msgstr "Hart ljós"
+
+#, fuzzy
+#~ msgid "Color Burn"
+#~ msgstr "Litur"
+
+#, fuzzy
+#~| msgid "Line"
+#~ msgid "Linear Burn"
+#~ msgstr "Lína"
+
+#, fuzzy
+#~ msgid "Darken"
+#~ msgstr "Dekkja"
+
+#, fuzzy
+#~ msgid "Addition"
+#~ msgstr "Bæta við"
+
+#, fuzzy
+#~ msgid "Inversed-Subtract"
+#~ msgstr "Draga frá"
+
+#, fuzzy
+#~ msgid "Divide"
+#~ msgstr "Deila"
+
+#, fuzzy
+#~ msgid "Difference"
+#~ msgstr "Mismunur"
+
+#, fuzzy
+#~ msgid "Copy Red"
+#~ msgstr "Afrita"
+
+#, fuzzy
+#~ msgid "Copy Green"
+#~ msgstr "Grænn"
+
+#, fuzzy
+#~ msgid "Copy Blue"
+#~ msgstr "Afrita"
+
+#, fuzzy
+#~ msgid "Color"
+#~ msgstr "Litur"
+
+#, fuzzy
+#~ msgid "Hue"
+#~ msgstr "Litblær"
+
+#, fuzzy
+#~ msgid "Saturation"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Increase Saturation"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Decrease Saturation"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Luminosity"
+#~ msgstr "Birtustig"
+
+#, fuzzy
+#~ msgid "Increase Luminosity"
+#~ msgstr "Birtustig"
+
+#, fuzzy
+#~ msgid "Decrease Luminosity"
+#~ msgstr "Birtustig"
+
+#, fuzzy
+#~ msgid "Darker Color"
+#~ msgstr "Bakgrunnslitur"
+
+#, fuzzy
+#~ msgid "Lighter Color"
+#~ msgstr "Litur línu"
+
+#, fuzzy
+#~ msgid "Color HSI"
+#~ msgstr "Litur"
+
+#, fuzzy
+#~ msgid "Saturation HSI"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Increase Saturation HSI"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Decrease Saturation HSI"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Intensity"
+#~ msgstr "Styrkur"
+
+#, fuzzy
+#~ msgid "Increase Intensity"
+#~ msgstr "Auka inndrátt"
+
+#, fuzzy
+#~ msgid "Decrease Intensity"
+#~ msgstr "Minnka inndrátt"
+
+#, fuzzy
+#~ msgid "Color HSL"
+#~ msgstr "Litur"
+
+#, fuzzy
+#~ msgid "Saturation HSL"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Increase Saturation HSL"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Decrease Saturation HSL"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Increase Lightness"
+#~ msgstr "Ljósleiki"
+
+#, fuzzy
+#~ msgid "Decrease Lightness"
+#~ msgstr "Ljósleiki"
+
+#, fuzzy
+#~ msgid "Color HSV"
+#~ msgstr "Litur"
+
+#, fuzzy
+#~ msgid "Saturation HSV"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Increase Saturation HSV"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Decrease Saturation HSV"
+#~ msgstr "Litmettun"
+
+#, fuzzy
+#~ msgid "Value"
+#~ msgstr "Gildi"
+
+#, fuzzy
+#~ msgid "Increase Value"
+#~ msgstr "Auka inndrátt"
+
+#, fuzzy
+#~ msgid "Decrease Value"
+#~ msgstr "Minnka inndrátt"
+
+#, fuzzy
+#~ msgid "R"
+#~ msgstr "R"
+
+#, fuzzy
+#~ msgid "G"
+#~ msgstr "G"
+
+#, fuzzy
+#~ msgid "B"
+#~ msgstr "B"
+
+#, fuzzy
+#~ msgid "Grayscale"
+#~ msgstr "Grátóna"
+
+#, fuzzy
+#~ msgid "YCbCr"
+#~ msgstr "YCbCr"
+
+#, fuzzy
+#~ msgid "Negative"
+#~ msgstr "Neikvætt"
+
+#, fuzzy
+#~ msgid "HSY"
+#~ msgstr "HSL"
+
+#, fuzzy
+#~ msgid "HSI"
+#~ msgstr "HSL"
+
+#, fuzzy
+#~ msgid "HSL"
+#~ msgstr "HSL"
+
+#, fuzzy
+#~ msgid "HSV"
+#~ msgstr "HSV"
+
+#, fuzzy
+#~ msgid "Mix"
+#~ msgstr "Blöndun"
+
+#, fuzzy
+#~ msgid "Inverse Subtract"
+#~ msgstr "Draga frá"
+
+#, fuzzy
+#~ msgid "Burn"
+#~ msgstr "Brenna"
+
+#, fuzzy
+#~ msgid "Additive Subtractive"
+#~ msgstr "Draga frá"
+
+#, fuzzy
+#~ msgid "Alpha Darken"
+#~ msgstr "Dekkja"
+
+#, fuzzy
+#~ msgid "Reference"
+#~ msgstr "Tilvísun"
+
+#, fuzzy
+#~ msgid "Rdf"
+#~ msgstr "Rauður"
+
+#, fuzzy
+#~ msgid "new"
+#~ msgstr "nýtt"
+
+#, fuzzy
+#~ msgid "copy"
+#~ msgstr "afrita"
+
+#, fuzzy
+#~ msgid "delete"
+#~ msgstr "eyða"
+
+#, fuzzy
+#~ msgid "Namespaces"
+#~ msgstr "Nafnasvið"
+
+#, fuzzy
+#~ msgid "Prefix"
+#~ msgstr "Forskeyti"
+
+#, fuzzy
+#~ msgid "Namespace"
+#~ msgstr "Nafnasvið"
+
+#, fuzzy
+#~ msgid "Execute"
+#~ msgstr "Keyra"
+
+#, fuzzy
+#~ msgid "Stylesheets"
+#~ msgstr "Stílblöð"
+
+#, fuzzy
+#~ msgid "Apply Stylesheet"
+#~ msgstr "Stílblöð"
+
+#, fuzzy
+#~ msgid "System"
+#~ msgstr "Kerfi"
+
+#, fuzzy
+#~ msgid "User"
+#~ msgstr "Notandi"
+
+#, fuzzy
+#~ msgid "Edit %1"
+#~ msgstr "Breyta %1"
+
+#, fuzzy
+#~ msgid "Stylesheet Definition"
+#~ msgstr "Stílblöð"
+
+#, fuzzy
+#~ msgid "Description"
+#~ msgstr "Lýsing"
+
+#, fuzzy
+#~ msgid "Stylesheet Name"
+#~ msgstr "Stílblöð"
+
+#, fuzzy
+#~ msgid "Empty"
+#~ msgstr "Tómt"
+
+#, fuzzy
+#~ msgid "URI"
+#~ msgstr "Slóð"
+
+#, fuzzy
+#~ msgid "Blank"
+#~ msgstr "Tómt"
+
+#, fuzzy
+#~ msgid "Valid"
+#~ msgstr "Gilt"
+
+#, fuzzy
+#~ msgid "Subject"
+#~ msgstr "Efni"
+
+#, fuzzy
+#~ msgid "Object"
+#~ msgstr "Hlutur"
+
+#, fuzzy
+#~ msgid "Obj Type"
+#~ msgstr "Tegund:"
+
+#, fuzzy
+#~ msgid "DataType"
+#~ msgstr "Gögn"
+
+#, fuzzy
+#~ msgid "Delete"
+#~ msgstr "Eyða"
+
+#, fuzzy
+#~ msgid "New tag"
+#~ msgstr "Nýtt lag"
+
+#, fuzzy
+#~ msgid "Remove from this tag"
+#~ msgstr "Eyða síðu"
+
+#, fuzzy
+#~ msgid "Remove from other tag"
+#~ msgstr "Eyða síðu"
+
+#, fuzzy
+#~ msgid "Rename tag"
+#~ msgstr "Heimasíða"
+
+#, fuzzy
+#~ msgid "Delete this tag"
+#~ msgstr "Eyða síðu"
+
+#, fuzzy
+#~ msgid "Undelete"
+#~ msgstr "eyða"
 
 #, fuzzy
 #~ msgid "Left Edge:"

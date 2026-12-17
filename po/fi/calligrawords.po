@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-11-18 09:45+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -362,12 +362,12 @@ msgstr "Palstoja:"
 msgid "Column spacing:"
 msgstr "Palstaväli:"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
 msgid "frameset"
 msgstr "Kehykset"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, kde-format
 msgid "No framesets in document"
 msgstr "Tiedostossa ei kehyksiä"
@@ -567,24 +567,24 @@ msgstr "Tyyli"
 msgid "Clone"
 msgstr "Monista"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, kde-format
 msgid "Delete"
 msgstr "Poista"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr ""
 "Muuta sivutyyliä\n"
 "sivutyylin muuttaminen"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, kde-format
 msgid "Clone Page Style"
 msgstr "Monista sivutyyli"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr "Lisää uusi sivutyyli nimellä:"
@@ -681,7 +681,7 @@ msgid "Page Size && Margins"
 msgstr "Sivun koko ja reunukset"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, kde-format
 msgid "Create"
 msgstr "Luo"
@@ -705,11 +705,6 @@ msgstr "Sivu #"
 #, kde-format
 msgid "Section"
 msgstr "Osa"
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr "RDF"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -1394,37 +1389,37 @@ msgstr ""
 "Tapio Kautto, Niklas Laxström, Lasse Liehu, Tommi Nieminen, Mikko Piippo, "
 "Teemu Rytilahti"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, kde-format
 msgid "Copy"
 msgstr "Kopio"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Vakio"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, kde-format
 msgid "Document Title"
 msgstr "Tiedoston otsikko"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, kde-format
 msgid "Head 1"
 msgstr "Otsikko 1"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 2"
 msgstr "Otsikko 2"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 3"
 msgstr "Otsikko 3"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
 msgstr "Luetelma"
@@ -1434,20 +1429,20 @@ msgstr "Luetelma"
 msgid "Tools"
 msgstr "Työkalut"
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr ""
 "Virheellinen OASIS OpenDocument -tiedosto. Tunnistetta office:body ei löydy."
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr ""
 "Virheellinen OASIS OpenDocument -tiedosto. Tunnisteen office:body sisällä ei "
 "löydy yhtään tunnistetta."
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
@@ -1456,18 +1451,18 @@ msgstr ""
 "Tämä ei ole tekstinkäsittelytiedosto, vaan %1. Ole hyvä ja avaa se oikealla "
 "ohjelmalla."
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, kde-format
 msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Standard"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr "Tarvittavaa tekstikomponenttia ei löydy. Words lopetetaan."
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr "Asennusvirhe"
@@ -1537,32 +1532,32 @@ msgstr "Hiiren osoitin X:Y"
 msgid "Zoom Controller"
 msgstr "Suurennuksen muokkain"
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Poistu koko näytön tilasta"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Muodon ominaisuudet"
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Muuta muodon toimintaa"
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Luo tiedostosta mallipohja…"
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Tallenna tämä tiedosto ja käytä sitä myöhemmin mallipohjana"
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1571,17 +1566,17 @@ msgstr ""
 "Voit tallentaa tämän tiedoston mallipohjaksi.<br><br>Uutta mallipohjaa voi "
 "käyttää toisen tiedoston lähtökohtana."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Näytä muotoilumerkit"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Vaihtaa tulostumattomien asettelumerkkien näyttöä."
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1592,17 +1587,17 @@ msgstr ""
 "valittuna, Words näyttää sarkainmerkit, välilyönnit, rivinvaihdot ja muut "
 "tulostumattomat merkit."
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Näytä kenttien varjostus"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Näytä tai piilota kenttien sävytetty tausta"
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1611,17 +1606,17 @@ msgstr ""
 "Korosta kentät (muuttujat jne.) piirtämällä niiden tausta eroavalla "
 "taustalla tai poista korostus käytöstä."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Näytä tekstimuodon reunat"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Aseta reunojen näyttö näkyville tai pois."
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1631,17 +1626,17 @@ msgstr ""
 "Vaihtaa reunojen näytön. <br /><br />Kehysten reunuksia ei tulosteta "
 "koskaan. Asetuksen avulla voidaan nähdä, kuinka tiedosto näkyy tulostettuna."
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Näytä taulukon reunat"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Vaihda taulukon reunojen näyttöä"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1650,17 +1645,17 @@ msgstr ""
 "Vaihda taulukon reunojen näyttöä<br/><br/>Kun tämä asetus on valittuna, "
 "Words näyttää kaikki näkymättömät taulukon reunat ohuella harmaalla viivalla."
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Näytä osien rajat"
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Vaihda osien rajojen näyttöä"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1669,17 +1664,17 @@ msgstr ""
 "Vaihda osien rajojen näyttöä<br/><br/>Kun tämä asetus on valittuna, osien "
 "rajat ilmaistaan ohuilla harmain vaakasuorin hakasulkein."
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Show Rulers"
 msgstr "Näytä viivaimet"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Näyttää tai piilottaa viivaimet"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1692,64 +1687,47 @@ msgstr ""
 "voidaan käyttää esimerkiksi sarkaimien asettamiseen. <p>Ota tämä valinta "
 "pois, jos et halua näyttää viivaimia.</p>"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Sovita ruudukkoon"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Näytä tilarivi"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Näytä tai piilota tilarivi"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Koko näytön tila"
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Aseta näkymä koko näytön tilaan"
 
-#: part/KWView.cpp:399
-#, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "Semanttiset tyylisivut…"
-
-#: part/KWView.cpp:401
-#, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "Muuta ja lisää semanttisia tyylisivuja"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr "Tyylisivuilla muotoillaan RDF:ään tallennettuja tietoja"
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, kde-format
 msgid "Configure..."
 msgstr "Asetukset…"
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Page Layout..."
 msgstr "Sivun asettelu…"
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Vaihda koko sivun ominaisuuksia"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1758,32 +1736,32 @@ msgstr ""
 "Vaihda koko sivun ominaisuuksia. <p> Voit muuttaa paperin kokoa ja suuntaa, "
 "ylä- ja alatunnisteen kokoa sekä palstojen asetuksia.</p>"
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Create Header"
 msgstr "Luo ylätunniste"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, kde-format
 msgid "Create Footer"
 msgstr "Luo alatunniste"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, kde-format
 msgid "Show Comments"
 msgstr "Näytä kommentit"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Näytä kommentit tiedostossa"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr "Sanamäärä"
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Näyttää tai piilottaa sanamäärän tilarivillä"
@@ -1908,6 +1886,20 @@ msgstr "Leipäteksti"
 #, kde-format
 msgid "Other text"
 msgstr "Muu teksti"
+
+#~ msgid "RDF"
+#~ msgstr "RDF"
+
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "Semanttiset tyylisivut…"
+
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "Muuta ja lisää semanttisia tyylisivuja"
+
+#~ msgid ""
+#~ "Stylesheets are used to format the display of information which is stored "
+#~ "in RDF."
+#~ msgstr "Tyylisivuilla muotoillaan RDF:ään tallennettuja tietoja"
 
 #~ msgid "Left by:"
 #~ msgstr "Vasen reuna:"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice 0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2009-09-29 20:45+0200\n"
 "Last-Translator: Marko Dimjasevic <marko@dimjasevic.net>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -126,7 +126,7 @@ msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "Margine"
 
-#: flake/commands/KoPathCombineCommand.cpp:47
+#: flake/commands/KoPathCombineCommand.cpp:48
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Combine paths"
@@ -216,9 +216,9 @@ msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "Poravnaj oblike"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:49
-#: flake/commands/KoShapeBackgroundCommand.cpp:60
-#: flake/commands/KoShapeBackgroundCommand.cpp:75
+#: flake/commands/KoShapeBackgroundCommand.cpp:50
+#: flake/commands/KoShapeBackgroundCommand.cpp:61
+#: flake/commands/KoShapeBackgroundCommand.cpp:77
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Set background"
@@ -309,9 +309,9 @@ msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "Promijeni tabulator"
 
-#: flake/commands/KoShapeShadowCommand.cpp:59
-#: flake/commands/KoShapeShadowCommand.cpp:76
-#: flake/commands/KoShapeShadowCommand.cpp:87
+#: flake/commands/KoShapeShadowCommand.cpp:61
+#: flake/commands/KoShapeShadowCommand.cpp:78
+#: flake/commands/KoShapeShadowCommand.cpp:89
 #, fuzzy
 #| msgid "Set Shadow"
 msgctxt "(qtundo-format)"
@@ -330,9 +330,9 @@ msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "Ukloni tekst"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:63
-#: flake/commands/KoShapeStrokeCommand.cpp:80
-#: flake/commands/KoShapeStrokeCommand.cpp:91
+#: flake/commands/KoShapeStrokeCommand.cpp:65
+#: flake/commands/KoShapeStrokeCommand.cpp:82
+#: flake/commands/KoShapeStrokeCommand.cpp:93
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr ""
@@ -345,13 +345,13 @@ msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "Skripta"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:114
+#: flake/commands/KoShapeUnclipCommand.cpp:115
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "Stvori predložak"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:124
+#: flake/commands/KoShapeUnclipCommand.cpp:125
 #, fuzzy
 #| msgid "Align shapes"
 msgctxt "(qtundo-format)"
@@ -433,25 +433,24 @@ msgstr "Stvori predložak"
 msgid "A simple path shape"
 msgstr "Stvori predložak"
 
-#: flake/KoShapeController.cpp:60 rdf/InsertSemanticObjectCreateAction.cpp:42
-#: rdf/InsertSemanticObjectReferenceAction.cpp:48
-#: text/InsertTextReferenceAction.cpp:50 text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:46
 #, fuzzy, kde-format
 msgid "%1 Options"
 msgstr "Iznimke"
 
-#: flake/KoShapePaste.cpp:163
+#: flake/KoShapePaste.cpp:165
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "Stvori predložak"
 
-#: flake/KoToolManager.cpp:442
+#: flake/KoToolManager.cpp:446
 #, fuzzy, kde-format
 msgid "Active tool: %1"
 msgstr "Uobičajena boja"
 
-#: flake/KoToolProxy.cpp:590
+#: flake/KoToolProxy.cpp:592
 #, fuzzy
 #| msgid "Paste Text"
 msgctxt "(qtundo-format)"
@@ -602,32 +601,32 @@ msgstr "Datum"
 msgid "Line/Curve"
 msgstr "Trenutni odjeljak"
 
-#: flake/tools/KoPathTool.cpp:522
+#: flake/tools/KoPathTool.cpp:527
 #, fuzzy, kde-format
 msgid "Drag to move handle."
 msgstr "Margine"
 
-#: flake/tools/KoPathTool.cpp:586
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:588
+#: flake/tools/KoPathTool.cpp:594
 #, fuzzy, kde-format
 msgid "Drag to move control point."
 msgstr "Margine"
 
-#: flake/tools/KoPathTool.cpp:613
+#: flake/tools/KoPathTool.cpp:619
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:620
+#: flake/tools/KoPathTool.cpp:626
 #, fuzzy, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Margine"
 
-#: flake/tools/KoPathTool.cpp:622
+#: flake/tools/KoPathTool.cpp:628
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr ""
@@ -730,14 +729,14 @@ msgstr "Ponovi: %1"
 msgid "<empty>"
 msgstr ""
 
-#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1434
+#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1435
 #: main/KoUndoStackAction.cpp:33
 #, fuzzy, kde-format
 #| msgid "Red"
 msgid "Redo"
 msgstr "Crvena"
 
-#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1433
+#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1434
 #: main/KoUndoStackAction.cpp:25
 #, fuzzy, kde-format
 #| msgid "Undo: %1"
@@ -846,63 +845,63 @@ msgctxt "@option:check"
 msgid "Paste at Cursor"
 msgstr ""
 
-#: main/KoApplication.cpp:194
+#: main/KoApplication.cpp:195
 #, kde-format
 msgid "Only print and exit"
 msgstr "Samo ispišite i završite"
 
-#: main/KoApplication.cpp:196
+#: main/KoApplication.cpp:197
 #, kde-format
 msgid "Open a new document based on the given template (desktopfile name)"
 msgstr ""
 
-#: main/KoApplication.cpp:197
+#: main/KoApplication.cpp:198
 #, kde-format
 msgid "Open a new document based on the given template file"
 msgstr ""
 
-#: main/KoApplication.cpp:198
+#: main/KoApplication.cpp:199
 #, kde-format
 msgid "Override display DPI"
 msgstr ""
 
-#: main/KoApplication.cpp:199
+#: main/KoApplication.cpp:200
 #, fuzzy, kde-format
 #| msgid "Only print and exit"
 msgid "Only export to PDF and exit"
 msgstr "Samo ispišite i završite"
 
-#: main/KoApplication.cpp:200
+#: main/KoApplication.cpp:201
 #, kde-format
 msgid "Filename for export-pdf"
 msgstr ""
 
-#: main/KoApplication.cpp:201
+#: main/KoApplication.cpp:202
 #, kde-format
 msgid "just load the file and then exit"
 msgstr ""
 
-#: main/KoApplication.cpp:203
+#: main/KoApplication.cpp:204
 #, kde-format
 msgid "load the file, show the window and progressbar and then exit"
 msgstr ""
 
-#: main/KoApplication.cpp:205
+#: main/KoApplication.cpp:206
 #, kde-format
 msgid "Filename to write profiling information into."
 msgstr ""
 
-#: main/KoApplication.cpp:208
+#: main/KoApplication.cpp:209
 #, kde-format
 msgid "Load a file and save it as an ODF file. Meant for debugging."
 msgstr ""
 
-#: main/KoApplication.cpp:210
+#: main/KoApplication.cpp:211
 #, kde-format
 msgid "File(s) or URL(s) to open"
 msgstr ""
 
-#: main/KoApplication.cpp:220
+#: main/KoApplication.cpp:221
 #, kde-format
 msgid ""
 "You are running a 32 bits build on a 64 bits Windows.\n"
@@ -910,12 +909,12 @@ msgid ""
 "Please download and install the x64 build instead."
 msgstr ""
 
-#: main/KoApplication.cpp:260
+#: main/KoApplication.cpp:261
 #, kde-format
 msgid "%1: Critical Error"
 msgstr ""
 
-#: main/KoApplication.cpp:261
+#: main/KoApplication.cpp:262
 #, kde-format
 msgid ""
 "Essential application components could not be found.\n"
@@ -923,24 +922,24 @@ msgid ""
 "Try restarting or reinstalling."
 msgstr ""
 
-#: main/KoApplication.cpp:498
+#: main/KoApplication.cpp:501
 #, fuzzy, kde-format
 #| msgid "No handler found for %1"
 msgid "No template found for: %1"
 msgstr "Držač za %1 nije pronađen"
 
-#: main/KoApplication.cpp:501
+#: main/KoApplication.cpp:504
 #, fuzzy, kde-format
 #| msgid "No handler found for %1"
 msgid "Too many templates found for: %1"
 msgstr "Držač za %1 nije pronađen"
 
-#: main/KoApplication.cpp:523 main/KoApplication.cpp:540
+#: main/KoApplication.cpp:526 main/KoApplication.cpp:543
 #, kde-format
 msgid "Template %1 failed to load."
 msgstr ""
 
-#: main/KoApplication.cpp:530
+#: main/KoApplication.cpp:533
 #, fuzzy, kde-format
 #| msgid "No handler found for %1"
 msgid "No template found at: %1"
@@ -987,17 +986,17 @@ msgstr "Stvori predložak"
 msgid "Always use this template"
 msgstr "Stvori predložak"
 
-#: main/KoDocument.cpp:552
+#: main/KoDocument.cpp:549
 #, kde-format
 msgid "Making backup..."
 msgstr ""
 
-#: main/KoDocument.cpp:567
+#: main/KoDocument.cpp:564
 #, kde-format
 msgid "Saving..."
 msgstr "Spremam …"
 
-#: main/KoDocument.cpp:595
+#: main/KoDocument.cpp:592
 #, kde-format
 msgid ""
 "Could not save\n"
@@ -1006,7 +1005,7 @@ msgstr ""
 "Ne mogu spremiti\n"
 "%1"
 
-#: main/KoDocument.cpp:597
+#: main/KoDocument.cpp:594
 #, kde-format
 msgid ""
 "Could not save %1\n"
@@ -1015,52 +1014,47 @@ msgstr ""
 "Ne mogu spremiti %1\n"
 "Razlog: %2"
 
-#: main/KoDocument.cpp:625
+#: main/KoDocument.cpp:622
 #, fuzzy, kde-format
 #| msgid "Document Title"
 msgid "Document <i>%1</i> saved"
 msgstr "Naslov dokumenta"
 
-#: main/KoDocument.cpp:713
+#: main/KoDocument.cpp:710
 #, kde-format
 msgid ""
 "The password of this encrypted document is not known. Autosave aborted! "
 "Please save your work manually."
 msgstr ""
 
-#: main/KoDocument.cpp:716
+#: main/KoDocument.cpp:713
 #, fuzzy, kde-format
 #| msgid "Saving..."
 msgid "Autosaving..."
 msgstr "Spremam …"
 
-#: main/KoDocument.cpp:728
+#: main/KoDocument.cpp:725
 #, kde-format
 msgid "Error during autosave! Partition full?"
 msgstr ""
 
-#: main/KoDocument.cpp:816
+#: main/KoDocument.cpp:804
 #, fuzzy, kde-format
 msgid "Could not create the file for saving"
 msgstr "Ne mogu otvoriti datoteku za spremanje"
 
-#: main/KoDocument.cpp:860 main/KoDocument.cpp:882 main/KoDocument.cpp:912
-#: main/KoDocument.cpp:946
+#: main/KoDocument.cpp:848 main/KoDocument.cpp:863 main/KoDocument.cpp:893
+#: main/KoDocument.cpp:927
 #, kde-format
 msgid "Not able to write '%1'. Partition full?"
 msgstr ""
 
-#: main/KoDocument.cpp:867
-#, kde-format
-msgid "Not able to write RDF metadata. Partition full?"
-msgstr ""
-
-#: main/KoDocument.cpp:875 main/KoDocument.cpp:921 main/KoDocument.cpp:1980
+#: main/KoDocument.cpp:856 main/KoDocument.cpp:902 main/KoDocument.cpp:1957
 #, kde-format
 msgid "Error while trying to write '%1'. Partition full?"
 msgstr ""
 
-#: main/KoDocument.cpp:1222
+#: main/KoDocument.cpp:1203
 #, kde-format
 msgid ""
 "Malformed URL\n"
@@ -1069,7 +1063,7 @@ msgstr ""
 "Neispravan URL\n"
 "%1"
 
-#: main/KoDocument.cpp:1238
+#: main/KoDocument.cpp:1219
 #, kde-format
 msgid ""
 "An autosaved file exists for this document.\n"
@@ -1078,103 +1072,103 @@ msgstr ""
 "Za ovaj dokument postoji automatski snimljena datoteka.\n"
 "Želite li ju otvoriti umjesto tražene?"
 
-#: main/KoDocument.cpp:1314 main/KoDocument.cpp:1675 main/KoMainWindow.cpp:673
+#: main/KoDocument.cpp:1295 main/KoDocument.cpp:1656 main/KoMainWindow.cpp:674
 #, fuzzy, kde-format
 msgid "The file %1 does not exist."
 msgstr "Datoteka %1 ne postoji."
 
-#: main/KoDocument.cpp:1438
+#: main/KoDocument.cpp:1419
 #, fuzzy, kde-format
 #| msgid "Open Document"
 msgid "Opening Document"
 msgstr "Otvori dokument"
 
-#: main/KoDocument.cpp:1454
+#: main/KoDocument.cpp:1435
 #, fuzzy, kde-format
 msgid "Could not create the filter plugin"
 msgstr "Ne mogu otvoriti datoteku za spremanje"
 
-#: main/KoDocument.cpp:1458
+#: main/KoDocument.cpp:1439
 #, fuzzy, kde-format
 msgid "Could not create the output document"
 msgstr "Ne mogu otvoriti datoteku za spremanje"
 
-#: main/KoDocument.cpp:1462
+#: main/KoDocument.cpp:1443
 #, fuzzy, kde-format
 msgid "File not found"
 msgstr "Lokacija datoteke:"
 
-#: main/KoDocument.cpp:1466
+#: main/KoDocument.cpp:1447
 #, fuzzy, kde-format
 msgid "Cannot create storage"
 msgstr "Stvori predložak"
 
-#: main/KoDocument.cpp:1470
+#: main/KoDocument.cpp:1451
 #, kde-format
 msgid "Bad MIME type"
 msgstr ""
 
-#: main/KoDocument.cpp:1474
+#: main/KoDocument.cpp:1455
 #, fuzzy, kde-format
 msgid "Error in embedded document"
 msgstr "Greška prilikom snimanja umetnutih dokumenata"
 
-#: main/KoDocument.cpp:1478
+#: main/KoDocument.cpp:1459
 #, kde-format
 msgid "Format not recognized"
 msgstr ""
 
-#: main/KoDocument.cpp:1482
+#: main/KoDocument.cpp:1463
 #, kde-format
 msgid "Not implemented"
 msgstr ""
 
-#: main/KoDocument.cpp:1486
+#: main/KoDocument.cpp:1467
 #, fuzzy, kde-format
 msgid "Parsing error"
 msgstr "Spremi dokument pod novim imenom"
 
-#: main/KoDocument.cpp:1490
+#: main/KoDocument.cpp:1471
 #, kde-format
 msgid "Document is password protected"
 msgstr ""
 
-#: main/KoDocument.cpp:1494
+#: main/KoDocument.cpp:1475
 #, fuzzy, kde-format
 msgid "Invalid file format"
 msgstr "Oblik strane"
 
-#: main/KoDocument.cpp:1502
+#: main/KoDocument.cpp:1483
 #, fuzzy, kde-format
 msgid "Internal error"
 msgstr "Internet"
 
-#: main/KoDocument.cpp:1506
+#: main/KoDocument.cpp:1487
 #, kde-format
 msgid "Out of memory"
 msgstr ""
 
-#: main/KoDocument.cpp:1510
+#: main/KoDocument.cpp:1491
 #, kde-format
 msgid "Empty Filter Plugin"
 msgstr ""
 
-#: main/KoDocument.cpp:1514
+#: main/KoDocument.cpp:1495
 #, kde-format
 msgid "Trying to load into the wrong kind of document"
 msgstr ""
 
-#: main/KoDocument.cpp:1518
+#: main/KoDocument.cpp:1499
 #, fuzzy, kde-format
 msgid "Failed to download remote file"
 msgstr "Ne mogu otvoriti datoteku %1"
 
-#: main/KoDocument.cpp:1527
+#: main/KoDocument.cpp:1508
 #, kde-format
 msgid "Unknown error"
 msgstr ""
 
-#: main/KoDocument.cpp:1532
+#: main/KoDocument.cpp:1513
 #, fuzzy, kde-format
 msgid ""
 "Could not open %2.\n"
@@ -1184,19 +1178,19 @@ msgstr ""
 "Ne mogu otvoriti datoteku %1\n"
 "Razlog: %2"
 
-#: main/KoDocument.cpp:1590
+#: main/KoDocument.cpp:1571
 #, fuzzy, kde-format
 #| msgid "Document Title"
 msgid "Document <i>%1</i> loaded"
 msgstr "Naslov dokumenta"
 
-#: main/KoDocument.cpp:1647 odf/KoOdfReadStore.cpp:98
+#: main/KoDocument.cpp:1628 odf/KoOdfReadStore.cpp:98
 #: odf/KoOdfReadStore.cpp:143
 #, kde-format
 msgid "Could not find %1"
 msgstr "Ne mogu pronaći modul %1"
 
-#: main/KoDocument.cpp:1659
+#: main/KoDocument.cpp:1640
 #, fuzzy, kde-format
 msgid ""
 "Parsing error in %1 at line %2, column %3\n"
@@ -1205,22 +1199,22 @@ msgstr ""
 "Dokument krivo oblikovan u liniji %1, stupac %2\n"
 "Poruka o grešci: %3"
 
-#: main/KoDocument.cpp:1682
+#: main/KoDocument.cpp:1663
 #, kde-format
 msgid "%1 is not a file."
 msgstr "%1 nije datoteka."
 
-#: main/KoDocument.cpp:1697
+#: main/KoDocument.cpp:1678
 #, fuzzy, kde-format
 msgid "Could not open the file for reading (check read permissions)."
 msgstr "Nemogu otvoriti datoteku za čitanje (provjerite dozvole za čitanje)."
 
-#: main/KoDocument.cpp:1708
+#: main/KoDocument.cpp:1689
 #, fuzzy, kde-format
 msgid "Could not read the beginning of the file."
 msgstr "Nemogu pročitati početak datoteke."
 
-#: main/KoDocument.cpp:1739
+#: main/KoDocument.cpp:1720
 #, kde-format
 msgid ""
 "parsing error in the main document at line %1, column %2\n"
@@ -1229,42 +1223,42 @@ msgstr ""
 "Dokument krivo oblikovan u liniji %1, stupac %2\n"
 "Poruka o grešci: %3"
 
-#: main/KoDocument.cpp:1760
+#: main/KoDocument.cpp:1741
 #, fuzzy, kde-format
 msgid "Not a valid Calligra file: %1"
 msgstr "Nije valjana KOffice datoteka."
 
-#: main/KoDocument.cpp:1841
+#: main/KoDocument.cpp:1818
 #, kde-format
 msgid "Invalid document: no file 'maindoc.xml'."
 msgstr "Nije valjni dokument: nema datoteke 'maindoc.xml'."
 
-#: main/KoDocument.cpp:1866
+#: main/KoDocument.cpp:1843
 #, kde-format
 msgid ""
 "Document <i>%1</i> contains several versions. Go to File->Versions to open "
 "an old version."
 msgstr ""
 
-#: main/KoDocument.cpp:2066 main/KoDocument.cpp:2526 main/KoDocument.cpp:2555
-#: pigment/resources/KoColorSet.cpp:316 pigment/resources/KoColorSet.cpp:412
+#: main/KoDocument.cpp:2043 main/KoDocument.cpp:2503 main/KoDocument.cpp:2532
+#: widgets/resources/KoColorSet.cpp:313 widgets/resources/KoColorSet.cpp:406
 #, fuzzy, kde-format
 msgid "Untitled"
 msgstr "Naslov"
 
-#: main/KoDocument.cpp:2069 main/KoMainWindow.cpp:1136
+#: main/KoDocument.cpp:2046 main/KoMainWindow.cpp:1137
 #, kde-format
 msgid ""
 "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save it?"
 "</p>"
 msgstr ""
 
-#: main/KoDocument.cpp:2152
+#: main/KoDocument.cpp:2129
 #, kde-format
 msgid "Internal error: saveXML not implemented"
 msgstr "Unutarnja greška: saveXML nije implementirano"
 
-#: main/KoDocument.cpp:2185
+#: main/KoDocument.cpp:2162
 #, kde-format
 msgid ""
 "Could not open\n"
@@ -1273,7 +1267,7 @@ msgstr ""
 "Ne mogu otvoriti\n"
 "%1"
 
-#: main/KoDocument.cpp:2187
+#: main/KoDocument.cpp:2164
 #, kde-format
 msgid ""
 "Could not open %1\n"
@@ -1282,39 +1276,39 @@ msgstr ""
 "Ne mogu otvoriti datoteku %1\n"
 "Razlog: %2"
 
-#: main/KoDocument.cpp:2240
+#: main/KoDocument.cpp:2217
 msgid "a word processing"
 msgstr ""
 
-#: main/KoDocument.cpp:2241
+#: main/KoDocument.cpp:2218
 #, fuzzy
 #| msgid "Page Preview"
 msgid "a spreadsheet"
 msgstr "Pregled strane"
 
-#: main/KoDocument.cpp:2242
+#: main/KoDocument.cpp:2219
 #, fuzzy
 msgid "a presentation"
 msgstr "Usm&jerenje djeljenja"
 
-#: main/KoDocument.cpp:2243
+#: main/KoDocument.cpp:2220
 #, fuzzy
 #| msgid "Chapt&er"
 msgid "a chart"
 msgstr "&Poglavlje"
 
-#: main/KoDocument.cpp:2244
+#: main/KoDocument.cpp:2221
 msgid "a drawing"
 msgstr ""
 
-#: main/KoDocument.cpp:2558
+#: main/KoDocument.cpp:2535
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified.\n"
 "Do you want to save your changes or discard them?"
 msgstr ""
 
-#: main/KoDocument.cpp:2561
+#: main/KoDocument.cpp:2538
 #, fuzzy, kde-format
 #| msgid "Create Document"
 msgid "Close Document"
@@ -1348,7 +1342,7 @@ msgstr ""
 msgid "Missing Export Filter"
 msgstr "Nedostaje filter za uvoz"
 
-#: main/KoFilterManager.cpp:546
+#: main/KoFilterManager.cpp:548
 #, kde-format
 msgid ""
 "Could not import file of type\n"
@@ -1357,7 +1351,7 @@ msgstr ""
 "Ne mogu uvesti tip datoteke\n"
 "%1"
 
-#: main/KoFilterManager.cpp:549
+#: main/KoFilterManager.cpp:551
 #, fuzzy, kde-format
 msgid "Missing Import Filter"
 msgstr "Nedostaje filter za uvoz"
@@ -1445,7 +1439,7 @@ msgstr "Otvori dokument"
 msgid "&New View"
 msgstr "&Ukloni pogled"
 
-#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:87
+#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:86
 #, kde-format
 msgid "Document Information"
 msgstr "Informacije o dokumentu"
@@ -1473,94 +1467,94 @@ msgstr "Prikaži traku %1"
 msgid "Dockers"
 msgstr "Linija zaglavlja:"
 
-#: main/KoMainWindow.cpp:628
+#: main/KoMainWindow.cpp:629
 #, fuzzy, kde-format
 msgid "(write protected)"
 msgstr ""
 "\n"
 "Usmjerenje:"
 
-#: main/KoMainWindow.cpp:633
+#: main/KoMainWindow.cpp:634
 #, kde-format
 msgid "Save as %1"
 msgstr ""
 
-#: main/KoMainWindow.cpp:635
+#: main/KoMainWindow.cpp:636
 #, fuzzy, kde-format
 msgid "Save"
 msgstr "Val"
 
-#: main/KoMainWindow.cpp:815 widgets/KoDocumentInfoDlg.cpp:368
+#: main/KoMainWindow.cpp:816 widgets/KoDocumentInfoDlg.cpp:367
 #, kde-format
 msgid "%1 (unknown file type)"
 msgstr "%1 (nepoznata vrsta datoteke)"
 
-#: main/KoMainWindow.cpp:821
+#: main/KoMainWindow.cpp:822
 #, kde-format
 msgid ""
 "<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
 "want to save in this format?</qt>"
 msgstr ""
 
-#: main/KoMainWindow.cpp:824
+#: main/KoMainWindow.cpp:825
 #, kde-format
 msgid "Confirm Save"
 msgstr "Potvrdite snimanje"
 
-#: main/KoMainWindow.cpp:830
+#: main/KoMainWindow.cpp:831
 #, kde-format
 msgid ""
 "<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you still "
 "want to export to this format?</qt>"
 msgstr ""
 
-#: main/KoMainWindow.cpp:833
+#: main/KoMainWindow.cpp:834
 #, kde-format
 msgid "Confirm Export"
 msgstr "Potvrdite izvoz"
 
-#: main/KoMainWindow.cpp:834
+#: main/KoMainWindow.cpp:835
 #, fuzzy, kde-format
 msgid "Export"
 msgstr "I&zvoz..."
 
-#: main/KoMainWindow.cpp:934
+#: main/KoMainWindow.cpp:935
 #, fuzzy, kde-format
 msgid "untitled"
 msgstr "Naslov"
 
-#: main/KoMainWindow.cpp:1198
+#: main/KoMainWindow.cpp:1199
 #, kde-format
 msgid "Open Document"
 msgstr "Otvori dokument"
 
-#: main/KoMainWindow.cpp:1206 pageapp/KoPAView.cpp:519
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
 #, kde-format
 msgid "Import Document"
 msgstr "Otvori dokument"
 
-#: main/KoMainWindow.cpp:1372
+#: main/KoMainWindow.cpp:1373
 #, fuzzy, kde-format
 #| msgid "E&xport..."
 msgid "Export as PDF"
 msgstr "I&zvoz..."
 
-#: main/KoMainWindow.cpp:1414
+#: main/KoMainWindow.cpp:1415
 #, kde-format
 msgid "Cannot export to the specified file"
 msgstr ""
 
-#: main/KoMainWindow.cpp:1616 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
 #, fuzzy, kde-format
 msgid "Document"
 msgstr "Otvori dokument"
 
-#: main/KoMainWindow.cpp:1624
+#: main/KoMainWindow.cpp:1625
 #, fuzzy, kde-format
 msgid "Document - %1"
 msgstr "Naslov dokumenta"
 
-#: main/KoMainWindow.cpp:1654
+#: main/KoMainWindow.cpp:1655
 #, fuzzy, kde-format
 #| msgid ""
 #| "You will lose all your changes!\n"
@@ -1572,17 +1566,17 @@ msgstr ""
 "Izgubit ćete sve vaš promjene!\n"
 "Želite li nastaviti?"
 
-#: main/KoMainWindow.cpp:1656
+#: main/KoMainWindow.cpp:1657
 #, kde-format
 msgid "Warning"
 msgstr "Upozorenje"
 
-#: main/KoMainWindow.cpp:2019
+#: main/KoMainWindow.cpp:2023
 #, kde-format
 msgid "Show %1 Toolbar"
 msgstr "Prikaži traku %1"
 
-#: main/KoMainWindow.cpp:2021
+#: main/KoMainWindow.cpp:2025
 #, fuzzy, kde-format
 msgid "Hide %1 Toolbar"
 msgstr "Prikaži traku %1"
@@ -1598,7 +1592,7 @@ msgstr "Otvori dokument"
 msgid "Recent Documents"
 msgstr "Otvori dokument"
 
-#: main/KoOpenPane.cpp:250
+#: main/KoOpenPane.cpp:251
 #, fuzzy, kde-format
 msgid "Custom Document"
 msgstr "Stvori dokument"
@@ -2236,8 +2230,7 @@ msgid "Configure"
 msgstr "Potvrdite snimanje"
 
 #: pageapp/dialogs/KoPAConfigureDialog.cpp:33
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:34 pigment/KoCompositeOp.cpp:59
-#: pigment/KoCompositeOpRegistry.cpp:25
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:34
 #, kde-format
 msgid "Misc"
 msgstr ""
@@ -2266,7 +2259,7 @@ msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "Autor"
 
-#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:121
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:120
 #, kde-format
 msgid "Author"
 msgstr "Autor"
@@ -2366,18 +2359,18 @@ msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "Ukloni tekst"
 
-#: pageapp/KoPADocumentModel.cpp:676
+#: pageapp/KoPADocumentModel.cpp:677
 #, fuzzy, kde-format
 msgid "&Move Here"
 msgstr "Ukloni tekst"
 
-#: pageapp/KoPADocumentModel.cpp:680
+#: pageapp/KoPADocumentModel.cpp:681
 #, fuzzy, kde-format
 #| msgid "Green"
 msgid "&Copy Here"
 msgstr "Zelena"
 
-#: pageapp/KoPADocumentModel.cpp:684
+#: pageapp/KoPADocumentModel.cpp:685
 #, fuzzy, kde-format
 msgid "C&ancel"
 msgstr "VELIKA/mala slova"
@@ -2407,7 +2400,7 @@ msgid "Page"
 msgstr "Sljedeća stranica"
 
 #: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:623
 #, fuzzy, kde-format
 msgid "Delete selected objects"
 msgstr "Ukloni predložak"
@@ -2443,74 +2436,71 @@ msgstr ""
 msgid "View mode"
 msgstr "Izmijeni rubove"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, fuzzy, kde-format
 msgid "New Layer"
 msgstr ""
 "_: Boja\n"
 "Pale Goldenrod"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:302
+#: pageapp/KoPADocumentStructureDocker.cpp:303
 #, fuzzy, kde-format
 msgid "New layer"
 msgstr ""
 "_: Boja\n"
 "Pale Goldenrod"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:315
+#: pageapp/KoPADocumentStructureDocker.cpp:316
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Stvori predložak"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:341
+#: pageapp/KoPADocumentStructureDocker.cpp:342
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Ukloni tekst"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:344
 #, kde-format
 msgid "Error deleting layers"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:618
+#: pageapp/KoPADocumentStructureDocker.cpp:619
 #, fuzzy, kde-format
 #| msgid "Add Newline"
 msgid "Add a new slide"
 msgstr "Dodaj novi red"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:621
 #, fuzzy, kde-format
 #| msgid "Add Newline"
 msgid "Add a new page"
 msgstr "Dodaj novi red"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:625
 #, fuzzy, kde-format
 #| msgid "Custom"
 msgid "Cut"
 msgstr "Prilagođeno"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
-#: pigment/compositeops/KoCompositeOpCopy.h:22
-#: pigment/compositeops/KoCompositeOpCopy2.h:32
-#: pigment/KoCompositeOpRegistry.cpp:78
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, fuzzy, kde-format
 msgid "Copy"
 msgstr "Tvrtka"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, fuzzy, kde-format
 #| msgid "Date"
 msgid "Paste"
@@ -2624,30 +2614,29 @@ msgstr "&Promijeni tekst"
 msgid "Page Layout..."
 msgstr "Izgled strane..."
 
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: pageapp/KoPAView.cpp:418 rdf/KoSemanticStylesheetsEditor.ui:57
+#: pageapp/KoPAView.cpp:418
 #, kde-format
 msgid "Variable"
 msgstr "Varijabla"
 
-#: pageapp/KoPAView.cpp:423
+#: pageapp/KoPAView.cpp:424
 #, fuzzy, kde-format
 #| msgid "Import Document"
 msgid "Import Document..."
 msgstr "Otvori dokument"
 
-#: pageapp/KoPAView.cpp:427
+#: pageapp/KoPAView.cpp:428
 #, fuzzy, kde-format
 #| msgid "Confirm Save"
 msgid "Configure..."
 msgstr "Potvrdite snimanje"
 
-#: pageapp/KoPAView.cpp:517
+#: pageapp/KoPAView.cpp:518
 #, fuzzy, kde-format
 msgid "Import Slideshow"
 msgstr "Stil ruba okvira"
 
-#: pageapp/KoPAView.cpp:536 pageapp/KoPAView.cpp:548 pageapp/KoPAView.cpp:551
+#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not open\n"
@@ -2659,7 +2648,7 @@ msgstr ""
 "Ne mogu otvoriti\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:663
+#: pageapp/KoPAView.cpp:665
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
@@ -2750,1021 +2739,6 @@ msgstr "&Promijeni tekst"
 msgid "Page %1/%2"
 msgstr "Datum"
 
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:35
-#, kde-format
-msgid "Clear"
-msgstr ""
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:102
-#: pigment/compositeops/KoCompositeOps.h:135
-#: pigment/KoCompositeOpRegistry.cpp:29
-#, fuzzy, kde-format
-msgid "Subtract"
-msgstr "Informacije o dokumentu"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:167
-#: pigment/compositeops/KoCompositeOps.h:137
-#: pigment/KoCompositeOpRegistry.cpp:30
-#, kde-format
-msgid "Multiply"
-msgstr ""
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:227
-#: pigment/colorspaces/KoAlphaColorSpace.h:205
-#: pigment/KoColorModelStandardIds.cpp:11
-#, fuzzy, kde-format
-msgid "Alpha mask"
-msgstr "Tamnozelena"
-
-#: pigment/colorspaces/KoAlphaColorSpace.cpp:229
-#: pigment/colorspaces/KoLabColorSpace.cpp:49
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:32
-#, fuzzy, kde-format
-#| msgid "Company Name"
-msgid "Alpha"
-msgstr "Naziv tvrtke"
-
-#: pigment/colorspaces/KoAlphaColorSpace.h:145
-#: pigment/colorspaces/KoAlphaColorSpace.h:151
-#: pigment/colorspaces/KoAlphaColorSpace.h:156
-#: pigment/colorspaces/KoAlphaColorSpace.h:161
-#: pigment/colorspaces/KoAlphaColorSpace.h:165
-#: pigment/colorspaces/KoAlphaColorSpace.h:169
-#: pigment/colorspaces/KoAlphaColorSpace.h:173
-#: pigment/colorspaces/KoAlphaColorSpace.h:177
-#: pigment/colorspaces/KoAlphaColorSpace.h:184
-#: pigment/colorspaces/KoAlphaColorSpace.h:188
-#, kde-format
-msgid "Undefined operation in the alpha color space"
-msgstr ""
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:26
-#: pigment/colorspaces/KoLabColorSpace.h:55
-#, kde-format
-msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-msgstr ""
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:28
-#: pigment/compositeops/KoCompositeOps.h:207
-#: pigment/KoCompositeOpRegistry.cpp:102
-#, fuzzy, kde-format
-msgid "Lightness"
-msgstr "Svijetlo modro"
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:35
-#: pigment/KoBasicHistogramProducers.cpp:416
-#, kde-format
-msgid "a*"
-msgstr ""
-
-#: pigment/colorspaces/KoLabColorSpace.cpp:42
-#: pigment/KoBasicHistogramProducers.cpp:417
-#, kde-format
-msgid "b*"
-msgstr ""
-
-#: pigment/colorspaces/KoRgbU16ColorSpace.cpp:25
-#: pigment/colorspaces/KoRgbU16ColorSpace.h:47
-#, kde-format
-msgid "RGB (16-bit integer/channel, unmanaged)"
-msgstr ""
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:27
-#: pigment/colorspaces/KoRgbU8ColorSpace.h:47
-#, kde-format
-msgid "RGB (8-bit integer/channel, unmanaged)"
-msgstr ""
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:29
-#, kde-format
-msgid "Blue"
-msgstr "Plava"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:30
-#, kde-format
-msgid "Green"
-msgstr "Zelena"
-
-#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:31
-#, kde-format
-msgid "Red"
-msgstr "Crvena"
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:62
-#: pigment/colorspaces/KoSimpleColorSpace.h:70
-#, kde-format
-msgid "Undefined operation in the %1 space"
-msgstr ""
-
-#: pigment/colorspaces/KoSimpleColorSpace.h:91
-#: pigment/colorspaces/KoSimpleColorSpace.h:97
-#: pigment/colorspaces/KoSimpleColorSpace.h:103
-#: pigment/colorspaces/KoSimpleColorSpace.h:109
-#: pigment/colorspaces/KoSimpleColorSpace.h:115
-#: pigment/colorspaces/KoSimpleColorSpace.h:120
-#: pigment/colorspaces/KoSimpleColorSpace.h:125
-#: pigment/colorspaces/KoSimpleColorSpace.h:129
-#: pigment/colorspaces/KoSimpleColorSpace.h:133
-#: pigment/colorspaces/KoSimpleColorSpace.h:140
-#: pigment/colorspaces/KoSimpleColorSpace.h:144
-#, kde-format
-msgid "Undefined operation in the %1 color space"
-msgstr ""
-
-#: pigment/colorspaces/KoSimpleColorSpaceEngine.cpp:56
-#, kde-format
-msgid "Simple Color Conversion Engine"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOpAlphaDarken.h:28
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken128.h:189
-#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken32.h:233
-#, fuzzy, kde-format
-msgid "Alpha darken"
-msgstr "Tamnozelena"
-
-#: pigment/compositeops/KoCompositeOpBehind.h:26
-#: pigment/KoCompositeOpRegistry.cpp:60
-#, kde-format
-msgid "Behind"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOpDissolve.h:42
-#: pigment/KoCompositeOpRegistry.cpp:74
-#, kde-format
-msgid "Dissolve"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOpErase.h:26
-#: pigment/KoCompositeOpRegistry.cpp:63
-#, fuzzy, kde-format
-msgid "Erase"
-msgstr "Slučaj"
-
-#: pigment/compositeops/KoCompositeOpGreater.h:40
-#: pigment/KoCompositeOpRegistry.cpp:61
-#, fuzzy, kde-format
-msgid "Greater"
-msgstr "Stvori predložak"
-
-#: pigment/compositeops/KoCompositeOpOver.h:48
-#: pigment/compositeops/KoOptimizedCompositeOpOver128.h:244
-#: pigment/compositeops/KoOptimizedCompositeOpOver32.h:200
-#: pigment/KoCompositeOpRegistry.cpp:59 pigment/KoCompositeOpRegistry.cpp:125
-#, kde-format
-msgid "Normal"
-msgstr "Obično"
-
-#: pigment/compositeops/KoCompositeOps.h:109
-#: pigment/KoCompositeOpRegistry.cpp:62
-#, fuzzy, kde-format
-msgid "Overlay"
-msgstr "Linija zaglavlja:"
-
-#: pigment/compositeops/KoCompositeOps.h:110
-#: pigment/KoCompositeOpRegistry.cpp:66
-#, fuzzy, kde-format
-#| msgid "Mail Merge"
-msgid "Grain Merge"
-msgstr "Spajanje pošte"
-
-#: pigment/compositeops/KoCompositeOps.h:111
-#: pigment/KoCompositeOpRegistry.cpp:67
-#, kde-format
-msgid "Grain Extract"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:112
-#: pigment/KoCompositeOpRegistry.cpp:65
-#, fuzzy, kde-format
-msgid "Hard Mix"
-msgstr "&Visina:"
-
-#: pigment/compositeops/KoCompositeOps.h:113
-#: pigment/KoCompositeOpRegistry.cpp:70
-#, kde-format
-msgid "Geometric Mean"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:114
-#: pigment/KoCompositeOpRegistry.cpp:68
-#, fuzzy, kde-format
-#| msgid "Variable"
-msgid "Parallel"
-msgstr "Varijabla"
-
-#: pigment/compositeops/KoCompositeOps.h:115
-#: pigment/KoCompositeOpRegistry.cpp:69
-#, kde-format
-msgid "Allanon"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:117
-#: pigment/KoCompositeOpRegistry.cpp:44
-#, kde-format
-msgid "Screen"
-msgstr "Zaslon"
-
-#: pigment/compositeops/KoCompositeOps.h:118
-#: pigment/KoCompositeOpRegistry.cpp:40
-#, fuzzy, kde-format
-msgid "Color Dodge"
-msgstr "Boje"
-
-#: pigment/compositeops/KoCompositeOps.h:119
-#: pigment/KoCompositeOpRegistry.cpp:41
-#, fuzzy, kde-format
-#| msgid "Change Borders"
-msgid "Linear Dodge"
-msgstr "Izmijeni rubove"
-
-#: pigment/compositeops/KoCompositeOps.h:120 pigment/KoCompositeOp.cpp:31
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:42
-#, fuzzy, kde-format
-msgid "Lighten"
-msgstr "Svijetlo zeleno"
-
-#: pigment/compositeops/KoCompositeOps.h:121
-#: pigment/KoCompositeOpRegistry.cpp:47
-#, fuzzy, kde-format
-msgid "Hard Light"
-msgstr "&Visina:"
-
-#: pigment/compositeops/KoCompositeOps.h:122
-#: pigment/KoCompositeOpRegistry.cpp:49
-#, fuzzy, kde-format
-msgid "Soft Light (SVG)"
-msgstr "Jednostruko"
-
-#: pigment/compositeops/KoCompositeOps.h:123
-#: pigment/KoCompositeOpRegistry.cpp:48
-#, fuzzy, kde-format
-msgid "Soft Light (Photoshop)"
-msgstr "Jednostruko"
-
-#: pigment/compositeops/KoCompositeOps.h:124
-#: pigment/KoCompositeOpRegistry.cpp:50
-#, fuzzy, kde-format
-msgid "Gamma Light"
-msgstr "Svijetlo zeleno"
-
-#: pigment/compositeops/KoCompositeOps.h:125
-#: pigment/KoCompositeOpRegistry.cpp:46
-#, fuzzy, kde-format
-msgid "Vivid Light"
-msgstr "Svijetlo zeleno"
-
-#: pigment/compositeops/KoCompositeOps.h:126
-#: pigment/KoCompositeOpRegistry.cpp:45
-#, fuzzy, kde-format
-msgid "Pin Light"
-msgstr "Svijetlo zeleno"
-
-#: pigment/compositeops/KoCompositeOps.h:127
-#: pigment/KoCompositeOpRegistry.cpp:43
-#, fuzzy, kde-format
-msgid "Linear Light"
-msgstr "Š&irina:"
-
-#: pigment/compositeops/KoCompositeOps.h:129
-#, fuzzy, kde-format
-#| msgid "Color:"
-msgid "Color Burn"
-msgstr "Boja:"
-
-#: pigment/compositeops/KoCompositeOps.h:130
-#: pigment/KoCompositeOpRegistry.cpp:35
-#, fuzzy, kde-format
-#| msgid "Change Borders"
-msgid "Linear Burn"
-msgstr "Izmijeni rubove"
-
-#: pigment/compositeops/KoCompositeOps.h:131 pigment/KoCompositeOp.cpp:35
-#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:36
-#, fuzzy, kde-format
-msgid "Darken"
-msgstr "Tamnozelena"
-
-#: pigment/compositeops/KoCompositeOps.h:132
-#: pigment/KoCompositeOpRegistry.cpp:37
-#, kde-format
-msgid "Gamma Dark"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:134
-#: pigment/KoCompositeOpRegistry.cpp:28
-#, fuzzy, kde-format
-#| msgid "Add Fraction"
-msgid "Addition"
-msgstr "Dodaj grupu..."
-
-#: pigment/compositeops/KoCompositeOps.h:136
-#, fuzzy, kde-format
-msgid "Inversed-Subtract"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:138
-#: pigment/KoCompositeOpRegistry.cpp:31
-#, kde-format
-msgid "Divide"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:140
-#: pigment/KoCompositeOpRegistry.cpp:57
-#, kde-format
-msgid "Arcus Tangent"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:141
-#: pigment/KoCompositeOpRegistry.cpp:53
-#, kde-format
-msgid "Difference"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:142
-#: pigment/KoCompositeOpRegistry.cpp:56
-#, fuzzy, kde-format
-#| msgid "Exceptions"
-msgid "Exclusion"
-msgstr "Iznimke"
-
-#: pigment/compositeops/KoCompositeOps.h:143
-#: pigment/KoCompositeOpRegistry.cpp:54
-#, kde-format
-msgid "Equivalence"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:144
-#, fuzzy, kde-format
-msgid "Additive-Subtractive"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:175
-#: pigment/KoCompositeOpRegistry.cpp:75
-#, fuzzy, kde-format
-#| msgid "Company Name"
-msgid "Copy Red"
-msgstr "Naziv tvrtke"
-
-#: pigment/compositeops/KoCompositeOps.h:176
-#: pigment/KoCompositeOpRegistry.cpp:76
-#, fuzzy, kde-format
-#| msgid "Green"
-msgid "Copy Green"
-msgstr "Zelena"
-
-#: pigment/compositeops/KoCompositeOps.h:177
-#: pigment/KoCompositeOpRegistry.cpp:77
-#, fuzzy, kde-format
-#| msgid "Company Name"
-msgid "Copy Blue"
-msgstr "Naziv tvrtke"
-
-#: pigment/compositeops/KoCompositeOps.h:178
-#: pigment/KoCompositeOpRegistry.cpp:79
-#, fuzzy, kde-format
-msgid "Tangent Normalmap"
-msgstr "Posebna grafička oznaka"
-
-#: pigment/compositeops/KoCompositeOps.h:179
-#, fuzzy, kde-format
-msgid "Combine Normal Maps"
-msgstr "Posebna grafička oznaka"
-
-#: pigment/compositeops/KoCompositeOps.h:181 pigment/KoCompositeOp.cpp:18
-#: pigment/KoCompositeOpRegistry.cpp:81
-#, fuzzy, kde-format
-#| msgid "Color:"
-msgid "Color"
-msgstr "Boja:"
-
-#: pigment/compositeops/KoCompositeOps.h:182
-#: pigment/KoCompositeOpRegistry.cpp:82
-#, kde-format
-msgid "Hue"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:183
-#: pigment/KoCompositeOpRegistry.cpp:83
-#, fuzzy, kde-format
-msgid "Saturation"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:184
-#: pigment/KoCompositeOpRegistry.cpp:86
-#, fuzzy, kde-format
-msgid "Increase Saturation"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:185
-#: pigment/KoCompositeOpRegistry.cpp:85
-#, fuzzy, kde-format
-msgid "Decrease Saturation"
-msgstr "Opis:"
-
-#: pigment/compositeops/KoCompositeOps.h:186
-#: pigment/KoCompositeOpRegistry.cpp:84
-#, fuzzy, kde-format
-msgid "Luminosity"
-msgstr "VELIKA/mala slova"
-
-#: pigment/compositeops/KoCompositeOps.h:187
-#: pigment/KoCompositeOpRegistry.cpp:88
-#, fuzzy, kde-format
-msgid "Increase Luminosity"
-msgstr "VELIKA/mala slova"
-
-#: pigment/compositeops/KoCompositeOps.h:188
-#: pigment/KoCompositeOpRegistry.cpp:87
-#, fuzzy, kde-format
-msgid "Decrease Luminosity"
-msgstr "VELIKA/mala slova"
-
-#: pigment/compositeops/KoCompositeOps.h:189
-#: pigment/KoCompositeOpRegistry.cpp:38
-#, fuzzy, kde-format
-msgid "Darker Color"
-msgstr "Sekunda"
-
-#: pigment/compositeops/KoCompositeOps.h:190
-#: pigment/KoCompositeOpRegistry.cpp:51
-#, fuzzy, kde-format
-#| msgid "More Line Colors..."
-msgid "Lighter Color"
-msgstr "Još boja za linije..."
-
-#: pigment/compositeops/KoCompositeOps.h:193
-#: pigment/KoCompositeOpRegistry.cpp:90
-#, fuzzy, kde-format
-#| msgid "Color:"
-msgid "Color HSI"
-msgstr "Boja:"
-
-#: pigment/compositeops/KoCompositeOps.h:194
-#: pigment/KoCompositeOpRegistry.cpp:91
-#, kde-format
-msgid "Hue HSI"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:195
-#: pigment/KoCompositeOpRegistry.cpp:92
-#, fuzzy, kde-format
-msgid "Saturation HSI"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:196
-#: pigment/KoCompositeOpRegistry.cpp:95
-#, fuzzy, kde-format
-msgid "Increase Saturation HSI"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:197
-#: pigment/KoCompositeOpRegistry.cpp:94
-#, fuzzy, kde-format
-msgid "Decrease Saturation HSI"
-msgstr "Opis:"
-
-#: pigment/compositeops/KoCompositeOps.h:198
-#: pigment/KoCompositeOpRegistry.cpp:93
-#, fuzzy, kde-format
-#| msgid "Internet"
-msgid "Intensity"
-msgstr "Internet"
-
-#: pigment/compositeops/KoCompositeOps.h:199
-#: pigment/KoCompositeOpRegistry.cpp:97
-#, fuzzy, kde-format
-#| msgid "Change Indent"
-msgid "Increase Intensity"
-msgstr "Osvježi tabulatore"
-
-#: pigment/compositeops/KoCompositeOps.h:200
-#: pigment/KoCompositeOpRegistry.cpp:96
-#, fuzzy, kde-format
-#| msgid "Change Indent"
-msgid "Decrease Intensity"
-msgstr "Osvježi tabulatore"
-
-#: pigment/compositeops/KoCompositeOps.h:202
-#: pigment/KoCompositeOpRegistry.cpp:99
-#, fuzzy, kde-format
-#| msgid "Color:"
-msgid "Color HSL"
-msgstr "Boja:"
-
-#: pigment/compositeops/KoCompositeOps.h:203
-#: pigment/KoCompositeOpRegistry.cpp:100
-#, kde-format
-msgid "Hue HSL"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:204
-#: pigment/KoCompositeOpRegistry.cpp:101
-#, fuzzy, kde-format
-msgid "Saturation HSL"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:205
-#: pigment/KoCompositeOpRegistry.cpp:104
-#, fuzzy, kde-format
-msgid "Increase Saturation HSL"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:206
-#: pigment/KoCompositeOpRegistry.cpp:103
-#, fuzzy, kde-format
-msgid "Decrease Saturation HSL"
-msgstr "Opis:"
-
-#: pigment/compositeops/KoCompositeOps.h:208
-#: pigment/KoCompositeOpRegistry.cpp:106
-#, fuzzy, kde-format
-#| msgid "Change Indent"
-msgid "Increase Lightness"
-msgstr "Osvježi tabulatore"
-
-#: pigment/compositeops/KoCompositeOps.h:209
-#: pigment/KoCompositeOpRegistry.cpp:105
-#, fuzzy, kde-format
-#| msgid "Change Indent"
-msgid "Decrease Lightness"
-msgstr "Osvježi tabulatore"
-
-#: pigment/compositeops/KoCompositeOps.h:211
-#: pigment/KoCompositeOpRegistry.cpp:108
-#, fuzzy, kde-format
-#| msgid "Color:"
-msgid "Color HSV"
-msgstr "Boja:"
-
-#: pigment/compositeops/KoCompositeOps.h:212
-#: pigment/KoCompositeOpRegistry.cpp:109
-#, kde-format
-msgid "Hue HSV"
-msgstr ""
-
-#: pigment/compositeops/KoCompositeOps.h:213
-#: pigment/KoCompositeOpRegistry.cpp:110
-#, fuzzy, kde-format
-msgid "Saturation HSV"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:214
-#: pigment/KoCompositeOpRegistry.cpp:113
-#, fuzzy, kde-format
-msgid "Increase Saturation HSV"
-msgstr "Informacije o dokumentu"
-
-#: pigment/compositeops/KoCompositeOps.h:215
-#: pigment/KoCompositeOpRegistry.cpp:112
-#, fuzzy, kde-format
-msgid "Decrease Saturation HSV"
-msgstr "Opis:"
-
-#: pigment/compositeops/KoCompositeOps.h:216
-#: pigment/KoCompositeOpRegistry.cpp:111
-#, kde-format
-msgid "Value"
-msgstr "Vrijednost"
-
-#: pigment/compositeops/KoCompositeOps.h:217
-#: pigment/KoCompositeOpRegistry.cpp:115
-#, fuzzy, kde-format
-#| msgid "Change Indent"
-msgid "Increase Value"
-msgstr "Osvježi tabulatore"
-
-#: pigment/compositeops/KoCompositeOps.h:218
-#: pigment/KoCompositeOpRegistry.cpp:114
-#, fuzzy, kde-format
-#| msgid "Change Indent"
-msgid "Decrease Value"
-msgstr "Osvježi tabulatore"
-
-#: pigment/KoBasicHistogramProducers.cpp:340
-#: pigment/KoBasicHistogramProducers.cpp:405
-#, kde-format
-msgid "Generic RGB Histogram"
-msgstr ""
-
-#: pigment/KoBasicHistogramProducers.cpp:344
-#, kde-format
-msgid "R"
-msgstr ""
-
-#: pigment/KoBasicHistogramProducers.cpp:345
-#, kde-format
-msgid "G"
-msgstr ""
-
-#: pigment/KoBasicHistogramProducers.cpp:346
-#, kde-format
-msgid "B"
-msgstr ""
-
-#: pigment/KoBasicHistogramProducers.cpp:411
-#, kde-format
-msgid "L*a*b* Histogram"
-msgstr ""
-
-#: pigment/KoBasicHistogramProducers.cpp:415
-#, kde-format
-msgid "L*"
-msgstr ""
-
-#: pigment/KoBasicHistogramProducers.cpp:492
-#, kde-format
-msgid "Generic L*a*b* Histogram"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:12
-#, kde-format
-msgid "RGB"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:13
-#, kde-format
-msgid "XYZ"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:14
-#, kde-format
-msgid "L*a*b*"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:15
-#, kde-format
-msgid "CMYK"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:16
-#, fuzzy, kde-format
-#| msgid "Gray"
-msgid "Grayscale"
-msgstr "Siva"
-
-#: pigment/KoColorModelStandardIds.cpp:17
-#, kde-format
-msgid "Grayscale (without transparency)"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:18
-#, kde-format
-msgid "YCbCr"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:20
-#, fuzzy, kde-format
-msgid "8 Bits"
-msgstr "tč"
-
-#: pigment/KoColorModelStandardIds.cpp:21
-#, fuzzy, kde-format
-msgid "16 Bits"
-msgstr "tč"
-
-#: pigment/KoColorModelStandardIds.cpp:22
-#, fuzzy, kde-format
-msgid "16 Bits Float"
-msgstr "tč"
-
-#: pigment/KoColorModelStandardIds.cpp:23
-#, kde-format
-msgid "32 Bits Float"
-msgstr ""
-
-#: pigment/KoColorModelStandardIds.cpp:24
-#, kde-format
-msgid "64 Bits Float"
-msgstr ""
-
-#: pigment/KoCompositeOp.cpp:23 pigment/KoCompositeOpRegistry.cpp:24
-#, fuzzy, kde-format
-msgid "Arithmetic"
-msgstr "Automatski p&rijelom riječi na kraju linije"
-
-#: pigment/KoCompositeOp.cpp:27 pigment/KoCompositeOpRegistry.cpp:25
-#, fuzzy, kde-format
-msgid "Negative"
-msgstr "&Zamijeni"
-
-#: pigment/KoCompositeOp.cpp:39 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "HSY"
-msgstr ""
-
-#: pigment/KoCompositeOp.cpp:43 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSI"
-msgstr ""
-
-#: pigment/KoCompositeOp.cpp:47 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSL"
-msgstr ""
-
-#: pigment/KoCompositeOp.cpp:51 pigment/KoCompositeOpRegistry.cpp:26
-#, kde-format
-msgid "HSV"
-msgstr ""
-
-#: pigment/KoCompositeOp.cpp:55 pigment/KoCompositeOpRegistry.cpp:25
-#, kde-format
-msgid "Mix"
-msgstr ""
-
-#: pigment/KoCompositeOpRegistry.cpp:32
-#, fuzzy, kde-format
-msgid "Inverse Subtract"
-msgstr "Informacije o dokumentu"
-
-#: pigment/KoCompositeOpRegistry.cpp:34
-#, kde-format
-msgid "Burn"
-msgstr ""
-
-#: pigment/KoCompositeOpRegistry.cpp:55
-#, fuzzy, kde-format
-msgid "Additive Subtractive"
-msgstr "Informacije o dokumentu"
-
-#: pigment/KoCompositeOpRegistry.cpp:64
-#, fuzzy, kde-format
-msgid "Alpha Darken"
-msgstr "Tamnozelena"
-
-#: pigment/KoCompositeOpRegistry.cpp:72
-#, kde-format
-msgid "Bumpmap"
-msgstr ""
-
-#: pigment/KoCompositeOpRegistry.cpp:73
-#, fuzzy, kde-format
-msgid "Combine Normal Map"
-msgstr "Posebna grafička oznaka"
-
-#: pigment/resources/KoStopGradient.cpp:417
-#, kde-format
-msgid "SVG Gradient"
-msgstr ""
-
-#: rdf/InsertSemanticObjectReferenceAction.cpp:40
-#, kde-format
-msgid "Select the object you want to reference"
-msgstr ""
-
-#: rdf/KoDocumentRdf.cpp:594
-#, kde-format
-msgid "Reference"
-msgstr ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:238
-#, kde-format
-msgid "Set For All Existing"
-msgstr ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:300
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
-msgid_plural ""
-"<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:303
-#, kde-format
-msgctxt "statement is an Rdf related term"
-msgid "Discard invalid statements?"
-msgstr ""
-
-#: rdf/KoDocumentRdfEditWidget.cpp:342
-#, fuzzy, kde-format
-#| msgid "Red"
-msgid "Rdf"
-msgstr "Crvena"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab)
-#: rdf/KoDocumentRdfEditWidget.ui:21
-#, fuzzy, kde-format
-#| msgid "Title"
-msgid "Triples"
-msgstr "Naslov"
-
-#. i18n: ectx: property (text), widget (QPushButton, newStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, newTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, newNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:39 rdf/KoDocumentRdfEditWidget.ui:84
-#: rdf/KoSemanticStylesheetsEditor.ui:77
-#, fuzzy, kde-format
-#| msgid "New"
-msgid "new"
-msgstr "Novi"
-
-#. i18n: ectx: property (text), widget (QPushButton, copyTripleButton)
-#: rdf/KoDocumentRdfEditWidget.ui:46
-#, fuzzy, kde-format
-msgid "copy"
-msgstr "Tvrtka"
-
-#. i18n: ectx: property (text), widget (QPushButton, deleteStylesheet)
-#. i18n: ectx: property (text), widget (QPushButton, deleteTripleButton)
-#. i18n: ectx: property (text), widget (QPushButton, deleteNamespaceButton)
-#: rdf/KoDocumentRdfEditWidget.ui:53 rdf/KoDocumentRdfEditWidget.ui:91
-#: rdf/KoSemanticStylesheetsEditor.ui:84
-#, fuzzy, kde-format
-msgid "delete"
-msgstr "Ukloni tekst"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
-#: rdf/KoDocumentRdfEditWidget.ui:76
-#, fuzzy, kde-format
-msgid "Namespaces"
-msgstr "&Zamijeni:"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:123
-#, fuzzy, kde-format
-msgid "Prefix"
-msgstr "Pregled:"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
-#: rdf/KoDocumentRdfEditWidget.ui:128
-#, fuzzy, kde-format
-msgid "Namespace"
-msgstr "&Zamijeni:"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
-#: rdf/KoDocumentRdfEditWidget.ui:137
-#, kde-format
-msgid "Semantic"
-msgstr ""
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
-#: rdf/KoDocumentRdfEditWidget.ui:156
-#, kde-format
-msgid "SPARQL"
-msgstr ""
-
-#. i18n: ectx: property (plainText), widget (QTextEdit, m_sparqlQuery)
-#: rdf/KoDocumentRdfEditWidget.ui:172
-#, kde-format
-msgid ""
-"\n"
-"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-"pkg#>\n"
-"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-"\n"
-"            select ?s ?p ?o\n"
-"            where { ?s ?p ?o }"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QPushButton, m_sparqlExecute)
-#: rdf/KoDocumentRdfEditWidget.ui:181
-#, fuzzy, kde-format
-msgid "Execute"
-msgstr "US Executive"
-
-#. i18n: ectx: attribute (title), widget (QWidget, tab_5)
-#: rdf/KoDocumentRdfEditWidget.ui:211
-#, fuzzy, kde-format
-#| msgid "St&yle"
-msgid "Stylesheets"
-msgstr "&Stil:"
-
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: rdf/KoDocumentRdfEditWidget.ui:217
-#, kde-format
-msgid ""
-"Set the default stylesheet for Semantic objects in this document. New RDF "
-"objects will use this stylesheet automatically. The buttons allow you to set "
-"the stylesheet for all existing semantic objects to the new default "
-"stylesheet as well."
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:101
-#, fuzzy, kde-format
-#| msgid "St&yle"
-msgid "Apply Stylesheet"
-msgstr "&Stil:"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:103
-#: rdf/KoSemanticStylesheetsEditor.cpp:101
-#, kde-format
-msgid "System"
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:110
-#: rdf/KoSemanticStylesheetsEditor.cpp:116
-#, fuzzy, kde-format
-msgid "User"
-msgstr "&Umetni:"
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:121
-#, kde-format
-msgid "Reapply Current"
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:124
-#, kde-format
-msgid "Disassociate"
-msgstr ""
-
-#: rdf/KoRdfSemanticTreeWidgetItem.cpp:143
-#, fuzzy, kde-format
-msgid "Edit %1"
-msgstr "Dodaj grupu..."
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: rdf/KoSemanticStylesheetsEditor.ui:17
-#, fuzzy, kde-format
-#| msgid "St&yle"
-msgid "Stylesheet Definition"
-msgstr "&Stil:"
-
-#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: rdf/KoSemanticStylesheetsEditor.ui:29
-#, fuzzy, kde-format
-#| msgid "Variable Name"
-msgid "Variables Available"
-msgstr "Ime varijable"
-
-#. i18n: ectx: property (text), widget (QTableWidget, variables)
-#: rdf/KoSemanticStylesheetsEditor.ui:62
-#, fuzzy, kde-format
-#| msgid "Description:"
-msgid "Description"
-msgstr "Opis:"
-
-#. i18n: ectx: property (text), widget (QTreeWidget, stylesheets)
-#: rdf/KoSemanticStylesheetsEditor.ui:107
-#, fuzzy, kde-format
-#| msgid "St&yle"
-msgid "Stylesheet Name"
-msgstr "&Stil:"
-
-#: rdf/KoSopranoTableModel.cpp:71
-#, kde-format
-msgid "Empty"
-msgstr ""
-
-#: rdf/KoSopranoTableModel.cpp:73 rdf/KoSopranoTableModelDelegate.cpp:28
-#, kde-format
-msgid "URI"
-msgstr ""
-
-#: rdf/KoSopranoTableModel.cpp:75 rdf/KoSopranoTableModelDelegate.cpp:29
-#, fuzzy, kde-format
-msgid "Literal"
-msgstr "Svijetlo sivo"
-
-#: rdf/KoSopranoTableModel.cpp:77 rdf/KoSopranoTableModelDelegate.cpp:30
-#, fuzzy, kde-format
-msgid "Blank"
-msgstr "Prazno"
-
-#: rdf/KoSopranoTableModel.cpp:119
-#, fuzzy, kde-format
-#| msgid "Size:"
-msgid "Valid"
-msgstr "Veličina:"
-
-#: rdf/KoSopranoTableModel.cpp:121
-#, fuzzy, kde-format
-msgid "Subject"
-msgstr "Objekt"
-
-#: rdf/KoSopranoTableModel.cpp:123
-#, fuzzy, kde-format
-#| msgid "Picture"
-msgid "Predicate"
-msgstr "Slika"
-
-#: rdf/KoSopranoTableModel.cpp:125
-#, fuzzy, kde-format
-msgid "Object"
-msgstr "Objekt"
-
-#: rdf/KoSopranoTableModel.cpp:127
-#, fuzzy, kde-format
-#| msgid "Type:"
-msgid "Obj Type"
-msgstr "Tip:"
-
-#: rdf/KoSopranoTableModel.cpp:129
-#, fuzzy, kde-format
-msgid "DataType"
-msgstr "Datum"
-
-#: rdf/KoSopranoTableModel.cpp:131
-#, fuzzy, kde-format
-#| msgid "Stopped"
-msgid "Stored In"
-msgstr "Zaustavljeno"
-
 #: store/KoEncryptedStore.cpp:383
 #, kde-format
 msgid ""
@@ -3817,17 +2791,17 @@ msgid ""
 "Please try and save the document again to prevent losing your work."
 msgstr ""
 
-#: store/KoEncryptedStore.cpp:737
+#: store/KoEncryptedStore.cpp:738
 #, kde-format
 msgid "Please enter the password to open this file."
 msgstr ""
 
-#: store/KoEncryptedStore.cpp:943
+#: store/KoEncryptedStore.cpp:944
 #, kde-format
 msgid "Please enter the password to encrypt the document with."
 msgstr ""
 
-#: store/KoEncryptedStore.cpp:958
+#: store/KoEncryptedStore.cpp:959
 #, fuzzy, kde-format
 msgid "Do you want to save the password?"
 msgstr "Da li zbilja želite ukloniti ovaj predložak"
@@ -3868,12 +2842,12 @@ msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "Promijeni obitelj pisma"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:263
-#, fuzzy, kde-format
+#: text/commands/DeleteCommand.cpp:56
+#, fuzzy
+msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Ukloni tekst"
 
-#: text/commands/ChangeTrackedDeleteCommand.cpp:318
 #: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
 #: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
@@ -3881,12 +2855,6 @@ msgstr "Ukloni tekst"
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Dodaj tekst"
-
-#: text/commands/DeleteCommand.cpp:56
-#, fuzzy
-msgctxt "(qtundo-format)"
-msgid "Delete"
-msgstr "Ukloni tekst"
 
 #: text/commands/DeleteTableColumnCommand.cpp:23
 #, fuzzy
@@ -3989,14 +2957,14 @@ msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr ""
 
-#: text/commands/TextPasteCommand.cpp:53
+#: text/commands/TextPasteCommand.cpp:38
 #, fuzzy
 #| msgid "Shadow:"
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "Rubovi strane"
 
-#: text/commands/TextPasteCommand.cpp:55
+#: text/commands/TextPasteCommand.cpp:40
 #, fuzzy
 #| msgid "Date"
 msgctxt "(qtundo-format)"
@@ -4057,7 +3025,7 @@ msgstr[2] "Zamjeni tekst"
 msgid "Replace %1 with %2?"
 msgstr "&Ukloni pogled"
 
-#: text/KoSectionModel.cpp:87
+#: text/KoSectionModel.cpp:88
 #, fuzzy, kde-format
 #| msgid "Current Section"
 msgctxt "new numbered section name"
@@ -4083,108 +3051,108 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Dvostruko"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1482
-#: text/KoTextEditor.cpp:1484
+#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
+#: text/KoTextEditor.cpp:1485
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "&Razmak između odlomaka"
 
-#: text/KoTextEditor.cpp:476
+#: text/KoTextEditor.cpp:477
 #, fuzzy
 #| msgid "Bookmark"
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "Knjižna bilješka"
 
-#: text/KoTextEditor.cpp:491
+#: text/KoTextEditor.cpp:492
 #, fuzzy
 #| msgid "Add Fraction"
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "Dodaj grupu..."
 
-#: text/KoTextEditor.cpp:515
+#: text/KoTextEditor.cpp:516
 #, fuzzy
 #| msgid "Insert Text"
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "Umetni objekt"
 
-#: text/KoTextEditor.cpp:541
+#: text/KoTextEditor.cpp:542
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "Umetni objekt"
 
-#: text/KoTextEditor.cpp:605
+#: text/KoTextEditor.cpp:606
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "Umetni dio"
 
-#: text/KoTextEditor.cpp:913 text/KoTextEditor.cpp:915
-#: text/KoTextEditor.cpp:930
+#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
+#: text/KoTextEditor.cpp:931
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "Umetni objekt"
 
-#: text/KoTextEditor.cpp:1070
+#: text/KoTextEditor.cpp:1071
 #, fuzzy
 #| msgid "Merge points"
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "Spoji točke"
 
-#: text/KoTextEditor.cpp:1087
+#: text/KoTextEditor.cpp:1088
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "&Okomito"
 
-#: text/KoTextEditor.cpp:1113
+#: text/KoTextEditor.cpp:1114
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "Posebna grafička oznaka"
 
-#: text/KoTextEditor.cpp:1129
+#: text/KoTextEditor.cpp:1130
 #, fuzzy
 #| msgid "Change Text Format"
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Promijeni format teksta"
 
-#: text/KoTextEditor.cpp:1178 text/KoTextEditor.cpp:1180
-#: text/KoTextEditor.cpp:1198
+#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
+#: text/KoTextEditor.cpp:1199
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "Umetni objekt"
 
-#: text/KoTextEditor.cpp:1237
+#: text/KoTextEditor.cpp:1238
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "Umetni objekt"
 
-#: text/KoTextEditor.cpp:1254 text/KoTextEditor.cpp:1256
-#: text/KoTextEditor.cpp:1275
+#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
+#: text/KoTextEditor.cpp:1276
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "Umetni dio"
 
-#: text/KoTextEditor.cpp:1312 text/KoTextEditor.cpp:1314
+#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
 #, fuzzy
 #| msgid "Add Fraction"
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "Dodaj grupu..."
 
-#: text/KoTextEditor.cpp:1341 text/KoTextEditor.cpp:1343
-#: text/KoTextEditor.cpp:1381
+#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
+#: text/KoTextEditor.cpp:1382
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr ""
@@ -4305,17 +3273,17 @@ msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Oblik strane"
 
-#: widgets/KoColorPopupAction.cpp:82
+#: widgets/KoColorPopupAction.cpp:81
 #, fuzzy, kde-format
 msgid "Opacity"
 msgstr "Skripta"
 
-#: widgets/KoColorSetWidget.cpp:150
+#: widgets/KoColorSetWidget.cpp:149
 #, fuzzy, kde-format
 msgid "Recent:"
 msgstr "Ukloni predložak"
 
-#: widgets/KoColorSetWidget.cpp:163
+#: widgets/KoColorSetWidget.cpp:161
 #, kde-format
 msgid "Add / Remove Colors..."
 msgstr "Dodaj / ukloni boje …"
@@ -4431,7 +3399,7 @@ msgid "Generic"
 msgstr "Općenito"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:498
+#: widgets/KoModeBox.cpp:517
 #, fuzzy, kde-format
 msgid "Text"
 msgstr "Dodaj tekst"
@@ -4646,8 +3614,8 @@ msgid "Lock Docker"
 msgstr "Linija zaglavlja:"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbEncrypt)
-#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:217
-#: widgets/KoDocumentInfoDlg.cpp:312
+#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:216
+#: widgets/KoDocumentInfoDlg.cpp:311
 #, kde-format
 msgid "&Encrypt"
 msgstr "&Kriptiraj"
@@ -4733,112 +3701,112 @@ msgstr "&Vrati na početak"
 msgid "Language:"
 msgstr "Jezik:"
 
-#: widgets/KoDocumentInfoDlg.cpp:98 widgets/KoDocumentInfoDlg.cpp:99
+#: widgets/KoDocumentInfoDlg.cpp:97 widgets/KoDocumentInfoDlg.cpp:98
 #, kde-format
 msgid "General"
 msgstr "Općenito"
 
-#: widgets/KoDocumentInfoDlg.cpp:122
+#: widgets/KoDocumentInfoDlg.cpp:121
 #, fuzzy, kde-format
 #| msgid "Paste Text"
 msgid "Last saved by"
 msgstr "&Promijeni tekst"
 
-#: widgets/KoDocumentInfoDlg.cpp:171
+#: widgets/KoDocumentInfoDlg.cpp:170
 #, kde-format
 msgid "Use ';' (Example: Office;KDE;Calligra)"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:201 widgets/KoDocumentInfoDlg.cpp:297
+#: widgets/KoDocumentInfoDlg.cpp:200 widgets/KoDocumentInfoDlg.cpp:296
 #, kde-format
 msgid "This document will be decrypted"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:203 widgets/KoDocumentInfoDlg.cpp:299
+#: widgets/KoDocumentInfoDlg.cpp:202 widgets/KoDocumentInfoDlg.cpp:298
 #, fuzzy, kde-format
 msgid "Do not decrypt"
 msgstr "Opis:"
 
-#: widgets/KoDocumentInfoDlg.cpp:205 widgets/KoDocumentInfoDlg.cpp:301
+#: widgets/KoDocumentInfoDlg.cpp:204 widgets/KoDocumentInfoDlg.cpp:300
 #, kde-format
 msgid "This document is encrypted"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:207 widgets/KoDocumentInfoDlg.cpp:303
+#: widgets/KoDocumentInfoDlg.cpp:206 widgets/KoDocumentInfoDlg.cpp:302
 #, kde-format
 msgid "D&ecrypt"
 msgstr "D&ekriptiraj"
 
-#: widgets/KoDocumentInfoDlg.cpp:211 widgets/KoDocumentInfoDlg.cpp:306
+#: widgets/KoDocumentInfoDlg.cpp:210 widgets/KoDocumentInfoDlg.cpp:305
 #, kde-format
 msgid "This document will be encrypted."
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:213 widgets/KoDocumentInfoDlg.cpp:308
+#: widgets/KoDocumentInfoDlg.cpp:212 widgets/KoDocumentInfoDlg.cpp:307
 #, fuzzy, kde-format
 msgid "Do not encrypt"
 msgstr "Opis:"
 
-#: widgets/KoDocumentInfoDlg.cpp:215 widgets/KoDocumentInfoDlg.cpp:310
+#: widgets/KoDocumentInfoDlg.cpp:214 widgets/KoDocumentInfoDlg.cpp:309
 #, kde-format
 msgid "This document is not encrypted"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:221
+#: widgets/KoDocumentInfoDlg.cpp:220
 #, kde-format
 msgid "This document does not support encryption"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:231
+#: widgets/KoDocumentInfoDlg.cpp:230
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Not set"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:274 widgets/KoDocumentInfoDlg.cpp:280
+#: widgets/KoDocumentInfoDlg.cpp:273 widgets/KoDocumentInfoDlg.cpp:279
 #, kde-format
 msgctxt "list separator"
 msgid ", "
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:333
+#: widgets/KoDocumentInfoDlg.cpp:332
 #, kde-format
 msgid ""
 "<qt>Decrypting the document will remove the password protection from it."
 "<p>Do you still want to decrypt the file?</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:335
+#: widgets/KoDocumentInfoDlg.cpp:334
 #, fuzzy, kde-format
 msgid "Confirm Decrypt"
 msgstr "Potvrdite izvoz"
 
-#: widgets/KoDocumentInfoDlg.cpp:336
+#: widgets/KoDocumentInfoDlg.cpp:335
 #, fuzzy, kde-format
 msgid "Decrypt"
 msgstr "Opis:"
 
-#: widgets/KoDocumentInfoDlg.cpp:345
+#: widgets/KoDocumentInfoDlg.cpp:344
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
 "decryption, please save the document.</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:347 widgets/KoDocumentInfoDlg.cpp:354
-#: widgets/KoDocumentInfoDlg.cpp:389 widgets/KoDocumentInfoDlg.cpp:397
+#: widgets/KoDocumentInfoDlg.cpp:346 widgets/KoDocumentInfoDlg.cpp:353
+#: widgets/KoDocumentInfoDlg.cpp:388 widgets/KoDocumentInfoDlg.cpp:396
 #, kde-format
 msgid "Save Document"
 msgstr "Spremi dokument"
 
-#: widgets/KoDocumentInfoDlg.cpp:352
+#: widgets/KoDocumentInfoDlg.cpp:351
 #, kde-format
 msgid ""
 "<qt>To complete the decryption the document needs to be saved.<p>Do you want "
 "to save the document now?</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:371
+#: widgets/KoDocumentInfoDlg.cpp:370
 #, kde-format
 msgid ""
 "<qt>The document is currently saved as %1. The document needs to be changed "
@@ -4846,24 +3814,24 @@ msgid ""
 "file to OASIS OpenDocument?</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:374
+#: widgets/KoDocumentInfoDlg.cpp:373
 #, fuzzy, kde-format
 msgid "Change Filetype"
 msgstr "Uvuci"
 
-#: widgets/KoDocumentInfoDlg.cpp:375
+#: widgets/KoDocumentInfoDlg.cpp:374
 #, fuzzy, kde-format
 msgid "Change"
 msgstr "VELIKA/mala slova"
 
-#: widgets/KoDocumentInfoDlg.cpp:387
+#: widgets/KoDocumentInfoDlg.cpp:386
 #, kde-format
 msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
 "encryption, please save the document.</qt>"
 msgstr ""
 
-#: widgets/KoDocumentInfoDlg.cpp:395
+#: widgets/KoDocumentInfoDlg.cpp:394
 #, kde-format
 msgid ""
 "<qt>The document has been changed since it was opened. To complete the "
@@ -4896,75 +3864,75 @@ msgstr "Datoteka"
 msgid "Save palette"
 msgstr "Val"
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Add Color To Palette"
 msgstr ""
 
-#: widgets/KoEditColorSetDialog.cpp:146
+#: widgets/KoEditColorSetDialog.cpp:145
 #, fuzzy, kde-format
 #| msgid "Bookmark name:"
 msgid "Color name:"
 msgstr "Naziv knjižne oznake:"
 
-#: widgets/KoEditColorSetDialog.cpp:174
+#: widgets/KoEditColorSetDialog.cpp:173
 #, kde-format
 msgid "Gimp Color Palette (*.gpl)"
 msgstr ""
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, kde-format
 msgid "Cannot write to palette file %1. Maybe it is read-only. "
 msgstr ""
 
-#: widgets/KoEditColorSetDialog.cpp:187
+#: widgets/KoEditColorSetDialog.cpp:186
 #, fuzzy, kde-format
 msgid "Palette"
 msgstr ""
 "_: Boja\n"
 "Pale Goldenrod"
 
-#: widgets/KoEditColorSetDialog.cpp:201
+#: widgets/KoEditColorSetDialog.cpp:200
 #, kde-format
 msgid "Add/Remove Colors"
 msgstr "Dodaj/ukloni boje"
 
-#: widgets/KoFillConfigWidget.cpp:147
+#: widgets/KoFillConfigWidget.cpp:146
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Nijedan"
 
-#: widgets/KoFillConfigWidget.cpp:155
+#: widgets/KoFillConfigWidget.cpp:154
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:163
+#: widgets/KoFillConfigWidget.cpp:162
 #, kde-format
 msgid "Gradient"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:171
+#: widgets/KoFillConfigWidget.cpp:170
 #, kde-format
 msgid "Pattern"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:185
+#: widgets/KoFillConfigWidget.cpp:184
 #, fuzzy, kde-format
 #| msgid "Change First Line Indent"
 msgid "Change the filling color"
 msgstr "&Boja..."
 
-#: widgets/KoFillConfigWidget.cpp:196
+#: widgets/KoFillConfigWidget.cpp:194
 #, fuzzy, kde-format
 #| msgid "Change First Line Indent"
 msgid "Change the filling gradient"
 msgstr "&Boja..."
 
-#: widgets/KoFillConfigWidget.cpp:203
+#: widgets/KoFillConfigWidget.cpp:200
 #, fuzzy, kde-format
 #| msgid "Change First Line Indent"
 msgid "Change the filling pattern"
@@ -5043,28 +4011,28 @@ msgstr ""
 msgid "&Add to Predefined Gradients"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:501
+#: widgets/KoModeBox.cpp:520
 #, fuzzy, kde-format
 msgid "Icon and Text"
 msgstr "Dodaj tekst"
 
-#: widgets/KoModeBox.cpp:502
+#: widgets/KoModeBox.cpp:521
 #, kde-format
 msgid "Icon only"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:505
+#: widgets/KoModeBox.cpp:524
 #, fuzzy, kde-format
 #| msgid "Single"
 msgid "Sidebar side"
 msgstr "Jednostruko"
 
-#: widgets/KoModeBox.cpp:514
+#: widgets/KoModeBox.cpp:533
 #, fuzzy, kde-format
 msgid "Left side"
 msgstr "Linen"
 
-#: widgets/KoModeBox.cpp:515
+#: widgets/KoModeBox.cpp:534
 #, fuzzy, kde-format
 msgid "Right side"
 msgstr "Linen"
@@ -5228,68 +4196,24 @@ msgstr "Margine"
 msgid "Bottom Margin:"
 msgstr "Margine"
 
-#: widgets/KoResourceItemChooser.cpp:138
+#: widgets/KoResourceItemChooser.cpp:65
 #, fuzzy, kde-format
 #| msgid "Import Document"
 msgctxt "@info:tooltip"
 msgid "Import resource"
 msgstr "Otvori dokument"
 
-#: widgets/KoResourceItemChooser.cpp:145
+#: widgets/KoResourceItemChooser.cpp:70
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete resource"
 msgstr "Ukloni tekst"
 
-#: widgets/KoResourceItemChooser.cpp:191
+#: widgets/KoResourceItemChooser.cpp:100
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Choose File to Add"
 msgstr "Ukloni predložak"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:105
-#: widgets/KoTagToolButton.cpp:52
-#, fuzzy, kde-format
-msgid "New tag"
-msgstr "&Razmak između odlomaka"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:140
-#, kde-format
-msgid "Assign to tag"
-msgstr ""
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:149
-#, fuzzy, kde-format
-msgid "Remove from this tag"
-msgstr "Ukloni vezu"
-
-#: widgets/KoResourceItemChooserContextMenu.cpp:159
-#, fuzzy, kde-format
-#| msgid "Remove Comment"
-msgid "Remove from other tag"
-msgstr "Ukloni slog"
-
-#: widgets/KoResourceModel.cpp:69
-#, kde-format
-msgid "Tags"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:131
-#, kde-format
-msgid "Unable to undelete tag"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:132
-#, kde-format
-msgid ""
-"<qt>The tag you are trying to undelete already exists in tag list.<br>Please "
-"enter a new, unique name for it.</qt>"
-msgstr ""
-
-#: widgets/KoResourceTaggingManager.cpp:140
-#, kde-format
-msgid "Tag was not undeleted."
-msgstr ""
 
 #: widgets/KoRuler.cpp:1174
 #, fuzzy, kde-format
@@ -5388,80 +4312,6 @@ msgstr ""
 #, kde-format
 msgid "Change the color of the line/border"
 msgstr ""
-
-#: widgets/KoTagChooserWidget.cpp:42
-#, fuzzy, kde-format
-msgid "Tag"
-msgstr "Svijetlosmeđa"
-
-#: widgets/KoTagFilterWidget.cpp:39
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Filter results cannot be saved for the <interface>All Presets</"
-"interface> view.<br>In this view, pressing <interface>Enter</interface> or "
-"clearing the filter box will restore all items.<br>Create and/or switch to a "
-"different tag if you want to save filtered resources into named sets.</qt>"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:52
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Entering search terms here will add to, or remove resources from the "
-"current tag view.<para>To filter based on the partial, case insensitive name "
-"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
-"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
-"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
-"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
-"icode>.</para>Pressing <interface>Enter</interface> or clicking the "
-"<interface>Save</interface> button will save the changes.</qt>"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:65
-#, kde-format
-msgid "Enter resource filters here"
-msgstr ""
-
-#: widgets/KoTagFilterWidget.cpp:76
-#, kde-format
-msgctxt "@info:tooltip"
-msgid ""
-"<qt>Save the currently filtered set as the new members of the current tag.</"
-"qt>"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:45
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "<qt>Show the tag box options.</qt>"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:60
-#, fuzzy, kde-format
-msgid "Rename tag"
-msgstr "Ukloni tekst"
-
-#: widgets/KoTagToolButton.cpp:70
-#, fuzzy, kde-format
-msgid "Delete this tag"
-msgstr "Ukloni tekst"
-
-#: widgets/KoTagToolButton.cpp:86
-#, kde-format
-msgid "Clear undelete list"
-msgstr ""
-
-#: widgets/KoTagToolButton.cpp:114
-#, fuzzy, kde-format
-msgid "Undelete"
-msgstr "Ukloni tekst"
 
 #: widgets/KoToolBox.cpp:308
 #, fuzzy, kde-format
@@ -5580,12 +4430,17 @@ msgstr "Spremi dokument pod novim imenom"
 msgid "Zoom to All"
 msgstr "Spremi dokument pod novim imenom"
 
-#: widgetutils/KoFileDialog.cpp:394
+#: widgets/resources/KoStopGradient.cpp:331
+#, kde-format
+msgid "SVG Gradient"
+msgstr ""
+
+#: widgetutils/KoFileDialog.cpp:396
 #, kde-format
 msgid "All files"
 msgstr ""
 
-#: widgetutils/KoFileDialog.cpp:397
+#: widgetutils/KoFileDialog.cpp:399
 #, kde-format
 msgid "All supported formats"
 msgstr ""
@@ -5596,6 +4451,482 @@ msgstr ""
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
 msgstr "%1%"
+
+#, fuzzy
+#~ msgid "Subtract"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Alpha mask"
+#~ msgstr "Tamnozelena"
+
+#, fuzzy
+#~| msgid "Company Name"
+#~ msgid "Alpha"
+#~ msgstr "Naziv tvrtke"
+
+#, fuzzy
+#~ msgid "Lightness"
+#~ msgstr "Svijetlo modro"
+
+#~ msgid "Blue"
+#~ msgstr "Plava"
+
+#~ msgid "Green"
+#~ msgstr "Zelena"
+
+#~ msgid "Red"
+#~ msgstr "Crvena"
+
+#, fuzzy
+#~ msgid "Alpha darken"
+#~ msgstr "Tamnozelena"
+
+#, fuzzy
+#~ msgid "Erase"
+#~ msgstr "Slučaj"
+
+#, fuzzy
+#~ msgid "Greater"
+#~ msgstr "Stvori predložak"
+
+#~ msgid "Normal"
+#~ msgstr "Obično"
+
+#, fuzzy
+#~ msgid "Overlay"
+#~ msgstr "Linija zaglavlja:"
+
+#, fuzzy
+#~| msgid "Mail Merge"
+#~ msgid "Grain Merge"
+#~ msgstr "Spajanje pošte"
+
+#, fuzzy
+#~ msgid "Hard Mix"
+#~ msgstr "&Visina:"
+
+#, fuzzy
+#~| msgid "Variable"
+#~ msgid "Parallel"
+#~ msgstr "Varijabla"
+
+#~ msgid "Screen"
+#~ msgstr "Zaslon"
+
+#, fuzzy
+#~ msgid "Color Dodge"
+#~ msgstr "Boje"
+
+#, fuzzy
+#~| msgid "Change Borders"
+#~ msgid "Linear Dodge"
+#~ msgstr "Izmijeni rubove"
+
+#, fuzzy
+#~ msgid "Lighten"
+#~ msgstr "Svijetlo zeleno"
+
+#, fuzzy
+#~ msgid "Hard Light"
+#~ msgstr "&Visina:"
+
+#, fuzzy
+#~ msgid "Soft Light (SVG)"
+#~ msgstr "Jednostruko"
+
+#, fuzzy
+#~ msgid "Soft Light (Photoshop)"
+#~ msgstr "Jednostruko"
+
+#, fuzzy
+#~ msgid "Gamma Light"
+#~ msgstr "Svijetlo zeleno"
+
+#, fuzzy
+#~ msgid "Vivid Light"
+#~ msgstr "Svijetlo zeleno"
+
+#, fuzzy
+#~ msgid "Pin Light"
+#~ msgstr "Svijetlo zeleno"
+
+#, fuzzy
+#~ msgid "Linear Light"
+#~ msgstr "Š&irina:"
+
+#, fuzzy
+#~| msgid "Color:"
+#~ msgid "Color Burn"
+#~ msgstr "Boja:"
+
+#, fuzzy
+#~| msgid "Change Borders"
+#~ msgid "Linear Burn"
+#~ msgstr "Izmijeni rubove"
+
+#, fuzzy
+#~ msgid "Darken"
+#~ msgstr "Tamnozelena"
+
+#, fuzzy
+#~| msgid "Add Fraction"
+#~ msgid "Addition"
+#~ msgstr "Dodaj grupu..."
+
+#, fuzzy
+#~ msgid "Inversed-Subtract"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~| msgid "Exceptions"
+#~ msgid "Exclusion"
+#~ msgstr "Iznimke"
+
+#, fuzzy
+#~ msgid "Additive-Subtractive"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~| msgid "Company Name"
+#~ msgid "Copy Red"
+#~ msgstr "Naziv tvrtke"
+
+#, fuzzy
+#~| msgid "Green"
+#~ msgid "Copy Green"
+#~ msgstr "Zelena"
+
+#, fuzzy
+#~| msgid "Company Name"
+#~ msgid "Copy Blue"
+#~ msgstr "Naziv tvrtke"
+
+#, fuzzy
+#~ msgid "Tangent Normalmap"
+#~ msgstr "Posebna grafička oznaka"
+
+#, fuzzy
+#~ msgid "Combine Normal Maps"
+#~ msgstr "Posebna grafička oznaka"
+
+#, fuzzy
+#~| msgid "Color:"
+#~ msgid "Color"
+#~ msgstr "Boja:"
+
+#, fuzzy
+#~ msgid "Saturation"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Increase Saturation"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Decrease Saturation"
+#~ msgstr "Opis:"
+
+#, fuzzy
+#~ msgid "Luminosity"
+#~ msgstr "VELIKA/mala slova"
+
+#, fuzzy
+#~ msgid "Increase Luminosity"
+#~ msgstr "VELIKA/mala slova"
+
+#, fuzzy
+#~ msgid "Decrease Luminosity"
+#~ msgstr "VELIKA/mala slova"
+
+#, fuzzy
+#~ msgid "Darker Color"
+#~ msgstr "Sekunda"
+
+#, fuzzy
+#~| msgid "More Line Colors..."
+#~ msgid "Lighter Color"
+#~ msgstr "Još boja za linije..."
+
+#, fuzzy
+#~| msgid "Color:"
+#~ msgid "Color HSI"
+#~ msgstr "Boja:"
+
+#, fuzzy
+#~ msgid "Saturation HSI"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Increase Saturation HSI"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Decrease Saturation HSI"
+#~ msgstr "Opis:"
+
+#, fuzzy
+#~| msgid "Internet"
+#~ msgid "Intensity"
+#~ msgstr "Internet"
+
+#, fuzzy
+#~| msgid "Change Indent"
+#~ msgid "Increase Intensity"
+#~ msgstr "Osvježi tabulatore"
+
+#, fuzzy
+#~| msgid "Change Indent"
+#~ msgid "Decrease Intensity"
+#~ msgstr "Osvježi tabulatore"
+
+#, fuzzy
+#~| msgid "Color:"
+#~ msgid "Color HSL"
+#~ msgstr "Boja:"
+
+#, fuzzy
+#~ msgid "Saturation HSL"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Increase Saturation HSL"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Decrease Saturation HSL"
+#~ msgstr "Opis:"
+
+#, fuzzy
+#~| msgid "Change Indent"
+#~ msgid "Increase Lightness"
+#~ msgstr "Osvježi tabulatore"
+
+#, fuzzy
+#~| msgid "Change Indent"
+#~ msgid "Decrease Lightness"
+#~ msgstr "Osvježi tabulatore"
+
+#, fuzzy
+#~| msgid "Color:"
+#~ msgid "Color HSV"
+#~ msgstr "Boja:"
+
+#, fuzzy
+#~ msgid "Saturation HSV"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Increase Saturation HSV"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Decrease Saturation HSV"
+#~ msgstr "Opis:"
+
+#~ msgid "Value"
+#~ msgstr "Vrijednost"
+
+#, fuzzy
+#~| msgid "Change Indent"
+#~ msgid "Increase Value"
+#~ msgstr "Osvježi tabulatore"
+
+#, fuzzy
+#~| msgid "Change Indent"
+#~ msgid "Decrease Value"
+#~ msgstr "Osvježi tabulatore"
+
+#, fuzzy
+#~| msgid "Gray"
+#~ msgid "Grayscale"
+#~ msgstr "Siva"
+
+#, fuzzy
+#~ msgid "8 Bits"
+#~ msgstr "tč"
+
+#, fuzzy
+#~ msgid "16 Bits"
+#~ msgstr "tč"
+
+#, fuzzy
+#~ msgid "16 Bits Float"
+#~ msgstr "tč"
+
+#, fuzzy
+#~ msgid "Arithmetic"
+#~ msgstr "Automatski p&rijelom riječi na kraju linije"
+
+#, fuzzy
+#~ msgid "Negative"
+#~ msgstr "&Zamijeni"
+
+#, fuzzy
+#~ msgid "Inverse Subtract"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Additive Subtractive"
+#~ msgstr "Informacije o dokumentu"
+
+#, fuzzy
+#~ msgid "Alpha Darken"
+#~ msgstr "Tamnozelena"
+
+#, fuzzy
+#~ msgid "Combine Normal Map"
+#~ msgstr "Posebna grafička oznaka"
+
+#, fuzzy
+#~| msgid "Red"
+#~ msgid "Rdf"
+#~ msgstr "Crvena"
+
+#, fuzzy
+#~| msgid "Title"
+#~ msgid "Triples"
+#~ msgstr "Naslov"
+
+#, fuzzy
+#~| msgid "New"
+#~ msgid "new"
+#~ msgstr "Novi"
+
+#, fuzzy
+#~ msgid "copy"
+#~ msgstr "Tvrtka"
+
+#, fuzzy
+#~ msgid "delete"
+#~ msgstr "Ukloni tekst"
+
+#, fuzzy
+#~ msgid "Namespaces"
+#~ msgstr "&Zamijeni:"
+
+#, fuzzy
+#~ msgid "Prefix"
+#~ msgstr "Pregled:"
+
+#, fuzzy
+#~ msgid "Namespace"
+#~ msgstr "&Zamijeni:"
+
+#, fuzzy
+#~ msgid "Execute"
+#~ msgstr "US Executive"
+
+#, fuzzy
+#~| msgid "St&yle"
+#~ msgid "Stylesheets"
+#~ msgstr "&Stil:"
+
+#, fuzzy
+#~| msgid "St&yle"
+#~ msgid "Apply Stylesheet"
+#~ msgstr "&Stil:"
+
+#, fuzzy
+#~ msgid "User"
+#~ msgstr "&Umetni:"
+
+#, fuzzy
+#~ msgid "Edit %1"
+#~ msgstr "Dodaj grupu..."
+
+#, fuzzy
+#~| msgid "St&yle"
+#~ msgid "Stylesheet Definition"
+#~ msgstr "&Stil:"
+
+#, fuzzy
+#~| msgid "Variable Name"
+#~ msgid "Variables Available"
+#~ msgstr "Ime varijable"
+
+#, fuzzy
+#~| msgid "Description:"
+#~ msgid "Description"
+#~ msgstr "Opis:"
+
+#, fuzzy
+#~| msgid "St&yle"
+#~ msgid "Stylesheet Name"
+#~ msgstr "&Stil:"
+
+#, fuzzy
+#~ msgid "Literal"
+#~ msgstr "Svijetlo sivo"
+
+#, fuzzy
+#~ msgid "Blank"
+#~ msgstr "Prazno"
+
+#, fuzzy
+#~| msgid "Size:"
+#~ msgid "Valid"
+#~ msgstr "Veličina:"
+
+#, fuzzy
+#~ msgid "Subject"
+#~ msgstr "Objekt"
+
+#, fuzzy
+#~| msgid "Picture"
+#~ msgid "Predicate"
+#~ msgstr "Slika"
+
+#, fuzzy
+#~ msgid "Object"
+#~ msgstr "Objekt"
+
+#, fuzzy
+#~| msgid "Type:"
+#~ msgid "Obj Type"
+#~ msgstr "Tip:"
+
+#, fuzzy
+#~ msgid "DataType"
+#~ msgstr "Datum"
+
+#, fuzzy
+#~| msgid "Stopped"
+#~ msgid "Stored In"
+#~ msgstr "Zaustavljeno"
+
+#, fuzzy
+#~ msgid "Delete"
+#~ msgstr "Ukloni tekst"
+
+#, fuzzy
+#~ msgid "New tag"
+#~ msgstr "&Razmak između odlomaka"
+
+#, fuzzy
+#~ msgid "Remove from this tag"
+#~ msgstr "Ukloni vezu"
+
+#, fuzzy
+#~| msgid "Remove Comment"
+#~ msgid "Remove from other tag"
+#~ msgstr "Ukloni slog"
+
+#, fuzzy
+#~ msgid "Tag"
+#~ msgstr "Svijetlosmeđa"
+
+#, fuzzy
+#~ msgid "Rename tag"
+#~ msgstr "Ukloni tekst"
+
+#, fuzzy
+#~ msgid "Delete this tag"
+#~ msgstr "Ukloni tekst"
+
+#, fuzzy
+#~ msgid "Undelete"
+#~ msgstr "Ukloni tekst"
 
 #, fuzzy
 #~| msgid "Left:"

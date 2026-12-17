@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2011-09-21 20:33+0200\n"
 "Last-Translator: Jean Cayron <jean.cayron@base.be>\n"
 "Language-Team: Walloon <linux-wa@walon.org>\n"
@@ -369,12 +369,12 @@ msgstr "Colones:"
 msgid "Column spacing:"
 msgstr "Espåce inte les colones:"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:98
+#: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
 msgid "frameset"
 msgstr "eshonna di cådes"
 
-#: part/dialogs/KWFrameConnectSelector.cpp:123
+#: part/dialogs/KWFrameConnectSelector.cpp:125
 #, kde-format
 msgid "No framesets in document"
 msgstr "Nol eshonna di cådes e documint"
@@ -590,25 +590,25 @@ msgstr "Stîle:"
 msgid "Clone"
 msgstr "Cloyant"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:303
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
 #, kde-format
 msgid "Delete"
 msgstr "Disfacer"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:154
+#: part/dialogs/KWPageSettingsDialog.cpp:155
 #, fuzzy
 #| msgid "Set Page Style"
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
 msgstr "Defini stîle del pådje"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:235
+#: part/dialogs/KWPageSettingsDialog.cpp:236
 #, fuzzy, kde-format
 #| msgid "Set Page Style"
 msgid "Clone Page Style"
 msgstr "Defini stîle del pådje"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:236
+#: part/dialogs/KWPageSettingsDialog.cpp:237
 #, kde-format
 msgid "Add a new page style with the name:"
 msgstr ""
@@ -706,7 +706,7 @@ msgid "Page Size && Margins"
 msgstr "Grandeu del pådje && Mådjes"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
-#: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:408
+#: part/dialogs/KWStartupWidget.ui:91
 #, kde-format
 msgid "Create"
 msgstr "Ahiver"
@@ -733,11 +733,6 @@ msgstr "Pådjes"
 #| msgid "Functions"
 msgid "Section"
 msgstr "Fonccions"
-
-#: part/dockers/KWRdfDocker.cpp:38
-#, kde-format
-msgid "RDF"
-msgstr "RDF"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -1428,41 +1423,41 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Djan Cayron, Lorint Hendschel"
 
-#: part/KWDocument.cpp:494
+#: part/KWDocument.cpp:483
 #, kde-format
 msgid "Copy"
 msgstr "Copyî"
 
-#: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Standard"
 msgid "Standard"
 msgstr "Sitandård"
 
-#: part/KWDocument.cpp:550
+#: part/KWDocument.cpp:539
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Document Title"
 msgid "Document Title"
 msgstr "Tite do documint"
 
-#: part/KWDocument.cpp:557
+#: part/KWDocument.cpp:546
 #, kde-format
 msgid "Head 1"
 msgstr "Tite 1"
 
-#: part/KWDocument.cpp:563
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 2"
 msgstr "Tite 2"
 
-#: part/KWDocument.cpp:569
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 3"
 msgstr "Tite 3"
 
-#: part/KWDocument.cpp:575
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
 msgstr "Djivêye a ponts"
@@ -1472,21 +1467,21 @@ msgstr "Djivêye a ponts"
 msgid "Tools"
 msgstr "&Usteyes"
 
-#: part/KWOdfLoader.cpp:81
+#: part/KWOdfLoader.cpp:75
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 msgstr ""
 "Fitchî OpenDocument OASIS nén valåbe. Dji n' a trové pont d' etikete office:"
 "body."
 
-#: part/KWOdfLoader.cpp:92
+#: part/KWOdfLoader.cpp:86
 #, kde-format
 msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 msgstr ""
 "Fitchî OpenDocument OASIS nén valåbe. Dji n' a trové pont d' etikete office:"
 "body."
 
-#: part/KWOdfLoader.cpp:94
+#: part/KWOdfLoader.cpp:88
 #, kde-format
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
@@ -1495,7 +1490,7 @@ msgstr ""
 "Çouci n' est nén on documint d' sicrijhaedje mins on %1. Sayîz del drovi "
 "avou l' bon programe. "
 
-#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
+#: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Standard"
@@ -1503,7 +1498,7 @@ msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Sitandård"
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, fuzzy, kde-format
 #| msgid "Can not find needed text component, KWord will quit now"
 msgid "Can not find needed text component, Words will quit now"
@@ -1511,7 +1506,7 @@ msgstr ""
 "Dji n' sai trover les componints d' sicrijhaedje ki dj' a dandjî, KWord va "
 "moussî foû do côp."
 
-#: part/KWPart.cpp:139
+#: part/KWPart.cpp:143
 #, kde-format
 msgid "Installation Error"
 msgstr "Aroke d' astalaedje"
@@ -1589,52 +1584,52 @@ msgstr "Eplaeçmint del sori: X:Y"
 msgid "Zoom Controller"
 msgstr "Controleu do zoumaedje"
 
-#: part/KWView.cpp:185
+#: part/KWView.cpp:179
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:262
 #, fuzzy, kde-format
 #| msgid "Page Properties"
 msgid "Shape Properties..."
 msgstr "Prôpietés del pådje"
 
-#: part/KWView.cpp:279
+#: part/KWView.cpp:264
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:288
+#: part/KWView.cpp:273
 #, fuzzy, kde-format
 #| msgid "&Create Template From Document..."
 msgid "Create Template From Document..."
 msgstr "&Fé on modele a pårti di ci documint ci..."
 
-#: part/KWView.cpp:289
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:291
+#: part/KWView.cpp:276
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:295
 #, fuzzy, kde-format
 #| msgid "Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "Abwesnaedje des caracteres"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:301
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "(Dis)mete li håynaedje des caracteres nén imprimåves"
 
-#: part/KWView.cpp:318
+#: part/KWView.cpp:303
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1649,35 +1644,35 @@ msgstr ""
 "est metou, KWord vos mostere les tabulåcions, les espåces, les féns d' roye "
 "et d' ôtes caracteres nén imprimåve."
 
-#: part/KWView.cpp:321
+#: part/KWView.cpp:306
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:312
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:328
+#: part/KWView.cpp:313
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:315
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "Apontyî les boirdeures do tåvlea"
 
-#: part/KWView.cpp:331
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Mete/dismete li håynaedje del boirdeure"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:323
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1688,19 +1683,19 @@ msgstr ""
 "imprimêye. Cisse tchuze est ahessåve po vey comint çk' el documint aparexhrè "
 "sol pådje rexhowe."
 
-#: part/KWView.cpp:341
+#: part/KWView.cpp:326
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "Apontyî les boirdeures do tåvlea"
 
-#: part/KWView.cpp:347
+#: part/KWView.cpp:332
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of table borders"
 msgstr "(Dis)mete li håynaedje des caracteres nén imprimåves"
 
-#: part/KWView.cpp:349
+#: part/KWView.cpp:334
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1714,18 +1709,18 @@ msgstr ""
 "est metou, KWord vos mostere les tabulåcions, les espåces, les féns d' roye "
 "et d' ôtes caracteres nén imprimåve."
 
-#: part/KWView.cpp:351
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:357
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of section bounds"
 msgstr "(Dis)mete li håynaedje des caracteres nén imprimåves"
 
-#: part/KWView.cpp:359
+#: part/KWView.cpp:344
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1739,17 +1734,17 @@ msgstr ""
 "est metou, KWord vos mostere les tabulåcions, les espåces, les féns d' roye "
 "et d' ôtes caracteres nén imprimåve."
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Show Rulers"
 msgstr "Mostrer rîles"
 
-#: part/KWView.cpp:363
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Mostere ou catche les rîles"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1762,70 +1757,48 @@ msgstr ""
 "cådes eyet ploeur esse eployî po mete des tabulåcions.<p>Diclitchî çoula po "
 "dismete li håynaedje des rîles.</p>"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:361
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Claper al grile"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:369
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Mostrer li bår ås messaedjes"
 
-#: part/KWView.cpp:385
+#: part/KWView.cpp:370
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Mostere ou catche li bår ås messaedjes"
 
-#: part/KWView.cpp:391
+#: part/KWView.cpp:376
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:392
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:399
-#, kde-format
-msgid "Semantic Stylesheets..."
-msgstr "Foyes di stîle semantikes..."
-
-#: part/KWView.cpp:401
-#, kde-format
-msgid "Modify and add semantic stylesheets"
-msgstr "Candjî eyet radjouter des foyes di stîle semantikes"
-
-#: part/KWView.cpp:402
-#, fuzzy, kde-format
-#| msgid ""
-#| "Stylesheets are used to format contact, event, and location information "
-#| "which is stored in Rdf"
-msgid ""
-"Stylesheets are used to format the display of information which is stored in "
-"RDF."
-msgstr ""
-"Les foyes di stîle sont-st eployeyes pos abwesner les soçons, les evenmints "
-"et les informåcions d' eplaeçmint k' est wårdé e Rdf"
-
-#: part/KWView.cpp:417
+#: part/KWView.cpp:384
 #, fuzzy, kde-format
 #| msgid "C&onfigure..."
 msgid "Configure..."
 msgstr "&Apontyî..."
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Page Layout..."
 msgstr "Adjinçmint del pådje..."
 
-#: part/KWView.cpp:428
+#: part/KWView.cpp:395
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Candjî les prôpietés di tote li pådje"
 
-#: part/KWView.cpp:430
+#: part/KWView.cpp:397
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1835,36 +1808,36 @@ msgstr ""
 "grandeu do papî, l' ashidaedje do papî, les grandeus des tiestires et pîs d' "
 "pådjes eyet les apontiaedjes des colones.</p>"
 
-#: part/KWView.cpp:433
+#: part/KWView.cpp:400
 #, fuzzy, kde-format
 #| msgid "Create Layer"
 msgid "Create Header"
 msgstr "Ahiver cåde di tecse"
 
-#: part/KWView.cpp:439
+#: part/KWView.cpp:406
 #, fuzzy, kde-format
 #| msgid "Create Layer"
 msgid "Create Footer"
 msgstr "Ahiver cåde di tecse"
 
-#: part/KWView.cpp:446
+#: part/KWView.cpp:413
 #, fuzzy, kde-format
 #| msgid "Remove Comment"
 msgid "Show Comments"
 msgstr "Oister rawete"
 
-#: part/KWView.cpp:447
+#: part/KWView.cpp:414
 #, fuzzy, kde-format
 #| msgid "No framesets in document"
 msgid "Shows comments in the document"
 msgstr "Nol eshonna di cådes e documint"
 
-#: part/KWView.cpp:453
+#: part/KWView.cpp:420
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:454
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 #| msgid "Shows or hides the status bar"
 msgid "Shows or hides word counting in status bar"
@@ -2001,6 +1974,26 @@ msgstr "Mwaisse tecse"
 #| msgid "Other Pages"
 msgid "Other text"
 msgstr "Ôtès pådjes"
+
+#~ msgid "RDF"
+#~ msgstr "RDF"
+
+#~ msgid "Semantic Stylesheets..."
+#~ msgstr "Foyes di stîle semantikes..."
+
+#~ msgid "Modify and add semantic stylesheets"
+#~ msgstr "Candjî eyet radjouter des foyes di stîle semantikes"
+
+#, fuzzy
+#~| msgid ""
+#~| "Stylesheets are used to format contact, event, and location information "
+#~| "which is stored in Rdf"
+#~ msgid ""
+#~ "Stylesheets are used to format the display of information which is stored "
+#~ "in RDF."
+#~ msgstr ""
+#~ "Les foyes di stîle sont-st eployeyes pos abwesner les soçons, les "
+#~ "evenmints et les informåcions d' eplaeçmint k' est wårdé e Rdf"
 
 #, fuzzy
 #~| msgid "Left:"
