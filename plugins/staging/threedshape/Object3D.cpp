@@ -40,6 +40,16 @@ QString Object3D::transform()
     return m_transform3D;
 }
 
+QMatrix4x4 Object3D::transformMatrix() const
+{
+    return odfToMatrix3D(m_transform3D);
+}
+
+Mesh3D Object3D::mesh() const
+{
+    return {};
+}
+
 Object3D *Object3D::parent()
 {
     return m_parent;

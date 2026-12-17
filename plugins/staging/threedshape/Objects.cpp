@@ -11,6 +11,7 @@
 // Qt
 #include <QPainter>
 #include <QString>
+#include <QtMath>
 
 // Calligra
 #include <KoGenStyle.h>
@@ -30,6 +31,12 @@
 
 // #define OdfObjectAttributes (OdfAllAttributes & ~(OdfGeometry | OdfTransformation))
 #define OdfObjectAttributes (OdfAdditionalAttributes | OdfMandatories)
+
+// LibreOffice's default for dr3d:horizontal-segments and dr3d:vertical-segments.
+static int segmentsOrDefault(int segments)
+{
+    return segments > 0 ? segments : 24;
+}
 
 // ================================================================
 //                             Sphere
@@ -85,6 +92,46 @@ void Sphere::saveObjectOdf(KoShapeSavingContext &context) const
     writer.addAttribute("dr3d:size", QString("(%1 %2 %3)").arg(m_size.x()).arg(m_size.y()).arg(m_size.z()));
 
     writer.endElement(); // dr3d:sphere
+}
+
+void Sphere::loadStyle(const KoXmlElement &element, KoShapeLoadingContext &context)
+{
+    KoShape::loadStyle(element, context);
+
+    KoStyleStack &styleStack = context.odfLoadingContext().styleStack();
+    styleStack.setTypeProperties("graphic");
+
+    bool ok;
+    if (styleStack.hasProperty(KoXmlNS::dr3d, "horizontal-segments")) {
+        const int segments = styleStack.property(KoXmlNS::dr3d, "horizontal-segments").toInt(&ok);
+        if (ok) {
+            m_horizontalSegments = segments;
+        }
+    }
+    if (styleStack.hasProperty(KoXmlNS::dr3d, "vertical-segments")) {
+        const int segments = styleStack.property(KoXmlNS::dr3d, "vertical-segments").toInt(&ok);
+        if (ok) {
+            m_verticalSegments = segments;
+        }
+    }
+}
+
+QString Sphere::saveStyle(KoGenStyle &style, KoShapeSavingContext &context) const
+{
+    if (m_horizontalSegments != -1) {
+        style.addProperty("dr3d:horizontal-segments", QString::number(m_horizontalSegments));
+    }
+    if (m_verticalSegments != -1) {
+        style.addProperty("dr3d:vertical-segments", QString::number(m_verticalSegments));
+    }
+    return KoShape::saveStyle(style, context);
+}
+
+Mesh3D Sphere::mesh() const
+{
+    Mesh3D mesh = Geometry3D::sphere(m_center, m_size, segmentsOrDefault(m_horizontalSegments), segmentsOrDefault(m_verticalSegments));
+    mesh.setObject(this);
+    return mesh;
 }
 
 // ================================================================
@@ -150,7 +197,7 @@ Extrude::Extrude(Object3D *parent)
     : Object3D(parent)
     , KoShape()
     , m_path()
-    , m_depth(1.0)
+    , m_depth()
     , m_closeFront(true)
     , m_closeBack(true)
     , m_backScale(1.0)
@@ -211,12 +258,7 @@ void Extrude::loadStyle(const KoXmlElement &element, KoShapeLoadingContext &cont
     QString dummy;
 
     if (styleStack.hasProperty(KoXmlNS::dr3d, "depth")) {
-        dummy = styleStack.property(KoXmlNS::dr3d, "depth");
-        bool ok;
-        qreal depth = dummy.toDouble(&ok);
-        if (ok) {
-            m_depth = depth;
-        }
+        m_depth = styleStack.property(KoXmlNS::dr3d, "depth");
     }
 
     if (styleStack.hasProperty(KoXmlNS::dr3d, "close-front")) {
@@ -240,7 +282,9 @@ void Extrude::loadStyle(const KoXmlElement &element, KoShapeLoadingContext &cont
 
 QString Extrude::saveStyle(KoGenStyle &style, KoShapeSavingContext &context) const
 {
-    style.addProperty("dr3d:depth", QString("%1").arg(m_depth));
+    if (!m_depth.isEmpty()) {
+        style.addProperty("dr3d:depth", m_depth);
+    }
 
     style.addProperty("dr3d:close-front", m_closeFront);
     style.addProperty("dr3d:close-back", m_closeBack);
@@ -261,7 +305,7 @@ Rotate::Rotate(Object3D *parent)
     , m_path()
     , m_horizontalSegments(-1)
     , m_verticalSegments(-1)
-    , m_endAngle(360.0)
+    , m_endAngle()
     , m_closeFront(true)
     , m_closeBack(true)
     , m_backScale(1.0)
@@ -339,12 +383,7 @@ void Rotate::loadStyle(const KoXmlElement &element, KoShapeLoadingContext &conte
     }
 
     if (styleStack.hasProperty(KoXmlNS::dr3d, "end-angle")) {
-        dummy = styleStack.property(KoXmlNS::dr3d, "end-angle");
-        bool ok;
-        qreal ea = dummy.toDouble(&ok);
-        if (ok) {
-            m_endAngle = ea;
-        }
+        m_endAngle = styleStack.property(KoXmlNS::dr3d, "end-angle");
     }
 
     if (styleStack.hasProperty(KoXmlNS::dr3d, "close-front")) {
@@ -376,8 +415,8 @@ QString Rotate::saveStyle(KoGenStyle &style, KoShapeSavingContext &context) cons
         style.addProperty("dr3d:vertical-segments", QString("%1").arg(m_verticalSegments));
     }
 
-    if (m_endAngle != 360.0) {
-        style.addProperty("dr3d:end-angle", QString("%1").arg(m_endAngle));
+    if (!m_endAngle.isEmpty()) {
+        style.addProperty("dr3d:end-angle", m_endAngle);
     }
 
     style.addProperty("dr3d:close-front", m_closeFront);
@@ -388,4 +427,38 @@ QString Rotate::saveStyle(KoGenStyle &style, KoShapeSavingContext &context) cons
     }
 
     return KoShape::saveStyle(style, context);
+}
+
+// ================================================================
+//                             Geometry
+
+Mesh3D Cube::mesh() const
+{
+    Mesh3D mesh = Geometry3D::cube(m_minEdge, m_maxEdge);
+    mesh.setObject(this);
+    return mesh;
+}
+
+qreal Extrude::depth() const
+{
+    return odfToSceneLength(m_depth, 1000);
+}
+
+Mesh3D Extrude::mesh() const
+{
+    Mesh3D mesh = Geometry3D::extrude(Geometry3D::polygonsFromSvgPath(m_path), depth(), m_backScale, m_closeFront, m_closeBack);
+    mesh.setObject(this);
+    return mesh;
+}
+
+qreal Rotate::endAngle() const
+{
+    return odfToAngle(m_endAngle, true, 2 * M_PI);
+}
+
+Mesh3D Rotate::mesh() const
+{
+    Mesh3D mesh = Geometry3D::lathe(Geometry3D::polygonsFromSvgPath(m_path), segmentsOrDefault(m_horizontalSegments), endAngle(), m_closeFront, m_closeBack);
+    mesh.setObject(this);
+    return mesh;
 }

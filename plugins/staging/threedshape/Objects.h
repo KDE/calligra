@@ -14,6 +14,7 @@
 // Calligra
 
 // Shape
+#include "Mesh3D.h"
 #include "Object3D.h"
 
 class KoXmlElement;
@@ -27,9 +28,13 @@ public:
     void paint(QPainter &painter, const KoViewConverter &converter, KoShapePaintingContext &context) override;
     bool loadOdf(const KoXmlElement &objectElement, KoShapeLoadingContext &context) override;
     void saveOdf(KoShapeSavingContext &context) const override;
+    void loadStyle(const KoXmlElement &element, KoShapeLoadingContext &context) override;
+    QString saveStyle(KoGenStyle &style, KoShapeSavingContext &context) const override;
 
     // Really save the object.  See the explanation in Object3D.h.
     void saveObjectOdf(KoShapeSavingContext &context) const override;
+
+    Mesh3D mesh() const override;
 
     // getters
     QVector3D sphereCenter() const
@@ -44,6 +49,8 @@ public:
 private:
     QVector3D m_center;
     QVector3D m_size;
+    int m_horizontalSegments = -1;
+    int m_verticalSegments = -1;
 };
 
 class Cube : public Object3D, public KoShape
@@ -58,6 +65,8 @@ public:
 
     // Really save the object.  See the explanation in Object3D.h.
     void saveObjectOdf(KoShapeSavingContext &context) const override;
+
+    Mesh3D mesh() const override;
 
     // getters
     QVector3D minEdge() const
@@ -90,6 +99,8 @@ public:
     // Really save the object.  See the explanation in Object3D.h.
     void saveObjectOdf(KoShapeSavingContext &context) const override;
 
+    Mesh3D mesh() const override;
+
     // getters
     QString path() const
     {
@@ -99,10 +110,8 @@ public:
     {
         return m_viewBox;
     }
-    int depth() const
-    {
-        return m_depth;
-    }
+    /// In 1/100 mm.
+    qreal depth() const;
     bool closeFront() const
     {
         return m_closeFront;
@@ -119,7 +128,7 @@ public:
 private:
     QString m_path; // The polygon
     QString m_viewBox; // Defines the coordinate system for svg:d
-    qreal m_depth;
+    QString m_depth;
     bool m_closeFront;
     bool m_closeBack;
     qreal m_backScale;
@@ -142,6 +151,8 @@ public:
     // Really save the object.  See the explanation in Object3D.h.
     void saveObjectOdf(KoShapeSavingContext &context) const override;
 
+    Mesh3D mesh() const override;
+
     // getters
     QString path() const
     {
@@ -159,10 +170,8 @@ public:
     {
         return m_verticalSegments;
     }
-    qreal endAngle() const
-    {
-        return m_endAngle;
-    }
+    /// In radians.
+    qreal endAngle() const;
     bool closeFront() const
     {
         return m_closeFront;
@@ -181,7 +190,7 @@ private:
     QString m_viewBox; // Defines the coordinate system for svg:d
     int m_horizontalSegments; // Defined in ODF
     int m_verticalSegments; // Produced by OOo(!)
-    qreal m_endAngle;
+    QString m_endAngle;
     bool m_closeFront;
     bool m_closeBack;
     qreal m_backScale;

@@ -55,6 +55,9 @@ public:
     // Really save the object.  See the explanation in Object3D.h.
     void saveObjectOdf(KoShapeSavingContext &context) const override;
 
+    /// The meshes of all child objects with their transformations applied.
+    Mesh3D mesh() const override;
+
     // getters
     Ko3dScene *threeDParams() const;
 

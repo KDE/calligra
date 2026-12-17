@@ -14,6 +14,8 @@
 // Calligra
 #include <KoShape.h>
 
+#include "Mesh3D.h"
+
 class KoXmlElement;
 
 // This is the base class for the 3D objects that are defined in ODF:
@@ -78,6 +80,10 @@ public:
     // getters
     Object3D *parent();
     QString transform();
+    QMatrix4x4 transformMatrix() const;
+
+    /// The geometry in the object's own coordinates, before transformMatrix() is applied.
+    virtual Mesh3D mesh() const;
 
 #if 0
     // reimplemented
@@ -91,7 +97,7 @@ public:
 
 protected:
     Object3D *m_parent;
-    QString m_transform3D; // Must be a real matrix when we implement drawing.
+    QString m_transform3D;
 };
 
 #endif

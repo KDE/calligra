@@ -15,10 +15,17 @@ set (threedshape_LIB_SRCS
     Object3D.cpp
     SceneObject.cpp
     Objects.cpp
-    utils.cpp
 )
+
+add_library(threedshape_geometry STATIC Mesh3D.cpp utils.cpp)
+set_target_properties(threedshape_geometry PROPERTIES POSITION_INDEPENDENT_CODE ON)
+target_link_libraries(threedshape_geometry PUBLIC flake)
 
 add_library(calligra_shape_threed MODULE ${threedshape_LIB_SRCS})
 
-target_link_libraries(calligra_shape_threed flake)
+target_link_libraries(calligra_shape_threed threedshape_geometry flake)
+
+if(BUILD_TESTING)
+    add_subdirectory(tests)
+endif()
 install(TARGETS calligra_shape_threed DESTINATION ${KDE_INSTALL_PLUGINDIR}/calligra/shapes)

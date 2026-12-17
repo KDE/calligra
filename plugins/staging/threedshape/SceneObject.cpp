@@ -85,6 +85,17 @@ void SceneObject::paint(QPainter &painter, const KoViewConverter &converter, KoS
 #endif
 }
 
+Mesh3D SceneObject::mesh() const
+{
+    Mesh3D result;
+    for (const Object3D *object : std::as_const(m_objects)) {
+        Mesh3D child = object->mesh();
+        child.transform(object->transformMatrix());
+        result.append(child);
+    }
+    return result;
+}
+
 void SceneObject::saveOdf(KoShapeSavingContext &context) const
 {
     if (m_topLevel) {
