@@ -1,64 +1,61 @@
-# translation of PathShapes.po to français
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Stanislas Zeller <uncensored.assault@gmail.com>, 2008, 2010.
-# Xavier Besnard <xavier.besnard@kde.org>, 2013.
-# Simon Depiets <sdepiets@gmail.com>, 2018.
-# Thomas Vergnaud <thomas.vergnaud@gmx.fr>, 2020.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: PathShapes\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2020-01-18 09:47+0100\n"
-"Last-Translator: Thomas Vergnaud <thomas.vergnaud@gmx.fr>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 18.12.3\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: ellipse/EllipseShapeConfigCommand.cpp:23
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change ellipse"
 msgctxt "(qtundo-format)"
 msgid "Change ellipse"
 msgstr "Modifier une ellipse"
 
 #: ellipse/EllipseShapeConfigWidget.cpp:16
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Arc"
 msgid "Arc"
 msgstr "Arc"
 
 #: ellipse/EllipseShapeConfigWidget.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pie"
 msgid "Pie"
 msgstr "Camembert"
 
 #: ellipse/EllipseShapeConfigWidget.cpp:18
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Chord"
 msgid "Chord"
 msgstr "Corde"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, EllipseShapeConfigWidget)
 #: ellipse/EllipseShapeConfigWidget.ui:13
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ellipse Shape"
 msgid "Ellipse Shape"
 msgstr "Forme elliptique"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ellipse/EllipseShapeConfigWidget.ui:19 spiral/SpiralShapeConfigWidget.ui:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Type:"
 msgid "Type:"
 msgstr "Type : "
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ellipse/EllipseShapeConfigWidget.ui:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Start angle:"
 msgid "Start angle:"
 msgstr "Angle de début : "
 
@@ -66,80 +63,95 @@ msgstr "Angle de début : "
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, endAngle)
 #: ellipse/EllipseShapeConfigWidget.ui:39
 #: ellipse/EllipseShapeConfigWidget.ui:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "°"
 msgid "°"
 msgstr "°"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ellipse/EllipseShapeConfigWidget.ui:46
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "End angle:"
 msgid "End angle:"
 msgstr "Angle de fin : "
 
 #. i18n: ectx: property (text), widget (QPushButton, closeEllipse)
 #: ellipse/EllipseShapeConfigWidget.ui:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Close ellipse"
 msgid "Close ellipse"
 msgstr "Fermer une ellipse"
 
 #: ellipse/EllipseShapeFactory.cpp:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ellipse"
 msgid "Ellipse"
 msgstr "Ellipse"
 
 #: ellipse/EllipseShapeFactory.cpp:22
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "An ellipse"
 msgid "An ellipse"
 msgstr "Une ellipse"
 
 #: enhancedpath/CalloutShapeFactory.cpp:31
 #: enhancedpath/CalloutShapeFactory.cpp:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A callout shape"
 msgid "A callout shape"
 msgstr "Un format d'annotation"
 
 #: enhancedpath/CalloutShapeFactory.cpp:148
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Rectangular Callout"
 msgid "Rectangular Callout"
 msgstr "Annotation rectangulaire"
 
 #: enhancedpath/CalloutShapeFactory.cpp:150
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A rectangular callout"
 msgid "A rectangular callout"
 msgstr "Une annotation rectangulaire"
 
 #: enhancedpath/CalloutShapeFactory.cpp:229
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Rounded Callout"
 msgid "Rounded Callout"
 msgstr "Annotation arrondie"
 
 #: enhancedpath/CalloutShapeFactory.cpp:231
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A rounded rectangular callout"
 msgid "A rounded rectangular callout"
 msgstr "Une annotation arrondie"
 
 #: enhancedpath/CalloutToolFactory.cpp:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Callout editing"
 msgid "Callout editing"
 msgstr "Édition d'annotation"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "An enhanced path shape"
 msgid "An enhanced path shape"
 msgstr "Une forme améliorée d'emplacement"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:28
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "An enhanced path"
 msgid "An enhanced path"
 msgstr "Un emplacement amélioré"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:142
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Cross"
 msgid "Cross"
 msgstr "Croix"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:144
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A cross"
 msgid "A cross"
 msgstr "Une croix"
 
@@ -147,7 +159,8 @@ msgstr "Une croix"
 #: enhancedpath/EnhancedPathShapeFactory.cpp:210
 #: enhancedpath/EnhancedPathShapeFactory.cpp:243
 #: enhancedpath/EnhancedPathShapeFactory.cpp:276
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Arrow"
 msgid "Arrow"
 msgstr "Flèche"
 
@@ -155,199 +168,242 @@ msgstr "Flèche"
 #: enhancedpath/EnhancedPathShapeFactory.cpp:212
 #: enhancedpath/EnhancedPathShapeFactory.cpp:245
 #: enhancedpath/EnhancedPathShapeFactory.cpp:278
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "An arrow"
 msgid "An arrow"
 msgstr "Une flèche"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:321
 #: enhancedpath/EnhancedPathShapeFactory.cpp:323
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Smiley"
 msgid "Smiley"
 msgstr "Émoticône"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:401
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Circular Arrow"
 msgid "Circular Arrow"
 msgstr "Flèche circulaire"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:403
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A circular-arrow"
 msgid "A circular-arrow"
 msgstr "Une flèche circulaire"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:446
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Gearhead"
 msgid "Gearhead"
 msgstr "Rouage"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:448
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A gearhead"
 msgid "A gearhead"
 msgstr "Un rouage"
 
 #: rectangle/RectangleShapeConfigCommand.cpp:19
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change rectangle"
 msgctxt "(qtundo-format)"
 msgid "Change rectangle"
 msgstr "Modifier un rectangle"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, RectangleShapeConfigWidget)
 #: rectangle/RectangleShapeConfigWidget.ui:5
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Rectangle Shape"
 msgid "Rectangle Shape"
 msgstr "Forme rectangulaire"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: rectangle/RectangleShapeConfigWidget.ui:21
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Corner radius x:"
 msgid "Corner radius x:"
 msgstr "Rayon du coin en X : "
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: rectangle/RectangleShapeConfigWidget.ui:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Corner radius y:"
 msgid "Corner radius y:"
 msgstr "Rayon du coin en Y : "
 
 #: rectangle/RectangleShapeFactory.cpp:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Rectangle"
 msgid "Rectangle"
 msgstr "Rectangle"
 
 #: rectangle/RectangleShapeFactory.cpp:22
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A rectangle"
 msgid "A rectangle"
 msgstr "Un rectangle"
 
 #: spiral/SpiralShapeConfigCommand.cpp:19
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change spiral"
 msgctxt "(qtundo-format)"
 msgid "Change spiral"
 msgstr "Modifier une spirale"
 
 #: spiral/SpiralShapeConfigWidget.cpp:16
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Curve"
 msgid "Curve"
 msgstr "Courbe"
 
 #: spiral/SpiralShapeConfigWidget.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Line"
 msgid "Line"
 msgstr "Ligne"
 
 #: spiral/SpiralShapeConfigWidget.cpp:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Clockwise"
 msgid "Clockwise"
 msgstr "Horaire"
 
 #: spiral/SpiralShapeConfigWidget.cpp:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Anticlockwise"
 msgid "Anticlockwise"
 msgstr "Antihoraire"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SpiralShapeConfigWidget)
 #: spiral/SpiralShapeConfigWidget.ui:13
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Spiral Shape"
 msgid "Spiral Shape"
 msgstr "Forme en spirale"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: spiral/SpiralShapeConfigWidget.ui:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fade:"
 msgid "Fade:"
 msgstr "Fondu : "
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: spiral/SpiralShapeConfigWidget.ui:55
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Direction:"
 msgid "Direction:"
 msgstr "Direction : "
 
 #: spiral/SpiralShapeFactory.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Spiral"
 msgid "Spiral"
 msgstr "Spirale"
 
 #: spiral/SpiralShapeFactory.cpp:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A spiral shape"
 msgid "A spiral shape"
 msgstr "Une forme spirale"
 
 #: star/StarShapeConfigCommand.cpp:21
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change star"
 msgctxt "(qtundo-format)"
 msgid "Change star"
 msgstr "Modifier une étoile"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, StarShapeConfigWidget)
 #: star/StarShapeConfigWidget.ui:13
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Star shape"
 msgid "Star shape"
 msgstr "Forme en étoile"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: star/StarShapeConfigWidget.ui:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Polygon:"
 msgid "Polygon:"
 msgstr "Polygone : "
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: star/StarShapeConfigWidget.ui:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Corners:"
 msgid "Corners:"
 msgstr "Coins : "
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: star/StarShapeConfigWidget.ui:46
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Inner radius:"
 msgid "Inner radius:"
 msgstr "Rayon intérieur : "
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: star/StarShapeConfigWidget.ui:60
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Outer radius:"
 msgid "Outer radius:"
 msgstr "Rayon extérieur : "
 
 #: star/StarShapeFactory.cpp:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A star shape"
 msgid "A star shape"
 msgstr "Forme en étoile"
 
 #: star/StarShapeFactory.cpp:26 star/StarShapeFactory.cpp:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A star"
 msgid "A star"
 msgstr "Une étoile"
 
 #: star/StarShapeFactory.cpp:37
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Star"
 msgid "Star"
 msgstr "Étoile"
 
 #: star/StarShapeFactory.cpp:51
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Flower"
 msgid "Flower"
 msgstr "Fleur"
 
 #: star/StarShapeFactory.cpp:53
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A flower"
 msgid "A flower"
 msgstr "Une fleur"
 
 #: star/StarShapeFactory.cpp:68
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pentagon"
 msgid "Pentagon"
 msgstr "Pentagone"
 
 #: star/StarShapeFactory.cpp:70
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A pentagon"
 msgid "A pentagon"
 msgstr "Un pentagone"
 
 #: star/StarShapeFactory.cpp:84
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Hexagon"
 msgid "Hexagon"
 msgstr "Hexagone"
 
 #: star/StarShapeFactory.cpp:86
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A hexagon"
 msgid "A hexagon"
 msgstr "Un hexagone"
 

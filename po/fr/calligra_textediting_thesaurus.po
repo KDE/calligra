@@ -1,114 +1,117 @@
-# translation of thesaurus_tool.po to Français
-# translation of thesaurus_tool.po to français
-# traduction de thesaurus_tool.po en Français
-# Traduction de l'application de dictionnaire de synonymes thesaurus_tool.
-# Copyright (C) 2003, 2004 Free Software Foundation, Inc.
-# Nicolas Raymond <mail@nicolasraymond.linux-fan.com>, 2003.
-# Gérard Delafond <gerard@delafond.org>, 2003.
-# Robert Jacolin <rjacolin@ifrance.com>, 2003.
-# Joëlle Conavin <jcornavi@kde-france.org>, 2004.
-# Durand Daniel <durand.d@9online.fr>, 2010, 2012.
-# Xavier Besnard <xavier.besnard@kde.org>, 2012, 2013.
-#
-# Durand Daniel, 2010.
 msgid ""
 msgstr ""
-"Project-Id-Version: thesaurus_tool\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2013-07-10 11:10+0200\n"
-"Last-Translator: xavier <xavier.besnard@neuf.fr>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 1.5\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: Thesaurus.cpp:81
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "(No match)"
 msgid "(No match)"
 msgstr "(Aucun résultat)"
 
 #: Thesaurus.cpp:91
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Search for:"
 msgid "&Search for:"
 msgstr "&Rechercher : "
 
 #: Thesaurus.cpp:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "S&earch"
 msgid "S&earch"
 msgstr "R&echercher"
 
 #: Thesaurus.cpp:103
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button Go back to the previous word in history"
+#| msgid "Back"
 msgctxt "@action:button Go back to the previous word in history"
 msgid "Back"
 msgstr "Arrière"
 
 # unreviewed-context
 #: Thesaurus.cpp:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button Go forward to the next word in history"
+#| msgid "Forward"
 msgctxt "@action:button Go forward to the next word in history"
 msgid "Forward"
 msgstr "Suivant"
 
 #: Thesaurus.cpp:110
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Change Language..."
 msgid "Change Language..."
 msgstr "Changer de langue..."
 
 #: Thesaurus.cpp:124
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Thesaurus"
 msgid "&Thesaurus"
 msgstr "&Thésaurus"
 
 #: Thesaurus.cpp:128
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Synonyms"
 msgid "Synonyms"
 msgstr "Synonymes"
 
 #: Thesaurus.cpp:135
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "More General Words"
 msgid "More General Words"
 msgstr "Mots plus généraux"
 
 #: Thesaurus.cpp:142
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "More Specific Words"
 msgid "More Specific Words"
 msgstr "Mots plus spécifiques"
 
 #: Thesaurus.cpp:166
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Wordnet"
 msgid "&Wordnet"
 msgstr "&WordNet"
 
 #: Thesaurus.cpp:190
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Replace with:"
 msgid "&Replace with:"
 msgstr "&Remplacer par :"
 
 #: Thesaurus.cpp:251
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Replace"
 msgid "&Replace"
 msgstr "&Remplacer"
 
 #: Thesaurus.cpp:264
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Replace Word"
 msgid "Replace Word"
 msgstr "Remplacer un mot"
 
 #: Thesaurus.cpp:292
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Related Words - %1"
 msgid "Related Words - %1"
 msgstr "Mots apparentés - %1"
 
 #: Thesaurus.cpp:406
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The thesaurus file '%1' was not found. Please use 'Change Language...' to "
+#| "select a thesaurus file."
 msgid ""
 "The thesaurus file '%1' was not found. Please use 'Change Language...' to "
 "select a thesaurus file."
@@ -117,77 +120,97 @@ msgstr ""
 "de langue... » pour sélectionner un fichier de thésaurus."
 
 #: Thesaurus.cpp:428
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "<b>Error:</b> Failed to execute grep."
 msgid "<b>Error:</b> Failed to execute grep."
 msgstr "<b>Erreur : </b> Impossible d'exécuter la commande « grep ». "
 
 #: Thesaurus.cpp:578
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Synonyms/Hypernyms - Ordered by Frequency"
 msgid "Synonyms/Hypernyms - Ordered by Frequency"
 msgstr "Synonymes / Hyperonymes - Par ordre de fréquence"
 
 #: Thesaurus.cpp:579
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Synonyms - Ordered by Similarity of Meaning (verbs only)"
 msgid "Synonyms - Ordered by Similarity of Meaning (verbs only)"
 msgstr "Synonymes - Par ordre de similarité de sens (verbes uniquement)"
 
 #: Thesaurus.cpp:580
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Antonyms - Words with Opposite Meanings"
 msgid "Antonyms - Words with Opposite Meanings"
 msgstr "Antonymes - Mots de signification opposée"
 
 #: Thesaurus.cpp:581
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Hyponyms - ... is a (kind of) %1"
 msgid "Hyponyms - ... is a (kind of) %1"
 msgstr "Hyponymes - ... est une (sorte de) %1"
 
 #: Thesaurus.cpp:582
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Meronyms - %1 has a ..."
 msgid "Meronyms - %1 has a ..."
 msgstr "Méronymes - %1 a un..."
 
 #: Thesaurus.cpp:584
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Holonyms - ... has a %1"
 msgid "Holonyms - ... has a %1"
 msgstr "Holonymes - ...a un %1"
 
 #: Thesaurus.cpp:585
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Attributes"
 msgid "Attributes"
 msgstr "Attributs"
 
 #: Thesaurus.cpp:586
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Cause To (for some verbs only)"
 msgid "Cause To (for some verbs only)"
 msgstr "Cause de (uniquement pour certains verbes)"
 
 #: Thesaurus.cpp:587
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Verb Entailment (for some verbs only)"
 msgid "Verb Entailment (for some verbs only)"
 msgstr "Conséquences des verbes (uniquement pour certains verbes)"
 
 #: Thesaurus.cpp:588
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Familiarity & Polysemy Count"
 msgid "Familiarity & Polysemy Count"
 msgstr "Total de familiarités et de polysémie"
 
 #: Thesaurus.cpp:590
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Verb Frames (examples of use)"
 msgid "Verb Frames (examples of use)"
 msgstr "Cadres du verbe (exemples d'utilisation)"
 
 #: Thesaurus.cpp:591
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "List of Compound Words"
 msgid "List of Compound Words"
 msgstr "Liste de noms composés"
 
 #: Thesaurus.cpp:592
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Overview of Senses"
 msgid "Overview of Senses"
 msgstr "Vue d'ensemble des significations"
 
 #: Thesaurus.cpp:621
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<b>Error:</b> Failed to execute WordNet program 'wn'. WordNet has to be "
+#| "installed on your computer if you want to use it, and 'wn' has to be in "
+#| "your PATH. You can get WordNet at <a href=\"http://wordnet.princeton.edu/"
+#| "\">http://wordnet.princeton.edu/</a>. Note that WordNet only supports the "
+#| "English language."
 msgid ""
 "<b>Error:</b> Failed to execute WordNet program 'wn'. WordNet has to be "
 "installed on your computer if you want to use it, and 'wn' has to be in your "
@@ -203,7 +226,8 @@ msgstr ""
 "disponible qu'en langue anglaise."
 
 #: Thesaurus.cpp:633
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "No match for '%1'."
 msgid "No match for '%1'."
 msgstr "Aucun résultat pour « %1 »."
 

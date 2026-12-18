@@ -1,133 +1,140 @@
-# translation of karbon.po to French
-# traduction de karbon.po en Français
-# tranduction de karbon.po to Français
-# Copyright (C) 2002,2003, 2004, 2005, 2006 Free Software Foundation, Inc.
-# Gérard Delafond <gerard@delafond.org>, 2002,2003.
-# Robert Jacolin <rjacolin@ifrance.com>, 2003.
-# Joëlle Conavin <jcornavi@kde-france.org>, 2004.
-# Nicolas Ternisien <nicolast@libertysurf.fr>, 2004, 2005.
-# Matthieu Robin <kde@macolu.org>, 2006.
-# Geoffray Levasseur <geoffray.levasseurbrandin@numericable.fr>, 2010, 2011, 2012.
-# Xavier Besnard <xavier.besnard@kde.org>, 2012, 2013, 2015.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: karbon\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2015-05-03 17:41+0200\n"
-"Last-Translator: \n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 1.5\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: CalligraphyTool/KarbonCalligraphicShapeFactory.cpp:15
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A calligraphic shape"
 msgid "A calligraphic shape"
 msgstr "Une forme calligraphique"
 
 #: CalligraphyTool/KarbonCalligraphicShapeFactory.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Calligraphic Shape"
 msgid "Calligraphic Shape"
 msgstr "Forme calligraphique"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Save profile as..."
 msgid "Save profile as..."
 msgstr "Enregistrer un profil sous..."
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove profile"
 msgid "Remove profile"
 msgstr "Supprimer un profil"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:69
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Follow selected path"
 msgid "&Follow selected path"
 msgstr "Se dé&placer vers l'emplacement sélectionné"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:72
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use tablet &pressure"
 msgid "Use tablet &pressure"
 msgstr "Utiliser la &pression du stylet"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Width:"
 msgid "Width:"
 msgstr "Largeur :"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:83
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Thinning:"
 msgid "Thinning:"
 msgstr "Finesse :"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:92
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use tablet &angle"
 msgid "Use tablet &angle"
 msgstr "Utiliser l'&angle du stylet"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:95
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Angle:"
 msgid "Angle:"
 msgstr "Angle :"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fixation:"
 msgid "Fixation:"
 msgstr "Fixation :"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:113
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Caps:"
 msgid "Caps:"
 msgstr "Casquettes :"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Mass:"
 msgid "Mass:"
 msgstr "Masse :"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:131
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Drag:"
 msgid "Drag:"
 msgstr "Déplacement :"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:188
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:189
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:216
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Current"
 msgid "Current"
 msgstr "Courant"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:207
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Profile name"
 msgid "Profile name"
 msgstr "Nom du profil"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:208
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Please insert the name by which you want to save this profile:"
 msgid "Please insert the name by which you want to save this profile:"
 msgstr "Veuillez saisir le nom sous lequel vous voulez enregistrer ce profil :"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "invalid profile name"
+#| msgid "Invalid name."
 msgctxt "invalid profile name"
 msgid "Invalid name."
 msgstr "Nom non valable."
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Sorry, the name you entered is invalid."
 msgid "Sorry, the name you entered is invalid."
 msgstr "Désolé, le nom que vous avez saisi est non valable."
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:225
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "A profile with that name already exists.\n"
+#| "Do you want to overwrite it?"
 msgid ""
 "A profile with that name already exists.\n"
 "Do you want to overwrite it?"
@@ -137,87 +144,105 @@ msgstr ""
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:340
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:365
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Mouse"
 msgid "Mouse"
 msgstr "Souris"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:353
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Graphics Pen"
 msgid "Graphics Pen"
 msgstr "Stylet graphique"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:330
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fill"
 msgid "Fill"
 msgstr "Remplir"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:358
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Calligraphy: increase width"
 msgid "Calligraphy: increase width"
 msgstr "Calligraphie : augmenter l'épaisseur"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:363
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Calligraphy: decrease width"
 msgid "Calligraphy: decrease width"
 msgstr "Calligraphie : diminuer l'épaisseur"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:368
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Calligraphy: increase angle"
 msgid "Calligraphy: increase angle"
 msgstr "Calligraphie : augmenter l'angle"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:373
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Calligraphy: decrease angle"
 msgid "Calligraphy: decrease angle"
 msgstr "Calligraphie : diminuer l'angle"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:380
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:381
 #: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Calligraphy"
 msgid "Calligraphy"
 msgstr "Calligraphie"
 
 #: filterEffectTool/FilterAddCommand.cpp:21
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Add filter effect"
 msgctxt "(qtundo-format)"
 msgid "Add filter effect"
 msgstr "Ajouter un effet de filtre"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:60
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add effect to current filter stack"
 msgid "Add effect to current filter stack"
 msgstr "Ajouter un effet à la pile courante d'effets"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:70
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add to filter presets"
 msgid "Add to filter presets"
 msgstr "Ajouter aux présélections de filtres"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:74
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove filter preset"
 msgid "Remove filter preset"
 msgstr "Enlever un filtre de la présélection"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:335
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Effect name"
 msgid "Effect name"
 msgstr "Nom de l'effet"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:335
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Please enter a name for the filter effect"
 msgid "Please enter a name for the filter effect"
 msgstr "Veuillez saisir un nom pour l'effet de filtre"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, FilterEffectEditWidget)
 #: filterEffectTool/FilterEffectEditWidget.ui:32
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:320
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Filter Effect Editor"
 msgid "Filter Effect Editor"
 msgstr "Éditeur des effets de filtre"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: filterEffectTool/FilterEffectEditWidget.ui:40
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Effects and Connections"
 msgid "Effects and Connections"
 msgstr "Effets et connexions"
 
@@ -233,194 +258,235 @@ msgstr "Effets et connexions"
 #: filterEffectTool/FilterEffectEditWidget.ui:81
 #: filterEffectTool/FilterEffectEditWidget.ui:102
 #: filterEffectTool/FilterEffectEditWidget.ui:109
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "..."
 msgid "..."
 msgstr "..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: filterEffectTool/FilterEffectEditWidget.ui:92
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Filter Presets"
 msgid "Filter Presets"
 msgstr "Présélections de filtres"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: filterEffectTool/FilterEffectEditWidget.ui:116
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:474
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Effect Properties"
 msgid "Effect Properties"
 msgstr "Propriétés de l'effet"
 
 #: filterEffectTool/FilterRemoveCommand.cpp:23
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove filter effect"
 msgctxt "(qtundo-format)"
 msgid "Remove filter effect"
 msgstr "Enlever un effet de filtre"
 
 #: filterEffectTool/FilterStackSetCommand.cpp:25
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set filter stack"
 msgctxt "(qtundo-format)"
 msgid "Set filter stack"
 msgstr "Installer une collection de filtres"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:439
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Effects"
 msgid "Effects"
 msgstr "Effets"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:447
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "View and edit filter"
 msgid "View and edit filter"
 msgstr "Afficher et éditer un filtre"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:453
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove filter from object"
 msgid "Remove filter from object"
 msgstr "Enlever un filtre de l'objet"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:457
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add Filter"
 msgid "Add Filter"
 msgstr "Ajouter un filtre"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:486
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "X:"
 msgid "X:"
 msgstr "X :"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:492
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Y:"
 msgid "Y:"
 msgstr "J :"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:498
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "W:"
 msgid "W:"
 msgstr "L :"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:504
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "H:"
 msgid "H:"
 msgstr "H :"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:509
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Effect Region"
 msgid "Effect Region"
 msgstr "Région d'effet"
 
 #: filterEffectTool/KarbonFilterEffectsToolFactory.cpp:16
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Filter effects editing"
 msgid "Filter effects editing"
 msgstr "Édition des effets de filtre"
 
 #: KarbonGradientTool.cpp:199
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Drag to move gradient position."
 msgid "Drag to move gradient position."
 msgstr "Faites glisser pour déplacer la position du dégradé."
 
 #: KarbonGradientTool.cpp:208
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Drag to move color stop. Double click to remove color stop."
 msgid "Drag to move color stop. Double click to remove color stop."
 msgstr ""
 "Faites glisser pour déplacer l'arrêt de couleur. Faites un double clic pour "
 "le supprimer."
 
 #: KarbonGradientTool.cpp:210
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Drag to move color stop."
 msgid "Drag to move color stop."
 msgstr "Faites glisser pour déplacer l'arrêt de couleur."
 
 #: KarbonGradientTool.cpp:217
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Drag to move gradient position. Double click to insert color stop."
 msgid "Drag to move gradient position. Double click to insert color stop."
 msgstr ""
 "Faites glisser pour déplacer la position du dégradé. Faites un double clic "
 "pour ajouter un arrêt de couleur."
 
 #: KarbonGradientTool.cpp:493
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edit Gradient"
 msgid "Edit Gradient"
 msgstr "Modifier un dégradé"
 
 #: KarbonGradientTool.cpp:495
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Predefined Gradients"
 msgid "Predefined Gradients"
 msgstr "Dégradés prédéfinis"
 
 #: KarbonGradientToolFactory.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Gradient editing"
 msgid "Gradient editing"
 msgstr "Édition de dégradés"
 
 #: KarbonPatternOptionsWidget.cpp:22
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Original"
 msgid "Original"
 msgstr "Original"
 
 #: KarbonPatternOptionsWidget.cpp:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Tiled"
 msgid "Tiled"
 msgstr "Mosaïque"
 
 #: KarbonPatternOptionsWidget.cpp:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stretched"
 msgid "Stretched"
 msgstr "Étiré"
 
 #: KarbonPatternOptionsWidget.cpp:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Top Left"
 msgid "Top Left"
 msgstr "En haut à gauche"
 
 #: KarbonPatternOptionsWidget.cpp:27
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Top"
 msgid "Top"
 msgstr "Haut"
 
 #: KarbonPatternOptionsWidget.cpp:28
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Top Right"
 msgid "Top Right"
 msgstr "En haut à droite"
 
 #: KarbonPatternOptionsWidget.cpp:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Left"
 msgid "Left"
 msgstr "Gauche"
 
 #: KarbonPatternOptionsWidget.cpp:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Center"
 msgid "Center"
 msgstr "Centré"
 
 #: KarbonPatternOptionsWidget.cpp:31
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Right"
 msgid "Right"
 msgstr "À droite"
 
 #: KarbonPatternOptionsWidget.cpp:32
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bottom Left"
 msgid "Bottom Left"
 msgstr "En bas à gauche"
 
 #: KarbonPatternOptionsWidget.cpp:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bottom"
 msgid "Bottom"
 msgstr "En bas"
 
 #: KarbonPatternOptionsWidget.cpp:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bottom Right"
 msgid "Bottom Right"
 msgstr "En bas à droite"
 
 #: KarbonPatternTool.cpp:270
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pattern Options"
 msgid "Pattern Options"
 msgstr "Options du motif"
 
 #: KarbonPatternTool.cpp:272
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Patterns"
 msgid "Patterns"
 msgstr "Motifs"
 
 #: KarbonPatternToolFactory.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pattern editing"
 msgid "Pattern editing"
 msgstr "Édition de motifs"
 

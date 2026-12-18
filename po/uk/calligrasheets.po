@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: calligrasheets\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-09-10 13:22+0300\n"
+"PO-Revision-Date: 2026-12-17 20:06+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -410,7 +410,7 @@ msgid ""
 msgstr ""
 "Функція BITLSHIFT() виконує операцію побітового зсуву ліворуч свого першого "
 "аргументу. Кількість бітів, на які буде проведено зсув, визначається другим "
-"аргументом цієї функції. Зауважте, що за умови від’ємності кількості бітів "
+"аргументом цієї функції. Зауважте, що за умови від'ємності кількості бітів "
 "зсув ліворуч перетвориться на зсув праворуч. "
 
 #: functions/bitops.xml:40
@@ -433,7 +433,7 @@ msgid ""
 msgstr ""
 "Функція BITRSHIFT() виконує операцію побітового зсуву праворуч свого першого "
 "аргументу. Кількість бітів, на які буде проведено зсув, визначається другим "
-"аргументом цієї функції. Зауважте, що за умови від’ємності кількості бітів "
+"аргументом цієї функції. Зауважте, що за умови від'ємності кількості бітів "
 "зсув праворуч перетвориться на зсув ліворуч. "
 
 #: functions/bitops.xml:58
@@ -1275,7 +1275,7 @@ msgstr "Дата"
 #: functions/datetime.xml:15 functions/datetime.xml:607
 #, kde-format
 msgid "Method (optional)"
-msgstr "Метод (не обов'язковий)"
+msgstr "Метод (необов'язковий)"
 
 #: functions/datetime.xml:19
 #, kde-format
@@ -2553,7 +2553,7 @@ msgid ""
 "meter), mi3 (cubic mile), Nmi3 (cubic Nautical mile), in3 (cubic inch), ft3 "
 "(cubic foot), yd3 (cubic yard), GRT or regton (gross register ton)."
 msgstr ""
-"Одиниці виміру об’єму, що підтримуються: l (літр), tsp (чайна ложка), tbs "
+"Одиниці виміру об'єму, що підтримуються: l (літр), tsp (чайна ложка), tbs "
 "(столова ложка), oz (крапля), cup (чашка), pt (пінта), qt (кварта), gal "
 "(галон), barrel (барель), m3 (кубічний метр), mi3 (кубічна миля), Nmi3 "
 "(кубічна морська миля), in3 (кубічний дюйм), ft3 (кубічний фут), yd3 "
@@ -4007,7 +4007,7 @@ msgid ""
 "omitted it is assumed to be 12."
 msgstr ""
 "Функція DB() обчислює амортизацію майна за заданий строк, використовуючи "
-"рівномірний метод списання. Кількість місяців є необов’язковим параметром, "
+"рівномірний метод списання. Кількість місяців є необов'язковим параметром, "
 "якщо вона не вказується, то вважається, що їх 12."
 
 #: functions/financial.xml:306
@@ -4039,7 +4039,7 @@ msgid ""
 msgstr ""
 "Функція DDB() обчислює амортизацію майна за заданий строк, використовуючи "
 "метод подвійного обліку амортизації або інший метод, що вказується за "
-"допомогою множника. Множник є необов’язковим параметром, типове його "
+"допомогою множника. Множник є необов'язковим параметром, типове його "
 "значення — 2. Всі інші параметри мають бути більшими за 0."
 
 #: functions/financial.xml:339
@@ -4450,7 +4450,7 @@ msgstr "Майбутнє значення (необов'язкове)"
 #: functions/financial.xml:1003 functions/financial.xml:1041
 #, kde-format
 msgid "Type (optional)"
-msgstr "Тип (не обов'язково)"
+msgstr "Тип (необов'язково)"
 
 #: functions/financial.xml:658
 #, kde-format
@@ -4490,7 +4490,7 @@ msgstr "ПЗ — це поточне значення у послідовнос�
 #, kde-format
 msgid "FV (optional) is the desired (future) value.  default: 0."
 msgstr ""
-"FV (необов’язковий параметр) — це бажане (майбутнє) значення. Типово: 0."
+"FV (необов'язковий параметр) — це бажане (майбутнє) значення. Типово: 0."
 
 #: functions/financial.xml:664 functions/financial.xml:1051
 #, kde-format
@@ -4498,7 +4498,7 @@ msgid ""
 "Type (optional) defines the due date. 1 for payment at the beginning of a "
 "period and 0 (default) for payment at the end of a period."
 msgstr ""
-"Тип (необов’язковий параметр) визначає дату платежів. 1 означає платіж на "
+"Тип (необов'язковий параметр) визначає дату платежів. 1 означає платіж на "
 "початку строку, 0 (типове значення) — платіж наприкінці строку."
 
 #: functions/financial.xml:665
@@ -4718,7 +4718,7 @@ msgstr "Платіж"
 #: functions/financial.xml:850 functions/financial.xml:999
 #, kde-format
 msgid "Future value (FV - optional)"
-msgstr "Майбутнє значення (МЗ — необов’язкове)"
+msgstr "Майбутнє значення (МЗ — необов'язкове)"
 
 #: functions/financial.xml:858
 #, kde-format
@@ -4761,7 +4761,7 @@ msgstr ""
 "Обчислює сумарний капітал для ряду періодичних грошових надходжень з\n"
 "                обліковою ставкою «Ставка». Її значення має бути додатним "
 "для прибутку, і\n"
-"                від’ємним для витрат."
+"                від'ємним для витрат."
 
 #: functions/financial.xml:886
 #, kde-format
@@ -6410,7 +6410,7 @@ msgid ""
 "calculations."
 msgstr ""
 "Функція EPS() повертає значення машинної точності — різницю між 1 і "
-"наступним більшим числом з рухомою комою. Оскільки комп’ютери використовують "
+"наступним більшим числом з рухомою комою. Оскільки комп'ютери використовують "
 "обмежену кількість знаків для показу чисел, помилка округлення є природною "
 "(однак зазвичай несуттєвою) у всіх обчисленнях."
 
@@ -6552,7 +6552,7 @@ msgid ""
 "values) to the nearest odd integer. By definition, ODD(0) is 1."
 msgstr ""
 "Функція ODD() повертає число, округлене в сторону зростання (або спадання у "
-"разі від’ємних значень) до найближчого непарного цілого. За означенням "
+"разі від'ємних значень) до найближчого непарного цілого. За означенням "
 "ODD(0) дорівнює 1."
 
 #: functions/math.xml:213
@@ -6899,7 +6899,7 @@ msgid ""
 msgstr ""
 "Функція SUMIF() обчислює суму всіх значень, вказаних у параметрах, що "
 "відповідають вказаному критерію. Діапазон підсумовування вказувати "
-"необов’язково. Якщо його не вказано, підсумовуються значення діапазону "
+"необов'язково. Якщо його не вказано, підсумовуються значення діапазону "
 "перевірки. Довжина останнього має бути меншою за діапазон підсумовування."
 
 #: functions/math.xml:442
@@ -7291,7 +7291,7 @@ msgstr "LOGn(12;2) дорівнює 3.5849625"
 #: functions/math.xml:733
 #, kde-format
 msgid "The ROOTN() function returns the non-negative nth root of x."
-msgstr "Функція ROOTN() повертає невід’ємний корінь n-го степеня з x."
+msgstr "Функція ROOTN() повертає невід'ємний корінь n-го степеня з x."
 
 #: functions/math.xml:734
 #, kde-format
@@ -7457,7 +7457,7 @@ msgid ""
 msgstr ""
 "Функція CEILING() дає наближене значення x за дальшим від нуля найближчим "
 "цілим множником значення Знак, яке є більшим за початкове значення. Типовим "
-"значенням Знака є 1 (або -1 якщо значення від’ємне), це означає наближення "
+"значенням Знака є 1 (або -1 якщо значення від'ємне), це означає наближення "
 "до найближчого цілого числа. Якщо параметр «Режим» є ненульовим, округлення "
 "відбудеться у напрямку нуля, а не у напрямку додатної нескінченності."
 
@@ -7513,8 +7513,8 @@ msgstr ""
 "Функція FLOOR() округлює x (у напрямку до нуля) до найближчого кратного "
 "Значимості, яке є меншим за початкове значення.\n"
 "               Типовим значенням Значимості є 1, якщо x додатне. Її значення "
-"-1, якщо аргумент від’ємний,\n"
-"               що означає округлення до більшого від’ємного цілого числа.\n"
+"-1, якщо аргумент від'ємний,\n"
+"               що означає округлення до більшого від'ємного цілого числа.\n"
 "               Якщо задано режим не рівний нулю, величина x округлюється до "
 "кратного\n"
 "               Значимості, а потім уже до значення додається знак. У іншому "
@@ -7687,7 +7687,7 @@ msgid ""
 "random number."
 msgstr ""
 "Функція RANDNEGBINOM() повертає псевдовипадкове значення, що розподілене за "
-"від’ємним біноміальним законом."
+"від'ємним біноміальним законом."
 
 #: functions/math.xml:1023
 #, kde-format
@@ -8135,12 +8135,12 @@ msgstr "Номер колонки"
 #: functions/reference.xml:19
 #, kde-format
 msgid "Absolute number (optional)"
-msgstr "Абсолютний номер (не обов’язковий)"
+msgstr "Абсолютний номер (необов'язковий)"
 
 #: functions/reference.xml:23 functions/reference.xml:160
 #, kde-format
 msgid "A1 style (optional)"
-msgstr "Стиль A1 (не обов’язковий)"
+msgstr "Стиль A1 (необов'язковий)"
 
 #: functions/reference.xml:27 ui/MapModel.cpp:144
 #, kde-format
@@ -8389,7 +8389,7 @@ msgid ""
 "parameter is optional."
 msgstr ""
 "Повертає вміст комірки, визначеної текстом рядка-посилання. Другий параметр "
-"є необов’язковим."
+"є необов'язковим."
 
 #: functions/reference.xml:165
 #, kde-format
@@ -8540,7 +8540,7 @@ msgstr "Масив-результат"
 #: functions/reference.xml:259
 #, kde-format
 msgid "If not found (optional)"
-msgstr "Якщо не знайдено (не обов'язковий)"
+msgstr "Якщо не знайдено (необов'язковий)"
 
 #: functions/reference.xml:261
 #, kde-format
@@ -8563,7 +8563,7 @@ msgstr "Джерело даних"
 #: functions/reference.xml:282 functions/reference.xml:308
 #, kde-format
 msgid "Sorted (optional)"
-msgstr "Сортування (не обов'язкове)"
+msgstr "Сортування (необов'язкове)"
 
 #: functions/reference.xml:286
 #, kde-format
@@ -8641,12 +8641,12 @@ msgstr "Рядок-замінник"
 #: functions/reference.xml:334
 #, kde-format
 msgid "Column cell (optional)"
-msgstr "Комірка колонки (не обов’язковий)"
+msgstr "Комірка колонки (необов'язковий)"
 
 #: functions/reference.xml:338
 #, kde-format
 msgid "Column replacement (optional)"
-msgstr "Колонка-замінник (не обов’язковий)"
+msgstr "Колонка-замінник (необов'язковий)"
 
 #: functions/reference.xml:342
 #, kde-format
@@ -8687,7 +8687,7 @@ msgstr "Діапазон пошуку"
 #: functions/reference.xml:359
 #, kde-format
 msgid "Match type (optional)"
-msgstr "Відповідність за типом (не обов'язково)"
+msgstr "Відповідність за типом (необов'язково)"
 
 #: functions/reference.xml:363
 #, kde-format
@@ -8735,12 +8735,12 @@ msgstr "Кількість колонок, на які слід відступи
 #: functions/reference.xml:384
 #, kde-format
 msgid "Height of the offset range (optional)"
-msgstr "Висота діапазону відступу (необов’язкова)"
+msgstr "Висота діапазону відступу (необов'язкова)"
 
 #: functions/reference.xml:388
 #, kde-format
 msgid "Width of the offset range (optional)"
-msgstr "Ширина діапазону відступу (необов’язкова)"
+msgstr "Ширина діапазону відступу (необов'язкова)"
 
 #: functions/reference.xml:392
 #, kde-format
@@ -9001,7 +9001,7 @@ msgid ""
 "The third and fourth parameters are optional. They set the lower and upper "
 "bounds, otherwise defaulting to 0.0 and 1.0 respectively."
 msgstr ""
-"Третій і четвертий параметри не є обов’язковими. Вони задають нижню і верхню "
+"Третій і четвертий параметри не є обов'язковими. Вони задають нижню і верхню "
 "межі, які типово вважаються рівними 0,0 та 1,0 відповідно."
 
 #: functions/statistical.xml:117
@@ -9034,7 +9034,7 @@ msgid ""
 "The start and end parameters are optional. They set the lower and upper "
 "bounds, otherwise defaulting to 0.0 and 1.0 respectively."
 msgstr ""
-"Параметри Початок і Кінець не є обов’язковими. Вони задають нижню і верхню "
+"Параметри Початок і Кінець не є обов'язковими. Вони задають нижню і верхню "
 "межі, які типово вважаються рівними 0,0 та 1,0 відповідно."
 
 #: functions/statistical.xml:149
@@ -9359,7 +9359,7 @@ msgid ""
 "The FINV() function returns the unique non-negative number x such that "
 "FDIST(x;r1;r2) = p."
 msgstr ""
-"Функція FINV() повертає єдине невід’ємне число x таке, що FDIST(x;r1;r2) = p."
+"Функція FINV() повертає єдине невід'ємне число x таке, що FDIST(x;r1;r2) = p."
 
 #: functions/statistical.xml:368
 #, kde-format
@@ -9924,7 +9924,7 @@ msgstr "Ймовірність успіху"
 #, kde-format
 msgid "The NEGBINOMDIST() function returns the negative binomial distribution."
 msgstr ""
-"Функція NEGBINOMDIST() повертає значення функції розподілу від’ємного "
+"Функція NEGBINOMDIST() повертає значення функції розподілу від'ємного "
 "біноміального розподілу."
 
 #: functions/statistical.xml:823
@@ -11034,7 +11034,7 @@ msgid ""
 "must be non-negative."
 msgstr ""
 "Параметри альфа і бета мають бути додатними. Перший параметр (число) має "
-"бути невід’ємним."
+"бути невід'ємним."
 
 #: functions/statistical.xml:1694
 #, kde-format
@@ -12208,7 +12208,7 @@ msgid ""
 msgstr ""
 "Функція LEFT() повертає підрядок, який містить «кількість» початкових "
 "символів рядка. Якщо «кількість» перевищує довжину рядка, буде повернено "
-"весь рядок. Якщо кількість символів від’ємна, буде повернуто помилку."
+"весь рядок. Якщо кількість символів від'ємна, буде повернуто помилку."
 
 #: functions/text.xml:531
 #, kde-format
@@ -12240,7 +12240,7 @@ msgid ""
 msgstr ""
 "Функція LEFTB() повертає підрядок, який містить «кількість» початкових "
 "символів рядка (кількість обчислюється у байтах). Якщо «кількість» перевищує "
-"довжину рядка, буде повернено весь рядок. Якщо кількість символів від’ємна, "
+"довжину рядка, буде повернено весь рядок. Якщо кількість символів від'ємна, "
 "буде повернуто помилку."
 
 #: functions/text.xml:555
@@ -14424,7 +14424,7 @@ msgstr "Не вдалося знайти аркуш %1 для друку"
 #: part/PrintJob.cpp:286
 #, kde-format
 msgid "Nothing to print for sheet(s) %1."
-msgstr "На аркушах %1 немає об’єктів для друку."
+msgstr "На аркушах %1 немає об'єктів для друку."
 
 #: part/View.cpp:227
 #, kde-format
@@ -16328,7 +16328,7 @@ msgstr "Нема опису."
 #: ui/actions/dialogs/GoalSeekDialog.cpp:43
 #, kde-format
 msgid "Goal Seek"
-msgstr "Пошук розв’язку"
+msgstr "Пошук розв'язку"
 
 #: ui/actions/dialogs/GotoDialog.cpp:27 ui/actions/dialogs/GotoDialog.cpp:29
 #, kde-format
@@ -17120,12 +17120,12 @@ msgstr "Змінити комірку"
 #: ui/actions/Editing.cpp:40
 #, kde-format
 msgid "Permute fixation"
-msgstr "Змінити порядок прив’язки"
+msgstr "Змінити порядок прив'язки"
 
 #: ui/actions/Editing.cpp:40
 #, kde-format
 msgid "Permute the fixation of the reference at the text cursor"
-msgstr "Змінити порядок прив’язки посилання комірки, у якій перебуває курсор"
+msgstr "Змінити порядок прив'язки посилання комірки, у якій перебуває курсор"
 
 #: ui/actions/Fill.cpp:64
 #, kde-format
@@ -17233,7 +17233,7 @@ msgstr "Інші…"
 #: ui/actions/GoalSeek.cpp:27
 #, kde-format
 msgid "&Goal Seek..."
-msgstr "&Пошук розв’язку…"
+msgstr "&Пошук розв'язку…"
 
 #: ui/actions/GoalSeek.cpp:27
 #, kde-format
@@ -17268,12 +17268,12 @@ msgstr "Розв'язування…"
 #: ui/actions/GoalSeek.cpp:169
 #, kde-format
 msgid "Goal seeking with cell %1 found a solution."
-msgstr "Пошук розв’язку у комірці %1, знайдено розв’язок."
+msgstr "Пошук розв'язку у комірці %1, знайдено розв'язок."
 
 #: ui/actions/GoalSeek.cpp:179
 #, kde-format
 msgid "Goal seeking with cell %1 has found NO solution."
-msgstr "Пошук розв’язку у комірці %1 виявив, що розв’язок НЕ знайдено."
+msgstr "Пошук розв'язку у комірці %1 виявив, що розв'язок НЕ знайдено."
 
 #: ui/actions/Goto.cpp:25
 #, kde-format
@@ -18080,7 +18080,7 @@ msgstr "Формат чисел"
 #: ui/CellToolOptionWidgets.xml:68
 #, kde-format
 msgid "Merge"
-msgstr "Об’єднання"
+msgstr "Об'єднання"
 
 #: ui/commands/ApplyFilterCommand.cpp:21
 msgctxt "(qtundo-format)"
@@ -18233,7 +18233,7 @@ msgstr "Четвер"
 #: ui/commands/AutoFillCommand.cpp:157
 #, kde-format
 msgid "Friday"
-msgstr "П’ятниця"
+msgstr "П'ятниця"
 
 #: ui/commands/AutoFillCommand.cpp:158
 #, kde-format
@@ -18313,28 +18313,28 @@ msgctxt "(qtundo-format)"
 msgid "Merge Cells Horizontally"
 msgstr ""
 "Об'єднати комірки горизонтально\n"
-"горизонтальне об’єднання комірок"
+"горизонтальне об'єднання комірок"
 
 #: ui/commands/MergeCommand.cpp:83
 msgctxt "(qtundo-format)"
 msgid "Merge Cells Vertically"
 msgstr ""
 "Об'єднати комірки вертикально\n"
-"вертикальне об’єднання комірок"
+"вертикальне об'єднання комірок"
 
 #: ui/commands/MergeCommand.cpp:85
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr ""
 "Об'єднати комірки\n"
-"об’єднання комірок"
+"об'єднання комірок"
 
 #: ui/commands/MergeCommand.cpp:88
 msgctxt "(qtundo-format)"
 msgid "Dissociate Cells"
 msgstr ""
 "Роз'єднати комірки\n"
-"роз’єднання комірок"
+"роз'єднання комірок"
 
 #: ui/commands/MergeCommand.cpp:94
 #, kde-format
@@ -18984,7 +18984,7 @@ msgid ""
 "and whether negative values are shown in red."
 msgstr ""
 "Тут ви можете вибрати чи будуть додатні значення було показано зі знаком «+» "
-"і чи будуть від’ємні значення зображатися червоним."
+"і чи будуть від'ємні значення зображатися червоним."
 
 #: ui/dialogs/LayoutPage_Float.cpp:179
 #, kde-format
@@ -19325,7 +19325,7 @@ msgid ""
 "protected for this to work."
 msgstr ""
 "Якщо позначено цей пункт, комірка залишиться видимою. Але її вміст не "
-"з’явиться на панелі Формули. Приховування формул працюватиме лише для "
+"з'явиться на панелі Формули. Приховування формул працюватиме лише для "
 "комірок, що містять формули, так, що користувач не бачитиме формули. Щоб це "
 "спрацювало, аркуш має бути захищено."
 

@@ -1,49 +1,48 @@
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Vincent PINON <vincent.pinon@st.com>, 2013.
-# Vincent Pinon <vpinon@kde.org>, 2016.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2016-11-28 11:10+0100\n"
-"Last-Translator: Vincent Pinon <vpinon@kde.org>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 2.0\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: KoEventSemanticItemFactory.cpp:31
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "displayname of the semantic item type Event"
+#| msgid "Event"
 msgctxt "displayname of the semantic item type Event"
 msgid "Event"
 msgstr "Évènement"
 
 #: KoRdfCalendarEvent.cpp:152
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Area"
 msgid "Area"
 msgstr "Zone"
 
 #: KoRdfCalendarEvent.cpp:153
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Region"
 msgid "Region"
 msgstr "Région"
 
 #: KoRdfCalendarEvent.cpp:364
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select a calendar for saving:"
 msgid "Select a calendar for saving:"
 msgstr "Sélectionnez un calendrier pour l'enregistrement :"
 
 #: KoRdfCalendarEvent.cpp:384
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Could not add entry\n"
+#| "%1"
 msgid ""
 "Could not add entry\n"
 "%1"
@@ -52,7 +51,10 @@ msgstr ""
 "%1"
 
 #: KoRdfCalendarEvent.cpp:407
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Could not save iCal file\n"
+#| "%1"
 msgid ""
 "Could not save iCal file\n"
 "%1"
@@ -62,57 +64,67 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: KoRdfCalendarEventEditWidget.ui:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Summary:"
 msgid "&Summary:"
 msgstr "Ré&sumé :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: KoRdfCalendarEventEditWidget.ui:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Location:"
 msgid "&Location:"
 msgstr "&Lieu :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: KoRdfCalendarEventEditWidget.ui:43
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Start:"
 msgid "&Start:"
 msgstr "&Début :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: KoRdfCalendarEventEditWidget.ui:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&End:"
 msgid "&End:"
 msgstr "&Fin"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tadtab)
 #: KoRdfCalendarEventEditWidget.ui:80
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Time and Date"
 msgid "Time and Date"
 msgstr "Heure et date"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tztab)
 #: KoRdfCalendarEventEditWidget.ui:93
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Timezone"
 msgid "Timezone"
 msgstr "Fuseau horaire"
 
 #: KoRdfCalendarEventTreeWidgetItem.cpp:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Calendar Event"
 msgid "Calendar Event"
 msgstr "Événement de calendrier"
 
 #: KoRdfCalendarEventTreeWidgetItem.cpp:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edit..."
 msgid "Edit..."
 msgstr "Éditer..."
 
 #: KoRdfCalendarEventTreeWidgetItem.cpp:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Import event to Calendar"
 msgid "Import event to Calendar"
 msgstr "Importer l'évènement dans le calendrier"
 
 #: KoRdfCalendarEventTreeWidgetItem.cpp:42
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Export event to iCal file..."
 msgid "Export event to iCal file..."
 msgstr "Exporter l'évènement dans un fichier iCal..."
 

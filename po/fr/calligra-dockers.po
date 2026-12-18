@@ -1,30 +1,20 @@
-# translation of koffice-dockers.po to français
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Stanislas Zeller <uncensored.assault@gmail.com>, 2008, 2010.
-# Xavier Besnard <xavier.besnard@kde.org>, 2012, 2013.
-# Timothée Giet <animtim@gmail.com>, 2015.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: koffice-dockers\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2015-02-15 15:18+0100\n"
-"Last-Translator: Timothée Giet <animtim@gmail.com>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 1.5\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: snapguidedocker/SnapGuideDocker.cpp:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Snap Settings"
 msgid "Snap Settings"
 msgstr "Configuration du magnétisme"
 

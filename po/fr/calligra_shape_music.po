@@ -1,366 +1,470 @@
-# translation of MusicShape.po to français
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Stanislas Zeller <uncensored.assault@gmail.com>, 2008.
-# Xavier Besnard <xavier.besnard@kde.org>, 2012, 2013, 2015.
-# Sophie ABBAD <abbadsophie@gmail.com>, 2015.
-# Simon Depiets <sdepiets@gmail.com>, 2018.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: MusicShape\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2018-07-13 14:57+0800\n"
-"Last-Translator: Simon Depiets <sdepiets@gmail.com>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
-"X-Generator: Lokalize 2.0\n"
 
 #: actions/AccidentalAction.cpp:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Double flat"
 msgid "Double flat"
 msgstr "Double bémol"
 
 #: actions/AccidentalAction.cpp:54
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "lowered half a step"
+#| msgid "Flat"
 msgctxt "lowered half a step"
 msgid "Flat"
 msgstr "Bémol"
 
 #: actions/AccidentalAction.cpp:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Natural"
 msgid "Natural"
 msgstr "Naturel"
 
 #: actions/AccidentalAction.cpp:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "raised half a step"
+#| msgid "Sharp"
 msgctxt "raised half a step"
 msgid "Sharp"
 msgstr "Dièse"
 
 #: actions/AccidentalAction.cpp:60
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Double sharp"
 msgid "Double sharp"
 msgstr "Double dièse"
 
 #: actions/AccidentalAction.cpp:63 actions/KeySignatureAction.cpp:48
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "%1 flats"
 msgid "%1 flats"
 msgstr "%1 bémols"
 
 #: actions/AccidentalAction.cpp:65 actions/KeySignatureAction.cpp:50
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "%1 sharps"
 msgid "%1 sharps"
 msgstr "%1 dièses"
 
 #: actions/DotsAction.cpp:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Dots"
 msgid "Dots"
 msgstr "Points"
 
 #: actions/EraserAction.cpp:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Eraser"
 msgid "Eraser"
 msgstr "Gomme"
 
 #: actions/KeySignatureAction.cpp:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ab Major"
 msgid "Ab Major"
 msgstr "Majeur la bémol"
 
 #: actions/KeySignatureAction.cpp:31
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Eb Major"
 msgid "Eb Major"
 msgstr "Majeur mi bémol"
 
 #: actions/KeySignatureAction.cpp:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bb Major"
 msgid "Bb Major"
 msgstr "Majeur si bémol"
 
 #: actions/KeySignatureAction.cpp:35
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "F Major"
 msgid "F Major"
 msgstr "Majeur fa"
 
 #: actions/KeySignatureAction.cpp:37
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "C Major"
 msgid "C Major"
 msgstr "Majeur do"
 
 #: actions/KeySignatureAction.cpp:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "G Major"
 msgid "G Major"
 msgstr "Majeur sol"
 
 #: actions/KeySignatureAction.cpp:41
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "D Major"
 msgid "D Major"
 msgstr "Majeur ré"
 
 #: actions/KeySignatureAction.cpp:43
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A Major"
 msgid "A Major"
 msgstr "Majeur la"
 
 #: actions/KeySignatureAction.cpp:45
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "E Major"
 msgid "E Major"
 msgstr "Majeur mi"
 
 #: actions/KeySignatureAction.cpp:62
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Other key signature"
+#| msgid "Other"
 msgctxt "Other key signature"
 msgid "Other"
 msgstr "Autre"
 
 #: actions/NoteEntryAction.cpp:54
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "note"
 msgid "note"
 msgstr "note"
 
 #: actions/NoteEntryAction.cpp:54
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "rest"
 msgid "rest"
 msgstr "pause"
 
 #: actions/NoteEntryAction.cpp:57
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Double whole "
 msgid "Double whole "
 msgstr "Double pleine"
 
 #: actions/NoteEntryAction.cpp:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Whole "
 msgid "Whole "
 msgstr "Pleine"
 
 #: actions/NoteEntryAction.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Half "
 msgid "Half "
 msgstr "Moitié"
 
 #: actions/NoteEntryAction.cpp:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Quarter "
 msgid "Quarter "
 msgstr "Quart"
 
 #: actions/NoteEntryAction.cpp:65
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Eighth "
 msgid "Eighth "
 msgstr "Huitième"
 
 #: actions/NoteEntryAction.cpp:67
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "16th "
 msgid "16th "
 msgstr "Seizième"
 
 #: actions/NoteEntryAction.cpp:69
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "32nd "
 msgid "32nd "
 msgstr "Trente-deuxième"
 
 #: actions/NoteEntryAction.cpp:71
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "64th "
 msgid "64th "
 msgstr "Soixante-quatrième"
 
 #: actions/NoteEntryAction.cpp:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "128th "
 msgid "128th "
 msgstr "Cent vingt-huitième"
 
 #: actions/NoteEntryAction.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unknown note"
 msgid "Unknown note"
 msgstr "Note inconnue"
 
 #: actions/NoteEntryAction.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unknown rest"
 msgid "Unknown rest"
 msgstr "Pause inconnue"
 
 #: actions/RemoveBarAction.cpp:22
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove bar"
 msgid "Remove bar"
 msgstr "Supprimer une mesure"
 
 #: actions/SelectionAction.cpp:32
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select"
 msgid "Select"
 msgstr "Sélectionner"
 
 #: actions/SetClefAction.cpp:40
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Treble clef"
+#| msgid "Treble"
 msgctxt "Treble clef"
 msgid "Treble"
 msgstr "Sol"
 
 #: actions/SetClefAction.cpp:42
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Bass clef"
+#| msgid "Bass"
 msgctxt "Bass clef"
 msgid "Bass"
 msgstr "Basse"
 
 #: actions/SetClefAction.cpp:46
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Soprano clef"
+#| msgid "Soprano"
 msgctxt "Soprano clef"
 msgid "Soprano"
 msgstr "Soprano"
 
 #: actions/SetClefAction.cpp:48
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Alto clef"
+#| msgid "Alto"
 msgctxt "Alto clef"
 msgid "Alto"
 msgstr "Alto"
 
 #: actions/SetClefAction.cpp:50
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Tenor clef"
+#| msgid "Tenor"
 msgctxt "Tenor clef"
 msgid "Tenor"
 msgstr "Ténor"
 
 #: actions/SetClefAction.cpp:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "C clef on line %1"
 msgid "C clef on line %1"
 msgstr "Clé de do sur la ligne %1"
 
 #: actions/SetClefAction.cpp:55
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unknown clef"
 msgid "Unknown clef"
 msgstr "Clé inconnue"
 
 #: actions/TiedNoteAction.cpp:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Tied notes"
 msgid "Tied notes"
 msgstr "Notes liées"
 
 #: commands/AddBarsCommand.cpp:19
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Add measures"
 msgctxt "(qtundo-format)"
 msgid "Add measures"
 msgstr "Ajouter des mesures"
 
 #: commands/AddDotCommand.cpp:18
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Add dot"
 msgctxt "(qtundo-format)"
 msgid "Add dot"
 msgstr "Ajouter un point"
 
 #: commands/AddNoteCommand.cpp:34
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set chord duration"
 msgctxt "(qtundo-format)"
 msgid "Set chord duration"
 msgstr "Configurer la durée de l'accord"
 
 #: commands/AddNoteCommand.cpp:36
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Add note"
 msgctxt "(qtundo-format)"
 msgid "Add note"
 msgstr "Ajouter une note"
 
 #: commands/AddPartCommand.cpp:25
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Add part"
 msgctxt "(qtundo-format)"
 msgid "Add part"
 msgstr "Ajouter une partition"
 
 #: commands/AddPartCommand.cpp:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Part %1"
 msgid "Part %1"
 msgstr "Partition %1"
 
 #: commands/ChangePartDetailsCommand.cpp:36
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change part details"
 msgctxt "(qtundo-format)"
 msgid "Change part details"
 msgstr "Modifier les détails de la partition"
 
 #: commands/CreateChordCommand.cpp:21
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Add chord"
 msgctxt "(qtundo-format)"
 msgid "Add chord"
 msgstr "Ajouter un accord"
 
 #: commands/CreateChordCommand.cpp:31
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Add rest"
 msgctxt "(qtundo-format)"
 msgid "Add rest"
 msgstr "Ajouter une pause"
 
 #: commands/MakeRestCommand.cpp:20
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Convert chord to rest"
 msgctxt "(qtundo-format)"
 msgid "Convert chord to rest"
 msgstr "Convertir un accord en pause"
 
 #: commands/RemoveBarCommand.cpp:20
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove bar"
 msgctxt "(qtundo-format)"
 msgid "Remove bar"
 msgstr "Supprimer une mesure"
 
 #: commands/RemoveChordCommand.cpp:21
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove rest"
 msgctxt "(qtundo-format)"
 msgid "Remove rest"
 msgstr "Supprimer une pause"
 
 #: commands/RemoveChordCommand.cpp:23
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove chord"
 msgctxt "(qtundo-format)"
 msgid "Remove chord"
 msgstr "Supprimer un accord"
 
 #: commands/RemoveNoteCommand.cpp:21
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove note"
 msgctxt "(qtundo-format)"
 msgid "Remove note"
 msgstr "Supprimer une note"
 
 #: commands/RemovePartCommand.cpp:21
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove part"
 msgctxt "(qtundo-format)"
 msgid "Remove part"
 msgstr "Supprimer une partition"
 
 #: commands/RemoveStaffElementCommand.cpp:25
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove clef"
 msgctxt "(qtundo-format)"
 msgid "Remove clef"
 msgstr "Supprimer une clé"
 
 #: commands/RemoveStaffElementCommand.cpp:27
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove staff element"
 msgctxt "(qtundo-format)"
 msgid "Remove staff element"
 msgstr "Supprimer un élément de travail"
 
 #: commands/SetAccidentalsCommand.cpp:22
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set accidentals"
 msgctxt "(qtundo-format)"
 msgid "Set accidentals"
 msgstr "Configurer des altérations"
 
 #: commands/SetClefCommand.cpp:22
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change clef"
 msgctxt "(qtundo-format)"
 msgid "Change clef"
 msgstr "Modifier une clé"
 
 #: commands/SetKeySignatureCommand.cpp:26
 #: commands/SetKeySignatureCommand.cpp:76
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change key signature"
 msgctxt "(qtundo-format)"
 msgid "Change key signature"
 msgstr "Modifier une signature de ton"
 
 #: commands/SetTimeSignatureCommand.cpp:22
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change time signature"
 msgctxt "(qtundo-format)"
 msgid "Change time signature"
 msgstr "Modifier une signature de temps"
 
 #: commands/ToggleTiedNoteCommand.cpp:20
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Toggle Note Tie"
 msgctxt "(qtundo-format)"
 msgid "Toggle Note Tie"
 msgstr "Interrompre une liaison de notes"
 
 #: dialogs/KeySignatureDialog.cpp:15
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Set key signature"
 msgid "Set key signature"
 msgstr "Configurer une signature de ton"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: dialogs/KeySignatureDialog.ui:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Region"
 msgid "Region"
 msgstr "Région"
 
@@ -369,66 +473,77 @@ msgstr "Région"
 #. i18n: ectx: property (text), widget (QRadioButton, toNextChange)
 #: dialogs/KeySignatureDialog.ui:71 dialogs/KeySignatureDialog.ui:122
 #: dialogs/KeySignatureDialog.ui:163
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Measure"
 msgid "Measure"
 msgstr "Mesure"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/KeySignatureDialog.ui:88
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "through"
 msgid "through"
 msgstr "à travers"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/KeySignatureDialog.ui:139
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "through end of piece"
 msgid "through end of piece"
 msgstr "à travers la fin de la pièce"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/KeySignatureDialog.ui:180
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "to next key change"
 msgid "to next key change"
 msgstr "jusqu'au prochain changement de ton"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: dialogs/KeySignatureDialog.ui:205
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Staves"
 msgid "Staves"
 msgstr "Portées"
 
 #. i18n: ectx: property (text), widget (QRadioButton, allStaves)
 #: dialogs/KeySignatureDialog.ui:211
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Update all staves"
 msgid "Update all staves"
 msgstr "Mettre à jour toutes les portées"
 
 #. i18n: ectx: property (text), widget (QRadioButton, selectedStaff)
 #: dialogs/KeySignatureDialog.ui:221
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Only update selected staff"
 msgid "Only update selected staff"
 msgstr "Mettre à jour uniquement le travail sélectionné"
 
 #: dialogs/PartDetailsDialog.cpp:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Part details"
 msgid "Part details"
 msgstr "Détails d'une partition"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/PartDetailsDialog.ui:18
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name:"
 msgid "Name:"
 msgstr "Nom : "
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/PartDetailsDialog.ui:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Short name:"
 msgid "Short name:"
 msgstr "Nom court : "
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/PartDetailsDialog.ui:50
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Staves:"
 msgid "Staves:"
 msgstr "Portées : "
 
@@ -437,117 +552,140 @@ msgstr "Portées : "
 #. i18n: ectx: property (text), widget (QToolButton, removePart)
 #: dialogs/PartsWidget.ui:37 dialogs/PartsWidget.ui:44
 #: dialogs/PartsWidget.ui:54
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "..."
 msgid "..."
 msgstr "..."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, voiceList)
 #: dialogs/SimpleEntryWidget.ui:187
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Voice 1"
 msgid "Voice 1"
 msgstr "Voix 1"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, voiceList)
 #: dialogs/SimpleEntryWidget.ui:192
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Voice 2"
 msgid "Voice 2"
 msgstr "Voix 2"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, voiceList)
 #: dialogs/SimpleEntryWidget.ui:197
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Voice 3"
 msgid "Voice 3"
 msgstr "Voix 3"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, voiceList)
 #: dialogs/SimpleEntryWidget.ui:202
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Voice 4"
 msgid "Voice 4"
 msgstr "Voix 4"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
 #: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
 #: SimpleEntryTool.cpp:681
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add measures"
 msgid "Add measures"
 msgstr "Ajouter des mesures"
 
 #. i18n: ectx: property (text), widget (QToolButton, importButton)
 #: dialogs/SimpleEntryWidget.ui:387 SimpleEntryTool.cpp:79
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Import"
 msgid "Import"
 msgstr "Importer"
 
 #. i18n: ectx: property (text), widget (QToolButton, exportButton)
 #: dialogs/SimpleEntryWidget.ui:397 SimpleEntryTool.cpp:83
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Export"
 msgid "Export"
 msgstr "Exporter"
 
 #: MusicShape.cpp:71
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Part 1"
 msgid "Part 1"
 msgstr "Partition 1"
 
 #: MusicShapeFactory.cpp:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Music Shape"
 msgid "Music Shape"
 msgstr "Forme de musique"
 
 #: MusicShapeFactory.cpp:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A shape which provides a music editor"
 msgid "A shape which provides a music editor"
 msgstr "Une forme fournissant un éditeur de musique"
 
 #: MusicTool.cpp:81
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Parts"
 msgid "Parts"
 msgstr "Partitions"
 
 #: MusicToolFactory.cpp:18
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Music editing, parts"
 msgid "Music editing, parts"
 msgstr "Édition de musique : partitions"
 
 #: SimpleEntryTool.cpp:227
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Clef"
 msgid "Clef"
 msgstr "Clé"
 
 #: SimpleEntryTool.cpp:256
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Time signature"
 msgid "Time signature"
 msgstr "Signature du temps"
 
 #: SimpleEntryTool.cpp:286
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Key signature"
 msgid "Key signature"
 msgstr "Signature du ton"
 
 #: SimpleEntryTool.cpp:681
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add how many measures?"
 msgid "Add how many measures?"
 msgstr "Combien de mesures à ajouter ?"
 
 #: SimpleEntryTool.cpp:743
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Import"
 msgctxt "@title:window"
 msgid "Import"
 msgstr "Importer"
 
 #: SimpleEntryTool.cpp:743 SimpleEntryTool.cpp:762
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "MusicXML files (*.xml)"
 msgid "MusicXML files (*.xml)"
 msgstr "Fichiers MusicXML (*.xml)"
 
 #: SimpleEntryTool.cpp:762
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Export"
 msgctxt "@title:window"
 msgid "Export"
 msgstr "Exporter"
 
 #: SimpleEntryToolFactory.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Music editing"
 msgid "Music editing"
 msgstr "Édition de musique"
 

@@ -1,310 +1,358 @@
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Vincent Pinon <vpinon@kde.org>, 2014.
-# SPDX-FileCopyrightText: 2026 Xavier Besnard <xavier.besnard@kde.org>
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2026-01-18 10:14+0100\n"
-"Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
-"Language-Team: \n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.1\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: BlendEffect.cpp:18 BlendEffectFactory.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Blend"
 msgid "Blend"
 msgstr "Mélange"
 
 #: BlendEffectConfigWidget.cpp:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Blend mode"
 msgid "Blend mode"
 msgstr "Mode de mélange"
 
 #: BlendEffectConfigWidget.cpp:25
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Normal"
 msgid "Normal"
 msgstr "Normal"
 
 #: BlendEffectConfigWidget.cpp:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Multiply"
 msgid "Multiply"
 msgstr "Multiplier"
 
 #: BlendEffectConfigWidget.cpp:27
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Screen"
 msgid "Screen"
 msgstr "Écran"
 
 #: BlendEffectConfigWidget.cpp:28
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Darken"
 msgid "Darken"
 msgstr "Assombrir"
 
 #: BlendEffectConfigWidget.cpp:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Lighten"
 msgid "Lighten"
 msgstr "Éclaircir"
 
 #: BlurEffect.cpp:257 BlurEffectFactory.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Gaussian blur"
 msgid "Gaussian blur"
 msgstr "Flou gaussien"
 
 #: BlurEffectConfigWidget.cpp:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Radius"
 msgid "Radius"
 msgstr "Rayon"
 
 #: ColorMatrixEffect.cpp:25
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Color Matrix"
 msgid "Color Matrix"
 msgstr "Matrice de couleur"
 
 #: ColorMatrixEffectConfigWidget.cpp:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Apply color matrix"
 msgid "Apply color matrix"
 msgstr "Appliquer la matrice de couleur"
 
 #: ColorMatrixEffectConfigWidget.cpp:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Saturate colors"
 msgid "Saturate colors"
 msgstr "Saturer les couleur"
 
 #: ColorMatrixEffectConfigWidget.cpp:31
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Rotate hue"
 msgid "Rotate hue"
 msgstr "Faire tourner la teinte"
 
 #: ColorMatrixEffectConfigWidget.cpp:32
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Luminance to alpha"
 msgid "Luminance to alpha"
 msgstr "Luminosité vers alpha"
 
 #: ColorMatrixEffectConfigWidget.cpp:51
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Saturate value"
 msgid "Saturate value"
 msgstr "Valeur de saturation"
 
 #: ColorMatrixEffectConfigWidget.cpp:62
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Angle"
 msgid "Angle"
 msgstr "Angle"
 
 #: ColorMatrixEffectFactory.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Color matrix"
 msgid "Color matrix"
 msgstr "Matrice de couleur"
 
 #: ComponentTransferEffect.cpp:19 ComponentTransferEffectFactory.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Component transfer"
 msgid "Component transfer"
 msgstr "Transfert de composant"
 
 #: ComponentTransferEffectConfigWidget.cpp:46
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Function"
 msgid "Function"
 msgstr "Fonction"
 
 #: ComponentTransferEffectConfigWidget.cpp:48
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Identity"
 msgid "Identity"
 msgstr "Identité"
 
 #: ComponentTransferEffectConfigWidget.cpp:49
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Table"
 msgid "Table"
 msgstr "Table"
 
 #: ComponentTransferEffectConfigWidget.cpp:50
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Discrete"
 msgid "Discrete"
 msgstr "Discret"
 
 #: ComponentTransferEffectConfigWidget.cpp:51
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Linear"
 msgid "Linear"
 msgstr "Linéaire"
 
 #: ComponentTransferEffectConfigWidget.cpp:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Gamma"
 msgid "Gamma"
 msgstr "Gamma"
 
 #: ComponentTransferEffectConfigWidget.cpp:65
 #: ComponentTransferEffectConfigWidget.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Values"
 msgid "Values"
 msgstr "Valeurs"
 
 #: ComponentTransferEffectConfigWidget.cpp:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slope"
 msgid "Slope"
 msgstr "Pente"
 
 #: ComponentTransferEffectConfigWidget.cpp:90
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Intercept"
 msgid "Intercept"
 msgstr "Interception"
 
 #: ComponentTransferEffectConfigWidget.cpp:102
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Amplitude"
 msgid "Amplitude"
 msgstr "Amplitude"
 
 #: ComponentTransferEffectConfigWidget.cpp:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Exponent"
 msgid "Exponent"
 msgstr "Exposant"
 
 #: ComponentTransferEffectConfigWidget.cpp:112 OffsetEffect.cpp:17
 #: OffsetEffectFactory.cpp:13
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Offset"
 msgid "Offset"
 msgstr "Décalage"
 
 #: CompositeEffect.cpp:19 CompositeEffectFactory.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Composite"
 msgid "Composite"
 msgstr "Composition"
 
 #: CompositeEffectConfigWidget.cpp:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Operation"
 msgid "Operation"
 msgstr "Opération"
 
 #: ConvolveMatrixEffect.cpp:22 ConvolveMatrixEffectFactory.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Convolve Matrix"
 msgid "Convolve Matrix"
 msgstr "Réaliser une convolution de la matrice"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Duplicate"
 msgid "Duplicate"
 msgstr "Dupliquer"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Wrap"
 msgid "Wrap"
 msgstr "Enrouler"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:35
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "None"
 msgid "None"
 msgstr "Aucun"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edge mode:"
 msgid "Edge mode:"
 msgstr "Mode de contour :"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:43
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Kernel size:"
 msgid "Kernel size:"
 msgstr "Taille du noyau :"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Target point:"
 msgid "Target point:"
 msgstr "Point cible :"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Divisor:"
 msgid "Divisor:"
 msgstr "Diviseur :"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bias:"
 msgid "Bias:"
 msgstr "Polarisation :"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:64
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Preserve alpha"
 msgid "Preserve alpha"
 msgstr "Préserver le canal alpha"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:67
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edit kernel"
 msgid "Edit kernel"
 msgstr "Éditer le noyau"
 
 #: FloodEffect.cpp:16 FloodEffectFactory.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Flood fill"
 msgid "Flood fill"
 msgstr "Pot de peinture"
 
 #: FloodEffectConfigWidget.cpp:25
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Flood color"
 msgid "Flood color"
 msgstr "Couleur du remplissage"
 
 #: ImageEffect.cpp:24 ImageEffectFactory.cpp:13
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Image"
 msgid "Image"
 msgstr "Image"
 
 #: ImageEffectConfigWidget.cpp:28
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select image..."
 msgid "Select image..."
 msgstr "Sélectionner une image..."
 
 #: ImageEffectConfigWidget.cpp:55
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select image"
 msgid "Select image"
 msgstr "Sélectionner une image"
 
 #: MergeEffect.cpp:16 MergeEffectFactory.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Merge"
 msgid "Merge"
 msgstr "Fusionner"
 
 #: MorphologyEffect.cpp:19 MorphologyEffectFactory.cpp:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Morphology"
 msgid "Morphology"
 msgstr "Morphologie"
 
 #: MorphologyEffectConfigWidget.cpp:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Erode"
 msgid "Erode"
 msgstr "Éroder"
 
 #: MorphologyEffectConfigWidget.cpp:27
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Dilate"
 msgid "Dilate"
 msgstr "Dilater"
 
 #: MorphologyEffectConfigWidget.cpp:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Operator:"
 msgid "Operator:"
 msgstr "Opérateur :"
 
 #: MorphologyEffectConfigWidget.cpp:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Radius x:"
 msgid "Radius x:"
 msgstr "Rayon x :"
 
 #: MorphologyEffectConfigWidget.cpp:40
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Radius y:"
 msgid "Radius y:"
 msgstr "Rayon y :"
 
 #: OffsetEffectConfigWidget.cpp:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "dx"
 msgid "dx"
 msgstr "dx"
 
 #: OffsetEffectConfigWidget.cpp:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "dy"
 msgid "dy"
 msgstr "dy"
 

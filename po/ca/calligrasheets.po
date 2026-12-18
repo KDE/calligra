@@ -13,14 +13,14 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-10-29 22:25+0100\n"
-"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
+"PO-Revision-Date: 2026-12-17 19:57+0100\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
 "X-Poedit-Language: Catalan\n"
@@ -223,7 +223,7 @@ msgstr "Un interval de cadenes"
 #: engine/FunctionDescription.cpp:54
 #, kde-format
 msgid "A range of whole numbers (like 1, 132, 2344)"
-msgstr "Un interval de nombres sencers (com 1, 132, 2344)"
+msgstr "Un interval de nombres enters (com 1, 132, 2344)"
 
 #: engine/FunctionDescription.cpp:56
 #, kde-format
