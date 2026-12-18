@@ -31,6 +31,7 @@
 #include <QFontDatabase>
 #include <QFrame>
 #include <QGridLayout>
+#include <QHBoxLayout>
 #include <QHash>
 #include <QIcon>
 #include <QLabel>
@@ -38,6 +39,7 @@
 #include <QMap>
 #include <QMenu>
 #include <QPainter>
+#include <QPointer>
 #include <QProxyStyle>
 #include <QRect>
 #include <QScrollBar>
@@ -47,6 +49,8 @@
 #include <QStyleOptionTabWidgetFrame>
 #include <QTabBar>
 #include <QTextLayout>
+
+#include <utility>
 
 class KoModeBox::Private
 {
@@ -67,6 +71,7 @@ public:
     QList<KoToolAction *> addedToolActions; // tools in the order added to QToolBox
     QMap<int, QWidget *> addedWidgets;
     QSet<QWidget *> currentAuxWidgets;
+    QPointer<QLayout> headerLayout;
     int activeId;
     QTabBar *tabBar;
     QSet<QString> hiddenToolIds;
@@ -404,6 +409,13 @@ void KoModeBox::setOptionWidgets(const QList<QPointer<QWidget>> &optionWidgetLis
 
     qDeleteAll(d->currentAuxWidgets);
     d->currentAuxWidgets.clear();
+    if (d->headerLayout) {
+        if (auto *parentLayout = qobject_cast<QLayout *>(d->headerLayout->parent())) {
+            parentLayout->removeItem(d->headerLayout);
+        }
+        delete d->headerLayout;
+        d->headerLayout = nullptr;
+    }
 
     auto layout = qobject_cast<QVBoxLayout *>(d->addedWidgets[d->activeId]->layout());
     Q_ASSERT(layout);
@@ -429,12 +441,27 @@ void KoModeBox::setOptionWidgets(const QList<QPointer<QWidget>> &optionWidgetLis
             break;
         }
     }
-    layout->addWidget(title);
     d->currentAuxWidgets.insert(title);
 
+    // Widgets flagged with koModeBoxHeader go next to the title.
+    auto header = new QHBoxLayout;
+    header->addWidget(title, 1);
     for (QWidget *widget : optionWidgetList) {
+        if (widget->property("koModeBoxHeader").toBool()) {
+            header->addWidget(widget);
+            widget->show();
+        }
+    }
+    layout->addLayout(header);
+    d->headerLayout = header;
+
+    bool firstSection = true;
+    for (QWidget *widget : optionWidgetList) {
+        if (widget->property("koModeBoxHeader").toBool()) {
+            continue;
+        }
         if (!widget->windowTitle().isEmpty()) {
-            if (widget != optionWidgetList.constFirst()) {
+            if (!std::exchange(firstSection, false)) {
                 layout->addSpacing(style()->pixelMetric(QStyle::PM_LayoutVerticalSpacing));
             }
             auto sectionTitle = new QLabel(widget->windowTitle());
