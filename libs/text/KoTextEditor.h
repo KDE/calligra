@@ -428,6 +428,10 @@ public:
     /// Delete the current table.
     void deleteTable();
 
+    /// Move to the start of the next or previous table cell. Moving on from the last cell adds a
+    /// row. Returns false when the cursor is not in a table.
+    bool moveToTableCell(bool forward);
+
     /// Set the width of the columns under the cursor; 0 lets the layout share out the width.
     void setTableColumnWidth(qreal width);
 

@@ -102,6 +102,8 @@
 #include "KoViewConverter.h"
 #include <algorithm>
 
+using namespace Qt::StringLiterals;
+
 class TextToolSelection : public KoToolSelection
 {
 public:
@@ -1675,6 +1677,23 @@ void TextTool::keyPressEvent(QKeyEvent *event)
 
             editingPluginEvents();
         }
+    } else if ((event->key() == Qt::Key_Tab || event->key() == Qt::Key_Backtab) && !(event->modifiers() & (Qt::ControlModifier | Qt::AltModifier))
+               && textEditor->currentTable()) {
+        // Tab and Shift+Tab move between table cells.
+        if (textEditor->hasSelection()) {
+            repaintSelection();
+        }
+        repaintCaret();
+        const bool forward = event->key() == Qt::Key_Tab && !(event->modifiers() & Qt::ShiftModifier);
+        textEditor->moveToTableCell(forward);
+        repaintCaret();
+        ensureCursorVisible();
+    } else if (event->key() == Qt::Key_Tab && (event->modifiers() & Qt::ControlModifier) && textEditor->currentTable()) {
+        // Ctrl+Tab types a tab character inside a table.
+        m_prevCursorPosition = textEditor->position();
+        startingSimpleEdit();
+        textEditor->insertText(u"\t"_s);
+        editingPluginEvents();
     } else if ((event->key() == Qt::Key_Tab)
                && ((!textEditor->hasSelection() && (textEditor->position() == textEditor->block().position()))
                    || (textEditor->block().document()->findBlock(textEditor->anchor()) != textEditor->block().document()->findBlock(textEditor->position())))

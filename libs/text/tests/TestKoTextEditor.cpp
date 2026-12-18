@@ -476,6 +476,51 @@ void TestKoTextEditor::testTableFormatting()
     QCOMPARE(doc.m_document->rootFrame()->childFrames().size(), 1);
 }
 
+void TestKoTextEditor::testTableCellNavigation()
+{
+    TestDocument doc;
+    auto *editor = doc.textEditor();
+    QVERIFY(!editor->moveToTableCell(true));
+    editor->insertTable(2, 3);
+    auto *table = const_cast<QTextTable *>(editor->currentTable());
+    table->mergeCells(0, 1, 2, 1); // B1 spans two rows
+    const auto cellAtCursor = [&] {
+        const QTextTableCell cell = table->cellAt(editor->position());
+        return QPoint(cell.column(), cell.row());
+    };
+
+    // Forward in reading order, skipping the covered cell under B1.
+    const QList<QPoint> order = {{0, 0}, {1, 0}, {2, 0}, {0, 1}, {2, 1}};
+    editor->setPosition(table->cellAt(0, 0).firstPosition());
+    for (int i = 1; i < order.size(); ++i) {
+        QVERIFY(editor->moveToTableCell(true));
+        QCOMPARE(cellAtCursor(), order[i]);
+    }
+    for (int i = order.size() - 2; i >= 0; --i) {
+        QVERIFY(editor->moveToTableCell(false));
+        QCOMPARE(cellAtCursor(), order[i]);
+    }
+    // Backwards from the first cell stays put.
+    QVERIFY(editor->moveToTableCell(false));
+    QCOMPARE(cellAtCursor(), QPoint(0, 0));
+
+    // Moving on from the last cell adds a row, undone in one step.
+    KUndo2QStack *undoStack = KoTextDocument(doc.m_document).undoStack();
+    editor->setPosition(table->cellAt(1, 2).firstPosition());
+    QVERIFY(editor->moveToTableCell(true));
+    QCOMPARE(table->rows(), 3);
+    QCOMPARE(cellAtCursor(), QPoint(0, 2));
+    QCOMPARE(table->cellAt(2, 1).rowSpan(), 1);
+    undoStack->undo();
+    QCOMPARE(table->rows(), 2);
+
+    // A protected table gets no new rows.
+    editor->setPosition(table->cellAt(1, 2).firstPosition());
+    editor->setTableProtected(true);
+    QVERIFY(editor->moveToTableCell(true));
+    QCOMPARE(table->rows(), 2);
+}
+
 void TestKoTextEditor::testRenameSectionAnnihilation()
 {
     TestDocument doc;

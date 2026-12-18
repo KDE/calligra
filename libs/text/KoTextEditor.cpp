@@ -1248,6 +1248,51 @@ void KoTextEditor::deleteTable()
     deleteChar(false);
 }
 
+bool KoTextEditor::moveToTableCell(bool forward)
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table) {
+        return false;
+    }
+    const QTextTableCell current = table->cellAt(d->caret.position());
+    const int columns = table->columns();
+    const auto isCellStart = [table](int row, int column) {
+        const QTextTableCell cell = table->cellAt(row, column);
+        return cell.row() == row && cell.column() == column;
+    };
+
+    if (forward) {
+        for (int index = current.row() * columns + current.column() + current.columnSpan(); index < table->rows() * columns; ++index) {
+            if (isCellStart(index / columns, index % columns)) {
+                d->caret.setPosition(table->cellAt(index / columns, index % columns).firstPosition());
+                return true;
+            }
+        }
+        if (isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
+            return true;
+        }
+        // Insert below a cell that starts in the last row, so the row lands after any spans.
+        const int lastRow = table->rows() - 1;
+        for (int column = 0; column < columns; ++column) {
+            if (isCellStart(lastRow, column)) {
+                d->caret.setPosition(table->cellAt(lastRow, column).firstPosition());
+                insertTableRowBelow();
+                d->caret.setPosition(table->cellAt(lastRow + 1, 0).firstPosition());
+                break;
+            }
+        }
+        return true;
+    }
+
+    for (int index = current.row() * columns + current.column() - 1; index >= 0; --index) {
+        if (isCellStart(index / columns, index % columns)) {
+            d->caret.setPosition(table->cellAt(index / columns, index % columns).firstPosition());
+            break;
+        }
+    }
+    return true;
+}
+
 void KoTextEditor::setTableColumnWidth(qreal width)
 {
     QTextTable *table = d->caret.currentTable();
