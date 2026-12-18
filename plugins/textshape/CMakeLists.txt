@@ -56,6 +56,8 @@ set ( textshape_SRCS
     dialogs/SimpleParagraphWidget.cpp
     dialogs/SimpleTableWidget.cpp
     dialogs/TableLayoutWidget.cpp
+    dialogs/TablePropertiesWidget.cpp
+    dialogs/TableCellsWidget.cpp
     dialogs/SimpleInsertWidget.cpp
     dialogs/LinkInsertionDialog.cpp
     dialogs/SimpleTableOfContentsWidget.cpp

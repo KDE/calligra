@@ -463,8 +463,41 @@ void TextTool::createActions()
             updateActions();
         });
 
+        action = new QAction(koIcon("object-locked"), i18nc("@action", "Protect Table"), this);
+        action->setCheckable(true);
+        action->setToolTip(i18nc("@info:tooltip", "Prevent rows and columns from being added, removed or resized"));
+        addAction("protect_table", action);
+        connect(action, &QAction::triggered, this, [this](bool checked) {
+            m_textEditor.data()->setTableProtected(checked);
+            updateActions();
+        });
+
+        action = new QAction(koIcon("delete_table"), i18nc("@action", "Delete Table"), this);
+        addAction("delete_table", action);
+        connect(action, &QAction::triggered, this, [this] {
+            m_textEditor.data()->deleteTable();
+            updateActions();
+        });
+
+        action = new QAction(koIcon("distribute-horizontal-equal"), i18nc("@action", "Distribute Columns Evenly"), this);
+        addAction("distribute_tablecolumns", action);
+        connect(action, &QAction::triggered, this, [this] {
+            m_textEditor.data()->distributeTableColumns();
+        });
+
+        auto *cellBackground = new KoColorPopupAction(this);
+        cellBackground->setIcon(koIcon("format-fill-color"));
+        cellBackground->setText(i18nc("@action", "Cell Background"));
+        cellBackground->setToolTip(i18nc("@info:tooltip", "Fill the selected cells with a color"));
+        addAction("table_cellbackground", cellBackground);
+        connect(cellBackground, &KoColorPopupAction::colorChanged, this, [this](const QColor &color) {
+            m_textEditor.data()->setTableCellBackground(color);
+        });
+
         auto *separator = new QAction(this);
         separator->setSeparator(true);
+        auto *tableSeparator = new QAction(this);
+        tableSeparator->setSeparator(true);
         m_tablePopupActions = {separator,
                                this->action("insert_tablerow_above"),
                                this->action("insert_tablerow_below"),
@@ -474,7 +507,10 @@ void TextTool::createActions()
                                this->action("delete_tablecolumn"),
                                this->action("merge_tablecells"),
                                this->action("split_tablecells"),
-                               this->action("protect_tablecells")};
+                               this->action("protect_tablecells"),
+                               tableSeparator,
+                               this->action("distribute_tablecolumns"),
+                               this->action("delete_table")};
 
         action = new QAction(koIcon("borderpainter"), "", this);
         action->setToolTip(i18n("Select a border style and paint that style onto a table"));
@@ -2015,6 +2051,12 @@ void TextTool::updateActions()
         action("activate_borderpainter")->setEnabled(canEditTable);
         action("protect_tablecells")->setEnabled(hasTable && notInAnnotation);
         action("protect_tablecells")->setChecked(cellProtected);
+        const bool tableProtected = hasTable && KoTableColumnAndRowStyleManager::isProtected(table);
+        action("protect_table")->setEnabled(hasTable && notInAnnotation);
+        action("protect_table")->setChecked(tableProtected);
+        action("delete_table")->setEnabled(hasTable && notInAnnotation && !tableProtected);
+        action("distribute_tablecolumns")->setEnabled(canEditTable);
+        action("table_cellbackground")->setEnabled(canEditTable);
         setPopupActionList(hasTable && notInAnnotation ? m_popupActions + m_tablePopupActions : m_popupActions);
     }
     action("insert_annotation")->setEnabled(notInAnnotation);

@@ -5,16 +5,20 @@
 
 #include "TextShape.h"
 #include "dialogs/SimpleTableWidget.h"
+#include "dialogs/TableCellsWidget.h"
 #include "dialogs/TableLayoutWidget.h"
+#include "dialogs/TablePropertiesWidget.h"
 
 #include <KLocalizedString>
 
 #include <QHBoxLayout>
 #include <QToolButton>
 
+using namespace Qt::StringLiterals;
+
 namespace
 {
-const auto tableToolType = QStringLiteral("calligrawords,calligraauthor");
+const auto tableToolType = u"calligrawords,calligraauthor"_s;
 }
 
 TableTool::TableTool(KoCanvasBase *canvas)
@@ -34,19 +38,36 @@ QList<QPointer<QWidget>> TableTool::createOptionWidgets()
     connect(layout, &TableLayoutWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
     layout->setWindowTitle(i18nc("@title:group table sidebar", "Pages"));
 
+    auto *deleteTable = new QToolButton;
+    deleteTable->setDefaultAction(action(u"delete_table"_s));
+    deleteTable->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
+    deleteTable->setAutoRaise(true);
+    deleteTable->setProperty("koModeBoxHeader", true);
+    connect(deleteTable, &QToolButton::clicked, this, &TableTool::returnFocusToCanvas);
+
+    auto *properties = new TablePropertiesWidget(this, nullptr);
+    connect(properties, &TablePropertiesWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
+    properties->setWindowTitle(i18nc("@title:group table sidebar", "Properties"));
+
+    auto *cells = new TableCellsWidget(this, nullptr);
+    connect(cells, &TableCellsWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
+    cells->setWindowTitle(i18nc("@title:group table sidebar", "Size and Fill"));
+
     auto *protection = new QWidget;
     auto *protectionLayout = new QHBoxLayout(protection);
     protectionLayout->setContentsMargins({});
-    auto *protect = new QToolButton(protection);
-    protect->setDefaultAction(action(QStringLiteral("protect_tablecells")));
-    protect->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
-    protect->setAutoRaise(true);
-    connect(protect, &QToolButton::clicked, this, &TableTool::returnFocusToCanvas);
-    protectionLayout->addWidget(protect);
+    for (const auto &name : {u"protect_tablecells"_s, u"protect_table"_s}) {
+        auto *protect = new QToolButton(protection);
+        protect->setDefaultAction(action(name));
+        protect->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
+        protect->setAutoRaise(true);
+        connect(protect, &QToolButton::clicked, this, &TableTool::returnFocusToCanvas);
+        protectionLayout->addWidget(protect);
+    }
     protectionLayout->addStretch();
     protection->setWindowTitle(i18nc("@title:group table sidebar", "Protection"));
 
-    return {structure, layout, protection};
+    return {deleteTable, properties, structure, cells, layout, protection};
 }
 
 TableToolFactory::TableToolFactory()
@@ -54,19 +75,19 @@ TableToolFactory::TableToolFactory()
 {
     setToolTip(i18nc("@info:tooltip", "Table"));
     setToolType(tableToolType);
-    setIconName(QStringLiteral("insert-table"));
+    setIconName(u"insert-table"_s);
     setPriority(15);
     setActivationShapeId(TextShape_SHAPEID);
 }
 
 QString TableToolFactory::idForTool()
 {
-    return QStringLiteral("TextTableTool_ID");
+    return u"TextTableTool_ID"_s;
 }
 
 bool TableToolFactory::isUsedIn(const QString &applicationName)
 {
-    return tableToolType.split(QLatin1Char(',')).contains(applicationName);
+    return tableToolType.split(u',').contains(applicationName);
 }
 
 KoToolBase *TableToolFactory::createTool(KoCanvasBase *canvas)

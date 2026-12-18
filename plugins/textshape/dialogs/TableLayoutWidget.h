@@ -26,5 +26,6 @@ private:
     QSpinBox *m_headingRows;
     QCheckBox *m_mayBreak;
     QCheckBox *m_keepRowTogether;
+    QCheckBox *m_pageBreak;
     bool m_updating = false;
 };
