@@ -1,49 +1,46 @@
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Geoffray Levasseur <geoffray.levasseurbrandin@numericable.fr>, 2010, 2011.
-# Xavier Besnard <xavier.besnard@kde.org>, 2012, 2013, 2015.
-# Sophie ABBAD <abbadsophie@gmail.com>, 2015.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2015-05-03 17:50+0200\n"
-"Last-Translator: Sophie ABBAD <abbadsophie@gmail.com>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 1.5\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: ChangeVectorDataCommand.cpp:27
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Vector Data"
 msgctxt "(qtundo-format)"
 msgid "Change Vector Data"
 msgstr "Modifier les données vectorielles"
 
 #: VectorShapeFactory.cpp:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Vector image"
 msgid "Vector image"
 msgstr "Image vectorielle"
 
 #: VectorShapeFactory.cpp:28
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A shape that shows a vector image (EMF/WMF/SVM)"
 msgid "A shape that shows a vector image (EMF/WMF/SVM)"
 msgstr "Une forme affichant une image vectorielle (EMF, WMF, SVM)"
 
 #: VectorTool.cpp:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Open Vector Image (EMF/WMF/SVM)"
 msgid "Open Vector Image (EMF/WMF/SVM)"
 msgstr "Image vectorielle libre (EMF, WMF, SVM)"
 
 #: VectorToolFactory.cpp:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Vector Image (EMF/WMF/SVM/SVG) tool"
 msgid "Vector Image (EMF/WMF/SVM/SVG) tool"
 msgstr "Outil pour image vectorielle (EMF, WMF, SVM, SVG)"
 

@@ -1,60 +1,60 @@
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Alain Portal <alain.portal@free.fr>, 2010.
-# Geoffray Levasseur <geoffray.levasseurbrandin@numericable.fr>, 2011.
-# Xavier Besnard <xavier.besnard@kde.org>, 2013, 2015, 2020.
-# Sophie ABBAD <abbadsophie@gmail.com>, 2015.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2020-11-03 10:00+0100\n"
-"Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 20.08.2\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "NAME OF TRANSLATORS"
+#| msgid "Your names"
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Xavier Besnard"
 
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "EMAIL OF TRANSLATORS"
+#| msgid "Your emails"
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "xavier.besnard@kde.org"
 
 #: SheetsEditor.cpp:57 SheetsEditor.cpp:124
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Rename"
 msgid "Rename"
 msgstr "Renommer"
 
 #: SheetsEditor.cpp:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add"
 msgid "Add"
 msgstr "Ajouter"
 
 #: SheetsEditor.cpp:65
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove"
 msgid "Remove"
 msgstr "Supprimer"
 
 #: SheetsEditor.cpp:124
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Enter Name:"
 msgid "Enter Name:"
 msgstr "Saisir un nom :"
 
 #: TableShape.cpp:300
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "This document contains an external link to a remote document\n"
+#| "%1"
 msgid ""
 "This document contains an external link to a remote document\n"
 "%1"
@@ -63,97 +63,116 @@ msgstr ""
 "%1"
 
 #: TableShape.cpp:301
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Confirmation Required"
 msgid "Confirmation Required"
 msgstr "Confirmation requise"
 
 #: TableShape.cpp:302
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Download"
 msgid "Download"
 msgstr "Télécharger"
 
 #: TableShape.cpp:303
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Skip"
 msgid "Skip"
 msgstr "Ignorer"
 
 #: TableShapeFactory.cpp:35
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Spreadsheet"
 msgid "Spreadsheet"
 msgstr "Feuille de calcul"
 
 #: TableShapeFactory.cpp:37
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Spreadsheet Shape"
 msgid "Spreadsheet Shape"
 msgstr "Forme de feuille de calcul"
 
 #: TableTool.cpp:211
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Import OpenDocument Spreadsheet File"
 msgid "Import OpenDocument Spreadsheet File"
 msgstr "Importer un fichier de feuille de calcul « OpenDocument »"
 
 #: TableTool.cpp:212
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Import"
 msgid "Import"
 msgstr "Importer"
 
 #: TableTool.cpp:216
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Export OpenDocument Spreadsheet File"
 msgid "Export OpenDocument Spreadsheet File"
 msgstr "Exporter un fichier de feuille de calcul « OpenDocument »"
 
 #: TableTool.cpp:217
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Export"
 msgid "Export"
 msgstr "Exporter"
 
 #: TableTool.cpp:696
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Sheets"
 msgid "Sheets"
 msgstr "Feuilles"
 
 #: TableTool.cpp:738
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Sheet:"
 msgid "Sheet:"
 msgstr "Feuille :"
 
 #: TableTool.cpp:740
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Selected Sheet"
 msgid "Selected Sheet"
 msgstr "Feuille sélectionnée"
 
 #: TableTool.cpp:754
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "View Options"
 msgid "View Options"
 msgstr "Afficher les options"
 
 #: TableToolFactory.cpp:21
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Table editing"
 msgid "Table editing"
 msgstr "Édition de tableaux"
 
 #: ToolHeaders.cpp:279 ToolHeaders.cpp:863
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Area is too large."
 msgid "Area is too large."
 msgstr "La zone est trop grande."
 
 #: ToolHeaders.cpp:418
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Hide Row"
 msgid "Hide Row"
 msgstr "Masquer la ligne"
 
 #: ToolHeaders.cpp:420
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Height: %1 %2"
 msgid "Height: %1 %2"
 msgstr "Hauteur : %1 %2"
 
 #: ToolHeaders.cpp:1031
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Hide Column"
 msgid "Hide Column"
 msgstr "Masquer une colonne"
 
 #: ToolHeaders.cpp:1033
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Width: %1 %2"
 msgid "Width: %1 %2"
 msgstr "Largeur : %1 %2"
 

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-09-13 05:30+0200\n"
+"PO-Revision-Date: 2026-12-17 06:05+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n:
 #. Please use the same words (even upper/lower case) as in
@@ -125,102 +125,88 @@ msgid "Sheet%1"
 msgstr "ფურცელი%1"
 
 #: core/PivotTable.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sum"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Sum"
 msgstr "ჯამი"
 
 #: core/PivotTable.cpp:27
-#, fuzzy, kde-format
-#| msgid "Count"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count"
 msgstr "რაოდენობა"
 
 #: core/PivotTable.cpp:29
-#, fuzzy, kde-format
-#| msgid "Average"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Average"
 msgstr "საშუალო"
 
 #: core/PivotTable.cpp:31
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Minimum"
-msgstr "მინიმუმი:"
+msgstr "მინიმუმი"
 
 #: core/PivotTable.cpp:33
-#, fuzzy, kde-format
-#| msgid "Maximum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Maximum"
-msgstr "მაქსიმუმი:"
+msgstr "მაქსიმუმი"
 
 #: core/PivotTable.cpp:35
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count Numbers"
-msgstr "სვეტების რაოდენობა"
+msgstr "რიცხვების დათვლა"
 
 #: core/PivotTable.cpp:37
-#, fuzzy, kde-format
-#| msgid "Product"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Product"
-msgstr "პროდუქტი"
+msgstr "ნამრავლი"
 
 #: core/PivotTable.cpp:39
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Sample)"
-msgstr "სტანდარტული გადახრა"
+msgstr "სტანდარტული გადახრა (ნიმუში)"
 
 #: core/PivotTable.cpp:41
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Population)"
-msgstr "სტანდარტული გადახრა"
+msgstr "სტანდარტული გადახრა (პოპულაცია)"
 
 #: core/PivotTable.cpp:43
-#, fuzzy, kde-format
-#| msgid "Variance"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Sample)"
-msgstr "ცვალებადობა"
+msgstr "ვარიაცია (ნიმუში)"
 
 #: core/PivotTable.cpp:45
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Population)"
-msgstr "სიზუსტე (არასავალდებულო)"
+msgstr "ვარიაცია (მოსახლეობა)"
 
 #: core/PivotTable.cpp:214
-#, fuzzy, kde-format
-#| msgid "&Data"
+#, kde-format
 msgctxt "Pivot table heading for value fields"
 msgid "Data"
 msgstr "მონაცემები"
 
 #: core/PivotTable.cpp:279
-#, fuzzy, kde-format
-#| msgid "Grand Total"
+#, kde-format
 msgctxt "Pivot table heading for totals"
 msgid "Total"
-msgstr "გრანდ-ჯამი"
+msgstr "სულ"
 
 #: core/PivotTable.cpp:280
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "Pivot table heading for empty source cells"
 msgid "(empty)"
-msgstr "ცარიელი"
+msgstr "(ცარიელი)"
 
 #: core/Sheet.cpp:727
 #, kde-format
@@ -689,7 +675,7 @@ msgstr "BOOL2INT(False) 0-ს აბრუნებს"
 #: functions/conversion.xml:60 functions/conversion.xml:77
 #, kde-format
 msgid "Number to convert into string"
-msgstr "სტრიქონად გადასაქცევი რიცხვი"
+msgstr "სტრიქონში გადასაყვანი რიცხვი"
 
 #: functions/conversion.xml:64
 #, kde-format
@@ -1362,7 +1348,7 @@ msgstr "თარიღი"
 #: functions/datetime.xml:15 functions/datetime.xml:607
 #, kde-format
 msgid "Method (optional)"
-msgstr "Method (არასავალდებულო)"
+msgstr "მეთოდი (არასავალდებულო)"
 
 #: functions/datetime.xml:19
 #, kde-format
@@ -7941,34 +7927,29 @@ msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSE(A1:C3)"
 
 #: functions/math.xml:1300
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Rows (optional)"
-msgstr "რეჟიმი (არასავალდებულო)"
+msgstr "მწკრივები (არასავალდებულო)"
 
 #: functions/math.xml:1301 functions/math.xml:1315
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Columns (optional)"
-msgstr "სვეტის უჯრედი (არასავალდებულო)"
+msgstr "სვეტები (არასავალდებულო)"
 
 #: functions/math.xml:1302
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Minimum (optional)"
-msgstr "რეჟიმი (არასავალდებულო)"
+msgstr "მინიმუმი (არასავალდებულო)"
 
 #: functions/math.xml:1303
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Maximum (optional)"
-msgstr "რეჟიმი (არასავალდებულო)"
+msgstr "მაქსიმუმი (არასავალდებულო)"
 
 #: functions/math.xml:1304
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Whole numbers (optional)"
-msgstr "აბსოლუტური რაოდენობა (არასავალდებულო)"
+msgstr "მთელი რიცხვები (არასავალდებულო)"
 
 #: functions/math.xml:1306
 #, kde-format
@@ -7985,19 +7966,17 @@ msgstr ""
 #: functions/math.xml:1314
 #, kde-format
 msgid "Rows"
-msgstr "სტრიქონები"
+msgstr "მწკრივები"
 
 #: functions/math.xml:1316
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "First value (optional)"
-msgstr "მომავალი მნიშვნელობა (არასავალდებულო)"
+msgstr "პირველი მნიშვნელობა (არასავალდებულო)"
 
 #: functions/math.xml:1317
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Step (optional)"
-msgstr "დალაგებული (არასავალდებულო)"
+msgstr "ნაბიჯი (არასავალდებულო)"
 
 #: functions/math.xml:1319
 #, kde-format
@@ -8421,16 +8400,14 @@ msgstr "თუ ნაპოვნი არაა (არასავალდ�
 
 #: functions/reference.xml:260 functions/reference.xml:519
 #: functions/text.xml:855
-#, fuzzy, kde-format
-#| msgid "Match type (optional)"
+#, kde-format
 msgid "Match mode (optional)"
 msgstr "დამთხვევის ტიპი (არასავალდებულო)"
 
 #: functions/reference.xml:261 functions/reference.xml:520
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Search mode (optional)"
-msgstr "Method (არასავალდებულო)"
+msgstr "ძებნის რეჟიმი (არასავალდებულო)"
 
 #: functions/reference.xml:263
 #, kde-format
@@ -8440,13 +8417,13 @@ msgid ""
 msgstr ""
 
 #: functions/reference.xml:264
-#, fuzzy, kde-format
-#| msgid "XLOOKUP(value; lookup array; return array; if not found)"
+#, kde-format
 msgid ""
 "XLOOKUP(value; lookup array; return array; if not found; match mode; search "
 "mode)"
 msgstr ""
-"XLOOKUP(მნიშვნელობა; ძებნის მასივი; დაბრუნების მასივი; თუ ნაპოვნი არაა)"
+"XLOOKUP(მნიშვნელობა; ძებნის მასივი; დაბრუნების მასივი; თუ ნაპოვნი არაა; "
+"დამთხვევის რეჟიმი; ძებნის რეჟიმი)"
 
 #: functions/reference.xml:276 functions/reference.xml:302
 #, kde-format
@@ -8682,10 +8659,9 @@ msgstr ""
 #: functions/reference.xml:444 functions/reference.xml:456
 #: functions/reference.xml:469 functions/reference.xml:481
 #: functions/reference.xml:493 functions/reference.xml:505
-#, fuzzy, kde-format
-#| msgid "Lookup array"
+#, kde-format
 msgid "Input array"
-msgstr "ძებნის მასივი"
+msgstr "შეყვანის მასივი"
 
 #: functions/reference.xml:445
 #, kde-format
@@ -8710,22 +8686,19 @@ msgid "FILTER(array; include; if empty)"
 msgstr ""
 
 #: functions/reference.xml:457
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort indices (optional)"
-msgstr "დალაგებული (არასავალდებულო)"
+msgstr "ინდექსების დალაგება (არასავალდებულო)"
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "დალაგებული (არასავალდებულო)"
+msgstr "მიმდევრობების დალაგება (არასავალდებულო)"
 
 #: functions/reference.xml:459
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort by column (optional)"
-msgstr "დალაგებული (არასავალდებულო)"
+msgstr "დალაგება სვეტით (არასავალდებულო)"
 
 #: functions/reference.xml:461
 #, kde-format
@@ -8740,16 +8713,14 @@ msgid "SORT(array; sort index; sort order; by column)"
 msgstr ""
 
 #: functions/reference.xml:470
-#, fuzzy, kde-format
-#| msgid "Sorted by"
+#, kde-format
 msgid "Sort key"
-msgstr "დალაგების პირობა"
+msgstr "დალაგების გასაღები"
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "დალაგებული (არასავალდებულო)"
+msgstr "დალაგების მიმდევრობა (არასავალდებულო)"
 
 #: functions/reference.xml:473
 #, kde-format
@@ -8764,16 +8735,15 @@ msgid "SORTBY(array; key; sort order; ...)"
 msgstr ""
 
 #: functions/reference.xml:482
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Compare columns (optional)"
-msgstr "სვეტის უჯრედი (არასავალდებულო)"
+msgstr "სვეტების შედარება (არასავალდებულო)"
 
 #: functions/reference.xml:483
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "Return values occurring once (optional)"
-msgstr "მომავალი მნიშვნელობა (არასავალდებულო)"
+msgstr ""
+"აბრუნებს მნიშვნელობებს, რომლებიც, მხოლოდ, ერთხელ ჩნდებიან (არასავალდებულო)"
 
 #: functions/reference.xml:485
 #, kde-format
@@ -8788,16 +8758,14 @@ msgid "UNIQUE(array; by column; exactly once)"
 msgstr ""
 
 #: functions/reference.xml:494 functions/reference.xml:506
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Values to ignore (optional)"
-msgstr "აბსოლუტური რაოდენობა (არასავალდებულო)"
+msgstr "დასაიგნორებელი მნიშვნელობები (არასავალდებულო)"
 
 #: functions/reference.xml:495 functions/reference.xml:507
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Scan by column (optional)"
-msgstr "სვეტის უჯრედი (არასავალდებულო)"
+msgstr "სკანირება სვეტით (არასავალდებულო)"
 
 #: functions/reference.xml:497
 #, kde-format
@@ -9501,6 +9469,8 @@ msgid ""
 "The GAUSS() function returns the integral values for the standard normal "
 "cumulative distribution."
 msgstr ""
+"ფუნქცია GAUSS() აბრუნებს ინტეგრალის მნიშვნელობას სტანდარტული ნორმალური "
+"კუმულაციური განაწილებისთვის."
 
 #: functions/statistical.xml:488
 #, kde-format
@@ -10968,7 +10938,7 @@ msgstr "წარმატების ალბათობა"
 #: functions/statistical.xml:1845
 #, kde-format
 msgid "Number of successes (or the lower limit, if the upper limit is given)"
-msgstr ""
+msgstr "წარმატებების რაოდენობა (ან ქვედა ზღვარი, თუ მითითებულია ზედა ზღვარი)"
 
 #: functions/statistical.xml:1849
 #, kde-format
@@ -11467,6 +11437,8 @@ msgid ""
 "The PROPER() function converts the first letter of each word to uppercase "
 "and the rest of the letters to lowercase."
 msgstr ""
+"ფუნქციას PROPER() გადაჰყავს თითოეული სიტყვის პირველი ასო მთავრულში და "
+"დანარჩენი ასოები მხედრულში."
 
 #: functions/text.xml:175
 #, kde-format
@@ -11499,6 +11471,8 @@ msgid ""
 "The COMPARE() function returns 0 if the two strings are equal; -1 if the "
 "first one is lower in value than the second one; otherwise it returns 1."
 msgstr ""
+"ფუნქცია COMPARE() აბრუნებს 0-ს, თუ ორი სტრიქონი ტოლია. -1-ს, თუ პირველის "
+"მნიშვნელობა მეორეზე ნაკლებია. თუ არა, აბრუნებს 1-ს."
 
 #: functions/text.xml:197
 #, kde-format
@@ -11526,6 +11500,8 @@ msgid ""
 "The EXACT() function returns True if these two strings are equal. Otherwise, "
 "it returns False."
 msgstr ""
+"ფუნქცია EXACT() აბრუნებს ჭეშმარიტს, თუ ეს ორი სტრიქონი ტოლია. თუ არა, "
+"აბრუნებს ცრუს."
 
 #: functions/text.xml:218
 #, kde-format
@@ -11609,6 +11585,8 @@ msgid ""
 "The REPLACEB() function replaces part of a text string with a different text "
 "string using byte positions."
 msgstr ""
+"ფუნქცია REPLACEB() ანაცვლებს ტექსტური სტრიქონის ნაწილს სხვა ტექსტური "
+"სტრიქონით ბაიტის მდებარეობის გამოყენებით."
 
 #: functions/text.xml:277
 #, kde-format
@@ -12308,34 +12286,29 @@ msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\"
 msgstr "BAHTTEXT(23) აბრუნებს მნიშვნელობას \"ยี่สิบสามบาทถ้วน\""
 
 #: functions/text.xml:851
-#, fuzzy, kde-format
-#| msgid "Text to display:"
+#, kde-format
 msgid "Text to split"
-msgstr "საჩვენებელი ტექსტი:"
+msgstr "გასაყოფი ტექსტი"
 
 #: functions/text.xml:852
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgid "Column delimiters"
-msgstr "სვეტების რაოდენობა"
+msgstr "სვეტის გამყოფები"
 
 #: functions/text.xml:853
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Row delimiters (optional)"
-msgstr "რეჟიმი (არასავალდებულო)"
+msgstr "მწკრივის გამყოფები (არასავალდებულო)"
 
 #: functions/text.xml:854
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Ignore empty fields (optional)"
-msgstr "დალაგებული (არასავალდებულო)"
+msgstr "ცარიელი ველების გამოტოვება (არასავალდებულო)"
 
 #: functions/text.xml:856
-#, fuzzy, kde-format
-#| msgid "Default value (optional)"
+#, kde-format
 msgid "Padding value (optional)"
-msgstr "ნაგულისხმევი მნიშვნელობა (არასავალდებულო)"
+msgstr "შევსების მნიშვნელობა (არასავალდებულო)"
 
 #: functions/text.xml:858
 #, kde-format
@@ -14062,11 +14035,10 @@ msgid "Area is too large."
 msgstr "არეალი ძალიან დიდია."
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "მონიშნავს მიმდინარე ფურცლის ყველა უჯრედს"
+msgstr "მონიშნეთ უჯრედი კრებსით ცხრილში."
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
@@ -14075,139 +14047,124 @@ msgid "Editing and refreshing imported pivot tables is currently unavailable."
 msgstr ""
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "საწყისი სტრიქონის"
+msgstr "წყარო"
 
 #: part/PivotTableTool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Rows"
-msgstr "სტრიქონები"
+msgstr "მწკრივები"
 
 #: part/PivotTableTool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Columns"
 msgstr "სვეტები"
 
 #: part/PivotTableTool.cpp:90
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Values"
 msgstr "მნიშვნელობები"
 
 #: part/PivotTableTool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table value field list"
 msgid "Value fields"
-msgstr "მნიშვნელობები"
+msgstr "მნიშვნელობის ველები"
 
 #: part/PivotTableTool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Add"
 msgstr "დამატება"
 
 #: part/PivotTableTool.cpp:98
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Remove"
-msgstr "მოცილება"
+msgstr "წაშლა"
 
 #: part/PivotTableTool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Grand Total"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Grand Totals"
-msgstr "გრანდ-ჯამი"
+msgstr "საერთო ჯამები"
 
 #: part/PivotTableTool.cpp:107
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Rows"
-msgstr "სტრიქონები"
+msgstr "მწკრივები"
 
 #: part/PivotTableTool.cpp:108
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Columns"
 msgstr "სვეტები"
 
 #: part/PivotTableTool.cpp:114
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table sidebar button"
 msgid "Refresh Pivot Table"
-msgstr "კრებსითი ცხრილების შექმნა"
+msgstr "კრებსითი ცხრილის განახლება"
 
 #: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
 #, kde-format
 msgctxt "Column and header for a pivot field"
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: part/PivotTableTool.cpp:220
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Row field"
-msgstr "მწკრივის უჯრედი"
+msgstr "მწკრივის ველი"
 
 #: part/PivotTableTool.cpp:221
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Column field"
-msgstr "სვეტის თავსართი"
+msgstr "სვეტის ველი"
 
 #: part/PivotTableTool.cpp:226
 #, kde-format
 msgctxt "Pivot measure with its aggregation"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No pivot grouping field"
 msgid "None"
-msgstr "არა"
+msgstr "არცერთი"
 
 #: part/PivotTableTool.cpp:292
 #, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Add Value Field"
-msgstr ""
+msgstr "მნიშვნელობის ველის დამატება"
 
 #: part/PivotTableTool.cpp:292
 #, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Edit Value Field"
-msgstr ""
+msgstr "მნიშვნელობის ველის ჩასწორება"
 
 #: part/PivotTableTool.cpp:300
-#, fuzzy, kde-format
-#| msgid "Field"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Field:"
-msgstr "ველი"
+msgstr "ველი:"
 
 #: part/PivotTableTool.cpp:306
 #, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "შეჯამების პირობა:"
 
 #: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
 #, kde-format
@@ -14222,11 +14179,10 @@ msgid "The pivot table overlaps other cells, merged cells, or protected data."
 msgstr ""
 
 #: part/PivotTableTool.cpp:411
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Spreadsheet tool"
 msgid "Pivot Table"
-msgstr "კ&რებსითი ცხრილები..."
+msgstr "კრებსითი ცხრილი"
 
 #: part/PrintJob.cpp:88
 #, kde-format
@@ -17299,73 +17255,64 @@ msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "ჩასვამს უჯრედს ბუფერიდან ელცხრილში"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Create Pivot Table"
-msgstr "კრებსითი ცხრილების შექმნა"
+msgstr "კრებსითი ცხრილის შექმნა"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Edit Pivot Table"
-msgstr "კრებსითი ცხრილების შექმნა"
+msgstr "კრებსითი ცხრილის ჩასწორება"
 
 #: ui/actions/Pivot.cpp:58
-#, fuzzy, kde-format
-#| msgid "Sheet:"
+#, kde-format
 msgctxt "Pivot source range example"
 msgid "Sheet1!A1:D20"
-msgstr "ფურცელი:"
+msgstr "Sheet1!A1:D20"
 
 #: ui/actions/Pivot.cpp:59
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Source range:"
-msgstr "საწყისი სტრიქონის"
+msgstr "წყაროს დიაპაზონი:"
 
 #: ui/actions/Pivot.cpp:63
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "Pivot destination placeholder"
 msgid "Leave blank to create a new sheet"
-msgstr "გადასვლა შემდეგ ფურცელზე"
+msgstr "დატოვეთ ცარიელი ახალი ფურცლის შესაქმნელად"
 
 #: ui/actions/Pivot.cpp:64
-#, fuzzy, kde-format
-#| msgid "Starting in cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Destination cell:"
-msgstr "იწყება უჯრედში"
+msgstr "სამიზნე უჯრედი:"
 
 #: ui/actions/Pivot.cpp:70
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Row field:"
-msgstr "მწკრივის უჯრედი"
+msgstr "მწკრივის ველი:"
 
 #: ui/actions/Pivot.cpp:71
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Column field:"
-msgstr "სვეტის თავსართი"
+msgstr "სვეტის ველი:"
 
 #: ui/actions/Pivot.cpp:72
-#, fuzzy, kde-format
-#| msgid "Value in X"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Value field:"
-msgstr "მნიშვნელობა X-ში"
+msgstr "მნიშვნელობის ველი:"
 
 #: ui/actions/Pivot.cpp:73
 #, kde-format
 msgctxt "Pivot configuration label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "შეჯამების პირობა:"
 
 #: ui/actions/Pivot.cpp:126
 #, kde-format
@@ -17380,25 +17327,22 @@ msgid "Choose a single cell outside an existing pivot table."
 msgstr ""
 
 #: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Create Pivot Table…"
-msgstr "კრებსითი ცხრილების შექმნა"
+msgstr "კრებსითი ცხრილის შექმნა…"
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "კრებსითი ცხრილების შექმნა"
+msgstr "კრებსითი ცხრილის ჩასმა ან ჩასწორება"
 
 #: ui/actions/Pivot.cpp:157
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Edit Pivot Table…"
-msgstr "კრებსითი ცხრილების შექმნა"
+msgstr "კრებსითი ცხრილის ჩასწორება…"
 
 #: ui/actions/Pivot.cpp:172
 #, kde-format
@@ -17407,39 +17351,33 @@ msgid "A pivot sheet cannot be added to a protected workbook."
 msgstr ""
 
 #: ui/actions/Pivot.cpp:197
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Default pivot result sheet name"
 msgid "Pivot Table"
-msgstr "კ&რებსითი ცხრილები..."
+msgstr "კრებსითი ცხრილი"
 
 #: ui/actions/Pivot.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Numbered pivot result sheet name"
 msgid "Pivot Table %1"
-msgstr "კ&რებსითი ცხრილები..."
+msgstr "კრებსითი ცხრილი %1"
 
 #: ui/actions/Pivot.cpp:208
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Create Pivot Table"
-msgstr "კრებსითი ცხრილების შექმნა"
+msgstr "კრებსითი ცხრილის შექმნა"
 
 #: ui/actions/Pivot.cpp:216
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Refresh Pivot Table"
-msgstr "კრებსითი ცხრილების შექმნა"
+msgstr "კრებსითი ცხრილის განახლება"
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr "ყველა უჯრედის მნიშვნელობის თავიდან გამოთვლა მიმდინარე სამუშაო ფურცელზე"
+msgstr "კრებსითი ცხრილის თავიდან გამოთვლა მისი წყაროს შუალედიდან"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18083,7 +18021,7 @@ msgstr "კვირა"
 #: ui/commands/AutoFillCommand.cpp:164
 #, kde-format
 msgid "Mon"
-msgstr "მოუ"
+msgstr "ორშ"
 
 #: ui/commands/AutoFillCommand.cpp:165
 #, kde-format
@@ -18171,11 +18109,9 @@ msgid "Remove Named Area"
 msgstr "სახელიანი არეს წაშლა"
 
 #: ui/commands/PivotTableCommand.cpp:23
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Update Pivot Table"
-msgstr "კრებსითი ცხრილების შექმნა"
+msgstr "კრებსითი ცხრილის განახლება"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"

@@ -18254,19 +18254,19 @@ all changes will be overwritten on the next script run
 ><seg
 >Primer número</seg
 ><seg
->Un interval de nombres sencers (com 1, 132, 2344)</seg
+>Un interval de nombres enters (com 1, 132, 2344)</seg
 ></seglistitem>
 <seglistitem
 ><seg
 >Segon número</seg
 ><seg
->Un interval de nombres sencers (com 1, 132, 2344)</seg
+>Un interval de nombres enters (com 1, 132, 2344)</seg
 ></seglistitem>
 <seglistitem
 ><seg
 >Tercer número</seg
 ><seg
->Un interval de nombres sencers (com 1, 132, 2344)</seg
+>Un interval de nombres enters (com 1, 132, 2344)</seg
 ></seglistitem
 ></segmentedlist
 ></para

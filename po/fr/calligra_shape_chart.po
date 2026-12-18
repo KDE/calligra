@@ -1,35 +1,27 @@
-# translation of ChartShape.po to
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Mickael Sibelle <kimael@gmail.com>, 2010.
-# Xavier Besnard <xavier.besnard@kde.org>, 2013, 2015, 2020, 2021.
-# Sophie ABBAD <abbadsophie@gmail.com>, 2015.
-# SPDX-FileCopyrightText: 2023 Xavier Besnard <xavier.besnard@kde.org>
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: ChartShape\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2023-12-20 09:27+0100\n"
-"Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
-"X-Generator: Lokalize 23.08.4\n"
 
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "NAME OF TRANSLATORS"
+#| msgid "Your names"
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Geoffray Levasseur, Matthieu Robin, Xavier Besnard"
 
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "EMAIL OF TRANSLATORS"
+#| msgid "Your emails"
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr ""
@@ -38,71 +30,93 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
 #: AxesConfigWidget.cpp:77 AxesConfigWidget.cpp:83 LegendConfigWidget.ui:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Start"
 msgid "Start"
 msgstr "Début"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
 #: AxesConfigWidget.cpp:78 AxesConfigWidget.cpp:82 LegendConfigWidget.ui:43
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "End"
 msgid "End"
 msgstr "Fin"
 
 #: AxesConfigWidget.cpp:80
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Near-axis"
 msgid "Near-axis"
 msgstr "Proche de l'axe"
 
 #: AxesConfigWidget.cpp:81
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Other-side"
 msgid "Other-side"
 msgstr "Autre coté "
 
 #: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:918
 #: DataSetConfigWidget.cpp:345
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Axistitle"
 msgid "Axistitle"
 msgstr "Titre de l'axe"
 
 #. i18n: ectx: property (text), widget (QCheckBox, axisShow)
 #: AxesConfigWidget.ui:45
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show Axis"
 msgid "Show Axis"
 msgstr "Afficher l'axe"
 
 #. i18n: ectx: property (text), widget (QToolButton, axisScalingButton)
 #: AxesConfigWidget.ui:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Scale"
 msgid "Scale"
 msgstr "Échelle"
 
 #. i18n: ectx: property (text), widget (QCheckBox, axisShowLabels)
 #: AxesConfigWidget.ui:65
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show Labels"
 msgid "Show Labels"
 msgstr "Afficher les libellés"
 
 #. i18n: ectx: property (text), widget (QToolButton, axisEditFontButton)
 #: AxesConfigWidget.ui:72
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font"
 msgid "Font"
 msgstr "Police"
 
 #. i18n: ectx: property (text), widget (QCheckBox, axisShowMajorGridLines)
 #: AxesConfigWidget.ui:81
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show Major Grid"
 msgid "Show Major Grid"
 msgstr "Afficher la grille principale"
 
 #. i18n: ectx: property (text), widget (QCheckBox, axisShowMinorGridLines)
 #: AxesConfigWidget.ui:88
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show Minor Grid"
 msgid "Show Minor Grid"
 msgstr "afficher la grille secondaire"
 
 #. i18n: ectx: property (text), widget (QLabel, barPropertiesLabel)
 #: AxesConfigWidget.ui:119
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#| "REC-html40/strict.dtd\">\n"
+#| "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#| "css\">\n"
+#| "p, li { white-space: pre-wrap; }\n"
+#| "</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; "
+#| "font-weight:400; font-style:normal;\">\n"
+#| "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#| "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+#| "size:8pt; font-weight:600;\">Bar Properties</span></p></body></html>"
 msgid ""
 "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
 "REC-html40/strict.dtd\">\n"
@@ -131,61 +145,72 @@ msgstr ""
 #. i18n: ectx: property (suffix), widget (QSpinBox, gapBetweenSets)
 #: AxesConfigWidget.ui:132 AxesConfigWidget.ui:174 PieConfigWidget.ui:39
 #: widgets/RingConfigWidget.ui:147
-#, no-c-format, kde-format
+#, fuzzy, no-c-format, kde-format
+#| msgid "%"
 msgid "%"
 msgstr "%"
 
 #. i18n: ectx: property (text), widget (QLabel, gapBetweenSetsLabel)
 #: AxesConfigWidget.ui:154
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Gap Between Sets"
 msgid "Gap Between Sets"
 msgstr "Espacement entre les séries"
 
 #. i18n: ectx: property (text), widget (QLabel, gapBetweenBarsLabel)
 #: AxesConfigWidget.ui:167
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Gap Between Bars"
 msgid "Gap Between Bars"
 msgstr "Espacement entre les barres"
 
 #. i18n: ectx: property (text), widget (QCheckBox, axisShowTitle)
 #: AxesConfigWidget.ui:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show Title"
 msgid "Show Title"
 msgstr "Afficher le titre"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, axes)
 #: AxesConfigWidget.ui:201
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Primary X Axis"
 msgid "Primary X Axis"
 msgstr "Axe X principal"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, dataSetAxes)
 #. i18n: ectx: property (text), item, widget (QComboBox, axes)
 #: AxesConfigWidget.ui:206 DataSetConfigWidget.ui:95
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Primary Y Axis"
 msgid "Primary Y Axis"
 msgstr "Axe Y principal"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, axes)
 #: AxesConfigWidget.ui:211
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Secondary X Axis"
 msgid "Secondary X Axis"
 msgstr "Axe X secondaire"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, dataSetAxes)
 #. i18n: ectx: property (text), item, widget (QComboBox, axes)
 #: AxesConfigWidget.ui:216 DataSetConfigWidget.ui:100
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Secondary Y Axis"
 msgid "Secondary Y Axis"
 msgstr "Axe Y secondaire"
 
 #: ChartShape.cpp:300
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Plugin Missing"
 msgid "Plugin Missing"
 msgstr "Module externe manquant"
 
 #: ChartShape.cpp:300
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The plugin needed for displaying text labels in a chart is not available."
 msgid ""
 "The plugin needed for displaying text labels in a chart is not available."
 msgstr ""
@@ -193,7 +218,10 @@ msgstr ""
 "est non disponible."
 
 #: ChartShape.cpp:304
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The plugin needed for displaying text labels is not compatible with the "
+#| "current version of the chart Flake shape."
 msgid ""
 "The plugin needed for displaying text labels is not compatible with the "
 "current version of the chart Flake shape."
@@ -202,31 +230,38 @@ msgstr ""
 "avec la version actuelle."
 
 #: ChartShape.cpp:305
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Plugin Incompatible"
 msgid "Plugin Incompatible"
 msgstr "Module externe incompatible"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showTitle)
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: ChartShape.cpp:323 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Title"
 msgid "Title"
 msgstr "Titre"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showSubTitle)
 #: ChartShape.cpp:353 TitlesConfigWidget.ui:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle"
 msgid "Subtitle"
 msgstr "Sous-titre"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showFooter)
 #: ChartShape.cpp:383 TitlesConfigWidget.ui:126
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Footer"
 msgid "Footer"
 msgstr "Pied de page"
 
 #: ChartShape.cpp:766
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "This document contains an external link to a remote document\n"
+#| "%1"
 msgid ""
 "This document contains an external link to a remote document\n"
 "%1"
@@ -235,232 +270,276 @@ msgstr ""
 "%1"
 
 #: ChartShape.cpp:767
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Confirmation Required"
 msgid "Confirmation Required"
 msgstr "Confirmation requise"
 
 #: ChartShape.cpp:768
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Download"
 msgid "Download"
 msgstr "Télécharger"
 
 #: ChartShape.cpp:769
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Skip"
 msgid "Skip"
 msgstr "Ignorer"
 
 #: ChartShapeFactory.cpp:55
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Chart"
 msgid "Chart"
 msgstr "Diagramme"
 
 #: ChartShapeFactory.cpp:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Business charts"
 msgid "Business charts"
 msgstr "Diagrammes d'organigramme"
 
 #: ChartShapeFactory.cpp:77 DataSetConfigWidget.cpp:199
 #: PlotAreaConfigWidget.cpp:230
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bar Chart"
 msgid "Bar Chart"
 msgstr "Histogramme"
 
 #: ChartShapeFactory.cpp:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Normal bar chart"
 msgid "Normal bar chart"
 msgstr "Histogramme standard"
 
 #: ChartShapeFactory.cpp:88
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stacked Bar Chart"
 msgid "Stacked Bar Chart"
 msgstr "Histogramme avec empilement"
 
 #: ChartShapeFactory.cpp:89
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stacked bar chart"
 msgid "Stacked bar chart"
 msgstr "Histogramme avec empilement"
 
 #: ChartShapeFactory.cpp:99
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Percent Bar Chart"
 msgid "Percent Bar Chart"
 msgstr "Histogramme en pourcentage"
 
 #: ChartShapeFactory.cpp:100
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Percent bar chart"
 msgid "Percent bar chart"
 msgstr "Histogramme en pourcentage"
 
 #: ChartShapeFactory.cpp:110 DataSetConfigWidget.cpp:204
 #: PlotAreaConfigWidget.cpp:236
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Line Chart"
 msgid "Line Chart"
 msgstr "Courbe"
 
 #: ChartShapeFactory.cpp:111
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Normal line chart"
 msgid "Normal line chart"
 msgstr "Courbe standard"
 
 #: ChartShapeFactory.cpp:121
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stacked Line Chart"
 msgid "Stacked Line Chart"
 msgstr "Diagramme de courbes empilées"
 
 #: ChartShapeFactory.cpp:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stacked line chart"
 msgid "Stacked line chart"
 msgstr "Diagramme de courbes empilées"
 
 #: ChartShapeFactory.cpp:132
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Percent Line Chart"
 msgid "Percent Line Chart"
 msgstr "Diagramme en lignes par pourcentage"
 
 #: ChartShapeFactory.cpp:133
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Percent line chart"
 msgid "Percent line chart"
 msgstr "Diagramme en lignes par pourcentage"
 
 #: ChartShapeFactory.cpp:143 DataSetConfigWidget.cpp:209
 #: PlotAreaConfigWidget.cpp:242
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Area Chart"
 msgid "Area Chart"
 msgstr "Diagramme de zones"
 
 #: ChartShapeFactory.cpp:144
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Normal area chart"
 msgid "Normal area chart"
 msgstr "Diagramme standard par surfaces"
 
 #: ChartShapeFactory.cpp:154
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stacked Area Chart"
 msgid "Stacked Area Chart"
 msgstr "Diagramme par surfaces empilées"
 
 #: ChartShapeFactory.cpp:155
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stacked area chart"
 msgid "Stacked area chart"
 msgstr "Diagramme par surfaces empilées"
 
 #: ChartShapeFactory.cpp:165
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Percent Area Chart"
 msgid "Percent Area Chart"
 msgstr "Diagramme par surfaces en pourcentage"
 
 #: ChartShapeFactory.cpp:166
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Percent area chart"
 msgid "Percent area chart"
 msgstr "Diagramme par surfaces en pourcentage"
 
 #: ChartShapeFactory.cpp:176 DataSetConfigWidget.cpp:214
 #: PlotAreaConfigWidget.cpp:250
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pie Chart"
 msgid "Pie Chart"
 msgstr "Camembert"
 
 #: ChartShapeFactory.cpp:177
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pie chart"
 msgid "Pie chart"
 msgstr "Diagramme en secteurs"
 
 #: ChartShapeFactory.cpp:187 DataSetConfigWidget.cpp:215
 #: PlotAreaConfigWidget.cpp:251
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ring Chart"
 msgid "Ring Chart"
 msgstr "Diagramme en anneaux"
 
 #: ChartShapeFactory.cpp:188
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ring chart"
 msgid "Ring chart"
 msgstr "Diagramme en anneau"
 
 #: ChartShapeFactory.cpp:198 DataSetConfigWidget.cpp:226
 #: PlotAreaConfigWidget.cpp:264
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bubble Chart"
 msgid "Bubble Chart"
 msgstr "Diagramme en bulles"
 
 #: ChartShapeFactory.cpp:199
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bubble chart"
 msgid "Bubble chart"
 msgstr "Diagramme en bulles"
 
 #: ChartShapeFactory.cpp:209 DataSetConfigWidget.cpp:228
 #: PlotAreaConfigWidget.cpp:263
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Scatter Chart"
 msgid "Scatter Chart"
 msgstr "Nuage de points"
 
 #: ChartShapeFactory.cpp:210
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Scatter chart"
 msgid "Scatter chart"
 msgstr "Diagramme en nuage de points"
 
 #: ChartShapeFactory.cpp:220
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Radar Chart"
 msgid "Radar Chart"
 msgstr "Diagramme en radar"
 
 #: ChartShapeFactory.cpp:221
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Radar chart"
 msgid "Radar chart"
 msgstr "Diagramme en radar"
 
 #: ChartShapeFactory.cpp:231
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Filled Radar Chart"
 msgid "Filled Radar Chart"
 msgstr "Diagramme en radar avec remplissage"
 
 #: ChartShapeFactory.cpp:232
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Filled radar chart"
 msgid "Filled radar chart"
 msgstr "Diagramme en radar avec remplissage"
 
 #: ChartShapeFactory.cpp:242
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Candle Stick Stock Chart"
 msgid "Candle Stick Stock Chart"
 msgstr "Diagramme boursier avec chandeliers"
 
 #: ChartShapeFactory.cpp:243
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Japanese candle stick stock chart"
 msgid "Japanese candle stick stock chart"
 msgstr "Diagramme boursier avec chandeliers japonais"
 
 #: ChartShapeFactory.cpp:253
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "OHLC Stock Chart"
 msgid "OHLC Stock Chart"
 msgstr "Courbe boursière « Ouverture / Haut / Bas /Clôture »"
 
 #: ChartShapeFactory.cpp:254
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Open High Low Close stock chart"
 msgid "Open High Low Close stock chart"
 msgstr "Courbe boursière « Ouverture / Haut / Bas /Clôture »"
 
 #: ChartShapeFactory.cpp:264
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "HLC Stock Chart"
 msgid "HLC Stock Chart"
 msgstr "Courbe boursière « Haut / Bas /Clôture »"
 
 #: ChartShapeFactory.cpp:265
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "High Low Close stock chart"
 msgid "High Low Close stock chart"
 msgstr "Courbe boursière « Haut / Bas /Clôture »"
 
 #: ChartShapeFactory.cpp:358 ChartShapeFactory.cpp:548
 #: ChartShapeFactory.cpp:631
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "January"
 msgid "January"
 msgstr "Janvier"
 
 #: ChartShapeFactory.cpp:359 ChartShapeFactory.cpp:549
 #: ChartShapeFactory.cpp:632
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "July"
 msgid "July"
 msgstr "Juillet"
 
 #: ChartShapeFactory.cpp:360 ChartShapeFactory.cpp:550
 #: ChartShapeFactory.cpp:633
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "December"
 msgid "December"
 msgstr "Décembre"
 
@@ -470,432 +549,652 @@ msgstr "Décembre"
 #: ChartShapeFactory.cpp:555 ChartShapeFactory.cpp:556
 #: ChartShapeFactory.cpp:636 ChartShapeFactory.cpp:637
 #: dialogs/BubbleDataEditor.cpp:70 dialogs/ScatterDataEditor.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Column %1"
 msgid "Column %1"
 msgstr "Colonne %1"
 
 #: ChartShapeFactory.cpp:390
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Month"
 msgid "Month"
 msgstr "Mois"
 
 #: ChartShapeFactory.cpp:392
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Growth in %"
 msgid "Growth in %"
 msgstr "Croissance en %"
 
 #: ChartShapeFactory.cpp:454
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Share A"
 msgid "Share A"
 msgstr "Partager A"
 
 #: ChartShapeFactory.cpp:455
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Share B"
 msgid "Share B"
 msgstr "Partager B"
 
 #: ChartShapeFactory.cpp:456
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Share C"
 msgid "Share C"
 msgstr "Partager C"
 
 #: ChartShapeFactory.cpp:459
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Open"
 msgid "Open"
 msgstr "Ouvrir"
 
 #: ChartShapeFactory.cpp:460
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "High"
 msgid "High"
 msgstr "Élevé"
 
 #: ChartShapeFactory.cpp:461
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Low"
 msgid "Low"
 msgstr "Faible"
 
 #: ChartShapeFactory.cpp:462
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Close"
 msgid "Close"
 msgstr "Fermer"
 
 #: ChartShapeFactory.cpp:581
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Growth"
 msgid "Growth"
 msgstr "Croissance"
 
 #: ChartTool.cpp:97
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Do something"
 msgid "Do something"
 msgstr "Faire quelque chose"
 
 #: ChartTool.cpp:102
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Do something else"
 msgid "Do something else"
 msgstr "Faire quelque chose d'autre"
 
 #: ChartTool.cpp:272
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Titles"
 msgid "Titles"
 msgstr "Titres"
 
 #: ChartTool.cpp:287
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Legend"
 msgid "Legend"
 msgstr "Légende"
 
 #: ChartTool.cpp:300
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Plot Area"
 msgid "Plot Area"
 msgstr "Zone de tracé"
 
 #: ChartTool.cpp:1065
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Legend"
 msgctxt "(qtundo-format)"
 msgid "Show Legend"
 msgstr "Afficher une légende"
 
 #: ChartTool.cpp:1067
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Legend"
 msgctxt "(qtundo-format)"
 msgid "Hide Legend"
 msgstr "Masquer la légende"
 
 #: ChartToolFactory.cpp:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Chart editing"
 msgid "Chart editing"
 msgstr "Édition de diagrammes"
 
 #: commands/AddRemoveAxisCommand.cpp:37
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Add Axis"
 msgctxt "(qtundo-format)"
 msgid "Add Axis"
 msgstr "Ajouter un axe"
 
 #: commands/AddRemoveAxisCommand.cpp:40
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove Axis"
 msgctxt "(qtundo-format)"
 msgid "Remove Axis"
 msgstr "Supprimer un axe"
 
 #: commands/AxisCommand.cpp:111
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Axis Title"
 msgctxt "(qtundo-format)"
 msgid "Show Axis Title"
 msgstr "Afficher la légende de l'axe"
 
 #: commands/AxisCommand.cpp:113
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Axis Title"
 msgctxt "(qtundo-format)"
 msgid "Hide Axis Title"
 msgstr "Masquer la légende de l'axe"
 
 #: commands/AxisCommand.cpp:138
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Axis"
 msgctxt "(qtundo-format)"
 msgid "Show Axis"
 msgstr "Afficher un axe"
 
 #: commands/AxisCommand.cpp:140
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Axis"
 msgctxt "(qtundo-format)"
 msgid "Hide Axis"
 msgstr "Masquer un axe"
 
 #: commands/AxisCommand.cpp:149
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Axis Labels"
 msgctxt "(qtundo-format)"
 msgid "Show Axis Labels"
 msgstr "Afficher les libellés d'un axe"
 
 #: commands/AxisCommand.cpp:151
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Axis Labels"
 msgctxt "(qtundo-format)"
 msgid "Hide Axis Labels"
 msgstr "Masquer les libellés d'un axe"
 
 #: commands/AxisCommand.cpp:160
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Axis Major Gridlines"
 msgctxt "(qtundo-format)"
 msgid "Show Axis Major Gridlines"
 msgstr "Afficher le quadrillage principal de l'axe"
 
 #: commands/AxisCommand.cpp:162
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Axis Major Gridlines"
 msgctxt "(qtundo-format)"
 msgid "Hide Axis Major Gridlines"
 msgstr "Masquer le quadrillage principal de l'axe"
 
 #: commands/AxisCommand.cpp:171
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Axis Minor Gridlines"
 msgctxt "(qtundo-format)"
 msgid "Show Axis Minor Gridlines"
 msgstr "Afficher le quadrillage secondaire de l'axe"
 
 #: commands/AxisCommand.cpp:173
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Axis Minor Gridlines"
 msgctxt "(qtundo-format)"
 msgid "Hide Axis Minor Gridlines"
 msgstr "Masquer le quadrillage secondaire de l'axe"
 
 #: commands/AxisCommand.cpp:182
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Logarithmic Scaling"
 msgctxt "(qtundo-format)"
 msgid "Logarithmic Scaling"
 msgstr "Échelle logarithmique"
 
 #: commands/AxisCommand.cpp:184
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Linear Scaling"
 msgctxt "(qtundo-format)"
 msgid "Linear Scaling"
 msgstr "Échelle linéaire"
 
 #: commands/AxisCommand.cpp:192
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Axis Step Width"
 msgctxt "(qtundo-format)"
 msgid "Set Axis Step Width"
 msgstr "Définir le pas de la graduation :"
 
 #: commands/AxisCommand.cpp:199
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Axis Substep Width"
 msgctxt "(qtundo-format)"
 msgid "Set Axis Substep Width"
 msgstr "Définir le pas de la sous-graduation :"
 
 #: commands/AxisCommand.cpp:207
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Automatic Step Width"
 msgctxt "(qtundo-format)"
 msgid "Set Automatic Step Width"
 msgstr "Graduation automatique"
 
 #: commands/AxisCommand.cpp:209
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Manual Step Width"
 msgctxt "(qtundo-format)"
 msgid "Set Manual Step Width"
 msgstr "Graduation manuelle"
 
 #: commands/AxisCommand.cpp:218
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Automatic Substep Width"
 msgctxt "(qtundo-format)"
 msgid "Automatic Substep Width"
 msgstr "Pas de la sous-graduation automatique :"
 
 #: commands/AxisCommand.cpp:220
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Manual Substep Width"
 msgctxt "(qtundo-format)"
 msgid "Manual Substep Width"
 msgstr "Pas de la sous-graduation manuelle :"
 
 #: commands/AxisCommand.cpp:228
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Axis Label Font"
 msgctxt "(qtundo-format)"
 msgid "Set Axis Label Font"
 msgstr "Définir la police de la légende de l'axe"
 
 #: commands/AxisCommand.cpp:234
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Axis Position"
 msgctxt "(qtundo-format)"
 msgid "Set Axis Position"
 msgstr "Définir la position d'un axe"
 
 #: commands/AxisCommand.cpp:255
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Axis Labels Position"
 msgctxt "(qtundo-format)"
 msgid "Set Axis Labels Position"
 msgstr "Définir la position des libellés de l'axe"
 
 #: commands/ChartTextShapeCommand.cpp:36
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Text Shape"
 msgctxt "(qtundo-format)"
 msgid "Show Text Shape"
 msgstr "Afficher la forme du texte"
 
 #: commands/ChartTextShapeCommand.cpp:38
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Text Shape"
 msgctxt "(qtundo-format)"
 msgid "Hide Text Shape"
 msgstr "Masquer la forme du texte"
 
 #: commands/ChartTypeCommand.cpp:75
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Normal Bar Chart"
 msgctxt "(qtundo-format)"
 msgid "Normal Bar Chart"
 msgstr "Histogramme"
 
 #: commands/ChartTypeCommand.cpp:78
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Stacked Bar Chart"
 msgctxt "(qtundo-format)"
 msgid "Stacked Bar Chart"
 msgstr "Histogramme (empilé)"
 
 #: commands/ChartTypeCommand.cpp:81
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Percent Bar Chart"
 msgctxt "(qtundo-format)"
 msgid "Percent Bar Chart"
 msgstr "Histogramme (pourcentages)"
 
 #: commands/ChartTypeCommand.cpp:90
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Normal Line Chart"
 msgctxt "(qtundo-format)"
 msgid "Normal Line Chart"
 msgstr "Courbes"
 
 #: commands/ChartTypeCommand.cpp:93
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Stacked Line Chart"
 msgctxt "(qtundo-format)"
 msgid "Stacked Line Chart"
 msgstr "Courbes (empilées)"
 
 #: commands/ChartTypeCommand.cpp:96
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Percent Line Chart"
 msgctxt "(qtundo-format)"
 msgid "Percent Line Chart"
 msgstr "Courbes (pourcentages)"
 
 #: commands/ChartTypeCommand.cpp:105
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Normal Area Chart"
 msgctxt "(qtundo-format)"
 msgid "Normal Area Chart"
 msgstr "Diagramme de zones"
 
 #: commands/ChartTypeCommand.cpp:108
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Stacked Area Chart"
 msgctxt "(qtundo-format)"
 msgid "Stacked Area Chart"
 msgstr "Diagramme de zones (empilées)"
 
 #: commands/ChartTypeCommand.cpp:111
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Percent Area Chart"
 msgctxt "(qtundo-format)"
 msgid "Percent Area Chart"
 msgstr "Diagramme de zones (pourcentages)"
 
 #: commands/ChartTypeCommand.cpp:118
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Circle Chart"
 msgctxt "(qtundo-format)"
 msgid "Circle Chart"
 msgstr "Camembert"
 
 #: commands/ChartTypeCommand.cpp:121
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Ring Chart"
 msgctxt "(qtundo-format)"
 msgid "Ring Chart"
 msgstr "Diagramme en anneaux"
 
 #: commands/ChartTypeCommand.cpp:124
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Scatter Chart"
 msgctxt "(qtundo-format)"
 msgid "Scatter Chart"
 msgstr "Nuage de points"
 
 #: commands/ChartTypeCommand.cpp:127
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Radar Chart"
 msgctxt "(qtundo-format)"
 msgid "Radar Chart"
 msgstr "Radar, creux"
 
 #: commands/ChartTypeCommand.cpp:130
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Filled Radar Chart"
 msgctxt "(qtundo-format)"
 msgid "Filled Radar Chart"
 msgstr "Radar, plein"
 
 #: commands/ChartTypeCommand.cpp:133
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Stock Chart"
 msgctxt "(qtundo-format)"
 msgid "Stock Chart"
 msgstr "Courbe financière"
 
 #: commands/ChartTypeCommand.cpp:136
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Bubble Chart"
 msgctxt "(qtundo-format)"
 msgid "Bubble Chart"
 msgstr "Diagramme en bulles"
 
 #: commands/ChartTypeCommand.cpp:139
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Surface Chart"
 msgctxt "(qtundo-format)"
 msgid "Surface Chart"
 msgstr "Diagramme de surface"
 
 #: commands/ChartTypeCommand.cpp:142
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Gantt Chart"
 msgctxt "(qtundo-format)"
 msgid "Gantt Chart"
 msgstr "Diagramme de Gantt"
 
 #: commands/DatasetCommand.cpp:135
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Dataset Chart Type"
 msgctxt "(qtundo-format)"
 msgid "Set Dataset Chart Type"
 msgstr "Définit le type de diagramme"
 
 #: commands/DatasetCommand.cpp:143
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Dataset Category"
 msgctxt "(qtundo-format)"
 msgid "Show Dataset Category"
 msgstr "Afficher la catégorie de la série de données"
 
 #: commands/DatasetCommand.cpp:145
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Dataset Category"
 msgctxt "(qtundo-format)"
 msgid "Hide Dataset Category"
 msgstr "Masquer la catégorie"
 
 #: commands/DatasetCommand.cpp:154
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Dataset Number"
 msgctxt "(qtundo-format)"
 msgid "Show Dataset Number"
 msgstr "Afficher le numéro de la série de données"
 
 #: commands/DatasetCommand.cpp:156
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Dataset Number"
 msgctxt "(qtundo-format)"
 msgid "Hide Dataset Number"
 msgstr "Masquer le numéro"
 
 #: commands/DatasetCommand.cpp:165
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Dataset Percent"
 msgctxt "(qtundo-format)"
 msgid "Show Dataset Percent"
 msgstr "Afficher le pourcentage pour la série de données"
 
 #: commands/DatasetCommand.cpp:167
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Dataset Percent"
 msgctxt "(qtundo-format)"
 msgid "Hide Dataset Percent"
 msgstr "Masquer le pourcentage"
 
 #: commands/DatasetCommand.cpp:176
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Dataset Symbol"
 msgctxt "(qtundo-format)"
 msgid "Show Dataset Symbol"
 msgstr "Afficher le symbole pour la série de données"
 
 #: commands/DatasetCommand.cpp:178
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Dataset Symbol"
 msgctxt "(qtundo-format)"
 msgid "Hide Dataset Symbol"
 msgstr "Masquer le symbole"
 
 #: commands/DatasetCommand.cpp:186
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Dataset Brush Color"
 msgctxt "(qtundo-format)"
 msgid "Set Dataset Brush Color"
 msgstr "Définir la couleur du motif"
 
 #: commands/DatasetCommand.cpp:193
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Dataset Pen Color"
 msgctxt "(qtundo-format)"
 msgid "Set Dataset Pen Color"
 msgstr "Définir la couleur"
 
 #: commands/DatasetCommand.cpp:202
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Hide Dataset Marker"
 msgctxt "(qtundo-format)"
 msgid "Hide Dataset Marker"
 msgstr "Masquer le marqueur pour la série de données"
 
 #: commands/DatasetCommand.cpp:204
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Show Dataset Marker Symbol"
 msgctxt "(qtundo-format)"
 msgid "Show Dataset Marker Symbol"
 msgstr "Afficher le symbole de marqueur pour la série de données"
 
 #: commands/DatasetCommand.cpp:212
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Dataset Axis"
 msgctxt "(qtundo-format)"
 msgid "Set Dataset Axis"
 msgstr "Définir l'axe"
 
 #: commands/GapCommand.cpp:58
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Gap Between Bars"
 msgctxt "(qtundo-format)"
 msgid "Set Gap Between Bars"
 msgstr "Définir l'espacement entre les barres"
 
 #: commands/GapCommand.cpp:65
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Gap Between Sets"
 msgctxt "(qtundo-format)"
 msgid "Set Gap Between Sets"
 msgstr "Définir l'espacement entre séries"
 
 #: commands/LegendCommand.cpp:73
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Legend Title"
 msgctxt "(qtundo-format)"
 msgid "Set Legend Title"
 msgstr "Définir la légende"
 
 #: commands/LegendCommand.cpp:81
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Legend Font"
 msgctxt "(qtundo-format)"
 msgid "Set Legend Font"
 msgstr "Changer la police de la légende"
 
 #: commands/LegendCommand.cpp:88
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Legend Font size"
 msgctxt "(qtundo-format)"
 msgid "Set Legend Font size"
 msgstr "Définir la taille de la police pour la légende"
 
 #: commands/LegendCommand.cpp:95
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Legend Orientation"
 msgctxt "(qtundo-format)"
 msgid "Set Legend Orientation"
 msgstr "Changer l'orientation de la légende"
 
 #: commands/PlotAreaCommand.cpp:56
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Horizontal Bars"
 msgctxt "(qtundo-format)"
 msgid "Set Horizontal Bars"
 msgstr "Définir les barres horizontales"
 
 #: commands/PlotAreaCommand.cpp:58
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Vertical Bars"
 msgctxt "(qtundo-format)"
 msgid "Set Vertical Bars"
 msgstr "Définir les barres verticales"
 
 #: DataSet.cpp:272
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Series %1"
 msgid "Series %1"
 msgstr "Séries %1"
 
 #: DataSetConfigWidget.cpp:194 PlotAreaConfigWidget.cpp:226
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Chart Type"
 msgid "Chart Type"
 msgstr "Type de diagramme"
 
@@ -903,14 +1202,16 @@ msgstr "Type de diagramme"
 #: DataSetConfigWidget.cpp:210 DataSetConfigWidget.cpp:218
 #: PlotAreaConfigWidget.cpp:231 PlotAreaConfigWidget.cpp:237
 #: PlotAreaConfigWidget.cpp:243 PlotAreaConfigWidget.cpp:257
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Normal"
 msgid "Normal"
 msgstr "Classique"
 
 #: DataSetConfigWidget.cpp:201 DataSetConfigWidget.cpp:206
 #: DataSetConfigWidget.cpp:211 PlotAreaConfigWidget.cpp:232
 #: PlotAreaConfigWidget.cpp:238 PlotAreaConfigWidget.cpp:244
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stacked"
 msgid "Stacked"
 msgstr "Empilé"
 
@@ -922,37 +1223,44 @@ msgstr "Empilé"
 #: PieConfigWidget.ui:189 PlotAreaConfigWidget.cpp:233
 #: PlotAreaConfigWidget.cpp:239 PlotAreaConfigWidget.cpp:245
 #: widgets/RadarDataSetConfigWidget.ui:166 widgets/RingConfigWidget.ui:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Percent"
 msgid "Percent"
 msgstr "Pourcentage"
 
 #: DataSetConfigWidget.cpp:217 PlotAreaConfigWidget.cpp:256
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Polar Chart"
 msgid "Polar Chart"
 msgstr "Diagramme polaire"
 
 #: DataSetConfigWidget.cpp:219 PlotAreaConfigWidget.cpp:258
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Filled"
 msgid "Filled"
 msgstr "Rempli"
 
 #: DataSetConfigWidget.cpp:221 PlotAreaConfigWidget.cpp:269
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stock Chart"
 msgid "Stock Chart"
 msgstr "Courbe financière"
 
 #: DataSetConfigWidget.cpp:222 PlotAreaConfigWidget.cpp:270
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Candlestick"
 msgid "Candlestick"
 msgstr "Chandelier"
 
 #: DataSetConfigWidget.cpp:223 PlotAreaConfigWidget.cpp:271
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "OpenHighLowClose"
 msgid "OpenHighLowClose"
 msgstr "OpenHighLowClose"
 
 #: DataSetConfigWidget.cpp:224 PlotAreaConfigWidget.cpp:272
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "HighLowClose"
 msgid "HighLowClose"
 msgstr "HighLowClose"
 
@@ -960,7 +1268,8 @@ msgstr "HighLowClose"
 #: DataSetConfigWidget.cpp:242 DataSetConfigWidget.cpp:379
 #: dialogs/FormatErrorBarDialog.ui:89 widgets/RadarDataSetConfigWidget.cpp:82
 #: widgets/RadarDataSetConfigWidget.cpp:180
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "None"
 msgid "None"
 msgstr "Aucun"
 
@@ -968,12 +1277,14 @@ msgstr "Aucun"
 #. i18n: ectx: property (text), widget (QCheckBox, automaticSubStepWidth)
 #: DataSetConfigWidget.cpp:243 dialogs/AxisScalingDialog.ui:49
 #: dialogs/AxisScalingDialog.ui:85 widgets/RadarDataSetConfigWidget.cpp:83
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Automatic"
 msgid "Automatic"
 msgstr "Automatique"
 
 #: DataSetConfigWidget.cpp:245 widgets/RadarDataSetConfigWidget.cpp:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select"
 msgid "Select"
 msgstr "Sélectionner"
 
@@ -987,53 +1298,61 @@ msgstr "Sélectionner"
 #: TitlesConfigWidget.ui:66 TitlesConfigWidget.ui:93 TitlesConfigWidget.ui:107
 #: TitlesConfigWidget.ui:134 TitlesConfigWidget.ui:148
 #: widgets/RadarDataSetConfigWidget.cpp:189
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Auto"
 msgid "Auto"
 msgstr "Auto"
 
 #: DataSetConfigWidget.cpp:651 PlotAreaConfigWidget.cpp:625
 #: PlotAreaConfigWidget.cpp:675 PlotAreaConfigWidget.cpp:851
 #: widgets/RadarDataSetConfigWidget.cpp:295
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Data Set %1"
 msgid "Data Set %1"
 msgstr "Série de données %1"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, dataSets)
 #: DataSetConfigWidget.ui:23 widgets/RadarDataSetConfigWidget.ui:21
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select a data set"
 msgid "Select a data set"
 msgstr "Sélectionnez une série de données"
 
 #. i18n: ectx: property (text), widget (QCheckBox, dataSetHasChartType)
 #: DataSetConfigWidget.ui:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use Plot Type"
 msgid "Use Plot Type"
 msgstr "Utiliser un type de tracé"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: DataSetConfigWidget.ui:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Attach To Axis"
 msgid "Attach To Axis"
 msgstr "Associer à un axe"
 
 #. i18n: ectx: property (text), widget (QLabel, datasetPenLabel)
 #: DataSetConfigWidget.ui:112 PieConfigWidget.ui:56
 #: widgets/RadarDataSetConfigWidget.ui:33 widgets/RingConfigWidget.ui:28
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stroke"
 msgid "Stroke"
 msgstr "Trait"
 
 #. i18n: ectx: property (text), widget (QLabel, datasetColorLabel)
 #: DataSetConfigWidget.ui:153 PieConfigWidget.ui:97
 #: widgets/RadarDataSetConfigWidget.ui:74 widgets/RingConfigWidget.ui:69
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fill"
 msgid "Fill"
 msgstr "Remplir"
 
 #. i18n: ectx: property (text), widget (QLabel, datasetMarkerLabel)
 #: DataSetConfigWidget.ui:201 PieConfigWidget.ui:145
 #: widgets/RadarDataSetConfigWidget.ui:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Marker"
 msgid "Marker"
 msgstr "Marqueur"
 
@@ -1043,7 +1362,8 @@ msgstr "Marqueur"
 #: DataSetConfigWidget.ui:231 dialogs/PieDataEditor.cpp:35
 #: PieConfigWidget.ui:175 widgets/RadarDataSetConfigWidget.ui:152
 #: widgets/RingConfigWidget.ui:106
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Category"
 msgid "Category"
 msgstr "Catégorie"
 
@@ -1051,13 +1371,15 @@ msgstr "Catégorie"
 #. i18n: ectx: property (text), widget (QCheckBox, dataSetShowNumber)
 #: DataSetConfigWidget.ui:238 PieConfigWidget.ui:182
 #: widgets/RadarDataSetConfigWidget.ui:159 widgets/RingConfigWidget.ui:113
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Number"
 msgid "Number"
 msgstr "Nombre"
 
 #. i18n: ectx: property (text), widget (QCheckBox, datasetShowErrorBar)
 #: DataSetConfigWidget.ui:287
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Error Bars"
 msgid "Error Bars"
 msgstr "Barres d'erreurs"
 
@@ -1065,73 +1387,85 @@ msgstr "Barres d'erreurs"
 #. i18n: ectx: property (text), widget (QToolButton, formatErrorBar)
 #: DataSetConfigWidget.ui:312 dialogs/PieDataEditor.cpp:64
 #: dialogs/PieDataEditor.ui:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert"
 msgid "Insert"
 msgstr "Insérer"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, CellRegionDialog)
 #. i18n: ectx: property (windowTitle), widget (QDialog, AxisScalingDialog)
 #: dialogs/AxisScalingDialog.ui:13 dialogs/CellRegionDialog.ui:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Dialog"
 msgid "Dialog"
 msgstr "Boite de dialogue"
 
 #. i18n: ectx: property (text), widget (QCheckBox, logarithmicScaling)
 #: dialogs/AxisScalingDialog.ui:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Logarithmic Scaling"
 msgid "Logarithmic Scaling"
 msgstr "Échelle logarithmique"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/AxisScalingDialog.ui:32
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Step Width:"
 msgid "Step Width:"
 msgstr "Pas de la graduation :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/AxisScalingDialog.ui:65
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Substep Width:"
 msgid "Substep Width:"
 msgstr "Pas de la sous-graduation :"
 
 #: dialogs/BubbleDataEditor.cpp:108
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bubble Data Editor"
 msgid "Bubble Data Editor"
 msgstr "Éditeur de données en bulles"
 
 #: dialogs/BubbleDataEditor.cpp:114 dialogs/ScatterDataEditor.cpp:121
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert Column Before"
 msgid "Insert Column Before"
 msgstr "Insérer une colonne à gauche"
 
 #: dialogs/BubbleDataEditor.cpp:115 dialogs/ScatterDataEditor.cpp:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert Column After"
 msgid "Insert Column After"
 msgstr "Insérer une colonne à droite"
 
 #: dialogs/BubbleDataEditor.cpp:116 dialogs/ScatterDataEditor.cpp:123
 #: dialogs/StockDataEditor.cpp:98
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert Row Above"
 msgid "Insert Row Above"
 msgstr "Insérer une ligne au-dessus"
 
 #: dialogs/BubbleDataEditor.cpp:117 dialogs/ScatterDataEditor.cpp:124
 #: dialogs/StockDataEditor.cpp:99
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert Row Below"
 msgid "Insert Row Below"
 msgstr "Insérer une ligne au-dessous"
 
 #. i18n: ectx: property (text), widget (QPushButton, deleteSelection)
 #: dialogs/BubbleDataEditor.cpp:118 dialogs/PieDataEditor.cpp:65
 #: dialogs/PieDataEditor.ui:46 dialogs/ScatterDataEditor.cpp:125
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Delete"
 msgid "Delete"
 msgstr "Supprimer"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, ScatterDataEditor)
 #. i18n: ectx: property (windowTitle), widget (QWidget, BubbleDataEditor)
 #: dialogs/BubbleDataEditor.ui:26 dialogs/ScatterDataEditor.ui:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bubbles Editor"
 msgid "Bubbles Editor"
 msgstr "Éditeur de bulles"
 
@@ -1139,7 +1473,8 @@ msgstr "Éditeur de bulles"
 #. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnLeft)
 #: dialogs/BubbleDataEditor.ui:39 dialogs/ChartTableEditor.ui:78
 #: dialogs/ScatterDataEditor.ui:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert data column before selected column"
 msgid "Insert data column before selected column"
 msgstr "Insérer une colonne de données avant la colonne sélectionnée"
 
@@ -1163,21 +1498,24 @@ msgstr "Insérer une colonne de données avant la colonne sélectionnée"
 #: dialogs/ScatterDataEditor.ui:122 dialogs/ScatterDataEditor.ui:215
 #: dialogs/ScatterDataEditor.ui:235 dialogs/StockDataEditor.ui:42
 #: dialogs/StockDataEditor.ui:61 dialogs/StockDataEditor.ui:80
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "..."
 msgid "..."
 msgstr "..."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, insertRowBelow)
 #: dialogs/BubbleDataEditor.ui:59 dialogs/ChartTableEditor.ui:52
 #: dialogs/ScatterDataEditor.ui:59 dialogs/StockDataEditor.ui:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert data row below selected row"
 msgid "Insert data row below selected row"
 msgstr "Insérer une ligne de données au dessus de la ligne sélectionnée."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, insertRowAbove)
 #: dialogs/BubbleDataEditor.ui:79 dialogs/ChartTableEditor.ui:65
 #: dialogs/ScatterDataEditor.ui:79 dialogs/StockDataEditor.ui:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert data row above selected row"
 msgid "Insert data row above selected row"
 msgstr "Insérer une ligne de données sous la ligne sélectionnée."
 
@@ -1185,20 +1523,23 @@ msgstr "Insérer une ligne de données sous la ligne sélectionnée."
 #. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnRight)
 #: dialogs/BubbleDataEditor.ui:99 dialogs/ChartTableEditor.ui:91
 #: dialogs/ScatterDataEditor.ui:99
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert data column after selected column"
 msgid "Insert data column after selected column"
 msgstr "Insérer une colonne de données après la colonne sélectionnée"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, deleteSelection)
 #: dialogs/BubbleDataEditor.ui:119 dialogs/ChartTableEditor.ui:104
 #: dialogs/ScatterDataEditor.ui:119
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Delete selection"
 msgid "Delete selection"
 msgstr "Supprimer la sélection"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, manualControl)
 #: dialogs/BubbleDataEditor.ui:179 dialogs/ScatterDataEditor.ui:179
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Manual control of data sets"
 msgid "Manual control of data sets"
 msgstr "Contrôle manuel des séries de données"
 
@@ -1214,13 +1555,15 @@ msgstr "Contrôle manuel des séries de données"
 #: LegendConfigWidget.ui:92 TitlesConfigWidget.ui:57 TitlesConfigWidget.ui:71
 #: TitlesConfigWidget.ui:98 TitlesConfigWidget.ui:112 TitlesConfigWidget.ui:139
 #: TitlesConfigWidget.ui:153
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Manual"
 msgid "Manual"
 msgstr "Manuel"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, removeDataSet)
 #: dialogs/BubbleDataEditor.ui:192 dialogs/ScatterDataEditor.ui:192
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove data set"
 msgid "Remove data set"
 msgstr "Supprimer une série de données"
 
@@ -1228,50 +1571,61 @@ msgstr "Supprimer une série de données"
 #. i18n: ectx: property (toolTip), widget (QToolButton, addDataSetBefore)
 #: dialogs/BubbleDataEditor.ui:212 dialogs/BubbleDataEditor.ui:232
 #: dialogs/ScatterDataEditor.ui:212 dialogs/ScatterDataEditor.ui:232
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add data set after selected data set"
 msgid "Add data set after selected data set"
 msgstr "Ajouter une série de données après la série de données sélectionnée."
 
 #: dialogs/BubbleDataSetTableModel.cpp:103
 #: dialogs/ScatterDataSetTableModel.cpp:103
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Dataset Name"
 msgid "Dataset Name"
 msgstr "Nom de la série de données"
 
 #: dialogs/BubbleDataSetTableModel.cpp:105
 #: dialogs/ScatterDataSetTableModel.cpp:105
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "X-Values"
 msgid "X-Values"
 msgstr "Valeurs en X"
 
 #: dialogs/BubbleDataSetTableModel.cpp:107
 #: dialogs/ScatterDataSetTableModel.cpp:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Y-Values"
 msgid "Y-Values"
 msgstr "Valeurs en Y"
 
 #: dialogs/BubbleDataSetTableModel.cpp:109
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bubble Size"
 msgid "Bubble Size"
 msgstr "Taille des bulles"
 
 #: dialogs/BubbleDataSetTableModel.cpp:149
 #: dialogs/ScatterDataSetTableModel.cpp:144
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Label: %1"
 msgctxt "@info:tooltip"
 msgid "Label: %1"
 msgstr "Libellé : %1"
 
 #: dialogs/BubbleDataSetTableModel.cpp:151
 #: dialogs/ScatterDataSetTableModel.cpp:146
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Default label: %1"
 msgctxt "@info:tooltip"
 msgid "Default label: %1"
 msgstr "Libellé par défaut : %1"
 
 #: dialogs/BubbleDataSetTableModel.cpp:156
 #: dialogs/ScatterDataSetTableModel.cpp:151
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "X-Values cell region: %1"
 msgctxt "@info:tooltip"
 msgid "X-Values cell region: %1"
 msgstr "Zone de cellules pour les valeurs en X : %1"
@@ -1281,51 +1635,72 @@ msgstr "Zone de cellules pour les valeurs en X : %1"
 #: dialogs/BubbleDataSetTableModel.cpp:172
 #: dialogs/ScatterDataSetTableModel.cpp:153
 #: dialogs/ScatterDataSetTableModel.cpp:160
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Default values used"
 msgctxt "@info:tooltip"
 msgid "Default values used"
 msgstr "Valeurs par défaut utilisées"
 
 #: dialogs/BubbleDataSetTableModel.cpp:163
 #: dialogs/ScatterDataSetTableModel.cpp:158
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Y-Values cell region: %1"
 msgctxt "@info:tooltip"
 msgid "Y-Values cell region: %1"
 msgstr "Zone de cellules pour les valeurs en Y : %1"
 
 #: dialogs/BubbleDataSetTableModel.cpp:170
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Bubble size cell region: %1"
 msgctxt "@info:tooltip"
 msgid "Bubble size cell region: %1"
 msgstr "Taille de bulles pour les cellules de la zone : %1"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/CellRegionDialog.ui:49
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Y Values:"
 msgid "Y Values:"
 msgstr "Valeurs de Y :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/CellRegionDialog.ui:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "X Values:"
 msgid "X Values:"
 msgstr "Valeurs de X :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/CellRegionDialog.ui:72
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "<b>Choose a Data Set</b>"
 msgid "<b>Choose a Data Set</b>"
 msgstr "<b>Sélectionnez une série de données</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: dialogs/CellRegionDialog.ui:82
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Categories:"
 msgid "Categories:"
 msgstr "Catégories :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: dialogs/CellRegionDialog.ui:96
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#| "REC-html40/strict.dtd\">\n"
+#| "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#| "css\">\n"
+#| "p, li { white-space: pre-wrap; }\n"
+#| "</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; "
+#| "font-weight:400; font-style:normal;\">\n"
+#| "<p align=\"right\" style=\" margin-top:0px; margin-bottom:0px; margin-"
+#| "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+#| "style=\" font-weight:600;\">Name:</span></p></body></html>"
 msgid ""
 "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
 "REC-html40/strict.dtd\">\n"
@@ -1351,36 +1726,55 @@ msgstr ""
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ChartTableEditor)
 #: dialogs/ChartTableEditor.ui:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Data Editor"
 msgid "Data Editor"
 msgstr "Éditeur de données"
 
 #. i18n: ectx: property (text), widget (QRadioButton, dataSetsInRows)
 #: dialogs/ChartTableEditor.ui:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Data sets in rows"
 msgid "&Data sets in rows"
 msgstr "Séries de &données en ligne"
 
 #. i18n: ectx: property (text), widget (QRadioButton, dataSetsInColumns)
 #: dialogs/ChartTableEditor.ui:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Data sets in &columns"
 msgid "Data sets in &columns"
 msgstr "Séries de données en &colonne"
 
 #: dialogs/FontEditorDialog.cpp:18
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select Font"
 msgid "Select Font"
 msgstr "Sélectionner une police"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, FormatErrorBarDialog)
 #: dialogs/FormatErrorBarDialog.ui:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Format Error Bars"
 msgid "Format Error Bars"
 msgstr "Mettre en forme les barres d'erreurs"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/FormatErrorBarDialog.ui:69
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#| "REC-html40/strict.dtd\">\n"
+#| "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#| "css\">\n"
+#| "p, li { white-space: pre-wrap; }\n"
+#| "</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+#| "weight:400; font-style:normal;\">\n"
+#| "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#| "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+#| "weight:600;\">Error Category</span></p>\n"
+#| "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+#| "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; "
+#| "font-weight:600;\"></p></body></html>"
 msgid ""
 "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
 "REC-html40/strict.dtd\">\n"
@@ -1412,74 +1806,96 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, errorType)
 #: dialogs/FormatErrorBarDialog.ui:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Constant"
 msgid "Constant"
 msgstr "Constante"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, errorType)
 #: dialogs/FormatErrorBarDialog.ui:99
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Percentage"
 msgid "Percentage"
 msgstr "Pourcentage"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, errorType)
 #: dialogs/FormatErrorBarDialog.ui:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Error Margin"
 msgid "Error Margin"
 msgstr "Marge d'erreurs"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, errorType)
 #: dialogs/FormatErrorBarDialog.ui:109
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Standard Deviation"
 msgid "Standard Deviation"
 msgstr "Écart type"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, errorType)
 #: dialogs/FormatErrorBarDialog.ui:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Variance"
 msgid "Variance"
 msgstr "Variance"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, errorType)
 #: dialogs/FormatErrorBarDialog.ui:119
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "From Data table"
 msgid "From Data table"
 msgstr "A partir de la table de données"
 
 #. i18n: ectx: property (text), widget (QLabel, valueLabel)
 #: dialogs/FormatErrorBarDialog.ui:144
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Positive "
 msgid "Positive "
 msgstr "Positif "
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #. i18n: ectx: property (text), widget (QRadioButton, negIndicator)
 #: dialogs/FormatErrorBarDialog.ui:173 dialogs/FormatErrorBarDialog.ui:338
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Negative"
 msgid "Negative"
 msgstr "Négatif"
 
 #. i18n: ectx: property (text), widget (QCheckBox, sameValueForBoth)
 #: dialogs/FormatErrorBarDialog.ui:207
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Same for both"
 msgid "Same for both"
 msgstr "Identique pour les deux"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/FormatErrorBarDialog.ui:226 dialogs/PieDataEditor.cpp:37
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Value"
 msgid "Value"
 msgstr "Valeur"
 
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, percentageValue)
 #: dialogs/FormatErrorBarDialog.ui:233
-#, no-c-format, kde-format
+#, fuzzy, no-c-format, kde-format
+#| msgid " %"
 msgid " %"
 msgstr "%"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: dialogs/FormatErrorBarDialog.ui:303
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#| "REC-html40/strict.dtd\">\n"
+#| "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#| "css\">\n"
+#| "p, li { white-space: pre-wrap; }\n"
+#| "</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+#| "weight:400; font-style:normal;\">\n"
+#| "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#| "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+#| "weight:600;\">Error Indicator</span></p></body></html>"
 msgid ""
 "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
 "REC-html40/strict.dtd\">\n"
@@ -1505,254 +1921,300 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, posIndicator)
 #: dialogs/FormatErrorBarDialog.ui:325
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Positive"
 msgid "Positive"
 msgstr "Positif"
 
 #. i18n: ectx: property (text), widget (QRadioButton, posAndNegIndicator)
 #: dialogs/FormatErrorBarDialog.ui:351
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Both"
 msgid "Both"
 msgstr "Les deux"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, NewAxisDialog)
 #: dialogs/NewAxisDialog.ui:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "New Axis"
 msgid "New Axis"
 msgstr "Nouvel axe"
 
 #. i18n: ectx: property (text), widget (QRadioButton, dimensionIsX)
 #: dialogs/NewAxisDialog.ui:46
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Axis dimension"
+#| msgid "&X"
 msgctxt "Axis dimension"
 msgid "&X"
 msgstr "&X"
 
 #. i18n: ectx: property (text), widget (QRadioButton, dimensionIsY)
 #: dialogs/NewAxisDialog.ui:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Axis dimension"
+#| msgid "&Y"
 msgctxt "Axis dimension"
 msgid "&Y"
 msgstr "&Y"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: dialogs/NewAxisDialog.ui:72
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Title:"
 msgid "Title:"
 msgstr "Titre :"
 
 #: dialogs/PieDataEditor.cpp:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pie Data Editor"
 msgid "Pie Data Editor"
 msgstr "Éditeur de secteurs de données"
 
 #. i18n: ectx: property (shortcut), widget (QPushButton, deleteSelection)
 #: dialogs/PieDataEditor.ui:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Del"
 msgid "Del"
 msgstr "Suppr."
 
 #: dialogs/ScatterDataEditor.cpp:98 widgets/RingConfigWidget.cpp:98
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Row %1"
 msgid "Row %1"
 msgstr "Ligne %1"
 
 #: dialogs/ScatterDataEditor.cpp:115
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Scatter Data Editor"
 msgid "Scatter Data Editor"
 msgstr "Éditeur de données en nuage de points"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, StockDataEditor)
 #: dialogs/StockDataEditor.cpp:90 dialogs/StockDataEditor.ui:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stock Data Editor"
 msgid "Stock Data Editor"
 msgstr "Éditeur de données en format boursier"
 
 #: dialogs/StockDataEditor.cpp:100
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Delete Row"
 msgid "Delete Row"
 msgstr "Supprimer des lignes"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, deleteSelection)
 #: dialogs/StockDataEditor.ui:77
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Delete row"
 msgid "Delete row"
 msgstr "Supprimer une ligne"
 
 #: dialogs/TableEditorDialog.cpp:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert Above"
 msgid "Insert Above"
 msgstr "Insérer au-dessus"
 
 #: dialogs/TableEditorDialog.cpp:57
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert Below"
 msgid "Insert Below"
 msgstr "Insérer au dessous"
 
 #: dialogs/TableEditorDialog.cpp:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert Before"
 msgid "Insert Before"
 msgstr "Insérer avant"
 
 #: dialogs/TableEditorDialog.cpp:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Insert After"
 msgid "Insert After"
 msgstr "Insérer après"
 
 #: dialogs/TableEditorDialog.cpp:60
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Delete Selection"
 msgid "Delete Selection"
 msgstr "Supprimer la sélection"
 
 #: dialogs/TableEditorDialog.cpp:163 dialogs/TableEditorDialog.cpp:187
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "New Row"
 msgid "New Row"
 msgstr "Nouvelle ligne"
 
 #: dialogs/TableEditorDialog.cpp:212 dialogs/TableEditorDialog.cpp:236
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "New Column"
 msgid "New Column"
 msgstr "Nouvelle colonne"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendOrientation)
 #: LegendConfigWidget.ui:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Vertical"
 msgid "Vertical"
 msgstr "Vertical"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendOrientation)
 #: LegendConfigWidget.ui:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Horizontal"
 msgid "Horizontal"
 msgstr "Horizontal"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
 #: LegendConfigWidget.ui:38
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Center"
 msgid "Center"
 msgstr "Centrer"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
 #: LegendConfigWidget.ui:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Right"
 msgid "Right"
 msgstr "Droite"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
 #: LegendConfigWidget.ui:57
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Top"
 msgid "Top"
 msgstr "Haut"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
 #: LegendConfigWidget.ui:62
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bottom"
 msgid "Bottom"
 msgstr "Bas"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
 #: LegendConfigWidget.ui:67
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Left"
 msgid "Left"
 msgstr "Gauche"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
 #: LegendConfigWidget.ui:72
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Top-left"
 msgid "Top-left"
 msgstr "En haut à gauche"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
 #: LegendConfigWidget.ui:77
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Top-right"
 msgid "Top-right"
 msgstr "En haut à droite"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
 #: LegendConfigWidget.ui:82
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bottom-left"
 msgid "Bottom-left"
 msgstr "En bas à gauche"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
 #: LegendConfigWidget.ui:87
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bottom-right"
 msgid "Bottom-right"
 msgstr "En bas à droite"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: LegendConfigWidget.ui:100
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Position"
 msgid "Position"
 msgstr "Position"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showLegend)
 #: LegendConfigWidget.ui:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show Legend"
 msgid "Show Legend"
 msgstr "Afficher une légende"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: LegendConfigWidget.ui:130
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Orientation"
 msgid "Orientation"
 msgstr "Orientation"
 
 #. i18n: ectx: property (text), widget (QPushButton, legendEditFontButton)
 #: LegendConfigWidget.ui:147
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fonts..."
 msgid "Fonts..."
 msgstr "Polices..."
 
 #: PieConfigWidget.cpp:98
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Data Point %1"
 msgid "Data Point %1"
 msgstr "Point de données %1"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: PieConfigWidget.ui:29 widgets/RingConfigWidget.ui:137
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "E&xplode Factor"
 msgid "E&xplode Factor"
 msgstr "Facteur de dispersion"
 
 #: PlotAreaConfigWidget.cpp:275
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Surface Chart"
 msgid "Surface Chart"
 msgstr "Diagramme de surface"
 
 #: PlotAreaConfigWidget.cpp:277
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Gantt Chart"
 msgid "Gantt Chart"
 msgstr "Diagramme de Gantt"
 
 #. i18n: ectx: property (text), widget (QCheckBox, threeDLook)
 #: PlotAreaConfigWidget.ui:61
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "3D"
 msgid "3D"
 msgstr "3D"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, chartOrientation)
 #: PlotAreaConfigWidget.ui:69
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Vertical Bars"
 msgid "Vertical Bars"
 msgstr "Barres verticales"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, chartOrientation)
 #: PlotAreaConfigWidget.ui:74
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Horizontal Bars"
 msgid "Horizontal Bars"
 msgstr "Barres horizontales"
 
 #. i18n: ectx: property (text), widget (QPushButton, editData)
 #: PlotAreaConfigWidget.ui:82
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edit Data..."
 msgid "Edit Data..."
 msgstr "Modifier les données..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: PlotAreaConfigWidget.ui:98 PlotAreaConfigWidget.ui:181
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Axes"
 msgid "Axes"
 msgstr "Axes"
 
@@ -1761,94 +2223,111 @@ msgstr "Axes"
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: PlotAreaConfigWidget.ui:111 PlotAreaConfigWidget.ui:218
 #: widgets/RingConfigWidget.ui:171
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Data Sets"
 msgid "Data Sets"
 msgstr "Séries de données"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: PlotAreaConfigWidget.ui:131
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Data Points"
 msgid "Data Points"
 msgstr "Points de données"
 
 #. i18n: ectx: property (text), widget (QLabel, datasetPenLabel)
 #: StockConfigWidget.ui:18
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Range line"
 msgid "Range line"
 msgstr "Alignement"
 
 #. i18n: ectx: property (text), widget (QLabel, datasetColorLabel)
 #: StockConfigWidget.ui:47
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Gain marker"
 msgid "Gain marker"
 msgstr "Marqueur de gains"
 
 #. i18n: ectx: property (text), widget (QLabel, datasetColorLabel_2)
 #: StockConfigWidget.ui:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Loss marker"
 msgid "Loss marker"
 msgstr "Marqueur de pertes"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #: TitlesConfigWidget.ui:18
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Positioning"
 msgid "Positioning"
 msgstr "Positionnement"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: TitlesConfigWidget.ui:28
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Resize"
 msgid "Resize"
 msgstr "Re-dimensionner"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: widgets/RingConfigWidget.ui:18
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Categories"
 msgid "Categories"
 msgstr "Catégories"
 
 #: widgets/StrokeConfigWidget.cpp:91
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Butt cap"
 msgid "Butt cap"
 msgstr "Bout tronqué"
 
 #: widgets/StrokeConfigWidget.cpp:98
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Round cap"
 msgid "Round cap"
 msgstr "Bout arrondi"
 
 #: widgets/StrokeConfigWidget.cpp:105
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Square cap"
 msgid "Square cap"
 msgstr "Bout carré"
 
 #: widgets/StrokeConfigWidget.cpp:116
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Miter join"
 msgid "Miter join"
 msgstr "Limites de raccord"
 
 #: widgets/StrokeConfigWidget.cpp:123
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Round join"
 msgid "Round join"
 msgstr "Raccord arrondi"
 
 #: widgets/StrokeConfigWidget.cpp:130
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bevel join"
 msgid "Bevel join"
 msgstr "Raccord en biseau"
 
 #: widgets/StrokeConfigWidget.cpp:140
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Miter limit"
 msgid "Miter limit"
 msgstr "Limite d'angle"
 
 #: widgets/StrokeConfigWidget.cpp:196
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Set line width of actual selection"
 msgid "Set line width of actual selection"
 msgstr "Définir l'épaisseur de la ligne de la sélection actuelle"
 
 #: widgets/StrokeConfigWidget.cpp:210
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Change the color of the line"
 msgid "Change the color of the line"
 msgstr "Modifier la couleur de la ligne"
 

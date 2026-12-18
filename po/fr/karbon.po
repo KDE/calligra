@@ -1,80 +1,71 @@
-# translation of karbon.po to French
-# traduction de karbon.po en Français
-# tranduction de karbon.po to Français
-# Copyright (C) 2002,2003, 2004, 2005, 2006 Free Software Foundation, Inc.
-# Gérard Delafond <gerard@delafond.org>, 2002,2003.
-# Robert Jacolin <rjacolin@ifrance.com>, 2003.
-# Joëlle Conavin <jcornavi@kde-france.org>, 2004.
-# Nicolas Ternisien <nicolast@libertysurf.fr>, 2004, 2005.
-# Matthieu Robin <kde@macolu.org>, 2006.
-# Geoffray Levasseur <geoffray.levasseurbrandin@numericable.fr>, 2010, 2011, 2012.
-# SPDX-FileCopyrightText: 2012, 2013, 2024 Xavier Besnard <xavier.besnard@kde.org>
-# Vincent PINON <vincent.pinon@st.com>, 2013.
-# Thomas Vergnaud <thomas.vergnaud@gmx.fr>, 2015, 2016, 2019, 2022.
-# Simon Depiets <sdepiets@gmail.com>, 2020.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: karbon\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2024-08-26 11:06+0200\n"
-"Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
-"Language-Team: French <French <kde-francophone@kde.org>>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Accelerator-Marker: &\n"
-"X-Environment: kde\n"
-"X-Generator: Lokalize 23.08.5\n"
-"X-Text-Markup: kde4\n"
 
 #: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:763
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Boolean Operation"
 msgctxt "(qtundo-format)"
 msgid "Boolean Operation"
 msgstr "Opération booléenne"
 
 #. i18n: ectx: Menu (object_order)
 #: data/karbon.rc:16 data/karbon.rc:77
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Order"
 msgid "&Order"
 msgstr "Or&dre"
 
 #. i18n: ectx: Menu (object_align)
 #: data/karbon.rc:23 data/karbon.rc:84
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Align"
 msgid "&Align"
 msgstr "&Aligner"
 
 #. i18n: ectx: Menu (file)
 #: data/karbon.rc:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&File"
 msgid "&File"
 msgstr "&Fichier"
 
 #. i18n: ectx: Menu (edit)
 #: data/karbon.rc:38 data/karbon_readonly.rc:11
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Edit"
 msgid "&Edit"
 msgstr "&Éditer"
 
 #. i18n: ectx: Menu (view)
 #: data/karbon.rc:52 data/karbon_readonly.rc:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&View"
 msgid "&View"
 msgstr "&Affichage"
 
 #. i18n: ectx: Menu (object)
 #: data/karbon.rc:74
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Object"
 msgid "&Object"
 msgstr "&Objet"
 
 #. i18n: ectx: Menu (object_distribute)
 #: data/karbon.rc:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Distribute"
 msgid "&Distribute"
 msgstr "&Distribuer"
 
@@ -82,72 +73,84 @@ msgstr "&Distribuer"
 # Chemin) or is it directory / file path (translated as Emplacement) ?
 #. i18n: ectx: Menu (path)
 #: data/karbon.rc:113
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Path"
 msgid "&Path"
 msgstr "Em&placement"
 
 #. i18n: ectx: Menu (effects)
 #: data/karbon.rc:127
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Effe&cts"
 msgid "Effe&cts"
 msgstr "E&ffets"
 
 #. i18n: ectx: Menu (settings)
 #: data/karbon.rc:129
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Settings"
 msgid "&Settings"
 msgstr "&Paramètres"
 
 #. i18n: ectx: Menu (page)
 #: data/karbon.rc:137
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Page"
 msgid "&Page"
 msgstr "&Page"
 
 #. i18n: ectx: ToolBar (edit_toolbar)
 #: data/karbon.rc:150
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edit"
 msgid "Edit"
 msgstr "Éditer"
 
 #. i18n: ectx: ToolBar (object_toolbar)
 #: data/karbon.rc:156
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Object"
 msgid "Object"
 msgstr "Objet"
 
 #. i18n: ectx: ToolBar (align_toolbar)
 #: data/karbon.rc:165
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Align"
 msgid "Align"
 msgstr "Aligner"
 
 #. i18n: ectx: ToolBar (Effects)
 #: data/karbon.rc:174
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Effects"
 msgid "Effects"
 msgstr "Effets"
 
 #. i18n: ectx: ToolBar (add_shape_toolbar)
 #: data/karbon.rc:177
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add Shape"
 msgid "Add Shape"
 msgstr "Ajouter une forme"
 
 #. i18n: ectx: ToolBar (view_toolbar)
 #: data/karbon_readonly.rc:25
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "View"
 msgid "View"
 msgstr "Affichage"
 
 #: plugins/flattenpath/FlattenPathPlugin.cpp:49
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Flatten Path..."
 msgid "&Flatten Path..."
 msgstr "A&planir le tracé..."
 
 # unreviewed-context
 #: plugins/flattenpath/FlattenPathPlugin.cpp:86
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Flatten Path"
 msgid "Flatten Path"
 msgstr "Aplanir le tracé"
 
@@ -155,85 +158,111 @@ msgstr "Aplanir le tracé"
 #: plugins/refinepath/RefinePathPlugin.cpp:93
 #: plugins/roundcorners/RoundCornersPlugin.cpp:107
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Properties"
 msgid "Properties"
 msgstr "Propriétés"
 
 #: plugins/flattenpath/FlattenPathPlugin.cpp:102
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Flatness:"
 msgid "Flatness:"
 msgstr "Planéité :"
 
 # unreviewed-context
 #: plugins/flattenpath/KarbonPathFlattenCommand.cpp:152
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Flatten path"
 msgctxt "(qtundo-format)"
 msgid "Flatten path"
 msgstr "Aplanir le tracé"
 
 #: plugins/refinepath/KarbonPathRefineCommand.cpp:33
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Refine path"
 msgctxt "(qtundo-format)"
 msgid "Refine path"
 msgstr "Affiner le tracé"
 
 #: plugins/refinepath/RefinePathPlugin.cpp:49
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Refine Path..."
 msgid "&Refine Path..."
 msgstr "Affine&r le tracé..."
 
 #: plugins/refinepath/RefinePathPlugin.cpp:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Refine Path"
 msgid "Refine Path"
 msgstr "Affiner le tracé"
 
 #: plugins/refinepath/RefinePathPlugin.cpp:97
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subdivisions:"
 msgid "Subdivisions:"
 msgstr "Subdivisions :"
 
 #: plugins/roundcorners/RoundCornersCommand.cpp:30
 #: plugins/roundcorners/RoundCornersPlugin.cpp:79
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Round Corners"
 msgctxt "(qtundo-format)"
 msgid "Round Corners"
 msgstr "Coins arrondis"
 
 #: plugins/roundcorners/RoundCornersPlugin.cpp:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Round Corners..."
 msgid "&Round Corners..."
 msgstr "&Coins arrondis..."
 
 #: plugins/roundcorners/RoundCornersPlugin.cpp:95
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Round Corners"
 msgid "Round Corners"
 msgstr "Coins arrondis"
 
 #: plugins/roundcorners/RoundCornersPlugin.cpp:111
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:129
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Radius:"
 msgid "Radius:"
 msgstr "Rayon :"
 
 #: plugins/whirlpinch/KarbonWhirlPinchCommand.cpp:98
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Whirl & pinch"
 msgctxt "(qtundo-format)"
 msgid "Whirl & pinch"
 msgstr "Tournoyer et resserrer"
 
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:53
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Whirl/Pinch..."
 msgid "&Whirl/Pinch..."
 msgstr "&Tournoyer / resserrer..."
 
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Whirl Pinch"
 msgid "Whirl Pinch"
 msgstr "Tournoyer et resserrer"
 
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:102
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Info"
 msgid "Info"
 msgstr "Information"
 
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The result of the Whirlpinch effect can be improved by refining the path "
+#| "shape beforehand."
 msgid ""
 "The result of the Whirlpinch effect can be improved by refining the path "
 "shape beforehand."
@@ -242,177 +271,217 @@ msgstr ""
 "la forme du tracé à la main."
 
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Angle:"
 msgid "Angle:"
 msgstr "Angle :"
 
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pinch:"
 msgid "Pinch:"
 msgstr "Resserrer :"
 
 #: ui/commands/KarbonLayerReorderCommand.cpp:26
 #: ui/commands/KarbonLayerReorderCommand.cpp:38
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Raise Layer"
 msgctxt "(qtundo-format)"
 msgid "Raise Layer"
 msgstr "Élever le calque"
 
 #: ui/commands/KarbonLayerReorderCommand.cpp:28
 #: ui/commands/KarbonLayerReorderCommand.cpp:40
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Lower Layer"
 msgctxt "(qtundo-format)"
 msgid "Lower Layer"
 msgstr "Abaisser le calque"
 
 #: ui/dialogs/KarbonConfigureDialog.cpp:32
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Configure"
 msgid "Configure"
 msgstr "Configurer"
 
 #: ui/dialogs/KarbonConfigureDialog.cpp:40
 #: ui/dialogs/KarbonConfigureDialog.cpp:41
 #: ui/widgets/KarbonConfigInterfacePage.cpp:41
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Interface"
 msgid "Interface"
 msgstr "Interface"
 
 #: ui/dialogs/KarbonConfigureDialog.cpp:45
 #: ui/dialogs/KarbonConfigureDialog.cpp:46
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Misc"
 msgid "Misc"
 msgstr "Divers"
 
 #: ui/dialogs/KarbonConfigureDialog.cpp:50
 #: ui/dialogs/KarbonConfigureDialog.cpp:51
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Grid"
 msgid "Grid"
 msgstr "Grille"
 
 #: ui/dialogs/KarbonConfigureDialog.cpp:57
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:tab Document settings page"
+#| msgid "Document"
 msgctxt "@title:tab Document settings page"
 msgid "Document"
 msgstr "Document"
 
 #: ui/dialogs/KarbonConfigureDialog.cpp:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Document Settings"
 msgid "Document Settings"
 msgstr "Paramétrages du document"
 
 #: ui/dialogs/KarbonConfigureDialog.cpp:62
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:tab Author page"
+#| msgid "Author"
 msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "Auteur"
 
 #: ui/dialogs/KarbonConfigureDialog.cpp:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Author"
 msgid "Author"
 msgstr "Auteur"
 
 #: ui/KarbonAboutData.h:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Karbon"
 msgid "Karbon"
 msgstr "Karbon"
 
 #: ui/KarbonAboutData.h:22
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A Vector Graphics Drawing Application."
 msgid "A Vector Graphics Drawing Application."
 msgstr "Une application de dessin de graphiques vectoriels."
 
 #: ui/KarbonAboutData.h:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "(c) 2001-%1, The Karbon Developers"
 msgid "(c) 2001-%1, The Karbon Developers"
 msgstr "© 2001-%1, Les développeurs de Karbon"
 
 #: ui/KarbonAboutData.h:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Anthony Fieroni"
 msgid "Anthony Fieroni"
 msgstr "Anthony Fieroni"
 
 #: ui/KarbonAboutData.h:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maintainer"
 msgid "Maintainer"
 msgstr "Mainteneur"
 
 #: ui/KarbonAboutData.h:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Carl Schwan"
 msgid "Carl Schwan"
 msgstr "Carl Schwan"
 
 #: ui/KarbonAboutData.h:31
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Port to Qt6"
 msgid "Port to Qt6"
 msgstr "Portage vers Qt6"
 
 #: ui/KarbonAboutData.h:35
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Rob Buis"
 msgid "Rob Buis"
 msgstr "Rob Buis"
 
 #: ui/KarbonAboutData.h:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Tomislav Lukman"
 msgid "Tomislav Lukman"
 msgstr "Tomislav Lukman"
 
 #: ui/KarbonAboutData.h:37
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Benoît Vautrin"
 msgid "Benoît Vautrin"
 msgstr "Benoît Vautrin"
 
 #: ui/KarbonAboutData.h:38 ui/KarbonAboutData.h:39 ui/KarbonAboutData.h:40
 #: ui/KarbonAboutData.h:41 ui/KarbonAboutData.h:42
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bug fixes and improvements"
 msgid "Bug fixes and improvements"
 msgstr "Correction de bogues et améliorations"
 
 #: ui/KarbonAboutData.h:38
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Jan Hambrecht"
 msgid "Jan Hambrecht"
 msgstr "Jan Hambrecht"
 
 #: ui/KarbonAboutData.h:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Peter Simonsson"
 msgid "Peter Simonsson"
 msgstr "Peter Simonsson"
 
 #: ui/KarbonAboutData.h:40
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Tim Beaulen"
 msgid "Tim Beaulen"
 msgstr "Tim Beaulen"
 
 #: ui/KarbonAboutData.h:41
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Boudewijn Rempt"
 msgid "Boudewijn Rempt"
 msgstr "Boudewijn Rempt"
 
 #: ui/KarbonAboutData.h:42
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pierre Stirnweiss"
 msgid "Pierre Stirnweiss"
 msgstr "Pierre Stirnweiss"
 
 #: ui/KarbonAboutData.h:43
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bug fixes"
 msgid "Bug fixes"
 msgstr "Correction de bogues"
 
 #: ui/KarbonAboutData.h:43
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Inge Wallin"
 msgid "Inge Wallin"
 msgstr "Inge Wallin"
 
 #: ui/KarbonAboutData.h:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Alan Horkan"
 msgid "Alan Horkan"
 msgstr "Alan Horkan"
 
 #: ui/KarbonAboutData.h:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Helpful patches and advice"
 msgid "Helpful patches and advice"
 msgstr "Patches et conseils utiles"
 
 #. i18n translator strings
 #: ui/KarbonAboutData.h:47
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "NAME OF TRANSLATORS"
+#| msgid "Your names"
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr ""
@@ -420,7 +489,9 @@ msgstr ""
 "Vergnaud"
 
 #: ui/KarbonAboutData.h:47
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "EMAIL OF TRANSLATORS"
+#| msgid "Your emails"
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr ""
@@ -428,257 +499,321 @@ msgstr ""
 "levasseurbrandin@numericable.fr, thomas.vergnaud@mailo.eu"
 
 #: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Insert graphics"
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
 msgstr "Insérer des graphiques"
 
 #: ui/KarbonView.cpp:370
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Choose Graphic to Add"
 msgid "Choose Graphic to Add"
 msgstr "Choisissez le graphique à ajouter"
 
 #: ui/KarbonView.cpp:406
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not load image."
 msgid "Could not load image."
 msgstr "Impossible de charger l'image."
 
 #: ui/KarbonView.cpp:406 ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Import graphic"
 msgid "Import graphic"
 msgstr "&Importer un graphique"
 
 #: ui/KarbonView.cpp:411 ui/KarbonView.cpp:418
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not create image shape."
 msgid "Could not create image shape."
 msgstr "Impossible de créer la forme de l'image."
 
 #: ui/KarbonView.cpp:637
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Mirror Horizontally"
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally"
 msgstr "Miroir horizontal"
 
 #: ui/KarbonView.cpp:639
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Mirror Vertically"
 msgctxt "(qtundo-format)"
 msgid "Mirror Vertically"
 msgstr "Miroir vertical"
 
 #: ui/KarbonView.cpp:641
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Mirror Horizontally and Vertically"
 msgctxt "(qtundo-format)"
 msgid "Mirror Horizontally and Vertically"
 msgstr "Miroir horizontal et vertical"
 
 #: ui/KarbonView.cpp:696
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Separate paths"
 msgctxt "(qtundo-format)"
 msgid "Separate paths"
 msgstr "Séparer les tracés"
 
 #: ui/KarbonView.cpp:877
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Outline &Mode"
 msgid "Outline &Mode"
 msgstr "&Mode fil de fer"
 
 #: ui/KarbonView.cpp:885
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Import Graphic..."
 msgid "&Import Graphic..."
 msgstr "&Importer une image..."
 
 #: ui/KarbonView.cpp:889
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edit Guides"
 msgid "Edit Guides"
 msgstr "Éditer les guides"
 
 # unreviewed-context
 #: ui/KarbonView.cpp:895
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Duplicate selection"
+#| msgid "&Duplicate"
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Dupliquer"
 
 #: ui/KarbonView.cpp:900
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Distribute Center (Horizontal)"
 msgid "Distribute Center (Horizontal)"
 msgstr "Distribuer le centrage (horizontalement)"
 
 #: ui/KarbonView.cpp:904
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Distribute Gaps (Horizontal)"
 msgid "Distribute Gaps (Horizontal)"
 msgstr "Distribuer les espaces (horizontalement)"
 
 #: ui/KarbonView.cpp:908
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Distribute Left Borders"
 msgid "Distribute Left Borders"
 msgstr "Distribuer les bordures de gauche"
 
 #: ui/KarbonView.cpp:912
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Distribute Right Borders"
 msgid "Distribute Right Borders"
 msgstr "Distribuer les bordures de droite"
 
 #: ui/KarbonView.cpp:916
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Distribute Center (Vertical)"
 msgid "Distribute Center (Vertical)"
 msgstr "Distribuer le centrage (verticalement)"
 
 #: ui/KarbonView.cpp:920
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Distribute Gaps (Vertical)"
 msgid "Distribute Gaps (Vertical)"
 msgstr "Distribuer les espaces (verticalement)"
 
 #: ui/KarbonView.cpp:924
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Distribute Bottom Borders"
 msgid "Distribute Bottom Borders"
 msgstr "Distribuer les bordures inférieures"
 
 #: ui/KarbonView.cpp:928
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Distribute Top Borders"
 msgid "Distribute Top Borders"
 msgstr "Distribuer les bordures supérieures"
 
 #: ui/KarbonView.cpp:932
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show Color Palette"
 msgid "Show Color Palette"
 msgstr "Afficher la palette de couleur"
 
 #: ui/KarbonView.cpp:934
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show or hide color palette"
 msgid "Show or hide color palette"
 msgstr "Affiche ou cache la palette de couleur"
 
 #: ui/KarbonView.cpp:938
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Clip Object"
 msgid "&Clip Object"
 msgstr "Atta&cher l'objet"
 
 #: ui/KarbonView.cpp:942
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Unclip Objects"
 msgid "&Unclip Objects"
 msgstr "&Détacher les objets"
 
 #: ui/KarbonView.cpp:946
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Mirror Vertically"
 msgid "Mirror Vertically"
 msgstr "Miroir vertical"
 
 #: ui/KarbonView.cpp:950
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Mirror Horizontally"
 msgid "Mirror Horizontally"
 msgstr "Miroir horizontal"
 
 #: ui/KarbonView.cpp:957
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Close Path"
 msgid "&Close Path"
 msgstr "&Fermer le tracé"
 
 #: ui/KarbonView.cpp:963
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Com&bine Path"
 msgid "Com&bine Path"
 msgstr "Combiner le tracé"
 
 #: ui/KarbonView.cpp:969
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Se&parate Path"
 msgid "Se&parate Path"
 msgstr "Séparer le tracé"
 
 #: ui/KarbonView.cpp:975
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Re&verse Path"
 msgid "Re&verse Path"
 msgstr "In&verser le tracé"
 
 #: ui/KarbonView.cpp:981
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Intersect Paths"
 msgid "Intersect Paths"
 msgstr "Entrecouper les tracés"
 
 #: ui/KarbonView.cpp:987
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtract Paths"
 msgid "Subtract Paths"
 msgstr "Soustraire les tracés"
 
 #: ui/KarbonView.cpp:993
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unite Paths"
 msgid "Unite Paths"
 msgstr "Unifier les tracés"
 
 #: ui/KarbonView.cpp:999
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Exclude Paths"
 msgid "Exclude Paths"
 msgstr "Exclure les tracés"
 
 #: ui/KarbonView.cpp:1005
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Snap Path to Grid"
 msgid "Snap Path to Grid"
 msgstr "Aligner le tracé sur la grille"
 
 #: ui/KarbonView.cpp:1013
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Zoom to Selection"
 msgid "Zoom to Selection"
 msgstr "Zoomer sur la sélection"
 
 #: ui/KarbonView.cpp:1017
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Zoom to Drawing"
 msgid "Zoom to Drawing"
 msgstr "Zoomer sur le dessin"
 
 #: ui/KarbonZoomController.cpp:55
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Zoom"
 msgid "Zoom"
 msgstr "Zoom"
 
 #: ui/widgets/KarbonConfigInterfacePage.cpp:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show status bar:"
 msgid "Show status bar:"
 msgstr "Afficher la barre d'état :"
 
 #: ui/widgets/KarbonConfigInterfacePage.cpp:64
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Number of recent files:"
 msgid "Number of recent files:"
 msgstr "Nombre de fichiers récents :"
 
 #: ui/widgets/KarbonConfigInterfacePage.cpp:70
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Palette font size:"
 msgid "Palette font size:"
 msgstr "Taille de la police de la palette :"
 
 #: ui/widgets/KarbonPaletteBarWidget.cpp:49
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select palette"
 msgid "Select palette"
 msgstr "Sélectionner une palette"
 
 #: ui/widgets/KarbonSmallStylePreview.cpp:46
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Press to apply fill to selection"
 msgid "Press to apply fill to selection"
 msgstr "Cliquez pour appliquer le remplissage à la sélection"
 
 #: ui/widgets/KarbonSmallStylePreview.cpp:88
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "The style has no fill"
+#| msgid "None"
 msgctxt "The style has no fill"
 msgid "None"
 msgstr "Aucun"
 
 #: ui/widgets/KarbonSmallStylePreview.cpp:110
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Press to apply stroke to selection"
 msgid "Press to apply stroke to selection"
 msgstr "Cliquez pour appliquer le barrage à la sélection"
 
 #: ui/widgets/KarbonSmallStylePreview.cpp:159
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "The style has a custom stroking"
+#| msgid "Custom"
 msgctxt "The style has a custom stroking"
 msgid "Custom"
 msgstr "Personnalisé"
 
 #: ui/widgets/KarbonSmallStylePreview.cpp:165
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "The style has no stroking"
+#| msgid "None"
 msgctxt "The style has no stroking"
 msgid "None"
 msgstr "Aucun"
 
 #: ui/widgets/KarbonSmallStylePreview.cpp:185
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stroke:"
 msgid "Stroke:"
 msgstr "Barrer :"
 
 #: ui/widgets/KarbonSmallStylePreview.cpp:190
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fill:"
 msgid "Fill:"
 msgstr "Remplir :"
 

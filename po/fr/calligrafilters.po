@@ -1,50 +1,40 @@
-# translation of kofficefilters.po to Français
-# traduction de kofficefilters.po en Français
-# SPDX-FileCopyrightText: 2012, 2013, 2020, 2024 Xavier Besnard <xavier.besnard@kde.org>
-# Matthieu Robin <kde@macolu.org>, 2004, 2005, 2006.
-# Joëlle Conavin <jcornavi@kde-france.org>, 2004.
-# Nicolas Ternisien <nicolast@libertysurf.fr>, 2004, 2005.
-# Sébastien Renard <Sebastien.Renard@digitalfox.org>, 2008.
-# Vincent Pinon <vpinon@kde.org>, 2016.
-# Simon Depiets <sdepiets@gmail.com>, 2018, 2020.
-# Durand Daniel, 2010.
 msgid ""
 msgstr ""
-"Project-Id-Version: kofficefilters\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2024-08-26 11:07+0200\n"
-"Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
-"Language-Team: French <French <kde-francophone@kde.org>>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 23.08.5\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: karbon/image/ImageExport.cpp:88
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "%1 Export Options"
 msgid "%1 Export Options"
 msgstr "Options d'exportation %1"
 
 #: karbon/image/ImageExportOptionsWidget.cpp:48
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Page %1"
 msgid "Page %1"
 msgstr "Page %1"
 
 #. i18n: ectx: property (text), widget (QLabel, m_pageLabel)
 #: karbon/image/ImageExportOptionsWidget.ui:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Page:"
 msgid "Page:"
 msgstr "Page :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: karbon/image/ImageExportOptionsWidget.ui:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Size in Pixels"
 msgid "Size in Pixels"
 msgstr "Taille en pixels"
 
@@ -52,7 +42,8 @@ msgstr "Taille en pixels"
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: karbon/image/ImageExportOptionsWidget.ui:43
 #: karbon/image/ImageExportOptionsWidget.ui:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Image width:"
 msgid "Image width:"
 msgstr "Largeur de l'image : "
 
@@ -60,43 +51,50 @@ msgstr "Largeur de l'image : "
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: karbon/image/ImageExportOptionsWidget.ui:53
 #: karbon/image/ImageExportOptionsWidget.ui:88
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Image height:"
 msgid "Image height:"
 msgstr "Hauteur de l'image : "
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: karbon/image/ImageExportOptionsWidget.ui:69
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Size in Units"
 msgid "Size in Units"
 msgstr "Taille en unités"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: karbon/image/ImageExportOptionsWidget.ui:98
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Resolution:"
 msgid "Resolution:"
 msgstr "Résolution :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #: karbon/image/ImageExportOptionsWidget.ui:108
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unit:"
 msgid "Unit:"
 msgstr "Unité"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: karbon/image/ImageExportOptionsWidget.ui:124
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Background Color"
 msgid "Background Color"
 msgstr "Couleur d'arrière-plan"
 
 #. i18n: ectx: property (text), widget (QLabel, labelColor)
 #: karbon/image/ImageExportOptionsWidget.ui:133
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Color"
 msgid "Color"
 msgstr "Couleurs"
 
 #. i18n: ectx: property (text), widget (QLabel, labelOpacity)
 #: karbon/image/ImageExportOptionsWidget.ui:143
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Opacity"
 msgid "Opacity"
 msgstr "Opacité"
 
@@ -119,85 +117,102 @@ msgstr "Opacité"
 #: words/docx/import/DocxXmlHeaderReader.cpp:88
 #: words/docx/import/DocxXmlNumberingReader.cpp:75
 #: words/docx/import/DocxXmlSettingsReader.cpp:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Namespace \"%1\" not found"
 msgid "Namespace \"%1\" not found"
 msgstr "Impossible de trouver l'espace de nom « %1 »"
 
 #: libmsooxml/MsooXmlImport.cpp:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not open the requested file %1"
 msgid "Could not open the requested file %1"
 msgstr "Impossible de lire le fichier requis %1"
 
 #: libmsooxml/MsooXmlImport.cpp:117
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not read ZIP directory of the requested file %1"
 msgid "Could not read ZIP directory of the requested file %1"
 msgstr "Impossible de lire le dossier compressé du fichier requis %1"
 
 #: libmsooxml/MsooXmlImport.cpp:329 libmsooxml/MsooXmlImport.cpp:452
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Enter password"
 msgid "Enter password"
 msgstr "Saisissez le mot de passe"
 
 #: libmsooxml/MsooXmlImport.cpp:330 libmsooxml/MsooXmlImport.cpp:453
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "This document is encrypted, please enter the password to decrypt it:"
 msgid "This document is encrypted, please enter the password to decrypt it:"
 msgstr ""
 "Ce document est chiffré. Veuillez saisir le mot de passe pour le déchiffrer :"
 
 #: libmsooxml/MsooXmlImport.cpp:331 libmsooxml/MsooXmlImport.cpp:454
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Incorrect password, please enter the password to decrypt this document:"
 msgid "Incorrect password, please enter the password to decrypt this document:"
 msgstr ""
 "Mot de passe incorrect. Veuillez saisir le mot de passe pour déchiffrer le "
 "document :"
 
 #: libmsooxml/MsooXmlImport.cpp:632
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not find path for type %1"
 msgid "Could not find path for type %1"
 msgstr "Impossible de trouver un emplacement pour le type %1"
 
 #: libmsooxml/MsooXmlReader.cpp:130
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "%1 (line %2, column %3)"
 msgid "%1 (line %2, column %3)"
 msgstr "%1 (ligne %2, colonne %3)"
 
 #: libmsooxml/MsooXmlReader.cpp:131
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "%1 (%2, line %3, column %4)"
 msgid "%1 (%2, line %3, column %4)"
 msgstr "%1 (%2, ligne %3, colonne %4)"
 
 #: libmsooxml/MsooXmlReader.cpp:153
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Element \"%1\" not found"
 msgid "Element \"%1\" not found"
 msgstr "Impossible de trouver %1"
 
 #: libmsooxml/MsooXmlReader.cpp:158
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Attribute \"%1\" not found"
 msgid "Attribute \"%1\" not found"
 msgstr "Impossible de trouver l'attribut « %1 » "
 
 #: libmsooxml/MsooXmlReader.cpp:168
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unexpected value \"%1\" of attribute \"%2\""
 msgid "Unexpected value \"%1\" of attribute \"%2\""
 msgstr "Valeur inattendue « %1 » de l'attribut « %2 » "
 
 #: libmsooxml/MsooXmlReader.cpp:173
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unexpected second occurrence of \"%1\" element"
 msgid "Unexpected second occurrence of \"%1\" element"
 msgstr "Seconde occurrence inattendue de l'élément « %1 » "
 
 #: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Expected closing of element \"%1\""
 msgid "Expected closing of element \"%1\""
 msgstr "Fermeture espérée de l'élément « %1 » "
 
 #: libmsooxml/MsooXmlReader.cpp:233
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "None of expected elements found: %1"
 msgid "None of expected elements found: %1"
 msgstr "Impossible de trouver aucun des éléments espérés : « %1 » "
 
 #: libmsooxml/MsooXmlRelationships.cpp:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not find target for id \"%1\" in file \"%2\""
 msgid "Could not find target for id \"%1\" in file \"%2\""
 msgstr ""
 "Impossible de trouver la cible pour l'identifiant « %1 » dans le fichier "
@@ -205,19 +220,24 @@ msgstr ""
 
 #: libmsooxml/MsooXmlRelationships.cpp:89
 #: libmsooxml/MsooXmlRelationships.cpp:108
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not find relationships file \"%1\""
 msgid "Could not find relationships file \"%1\""
 msgstr "Impossible de trouver le fichier des relations « %1 » "
 
 #: libmsooxml/MsooXmlRelationships.cpp:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not find target for relationship \"%1\" in file \"%2\""
 msgid "Could not find target for relationship \"%1\" in file \"%2\""
 msgstr ""
 "Impossible de trouver la cible pour la relation « %1 » dans le fichier "
 "« %2 » "
 
 #: libmsooxml/MsooXmlUtils.cpp:166
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Parsing error in the main document at line %1, column %2.\n"
+#| "Error message: %3"
 msgid ""
 "Parsing error in the main document at line %1, column %2.\n"
 "Error message: %3"
@@ -227,226 +247,268 @@ msgstr ""
 "Message d'erreur : %3"
 
 #: libmsooxml/MsooXmlUtils.cpp:213
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Entry '%1' not found."
 msgid "Entry '%1' not found."
 msgstr "Impossible de trouver l'entrée %1"
 
 #: libmsooxml/MsooXmlUtils.cpp:219
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Entry '%1' is not a file."
 msgid "Entry '%1' is not a file."
 msgstr "L'entrée %1 n'est pas un fichier"
 
 #: libmsooxml/MsooXmlUtils.cpp:295 libmsooxml/MsooXmlUtils.cpp:337
 #: libmsooxml/MsooXmlUtils.cpp:379
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not open entry \"%1\" for writing."
 msgid "Could not open entry \"%1\" for writing."
 msgstr "Impossible d'ouvrir l'entrée %1 pour l'écrire"
 
 #: libmsooxml/MsooXmlUtils.cpp:309 libmsooxml/MsooXmlUtils.cpp:347
 #: libmsooxml/MsooXmlUtils.cpp:390
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not write block"
 msgid "Could not write block"
 msgstr "Impossible d'écrire le bloc"
 
 #: sheets/csv/csvexport.cc:253
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "<SHEETNAME>"
 msgid "<SHEETNAME>"
 msgstr "<NOM DE FEUILLE>"
 
 #: sheets/csv/csvexportdialog.cpp:37
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:dialog"
+#| msgid "Export to CVS"
 msgctxt "@title:dialog"
 msgid "Export to CVS"
 msgstr "Exporter vers un fichier « csv »"
 
 #: sheets/csv/csvexportdialog.cpp:46
 #: sheets/latex/export/latexexportdialog.cc:152
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Export"
 msgctxt "@action:button"
 msgid "Export"
 msgstr "Exporter"
 
 #: sheets/csv/csvimport.cc:74
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "CSV filter cannot open input file - please report."
 msgid "CSV filter cannot open input file - please report."
 msgstr ""
 "Le filtre CSV ne peut pas ouvrir le fichier d'entrée, veuillez le signaler."
 
 #. i18n: ectx: attribute (title), widget (QWidget, encodingPage)
 #: sheets/csv/exportdialogui.ui:48
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "End of Line"
 msgid "End of Line"
 msgstr "Fin de ligne"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: sheets/csv/exportdialogui.ui:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "End of Line:"
 msgid "End of Line:"
 msgstr "Fin de ligne :"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioEndOfLineLF)
 #: sheets/csv/exportdialogui.ui:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&UNIX style (recommended; line feed only)"
 msgid "&UNIX style (recommended; line feed only)"
 msgstr "Style &UNIX (recommandé, saut de ligne seulement)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioEndOfLineCRLF)
 #: sheets/csv/exportdialogui.ui:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Windows style (carriage return and line feed)"
 msgid "&Windows style (carriage return and line feed)"
 msgstr "Style &Windows (saut de ligne et retour chariot)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioEndOfLineCR)
 #: sheets/csv/exportdialogui.ui:83
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&MacOS style (carriage return only)"
 msgid "&MacOS style (carriage return only)"
 msgstr "Style &macOS (retour chariot seulement)"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: sheets/csv/exportdialogui.ui:96
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Sheets"
 msgid "Sheets"
 msgstr "Feuille"
 
 #. i18n: ectx: property (text), widget (QLabel, TextLabel4)
 #: sheets/csv/exportdialogui.ui:109
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select sheets to export:"
 msgid "Select sheets to export:"
 msgstr "Sélectionnez les feuilles à exporter :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_delimiterLineBox)
 #: sheets/csv/exportdialogui.ui:125
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Delimiter Line"
 msgid "Delimiter Line"
 msgstr "Ligne de délimitation"
 
 #. i18n: ectx: property (text), widget (QLineEdit, m_sheetDelimiter)
 #: sheets/csv/exportdialogui.ui:131
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "********<SHEETNAME>********"
 msgid "********<SHEETNAME>********"
 msgstr "********<NOM DE FEUILLE>********"
 
 #. i18n: ectx: property (text), widget (QLabel, TextLabel6)
 #: sheets/csv/exportdialogui.ui:144
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "<SHEETNAME> gets replaced by the name of the next sheet."
 msgid "<SHEETNAME> gets replaced by the name of the next sheet."
 msgstr "<NOM DE FEUILLE> est remplacé par le nom de la prochaine feuille"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_delimiterAboveAll)
 #: sheets/csv/exportdialogui.ui:163
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Print delimiter line above every sheet"
 msgid "Print delimiter line above every sheet"
 msgstr "Imprimer la ligne de délimitation au-dessus de chaque feuille"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab2)
 #: sheets/csv/exportdialogui.ui:174
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Cells"
 msgid "Cells"
 msgstr "Cellules"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: sheets/csv/exportdialogui.ui:182
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Delimiter:"
 msgid "Delimiter:"
 msgstr "Délimiteur :"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_radioComma)
 #: sheets/csv/exportdialogui.ui:189
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Comma"
 msgid "Comma"
 msgstr "Virgule"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_radioSemicolon)
 #: sheets/csv/exportdialogui.ui:199
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Semicolon"
 msgid "Semicolon"
 msgstr "Point-virgule"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_radioTab)
 #: sheets/csv/exportdialogui.ui:206
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Tabulator"
 msgid "Tabulator"
 msgstr "Tabulation"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_radioSpace)
 #: sheets/csv/exportdialogui.ui:213
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Space"
 msgid "Space"
 msgstr "Espace"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_radioOther)
 #: sheets/csv/exportdialogui.ui:222
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Other:"
 msgid "Other:"
 msgstr "Autre :"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: sheets/csv/exportdialogui.ui:250
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Quotes:"
 msgid "Quotes:"
 msgstr "Citations :"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, m_comboQuote)
 #: sheets/csv/exportdialogui.ui:270
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "\""
 msgid "\""
 msgstr "\""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, m_comboQuote)
 #: sheets/csv/exportdialogui.ui:275
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "'"
 msgid "'"
 msgstr "'"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_selectionOnly)
 #: sheets/csv/exportdialogui.ui:301
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Export selection only"
 msgid "Export selection only"
 msgstr "Exporter uniquement la sélection"
 
 #: sheets/dbase/dbaseimport.cc:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "File format is not supported."
 msgid "File format is not supported."
 msgstr "Le format de fichier n'est pas pris en charge."
 
 #: sheets/dbase/dbaseimport.cc:49
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Could not read from file."
 msgid "Could not read from file."
 msgstr "Impossible de lire le fichier."
 
 #: sheets/html/exportdialog.cc:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Export Sheet to HTML"
 msgid "Export Sheet to HTML"
 msgstr "Exporter la feuille en HTML"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox3)
 #: sheets/html/exportwidget.ui:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Sheet Selection"
 msgid "Sheet Selection"
 msgstr "Sélection des feuilles"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, mSelectAllButton)
 #. i18n: ectx: property (whatsThis), widget (QPushButton, mDeselectAllButton)
 #: sheets/html/exportwidget.ui:32 sheets/html/exportwidget.ui:42
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Click here to select all sheets in the list."
 msgid "Click here to select all sheets in the list."
 msgstr "Cliquez ici pour sélectionner toutes les feuilles de la liste."
 
 #. i18n: ectx: property (text), widget (QPushButton, mSelectAllButton)
 #: sheets/html/exportwidget.ui:35
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Select &All"
 msgid "Select &All"
 msgstr "Tou&t sélectionner"
 
 #. i18n: ectx: property (text), widget (QPushButton, mDeselectAllButton)
 #: sheets/html/exportwidget.ui:45
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Desele&ct All"
 msgid "Desele&ct All"
 msgstr "T&out dé-sélectionner"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mSeparateFiles)
 #: sheets/html/exportwidget.ui:70
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "This option will make the HTML export filter generate a new page for each "
+#| "sheet. If you disable this option, all sheets are written on one page."
 msgid ""
 "This option will make the HTML export filter generate a new page for each "
 "sheet. If you disable this option, all sheets are written on one page."
@@ -457,19 +519,23 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mSeparateFiles)
 #: sheets/html/exportwidget.ui:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use &separate files for each table"
 msgid "Use &separate files for each table"
 msgstr "Utiliser des fichiers &séparés pour chaque table"
 
 #. i18n: ectx: property (title), widget (QGroupBox, buttonGroup4)
 #: sheets/html/exportwidget.ui:83
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Style"
 msgid "Style"
 msgstr "Style"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, mDefaultButton)
 #: sheets/html/exportwidget.ui:89
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Select this option to use the default fonts and colors for the HTML page."
 msgid ""
 "Select this option to use the default fonts and colors for the HTML page."
 msgstr ""
@@ -478,13 +544,17 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mDefaultButton)
 #: sheets/html/exportwidget.ui:92
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use &default style"
 msgid "Use &default style"
 msgstr "Utiliser le style par &défaut"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, mCustomButton)
 #: sheets/html/exportwidget.ui:102
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Select this option to specify a separate stylesheet for the HTML page. "
+#| "You can select or type on in the field below."
 msgid ""
 "Select this option to specify a separate stylesheet for the HTML page. You "
 "can select or type on in the field below."
@@ -495,13 +565,17 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, mCustomButton)
 #: sheets/html/exportwidget.ui:105
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use &external stylesheet:"
 msgid "Use &external stylesheet:"
 msgstr "Utiliser une feuille de style &externe :"
 
 #. i18n: ectx: property (whatsThis), widget (KUrlRequester, mCustomURL)
 #: sheets/html/exportwidget.ui:115
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "In this field you can enter an URL for your stylesheet. It is possible to "
+#| "point to a stylesheet on disk, or to somewhere on the Internet."
 msgid ""
 "In this field you can enter an URL for your stylesheet. It is possible to "
 "point to a stylesheet on disk, or to somewhere on the Internet."
@@ -512,13 +586,15 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
 #: sheets/html/exportwidget.ui:125
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Layout"
 msgid "Layout"
 msgstr "Disposition"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mUseBorders)
 #: sheets/html/exportwidget.ui:131
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use this option to enable or disable borders around the cells."
 msgid "Use this option to enable or disable borders around the cells."
 msgstr ""
 "Utiliser cette option pour activer ou désactiver les bordures autour des "
@@ -526,14 +602,18 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, mUseBorders)
 #: sheets/html/exportwidget.ui:134
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use &borders"
 msgid "Use &borders"
 msgstr "Utiliser des &bordures"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1_2)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mPixelsBetweenCells)
 #: sheets/html/exportwidget.ui:146 sheets/html/exportwidget.ui:168
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Use this option to define how many pixels there should be between the "
+#| "cells. This effect is better visible if you check <b>Use borders</b> too."
 msgid ""
 "Use this option to define how many pixels there should be between the cells. "
 "This effect is better visible if you check <b>Use borders</b> too."
@@ -544,59 +624,72 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
 #: sheets/html/exportwidget.ui:149
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pi&xels between cells:"
 msgid "Pi&xels between cells:"
 msgstr "Pi&xels entre les cellules :"
 
 #: sheets/html/htmlexport.cc:191 sheets/html/htmlexport.cc:366
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Top"
 msgid "Top"
 msgstr "Haut"
 
 #: sheets/latex/export/latexexportdialog.cc:155
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Latex Export Filter Configuration"
 msgid "Latex Export Filter Configuration"
 msgstr "Configuration du filtre d'exportation LaTeX "
 
 #. i18n: ectx: attribute (title), widget (QWidget, Widget2)
 #: sheets/latex/export/latexexportwidget.ui:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Document"
 msgid "Document"
 msgstr "Document"
 
 #. i18n: ectx: property (text), widget (QLabel, groupBox)
 #: sheets/latex/export/latexexportwidget.ui:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Document style:"
 msgid "Document style:"
 msgstr "Style de document :"
 
 #. i18n: ectx: property (text), widget (QRadioButton, latexStyleButton)
 #: sheets/latex/export/latexexportwidget.ui:51
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Latex style"
 msgid "Latex style"
 msgstr "Style LaTeX "
 
 #. i18n: ectx: property (text), widget (QRadioButton, wordsStyleButton)
 #: sheets/latex/export/latexexportwidget.ui:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Words style"
 msgid "Words style"
 msgstr "Style « Words »"
 
 #. i18n: ectx: property (text), widget (QLabel, groupBox)
 #: sheets/latex/export/latexexportwidget.ui:68
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Document type:"
 msgid "Document type:"
 msgstr "Type de document :"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, fullDocButton)
 #: sheets/latex/export/latexexportwidget.ui:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "The document will be able to be compiled alone"
 msgid "The document will be able to be compiled alone"
 msgstr "Le document pourra être compilé seul"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, fullDocButton)
 #: sheets/latex/export/latexexportwidget.ui:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The document will be generated as a full latex document since all the "
+#| "include will be generated before the \\begin{document} and "
+#| "\\end{document} commands."
 msgid ""
 "The document will be generated as a full latex document since all the "
 "include will be generated before the \\begin{document} and \\end{document} "
@@ -608,19 +701,25 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, fullDocButton)
 #: sheets/latex/export/latexexportwidget.ui:81
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Independent document"
 msgid "Independent document"
 msgstr "Document indépendant"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, embededButton)
 #: sheets/latex/export/latexexportwidget.ui:91
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Do not generate either the latex header or the document environment"
 msgid "Do not generate either the latex header or the document environment"
 msgstr "Ne générer ni l'en-tête LaTeX ni l'environnement du document."
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, embededButton)
 #: sheets/latex/export/latexexportwidget.ui:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The document will be generated as a latex document which will have to be "
+#| "included in a main latex document. It will allow you to generate several "
+#| "little files for each chapter of your document."
 msgid ""
 "The document will be generated as a latex document which will have to be "
 "included in a main latex document. It will allow you to generate several "
@@ -632,55 +731,64 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, embededButton)
 #: sheets/latex/export/latexexportwidget.ui:97
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Document to include"
 msgid "Document to include"
 msgstr "Document à insérer"
 
 #. i18n: ectx: property (text), widget (QLabel, TextLabel1_2)
 #: sheets/latex/export/latexexportwidget.ui:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Document class:"
 msgid "Document class:"
 msgstr "Classe de document :"
 
 #. i18n: ectx: property (text), widget (QLabel, TextLabel2)
 #: sheets/latex/export/latexexportwidget.ui:124
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Quality:"
 msgid "Quality:"
 msgstr "Qualité :"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, qualityComboBox)
 #: sheets/latex/export/latexexportwidget.ui:141
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Final"
 msgid "Final"
 msgstr "Final"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, qualityComboBox)
 #: sheets/latex/export/latexexportwidget.ui:146
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Draft"
 msgid "Draft"
 msgstr "Brouillon"
 
 #. i18n: ectx: property (text), widget (QLabel, defaultFontSizeTextZone)
 #: sheets/latex/export/latexexportwidget.ui:154
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Default font size:"
 msgid "Default font size:"
 msgstr "Taille de police par défaut :"
 
 #. i18n: ectx: attribute (title), widget (QWidget, Widget3)
 #: sheets/latex/export/latexexportwidget.ui:186
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pictures"
 msgid "Pictures"
 msgstr "Images"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: sheets/latex/export/latexexportwidget.ui:192
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Convert the pictures:"
 msgid "Convert the pictures:"
 msgstr "Convertir les images :"
 
 #. i18n: ectx: property (text), widget (QLabel, TextLabel1)
 #: sheets/latex/export/latexexportwidget.ui:209
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pictures directory:"
 msgid "Pictures directory:"
 msgstr "Dossier des images :"
 
@@ -688,87 +796,106 @@ msgstr "Dossier des images :"
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
 #: sheets/latex/export/latexexportwidget.ui:223
 #: sheets/latex/export/latexexportwidget.ui:269
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Language"
 msgid "Language"
 msgstr "Langue"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: sheets/latex/export/latexexportwidget.ui:244
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Encoding:"
 msgid "Encoding:"
 msgstr "Encodage :"
 
 #. i18n: ectx: property (text), widget (QPushButton, addLanguageBtn)
 #: sheets/latex/export/latexexportwidget.ui:289
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add"
 msgid "Add"
 msgstr "Ajouter"
 
 #. i18n: ectx: property (text), widget (QPushButton, rmLanguageBtn)
 #: sheets/latex/export/latexexportwidget.ui:296
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove"
 msgid "Remove"
 msgstr "Enlever"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: sheets/latex/export/latexexportwidget.ui:321
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Contents"
 msgid "Contents"
 msgstr "Contenus"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: sheets/latex/export/latexexportwidget.ui:329
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Export information about author:"
 msgid "Export information about author:"
 msgstr "Exporter les informations concernant l'auteur :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: sheets/latex/export/latexexportwidget.ui:349
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add a table of content:"
 msgid "Add a table of content:"
 msgstr "Ajouter une table des matières : "
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
 #: sheets/latex/export/latexexportwidget.ui:368
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Notes"
 msgid "Notes"
 msgstr "Notes"
 
 #. i18n: ectx: property (text), widget (QRadioButton, RadioButton7)
 #: sheets/latex/export/latexexportwidget.ui:374
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Don't export"
 msgid "Don't export"
 msgstr "Ne pas exporter"
 
 #. i18n: ectx: property (text), widget (QRadioButton, RadioButton5)
 #: sheets/latex/export/latexexportwidget.ui:381
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Export notes in margin notes"
 msgid "Export notes in margin notes"
 msgstr "Exporter les notes de marge"
 
 #. i18n: ectx: property (text), widget (QRadioButton, RadioButton6)
 #: sheets/latex/export/latexexportwidget.ui:388
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Export notes in comments"
 msgid "Export notes in comments"
 msgstr "Exporter les notes dans les commentaires"
 
 #: sheets/opencalc/opencalcexport.cc:889
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Page "
 msgid "Page "
 msgstr "Page "
 
 #: sheets/opencalc/opencalcimport.cc:1204
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "The file seems to be corrupt. Skipping a table."
 msgid "The file seems to be corrupt. Skipping a table."
 msgstr "Le fichier semble corrompu. Omission d'un tableau."
 
 #: sheets/opencalc/opencalcimport.cc:1216
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Skipping a table."
 msgid "Skipping a table."
 msgstr "Omission d'un tableau."
 
 #: sheets/opencalc/opencalcimport.cc:1915
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "This document was created with OpenOffice.org version '%1'. This filter "
+#| "was written for version 1.0. Reading this file could cause strange "
+#| "behavior, crashes or incorrect display of the data. Do you want to "
+#| "continue converting the document?"
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
 "written for version 1.0. Reading this file could cause strange behavior, "
@@ -781,18 +908,23 @@ msgstr ""
 "Voulez-vous poursuivre la conversion de ce document ?"
 
 #: sheets/opencalc/opencalcimport.cc:1916
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unsupported document version"
 msgid "Unsupported document version"
 msgstr "Version de document non prise en charge"
 
 #: sheets/qpro/qproimport.cc:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "QPRO filter cannot open input file - please report."
 msgid "QPRO filter cannot open input file - please report."
 msgstr ""
 "Le filtre QPRO ne peut ouvrir le fichier d'entrée, veuillez le signaler."
 
 #: sheets/qpro/qproimport.cc:219
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Unable to open password protected files.\n"
+#| "The password algorithm has not been published"
 msgid ""
 "Unable to open password protected files.\n"
 "The password algorithm has not been published"
@@ -802,33 +934,41 @@ msgstr ""
 
 #: sheets/xlsx/XlsxImport.cpp:577 stage/pptx/PptxImport.cpp:1314
 #: words/docx/import/DocxImport.cpp:146
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unable to find part for type %1"
 msgid "Unable to find part for type %1"
 msgstr "Impossible de trouver la partie pour le type « %1 » "
 
 #: sheets/xlsx/XlsxXmlSharedStringsReader.cpp:171
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Declared number of shared strings too small (%1)"
 msgid "Declared number of shared strings too small (%1)"
 msgstr "Le nombre déclaré de chaines partagées est trop faible (%1)"
 
 #: sheets/xlsx/XlsxXmlStylesReader.cpp:564
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Declared number of font styles too small (%1)"
 msgid "Declared number of font styles too small (%1)"
 msgstr "Le nombre déclaré de styles de police est trop faible (%1)"
 
 #: sheets/xlsx/XlsxXmlStylesReader.cpp:920
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Declared number of cell formats too small (%1)"
 msgid "Declared number of cell formats too small (%1)"
 msgstr "Le nombre déclaré de formats de cellules est trop faible (%1)"
 
 #: sheets/xlsx/XlsxXmlStylesReader.cpp:1047
 #: sheets/xlsx/XlsxXmlStylesReader.cpp:1368
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Declared number of fill styles too small (%1)"
 msgid "Declared number of fill styles too small (%1)"
 msgstr "Le nombre déclaré de styles de remplissage est trop faible (%1)"
 
 #: sheets/xlsx/XlsxXmlWorksheetReader.cpp:341
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "The data could not be loaded completely because the maximum size of sheet "
+#| "was exceeded."
 msgid ""
 "The data could not be loaded completely because the maximum size of sheet "
 "was exceeded."
@@ -837,109 +977,129 @@ msgstr ""
 "du tableau a été atteinte."
 
 #: sheets/xlsx/XlsxXmlWorksheetReader.cpp:1403
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Expected integer or floating point number"
 msgid "Expected integer or floating point number"
 msgstr "Nombre entier espéré ou nombre à virgule flottante"
 
 #: stage/pptx/PptxXmlDocumentReader.cpp:289
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide layout \"%1\" not found"
 msgid "Slide layout \"%1\" not found"
 msgstr "Impossible de trouver le calque « %1 »"
 
 #: stage/pptx/PptxXmlSlideReader.cpp:569
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide %1"
 msgid "Slide %1"
 msgstr "Diapositive %1"
 
 #: words/ascii/ImportDialog.cc:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Words's Plain Text Import Filter"
 msgid "Words's Plain Text Import Filter"
 msgstr "Filtre d'importation de texte simple de KWord"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, ImportDialogUI)
 #: words/ascii/ImportDialogUI.ui:16
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Plain Text Import Dialog"
 msgid "Plain Text Import Dialog"
 msgstr "Dialogue d'importation de texte simple"
 
 #. i18n: ectx: property (title), widget (QGroupBox, buttonGroupParagraph)
 #: words/ascii/ImportDialogUI.ui:22
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "End of Paragraph"
 msgid "End of Paragraph"
 msgstr "Fin de paragraphe"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioParagraphAsIs)
 #: words/ascii/ImportDialogUI.ui:28
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&As is: At the end of line"
 msgid "&As is: At the end of line"
 msgstr "&Tel quel : à la fin de la ligne"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioParagraphSentence)
 #: words/ascii/ImportDialogUI.ui:38
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Sentence: If the end of line is the end of a sentence"
 msgid "&Sentence: If the end of line is the end of a sentence"
 msgstr "&Phrase : si la fin de ligne est la fin d'une phrase"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioParagraphEmptyLine)
 #: words/ascii/ImportDialogUI.ui:45
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Empty Line: If the line is empty"
 msgid "&Empty Line: If the line is empty"
 msgstr "Ligne vid&e : si la ligne est vide"
 
 #: words/epub/OdtHtmlConverter.cpp:260 words/mobi/OdtMobiHtmlConverter.cpp:285
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "End notes"
 msgid "End notes"
 msgstr "Terminer les commentaires"
 
 #: words/msword-odf/conversion.cpp:787
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Even Pages Header"
 msgid "Even Pages Header"
 msgstr "En-tête des pages paires"
 
 #: words/msword-odf/conversion.cpp:789
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Odd Pages Header"
 msgid "Odd Pages Header"
 msgstr "En-tête des pages impaires"
 
 #: words/msword-odf/conversion.cpp:791
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Even Pages Footer"
 msgid "Even Pages Footer"
 msgstr "Pied de page des pages paires"
 
 #: words/msword-odf/conversion.cpp:793
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Odd Pages Footer"
 msgid "Odd Pages Footer"
 msgstr "Pied de page des pages impaires"
 
 #: words/msword-odf/conversion.cpp:795
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "First Page Header"
 msgid "First Page Header"
 msgstr "En-tête de première page"
 
 #: words/msword-odf/conversion.cpp:797
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "First Page Footer"
 msgid "First Page Footer"
 msgstr "Pied de page de première page"
 
 #: words/msword-odf/texthandler.cpp:623
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Table %1"
 msgid "Table %1"
 msgstr "Tableau %1"
 
 #: words/rtf/import/rtfimport.cpp:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "The file cannot be loaded, as it seems not to be an RTF document."
 msgid "The file cannot be loaded, as it seems not to be an RTF document."
 msgstr ""
 "Impossible de charger le fichier, il ne semble pas être un document RTF."
 
 #: words/rtf/import/rtfimport.cpp:57 words/rtf/import/rtfimport.cpp:70
 #: words/rtf/import/rtfimport.cpp:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Words's RTF Import Filter"
 msgid "Words's RTF Import Filter"
 msgstr "Filtre d'importation RTF de KWord"
 
 #: words/rtf/import/rtfimport.cpp:70 words/rtf/import/rtfimport.cpp:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "The file cannot be loaded."
 msgid "The file cannot be loaded."
 msgstr "Impossible de charger le fichier."
 

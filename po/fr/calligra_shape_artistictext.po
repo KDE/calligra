@@ -1,177 +1,212 @@
-# translation of ArtisticTextShape.po to Francais
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Mickael Sibelle <kimael@gmail.com>, 2009.
-# Raphaël JAKSE <raphael.jakse@gmail.com>, 2012.
-# Xavier Besnard <xavier.besnard@kde.org>, 2012, 2013, 2020, 2021.
-# Sebastien Renard <renard@kde.org>, 2014, 2015.
-# Sophie ABBAD <abbadsophie@gmail.com>, 2015.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: ArtisticTextShape\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2021-12-26 13:33+0100\n"
-"Last-Translator: Xavier Besnard <xavier.besnard@neuf.fr>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 21.12.0\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: AddTextRangeCommand.cpp:19 AddTextRangeCommand.cpp:29
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Add text range"
 msgctxt "(qtundo-format)"
 msgid "Add text range"
 msgstr "Ajouter une plage de texte"
 
 #: ArtisticTextShapeFactory.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "ArtisticTextShape"
 msgid "ArtisticTextShape"
 msgstr "Forme artistique de texte"
 
 #: ArtisticTextShapeFactory.cpp:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "A shape which shows a single text line"
 msgid "A shape which shows a single text line"
 msgstr "Une forme affichant une seule ligne de texte"
 
 #: ArtisticTextShapeFactory.cpp:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Artistic Text"
 msgid "Artistic Text"
 msgstr "Texte artistique"
 
 #: ArtisticTextTool.cpp:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Detach Path"
 msgid "Detach Path"
 msgstr "Détacher un emplacement"
 
 #: ArtisticTextTool.cpp:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Convert to Path"
 msgid "Convert to Path"
 msgstr "Convertir en emplacement"
 
 #: ArtisticTextTool.cpp:83
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bold text"
 msgid "Bold text"
 msgstr "Texte gras"
 
 #: ArtisticTextTool.cpp:88
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Italic text"
 msgid "Italic text"
 msgstr "Texte italique"
 
 #: ArtisticTextTool.cpp:93
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Superscript"
 msgid "Superscript"
 msgstr "Exposant"
 
 #: ArtisticTextTool.cpp:98
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subscript"
 msgid "Subscript"
 msgstr "Indice"
 
 #: ArtisticTextTool.cpp:103
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Anchor at Start"
 msgid "Anchor at Start"
 msgstr "Ancrage au début"
 
 #: ArtisticTextTool.cpp:108
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Anchor at Middle"
 msgid "Anchor at Middle"
 msgstr "Ancrage au milieu"
 
 #: ArtisticTextTool.cpp:113
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Anchor at End"
 msgid "Anchor at End"
 msgstr "Ancrage au centre"
 
 #: ArtisticTextTool.cpp:304
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Click to change cursor position."
 msgid "Click to change cursor position."
 msgstr "Cliquez pour changer la position du curseur."
 
 #: ArtisticTextTool.cpp:306
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Click to select text shape."
 msgid "Click to select text shape."
 msgstr "Cliquez pour sélectionner une forme du texte."
 
 #: ArtisticTextTool.cpp:309
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Double click to put text on path."
 msgid "Double click to put text on path."
 msgstr "Double-cliquez pour mettre le texte sur un emplacement"
 
 #: ArtisticTextTool.cpp:312
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Drag handle to change start offset."
 msgid "Drag handle to change start offset."
 msgstr "Déplacez la poignée pour changer le décalage de départ."
 
 #: ArtisticTextTool.cpp:316
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Press escape to finish editing."
 msgid "Press escape to finish editing."
 msgstr "Appuyez sur la touche « Échap » pour finir la modification."
 
 #: ArtisticTextTool.cpp:495
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Press return to finish editing."
 msgid "Press return to finish editing."
 msgstr "Appuyez sur la touche « Entrée » pour terminer la modification."
 
 #: ArtisticTextTool.cpp:590
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Convert to Path"
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Convertir en emplacement"
 
 #: ArtisticTextTool.cpp:603
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Text Properties"
 msgid "Text Properties"
 msgstr "Propriétés du texte"
 
 #: ArtisticTextTool.cpp:612
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Text On Path"
 msgid "Text On Path"
 msgstr "Texte sur l'emplacement"
 
 #: ArtisticTextToolFactory.cpp:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Artistic text editing"
 msgid "Artistic text editing"
 msgstr "Édition de texte artistique"
 
 #: AttachTextToPathCommand.cpp:17
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Attach Path"
 msgctxt "(qtundo-format)"
 msgid "Attach Path"
 msgstr "Attacher un emplacement"
 
 #: ChangeTextAnchorCommand.cpp:15
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change text anchor"
 msgctxt "(qtundo-format)"
 msgid "Change text anchor"
 msgstr "Modifier l'ancrage du texte"
 
 #: ChangeTextFontCommand.cpp:20
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change font"
 msgctxt "(qtundo-format)"
 msgid "Change font"
 msgstr "Modifier une police"
 
 #: ChangeTextOffsetCommand.cpp:18
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Text Offset"
 msgctxt "(qtundo-format)"
 msgid "Change Text Offset"
 msgstr "Modifier le décalage du texte"
 
 #: DetachTextFromPathCommand.cpp:16
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Detach Path"
 msgctxt "(qtundo-format)"
 msgid "Detach Path"
 msgstr "Détacher un emplacement"
 
 #: RemoveTextRangeCommand.cpp:19
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove text range"
 msgctxt "(qtundo-format)"
 msgid "Remove text range"
 msgstr "Supprimer une plage de texte"
 
 #: ReplaceTextRangeCommand.cpp:23 ReplaceTextRangeCommand.cpp:40
 #: ReplaceTextRangeCommand.cpp:57
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Replace text range"
 msgctxt "(qtundo-format)"
 msgid "Replace text range"
 msgstr "Remplacer une plage de texte"

@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Calligra Suite\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-05 21:59+0300\n"
+"PO-Revision-Date: 2026-12-17 20:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -127,102 +127,88 @@ msgid "Sheet%1"
 msgstr "Sayfa%1"
 
 #: core/PivotTable.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sum"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Sum"
 msgstr "Toplam"
 
 #: core/PivotTable.cpp:27
-#, fuzzy, kde-format
-#| msgid "Count"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count"
 msgstr "Sayım"
 
 #: core/PivotTable.cpp:29
-#, fuzzy, kde-format
-#| msgid "Average"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Average"
 msgstr "Ortalama"
 
 #: core/PivotTable.cpp:31
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Minimum"
-msgstr "En az:"
+msgstr "En az"
 
 #: core/PivotTable.cpp:33
-#, fuzzy, kde-format
-#| msgid "Maximum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Maximum"
-msgstr "En çok:"
+msgstr "En çok"
 
 #: core/PivotTable.cpp:35
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count Numbers"
-msgstr "Sütun numarası"
+msgstr "Sayıları Say"
 
 #: core/PivotTable.cpp:37
-#, fuzzy, kde-format
-#| msgid "Product"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Product"
 msgstr "Çarpım"
 
 #: core/PivotTable.cpp:39
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Sample)"
-msgstr "Standart Sapma"
+msgstr "Standart Sapma (Örneklem)"
 
 #: core/PivotTable.cpp:41
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Population)"
-msgstr "Standart Sapma"
+msgstr "Standart Sapma (Anakütle)"
 
 #: core/PivotTable.cpp:43
-#, fuzzy, kde-format
-#| msgid "Variance"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Sample)"
-msgstr "Varyans"
+msgstr "Varyans (Örneklem)"
 
 #: core/PivotTable.cpp:45
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Population)"
-msgstr "Ağırlık (isteğe bağlı)"
+msgstr "Varyans (Anakütle)"
 
 #: core/PivotTable.cpp:214
-#, fuzzy, kde-format
-#| msgid "&Data"
+#, kde-format
 msgctxt "Pivot table heading for value fields"
 msgid "Data"
-msgstr "&Veri"
+msgstr "Veri"
 
 #: core/PivotTable.cpp:279
-#, fuzzy, kde-format
-#| msgid "Total Rows"
+#, kde-format
 msgctxt "Pivot table heading for totals"
 msgid "Total"
-msgstr "Toplam Satırlar"
+msgstr "Toplam"
 
 #: core/PivotTable.cpp:280
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "Pivot table heading for empty source cells"
 msgid "(empty)"
-msgstr "Boş"
+msgstr "(boş)"
 
 #: core/Sheet.cpp:727
 #, kde-format
@@ -8114,7 +8100,7 @@ msgstr ""
 #: functions/math.xml:1292
 #, kde-format
 msgid "TRANSPOSE(matrix)"
-msgstr "TRANSPOSEmatris)"
+msgstr "TRANSPOSE(matris)"
 
 #: functions/math.xml:1293
 #, kde-format
@@ -8122,34 +8108,29 @@ msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSEA1:C3)"
 
 #: functions/math.xml:1300
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Rows (optional)"
-msgstr "Kip (isteğe bağlı)"
+msgstr "Satırlar (isteğe bağlı)"
 
 #: functions/math.xml:1301 functions/math.xml:1315
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Columns (optional)"
-msgstr "Sütun hücresi (isteğe bağlı)"
+msgstr "Sütunlar (isteğe bağlı)"
 
 #: functions/math.xml:1302
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Minimum (optional)"
-msgstr "Kip (isteğe bağlı)"
+msgstr "En az (isteğe bağlı)"
 
 #: functions/math.xml:1303
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Maximum (optional)"
-msgstr "Kip (isteğe bağlı)"
+msgstr "En çok (isteğe bağlı)"
 
 #: functions/math.xml:1304
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Whole numbers (optional)"
-msgstr "Mutlak Değer (seçmeli)"
+msgstr "Tam sayılar (isteğe bağlı)"
 
 #: functions/math.xml:1306
 #, kde-format
@@ -8157,11 +8138,13 @@ msgid ""
 "Returns an array of random numbers between the specified bounds. All "
 "arguments are optional."
 msgstr ""
+"Belirtilen sınırlar arasında bir rastgele sayılar dizisi döndürür. Tüm "
+"argümanlar isteğe bağlıdır."
 
 #: functions/math.xml:1307
 #, kde-format
 msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
-msgstr ""
+msgstr "RANDARRAY(satırlar; sütunlar; en az; en çok; tam sayılar)"
 
 #: functions/math.xml:1314
 #, kde-format
@@ -8169,26 +8152,24 @@ msgid "Rows"
 msgstr "Satırlar"
 
 #: functions/math.xml:1316
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "First value (optional)"
-msgstr "Gelecekteki değer (seçmeli)"
+msgstr "İlk değer (isteğe bağlı)"
 
 #: functions/math.xml:1317
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Step (optional)"
-msgstr "Sıralanmış (seçimlik)"
+msgstr "Adım (isteğe bağlı)"
 
 #: functions/math.xml:1319
 #, kde-format
 msgid "Returns an array filled with a numeric sequence in row order."
-msgstr ""
+msgstr "Satır sırasında sayısal dizilerle doldurulmuş bir dizi döndürür."
 
 #: functions/math.xml:1320
 #, kde-format
 msgid "SEQUENCE(rows; columns; start; step)"
-msgstr ""
+msgstr "SEQUENCE(satırlar; sütunlar; başlangıç; adım)"
 
 #: functions/reference.xml:5
 #, kde-format
@@ -8616,16 +8597,14 @@ msgstr "Bulunmazsa şu (isteğe bağlı)"
 
 #: functions/reference.xml:260 functions/reference.xml:519
 #: functions/text.xml:855
-#, fuzzy, kde-format
-#| msgid "Match type (optional)"
+#, kde-format
 msgid "Match mode (optional)"
-msgstr "Eşleşme türü (isteğe bağlı)"
+msgstr "Eşleşme kipi (isteğe bağlı)"
 
 #: functions/reference.xml:261 functions/reference.xml:520
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Search mode (optional)"
-msgstr "Yöntem (seçmeli)"
+msgstr "Arama kipi (isteğe bağlı)"
 
 #: functions/reference.xml:263
 #, kde-format
@@ -8637,12 +8616,13 @@ msgstr ""
 "döndürür."
 
 #: functions/reference.xml:264
-#, fuzzy, kde-format
-#| msgid "XLOOKUP(value; lookup array; return array; if not found)"
+#, kde-format
 msgid ""
 "XLOOKUP(value; lookup array; return array; if not found; match mode; search "
 "mode)"
-msgstr "XLOOKUP(değer; bakılacak_dizi; döndürülecek_dizi; bulunmazsa şu)"
+msgstr ""
+"XLOOKUP(değer; bakılacak_dizi; döndürülecek_dizi; bulunmazsa şu; eşleşme "
+"kipi; arama kipi)"
 
 #: functions/reference.xml:276 functions/reference.xml:302
 #, kde-format
@@ -8913,20 +8893,19 @@ msgstr "HYPERLINK(\"https://calligra.org\"; \"Calligra\"), “Calligra” dönd�
 #: functions/reference.xml:444 functions/reference.xml:456
 #: functions/reference.xml:469 functions/reference.xml:481
 #: functions/reference.xml:493 functions/reference.xml:505
-#, fuzzy, kde-format
-#| msgid "Lookup array"
+#, kde-format
 msgid "Input array"
-msgstr "Bakılacak dizi"
+msgstr "Giriş dizisi"
 
 #: functions/reference.xml:445
 #, kde-format
 msgid "Inclusion mask"
-msgstr ""
+msgstr "İçerme maskesi"
 
 #: functions/reference.xml:446
 #, kde-format
 msgid "Result when no records match (optional)"
-msgstr ""
+msgstr "Hiçbir kayıt eşleşmediğindeki sonuç (isteğe bağlı)"
 
 #: functions/reference.xml:448
 #, kde-format

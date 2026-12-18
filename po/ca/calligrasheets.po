@@ -13,14 +13,14 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-10-29 22:25+0100\n"
-"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
+"PO-Revision-Date: 2026-12-17 20:36+0100\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
 "X-Poedit-Language: Catalan\n"
@@ -132,103 +132,90 @@ msgid "Sheet%1"
 msgstr "Full%1"
 
 #: core/PivotTable.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sum"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Sum"
 msgstr "Sumatori"
 
 #: core/PivotTable.cpp:27
-#, fuzzy, kde-format
-#| msgid "Count"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count"
-msgstr "Recompte"
+msgstr "Comptador"
 
 #: core/PivotTable.cpp:29
-#, fuzzy, kde-format
-#| msgid "Average"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Average"
 msgstr "Mitjana"
 
 #: core/PivotTable.cpp:31
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Minimum"
-msgstr "Mínim:"
+msgstr "Mínim"
 
 #: core/PivotTable.cpp:33
-#, fuzzy, kde-format
-#| msgid "Maximum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Maximum"
-msgstr "Màxim:"
+msgstr "Màxim"
 
 # msgid "Show column as &numbers"
 #: core/PivotTable.cpp:35
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count Numbers"
-msgstr "Número de columna"
+msgstr "Comptador de números"
 
 #: core/PivotTable.cpp:37
-#, fuzzy, kde-format
-#| msgid "Product"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Product"
 msgstr "Producte"
 
 #: core/PivotTable.cpp:39
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Sample)"
-msgstr "Desviació estàndard"
+msgstr "Desviació estàndard (mostra)"
 
 #: core/PivotTable.cpp:41
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Population)"
-msgstr "Desviació estàndard"
+msgstr "Desviació estàndard (població)"
 
 #: core/PivotTable.cpp:43
-#, fuzzy, kde-format
-#| msgid "Variance"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Sample)"
-msgstr "Variància"
+msgstr "Variància (mostra)"
 
 #: core/PivotTable.cpp:45
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Population)"
-msgstr "Significació (opcional)"
+msgstr "Variància (població)"
 
 #: core/PivotTable.cpp:214
-#, fuzzy, kde-format
-#| msgid "&Data"
+#, kde-format
 msgctxt "Pivot table heading for value fields"
 msgid "Data"
-msgstr "&Dades"
+msgstr "Dades"
 
 #: core/PivotTable.cpp:279
 #, kde-format
 msgctxt "Pivot table heading for totals"
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 # msgid "Egypt"
 #: core/PivotTable.cpp:280
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "Pivot table heading for empty source cells"
 msgid "(empty)"
-msgstr "Buit"
+msgstr "(buit)"
 
 #: core/Sheet.cpp:727
 #, kde-format
@@ -322,7 +309,7 @@ msgstr "Un interval de cadenes"
 #: engine/FunctionDescription.cpp:54
 #, kde-format
 msgid "A range of whole numbers (like 1, 132, 2344)"
-msgstr "Un interval de nombres sencers (com 1, 132, 2344)"
+msgstr "Un interval de nombres enters (com 1, 132, 2344)"
 
 #: engine/FunctionDescription.cpp:56
 #, kde-format
@@ -8205,34 +8192,29 @@ msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSE(A1:C3)"
 
 #: functions/math.xml:1300
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Rows (optional)"
-msgstr "Mètode (opcional)"
+msgstr "Files (opcional)"
 
 #: functions/math.xml:1301 functions/math.xml:1315
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Columns (optional)"
-msgstr "Cel·la de columna (opcional)"
+msgstr "Columnes (opcional)"
 
 #: functions/math.xml:1302
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Minimum (optional)"
-msgstr "Mètode (opcional)"
+msgstr "Mínim (opcional)"
 
 #: functions/math.xml:1303
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Maximum (optional)"
-msgstr "Mètode (opcional)"
+msgstr "Màxim (opcional)"
 
 #: functions/math.xml:1304
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Whole numbers (optional)"
-msgstr "Número absolut (opcional)"
+msgstr "Nombres enters (opcional)"
 
 #: functions/math.xml:1306
 #, kde-format
@@ -8240,40 +8222,40 @@ msgid ""
 "Returns an array of random numbers between the specified bounds. All "
 "arguments are optional."
 msgstr ""
+"Retorna una matriu de nombres aleatoris entre els límits especificats. Tots "
+"els arguments són opcionals."
 
 #: functions/math.xml:1307
 #, kde-format
 msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
-msgstr ""
+msgstr "RANDARRAY(files; columnes; mínim; màxim; nombres enters)"
 
 # msgid "&Row"
 #: functions/math.xml:1314
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgid "Rows"
-msgstr "Files des de"
+msgstr "Files"
 
 #: functions/math.xml:1316
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "First value (optional)"
-msgstr "Valor futur (opcional)"
+msgstr "Primer valor (opcional)"
 
 #: functions/math.xml:1317
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Step (optional)"
-msgstr "Ordenació (opcional)"
+msgstr "Pas (opcional)"
 
 #: functions/math.xml:1319
 #, kde-format
 msgid "Returns an array filled with a numeric sequence in row order."
 msgstr ""
+"Retorna una matriu emplenada amb una seqüència numèrica en ordre de fila."
 
 #: functions/math.xml:1320
 #, kde-format
 msgid "SEQUENCE(rows; columns; start; step)"
-msgstr ""
+msgstr "SEQUENCE(files; columnes; inici; pas)"
 
 #: functions/reference.xml:5
 #, kde-format
@@ -8708,16 +8690,14 @@ msgstr "Si no s'ha trobat (opcional)"
 
 #: functions/reference.xml:260 functions/reference.xml:519
 #: functions/text.xml:855
-#, fuzzy, kde-format
-#| msgid "Match type (optional)"
+#, kde-format
 msgid "Match mode (optional)"
-msgstr "Tipus d'encaix (opcional)"
+msgstr "Mode de coincidència (opcional)"
 
 #: functions/reference.xml:261 functions/reference.xml:520
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Search mode (optional)"
-msgstr "Mètode (opcional)"
+msgstr "Mode de cerca (opcional)"
 
 #: functions/reference.xml:263
 #, kde-format
@@ -8729,12 +8709,13 @@ msgstr ""
 "resultats."
 
 #: functions/reference.xml:264
-#, fuzzy, kde-format
-#| msgid "XLOOKUP(value; lookup array; return array; if not found)"
+#, kde-format
 msgid ""
 "XLOOKUP(value; lookup array; return array; if not found; match mode; search "
 "mode)"
-msgstr "XLOOKUP(valor; matriu a cercar; matriu resultant; si no s'ha trobat)"
+msgstr ""
+"XLOOKUP(valor; matriu a cercar; matriu resultant; si no s'ha trobat; mode de "
+"coincidència; mode de cerca)"
 
 # msgid "Database"
 #: functions/reference.xml:276 functions/reference.xml:302
@@ -9009,20 +8990,19 @@ msgstr "HYPERLINK(\"https://calligra.org\"; \"Calligra\") retorna \"Calligra\""
 #: functions/reference.xml:444 functions/reference.xml:456
 #: functions/reference.xml:469 functions/reference.xml:481
 #: functions/reference.xml:493 functions/reference.xml:505
-#, fuzzy, kde-format
-#| msgid "Lookup array"
+#, kde-format
 msgid "Input array"
-msgstr "Matriu de cerca"
+msgstr "Matriu d'entrada"
 
 #: functions/reference.xml:445
 #, kde-format
 msgid "Inclusion mask"
-msgstr ""
+msgstr "Màscara d'inclusió"
 
 #: functions/reference.xml:446
 #, kde-format
 msgid "Result when no records match (optional)"
-msgstr ""
+msgstr "Resultat quan no coincideixin registres (opcional)"
 
 #: functions/reference.xml:448
 #, kde-format
@@ -9030,29 +9010,28 @@ msgid ""
 "Returns the rows or columns selected by a Boolean array. Use the optional "
 "third argument when no records match."
 msgstr ""
+"Retorna les files o columnes seleccionades per una matriu booleana. Usa el "
+"tercer argument opcional quan no coincideixin registres."
 
 #: functions/reference.xml:449
 #, kde-format
 msgid "FILTER(array; include; if empty)"
-msgstr ""
+msgstr "FILTER(matriu; inclou; si buit)"
 
 #: functions/reference.xml:457
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort indices (optional)"
-msgstr "Ordenació (opcional)"
+msgstr "Índexs d'ordenació (opcional)"
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "Ordenació (opcional)"
+msgstr "Sentits d'ordenació (opcional)"
 
 #: functions/reference.xml:459
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort by column (optional)"
-msgstr "Ordenació (opcional)"
+msgstr "Ordenació per columna (opcional)"
 
 #: functions/reference.xml:461
 #, kde-format
@@ -9060,23 +9039,24 @@ msgid ""
 "Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
 "order is 1 for ascending and -1 for descending."
 msgstr ""
+"Ordena les files de manera predeterminada. Establiu l'últim argument a CERT "
+"per a ordenar les columnes. El sentit d'ordenació és 1 per a ascendent i -1 "
+"per a descendent."
 
 #: functions/reference.xml:462
 #, kde-format
 msgid "SORT(array; sort index; sort order; by column)"
-msgstr ""
+msgstr "SORT(matriu; índex d'ordenació; sentit d'ordenació; per columna)"
 
 #: functions/reference.xml:470
-#, fuzzy, kde-format
-#| msgid "Sorted by"
+#, kde-format
 msgid "Sort key"
-msgstr "Ordenat per"
+msgstr "Clau d'ordenació"
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "Ordenació (opcional)"
+msgstr "Sentit d'ordenació (opcional)"
 
 #: functions/reference.xml:473
 #, kde-format
@@ -9084,23 +9064,23 @@ msgid ""
 "Sorts an array by one or more matching key arrays. Each key can have an "
 "ascending or descending sort order."
 msgstr ""
+"Ordena una matriu per una o més matrius de claus coincidents. Cada clau pot "
+"tenir un sentit d'ordenació ascendent o descendent."
 
 #: functions/reference.xml:474
 #, kde-format
 msgid "SORTBY(array; key; sort order; ...)"
-msgstr ""
+msgstr "SORTBY(matriu; clau; sentit d'ordenació;...)"
 
 #: functions/reference.xml:482
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Compare columns (optional)"
-msgstr "Cel·la de columna (opcional)"
+msgstr "Compara columnes (opcional)"
 
 #: functions/reference.xml:483
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "Return values occurring once (optional)"
-msgstr "Valor futur (opcional)"
+msgstr "Valors retornats que es troben una vegada (opcional)"
 
 #: functions/reference.xml:485
 #, kde-format
@@ -9108,23 +9088,24 @@ msgid ""
 "Returns distinct rows or columns in their original order. Set the last "
 "argument to TRUE to return only records that occur once."
 msgstr ""
+"Retorna files o columnes diferents en el seu ordre original. Establiu "
+"l'últim argument a CERT per a retornar només els registres que es trobin una "
+"vegada."
 
 #: functions/reference.xml:486
 #, kde-format
 msgid "UNIQUE(array; by column; exactly once)"
-msgstr ""
+msgstr "UNIQUE(matriu; per columna; exactament una vegada)"
 
 #: functions/reference.xml:494 functions/reference.xml:506
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Values to ignore (optional)"
-msgstr "Número absolut (opcional)"
+msgstr "Valors a ignorar (opcional)"
 
 #: functions/reference.xml:495 functions/reference.xml:507
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Scan by column (optional)"
-msgstr "Cel·la de columna (opcional)"
+msgstr "Escaneja per columna (opcional)"
 
 #: functions/reference.xml:497
 #, kde-format
@@ -9132,11 +9113,13 @@ msgid ""
 "Returns the values of an array in a single row. The ignore argument can be 1 "
 "for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Retorna els valors d'una matriu en una fila única. L'argument ignora pot ser "
+"1 per a cel·les en blanc, 2 per a errors o 3 per a tots dos."
 
 #: functions/reference.xml:498
 #, kde-format
 msgid "TOROW(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOROW(matriu; ignora; escaneja per columna)"
 
 #: functions/reference.xml:509
 #, kde-format
@@ -9144,11 +9127,13 @@ msgid ""
 "Returns the values of an array in a single column. The ignore argument can "
 "be 1 for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Retorna els valors d'una matriu en una columna única. L'argument ignora pot "
+"ser 1 per a cel·les en blanc, 2 per a errors o 3 per a tots dos."
 
 #: functions/reference.xml:510
 #, kde-format
 msgid "TOCOL(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOCOL(matriu; ignora; escaneja per columna)"
 
 #: functions/reference.xml:522
 #, kde-format
@@ -9156,11 +9141,14 @@ msgid ""
 "Returns the one-based position of a match in a single row or column. The "
 "optional modes control what counts as a match and how the array is searched."
 msgstr ""
+"Retorna la posició basada en una coincidència en una sola fila o columna. "
+"Els modes opcionals controlen què compta com a coincidència i com se cerca "
+"la matriu."
 
 #: functions/reference.xml:523
 #, kde-format
 msgid "XMATCH(value; lookup array; match mode; search mode)"
-msgstr ""
+msgstr "XMATCH(valor; matriu de cerca; mode de coincidència; mode de cerca)"
 
 #: functions/statistical.xml:5
 #, kde-format
@@ -12976,35 +12964,30 @@ msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\"
 msgstr "BAHTTEXT(23) retorna «ยี่สิบสามบาทถ้วน»"
 
 #: functions/text.xml:851
-#, fuzzy, kde-format
-#| msgid "Text to display:"
+#, kde-format
 msgid "Text to split"
-msgstr "Text a mostrar:"
+msgstr "Text a dividir"
 
 # msgid "Show column as &numbers"
 #: functions/text.xml:852
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgid "Column delimiters"
-msgstr "Número de columna"
+msgstr "Delimitadors de columna"
 
 #: functions/text.xml:853
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Row delimiters (optional)"
-msgstr "Mètode (opcional)"
+msgstr "Delimitadors de fila (opcional)"
 
 #: functions/text.xml:854
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Ignore empty fields (optional)"
-msgstr "Ordenació (opcional)"
+msgstr "Ignora els camps buits (opcional)"
 
 #: functions/text.xml:856
-#, fuzzy, kde-format
-#| msgid "Default value (optional)"
+#, kde-format
 msgid "Padding value (optional)"
-msgstr "Valor predeterminat (opcional)"
+msgstr "Valor de farciment (opcional)"
 
 #: functions/text.xml:858
 #, kde-format
@@ -13012,6 +12995,9 @@ msgid ""
 "Splits text into an array using column delimiters, row delimiters, or both. "
 "Ragged rows are padded with #N/A by default."
 msgstr ""
+"Divideix el text en una matriu utilitzant delimitadors de columna, "
+"delimitadors de fila o tots dos. Les files irregulars es farceixen amb #N/A "
+"de manera predeterminada."
 
 #: functions/text.xml:859
 #, kde-format
@@ -13019,6 +13005,8 @@ msgid ""
 "TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
 "pad with)"
 msgstr ""
+"TEXTSPLIT(text; delimitador de columna; delimitador de fila; ignora els "
+"buits; mode de coincidència; farceix amb)"
 
 #: functions/trig.xml:4
 #, kde-format
@@ -14796,64 +14784,58 @@ msgid "Area is too large."
 msgstr "L'àrea és massa gran."
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "Selecciona totes les cel·les del full actual"
+msgstr "Selecciona una cel·la en una taula dinàmica."
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
 msgctxt "Pivot table sidebar message"
 msgid "Editing and refreshing imported pivot tables is currently unavailable."
 msgstr ""
+"L'edició i actualització de taules dinàmiques importades no està disponible "
+"actualment."
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "Cadena origen"
+msgstr "Origen"
 
 # msgid "&Row"
 #: part/PivotTableTool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Rows"
-msgstr "Files des de"
+msgstr "Files"
 
 #: part/PivotTableTool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Columns"
 msgstr "Columnes"
 
 #: part/PivotTableTool.cpp:90
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Values"
 msgstr "Valors"
 
 #: part/PivotTableTool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table value field list"
 msgid "Value fields"
-msgstr "Valors"
+msgstr "Camps de valors"
 
 #: part/PivotTableTool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Add"
 msgstr "Afegeix"
 
 #: part/PivotTableTool.cpp:98
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Remove"
 msgstr "Elimina"
@@ -14862,60 +14844,54 @@ msgstr "Elimina"
 #, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Grand Totals"
-msgstr ""
+msgstr "Totals finals"
 
 # msgid "&Row"
 #: part/PivotTableTool.cpp:107
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Rows"
-msgstr "Files des de"
+msgstr "Files"
 
 #: part/PivotTableTool.cpp:108
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Columns"
 msgstr "Columnes"
 
 #: part/PivotTableTool.cpp:114
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table sidebar button"
 msgid "Refresh Pivot Table"
-msgstr "Crea taules dinàmiques"
+msgstr "Actualitza la taula dinàmica"
 
 #: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
 #, kde-format
 msgctxt "Column and header for a pivot field"
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: part/PivotTableTool.cpp:220
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Row field"
-msgstr "Cel·la de fila"
+msgstr "Camp de fila"
 
 # msgid "Show column as &numbers"
 #: part/PivotTableTool.cpp:221
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Column field"
-msgstr "Capçalera de columna"
+msgstr "Camp de columna"
 
 #: part/PivotTableTool.cpp:226
 #, kde-format
 msgctxt "Pivot measure with its aggregation"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No pivot grouping field"
 msgid "None"
 msgstr "Cap"
@@ -14924,45 +14900,46 @@ msgstr "Cap"
 #, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Add Value Field"
-msgstr ""
+msgstr "Afegeix un camp de valor"
 
 #: part/PivotTableTool.cpp:292
 #, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Edit Value Field"
-msgstr ""
+msgstr "Edita un camp de valor"
 
 #: part/PivotTableTool.cpp:300
-#, fuzzy, kde-format
-#| msgid "Yield"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Field:"
-msgstr "Rendiment"
+msgstr "Camp:"
 
 #: part/PivotTableTool.cpp:306
 #, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "Resumeix per:"
 
 #: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table could not be calculated. Check its source range."
 msgstr ""
+"No s'ha pogut calcular la taula dinàmica. Comproveu el seu interval d'origen."
 
 #: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table overlaps other cells, merged cells, or protected data."
 msgstr ""
+"La taula dinàmica se superposa a altres cel·les, cel·les fusionades o dades "
+"protegides."
 
 #: part/PivotTableTool.cpp:411
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Spreadsheet tool"
 msgid "Pivot Table"
-msgstr "Taules &dinàmiques..."
+msgstr "Taula dinàmica"
 
 #: part/PrintJob.cpp:88
 #, kde-format
@@ -18080,148 +18057,132 @@ msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "Insereix una cel·la des del porta-retalls al full de càlcul"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Create Pivot Table"
-msgstr "Crea taules dinàmiques"
+msgstr "Crea una taula dinàmica"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Edit Pivot Table"
-msgstr "Crea taules dinàmiques"
+msgstr "Edita la taula dinàmica"
 
 #: ui/actions/Pivot.cpp:58
-#, fuzzy, kde-format
-#| msgid "Sheet:"
+#, kde-format
 msgctxt "Pivot source range example"
 msgid "Sheet1!A1:D20"
-msgstr "Full:"
+msgstr "Full1!A1:D20"
 
 #: ui/actions/Pivot.cpp:59
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Source range:"
-msgstr "Cadena origen"
+msgstr "Interval d'origen:"
 
 #: ui/actions/Pivot.cpp:63
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "Pivot destination placeholder"
 msgid "Leave blank to create a new sheet"
-msgstr "Mou al següent full"
+msgstr "Deixeu-ho en blanc per a crear un full nou"
 
 #: ui/actions/Pivot.cpp:64
-#, fuzzy, kde-format
-#| msgid "Starting in cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Destination cell:"
-msgstr "Començant a la cel·la"
+msgstr "Cel·la de destinació:"
 
 #: ui/actions/Pivot.cpp:70
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Row field:"
-msgstr "Cel·la de fila"
+msgstr "Camp de fila:"
 
 # msgid "Show column as &numbers"
 #: ui/actions/Pivot.cpp:71
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Column field:"
-msgstr "Capçalera de columna"
+msgstr "Camp de columna:"
 
 #: ui/actions/Pivot.cpp:72
-#, fuzzy, kde-format
-#| msgid "Value in X"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Value field:"
-msgstr "Valor en X"
+msgstr "Camp de valor:"
 
 #: ui/actions/Pivot.cpp:73
 #, kde-format
 msgctxt "Pivot configuration label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "Resumeix per:"
 
 #: ui/actions/Pivot.cpp:126
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Select a source range with a header row and at least one data row."
 msgstr ""
+"Seleccioneu un interval d'origen amb una fila de capçalera i almenys una "
+"fila de dades."
 
 #: ui/actions/Pivot.cpp:134
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Choose a single cell outside an existing pivot table."
-msgstr ""
+msgstr "Trieu una cel·la individual fora d'una taula dinàmica existent."
 
 #: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Create Pivot Table…"
-msgstr "Crea taules dinàmiques"
+msgstr "Crea una taula dinàmica…"
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "Crea taules dinàmiques"
+msgstr "Crea o edita una taula dinàmica"
 
 #: ui/actions/Pivot.cpp:157
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Edit Pivot Table…"
-msgstr "Crea taules dinàmiques"
+msgstr "Edita una taula dinàmica…"
 
 #: ui/actions/Pivot.cpp:172
 #, kde-format
 msgctxt "Pivot table error"
 msgid "A pivot sheet cannot be added to a protected workbook."
-msgstr ""
+msgstr "No es pot afegir una taula dinàmica a un llibre de treball protegit."
 
 #: ui/actions/Pivot.cpp:197
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Default pivot result sheet name"
 msgid "Pivot Table"
-msgstr "Taules &dinàmiques..."
+msgstr "Taula dinàmica"
 
 #: ui/actions/Pivot.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Numbered pivot result sheet name"
 msgid "Pivot Table %1"
-msgstr "Taules &dinàmiques..."
+msgstr "Taula dinàmica %1"
 
 #: ui/actions/Pivot.cpp:208
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Create Pivot Table"
-msgstr "Crea taules dinàmiques"
+msgstr "Crea una taula dinàmica"
 
 #: ui/actions/Pivot.cpp:216
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Refresh Pivot Table"
-msgstr "Crea taules dinàmiques"
+msgstr "Actualitza la taula dinàmica"
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr "Recalcula el valor de totes les cel·les del full de càlcul actual"
+msgstr "Recalcula la taula dinàmica a partir del seu interval d'origen"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18980,11 +18941,9 @@ msgid "Remove Named Area"
 msgstr "Elimina l'àrea amb nom"
 
 #: ui/commands/PivotTableCommand.cpp:23
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Update Pivot Table"
-msgstr "Crea taules dinàmiques"
+msgstr "Actualitza la taula dinàmica"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"

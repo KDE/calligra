@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-04 11:06+0100\n"
+"PO-Revision-Date: 2026-12-17 08:41+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -130,20 +130,16 @@ msgid "Close"
 msgstr "Zapri"
 
 #: qml/MainPage.qml:115
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Slide %1"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Slides"
-msgstr "Prosojnica %1"
+msgstr "Prosojnice"
 
 #: qml/MainPage.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages:"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Pages"
-msgstr "Strani:"
+msgstr "Strani"
 
 #: qml/MainPage.qml:133
 #, kde-format

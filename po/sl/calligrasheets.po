@@ -1,7 +1,7 @@
 # translation of kspread.po to Slovenian
 # Translation of kspread.po to Slovenian
 # Copyright (C) 2001,2003, 2004, 2005, 2006, 2007 Free Software Foundation, Inc.
-# $Id: calligrasheets.po 1755801 2026-12-17 01:44:51Z scripty $
+# $Id: calligrasheets.po 1755900 2026-12-18 01:50:05Z scripty $
 # $Source$
 #
 #
@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-09-10 07:10+0200\n"
+"PO-Revision-Date: 2026-12-17 11:43+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n:
 #. Please use the same words (even upper/lower case) as in
@@ -136,102 +136,88 @@ msgid "Sheet%1"
 msgstr "List%1"
 
 #: core/PivotTable.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sum"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Sum"
 msgstr "Vsota"
 
 #: core/PivotTable.cpp:27
-#, fuzzy, kde-format
-#| msgid "Count"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count"
-msgstr "Štetje"
+msgstr "Števec"
 
 #: core/PivotTable.cpp:29
-#, fuzzy, kde-format
-#| msgid "Average"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Average"
 msgstr "Povprečje"
 
 #: core/PivotTable.cpp:31
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Minimum"
-msgstr "Minimum:"
+msgstr "Minimum"
 
 #: core/PivotTable.cpp:33
-#, fuzzy, kde-format
-#| msgid "Maximum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Maximum"
-msgstr "Maksimum:"
+msgstr "Maksimum"
 
 #: core/PivotTable.cpp:35
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count Numbers"
-msgstr "Število stolpca"
+msgstr "Števec števil"
 
 #: core/PivotTable.cpp:37
-#, fuzzy, kde-format
-#| msgid "Product"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Product"
 msgstr "Produkt"
 
 #: core/PivotTable.cpp:39
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Sample)"
-msgstr "Standardna deviacija"
+msgstr "Standardna deviacija (Vzorec)"
 
 #: core/PivotTable.cpp:41
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Population)"
-msgstr "Standardna deviacija"
+msgstr "Standardna deviacija (Populacija)"
 
 #: core/PivotTable.cpp:43
-#, fuzzy, kde-format
-#| msgid "Variance"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Sample)"
-msgstr "Varianca"
+msgstr "Varianca (Vzorec)"
 
 #: core/PivotTable.cpp:45
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Population)"
-msgstr "Pomembnost (neobvezno)"
+msgstr "Varianca (Populacija)"
 
 #: core/PivotTable.cpp:214
-#, fuzzy, kde-format
-#| msgid "&Data"
+#, kde-format
 msgctxt "Pivot table heading for value fields"
 msgid "Data"
-msgstr "&Podatki"
+msgstr "Podatki"
 
 #: core/PivotTable.cpp:279
-#, fuzzy, kde-format
-#| msgid "Total Rows"
+#, kde-format
 msgctxt "Pivot table heading for totals"
 msgid "Total"
-msgstr "Vseh vrstic"
+msgstr "Skupaj"
 
 #: core/PivotTable.cpp:280
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "Pivot table heading for empty source cells"
 msgid "(empty)"
-msgstr "Prazno"
+msgstr "(prazno)"
 
 #: core/Sheet.cpp:727
 #, kde-format
@@ -8098,34 +8084,29 @@ msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSE(A1:C3)"
 
 #: functions/math.xml:1300
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Rows (optional)"
-msgstr "Način (po želji)"
+msgstr "Vrstice (neobvezno)"
 
 #: functions/math.xml:1301 functions/math.xml:1315
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Columns (optional)"
-msgstr "Stolpec celice (neobvezno)"
+msgstr "Stolpci (neobvezno)"
 
 #: functions/math.xml:1302
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Minimum (optional)"
-msgstr "Način (po želji)"
+msgstr "Minimum (neobvezno)"
 
 #: functions/math.xml:1303
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Maximum (optional)"
-msgstr "Način (po želji)"
+msgstr "Maksimum (neobvezno)"
 
 #: functions/math.xml:1304
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Whole numbers (optional)"
-msgstr "Absolutno število (neobvezno)"
+msgstr "Cela števila (neobvezno)"
 
 #: functions/math.xml:1306
 #, kde-format
@@ -8133,11 +8114,13 @@ msgid ""
 "Returns an array of random numbers between the specified bounds. All "
 "arguments are optional."
 msgstr ""
+"Vrne polje naključnih števil med določenima mejama. Vsi argumenti so "
+"neobvezni."
 
 #: functions/math.xml:1307
 #, kde-format
 msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
-msgstr ""
+msgstr "RANDARRAY(vrstice; stolpci; minimum; maksimum; cela števila)"
 
 #: functions/math.xml:1314
 #, kde-format
@@ -8145,26 +8128,24 @@ msgid "Rows"
 msgstr "Vrstice"
 
 #: functions/math.xml:1316
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "First value (optional)"
-msgstr "Prihodnja vrednost (neobvezno)"
+msgstr "Prva vrednost (neobvezno)"
 
 #: functions/math.xml:1317
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Step (optional)"
-msgstr "Urejeno (po želji)"
+msgstr "Korak (neobvezno)"
 
 #: functions/math.xml:1319
 #, kde-format
 msgid "Returns an array filled with a numeric sequence in row order."
-msgstr ""
+msgstr "Vrne polje, napolnjeno s številčnim zaporedjem, po vrsticah."
 
 #: functions/math.xml:1320
 #, kde-format
 msgid "SEQUENCE(rows; columns; start; step)"
-msgstr ""
+msgstr "SEQUENCE(vrstice; stolpci; start; korak)"
 
 #: functions/reference.xml:5
 #, kde-format
@@ -8591,16 +8572,14 @@ msgstr "Če ni najdeno (neobvezno)"
 
 #: functions/reference.xml:260 functions/reference.xml:519
 #: functions/text.xml:855
-#, fuzzy, kde-format
-#| msgid "Match type (optional)"
+#, kde-format
 msgid "Match mode (optional)"
 msgstr "Tip ujemanja (neobvezno)"
 
 #: functions/reference.xml:261 functions/reference.xml:520
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Search mode (optional)"
-msgstr "Metoda (po želji)"
+msgstr "Način iskanja (neobvezno)"
 
 #: functions/reference.xml:263
 #, kde-format
@@ -8610,12 +8589,13 @@ msgid ""
 msgstr "Išče vrednost v polju in vrne ustrezno vrednost iz polja rezultatov."
 
 #: functions/reference.xml:264
-#, fuzzy, kde-format
-#| msgid "XLOOKUP(value; lookup array; return array; if not found)"
+#, kde-format
 msgid ""
 "XLOOKUP(value; lookup array; return array; if not found; match mode; search "
 "mode)"
-msgstr "XLOOKUP(vrednost; polje iskanja; vrnjeno polje; če ni najdeno)"
+msgstr ""
+"XLOOKUP(vrednost; lookup array; rvrnjeno polje; if not found; način "
+"ujemanja; način iskanja)"
 
 #: functions/reference.xml:276 functions/reference.xml:302
 #, kde-format
@@ -8887,20 +8867,19 @@ msgstr "HYPERLINK(\"https://calligra.org\"; \"Calligra\") vrne \"Calligra\""
 #: functions/reference.xml:444 functions/reference.xml:456
 #: functions/reference.xml:469 functions/reference.xml:481
 #: functions/reference.xml:493 functions/reference.xml:505
-#, fuzzy, kde-format
-#| msgid "Lookup array"
+#, kde-format
 msgid "Input array"
-msgstr "Iskalno polje"
+msgstr "Vhodno polje"
 
 #: functions/reference.xml:445
 #, kde-format
 msgid "Inclusion mask"
-msgstr ""
+msgstr "Maska za vključevanje"
 
 #: functions/reference.xml:446
 #, kde-format
 msgid "Result when no records match (optional)"
-msgstr ""
+msgstr "Rezultat, ko ni ujemajočih se zapisov (neobvezno)"
 
 #: functions/reference.xml:448
 #, kde-format
@@ -8908,29 +8887,28 @@ msgid ""
 "Returns the rows or columns selected by a Boolean array. Use the optional "
 "third argument when no records match."
 msgstr ""
+"Vrne vrstice ali stolpce, izbrane z boolovim poljem. Uporabite izbirni "
+"tretji argument, če noben zapis ne ustreza."
 
 #: functions/reference.xml:449
 #, kde-format
 msgid "FILTER(array; include; if empty)"
-msgstr ""
+msgstr "FILTER(polje; vključi; če je prazno)"
 
 #: functions/reference.xml:457
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort indices (optional)"
-msgstr "Urejeno (po želji)"
+msgstr "Razvrsti indekse (neobvezno)"
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "Urejeno (po želji)"
+msgstr "Vrstni redi (neobvezno)"
 
 #: functions/reference.xml:459
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort by column (optional)"
-msgstr "Urejeno (po želji)"
+msgstr "Razvrsti po stolpcu (neobvezno)"
 
 #: functions/reference.xml:461
 #, kde-format
@@ -8938,23 +8916,24 @@ msgid ""
 "Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
 "order is 1 for ascending and -1 for descending."
 msgstr ""
+"Privzeto razvrsti vrstice. Če želite razvrstiti stolpce, nastavite zadnji "
+"argument na TRUE. Vrstni red razvrščanja je 1 za naraščajočega in -1 za "
+"padajočega."
 
 #: functions/reference.xml:462
 #, kde-format
 msgid "SORT(array; sort index; sort order; by column)"
-msgstr ""
+msgstr "SORT(polje; indeks razvrščanja; vrstni red razvrščanja; po stolpcu)"
 
 #: functions/reference.xml:470
-#, fuzzy, kde-format
-#| msgid "Sort By"
+#, kde-format
 msgid "Sort key"
-msgstr "Sortirano po"
+msgstr "Ključ razvrščanja"
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "Urejeno (po želji)"
+msgstr "Vrstni red (neobvezno)"
 
 #: functions/reference.xml:473
 #, kde-format
@@ -8962,23 +8941,23 @@ msgid ""
 "Sorts an array by one or more matching key arrays. Each key can have an "
 "ascending or descending sort order."
 msgstr ""
+"Razvrsti polje na podlagi enega ali več ustreznih ključnih polj. Za vsak "
+"ključ je mogoče določiti naraščajoči ali padajoči vrstni red razvrščanja."
 
 #: functions/reference.xml:474
 #, kde-format
 msgid "SORTBY(array; key; sort order; ...)"
-msgstr ""
+msgstr "SORTBY(polje; ključ; vrstni red razvrščanja; ...)"
 
 #: functions/reference.xml:482
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Compare columns (optional)"
-msgstr "Stolpec celice (neobvezno)"
+msgstr "Primerjaj stolpce (neobvezno)"
 
 #: functions/reference.xml:483
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "Return values occurring once (optional)"
-msgstr "Prihodnja vrednost (neobvezno)"
+msgstr "Vrne vrednosti, ki se pojavijo enkrat (izbirno)"
 
 #: functions/reference.xml:485
 #, kde-format
@@ -8986,23 +8965,24 @@ msgid ""
 "Returns distinct rows or columns in their original order. Set the last "
 "argument to TRUE to return only records that occur once."
 msgstr ""
+"Vrne različne vrstice ali stolpce v njihovem prvotnem vrstnem redu. Zadnji "
+"argument nastavite na TRUE, če želite vrniti le tiste zapise, ki se pojavijo "
+"enkrat."
 
 #: functions/reference.xml:486
 #, kde-format
 msgid "UNIQUE(array; by column; exactly once)"
-msgstr ""
+msgstr "UNIQUE(polje; po stolpcih; točno enkrat)"
 
 #: functions/reference.xml:494 functions/reference.xml:506
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Values to ignore (optional)"
-msgstr "Absolutno število (neobvezno)"
+msgstr "Vrednosti, ki naj se prezrejo (neobvezno)"
 
 #: functions/reference.xml:495 functions/reference.xml:507
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Scan by column (optional)"
-msgstr "Stolpec celice (neobvezno)"
+msgstr "Skeniranje po stolpcih (neobvezno)"
 
 #: functions/reference.xml:497
 #, kde-format
@@ -9010,11 +8990,13 @@ msgid ""
 "Returns the values of an array in a single row. The ignore argument can be 1 "
 "for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Vrne vrednosti polja v eni vrstici. Argument »ignore« je lahko 1 za prazne "
+"celice, 2 za napake ali 3 za oboje."
 
 #: functions/reference.xml:498
 #, kde-format
 msgid "TOROW(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOROW(polje; prezri; skeniraj po stolpcu)"
 
 #: functions/reference.xml:509
 #, kde-format
@@ -9022,11 +9004,13 @@ msgid ""
 "Returns the values of an array in a single column. The ignore argument can "
 "be 1 for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Vrne vrednosti polja v enem stolpcu. Argument »ignore« je lahko 1 za prazne "
+"celice, 2 za napake ali 3 za oboje."
 
 #: functions/reference.xml:510
 #, kde-format
 msgid "TOCOL(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOCOL(polje; prezri; pregleduj po stolpcih)"
 
 #: functions/reference.xml:522
 #, kde-format
@@ -9034,11 +9018,14 @@ msgid ""
 "Returns the one-based position of a match in a single row or column. The "
 "optional modes control what counts as a match and how the array is searched."
 msgstr ""
+"Vrne položaj ujemanja v posamezni vrstici ali stolpcu, pri čemer se štetje "
+"začne od 1. Izbirni načini določajo, kaj se šteje za ujemanje in kako poteka "
+"iskanje v polju."
 
 #: functions/reference.xml:523
 #, kde-format
 msgid "XMATCH(value; lookup array; match mode; search mode)"
-msgstr ""
+msgstr "XMATCH(vrednost; iskalno polje; način ujemanja; način iskanja)"
 
 #: functions/statistical.xml:5
 #, kde-format
@@ -12782,34 +12769,29 @@ msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\"
 msgstr "BAHTTEXT(23) vrne \"ยี่สิบสามบาทถ้วน\""
 
 #: functions/text.xml:851
-#, fuzzy, kde-format
-#| msgid "Text to display:"
+#, kde-format
 msgid "Text to split"
-msgstr "Besedilo, ki naj se prikaže:"
+msgstr "Besedilo za razdelitev"
 
 #: functions/text.xml:852
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgid "Column delimiters"
-msgstr "Število stolpca"
+msgstr "Ločila stolpcev"
 
 #: functions/text.xml:853
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Row delimiters (optional)"
-msgstr "Način (po želji)"
+msgstr "Ločila vrstice (neobvezno)"
 
 #: functions/text.xml:854
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Ignore empty fields (optional)"
-msgstr "Urejeno (po želji)"
+msgstr "Prezri prazna polja (neobvezno)"
 
 #: functions/text.xml:856
-#, fuzzy, kde-format
-#| msgid "Default value (optional)"
+#, kde-format
 msgid "Padding value (optional)"
-msgstr "Privzeta vrednost (neobvezno)"
+msgstr "Vrednost polnitve (izbirno)"
 
 #: functions/text.xml:858
 #, kde-format
@@ -12817,6 +12799,9 @@ msgid ""
 "Splits text into an array using column delimiters, row delimiters, or both. "
 "Ragged rows are padded with #N/A by default."
 msgstr ""
+"Razdeli besedilo v polje z uporabo ločil za stolpce, ločil za vrstice ali "
+"obojega. Vrstice, ki so krajše od drugih, se privzeto dopolnijo z vrednostjo "
+"#N/A."
 
 #: functions/text.xml:859
 #, kde-format
@@ -12824,6 +12809,8 @@ msgid ""
 "TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
 "pad with)"
 msgstr ""
+"TEXTSPLIT(besedilo; ločilo stolpcev; ločilo vrstic; prezri prazne; način "
+"ujemanja; zapolni z)"
 
 #: functions/trig.xml:4
 #, kde-format
@@ -14581,174 +14568,157 @@ msgid "Area is too large."
 msgstr "Območje je preveliko."
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "Preračunaj vrednost vseh celic na trenutnem listu"
+msgstr "Izberite celico v vrtilni tabeli."
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
 msgctxt "Pivot table sidebar message"
 msgid "Editing and refreshing imported pivot tables is currently unavailable."
 msgstr ""
+"Urejanje in osveževanje uvoženih vrtilnih tabel trenutno nista na voljo."
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "Izvorni niz"
+msgstr "Vir"
 
 #: part/PivotTableTool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Rows"
 msgstr "Vrstice"
 
 #: part/PivotTableTool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Columns"
 msgstr "Stolpci"
 
 #: part/PivotTableTool.cpp:90
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Values"
 msgstr "Vrednosti"
 
 #: part/PivotTableTool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table value field list"
 msgid "Value fields"
-msgstr "Vrednosti"
+msgstr "Polja vrednosti"
 
 #: part/PivotTableTool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Add"
 msgstr "Dodaj"
 
 #: part/PivotTableTool.cpp:98
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Remove"
 msgstr "Odstrani"
 
 #: part/PivotTableTool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Grand Total"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Grand Totals"
 msgstr "Vse skupaj"
 
 #: part/PivotTableTool.cpp:107
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Rows"
 msgstr "Vrstice"
 
 #: part/PivotTableTool.cpp:108
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Columns"
 msgstr "Stolpci"
 
 #: part/PivotTableTool.cpp:114
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table sidebar button"
 msgid "Refresh Pivot Table"
-msgstr "Ustvari vrstilne tabele"
+msgstr "Osveži vrstilne tabele"
 
 #: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
 #, kde-format
 msgctxt "Column and header for a pivot field"
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: part/PivotTableTool.cpp:220
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Row field"
-msgstr "Celica vrstice"
+msgstr "Polje vrstice"
 
 #: part/PivotTableTool.cpp:221
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Column field"
-msgstr "Glava stolpca"
+msgstr "Polje stolpca"
 
 #: part/PivotTableTool.cpp:226
 #, kde-format
 msgctxt "Pivot measure with its aggregation"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No pivot grouping field"
 msgid "None"
 msgstr "Brez"
 
 #: part/PivotTableTool.cpp:292
-#, fuzzy, kde-format
-#| msgid "Base Field"
+#, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Add Value Field"
-msgstr "Bazno polje"
+msgstr "Dodaj polje vrednosti"
 
 #: part/PivotTableTool.cpp:292
-#, fuzzy, kde-format
-#| msgid "Base Field"
+#, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Edit Value Field"
-msgstr "Bazno polje"
+msgstr "Uredi polje vrednosti"
 
 #: part/PivotTableTool.cpp:300
-#, fuzzy, kde-format
-#| msgid "Field"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Field:"
-msgstr "Polje"
+msgstr "Polje:"
 
 #: part/PivotTableTool.cpp:306
-#, fuzzy, kde-format
-#| msgid "Summary &only"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Summarize by:"
-msgstr "&Samo povzetek"
+msgstr "Sumiraj po:"
 
 #: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table could not be calculated. Check its source range."
 msgstr ""
+"Vrtilne tabele ni bilo mogoče izračunati. Preverite njen izvorni obseg."
 
 #: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table overlaps other cells, merged cells, or protected data."
 msgstr ""
+"Vrtilna tabela prekriva druge celice, združene celice ali zaščitene podatke."
 
 #: part/PivotTableTool.cpp:411
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Spreadsheet tool"
 msgid "Pivot Table"
-msgstr "&Vrtilne tabele..."
+msgstr "Vrtilna tabela"
 
 #: part/PrintJob.cpp:88
 #, kde-format
@@ -17822,148 +17792,130 @@ msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "Vstavi celico iz odložišča v preglednico"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Create Pivot Table"
-msgstr "Ustvari vrstilne tabele"
+msgstr "Ustvari vrstilno tabelo"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Edit Pivot Table"
-msgstr "Ustvari vrstilne tabele"
+msgstr "Uredi vrstilno tabelo"
 
 #: ui/actions/Pivot.cpp:58
-#, fuzzy, kde-format
-#| msgid "Sheet:"
+#, kde-format
 msgctxt "Pivot source range example"
 msgid "Sheet1!A1:D20"
-msgstr "List:"
+msgstr "List!A1:D20"
 
 #: ui/actions/Pivot.cpp:59
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Source range:"
-msgstr "Izvorni niz"
+msgstr "Obseg vira:"
 
 #: ui/actions/Pivot.cpp:63
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "Pivot destination placeholder"
 msgid "Leave blank to create a new sheet"
-msgstr "Premakni se na naslednji list"
+msgstr "Pustite prazno, da ustvarite nov list"
 
 #: ui/actions/Pivot.cpp:64
-#, fuzzy, kde-format
-#| msgid "Destination cell is empty"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Destination cell:"
-msgstr "Ciljna celica je prazna"
+msgstr "Ciljna celica:"
 
 #: ui/actions/Pivot.cpp:70
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Row field:"
-msgstr "Celica vrstice"
+msgstr "Polje vrstice:"
 
 #: ui/actions/Pivot.cpp:71
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Column field:"
-msgstr "Glava stolpca"
+msgstr "Polje stolpca:"
 
 #: ui/actions/Pivot.cpp:72
-#, fuzzy, kde-format
-#| msgid "Value in X"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Value field:"
-msgstr "Vrednost v X"
+msgstr "Polje vrednosti:"
 
 #: ui/actions/Pivot.cpp:73
-#, fuzzy, kde-format
-#| msgid "Summary &only"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Summarize by:"
-msgstr "&Samo povzetek"
+msgstr "Sumiraj po:"
 
 #: ui/actions/Pivot.cpp:126
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Select a source range with a header row and at least one data row."
 msgstr ""
+"Izberite izvorni obseg z vrstico z naslovi in ​​vsaj eno vrstico s podatki."
 
 #: ui/actions/Pivot.cpp:134
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Choose a single cell outside an existing pivot table."
-msgstr ""
+msgstr "Izberite eno celico zunaj obstoječe vrtilne tabele."
 
 #: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Create Pivot Table…"
-msgstr "Ustvari vrstilne tabele"
+msgstr "Ustvari vrstilno tabelo…"
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "Ustvari vrstilne tabele"
+msgstr "Ustvari ali uredi vrstilno tabelo"
 
 #: ui/actions/Pivot.cpp:157
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Edit Pivot Table…"
-msgstr "Ustvari vrstilne tabele"
+msgstr "Uredi vrtilno tabelo…"
 
 #: ui/actions/Pivot.cpp:172
 #, kde-format
 msgctxt "Pivot table error"
 msgid "A pivot sheet cannot be added to a protected workbook."
-msgstr ""
+msgstr "vrtilnega lista ni mogoče dodati v zaščiteni delovni zvezek."
 
 #: ui/actions/Pivot.cpp:197
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Default pivot result sheet name"
 msgid "Pivot Table"
-msgstr "&Vrtilne tabele..."
+msgstr "Vrtilna tabela"
 
 #: ui/actions/Pivot.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Numbered pivot result sheet name"
 msgid "Pivot Table %1"
-msgstr "&Vrtilne tabele..."
+msgstr "Vrtilna tabela %1"
 
 #: ui/actions/Pivot.cpp:208
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Create Pivot Table"
-msgstr "Ustvari vrstilne tabele"
+msgstr "Ustvari vrtilno tabelo"
 
 #: ui/actions/Pivot.cpp:216
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Refresh Pivot Table"
-msgstr "Ustvari vrstilne tabele"
+msgstr "Osveži vrtilno tabelo"
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr "Ponovno preračunaj vrednost vseh celic na trenutnem delovnem listu"
+msgstr "Ponovno izračunaj vrtilno tabelo na podlagi njenega izvornega obsega"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18697,11 +18649,9 @@ msgid "Remove Named Area"
 msgstr "Odstrani imenovano območje"
 
 #: ui/commands/PivotTableCommand.cpp:23
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Update Pivot Table"
-msgstr "Ustvari vrstilne tabele"
+msgstr "Posodobi vrstilno tabelo"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"

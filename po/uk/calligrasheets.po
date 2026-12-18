@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: calligrasheets\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-09-10 13:22+0300\n"
+"PO-Revision-Date: 2026-12-17 20:26+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -130,102 +130,88 @@ msgid "Sheet%1"
 msgstr "Аркуш%1"
 
 #: core/PivotTable.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sum"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Sum"
 msgstr "Сума"
 
 #: core/PivotTable.cpp:27
-#, fuzzy, kde-format
-#| msgid "Count"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count"
 msgstr "Кількість"
 
 #: core/PivotTable.cpp:29
-#, fuzzy, kde-format
-#| msgid "Average"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Average"
 msgstr "Середнє"
 
 #: core/PivotTable.cpp:31
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Minimum"
-msgstr "Мінімум:"
+msgstr "Мінімум"
 
 #: core/PivotTable.cpp:33
-#, fuzzy, kde-format
-#| msgid "Maximum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Maximum"
-msgstr "Максимум:"
+msgstr "Максимум"
 
 #: core/PivotTable.cpp:35
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count Numbers"
-msgstr "Номер колонки"
+msgstr "Кількість чисел"
 
 #: core/PivotTable.cpp:37
-#, fuzzy, kde-format
-#| msgid "Product"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Product"
-msgstr "Продукт"
+msgstr "Добуток"
 
 #: core/PivotTable.cpp:39
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Sample)"
-msgstr "Стандартне відхилення"
+msgstr "Стандартне відхилення (вибірка)"
 
 #: core/PivotTable.cpp:41
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Population)"
-msgstr "Стандартне відхилення"
+msgstr "Стандартне відхилення (генеральна сукупність)"
 
 #: core/PivotTable.cpp:43
-#, fuzzy, kde-format
-#| msgid "Variance"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Sample)"
-msgstr "Дисперсія"
+msgstr "Дисперсія (вибірка)"
 
 #: core/PivotTable.cpp:45
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Population)"
-msgstr "Знак (необов'язкове)"
+msgstr "Дисперсія (генеральна сукупність)"
 
 #: core/PivotTable.cpp:214
-#, fuzzy, kde-format
-#| msgid "&Data"
+#, kde-format
 msgctxt "Pivot table heading for value fields"
 msgid "Data"
-msgstr "Да&ні"
+msgstr "Дані"
 
 #: core/PivotTable.cpp:279
-#, fuzzy, kde-format
-#| msgid "Total Rows"
+#, kde-format
 msgctxt "Pivot table heading for totals"
 msgid "Total"
-msgstr "Загалом за рядками"
+msgstr "Загалом"
 
 #: core/PivotTable.cpp:280
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "Pivot table heading for empty source cells"
 msgid "(empty)"
-msgstr "Порожні"
+msgstr "(порожнє)"
 
 #: core/Sheet.cpp:727
 #, kde-format
@@ -508,7 +494,7 @@ msgid ""
 msgstr ""
 "Функція BITLSHIFT() виконує операцію побітового зсуву ліворуч свого першого "
 "аргументу. Кількість бітів, на які буде проведено зсув, визначається другим "
-"аргументом цієї функції. Зауважте, що за умови від’ємності кількості бітів "
+"аргументом цієї функції. Зауважте, що за умови від'ємності кількості бітів "
 "зсув ліворуч перетвориться на зсув праворуч. "
 
 #: functions/bitops.xml:40
@@ -531,7 +517,7 @@ msgid ""
 msgstr ""
 "Функція BITRSHIFT() виконує операцію побітового зсуву праворуч свого першого "
 "аргументу. Кількість бітів, на які буде проведено зсув, визначається другим "
-"аргументом цієї функції. Зауважте, що за умови від’ємності кількості бітів "
+"аргументом цієї функції. Зауважте, що за умови від'ємності кількості бітів "
 "зсув праворуч перетвориться на зсув ліворуч. "
 
 #: functions/bitops.xml:58
@@ -1373,7 +1359,7 @@ msgstr "Дата"
 #: functions/datetime.xml:15 functions/datetime.xml:607
 #, kde-format
 msgid "Method (optional)"
-msgstr "Метод (не обов'язковий)"
+msgstr "Метод (необов'язковий)"
 
 #: functions/datetime.xml:19
 #, kde-format
@@ -2651,7 +2637,7 @@ msgid ""
 "meter), mi3 (cubic mile), Nmi3 (cubic Nautical mile), in3 (cubic inch), ft3 "
 "(cubic foot), yd3 (cubic yard), GRT or regton (gross register ton)."
 msgstr ""
-"Одиниці виміру об’єму, що підтримуються: l (літр), tsp (чайна ложка), tbs "
+"Одиниці виміру об'єму, що підтримуються: l (літр), tsp (чайна ложка), tbs "
 "(столова ложка), oz (крапля), cup (чашка), pt (пінта), qt (кварта), gal "
 "(галон), barrel (барель), m3 (кубічний метр), mi3 (кубічна миля), Nmi3 "
 "(кубічна морська миля), in3 (кубічний дюйм), ft3 (кубічний фут), yd3 "
@@ -4105,7 +4091,7 @@ msgid ""
 "omitted it is assumed to be 12."
 msgstr ""
 "Функція DB() обчислює амортизацію майна за заданий строк, використовуючи "
-"рівномірний метод списання. Кількість місяців є необов’язковим параметром, "
+"рівномірний метод списання. Кількість місяців є необов'язковим параметром, "
 "якщо вона не вказується, то вважається, що їх 12."
 
 #: functions/financial.xml:306
@@ -4137,7 +4123,7 @@ msgid ""
 msgstr ""
 "Функція DDB() обчислює амортизацію майна за заданий строк, використовуючи "
 "метод подвійного обліку амортизації або інший метод, що вказується за "
-"допомогою множника. Множник є необов’язковим параметром, типове його "
+"допомогою множника. Множник є необов'язковим параметром, типове його "
 "значення — 2. Всі інші параметри мають бути більшими за 0."
 
 #: functions/financial.xml:339
@@ -4548,7 +4534,7 @@ msgstr "Майбутнє значення (необов'язкове)"
 #: functions/financial.xml:1003 functions/financial.xml:1041
 #, kde-format
 msgid "Type (optional)"
-msgstr "Тип (не обов'язково)"
+msgstr "Тип (необов'язково)"
 
 #: functions/financial.xml:658
 #, kde-format
@@ -4588,7 +4574,7 @@ msgstr "ПЗ — це поточне значення у послідовнос�
 #, kde-format
 msgid "FV (optional) is the desired (future) value.  default: 0."
 msgstr ""
-"FV (необов’язковий параметр) — це бажане (майбутнє) значення. Типово: 0."
+"FV (необов'язковий параметр) — це бажане (майбутнє) значення. Типово: 0."
 
 #: functions/financial.xml:664 functions/financial.xml:1051
 #, kde-format
@@ -4596,7 +4582,7 @@ msgid ""
 "Type (optional) defines the due date. 1 for payment at the beginning of a "
 "period and 0 (default) for payment at the end of a period."
 msgstr ""
-"Тип (необов’язковий параметр) визначає дату платежів. 1 означає платіж на "
+"Тип (необов'язковий параметр) визначає дату платежів. 1 означає платіж на "
 "початку строку, 0 (типове значення) — платіж наприкінці строку."
 
 #: functions/financial.xml:665
@@ -4816,7 +4802,7 @@ msgstr "Платіж"
 #: functions/financial.xml:850 functions/financial.xml:999
 #, kde-format
 msgid "Future value (FV - optional)"
-msgstr "Майбутнє значення (МЗ — необов’язкове)"
+msgstr "Майбутнє значення (МЗ — необов'язкове)"
 
 #: functions/financial.xml:858
 #, kde-format
@@ -4859,7 +4845,7 @@ msgstr ""
 "Обчислює сумарний капітал для ряду періодичних грошових надходжень з\n"
 "                обліковою ставкою «Ставка». Її значення має бути додатним "
 "для прибутку, і\n"
-"                від’ємним для витрат."
+"                від'ємним для витрат."
 
 #: functions/financial.xml:886
 #, kde-format
@@ -6508,7 +6494,7 @@ msgid ""
 "calculations."
 msgstr ""
 "Функція EPS() повертає значення машинної точності — різницю між 1 і "
-"наступним більшим числом з рухомою комою. Оскільки комп’ютери використовують "
+"наступним більшим числом з рухомою комою. Оскільки комп'ютери використовують "
 "обмежену кількість знаків для показу чисел, помилка округлення є природною "
 "(однак зазвичай несуттєвою) у всіх обчисленнях."
 
@@ -6650,7 +6636,7 @@ msgid ""
 "values) to the nearest odd integer. By definition, ODD(0) is 1."
 msgstr ""
 "Функція ODD() повертає число, округлене в сторону зростання (або спадання у "
-"разі від’ємних значень) до найближчого непарного цілого. За означенням "
+"разі від'ємних значень) до найближчого непарного цілого. За означенням "
 "ODD(0) дорівнює 1."
 
 #: functions/math.xml:213
@@ -6997,7 +6983,7 @@ msgid ""
 msgstr ""
 "Функція SUMIF() обчислює суму всіх значень, вказаних у параметрах, що "
 "відповідають вказаному критерію. Діапазон підсумовування вказувати "
-"необов’язково. Якщо його не вказано, підсумовуються значення діапазону "
+"необов'язково. Якщо його не вказано, підсумовуються значення діапазону "
 "перевірки. Довжина останнього має бути меншою за діапазон підсумовування."
 
 #: functions/math.xml:442
@@ -7389,7 +7375,7 @@ msgstr "LOGn(12;2) дорівнює 3.5849625"
 #: functions/math.xml:733
 #, kde-format
 msgid "The ROOTN() function returns the non-negative nth root of x."
-msgstr "Функція ROOTN() повертає невід’ємний корінь n-го степеня з x."
+msgstr "Функція ROOTN() повертає невід'ємний корінь n-го степеня з x."
 
 #: functions/math.xml:734
 #, kde-format
@@ -7555,7 +7541,7 @@ msgid ""
 msgstr ""
 "Функція CEILING() дає наближене значення x за дальшим від нуля найближчим "
 "цілим множником значення Знак, яке є більшим за початкове значення. Типовим "
-"значенням Знака є 1 (або -1 якщо значення від’ємне), це означає наближення "
+"значенням Знака є 1 (або -1 якщо значення від'ємне), це означає наближення "
 "до найближчого цілого числа. Якщо параметр «Режим» є ненульовим, округлення "
 "відбудеться у напрямку нуля, а не у напрямку додатної нескінченності."
 
@@ -7611,8 +7597,8 @@ msgstr ""
 "Функція FLOOR() округлює x (у напрямку до нуля) до найближчого кратного "
 "Значимості, яке є меншим за початкове значення.\n"
 "               Типовим значенням Значимості є 1, якщо x додатне. Її значення "
-"-1, якщо аргумент від’ємний,\n"
-"               що означає округлення до більшого від’ємного цілого числа.\n"
+"-1, якщо аргумент від'ємний,\n"
+"               що означає округлення до більшого від'ємного цілого числа.\n"
 "               Якщо задано режим не рівний нулю, величина x округлюється до "
 "кратного\n"
 "               Значимості, а потім уже до значення додається знак. У іншому "
@@ -7785,7 +7771,7 @@ msgid ""
 "random number."
 msgstr ""
 "Функція RANDNEGBINOM() повертає псевдовипадкове значення, що розподілене за "
-"від’ємним біноміальним законом."
+"від'ємним біноміальним законом."
 
 #: functions/math.xml:1023
 #, kde-format
@@ -8216,34 +8202,29 @@ msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSE(A1:C3)"
 
 #: functions/math.xml:1300
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Rows (optional)"
-msgstr "Режим (необов'язкове)"
+msgstr "Рядки (необов'язкове)"
 
 #: functions/math.xml:1301 functions/math.xml:1315
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Columns (optional)"
-msgstr "Комірка колонки (не обов’язковий)"
+msgstr "Стовпчики (необов'язкові)"
 
 #: functions/math.xml:1302
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Minimum (optional)"
-msgstr "Режим (необов'язкове)"
+msgstr "Мінімум (необов'язковий)"
 
 #: functions/math.xml:1303
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Maximum (optional)"
-msgstr "Режим (необов'язкове)"
+msgstr "Максимум (необов'язковий)"
 
 #: functions/math.xml:1304
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Whole numbers (optional)"
-msgstr "Абсолютний номер (не обов’язковий)"
+msgstr "Цілі числа (необов'язкове)"
 
 #: functions/math.xml:1306
 #, kde-format
@@ -8251,11 +8232,13 @@ msgid ""
 "Returns an array of random numbers between the specified bounds. All "
 "arguments are optional."
 msgstr ""
+"Повертає масив випадкових чисел у зазначених межах. Усі аргументи є "
+"необов'язковими."
 
 #: functions/math.xml:1307
 #, kde-format
 msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
-msgstr ""
+msgstr "RANDARRAY(рядки; стовпчики; мінімум; максимум; цілі числа)"
 
 #: functions/math.xml:1314
 #, kde-format
@@ -8263,26 +8246,24 @@ msgid "Rows"
 msgstr "Рядки"
 
 #: functions/math.xml:1316
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "First value (optional)"
-msgstr "Майбутнє значення (необов'язкове)"
+msgstr "Перше значення (необов'язкове)"
 
 #: functions/math.xml:1317
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Step (optional)"
-msgstr "Сортування (не обов'язкове)"
+msgstr "Крок (необов'язковий)"
 
 #: functions/math.xml:1319
 #, kde-format
 msgid "Returns an array filled with a numeric sequence in row order."
-msgstr ""
+msgstr "Повертає масив, заповнений числовою послідовністю у порядку рядків."
 
 #: functions/math.xml:1320
 #, kde-format
 msgid "SEQUENCE(rows; columns; start; step)"
-msgstr ""
+msgstr "SEQUENCE(рядки; стовпчики; початок; крок)"
 
 #: functions/reference.xml:5
 #, kde-format
@@ -8302,12 +8283,12 @@ msgstr "Номер колонки"
 #: functions/reference.xml:19
 #, kde-format
 msgid "Absolute number (optional)"
-msgstr "Абсолютний номер (не обов’язковий)"
+msgstr "Абсолютний номер (необов'язковий)"
 
 #: functions/reference.xml:23 functions/reference.xml:160
 #, kde-format
 msgid "A1 style (optional)"
-msgstr "Стиль A1 (не обов’язковий)"
+msgstr "Стиль A1 (необов'язковий)"
 
 #: functions/reference.xml:27 ui/MapModel.cpp:144
 #, kde-format
@@ -8556,7 +8537,7 @@ msgid ""
 "parameter is optional."
 msgstr ""
 "Повертає вміст комірки, визначеної текстом рядка-посилання. Другий параметр "
-"є необов’язковим."
+"є необов'язковим."
 
 #: functions/reference.xml:165
 #, kde-format
@@ -8708,20 +8689,18 @@ msgstr "Масив-результат"
 #: functions/reference.xml:259
 #, kde-format
 msgid "If not found (optional)"
-msgstr "Якщо не знайдено (не обов'язковий)"
+msgstr "Якщо не знайдено (необов'язковий)"
 
 #: functions/reference.xml:260 functions/reference.xml:519
 #: functions/text.xml:855
-#, fuzzy, kde-format
-#| msgid "Match type (optional)"
+#, kde-format
 msgid "Match mode (optional)"
-msgstr "Відповідність за типом (не обов'язково)"
+msgstr "Режим відповідності (необов'язковий)"
 
 #: functions/reference.xml:261 functions/reference.xml:520
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Search mode (optional)"
-msgstr "Метод (не обов'язковий)"
+msgstr "Режим пошуку (необов'язковий)"
 
 #: functions/reference.xml:263
 #, kde-format
@@ -8732,12 +8711,13 @@ msgstr ""
 "Шукає значення у масиві та повертає відповідне значення з масиву-результату."
 
 #: functions/reference.xml:264
-#, fuzzy, kde-format
-#| msgid "XLOOKUP(value; lookup array; return array; if not found)"
+#, kde-format
 msgid ""
 "XLOOKUP(value; lookup array; return array; if not found; match mode; search "
 "mode)"
-msgstr "XLOOKUP(значення; пошуковий масив; масив-результат; якщо не знайдено)"
+msgstr ""
+"XLOOKUP(значення; пошуковий масив; масив-результат; якщо не знайдено; режим "
+"відповідності; режим пошуку)"
 
 #: functions/reference.xml:276 functions/reference.xml:302
 #, kde-format
@@ -8747,7 +8727,7 @@ msgstr "Джерело даних"
 #: functions/reference.xml:284 functions/reference.xml:310
 #, kde-format
 msgid "Sorted (optional)"
-msgstr "Сортування (не обов'язкове)"
+msgstr "Сортування (необов'язкове)"
 
 #: functions/reference.xml:288
 #, kde-format
@@ -8825,12 +8805,12 @@ msgstr "Рядок-замінник"
 #: functions/reference.xml:336
 #, kde-format
 msgid "Column cell (optional)"
-msgstr "Комірка колонки (не обов’язковий)"
+msgstr "Комірка колонки (необов'язковий)"
 
 #: functions/reference.xml:340
 #, kde-format
 msgid "Column replacement (optional)"
-msgstr "Колонка-замінник (не обов’язковий)"
+msgstr "Колонка-замінник (необов'язковий)"
 
 #: functions/reference.xml:344
 #, kde-format
@@ -8871,7 +8851,7 @@ msgstr "Діапазон пошуку"
 #: functions/reference.xml:361
 #, kde-format
 msgid "Match type (optional)"
-msgstr "Відповідність за типом (не обов'язково)"
+msgstr "Відповідність за типом (необов'язково)"
 
 #: functions/reference.xml:365
 #, kde-format
@@ -8919,12 +8899,12 @@ msgstr "Кількість колонок, на які слід відступи
 #: functions/reference.xml:386
 #, kde-format
 msgid "Height of the offset range (optional)"
-msgstr "Висота діапазону відступу (необов’язкова)"
+msgstr "Висота діапазону відступу (необов'язкова)"
 
 #: functions/reference.xml:390
 #, kde-format
 msgid "Width of the offset range (optional)"
-msgstr "Ширина діапазону відступу (необов’язкова)"
+msgstr "Ширина діапазону відступу (необов'язкова)"
 
 #: functions/reference.xml:394
 #, kde-format
@@ -9013,20 +8993,19 @@ msgstr ""
 #: functions/reference.xml:444 functions/reference.xml:456
 #: functions/reference.xml:469 functions/reference.xml:481
 #: functions/reference.xml:493 functions/reference.xml:505
-#, fuzzy, kde-format
-#| msgid "Lookup array"
+#, kde-format
 msgid "Input array"
-msgstr "Пошуковий масив"
+msgstr "Вхідний масив"
 
 #: functions/reference.xml:445
 #, kde-format
 msgid "Inclusion mask"
-msgstr ""
+msgstr "Маска включення"
 
 #: functions/reference.xml:446
 #, kde-format
 msgid "Result when no records match (optional)"
-msgstr ""
+msgstr "Результат, якщо немає відповідних записів (необов'язково)"
 
 #: functions/reference.xml:448
 #, kde-format
@@ -9034,29 +9013,29 @@ msgid ""
 "Returns the rows or columns selected by a Boolean array. Use the optional "
 "third argument when no records match."
 msgstr ""
+"Повертає рядки або стовпчики, вибрані за допомогою масиву булевих значень. "
+"Скористайтеся необов'язковим третім аргументом для випадків, коли жоден "
+"запис не відповідає критеріям."
 
 #: functions/reference.xml:449
 #, kde-format
 msgid "FILTER(array; include; if empty)"
-msgstr ""
+msgstr "FILTER(масив; включення; якщо порожня)"
 
 #: functions/reference.xml:457
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort indices (optional)"
-msgstr "Сортування (не обов'язкове)"
+msgstr "Упорядкувати індекси (optional)"
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "Сортування (не обов'язкове)"
+msgstr "Упорядкувати порядки (необов'язкове)"
 
 #: functions/reference.xml:459
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort by column (optional)"
-msgstr "Сортування (не обов'язкове)"
+msgstr "Упорядкування за стовпчиками (необов'язкове)"
 
 #: functions/reference.xml:461
 #, kde-format
@@ -9064,23 +9043,24 @@ msgid ""
 "Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
 "order is 1 for ascending and -1 for descending."
 msgstr ""
+"Типово упорядковує рядки. Щоб упорядкувати стовпчики, встановіть для "
+"останнього аргументу значення TRUE. Порядок сортування: 1 — за зростанням, "
+"-1 — за спаданням."
 
 #: functions/reference.xml:462
 #, kde-format
 msgid "SORT(array; sort index; sort order; by column)"
-msgstr ""
+msgstr "SORT(масив; індекс упорядкування; порядок сортування; за стовпчиком)"
 
 #: functions/reference.xml:470
-#, fuzzy, kde-format
-#| msgid "Sort By"
+#, kde-format
 msgid "Sort key"
-msgstr "Впорядкувати за"
+msgstr "Ключ упорядкування"
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "Сортування (не обов'язкове)"
+msgstr "Порядок сортування (необов'язковий)"
 
 #: functions/reference.xml:473
 #, kde-format
@@ -9088,23 +9068,24 @@ msgid ""
 "Sorts an array by one or more matching key arrays. Each key can have an "
 "ascending or descending sort order."
 msgstr ""
+"Упорядковує масив на основі одного або кількох відповідних масивів ключів. "
+"Для кожного ключа можна задати порядок сортування — за зростанням або за "
+"спаданням."
 
 #: functions/reference.xml:474
 #, kde-format
 msgid "SORTBY(array; key; sort order; ...)"
-msgstr ""
+msgstr "SORTBY(масив; ключ; порядок сортування; ...)"
 
 #: functions/reference.xml:482
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Compare columns (optional)"
-msgstr "Комірка колонки (не обов’язковий)"
+msgstr "Порівняння стовпчиків (необов'язкове)"
 
 #: functions/reference.xml:483
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "Return values occurring once (optional)"
-msgstr "Майбутнє значення (необов'язкове)"
+msgstr "Повернути значення, які трапляються лише раз (необов'язкове)"
 
 #: functions/reference.xml:485
 #, kde-format
@@ -9112,23 +9093,24 @@ msgid ""
 "Returns distinct rows or columns in their original order. Set the last "
 "argument to TRUE to return only records that occur once."
 msgstr ""
+"Повертає унікальні рядки або стовпчики у їхньому початковому порядку. "
+"Встановіть для останнього аргументу значення TRUE, щоб отримати лише ті "
+"записи, які зустрічаються один раз."
 
 #: functions/reference.xml:486
 #, kde-format
 msgid "UNIQUE(array; by column; exactly once)"
-msgstr ""
+msgstr "UNIQUE(масив; за стовпчиком; точно один раз)"
 
 #: functions/reference.xml:494 functions/reference.xml:506
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Values to ignore (optional)"
-msgstr "Абсолютний номер (не обов’язковий)"
+msgstr "Значення, які слід ігнорувати (необов'язкове)"
 
 #: functions/reference.xml:495 functions/reference.xml:507
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Scan by column (optional)"
-msgstr "Комірка колонки (не обов’язковий)"
+msgstr "Сканувати за стовпчиками (необов'язкове)"
 
 #: functions/reference.xml:497
 #, kde-format
@@ -9136,11 +9118,14 @@ msgid ""
 "Returns the values of an array in a single row. The ignore argument can be 1 "
 "for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Повертає значення масиву в одному рядку. Аргумент «ігнорування» може "
+"набувати значення 1 (для порожніх комірок), 2 (для помилок) або 3 (для обох "
+"випадків)."
 
 #: functions/reference.xml:498
 #, kde-format
 msgid "TOROW(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOROW(масив; ігнорування; сканування за стовпчиком)"
 
 #: functions/reference.xml:509
 #, kde-format
@@ -9148,11 +9133,14 @@ msgid ""
 "Returns the values of an array in a single column. The ignore argument can "
 "be 1 for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Повертає значення масиву в одному стовпці. Аргумент ігнорування може "
+"набувати значення 1 (для порожніх комірок), 2 (для помилок) або 3 (для обох "
+"випадків)."
 
 #: functions/reference.xml:510
 #, kde-format
 msgid "TOCOL(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOCOL(масив; ігнорування; сканування за стовпчиком)"
 
 #: functions/reference.xml:522
 #, kde-format
@@ -9160,11 +9148,14 @@ msgid ""
 "Returns the one-based position of a match in a single row or column. The "
 "optional modes control what counts as a match and how the array is searched."
 msgstr ""
+"Повертає позицію (починаючи з 1) знайденого збігу в одному рядку або "
+"стовпці. Необов'язкові режими визначають, що саме вважається збігом і як "
+"здійснюється пошук у масиві."
 
 #: functions/reference.xml:523
 #, kde-format
 msgid "XMATCH(value; lookup array; match mode; search mode)"
-msgstr ""
+msgstr "XMATCH(значення; масив пошуку; режим відповідності; режим пошуку)"
 
 #: functions/statistical.xml:5
 #, kde-format
@@ -9341,7 +9332,7 @@ msgid ""
 "The third and fourth parameters are optional. They set the lower and upper "
 "bounds, otherwise defaulting to 0.0 and 1.0 respectively."
 msgstr ""
-"Третій і четвертий параметри не є обов’язковими. Вони задають нижню і верхню "
+"Третій і четвертий параметри не є обов'язковими. Вони задають нижню і верхню "
 "межі, які типово вважаються рівними 0,0 та 1,0 відповідно."
 
 #: functions/statistical.xml:117
@@ -9374,7 +9365,7 @@ msgid ""
 "The start and end parameters are optional. They set the lower and upper "
 "bounds, otherwise defaulting to 0.0 and 1.0 respectively."
 msgstr ""
-"Параметри Початок і Кінець не є обов’язковими. Вони задають нижню і верхню "
+"Параметри Початок і Кінець не є обов'язковими. Вони задають нижню і верхню "
 "межі, які типово вважаються рівними 0,0 та 1,0 відповідно."
 
 #: functions/statistical.xml:149
@@ -9699,7 +9690,7 @@ msgid ""
 "The FINV() function returns the unique non-negative number x such that "
 "FDIST(x;r1;r2) = p."
 msgstr ""
-"Функція FINV() повертає єдине невід’ємне число x таке, що FDIST(x;r1;r2) = p."
+"Функція FINV() повертає єдине невід'ємне число x таке, що FDIST(x;r1;r2) = p."
 
 #: functions/statistical.xml:368
 #, kde-format
@@ -10264,7 +10255,7 @@ msgstr "Ймовірність успіху"
 #, kde-format
 msgid "The NEGBINOMDIST() function returns the negative binomial distribution."
 msgstr ""
-"Функція NEGBINOMDIST() повертає значення функції розподілу від’ємного "
+"Функція NEGBINOMDIST() повертає значення функції розподілу від'ємного "
 "біноміального розподілу."
 
 #: functions/statistical.xml:823
@@ -11374,7 +11365,7 @@ msgid ""
 "must be non-negative."
 msgstr ""
 "Параметри альфа і бета мають бути додатними. Перший параметр (число) має "
-"бути невід’ємним."
+"бути невід'ємним."
 
 #: functions/statistical.xml:1694
 #, kde-format
@@ -12548,7 +12539,7 @@ msgid ""
 msgstr ""
 "Функція LEFT() повертає підрядок, який містить «кількість» початкових "
 "символів рядка. Якщо «кількість» перевищує довжину рядка, буде повернено "
-"весь рядок. Якщо кількість символів від’ємна, буде повернуто помилку."
+"весь рядок. Якщо кількість символів від'ємна, буде повернуто помилку."
 
 #: functions/text.xml:531
 #, kde-format
@@ -12580,7 +12571,7 @@ msgid ""
 msgstr ""
 "Функція LEFTB() повертає підрядок, який містить «кількість» початкових "
 "символів рядка (кількість обчислюється у байтах). Якщо «кількість» перевищує "
-"довжину рядка, буде повернено весь рядок. Якщо кількість символів від’ємна, "
+"довжину рядка, буде повернено весь рядок. Якщо кількість символів від'ємна, "
 "буде повернуто помилку."
 
 #: functions/text.xml:555
@@ -12996,34 +12987,29 @@ msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\"
 msgstr "BAHTTEXT(23) повертає «ยี่สิบสามบาทถ้วน»"
 
 #: functions/text.xml:851
-#, fuzzy, kde-format
-#| msgid "Text to display:"
+#, kde-format
 msgid "Text to split"
-msgstr "Показати текст:"
+msgstr "Текст для поділу"
 
 #: functions/text.xml:852
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgid "Column delimiters"
-msgstr "Номер колонки"
+msgstr "Роздільники стовпчиків"
 
 #: functions/text.xml:853
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Row delimiters (optional)"
-msgstr "Режим (необов'язкове)"
+msgstr "Роздільники рядків (необов'язкові)"
 
 #: functions/text.xml:854
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Ignore empty fields (optional)"
-msgstr "Сортування (не обов'язкове)"
+msgstr "Ігнорувати порожні поля (необов'язкове)"
 
 #: functions/text.xml:856
-#, fuzzy, kde-format
-#| msgid "Default value (optional)"
+#, kde-format
 msgid "Padding value (optional)"
-msgstr "Типове значення (необов'язкове)"
+msgstr "Значення доповнення (необов'язкове)"
 
 #: functions/text.xml:858
 #, kde-format
@@ -13031,6 +13017,8 @@ msgid ""
 "Splits text into an array using column delimiters, row delimiters, or both. "
 "Ragged rows are padded with #N/A by default."
 msgstr ""
+"Розбиває текст на масив, використовуючи роздільники стовпців, роздільники "
+"рядків або і те, і інше. Неповні рядки типово доповнюються значенням #N/A."
 
 #: functions/text.xml:859
 #, kde-format
@@ -13038,6 +13026,8 @@ msgid ""
 "TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
 "pad with)"
 msgstr ""
+"TEXTSPLIT(текст; роздільник стовпчиків; роздільник рядків; ігнорування "
+"порожніх; режим відповідності; доповнення)"
 
 #: functions/trig.xml:4
 #, kde-format
@@ -14801,174 +14791,157 @@ msgid "Area is too large."
 msgstr "Ділянка занадто велика."
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "Обирає всі комірки поточного аркуша"
+msgstr "Виберіть комірку у зведеній таблиці."
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
 msgctxt "Pivot table sidebar message"
 msgid "Editing and refreshing imported pivot tables is currently unavailable."
 msgstr ""
+"Редагування та оновлення імпортованих зведених таблиць у поточній версії не "
+"реалізовано."
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "Рядок джерела"
+msgstr "Джерело"
 
 #: part/PivotTableTool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Rows"
 msgstr "Рядки"
 
 #: part/PivotTableTool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Columns"
-msgstr "Колонки"
+msgstr "Стовпчики"
 
 #: part/PivotTableTool.cpp:90
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Values"
 msgstr "Значення"
 
 #: part/PivotTableTool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table value field list"
 msgid "Value fields"
-msgstr "Значення"
+msgstr "Поля значень"
 
 #: part/PivotTableTool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Add"
 msgstr "Додати"
 
 #: part/PivotTableTool.cpp:98
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Remove"
 msgstr "Вилучити"
 
 #: part/PivotTableTool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Grand Total"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Grand Totals"
-msgstr "Загальна сума"
+msgstr "Загальні суми"
 
 #: part/PivotTableTool.cpp:107
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Rows"
 msgstr "Рядки"
 
 #: part/PivotTableTool.cpp:108
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Columns"
 msgstr "Колонки"
 
 #: part/PivotTableTool.cpp:114
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table sidebar button"
 msgid "Refresh Pivot Table"
-msgstr "Створити зведені таблиці"
+msgstr "Освіжити зведену таблицю"
 
 #: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
 #, kde-format
 msgctxt "Column and header for a pivot field"
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: part/PivotTableTool.cpp:220
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Row field"
-msgstr "Комірка рядка"
+msgstr "Поле рядків"
 
 #: part/PivotTableTool.cpp:221
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Column field"
-msgstr "Заголовок колонки"
+msgstr "Поле стовпчиків"
 
 #: part/PivotTableTool.cpp:226
 #, kde-format
 msgctxt "Pivot measure with its aggregation"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No pivot grouping field"
 msgid "None"
 msgstr "Немає"
 
 #: part/PivotTableTool.cpp:292
-#, fuzzy, kde-format
-#| msgid "Base Field"
+#, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Add Value Field"
-msgstr "Базове поле"
+msgstr "Додати поле значення"
 
 #: part/PivotTableTool.cpp:292
-#, fuzzy, kde-format
-#| msgid "Base Field"
+#, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Edit Value Field"
-msgstr "Базове поле"
+msgstr "Редагувати поле значення"
 
 #: part/PivotTableTool.cpp:300
-#, fuzzy, kde-format
-#| msgid "Field"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Field:"
-msgstr "Поле"
+msgstr "Поле:"
 
 #: part/PivotTableTool.cpp:306
-#, fuzzy, kde-format
-#| msgid "Summary &only"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Summarize by:"
-msgstr "&Тільки зведення"
+msgstr "Зведення за:"
 
 #: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table could not be calculated. Check its source range."
-msgstr ""
+msgstr "Не вдалося обчислити зведену таблицю. Перевірте діапазон її джерела."
 
 #: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table overlaps other cells, merged cells, or protected data."
 msgstr ""
+"Зведена таблиця перекриває інші комірки, об’єднані комірки або захищені дані."
 
 #: part/PivotTableTool.cpp:411
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Spreadsheet tool"
 msgid "Pivot Table"
-msgstr "Зв&едені таблиці…"
+msgstr "Зведена таблиця"
 
 #: part/PrintJob.cpp:88
 #, kde-format
@@ -14978,7 +14951,7 @@ msgstr "Не вдалося знайти аркуш %1 для друку"
 #: part/PrintJob.cpp:286
 #, kde-format
 msgid "Nothing to print for sheet(s) %1."
-msgstr "На аркушах %1 немає об’єктів для друку."
+msgstr "На аркушах %1 немає об'єктів для друку."
 
 #: part/View.cpp:228
 #, kde-format
@@ -16882,7 +16855,7 @@ msgstr "Нема опису."
 #: ui/actions/dialogs/GoalSeekDialog.cpp:43
 #, kde-format
 msgid "Goal Seek"
-msgstr "Пошук розв’язку"
+msgstr "Пошук розв'язку"
 
 #: ui/actions/dialogs/GotoDialog.cpp:27 ui/actions/dialogs/GotoDialog.cpp:29
 #, kde-format
@@ -17674,12 +17647,12 @@ msgstr "Змінити комірку"
 #: ui/actions/Editing.cpp:40
 #, kde-format
 msgid "Permute fixation"
-msgstr "Змінити порядок прив’язки"
+msgstr "Змінити порядок прив'язки"
 
 #: ui/actions/Editing.cpp:40
 #, kde-format
 msgid "Permute the fixation of the reference at the text cursor"
-msgstr "Змінити порядок прив’язки посилання комірки, у якій перебуває курсор"
+msgstr "Змінити порядок прив'язки посилання комірки, у якій перебуває курсор"
 
 #: ui/actions/Fill.cpp:64
 #, kde-format
@@ -17787,7 +17760,7 @@ msgstr "Інші…"
 #: ui/actions/GoalSeek.cpp:27
 #, kde-format
 msgid "&Goal Seek..."
-msgstr "&Пошук розв’язку…"
+msgstr "&Пошук розв'язку…"
 
 #: ui/actions/GoalSeek.cpp:27
 #, kde-format
@@ -17822,12 +17795,12 @@ msgstr "Розв'язування…"
 #: ui/actions/GoalSeek.cpp:169
 #, kde-format
 msgid "Goal seeking with cell %1 found a solution."
-msgstr "Пошук розв’язку у комірці %1, знайдено розв’язок."
+msgstr "Пошук розв'язку у комірці %1, знайдено розв'язок."
 
 #: ui/actions/GoalSeek.cpp:179
 #, kde-format
 msgid "Goal seeking with cell %1 has found NO solution."
-msgstr "Пошук розв’язку у комірці %1 виявив, що розв’язок НЕ знайдено."
+msgstr "Пошук розв'язку у комірці %1 виявив, що розв'язок НЕ знайдено."
 
 #: ui/actions/Goto.cpp:25
 #, kde-format
@@ -18112,148 +18085,133 @@ msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "Вставляє комірку з буфера в електронну таблицю"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Create Pivot Table"
-msgstr "Створити зведені таблиці"
+msgstr "Створення зведеної таблиці"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Edit Pivot Table"
-msgstr "Створити зведені таблиці"
+msgstr "Редагування зведеної таблиці"
 
 #: ui/actions/Pivot.cpp:58
-#, fuzzy, kde-format
-#| msgid "Sheet:"
+#, kde-format
 msgctxt "Pivot source range example"
 msgid "Sheet1!A1:D20"
-msgstr "Аркуш:"
+msgstr "Аркуш1!A1:D20"
 
 #: ui/actions/Pivot.cpp:59
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Source range:"
-msgstr "Рядок джерела"
+msgstr "Діапазон джерел:"
 
 #: ui/actions/Pivot.cpp:63
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "Pivot destination placeholder"
 msgid "Leave blank to create a new sheet"
-msgstr "Перейти до наступного аркуша"
+msgstr "Не заповнюйте, якщо слід створити аркуш."
 
 #: ui/actions/Pivot.cpp:64
-#, fuzzy, kde-format
-#| msgid "Destination cell is empty"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Destination cell:"
-msgstr "Комірка цілі порожня"
+msgstr "Комірка призначення:"
 
 #: ui/actions/Pivot.cpp:70
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Row field:"
-msgstr "Комірка рядка"
+msgstr "Поле рядків:"
 
 #: ui/actions/Pivot.cpp:71
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Column field:"
-msgstr "Заголовок колонки"
+msgstr "Поле стовпчиків:"
 
 #: ui/actions/Pivot.cpp:72
-#, fuzzy, kde-format
-#| msgid "Value in X"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Value field:"
-msgstr "Значення в X"
+msgstr "Поле значень:"
 
 #: ui/actions/Pivot.cpp:73
-#, fuzzy, kde-format
-#| msgid "Summary &only"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Summarize by:"
-msgstr "&Тільки зведення"
+msgstr "Зведення за:"
 
 #: ui/actions/Pivot.cpp:126
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Select a source range with a header row and at least one data row."
 msgstr ""
+"Виберіть початковий діапазон із рядком заголовків і принаймні одним рядком "
+"даних."
 
 #: ui/actions/Pivot.cpp:134
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Choose a single cell outside an existing pivot table."
-msgstr ""
+msgstr "Виберіть одну комірку за межами наявної зведеної таблиці."
 
 #: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Create Pivot Table…"
-msgstr "Створити зведені таблиці"
+msgstr "Створити зведену таблицю…"
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "Створити зведені таблиці"
+msgstr "Створити або редагувати зведену таблицю"
 
 #: ui/actions/Pivot.cpp:157
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Edit Pivot Table…"
-msgstr "Створити зведені таблиці"
+msgstr "Редагувати зведену таблицю…"
 
 #: ui/actions/Pivot.cpp:172
 #, kde-format
 msgctxt "Pivot table error"
 msgid "A pivot sheet cannot be added to a protected workbook."
-msgstr ""
+msgstr "До захищеної робочої книги не можна додавати зведений аркуш."
 
 #: ui/actions/Pivot.cpp:197
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Default pivot result sheet name"
 msgid "Pivot Table"
-msgstr "Зв&едені таблиці…"
+msgstr "Зведена таблиця"
 
 #: ui/actions/Pivot.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Numbered pivot result sheet name"
 msgid "Pivot Table %1"
-msgstr "Зв&едені таблиці…"
+msgstr "Зведена таблиця %1"
 
 #: ui/actions/Pivot.cpp:208
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Create Pivot Table"
-msgstr "Створити зведені таблиці"
+msgstr ""
+"Створити зведену таблицю\n"
+"створення зведеної таблиці"
 
 #: ui/actions/Pivot.cpp:216
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Refresh Pivot Table"
-msgstr "Створити зведені таблиці"
+msgstr "Освіжити зведену таблицю"
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr "Переобчислити значення в кожній комірці поточного аркуша"
+msgstr "Переобчислити зведену таблицю на основі діапазону-джерела"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18763,7 +18721,7 @@ msgstr "Формат чисел"
 #: ui/CellToolOptionWidgets.xml:68
 #, kde-format
 msgid "Merge"
-msgstr "Об’єднання"
+msgstr "Об'єднання"
 
 #: ui/commands/ApplyFilterCommand.cpp:21
 msgctxt "(qtundo-format)"
@@ -18916,7 +18874,7 @@ msgstr "Четвер"
 #: ui/commands/AutoFillCommand.cpp:157
 #, kde-format
 msgid "Friday"
-msgstr "П’ятниця"
+msgstr "П'ятниця"
 
 #: ui/commands/AutoFillCommand.cpp:158
 #, kde-format
@@ -18996,28 +18954,28 @@ msgctxt "(qtundo-format)"
 msgid "Merge Cells Horizontally"
 msgstr ""
 "Об'єднати комірки горизонтально\n"
-"горизонтальне об’єднання комірок"
+"горизонтальне об'єднання комірок"
 
 #: ui/commands/MergeCommand.cpp:83
 msgctxt "(qtundo-format)"
 msgid "Merge Cells Vertically"
 msgstr ""
 "Об'єднати комірки вертикально\n"
-"вертикальне об’єднання комірок"
+"вертикальне об'єднання комірок"
 
 #: ui/commands/MergeCommand.cpp:85
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr ""
 "Об'єднати комірки\n"
-"об’єднання комірок"
+"об'єднання комірок"
 
 #: ui/commands/MergeCommand.cpp:88
 msgctxt "(qtundo-format)"
 msgid "Dissociate Cells"
 msgstr ""
 "Роз'єднати комірки\n"
-"роз’єднання комірок"
+"роз'єднання комірок"
 
 #: ui/commands/MergeCommand.cpp:94
 #, kde-format
@@ -19039,11 +18997,11 @@ msgstr ""
 "вилучення ділянки з назвою"
 
 #: ui/commands/PivotTableCommand.cpp:23
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Update Pivot Table"
-msgstr "Створити зведені таблиці"
+msgstr ""
+"Оновити зведену таблицю\n"
+"оновлення зведеної таблиці"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"
@@ -19674,7 +19632,7 @@ msgid ""
 "and whether negative values are shown in red."
 msgstr ""
 "Тут ви можете вибрати чи будуть додатні значення було показано зі знаком «+» "
-"і чи будуть від’ємні значення зображатися червоним."
+"і чи будуть від'ємні значення зображатися червоним."
 
 #: ui/dialogs/LayoutPage_Float.cpp:179
 #, kde-format
@@ -20015,7 +19973,7 @@ msgid ""
 "protected for this to work."
 msgstr ""
 "Якщо позначено цей пункт, комірка залишиться видимою. Але її вміст не "
-"з’явиться на панелі Формули. Приховування формул працюватиме лише для "
+"з'явиться на панелі Формули. Приховування формул працюватиме лише для "
 "комірок, що містять формули, так, що користувач не бачитиме формули. Щоб це "
 "спрацювало, аркуш має бути захищено."
 

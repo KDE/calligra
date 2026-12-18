@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: calligragemini\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-04 07:47+0200\n"
+"PO-Revision-Date: 2026-12-17 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -132,20 +132,16 @@ msgid "Close"
 msgstr "Закрыть"
 
 #: qml/MainPage.qml:115
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Slide %1"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Slides"
-msgstr "Слайд %1"
+msgstr "Слайды"
 
 #: qml/MainPage.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages:"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Pages"
-msgstr "Страницы:"
+msgstr "Страницы"
 
 #: qml/MainPage.qml:133
 #, kde-format

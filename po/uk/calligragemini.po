@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-04 08:45+0200\n"
+"PO-Revision-Date: 2026-12-17 19:49+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -133,20 +133,16 @@ msgid "Close"
 msgstr "Закрити"
 
 #: qml/MainPage.qml:115
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Slide %1"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Slides"
-msgstr "Слайд %1"
+msgstr "Слайди"
 
 #: qml/MainPage.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages:"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Pages"
-msgstr "Сторінки:"
+msgstr "Сторінки"
 
 #: qml/MainPage.qml:133
 #, kde-format

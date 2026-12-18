@@ -122,25 +122,22 @@ msgid "Sheet%1"
 msgstr "工作表%1"
 
 #: core/PivotTable.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sum"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Sum"
-msgstr "Sum"
+msgstr ""
 
 #: core/PivotTable.cpp:27
-#, fuzzy, kde-format
-#| msgid "Count"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count"
-msgstr "Count"
+msgstr ""
 
 #: core/PivotTable.cpp:29
-#, fuzzy, kde-format
-#| msgid "Average"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Average"
-msgstr "Average"
+msgstr ""
 
 #: core/PivotTable.cpp:31
 #, kde-format
@@ -155,11 +152,10 @@ msgid "Maximum"
 msgstr ""
 
 #: core/PivotTable.cpp:35
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count Numbers"
-msgstr "列号"
+msgstr ""
 
 #: core/PivotTable.cpp:37
 #, kde-format
@@ -168,18 +164,16 @@ msgid "Product"
 msgstr ""
 
 #: core/PivotTable.cpp:39
-#, fuzzy, kde-format
-#| msgid "Standard deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Sample)"
-msgstr "标准差"
+msgstr ""
 
 #: core/PivotTable.cpp:41
-#, fuzzy, kde-format
-#| msgid "Standard deviation for the total population"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Population)"
-msgstr "整个总体的标准差"
+msgstr ""
 
 #: core/PivotTable.cpp:43
 #, kde-format
@@ -188,18 +182,16 @@ msgid "Variance (Sample)"
 msgstr ""
 
 #: core/PivotTable.cpp:45
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Population)"
-msgstr "显著因子(可选的)"
+msgstr ""
 
 #: core/PivotTable.cpp:214
-#, fuzzy, kde-format
-#| msgid "&Data"
+#, kde-format
 msgctxt "Pivot table heading for value fields"
 msgid "Data"
-msgstr "数据(&D)"
+msgstr ""
 
 #: core/PivotTable.cpp:279
 #, kde-format
@@ -208,11 +200,10 @@ msgid "Total"
 msgstr ""
 
 #: core/PivotTable.cpp:280
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "Pivot table heading for empty source cells"
 msgid "(empty)"
-msgstr "空"
+msgstr ""
 
 #: core/Sheet.cpp:727
 #, kde-format
@@ -7691,34 +7682,29 @@ msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSE(A1:C3)"
 
 #: functions/math.xml:1300
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Rows (optional)"
-msgstr "方法(可选的)"
+msgstr ""
 
 #: functions/math.xml:1301 functions/math.xml:1315
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Columns (optional)"
-msgstr "列单元格(可选)"
+msgstr ""
 
 #: functions/math.xml:1302
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Minimum (optional)"
-msgstr "方法(可选的)"
+msgstr ""
 
 #: functions/math.xml:1303
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Maximum (optional)"
-msgstr "方法(可选的)"
+msgstr ""
 
 #: functions/math.xml:1304
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Whole numbers (optional)"
-msgstr "绝对编号(可选的)"
+msgstr ""
 
 #: functions/math.xml:1306
 #, kde-format
@@ -7733,22 +7719,19 @@ msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
 msgstr ""
 
 #: functions/math.xml:1314
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgid "Rows"
-msgstr "行从"
+msgstr ""
 
 #: functions/math.xml:1316
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "First value (optional)"
-msgstr "将来价值(可选的)"
+msgstr ""
 
 #: functions/math.xml:1317
-#, fuzzy, kde-format
-#| msgid "Type (optional)"
+#, kde-format
 msgid "Step (optional)"
-msgstr "类型(可选的)"
+msgstr ""
 
 #: functions/math.xml:1319
 #, kde-format
@@ -8166,16 +8149,14 @@ msgstr ""
 
 #: functions/reference.xml:260 functions/reference.xml:519
 #: functions/text.xml:855
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Match mode (optional)"
-msgstr "方法(可选的)"
+msgstr ""
 
 #: functions/reference.xml:261 functions/reference.xml:520
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Search mode (optional)"
-msgstr "方法(可选的)"
+msgstr ""
 
 #: functions/reference.xml:263
 #, kde-format
@@ -8423,10 +8404,9 @@ msgstr ""
 #: functions/reference.xml:444 functions/reference.xml:456
 #: functions/reference.xml:469 functions/reference.xml:481
 #: functions/reference.xml:493 functions/reference.xml:505
-#, fuzzy, kde-format
-#| msgid "Data (array)"
+#, kde-format
 msgid "Input array"
-msgstr "数据(数组)"
+msgstr ""
 
 #: functions/reference.xml:445
 #, kde-format
@@ -8451,22 +8431,19 @@ msgid "FILTER(array; include; if empty)"
 msgstr ""
 
 #: functions/reference.xml:457
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgid "Sort indices (optional)"
-msgstr "显著因子(可选的)"
+msgstr ""
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "方法(可选的)"
+msgstr ""
 
 #: functions/reference.xml:459
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Sort by column (optional)"
-msgstr "列单元格(可选)"
+msgstr ""
 
 #: functions/reference.xml:461
 #, kde-format
@@ -8486,10 +8463,9 @@ msgid "Sort key"
 msgstr ""
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "方法(可选的)"
+msgstr ""
 
 #: functions/reference.xml:473
 #, kde-format
@@ -8504,16 +8480,14 @@ msgid "SORTBY(array; key; sort order; ...)"
 msgstr ""
 
 #: functions/reference.xml:482
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Compare columns (optional)"
-msgstr "列单元格(可选)"
+msgstr ""
 
 #: functions/reference.xml:483
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "Return values occurring once (optional)"
-msgstr "将来价值(可选的)"
+msgstr ""
 
 #: functions/reference.xml:485
 #, kde-format
@@ -8528,16 +8502,14 @@ msgid "UNIQUE(array; by column; exactly once)"
 msgstr ""
 
 #: functions/reference.xml:494 functions/reference.xml:506
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Values to ignore (optional)"
-msgstr "绝对编号(可选的)"
+msgstr ""
 
 #: functions/reference.xml:495 functions/reference.xml:507
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Scan by column (optional)"
-msgstr "列单元格(可选)"
+msgstr ""
 
 #: functions/reference.xml:497
 #, kde-format
@@ -12092,34 +12064,29 @@ msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\"
 msgstr "BAHTTEXT(23) 返回“ยี่สิบสามบาทถ้วน”"
 
 #: functions/text.xml:851
-#, fuzzy, kde-format
-#| msgid "Left to Right"
+#, kde-format
 msgid "Text to split"
-msgstr "自左至右"
+msgstr ""
 
 #: functions/text.xml:852
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgid "Column delimiters"
-msgstr "列号"
+msgstr ""
 
 #: functions/text.xml:853
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Row delimiters (optional)"
-msgstr "列单元格(可选)"
+msgstr ""
 
 #: functions/text.xml:854
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Ignore empty fields (optional)"
-msgstr "列单元格(可选)"
+msgstr ""
 
 #: functions/text.xml:856
-#, fuzzy, kde-format
-#| msgid "Default value (optional)"
+#, kde-format
 msgid "Padding value (optional)"
-msgstr "默认值(可选)"
+msgstr ""
 
 #: functions/text.xml:858
 #, kde-format
@@ -13822,11 +13789,10 @@ msgid "Area is too large."
 msgstr "区域太大。"
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Range containing the pivot table"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "包含数据透视表的范围"
+msgstr ""
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
@@ -13835,39 +13801,34 @@ msgid "Editing and refreshing imported pivot tables is currently unavailable."
 msgstr ""
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "源字符串"
+msgstr ""
 
 #: part/PivotTableTool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Rows"
-msgstr "行从"
+msgstr ""
 
 #: part/PivotTableTool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Column"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Columns"
-msgstr "列"
+msgstr ""
 
 #: part/PivotTableTool.cpp:90
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Values"
-msgstr "数值"
+msgstr ""
 
 #: part/PivotTableTool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table value field list"
 msgid "Value fields"
-msgstr "数值"
+msgstr ""
 
 #: part/PivotTableTool.cpp:97
 #, kde-format
@@ -13876,12 +13837,10 @@ msgid "Add"
 msgstr ""
 
 #: part/PivotTableTool.cpp:98
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Remove Rows"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Remove"
-msgstr "删除行"
+msgstr ""
 
 #: part/PivotTableTool.cpp:105
 #, kde-format
@@ -13890,18 +13849,16 @@ msgid "Grand Totals"
 msgstr ""
 
 #: part/PivotTableTool.cpp:107
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Rows"
-msgstr "行从"
+msgstr ""
 
 #: part/PivotTableTool.cpp:108
-#, fuzzy, kde-format
-#| msgid "Column"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Columns"
-msgstr "列"
+msgstr ""
 
 #: part/PivotTableTool.cpp:114
 #, kde-format
@@ -13916,18 +13873,16 @@ msgid "%1 — %2"
 msgstr ""
 
 #: part/PivotTableTool.cpp:220
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Row field"
-msgstr "行删除单元格"
+msgstr ""
 
 #: part/PivotTableTool.cpp:221
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Column field"
-msgstr "列标题"
+msgstr ""
 
 #: part/PivotTableTool.cpp:226
 #, kde-format
@@ -13936,11 +13891,10 @@ msgid "%1 (%2)"
 msgstr ""
 
 #: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No pivot grouping field"
 msgid "None"
-msgstr "无"
+msgstr ""
 
 #: part/PivotTableTool.cpp:292
 #, kde-format
@@ -13955,11 +13909,10 @@ msgid "Edit Value Field"
 msgstr ""
 
 #: part/PivotTableTool.cpp:300
-#, fuzzy, kde-format
-#| msgid "Yield"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Field:"
-msgstr "收益"
+msgstr ""
 
 #: part/PivotTableTool.cpp:306
 #, kde-format
@@ -17033,25 +16986,22 @@ msgid "Edit Pivot Table"
 msgstr ""
 
 #: ui/actions/Pivot.cpp:58
-#, fuzzy, kde-format
-#| msgid "Sheet%1"
+#, kde-format
 msgctxt "Pivot source range example"
 msgid "Sheet1!A1:D20"
-msgstr "工作表%1"
+msgstr ""
 
 #: ui/actions/Pivot.cpp:59
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Source range:"
-msgstr "源字符串"
+msgstr ""
 
 #: ui/actions/Pivot.cpp:63
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "Pivot destination placeholder"
 msgid "Leave blank to create a new sheet"
-msgstr "转到下一个工作表"
+msgstr ""
 
 #: ui/actions/Pivot.cpp:64
 #, kde-format
@@ -17060,25 +17010,22 @@ msgid "Destination cell:"
 msgstr ""
 
 #: ui/actions/Pivot.cpp:70
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Row field:"
-msgstr "行删除单元格"
+msgstr ""
 
 #: ui/actions/Pivot.cpp:71
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Column field:"
-msgstr "列标题"
+msgstr ""
 
 #: ui/actions/Pivot.cpp:72
-#, fuzzy, kde-format
-#| msgid "Value in X"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Value field:"
-msgstr "X中的值"
+msgstr ""
 
 #: ui/actions/Pivot.cpp:73
 #, kde-format
@@ -17105,11 +17052,10 @@ msgid "Create Pivot Table…"
 msgstr ""
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Fetches summary data from a pivot table."
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "从数据透视表中获取摘要数据。"
+msgstr ""
 
 #: ui/actions/Pivot.cpp:157
 #, kde-format
@@ -17147,11 +17093,10 @@ msgid "Refresh Pivot Table"
 msgstr ""
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr "重新计算当前工作工作表中每个单元格的值"
+msgstr ""
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format

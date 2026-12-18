@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-11-11 22:59+0200\n"
+"PO-Revision-Date: 2026-12-17 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -137,102 +137,88 @@ msgid "Sheet%1"
 msgstr "Лист%1"
 
 #: core/PivotTable.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sum"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Sum"
 msgstr "Сумма"
 
 #: core/PivotTable.cpp:27
-#, fuzzy, kde-format
-#| msgid "Count"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count"
-msgstr "Количество чисел"
+msgstr "Количество"
 
 #: core/PivotTable.cpp:29
-#, fuzzy, kde-format
-#| msgid "Average"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Average"
 msgstr "Среднее"
 
 #: core/PivotTable.cpp:31
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Minimum"
-msgstr "Минимум:"
+msgstr "Минимум"
 
 #: core/PivotTable.cpp:33
-#, fuzzy, kde-format
-#| msgid "Maximum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Maximum"
-msgstr "Максимум:"
+msgstr "Максимум"
 
 #: core/PivotTable.cpp:35
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count Numbers"
-msgstr "Номер столбца"
+msgstr "Количество чисел"
 
 #: core/PivotTable.cpp:37
-#, fuzzy, kde-format
-#| msgid "Product"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Product"
 msgstr "Произведение"
 
 #: core/PivotTable.cpp:39
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Sample)"
-msgstr "Стандартное отклонение"
+msgstr "Стандартное отклонение (выборка)"
 
 #: core/PivotTable.cpp:41
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Population)"
-msgstr "Стандартное отклонение"
+msgstr "Стандартное отклонение (генеральная совокупность)"
 
 #: core/PivotTable.cpp:43
-#, fuzzy, kde-format
-#| msgid "Variance"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Sample)"
-msgstr "Дисперсия"
+msgstr "Дисперсия (выборка)"
 
 #: core/PivotTable.cpp:45
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Population)"
-msgstr "Точность (необязательный параметр)"
+msgstr "Дисперсия (генеральная совокупность)"
 
 #: core/PivotTable.cpp:214
-#, fuzzy, kde-format
-#| msgid "&Data"
+#, kde-format
 msgctxt "Pivot table heading for value fields"
 msgid "Data"
-msgstr "&Данные"
+msgstr "Данные"
 
 #: core/PivotTable.cpp:279
-#, fuzzy, kde-format
-#| msgid "Total Rows"
+#, kde-format
 msgctxt "Pivot table heading for totals"
 msgid "Total"
-msgstr "Всего строк"
+msgstr "Итого"
 
 #: core/PivotTable.cpp:280
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "Pivot table heading for empty source cells"
 msgid "(empty)"
-msgstr "Пустые"
+msgstr "(пусто)"
 
 #: core/Sheet.cpp:727
 #, kde-format
@@ -8201,34 +8187,29 @@ msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSE(A1:C3)"
 
 #: functions/math.xml:1300
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Rows (optional)"
-msgstr "Режим (необязательно)"
+msgstr "Строки (необязательный параметр)"
 
 #: functions/math.xml:1301 functions/math.xml:1315
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Columns (optional)"
-msgstr "Ячейка столбца (необязательно)"
+msgstr "Столбцы (необязательный параметр)"
 
 #: functions/math.xml:1302
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Minimum (optional)"
-msgstr "Режим (необязательно)"
+msgstr "Минимум (необязательный параметр)"
 
 #: functions/math.xml:1303
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Maximum (optional)"
-msgstr "Режим (необязательно)"
+msgstr "Максимум (необязательный параметр)"
 
 #: functions/math.xml:1304
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Whole numbers (optional)"
-msgstr "Абсолютный номер (необязательный параметр)"
+msgstr "Целые числа (необязательный параметр)"
 
 #: functions/math.xml:1306
 #, kde-format
@@ -8236,11 +8217,13 @@ msgid ""
 "Returns an array of random numbers between the specified bounds. All "
 "arguments are optional."
 msgstr ""
+"Возвращает массив случайных чисел в указанных границах. Все аргументы "
+"необязательны."
 
 #: functions/math.xml:1307
 #, kde-format
 msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
-msgstr ""
+msgstr "RANDARRAY(строки; столбцы; минимум; максимум; целые числа)"
 
 #: functions/math.xml:1314
 #, kde-format
@@ -8248,26 +8231,25 @@ msgid "Rows"
 msgstr "Строки"
 
 #: functions/math.xml:1316
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "First value (optional)"
-msgstr "Сумма в будущем (необязательный параметр)"
+msgstr "Начальное значение (необязательный параметр)"
 
 #: functions/math.xml:1317
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Step (optional)"
-msgstr "Отсортировано (необязательно)"
+msgstr "Шаг (необязательный параметр)"
 
 #: functions/math.xml:1319
 #, kde-format
 msgid "Returns an array filled with a numeric sequence in row order."
 msgstr ""
+"Возвращает массив, заполненный числовой последовательностью по строкам."
 
 #: functions/math.xml:1320
 #, kde-format
 msgid "SEQUENCE(rows; columns; start; step)"
-msgstr ""
+msgstr "SEQUENCE(строки; столбцы; начало; шаг)"
 
 #: functions/reference.xml:5
 #, kde-format
@@ -8698,16 +8680,14 @@ msgstr "Значение, если не найдено (необязательн
 
 #: functions/reference.xml:260 functions/reference.xml:519
 #: functions/text.xml:855
-#, fuzzy, kde-format
-#| msgid "Match type (optional)"
+#, kde-format
 msgid "Match mode (optional)"
-msgstr "Требуемое совпадение (необязательно)"
+msgstr "Режим сопоставления (необязательный параметр)"
 
 #: functions/reference.xml:261 functions/reference.xml:520
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Search mode (optional)"
-msgstr "Метод (необязательный параметр)"
+msgstr "Режим поиска (необязательный параметр)"
 
 #: functions/reference.xml:263
 #, kde-format
@@ -8719,13 +8699,13 @@ msgstr ""
 "результирующего массива."
 
 #: functions/reference.xml:264
-#, fuzzy, kde-format
-#| msgid "XLOOKUP(value; lookup array; return array; if not found)"
+#, kde-format
 msgid ""
 "XLOOKUP(value; lookup array; return array; if not found; match mode; search "
 "mode)"
 msgstr ""
-"XLOOKUP(значение; массив поиска; массив результата; значение если не найдено)"
+"XLOOKUP(значение; массив поиска; массив результата; значение если не "
+"найдено; режим сопоставления; режим поиска)"
 
 #: functions/reference.xml:276 functions/reference.xml:302
 #, kde-format
@@ -8995,20 +8975,19 @@ msgstr ""
 #: functions/reference.xml:444 functions/reference.xml:456
 #: functions/reference.xml:469 functions/reference.xml:481
 #: functions/reference.xml:493 functions/reference.xml:505
-#, fuzzy, kde-format
-#| msgid "Lookup array"
+#, kde-format
 msgid "Input array"
-msgstr "Массив поиска"
+msgstr "Исходный массив"
 
 #: functions/reference.xml:445
 #, kde-format
 msgid "Inclusion mask"
-msgstr ""
+msgstr "Маска включения"
 
 #: functions/reference.xml:446
 #, kde-format
 msgid "Result when no records match (optional)"
-msgstr ""
+msgstr "Результат, если подходящих записей нет (необязательный параметр)"
 
 #: functions/reference.xml:448
 #, kde-format
@@ -9016,29 +8995,29 @@ msgid ""
 "Returns the rows or columns selected by a Boolean array. Use the optional "
 "third argument when no records match."
 msgstr ""
+"Возвращает строки или столбцы, отобранные логическим массивом. "
+"Необязательный третий аргумент задаёт результат на случай, когда подходящих "
+"записей нет."
 
 #: functions/reference.xml:449
 #, kde-format
 msgid "FILTER(array; include; if empty)"
-msgstr ""
+msgstr "FILTER(массив; включить; если пусто)"
 
 #: functions/reference.xml:457
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort indices (optional)"
-msgstr "Отсортировано (необязательно)"
+msgstr "Индексы сортировки (необязательный параметр)"
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "Отсортировано (необязательно)"
+msgstr "Порядки сортировки (необязательный параметр)"
 
 #: functions/reference.xml:459
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort by column (optional)"
-msgstr "Отсортировано (необязательно)"
+msgstr "Сортировать по столбцам (необязательный параметр)"
 
 #: functions/reference.xml:461
 #, kde-format
@@ -9046,23 +9025,24 @@ msgid ""
 "Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
 "order is 1 for ascending and -1 for descending."
 msgstr ""
+"По умолчанию сортирует строки. Для сортировки столбцов последнему аргументу "
+"задаётся значение TRUE. Порядок сортировки: 1 — по возрастанию, -1 — по "
+"убыванию."
 
 #: functions/reference.xml:462
 #, kde-format
 msgid "SORT(array; sort index; sort order; by column)"
-msgstr ""
+msgstr "SORT(массив; индекс сортировки; порядок сортировки; по столбцам)"
 
 #: functions/reference.xml:470
-#, fuzzy, kde-format
-#| msgid "Sort By"
+#, kde-format
 msgid "Sort key"
-msgstr "Сортировать по"
+msgstr "Ключ сортировки"
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "Отсортировано (необязательно)"
+msgstr "Порядок сортировки (необязательный параметр)"
 
 #: functions/reference.xml:473
 #, kde-format
@@ -9070,23 +9050,24 @@ msgid ""
 "Sorts an array by one or more matching key arrays. Each key can have an "
 "ascending or descending sort order."
 msgstr ""
+"Сортирует массив по одному или нескольким соответствующим массивам ключей. "
+"Для каждого ключа можно задать порядок сортировки по возрастанию или по "
+"убыванию."
 
 #: functions/reference.xml:474
 #, kde-format
 msgid "SORTBY(array; key; sort order; ...)"
-msgstr ""
+msgstr "SORTBY(массив; ключ; порядок сортировки; ...)"
 
 #: functions/reference.xml:482
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Compare columns (optional)"
-msgstr "Ячейка столбца (необязательно)"
+msgstr "Сравнивать столбцы (необязательный параметр)"
 
 #: functions/reference.xml:483
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "Return values occurring once (optional)"
-msgstr "Сумма в будущем (необязательный параметр)"
+msgstr "Только значения, встречающиеся один раз (необязательный параметр)"
 
 #: functions/reference.xml:485
 #, kde-format
@@ -9094,23 +9075,24 @@ msgid ""
 "Returns distinct rows or columns in their original order. Set the last "
 "argument to TRUE to return only records that occur once."
 msgstr ""
+"Возвращает неповторяющиеся строки или столбцы в исходном порядке. Если "
+"последний аргумент равен TRUE, возвращаются только записи, встречающиеся "
+"ровно один раз."
 
 #: functions/reference.xml:486
 #, kde-format
 msgid "UNIQUE(array; by column; exactly once)"
-msgstr ""
+msgstr "UNIQUE(массив; по столбцам; ровно один раз)"
 
 #: functions/reference.xml:494 functions/reference.xml:506
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Values to ignore (optional)"
-msgstr "Абсолютный номер (необязательный параметр)"
+msgstr "Пропускаемые значения (необязательный параметр)"
 
 #: functions/reference.xml:495 functions/reference.xml:507
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Scan by column (optional)"
-msgstr "Ячейка столбца (необязательно)"
+msgstr "Просмотр по столбцам (необязательный параметр)"
 
 #: functions/reference.xml:497
 #, kde-format
@@ -9118,11 +9100,13 @@ msgid ""
 "Returns the values of an array in a single row. The ignore argument can be 1 "
 "for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Возвращает значения массива в одной строке. Аргумент пропуска принимает "
+"значения 1 — пустые ячейки, 2 — ошибки, 3 — и то, и другое."
 
 #: functions/reference.xml:498
 #, kde-format
 msgid "TOROW(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOROW(массив; пропуск; по столбцам)"
 
 #: functions/reference.xml:509
 #, kde-format
@@ -9130,11 +9114,13 @@ msgid ""
 "Returns the values of an array in a single column. The ignore argument can "
 "be 1 for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Возвращает значения массива в одном столбце. Аргумент пропуска принимает "
+"значения 1 — пустые ячейки, 2 — ошибки, 3 — и то, и другое."
 
 #: functions/reference.xml:510
 #, kde-format
 msgid "TOCOL(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOCOL(массив; пропуск; по столбцам)"
 
 #: functions/reference.xml:522
 #, kde-format
@@ -9142,11 +9128,14 @@ msgid ""
 "Returns the one-based position of a match in a single row or column. The "
 "optional modes control what counts as a match and how the array is searched."
 msgstr ""
+"Возвращает позицию совпадения (начиная с 1) в одной строке или одном "
+"столбце. Необязательные режимы определяют, что считается совпадением и как "
+"выполняется поиск в массиве."
 
 #: functions/reference.xml:523
 #, kde-format
 msgid "XMATCH(value; lookup array; match mode; search mode)"
-msgstr ""
+msgstr "XMATCH(значение; массив поиска; режим сопоставления; режим поиска)"
 
 #: functions/statistical.xml:5
 #, kde-format
@@ -12954,34 +12943,29 @@ msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\"
 msgstr "BAHTTEXT(23) возвращает \"ยี่สิบสามบาทถ้วน\""
 
 #: functions/text.xml:851
-#, fuzzy, kde-format
-#| msgid "Text to display:"
+#, kde-format
 msgid "Text to split"
-msgstr "Текст ссылки:"
+msgstr "Разделяемый текст"
 
 #: functions/text.xml:852
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgid "Column delimiters"
-msgstr "Номер столбца"
+msgstr "Разделители столбцов"
 
 #: functions/text.xml:853
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Row delimiters (optional)"
-msgstr "Режим (необязательно)"
+msgstr "Разделители строк (необязательный параметр)"
 
 #: functions/text.xml:854
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Ignore empty fields (optional)"
-msgstr "Отсортировано (необязательно)"
+msgstr "Пропускать пустые поля (необязательный параметр)"
 
 #: functions/text.xml:856
-#, fuzzy, kde-format
-#| msgid "Default value (optional)"
+#, kde-format
 msgid "Padding value (optional)"
-msgstr "Значение по умолчанию (необязательный параметр)"
+msgstr "Значение для заполнения (необязательный параметр)"
 
 #: functions/text.xml:858
 #, kde-format
@@ -12989,6 +12973,8 @@ msgid ""
 "Splits text into an array using column delimiters, row delimiters, or both. "
 "Ragged rows are padded with #N/A by default."
 msgstr ""
+"Разбивает текст на массив по разделителям столбцов, строк или тех и других. "
+"Недостающие значения в неполных строках по умолчанию заполняются #N/A."
 
 #: functions/text.xml:859
 #, kde-format
@@ -12996,6 +12982,8 @@ msgid ""
 "TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
 "pad with)"
 msgstr ""
+"TEXTSPLIT(текст; разделитель столбцов; разделитель строк; пропускать пустые; "
+"режим сопоставления; заполнитель)"
 
 #: functions/trig.xml:4
 #, kde-format
@@ -14751,174 +14739,156 @@ msgid "Area is too large."
 msgstr "Диапазон слишком велик."
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "Выбрать все ячейки в текущей таблице"
+msgstr "Выберите ячейку в сводной таблице."
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
 msgctxt "Pivot table sidebar message"
 msgid "Editing and refreshing imported pivot tables is currently unavailable."
-msgstr ""
+msgstr "Изменение и обновление импортированных сводных таблиц пока недоступно."
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "Строка"
+msgstr "Источник"
 
 #: part/PivotTableTool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Rows"
 msgstr "Строки"
 
 #: part/PivotTableTool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Columns"
 msgstr "Столбцы"
 
 #: part/PivotTableTool.cpp:90
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Values"
 msgstr "Значения"
 
 #: part/PivotTableTool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table value field list"
 msgid "Value fields"
-msgstr "Значения"
+msgstr "Поля значений"
 
 #: part/PivotTableTool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Add"
 msgstr "Добавить"
 
 #: part/PivotTableTool.cpp:98
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Remove"
 msgstr "Удалить"
 
 #: part/PivotTableTool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Grand Total"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Grand Totals"
-msgstr "Общий итог"
+msgstr "Общие итоги"
 
 #: part/PivotTableTool.cpp:107
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Rows"
-msgstr "Строки"
+msgstr "По строкам"
 
 #: part/PivotTableTool.cpp:108
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Columns"
-msgstr "Столбцы"
+msgstr "По столбцам"
 
 #: part/PivotTableTool.cpp:114
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table sidebar button"
 msgid "Refresh Pivot Table"
-msgstr "Создание сводных таблиц"
+msgstr "Обновить сводную таблицу"
 
 #: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
 #, kde-format
 msgctxt "Column and header for a pivot field"
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: part/PivotTableTool.cpp:220
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Row field"
-msgstr "Ячейка строки"
+msgstr "Поле строк"
 
 #: part/PivotTableTool.cpp:221
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Column field"
-msgstr "Заголовок столбца"
+msgstr "Поле столбцов"
 
 #: part/PivotTableTool.cpp:226
 #, kde-format
 msgctxt "Pivot measure with its aggregation"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No pivot grouping field"
 msgid "None"
 msgstr "Нет"
 
 #: part/PivotTableTool.cpp:292
-#, fuzzy, kde-format
-#| msgid "Base Field"
+#, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Add Value Field"
-msgstr "Базовое поле"
+msgstr "Добавление поля значений"
 
 #: part/PivotTableTool.cpp:292
-#, fuzzy, kde-format
-#| msgid "Base Field"
+#, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Edit Value Field"
-msgstr "Базовое поле"
+msgstr "Изменение поля значений"
 
 #: part/PivotTableTool.cpp:300
-#, fuzzy, kde-format
-#| msgid "Field"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Field:"
-msgstr "Поле"
+msgstr "Поле:"
 
 #: part/PivotTableTool.cpp:306
-#, fuzzy, kde-format
-#| msgid "Summary &only"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Summarize by:"
-msgstr "&Только итоги"
+msgstr "Функция итогов:"
 
 #: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table could not be calculated. Check its source range."
-msgstr ""
+msgstr "Не удалось вычислить сводную таблицу. Проверьте её исходный диапазон."
 
 #: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table overlaps other cells, merged cells, or protected data."
 msgstr ""
+"Сводная таблица перекрывает другие ячейки, объединённые ячейки или "
+"защищённые данные."
 
 #: part/PivotTableTool.cpp:411
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Spreadsheet tool"
 msgid "Pivot Table"
-msgstr "&Сводные таблицы..."
+msgstr "Сводная таблица"
 
 #: part/PrintJob.cpp:88
 #, kde-format
@@ -18069,148 +18039,131 @@ msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "Вставить ячейки из буфера обмена"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Create Pivot Table"
-msgstr "Создание сводных таблиц"
+msgstr "Создание сводной таблицы"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Edit Pivot Table"
-msgstr "Создание сводных таблиц"
+msgstr "Изменение сводной таблицы"
 
 #: ui/actions/Pivot.cpp:58
-#, fuzzy, kde-format
-#| msgid "Sheet:"
+#, kde-format
 msgctxt "Pivot source range example"
 msgid "Sheet1!A1:D20"
-msgstr "Лист:"
+msgstr "Лист1!A1:D20"
 
 #: ui/actions/Pivot.cpp:59
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Source range:"
-msgstr "Строка"
+msgstr "Исходный диапазон:"
 
 #: ui/actions/Pivot.cpp:63
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "Pivot destination placeholder"
 msgid "Leave blank to create a new sheet"
-msgstr "Перейти на следующий лист"
+msgstr "Оставьте пустым, чтобы создать новый лист"
 
 #: ui/actions/Pivot.cpp:64
-#, fuzzy, kde-format
-#| msgid "Destination cell is empty"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Destination cell:"
-msgstr "Ячейка назначения пуста"
+msgstr "Ячейка назначения:"
 
 #: ui/actions/Pivot.cpp:70
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Row field:"
-msgstr "Ячейка строки"
+msgstr "Поле строк:"
 
 #: ui/actions/Pivot.cpp:71
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Column field:"
-msgstr "Заголовок столбца"
+msgstr "Поле столбцов:"
 
 #: ui/actions/Pivot.cpp:72
-#, fuzzy, kde-format
-#| msgid "Value in X"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Value field:"
-msgstr "Значение по X"
+msgstr "Поле значений:"
 
 #: ui/actions/Pivot.cpp:73
-#, fuzzy, kde-format
-#| msgid "Summary &only"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Summarize by:"
-msgstr "&Только итоги"
+msgstr "Функция итогов:"
 
 #: ui/actions/Pivot.cpp:126
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Select a source range with a header row and at least one data row."
 msgstr ""
+"Выберите исходный диапазон со строкой заголовков и хотя бы одной строкой "
+"данных."
 
 #: ui/actions/Pivot.cpp:134
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Choose a single cell outside an existing pivot table."
-msgstr ""
+msgstr "Выберите одну ячейку за пределами существующей сводной таблицы."
 
 #: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Create Pivot Table…"
-msgstr "Создание сводных таблиц"
+msgstr "Создать сводную таблицу…"
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "Создание сводных таблиц"
+msgstr "Создать или изменить сводную таблицу"
 
 #: ui/actions/Pivot.cpp:157
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Edit Pivot Table…"
-msgstr "Создание сводных таблиц"
+msgstr "Изменить сводную таблицу…"
 
 #: ui/actions/Pivot.cpp:172
 #, kde-format
 msgctxt "Pivot table error"
 msgid "A pivot sheet cannot be added to a protected workbook."
-msgstr ""
+msgstr "Нельзя добавить лист сводной таблицы в защищённую книгу."
 
 #: ui/actions/Pivot.cpp:197
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Default pivot result sheet name"
 msgid "Pivot Table"
-msgstr "&Сводные таблицы..."
+msgstr "Сводная таблица"
 
 #: ui/actions/Pivot.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Numbered pivot result sheet name"
 msgid "Pivot Table %1"
-msgstr "&Сводные таблицы..."
+msgstr "Сводная таблица %1"
 
 #: ui/actions/Pivot.cpp:208
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Create Pivot Table"
-msgstr "Создание сводных таблиц"
+msgstr "Создание сводной таблицы"
 
 #: ui/actions/Pivot.cpp:216
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Refresh Pivot Table"
-msgstr "Создание сводных таблиц"
+msgstr "Обновить сводную таблицу"
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr "Пересчитать значение каждой ячейки на текущем листе"
+msgstr "Пересчитать сводную таблицу по исходному диапазону"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -19003,11 +18956,9 @@ msgstr ""
 "удаление именованного диапазона"
 
 #: ui/commands/PivotTableCommand.cpp:23
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Update Pivot Table"
-msgstr "Создание сводных таблиц"
+msgstr "Обновление сводной таблицы"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"

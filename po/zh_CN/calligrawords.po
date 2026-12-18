@@ -1836,17 +1836,3 @@ msgstr "主要文本"
 #, kde-format
 msgid "Other text"
 msgstr "其他文本"
-
-#~ msgid "RDF"
-#~ msgstr "RDF"
-
-#~ msgid "Semantic Stylesheets..."
-#~ msgstr "语义学样式表..."
-
-#~ msgid "Modify and add semantic stylesheets"
-#~ msgstr "修改并添加语义学样式表"
-
-#~ msgid ""
-#~ "Stylesheets are used to format the display of information which is stored "
-#~ "in RDF."
-#~ msgstr "用来格式化联系人、事件和位置信息的样式表，以 Rdf 格式存储"

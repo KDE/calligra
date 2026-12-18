@@ -8157,10 +8157,9 @@ msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
 msgstr ""
 
 #: functions/math.xml:1314
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgid "Rows"
-msgstr "Řádky z"
+msgstr "Řádky"
 
 #: functions/math.xml:1316
 #, fuzzy, kde-format

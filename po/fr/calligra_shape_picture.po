@@ -1,147 +1,168 @@
-# translation of PictureShape.po to français
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
-# Stanislas Zeller <uncensored.assault@gmail.com>, 2008, 2010.
-# SPDX-FileCopyrightText: 2013, 2015, 2024 Xavier Besnard <xavier.besnard@kde.org>
-# Sophie ABBAD <abbadsophie@gmail.com>, 2015.
-#
 msgid ""
 msgstr ""
-"Project-Id-Version: PictureShape\n"
+"Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-04-26 15:32+0200\n"
-"Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
-"Language-Team: French <French <kde-francophone@kde.org>>\n"
+"PO-Revision-Date: 2026-12-17 04:30+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 23.08.5\n"
-"X-Environment: kde\n"
-"X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
 
 #: ChangeImageCommand.cpp:26
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change image"
 msgctxt "(qtundo-format)"
 msgid "Change image"
 msgstr "Modifier l'image"
 
 #: ChangeImageCommand.cpp:43
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Crop image"
 msgctxt "(qtundo-format)"
 msgid "Crop image"
 msgstr "Rogner l'image"
 
 #: ChangeImageCommand.cpp:57
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change image color mode"
 msgctxt "(qtundo-format)"
 msgid "Change image color mode"
 msgstr "Modifier le mode de couleurs de l'image"
 
 #: ClipCommand.cpp:18
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Contour image (by image analysis)"
 msgctxt "(qtundo-format)"
 msgid "Contour image (by image analysis)"
 msgstr "Tracer le contour de l'image (par analyse de l'image)"
 
 #: ClipCommand.cpp:20
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Remove image contour"
 msgctxt "(qtundo-format)"
 msgid "Remove image contour"
 msgstr "Supprimer le contour de l'image"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnImageFile)
 #: forms/wdgPictureTool.ui:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Replace image..."
 msgid "Replace image..."
 msgstr "Remplacer l'image..."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbAspect)
 #: forms/wdgPictureTool.ui:32
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Keep proportions"
 msgid "Keep proportions"
 msgstr "Conserver les proportions"
 
 #. i18n: ectx: property (text), widget (QLabel, leftLabel)
 #: forms/wdgPictureTool.ui:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Left:"
 msgid "Left:"
 msgstr "Gauche :"
 
 #. i18n: ectx: property (text), widget (QLabel, rightLabel)
 #: forms/wdgPictureTool.ui:68
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Right:"
 msgid "Right:"
 msgstr "Droite :"
 
 #. i18n: ectx: property (text), widget (QLabel, bottomLabel)
 #: forms/wdgPictureTool.ui:91
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Bottom:"
 msgid "Bottom:"
 msgstr "Bas :"
 
 #. i18n: ectx: property (text), widget (QLabel, topLabel)
 #: forms/wdgPictureTool.ui:111
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Top:"
 msgid "Top:"
 msgstr "Haut :"
 
 #. i18n: ectx: property (text), widget (QToolButton, bnFill)
 #: forms/wdgPictureTool.ui:131
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Reset"
 msgid "Reset"
 msgstr "Réinitialiser"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbContour)
 #: forms/wdgPictureTool.ui:148
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Contour (by image analysis)"
 msgid "Contour (by image analysis)"
 msgstr "Tracer le contour (par analyse de l'image)"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: forms/wdgPictureTool.ui:178
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Color mode:"
 msgid "Color mode:"
 msgstr "Mode de couleur :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: forms/wdgPictureTool.ui:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Crop"
 msgid "Crop"
 msgstr "Rogner"
 
 #: PictureShapeFactory.cpp:31
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Image"
 msgid "Image"
 msgstr "Image"
 
 #: PictureShapeFactory.cpp:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Image shape that can display jpg, png etc."
 msgid "Image shape that can display jpg, png etc."
 msgstr ""
 "La forme d'image pouvant afficher des fichiers de format « JPG », « PNG », "
 "etc."
 
 #: PictureTool.cpp:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Standard"
 msgid "Standard"
 msgstr "Standard"
 
 #: PictureTool.cpp:95
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Greyscale"
 msgid "Greyscale"
 msgstr "Niveaux de gris"
 
 #: PictureTool.cpp:96
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Monochrome"
 msgid "Monochrome"
 msgstr "Monochrome"
 
 #: PictureTool.cpp:97
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Watermark"
 msgid "Watermark"
 msgstr "Filigrane"
 
 #: PictureToolFactory.cpp:18
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Picture editing"
 msgid "Picture editing"
 msgstr "Édition d'images"
 
