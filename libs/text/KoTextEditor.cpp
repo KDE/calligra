@@ -30,6 +30,7 @@
 #include "commands/AddAnnotationCommand.h"
 #include "commands/AddTextRangeCommand.h"
 #include "commands/ChangeListCommand.h"
+#include "commands/ChangeTableStylesCommand.h"
 #include "commands/DeleteAnchorsCommand.h"
 #include "commands/DeleteAnnotationsCommand.h"
 #include "commands/DeleteCommand.h"
@@ -50,6 +51,7 @@
 #include "styles/KoParagraphStyle.h"
 #include "styles/KoStyleManager.h"
 #include "styles/KoTableCellStyle.h"
+#include "styles/KoTableColumnStyle.h"
 #include "styles/KoTableRowStyle.h"
 #include "styles/KoTableStyle.h"
 #include <KoCanvasBase.h>
@@ -1139,65 +1141,6 @@ void KoTextEditor::adjustTableRowHeight(QTextTable *table, int column, qreal hei
     addCommand(std::move(cmd));
 }
 
-namespace
-{
-class RowsKeepTogetherCommand : public KUndo2Command
-{
-public:
-    RowsKeepTogetherCommand(QTextTable *table, int firstRow, int rowCount, bool keepTogether)
-        : KUndo2Command(kundo2_i18nc("Table undo action", "Keep Rows Together"))
-        , m_document(table->document())
-        , m_tablePosition(table->firstPosition())
-        , m_firstRow(firstRow)
-        , m_keepTogether(keepTogether)
-    {
-        const auto manager = KoTableColumnAndRowStyleManager::getManager(table);
-        for (int row = firstRow; row < firstRow + rowCount; ++row) {
-            m_oldStyles.append(manager.rowStyle(row));
-        }
-    }
-
-    void redo() override
-    {
-        apply([this](int) {
-            return m_keepTogether;
-        });
-    }
-
-    void undo() override
-    {
-        apply([this](int index) {
-            return m_oldStyles[index].keepTogether();
-        });
-    }
-
-private:
-    template<typename F>
-    void apply(F &&keepTogether)
-    {
-        QTextCursor cursor(m_document);
-        cursor.setPosition(m_tablePosition);
-        QTextTable *table = cursor.currentTable();
-        if (!table) {
-            return;
-        }
-        auto manager = KoTableColumnAndRowStyleManager::getManager(table);
-        for (int i = 0; i < m_oldStyles.size(); ++i) {
-            KoTableRowStyle style = m_oldStyles[i];
-            style.setKeepTogether(keepTogether(i));
-            manager.setRowStyle(m_firstRow + i, style);
-        }
-        m_document->markContentsDirty(table->firstPosition(), table->lastPosition() - table->firstPosition());
-    }
-
-    QTextDocument *m_document;
-    int m_tablePosition;
-    int m_firstRow;
-    bool m_keepTogether;
-    QList<KoTableRowStyle> m_oldStyles;
-};
-}
-
 void KoTextEditor::setTableHeadingRows(int rows)
 {
     QTextTable *table = d->caret.currentTable();
@@ -1249,7 +1192,149 @@ void KoTextEditor::setTableRowsKeepTogether(bool keepTogether)
         return;
     }
     const QRect cells = selectedTableCells(d->caret, table);
-    addCommand(std::make_unique<RowsKeepTogetherCommand>(table, cells.top(), cells.height(), keepTogether));
+    const auto manager = KoTableColumnAndRowStyleManager::getManager(table);
+    QList<KoTableRowStyle> rows;
+    for (int row = cells.top(); row <= cells.bottom(); ++row) {
+        rows.append(manager.rowStyle(row));
+        rows.last().setKeepTogether(keepTogether);
+    }
+    addCommand(std::make_unique<ChangeTableStylesCommand>(kundo2_i18nc("Table undo action", "Keep Rows Together"), table, cells.top(), rows));
+}
+
+void KoTextEditor::setTableProtected(bool isProtected)
+{
+    // Not guarded by protection checks: unprotecting must work on a protected table.
+    QTextTable *table = d->caret.currentTable();
+    if (!table || KoTableColumnAndRowStyleManager::isProtected(table) == isProtected) {
+        return;
+    }
+    d->updateState(KoTextEditor::Private::Custom,
+                   isProtected ? kundo2_i18nc("Table undo action", "Protect Table") : kundo2_i18nc("Table undo action", "Unprotect Table"));
+    d->caret.beginEditBlock();
+    QTextTableFormat format = table->format();
+    if (isProtected) {
+        format.setProperty(KoTableStyle::TableIsProtected, true);
+    } else {
+        format.clearProperty(KoTableStyle::TableIsProtected);
+    }
+    table->setFormat(format);
+    d->caret.endEditBlock();
+    d->updateState(KoTextEditor::Private::NoOp);
+    d->editProtectionCached = false;
+}
+
+void KoTextEditor::setTableFormat(const QTextTableFormat &format)
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
+    d->updateState(KoTextEditor::Private::Custom, kundo2_i18nc("Table undo action", "Table Properties"));
+    d->caret.beginEditBlock();
+    table->setFormat(format);
+    d->caret.endEditBlock();
+    d->updateState(KoTextEditor::Private::NoOp);
+}
+
+void KoTextEditor::deleteTable()
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
+    // Selecting the frame boundaries around the table deletes the whole table.
+    d->caret.setPosition(table->firstPosition() - 1);
+    d->caret.setPosition(table->lastPosition() + 1, QTextCursor::KeepAnchor);
+    deleteChar(false);
+}
+
+void KoTextEditor::setTableColumnWidth(qreal width)
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
+    const QRect cells = selectedTableCells(d->caret, table);
+    const auto manager = KoTableColumnAndRowStyleManager::getManager(table);
+    QList<KoTableColumnStyle> columns;
+    for (int column = cells.left(); column <= cells.right(); ++column) {
+        KoTableColumnStyle style = manager.columnStyle(column);
+        style.remove(KoTableColumnStyle::RelativeColumnWidth);
+        if (width > 0) {
+            style.setColumnWidth(width);
+        } else {
+            style.remove(KoTableColumnStyle::ColumnWidth);
+        }
+        columns.append(style);
+    }
+    addCommand(std::make_unique<ChangeTableStylesCommand>(kundo2_i18nc("Table undo action", "Set Column Width"), table, cells.left(), columns));
+}
+
+void KoTextEditor::setTableRowHeight(qreal height)
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
+    const QRect cells = selectedTableCells(d->caret, table);
+    const auto manager = KoTableColumnAndRowStyleManager::getManager(table);
+    QList<KoTableRowStyle> rows;
+    for (int row = cells.top(); row <= cells.bottom(); ++row) {
+        KoTableRowStyle style = manager.rowStyle(row);
+        style.remove(KoTableRowStyle::RowHeight);
+        if (height > 0) {
+            style.setMinimumRowHeight(height);
+        } else {
+            style.remove(KoTableRowStyle::MinimumRowHeight);
+        }
+        rows.append(style);
+    }
+    addCommand(std::make_unique<ChangeTableStylesCommand>(kundo2_i18nc("Table undo action", "Set Row Height"), table, cells.top(), rows));
+}
+
+void KoTextEditor::distributeTableColumns()
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
+    const auto manager = KoTableColumnAndRowStyleManager::getManager(table);
+    QList<KoTableColumnStyle> columns;
+    for (int column = 0; column < table->columns(); ++column) {
+        KoTableColumnStyle style = manager.columnStyle(column);
+        style.remove(KoTableColumnStyle::ColumnWidth);
+        style.setRelativeColumnWidth(1);
+        columns.append(style);
+    }
+    addCommand(std::make_unique<ChangeTableStylesCommand>(kundo2_i18nc("Table undo action", "Distribute Columns"), table, 0, columns));
+}
+
+void KoTextEditor::setTableCellBackground(const QColor &color)
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
+    const QRect cells = selectedTableCells(d->caret, table);
+    d->updateState(KoTextEditor::Private::Custom, kundo2_i18nc("Table undo action", "Cell Background"));
+    d->caret.beginEditBlock();
+    for (int row = cells.top(); row <= cells.bottom(); ++row) {
+        for (int column = cells.left(); column <= cells.right(); ++column) {
+            QTextTableCell cell = table->cellAt(row, column);
+            if (cell.row() != row || cell.column() != column) {
+                continue;
+            }
+            QTextCharFormat format = cell.format();
+            if (color.isValid() && color.alpha() > 0) {
+                format.setProperty(KoTableCellStyle::CellBackgroundBrush, QBrush(color));
+            } else {
+                format.clearProperty(KoTableCellStyle::CellBackgroundBrush);
+            }
+            cell.setFormat(format);
+        }
+    }
+    d->caret.endEditBlock();
+    d->updateState(KoTextEditor::Private::NoOp);
 }
 
 void KoTextEditor::setTableCellsProtected(bool isProtected)

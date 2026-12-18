@@ -48,6 +48,7 @@ class KoSection;
 class QTextFormat;
 class QTextList;
 class QTextTable;
+class QTextTableFormat;
 template<typename T>
 class QList;
 
@@ -417,6 +418,27 @@ public:
 
     /// Protect or unprotect the table cells under the cursor against edits.
     void setTableCellsProtected(bool isProtected);
+
+    /// Protect or unprotect the structure of the current table.
+    void setTableProtected(bool isProtected);
+
+    /// Replace the format of the current table, e.g. its width, alignment or spacing.
+    void setTableFormat(const QTextTableFormat &format);
+
+    /// Delete the current table.
+    void deleteTable();
+
+    /// Set the width of the columns under the cursor; 0 lets the layout share out the width.
+    void setTableColumnWidth(qreal width);
+
+    /// Set the minimum height of the rows under the cursor; 0 fits them to their content.
+    void setTableRowHeight(qreal height);
+
+    /// Give every column of the current table the same width.
+    void distributeTableColumns();
+
+    /// Fill the cells under the cursor; an invalid or transparent color removes the fill.
+    void setTableCellBackground(const QColor &color);
 
     /**
      * Sets the border formatting of a side in a table cell.

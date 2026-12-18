@@ -31,6 +31,7 @@
 #include <KoShapeBasedDocumentBase.h>
 #include <KoShapeController.h>
 #include <KoStyleManager.h>
+#include <KoTableCellStyle.h>
 #include <KoTableColumnAndRowStyleManager.h>
 #include <KoTableColumnStyle.h>
 #include <KoTableRowStyle.h>
@@ -404,6 +405,75 @@ void TestKoTextEditor::testTableProtection()
     undoStack->undo();
     undoStack->undo();
     QVERIFY(!typeIn(1, 0));
+}
+
+void TestKoTextEditor::testTableFormatting()
+{
+    TestDocument doc;
+    auto *editor = doc.textEditor();
+    editor->insertText(u"Before"_s);
+    editor->insertTable(2, 3);
+    auto *table = const_cast<QTextTable *>(editor->currentTable());
+    QVERIFY(table);
+    KUndo2QStack *undoStack = KoTextDocument(doc.m_document).undoStack();
+    const auto manager = [table] {
+        return table->format().property(KoTableStyle::ColumnAndRowStyleManager).value<KoTableColumnAndRowStyleManager>();
+    };
+
+    // Column width, and back to automatic.
+    editor->setPosition(table->cellAt(0, 1).firstPosition());
+    editor->setTableColumnWidth(50);
+    QCOMPARE(manager().columnStyle(1).columnWidth(), 50.0);
+    QVERIFY(!manager().columnStyle(0).hasProperty(KoTableColumnStyle::ColumnWidth));
+    editor->setTableColumnWidth(0);
+    QVERIFY(!manager().columnStyle(1).hasProperty(KoTableColumnStyle::ColumnWidth));
+    undoStack->undo();
+    QCOMPARE(manager().columnStyle(1).columnWidth(), 50.0);
+
+    // Distributing replaces fixed widths with equal shares.
+    editor->distributeTableColumns();
+    for (int column = 0; column < 3; ++column) {
+        QVERIFY(!manager().columnStyle(column).hasProperty(KoTableColumnStyle::ColumnWidth));
+        QCOMPARE(manager().columnStyle(column).relativeColumnWidth(), 1.0);
+    }
+    undoStack->undo();
+    QCOMPARE(manager().columnStyle(1).columnWidth(), 50.0);
+
+    // Row height.
+    editor->setTableRowHeight(30);
+    QCOMPARE(manager().rowStyle(0).minimumRowHeight(), 30.0);
+    undoStack->undo();
+    QVERIFY(!manager().rowStyle(0).hasProperty(KoTableRowStyle::MinimumRowHeight));
+
+    // Cell background, on the cell under the cursor only.
+    editor->setTableCellBackground(Qt::yellow);
+    QCOMPARE(table->cellAt(0, 1).format().property(KoTableCellStyle::CellBackgroundBrush).value<QBrush>().color(), QColor(Qt::yellow));
+    QVERIFY(!table->cellAt(0, 0).format().hasProperty(KoTableCellStyle::CellBackgroundBrush));
+    editor->setTableCellBackground(Qt::transparent);
+    QVERIFY(!table->cellAt(0, 1).format().hasProperty(KoTableCellStyle::CellBackgroundBrush));
+
+    // Table properties are blocked while the table is protected, but unprotecting works.
+    editor->setTableProtected(true);
+    QTextTableFormat format = table->format();
+    format.setProperty(KoTableStyle::TableName, u"Renamed"_s);
+    editor->setTableFormat(format);
+    QVERIFY(!table->format().hasProperty(KoTableStyle::TableName));
+    editor->deleteTable();
+    QVERIFY(editor->currentTable());
+    editor->setTableProtected(false);
+    format = table->format();
+    format.setProperty(KoTableStyle::TableName, u"Renamed"_s);
+    editor->setTableFormat(format);
+    QCOMPARE(table->format().stringProperty(KoTableStyle::TableName), u"Renamed"_s);
+
+    // Deleting the table keeps the text around it.
+    editor->setPosition(table->cellAt(1, 1).firstPosition());
+    editor->deleteTable();
+    QVERIFY(!editor->currentTable());
+    QVERIFY(doc.m_document->rootFrame()->childFrames().isEmpty());
+    QVERIFY(doc.m_document->toPlainText().startsWith("Before"_L1));
+    undoStack->undo();
+    QCOMPARE(doc.m_document->rootFrame()->childFrames().size(), 1);
 }
 
 void TestKoTextEditor::testRenameSectionAnnihilation()
