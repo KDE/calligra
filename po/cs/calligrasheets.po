@@ -10,15 +10,15 @@ msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-09-10 12:26+0200\n"
-"Last-Translator: Libor Filipek <libor.filipek@gmail.com>\n"
+"PO-Revision-Date: 2026-12-17 23:37+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n:
 #. Please use the same words (even upper/lower case) as in
@@ -127,101 +127,88 @@ msgid "Sheet%1"
 msgstr "List%1"
 
 #: core/PivotTable.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sum"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Sum"
 msgstr "Suma"
 
 #: core/PivotTable.cpp:27
-#, fuzzy, kde-format
-#| msgid "Count"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count"
 msgstr "Počet"
 
 #: core/PivotTable.cpp:29
-#, fuzzy, kde-format
-#| msgid "Average"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Average"
 msgstr "Průměr"
 
 #: core/PivotTable.cpp:31
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Minimum"
-msgstr "Minimum:"
+msgstr "Minimum"
 
 #: core/PivotTable.cpp:33
-#, fuzzy, kde-format
-#| msgid "Maximum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Maximum"
-msgstr "Maximum:"
+msgstr "Maximum"
 
 #: core/PivotTable.cpp:35
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count Numbers"
-msgstr "Číslo sloupce"
+msgstr "Počet čísel"
 
 #: core/PivotTable.cpp:37
-#, fuzzy, kde-format
-#| msgid "Product"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Product"
 msgstr "Produkt"
 
 #: core/PivotTable.cpp:39
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Sample)"
-msgstr "Směrodatná odchylka"
+msgstr "Směrodatná odchylka (vzorek)"
 
 #: core/PivotTable.cpp:41
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Population)"
-msgstr "Směrodatná odchylka"
+msgstr "Směrodatná odchylka (populace)"
 
 #: core/PivotTable.cpp:43
-#, fuzzy, kde-format
-#| msgid "Variance"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Sample)"
-msgstr "Rozptyl"
+msgstr "Rozptyl (vzorek)"
 
 #: core/PivotTable.cpp:45
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Population)"
-msgstr "Platnost (volitelné)"
+msgstr "Rozptyl (populace)"
 
 #: core/PivotTable.cpp:214
-#, fuzzy, kde-format
-#| msgid "&Data"
+#, kde-format
 msgctxt "Pivot table heading for value fields"
 msgid "Data"
-msgstr "&Data"
+msgstr "Data"
 
 #: core/PivotTable.cpp:279
 #, kde-format
 msgctxt "Pivot table heading for totals"
 msgid "Total"
-msgstr ""
+msgstr "Celkem"
 
 #: core/PivotTable.cpp:280
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "Pivot table heading for empty source cells"
 msgid "(empty)"
-msgstr "Prázdný"
+msgstr "(prázdný)"
 
 #: core/Sheet.cpp:727
 #, kde-format
@@ -8115,34 +8102,29 @@ msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSE(A1:C3)"
 
 #: functions/math.xml:1300
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Rows (optional)"
-msgstr "Režim (volitelný)"
+msgstr "Řádky (volitelné)"
 
 #: functions/math.xml:1301 functions/math.xml:1315
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Columns (optional)"
-msgstr "Buňka sloupce (volitelné)"
+msgstr "Sloupce (volitelné)"
 
 #: functions/math.xml:1302
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Minimum (optional)"
-msgstr "Režim (volitelný)"
+msgstr "Minimální (volitelné)"
 
 #: functions/math.xml:1303
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Maximum (optional)"
-msgstr "Režim (volitelný)"
+msgstr "Maximum (volitelné)"
 
 #: functions/math.xml:1304
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Whole numbers (optional)"
-msgstr "Absolutní číslo (volitelné)"
+msgstr "Celá čísla (volitelné)"
 
 #: functions/math.xml:1306
 #, kde-format
@@ -8150,11 +8132,13 @@ msgid ""
 "Returns an array of random numbers between the specified bounds. All "
 "arguments are optional."
 msgstr ""
+"Vrací pole náhodných čísel v zadaném rozmezí. Všechny argumenty jsou "
+"volitelné."
 
 #: functions/math.xml:1307
 #, kde-format
 msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
-msgstr ""
+msgstr "RANDARRAY(řádky; sloupce; minimum; maximum; celá čísla)"
 
 #: functions/math.xml:1314
 #, kde-format
@@ -8162,26 +8146,24 @@ msgid "Rows"
 msgstr "Řádky"
 
 #: functions/math.xml:1316
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "First value (optional)"
-msgstr "Budoucí hodnota (volitelná)"
+msgstr "První hodnota (volitelné)"
 
 #: functions/math.xml:1317
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Step (optional)"
-msgstr "Třídění (volitelně)"
+msgstr "Krok (volitelné)"
 
 #: functions/math.xml:1319
 #, kde-format
 msgid "Returns an array filled with a numeric sequence in row order."
-msgstr ""
+msgstr "Vrací pole naplněné číselnou posloupností v pořadí řádků."
 
 #: functions/math.xml:1320
 #, kde-format
 msgid "SEQUENCE(rows; columns; start; step)"
-msgstr ""
+msgstr "SEQUENCE(řádky; sloupce; počátek; krok)"
 
 #: functions/reference.xml:5
 #, kde-format
@@ -8612,16 +8594,14 @@ msgstr "Pokud se nenajde (volitelné)"
 
 #: functions/reference.xml:260 functions/reference.xml:519
 #: functions/text.xml:855
-#, fuzzy, kde-format
-#| msgid "Match type (optional)"
+#, kde-format
 msgid "Match mode (optional)"
-msgstr "Typ shody (volitelné)"
+msgstr "Režim shody (volitelné)"
 
 #: functions/reference.xml:261 functions/reference.xml:520
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Search mode (optional)"
-msgstr "Metoda (volitelná)"
+msgstr "Režim vyhledávání (volitelné)"
 
 #: functions/reference.xml:263
 #, kde-format
@@ -8633,13 +8613,13 @@ msgstr ""
 "pole."
 
 #: functions/reference.xml:264
-#, fuzzy, kde-format
-#| msgid "XLOOKUP(value; lookup array; return array; if not found)"
+#, kde-format
 msgid ""
 "XLOOKUP(value; lookup array; return array; if not found; match mode; search "
 "mode)"
 msgstr ""
-"XLOOKUP(hodnota; vyhledávací pole; výstupní pole; v případě nenalezení)"
+"XLOOKUP(hodnota; vyhledávací pole; výstupní pole; v případě nenalezení; "
+"režim shody; režim vyhledávání)"
 
 #: functions/reference.xml:276 functions/reference.xml:302
 #, kde-format
@@ -8912,20 +8892,19 @@ msgstr "HYPERLINK(\"https://calligra.org\"; \"Calligra\") vrací \"Calligra\""
 #: functions/reference.xml:444 functions/reference.xml:456
 #: functions/reference.xml:469 functions/reference.xml:481
 #: functions/reference.xml:493 functions/reference.xml:505
-#, fuzzy, kde-format
-#| msgid "Lookup array"
+#, kde-format
 msgid "Input array"
-msgstr "Vyhledávací pole"
+msgstr "Vstupní pole"
 
 #: functions/reference.xml:445
 #, kde-format
 msgid "Inclusion mask"
-msgstr ""
+msgstr "Inkluzní maska"
 
 #: functions/reference.xml:446
 #, kde-format
 msgid "Result when no records match (optional)"
-msgstr ""
+msgstr "Výsledek v případě, že se nenajdou žádné záznamy (volitelné)"
 
 #: functions/reference.xml:448
 #, kde-format
@@ -8933,29 +8912,28 @@ msgid ""
 "Returns the rows or columns selected by a Boolean array. Use the optional "
 "third argument when no records match."
 msgstr ""
+"Vrací řádky nebo sloupce vybrané pomocí booleovského pole. Volitelný třetí "
+"argument použijte v případě, že se nenajdou žádné odpovídající záznamy."
 
 #: functions/reference.xml:449
 #, kde-format
 msgid "FILTER(array; include; if empty)"
-msgstr ""
+msgstr "FILTER(pole; zahrnuto; pokud je prázdné)"
 
 #: functions/reference.xml:457
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort indices (optional)"
-msgstr "Třídění (volitelně)"
+msgstr "Seřadit indexy (volitelné)"
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "Třídění (volitelně)"
+msgstr "Pořadí řazení (volitelné)"
 
 #: functions/reference.xml:459
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort by column (optional)"
-msgstr "Třídění (volitelně)"
+msgstr "Seřadit podle sloupce (volitelné)"
 
 #: functions/reference.xml:461
 #, kde-format
@@ -8963,23 +8941,24 @@ msgid ""
 "Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
 "order is 1 for ascending and -1 for descending."
 msgstr ""
+"Ve výchozím nastavení seřazuje řádky. Chcete-li seřadit sloupce, nastavte "
+"poslední argument na TRUE. Hodnota 1 označuje vzestupné seřazení a -1 "
+"sestupné."
 
 #: functions/reference.xml:462
 #, kde-format
 msgid "SORT(array; sort index; sort order; by column)"
-msgstr ""
+msgstr "SORT(pole; index řazení; pořadí řazení; podle sloupce)"
 
 #: functions/reference.xml:470
-#, fuzzy, kde-format
-#| msgid "Sorted by"
+#, kde-format
 msgid "Sort key"
-msgstr "Seřazeno"
+msgstr "Klíč pro řazení"
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "Třídění (volitelně)"
+msgstr "Pořadí řazení (volitelné)"
 
 #: functions/reference.xml:473
 #, kde-format
@@ -8987,23 +8966,23 @@ msgid ""
 "Sorts an array by one or more matching key arrays. Each key can have an "
 "ascending or descending sort order."
 msgstr ""
+"Seřadí pole podle jednoho nebo více shodných klíčových polí. Každý klíč může "
+"mít vzestupné nebo sestupné pořadí."
 
 #: functions/reference.xml:474
 #, kde-format
 msgid "SORTBY(array; key; sort order; ...)"
-msgstr ""
+msgstr "SORTBY(pole; klíč; pořadí řazení; ...)"
 
 #: functions/reference.xml:482
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Compare columns (optional)"
-msgstr "Buňka sloupce (volitelné)"
+msgstr "Porovnat sloupce (volitelné)"
 
 #: functions/reference.xml:483
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "Return values occurring once (optional)"
-msgstr "Budoucí hodnota (volitelná)"
+msgstr "Jednorázové návratové hodnoty (volitelné)"
 
 #: functions/reference.xml:485
 #, kde-format
@@ -9011,23 +8990,24 @@ msgid ""
 "Returns distinct rows or columns in their original order. Set the last "
 "argument to TRUE to return only records that occur once."
 msgstr ""
+"Vrací jednotlivé řádky nebo sloupce v jejich původním pořadí. Nastavte "
+"poslední argument na hodnotu TRUE, chcete-li vrátit pouze záznamy, které se "
+"vyskytují pouze jednou."
 
 #: functions/reference.xml:486
 #, kde-format
 msgid "UNIQUE(array; by column; exactly once)"
-msgstr ""
+msgstr "UNIQUE(pole; podle sloupce; přesně jednou)"
 
 #: functions/reference.xml:494 functions/reference.xml:506
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Values to ignore (optional)"
-msgstr "Absolutní číslo (volitelné)"
+msgstr "Hodnoty, které se mají ignorovat (volitelné)"
 
 #: functions/reference.xml:495 functions/reference.xml:507
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Scan by column (optional)"
-msgstr "Buňka sloupce (volitelné)"
+msgstr "Skenování podle sloupců (volitelné)"
 
 #: functions/reference.xml:497
 #, kde-format
@@ -9035,11 +9015,13 @@ msgid ""
 "Returns the values of an array in a single row. The ignore argument can be 1 "
 "for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Vrací hodnoty pole v jediném řádku. Argument ignorovat může mít hodnotu 1 "
+"pro prázdné buňky, 2 pro chyby nebo 3 pro obojí."
 
 #: functions/reference.xml:498
 #, kde-format
 msgid "TOROW(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOROW (pole; ignorovat; prohledávat podle sloupce)"
 
 #: functions/reference.xml:509
 #, kde-format
@@ -9047,11 +9029,13 @@ msgid ""
 "Returns the values of an array in a single column. The ignore argument can "
 "be 1 for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Vrací hodnoty pole v jediném sloupci. Argument ignorovat může mít hodnotu 1 "
+"pro prázdné buňky, 2 pro chyby nebo 3 pro obojí."
 
 #: functions/reference.xml:510
 #, kde-format
 msgid "TOCOL(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOCOL(pole; ignorovat; prohledávat podle sloupců)"
 
 #: functions/reference.xml:522
 #, kde-format
@@ -9059,11 +9043,14 @@ msgid ""
 "Returns the one-based position of a match in a single row or column. The "
 "optional modes control what counts as a match and how the array is searched."
 msgstr ""
+"Vrací pozici shody v daném řádku nebo sloupci, počítáno od 1. Volitelné "
+"režimy určují, co se považuje za shodu a jakým způsobem se v poli provádí "
+"vyhledávání."
 
 #: functions/reference.xml:523
 #, kde-format
 msgid "XMATCH(value; lookup array; match mode; search mode)"
-msgstr ""
+msgstr "XMATCH(hodnota; vyhledávací pole; režim shody; režim vyhledávání)"
 
 #: functions/statistical.xml:5
 #, kde-format
@@ -12832,34 +12819,29 @@ msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\"
 msgstr "BAHTTEXT(23) vrací \"ยี่สิบสามบาทถ้วน\""
 
 #: functions/text.xml:851
-#, fuzzy, kde-format
-#| msgid "Text to display:"
+#, kde-format
 msgid "Text to split"
-msgstr "Text k zobrazení:"
+msgstr "Text k rozdělení"
 
 #: functions/text.xml:852
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgid "Column delimiters"
-msgstr "Číslo sloupce"
+msgstr "Oddělovače sloupců"
 
 #: functions/text.xml:853
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Row delimiters (optional)"
-msgstr "Režim (volitelný)"
+msgstr "Oddělovače řádků (volitelné)"
 
 #: functions/text.xml:854
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Ignore empty fields (optional)"
-msgstr "Třídění (volitelně)"
+msgstr "Ignorovat prázdná pole (volitelné)"
 
 #: functions/text.xml:856
-#, fuzzy, kde-format
-#| msgid "Default value (optional)"
+#, kde-format
 msgid "Padding value (optional)"
-msgstr "Výchozí hodnota (volitelná)"
+msgstr "Hodnota výplně (volitelné)"
 
 #: functions/text.xml:858
 #, kde-format
@@ -12867,6 +12849,9 @@ msgid ""
 "Splits text into an array using column delimiters, row delimiters, or both. "
 "Ragged rows are padded with #N/A by default."
 msgstr ""
+"Rozdělí text na pole pomocí oddělovačů sloupců, oddělovačů řádků nebo "
+"obojího. Nepravidelné řádky jsou ve výchozím nastavení doplněny hodnotou #N/"
+"A."
 
 #: functions/text.xml:859
 #, kde-format
@@ -12874,6 +12859,8 @@ msgid ""
 "TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
 "pad with)"
 msgstr ""
+"TEXTSPLIT(text; oddělovač sloupců; oddělovač řádků; ignorovat prázdné; režim "
+"shody; doplnit)"
 
 #: functions/trig.xml:4
 #, kde-format
@@ -14632,63 +14619,57 @@ msgid "Area is too large."
 msgstr "Oblast je příliš velká."
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "Vybere všechny buňky v aktuálním listu"
+msgstr "Vyberte buňku v kontingenční tabulce."
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
 msgctxt "Pivot table sidebar message"
 msgid "Editing and refreshing imported pivot tables is currently unavailable."
 msgstr ""
+"Úpravy a aktualizace importovaných kontingenčních tabulek nejsou v současné "
+"době k dispozici."
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "Zdrojový řetězec"
+msgstr "Zdroj"
 
 #: part/PivotTableTool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Rows"
-msgstr "Řádky z"
+msgstr "Řádky"
 
 #: part/PivotTableTool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Columns"
 msgstr "Sloupce"
 
 #: part/PivotTableTool.cpp:90
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Values"
 msgstr "Hodnoty"
 
 #: part/PivotTableTool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table value field list"
 msgid "Value fields"
-msgstr "Hodnoty"
+msgstr "Pole hodnot"
 
 #: part/PivotTableTool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Add"
 msgstr "Přidat"
 
 #: part/PivotTableTool.cpp:98
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Remove"
 msgstr "Odstranit"
@@ -14697,105 +14678,99 @@ msgstr "Odstranit"
 #, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Grand Totals"
-msgstr ""
+msgstr "Celkové součty"
 
 #: part/PivotTableTool.cpp:107
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Rows"
-msgstr "Řádky z"
+msgstr "Řádky"
 
 #: part/PivotTableTool.cpp:108
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Columns"
 msgstr "Sloupce"
 
 #: part/PivotTableTool.cpp:114
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table sidebar button"
 msgid "Refresh Pivot Table"
-msgstr "Vytvořit kontingenční tabulky"
+msgstr "Obnovit kontingenční tabulku"
 
 #: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
 #, kde-format
 msgctxt "Column and header for a pivot field"
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: part/PivotTableTool.cpp:220
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Row field"
-msgstr "Buňka řádku"
+msgstr "Pole řádku"
 
 #: part/PivotTableTool.cpp:221
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Column field"
-msgstr "Záhlaví sloupce"
+msgstr "Pole sloupce"
 
 #: part/PivotTableTool.cpp:226
 #, kde-format
 msgctxt "Pivot measure with its aggregation"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No pivot grouping field"
 msgid "None"
-msgstr "Žádný"
+msgstr "Nic"
 
 #: part/PivotTableTool.cpp:292
 #, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Add Value Field"
-msgstr ""
+msgstr "Přidat pole hodnoty"
 
 #: part/PivotTableTool.cpp:292
 #, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Edit Value Field"
-msgstr ""
+msgstr "Upravit pole hodnoty"
 
 #: part/PivotTableTool.cpp:300
-#, fuzzy, kde-format
-#| msgid "Yield"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Field:"
-msgstr "Výnos"
+msgstr "Pole:"
 
 #: part/PivotTableTool.cpp:306
 #, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "Shrnout podle:"
 
 #: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table could not be calculated. Check its source range."
 msgstr ""
+"Kontingenční tabulku se nepodařilo vypočítat. Zkontrolujte zdrojový rozsah."
 
 #: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table overlaps other cells, merged cells, or protected data."
 msgstr ""
+"Kontingenční tabulka překrývá jiné buňky, sloučené buňky nebo chráněná data."
 
 #: part/PivotTableTool.cpp:411
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Spreadsheet tool"
 msgid "Pivot Table"
-msgstr "&Kontingenční tabulky..."
+msgstr "Kontingenční tabulka"
 
 #: part/PrintJob.cpp:88
 #, kde-format
@@ -17874,147 +17849,129 @@ msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "Vloží buňku ze schránky do tabulky"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Create Pivot Table"
-msgstr "Vytvořit kontingenční tabulky"
+msgstr "Vytvořit kontingenční tabulku"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Edit Pivot Table"
-msgstr "Vytvořit kontingenční tabulky"
+msgstr "Upravit kontingenční tabulku"
 
 #: ui/actions/Pivot.cpp:58
-#, fuzzy, kde-format
-#| msgid "Sheet:"
+#, kde-format
 msgctxt "Pivot source range example"
 msgid "Sheet1!A1:D20"
-msgstr "List:"
+msgstr "Sheet1!A1:D20"
 
 #: ui/actions/Pivot.cpp:59
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Source range:"
-msgstr "Zdrojový řetězec"
+msgstr "Rozsah zdroje:"
 
 #: ui/actions/Pivot.cpp:63
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "Pivot destination placeholder"
 msgid "Leave blank to create a new sheet"
-msgstr "Přesunout na následující list"
+msgstr "Chcete-li vytvořit nový list, nechte toto pole prázdné"
 
 #: ui/actions/Pivot.cpp:64
-#, fuzzy, kde-format
-#| msgid "Starting in cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Destination cell:"
-msgstr "Začátek v buňce"
+msgstr "Cílová buňka:"
 
 #: ui/actions/Pivot.cpp:70
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Row field:"
-msgstr "Buňka řádku"
+msgstr "Pole řádku:"
 
 #: ui/actions/Pivot.cpp:71
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Column field:"
-msgstr "Záhlaví sloupce"
+msgstr "Pole sloupce:"
 
 #: ui/actions/Pivot.cpp:72
-#, fuzzy, kde-format
-#| msgid "Value in X"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Value field:"
-msgstr "Hodnota v x"
+msgstr "Pole hodnoty:"
 
 #: ui/actions/Pivot.cpp:73
 #, kde-format
 msgctxt "Pivot configuration label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "Shrnout podle:"
 
 #: ui/actions/Pivot.cpp:126
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Select a source range with a header row and at least one data row."
-msgstr ""
+msgstr "Vyberte rozsah zdroje s řádkem záhlaví a alespoň jedním řádkem s daty."
 
 #: ui/actions/Pivot.cpp:134
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Choose a single cell outside an existing pivot table."
-msgstr ""
+msgstr "Vyberte jednu buňku mimo stávající kontingenční tabulku."
 
 #: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Create Pivot Table…"
-msgstr "Vytvořit kontingenční tabulky"
+msgstr "Vytvořit kontingenční tabulku…"
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "Vytvořit kontingenční tabulky"
+msgstr "Vytvořit nebo upravit kontingenční tabulku"
 
 #: ui/actions/Pivot.cpp:157
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Edit Pivot Table…"
-msgstr "Vytvořit kontingenční tabulky"
+msgstr "Upravit kontingenční tabulku…"
 
 #: ui/actions/Pivot.cpp:172
 #, kde-format
 msgctxt "Pivot table error"
 msgid "A pivot sheet cannot be added to a protected workbook."
-msgstr ""
+msgstr "Do chráněného sešitu nelze přidat kontingenční tabulku."
 
 #: ui/actions/Pivot.cpp:197
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Default pivot result sheet name"
 msgid "Pivot Table"
-msgstr "&Kontingenční tabulky..."
+msgstr "Kontingenční tabulka"
 
 #: ui/actions/Pivot.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Numbered pivot result sheet name"
 msgid "Pivot Table %1"
-msgstr "&Kontingenční tabulky..."
+msgstr "Kontingenční tabulka %1"
 
 #: ui/actions/Pivot.cpp:208
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Create Pivot Table"
-msgstr "Vytvořit kontingenční tabulky"
+msgstr "Vytvořit kontingenční tabulku"
 
 #: ui/actions/Pivot.cpp:216
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Refresh Pivot Table"
-msgstr "Vytvořit kontingenční tabulky"
+msgstr "Obnovit kontingenční tabulku"
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr "Přepočítat hodnotu každé buňky v aktuálním pracovním listu"
+msgstr "Přepočítat kontingenční tabulku na základě jejího rozsahu zdroje"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18746,11 +18703,9 @@ msgid "Remove Named Area"
 msgstr "Odstranit pojmenovanou oblast"
 
 #: ui/commands/PivotTableCommand.cpp:23
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Update Pivot Table"
-msgstr "Vytvořit kontingenční tabulky"
+msgstr "Aktualizovat kontingenční tabulku"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"
