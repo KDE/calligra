@@ -346,6 +346,8 @@
         <ul>
           <li>Improve compatibility with LibreOffice spreadsheets by adding support for FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY and SEQUENCE, and extend XLOOKUP.</li>
           <li xml:lang="ca">Millora la compatibilitat amb els fulls de càlcul del LibreOffice afegint la implementació de FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY i SEQUENCE, i amplia XLOOKUP.</li>
+          <li xml:lang="cs">Zlepšena kompatibilita s tabulkovými procesory LibreOffice díky přidání podpory funkcí FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY a SEQUENCE a rozšíření funkce XLOOKUP.</li>
+          <li xml:lang="es">Mejorar la compatibilidad con hojas de cálculo de LibreOffice añadiendo compatibilidad con FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY y SEQUENCE, y extendiendo XLOOKUP.</li>
           <li xml:lang="ka">გაუმჯობესდა LibreOffice-ის ელცხრილებთან თავსებადობა FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY, SEQUENCE და XLOOKUP-ის გაფართოების დამატებით.</li>
           <li xml:lang="nl">Verbeter de compatibiliteit met LibreOffice-rekenbladen door ondersteuning toe te voegen voor FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY en SEQUENCE, en breid XLOOKUP uit.</li>
           <li xml:lang="pt-BR">Melhoria da compatibilidade com planilhas do LibreOffice adicionando suporte a FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY e SEQUENCE, e ampliando o suporte ao XLOOKUP.</li>
