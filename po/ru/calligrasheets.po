@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-17 07:47+0200\n"
+"PO-Revision-Date: 2026-12-19 09:15+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -1744,7 +1744,7 @@ msgstr ""
 "максимально возможное количество месяцев на основании количества дней между "
 "двумя указанными датами. Если этот параметр равен 1, будут подсчитаны только "
 "полные месяцы, начинающиеся с 1-го дня месяца и заканчивающиеся последним "
-"днем месяца."
+"днём месяца."
 
 #: functions/datetime.xml:267
 #, kde-format
@@ -2028,7 +2028,7 @@ msgid ""
 "first day of the week is Sunday."
 msgstr ""
 "Функция DAYNAME() возвращает название дня недели по его порядковому номеру "
-"(1..7). В некоторых странах первым днем недели является понедельник, в "
+"(1..7). В некоторых странах первым днём недели является понедельник, в "
 "других — воскресенье."
 
 #: functions/datetime.xml:494
@@ -5124,7 +5124,7 @@ msgid ""
 "30/360 (default), 1: real days, 2: real days/360, 3: real days/365 or 4: "
 "European 30/360. The settlement date must be before maturity date."
 msgstr ""
-"Функция RECEIVED возвразает накопленный доход по ценным бумагам, процент по "
+"Функция RECEIVED возвращает накопленный доход по ценным бумагам, процент по "
 "которым выплачивается в день погашения. Базис — используемый способ "
 "вычисления дня: 0: американский 30/360 (по умолчанию), 1: фактическое "
 "количество дней, 2: фактическое/360, 3: фактическое/365 или 4: европейский "
@@ -12900,7 +12900,7 @@ msgid ""
 "The ASC() function returns the half-width characters corresponding to the "
 "full-width argument."
 msgstr ""
-"Функция ASC() возвращает символы половинной ширины, соответтсвующие "
+"Функция ASC() возвращает символы половинной ширины, соответствующие "
 "аргументу полной ширины."
 
 #: functions/text.xml:815
@@ -13958,7 +13958,7 @@ msgid ""
 "default."
 msgstr ""
 "При включении этого параметра будут созданы резервные копии открываемых "
-"файлов. По умолчанию параметр включен."
+"файлов. По умолчанию параметр включён."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: part/dialogs/InterfaceOptionsWidget.ui:19

@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: TextShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-11-11 22:59+0200\n"
+"PO-Revision-Date: 2026-12-19 09:15+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -273,7 +273,7 @@ msgstr "Это строка удалённого фрагмента текста
 #: dialogs/ChangeConfigureDialog.cpp:153
 #, kde-format
 msgid "This is a line of text whose format has been changed."
-msgstr "Это строка фрагмента текста, формат которого был изменен."
+msgstr "Это строка фрагмента текста, формат которого был изменён."
 
 # https://bugs.kde.org/show_bug.cgi?id=253461
 #. i18n: ectx: property (windowTitle), widget (QDialog, ChangeConfigureDialog)
@@ -473,7 +473,7 @@ msgstr ""
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "family:'MS Shell Dlg 2'; font-size:8pt;\">Это строка перед текстом с "
-"изменённым форматом. Это строка текста, формат которой был изменен. Это "
+"изменённым форматом. Это строка текста, формат которой был изменён. Это "
 "строка после текста с изменённым форматом.</span></p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, deletionGroupBox)
@@ -2264,7 +2264,7 @@ msgstr ""
 "этим стилем.</p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Применение изменения стиля "
-"приведет к переформатированию всего текста, которому ранее был назначен "
+"приведёт к переформатированию всего текста, которому ранее был назначен "
 "именованный стиль. Используйте окно настройки Стили, чтобы применить стили к "
 "тексту.</p></body></html>"
 

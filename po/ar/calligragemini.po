@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-10 09:46+0400\n"
+"PO-Revision-Date: 2026-12-19 08:05+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -133,20 +133,16 @@ msgid "Close"
 msgstr "أغلق"
 
 #: qml/MainPage.qml:115
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Slide %1"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Slides"
-msgstr "الشريحة %1"
+msgstr "الشرائح"
 
 #: qml/MainPage.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages:"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Pages"
-msgstr "صفحات:"
+msgstr "الصفحات"
 
 #: qml/MainPage.qml:133
 #, kde-format

@@ -8384,8 +8384,7 @@ msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
 msgstr ""
 
 #: functions/math.xml:1314
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgid "Rows"
 msgstr "Lignes"
 
