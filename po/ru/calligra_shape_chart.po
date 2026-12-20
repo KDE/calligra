@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2022-05-11 21:23+0300\n"
+"PO-Revision-Date: 2026-12-19 08:59+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -506,7 +506,7 @@ msgstr "Открытие"
 #: ChartShapeFactory.cpp:460
 #, kde-format
 msgid "High"
-msgstr "Максимус"
+msgstr "Максимум"
 
 #: ChartShapeFactory.cpp:461
 #, kde-format

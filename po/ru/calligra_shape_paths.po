@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2022-05-11 21:27+0300\n"
+"PO-Revision-Date: 2026-12-19 08:14+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -165,7 +165,7 @@ msgstr "Стрелка"
 #: enhancedpath/EnhancedPathShapeFactory.cpp:323
 #, kde-format
 msgid "Smiley"
-msgstr "Cмайлик"
+msgstr "Смайлик"
 
 #: enhancedpath/EnhancedPathShapeFactory.cpp:401
 #, kde-format

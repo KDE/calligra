@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-11-11 22:56+0200\n"
+"PO-Revision-Date: 2026-12-19 09:14+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -2504,7 +2504,7 @@ msgstr "Не удалось удалить все слои. Нужен как м
 #: pageapp/KoPADocumentStructureDocker.cpp:343
 #, kde-format
 msgid "Error deleting layers"
-msgstr "Ошибка при удалении слоев"
+msgstr "Ошибка при удалении слоёв"
 
 #: pageapp/KoPADocumentStructureDocker.cpp:618
 #, kde-format
@@ -5377,7 +5377,7 @@ msgstr "Срезанный"
 #: widgets/KoStrokeConfigWidget.cpp:90
 #, kde-format
 msgid "Round cap"
-msgstr "Скругленный"
+msgstr "Скруглённый"
 
 #: widgets/KoStrokeConfigWidget.cpp:97
 #, kde-format
@@ -5392,7 +5392,7 @@ msgstr "Угловой"
 #: widgets/KoStrokeConfigWidget.cpp:115
 #, kde-format
 msgid "Round join"
-msgstr "Скругленный"
+msgstr "Скруглённый"
 
 #: widgets/KoStrokeConfigWidget.cpp:122
 #, kde-format
