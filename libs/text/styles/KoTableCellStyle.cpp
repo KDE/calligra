@@ -844,6 +844,10 @@ void KoTableCellStyle::saveOdf(KoGenStyle &style, KoShapeSavingContext &context)
     if (d->paragraphStyle) {
         d->paragraphStyle->saveOdf(style, context);
     }
+    // After the paragraph style, whose name would otherwise end up as ours.
+    if (!d->name.isEmpty() && !style.isDefaultStyle()) {
+        style.addAttribute("style:display-name", d->name);
+    }
 }
 
 void KoTableCellStyle::setEdge(KoBorder::BorderSide side, KoBorder::BorderStyle style, qreal width, const QColor &color)

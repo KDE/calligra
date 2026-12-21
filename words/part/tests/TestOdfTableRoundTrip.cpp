@@ -14,6 +14,7 @@
 #include <KoTableColumnAndRowStyleManager.h>
 #include <KoTableStyle.h>
 #include <KoTextDocument.h>
+#include <KoTextEditor.h>
 #include <KoTextTableTemplate.h>
 
 #include <QDomDocument>
@@ -134,8 +135,9 @@ const char templateStyles[] = R"(<?xml version="1.0" encoding="UTF-8"?>
     xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0"
     xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" office:version="1.3">
  <office:styles>
-  <style:style style:name="Header" style:family="table-cell">
+  <style:style style:name="Header" style:display-name="Banded Header" style:family="table-cell">
    <style:table-cell-properties fo:background-color="#b4c7e7" fo:border-bottom="1.5pt solid #2f5597"/>
+   <style:text-properties fo:color="#ffffff" fo:font-weight="bold"/>
   </style:style>
   <style:style style:name="Body" style:family="table-cell">
    <style:table-cell-properties fo:border-bottom="0.5pt solid #2f5597"/>
@@ -375,6 +377,75 @@ void TestOdfTableRoundTrip::testTableTemplateRoundTrip()
         }
     }
     QCOMPARE(headerBackground, u"#b4c7e7"_s);
+}
+
+void TestOdfTableRoundTrip::testTableTemplateWrittenOut()
+{
+    QTemporaryDir dir;
+    QVERIFY(dir.isValid());
+    const QString input = dir.filePath(u"input.odt"_s);
+    const QString output = dir.filePath(u"output.odt"_s);
+    QVERIFY(writeOdt(input, templateContent, templateStyles));
+    {
+        Part part;
+        KWDocument doc(&part);
+        QVERIFY(doc.loadNativeFormat(input));
+        doc.setOutputMimeType("application/vnd.oasis.opendocument.text");
+        QVERIFY(doc.saveNativeFormat(output));
+    }
+
+    // Readers that don't apply templates get the look in the cell and paragraph styles.
+    const QString foNs = u"urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0"_s;
+    QDomDocument content = readContent(output);
+    const auto styles = content.elementsByTagNameNS(styleNs, u"style"_s);
+    const auto properties = [&](const QString &name, const QString &kind) {
+        for (int i = 0; i < styles.size(); ++i) {
+            const QDomElement style = styles.at(i).toElement();
+            if (style.attributeNS(styleNs, u"name"_s) == name) {
+                return style.firstChildElement(kind, styleNs);
+            }
+        }
+        return QDomElement();
+    };
+    const auto cells = content.elementsByTagNameNS(tableNs, u"table-cell"_s);
+    QCOMPARE(cells.size(), 4);
+    const QDomElement header = cells.at(0).toElement();
+    const QDomElement body = cells.at(2).toElement();
+    const QDomElement headerCell = properties(header.attributeNS(tableNs, u"style-name"_s), u"table-cell-properties"_s);
+    QCOMPARE(headerCell.attributeNS(foNs, u"background-color"_s), u"#b4c7e7"_s);
+    QVERIFY(headerCell.attributeNS(foNs, u"border-bottom"_s).contains(u"#2f5597"_s));
+    QVERIFY(!properties(body.attributeNS(tableNs, u"style-name"_s), u"table-cell-properties"_s).hasAttributeNS(foNs, u"background-color"_s));
+    const QString paragraphStyle = header.firstChildElement(u"p"_s, textNs).attributeNS(textNs, u"style-name"_s);
+    const QDomElement headerText = properties(paragraphStyle, u"text-properties"_s);
+    QCOMPARE(headerText.attributeNS(foNs, u"color"_s), u"#ffffff"_s);
+    QCOMPARE(headerText.attributeNS(foNs, u"font-weight"_s), u"bold"_s);
+
+    // The template's cell style keeps its name.
+    QDomDocument stylesXml = readContent(output, u"styles.xml"_s);
+    const auto namedStyles = stylesXml.elementsByTagNameNS(styleNs, u"style"_s);
+    QStringList displayNames;
+    for (int i = 0; i < namedStyles.size(); ++i) {
+        displayNames << namedStyles.at(i).toElement().attributeNS(styleNs, u"display-name"_s);
+    }
+    QVERIFY(displayNames.contains(u"Banded Header"_s));
+
+    // Reopened, the written-out text formatting follows a change of template.
+    Part part;
+    KWDocument doc(&part);
+    QVERIFY(doc.loadNativeFormat(output));
+    QTextDocument *document = doc.mainFrameSet()->document();
+    QTextCursor cursor(document);
+    while (!cursor.currentTable() && cursor.movePosition(QTextCursor::NextBlock)) { }
+    QTextTable *table = cursor.currentTable();
+    QVERIFY(table);
+    const QTextBlock headerBlock = table->cellAt(0, 0).firstCursorPosition().block();
+    QCOMPARE(headerBlock.begin().fragment().charFormat().foreground().color(), QColor(Qt::white));
+    KoTextEditor *editor = KoTextDocument(document).textEditor();
+    editor->setPosition(headerBlock.position());
+    editor->setTableTemplate(0);
+    const QTextCharFormat format = table->cellAt(0, 0).firstCursorPosition().block().begin().fragment().charFormat();
+    QVERIFY(!format.hasProperty(QTextFormat::ForegroundBrush));
+    QVERIFY(!format.hasProperty(QTextFormat::FontWeight));
 }
 
 QTEST_MAIN(TestOdfTableRoundTrip)

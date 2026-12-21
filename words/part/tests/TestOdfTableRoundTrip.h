@@ -11,4 +11,5 @@ class TestOdfTableRoundTrip : public QObject
 private Q_SLOTS:
     void testTableRoundTrip();
     void testTableTemplateRoundTrip();
+    void testTableTemplateWrittenOut();
 };

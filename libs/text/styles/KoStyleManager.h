@@ -28,6 +28,8 @@ class KoTableCellStyle;
 class KoSectionStyle;
 class KoShapeSavingContext;
 class KoTextTableTemplate;
+class QTextBlock;
+class QTextCharFormat;
 class QTextTable;
 class QTextTableCell;
 class KoOdfBibliographyConfiguration;
@@ -238,6 +240,12 @@ public:
 
     /// The cell style the table's template gives @p cell, or nullptr if there is none.
     KoTableCellStyle *tableTemplateCellStyle(const QTextTable *table, const QTextTableCell &cell) const;
+
+    /**
+     * The text properties the table template gives @p block that @p format doesn't set itself.
+     * Values equal to those of the block's paragraph style don't count as set.
+     */
+    QTextCharFormat tableTemplateTextFormat(const QTextBlock &block, const QTextCharFormat &format) const;
 
     /**
      * Return a sectionStyle by its id.

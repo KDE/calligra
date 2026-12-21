@@ -32,6 +32,8 @@
 #include "TextDebug.h"
 #include <KLocalizedString>
 #include <QBuffer>
+#include <QTextBlock>
+#include <QTextCursor>
 #include <QTextTable>
 #include <QUrl>
 
@@ -879,6 +881,35 @@ KoTableCellStyle *KoStyleManager::tableTemplateCellStyle(const QTextTable *table
         format.hasProperty(KoTableStyle::TableTemplate) ? this->tableTemplate(format.intProperty(KoTableStyle::TableTemplate)) : nullptr;
     const int styleId = tableTemplate ? tableTemplate->cellStyleId(format, cell.row(), cell.column(), table->rows(), table->columns()) : 0;
     return styleId ? tableCellStyle(styleId) : nullptr;
+}
+
+QTextCharFormat KoStyleManager::tableTemplateTextFormat(const QTextBlock &block, const QTextCharFormat &format) const
+{
+    const QTextTable *table = QTextCursor(block).currentTable();
+    const KoTableCellStyle *style = table ? tableTemplateCellStyle(table, table->cellAt(block.position())) : nullptr;
+    if (!style || !style->paragraphStyle()) {
+        return {};
+    }
+    QTextCharFormat templateFormat;
+    style->paragraphStyle()->KoCharacterStyle::applyStyle(templateFormat);
+    if (templateFormat.properties().isEmpty()) {
+        return {};
+    }
+    // Text carries the properties of its paragraph style too; only those it changes are its own.
+    QTextCharFormat inherited;
+    if (const KoParagraphStyle *defaultStyle = defaultParagraphStyle()) {
+        defaultStyle->KoCharacterStyle::applyStyle(inherited);
+    }
+    if (const KoParagraphStyle *blockStyle = paragraphStyle(block.blockFormat().intProperty(KoParagraphStyle::StyleId))) {
+        blockStyle->KoCharacterStyle::applyStyle(inherited);
+    }
+    const auto properties = format.properties();
+    for (auto property = properties.cbegin(); property != properties.cend(); ++property) {
+        if (inherited.property(property.key()) != property.value()) {
+            templateFormat.clearProperty(property.key());
+        }
+    }
+    return templateFormat;
 }
 
 KoSectionStyle *KoStyleManager::sectionStyle(int id) const

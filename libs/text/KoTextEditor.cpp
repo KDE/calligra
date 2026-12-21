@@ -69,6 +69,7 @@
 #include <QTextTable>
 
 #include <algorithm>
+#include <tuple>
 
 #include <kundo2command.h>
 #include <utility>
@@ -1418,6 +1419,60 @@ void KoTextEditor::setTableCellPadding(qreal padding)
     });
 }
 
+namespace
+{
+void dropTableTemplateText(QTextTable *table, const KoStyleManager *styleManager)
+{
+    for (int row = 0; row < table->rows(); ++row) {
+        for (int column = 0; column < table->columns(); ++column) {
+            const QTextTableCell cell = table->cellAt(row, column);
+            const KoTableCellStyle *style = cell.row() == row && cell.column() == column ? styleManager->tableTemplateCellStyle(table, cell) : nullptr;
+            if (!style || !style->paragraphStyle()) {
+                continue;
+            }
+            QTextCharFormat templateFormat;
+            style->paragraphStyle()->KoCharacterStyle::applyStyle(templateFormat);
+            const auto templateProperties = templateFormat.properties();
+            const auto drop = [&templateProperties](QTextCharFormat &format) {
+                bool changed = false;
+                for (auto it = templateProperties.cbegin(); it != templateProperties.cend(); ++it) {
+                    if (format.property(it.key()) == it.value()) {
+                        format.clearProperty(it.key());
+                        changed = true;
+                    }
+                }
+                return changed;
+            };
+            for (QTextBlock block = table->document()->findBlock(cell.firstPosition()); block.isValid() && block.position() <= cell.lastPosition();
+                 block = block.next()) {
+                QTextCursor cursor(block);
+                if (cursor.currentTable() != table) {
+                    continue; // A table nested in the cell.
+                }
+                QTextCharFormat blockCharFormat = block.charFormat();
+                if (drop(blockCharFormat)) {
+                    cursor.setBlockCharFormat(blockCharFormat);
+                }
+                // Changing a format can merge fragments, so collect them first.
+                QList<std::tuple<int, int, QTextCharFormat>> changes;
+                for (auto it = block.begin(); !it.atEnd(); ++it) {
+                    const QTextFragment fragment = it.fragment();
+                    QTextCharFormat format = fragment.charFormat();
+                    if (drop(format)) {
+                        changes.append({fragment.position(), fragment.position() + fragment.length(), format});
+                    }
+                }
+                for (const auto &[start, end, format] : std::as_const(changes)) {
+                    cursor.setPosition(start);
+                    cursor.setPosition(end, QTextCursor::KeepAnchor);
+                    cursor.setCharFormat(format);
+                }
+            }
+        }
+    }
+}
+}
+
 void KoTextEditor::setTableTemplate(int templateId)
 {
     QTextTable *table = d->caret.currentTable();
@@ -1431,6 +1486,10 @@ void KoTextEditor::setTableTemplate(int templateId)
 
     d->updateState(KoTextEditor::Private::Custom, kundo2_i18nc("Table undo action", "Table Style"));
     d->caret.beginEditBlock();
+    // Text formatting equal to the old template's came from it, e.g. written out on save; drop it.
+    if (KoStyleManager *styleManager = KoTextDocument(d->document).styleManager()) {
+        dropTableTemplateText(table, styleManager);
+    }
     if (templateId) {
         tableFormat.setProperty(KoTableStyle::TableTemplate, templateId);
         // A new style starts with the usual header row and banded rows.

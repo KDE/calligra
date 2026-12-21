@@ -66,34 +66,13 @@ namespace
 /// Text properties of the table template for @p block, as extra formats under the text's own.
 QList<QTextLayout::FormatRange> tableTemplateFormats(const QTextBlock &block, const KoStyleManager *styleManager)
 {
-    const QTextTable *table = styleManager ? QTextCursor(block).currentTable() : nullptr;
-    const KoTableCellStyle *style = table ? styleManager->tableTemplateCellStyle(table, table->cellAt(block.position())) : nullptr;
-    if (!style || !style->paragraphStyle()) {
-        return {};
-    }
-    QTextCharFormat base;
-    style->paragraphStyle()->KoCharacterStyle::applyStyle(base);
-    if (base.properties().isEmpty()) {
-        return {};
-    }
-    // Text carries the properties of its paragraph style too; only those it changes are its own.
-    QTextCharFormat inherited;
-    if (const KoParagraphStyle *defaultStyle = styleManager->defaultParagraphStyle()) {
-        defaultStyle->KoCharacterStyle::applyStyle(inherited);
-    }
-    if (const KoParagraphStyle *paragraphStyle = styleManager->paragraphStyle(block.blockFormat().intProperty(KoParagraphStyle::StyleId))) {
-        paragraphStyle->KoCharacterStyle::applyStyle(inherited);
-    }
     QList<QTextLayout::FormatRange> ranges;
+    if (!styleManager || !QTextCursor(block).currentTable()) {
+        return ranges;
+    }
     for (auto it = block.begin(); !it.atEnd(); ++it) {
         const QTextFragment fragment = it.fragment();
-        QTextCharFormat format = base;
-        const auto properties = fragment.charFormat().properties();
-        for (auto property = properties.cbegin(); property != properties.cend(); ++property) {
-            if (inherited.property(property.key()) != property.value()) {
-                format.clearProperty(property.key());
-            }
-        }
+        QTextCharFormat format = styleManager->tableTemplateTextFormat(block, fragment.charFormat());
         if (format.properties().isEmpty()) {
             continue;
         }
@@ -103,6 +82,7 @@ QList<QTextLayout::FormatRange> tableTemplateFormats(const QTextBlock &block, co
     return ranges;
 }
 }
+
 #define PresenterFontStretch 1.2
 
 KoTextLayoutArea::KoTextLayoutArea(KoTextLayoutArea *p, KoTextDocumentLayout *documentLayout)

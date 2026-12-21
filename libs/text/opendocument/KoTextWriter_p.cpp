@@ -451,7 +451,12 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
 
     openTagRegion(KoTextWriter::Private::ParagraphOrHeader, blockTagInformation);
 
-    QString styleName = saveParagraphStyle(block);
+    // Readers that don't apply table templates get their text formatting written out.
+    const auto withTableTemplate = [this, &block](QTextCharFormat format) {
+        format.merge(styleManager->tableTemplateTextFormat(block, format));
+        return format;
+    };
+    QString styleName = saveParagraphStyle(block.blockFormat(), withTableTemplate(QTextCursor(block).blockCharFormat()));
     if (!styleName.isEmpty())
         writer->addAttribute("text:style-name", styleName);
 
@@ -465,7 +470,7 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
         xmlid.saveOdf(writer, KoElementReference::TextId);
     }
     // Write the fragments and their formats
-    QTextCharFormat blockCharFormat = cursor.blockCharFormat();
+    QTextCharFormat blockCharFormat = withTableTemplate(cursor.blockCharFormat());
     QTextCharFormat previousCharFormat;
     QTextBlock::iterator it;
     if (KoTextInlineRdf *inlineRdf = KoTextInlineRdf::tryToGetInlineRdf(blockCharFormat)) {
@@ -495,7 +500,7 @@ void KoTextWriter::Private::saveParagraph(const QTextBlock &block, int from, int
         if (to != -1 && fragmentStart >= to)
             break;
         if (currentFragment.isValid()) {
-            QTextCharFormat charFormat = currentFragment.charFormat();
+            QTextCharFormat charFormat = withTableTemplate(currentFragment.charFormat());
 
             if ((!previousFragmentLink.isEmpty()) && (charFormat.anchorHref() != previousFragmentLink || !charFormat.isAnchor())) {
                 // Close the current text:a
@@ -948,7 +953,16 @@ void KoTextWriter::Private::saveTable(QTextTable *table, QHash<QTextList *, QStr
                     inlineRdf->saveOdf(context, writer);
                 }
 
-                QString cellStyleName = saveTableCellStyle(cellFormat, c, tableStyleName);
+                // Readers that don't apply table templates get the cell's look written out.
+                QTextTableCellFormat savedFormat = cellFormat;
+                if (const KoTableCellStyle *templateStyle = styleManager->tableTemplateCellStyle(table, cell)) {
+                    templateStyle->applyStyle(savedFormat);
+                    savedFormat.merge(cellFormat);
+                    if (!cellFormat.hasProperty(KoTableCellStyle::StyleId)) {
+                        savedFormat.clearProperty(KoTableCellStyle::StyleId);
+                    }
+                }
+                QString cellStyleName = saveTableCellStyle(savedFormat, c, tableStyleName);
                 tableCellInformation.addAttribute("table:style-name", cellStyleName);
                 const auto values = cellFormat.property(KoTableCellStyle::OdfCellValues).toMap();
                 for (auto it = values.cbegin(); it != values.cend(); ++it) {
