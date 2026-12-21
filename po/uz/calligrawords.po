@@ -4,14 +4,15 @@
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2006.
 # Nurali Abdurahmonov <mavnur@gmail.com>, 2006.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
 "PO-Revision-Date: 2006-12-17 13:48+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,125 +22,113 @@ msgstr ""
 
 #. i18n: ectx: Menu (file)
 #: part/calligrawords.rc:4 part/calligrawords_readonly.rc:4
-#, fuzzy, kde-format
+#, kde-format
 msgid "&File"
-msgstr "&Filter:"
+msgstr "&Fayl"
 
 #. i18n: ectx: Menu (edit)
 #: part/calligrawords.rc:11 part/calligrawords_readonly.rc:7
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Edit"
-msgstr "Matnni tahrirlash"
+msgstr "&Tahrirlaş"
 
 #. i18n: ectx: Menu (view)
 #: part/calligrawords.rc:30 part/calligrawords_readonly.rc:13
-#, fuzzy, kde-format
+#, kde-format
 msgid "&View"
-msgstr "&Yangi"
+msgstr "&Köriniş"
 
 #. i18n: ectx: Menu (view_displaymodes)
 #. i18n: ectx: Menu (view)
 #: part/calligrawords.rc:32 part/calligrawords_readonly.rc:15
 #, kde-format
 msgid "&Display Mode"
-msgstr "Koʻrinish &usuli"
+msgstr "Köriniş &usuli"
 
 #. i18n: ectx: Menu (semantic)
 #: part/calligrawords.rc:62
-#, fuzzy, kde-format
-#| msgid "Statistics"
+#, kde-format
 msgid "Semantics"
-msgstr "Statistika"
+msgstr "Semantika"
 
 #. i18n: ectx: Menu (format)
 #: part/calligrawords.rc:74
-#, fuzzy, kde-format
-#| msgid "Style:"
+#, kde-format
 msgid "S&tyles"
-msgstr "Uslubi:"
+msgstr "&Uslublar"
 
 #. i18n: ectx: Menu (settings)
 #: part/calligrawords.rc:78
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Settings"
-msgstr "Xar hil moslamalar"
+msgstr "&Moslamalar"
 
 #. i18n: ectx: Menu (SpellCheck)
 #: part/calligrawords.rc:79
 #, kde-format
 msgid "Spellcheck"
-msgstr "Imloni tekshirish"
+msgstr "Imloni tekşiriş"
 
 #. i18n: ectx: Menu (AutoCorrection)
 #: part/calligrawords.rc:83
-#, fuzzy, kde-format
-#| msgid "Apply Autocorrection"
+#, kde-format
 msgid "AutoCorrection"
-msgstr "Avto-toʻgʻrilashni qoʻllash"
+msgstr "Avtotuzatiş"
 
 #. i18n: ectx: ToolBar (edit_toolbar)
 #: part/calligrawords.rc:94
-#, fuzzy, kde-format
+#, kde-format
 msgid "Edit"
-msgstr "Matnni tahrirlash"
+msgstr "Tahrirlaş"
 
 #. i18n: ectx: Menu (check_spell_list)
 #: part/calligrawords.rc:147
 #, kde-format
 msgid "Spell Check Result"
-msgstr "Imloni tekshirish natijasi"
+msgstr "Imloni tekşiriş natijasi"
 
 #. i18n: ectx: Menu (variable_list)
 #: part/calligrawords.rc:174
 #, kde-format
 msgid "Change Variable To"
-msgstr "Oʻzgaruvchini oʻzgartirish"
+msgstr "Özgaruvçini özgartiriş"
 
 #. i18n: ectx: Menu (tools)
 #: part/calligrawords_readonly.rc:30
 #, kde-format
 msgid "&Tools"
-msgstr ""
+msgstr "&Asboblar"
 
 #: part/commands/KWChangePageStyleCommand.cpp:11
-#, fuzzy
-#| msgid "Framestyle:"
 msgctxt "(qtundo-format)"
 msgid "Set Page Style"
-msgstr "Freymning uslubi:"
+msgstr "Sahifa uslubini belgilaş"
 
 #: part/commands/KWNewPageStyleCommand.cpp:12
-#, fuzzy
-#| msgid "Insert Page"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
-msgstr "Betni qoʻyish"
+msgstr "Sahifa uslubini qöşiş"
 
 #: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-#| msgid "Frame Properties"
 msgctxt "(qtundo-format)"
 msgid "Page Properties"
-msgstr "Freymning xossalari"
+msgstr "Sahifa xossalari"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
-#, fuzzy
-#| msgid "Create Text Frame"
 msgctxt "(qtundo-format)"
 msgid "Create shape"
-msgstr "Matn freymini yaratish"
+msgstr "Şakl yaratiş"
 
 #: part/dialogs/KWAnchoringProperties.cpp:412
-#, fuzzy, kde-format
+#, kde-format
 msgid "Baseline"
-msgstr "Freymning uslubi:"
+msgstr "Asos çiziği"
 
 #: part/dialogs/KWAnchoringProperties.cpp:413
 #: part/dialogs/KWAnchoringProperties.cpp:424
-#, fuzzy, kde-format
-#| msgid "Create"
+#, kde-format
 msgid "Character"
-msgstr "Yaratish"
+msgstr "Belgi"
 
 #: part/dialogs/KWAnchoringProperties.cpp:416
 #, kde-format
@@ -148,113 +137,103 @@ msgstr "Satr"
 
 #: part/dialogs/KWAnchoringProperties.cpp:417
 #: part/dialogs/KWAnchoringProperties.cpp:425
-#, fuzzy, kde-format
+#, kde-format
 msgid "Page (entire) area"
-msgstr "Chegarani oʻzgartirish"
+msgstr "Sahifa (butun) sohasi"
 
 #: part/dialogs/KWAnchoringProperties.cpp:418
 #: part/dialogs/KWAnchoringProperties.cpp:426
-#, fuzzy, kde-format
+#, kde-format
 msgid "Page text area"
-msgstr "Chegarani oʻzgartirish"
+msgstr "Sahifa matn sohasi"
 
 #: part/dialogs/KWAnchoringProperties.cpp:419
 #: part/dialogs/KWAnchoringProperties.cpp:433
-#, fuzzy, kde-format
-#| msgid "Paragraph"
+#, kde-format
 msgid "Paragraph area"
-msgstr "Bob"
+msgstr "Abzats sohasi"
 
 #: part/dialogs/KWAnchoringProperties.cpp:420
 #: part/dialogs/KWAnchoringProperties.cpp:434
-#, fuzzy, kde-format
-#| msgid "Paragraph Settings"
+#, kde-format
 msgid "Paragraph text area"
-msgstr "Paragrafning moslamalari"
+msgstr "Abzats matn sohasi"
 
 #: part/dialogs/KWAnchoringProperties.cpp:427
-#, fuzzy, kde-format
-#| msgid "Change Left Frame Border"
+#, kde-format
 msgid "Left page border"
-msgstr "Freymning chap chegarasini oʻzgartirish"
+msgstr "Çap sahifa çegarasi"
 
 #: part/dialogs/KWAnchoringProperties.cpp:428
-#, fuzzy, kde-format
-#| msgid "Change Right Frame Border"
+#, kde-format
 msgid "Right page border"
-msgstr "Freymning oʻng chegarasini oʻzgartirish"
+msgstr "Öng sahifa çegarasi"
 
 #: part/dialogs/KWAnchoringProperties.cpp:435
-#, fuzzy, kde-format
-#| msgid "Change Right Frame Border"
+#, kde-format
 msgid "Right paragraph border"
-msgstr "Freymning oʻng chegarasini oʻzgartirish"
+msgstr "Öng abzats çegarasi"
 
 #: part/dialogs/KWAnchoringProperties.cpp:436
-#, fuzzy, kde-format
-#| msgid "Change Left Frame Border"
+#, kde-format
 msgid "Left paragraph border"
-msgstr "Freymning chap chegarasini oʻzgartirish"
+msgstr "Çap abzats çegarasi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: part/dialogs/KWAnchoringProperties.ui:17
 #, kde-format
 msgid "Shape relation to text is:"
-msgstr ""
+msgstr "Şaklning matnga nisbati:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAnchorAsCharacter)
 #: part/dialogs/KWAnchoringProperties.ui:23
 #, kde-format
 msgid "Inline with text (behaves as a character)"
-msgstr ""
+msgstr "Matn bilan bir satrda (belgi kabi tutadi)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAnchorToCharacter)
 #: part/dialogs/KWAnchoringProperties.ui:30
 #, kde-format
 msgid "Floating, but anchored to a character position"
-msgstr ""
+msgstr "Suzuvçi, lekin belgi pozitsiyasiga langarlangan"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAnchorParagraph)
 #: part/dialogs/KWAnchoringProperties.ui:37
 #, kde-format
 msgid "Floating, but anchored to a paragraph"
-msgstr ""
+msgstr "Suzuvçi, lekin abzatsga langarlangan"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAnchorPage)
 #: part/dialogs/KWAnchoringProperties.ui:44
 #, kde-format
 msgid "Floating free (not anchored to text)"
-msgstr ""
+msgstr "Erkin suzuvçi (matnga langarlanmagan)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpVert)
 #: part/dialogs/KWAnchoringProperties.ui:54
-#, fuzzy, kde-format
-#| msgid "Vertical Lines"
+#, kde-format
 msgid "Vertical Positioning"
-msgstr "Vertikal chiziqlar"
+msgstr "Vertikal joylaştiriş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rTop)
 #: part/dialogs/KWAnchoringProperties.ui:60
-#, fuzzy, kde-format
-#| msgid "Left-Align Text"
+#, kde-format
 msgid "Top align with:"
-msgstr "Matnni chapdan tekislash"
+msgstr "Yuqorini şunga tekislaş:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rVCenter)
 #. i18n: ectx: property (text), widget (QRadioButton, rHCenter)
 #: part/dialogs/KWAnchoringProperties.ui:77
 #: part/dialogs/KWAnchoringProperties.ui:186
-#, fuzzy, kde-format
-#| msgid "Left-Align Text"
+#, kde-format
 msgid "Center align with:"
-msgstr "Matnni chapdan tekislash"
+msgstr "Markazni şunga tekislaş:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rBottom)
 #: part/dialogs/KWAnchoringProperties.ui:87
-#, fuzzy, kde-format
-#| msgid "Left-Align Text"
+#, kde-format
 msgid "Bottom align with:"
-msgstr "Matnni chapdan tekislash"
+msgstr "Pastni şunga tekislaş:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rVOffset)
 #. i18n: ectx: property (text), widget (QRadioButton, rHOffset)
@@ -262,42 +241,38 @@ msgstr "Matnni chapdan tekislash"
 #: part/dialogs/KWAnchoringProperties.ui:206
 #, kde-format
 msgid "Offset"
-msgstr ""
+msgstr "ofset"
 
 #. i18n: ectx: property (text), widget (QLabel, lVOffset)
 #. i18n: ectx: property (text), widget (QLabel, lHOffset)
 #: part/dialogs/KWAnchoringProperties.ui:119
 #: part/dialogs/KWAnchoringProperties.ui:228
-#, fuzzy, kde-format
-#| msgid "From:"
+#, kde-format
 msgid "from:"
-msgstr "Kimdan:"
+msgstr "dan:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpHoriz)
 #: part/dialogs/KWAnchoringProperties.ui:163
-#, fuzzy, kde-format
-#| msgid "Horizontal Lines"
+#, kde-format
 msgid "Horizontal Positioning"
-msgstr "Gorizontal chiziqlar"
+msgstr "Gorizontal joylaştiriş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rLeft)
 #: part/dialogs/KWAnchoringProperties.ui:169
-#, fuzzy, kde-format
-#| msgid "Left-Align Text"
+#, kde-format
 msgid "Left align with:"
-msgstr "Matnni chapdan tekislash"
+msgstr "Çapni şunga tekislaş:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rRight)
 #: part/dialogs/KWAnchoringProperties.ui:196
-#, fuzzy, kde-format
+#, kde-format
 msgid "Right align with:"
-msgstr "Matnni chapdan tekislash"
+msgstr "Öngni şunga tekislaş:"
 
 #: part/dialogs/KWConfigureDialog.cpp:29
-#, fuzzy, kde-format
-#| msgid "C&onfigure..."
+#, kde-format
 msgid "Configure"
-msgstr "&Moslash"
+msgstr "Sozlaş"
 
 #: part/dialogs/KWConfigureDialog.cpp:33 part/dialogs/KWConfigureDialog.cpp:34
 #, kde-format
@@ -305,18 +280,15 @@ msgid "Misc"
 msgstr "Xar hil"
 
 #: part/dialogs/KWConfigureDialog.cpp:38 part/dialogs/KWConfigureDialog.cpp:39
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Grid 1"
+#, kde-format
 msgid "Grid"
-msgstr "Toʻr 1"
+msgstr "Tör"
 
 #: part/dialogs/KWConfigureDialog.cpp:45
-#, fuzzy, kde-format
-#| msgid "Go to Document"
+#, kde-format
 msgctxt "@title:tab Document settings page"
 msgid "Document"
-msgstr "Hujjatga oʻtish"
+msgstr "Hujjat"
 
 #: part/dialogs/KWConfigureDialog.cpp:46
 #, kde-format
@@ -327,19 +299,19 @@ msgstr "Hujjat moslamalari"
 #, kde-format
 msgctxt "@title:tab Author page"
 msgid "Author"
-msgstr ""
+msgstr "Muallif"
 
 #: part/dialogs/KWConfigureDialog.cpp:51
 #, kde-format
 msgid "Author"
-msgstr ""
+msgstr "Muallif"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, CreateBookmark)
 #: part/dialogs/KWCreateBookmark.ui:13
 #: part/dialogs/KWCreateBookmarkDialog.cpp:37
 #, kde-format
 msgid "Create New Bookmark"
-msgstr "Yangi xatchoʻpni yaratish"
+msgstr "Yangi xatçöpni yaratiş"
 
 #. i18n: ectx: property (text), widget (QLabel, lExplain)
 #: part/dialogs/KWCreateBookmark.ui:20
@@ -348,8 +320,8 @@ msgid ""
 "Bookmarks allow you to jump between parts of your document.\n"
 "Please provide the name of your bookmark."
 msgstr ""
-"Xatchoʻp yordamida hujjatning xohlagan qismiga oʻtishingiz\n"
-"mumkin. Xatchoʻp nomini koʻrsating."
+"Xatçöp yordamida hujjatning xohlagan qismiga ötişingiz\n"
+"mumkin. Xatçöp nomini körsating."
 
 #. i18n: ectx: property (text), widget (QLabel, lName)
 #: part/dialogs/KWCreateBookmark.ui:38
@@ -359,59 +331,54 @@ msgstr "Nomi:"
 
 #. i18n: ectx: property (text), widget (QLabel, columnsLabel)
 #: part/dialogs/KWDocumentColumns.ui:21
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgid "Columns:"
-msgstr "Ustunlar"
+msgstr "Ustunlar:"
 
 #. i18n: ectx: property (text), widget (QLabel, spacingLabel)
 #: part/dialogs/KWDocumentColumns.ui:41
-#, fuzzy, kde-format
-#| msgid "Default column spacing:"
+#, kde-format
 msgid "Column spacing:"
-msgstr "Ustunlar orasidagi andoza masofa:"
+msgstr "Ustunlararo oraliq:"
 
 #: part/dialogs/KWFrameConnectSelector.cpp:98
-#, fuzzy, kde-format
-#| msgid "Fra&mes"
+#, kde-format
 msgid "frameset"
-msgstr "&Freymlar"
+msgstr "ramkalar töplami"
 
 #: part/dialogs/KWFrameConnectSelector.cpp:123
-#, fuzzy, kde-format
+#, kde-format
 msgid "No framesets in document"
-msgstr "Hujjatning faqat matnini koʻrsatish."
+msgstr "Hujjatda ramkalar töplami yöq"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: part/dialogs/KWFrameConnectSelector.ui:67
 #, kde-format
 msgid "Name of frameset:"
-msgstr "Freymlar toʻplamining nomi:"
+msgstr "Freymlar töplamining nomi:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, newRadio)
 #: part/dialogs/KWFrameConnectSelector.ui:82
-#, fuzzy, kde-format
-#| msgid "Create a new frameset"
+#, kde-format
 msgid "Create a new frameset:"
-msgstr "Yangi freymlar toʻplamini yaratish"
+msgstr "Yangi ramkalar töplamini yaratiş:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, existingRadio)
 #: part/dialogs/KWFrameConnectSelector.ui:89
 #, kde-format
 msgid "Select existing frameset to connect to:"
-msgstr ""
+msgstr "Ulaş uçun mavjud ramkalar töplamini tanlang:"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, framesList)
 #: part/dialogs/KWFrameConnectSelector.ui:122
 #, kde-format
 msgid "Frameset Name"
-msgstr "Freymlar toʻplamining nomi"
+msgstr "Freymlar töplamining nomi"
 
 #: part/dialogs/KWFrameDialog.cpp:29
-#, fuzzy, kde-format
-#| msgid "Position"
+#, kde-format
 msgid "Smart Positioning"
-msgstr "Joylashishi"
+msgstr "Aqlli joylaştiriş"
 
 #: part/dialogs/KWFrameDialog.cpp:33 part/dialogs/KWShapeConfigFactory.cpp:60
 #, kde-format
@@ -421,20 +388,18 @@ msgstr "Atrofidagi matn"
 #: part/dialogs/KWFrameDialog.cpp:41 part/dialogs/KWShapeConfigFactory.cpp:26
 #, kde-format
 msgid "Connect Text Frames"
-msgstr "Matn freymlarini bogʻlash"
+msgstr "Matn freymlarini boğlaş"
 
 #: part/dialogs/KWFrameDialog.cpp:64
-#, fuzzy
-#| msgid "Frame Properties"
 msgctxt "(qtundo-format)"
 msgid "Change Shape Properties"
-msgstr "Freymning xossalari"
+msgstr "Şakl xossalarini özgantiriş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpAnchor)
 #: part/dialogs/KWInsertImage.ui:17
 #, kde-format
 msgid "Anchor to..."
-msgstr ""
+msgstr "Şunga langarlaş..."
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAnchorPage)
 #: part/dialogs/KWInsertImage.ui:23
@@ -444,143 +409,123 @@ msgstr "&Bet"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAnchorParagraph)
 #: part/dialogs/KWInsertImage.ui:30
-#, fuzzy, kde-format
-#| msgid "Paragraph"
+#, kde-format
 msgid "Para&graph"
-msgstr "Bob"
+msgstr "&Abzats"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAnchorToCharacter)
 #: part/dialogs/KWInsertImage.ui:40
-#, fuzzy, kde-format
-#| msgid "Create"
+#, kde-format
 msgid "&To Character"
-msgstr "Yaratish"
+msgstr "&Belgiga"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAnchorAsCharacter)
 #: part/dialogs/KWInsertImage.ui:47
-#, fuzzy, kde-format
-#| msgid "Create"
+#, kde-format
 msgid "&As Character"
-msgstr "Yaratish"
+msgstr "&Belgi sifatida"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpHAlign)
 #: part/dialogs/KWInsertImage.ui:59
-#, fuzzy, kde-format
-#| msgid "Horizontal Lines"
+#, kde-format
 msgid "Horizontal Alignment"
-msgstr "Gorizontal chiziqlar"
+msgstr "Gorizontal tekislaş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAlignLeft)
 #: part/dialogs/KWInsertImage.ui:65
-#, fuzzy, kde-format
-#| msgctxt "Run Around"
-#| msgid "&Left"
+#, kde-format
 msgid "&Left"
-msgstr "&Chap"
+msgstr "&Çapga"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAlignCenter)
 #: part/dialogs/KWInsertImage.ui:75
-#, fuzzy, kde-format
-#| msgctxt "Position"
-#| msgid "Centered"
+#, kde-format
 msgid "&Center"
-msgstr "Markazda"
+msgstr "&Markazga"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAlignRight)
 #: part/dialogs/KWInsertImage.ui:82
-#, fuzzy, kde-format
-#| msgctxt "Run Around"
-#| msgid "&Right"
+#, kde-format
 msgid "&Right"
-msgstr "&Oʻng"
+msgstr "&Öngga"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpVAlign)
 #: part/dialogs/KWInsertImage.ui:92
-#, fuzzy, kde-format
-#| msgid "Vertical Lines"
+#, kde-format
 msgid "Vertical Alignment"
-msgstr "Vertikal chiziqlar"
+msgstr "Vertikal tekislaş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAlignTop)
 #: part/dialogs/KWInsertImage.ui:98
 #, kde-format
 msgid "&Top"
-msgstr ""
+msgstr "&Yuqoriga"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAlignMiddle)
 #: part/dialogs/KWInsertImage.ui:105
 #, kde-format
 msgid "&Middle"
-msgstr ""
+msgstr "&Örtaga"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAlignBottom)
 #: part/dialogs/KWInsertImage.ui:115
-#, fuzzy, kde-format
-#| msgid "Bottom:"
+#, kde-format
 msgid "&Bottom"
-msgstr "Past:"
+msgstr "&Pastga"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpWrap)
 #: part/dialogs/KWInsertImage.ui:127
-#, fuzzy, kde-format
-#| msgid "Text Run Around"
+#, kde-format
 msgid "Text Wrap-around"
-msgstr "Atrofidagi matn"
+msgstr "Matn öralişi"
 
 #. i18n: ectx: property (text), widget (QRadioButton, runThrough)
 #: part/dialogs/KWInsertImage.ui:133 part/dialogs/KWRunAroundProperties.ui:26
-#, fuzzy, kde-format
-#| msgid "Text will run &through this frame"
+#, kde-format
 msgid "Run through this shape"
-msgstr "M&atn shu freymdan oʻtadi"
+msgstr "Uşbu şakl orqali ötiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, noRunaround)
 #: part/dialogs/KWInsertImage.ui:140 part/dialogs/KWRunAroundProperties.ui:33
-#, fuzzy, kde-format
-#| msgid "Text will run &through this frame"
+#, kde-format
 msgid "Skip below this shape"
-msgstr "M&atn shu freymdan oʻtadi"
+msgstr "Uşbu şakldan pastga ötkazib yuboriş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, left)
 #: part/dialogs/KWInsertImage.ui:147 part/dialogs/KWRunAroundProperties.ui:40
-#, fuzzy, kde-format
-#| msgid "Text will run &through this frame"
+#, kde-format
 msgid "Run on left side of this shape"
-msgstr "M&atn shu freymdan oʻtadi"
+msgstr "Uşbu şaklning çap tomonidan ötiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, right)
 #: part/dialogs/KWInsertImage.ui:154 part/dialogs/KWRunAroundProperties.ui:47
-#, fuzzy, kde-format
-#| msgid "Text will run &through this frame"
+#, kde-format
 msgid "Run on right side of this shape"
-msgstr "M&atn shu freymdan oʻtadi"
+msgstr "Uşbu şaklning öng tomonidan ötiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, longest)
 #: part/dialogs/KWInsertImage.ui:161 part/dialogs/KWRunAroundProperties.ui:54
-#, fuzzy, kde-format
-#| msgid "Text will run &through this frame"
+#, kde-format
 msgid "Run on longest side of this shape"
-msgstr "M&atn shu freymdan oʻtadi"
+msgstr "Uşbu şaklning eng uzun tomonidan ötiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, both)
 #: part/dialogs/KWInsertImage.ui:168 part/dialogs/KWRunAroundProperties.ui:61
-#, fuzzy, kde-format
-#| msgid "Text will run &through this frame"
+#, kde-format
 msgid "Run on both sides of this shape"
-msgstr "M&atn shu freymdan oʻtadi"
+msgstr "Uşbu şaklning ikkala tomonidan ötiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, enough)
 #: part/dialogs/KWInsertImage.ui:180 part/dialogs/KWRunAroundProperties.ui:73
 #, kde-format
 msgid "Run on sides that are wider than:"
-msgstr ""
+msgstr "Quyidagidan kengroq tomonlardan ötiş:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: part/dialogs/KWInsertImage.ui:194
-#, fuzzy, kde-format
-#| msgid "Distance Between Frame && Text"
+#, kde-format
 msgid "Distance Between Shape and Text:"
-msgstr "Freym va matn orasidagi masofa"
+msgstr "Şakl va matn orasidagi masofa:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
 #: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
@@ -589,123 +534,114 @@ msgid "Columns"
 msgstr "Ustunlar"
 
 #: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Style:"
+#, kde-format
 msgid "Style"
-msgstr "Uslubi:"
+msgstr "Uslub"
 
 #: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-#| msgid "Closing"
+#, kde-format
 msgid "Clone"
-msgstr "Xayrlashuv"
+msgstr "Klonlaş"
 
 #: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:304
-#, fuzzy, kde-format
+#, kde-format
 msgid "Delete"
-msgstr "Satrni oʻchirish"
+msgstr "Öçiriş"
 
 #: part/dialogs/KWPageSettingsDialog.cpp:154
-#, fuzzy
-#| msgid "Framestyle:"
 msgctxt "(qtundo-format)"
 msgid "Change Page Style"
-msgstr "Freymning uslubi:"
+msgstr "Sahifa uslubini özgantiriş"
 
 #: part/dialogs/KWPageSettingsDialog.cpp:235
-#, fuzzy, kde-format
-#| msgid "Framestyle:"
+#, kde-format
 msgid "Clone Page Style"
-msgstr "Freymning uslubi:"
+msgstr "Sahifa uslubidan nusxa yaratiş"
 
 #: part/dialogs/KWPageSettingsDialog.cpp:236
 #, kde-format
 msgid "Add a new page style with the name:"
-msgstr ""
+msgstr "Quyidagi nom bilan yangi sahifa uslubini qöşiş:"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
 msgid "Text elsewhere will:"
-msgstr ""
+msgstr "Boşqa joydagi matn:"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:92
 #, kde-format
 msgid "The shape affects the text by its:"
-msgstr ""
+msgstr "Şakl matnga quyidagisi orqali taʼsir qiladi:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, box)
 #: part/dialogs/KWRunAroundProperties.ui:99
 #, kde-format
 msgid "Bounding box"
-msgstr ""
+msgstr "Çegaralovçi quti"
 
 #. i18n: ectx: property (text), widget (QRadioButton, outside)
 #: part/dialogs/KWRunAroundProperties.ui:106
 #, kde-format
 msgid "Contour"
-msgstr ""
+msgstr "Kontur"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:116
 #, kde-format
 msgid "Shape and text are separated left by:"
-msgstr ""
+msgstr "Şakl va matn çapdan şu masofada ajratilgan:"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:129
-#, fuzzy, kde-format
-#| msgid "Right:"
+#, kde-format
 msgid "Right by:"
-msgstr "Oʻng:"
+msgstr "Öngdan:"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:142
 #, kde-format
 msgid "Above by:"
-msgstr ""
+msgstr "Yuqoridan:"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:155
 #, kde-format
 msgid "Below by:"
-msgstr ""
+msgstr "Pastdan:"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonRename)
 #: part/dialogs/KWSelectBookmark.ui:20
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Rename"
-msgstr "&Nomini oʻzgartirish"
+msgstr "&Qayta nomlaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonDelete)
 #: part/dialogs/KWSelectBookmark.ui:27
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Delete"
-msgstr "Satrni oʻchirish"
+msgstr "&Öçiriş"
 
 #: part/dialogs/KWSelectBookmarkDialog.cpp:66
 #, kde-format
 msgid "Please provide a new name for the bookmark"
-msgstr ""
+msgstr "Iltimos, xatçöp uçun yangi nom kiriting"
 
 #: part/dialogs/KWSelectBookmarkDialog.cpp:66
 #, kde-format
 msgid "Rename Bookmark"
-msgstr "Xatchoʻpning nomini oʻzgartirish"
+msgstr "Xatçöpning nomini özgartiriş"
 
 #: part/dialogs/KWSelectBookmarkDialog.cpp:72
-#, fuzzy, kde-format
-#| msgid ""
-#| "A frameset with the name '%1' already exists. Please enter another name."
+#, kde-format
 msgid "A bookmark with the name \"%1\" already exists."
-msgstr ""
-"'%1' nomli freymlar toʻplami allaqachon mavjud. Iltimos boshqa nomni tanlang."
+msgstr "«%1» nomli xatçöp allaqaçon mavjud."
 
 #: part/dialogs/KWSelectBookmarkDialog.cpp:104
 #, kde-format
 msgid "Select Bookmark"
-msgstr "Xatchoʻpni tanlash"
+msgstr "Xatçöpni tanlaş"
 
 #: part/dialogs/KWShapeConfigFactory.cpp:43
 #, kde-format
@@ -716,40 +652,38 @@ msgstr "Geometriya"
 #: part/dialogs/KWStartupWidget.ui:32
 #, kde-format
 msgid "Page Size && Margins"
-msgstr "Betning oʻlchami va boʻsh joylar"
+msgstr "Betning ölçami va böş joylar"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91 part/KWView.cpp:409
 #, kde-format
 msgid "Create"
-msgstr "Yaratish"
+msgstr "Yaratiş"
 
 #: part/dockers/KWDebugDocker.cpp:18
 #, kde-format
 msgid "Debug"
-msgstr ""
+msgstr "Nosozliklarni tuzatiş (Debug)"
 
 #: part/dockers/KWNavigationDocker.cpp:20
-#, fuzzy, kde-format
-#| msgid "Salutation"
+#, kde-format
 msgid "Navigation"
-msgstr "Salomlashish"
+msgstr "Navigatsiya"
 
 #: part/dockers/KWNavigationWidget.cpp:92
-#, fuzzy, kde-format
-#| msgid "&Page"
+#, kde-format
 msgid "Page #"
-msgstr "&Bet"
+msgstr "Sahifa #"
 
 #: part/dockers/KWNavigationWidget.cpp:92
-#, fuzzy, kde-format
+#, kde-format
 msgid "Section"
-msgstr "Interfeys moslamalari"
+msgstr "Bölim"
 
 #: part/dockers/KWRdfDocker.cpp:38
 #, kde-format
 msgid "RDF"
-msgstr ""
+msgstr "RDF"
 
 #: part/dockers/KWStatisticsDocker.cpp:20
 #, kde-format
@@ -759,7 +693,7 @@ msgstr "Statistika"
 #: part/dockers/KWStatisticsWidget.cpp:125
 #, kde-format
 msgid "Words:"
-msgstr "Soʻzlar:"
+msgstr "Sözlar:"
 
 #: part/dockers/KWStatisticsWidget.cpp:128
 #, kde-format
@@ -769,95 +703,85 @@ msgstr "Gaplar:"
 #: part/dockers/KWStatisticsWidget.cpp:131
 #, kde-format
 msgid "Syllables:"
-msgstr "Boʻgʻinlar:"
+msgstr "Böğinlar:"
 
 #: part/dockers/KWStatisticsWidget.cpp:134
-#, fuzzy, kde-format
-#| msgid "Create"
+#, kde-format
 msgid "Characters (spaces):"
-msgstr "Yaratish"
+msgstr "Belgilar (böş joylar bilan):"
 
 #: part/dockers/KWStatisticsWidget.cpp:137
-#, fuzzy, kde-format
-#| msgid "Create"
+#, kde-format
 msgid "Characters (no spaces):"
-msgstr "Yaratish"
+msgstr "Belgilar (böş joylarsiz):"
 
 #: part/dockers/KWStatisticsWidget.cpp:140
 #, kde-format
 msgid "Lines:"
-msgstr "Chiziqlar:"
+msgstr "Çiziqlar:"
 
 #: part/dockers/KWStatisticsWidget.cpp:143
 #, kde-format
 msgid "Readability:"
-msgstr ""
+msgstr "Öqiliş qulayligi:"
 
 #: part/dockers/KWStatisticsWidget.cpp:145
 #, kde-format
 msgid "Flesch reading ease"
-msgstr ""
+msgstr "Fleş öqiliş osonligi"
 
 #: part/dockers/KWStatisticsWidget.cpp:147
-#, fuzzy, kde-format
-#| msgid "&Formatting Characters"
+#, kde-format
 msgid "East asian characters:"
-msgstr "Formatlash &belgilari"
+msgstr "Şarqiy Osiyo belgilari:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_words)
 #: part/dockers/StatisticsPreferencesPopup.ui:17
-#, fuzzy, kde-format
-#| msgid "Words:"
+#, kde-format
 msgid "Words"
-msgstr "Soʻzlar:"
+msgstr "Sözlar"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_sentences)
 #: part/dockers/StatisticsPreferencesPopup.ui:24
-#, fuzzy, kde-format
-#| msgid "Sentences:"
+#, kde-format
 msgid "Sentences"
-msgstr "Gaplar:"
+msgstr "Gaplar"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_syllables)
 #: part/dockers/StatisticsPreferencesPopup.ui:31
-#, fuzzy, kde-format
-#| msgid "Syllables:"
+#, kde-format
 msgid "Syllables"
-msgstr "Boʻgʻinlar:"
+msgstr "Böğinlar"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_lines)
 #: part/dockers/StatisticsPreferencesPopup.ui:38
-#, fuzzy, kde-format
-#| msgid "Lines:"
+#, kde-format
 msgid "Lines"
-msgstr "Chiziqlar:"
+msgstr "Çiziqlar"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_charspace)
 #: part/dockers/StatisticsPreferencesPopup.ui:45
-#, fuzzy, kde-format
-#| msgid "Create"
+#, kde-format
 msgid "Characters With Spaces"
-msgstr "Yaratish"
+msgstr "Böş joylar bilan belgilar"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_charnospace)
 #: part/dockers/StatisticsPreferencesPopup.ui:52
-#, fuzzy, kde-format
-#| msgid "Create"
+#, kde-format
 msgid "Characters without spaces"
-msgstr "Yaratish"
+msgstr "Böş joylarsiz belgilar"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_east)
 #: part/dockers/StatisticsPreferencesPopup.ui:59
-#, fuzzy, kde-format
-#| msgid "&Formatting Characters"
+#, kde-format
 msgid "East Asian characters"
-msgstr "Formatlash &belgilari"
+msgstr "Şarqiy Osiyo belgilari"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_flesch)
 #: part/dockers/StatisticsPreferencesPopup.ui:66
 #, kde-format
 msgid "Flesch Reading Ease"
-msgstr ""
+msgstr "Fleş öqiliş osonligi"
 
 #: part/i18n/stylenames.cpp:8
 #, kde-format
@@ -884,46 +808,46 @@ msgid "Head 3"
 msgstr "Sarlavha 3"
 
 #: part/i18n/stylenames.cpp:12
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Enumerated List"
-msgstr "Hujjat sarlavhasi"
+msgstr "Raqamlangan röyxat"
 
 #: part/i18n/stylenames.cpp:13
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Alphabetical List"
-msgstr "Qora"
+msgstr "Alifbo röyxati"
 
 #: part/i18n/stylenames.cpp:14
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Bullet List"
-msgstr "Koʻkish"
+msgstr "Belgili röyxat"
 
 #: part/i18n/stylenames.cpp:15
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Contents Title"
-msgstr "Hujjat sarlavhasi"
+msgstr "Mundarija sarlavhasi"
 
 #: part/i18n/stylenames.cpp:16
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Contents Head 1"
-msgstr "Sarlavha 1"
+msgstr "Mundarija sarlavhasi 1"
 
 #: part/i18n/stylenames.cpp:17
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Contents Head 2"
-msgstr "Sarlavha 2"
+msgstr "Mundarija sarlavhasi 2"
 
 #: part/i18n/stylenames.cpp:18
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Contents Head 3"
-msgstr "Sarlavha 3"
+msgstr "Mundarija sarlavhasi 3"
 
 #: part/i18n/stylenames.cpp:19
 #, kde-format
@@ -932,40 +856,40 @@ msgid "Document Title"
 msgstr "Hujjat sarlavhasi"
 
 #: part/i18n/stylenames.cpp:20
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Header"
-msgstr "Sarlavha 4"
+msgstr "Sarlavha"
 
 #: part/i18n/stylenames.cpp:21
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Footer"
-msgstr "Satr"
+msgstr "Pastki sarlavha"
 
 #: part/i18n/stylenames.cpp:24
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Style name"
 msgid "Plain"
-msgstr "Qora"
+msgstr "Oddiy"
 
 #: part/i18n/stylenames.cpp:25
 #, kde-format
 msgctxt "Style name"
 msgid "Borders 1"
-msgstr "Chegaralar 1"
+msgstr "Çegaralar 1"
 
 #: part/i18n/stylenames.cpp:26
 #, kde-format
 msgctxt "Style name"
 msgid "Borders 2"
-msgstr "Chegaralar 2"
+msgstr "Çegaralar 2"
 
 #: part/i18n/stylenames.cpp:27
 #, kde-format
 msgctxt "Style name"
 msgid "Borders 3"
-msgstr "Chegaralar 3"
+msgstr "Çegaralar 3"
 
 #: part/i18n/stylenames.cpp:28
 #, kde-format
@@ -983,13 +907,13 @@ msgstr "Ustun"
 #, kde-format
 msgctxt "Style name"
 msgid "Light Gray"
-msgstr "Och kul"
+msgstr "Oç kul"
 
 #: part/i18n/stylenames.cpp:31
 #, kde-format
 msgctxt "Style name"
 msgid "Dark Gray"
-msgstr "Toʻq kul"
+msgstr "Töq kul"
 
 #: part/i18n/stylenames.cpp:32
 #, kde-format
@@ -1001,13 +925,13 @@ msgstr "Qora"
 #, kde-format
 msgctxt "Style name"
 msgid "Light Blue"
-msgstr "Och koʻk"
+msgstr "Oç kök"
 
 #: part/i18n/stylenames.cpp:34
 #, kde-format
 msgctxt "Style name"
 msgid "Dark Blue"
-msgstr "Toʻq koʻk"
+msgstr "Töq kök"
 
 #: part/i18n/stylenames.cpp:35
 #, kde-format
@@ -1031,7 +955,7 @@ msgstr "Rangli"
 #, kde-format
 msgctxt "Style name"
 msgid "Bluish"
-msgstr "Koʻkish"
+msgstr "Kökiş"
 
 #: part/i18n/stylenames.cpp:41
 #, kde-format
@@ -1091,19 +1015,19 @@ msgstr "Ustunlar 2"
 #, kde-format
 msgctxt "Style name"
 msgid "Grid 1"
-msgstr "Toʻr 1"
+msgstr "Tör 1"
 
 #: part/i18n/stylenames.cpp:53
 #, kde-format
 msgctxt "Style name"
 msgid "Grid 2"
-msgstr "Toʻr 2"
+msgstr "Tör 2"
 
 #: part/i18n/stylenames.cpp:54
 #, kde-format
 msgctxt "Style name"
 msgid "Grid 3"
-msgstr "Toʻr 3"
+msgstr "Tör 3"
 
 #: part/i18n/stylenames.cpp:55
 #, kde-format
@@ -1115,13 +1039,13 @@ msgstr "Kul sarlavha"
 #, kde-format
 msgctxt "Style name"
 msgid "Blue Heading"
-msgstr "Koʻk sarlavha"
+msgstr "Kök sarlavha"
 
 #: part/i18n/stylenames.cpp:57
 #, kde-format
 msgctxt "Style name"
 msgid "Blue Traditional"
-msgstr "Anʼanaviy koʻk"
+msgstr "Anʼanaviy kök"
 
 #: part/i18n/stylenames.cpp:58
 #, kde-format
@@ -1133,7 +1057,7 @@ msgstr "Anʼanaviy kul"
 #, kde-format
 msgctxt "Style name"
 msgid "Blue Top and Bottom"
-msgstr "Tepasi va pasti koʻk"
+msgstr "Tepasi va pasti kök"
 
 #: part/i18n/stylenames.cpp:60
 #, kde-format
@@ -1142,222 +1066,215 @@ msgid "Gray Top and Bottom"
 msgstr "Tepasi va pasti kul"
 
 #: part/KWAboutData.h:18
-#, fuzzy, kde-format
-#| msgid "KOffice Word Processor"
+#, kde-format
 msgctxt "application name"
 msgid "Calligra Words"
-msgstr "KOffice matn protsessori"
+msgstr "Calligra Words"
 
 #: part/KWAboutData.h:20
-#, fuzzy, kde-format
-#| msgid "KOffice Word Processor"
+#, kde-format
 msgid "Word processor"
-msgstr "KOffice matn protsessori"
+msgstr "Matn muharriri"
 
 #: part/KWAboutData.h:22
-#, fuzzy, kde-format
-#| msgid "(c) 1998-2006, The KWord Team"
+#, kde-format
 msgid "Copyright 1998-%1, The Words Team"
-msgstr "(C) 1998-2006, KWord jamoasi"
+msgstr "Mualliflik huquqi 1998-%1, Words jamoasi"
 
 #: part/KWAboutData.h:28
 #, kde-format
 msgid "Carl Schwan"
-msgstr ""
+msgstr "Carl Schwan"
 
 #: part/KWAboutData.h:29
 #, kde-format
 msgid "Co Maintainer/Port to Qt6"
-msgstr ""
+msgstr "Hamkor nazoratçi/Qt6 ga köçiriş"
 
 #: part/KWAboutData.h:33 part/KWAboutData.h:34 part/KWAboutData.h:35
 #, kde-format
 msgid "Co maintainer"
-msgstr ""
+msgstr "Hamkor nazoratçi"
 
 #: part/KWAboutData.h:33 part/KWAboutData.h:34
 #, kde-format
 msgid "Pierre Ducroquet"
-msgstr ""
+msgstr "Pierre Ducroquet"
 
 #: part/KWAboutData.h:35
 #, kde-format
 msgid "C. Boemann"
-msgstr ""
+msgstr "C. Boemann"
 
 #: part/KWAboutData.h:36 part/KWAboutData.h:37 part/KWAboutData.h:38
 #: part/KWAboutData.h:40
 #, kde-format
 msgid "Everything"
-msgstr ""
+msgstr "Barça narsa"
 
 #: part/KWAboutData.h:36
 #, kde-format
 msgid "Sebastian Sauer"
-msgstr ""
+msgstr "Sebastian Sauer"
 
 #: part/KWAboutData.h:37
 #, kde-format
 msgid "Boudewijn Rempt"
-msgstr ""
+msgstr "Boudewijn Rempt"
 
 #: part/KWAboutData.h:38
 #, kde-format
 msgid "Pierre Stirnweiss"
-msgstr ""
+msgstr "Pierre Stirnweiss"
 
 #: part/KWAboutData.h:39
-#, fuzzy, kde-format
-#| msgid "&Formatting Characters"
+#, kde-format
 msgid "Formatting stuff"
-msgstr "Formatlash &belgilari"
+msgstr "Formatlaş işlari"
 
 #: part/KWAboutData.h:39
 #, kde-format
 msgid "Inge Wallin"
-msgstr ""
+msgstr "Inge Wallin"
 
 #: part/KWAboutData.h:40
 #, kde-format
 msgid "Thorsten Zachmann"
-msgstr ""
+msgstr "Thorsten Zachmann"
 
 #: part/KWAboutData.h:41 part/KWAboutData.h:47 part/KWAboutData.h:48
 #: part/KWAboutData.h:49 part/KWAboutData.h:61 part/KWAboutData.h:62
 #: part/KWAboutData.h:63 part/KWAboutData.h:64 part/KWAboutData.h:65
 #: part/KWAboutData.h:66 part/KWAboutData.h:67 part/KWAboutData.h:68
 #: part/KWAboutData.h:69 part/KWAboutData.h:70
-#, fuzzy, kde-format
+#, kde-format
 msgid "Filter"
-msgstr "&Filter:"
+msgstr "Filtr"
 
 #: part/KWAboutData.h:41
 #, kde-format
 msgid "Matus Uzak"
-msgstr ""
+msgstr "Matus Uzak"
 
 #: part/KWAboutData.h:42
 #, kde-format
 msgid "Layout and Painting"
-msgstr ""
+msgstr "Maket va çiziş"
 
 #: part/KWAboutData.h:42
 #, kde-format
 msgid "Pavol Korinek"
-msgstr ""
+msgstr "Pavol Korinek"
 
 #: part/KWAboutData.h:43
 #, kde-format
 msgid "Shreya Pandit"
-msgstr ""
+msgstr "Shreya Pandit"
 
 #: part/KWAboutData.h:43
-#, fuzzy, kde-format
-#| msgid "Statistics"
+#, kde-format
 msgid "Statistics docker"
-msgstr "Statistika"
+msgstr "Statistika dokeri"
 
 #: part/KWAboutData.h:44
 #, kde-format
 msgid "Brijesh Patel"
-msgstr ""
+msgstr "Brijesh Patel"
 
 #: part/KWAboutData.h:44
-#, fuzzy, kde-format
+#, kde-format
 msgid "Foot and endnotes"
-msgstr "&Shrift"
+msgstr "Sahifa osti va yakuniy izohlar"
 
 #: part/KWAboutData.h:45
 #, kde-format
 msgid "Bibliography"
-msgstr ""
+msgstr "Bibliografiya"
 
 #: part/KWAboutData.h:45
 #, kde-format
 msgid "Smit Patel"
-msgstr ""
+msgstr "Smit Patel"
 
 #: part/KWAboutData.h:46
 #, kde-format
 msgid "Mojtaba Shahi"
-msgstr ""
+msgstr "Mojtaba Shahi"
 
 #: part/KWAboutData.h:46
-#, fuzzy, kde-format
-#| msgid "&Style Manager"
+#, kde-format
 msgid "Style Manager"
-msgstr "Uslub &boshqaruvchisi"
+msgstr "Uslublar menejeri"
 
 #: part/KWAboutData.h:47
 #, kde-format
 msgid "Lassi Nieminen"
-msgstr ""
+msgstr "Lassi Nieminen"
 
 #: part/KWAboutData.h:48
 #, kde-format
 msgid "Hanzes Matus"
-msgstr ""
+msgstr "Hanzes Matus"
 
 #: part/KWAboutData.h:49
 #, kde-format
 msgid "Lukáš Tvrdý"
-msgstr ""
+msgstr "Lukáş Tvrdý"
 
 #: part/KWAboutData.h:50
 #, kde-format
 msgid "Thomas Zander"
-msgstr ""
+msgstr "Thomas Zander"
 
 #: part/KWAboutData.h:51
 #, kde-format
 msgid "Girish Ramakrishnan"
-msgstr ""
+msgstr "Girish Ramakrishnan"
 
 #: part/KWAboutData.h:51 part/KWAboutData.h:52
-#, fuzzy, kde-format
-#| msgid "Sorting Order"
+#, kde-format
 msgid "ODF Support"
-msgstr "Saralash qoidasi"
+msgstr "ODF qöllab-quvvatlaşi"
 
 #: part/KWAboutData.h:52
 #, kde-format
 msgid "Robert Mathias Marmorstein"
-msgstr ""
+msgstr "Robert Mathias Marmorstein"
 
 #: part/KWAboutData.h:53
 #, kde-format
 msgid "David Faure"
-msgstr ""
+msgstr "David Faure"
 
 #: part/KWAboutData.h:54
 #, kde-format
 msgid "Laurent Montel"
-msgstr ""
+msgstr "Laurent Montel"
 
 #: part/KWAboutData.h:55
 #, kde-format
 msgid "Sven Lüppken"
-msgstr ""
+msgstr "Sven Lüppken"
 
 #: part/KWAboutData.h:56
 #, kde-format
 msgid "Frank Dekervel"
-msgstr ""
+msgstr "Frank Dekervel"
 
 #: part/KWAboutData.h:57
 #, kde-format
 msgid "Krister Wicksell Eriksson"
-msgstr ""
+msgstr "Krister Wicksell Eriksson"
 
 #: part/KWAboutData.h:58
 #, kde-format
 msgid "Dag Andersen"
-msgstr ""
+msgstr "Dag Andersen"
 
 #: part/KWAboutData.h:59
 #, kde-format
 msgid "Nash Hoogwater"
-msgstr ""
+msgstr "Nash Hoogwater"
 
 #: part/KWAboutData.h:60
 #, kde-format
@@ -1367,131 +1284,120 @@ msgstr "KFormula"
 #: part/KWAboutData.h:60
 #, kde-format
 msgid "Ulrich Kuettler"
-msgstr ""
+msgstr "Ulrich Kuettler"
 
 #: part/KWAboutData.h:61
 #, kde-format
 msgid "Shaheed Haque"
-msgstr ""
+msgstr "Shaheed Haque"
 
 #: part/KWAboutData.h:62
 #, kde-format
 msgid "Werner Trobin"
-msgstr ""
+msgstr "Werner Trobin"
 
 #: part/KWAboutData.h:63
 #, kde-format
 msgid "Nicolas Goutte"
-msgstr ""
+msgstr "Nicolas Goutte"
 
 #: part/KWAboutData.h:64
 #, kde-format
 msgid "Ariya Hidayat"
-msgstr ""
+msgstr "Ariya Hidayat"
 
 #: part/KWAboutData.h:65
 #, kde-format
 msgid "Clarence Dang"
-msgstr ""
+msgstr "Clarence Dang"
 
 #: part/KWAboutData.h:66
 #, kde-format
 msgid "Robert Jacolin"
-msgstr ""
+msgstr "Robert Jacolin"
 
 #: part/KWAboutData.h:67
 #, kde-format
 msgid "Enno Bartels"
-msgstr ""
+msgstr "Enno Bartels"
 
 #: part/KWAboutData.h:68
 #, kde-format
 msgid "Ewald Snel"
-msgstr ""
+msgstr "Ewald Snel"
 
 #: part/KWAboutData.h:69
 #, kde-format
 msgid "Tomasz Grobelny"
-msgstr ""
+msgstr "Tomasz Grobelny"
 
 #: part/KWAboutData.h:70
 #, kde-format
 msgid "Michael Johnson"
-msgstr ""
+msgstr "Michael Johnson"
 
 #: part/KWAboutData.h:71
 #, kde-format
 msgid "Fatcow Web Hosting"
-msgstr ""
+msgstr "Fatcow Web Hosting"
 
 #: part/KWAboutData.h:71
-#, fuzzy, kde-format
+#, kde-format
 msgid "Page break icon"
-msgstr "Chegarani oʻzgartirish"
+msgstr "Sahifa uzilişi belgisi"
 
 #: part/KWAboutData.h:73
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de,mavnur@gmail.com"
+msgstr "kmashrab@uni-bremen.de,mavnur@gmail.com, idiyevmh@gmail.com"
 
 #. i18n translator strings
 #: part/KWAboutData.h:73
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov,Nurali Abdurahmonov"
+msgstr "Mashrab Quvatov,Nurali Abdurahmonov, Mirzobek Idiyev"
 
 #: part/KWDocument.cpp:494
-#, fuzzy, kde-format
-#| msgid "Copy%1-%2"
+#, kde-format
 msgid "Copy"
-msgstr "Nusxa%1-%2"
+msgstr "Nusxalaş"
 
 #: part/KWDocument.cpp:544 part/KWStatusBar.cpp:154
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Standard"
+#, kde-format
 msgid "Standard"
-msgstr "Andoza"
+msgstr "Oddiy"
 
 #: part/KWDocument.cpp:550
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Document Title"
+#, kde-format
 msgid "Document Title"
 msgstr "Hujjat sarlavhasi"
 
 #: part/KWDocument.cpp:557
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Head 1"
+#, kde-format
 msgid "Head 1"
 msgstr "Sarlavha 1"
 
 #: part/KWDocument.cpp:563
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Head 2"
+#, kde-format
 msgid "Head 2"
 msgstr "Sarlavha 2"
 
 #: part/KWDocument.cpp:569
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Head 3"
+#, kde-format
 msgid "Head 3"
 msgstr "Sarlavha 3"
 
 #: part/KWDocument.cpp:575
-#, fuzzy, kde-format
+#, kde-format
 msgid "Bullet List"
-msgstr "Koʻkish"
+msgstr "Belgili röyxat"
 
 #: part/KWGui.cpp:68
 #, kde-format
 msgid "Tools"
-msgstr ""
+msgstr "Asboblar"
 
 #: part/KWOdfLoader.cpp:81
 #, kde-format
@@ -1508,36 +1414,33 @@ msgstr "OASIS OpenDocument fayli haqiqiy emas. office:body tegi topilmadi."
 msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
 "the appropriate application."
-msgstr "Bu KWord hujjati emas, lekin %1. Uni mos dastur bilan ochib koʻring."
+msgstr "Bu KWord hujjati emas, lekin %1. Uni mos dastur bilan oçib köring."
 
 #: part/KWPageManager.cpp:24 part/KWPageManager.cpp:413
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Standard"
+#, kde-format
 msgctxt "Default page style display name"
 msgid "Standard"
-msgstr "Andoza"
+msgstr "Oddiy"
 
 #: part/KWPart.cpp:139
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
-msgstr ""
+msgstr "Kerakli matn komponenti topilmadi, Words hozir yopiladi"
 
 #: part/KWPart.cpp:139
 #, kde-format
 msgid "Installation Error"
-msgstr ""
+msgstr "Örnatiş xatosi"
 
 #: part/KWStatusBar.cpp:35
 #, kde-format
 msgid "Modified"
-msgstr ""
+msgstr "Özgargan"
 
 #: part/KWStatusBar.cpp:36
-#, fuzzy, kde-format
-#| msgid "Save Failed"
+#, kde-format
 msgid "Saved"
-msgstr "Saqlash muvaffaqiyatsiz tugadi"
+msgstr "Saqlandi"
 
 #: part/KWStatusBar.cpp:37
 #, kde-format
@@ -1545,88 +1448,79 @@ msgid "Page %1 of %2"
 msgstr "Bet %1/%2"
 
 #: part/KWStatusBar.cpp:38
-#, fuzzy, kde-format
-#| msgid "Page %1 of %2"
+#, kde-format
 msgid "Page %1-%2 of %3"
-msgstr "Bet %1/%2"
+msgstr "Sahifa %1-%2 / %3"
 
 #: part/KWStatusBar.cpp:39
-#, fuzzy, kde-format
-#| msgid "Lines:"
+#, kde-format
 msgid "Line %1"
-msgstr "Chiziqlar:"
+msgstr "%1-satr"
 
 #: part/KWStatusBar.cpp:132
-#, fuzzy, kde-format
-#| msgid "Page number:"
+#, kde-format
 msgid "Page Number"
-msgstr "Betning soni:"
+msgstr "Sahifa raqami"
 
 #: part/KWStatusBar.cpp:145
-#, fuzzy, kde-format
-#| msgid "Number"
+#, kde-format
 msgid "Line Number"
 msgstr "Son"
 
 #: part/KWStatusBar.cpp:157
-#, fuzzy, kde-format
-#| msgid "Framestyle:"
+#, kde-format
 msgid "Change the page style"
-msgstr "Freymning uslubi:"
+msgstr "Sahifa uslubini özgantiriş"
 
 #: part/KWStatusBar.cpp:165
-#, fuzzy, kde-format
-#| msgid "Framestyle:"
+#, kde-format
 msgid "Page Style"
-msgstr "Freymning uslubi:"
+msgstr "Sahifa uslubi"
 
 #: part/KWStatusBar.cpp:179
-#, fuzzy, kde-format
-#| msgid "Protect Size"
+#, kde-format
 msgid "Page Size"
-msgstr "Oʻlchamini himoyalash"
+msgstr "Sahifa ölçami"
 
 #: part/KWStatusBar.cpp:194
 #, kde-format
 msgid "Saved/Modified"
-msgstr ""
+msgstr "Saqlangan/Özgartirilgan"
 
 #: part/KWStatusBar.cpp:207
 #, kde-format
 msgid "Mouse Cursor X:Y"
-msgstr ""
+msgstr "Siçqonça kursori X:Y"
 
 #: part/KWStatusBar.cpp:220
 #, kde-format
 msgid "Zoom Controller"
-msgstr ""
+msgstr "Masştab boşqaruvçisi"
 
 #: part/KWView.cpp:186
 #, kde-format
 msgid "Exit Fullscreen Mode"
-msgstr ""
+msgstr "Töliq ekran rejimidan çiqiş"
 
 #: part/KWView.cpp:278
-#, fuzzy, kde-format
-#| msgid "Frame Properties"
+#, kde-format
 msgid "Shape Properties..."
-msgstr "Freymning xossalari"
+msgstr "Şakl xossalari..."
 
 #: part/KWView.cpp:280
 #, kde-format
 msgid "Change how the shape behave"
-msgstr ""
+msgstr "Şaklning özini qanday tutişini özgantiriş"
 
 #: part/KWView.cpp:289
-#, fuzzy, kde-format
-#| msgid "&Create Template From Document..."
+#, kde-format
 msgid "Create Template From Document..."
-msgstr "Hujjatdan &namuna yaratish"
+msgstr "Hujjatdan andoza yaratiş..."
 
 #: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
-msgstr "Ushbu hujjatni saqlash va keyinchalik uni namuna sifatida ishlatish"
+msgstr "Uşbu hujjatni saqlaş va keyinçalik uni namuna sifatida işlatiş"
 
 #: part/KWView.cpp:292
 #, kde-format
@@ -1634,19 +1528,18 @@ msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
-"Ushbu hujjatni namuna sifatida saqlash mumkin.<br><br>Soʻng uni yangi hujjat "
-"yaratishda qoʻllash mumkin."
+"Uşbu hujjatni namuna sifatida saqlaş mumkin.<br><br>Söng uni yangi hujjat "
+"yaratişda qöllaş mumkin."
 
 #: part/KWView.cpp:311
-#, fuzzy, kde-format
-#| msgid "&Formatting Characters"
+#, kde-format
 msgid "Show Formatting Characters"
-msgstr "Formatlash &belgilari"
+msgstr "Formatlaş belgilarini körsatiş"
 
 #: part/KWView.cpp:317
-#, fuzzy, kde-format
+#, kde-format
 msgid "Toggle the display of non-printing characters"
-msgstr "Bosib chiqarilmaydigan belgilarni koʻrsatish usuliga oʻtish."
+msgstr "Çop etilmaydigan belgilarni körsatişni yoqiş/öçiriş"
 
 #: part/KWView.cpp:319
 #, kde-format
@@ -1655,16 +1548,19 @@ msgid ""
 "enabled, Words shows you tabs, spaces, carriage returns and other non-"
 "printing characters."
 msgstr ""
+"Çop etilmaydigan belgilarni körsatişni yoqiş/öçiriş.<br/><br/>Bu yoqilganda, "
+"Words sizga tabulyatsiyalar, böş joylar, karetka qaytarişlari va boşqa çop "
+"etilmaydigan belgilarni körsatadi."
 
 #: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
-msgstr ""
+msgstr "Maydon soyalarini körsatiş"
 
 #: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
-msgstr ""
+msgstr "Maydonlarning soyali orqa fonini yoqiş/öçiriş"
 
 #: part/KWView.cpp:329
 #, kde-format
@@ -1672,17 +1568,18 @@ msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
+"Maydonlarning (özgaruvçilar va h.k.) orqa fonini kontrast rangda çiziş "
+"orqali ularning vizuallaştirişini yoqiş/öçiriş."
 
 #: part/KWView.cpp:331
-#, fuzzy, kde-format
-#| msgid "Configure Table Borders"
+#, kde-format
 msgid "Show Text Shape Borders"
-msgstr "Jadvalning chegarasini moslash"
+msgstr "Matn şakli çegaralarini körsatiş"
 
 #: part/KWView.cpp:332
-#, fuzzy, kde-format
+#, kde-format
 msgid "Turns the border display on and off"
-msgstr "Chegaralarni koʻrsatishni oʻchirish va yoqish."
+msgstr "Çegaralarni körsatişni yoqadi va öçiradi"
 
 #: part/KWView.cpp:339
 #, kde-format
@@ -1691,17 +1588,19 @@ msgid ""
 "This option is useful to see how the document will appear on the printed "
 "page."
 msgstr ""
+"Çegaralarni körsatişni yoqadi va öçiradi.<br/><br/>Çegaralar heç qaçon çop "
+"etilmaydi. Uşbu parametr hujjat çop etilgan sahifada qanday körinişini köriş "
+"uçun foydalidir."
 
 #: part/KWView.cpp:342
-#, fuzzy, kde-format
-#| msgid "Configure Table Borders"
+#, kde-format
 msgid "Show Table Borders"
-msgstr "Jadvalning chegarasini moslash"
+msgstr "Jadval çegaralarini körsatiş"
 
 #: part/KWView.cpp:348
-#, fuzzy, kde-format
+#, kde-format
 msgid "Toggle the display of table borders"
-msgstr "Bosib chiqarilmaydigan belgilarni koʻrsatish usuliga oʻtish."
+msgstr "Jadval çegaralarini körsatişni yoqiş/öçiriş"
 
 #: part/KWView.cpp:350
 #, kde-format
@@ -1709,16 +1608,19 @@ msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
 "shows you any invisible table borders with a thin gray line."
 msgstr ""
+"Jadval çegaralarini körsatişni yoqiş/öçiriş.<br/><br/>Bu yoqilganda, Words "
+"sizga har qanday körinmas jadval çegaralarini ingiçka kulrang çiziq bilan "
+"körsatadi."
 
 #: part/KWView.cpp:352
-#, fuzzy, kde-format
+#, kde-format
 msgid "Show Section Bounds"
-msgstr "Avto-toʻgʻrilash moslamalarini oʻzgartirish."
+msgstr "Bölim çegaralarini körsatiş"
 
 #: part/KWView.cpp:358
-#, fuzzy, kde-format
+#, kde-format
 msgid "Toggle the display of section bounds"
-msgstr "Bosib chiqarilmaydigan belgilarni koʻrsatish usuliga oʻtish."
+msgstr "Bölim çegaralarini körsatişni yoqiş/öçiriş"
 
 #: part/KWView.cpp:360
 #, kde-format
@@ -1726,16 +1628,18 @@ msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
 "section bounds will be indicated with a thin gray horizontal brackets."
 msgstr ""
+"Bölim çegaralarini körsatişni yoqiş/öçiriş.<br/><br/>Bu yoqilganda, har "
+"qanday bölim çegaralari ingiçka kulrang gorizontal qavslar bilan körsatiladi."
 
 #: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
-msgstr "Lineykalarni koʻrsatish"
+msgstr "Lineykalarni körsatiş"
 
 #: part/KWView.cpp:364
-#, fuzzy, kde-format
+#, kde-format
 msgid "Shows or hides rulers"
-msgstr "Lineykalarni koʻrsatish yoki bekitish."
+msgstr "Çizğiçlarni körsatadi yoki yaşiradi"
 
 #: part/KWView.cpp:366
 #, kde-format
@@ -1745,45 +1649,45 @@ msgid ""
 "position tabulators among others.<p>Uncheck this to disable the rulers from "
 "being displayed.</p>"
 msgstr ""
+"Çizğiçlar — hujjatning yuqori va çap tomonidagi oq ölçaş joylaridir. "
+"Çizğiçlar sahifalar va ramkalarning joylaşuvi va enini körsatadi hamda boşqa "
+"narsalar qatorida tabulyatorlarni joylaştiriş uçun işlatilişi mumkin."
+"<p>Çizğiçlar körsatilişini öçiriş uçun belgini olib taşlang.</p>"
 
 #: part/KWView.cpp:377
-#, fuzzy, kde-format
+#, kde-format
 msgid "Snap to Grid"
-msgstr "Toʻrni koʻrsatish"
+msgstr "Törga boğlaş"
 
 #: part/KWView.cpp:385
-#, fuzzy, kde-format
-#| msgid "Show &status bar"
+#, kde-format
 msgid "Show Status Bar"
-msgstr "&Holat panelini koʻrsatish"
+msgstr "Holat panelini körsatiş"
 
 #: part/KWView.cpp:386
-#, fuzzy, kde-format
-#| msgid "Show &status bar"
+#, kde-format
 msgid "Shows or hides the status bar"
-msgstr "&Holat panelini koʻrsatish"
+msgstr "Holat satrini körsatadi yoki yaşiradi"
 
 #: part/KWView.cpp:392
 #, kde-format
 msgid "Fullscreen Mode"
-msgstr ""
+msgstr "Töliq ekran rejimi"
 
 #: part/KWView.cpp:393
 #, kde-format
 msgid "Set view in fullscreen mode"
-msgstr ""
+msgstr "Körinişni töliq ekran rejimiga ötkaziş"
 
 #: part/KWView.cpp:400
-#, fuzzy, kde-format
-#| msgid "Import Styles..."
+#, kde-format
 msgid "Semantic Stylesheets..."
-msgstr "Uslublarni import qilish"
+msgstr "Semantik uslub jadvallari..."
 
 #: part/KWView.cpp:402
-#, fuzzy, kde-format
-#| msgid "Import Styles..."
+#, kde-format
 msgid "Modify and add semantic stylesheets"
-msgstr "Uslublarni import qilish"
+msgstr "Semantik uslub jadvallarini özgartiriş va qöşiş"
 
 #: part/KWView.cpp:403
 #, kde-format
@@ -1791,23 +1695,23 @@ msgid ""
 "Stylesheets are used to format the display of information which is stored in "
 "RDF."
 msgstr ""
+"Uslub jadvallari RDF da saqlangan maʼlumotlarning körinişini formatlaş uçun "
+"işlatiladi."
 
 #: part/KWView.cpp:418
-#, fuzzy, kde-format
-#| msgid "C&onfigure..."
+#, kde-format
 msgid "Configure..."
-msgstr "&Moslash"
+msgstr "Sozlaş..."
 
 #: part/KWView.cpp:427
-#, fuzzy, kde-format
-#| msgid "Page &Layout..."
+#, kde-format
 msgid "Page Layout..."
-msgstr "Bet &moslamalari"
+msgstr "Sahifa maketi..."
 
 #: part/KWView.cpp:429
-#, fuzzy, kde-format
+#, kde-format
 msgid "Change properties of entire page"
-msgstr "Betning xossalarini moslash."
+msgstr "Butun sahifa xossalarini özgantiriş"
 
 #: part/KWView.cpp:431
 #, kde-format
@@ -1815,177 +1719,160 @@ msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
 "paper orientation, header and footer sizes, and column settings.</p>"
 msgstr ""
+"Butun sahifa xossalarini özgantiriş.<p>Hozirda siz qoğoz ölçamini, qoğoz "
+"yönalişini, yuqori va pastki sarlavhalar ölçamlarini hamda ustun "
+"sozlamalarini özgantirişingiz mumkin.</p>"
 
 #: part/KWView.cpp:434
-#, fuzzy, kde-format
-#| msgid "Create Text Frame"
+#, kde-format
 msgid "Create Header"
-msgstr "Matn freymini yaratish"
+msgstr "Yuqori sarlavha yaratiş"
 
 #: part/KWView.cpp:440
-#, fuzzy, kde-format
-#| msgid "Create Text Frame"
+#, kde-format
 msgid "Create Footer"
-msgstr "Matn freymini yaratish"
+msgstr "Pastki sarlavha yaratiş"
 
 #: part/KWView.cpp:447
-#, fuzzy, kde-format
-#| msgid "Remove Comment"
+#, kde-format
 msgid "Show Comments"
-msgstr "Izohni olib tashlash"
+msgstr "Izohlarni körsatiş"
 
 #: part/KWView.cpp:448
-#, fuzzy, kde-format
+#, kde-format
 msgid "Shows comments in the document"
-msgstr "Hujjatning faqat matnini koʻrsatish."
+msgstr "Hujjatda izohlarni körsatadi"
 
 #: part/KWView.cpp:454
 #, kde-format
 msgid "Word Count"
-msgstr ""
+msgstr "Sözlar soni"
 
 #: part/KWView.cpp:455
-#, fuzzy, kde-format
-#| msgid "Show &status bar"
+#, kde-format
 msgid "Shows or hides word counting in status bar"
-msgstr "&Holat panelini koʻrsatish"
+msgstr "Holat satrida sözlarni sanaşni körsatadi yoki yaşiradi"
 
 #: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Protect Size"
+#, kde-format
 msgid "Page Setup"
-msgstr "Oʻlchamini himoyalash"
+msgstr "Sahifa sozlamalari"
 
 #: part/pagetool/KWPageTool.cpp:87
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Header 1"
+#, kde-format
 msgid "Header & Footer"
-msgstr "Sarlavha 1"
+msgstr "Yuqori va pastki sarlavha"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
-#, fuzzy, kde-format
-#| msgid "Page &Layout..."
+#, kde-format
 msgid "Page layout"
-msgstr "Bet &moslamalari"
+msgstr "Sahifa maketi"
 
 #. i18n: ectx: property (text), widget (QToolButton, setup)
 #: part/pagetool/SimpleSetupWidget.ui:32
-#, fuzzy, kde-format
-#| msgid "New..."
+#, kde-format
 msgid "..."
-msgstr "Yangi..."
+msgstr "Tanlaş"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
 msgctxt "Label for the Find text input box"
 msgid "Find:"
-msgstr ""
+msgstr "Topiş:"
 
 #: part/widgets/KoFindToolbar.cpp:81
-#, fuzzy, kde-format
-#| msgid "Insert Page"
+#, kde-format
 msgctxt "Next search result"
 msgid "Next"
-msgstr "Betni qoʻyish"
+msgstr "Keyingi"
 
 #: part/widgets/KoFindToolbar.cpp:93
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgctxt "Previous search result"
 msgid "Previous"
-msgstr "Koʻrib chiqish"
+msgstr "Oldingi"
 
 #: part/widgets/KoFindToolbar.cpp:104
 #, kde-format
 msgctxt "Search options"
 msgid "Options"
-msgstr ""
+msgstr "Parametrlar"
 
 #: part/widgets/KoFindToolbar.cpp:134
-#, fuzzy, kde-format
-#| msgid "Replace Word"
+#, kde-format
 msgctxt "Label for the Replace text input box"
 msgid "Replace:"
-msgstr "Soʻzni almashtirish"
+msgstr "Almaştiriş:"
 
 #: part/widgets/KoFindToolbar.cpp:146
-#, fuzzy, kde-format
-#| msgid "Replace Word"
+#, kde-format
 msgctxt "Replace the current match"
 msgid "Replace"
-msgstr "Soʻzni almashtirish"
+msgstr "Almaştiriş"
 
 #: part/widgets/KoFindToolbar.cpp:154
-#, fuzzy, kde-format
-#| msgid "Replace Word"
+#, kde-format
 msgctxt "Replace all found matches"
 msgid "Replace All"
-msgstr "Soʻzni almashtirish"
+msgstr "Barçasini almaştiriş"
 
 #: part/widgets/KoFindToolbar.cpp:164
-#, fuzzy, kde-format
-#| msgid "Replace Word"
+#, kde-format
 msgid "Replace"
-msgstr "Soʻzni almashtirish"
+msgstr "Almaştiriş"
 
 #: part/widgets/KoFindToolbar.cpp:225
 #, kde-format
 msgctxt "Total number of matches"
 msgid "1 match found"
 msgid_plural "%1 matches found"
-msgstr[0] ""
+msgstr[0] "1 ta moslik topildi"
+msgstr[1] "%1 ta moslik topildi"
 
 #: part/widgets/KoFindToolbar.cpp:235
 #, kde-format
 msgid "No matches found"
-msgstr ""
+msgstr "Mosliklar topilmadi"
 
 #: part/widgets/KoFindToolbar.cpp:241
 #, kde-format
 msgid "Search hit bottom, continuing from top."
-msgstr ""
+msgstr "Qidiruv oxiriga yetdi, boşidan davom etilmoqda."
 
 #: part/widgets/KoFindToolbar.cpp:243
 #, kde-format
 msgid "Search hit top, continuing from bottom."
-msgstr ""
+msgstr "Qidiruv boşiga yetdi, oxiridan davom etilmoqda."
 
 #: part/Words.cpp:41
-#, fuzzy, kde-format
-#| msgid "Create Text Frame"
+#, kde-format
 msgid "Odd Pages Header"
-msgstr "Matn freymini yaratish"
+msgstr "Toq sahifalar yuqori sarlavhasi"
 
 #: part/Words.cpp:43
-#, fuzzy, kde-format
-#| msgid "Create Text Frame"
+#, kde-format
 msgid "Even Pages Header"
-msgstr "Matn freymini yaratish"
+msgstr "Juft sahifalar yuqori sarlavhasi"
 
 #: part/Words.cpp:45
-#, fuzzy, kde-format
-#| msgid "Create Text Frame"
+#, kde-format
 msgid "Odd Pages Footer"
-msgstr "Matn freymini yaratish"
+msgstr "Toq sahifalar pastki sarlavhasi"
 
 #: part/Words.cpp:47
-#, fuzzy, kde-format
-#| msgid "Create Text Frame"
+#, kde-format
 msgid "Even Pages Footer"
-msgstr "Matn freymini yaratish"
+msgstr "Juft sahifalar pastki sarlavhasi"
 
 #: part/Words.cpp:49
-#, fuzzy, kde-format
-#| msgid "Plain text"
+#, kde-format
 msgid "Main text"
-msgstr "Matn"
+msgstr "Asosiy matn"
 
 #: part/Words.cpp:51
-#, fuzzy, kde-format
-#| msgid "Insert Page"
+#, kde-format
 msgid "Other text"
-msgstr "Betni qoʻyish"
+msgstr "Boşqa matn"
 
 #, fuzzy
 #~| msgid "Left:"

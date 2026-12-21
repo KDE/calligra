@@ -1,0 +1,120 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: calligrasheets_calendar\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: CalendarTool.cpp:62
+#, kde-format
+msgid ""
+"End date is before start date! Please make sure that end date comes after "
+"start date."
+msgstr ""
+"Tugaş sanasi boşlaniş sanasidan oldin! Iltimos, tugaş sanasi boşlaniş "
+"sanasidan keyin ekanligiga işonç hosil qiling."
+
+#: CalendarTool.cpp:62 CalendarTool.cpp:69
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#: CalendarTool.cpp:68
+#, kde-format
+msgid ""
+"Calendars should not be longer than 10 years. If you really need such long "
+"periods you need to split them up."
+msgstr ""
+"Taqvimlar 10 yildan uzun bölmasligi kerak. Agar haqiqatan ham bunday uzoq "
+"davr kerak bölsa, ularni bölişingiz lozim."
+
+#: CalendarTool.cpp:76
+#, kde-format
+msgid ""
+"Start and end dates are equal! Only one day will be inserted, do you want to "
+"continue?"
+msgstr ""
+"Boşlaniş va tugaş sanalari teng! Faqat bir kun kiritiladi, davom etişni "
+"xohlaysizmi?"
+
+#: CalendarTool.cpp:77 CalendarTool.cpp:87 CalendarTool.cpp:111
+#, kde-format
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: CalendarTool.cpp:86
+#, kde-format
+msgid ""
+"Creating a calendar for a longer period than a year can take up a lot of "
+"space, do you want to continue?"
+msgstr ""
+"Bir yildan ortiq davr uçun taqvim yaratiş köp joy egallaşi mumkin, davom "
+"etişni xohlaysizmi?"
+
+#: CalendarTool.cpp:109
+#, kde-format
+msgid ""
+"The area where the calendar is inserted is NOT empty, are you sure you want "
+"to continue, overwriting existing data? If you choose No the area that would "
+"be required for the desired calendar will be selected so you can see what "
+"data would be overwritten."
+msgstr ""
+"Taqvim kiritiladigan soha böş EMAS, mavjud maʼlumotlar ustidan yozib davom "
+"etişni xohlaysizmi? Agar Yöq ni tanlasangiz, kerakli taqvim uçun talab "
+"qilinadigan soha tanlanadi va qaysi maʼlumotlar ustidan yozilişini "
+"körişingiz mumkin."
+
+#: CalendarTool.cpp:120
+msgctxt "(qtundo-format)"
+msgid "Insert Calendar"
+msgstr "Taqvim kiritiş"
+
+#: CalendarTool.cpp:126
+#, kde-format
+msgid "Calendar from %1 to %2"
+msgstr "%1 dan %2 gaça bölgan taqvim"
+
+#: CalendarTool.cpp:166
+#, kde-format
+msgid "week"
+msgstr "hafta"
+
+#: CalendarToolFactory.cpp:22
+#, kde-format
+msgid "Calendar"
+msgstr "Taqvim"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, CalendarToolWidget)
+#: CalendarToolWidget.ui:14
+#, kde-format
+msgid "Calendar Tool"
+msgstr "Taqvim vositasi"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_insertButton)
+#: CalendarToolWidget.ui:20
+#, kde-format
+msgid "Insert"
+msgstr "Insert"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: CalendarToolWidget.ui:27
+#, kde-format
+msgid "End date:"
+msgstr "Tugaş sanasi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: CalendarToolWidget.ui:47
+#, kde-format
+msgid "Start date:"
+msgstr "Boşlaniş sanasi:"

@@ -1,0 +1,43 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: calligra_shape_template\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ChangeSomethingCommand.cpp:32
+msgctxt "(qtundo-format)"
+msgid "Change something"
+msgstr "Biror narsani özgartiriş"
+
+#: TemplateShapeFactory.cpp:31
+#, kde-format
+msgid "Template shape"
+msgstr "Andoza şakl"
+
+#: TemplateShapeFactory.cpp:33
+#, kde-format
+msgid "Simple shape that is used as a template for developing other shapes."
+msgstr ""
+"Boşqa şakllarni işlab çiqiş uçun andoza sifatida işlatiladigan oddiy şakl."
+
+#: TemplateTool.cpp:76
+#, kde-format
+msgid "Open"
+msgstr "Oçiş"
+
+#: TemplateToolFactory.cpp:24
+#, kde-format
+msgid "Template shape editing"
+msgstr "Andoza şaklni tahrirlaş"

@@ -1,0 +1,1844 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: calligra_shape_chart\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
+#: AxesConfigWidget.cpp:77 AxesConfigWidget.cpp:83 LegendConfigWidget.ui:33
+#, kde-format
+msgid "Start"
+msgstr "Işga tuşiriş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
+#: AxesConfigWidget.cpp:78 AxesConfigWidget.cpp:82 LegendConfigWidget.ui:43
+#, kde-format
+msgid "End"
+msgstr "End"
+
+#: AxesConfigWidget.cpp:80
+#, kde-format
+msgid "Near-axis"
+msgstr "Öq yaqinida"
+
+#: AxesConfigWidget.cpp:81
+#, kde-format
+msgid "Other-side"
+msgstr "Boşqa tomonda"
+
+#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:914
+#: DataSetConfigWidget.cpp:345
+#, kde-format
+msgid "Axistitle"
+msgstr "Öq sarlavhasi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShow)
+#: AxesConfigWidget.ui:45
+#, kde-format
+msgid "Show Axis"
+msgstr "Öqlarni körsatiş"
+
+#. i18n: ectx: property (text), widget (QToolButton, axisScalingButton)
+#: AxesConfigWidget.ui:58
+#, kde-format
+msgid "Scale"
+msgstr "Masştablaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShowLabels)
+#: AxesConfigWidget.ui:65
+#, kde-format
+msgid "Show Labels"
+msgstr "Yorliqlarni körsatiş"
+
+#. i18n: ectx: property (text), widget (QToolButton, axisEditFontButton)
+#: AxesConfigWidget.ui:72
+#, kde-format
+msgid "Font"
+msgstr "Şrift"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShowMajorGridLines)
+#: AxesConfigWidget.ui:81
+#, kde-format
+msgid "Show Major Grid"
+msgstr "Asosiy törni körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShowMinorGridLines)
+#: AxesConfigWidget.ui:88
+#, kde-format
+msgid "Show Minor Grid"
+msgstr "Kiçik törni körsatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, barPropertiesLabel)
+#: AxesConfigWidget.ui:119
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"size:8pt; font-weight:600;\">Bar Properties</span></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"size:8pt; font-weight:600;\">Ustun xossalari</span></p></body></html>"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, explodeFactor)
+#. i18n: ectx: property (suffix), widget (QSpinBox, gapBetweenBars)
+#. i18n: ectx: property (suffix), widget (QSpinBox, gapBetweenSets)
+#: AxesConfigWidget.ui:132 AxesConfigWidget.ui:174 PieConfigWidget.ui:39
+#: widgets/RingConfigWidget.ui:147
+#, no-c-format, kde-format
+msgid "%"
+msgstr "%"
+
+#. i18n: ectx: property (text), widget (QLabel, gapBetweenSetsLabel)
+#: AxesConfigWidget.ui:154
+#, kde-format
+msgid "Gap Between Sets"
+msgstr "Töplamlar orasidagi masofa"
+
+#. i18n: ectx: property (text), widget (QLabel, gapBetweenBarsLabel)
+#: AxesConfigWidget.ui:167
+#, kde-format
+msgid "Gap Between Bars"
+msgstr "Ustunlar orasidagi masofa"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShowTitle)
+#: AxesConfigWidget.ui:193
+#, kde-format
+msgid "Show Title"
+msgstr "Sarlavhani körsatiş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, axes)
+#: AxesConfigWidget.ui:201
+#, kde-format
+msgid "Primary X Axis"
+msgstr "Asosiy X öqi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, dataSetAxes)
+#. i18n: ectx: property (text), item, widget (QComboBox, axes)
+#: AxesConfigWidget.ui:206 DataSetConfigWidget.ui:95
+#, kde-format
+msgid "Primary Y Axis"
+msgstr "Asosiy Y öqi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, axes)
+#: AxesConfigWidget.ui:211
+#, kde-format
+msgid "Secondary X Axis"
+msgstr "Ikkilamçi X öqi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, dataSetAxes)
+#. i18n: ectx: property (text), item, widget (QComboBox, axes)
+#: AxesConfigWidget.ui:216 DataSetConfigWidget.ui:100
+#, kde-format
+msgid "Secondary Y Axis"
+msgstr "Ikkilamçi Y öqi"
+
+#: ChartShape.cpp:299
+#, kde-format
+msgid "Plugin Missing"
+msgstr "Plagin yetişmayapti"
+
+#: ChartShape.cpp:299
+#, kde-format
+msgid ""
+"The plugin needed for displaying text labels in a chart is not available."
+msgstr ""
+"Diagrammada matn yorliqlarini körsatiş uçun zarur bölgan plagin mavjud emas."
+
+#: ChartShape.cpp:303
+#, kde-format
+msgid ""
+"The plugin needed for displaying text labels is not compatible with the "
+"current version of the chart Flake shape."
+msgstr ""
+"Diagrammada matn yorliqlarini körsatiş uçun zarur bölgan plagin diagramma "
+"Flake şaklining joriy versiyasiga mos kelmaydi."
+
+#: ChartShape.cpp:304
+#, kde-format
+msgid "Plugin Incompatible"
+msgstr "Plagin mos kelmaydi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showTitle)
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: ChartShape.cpp:322 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
+#, kde-format
+msgid "Title"
+msgstr "Sarlavha"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showSubTitle)
+#: ChartShape.cpp:352 TitlesConfigWidget.ui:85
+#, kde-format
+msgid "Subtitle"
+msgstr "Quyi sarlavha"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showFooter)
+#: ChartShape.cpp:382 TitlesConfigWidget.ui:126
+#, kde-format
+msgid "Footer"
+msgstr "Pastki sarlavha"
+
+#: ChartShape.cpp:754
+#, kde-format
+msgid ""
+"This document contains an external link to a remote document\n"
+"%1"
+msgstr ""
+"Uşbu hujjat masofaviy hujjatga taşqi havolani öz içiga oladi\n"
+"%1"
+
+#: ChartShape.cpp:755
+#, kde-format
+msgid "Confirmation Required"
+msgstr "Tasdiqlaş talab qilinadi"
+
+#: ChartShape.cpp:756
+#, kde-format
+msgid "Download"
+msgstr "Yuklab oliş"
+
+#: ChartShape.cpp:757
+#, kde-format
+msgid "Skip"
+msgstr "Ötkazib yuboriş"
+
+#: ChartShapeFactory.cpp:55
+#, kde-format
+msgid "Chart"
+msgstr "Diagramma"
+
+#: ChartShapeFactory.cpp:58
+#, kde-format
+msgid "Business charts"
+msgstr "Biznes diagrammalari"
+
+#: ChartShapeFactory.cpp:77 DataSetConfigWidget.cpp:199
+#: PlotAreaConfigWidget.cpp:230
+#, kde-format
+msgid "Bar Chart"
+msgstr "Gistogramma"
+
+#: ChartShapeFactory.cpp:78
+#, kde-format
+msgid "Normal bar chart"
+msgstr "Oddiy ustunli diagramma"
+
+#: ChartShapeFactory.cpp:88
+#, kde-format
+msgid "Stacked Bar Chart"
+msgstr "Jamlanma ustunli diagramma"
+
+#: ChartShapeFactory.cpp:89
+#, kde-format
+msgid "Stacked bar chart"
+msgstr "Jamlanma ustunli diagramma"
+
+#: ChartShapeFactory.cpp:99
+#, kde-format
+msgid "Percent Bar Chart"
+msgstr "Foizli ustunli diagramma"
+
+#: ChartShapeFactory.cpp:100
+#, kde-format
+msgid "Percent bar chart"
+msgstr "Foizli ustunli diagramma"
+
+#: ChartShapeFactory.cpp:110 DataSetConfigWidget.cpp:204
+#: PlotAreaConfigWidget.cpp:236
+#, kde-format
+msgid "Line Chart"
+msgstr "Çiziqli diagramma"
+
+#: ChartShapeFactory.cpp:111
+#, kde-format
+msgid "Normal line chart"
+msgstr "Oddiy çiziqli diagramma"
+
+#: ChartShapeFactory.cpp:121
+#, kde-format
+msgid "Stacked Line Chart"
+msgstr "Jamlanma çiziqli diagramma"
+
+#: ChartShapeFactory.cpp:122
+#, kde-format
+msgid "Stacked line chart"
+msgstr "Jamlanma çiziqli diagramma"
+
+#: ChartShapeFactory.cpp:132
+#, kde-format
+msgid "Percent Line Chart"
+msgstr "Foizli çiziqli diagramma"
+
+#: ChartShapeFactory.cpp:133
+#, kde-format
+msgid "Percent line chart"
+msgstr "Foizli çiziqli diagramma"
+
+#: ChartShapeFactory.cpp:143 DataSetConfigWidget.cpp:209
+#: PlotAreaConfigWidget.cpp:242
+#, kde-format
+msgid "Area Chart"
+msgstr "Yuzali diagramma"
+
+#: ChartShapeFactory.cpp:144
+#, kde-format
+msgid "Normal area chart"
+msgstr "Oddiy yuzali diagramma"
+
+#: ChartShapeFactory.cpp:154
+#, kde-format
+msgid "Stacked Area Chart"
+msgstr "Jamlanma yuzali diagramma"
+
+#: ChartShapeFactory.cpp:155
+#, kde-format
+msgid "Stacked area chart"
+msgstr "Jamlanma yuzali diagramma"
+
+#: ChartShapeFactory.cpp:165
+#, kde-format
+msgid "Percent Area Chart"
+msgstr "Foizli yuzali diagramma"
+
+#: ChartShapeFactory.cpp:166
+#, kde-format
+msgid "Percent area chart"
+msgstr "Foizli yuzali diagramma"
+
+#: ChartShapeFactory.cpp:176 DataSetConfigWidget.cpp:214
+#: PlotAreaConfigWidget.cpp:250
+#, kde-format
+msgid "Pie Chart"
+msgstr "Doiraviy diagramma (sektorli)"
+
+#: ChartShapeFactory.cpp:177
+#, kde-format
+msgid "Pie chart"
+msgstr "Doiraviy diagramma"
+
+#: ChartShapeFactory.cpp:187 DataSetConfigWidget.cpp:215
+#: PlotAreaConfigWidget.cpp:251
+#, kde-format
+msgid "Ring Chart"
+msgstr "Halqasimon diagramma"
+
+#: ChartShapeFactory.cpp:188
+#, kde-format
+msgid "Ring chart"
+msgstr "Halqasimon diagramma"
+
+#: ChartShapeFactory.cpp:198 DataSetConfigWidget.cpp:226
+#: PlotAreaConfigWidget.cpp:264
+#, kde-format
+msgid "Bubble Chart"
+msgstr "Pufakçali diagramma"
+
+#: ChartShapeFactory.cpp:199
+#, kde-format
+msgid "Bubble chart"
+msgstr "Pufakçali diagramma"
+
+#: ChartShapeFactory.cpp:209 DataSetConfigWidget.cpp:228
+#: PlotAreaConfigWidget.cpp:263
+#, kde-format
+msgid "Scatter Chart"
+msgstr "Nuqtali diagramma"
+
+#: ChartShapeFactory.cpp:210
+#, kde-format
+msgid "Scatter chart"
+msgstr "Nuqtali diagramma"
+
+#: ChartShapeFactory.cpp:220
+#, kde-format
+msgid "Radar Chart"
+msgstr "Radarsimon diagramma"
+
+#: ChartShapeFactory.cpp:221
+#, kde-format
+msgid "Radar chart"
+msgstr "Radarsimon diagramma"
+
+#: ChartShapeFactory.cpp:231
+#, kde-format
+msgid "Filled Radar Chart"
+msgstr "Töldirilgan radarsimon diagramma"
+
+#: ChartShapeFactory.cpp:232
+#, kde-format
+msgid "Filled radar chart"
+msgstr "Töldirilgan radarsimon diagramma"
+
+#: ChartShapeFactory.cpp:242
+#, kde-format
+msgid "Candle Stick Stock Chart"
+msgstr "Şamdonli birja diagrammasi"
+
+#: ChartShapeFactory.cpp:243
+#, kde-format
+msgid "Japanese candle stick stock chart"
+msgstr "Yapon şamdonli birja diagrammasi"
+
+#: ChartShapeFactory.cpp:253
+#, kde-format
+msgid "OHLC Stock Chart"
+msgstr "OHLC birja diagrammasi"
+
+#: ChartShapeFactory.cpp:254
+#, kde-format
+msgid "Open High Low Close stock chart"
+msgstr "Oçiliş-Yuqori-Past-Yopiliş birja diagrammasi"
+
+#: ChartShapeFactory.cpp:264
+#, kde-format
+msgid "HLC Stock Chart"
+msgstr "HLC birja diagrammasi"
+
+#: ChartShapeFactory.cpp:265
+#, kde-format
+msgid "High Low Close stock chart"
+msgstr "Yuqori-Past-Yopiliş birja diagrammasi"
+
+#: ChartShapeFactory.cpp:358 ChartShapeFactory.cpp:548
+#: ChartShapeFactory.cpp:631
+#, kde-format
+msgid "January"
+msgstr "Yanvar"
+
+#: ChartShapeFactory.cpp:359 ChartShapeFactory.cpp:549
+#: ChartShapeFactory.cpp:632
+#, kde-format
+msgid "July"
+msgstr "Iyul"
+
+#: ChartShapeFactory.cpp:360 ChartShapeFactory.cpp:550
+#: ChartShapeFactory.cpp:633
+#, kde-format
+msgid "December"
+msgstr "Dekabr"
+
+#: ChartShapeFactory.cpp:363 ChartShapeFactory.cpp:364
+#: ChartShapeFactory.cpp:365 ChartShapeFactory.cpp:366
+#: ChartShapeFactory.cpp:553 ChartShapeFactory.cpp:554
+#: ChartShapeFactory.cpp:555 ChartShapeFactory.cpp:556
+#: ChartShapeFactory.cpp:636 ChartShapeFactory.cpp:637
+#: dialogs/BubbleDataEditor.cpp:70 dialogs/ScatterDataEditor.cpp:75
+#, kde-format
+msgid "Column %1"
+msgstr "%1-ustun"
+
+#: ChartShapeFactory.cpp:390
+#, kde-format
+msgid "Month"
+msgstr "Oy"
+
+#: ChartShapeFactory.cpp:392
+#, kde-format
+msgid "Growth in %"
+msgstr "Ösiş % da"
+
+#: ChartShapeFactory.cpp:454
+#, kde-format
+msgid "Share A"
+msgstr "Uluş A"
+
+#: ChartShapeFactory.cpp:455
+#, kde-format
+msgid "Share B"
+msgstr "Uluş B"
+
+#: ChartShapeFactory.cpp:456
+#, kde-format
+msgid "Share C"
+msgstr "Uluş C"
+
+#: ChartShapeFactory.cpp:459
+#, kde-format
+msgid "Open"
+msgstr "Oçiş"
+
+#: ChartShapeFactory.cpp:460
+#, kde-format
+msgid "High"
+msgstr "Yuqori"
+
+#: ChartShapeFactory.cpp:461
+#, kde-format
+msgid "Low"
+msgstr "Past"
+
+#: ChartShapeFactory.cpp:462
+#, kde-format
+msgid "Close"
+msgstr "Yopiş"
+
+#: ChartShapeFactory.cpp:581
+#, kde-format
+msgid "Growth"
+msgstr "Ösiş"
+
+#: ChartTool.cpp:97
+#, kde-format
+msgid "Do something"
+msgstr "Biror narsa qiliş"
+
+#: ChartTool.cpp:102
+#, kde-format
+msgid "Do something else"
+msgstr "Boşqa biror narsa qiliş"
+
+#: ChartTool.cpp:269
+#, kde-format
+msgid "Titles"
+msgstr "Sarlavhalar"
+
+#: ChartTool.cpp:284
+#, kde-format
+msgid "Legend"
+msgstr "Şartli belgilar"
+
+#: ChartTool.cpp:297
+#, kde-format
+msgid "Plot Area"
+msgstr "Çiziş maydoni"
+
+#: ChartTool.cpp:1061
+msgctxt "(qtundo-format)"
+msgid "Show Legend"
+msgstr "Afsonani körsatiş"
+
+#: ChartTool.cpp:1063
+msgctxt "(qtundo-format)"
+msgid "Hide Legend"
+msgstr "Afsonani yaşiriş"
+
+#: ChartToolFactory.cpp:26
+#, kde-format
+msgid "Chart editing"
+msgstr "Diagrammani tahrirlaş"
+
+#: commands/AddRemoveAxisCommand.cpp:37
+msgctxt "(qtundo-format)"
+msgid "Add Axis"
+msgstr "Öq qöşiş"
+
+#: commands/AddRemoveAxisCommand.cpp:40
+msgctxt "(qtundo-format)"
+msgid "Remove Axis"
+msgstr "Öqni olib taşlaş"
+
+#: commands/AxisCommand.cpp:111
+msgctxt "(qtundo-format)"
+msgid "Show Axis Title"
+msgstr "Öq sarlavhasini körsatiş"
+
+#: commands/AxisCommand.cpp:113
+msgctxt "(qtundo-format)"
+msgid "Hide Axis Title"
+msgstr "Öq sarlavhasini yaşiriş"
+
+#: commands/AxisCommand.cpp:138
+msgctxt "(qtundo-format)"
+msgid "Show Axis"
+msgstr "Öqlarni körsatiş"
+
+#: commands/AxisCommand.cpp:140
+msgctxt "(qtundo-format)"
+msgid "Hide Axis"
+msgstr "Öqni yaşiriş"
+
+#: commands/AxisCommand.cpp:149
+msgctxt "(qtundo-format)"
+msgid "Show Axis Labels"
+msgstr "Öq yorliqlarini körsatiş"
+
+#: commands/AxisCommand.cpp:151
+msgctxt "(qtundo-format)"
+msgid "Hide Axis Labels"
+msgstr "Öq yorliqlarini yaşiriş"
+
+#: commands/AxisCommand.cpp:160
+msgctxt "(qtundo-format)"
+msgid "Show Axis Major Gridlines"
+msgstr "Öqning asosiy tör çiziqlarini körsatiş"
+
+#: commands/AxisCommand.cpp:162
+msgctxt "(qtundo-format)"
+msgid "Hide Axis Major Gridlines"
+msgstr "Öqning asosiy tör çiziqlarini yaşiriş"
+
+#: commands/AxisCommand.cpp:171
+msgctxt "(qtundo-format)"
+msgid "Show Axis Minor Gridlines"
+msgstr "Öqning kiçik tör çiziqlarini körsatiş"
+
+#: commands/AxisCommand.cpp:173
+msgctxt "(qtundo-format)"
+msgid "Hide Axis Minor Gridlines"
+msgstr "Öqning kiçik tör çiziqlarini yaşiriş"
+
+#: commands/AxisCommand.cpp:182
+msgctxt "(qtundo-format)"
+msgid "Logarithmic Scaling"
+msgstr "Logarifmik şkala"
+
+#: commands/AxisCommand.cpp:184
+msgctxt "(qtundo-format)"
+msgid "Linear Scaling"
+msgstr "Çiziqli şkala"
+
+#: commands/AxisCommand.cpp:192
+msgctxt "(qtundo-format)"
+msgid "Set Axis Step Width"
+msgstr "Öq qadam kengligini belgilaş"
+
+#: commands/AxisCommand.cpp:199
+msgctxt "(qtundo-format)"
+msgid "Set Axis Substep Width"
+msgstr "Öq oraliq qadam kengligini belgilaş"
+
+#: commands/AxisCommand.cpp:207
+msgctxt "(qtundo-format)"
+msgid "Set Automatic Step Width"
+msgstr "Avtomatik qadam kengligini belgilaş"
+
+#: commands/AxisCommand.cpp:209
+msgctxt "(qtundo-format)"
+msgid "Set Manual Step Width"
+msgstr "Qölda qadam kengligini belgilaş"
+
+#: commands/AxisCommand.cpp:218
+msgctxt "(qtundo-format)"
+msgid "Automatic Substep Width"
+msgstr "Avtomatik oraliq qadam kengligi"
+
+#: commands/AxisCommand.cpp:220
+msgctxt "(qtundo-format)"
+msgid "Manual Substep Width"
+msgstr "Qölda oraliq qadam kengligi"
+
+#: commands/AxisCommand.cpp:228
+msgctxt "(qtundo-format)"
+msgid "Set Axis Label Font"
+msgstr "Öq yorliği şriftini belgilaş"
+
+#: commands/AxisCommand.cpp:234
+msgctxt "(qtundo-format)"
+msgid "Set Axis Position"
+msgstr "Öq joylaşuvini belgilaş"
+
+#: commands/AxisCommand.cpp:255
+msgctxt "(qtundo-format)"
+msgid "Set Axis Labels Position"
+msgstr "Öq yorliqlari joylaşuvini belgilaş"
+
+#: commands/ChartTextShapeCommand.cpp:36
+msgctxt "(qtundo-format)"
+msgid "Show Text Shape"
+msgstr "Matn şaklini körsatiş"
+
+#: commands/ChartTextShapeCommand.cpp:38
+msgctxt "(qtundo-format)"
+msgid "Hide Text Shape"
+msgstr "Matn şaklini yaşiriş"
+
+#: commands/ChartTypeCommand.cpp:75
+msgctxt "(qtundo-format)"
+msgid "Normal Bar Chart"
+msgstr "Oddiy ustunli diagramma"
+
+#: commands/ChartTypeCommand.cpp:78
+msgctxt "(qtundo-format)"
+msgid "Stacked Bar Chart"
+msgstr "Jamlanma ustunli diagramma"
+
+#: commands/ChartTypeCommand.cpp:81
+msgctxt "(qtundo-format)"
+msgid "Percent Bar Chart"
+msgstr "Foizli ustunli diagramma"
+
+#: commands/ChartTypeCommand.cpp:90
+msgctxt "(qtundo-format)"
+msgid "Normal Line Chart"
+msgstr "Oddiy çiziqli diagramma"
+
+#: commands/ChartTypeCommand.cpp:93
+msgctxt "(qtundo-format)"
+msgid "Stacked Line Chart"
+msgstr "Jamlanma çiziqli diagramma"
+
+#: commands/ChartTypeCommand.cpp:96
+msgctxt "(qtundo-format)"
+msgid "Percent Line Chart"
+msgstr "Foizli çiziqli diagramma"
+
+#: commands/ChartTypeCommand.cpp:105
+msgctxt "(qtundo-format)"
+msgid "Normal Area Chart"
+msgstr "Oddiy yuzali diagramma"
+
+#: commands/ChartTypeCommand.cpp:108
+msgctxt "(qtundo-format)"
+msgid "Stacked Area Chart"
+msgstr "Jamlanma yuzali diagramma"
+
+#: commands/ChartTypeCommand.cpp:111
+msgctxt "(qtundo-format)"
+msgid "Percent Area Chart"
+msgstr "Foizli yuzali diagramma"
+
+#: commands/ChartTypeCommand.cpp:118
+msgctxt "(qtundo-format)"
+msgid "Circle Chart"
+msgstr "Doiraviy diagramma"
+
+#: commands/ChartTypeCommand.cpp:121
+msgctxt "(qtundo-format)"
+msgid "Ring Chart"
+msgstr "Halqasimon diagramma"
+
+#: commands/ChartTypeCommand.cpp:124
+msgctxt "(qtundo-format)"
+msgid "Scatter Chart"
+msgstr "Nuqtali diagramma"
+
+#: commands/ChartTypeCommand.cpp:127
+msgctxt "(qtundo-format)"
+msgid "Radar Chart"
+msgstr "Radarsimon diagramma"
+
+#: commands/ChartTypeCommand.cpp:130
+msgctxt "(qtundo-format)"
+msgid "Filled Radar Chart"
+msgstr "Töldirilgan radarsimon diagramma"
+
+#: commands/ChartTypeCommand.cpp:133
+msgctxt "(qtundo-format)"
+msgid "Stock Chart"
+msgstr "Birja diagrammasi"
+
+#: commands/ChartTypeCommand.cpp:136
+msgctxt "(qtundo-format)"
+msgid "Bubble Chart"
+msgstr "Pufakçali diagramma"
+
+#: commands/ChartTypeCommand.cpp:139
+msgctxt "(qtundo-format)"
+msgid "Surface Chart"
+msgstr "Sirt diagrammasi"
+
+#: commands/ChartTypeCommand.cpp:142
+msgctxt "(qtundo-format)"
+msgid "Gantt Chart"
+msgstr "Gantt diagrammasi"
+
+#: commands/DatasetCommand.cpp:135
+msgctxt "(qtundo-format)"
+msgid "Set Dataset Chart Type"
+msgstr "Maʼlumotlar töplami diagramma turini belgilaş"
+
+#: commands/DatasetCommand.cpp:143
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Category"
+msgstr "Maʼlumotlar töplami toifasini körsatiş"
+
+#: commands/DatasetCommand.cpp:145
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Category"
+msgstr "Maʼlumotlar töplami toifasini yaşiriş"
+
+#: commands/DatasetCommand.cpp:154
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Number"
+msgstr "Maʼlumotlar töplami raqamini körsatiş"
+
+#: commands/DatasetCommand.cpp:156
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Number"
+msgstr "Maʼlumotlar töplami raqamini yaşiriş"
+
+#: commands/DatasetCommand.cpp:165
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Percent"
+msgstr "Maʼlumotlar töplami foizini körsatiş"
+
+#: commands/DatasetCommand.cpp:167
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Percent"
+msgstr "Maʼlumotlar töplami foizini yaşiriş"
+
+#: commands/DatasetCommand.cpp:176
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Symbol"
+msgstr "Maʼlumotlar töplami belgisini körsatiş"
+
+#: commands/DatasetCommand.cpp:178
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Symbol"
+msgstr "Maʼlumotlar töplami belgisini yaşiriş"
+
+#: commands/DatasetCommand.cpp:186
+msgctxt "(qtundo-format)"
+msgid "Set Dataset Brush Color"
+msgstr "Maʼlumotlar töplami çötka rangini belgilaş"
+
+#: commands/DatasetCommand.cpp:193
+msgctxt "(qtundo-format)"
+msgid "Set Dataset Pen Color"
+msgstr "Maʼlumotlar töplami qalam rangini belgilaş"
+
+#: commands/DatasetCommand.cpp:202
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Marker"
+msgstr "Maʼlumotlar töplami markerini yaşiriş"
+
+#: commands/DatasetCommand.cpp:204
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Marker Symbol"
+msgstr "Maʼlumotlar töplami markeri belgisini körsatiş"
+
+#: commands/DatasetCommand.cpp:212
+msgctxt "(qtundo-format)"
+msgid "Set Dataset Axis"
+msgstr "Maʼlumotlar töplami öqini belgilaş"
+
+#: commands/GapCommand.cpp:58
+msgctxt "(qtundo-format)"
+msgid "Set Gap Between Bars"
+msgstr "Ustunlar orasidagi masofani belgilaş"
+
+#: commands/GapCommand.cpp:65
+msgctxt "(qtundo-format)"
+msgid "Set Gap Between Sets"
+msgstr "Töplamlar orasidagi masofani belgilaş"
+
+#: commands/LegendCommand.cpp:73
+msgctxt "(qtundo-format)"
+msgid "Set Legend Title"
+msgstr "Afsona sarlavhasini belgilaş"
+
+#: commands/LegendCommand.cpp:81
+msgctxt "(qtundo-format)"
+msgid "Set Legend Font"
+msgstr "Afsona şriftini belgilaş"
+
+#: commands/LegendCommand.cpp:88
+msgctxt "(qtundo-format)"
+msgid "Set Legend Font size"
+msgstr "Afsona şrift ölçamini belgilaş"
+
+#: commands/LegendCommand.cpp:95
+msgctxt "(qtundo-format)"
+msgid "Set Legend Orientation"
+msgstr "Afsona yönalişini belgilaş"
+
+#: commands/PlotAreaCommand.cpp:56
+msgctxt "(qtundo-format)"
+msgid "Set Horizontal Bars"
+msgstr "Gorizontal ustunlarni belgilaş"
+
+#: commands/PlotAreaCommand.cpp:58
+msgctxt "(qtundo-format)"
+msgid "Set Vertical Bars"
+msgstr "Vertikal ustunlarni belgilaş"
+
+#: DataSet.cpp:272
+#, kde-format
+msgid "Series %1"
+msgstr "%1-qator"
+
+#: DataSetConfigWidget.cpp:194 PlotAreaConfigWidget.cpp:226
+#, kde-format
+msgid "Chart Type"
+msgstr "Diagramma turi"
+
+#: DataSetConfigWidget.cpp:200 DataSetConfigWidget.cpp:205
+#: DataSetConfigWidget.cpp:210 DataSetConfigWidget.cpp:218
+#: PlotAreaConfigWidget.cpp:231 PlotAreaConfigWidget.cpp:237
+#: PlotAreaConfigWidget.cpp:243 PlotAreaConfigWidget.cpp:257
+#, kde-format
+msgid "Normal"
+msgstr "Oddiy (Normal)"
+
+#: DataSetConfigWidget.cpp:201 DataSetConfigWidget.cpp:206
+#: DataSetConfigWidget.cpp:211 PlotAreaConfigWidget.cpp:232
+#: PlotAreaConfigWidget.cpp:238 PlotAreaConfigWidget.cpp:244
+#, kde-format
+msgid "Stacked"
+msgstr "Jamlanma"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dataPointShowPercent)
+#. i18n: ectx: property (text), widget (QCheckBox, datasetShowPercent)
+#. i18n: ectx: property (text), widget (QCheckBox, dataSetShowPercent)
+#: DataSetConfigWidget.cpp:202 DataSetConfigWidget.cpp:207
+#: DataSetConfigWidget.cpp:212 DataSetConfigWidget.ui:245
+#: PieConfigWidget.ui:189 PlotAreaConfigWidget.cpp:233
+#: PlotAreaConfigWidget.cpp:239 PlotAreaConfigWidget.cpp:245
+#: widgets/RadarDataSetConfigWidget.ui:166 widgets/RingConfigWidget.ui:120
+#, kde-format
+msgid "Percent"
+msgstr "Foiz"
+
+#: DataSetConfigWidget.cpp:217 PlotAreaConfigWidget.cpp:256
+#, kde-format
+msgid "Polar Chart"
+msgstr "Qutbli diagramma"
+
+#: DataSetConfigWidget.cpp:219 PlotAreaConfigWidget.cpp:258
+#, kde-format
+msgid "Filled"
+msgstr "Töldirilgan"
+
+#: DataSetConfigWidget.cpp:221 PlotAreaConfigWidget.cpp:269
+#, kde-format
+msgid "Stock Chart"
+msgstr "Birja diagrammasi"
+
+#: DataSetConfigWidget.cpp:222 PlotAreaConfigWidget.cpp:270
+#, kde-format
+msgid "Candlestick"
+msgstr "Şamdonli"
+
+#: DataSetConfigWidget.cpp:223 PlotAreaConfigWidget.cpp:271
+#, kde-format
+msgid "OpenHighLowClose"
+msgstr "Oçiliş-Yuqori-Past-Yopiliş"
+
+#: DataSetConfigWidget.cpp:224 PlotAreaConfigWidget.cpp:272
+#, kde-format
+msgid "HighLowClose"
+msgstr "Yuqori-Past-Yopiliş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: DataSetConfigWidget.cpp:242 DataSetConfigWidget.cpp:379
+#: dialogs/FormatErrorBarDialog.ui:89 widgets/RadarDataSetConfigWidget.cpp:82
+#: widgets/RadarDataSetConfigWidget.cpp:180
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#. i18n: ectx: property (text), widget (QCheckBox, automaticStepWidth)
+#. i18n: ectx: property (text), widget (QCheckBox, automaticSubStepWidth)
+#: DataSetConfigWidget.cpp:243 dialogs/AxisScalingDialog.ui:49
+#: dialogs/AxisScalingDialog.ui:85 widgets/RadarDataSetConfigWidget.cpp:83
+#, kde-format
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: DataSetConfigWidget.cpp:245 widgets/RadarDataSetConfigWidget.cpp:85
+#, kde-format
+msgid "Select"
+msgstr "Tanlang"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, titlePositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, titleResize)
+#. i18n: ectx: property (text), item, widget (QComboBox, subtitlePositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, subtitleResize)
+#. i18n: ectx: property (text), item, widget (QComboBox, footerPositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, footerResize)
+#: DataSetConfigWidget.cpp:388 TitlesConfigWidget.ui:52
+#: TitlesConfigWidget.ui:66 TitlesConfigWidget.ui:93 TitlesConfigWidget.ui:107
+#: TitlesConfigWidget.ui:134 TitlesConfigWidget.ui:148
+#: widgets/RadarDataSetConfigWidget.cpp:189
+#, kde-format
+msgid "Auto"
+msgstr "Avto"
+
+#: DataSetConfigWidget.cpp:651 PlotAreaConfigWidget.cpp:625
+#: PlotAreaConfigWidget.cpp:675 PlotAreaConfigWidget.cpp:851
+#: widgets/RadarDataSetConfigWidget.cpp:295
+#, kde-format
+msgid "Data Set %1"
+msgstr "%1-maʼlumotlar töplami"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, dataSets)
+#: DataSetConfigWidget.ui:23 widgets/RadarDataSetConfigWidget.ui:21
+#, kde-format
+msgid "Select a data set"
+msgstr "Maʼlumotlar töplamini tanlang"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dataSetHasChartType)
+#: DataSetConfigWidget.ui:33
+#, kde-format
+msgid "Use Plot Type"
+msgstr "Çizma turidan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: DataSetConfigWidget.ui:78
+#, kde-format
+msgid "Attach To Axis"
+msgstr "Öqqa biriktiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetPenLabel)
+#: DataSetConfigWidget.ui:112 PieConfigWidget.ui:56
+#: widgets/RadarDataSetConfigWidget.ui:33 widgets/RingConfigWidget.ui:28
+#, kde-format
+msgid "Stroke"
+msgstr "Ştrix"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetColorLabel)
+#: DataSetConfigWidget.ui:153 PieConfigWidget.ui:97
+#: widgets/RadarDataSetConfigWidget.ui:74 widgets/RingConfigWidget.ui:69
+#, kde-format
+msgid "Fill"
+msgstr "Töldiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetMarkerLabel)
+#: DataSetConfigWidget.ui:201 PieConfigWidget.ui:145
+#: widgets/RadarDataSetConfigWidget.ui:122
+#, kde-format
+msgid "Marker"
+msgstr "Belgilagiç"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dataPointShowCategory)
+#. i18n: ectx: property (text), widget (QCheckBox, datasetShowCategory)
+#. i18n: ectx: property (text), widget (QCheckBox, dataSetShowCategory)
+#: DataSetConfigWidget.ui:231 dialogs/PieDataEditor.cpp:35
+#: PieConfigWidget.ui:175 widgets/RadarDataSetConfigWidget.ui:152
+#: widgets/RingConfigWidget.ui:106
+#, kde-format
+msgid "Category"
+msgstr "Turkum"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dataPointShowNumber)
+#. i18n: ectx: property (text), widget (QCheckBox, dataSetShowNumber)
+#: DataSetConfigWidget.ui:238 PieConfigWidget.ui:182
+#: widgets/RadarDataSetConfigWidget.ui:159 widgets/RingConfigWidget.ui:113
+#, kde-format
+msgid "Number"
+msgstr "Son"
+
+#. i18n: ectx: property (text), widget (QCheckBox, datasetShowErrorBar)
+#: DataSetConfigWidget.ui:287
+#, kde-format
+msgid "Error Bars"
+msgstr "Xatolik çiziqlari"
+
+#. i18n: ectx: property (text), widget (QPushButton, insertRow)
+#. i18n: ectx: property (text), widget (QToolButton, formatErrorBar)
+#: DataSetConfigWidget.ui:312 dialogs/PieDataEditor.cpp:64
+#: dialogs/PieDataEditor.ui:33
+#, kde-format
+msgid "Insert"
+msgstr "Insert"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, CellRegionDialog)
+#. i18n: ectx: property (windowTitle), widget (QDialog, AxisScalingDialog)
+#: dialogs/AxisScalingDialog.ui:13 dialogs/CellRegionDialog.ui:14
+#, kde-format
+msgid "Dialog"
+msgstr "Muloqot oynasi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, logarithmicScaling)
+#: dialogs/AxisScalingDialog.ui:19
+#, kde-format
+msgid "Logarithmic Scaling"
+msgstr "Logarifmik şkala"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/AxisScalingDialog.ui:32
+#, kde-format
+msgid "Step Width:"
+msgstr "Qadam kengligi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/AxisScalingDialog.ui:65
+#, kde-format
+msgid "Substep Width:"
+msgstr "Oraliq qadam kengligi:"
+
+#: dialogs/BubbleDataEditor.cpp:108
+#, kde-format
+msgid "Bubble Data Editor"
+msgstr "Pufakçali maʼlumotlar tahrirlagiçi"
+
+#: dialogs/BubbleDataEditor.cpp:114 dialogs/ScatterDataEditor.cpp:121
+#, kde-format
+msgid "Insert Column Before"
+msgstr "Oldindan ustun qöşiş"
+
+#: dialogs/BubbleDataEditor.cpp:115 dialogs/ScatterDataEditor.cpp:122
+#, kde-format
+msgid "Insert Column After"
+msgstr "Keyindan ustun qöşiş"
+
+#: dialogs/BubbleDataEditor.cpp:116 dialogs/ScatterDataEditor.cpp:123
+#: dialogs/StockDataEditor.cpp:98
+#, kde-format
+msgid "Insert Row Above"
+msgstr "Yuqoriga satr qöşiş"
+
+#: dialogs/BubbleDataEditor.cpp:117 dialogs/ScatterDataEditor.cpp:124
+#: dialogs/StockDataEditor.cpp:99
+#, kde-format
+msgid "Insert Row Below"
+msgstr "Pastga satr qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, deleteSelection)
+#: dialogs/BubbleDataEditor.cpp:118 dialogs/PieDataEditor.cpp:65
+#: dialogs/PieDataEditor.ui:46 dialogs/ScatterDataEditor.cpp:125
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ScatterDataEditor)
+#. i18n: ectx: property (windowTitle), widget (QWidget, BubbleDataEditor)
+#: dialogs/BubbleDataEditor.ui:26 dialogs/ScatterDataEditor.ui:26
+#, kde-format
+msgid "Bubbles Editor"
+msgstr "Pufakçalar tahrirlagiçi"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnBefore)
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnLeft)
+#: dialogs/BubbleDataEditor.ui:39 dialogs/ChartTableEditor.ui:78
+#: dialogs/ScatterDataEditor.ui:39
+#, kde-format
+msgid "Insert data column before selected column"
+msgstr "Tanlangan ustundan oldin maʼlumotlar ustunini qöşiş"
+
+#. i18n: ectx: property (text), widget (QToolButton, insertColumnBefore)
+#. i18n: ectx: property (text), widget (QToolButton, insertRowBelow)
+#. i18n: ectx: property (text), widget (QToolButton, insertRowAbove)
+#. i18n: ectx: property (text), widget (QToolButton, insertColumnAfter)
+#. i18n: ectx: property (text), widget (QToolButton, deleteSelection)
+#. i18n: ectx: property (text), widget (QToolButton, addDataSetAfter)
+#. i18n: ectx: property (text), widget (QToolButton, addDataSetBefore)
+#. i18n: ectx: property (text), widget (QToolButton, insertColumnLeft)
+#. i18n: ectx: property (text), widget (QToolButton, insertColumnRight)
+#: dialogs/BubbleDataEditor.ui:42 dialogs/BubbleDataEditor.ui:62
+#: dialogs/BubbleDataEditor.ui:82 dialogs/BubbleDataEditor.ui:102
+#: dialogs/BubbleDataEditor.ui:122 dialogs/BubbleDataEditor.ui:215
+#: dialogs/BubbleDataEditor.ui:235 dialogs/ChartTableEditor.ui:55
+#: dialogs/ChartTableEditor.ui:68 dialogs/ChartTableEditor.ui:81
+#: dialogs/ChartTableEditor.ui:94 dialogs/ChartTableEditor.ui:107
+#: dialogs/ScatterDataEditor.ui:42 dialogs/ScatterDataEditor.ui:62
+#: dialogs/ScatterDataEditor.ui:82 dialogs/ScatterDataEditor.ui:102
+#: dialogs/ScatterDataEditor.ui:122 dialogs/ScatterDataEditor.ui:215
+#: dialogs/ScatterDataEditor.ui:235 dialogs/StockDataEditor.ui:42
+#: dialogs/StockDataEditor.ui:61 dialogs/StockDataEditor.ui:80
+#, kde-format
+msgid "..."
+msgstr "Tanlaş"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertRowBelow)
+#: dialogs/BubbleDataEditor.ui:59 dialogs/ChartTableEditor.ui:52
+#: dialogs/ScatterDataEditor.ui:59 dialogs/StockDataEditor.ui:39
+#, kde-format
+msgid "Insert data row below selected row"
+msgstr "Tanlangan satrdan pastga maʼlumotlar satrini qöşiş"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertRowAbove)
+#: dialogs/BubbleDataEditor.ui:79 dialogs/ChartTableEditor.ui:65
+#: dialogs/ScatterDataEditor.ui:79 dialogs/StockDataEditor.ui:58
+#, kde-format
+msgid "Insert data row above selected row"
+msgstr "Tanlangan satrdan yuqoriga maʼlumotlar satrini qöşiş"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnAfter)
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnRight)
+#: dialogs/BubbleDataEditor.ui:99 dialogs/ChartTableEditor.ui:91
+#: dialogs/ScatterDataEditor.ui:99
+#, kde-format
+msgid "Insert data column after selected column"
+msgstr "Tanlangan ustundan keyin maʼlumotlar ustunini qöşiş"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, deleteSelection)
+#: dialogs/BubbleDataEditor.ui:119 dialogs/ChartTableEditor.ui:104
+#: dialogs/ScatterDataEditor.ui:119
+#, kde-format
+msgid "Delete selection"
+msgstr "Tanlovni öçiriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, manualControl)
+#: dialogs/BubbleDataEditor.ui:179 dialogs/ScatterDataEditor.ui:179
+#, kde-format
+msgid "Manual control of data sets"
+msgstr "Maʼlumotlar töplamlarini qölda boşqariş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, titlePositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, titleResize)
+#. i18n: ectx: property (text), item, widget (QComboBox, subtitlePositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, subtitleResize)
+#. i18n: ectx: property (text), item, widget (QComboBox, footerPositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, footerResize)
+#. i18n: ectx: property (text), widget (QCheckBox, manualControl)
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: dialogs/BubbleDataEditor.ui:182 dialogs/ScatterDataEditor.ui:182
+#: LegendConfigWidget.ui:92 TitlesConfigWidget.ui:57 TitlesConfigWidget.ui:71
+#: TitlesConfigWidget.ui:98 TitlesConfigWidget.ui:112 TitlesConfigWidget.ui:139
+#: TitlesConfigWidget.ui:153
+#, kde-format
+msgid "Manual"
+msgstr "Qölda"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, removeDataSet)
+#: dialogs/BubbleDataEditor.ui:192 dialogs/ScatterDataEditor.ui:192
+#, kde-format
+msgid "Remove data set"
+msgstr "Maʼlumotlar töplamini olib taşlaş"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, addDataSetAfter)
+#. i18n: ectx: property (toolTip), widget (QToolButton, addDataSetBefore)
+#: dialogs/BubbleDataEditor.ui:212 dialogs/BubbleDataEditor.ui:232
+#: dialogs/ScatterDataEditor.ui:212 dialogs/ScatterDataEditor.ui:232
+#, kde-format
+msgid "Add data set after selected data set"
+msgstr "Tanlangan maʼlumotlar töplamidan keyin maʼlumotlar töplamini qöşiş"
+
+#: dialogs/BubbleDataSetTableModel.cpp:103
+#: dialogs/ScatterDataSetTableModel.cpp:103
+#, kde-format
+msgid "Dataset Name"
+msgstr "Maʼlumotlar töplami nomi"
+
+#: dialogs/BubbleDataSetTableModel.cpp:105
+#: dialogs/ScatterDataSetTableModel.cpp:105
+#, kde-format
+msgid "X-Values"
+msgstr "X-qiymatlar"
+
+#: dialogs/BubbleDataSetTableModel.cpp:107
+#: dialogs/ScatterDataSetTableModel.cpp:107
+#, kde-format
+msgid "Y-Values"
+msgstr "Y-qiymatlar"
+
+#: dialogs/BubbleDataSetTableModel.cpp:109
+#, kde-format
+msgid "Bubble Size"
+msgstr "Pufakça ölçami"
+
+#: dialogs/BubbleDataSetTableModel.cpp:149
+#: dialogs/ScatterDataSetTableModel.cpp:144
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Label: %1"
+msgstr "Yorliq: %1"
+
+#: dialogs/BubbleDataSetTableModel.cpp:151
+#: dialogs/ScatterDataSetTableModel.cpp:146
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Default label: %1"
+msgstr "Andoza yorliq: %1"
+
+#: dialogs/BubbleDataSetTableModel.cpp:156
+#: dialogs/ScatterDataSetTableModel.cpp:151
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "X-Values cell region: %1"
+msgstr "X-qiymatlar katakça sohasi: %1"
+
+#: dialogs/BubbleDataSetTableModel.cpp:158
+#: dialogs/BubbleDataSetTableModel.cpp:165
+#: dialogs/BubbleDataSetTableModel.cpp:172
+#: dialogs/ScatterDataSetTableModel.cpp:153
+#: dialogs/ScatterDataSetTableModel.cpp:160
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Default values used"
+msgstr "Andoza qiymatlar işlatildi"
+
+#: dialogs/BubbleDataSetTableModel.cpp:163
+#: dialogs/ScatterDataSetTableModel.cpp:158
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Y-Values cell region: %1"
+msgstr "Y-qiymatlar katakça sohasi: %1"
+
+#: dialogs/BubbleDataSetTableModel.cpp:170
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Bubble size cell region: %1"
+msgstr "Pufakça ölçami katakça sohasi: %1"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/CellRegionDialog.ui:49
+#, kde-format
+msgid "Y Values:"
+msgstr "Y qiymatlari:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/CellRegionDialog.ui:59
+#, kde-format
+msgid "X Values:"
+msgstr "X qiymatlari:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/CellRegionDialog.ui:72
+#, kde-format
+msgid "<b>Choose a Data Set</b>"
+msgstr "<b>Maʼlumotlar töplamini tanlang</b>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: dialogs/CellRegionDialog.ui:82
+#, kde-format
+msgid "Categories:"
+msgstr "Turkumlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: dialogs/CellRegionDialog.ui:96
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p align=\"right\" style=\" margin-top:0px; margin-bottom:0px; margin-"
+"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+"style=\" font-weight:600;\">Name:</span></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p align=\"right\" style=\" margin-top:0px; margin-bottom:0px; margin-"
+"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+"style=\" font-weight:600;\">Nomi:</span></p></body></html>"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, ChartTableEditor)
+#: dialogs/ChartTableEditor.ui:14
+#, kde-format
+msgid "Data Editor"
+msgstr "Maʼlumotlar tahrirlagiçi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, dataSetsInRows)
+#: dialogs/ChartTableEditor.ui:29
+#, kde-format
+msgid "&Data sets in rows"
+msgstr "Satrlardagi &maʼlumotlar töplamlari"
+
+#. i18n: ectx: property (text), widget (QRadioButton, dataSetsInColumns)
+#: dialogs/ChartTableEditor.ui:36
+#, kde-format
+msgid "Data sets in &columns"
+msgstr "&Ustunlardagi maʼlumotlar töplamlari"
+
+#: dialogs/FontEditorDialog.cpp:18
+#, kde-format
+msgid "Select Font"
+msgstr "Şriftni tanlaş"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, FormatErrorBarDialog)
+#: dialogs/FormatErrorBarDialog.ui:29
+#, kde-format
+msgid "Format Error Bars"
+msgstr "Xatolik çiziqlarini formatlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/FormatErrorBarDialog.ui:69
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Error Category</span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
+"weight:600;\"></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Xatolik toifasi</span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
+"weight:600;\"></p></body></html>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:94
+#, kde-format
+msgid "Constant"
+msgstr "Konstanta"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:99
+#, kde-format
+msgid "Percentage"
+msgstr "Foiz"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:104
+#, kde-format
+msgid "Error Margin"
+msgstr "Xatolik çegarasi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:109
+#, kde-format
+msgid "Standard Deviation"
+msgstr "Standart oğiş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:114
+#, kde-format
+msgid "Variance"
+msgstr "Dispersiya"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:119
+#, kde-format
+msgid "From Data table"
+msgstr "Maʼlumotlar jadvalidan"
+
+#. i18n: ectx: property (text), widget (QLabel, valueLabel)
+#: dialogs/FormatErrorBarDialog.ui:144
+#, kde-format
+msgid "Positive "
+msgstr "Musbat "
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QRadioButton, negIndicator)
+#: dialogs/FormatErrorBarDialog.ui:173 dialogs/FormatErrorBarDialog.ui:338
+#, kde-format
+msgid "Negative"
+msgstr "Negativ"
+
+#. i18n: ectx: property (text), widget (QCheckBox, sameValueForBoth)
+#: dialogs/FormatErrorBarDialog.ui:207
+#, kde-format
+msgid "Same for both"
+msgstr "Ikkalasi uçun bir xil"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/FormatErrorBarDialog.ui:226 dialogs/PieDataEditor.cpp:37
+#, kde-format
+msgid "Value"
+msgstr "Qiymat"
+
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, percentageValue)
+#: dialogs/FormatErrorBarDialog.ui:233
+#, no-c-format, kde-format
+msgid " %"
+msgstr " %"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/FormatErrorBarDialog.ui:303
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Error Indicator</span></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Xatolik körsatkiçi</span></p></body></html>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, posIndicator)
+#: dialogs/FormatErrorBarDialog.ui:325
+#, kde-format
+msgid "Positive"
+msgstr "Musbat"
+
+#. i18n: ectx: property (text), widget (QRadioButton, posAndNegIndicator)
+#: dialogs/FormatErrorBarDialog.ui:351
+#, kde-format
+msgid "Both"
+msgstr "Ikkalasi ham"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, NewAxisDialog)
+#: dialogs/NewAxisDialog.ui:20
+#, kde-format
+msgid "New Axis"
+msgstr "Yangi öq"
+
+#. i18n: ectx: property (text), widget (QRadioButton, dimensionIsX)
+#: dialogs/NewAxisDialog.ui:46
+#, kde-format
+msgctxt "Axis dimension"
+msgid "&X"
+msgstr "&X"
+
+#. i18n: ectx: property (text), widget (QRadioButton, dimensionIsY)
+#: dialogs/NewAxisDialog.ui:56
+#, kde-format
+msgctxt "Axis dimension"
+msgid "&Y"
+msgstr "&Y"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/NewAxisDialog.ui:72
+#, kde-format
+msgid "Title:"
+msgstr "Sarlavha:"
+
+#: dialogs/PieDataEditor.cpp:58
+#, kde-format
+msgid "Pie Data Editor"
+msgstr "Doiraviy maʼlumotlar tahrirlagiçi"
+
+#. i18n: ectx: property (shortcut), widget (QPushButton, deleteSelection)
+#: dialogs/PieDataEditor.ui:52
+#, kde-format
+msgid "Del"
+msgstr "Del"
+
+#: dialogs/ScatterDataEditor.cpp:98 widgets/RingConfigWidget.cpp:98
+#, kde-format
+msgid "Row %1"
+msgstr "%1-qator"
+
+#: dialogs/ScatterDataEditor.cpp:115
+#, kde-format
+msgid "Scatter Data Editor"
+msgstr "Nuqtali maʼlumotlar tahrirlagiçi"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, StockDataEditor)
+#: dialogs/StockDataEditor.cpp:90 dialogs/StockDataEditor.ui:26
+#, kde-format
+msgid "Stock Data Editor"
+msgstr "Birja maʼlumotlari tahrirlagiçi"
+
+#: dialogs/StockDataEditor.cpp:100
+#, kde-format
+msgid "Delete Row"
+msgstr "Satrni öçiriş"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, deleteSelection)
+#: dialogs/StockDataEditor.ui:77
+#, kde-format
+msgid "Delete row"
+msgstr "Satrni öçiriş"
+
+#: dialogs/TableEditorDialog.cpp:56
+#, kde-format
+msgid "Insert Above"
+msgstr "Yuqoridan qöyiş"
+
+#: dialogs/TableEditorDialog.cpp:57
+#, kde-format
+msgid "Insert Below"
+msgstr "Pastdan qöyiş"
+
+#: dialogs/TableEditorDialog.cpp:58
+#, kde-format
+msgid "Insert Before"
+msgstr "Oldindan qöşiş"
+
+#: dialogs/TableEditorDialog.cpp:59
+#, kde-format
+msgid "Insert After"
+msgstr "Keyindan qöşiş"
+
+#: dialogs/TableEditorDialog.cpp:60
+#, kde-format
+msgid "Delete Selection"
+msgstr "Tanlovni öçiriş"
+
+#: dialogs/TableEditorDialog.cpp:163 dialogs/TableEditorDialog.cpp:187
+#, kde-format
+msgid "New Row"
+msgstr "Yangi satr"
+
+#: dialogs/TableEditorDialog.cpp:212 dialogs/TableEditorDialog.cpp:236
+#, kde-format
+msgid "New Column"
+msgstr "Yangi ustun"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendOrientation)
+#: LegendConfigWidget.ui:19
+#, kde-format
+msgid "Vertical"
+msgstr "Vertikal"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendOrientation)
+#: LegendConfigWidget.ui:24
+#, kde-format
+msgid "Horizontal"
+msgstr "Gorizontal"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
+#: LegendConfigWidget.ui:38
+#, kde-format
+msgid "Center"
+msgstr "Markazda"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:52
+#, kde-format
+msgid "Right"
+msgstr "Öngga"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:57
+#, kde-format
+msgid "Top"
+msgstr "Yuqori"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:62
+#, kde-format
+msgid "Bottom"
+msgstr "Pastki"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:67
+#, kde-format
+msgid "Left"
+msgstr "Çapga"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:72
+#, kde-format
+msgid "Top-left"
+msgstr "Yuqori-çap"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:77
+#, kde-format
+msgid "Top-right"
+msgstr "Yuqori-öng"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:82
+#, kde-format
+msgid "Bottom-left"
+msgstr "Pastki-çap"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:87
+#, kde-format
+msgid "Bottom-right"
+msgstr "Pastki-öng"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: LegendConfigWidget.ui:100
+#, kde-format
+msgid "Position"
+msgstr "Örni"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showLegend)
+#: LegendConfigWidget.ui:107
+#, kde-format
+msgid "Show Legend"
+msgstr "Afsonani körsatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: LegendConfigWidget.ui:130
+#, kde-format
+msgid "Orientation"
+msgstr "Yönaliş"
+
+#. i18n: ectx: property (text), widget (QPushButton, legendEditFontButton)
+#: LegendConfigWidget.ui:147
+#, kde-format
+msgid "Fonts..."
+msgstr "Şriftlar..."
+
+#: PieConfigWidget.cpp:98
+#, kde-format
+msgid "Data Point %1"
+msgstr "%1-maʼlumot nuqtasi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: PieConfigWidget.ui:29 widgets/RingConfigWidget.ui:137
+#, kde-format
+msgid "E&xplode Factor"
+msgstr "Ajratib çiqariş &omili"
+
+#: PlotAreaConfigWidget.cpp:275
+#, kde-format
+msgid "Surface Chart"
+msgstr "Sirt diagrammasi"
+
+#: PlotAreaConfigWidget.cpp:277
+#, kde-format
+msgid "Gantt Chart"
+msgstr "Gantt diagrammasi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, threeDLook)
+#: PlotAreaConfigWidget.ui:61
+#, kde-format
+msgid "3D"
+msgstr "3D"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, chartOrientation)
+#: PlotAreaConfigWidget.ui:69
+#, kde-format
+msgid "Vertical Bars"
+msgstr "Vertikal ustunlar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, chartOrientation)
+#: PlotAreaConfigWidget.ui:74
+#, kde-format
+msgid "Horizontal Bars"
+msgstr "Gorizontal ustunlar"
+
+#. i18n: ectx: property (text), widget (QPushButton, editData)
+#: PlotAreaConfigWidget.ui:82
+#, kde-format
+msgid "Edit Data..."
+msgstr "Maʼlumotlarni tahrirlaş..."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: PlotAreaConfigWidget.ui:98 PlotAreaConfigWidget.ui:181
+#, kde-format
+msgid "Axes"
+msgstr "Öqlar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: PlotAreaConfigWidget.ui:111 PlotAreaConfigWidget.ui:218
+#: widgets/RingConfigWidget.ui:171
+#, kde-format
+msgid "Data Sets"
+msgstr "Maʼlumotlar töplamlari"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: PlotAreaConfigWidget.ui:131
+#, kde-format
+msgid "Data Points"
+msgstr "Maʼlumot nuqtalari"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetPenLabel)
+#: StockConfigWidget.ui:18
+#, kde-format
+msgid "Range line"
+msgstr "Oraliq çiziği"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetColorLabel)
+#: StockConfigWidget.ui:47
+#, kde-format
+msgid "Gain marker"
+msgstr "Ösiş markeri"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetColorLabel_2)
+#: StockConfigWidget.ui:73
+#, kde-format
+msgid "Loss marker"
+msgstr "Pasayiş markeri"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: TitlesConfigWidget.ui:18
+#, kde-format
+msgid "Positioning"
+msgstr "Joylaştiruv"
+
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: TitlesConfigWidget.ui:28
+#, kde-format
+msgid "Resize"
+msgstr "Ölçamini özgartiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: widgets/RingConfigWidget.ui:18
+#, kde-format
+msgid "Categories"
+msgstr "Turkumlar"
+
+#: widgets/StrokeConfigWidget.cpp:91
+#, kde-format
+msgid "Butt cap"
+msgstr "Tekis uç"
+
+#: widgets/StrokeConfigWidget.cpp:98
+#, kde-format
+msgid "Round cap"
+msgstr "Yumaloq uç"
+
+#: widgets/StrokeConfigWidget.cpp:105
+#, kde-format
+msgid "Square cap"
+msgstr "Kvadrat uç"
+
+#: widgets/StrokeConfigWidget.cpp:116
+#, kde-format
+msgid "Miter join"
+msgstr "Ötkir ulaniş"
+
+#: widgets/StrokeConfigWidget.cpp:123
+#, kde-format
+msgid "Round join"
+msgstr "Yumaloq ulaniş"
+
+#: widgets/StrokeConfigWidget.cpp:130
+#, kde-format
+msgid "Bevel join"
+msgstr "Kesilgan ulaniş"
+
+#: widgets/StrokeConfigWidget.cpp:140
+#, kde-format
+msgid "Miter limit"
+msgstr "Kesim çegarasi"
+
+#: widgets/StrokeConfigWidget.cpp:196
+#, kde-format
+msgid "Set line width of actual selection"
+msgstr "Joriy tanlovning çiziq enini belgilaş"
+
+#: widgets/StrokeConfigWidget.cpp:210
+#, kde-format
+msgid "Change the color of the line"
+msgstr "Çiziq rangini özgantiriş"

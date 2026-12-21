@@ -10,14 +10,15 @@
 # #-#-#-#-#  org_po_only_translated.po (karbon)  #-#-#-#-#
 # Copyright (C) 2004, 2006 Free Software Foundation, Inc.
 # #-#-#-#-#  cur_po_only_translated.po (karbon)  #-#-#-#-#
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: karbon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
 "PO-Revision-Date: 2007-02-11 00:26+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -32,112 +33,102 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: CalligraphyTool/KarbonCalligraphicShapeFactory.cpp:15
-#, fuzzy, kde-format
-#| msgid "Ellipse Tool"
+#, kde-format
 msgid "A calligraphic shape"
-msgstr "Ellips vositasi"
+msgstr "Xattotlik şakli"
 
 #: CalligraphyTool/KarbonCalligraphicShapeFactory.cpp:17
-#, fuzzy, kde-format
-#| msgid "Ellipse Tool"
+#, kde-format
 msgid "Calligraphic Shape"
-msgstr "Ellips vositasi"
+msgstr "Xattotlik şakli"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:56
-#, fuzzy, kde-format
-#| msgid "Add Layer"
+#, kde-format
 msgid "Save profile as..."
-msgstr "Qatlamni qoʻshish"
+msgstr "Profilni başqa nom bilan saqlaş..."
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:61
-#, fuzzy, kde-format
-#| msgid "Add Layer"
+#, kde-format
 msgid "Remove profile"
-msgstr "Qatlamni qoʻshish"
+msgstr "Profilni olib taşlaş"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:69
-#, fuzzy, kde-format
-#| msgid "Delete Objects"
+#, kde-format
 msgid "&Follow selected path"
-msgstr "Obʼektlarni oʻchirish"
+msgstr "Tanlangan yöl &böyça"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:72
-#, fuzzy, kde-format
-#| msgid "Start angle:"
+#, kde-format
 msgid "Use tablet &pressure"
-msgstr "Boshlangʻich burchak:"
+msgstr "Planşet &bosimidan foydalaniş"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:75
-#, fuzzy, kde-format
+#, kde-format
 msgid "Width:"
-msgstr "Eni:"
+msgstr "Kengligi:"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:83
 #, kde-format
 msgid "Thinning:"
-msgstr ""
+msgstr "Ingiçkalaş:"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:92
-#, fuzzy, kde-format
-#| msgid "Start angle:"
+#, kde-format
 msgid "Use tablet &angle"
-msgstr "Boshlangʻich burchak:"
+msgstr "Planşet &burçagidan foydalaniş"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:95
 #, kde-format
 msgid "Angle:"
-msgstr "Burchak:"
+msgstr "Burçak:"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:104
-#, fuzzy, kde-format
-#| msgid "Orientation:"
+#, kde-format
 msgid "Fixation:"
-msgstr "Yoʻnalishi:"
+msgstr "Mahkamlaş:"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:113
 #, kde-format
 msgid "Caps:"
-msgstr ""
+msgstr "Uçlari:"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:122
 #, kde-format
 msgid "Mass:"
-msgstr ""
+msgstr "Massa:"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:131
 #, kde-format
 msgid "Drag:"
-msgstr ""
+msgstr "Tortiş:"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:188
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:189
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:216
-#, fuzzy, kde-format
-#| msgid "Curve"
+#, kde-format
 msgid "Current"
-msgstr "Egri chiziq"
+msgstr "Joriy"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:207
-#, fuzzy, kde-format
-#| msgid "Effects"
+#, kde-format
 msgid "Profile name"
-msgstr "Effektlar"
+msgstr "Profil nomi"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:208
 #, kde-format
 msgid "Please insert the name by which you want to save this profile:"
-msgstr ""
+msgstr "Uşbu profilni saqlaş uçun nom kiriting:"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
 #, kde-format
 msgctxt "invalid profile name"
 msgid "Invalid name."
-msgstr ""
+msgstr "Notöğri nom."
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
 #, kde-format
 msgid "Sorry, the name you entered is invalid."
-msgstr ""
+msgstr "Keçirasiz, kiritilgan nom notöğri."
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:225
 #, kde-format
@@ -145,105 +136,94 @@ msgid ""
 "A profile with that name already exists.\n"
 "Do you want to overwrite it?"
 msgstr ""
+"Bunday nomli profil allaqaçon mavjud.\n"
+"Uni almaştirasizmi?"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:340
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:365
 #, kde-format
 msgid "Mouse"
-msgstr ""
+msgstr "Siçqonça"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:353
-#, fuzzy, kde-format
-#| msgid "Gradient"
+#, kde-format
 msgid "Graphics Pen"
-msgstr "Gradient"
+msgstr "Grafik qalam"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:330
 #, kde-format
 msgid "Fill"
-msgstr "Toʻldirish"
+msgstr "Töldiriş"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:358
-#, fuzzy, kde-format
-#| msgid "Ellipse Tool"
+#, kde-format
 msgid "Calligraphy: increase width"
-msgstr "Ellips vositasi"
+msgstr "Xattotlik: enini oşiriş"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:363
-#, fuzzy, kde-format
-#| msgid "Ellipse Tool"
+#, kde-format
 msgid "Calligraphy: decrease width"
-msgstr "Ellips vositasi"
+msgstr "Xattotlik: enini kamaytiriş"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:368
-#, fuzzy, kde-format
-#| msgid "Ellipse Tool"
+#, kde-format
 msgid "Calligraphy: increase angle"
-msgstr "Ellips vositasi"
+msgstr "Xattotlik: burçakni oşiriş"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:373
-#, fuzzy, kde-format
-#| msgid "Ellipse Tool"
+#, kde-format
 msgid "Calligraphy: decrease angle"
-msgstr "Ellips vositasi"
+msgstr "Xattotlik: burçakni kamaytiriş"
 
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:380
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:381
 #: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
-#, fuzzy, kde-format
-#| msgid "Ellipse Tool"
+#, kde-format
 msgid "Calligraphy"
-msgstr "Ellips vositasi"
+msgstr "Xattotlik"
 
 #: filterEffectTool/FilterAddCommand.cpp:21
-#, fuzzy
-#| msgid "Add Layer"
 msgctxt "(qtundo-format)"
 msgid "Add filter effect"
-msgstr "Qatlamni qoʻshish"
+msgstr "Filtr effektini qöşiş"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:60
-#, fuzzy, kde-format
+#, kde-format
 msgid "Add effect to current filter stack"
-msgstr "Chiziq qalinligini koʻrsatish"
+msgstr "Joriy filtrlar töplamiga effekt qöşiş"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:70
-#, fuzzy, kde-format
-#| msgid "&Add to Predefined Gradients"
+#, kde-format
 msgid "Add to filter presets"
-msgstr "Oldindan &aniqlangan gradientlarga qoʻshish"
+msgstr "Filtr andozalariga qöşiş"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:74
-#, fuzzy, kde-format
-#| msgid "Add Layer"
+#, kde-format
 msgid "Remove filter preset"
-msgstr "Qatlamni qoʻshish"
+msgstr "Filtr andozasini olib taşlaş"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:335
-#, fuzzy, kde-format
-#| msgid "Effects"
+#, kde-format
 msgid "Effect name"
-msgstr "Effektlar"
+msgstr "Effekt nomi"
 
 #: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Please enter a name for the filter effect"
-msgstr ""
+msgstr "Filtr effekti uçun nom kiriting"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, FilterEffectEditWidget)
 #: filterEffectTool/FilterEffectEditWidget.ui:32
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:320
-#, fuzzy, kde-format
-#| msgid "Pattern Tool"
+#, kde-format
 msgid "Filter Effect Editor"
-msgstr "Namuna moslamasi"
+msgstr "Filtr effekti muharriri"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: filterEffectTool/FilterEffectEditWidget.ui:40
-#, fuzzy, kde-format
-#| msgid "Object Properties"
+#, kde-format
 msgid "Effects and Connections"
-msgstr "Obʼektning xossalari"
+msgstr "Effektlar va ulanişlar"
 
 #. i18n: ectx: property (text), widget (QToolButton, removeEffect)
 #. i18n: ectx: property (text), widget (QToolButton, addEffect)
@@ -259,58 +239,50 @@ msgstr "Obʼektning xossalari"
 #: filterEffectTool/FilterEffectEditWidget.ui:109
 #, kde-format
 msgid "..."
-msgstr ""
+msgstr "Tanlaş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: filterEffectTool/FilterEffectEditWidget.ui:92
-#, fuzzy, kde-format
-#| msgid "&Add to Predefined Gradients"
+#, kde-format
 msgid "Filter Presets"
-msgstr "Oldindan &aniqlangan gradientlarga qoʻshish"
+msgstr "Filtr andozalari"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: filterEffectTool/FilterEffectEditWidget.ui:116
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:474
-#, fuzzy, kde-format
-#| msgid "Object Properties"
+#, kde-format
 msgid "Effect Properties"
-msgstr "Obʼektning xossalari"
+msgstr "Effekt xossalari"
 
 #: filterEffectTool/FilterRemoveCommand.cpp:23
-#, fuzzy
-#| msgid "Add Layer"
 msgctxt "(qtundo-format)"
 msgid "Remove filter effect"
-msgstr "Qatlamni qoʻshish"
+msgstr "Filtr effektini olib taşlaş"
 
 #: filterEffectTool/FilterStackSetCommand.cpp:25
-#, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Set filter stack"
-msgstr "Chiziq qalinligini koʻrsatish"
+msgstr "Filtrlar töplamini örnatiş"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:439
-#, fuzzy, kde-format
-#| msgid "Effe&cts"
+#, kde-format
 msgid "Effects"
-msgstr "&Effektlar"
+msgstr "Effektlar"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:447
 #, kde-format
 msgid "View and edit filter"
-msgstr ""
+msgstr "Filtrni köriş va tahrirlaş"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:453
-#, fuzzy, kde-format
-#| msgid "Add Layer"
+#, kde-format
 msgid "Remove filter from object"
-msgstr "Qatlamni qoʻshish"
+msgstr "Obyektdan filtrni olib taşlaş"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:457
-#, fuzzy, kde-format
-#| msgid "Add Layer"
+#, kde-format
 msgid "Add Filter"
-msgstr "Qatlamni qoʻshish"
+msgstr "Filtr qöşiş"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:486
 #, kde-format
@@ -323,51 +295,52 @@ msgid "Y:"
 msgstr "Y:"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:498
-#, fuzzy, kde-format
+#, kde-format
 msgid "W:"
-msgstr "W:"
+msgstr "K:"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:504
-#, fuzzy, kde-format
+#, kde-format
 msgid "H:"
-msgstr "H:"
+msgstr "B:"
 
 #: filterEffectTool/KarbonFilterEffectsTool.cpp:509
-#, fuzzy, kde-format
-#| msgid "Effects"
+#, kde-format
 msgid "Effect Region"
-msgstr "Effektlar"
+msgstr "Effekt sohasi"
 
 #: filterEffectTool/KarbonFilterEffectsToolFactory.cpp:16
-#, fuzzy, kde-format
-#| msgid "Pattern Tool"
+#, kde-format
 msgid "Filter effects editing"
-msgstr "Namuna moslamasi"
+msgstr "Filtr effektlarini tahrirlaş"
 
 #: KarbonGradientTool.cpp:199
 #, kde-format
 msgid "Drag to move gradient position."
-msgstr ""
+msgstr "Gradiyent örnini siljitiş uçun sudrang."
 
 #: KarbonGradientTool.cpp:208
 #, kde-format
 msgid "Drag to move color stop. Double click to remove color stop."
 msgstr ""
+"Rang nuqtasini siljitiş uçun sudrang. Olib taşlaş uçun ikki marta bosing."
 
 #: KarbonGradientTool.cpp:210
 #, kde-format
 msgid "Drag to move color stop."
-msgstr ""
+msgstr "Rang nuqtasini siljitiş uçun sudrang."
 
 #: KarbonGradientTool.cpp:217
 #, kde-format
 msgid "Drag to move gradient position. Double click to insert color stop."
 msgstr ""
+"Gradiyent örnini siljitiş uçun sudrang. Rang nuqtasi qöşiş uçun ikki marta "
+"bosing."
 
 #: KarbonGradientTool.cpp:493
 #, kde-format
 msgid "Edit Gradient"
-msgstr "Gradientni tahrirlash"
+msgstr "Gradientni tahrirlaş"
 
 #: KarbonGradientTool.cpp:495
 #, kde-format
@@ -375,90 +348,74 @@ msgid "Predefined Gradients"
 msgstr "Oldindan aniqlangan gradientlar"
 
 #: KarbonGradientToolFactory.cpp:17
-#, fuzzy, kde-format
-#| msgid "Gradient Tool"
+#, kde-format
 msgid "Gradient editing"
-msgstr "Gradient vositasi"
+msgstr "Gradiyentni tahrirlaş"
 
 #: KarbonPatternOptionsWidget.cpp:22
 #, kde-format
 msgid "Original"
-msgstr ""
+msgstr "Asl nusxa"
 
 #: KarbonPatternOptionsWidget.cpp:23
-#, fuzzy, kde-format
+#, kde-format
 msgid "Tiled"
-msgstr "Toʻldirish"
+msgstr "Koşinlangan (Tiled)"
 
 #: KarbonPatternOptionsWidget.cpp:24
 #, kde-format
 msgid "Stretched"
-msgstr ""
+msgstr "Çözilgan"
 
 #: KarbonPatternOptionsWidget.cpp:26
-#, fuzzy, kde-format
-#| msgctxt "Horizontal alignment"
-#| msgid "Left"
+#, kde-format
 msgid "Top Left"
-msgstr "Chap"
+msgstr "Yuqori Çap"
 
 #: KarbonPatternOptionsWidget.cpp:27
 #, kde-format
 msgid "Top"
-msgstr ""
+msgstr "Yuqori"
 
 #: KarbonPatternOptionsWidget.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "Horizontal alignment"
-#| msgid "Right"
+#, kde-format
 msgid "Top Right"
-msgstr "Oʻng"
+msgstr "Yuqori Öng"
 
 #: KarbonPatternOptionsWidget.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "Horizontal alignment"
-#| msgid "Left"
+#, kde-format
 msgid "Left"
-msgstr "Chap"
+msgstr "Çapga"
 
 #: KarbonPatternOptionsWidget.cpp:30
-#, fuzzy, kde-format
-#| msgctxt "Horizontal alignment"
-#| msgid "Center"
+#, kde-format
 msgid "Center"
-msgstr "Markaz"
+msgstr "Markazda"
 
 #: KarbonPatternOptionsWidget.cpp:31
-#, fuzzy, kde-format
-#| msgctxt "Horizontal alignment"
-#| msgid "Right"
+#, kde-format
 msgid "Right"
-msgstr "Oʻng"
+msgstr "Öngga"
 
 #: KarbonPatternOptionsWidget.cpp:32
-#, fuzzy, kde-format
-#| msgid "Align Bottom"
+#, kde-format
 msgid "Bottom Left"
-msgstr "Pastga"
+msgstr "Pastki Çap"
 
 #: KarbonPatternOptionsWidget.cpp:33
-#, fuzzy, kde-format
-#| msgid "Align Bottom"
+#, kde-format
 msgid "Bottom"
-msgstr "Pastga"
+msgstr "Pastki"
 
 #: KarbonPatternOptionsWidget.cpp:34
-#, fuzzy, kde-format
-#| msgctxt "Horizontal alignment"
-#| msgid "Right"
+#, kde-format
 msgid "Bottom Right"
-msgstr "Oʻng"
+msgstr "Pastki Öng"
 
 #: KarbonPatternTool.cpp:270
-#, fuzzy, kde-format
-#| msgid "Pattern Tool"
+#, kde-format
 msgid "Pattern Options"
-msgstr "Namuna moslamasi"
+msgstr "Naqş parametrlari"
 
 #: KarbonPatternTool.cpp:272
 #, kde-format
@@ -466,10 +423,9 @@ msgid "Patterns"
 msgstr "Namunalar"
 
 #: KarbonPatternToolFactory.cpp:17
-#, fuzzy, kde-format
-#| msgid "Pattern Tool"
+#, kde-format
 msgid "Pattern editing"
-msgstr "Namuna moslamasi"
+msgstr "Naqşni tahrirlaş"
 
 #, fuzzy
 #~| msgid "Object Properties"
