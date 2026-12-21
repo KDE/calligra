@@ -6,6 +6,7 @@
 #include "TableTool.h"
 
 #include <KoCanvasBase.h>
+#include <KoCanvasResourceManager.h>
 #include <KoTableColumnAndRowStyleManager.h>
 #include <KoTableStyle.h>
 #include <KoTextEditor.h>
@@ -82,6 +83,13 @@ TablePropertiesWidget::TablePropertiesWidget(TableTool *tool, QWidget *parent)
     for (auto *editor : {m_fixedWidth, m_spacingAbove, m_spacingBelow}) {
         connect(editor, &KoUnitDoubleSpinBox::valueChangedPt, this, &TablePropertiesWidget::apply);
     }
+    connect(tool->canvas()->resourceManager(), &KoCanvasResourceManager::canvasResourceChanged, this, [this](int key, const QVariant &value) {
+        if (key == KoCanvasResourceManager::Unit) {
+            for (auto *editor : {m_fixedWidth, m_spacingAbove, m_spacingBelow}) {
+                editor->setUnit(value.value<KoUnit>());
+            }
+        }
+    });
     connect(tool, &TextTool::blockChanged, this, &TablePropertiesWidget::updateFromTable);
     updateFromTable();
 }

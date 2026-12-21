@@ -51,7 +51,7 @@ QList<QPointer<QWidget>> TableTool::createOptionWidgets()
 
     auto *cells = new TableCellsWidget(this, nullptr);
     connect(cells, &TableCellsWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
-    cells->setWindowTitle(i18nc("@title:group table sidebar", "Size and Fill"));
+    cells->setWindowTitle(i18nc("@title:group table sidebar", "Cells"));
 
     auto *protection = new QWidget;
     auto *protectionLayout = new QHBoxLayout(protection);
