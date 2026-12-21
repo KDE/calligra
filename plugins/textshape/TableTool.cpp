@@ -8,6 +8,7 @@
 #include "dialogs/TableCellsWidget.h"
 #include "dialogs/TableLayoutWidget.h"
 #include "dialogs/TablePropertiesWidget.h"
+#include "dialogs/TableStyleWidget.h"
 
 #include <KLocalizedString>
 
@@ -45,6 +46,10 @@ QList<QPointer<QWidget>> TableTool::createOptionWidgets()
     deleteTable->setProperty("koModeBoxHeader", true);
     connect(deleteTable, &QToolButton::clicked, this, &TableTool::returnFocusToCanvas);
 
+    auto *style = new TableStyleWidget(this, nullptr);
+    connect(style, &TableStyleWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
+    style->setWindowTitle(i18nc("@title:group table sidebar", "Style"));
+
     auto *properties = new TablePropertiesWidget(this, nullptr);
     connect(properties, &TablePropertiesWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
     properties->setWindowTitle(i18nc("@title:group table sidebar", "Properties"));
@@ -67,7 +72,7 @@ QList<QPointer<QWidget>> TableTool::createOptionWidgets()
     protectionLayout->addStretch();
     protection->setWindowTitle(i18nc("@title:group table sidebar", "Protection"));
 
-    return {deleteTable, properties, structure, cells, layout, protection};
+    return {deleteTable, style, properties, structure, cells, layout, protection};
 }
 
 TableToolFactory::TableToolFactory()
