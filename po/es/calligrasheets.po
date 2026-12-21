@@ -5,7 +5,7 @@
 # SPDX-FileCopyrightText: 2002-2006 Juan Manuel Garcia Molina <juanma@superiodico.net>
 # SPDX-FileCopyrightText: 2007, 2009-2010 Enrique Matias Sanchez (Quique) <cronopios@gmail.com>
 # SPDX-FileCopyrightText: 2007-2008 Jaime Robles <jaime@kde.org>
-# SPDX-FileCopyrightText: 2008, 2015-2018, 2022-2024 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2008, 2015-2018, 2022-2024, 2026 Eloy Cuadra <ecuadra@eloihr.net>
 # SPDX-FileCopyrightText: 2009 Cristina Yenyxe Gonzalez Garcia <the.blue.valkyrie@gmail.com>
 # SPDX-FileCopyrightText: 2011-2015 Raul Gonzalez <raulgf83@gmail.com>
 # SPDX-FileCopyrightText: 2015-2017, 2024-2026 Sofía Priego <spriego@darksylvania.net>
@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: calligrasheets\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-18 01:25+0100\n"
+"PO-Revision-Date: 2026-12-19 19:00+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -9074,7 +9074,7 @@ msgstr ""
 #: functions/reference.xml:462
 #, kde-format
 msgid "SORT(array; sort index; sort order; by column)"
-msgstr ""
+msgstr "SORT(array; índice de ordenación; criterio de ordenación; por columna)"
 
 #: functions/reference.xml:470
 #, fuzzy, kde-format
@@ -9083,10 +9083,9 @@ msgid "Sort key"
 msgstr "Ordenado por"
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "Ordenado (opcional)"
+msgstr "Criterio de ordenación (opcional)"
 
 #: functions/reference.xml:473
 #, kde-format
@@ -9094,11 +9093,13 @@ msgid ""
 "Sorts an array by one or more matching key arrays. Each key can have an "
 "ascending or descending sort order."
 msgstr ""
+"Ordena un array por uno o más arrays de claves coincidentes. Cada clave "
+"puede tener un orden ascendente o descendente."
 
 #: functions/reference.xml:474
 #, kde-format
 msgid "SORTBY(array; key; sort order; ...)"
-msgstr ""
+msgstr "SORTBY(array; clave; criterio de ordenación; …)"
 
 #: functions/reference.xml:482
 #, kde-format
