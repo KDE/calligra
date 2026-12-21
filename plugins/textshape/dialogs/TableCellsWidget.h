@@ -9,7 +9,7 @@ class KoUnitDoubleSpinBox;
 class QButtonGroup;
 class TableTool;
 
-/// Size, fill, alignment and padding of the table cells under the cursor.
+/// Fill, alignment and padding of the table cells under the cursor.
 class TableCellsWidget : public QWidget
 {
     Q_OBJECT
@@ -23,8 +23,6 @@ private:
     void updateFromTable();
 
     TableTool *const m_tool;
-    KoUnitDoubleSpinBox *m_columnWidth;
-    KoUnitDoubleSpinBox *m_rowHeight;
     QButtonGroup *m_verticalAlignment;
     QWidget *m_alignmentButtons;
     KoUnitDoubleSpinBox *m_padding;

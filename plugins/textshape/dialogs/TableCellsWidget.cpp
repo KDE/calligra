@@ -9,9 +9,6 @@
 #include <KoCanvasResourceManager.h>
 #include <KoTableCellStyle.h>
 #include <KoTableColumnAndRowStyleManager.h>
-#include <KoTableColumnStyle.h>
-#include <KoTableRowStyle.h>
-#include <KoTableStyle.h>
 #include <KoTextEditor.h>
 #include <KoUnitDoubleSpinBox.h>
 
@@ -39,14 +36,6 @@ KoUnitDoubleSpinBox *lengthEditor(TableTool *tool, const QString &toolTip, QWidg
     return editor;
 }
 
-KoUnitDoubleSpinBox *sizeEditor(TableTool *tool, const QString &toolTip, QWidget *parent)
-{
-    auto *editor = lengthEditor(tool, toolTip, parent);
-    // 0 is the minimum, so it shows this text instead.
-    editor->setSpecialValueText(i18nc("@item:valuesuffix table size", "Automatic"));
-    return editor;
-}
-
 QToolButton *actionButton(TableTool *tool, const QString &name, QWidget *parent)
 {
     auto *button = new QToolButton(parent);
@@ -59,21 +48,12 @@ QToolButton *actionButton(TableTool *tool, const QString &name, QWidget *parent)
 TableCellsWidget::TableCellsWidget(TableTool *tool, QWidget *parent)
     : QWidget(parent)
     , m_tool(tool)
-    , m_columnWidth(sizeEditor(tool, i18nc("@info:tooltip", "Width of the selected columns"), this))
-    , m_rowHeight(sizeEditor(tool, i18nc("@info:tooltip", "Minimum height of the selected rows"), this))
     , m_verticalAlignment(new QButtonGroup(this))
     , m_alignmentButtons(new QWidget(this))
     , m_padding(lengthEditor(tool, i18nc("@info:tooltip", "Space between the cell border and its content"), this))
 {
     auto *layout = new QFormLayout(this);
     layout->setContentsMargins({});
-
-    auto *width = new QHBoxLayout;
-    width->addWidget(m_columnWidth, 1);
-    auto *distribute = actionButton(tool, u"distribute_tablecolumns"_s, this);
-    width->addWidget(distribute);
-    layout->addRow(i18nc("@label:spinbox", "Column width:"), width);
-    layout->addRow(i18nc("@label:spinbox", "Row height:"), m_rowHeight);
 
     auto *background = actionButton(tool, u"table_cellbackground"_s, this);
     background->setPopupMode(QToolButton::MenuButtonPopup);
@@ -99,16 +79,6 @@ TableCellsWidget::TableCellsWidget(TableTool *tool, QWidget *parent)
     layout->addRow(i18nc("@label", "Vertical alignment:"), m_alignmentButtons);
     layout->addRow(i18nc("@label:spinbox", "Padding:"), m_padding);
 
-    connect(m_columnWidth, &KoUnitDoubleSpinBox::valueChangedPt, this, [this](qreal width) {
-        if (!m_updating && m_tool->editor()) {
-            m_tool->editor()->setTableColumnWidth(width);
-        }
-    });
-    connect(m_rowHeight, &KoUnitDoubleSpinBox::valueChangedPt, this, [this](qreal height) {
-        if (!m_updating && m_tool->editor()) {
-            m_tool->editor()->setTableRowHeight(height);
-        }
-    });
     connect(m_verticalAlignment, &QButtonGroup::idClicked, this, [this](int alignment) {
         if (m_tool->editor()) {
             m_tool->editor()->setTableCellVerticalAlignment(Qt::Alignment(alignment));
@@ -122,15 +92,10 @@ TableCellsWidget::TableCellsWidget(TableTool *tool, QWidget *parent)
     });
     connect(tool->canvas()->resourceManager(), &KoCanvasResourceManager::canvasResourceChanged, this, [this](int key, const QVariant &value) {
         if (key == KoCanvasResourceManager::Unit) {
-            for (auto *editor : {m_columnWidth, m_rowHeight, m_padding}) {
-                editor->setUnit(value.value<KoUnit>());
-            }
+            m_padding->setUnit(value.value<KoUnit>());
         }
     });
-    for (auto *button : {distribute, background}) {
-        connect(button, &QToolButton::clicked, this, &TableCellsWidget::doneWithFocus);
-    }
-    connect(distribute, &QToolButton::clicked, this, &TableCellsWidget::updateFromTable);
+    connect(background, &QToolButton::clicked, this, &TableCellsWidget::doneWithFocus);
     connect(tool, &TextTool::blockChanged, this, &TableCellsWidget::updateFromTable);
     updateFromTable();
 }
@@ -140,8 +105,6 @@ void TableCellsWidget::updateFromTable()
     KoTextEditor *editor = m_tool->editor();
     const QTextTable *table = editor ? editor->currentTable() : nullptr;
     const bool editable = table && !KoTableColumnAndRowStyleManager::isProtected(table);
-    m_columnWidth->setEnabled(editable);
-    m_rowHeight->setEnabled(editable);
     const QTextTableCell cell = table ? table->cellAt(editor->position()) : QTextTableCell();
     const bool cellEditable = editable && !KoTableColumnAndRowStyleManager::isProtected(table, cell);
     m_alignmentButtons->setEnabled(cellEditable);
@@ -156,12 +119,5 @@ void TableCellsWidget::updateFromTable()
         button->setChecked(true);
     }
     m_padding->changeValue(cellStyle.topPadding());
-    const auto manager = table->format().property(KoTableStyle::ColumnAndRowStyleManager).value<KoTableColumnAndRowStyleManager>();
-    const KoTableColumnStyle column = manager.columnStyle(cell.column());
-    m_columnWidth->changeValue(column.hasProperty(KoTableColumnStyle::ColumnWidth) ? column.columnWidth() : 0);
-    const KoTableRowStyle row = manager.rowStyle(cell.row());
-    m_rowHeight->changeValue(row.hasProperty(KoTableRowStyle::MinimumRowHeight) ? row.minimumRowHeight()
-                                 : row.hasProperty(KoTableRowStyle::RowHeight)  ? row.rowHeight()
-                                                                                : 0);
     m_updating = false;
 }

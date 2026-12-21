@@ -50,8 +50,6 @@
 #include <QTabBar>
 #include <QTextLayout>
 
-#include <utility>
-
 class KoModeBox::Private
 {
 public:
@@ -455,13 +453,13 @@ void KoModeBox::setOptionWidgets(const QList<QPointer<QWidget>> &optionWidgetLis
     layout->addLayout(header);
     d->headerLayout = header;
 
-    bool firstSection = true;
+    bool firstWidget = true;
     for (QWidget *widget : optionWidgetList) {
         if (widget->property("koModeBoxHeader").toBool()) {
             continue;
         }
         if (!widget->windowTitle().isEmpty()) {
-            if (!std::exchange(firstSection, false)) {
+            if (!firstWidget) {
                 layout->addSpacing(style()->pixelMetric(QStyle::PM_LayoutVerticalSpacing));
             }
             auto sectionTitle = new QLabel(widget->windowTitle());
@@ -484,6 +482,7 @@ void KoModeBox::setOptionWidgets(const QList<QPointer<QWidget>> &optionWidgetLis
         }
         layout->addWidget(widget);
         widget->show();
+        firstWidget = false;
     }
 
     layout->addStretch();

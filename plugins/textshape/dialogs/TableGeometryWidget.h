@@ -6,17 +6,18 @@
 #include <QWidget>
 
 class KoUnitDoubleSpinBox;
+class QButtonGroup;
 class QComboBox;
 class QDoubleSpinBox;
 class QLineEdit;
 class TableTool;
 
-/// Name, width, alignment and spacing of the table under the cursor.
-class TablePropertiesWidget : public QWidget
+/// Size and placement of the table under the cursor, and of its columns and rows.
+class TableGeometryWidget : public QWidget
 {
     Q_OBJECT
 public:
-    explicit TablePropertiesWidget(TableTool *tool, QWidget *parent = nullptr);
+    explicit TableGeometryWidget(TableTool *tool, QWidget *parent = nullptr);
 
 Q_SIGNALS:
     void doneWithFocus();
@@ -27,12 +28,28 @@ private:
     void apply();
 
     TableTool *const m_tool;
-    QLineEdit *m_name;
     QComboBox *m_widthMode;
     QDoubleSpinBox *m_percentWidth;
     KoUnitDoubleSpinBox *m_fixedWidth;
-    QComboBox *m_alignment;
+    QButtonGroup *m_alignment;
+    QWidget *m_alignmentButtons;
     KoUnitDoubleSpinBox *m_spacingAbove;
     KoUnitDoubleSpinBox *m_spacingBelow;
+    KoUnitDoubleSpinBox *m_columnWidth;
+    KoUnitDoubleSpinBox *m_rowHeight;
     bool m_updating = false;
+};
+
+/// Name of the table under the cursor.
+class TableNameWidget : public QWidget
+{
+    Q_OBJECT
+public:
+    explicit TableNameWidget(TableTool *tool, QWidget *parent = nullptr);
+
+private:
+    void updateFromTable();
+
+    TableTool *const m_tool;
+    QLineEdit *m_name;
 };

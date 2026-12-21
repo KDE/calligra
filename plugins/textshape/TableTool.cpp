@@ -6,8 +6,8 @@
 #include "TextShape.h"
 #include "dialogs/SimpleTableWidget.h"
 #include "dialogs/TableCellsWidget.h"
+#include "dialogs/TableGeometryWidget.h"
 #include "dialogs/TableLayoutWidget.h"
-#include "dialogs/TablePropertiesWidget.h"
 #include "dialogs/TableStyleWidget.h"
 
 #include <KLocalizedString>
@@ -46,13 +46,15 @@ QList<QPointer<QWidget>> TableTool::createOptionWidgets()
     deleteTable->setProperty("koModeBoxHeader", true);
     connect(deleteTable, &QToolButton::clicked, this, &TableTool::returnFocusToCanvas);
 
+    auto *name = new TableNameWidget(this, nullptr);
+
     auto *style = new TableStyleWidget(this, nullptr);
     connect(style, &TableStyleWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
     style->setWindowTitle(i18nc("@title:group table sidebar", "Style"));
 
-    auto *properties = new TablePropertiesWidget(this, nullptr);
-    connect(properties, &TablePropertiesWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
-    properties->setWindowTitle(i18nc("@title:group table sidebar", "Properties"));
+    auto *geometry = new TableGeometryWidget(this, nullptr);
+    connect(geometry, &TableGeometryWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
+    geometry->setWindowTitle(i18nc("@title:group table sidebar", "Geometry"));
 
     auto *cells = new TableCellsWidget(this, nullptr);
     connect(cells, &TableCellsWidget::doneWithFocus, this, &TableTool::returnFocusToCanvas);
@@ -72,7 +74,7 @@ QList<QPointer<QWidget>> TableTool::createOptionWidgets()
     protectionLayout->addStretch();
     protection->setWindowTitle(i18nc("@title:group table sidebar", "Protection"));
 
-    return {deleteTable, style, properties, structure, cells, layout, protection};
+    return {deleteTable, name, style, geometry, structure, cells, layout, protection};
 }
 
 TableToolFactory::TableToolFactory()
