@@ -587,9 +587,11 @@ void KoTableCellStyle::loadOdf(const KoXmlElement *element, KoShapeLoadingContex
     paragraphStyle()->loadOdf(element, scontext, true); // load the par and char properties
 
     // Borders - we don't handle inheritance unfortunately - hope it's not a big problem
+    // Only set borders found in the style, so a table template can provide the others.
     KoBorder borders = this->borders();
-    borders.loadOdf(element->namedItemNS(KoXmlNS::style, "table-cell-properties").toElement());
-    setBorders(borders);
+    if (borders.loadOdf(element->namedItemNS(KoXmlNS::style, "table-cell-properties").toElement())) {
+        setBorders(borders);
+    }
 
     context.styleStack().save();
     QString family = element->attributeNS(KoXmlNS::style, "family", "table-cell");
