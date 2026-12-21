@@ -172,13 +172,20 @@ void KWDocumentStatistics::updateData()
         QPointer<QTextDocument> doc = tfs->document();
         if (!doc)
             continue;
-        computeStatistics(*doc);
+        QPointer<KWDocumentStatistics> self(this);
+        if (!computeStatistics(*doc)) {
+            if (self) {
+                d->running = false;
+                d->timer->start();
+            }
+            return;
+        }
     }
     Q_EMIT refreshed();
     d->running = false;
 }
 
-void KWDocumentStatistics::computeStatistics(const QTextDocument &doc)
+bool KWDocumentStatistics::computeStatistics(const QTextDocument &doc)
 {
     // parts of words for better counting of syllables:
     // (only use reg exp if necessary -> speed up)
@@ -217,10 +224,17 @@ void KWDocumentStatistics::computeStatistics(const QTextDocument &doc)
     static QRegularExpression floatingPoint("\\d\\.\\d");
     static QRegularExpression acronyms("[A-Z]\\.+");
 
+    const QPointer<KWDocumentStatistics> self(this);
+    const QPointer<const QTextDocument> document(&doc);
+    const int revision = doc.revision();
     QTextBlock block = doc.begin();
     while (block.isValid()) {
         // Don't be so heavy on large documents...
         qApp->processEvents();
+        // Closing the document deletes us, and editing invalidates the block.
+        if (!self || !document || doc.revision() != revision) {
+            return false;
+        }
         d->paragraphs += 1;
         d->charsWithSpace += block.text().length();
         d->charsWithoutSpace += block.text().length() - block.text().count(QRegularExpression("\\s"));
@@ -284,8 +298,7 @@ void KWDocumentStatistics::computeStatistics(const QTextDocument &doc)
         if (s.isEmpty()) {
             continue;
         }
-        QChar lastchar = s.at(s.length() - 1);
-        if (!s.isEmpty() && lastchar != QChar('.') && lastchar != QChar('?') && lastchar != QChar('!')) { // e.g. for headlines
+        if (!s.isEmpty() && s.back() != QChar('.') && s.back() != QChar('?') && s.back() != QChar('!')) { // e.g. for headlines
             s = s + '.';
         }
         s.replace(multiplePunctuation, "."); // count "..." as only one "."
@@ -298,6 +311,7 @@ void KWDocumentStatistics::computeStatistics(const QTextDocument &doc)
             }
         }
     }
+    return true;
 }
 
 int KWDocumentStatistics::countCJKChars(const QString &text)

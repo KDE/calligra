@@ -65,7 +65,8 @@ Q_SIGNALS:
     void refreshed();
 
 private:
-    void computeStatistics(const QTextDocument &doc);
+    /// Returns false if it stopped because the statistics or the document went away, or the text changed.
+    bool computeStatistics(const QTextDocument &doc);
     int countCJKChars(const QString &text);
     std::unique_ptr<KWDocumentStatisticsPrivate> d;
 

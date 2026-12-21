@@ -15,6 +15,8 @@ class TestTextStatistics : public QObject
 private Q_SLOTS: // tests
     void testTextStatistics();
     void testListenBehaviour();
+    void testDeletedWhileCounting();
+    void testEditedWhileCounting();
 };
 
 #endif

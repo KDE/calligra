@@ -19,10 +19,14 @@
 
 #include <QApplication>
 #include <QSignalSpy>
+#include <QTextCursor>
 #include <QTextDocument>
 #include <QThread>
+#include <QTimer>
 
 #include <QtTest>
+
+using namespace Qt::StringLiterals;
 
 void TestTextStatistics::testTextStatistics()
 {
@@ -84,6 +88,41 @@ void TestTextStatistics::testListenBehaviour()
     qApp->processEvents();
     QCOMPARE(spy.count(), 1);
     QVERIFY(stats->lines() > 0);
+}
+
+void TestTextStatistics::testDeletedWhileCounting()
+{
+    MockPart part;
+    auto *doc = new KWDocument(&part);
+    doc->initEmpty();
+    doc->mainFrameSet()->document()->setHtml(u"<p>One</p><p>Two</p><p>Three</p>"_s);
+    QSignalSpy spy(doc->statistics(), &KWDocumentStatistics::refreshed);
+
+    // Counting processes events, where the document can be closed.
+    QTimer::singleShot(0, [doc] {
+        delete doc;
+    });
+    QMetaObject::invokeMethod(doc->statistics(), "updateData");
+    QCOMPARE(spy.count(), 0);
+}
+
+void TestTextStatistics::testEditedWhileCounting()
+{
+    MockPart part;
+    KWDocument doc(&part);
+    doc.initEmpty();
+    QTextDocument *text = doc.mainFrameSet()->document();
+    text->setHtml(u"<p>One</p><p>Two</p><p>Three</p>"_s);
+    QSignalSpy spy(doc.statistics(), &KWDocumentStatistics::refreshed);
+
+    // An edit while counting stops it, and a new count comes later.
+    QTimer::singleShot(0, text, [text] {
+        QTextCursor(text).insertText(u"Zero "_s);
+    });
+    QMetaObject::invokeMethod(doc.statistics(), "updateData");
+    QCOMPARE(spy.count(), 0);
+    QVERIFY(spy.wait(5000));
+    QCOMPARE(doc.statistics()->words(), 4);
 }
 
 QTEST_MAIN(TestTextStatistics)
