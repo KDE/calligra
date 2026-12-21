@@ -34,6 +34,7 @@
 #include <KoXmlWriter.h>
 
 #include <FlakeDebug.h>
+#include <QPainter>
 #include <QPainterPath>
 #include <QPen>
 
