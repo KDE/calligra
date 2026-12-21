@@ -28,6 +28,8 @@ class KoTableCellStyle;
 class KoSectionStyle;
 class KoShapeSavingContext;
 class KoTextTableTemplate;
+class QTextTable;
+class QTextTableCell;
 class KoOdfBibliographyConfiguration;
 
 /**
@@ -233,6 +235,9 @@ public:
      * @see KoTextTableTemplate::styleId()
      */
     KoTextTableTemplate *tableTemplate(int id) const;
+
+    /// The cell style the table's template gives @p cell, or nullptr if there is none.
+    KoTableCellStyle *tableTemplateCellStyle(const QTextTable *table, const QTextTableCell &cell) const;
 
     /**
      * Return a sectionStyle by its id.

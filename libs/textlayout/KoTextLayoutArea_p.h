@@ -32,6 +32,9 @@ struct LineKeeper {
 };
 Q_DECLARE_TYPEINFO(LineKeeper, Q_MOVABLE_TYPE);
 
+/// Marks the extra formats a table template adds to the text of its cells.
+#define TableTemplateAdditionalFormattingId 25602903
+
 class Q_DECL_HIDDEN KoTextLayoutArea::Private
 {
 public:

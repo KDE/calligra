@@ -239,12 +239,19 @@ void KoTextLayoutArea::paint(QPainter *painter, const KoTextDocumentLayout::Pain
             // the places it already painted for the format range which results in clippling. So use
             // the format range always to paint the text.
             QVector<QTextLayout::FormatRange> workaroundFormatRanges;
+            const QList<QTextLayout::FormatRange> layoutFormats = layout->formats();
             for (QTextBlock::iterator it = block.begin(); !(it.atEnd()); ++it) {
                 QTextFragment currentFragment = it.fragment();
                 if (currentFragment.isValid()) {
                     bool formatChanged = false;
 
                     QTextCharFormat format = currentFragment.charFormat();
+                    // The table template's text formatting, added per fragment at layout.
+                    for (const QTextLayout::FormatRange &range : layoutFormats) {
+                        if (range.start == currentFragment.position() - block.position() && range.format.boolProperty(TableTemplateAdditionalFormattingId)) {
+                            format.merge(range.format);
+                        }
+                    }
                     int changeId = format.intProperty(KoCharacterStyle::ChangeTrackerId);
                     if (changeId && d->documentLayout->changeTracker() && d->documentLayout->changeTracker()->displayChanges()) {
                         KoChangeTrackerElement *changeElement = d->documentLayout->changeTracker()->elementById(changeId);

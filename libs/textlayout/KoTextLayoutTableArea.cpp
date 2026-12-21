@@ -18,7 +18,6 @@
 #include <KoTableColumnStyle.h>
 #include <KoTableRowStyle.h>
 #include <KoTableStyle.h>
-#include <KoTextTableTemplate.h>
 
 #include <QPainter>
 #include <QPair>
@@ -201,13 +200,8 @@ KoTableCellStyle KoTextLayoutTableArea::Private::effectiveCellStyle(const QTextT
 
 KoTableCellStyle KoTextLayoutTableArea::Private::templateCellStyle(const QTextTableCell &tableCell) const
 {
-    const QTextTableFormat tableFormat = table->format();
     KoStyleManager *styleManager = documentLayout->styleManager();
-    const KoTextTableTemplate *tableTemplate = styleManager && tableFormat.hasProperty(KoTableStyle::TableTemplate)
-        ? styleManager->tableTemplate(tableFormat.intProperty(KoTableStyle::TableTemplate))
-        : nullptr;
-    const int styleId = tableTemplate ? tableTemplate->cellStyleId(tableFormat, tableCell.row(), tableCell.column(), table->rows(), table->columns()) : 0;
-    const KoTableCellStyle *templateStyle = styleId ? styleManager->tableCellStyle(styleId) : nullptr;
+    const KoTableCellStyle *templateStyle = styleManager ? styleManager->tableTemplateCellStyle(table, tableCell) : nullptr;
     if (!templateStyle) {
         return KoTableCellStyle(tableCell.format().toTableCellFormat());
     }

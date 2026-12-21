@@ -17,6 +17,7 @@
 #include <KoParagraphStyle.h>
 #include <KoPointedAt.h>
 #include <KoStyleManager.h>
+#include <KoTableCellStyle.h>
 #include <KoTableColumnAndRowStyleManager.h>
 #include <KoTableColumnStyle.h>
 #include <KoTableRowStyle.h>
@@ -26,6 +27,7 @@
 #include <KoTextDebug.h>
 #include <KoTextDocument.h>
 #include <KoTextPage.h>
+#include <KoTextTableTemplate.h>
 #include <TableIterator.h>
 
 #include <QImage>
@@ -275,6 +277,56 @@ void TestTableLayout::testMergedCells()
     QPointF point = provider->area(0)->referenceRect().topLeft() + QPointF(0., TABLE_OFFSET_FIRST_AREA);
     KoPointedAt p = provider->area(0)->hitTest(point, Qt::FuzzyHit);
     QVERIFY2(m_table == p.table, "m_table not found in area 0");
+}
+
+void TestTableLayout::testTableTemplateText()
+{
+    QTextCursor cursor = setupTest();
+    auto *header = new KoTableCellStyle;
+    header->paragraphStyle()->setForeground(Qt::white);
+    header->paragraphStyle()->setFontWeight(QFont::Bold);
+    m_styleManager->add(header);
+    auto *tableTemplate = new KoTextTableTemplate;
+    tableTemplate->setFirstRow(header->styleId());
+    m_styleManager->add(tableTemplate);
+
+    QTextTableFormat format;
+    format.setProperty(KoTableStyle::TableTemplate, tableTemplate->styleId());
+    format.setProperty(KoTableStyle::UseFirstRowStyles, true);
+    m_table = cursor.insertTable(2, 1, format);
+    cursor = m_table->cellAt(0, 0).firstCursorPosition();
+    // Properties the text got from its paragraph style don't count as its own.
+    auto *paragraphStyle = new KoParagraphStyle;
+    paragraphStyle->setForeground(Qt::black);
+    m_styleManager->add(paragraphStyle);
+    QTextBlock block = cursor.block();
+    paragraphStyle->applyStyle(block);
+    QTextCharFormat black;
+    black.setForeground(Qt::black);
+    cursor.insertText(QStringLiteral("Head "), black);
+    QTextCharFormat red;
+    red.setForeground(Qt::red);
+    cursor.insertText(QStringLiteral("red"), red);
+    m_table->cellAt(1, 0).firstCursorPosition().insertText(QStringLiteral("Body"));
+    m_layout->layout();
+
+    // The template styles the header text, but text formatting set on the text wins.
+    const QList<QTextLayout::FormatRange> formats = m_table->cellAt(0, 0).firstCursorPosition().block().layout()->formats();
+    QCOMPARE(formats.size(), 2);
+    QCOMPARE(formats[0].start, 0);
+    QCOMPARE(formats[0].length, 5);
+    QCOMPARE(formats[0].format.foreground().color(), QColor(Qt::white));
+    QCOMPARE(formats[0].format.fontWeight(), int(QFont::Bold));
+    QCOMPARE(formats[1].start, 5);
+    QVERIFY(!formats[1].format.hasProperty(QTextFormat::ForegroundBrush));
+    QCOMPARE(formats[1].format.fontWeight(), int(QFont::Bold));
+    QVERIFY(m_table->cellAt(1, 0).firstCursorPosition().block().layout()->formats().isEmpty());
+
+    // Removing the template drops the formats on the next layout.
+    format.clearProperty(KoTableStyle::TableTemplate);
+    m_table->setFormat(format);
+    m_layout->layout();
+    QVERIFY(m_table->cellAt(0, 0).firstCursorPosition().block().layout()->formats().isEmpty());
 }
 
 void TestTableLayout::testColumnWidthUndefined()

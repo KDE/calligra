@@ -34,6 +34,7 @@
 #include <KoListStyle.h>
 #include <KoParagraphStyle.h>
 #include <KoStyleManager.h>
+#include <KoTableCellStyle.h>
 #include <KoTableColumnAndRowStyleManager.h>
 #include <KoTableStyle.h>
 #include <KoText.h>
@@ -59,6 +60,49 @@ extern int qt_defaultDpiY();
 Q_DECLARE_METATYPE(QTextDocument *)
 
 #define DropCapsAdditionalFormattingId 25602902
+
+namespace
+{
+/// Text properties of the table template for @p block, as extra formats under the text's own.
+QList<QTextLayout::FormatRange> tableTemplateFormats(const QTextBlock &block, const KoStyleManager *styleManager)
+{
+    const QTextTable *table = styleManager ? QTextCursor(block).currentTable() : nullptr;
+    const KoTableCellStyle *style = table ? styleManager->tableTemplateCellStyle(table, table->cellAt(block.position())) : nullptr;
+    if (!style || !style->paragraphStyle()) {
+        return {};
+    }
+    QTextCharFormat base;
+    style->paragraphStyle()->KoCharacterStyle::applyStyle(base);
+    if (base.properties().isEmpty()) {
+        return {};
+    }
+    // Text carries the properties of its paragraph style too; only those it changes are its own.
+    QTextCharFormat inherited;
+    if (const KoParagraphStyle *defaultStyle = styleManager->defaultParagraphStyle()) {
+        defaultStyle->KoCharacterStyle::applyStyle(inherited);
+    }
+    if (const KoParagraphStyle *paragraphStyle = styleManager->paragraphStyle(block.blockFormat().intProperty(KoParagraphStyle::StyleId))) {
+        paragraphStyle->KoCharacterStyle::applyStyle(inherited);
+    }
+    QList<QTextLayout::FormatRange> ranges;
+    for (auto it = block.begin(); !it.atEnd(); ++it) {
+        const QTextFragment fragment = it.fragment();
+        QTextCharFormat format = base;
+        const auto properties = fragment.charFormat().properties();
+        for (auto property = properties.cbegin(); property != properties.cend(); ++property) {
+            if (inherited.property(property.key()) != property.value()) {
+                format.clearProperty(property.key());
+            }
+        }
+        if (format.properties().isEmpty()) {
+            continue;
+        }
+        format.setProperty(TableTemplateAdditionalFormattingId, true);
+        ranges.append({fragment.position() - block.position(), fragment.length(), format});
+    }
+    return ranges;
+}
+}
 #define PresenterFontStretch 1.2
 
 KoTextLayoutArea::KoTextLayoutArea(KoTextLayoutArea *p, KoTextDocumentLayout *documentLayout)
@@ -989,14 +1033,11 @@ bool KoTextLayoutArea::layoutBlock(FrameIterator *cursor)
         // first remove any drop-caps related formatting that's already there in the layout.
         // we'll do it all afresh now.
         QVector<QTextLayout::FormatRange> formatRanges = layout->formats();
-        for (QVector<QTextLayout::FormatRange>::Iterator iter = formatRanges.begin(); iter != formatRanges.end();) {
-            if (iter->format.boolProperty(DropCapsAdditionalFormattingId)) {
-                iter = formatRanges.erase(iter);
-            } else {
-                ++iter;
-            }
-        }
-        if (formatRanges.count() != layout->formats().count())
+        formatRanges.removeIf([](const QTextLayout::FormatRange &range) {
+            return range.format.boolProperty(DropCapsAdditionalFormattingId) || range.format.boolProperty(TableTemplateAdditionalFormattingId);
+        });
+        formatRanges += tableTemplateFormats(block, d->documentLayout->styleManager());
+        if (formatRanges != layout->formats())
             layout->setFormats(formatRanges);
         bool dropCaps = pStyle.dropCaps();
         int dropCapsLength = pStyle.dropCapsLength();

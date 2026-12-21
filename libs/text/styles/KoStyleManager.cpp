@@ -32,6 +32,7 @@
 #include "TextDebug.h"
 #include <KLocalizedString>
 #include <QBuffer>
+#include <QTextTable>
 #include <QUrl>
 
 #include <algorithm>
@@ -869,6 +870,15 @@ KoTableRowStyle *KoStyleManager::tableRowStyle(int id) const
 KoTableCellStyle *KoStyleManager::tableCellStyle(int id) const
 {
     return d->tableCellStyles.value(id);
+}
+
+KoTableCellStyle *KoStyleManager::tableTemplateCellStyle(const QTextTable *table, const QTextTableCell &cell) const
+{
+    const QTextTableFormat format = table->format();
+    const KoTextTableTemplate *tableTemplate =
+        format.hasProperty(KoTableStyle::TableTemplate) ? this->tableTemplate(format.intProperty(KoTableStyle::TableTemplate)) : nullptr;
+    const int styleId = tableTemplate ? tableTemplate->cellStyleId(format, cell.row(), cell.column(), table->rows(), table->columns()) : 0;
+    return styleId ? tableCellStyle(styleId) : nullptr;
 }
 
 KoSectionStyle *KoStyleManager::sectionStyle(int id) const

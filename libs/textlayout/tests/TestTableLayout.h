@@ -102,6 +102,7 @@ private Q_SLOTS:
     void testStaleSoftPageBreak();
     void testRowTallerThanArea();
     void testKeepRowTogether();
+    void testTableTemplateText();
 
     // With header rows
     /// Table consisting of a single header row
