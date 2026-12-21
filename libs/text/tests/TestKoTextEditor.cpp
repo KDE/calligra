@@ -452,6 +452,21 @@ void TestKoTextEditor::testTableFormatting()
     editor->setTableCellBackground(Qt::transparent);
     QVERIFY(!table->cellAt(0, 1).format().hasProperty(KoTableCellStyle::CellBackgroundBrush));
 
+    // Vertical alignment and padding, each one undo step.
+    editor->setTableCellVerticalAlignment(Qt::AlignVCenter);
+    QCOMPARE(KoTableCellStyle(table->cellAt(0, 1).format().toTableCellFormat()).alignment(), Qt::AlignVCenter);
+    QCOMPARE(KoTableCellStyle(table->cellAt(0, 0).format().toTableCellFormat()).alignment(), Qt::AlignTop);
+    editor->setTableCellPadding(12);
+    const KoTableCellStyle padded(table->cellAt(0, 1).format().toTableCellFormat());
+    QCOMPARE(padded.topPadding(), 12.0);
+    QCOMPARE(padded.leftPadding(), 12.0);
+    QCOMPARE(padded.rightPadding(), 12.0);
+    QCOMPARE(padded.bottomPadding(), 12.0);
+    undoStack->undo();
+    QCOMPARE(KoTableCellStyle(table->cellAt(0, 1).format().toTableCellFormat()).topPadding(), 5.0);
+    undoStack->undo();
+    QCOMPARE(KoTableCellStyle(table->cellAt(0, 1).format().toTableCellFormat()).alignment(), Qt::AlignTop);
+
     // Table properties are blocked while the table is protected, but unprotecting works.
     editor->setTableProtected(true);
     QTextTableFormat format = table->format();

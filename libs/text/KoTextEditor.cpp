@@ -1354,14 +1354,14 @@ void KoTextEditor::distributeTableColumns()
     addCommand(std::make_unique<ChangeTableStylesCommand>(kundo2_i18nc("Table undo action", "Distribute Columns"), table, 0, columns));
 }
 
-void KoTextEditor::setTableCellBackground(const QColor &color)
+void KoTextEditor::changeTableCells(const KUndo2MagicString &title, const std::function<void(QTextCharFormat &)> &change)
 {
     QTextTable *table = d->caret.currentTable();
     if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
         return;
     }
     const QRect cells = selectedTableCells(d->caret, table);
-    d->updateState(KoTextEditor::Private::Custom, kundo2_i18nc("Table undo action", "Cell Background"));
+    d->updateState(KoTextEditor::Private::Custom, title);
     d->caret.beginEditBlock();
     for (int row = cells.top(); row <= cells.bottom(); ++row) {
         for (int column = cells.left(); column <= cells.right(); ++column) {
@@ -1370,16 +1370,40 @@ void KoTextEditor::setTableCellBackground(const QColor &color)
                 continue;
             }
             QTextCharFormat format = cell.format();
-            if (color.isValid() && color.alpha() > 0) {
-                format.setProperty(KoTableCellStyle::CellBackgroundBrush, QBrush(color));
-            } else {
-                format.clearProperty(KoTableCellStyle::CellBackgroundBrush);
-            }
+            change(format);
             cell.setFormat(format);
         }
     }
     d->caret.endEditBlock();
     d->updateState(KoTextEditor::Private::NoOp);
+}
+
+void KoTextEditor::setTableCellBackground(const QColor &color)
+{
+    changeTableCells(kundo2_i18nc("Table undo action", "Cell Background"), [&color](QTextCharFormat &format) {
+        if (color.isValid() && color.alpha() > 0) {
+            format.setProperty(KoTableCellStyle::CellBackgroundBrush, QBrush(color));
+        } else {
+            format.clearProperty(KoTableCellStyle::CellBackgroundBrush);
+        }
+    });
+}
+
+void KoTextEditor::setTableCellVerticalAlignment(Qt::Alignment alignment)
+{
+    changeTableCells(kundo2_i18nc("Table undo action", "Cell Alignment"), [alignment](QTextCharFormat &format) {
+        format.setProperty(KoTableCellStyle::VerticalAlignment, int(alignment & Qt::AlignVertical_Mask));
+    });
+}
+
+void KoTextEditor::setTableCellPadding(qreal padding)
+{
+    changeTableCells(kundo2_i18nc("Table undo action", "Cell Padding"), [padding](QTextCharFormat &format) {
+        for (const auto side :
+             {QTextFormat::TableCellTopPadding, QTextFormat::TableCellBottomPadding, QTextFormat::TableCellLeftPadding, QTextFormat::TableCellRightPadding}) {
+            format.setProperty(side, padding);
+        }
+    });
 }
 
 void KoTextEditor::setTableCellsProtected(bool isProtected)

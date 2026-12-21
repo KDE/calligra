@@ -19,6 +19,8 @@
 #include <QMetaType>
 #include <QTextCursor>
 
+#include <functional>
+
 #include <QTextFrame>
 #include <memory>
 
@@ -110,6 +112,9 @@ public:
     const QTextCursor constCursor() const;
 
 private:
+    /// Change the format of each cell under the cursor as one undo step.
+    void changeTableCells(const KUndo2MagicString &title, const std::function<void(QTextCharFormat &)> &change);
+
     // for the call to KoTextLoader::loadBody, which has a QTextCursor
     friend class KoTextPaste;
 
@@ -443,6 +448,12 @@ public:
 
     /// Fill the cells under the cursor; an invalid or transparent color removes the fill.
     void setTableCellBackground(const QColor &color);
+
+    /// Align the content of the cells under the cursor to their top, center or bottom.
+    void setTableCellVerticalAlignment(Qt::Alignment alignment);
+
+    /// Set the space between the border and the content of the cells under the cursor.
+    void setTableCellPadding(qreal padding);
 
     /**
      * Sets the border formatting of a side in a table cell.
