@@ -35,6 +35,8 @@
 #include <QTextTable>
 #include <QTimer>
 
+#include <memory>
+
 KWGui::KWGui(const QString &viewMode, KWView *parent)
     : QWidget(parent)
     , m_view(parent)
@@ -74,8 +76,8 @@ KWGui::KWGui(const QString &viewMode, KWView *parent)
         m_view->mainWindow()->dockerManager()->removeToolOptionsDocker();
         dynamic_cast<KoCanvasObserverBase *>(modeBox)->setObservedCanvas(m_canvas);
 
-        // Offer the table tool only while the text cursor is in a table.
-        const auto updateTableTool = [this, modeBox] {
+        // Offer the table tool only while the text cursor is in a table, and open it on entering one.
+        const auto updateTableTool = [this, modeBox, wasInTable = std::make_shared<bool>(false)] {
             const QString tableTool = QStringLiteral("TextTableTool_ID");
             auto *resources = m_canvas->resourceManager();
             auto *document = static_cast<QTextDocument *>(resources->resource(KoText::CurrentTextDocument).value<void *>());
@@ -86,10 +88,16 @@ KWGui::KWGui(const QString &viewMode, KWView *parent)
                 inTable = cursor.currentTable();
             }
             auto *manager = KoToolManager::instance();
-            if (!inTable && manager->activeCanvasController() == m_canvasController && manager->activeToolId() == tableTool) {
+            const bool isActive = manager->activeCanvasController() == m_canvasController;
+            if (!inTable && isActive && manager->activeToolId() == tableTool) {
                 manager->switchToolRequested(QStringLiteral("TextToolFactory_ID"));
             }
             KoModeBoxFactory::setToolVisible(modeBox, tableTool, inTable);
+            const bool entered = inTable && !*wasInTable;
+            *wasInTable = inTable;
+            if (entered && isActive && manager->activeToolId() == QLatin1StringView("TextToolFactory_ID")) {
+                manager->switchToolRequested(tableTool);
+            }
         };
         connect(
             m_canvas->resourceManager(),
