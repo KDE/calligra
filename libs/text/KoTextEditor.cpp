@@ -947,7 +947,8 @@ QTextTableCellFormat defaultTableCellFormat()
     QTextTableCellFormat format;
     KoTableCellStyle cellStyle;
     for (const auto side : {KoBorder::TopBorder, KoBorder::LeftBorder, KoBorder::BottomBorder, KoBorder::RightBorder}) {
-        cellStyle.setEdge(side, KoBorder::BorderSolid, 2, QColor(Qt::black));
+        // 0.75pt is one pixel at 96 dpi.
+        cellStyle.setEdge(side, KoBorder::BorderSolid, 0.75, QColor(Qt::black));
     }
     cellStyle.setPadding(5);
     cellStyle.applyStyle(format);
