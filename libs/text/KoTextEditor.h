@@ -455,6 +455,10 @@ public:
     /// Set the space between the border and the content of the cells under the cursor.
     void setTableCellPadding(qreal padding);
 
+    /// Style the current table with a table template of the style manager, dropping the borders
+    /// and fills set on its cells. 0 removes the template and gives the cells plain borders again.
+    void setTableTemplate(int templateId);
+
     /**
      * Sets the border formatting of a side in a table cell.
      * @param table is the table to be adjusted.

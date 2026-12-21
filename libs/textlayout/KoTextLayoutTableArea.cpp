@@ -201,58 +201,21 @@ KoTableCellStyle KoTextLayoutTableArea::Private::effectiveCellStyle(const QTextT
 
 KoTableCellStyle KoTextLayoutTableArea::Private::templateCellStyle(const QTextTableCell &tableCell) const
 {
-    QTextTableFormat tableFormat = table->format();
-    KoTableCellStyle cellStyle(tableCell.format().toTableCellFormat());
-    if (documentLayout->styleManager() && table->format().hasProperty(KoTableStyle::TableTemplate)) {
-        if (KoTextTableTemplate *tableTemplate = documentLayout->styleManager()->tableTemplate(table->format().intProperty(KoTableStyle::TableTemplate))) {
-            // priorities according to ODF 1.2, 16.18 - table:table-template
-            if (tableCell.column() == 0 && tableTemplate->firstColumn() && tableFormat.boolProperty(KoTableStyle::UseFirstColumnStyles)) {
-                cellStyle = *(documentLayout->styleManager()->tableCellStyle(tableTemplate->firstColumn()));
-                return cellStyle;
-            }
-
-            if (tableCell.column() == (table->columns() - 1) && tableTemplate->lastColumn() && tableFormat.boolProperty(KoTableStyle::UseLastColumnStyles)) {
-                cellStyle = *(documentLayout->styleManager()->tableCellStyle(tableTemplate->lastColumn()));
-                return cellStyle;
-            }
-
-            if (tableCell.row() == 0 && tableTemplate->firstRow() && tableFormat.boolProperty(KoTableStyle::UseFirstRowStyles)) {
-                cellStyle = *(documentLayout->styleManager()->tableCellStyle(tableTemplate->firstRow()));
-                return cellStyle;
-            }
-
-            if (tableCell.row() == (table->rows() - 1) && tableTemplate->lastRow() && tableFormat.boolProperty(KoTableStyle::UseLastRowStyles)) {
-                cellStyle = *(documentLayout->styleManager()->tableCellStyle(tableTemplate->lastRow()));
-                return cellStyle;
-            }
-
-            if (((tableCell.row() + 1) % 2) == 0 && tableTemplate->evenRows() && tableFormat.boolProperty(KoTableStyle::UseBandingRowStyles)) {
-                cellStyle = *(documentLayout->styleManager()->tableCellStyle(tableTemplate->evenRows()));
-                return cellStyle;
-            }
-
-            if (((tableCell.row() + 1) % 2) != 0 && tableTemplate->oddRows() && tableFormat.boolProperty(KoTableStyle::UseBandingRowStyles)) {
-                cellStyle = *(documentLayout->styleManager()->tableCellStyle(tableTemplate->oddRows()));
-                return cellStyle;
-            }
-
-            if (((tableCell.column() + 1) % 2) == 0 && tableTemplate->evenColumns() && tableFormat.boolProperty(KoTableStyle::UseBandingColumnStyles)) {
-                cellStyle = *(documentLayout->styleManager()->tableCellStyle(tableTemplate->evenColumns()));
-                return cellStyle;
-            }
-
-            if (((tableCell.column() + 1) % 2) != 0 && tableTemplate->oddColumns() && tableFormat.boolProperty(KoTableStyle::UseBandingColumnStyles)) {
-                cellStyle = *(documentLayout->styleManager()->tableCellStyle(tableTemplate->oddColumns()));
-                return cellStyle;
-            }
-
-            if (tableTemplate->body()) {
-                cellStyle = *(documentLayout->styleManager()->tableCellStyle(tableTemplate->body()));
-            }
-        }
+    const QTextTableFormat tableFormat = table->format();
+    KoStyleManager *styleManager = documentLayout->styleManager();
+    const KoTextTableTemplate *tableTemplate = styleManager && tableFormat.hasProperty(KoTableStyle::TableTemplate)
+        ? styleManager->tableTemplate(tableFormat.intProperty(KoTableStyle::TableTemplate))
+        : nullptr;
+    const int styleId = tableTemplate ? tableTemplate->cellStyleId(tableFormat, tableCell.row(), tableCell.column(), table->rows(), table->columns()) : 0;
+    const KoTableCellStyle *templateStyle = styleId ? styleManager->tableCellStyle(styleId) : nullptr;
+    if (!templateStyle) {
+        return KoTableCellStyle(tableCell.format().toTableCellFormat());
     }
-
-    return cellStyle;
+    // The template is the base; formatting set on the cell itself wins.
+    QTextTableCellFormat format;
+    templateStyle->applyStyle(format);
+    format.merge(tableCell.format());
+    return KoTableCellStyle(format);
 }
 
 KoTableCellStyle KoTextLayoutTableArea::Private::cellStyleWithoutSharedEdges(const QTextTableCell &cell, KoTableCellStyle style) const

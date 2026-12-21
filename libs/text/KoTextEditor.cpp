@@ -67,6 +67,8 @@
 #include <QTextList>
 #include <QTextTable>
 
+#include <algorithm>
+
 #include <kundo2command.h>
 #include <utility>
 
@@ -938,6 +940,21 @@ bool hasProtectedCell(const QTextTable *table, const QRect &cells)
 }
 }
 
+namespace
+{
+QTextTableCellFormat defaultTableCellFormat()
+{
+    QTextTableCellFormat format;
+    KoTableCellStyle cellStyle;
+    for (const auto side : {KoBorder::TopBorder, KoBorder::LeftBorder, KoBorder::BottomBorder, KoBorder::RightBorder}) {
+        cellStyle.setEdge(side, KoBorder::BorderSolid, 2, QColor(Qt::black));
+    }
+    cellStyle.setPadding(5);
+    cellStyle.applyStyle(format);
+    return format;
+}
+}
+
 void KoTextEditor::insertTable(int rows, int columns)
 {
     if (isEditProtected() || rows <= 0 || columns <= 0) {
@@ -997,15 +1014,7 @@ void KoTextEditor::insertTable(int rows, int columns)
     blockFormat.setProperty(KoParagraphStyle::HiddenByTable, true);
     cursor.setBlockFormat(blockFormat);
 
-    // Define the initial cell format
-    QTextTableCellFormat format;
-    KoTableCellStyle cellStyle;
-    cellStyle.setEdge(KoBorder::TopBorder, KoBorder::BorderSolid, 2, QColor(Qt::black));
-    cellStyle.setEdge(KoBorder::LeftBorder, KoBorder::BorderSolid, 2, QColor(Qt::black));
-    cellStyle.setEdge(KoBorder::BottomBorder, KoBorder::BorderSolid, 2, QColor(Qt::black));
-    cellStyle.setEdge(KoBorder::RightBorder, KoBorder::BorderSolid, 2, QColor(Qt::black));
-    cellStyle.setPadding(5);
-    cellStyle.applyStyle(format);
+    const QTextTableCellFormat format = defaultTableCellFormat();
 
     // Apply formatting to all cells
     for (int row = 0; row < table->rows(); ++row) {
@@ -1404,6 +1413,61 @@ void KoTextEditor::setTableCellPadding(qreal padding)
             format.setProperty(side, padding);
         }
     });
+}
+
+void KoTextEditor::setTableTemplate(int templateId)
+{
+    QTextTable *table = d->caret.currentTable();
+    if (!table || isEditProtected() || KoTableColumnAndRowStyleManager::isProtected(table)) {
+        return;
+    }
+    QTextTableFormat tableFormat = table->format();
+    if (tableFormat.intProperty(KoTableStyle::TableTemplate) == templateId) {
+        return;
+    }
+
+    d->updateState(KoTextEditor::Private::Custom, kundo2_i18nc("Table undo action", "Table Style"));
+    d->caret.beginEditBlock();
+    if (templateId) {
+        tableFormat.setProperty(KoTableStyle::TableTemplate, templateId);
+        // A new style starts with the usual header row and banded rows.
+        const int flags[] = {KoTableStyle::UseFirstRowStyles,
+                             KoTableStyle::UseLastRowStyles,
+                             KoTableStyle::UseFirstColumnStyles,
+                             KoTableStyle::UseLastColumnStyles,
+                             KoTableStyle::UseBandingRowStyles,
+                             KoTableStyle::UseBandingColumnStyles};
+        if (std::none_of(std::begin(flags), std::end(flags), [&tableFormat](int flag) {
+                return tableFormat.boolProperty(flag);
+            })) {
+            tableFormat.setProperty(KoTableStyle::UseFirstRowStyles, true);
+            tableFormat.setProperty(KoTableStyle::UseBandingRowStyles, true);
+        }
+    } else {
+        tableFormat.clearProperty(KoTableStyle::TableTemplate);
+    }
+    table->setFormat(tableFormat);
+
+    const QTextTableCellFormat defaultFormat = defaultTableCellFormat();
+    for (int row = 0; row < table->rows(); ++row) {
+        for (int column = 0; column < table->columns(); ++column) {
+            QTextTableCell cell = table->cellAt(row, column);
+            if (cell.row() != row || cell.column() != column) {
+                continue;
+            }
+            QTextCharFormat format = cell.format();
+            if (templateId) {
+                for (const int property : {KoTableCellStyle::Borders, KoTableCellStyle::CellBackgroundBrush, KoTableCellStyle::Shadow}) {
+                    format.clearProperty(property);
+                }
+            } else if (!format.hasProperty(KoTableCellStyle::Borders)) {
+                format.setProperty(KoTableCellStyle::Borders, defaultFormat.property(KoTableCellStyle::Borders));
+            }
+            cell.setFormat(format);
+        }
+    }
+    d->caret.endEditBlock();
+    d->updateState(KoTextEditor::Private::NoOp);
 }
 
 void KoTextEditor::setTableCellsProtected(bool isProtected)

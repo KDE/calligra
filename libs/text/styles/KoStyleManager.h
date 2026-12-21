@@ -391,6 +391,9 @@ public:
     /// return all the tableCellStyles registered.
     QList<KoTableCellStyle *> tableCellStyles() const;
 
+    /// return all the table templates registered, sorted by name.
+    QList<KoTextTableTemplate *> tableTemplates() const;
+
     /// return all the sectionStyles registered.
     QList<KoSectionStyle *> sectionStyles() const;
 

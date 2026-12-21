@@ -13,6 +13,7 @@
 #include <KoXmlReaderForward.h>
 
 class KoXmlWriter;
+class QTextTableFormat;
 class KoShapeLoadingContext;
 class KoTextSharedSavingData;
 
@@ -63,6 +64,10 @@ public:
 
     int oddRows() const;
     void setOddRows(int styleId);
+
+    /// The cell style used for the cell at row and column of a table with this template, following
+    /// the priorities of ODF 1.2 16.18 and the use-*-styles flags in format. 0 if there is none.
+    int cellStyleId(const QTextTableFormat &format, int row, int column, int rows, int columns) const;
 
     /// Constructor
     explicit KoTextTableTemplate(QObject *parent = nullptr);

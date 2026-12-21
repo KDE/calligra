@@ -39,6 +39,7 @@
 #include <KoTextDocument.h>
 #include <KoTextEditor.h>
 #include <KoTextRangeManager.h>
+#include <KoTextTableTemplate.h>
 #include <kundo2stack.h>
 
 #include "TextDebug.h"
@@ -534,6 +535,62 @@ void TestKoTextEditor::testTableCellNavigation()
     editor->setTableProtected(true);
     QVERIFY(editor->moveToTableCell(true));
     QCOMPARE(table->rows(), 2);
+}
+
+void TestKoTextEditor::testTableTemplate()
+{
+    TestDocument doc;
+    auto *editor = doc.textEditor();
+    KoStyleManager *styleManager = KoTextDocument(doc.m_document).styleManager();
+    auto *header = new KoTableCellStyle;
+    header->setBackground(Qt::blue);
+    styleManager->add(header);
+    auto *body = new KoTableCellStyle;
+    styleManager->add(body);
+    auto *band = new KoTableCellStyle;
+    styleManager->add(band);
+    auto *tableTemplate = new KoTextTableTemplate;
+    tableTemplate->setName(u"Blue"_s);
+    tableTemplate->setFirstRow(header->styleId());
+    tableTemplate->setBody(body->styleId());
+    tableTemplate->setEvenRows(band->styleId());
+    styleManager->add(tableTemplate);
+    QCOMPARE(styleManager->tableTemplates(), QList<KoTextTableTemplate *>{tableTemplate});
+
+    // Only the enabled parts of the template are used, the header first.
+    QTextTableFormat flags;
+    QCOMPARE(tableTemplate->cellStyleId(flags, 0, 0, 4, 2), body->styleId());
+    flags.setProperty(KoTableStyle::UseFirstRowStyles, true);
+    flags.setProperty(KoTableStyle::UseBandingRowStyles, true);
+    QCOMPARE(tableTemplate->cellStyleId(flags, 0, 0, 4, 2), header->styleId());
+    QCOMPARE(tableTemplate->cellStyleId(flags, 1, 0, 4, 2), band->styleId());
+    QCOMPARE(tableTemplate->cellStyleId(flags, 2, 0, 4, 2), body->styleId());
+
+    editor->insertTable(3, 2);
+    auto *table = const_cast<QTextTable *>(editor->currentTable());
+    editor->setTableCellBackground(Qt::yellow);
+    QVERIFY(table->cellAt(0, 0).format().hasProperty(KoTableCellStyle::Borders));
+
+    // Applying a template turns on the header and banded rows, and drops the cell borders and fill.
+    KUndo2QStack *undoStack = KoTextDocument(doc.m_document).undoStack();
+    editor->setTableTemplate(tableTemplate->styleId());
+    QCOMPARE(table->format().intProperty(KoTableStyle::TableTemplate), tableTemplate->styleId());
+    QVERIFY(table->format().boolProperty(KoTableStyle::UseFirstRowStyles));
+    QVERIFY(table->format().boolProperty(KoTableStyle::UseBandingRowStyles));
+    QVERIFY(!table->format().boolProperty(KoTableStyle::UseFirstColumnStyles));
+    QVERIFY(!table->cellAt(0, 0).format().hasProperty(KoTableCellStyle::Borders));
+    QVERIFY(!table->cellAt(0, 0).format().hasProperty(KoTableCellStyle::CellBackgroundBrush));
+    QCOMPARE(KoTableCellStyle(table->cellAt(0, 0).format().toTableCellFormat()).topPadding(), 5.0);
+    undoStack->undo();
+    QVERIFY(!table->format().hasProperty(KoTableStyle::TableTemplate));
+    QVERIFY(table->cellAt(0, 0).format().hasProperty(KoTableCellStyle::CellBackgroundBrush));
+    undoStack->redo();
+
+    // Removing it brings plain borders back.
+    editor->setTableTemplate(0);
+    QVERIFY(!table->format().hasProperty(KoTableStyle::TableTemplate));
+    QVERIFY(table->cellAt(0, 0).format().hasProperty(KoTableCellStyle::Borders));
+    QVERIFY(KoTableCellStyle(table->cellAt(0, 0).format().toTableCellFormat()).hasBorders());
 }
 
 void TestKoTextEditor::testRenameSectionAnnihilation()

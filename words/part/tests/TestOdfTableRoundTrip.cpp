@@ -9,8 +9,12 @@
 #include <KWDocument.h>
 
 #include <KoStore.h>
+#include <KoStyleManager.h>
+#include <KoTableCellStyle.h>
 #include <KoTableColumnAndRowStyleManager.h>
 #include <KoTableStyle.h>
+#include <KoTextDocument.h>
+#include <KoTextTableTemplate.h>
 
 #include <QDomDocument>
 #include <QTemporaryDir>
@@ -18,6 +22,8 @@
 #include <QTextCursor>
 #include <QTextDocument>
 #include <QTextTable>
+
+using namespace Qt::StringLiterals;
 
 namespace
 {
@@ -93,10 +99,59 @@ const char manifest[] = R"(<?xml version="1.0" encoding="UTF-8"?>
 </manifest:manifest>
 )";
 
-bool writeOdt(const QString &path)
+const char templateContent[] = R"(<?xml version="1.0" encoding="UTF-8"?>
+<office:document-content xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"
+    xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0"
+    xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0"
+    xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0"
+    xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" office:version="1.3">
+ <office:automatic-styles>
+  <style:style style:name="Plain" style:family="table-cell">
+   <style:table-cell-properties fo:padding="5pt"/>
+  </style:style>
+ </office:automatic-styles>
+ <office:body>
+  <office:text>
+   <table:table table:name="Styled" table:template-name="Banded" table:use-first-row-styles="true" table:use-banding-rows-styles="true">
+    <table:table-column table:number-columns-repeated="2"/>
+    <table:table-row>
+     <table:table-cell table:style-name="Plain"><text:p>A</text:p></table:table-cell>
+     <table:table-cell table:style-name="Plain"><text:p>B</text:p></table:table-cell>
+    </table:table-row>
+    <table:table-row>
+     <table:table-cell table:style-name="Plain"><text:p>1</text:p></table:table-cell>
+     <table:table-cell table:style-name="Plain"><text:p>2</text:p></table:table-cell>
+    </table:table-row>
+   </table:table>
+  </office:text>
+ </office:body>
+</office:document-content>
+)";
+
+const char templateStyles[] = R"(<?xml version="1.0" encoding="UTF-8"?>
+<office:document-styles xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"
+    xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0"
+    xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0"
+    xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" office:version="1.3">
+ <office:styles>
+  <style:style style:name="Header" style:family="table-cell">
+   <style:table-cell-properties fo:background-color="#b4c7e7" fo:border-bottom="1.5pt solid #2f5597"/>
+  </style:style>
+  <style:style style:name="Body" style:family="table-cell">
+   <style:table-cell-properties fo:border-bottom="0.5pt solid #2f5597"/>
+  </style:style>
+  <table:table-template table:name="Banded">
+   <table:body table:style-name="Body"/>
+   <table:first-row table:style-name="Header"/>
+  </table:table-template>
+ </office:styles>
+</office:document-styles>
+)";
+
+bool writeOdt(const QString &path, const char *contentXml = content, const char *stylesXml = styles)
 {
     std::unique_ptr<KoStore> store(KoStore::createStore(path, KoStore::Write, "application/vnd.oasis.opendocument.text", KoStore::Zip));
-    for (const auto &[name, data] : {std::pair{"content.xml", content}, {"styles.xml", styles}, {"META-INF/manifest.xml", manifest}}) {
+    for (const auto &[name, data] : {std::pair{"content.xml", contentXml}, {"styles.xml", stylesXml}, {"META-INF/manifest.xml", manifest}}) {
         if (!store->open(QString::fromLatin1(name)) || store->write(data, qstrlen(data)) != qint64(qstrlen(data)) || !store->close()) {
             return false;
         }
@@ -104,11 +159,11 @@ bool writeOdt(const QString &path)
     return store->finalize();
 }
 
-QDomDocument readContent(const QString &path)
+QDomDocument readContent(const QString &path, const QString &file = u"content.xml"_s)
 {
     std::unique_ptr<KoStore> store(KoStore::createStore(path, KoStore::Read));
     QDomDocument xml;
-    if (store && store->open(QStringLiteral("content.xml"))) {
+    if (store && store->open(file)) {
         xml.setContent(store->read(store->size()), QDomDocument::ParseOption::UseNamespaceProcessing);
         store->close();
     }
@@ -269,6 +324,57 @@ void TestOdfTableRoundTrip::testTableRoundTrip()
     QCOMPARE(subTable.size(), 1);
     QCOMPARE(subTable.first().attributeNS(tableNs, QStringLiteral("is-sub-table")), QStringLiteral("true"));
     QCOMPARE(cells(childElements(subTable.first(), tableNs, QStringLiteral("table-row")).first()).size(), 2);
+}
+
+void TestOdfTableRoundTrip::testTableTemplateRoundTrip()
+{
+    QTemporaryDir dir;
+    QVERIFY(dir.isValid());
+    const QString input = dir.filePath(u"input.odt"_s);
+    const QString output = dir.filePath(u"output.odt"_s);
+    QVERIFY(writeOdt(input, templateContent, templateStyles));
+
+    Part part;
+    KWDocument doc(&part);
+    QVERIFY(doc.loadNativeFormat(input));
+    QTextCursor cursor(doc.mainFrameSet()->document());
+    while (!cursor.currentTable() && cursor.movePosition(QTextCursor::NextBlock)) { }
+    QTextTable *table = cursor.currentTable();
+    QVERIFY(table);
+    KoStyleManager *styleManager = KoTextDocument(doc.mainFrameSet()->document()).styleManager();
+    const KoTextTableTemplate *tableTemplate = styleManager->tableTemplate(table->format().intProperty(KoTableStyle::TableTemplate));
+    QVERIFY(tableTemplate);
+    QCOMPARE(tableTemplate->name(), u"Banded"_s);
+    QVERIFY(table->format().boolProperty(KoTableStyle::UseFirstRowStyles));
+    QVERIFY(table->format().boolProperty(KoTableStyle::UseBandingRowStyles));
+    // A cell style without borders leaves them to the template.
+    QVERIFY(!table->cellAt(0, 0).format().hasProperty(KoTableCellStyle::Borders));
+
+    doc.setOutputMimeType("application/vnd.oasis.opendocument.text");
+    QVERIFY(doc.saveNativeFormat(output));
+    const QDomElement saved = readContent(output).elementsByTagNameNS(tableNs, u"table"_s).at(0).toElement();
+    QCOMPARE(saved.attributeNS(tableNs, u"template-name"_s), u"Banded"_s);
+    QCOMPARE(saved.attributeNS(tableNs, u"use-first-row-styles"_s), u"true"_s);
+    QCOMPARE(saved.attributeNS(tableNs, u"use-banding-rows-styles"_s), u"true"_s);
+
+    QDomDocument stylesXml = readContent(output, u"styles.xml"_s);
+    const auto templates = stylesXml.elementsByTagNameNS(tableNs, u"table-template"_s);
+    QCOMPARE(templates.size(), 1);
+    const QDomElement savedTemplate = templates.at(0).toElement();
+    QCOMPARE(savedTemplate.attributeNS(tableNs, u"name"_s), u"Banded"_s);
+    // Only the parts the template uses.
+    QCOMPARE(childElements(savedTemplate).size(), 2);
+    const QString headerStyle = childElements(savedTemplate, tableNs, u"first-row"_s).value(0).attributeNS(tableNs, u"style-name"_s);
+    QVERIFY(!headerStyle.isEmpty());
+    const auto cellStyles = stylesXml.elementsByTagNameNS(styleNs, u"style"_s);
+    QString headerBackground;
+    for (int i = 0; i < cellStyles.size(); ++i) {
+        const QDomElement style = cellStyles.at(i).toElement();
+        if (style.attributeNS(styleNs, u"name"_s) == headerStyle) {
+            headerBackground = style.firstChildElement().attributeNS(u"urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0"_s, u"background-color"_s);
+        }
+    }
+    QCOMPARE(headerBackground, u"#b4c7e7"_s);
 }
 
 QTEST_MAIN(TestOdfTableRoundTrip)

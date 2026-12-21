@@ -34,6 +34,8 @@
 #include <QBuffer>
 #include <QUrl>
 
+#include <algorithm>
+
 class Q_DECL_HIDDEN KoStyleManager::Private
 {
 public:
@@ -1045,6 +1047,15 @@ QList<KoTableRowStyle *> KoStyleManager::tableRowStyles() const
 QList<KoTableCellStyle *> KoStyleManager::tableCellStyles() const
 {
     return d->tableCellStyles.values();
+}
+
+QList<KoTextTableTemplate *> KoStyleManager::tableTemplates() const
+{
+    QList<KoTextTableTemplate *> templates = d->tableTemplates.values();
+    std::sort(templates.begin(), templates.end(), [](const KoTextTableTemplate *a, const KoTextTableTemplate *b) {
+        return a->name().localeAwareCompare(b->name()) < 0;
+    });
+    return templates;
 }
 
 QList<KoSectionStyle *> KoStyleManager::sectionStyles() const

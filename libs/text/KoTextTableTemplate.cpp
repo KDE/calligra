@@ -11,6 +11,7 @@
 #include <KoOdfWorkaround.h>
 #include <KoShapeLoadingContext.h>
 #include <KoTableCellStyle.h>
+#include <KoTableStyle.h>
 #include <KoTextSharedSavingData.h>
 #include <KoXmlNS.h>
 #include <KoXmlReader.h>
@@ -20,6 +21,7 @@
 
 #include "TextDebug.h"
 
+#include <QTextTableFormat>
 #include <QUrl>
 
 static const struct {
@@ -60,6 +62,30 @@ public:
     StylePrivate stylesPrivate;
     QString name;
 };
+
+int KoTextTableTemplate::cellStyleId(const QTextTableFormat &format, int row, int column, int rows, int columns) const
+{
+    const auto use = [&format](int property, int styleId) {
+        return styleId && format.boolProperty(property) ? styleId : 0;
+    };
+    const bool evenRow = (row + 1) % 2 == 0;
+    const bool evenColumn = (column + 1) % 2 == 0;
+    const int candidates[] = {
+        column == 0 ? use(KoTableStyle::UseFirstColumnStyles, firstColumn()) : 0,
+        column == columns - 1 ? use(KoTableStyle::UseLastColumnStyles, lastColumn()) : 0,
+        row == 0 ? use(KoTableStyle::UseFirstRowStyles, firstRow()) : 0,
+        row == rows - 1 ? use(KoTableStyle::UseLastRowStyles, lastRow()) : 0,
+        use(KoTableStyle::UseBandingRowStyles, evenRow ? evenRows() : oddRows()),
+        use(KoTableStyle::UseBandingColumnStyles, evenColumn ? evenColumns() : oddColumns()),
+        body(),
+    };
+    for (const int styleId : candidates) {
+        if (styleId) {
+            return styleId;
+        }
+    }
+    return 0;
+}
 
 KoTextTableTemplate::KoTextTableTemplate(QObject *parent)
     : QObject(parent)
@@ -261,7 +287,7 @@ void KoTextTableTemplate::saveOdf(KoXmlWriter *writer, KoTextSharedSavingData *s
     writer->addAttribute("table:name", name());
 
     for (uint index = 0; index < numTemplateStyles; ++index) {
-        if (d->stylesPrivate.contains(templateStyles[index].m_property)) {
+        if (d->stylesPrivate.value(templateStyles[index].m_property).toInt()) {
             writer->startElement(QString("table:%1").arg(templateStyles[index].m_element).toLatin1());
             QString savedStyleName = savingData->styleName(d->stylesPrivate.value(templateStyles[index].m_property).toInt());
             if (!savedStyleName.isEmpty()) {
