@@ -975,6 +975,7 @@ void KoTextEditor::insertTable(int rows, int columns)
     QTextTableFormat tableFormat;
 
     tableFormat.setWidth(QTextLength(QTextLength::PercentageLength, 100));
+    tableFormat.setAlignment(Qt::AlignJustify);
     tableFormat.setProperty(KoTableStyle::CollapsingBorders, true);
     tableFormat.setMargin(5);
 
