@@ -32,6 +32,7 @@ private Q_SLOTS:
     void testTableFormatting();
     void testTableCellNavigation();
     void testTableTemplate();
+    void testSkipParagraphHiddenByTable();
     void testRenameSectionAnnihilation();
 
     // Section tests

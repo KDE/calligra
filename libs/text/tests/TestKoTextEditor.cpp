@@ -593,6 +593,49 @@ void TestKoTextEditor::testTableTemplate()
     QVERIFY(KoTableCellStyle(table->cellAt(0, 0).format().toTableCellFormat()).hasBorders());
 }
 
+void TestKoTextEditor::testSkipParagraphHiddenByTable()
+{
+    const auto hiddenByTable = [](KoTextEditor *editor) {
+        return editor->block().blockFormat().hasProperty(KoParagraphStyle::HiddenByTable);
+    };
+    {
+        TestDocument doc;
+        auto *editor = doc.textEditor();
+        editor->insertText(u"Before"_s);
+        editor->newLine();
+        editor->insertTable(2, 2);
+        const QTextTable *table = editor->currentTable();
+        QVERIFY(table);
+        const int beforeEnd = doc.m_document->firstBlock().length() - 1;
+
+        // Left and right step over the hidden paragraph in both directions.
+        editor->setPosition(beforeEnd);
+        QVERIFY(editor->movePosition(QTextCursor::Right));
+        QCOMPARE(editor->currentTable(), table);
+        QVERIFY(editor->movePosition(QTextCursor::Left));
+        QCOMPARE(editor->position(), beforeEnd);
+        QVERIFY(!hiddenByTable(editor));
+
+        // So do up and down.
+        QVERIFY(editor->movePosition(QTextCursor::Down));
+        QCOMPARE(editor->currentTable(), table);
+        editor->setPosition(table->cellAt(0, 0).firstPosition());
+        QVERIFY(editor->movePosition(QTextCursor::Up));
+        QVERIFY(!editor->currentTable());
+        QVERIFY(!hiddenByTable(editor));
+    }
+    {
+        // Above a table at the start of the document, the hidden paragraph is where text goes.
+        TestDocument doc;
+        auto *editor = doc.textEditor();
+        editor->insertTable(2, 2);
+        editor->setPosition(editor->currentTable()->cellAt(0, 0).firstPosition());
+        QVERIFY(editor->movePosition(QTextCursor::Left));
+        QVERIFY(!editor->currentTable());
+        QVERIFY(hiddenByTable(editor));
+    }
+}
+
 void TestKoTextEditor::testRenameSectionAnnihilation()
 {
     TestDocument doc;

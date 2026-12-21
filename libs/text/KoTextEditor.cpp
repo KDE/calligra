@@ -60,6 +60,7 @@
 #include <KoTextShapeDataBase.h>
 
 #include <QRegularExpression>
+#include <QSet>
 #include <QTextBlock>
 #include <QTextDocument>
 #include <QTextDocumentFragment>
@@ -1807,6 +1808,30 @@ bool KoTextEditor::movePosition(QTextCursor::MoveOperation operation, QTextCurso
     // We need protection against moving in and out of note areas
     QTextCursor after(d->caret);
     bool b = after.movePosition(operation, mode, n);
+
+    // Step over the invisible paragraph before a table, unless it is the only place to go,
+    // e.g. above a table at the start of the document.
+    const auto hiddenByTable = [](const QTextCursor &cursor) {
+        return cursor.block().blockFormat().hasProperty(KoParagraphStyle::HiddenByTable);
+    };
+    static const QSet<QTextCursor::MoveOperation> steps = {QTextCursor::Up,
+                                                           QTextCursor::Down,
+                                                           QTextCursor::Left,
+                                                           QTextCursor::Right,
+                                                           QTextCursor::PreviousCharacter,
+                                                           QTextCursor::NextCharacter,
+                                                           QTextCursor::PreviousBlock,
+                                                           QTextCursor::NextBlock,
+                                                           QTextCursor::PreviousWord,
+                                                           QTextCursor::NextWord,
+                                                           QTextCursor::WordLeft,
+                                                           QTextCursor::WordRight};
+    if (b && steps.contains(operation) && hiddenByTable(after) && !hiddenByTable(d->caret)) {
+        QTextCursor further(after);
+        if (further.movePosition(operation, mode) && further.position() != after.position() && !hiddenByTable(further)) {
+            after = further;
+        }
+    }
 
     QTextFrame *beforeFrame = d->caret.currentFrame();
     while (qobject_cast<QTextTable *>(beforeFrame)) {
