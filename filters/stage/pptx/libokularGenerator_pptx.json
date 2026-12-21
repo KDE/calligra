@@ -36,6 +36,7 @@
                 "Name[sv]": "Sven Langkamp",
                 "Name[tr]": "Sven Langkamp",
                 "Name[uk]": "Sven Langkamp",
+                "Name[uz]": "Sven Langkamp",
                 "Name[zh_CN]": "Sven Langkamp",
                 "Name[zh_TW]": "Sven Langkamp"
             },
@@ -74,6 +75,7 @@
                 "Name[sv]": "Friedrich W. H. Kossebau",
                 "Name[tr]": "Friedrich W. H. Kossebau",
                 "Name[uk]": "Friedrich W. H. Kossebau",
+                "Name[uz]": "Friedrich W. H. Kossebau",
                 "Name[zh_CN]": "Friedrich W. H. Kossebau",
                 "Name[zh_TW]": "Friedrich W. H. Kossebau"
             }
@@ -111,6 +113,7 @@
         "Copyright[sv]": "Copyright 2010-2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Copyright[tr]": "© 2010–2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Copyright[uk]": "© Sven Langkamp, Friedrich W. H. Kossebau, 2010–2016",
+        "Copyright[uz]": "Mualliflik huquqi 2010-2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Copyright[zh_CN]": "Copyright 2010-2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Copyright[zh_TW]": "Copyright 2010-2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Description": "PPTX file renderer",
@@ -145,6 +148,7 @@
         "Description[sv]": "PPTX-filåtergivning",
         "Description[tr]": "PPTX dosyası sunucu",
         "Description[uk]": "Засіб показу вмісту файлів PPTX",
+        "Description[uz]": "PPTX faylini körsatgiç",
         "Description[zh_CN]": "PPTX 文件渲染器",
         "Description[zh_TW]": "PPTX 檔案繪製器",
         "License": "GPL",
@@ -185,6 +189,7 @@
         "Name[sv]": "PPTX-gränssnitt",
         "Name[tr]": "PPTX Arka Ucu",
         "Name[uk]": "Модуль обробки PPTX",
+        "Name[uz]": "PPTX tayançi",
         "Name[zh_CN]": "PPTX 后端",
         "Name[zh_TW]": "PPTX 後端",
         "ServiceTypes": [

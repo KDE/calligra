@@ -36,6 +36,7 @@
                 "Name[sv]": "Sven Langkamp",
                 "Name[tr]": "Sven Langkamp",
                 "Name[uk]": "Sven Langkamp",
+                "Name[uz]": "Sven Langkamp",
                 "Name[zh_CN]": "Sven Langkamp",
                 "Name[zh_TW]": "Sven Langkamp"
             },
@@ -74,6 +75,7 @@
                 "Name[sv]": "Friedrich W. H. Kossebau",
                 "Name[tr]": "Friedrich W. H. Kossebau",
                 "Name[uk]": "Friedrich W. H. Kossebau",
+                "Name[uz]": "Friedrich W. H. Kossebau",
                 "Name[zh_CN]": "Friedrich W. H. Kossebau",
                 "Name[zh_TW]": "Friedrich W. H. Kossebau"
             }
@@ -111,6 +113,7 @@
         "Copyright[sv]": "Copyright 2012-2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Copyright[tr]": "© 2012–2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Copyright[uk]": "© Sven Langkamp, Friedrich W. H. Kossebau, 2012–2016",
+        "Copyright[uz]": "Mualliflik huquqi 2012-2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Copyright[zh_CN]": "Copyright 2012-2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Copyright[zh_TW]": "Copyright 2012-2016 Sven Langkamp, Friedrich W. H. Kossebau",
         "Description": "OpenDocument Text file renderer",
@@ -145,6 +148,7 @@
         "Description[sv]": "OpenDocument textfilåtergivning",
         "Description[tr]": "OpenDocument Metin dosyası sunucusu",
         "Description[uk]": "Засіб показу вмісту файлів ODT",
+        "Description[uz]": "OpenDocument Text faylini körsatgiç",
         "Description[zh_CN]": "OpenDocument 文本文件渲染器",
         "Description[zh_TW]": "OpenDocument 文字檔案繪製器",
         "License": "GPL",
@@ -185,6 +189,7 @@
         "Name[sv]": "ODT-gränssnitt",
         "Name[tr]": "ODT Arka Ucu",
         "Name[uk]": "Модуль обробки ODT",
+        "Name[uz]": "ODT tayançi",
         "Name[zh_CN]": "ODT 后端",
         "Name[zh_TW]": "ODT 後端",
         "ServiceTypes": [
