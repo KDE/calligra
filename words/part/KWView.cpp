@@ -22,7 +22,6 @@
 #include "dialogs/KWConfigureDialog.h"
 #include "dialogs/KWCreateBookmarkDialog.h"
 #include "dialogs/KWFrameDialog.h"
-#include "dialogs/KWPageSettingsDialog.h"
 #include "dialogs/KWPrintingDialog.h"
 #include "dialogs/KWSelectBookmarkDialog.h"
 #include "frames/KWCopyShape.h"
@@ -87,6 +86,7 @@
 
 // Qt
 #include <QClipboard>
+#include <QDockWidget>
 #include <QMenuBar>
 #include <QPushButton>
 #include <QScrollBar>
@@ -133,6 +133,18 @@ KWView::KWView(KoPart *part, KWDocument *document, QWidget *parent)
     buildAssociatedWidget();
 
     setupActions();
+
+    connect(m_document, &KWDocument::mainTextFrameSetLayoutFinished, this, [this] {
+        if (m_currentPage.isValid())
+            return;
+
+        const auto *pageManager = m_document->pageManager();
+        const int pageNumber = m_canvas->resourceManager()->intResource(KoCanvasResourceManager::CurrentPage);
+        const auto page = pageManager->page(pageNumber);
+        const auto fallback = page.isValid() ? page : pageManager->last();
+        if (fallback.isValid())
+            setCurrentPage(fallback);
+    });
 
     connect(m_canvas->shapeManager()->selection(), &KoSelection::selectionChanged, this, &KWView::selectionChanged);
 
@@ -395,11 +407,9 @@ void KWView::setupActions()
     action->setMenuRole(QAction::PreferencesRole);
 
     // -------------- Page tool
-    action = new QAction(i18n("Page Layout..."), this);
+    action = new QAction(i18nc("@action", "Page Layout"), this);
     actionCollection()->addAction("format_page", action);
-    action->setToolTip(i18n("Change properties of entire page"));
-    action->setWhatsThis(i18n(
-        "Change properties of the entire page.<p>Currently you can change paper size, paper orientation, header and footer sizes, and column settings.</p>"));
+    action->setToolTip(i18nc("@info:tooltip", "Show the page layout controls in the sidebar"));
     connect(action, &QAction::triggered, this, &KWView::formatPage);
 
     m_actionViewHeader = new QAction(i18n("Create Header"), this);
@@ -596,22 +606,16 @@ void KWView::setShowSectionBounds(bool on)
 
 void KWView::formatPage()
 {
-    if (!m_currentPage.isValid())
+    auto *manager = KoToolManager::instance();
+    if (manager->activeCanvasController() != m_gui->canvasController())
         return;
-    KWPageSettingsDialog *dia = new KWPageSettingsDialog(this, m_document, m_currentPage);
-    if (!m_lastPageSettingsTab.isEmpty()) {
-        KPageWidgetItem *item = dia->pageItem(m_lastPageSettingsTab);
-        if (item)
-            dia->setCurrentPage(item);
+    manager->switchToolRequested(QStringLiteral("PageToolFactory_ID"));
+    if (mainWindow()) {
+        if (auto *sidebar = mainWindow()->findChild<QDockWidget *>(QStringLiteral("ModeBox"))) {
+            sidebar->show();
+            sidebar->raise();
+        }
     }
-    connect(dia, &QDialog::finished, this, &KWView::pageSettingsDialogFinished);
-    dia->show();
-}
-
-void KWView::pageSettingsDialogFinished()
-{
-    KWPageSettingsDialog *dia = qobject_cast<KWPageSettingsDialog *>(QObject::sender());
-    m_lastPageSettingsTab = dia && dia->currentPage() ? dia->currentPage()->name() : QString();
 }
 
 void KWView::editSemanticStylesheets()
@@ -790,8 +794,9 @@ void KWView::setCurrentPage(const KWPage &currentPage)
         m_currentPage = currentPage;
         m_canvas->resourceManager()->setResource(KoCanvasResourceManager::CurrentPage, m_currentPage.pageNumber());
 
-        m_actionViewHeader->setEnabled(m_currentPage.pageStyle().headerPolicy() == Words::HFTypeNone);
-        m_actionViewFooter->setEnabled(m_currentPage.pageStyle().footerPolicy() == Words::HFTypeNone);
+        m_actionViewHeader->setEnabled(m_document->isReadWrite() && m_currentPage.pageStyle().headerPolicy() == Words::HFTypeNone);
+        m_actionViewFooter->setEnabled(m_document->isReadWrite() && m_currentPage.pageStyle().footerPolicy() == Words::HFTypeNone);
+        Q_EMIT currentPageChanged();
     }
 }
 

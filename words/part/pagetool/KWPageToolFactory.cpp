@@ -14,7 +14,7 @@
 KWPageToolFactory::KWPageToolFactory()
     : KoToolFactoryBase("PageToolFactory_ID")
 {
-    setToolTip(i18n("Page layout"));
+    setToolTip(i18nc("@title:tab Words sidebar tool", "Page"));
     setToolType(dynamicToolType() + ",calligrawords, calligraauthor");
     setIconName(koIconName("tool_pagelayout"));
     setPriority(25);

@@ -20,6 +20,8 @@
 // calligra includes
 #include <KoCanvasBase.h>
 #include <KoPointerEvent.h>
+#include <KoSelection.h>
+#include <KoShapeManager.h>
 #include <KoTextDocument.h>
 #include <KoTextEditor.h>
 #include <KoViewConverter.h>
@@ -51,7 +53,25 @@ void KWPageTool::activate(ToolActivation toolActivation, const QSet<KoShape *> &
 
 void KWPageTool::mousePressEvent(KoPointerEvent *event)
 {
-    event->ignore();
+    if (event->button() != Qt::LeftButton || event->modifiers() != Qt::NoModifier) {
+        event->ignore();
+        return;
+    }
+
+    auto *manager = m_canvas->shapeManager();
+    auto *shape = manager->shapeAt(event->point);
+    const auto *mainFrameSet = m_document->mainFrameSet();
+    if (!shape || !mainFrameSet || KWFrameSet::from(shape) != mainFrameSet) {
+        event->ignore();
+        return;
+    }
+
+    auto *selection = manager->selection();
+    if (selection->count() != 1 || !selection->isSelected(shape)) {
+        selection->deselectAll();
+        selection->select(shape);
+    }
+    event->accept();
 }
 
 void KWPageTool::mouseMoveEvent(KoPointerEvent *event)
@@ -61,7 +81,7 @@ void KWPageTool::mouseMoveEvent(KoPointerEvent *event)
 
 void KWPageTool::mouseReleaseEvent(KoPointerEvent *event)
 {
-    Q_UNUSED(event);
+    event->ignore();
 }
 
 void KWPageTool::insertPageBreak()
@@ -77,11 +97,8 @@ void KWPageTool::insertPageBreak()
 
 QList<QPointer<QWidget>> KWPageTool::createOptionWidgets()
 {
-    QList<QPointer<QWidget>> widgets;
-
-    SimpleSetupWidget *ssw = new SimpleSetupWidget(m_canvas->view());
-    ssw->setWindowTitle(i18n("Page Setup"));
-    widgets.append(ssw);
+    auto *setup = new SimpleSetupWidget(m_canvas->view());
+    auto widgets = setup->sections();
 
     SimpleHeaderFooterWidget *shfw = new SimpleHeaderFooterWidget(m_canvas->view());
     shfw->setWindowTitle(i18n("Header & Footer"));

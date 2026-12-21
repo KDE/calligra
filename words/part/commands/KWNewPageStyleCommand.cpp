@@ -20,10 +20,12 @@ void KWNewPageStyleCommand::redo()
 {
     KUndo2Command::redo();
     m_document->pageManager()->addPageStyle(m_newStyle);
+    m_document->firePageSetupChanged();
 }
 
 void KWNewPageStyleCommand::undo()
 {
     KUndo2Command::undo();
     m_document->pageManager()->removePageStyle(m_newStyle);
+    m_document->firePageSetupChanged();
 }

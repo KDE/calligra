@@ -79,7 +79,6 @@ protected:
 private Q_SLOTS:
     void pageSetupChanged();
     void updateMousePos(const QPoint &point);
-    void shapeSelectionChanged();
     void setupUnitActions();
 
 private:

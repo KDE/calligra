@@ -410,7 +410,6 @@ uint qHash(const KWPageStyle &style)
 
 void KWPageStyle::detach(const QString &newName, const QString &displayName)
 {
-    d->fullPageBackground.clear();
     d.detach();
     d->name = newName;
     d->displayName = displayName;

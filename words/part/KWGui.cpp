@@ -11,6 +11,7 @@
 #include "KWDocument.h"
 #include "KWPage.h"
 #include "KWView.h"
+#include "frames/KWTextFrameSet.h"
 
 #include <KActionCollection>
 #include <KoCanvasControllerWidget.h>
@@ -25,6 +26,7 @@
 #include <KoText.h>
 #include <KoToolManager.h>
 #include <KoUnit.h>
+#include <tools/KoInteractionTool.h>
 
 #include <KoMainWindow.h>
 #include <QAction>
@@ -75,6 +77,31 @@ KWGui::KWGui(const QString &viewMode, KWView *parent)
         QDockWidget *modeBox = m_view->mainWindow()->createDockWidget(&modeBoxFactory);
         m_view->mainWindow()->dockerManager()->removeToolOptionsDocker();
         dynamic_cast<KoCanvasObserverBase *>(modeBox)->setObservedCanvas(m_canvas);
+
+        const auto updatePageTool = [this, modeBox] {
+            auto *manager = KoToolManager::instance();
+            if (manager->activeCanvasController() != m_canvasController)
+                return;
+
+            const auto *selection = m_canvas->shapeManager()->selection();
+            auto *shape = selection->count() == 1 ? selection->firstSelectedShape() : nullptr;
+            auto *document = m_view->kwdocument();
+            const auto *mainFrameSet = document->mainFrameSet();
+            const bool pageSelected = shape && mainFrameSet && KWFrameSet::from(shape) == mainFrameSet;
+            const auto shapeTool = QStringLiteral(KoInteractionTool_ID);
+            const auto connectionTool = QStringLiteral("ConnectionTool");
+            if (pageSelected) {
+                const KWPage page = document->pageManager()->page(shape);
+                if (page.isValid())
+                    m_view->setCurrentPage(page);
+                if (manager->activeToolId() == shapeTool || manager->activeToolId() == connectionTool)
+                    manager->switchToolRequested(QStringLiteral("PageToolFactory_ID"));
+            }
+            KoModeBoxFactory::setToolVisible(modeBox, shapeTool, !pageSelected);
+            KoModeBoxFactory::setToolVisible(modeBox, connectionTool, !pageSelected);
+        };
+        connect(m_canvas->shapeManager()->selection(), &KoSelection::selectionChanged, this, updatePageTool);
+        connect(KoToolManager::instance(), &KoToolManager::changedTool, this, updatePageTool, Qt::QueuedConnection);
 
         // Offer the table tool only while the text cursor is in a table, and open it on entering one.
         const auto updateTableTool = [this, modeBox, wasInTable = std::make_shared<bool>(false)] {
@@ -128,8 +155,6 @@ KWGui::KWGui(const QString &viewMode, KWView *parent)
     connect(m_canvasController->proxyObject, &KoCanvasControllerProxyObject::canvasOffsetYChanged, parent, &KWView::offsetInDocumentMoved);
     connect(m_canvasController->proxyObject, &KoCanvasControllerProxyObject::canvasMousePositionChanged, this, &KWGui::updateMousePos);
     connect(m_canvasController->proxyObject, &KoCanvasControllerProxyObject::moveDocumentOffset, m_canvas, &KWCanvas::setDocumentOffset);
-
-    connect(m_canvas->shapeManager()->selection(), &KoSelection::selectionChanged, this, &KWGui::shapeSelectionChanged);
 
     m_verticalRuler->createGuideToolConnection(m_canvas);
     m_horizontalRuler->createGuideToolConnection(m_canvas);
@@ -196,10 +221,6 @@ void KWGui::updateRulers() const
 {
     m_verticalRuler->setVisible(m_view->kwdocument()->config().viewRulers());
     m_horizontalRuler->setVisible(m_view->kwdocument()->config().viewRulers());
-}
-
-void KWGui::shapeSelectionChanged()
-{
 }
 
 void KWGui::setupUnitActions()

@@ -57,7 +57,6 @@ set(wordsprivate_LIB_SRCS
     dialogs/KWShapeConfigFactory.cpp
     dialogs/KWDocumentColumns.cpp
     dialogs/KWStartupWidget.cpp
-    dialogs/KWPageSettingsDialog.cpp
     dialogs/KWPrintingDialog.cpp
     dialogs/KWCreateBookmarkDialog.cpp
     dialogs/KWSelectBookmarkDialog.cpp
@@ -71,7 +70,6 @@ set(wordsprivate_LIB_SRCS
     dockers/KWNavigationDockerFactory.cpp
     dockers/KWNavigationWidget.cpp
 
-    commands/KWPageStylePropertiesCommand.cpp
     commands/KWNewPageStyleCommand.cpp
     commands/KWChangePageStyleCommand.cpp
     commands/KWShapeCreateCommand.cpp

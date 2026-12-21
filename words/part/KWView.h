@@ -118,12 +118,13 @@ public:
     void viewMouseMoveEvent(QMouseEvent *e);
 
 Q_SIGNALS:
+    void currentPageChanged();
     void shownPagesChanged();
 
 public Q_SLOTS:
     void offsetInDocumentMoved(int yOffset);
 
-    /// displays the KWPageSettingsDialog that allows to change properties of the entire page
+    /// Shows page layout controls in the sidebar.
     void formatPage();
 
     /// turns the border display on/off
@@ -187,8 +188,6 @@ private Q_SLOTS:
     void findMatchFound(const KoFindMatch &match);
     /// This is used to update the text that can be searched.
     void refreshFindTexts();
-    /// The KWPageSettingsDialog was closed.
-    void pageSettingsDialogFinished();
     /// user wants to past data from the clipboard
     void pasteRequested();
     /// Call when the user want to show/hide the WordsCount in the statusbar
@@ -233,7 +232,6 @@ private:
     KToggleAction *m_actionViewSnapToGrid;
 
     bool m_snapToGrid;
-    QString m_lastPageSettingsTab;
 
     QSizeF m_pageSize; // The max size of the pages we currently show. Prevents endless loop
     qreal m_textMinX; // The min x value where text can appear we currently show. Prevents endless loop

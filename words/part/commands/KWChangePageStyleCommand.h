@@ -11,6 +11,7 @@
 #include "../KWPageStyle.h"
 #include "../words_export.h"
 
+#include <QTextCursor>
 #include <kundo2command.h>
 
 class KWDocument;
@@ -34,10 +35,15 @@ public:
     void undo() override;
 
 private:
+    void apply(const KWPageStyle &style);
+
     KWDocument *m_document;
     const KWPageStyle m_newStyle;
     const KWPageStyle m_oldStyle;
     KWPage m_page;
+    const int m_pageNumber;
+    QTextCursor m_pageStart;
+    bool m_first = true;
 };
 
 #endif
