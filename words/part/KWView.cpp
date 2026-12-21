@@ -290,7 +290,7 @@ void KWView::setupActions()
     new KoPasteController(canvasBase(), action);
 
     action = new QAction(koIcon("edit-delete"), i18n("Delete"), this);
-    action->setShortcut(QKeySequence("Del"));
+    KActionCollection::setDefaultShortcut(action, QKeySequence("Del"));
     connect(action, &QAction::triggered, this, &KWView::editDeleteSelection);
     connect(canvasBase()->toolProxy(), &KoToolProxy::selectionChanged, action, &QAction::setEnabled);
     actionCollection()->addAction("edit_delete", action);
@@ -380,7 +380,7 @@ void KWView::setupActions()
         mainWindow()->actionCollection()->action("view_fullscreen")->setEnabled(false);
         tAction = new KToggleAction(i18n("Fullscreen Mode"), this);
         tAction->setToolTip(i18n("Set view in fullscreen mode"));
-        tAction->setShortcut(QKeySequence(Qt::CTRL | Qt::SHIFT | Qt::Key_F));
+        KActionCollection::setDefaultShortcut(tAction, QKeySequence(Qt::CTRL | Qt::SHIFT | Qt::Key_F));
         actionCollection()->addAction("view_fullscreen", tAction);
         connect(tAction, &QAction::toggled, this, &KWView::setFullscreenMode);
     }

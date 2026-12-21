@@ -431,7 +431,7 @@ void View::Private::initActions()
 
     // Shape actions
     actions->deleteShape = new QAction(koIcon("edit-delete"), i18n("Delete"), view);
-    actions->deleteShape->setShortcut(QKeySequence("Del"));
+    KActionCollection::setDefaultShortcut(actions->deleteShape, QKeySequence("Del"));
     connect(actions->deleteShape, &QAction::triggered, view, &View::editDeleteSelection);
     connect(canvas->toolProxy(), &KoToolProxy::selectionChanged, actions->deleteShape, &QAction::setEnabled);
     ac->addAction("edit_delete", actions->deleteShape);

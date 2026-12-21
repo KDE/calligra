@@ -36,6 +36,7 @@
 
 #include <KoIcon.h>
 
+#include <KActionCollection>
 #include <KLocalizedString>
 #include <QAction>
 #include <QActionGroup>
@@ -113,22 +114,22 @@ KoPathTool::KoPathTool(KoCanvasBase *canvas)
     connect(m_actionLinePoint, &QAction::triggered, this, &KoPathTool::pointToLine);
 
     m_actionLineSegment = new QAction(koIcon("format-segment-line"), i18n("Segment to Line"), this);
-    m_actionLineSegment->setShortcut(Qt::Key_F);
+    KActionCollection::setDefaultShortcut(m_actionLineSegment, Qt::Key_F);
     addAction("pathsegment-line", m_actionLineSegment);
     connect(m_actionLineSegment, &QAction::triggered, this, &KoPathTool::segmentToLine);
 
     m_actionCurveSegment = new QAction(koIcon("format-segment-curve"), i18n("Segment to Curve"), this);
-    m_actionCurveSegment->setShortcut(Qt::Key_C);
+    KActionCollection::setDefaultShortcut(m_actionCurveSegment, Qt::Key_C);
     addAction("pathsegment-curve", m_actionCurveSegment);
     connect(m_actionCurveSegment, &QAction::triggered, this, &KoPathTool::segmentToCurve);
 
     m_actionAddPoint = new QAction(koIcon("format-insert-node"), i18n("Insert point"), this);
     addAction("pathpoint-insert", m_actionAddPoint);
-    m_actionAddPoint->setShortcut(Qt::Key_Insert);
+    KActionCollection::setDefaultShortcut(m_actionAddPoint, Qt::Key_Insert);
     connect(m_actionAddPoint, &QAction::triggered, this, &KoPathTool::insertPoints);
 
     m_actionRemovePoint = new QAction(koIcon("format-remove-node"), i18n("Remove point"), this);
-    m_actionRemovePoint->setShortcut(Qt::Key_Backspace);
+    KActionCollection::setDefaultShortcut(m_actionRemovePoint, Qt::Key_Backspace);
     addAction("pathpoint-remove", m_actionRemovePoint);
     connect(m_actionRemovePoint, &QAction::triggered, this, &KoPathTool::removePoints);
 
@@ -141,7 +142,7 @@ KoPathTool::KoPathTool(KoCanvasBase *canvas)
     connect(m_actionBreakSegment, &QAction::triggered, this, &KoPathTool::breakAtSegment);
 
     m_actionJoinSegment = new QAction(koIcon("format-connect-node"), i18n("Join with segment"), this);
-    m_actionJoinSegment->setShortcut(Qt::Key_J);
+    KActionCollection::setDefaultShortcut(m_actionJoinSegment, Qt::Key_J);
     addAction("pathpoint-join", m_actionJoinSegment);
     connect(m_actionJoinSegment, &QAction::triggered, this, &KoPathTool::joinPoints);
 
@@ -150,7 +151,7 @@ KoPathTool::KoPathTool(KoCanvasBase *canvas)
     connect(m_actionMergePoints, &QAction::triggered, this, &KoPathTool::mergePoints);
 
     m_actionConvertToPath = new QAction(koIcon("format-convert-to-path"), i18n("To Path"), this);
-    m_actionConvertToPath->setShortcut(Qt::Key_P);
+    KActionCollection::setDefaultShortcut(m_actionConvertToPath, Qt::Key_P);
     addAction("convert-to-path", m_actionConvertToPath);
     connect(m_actionConvertToPath, &QAction::triggered, this, &KoPathTool::convertToPath);
 

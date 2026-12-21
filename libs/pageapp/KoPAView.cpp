@@ -349,7 +349,7 @@ void KoPAView::initActions()
 
     d->deleteSelectionAction = new QAction(koIcon("edit-delete"), i18n("D&elete"), this);
     actionCollection()->addAction("edit_delete", d->deleteSelectionAction);
-    d->deleteSelectionAction->setShortcut(QKeySequence("Del"));
+    KActionCollection::setDefaultShortcut(d->deleteSelectionAction, QKeySequence("Del"));
     d->deleteSelectionAction->setEnabled(false);
     connect(d->deleteSelectionAction, &QAction::triggered, this, &KoPAView::editDeleteSelection);
     connect(d->canvas->toolProxy(), &KoToolProxy::selectionChanged, d->deleteSelectionAction, &QAction::setEnabled);

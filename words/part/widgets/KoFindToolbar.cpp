@@ -163,7 +163,7 @@ KoFindToolbar::KoFindToolbar(KoFindBase *finder, KActionCollection *ac, QWidget 
     ac->addAction(KStandardAction::Find, "edit_find", this, &KoFindToolbar::activateSearch);
     QAction *replaceAction = new QAction(i18n("Replace"), this);
     ac->addAction("edit_replace", replaceAction);
-    replaceAction->setShortcut(Qt::CTRL | Qt::Key_H);
+    KActionCollection::setDefaultShortcut(replaceAction, Qt::CTRL | Qt::Key_H);
     connect(replaceAction, &QAction::triggered, this, &KoFindToolbar::activateReplace);
 
     QAction *findNextAction = ac->addAction(KStandardAction::FindNext, "edit_findnext", d->nextButton, &QToolButton::clicked);

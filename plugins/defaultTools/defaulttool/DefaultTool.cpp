@@ -49,6 +49,7 @@
 
 #include <KoIcon.h>
 
+#include <KActionCollection>
 #include <QAction>
 #include <QClipboard>
 #include <QKeyEvent>
@@ -219,22 +220,22 @@ void DefaultTool::setupActions()
 {
     QAction *actionBringToFront = new QAction(koIcon("object-order-front"), i18n("Bring to &Front"), this);
     addAction("object_order_front", actionBringToFront);
-    actionBringToFront->setShortcut(QKeySequence("Ctrl+Shift+]"));
+    KActionCollection::setDefaultShortcut(actionBringToFront, QKeySequence("Ctrl+Shift+]"));
     connect(actionBringToFront, &QAction::triggered, this, &DefaultTool::selectionBringToFront);
 
     QAction *actionRaise = new QAction(koIcon("object-order-raise"), i18n("&Raise"), this);
     addAction("object_order_raise", actionRaise);
-    actionRaise->setShortcut(QKeySequence("Ctrl+]"));
+    KActionCollection::setDefaultShortcut(actionRaise, QKeySequence("Ctrl+]"));
     connect(actionRaise, &QAction::triggered, this, &DefaultTool::selectionMoveUp);
 
     QAction *actionLower = new QAction(koIcon("object-order-lower"), i18n("&Lower"), this);
     addAction("object_order_lower", actionLower);
-    actionLower->setShortcut(QKeySequence("Ctrl+["));
+    KActionCollection::setDefaultShortcut(actionLower, QKeySequence("Ctrl+["));
     connect(actionLower, &QAction::triggered, this, &DefaultTool::selectionMoveDown);
 
     QAction *actionSendToBack = new QAction(koIcon("object-order-back"), i18n("Send to &Back"), this);
     addAction("object_order_back", actionSendToBack);
-    actionSendToBack->setShortcut(QKeySequence("Ctrl+Shift+["));
+    KActionCollection::setDefaultShortcut(actionSendToBack, QKeySequence("Ctrl+Shift+["));
     connect(actionSendToBack, &QAction::triggered, this, &DefaultTool::selectionSendToBack);
 
     QAction *actionAlignLeft = new QAction(koIcon("align-horizontal-left"), i18n("Align Left"), this);
