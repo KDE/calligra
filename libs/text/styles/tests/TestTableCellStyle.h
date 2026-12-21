@@ -14,6 +14,7 @@ private Q_SLOTS:
     void testPadding();
     void testSpacing();
     void testMargin();
+    void testClone();
 };
 
 #endif // TESTTABLECELLSTYLE_H

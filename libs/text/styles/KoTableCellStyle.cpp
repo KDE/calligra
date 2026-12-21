@@ -740,6 +740,8 @@ KoTableCellStyle *KoTableCellStyle::clone(QObject *parent)
 {
     KoTableCellStyle *newStyle = new KoTableCellStyle(parent);
     newStyle->copyProperties(this);
+    delete newStyle->d_func()->paragraphStyle;
+    newStyle->d_func()->paragraphStyle = paragraphStyle()->clone(newStyle);
     return newStyle;
 }
 

@@ -1,11 +1,15 @@
 #include "TestTableCellStyle.h"
 
+#include "styles/KoParagraphStyle.h"
 #include "styles/KoTableCellStyle.h"
 #include "styles/KoTableStyle.h"
 
 #include <QRectF>
+#include <QTextBlockFormat>
+
 #include <QTest>
 #include <QTextTableCellFormat>
+#include <memory>
 
 void TestTableCellStyle::testPen()
 {
@@ -124,3 +128,19 @@ void TestTableCellStyle::testMargin()
 }
 
 QTEST_MAIN(TestTableCellStyle)
+
+void TestTableCellStyle::testClone()
+{
+    KoTableCellStyle style;
+    style.setBackground(Qt::blue);
+    style.paragraphStyle()->setForeground(Qt::white);
+    style.paragraphStyle()->setFontWeight(QFont::Bold);
+
+    // The text properties come along with the cell properties.
+    std::unique_ptr<KoTableCellStyle> copy(style.clone());
+    QCOMPARE(copy->background(), QBrush(Qt::blue));
+    QVERIFY(copy->paragraphStyle() != style.paragraphStyle());
+    QCOMPARE(copy->paragraphStyle()->parent(), copy.get());
+    QCOMPARE(copy->paragraphStyle()->foreground(), QBrush(Qt::white));
+    QCOMPARE(copy->paragraphStyle()->fontWeight(), int(QFont::Bold));
+}
