@@ -118,7 +118,8 @@ void KoUnitDoubleSpinBox::privateValueChanged()
 
 void KoUnitDoubleSpinBox::setUnit(const KoUnit &unit)
 {
-    if (unit == d->unit)
+    // The constructor sets the default unit, which still needs its suffix and range.
+    if (unit == d->unit && !suffix().isEmpty())
         return;
 
     double oldvalue = d->unit.fromUserValue(QDoubleSpinBox::value());
