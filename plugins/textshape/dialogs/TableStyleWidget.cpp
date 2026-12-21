@@ -5,6 +5,7 @@
 
 #include "TableTool.h"
 
+#include <KoParagraphStyle.h>
 #include <KoStyleManager.h>
 #include <KoTableCellStyle.h>
 #include <KoTableColumnAndRowStyleManager.h>
@@ -46,6 +47,8 @@ struct Edge {
 struct CellLook {
     QColor background;
     Edge top, bottom, left, right;
+    QColor text = {};
+    bool bold = false;
 };
 
 KoTableCellStyle *cellStyle(KoStyleManager *manager, const QString &name, const CellLook &look)
@@ -64,6 +67,12 @@ KoTableCellStyle *cellStyle(KoStyleManager *manager, const QString &name, const 
     for (const auto &[side, edge] : edges) {
         style->setEdge(side, edge.width > 0 ? KoBorder::BorderSolid : KoBorder::BorderNone, edge.width, edge.color);
     }
+    if (look.text.isValid()) {
+        style->paragraphStyle()->setForeground(look.text);
+    }
+    if (look.bold) {
+        style->paragraphStyle()->setFontWeight(QFont::Bold);
+    }
     manager->add(style);
     return style;
 }
@@ -77,8 +86,8 @@ void addBandedTemplate(KoStyleManager *manager, const QString &name, const QColo
     auto *tableTemplate = new KoTextTableTemplate;
     tableTemplate->setName(name);
     tableTemplate->setBody(cellStyle(manager, name + u" Body"_s, {{}, thin, thin, side, side})->styleId());
-    tableTemplate->setFirstRow(cellStyle(manager, name + u" Header"_s, {header, strong, strong, side, side})->styleId());
-    tableTemplate->setLastRow(cellStyle(manager, name + u" Total"_s, {{}, strong, strong, side, side})->styleId());
+    tableTemplate->setFirstRow(cellStyle(manager, name + u" Header"_s, {header, strong, strong, side, side, {}, true})->styleId());
+    tableTemplate->setLastRow(cellStyle(manager, name + u" Total"_s, {{}, strong, strong, side, side, {}, true})->styleId());
     tableTemplate->setFirstColumn(cellStyle(manager, name + u" First Column"_s, {band, thin, thin, side, side})->styleId());
     tableTemplate->setLastColumn(cellStyle(manager, name + u" Last Column"_s, {band, thin, thin, side, side})->styleId());
     tableTemplate->setEvenRows(cellStyle(manager, name + u" Band"_s, {band, thin, thin, side, side})->styleId());
@@ -95,8 +104,49 @@ void addMinimalTemplate(KoStyleManager *manager)
     auto *tableTemplate = new KoTextTableTemplate;
     tableTemplate->setName(name);
     tableTemplate->setBody(cellStyle(manager, name + u" Body"_s, {{}, {}, hairline, {}, {}})->styleId());
-    tableTemplate->setFirstRow(cellStyle(manager, name + u" Header"_s, {{}, rule, Edge{0.75, Qt::black}, {}, {}})->styleId());
-    tableTemplate->setLastRow(cellStyle(manager, name + u" Total"_s, {{}, Edge{0.75, Qt::black}, rule, {}, {}})->styleId());
+    tableTemplate->setFirstRow(cellStyle(manager, name + u" Header"_s, {{}, rule, Edge{0.75, Qt::black}, {}, {}, {}, true})->styleId());
+    tableTemplate->setLastRow(cellStyle(manager, name + u" Total"_s, {{}, Edge{0.75, Qt::black}, rule, {}, {}, {}, true})->styleId());
+    manager->add(tableTemplate);
+}
+
+/// A solid header over light bands, without lines.
+void addSolidTemplate(KoStyleManager *manager, const QString &name, const QColor &header, const QColor &headerText, const QColor &band)
+{
+    auto *tableTemplate = new KoTextTableTemplate;
+    tableTemplate->setName(name);
+    tableTemplate->setBody(cellStyle(manager, name + u" Body"_s, {})->styleId());
+    tableTemplate->setFirstRow(cellStyle(manager, name + u" Header"_s, {header, {}, {}, {}, {}, headerText, true})->styleId());
+    tableTemplate->setLastRow(cellStyle(manager, name + u" Total"_s, {{}, Edge{1.5, header}, {}, {}, {}, {}, true})->styleId());
+    tableTemplate->setFirstColumn(cellStyle(manager, name + u" First Column"_s, {band, {}, {}, {}, {}, {}, true})->styleId());
+    tableTemplate->setEvenRows(cellStyle(manager, name + u" Band"_s, {band})->styleId());
+    tableTemplate->setEvenColumns(cellStyle(manager, name + u" Column Band"_s, {band})->styleId());
+    manager->add(tableTemplate);
+}
+
+/// A solid header over rows separated by colored lines.
+void addLedgerTemplate(KoStyleManager *manager, const QString &name, const QColor &color, const QColor &line)
+{
+    const Edge rule{0.75, line};
+    auto *tableTemplate = new KoTextTableTemplate;
+    tableTemplate->setName(name);
+    tableTemplate->setBody(cellStyle(manager, name + u" Body"_s, {{}, {}, rule, {}, {}})->styleId());
+    tableTemplate->setFirstRow(cellStyle(manager, name + u" Header"_s, {color, {}, {}, {}, {}, Qt::white, true})->styleId());
+    tableTemplate->setLastRow(cellStyle(manager, name + u" Total"_s, {{}, Edge{1.5, color}, Edge{1.5, color}, {}, {}, color, true})->styleId());
+    tableTemplate->setFirstColumn(cellStyle(manager, name + u" First Column"_s, {{}, {}, rule, {}, {}, color, true})->styleId());
+    manager->add(tableTemplate);
+}
+
+/// Colored header text over a strong line, light lines between rows and a bold total.
+void addInvoiceTemplate(KoStyleManager *manager)
+{
+    const QString name = i18nc("table style", "Invoice");
+    const QColor accent(0xe0, 0x4e, 0x39);
+    const Edge rule{0.75, QColor(0xf3, 0xb7, 0xab)};
+    auto *tableTemplate = new KoTextTableTemplate;
+    tableTemplate->setName(name);
+    tableTemplate->setBody(cellStyle(manager, name + u" Body"_s, {{}, {}, rule, {}, {}})->styleId());
+    tableTemplate->setFirstRow(cellStyle(manager, name + u" Header"_s, {{}, {}, Edge{1.5, accent}, {}, {}, accent, true})->styleId());
+    tableTemplate->setLastRow(cellStyle(manager, name + u" Total"_s, {{}, Edge{1.5, accent}, {}, {}, {}, {}, true})->styleId());
     manager->add(tableTemplate);
 }
 
@@ -109,6 +159,12 @@ QList<KoTextTableTemplate *> addBuiltInTemplates(KoStyleManager *manager)
     addBandedTemplate(manager, i18nc("table style", "Green"), QColor(0xc5, 0xe0, 0xb3), QColor(0xe2, 0xef, 0xd9), QColor(0x53, 0x81, 0x35), false);
     addBandedTemplate(manager, i18nc("table style", "Orange"), QColor(0xf7, 0xca, 0xac), QColor(0xfb, 0xe4, 0xd5), QColor(0xc5, 0x5a, 0x11), false);
     addBandedTemplate(manager, i18nc("table style", "Gray"), QColor(0xd9, 0xd9, 0xd9), QColor(0xf2, 0xf2, 0xf2), QColor(0x80, 0x80, 0x80), true);
+    addSolidTemplate(manager, i18nc("table style", "Navy"), QColor(0x1f, 0x38, 0x64), Qt::white, QColor(0xdc, 0xe6, 0xf2));
+    addSolidTemplate(manager, i18nc("table style", "Olive"), QColor(0x5e, 0x6b, 0x4e), Qt::white, QColor(0xe3, 0xe7, 0xdc));
+    addSolidTemplate(manager, i18nc("table style", "Yellow"), QColor(0xf2, 0xb7, 0x05), QColor(0x1a, 0x1a, 0x1a), QColor(0xf2, 0xf2, 0xf2));
+    addLedgerTemplate(manager, i18nc("table style", "Ledger"), QColor(0x1f, 0x3f, 0xa0), QColor(0x9d, 0xb0, 0xe0));
+    addLedgerTemplate(manager, i18nc("table style", "Rose"), QColor(0xd6, 0x33, 0x6c), QColor(0xf0, 0xa8, 0xc0));
+    addInvoiceTemplate(manager);
     // Ids grow in creation order.
     QList<KoTextTableTemplate *> templates = manager->tableTemplates();
     std::sort(templates.begin(), templates.end(), [](const KoTextTableTemplate *a, const KoTextTableTemplate *b) {
@@ -168,13 +224,21 @@ QIcon preview(const KoTextTableTemplate *tableTemplate, KoStyleManager *manager,
             const QRectF rect(0.5 + column * cellWidth, 0.5 + row * cellHeight, cellWidth, cellHeight);
             const int styleId = tableTemplate ? tableTemplate->cellStyleId(flags, row, column, previewRows, previewColumns) : 0;
             const KoTableCellStyle *style = styleId ? manager->tableCellStyle(styleId) : nullptr;
+            const auto drawText = [&painter, &rect](const QColor &color, bool bold) {
+                const qreal height = bold ? 2 : 1;
+                painter.fillRect(QRectF(rect.left() + 2, rect.center().y() - height / 2, rect.width() * 0.55, height), color);
+            };
+            const QColor textColor(0x80, 0x80, 0x80);
             if (!style) {
                 // No template: the plain grid of a new table.
                 painter.setPen(QPen(Qt::black, 1));
                 painter.drawRect(rect);
+                drawText(textColor, false);
                 continue;
             }
             painter.fillRect(rect, style->background());
+            const KoParagraphStyle *text = style->paragraphStyle();
+            drawText(text->hasProperty(QTextFormat::ForegroundBrush) ? text->foreground().color() : textColor, text->fontWeight() >= QFont::Bold);
             const std::pair<KoBorder::BorderSide, QLineF> edges[] = {
                 {KoBorder::TopBorder, {rect.topLeft(), rect.topRight()}},
                 {KoBorder::BottomBorder, {rect.bottomLeft(), rect.bottomRight()}},
