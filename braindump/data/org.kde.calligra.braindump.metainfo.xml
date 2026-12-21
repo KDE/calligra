@@ -45,6 +45,7 @@
   <name xml:lang="sv">Braindump</name>
   <name xml:lang="tr">Braindump</name>
   <name xml:lang="uk">Braindump</name>
+  <name xml:lang="uz">Braindump</name>
   <name xml:lang="zh-CN">Braindump</name>
   <name xml:lang="zh-TW">Braindump</name>
   <summary>Notes and ideas gathering</summary>
@@ -83,6 +84,7 @@
   <summary xml:lang="tr">Notları ve fikirleri toplama</summary>
   <summary xml:lang="ug">خاتىرە ۋە پىكىر توپلاش</summary>
   <summary xml:lang="uk">Програма для впорядковування нотаток та ідей</summary>
+  <summary xml:lang="uz">Qaydlar va ğoyalarni töplaş</summary>
   <summary xml:lang="zh-CN">笔记和思路速记工具</summary>
   <summary xml:lang="zh-TW">筆記與想法收集</summary>
   <description>
@@ -124,6 +126,7 @@
     <p xml:lang="sv">Braindump är ett verktyg för att hämta och organisera innehållet i din hjärna (idéer, ritningar, bilder, texter …) på datorn. Det fungerar genom att låta dig skapa och redigera skrivtavlor, som är oändliga ytor där du kan lägga till texter, bilder, diagram, ritningar, etc.</p>
     <p xml:lang="tr">Braindump, aklınızdaki içerikleri (fikirler, çizimler, görseller, metinler…) bilgisayarına dökmenize ve organize etmenize yardımcı olan bir araçtır. Metin, görsel, çizelge, çizimler, vb. ekleyebileceğiniz sonsuz tuval olan beyaz tahtalar oluşturup düzenlemenize izin vererek çalışır.</p>
     <p xml:lang="uk">Braindump — програма для запису та упорядкування ваших думок (ідей, креслень, зображень, фрагментів тексту…) за допомогою вашого комп’ютера. У цій програмі ви можете створювати та редагувати так звані «дошки» — нескінченні полотна, на які можна додавати фрагменти тексту, зображення, діаграми, креслення тощо.</p>
+    <p xml:lang="uz">Braindump — bu miyangizdagi mazmunni (ğoyalar, çizmalaşlar, tasvirlar, matnlar…) kompyuteringizga tuşiriş va tartibga soliş vositasidir. U çeksiz tuval bölgan oq doskalarni yaratiş va tahrirlaş imkonini beriş orqali işlaydi, ularga matnlar, tasvirlar, diagrammalar, çizmalar va boşqalarni qöşişingiz mumkin.</p>
     <p xml:lang="zh-CN">Braindump 是一款用于快速记录和组织思路和信息的工具。您可以创建和编辑白板，在无限大小的画布中随意添加文字、图像、图表、绘图等。</p>
     <p xml:lang="zh-TW">Braindump 是一個用來將頭腦中的資訊（想法、繪圖、圖片、文字等等）記錄到電腦上並進行管理的工具。它提供建立與編輯數位白板的功能，讓您在無限畫布上可以加入文字、圖片、圖表、繪圖等等。</p>
   </description>
@@ -160,6 +163,7 @@
       <caption xml:lang="sv">Huvudfönster i Braindump som visar en musikpartition och många andra former</caption>
       <caption xml:lang="tr">Braindump’ın bir müzik partisyonu ve birçok başka şekli gösteren ana penceresi</caption>
       <caption xml:lang="uk">Головне вікно Braindump із показаною музичною партитурою та багатьма іншими формами</caption>
+      <caption xml:lang="uz">Musiqa partiyasi va köplab boşqa şakllarni körsatayotgan Braindump asosiy oynasi</caption>
       <caption xml:lang="zh-CN">Braindump 主窗口展示了一个音乐分区以及许多其他图形</caption>
       <caption xml:lang="zh-TW">Braindump 主視窗，顯示音樂區域與其他多種物件</caption>
     </screenshot>
@@ -227,6 +231,7 @@
         <p xml:lang="sv">Den här utgåvan lägger till stöd för flatpak i Calligra-kontorssviten.</p>
         <p xml:lang="tr">Bu yayım, Calligra ofis paketine Flatpak desteği ekler.</p>
         <p xml:lang="uk">У цьому випуску додано підтримку flatpak для усього комплекту програм Calligra Office.</p>
+        <p xml:lang="uz">Uşbu reliz Calligra Office töplamiga Flatpak qöllab-quvvatlaşini qöşadi.</p>
         <p xml:lang="zh-CN">这个版本为 Calligra Office 套件添加了 flatpak 支持。</p>
         <p xml:lang="zh-TW">這個版本為 Calligra 辦公軟體新增 Flatpak 支援。</p>
       </description>
@@ -255,6 +260,7 @@
         <p xml:lang="sv">De viktigaste förändringarna är att Calligra har helt övergått till Qt6 och KF6, tillsammans med en större översyn av användargränssnittet.</p>
         <p xml:lang="tr">En önemli değişikliklerden biri, Calligra’nın artık Qt6’ya ve KF6’ya tümüyle geçmiş olması ve kullanıcı arayüzünün tümüyle elden geçirilmesidir.</p>
         <p xml:lang="uk">Найбільш суттєвими змінами є повний перехід Calligra на Qt6 та KF6, а також значний перегляд інтерфейсу користувача.</p>
+        <p xml:lang="uz">Eng muhim özgarişlar şundaki, Calligra töliq Qt6 va KF6 ga ötkazildi hamda foydalanuvçi interfeysi tubdan yangilandi.</p>
         <p xml:lang="zh-CN">最重要的变化是 Calligra 已经完全过渡到 Qt6 和 KF6，同时对其用户界面进行了大修。</p>
         <p xml:lang="zh-TW">最大的變更是 Calligra 已完全移植到 Qt6 與 KF6，同時大幅更新使用者介面。</p>
       </description>
