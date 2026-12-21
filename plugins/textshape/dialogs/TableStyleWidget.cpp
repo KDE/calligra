@@ -15,20 +15,28 @@
 
 #include <KLocalizedString>
 
+#include <QApplication>
 #include <QCheckBox>
-#include <QComboBox>
 #include <QFormLayout>
 #include <QGridLayout>
+#include <QListWidget>
 #include <QPainter>
+#include <QResizeEvent>
+#include <QStyle>
+#include <QStyledItemDelegate>
 #include <QTextTable>
+#include <QTimer>
+
+#include <algorithm>
 
 using namespace Qt::StringLiterals;
 
 namespace
 {
-constexpr QSize previewSize(48, 32);
+constexpr QSize previewSize(56, 40);
 constexpr int previewRows = 4;
 constexpr int previewColumns = 5;
+constexpr int tilePadding = 5;
 
 struct Edge {
     qreal width = 0;
@@ -78,14 +86,8 @@ void addBandedTemplate(KoStyleManager *manager, const QString &name, const QColo
     manager->add(tableTemplate);
 }
 
-void addBuiltInTemplates(KoStyleManager *manager)
+void addMinimalTemplate(KoStyleManager *manager)
 {
-    addBandedTemplate(manager, i18nc("table style", "Grid"), QColor(0xe6, 0xe6, 0xe6), QColor(0xf5, 0xf5, 0xf5), Qt::black, true);
-    addBandedTemplate(manager, i18nc("table style", "Blue"), QColor(0xb4, 0xc7, 0xe7), QColor(0xda, 0xe3, 0xf3), QColor(0x2f, 0x55, 0x97), false);
-    addBandedTemplate(manager, i18nc("table style", "Green"), QColor(0xc5, 0xe0, 0xb3), QColor(0xe2, 0xef, 0xd9), QColor(0x53, 0x81, 0x35), false);
-    addBandedTemplate(manager, i18nc("table style", "Orange"), QColor(0xf7, 0xca, 0xac), QColor(0xfb, 0xe4, 0xd5), QColor(0xc5, 0x5a, 0x11), false);
-    addBandedTemplate(manager, i18nc("table style", "Gray"), QColor(0xd9, 0xd9, 0xd9), QColor(0xf2, 0xf2, 0xf2), QColor(0x80, 0x80, 0x80), true);
-
     // Rules above and below the header and at the bottom only.
     const QString name = i18nc("table style", "Minimal");
     const Edge rule{1.5, Qt::black};
@@ -96,6 +98,23 @@ void addBuiltInTemplates(KoStyleManager *manager)
     tableTemplate->setFirstRow(cellStyle(manager, name + u" Header"_s, {{}, rule, Edge{0.75, Qt::black}, {}, {}})->styleId());
     tableTemplate->setLastRow(cellStyle(manager, name + u" Total"_s, {{}, Edge{0.75, Qt::black}, rule, {}, {}})->styleId());
     manager->add(tableTemplate);
+}
+
+/// The built-in templates, in the order they are offered.
+QList<KoTextTableTemplate *> addBuiltInTemplates(KoStyleManager *manager)
+{
+    addBandedTemplate(manager, i18nc("table style", "Grid"), QColor(0xe6, 0xe6, 0xe6), QColor(0xf5, 0xf5, 0xf5), Qt::black, true);
+    addMinimalTemplate(manager);
+    addBandedTemplate(manager, i18nc("table style", "Blue"), QColor(0xb4, 0xc7, 0xe7), QColor(0xda, 0xe3, 0xf3), QColor(0x2f, 0x55, 0x97), false);
+    addBandedTemplate(manager, i18nc("table style", "Green"), QColor(0xc5, 0xe0, 0xb3), QColor(0xe2, 0xef, 0xd9), QColor(0x53, 0x81, 0x35), false);
+    addBandedTemplate(manager, i18nc("table style", "Orange"), QColor(0xf7, 0xca, 0xac), QColor(0xfb, 0xe4, 0xd5), QColor(0xc5, 0x5a, 0x11), false);
+    addBandedTemplate(manager, i18nc("table style", "Gray"), QColor(0xd9, 0xd9, 0xd9), QColor(0xf2, 0xf2, 0xf2), QColor(0x80, 0x80, 0x80), true);
+    // Ids grow in creation order.
+    QList<KoTextTableTemplate *> templates = manager->tableTemplates();
+    std::sort(templates.begin(), templates.end(), [](const KoTextTableTemplate *a, const KoTextTableTemplate *b) {
+        return a->styleId() < b->styleId();
+    });
+    return templates;
 }
 
 /// Copy a template and its cell styles into another style manager, unless one of that name exists.
@@ -175,18 +194,144 @@ QIcon preview(const KoTextTableTemplate *tableTemplate, KoStyleManager *manager,
 }
 }
 
+namespace
+{
+/// Style tiles that fill the width and grow in height so every style shows without scrolling.
+class StyleGrid : public QListWidget
+{
+public:
+    explicit StyleGrid(QWidget *parent)
+        : QListWidget(parent)
+    {
+        setViewMode(QListView::IconMode);
+        setMovement(QListView::Static);
+        setResizeMode(QListView::Adjust);
+        setWrapping(true);
+        setIconSize(previewSize);
+        setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+        setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+        setItemDelegate(new TileDelegate(this));
+        QSizePolicy policy(QSizePolicy::Preferred, QSizePolicy::Preferred);
+        policy.setHeightForWidth(true);
+        setSizePolicy(policy);
+        setGridSize(tileSize(3 * minimumTileWidth() + 1));
+    }
+
+    bool hasHeightForWidth() const override
+    {
+        return true;
+    }
+
+    int heightForWidth(int width) const override
+    {
+        const int frame = 2 * frameWidth();
+        const int columns = columnCount(width - frame);
+        const int rows = (count() + columns - 1) / columns;
+        return rows * tileHeight() + frame;
+    }
+
+    QSize sizeHint() const override
+    {
+        const int width = 3 * minimumTileWidth() + 1 + 2 * frameWidth();
+        return QSize(width, heightForWidth(width));
+    }
+
+    QSize minimumSizeHint() const override
+    {
+        return QSize(minimumTileWidth() + 1 + 2 * frameWidth(), tileHeight() + 2 * frameWidth());
+    }
+
+protected:
+    void resizeEvent(QResizeEvent *event) override
+    {
+        // Share the width out between the columns so there is no gap on the right.
+        const QSize size = tileSize(viewport()->width());
+        if (gridSize() != size) {
+            setGridSize(size);
+        }
+        QListWidget::resizeEvent(event);
+        if (height() != heightForWidth(width())) {
+            updateGeometry();
+        }
+    }
+
+private:
+    class TileDelegate : public QStyledItemDelegate
+    {
+    public:
+        explicit TileDelegate(QListView *view)
+            : QStyledItemDelegate(view)
+            , m_view(view)
+        {
+        }
+
+        QSize sizeHint(const QStyleOptionViewItem &, const QModelIndex &) const override
+        {
+            return m_view->gridSize();
+        }
+
+        void paint(QPainter *painter, const QStyleOptionViewItem &option, const QModelIndex &index) const override
+        {
+            QStyleOptionViewItem tile(option);
+            initStyleOption(&tile, index);
+            QStyle *style = tile.widget ? tile.widget->style() : QApplication::style();
+            style->drawPrimitive(QStyle::PE_PanelItemViewItem, &tile, painter, tile.widget);
+
+            const QRect content = tile.rect.adjusted(tilePadding, tilePadding, -tilePadding, -tilePadding);
+            const QRect iconRect(QPoint(content.center().x() - previewSize.width() / 2, content.top()), previewSize);
+            tile.icon.paint(painter, iconRect);
+
+            const QRect textRect(content.left(), iconRect.bottom() + 1 + tilePadding, content.width(), tile.fontMetrics.height());
+            const QPalette::ColorGroup group = !(tile.state & QStyle::State_Enabled) ? QPalette::Disabled
+                : (tile.state & QStyle::State_Active)                                ? QPalette::Active
+                                                                                     : QPalette::Inactive;
+            const auto role = tile.state & QStyle::State_Selected ? QPalette::HighlightedText : QPalette::Text;
+            painter->save();
+            painter->setPen(tile.palette.color(group, role));
+            painter->setFont(tile.font);
+            painter->drawText(textRect, Qt::AlignHCenter | Qt::AlignTop, tile.fontMetrics.elidedText(tile.text, Qt::ElideRight, textRect.width()));
+            painter->restore();
+        }
+
+    private:
+        QListView *const m_view;
+    };
+
+    int minimumTileWidth() const
+    {
+        return previewSize.width() + 16;
+    }
+
+    int tileHeight() const
+    {
+        return previewSize.height() + fontMetrics().height() + 3 * tilePadding;
+    }
+
+    // QListView wraps a row that fills the width exactly, so keep a pixel spare.
+    int columnCount(int viewportWidth) const
+    {
+        return qMax(1, (viewportWidth - 1) / minimumTileWidth());
+    }
+
+    QSize tileSize(int viewportWidth) const
+    {
+        return QSize(qMax(minimumTileWidth(), (viewportWidth - 1) / columnCount(viewportWidth)), tileHeight());
+    }
+};
+}
+
 TableStyleWidget::TableStyleWidget(TableTool *tool, QWidget *parent)
     : QWidget(parent)
     , m_tool(tool)
     , m_builtIns(new KoStyleManager(this))
-    , m_style(new QComboBox(this))
+    , m_style(new StyleGrid(this))
 {
-    addBuiltInTemplates(m_builtIns);
+    m_builtInOrder = addBuiltInTemplates(m_builtIns);
 
     auto *layout = new QFormLayout(this);
     layout->setContentsMargins({});
-    m_style->setIconSize(previewSize);
-    layout->addRow(i18nc("@label:listbox", "Style:"), m_style);
+    m_style->setAccessibleName(i18nc("@label", "Table style"));
+    layout->addRow(m_style);
 
     auto *options = new QGridLayout;
     const std::pair<int, QString> optionTexts[] = {
@@ -207,7 +352,8 @@ TableStyleWidget::TableStyleWidget(TableTool *tool, QWidget *parent)
     }
     layout->addRow(options);
 
-    connect(m_style, &QComboBox::activated, this, &TableStyleWidget::applyStyle);
+    connect(m_style, &QListWidget::itemClicked, this, &TableStyleWidget::applyStyle);
+    connect(m_style, &QListWidget::itemActivated, this, &TableStyleWidget::applyStyle);
     connect(tool, &TextTool::blockChanged, this, &TableStyleWidget::updateFromTable);
     updateFromTable();
 }
@@ -238,22 +384,35 @@ void TableStyleWidget::updateFromTable()
         flags.setProperty(KoTableStyle::UseBandingRowStyles, true);
     }
 
-    // Document templates first, then the built-in ones the document doesn't have yet.
+    // A stable order: None, the built-in styles, then other templates of the document. A built-in
+    // style the document already has is shown with the document's copy.
     const qreal ratio = devicePixelRatioF();
     m_style->clear();
-    m_style->addItem(preview(nullptr, styleManager, flags, ratio), i18nc("@item:inlistbox table style", "None"), 0);
-    QStringList names;
-    for (const KoTextTableTemplate *tableTemplate : styleManager->tableTemplates()) {
-        m_style->addItem(preview(tableTemplate, styleManager, flags, ratio), tableTemplate->name(), tableTemplate->styleId());
-        names.append(tableTemplate->name());
-    }
-    const QList<KoTextTableTemplate *> builtIns = m_builtIns->tableTemplates();
-    for (int i = 0; i < builtIns.size(); ++i) {
-        if (!names.contains(builtIns[i]->name())) {
-            m_style->addItem(preview(builtIns[i], m_builtIns, flags, ratio), builtIns[i]->name(), -(i + 1));
+    const auto addStyle = [this](const QIcon &icon, const QString &name, int id) {
+        auto *item = new QListWidgetItem(icon, name, m_style);
+        item->setData(Qt::UserRole, id);
+        item->setToolTip(name);
+    };
+    addStyle(preview(nullptr, styleManager, flags, ratio), i18nc("@item:inlistbox table style", "None"), 0);
+    QList<KoTextTableTemplate *> documentTemplates = styleManager->tableTemplates();
+    for (int i = 0; i < m_builtInOrder.size(); ++i) {
+        const KoTextTableTemplate *builtIn = m_builtInOrder[i];
+        if (KoTextTableTemplate *copy = styleManager->tableTemplate(builtIn->name())) {
+            documentTemplates.removeOne(copy);
+            addStyle(preview(copy, styleManager, flags, ratio), copy->name(), copy->styleId());
+        } else {
+            addStyle(preview(builtIn, m_builtIns, flags, ratio), builtIn->name(), -(i + 1));
         }
     }
-    m_style->setCurrentIndex(qMax(0, m_style->findData(current)));
+    for (const KoTextTableTemplate *tableTemplate : std::as_const(documentTemplates)) {
+        addStyle(preview(tableTemplate, styleManager, flags, ratio), tableTemplate->name(), tableTemplate->styleId());
+    }
+    for (int row = 0; row < m_style->count(); ++row) {
+        if (m_style->item(row)->data(Qt::UserRole).toInt() == current) {
+            m_style->setCurrentRow(row);
+        }
+    }
+    m_style->updateGeometry();
 
     for (const auto &[property, option] : std::as_const(m_options)) {
         option->setChecked(format.boolProperty(property));
@@ -262,19 +421,20 @@ void TableStyleWidget::updateFromTable()
     m_updating = false;
 }
 
-void TableStyleWidget::applyStyle(int index)
+void TableStyleWidget::applyStyle(QListWidgetItem *item)
 {
     KoTextEditor *editor = m_tool->editor();
     KoStyleManager *styleManager = documentStyleManager();
     if (!editor || !styleManager) {
         return;
     }
-    int templateId = m_style->itemData(index).toInt();
+    int templateId = item->data(Qt::UserRole).toInt();
     if (templateId < 0) {
-        templateId = importTemplate(m_builtIns->tableTemplates().at(-templateId - 1), m_builtIns, styleManager);
+        templateId = importTemplate(m_builtInOrder.at(-templateId - 1), m_builtIns, styleManager);
     }
     editor->setTableTemplate(templateId);
-    updateFromTable();
+    // Rebuilding the grid now would delete the clicked item while it emits.
+    QTimer::singleShot(0, this, &TableStyleWidget::updateFromTable);
     Q_EMIT doneWithFocus();
 }
 

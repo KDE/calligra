@@ -6,8 +6,10 @@
 #include <QWidget>
 
 class KoStyleManager;
+class KoTextTableTemplate;
 class QCheckBox;
-class QComboBox;
+class QListWidget;
+class QListWidgetItem;
 class TableTool;
 
 /// Table template of the table under the cursor and which of its parts are used.
@@ -22,14 +24,15 @@ Q_SIGNALS:
 
 private:
     void updateFromTable();
-    void applyStyle(int index);
+    void applyStyle(QListWidgetItem *item);
     void applyOption(int property, bool enabled);
     KoStyleManager *documentStyleManager() const;
 
     TableTool *const m_tool;
     /// The built-in templates, copied into the document when used.
     KoStyleManager *const m_builtIns;
-    QComboBox *m_style;
+    QList<KoTextTableTemplate *> m_builtInOrder;
+    QListWidget *m_style;
     QList<QPair<int, QCheckBox *>> m_options;
     bool m_updating = false;
 };
