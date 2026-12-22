@@ -31,7 +31,6 @@ set(calligragemini_SRCS
     RecentImageImageProvider.cpp
     RecentFilesModel.cpp
     TemplatesModel.cpp
-    TemplateVariantsModel.cpp
 )
 
 set(thumbnailhelper_SRCS
@@ -79,7 +78,6 @@ qt_add_qml_module(calligragemini
         qml/panels/TextStylePanel.qml
         qml/welcomepages/CustomDocWords.qml
         qml/welcomepages/TemplateGrid.qml
-        qml/welcomepages/VariantSelector.qml
         qml/welcomepages/WelcomePageFilebrowser.qml
         qml/welcomepages/WelcomePageRecent.qml
         qml/welcomepages/WelcomePageSheets.qml

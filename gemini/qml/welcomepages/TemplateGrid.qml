@@ -16,7 +16,7 @@ GridView {
     /// The native mime type of the documents made from the templates
     required property string mimeType
 
-    /// Emitted with the file of the picked template or template variant
+    /// Emitted with the file of the picked template
     signal templateSelected(url: string)
 
     function activateTemplate(templateFile: string): void {
@@ -35,8 +35,7 @@ GridView {
 
         required property var model
         readonly property string url: model.url
-        readonly property string thumbnail: model.thumbnail ?? ""
-        readonly property var variants: model.variants
+        readonly property url thumbnail: model.thumbnail
 
         text: model.text
 
@@ -44,14 +43,7 @@ GridView {
         height: GridView.view.cellHeight
         padding: Kirigami.Units.largeSpacing
 
-        onClicked: {
-            if (model.variantCount === 0) {
-                root.activateTemplate(url);
-            } else {
-                variantSelector.model = variants;
-                variantSelector.open();
-            }
-        }
+        onClicked: root.activateTemplate(url)
 
         contentItem: ColumnLayout {
             Image {
@@ -63,31 +55,13 @@ GridView {
 
                 Rectangle {
                     anchors.fill: parent
-                    visible: templateDelegate.thumbnail.length === 0
+                    visible: templateDelegate.thumbnail.toString().length === 0
                     color: templateDelegate.model.color
                     border {
                         width: 1
                         color: Kirigami.Theme.textColor
                     }
                     opacity: 0.4
-                }
-            }
-            Row {
-                spacing: Kirigami.Units.largeSpacing
-                Layout.preferredHeight: Kirigami.Units.largeSpacing * 2
-                Layout.alignment: Qt.AlignHCenter
-
-                Repeater {
-                    model: templateDelegate.variants
-
-                    Rectangle {
-                        required property var model
-
-                        height: Kirigami.Units.largeSpacing * 2
-                        width: height
-                        radius: Kirigami.Units.largeSpacing
-                        color: model.color
-                    }
                 }
             }
             QQC2.Label {
@@ -97,10 +71,5 @@ GridView {
                 Layout.fillWidth: true
             }
         }
-    }
-
-    VariantSelector {
-        id: variantSelector
-        onTemplateSelected: url => root.activateTemplate(url)
     }
 }

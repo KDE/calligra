@@ -12,42 +12,16 @@ import org.kde.ki18n
 Kirigami.ScrollablePage {
     id: root
 
-    property bool showClassicModel: true
-
     signal fileSelected(fileName: string)
 
     objectName: "WelcomePageStage"
     title: KI18n.i18nc("@title", "Pick a Presentation Template")
 
-    actions: [
-        Kirigami.Action {
-            text: KI18n.i18nc("@option:radio slide format", "Classic")
-            checkable: true
-            checked: root.showClassicModel
-            onTriggered: root.showClassicModel = true
-        },
-        Kirigami.Action {
-            text: KI18n.i18nc("@option:radio slide format", "Wide")
-            checkable: true
-            checked: !root.showClassicModel
-            onTriggered: root.showClassicModel = false
-        }
-    ]
-
-    TemplatesModel {
-        id: wideTemplates
-        templateType: ApplicationController.stageMimeType
-        showWide: true
-    }
-    TemplatesModel {
-        id: classicTemplates
-        templateType: ApplicationController.stageMimeType
-        showWide: false
-    }
-
     TemplateGrid {
         mimeType: ApplicationController.stageMimeType
-        model: root.showClassicModel ? classicTemplates : wideTemplates
+        model: TemplatesModel {
+            templateType: ApplicationController.stageMimeType
+        }
         onTemplateSelected: url => root.fileSelected(url)
     }
 }

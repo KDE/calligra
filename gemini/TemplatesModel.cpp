@@ -5,189 +5,129 @@
  */
 
 #include "TemplatesModel.h"
-#include "TemplateVariantsModel.h"
 
-#include <QApplication>
-
+#include <KIconLoader>
 #include <KWDocument.h>
-#include <KWFactory.h>
 #include <KoTemplate.h>
 #include <KoTemplateGroup.h>
 #include <KoTemplateTree.h>
 #include <part/KPrDocument.h>
-#include <part/KPrFactory.h>
 
-struct TemplateEntry {
-    TemplateEntry()
-        : variants(new TemplateVariantsModel())
-    {
-    }
-    ~TemplateEntry()
-    {
-        variants->deleteLater();
-    }
+#include <QDir>
 
-    QString title;
-    QString description;
-    TemplateVariantsModel *variants;
-};
+using namespace Qt::StringLiterals;
 
-class TemplatesModel::Private
+namespace
 {
-public:
-    Private()
-        : showWide(false)
-    {
+QUrl thumbnailUrl(const KoTemplate *tmplate)
+{
+    QString picture = tmplate->thumbnail().isEmpty() ? tmplate->picture() : tmplate->thumbnail();
+    if (picture.isEmpty()) {
+        return {};
     }
-
-    QString templateType;
-    bool showWide;
-    QList<TemplateEntry *> entries;
-
-    void refresh()
-    {
-        qDeleteAll(entries);
-        entries.clear();
-
-        KoTemplateTree *tree(nullptr);
-        if (templateType == WORDS_MIME_TYPE)
-            tree = new KoTemplateTree("calligrawords/templates/", true);
-        else if (templateType == STAGE_MIME_TYPE)
-            tree = new KoTemplateTree("calligrastage/templates/", true);
-        else if (templateType == QLatin1String("application/vnd.oasis.opendocument.spreadsheet"))
-            tree = new KoTemplateTree("calligrasheets/templates/", true);
-        if (!tree)
-            return;
-
-        const auto allGroups = tree->groups();
-        for (const KoTemplateGroup *group : allGroups) {
-            const auto allTemplates = group->templates();
-            for (const KoTemplate *tmplate : allTemplates) {
-                if (tmplate->wide() != showWide)
-                    continue;
-
-                QString title = tmplate->name();
-
-                TemplateEntry *found(nullptr);
-                for (TemplateEntry *otherEntry : std::as_const(entries)) {
-                    if (otherEntry->title == title) {
-                        found = otherEntry;
-                        break;
-                    }
-                }
-                TemplateEntry *entry(nullptr);
-                if (found) {
-                    entry = found;
-                } else {
-                    entry = new TemplateEntry();
-                    entry->title = title;
-                    entry->description = tmplate->description();
-                    entries.append(entry);
-                }
-
-                entry->variants->addVariant(tmplate->variantName(),
-                                            tmplate->color(),
-                                            tmplate->swatch(),
-                                            tmplate->thumbnail().isEmpty() ? tmplate->picture() : tmplate->thumbnail(),
-                                            tmplate->file());
-            }
-        }
+    if (picture.startsWith(u':')) {
+        return QUrl(u"qrc"_s + picture);
     }
-};
+    // Older templates name an icon from the theme instead of a file.
+    if (!QDir::isAbsolutePath(picture)) {
+        picture = KIconLoader::global()->iconPath(picture, KIconLoader::Desktop, true);
+    }
+    return picture.isEmpty() ? QUrl() : QUrl::fromLocalFile(picture);
+}
+}
 
 TemplatesModel::TemplatesModel(QObject *parent)
     : QAbstractListModel(parent)
-    , d(new Private())
 {
-}
-
-TemplatesModel::~TemplatesModel()
-{
-    delete d;
 }
 
 QHash<int, QByteArray> TemplatesModel::roleNames() const
 {
-    QHash<int, QByteArray> roles;
-    roles[TitleRole] = "text";
-    roles[DescriptionRole] = "description";
-    roles[ColorRole] = "color";
-    roles[ThumbnailRole] = "thumbnail";
-    roles[UrlRole] = "url";
-    roles[VariantCountRole] = "variantCount";
-    roles[VariantsRole] = "variants";
-    return roles;
+    return {
+        {TitleRole, "text"},
+        {DescriptionRole, "description"},
+        {ColorRole, "color"},
+        {ThumbnailRole, "thumbnail"},
+        {UrlRole, "url"},
+    };
 }
 
 QVariant TemplatesModel::data(const QModelIndex &index, int role) const
 {
-    QVariant result;
+    Q_ASSERT(checkIndex(index, CheckIndexOption::IndexIsValid | CheckIndexOption::ParentIsInvalid));
 
-    if (index.isValid() && index.row() > -1 && index.row() < d->entries.count()) {
-        TemplateEntry *entry = d->entries.at(index.row());
-        switch (role) {
-        case TitleRole:
-            result = entry->title;
-            break;
-        case DescriptionRole:
-            result = entry->description;
-            break;
-        case ColorRole:
-            result = entry->variants->data(entry->variants->firstIndex(), TemplateVariantsModel::ColorRole);
-            break;
-        case ThumbnailRole:
-            result = entry->variants->data(entry->variants->firstIndex(), TemplateVariantsModel::ThumbnailRole);
-            break;
-        case UrlRole:
-            result = entry->variants->data(entry->variants->firstIndex(), TemplateVariantsModel::UrlRole);
-            break;
-        case VariantCountRole:
-            result = entry->variants->rowCount();
-            break;
-        case VariantsRole:
-            result = QVariant::fromValue<QObject *>(entry->variants);
-            break;
-        default:
-            break;
-        }
+    const Entry &entry = m_entries.at(index.row());
+    switch (role) {
+    case TitleRole:
+        return entry.title;
+    case DescriptionRole:
+        return entry.description;
+    case ColorRole:
+        return entry.color;
+    case ThumbnailRole:
+        return entry.thumbnail;
+    case UrlRole:
+        return entry.url;
+    default:
+        return {};
     }
-
-    return result;
 }
 
 int TemplatesModel::rowCount(const QModelIndex &parent) const
 {
-    if (parent.isValid())
-        return 0;
-    return d->entries.count();
+    return parent.isValid() ? 0 : m_entries.count();
 }
 
 QString TemplatesModel::templateType() const
 {
-    return d->templateType;
+    return m_templateType;
 }
 
 void TemplatesModel::setTemplateType(const QString &newType)
 {
-    d->templateType = newType;
-    emit templateTypeChanged();
-    qApp->processEvents();
+    if (m_templateType == newType) {
+        return;
+    }
+    m_templateType = newType;
+    Q_EMIT templateTypeChanged();
+
     beginResetModel();
-    d->refresh();
+    refresh();
     endResetModel();
 }
 
-bool TemplatesModel::showWide() const
+void TemplatesModel::refresh()
 {
-    return d->showWide;
-}
+    m_entries.clear();
 
-void TemplatesModel::setShowWide(const bool &newValue)
-{
-    d->showWide = newValue;
-    emit showWideChanged();
-    qApp->processEvents();
-    beginResetModel();
-    d->refresh();
-    endResetModel();
+    QString templatesPath;
+    if (m_templateType == WORDS_MIME_TYPE) {
+        templatesPath = u"calligrawords/templates/"_s;
+    } else if (m_templateType == STAGE_MIME_TYPE) {
+        templatesPath = u"calligrastage/templates/"_s;
+    } else if (m_templateType == "application/vnd.oasis.opendocument.spreadsheet"_L1) {
+        templatesPath = u"calligrasheets/templates/"_s;
+    } else {
+        return;
+    }
+
+    const KoTemplateTree tree(templatesPath, true);
+    const auto groups = tree.groups();
+    for (const bool wide : {true, false}) {
+        for (const KoTemplateGroup *group : groups) {
+            const auto templates = group->templates();
+            for (const KoTemplate *tmplate : templates) {
+                if (tmplate->wide() != wide) {
+                    continue;
+                }
+                m_entries.append({
+                    .title = tmplate->name(),
+                    .description = tmplate->description(),
+                    .color = tmplate->color(),
+                    .thumbnail = thumbnailUrl(tmplate),
+                    .url = tmplate->file(),
+                });
+            }
+        }
+    }
 }
