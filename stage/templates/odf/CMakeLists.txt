@@ -35,9 +35,3 @@ install( FILES ${otp_FILES} DESTINATION ${KDE_INSTALL_DATADIR}/calligrastage/tem
 install( FILES ${thumbnail_FILES} DESTINATION ${KDE_INSTALL_DATADIR}/calligrastage/templates/odf/.thumbnail)
 install( FILES .directory DESTINATION ${KDE_INSTALL_DATADIR}/calligrastage/templates/odf/)
 
-ecm_install_icons( ICONS
-    64-actions-kde_events.png
-
-    DESTINATION ${KDE_INSTALL_DATADIR}/calligrastage/icons
-    THEME hicolor
-)

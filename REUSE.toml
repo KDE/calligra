@@ -8,3 +8,9 @@ path = ["sheets/tests/data/fods/"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "LibreOffice contributors"
 SPDX-License-Identifier = "MPL-2.0"
+
+[[annotations]]
+path = ["stage/templates/odf/kde_events.otp", "stage/templates/odf/kde_events.png"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Tyson Tan <tysontan@tysontan.com>"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
