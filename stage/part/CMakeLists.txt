@@ -17,7 +17,7 @@ set( calligrastageprivate_LIB_SRCS
      KPrView.cpp
      KPrViewModePresentation.cpp
      KPrViewModeNotes.cpp
-     KPrViewModeSlidesSorter.cpp
+     KPrSlidesPanel.cpp
      KPrViewModePreviewPageEffect.cpp
      KPrViewModePreviewShapeAnimations.cpp
      KPrPresentationTool.cpp

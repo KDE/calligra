@@ -8,7 +8,8 @@
 #include "KPrSlidesSorterDocumentModel.h"
 
 #include "KPrDocument.h"
-#include "KPrViewModeSlidesSorter.h"
+#include "KPrSlidesPanel.h"
+#include "KPrView.h"
 #include "StageDebug.h"
 #include "commands/KPrDeleteSlidesCommand.h"
 
@@ -28,11 +29,20 @@
 #include <QMenu>
 #include <QMimeData>
 
-KPrSlidesSorterDocumentModel::KPrSlidesSorterDocumentModel(KPrViewModeSlidesSorter *viewModeSlidesSorter, QWidget *parent, KoPADocument *document)
+KPrSlidesSorterDocumentModel::KPrSlidesSorterDocumentModel(KPrSlidesPanel *panel, QWidget *parent, KoPADocument *document)
     : QAbstractListModel(parent)
-    , m_viewModeSlidesSorter(viewModeSlidesSorter)
+    , m_document(document)
+    , m_panel(panel)
+    , m_slides(document->pages())
 {
-    setDocument(document);
+    connect(document, &KoPADocument::pageAdded, this, &KPrSlidesSorterDocumentModel::slideAdded);
+    connect(document, qOverload<KoPAPageBase *, int>(&KoPADocument::pageRemoved), this, &KPrSlidesSorterDocumentModel::slideRemoved);
+    connect(document, &KoPADocument::update, this, [this](KoPAPageBase *page) {
+        const auto item = index(m_slides.indexOf(page), 0, {});
+        if (item.isValid()) {
+            Q_EMIT dataChanged(item, item);
+        }
+    });
 }
 
 Qt::DropActions KPrSlidesSorterDocumentModel::supportedDragActions() const
@@ -42,31 +52,29 @@ Qt::DropActions KPrSlidesSorterDocumentModel::supportedDragActions() const
 
 KPrSlidesSorterDocumentModel::~KPrSlidesSorterDocumentModel() = default;
 
-void KPrSlidesSorterDocumentModel::setDocument(KoPADocument *document)
+void KPrSlidesSorterDocumentModel::slideAdded(KoPAPageBase *slide)
 {
-    beginResetModel();
-    m_document = document;
-    endResetModel();
-    if (m_document) {
-        connect(m_document, &KoPADocument::pageAdded, this, &KPrSlidesSorterDocumentModel::update);
-        connect(m_document, QOverload<KoPAPageBase *, int>::of(&KoPADocument::pageRemoved), this, &KPrSlidesSorterDocumentModel::update);
-        connect(m_document, &KoPADocument::update, this, &KPrSlidesSorterDocumentModel::update);
+    const int row = m_document->pages().indexOf(slide);
+    if (row >= 0) {
+        beginInsertRows({}, row, row);
+        m_slides.insert(row, slide);
+        endInsertRows();
+    }
+}
+
+void KPrSlidesSorterDocumentModel::slideRemoved(KoPAPageBase *slide)
+{
+    const int row = m_slides.indexOf(slide);
+    if (row >= 0) {
+        beginRemoveRows({}, row, row);
+        m_slides.removeAt(row);
+        endRemoveRows();
     }
 }
 
 QModelIndex KPrSlidesSorterDocumentModel::index(int row, int column, const QModelIndex &parent) const
 {
-    if (!m_document) {
-        return QModelIndex();
-    }
-
-    // check if parent is root node
-    if (!parent.isValid()) {
-        if (row >= 0 && row < m_document->pages(false).count()) {
-            return createIndex(row, column, m_document->pages(false).at(row));
-        }
-    }
-    return QModelIndex();
+    return hasIndex(row, column, parent) ? createIndex(row, column, m_slides.at(row)) : QModelIndex();
 }
 
 QVariant KPrSlidesSorterDocumentModel::data(const QModelIndex &index, int role) const
@@ -91,7 +99,7 @@ QVariant KPrSlidesSorterDocumentModel::data(const QModelIndex &index, int role) 
         return name;
     }
     case Qt::DecorationRole: {
-        return QIcon(page->thumbnail(m_viewModeSlidesSorter->iconSize()));
+        return QIcon(page->thumbnail(m_panel->iconSize()));
     }
     case Qt::EditRole: {
         return page->name();
@@ -128,11 +136,7 @@ bool KPrSlidesSorterDocumentModel::setData(const QModelIndex &index, const QVari
 
 int KPrSlidesSorterDocumentModel::rowCount(const QModelIndex &parent) const
 {
-    Q_UNUSED(parent);
-    if (!m_document) {
-        return 0;
-    }
-    return m_document->pages(false).count();
+    return parent.isValid() ? 0 : m_slides.size();
 }
 
 QStringList KPrSlidesSorterDocumentModel::mimeTypes() const
@@ -181,14 +185,6 @@ Qt::DropActions KPrSlidesSorterDocumentModel::supportedDropActions() const
     return Qt::MoveAction | Qt::CopyAction;
 }
 
-bool KPrSlidesSorterDocumentModel::removeRows(int row, int count, const QModelIndex &parent)
-{
-    bool success = true;
-    beginRemoveRows(parent, row, row + count - 1);
-    endRemoveRows();
-    return success;
-}
-
 Qt::ItemFlags KPrSlidesSorterDocumentModel::flags(const QModelIndex &index) const
 {
     if (!m_document) {
@@ -202,12 +198,6 @@ Qt::ItemFlags KPrSlidesSorterDocumentModel::flags(const QModelIndex &index) cons
     } else {
         return Qt::ItemIsDropEnabled | defaultFlags;
     }
-}
-
-void KPrSlidesSorterDocumentModel::update()
-{
-    Q_EMIT layoutAboutToBeChanged();
-    Q_EMIT layoutChanged();
 }
 
 bool KPrSlidesSorterDocumentModel::dropMimeData(const QMimeData *data, Qt::DropAction action, int row, int column, const QModelIndex &parent)
@@ -329,10 +319,10 @@ void KPrSlidesSorterDocumentModel::doDrop(QList<KoPAPageBase *> slides, KoPAPage
     }
     case Qt::CopyAction: {
         copySlides(slides);
-        m_viewModeSlidesSorter->view()->setActivePage(pageAfter);
+        m_panel->view()->proxyObject->updateActivePage(pageAfter);
         pasteSlides();
-        m_viewModeSlidesSorter->view()->setActivePage(slides.first());
-        m_viewModeSlidesSorter->selectSlides(slides);
+        m_panel->view()->proxyObject->updateActivePage(slides.first());
+        m_panel->selectSlides(slides);
         return;
     }
     default:
@@ -343,8 +333,7 @@ void KPrSlidesSorterDocumentModel::doDrop(QList<KoPAPageBase *> slides, KoPAPage
 
 KoPAPageBase *KPrSlidesSorterDocumentModel::pageByIndex(const QModelIndex &index) const
 {
-    Q_ASSERT(index.internalPointer());
-    return static_cast<KoPAPageBase *>(index.internalPointer());
+    return index.model() == this ? m_slides.value(index.row()) : nullptr;
 }
 
 bool KPrSlidesSorterDocumentModel::removeSlides(const QList<KoPAPageBase *> &slides)
@@ -353,7 +342,6 @@ bool KPrSlidesSorterDocumentModel::removeSlides(const QList<KoPAPageBase *> &sli
         KPrDocument *doc = static_cast<KPrDocument *>(m_document);
         KUndo2Command *cmd = new KPrDeleteSlidesCommand(doc, slides);
         if (cmd) {
-            removeRows(m_document->pageIndex(slides.first()), slides.count(), QModelIndex());
             m_document->addCommand(cmd);
             return true;
         }
@@ -363,7 +351,7 @@ bool KPrSlidesSorterDocumentModel::removeSlides(const QList<KoPAPageBase *> &sli
 
 bool KPrSlidesSorterDocumentModel::addNewSlide()
 {
-    KoPAView *view = dynamic_cast<KoPAView *>(m_viewModeSlidesSorter->view());
+    KoPAView *view = dynamic_cast<KoPAView *>(m_panel->view());
     if (view) {
         view->insertPage();
         return true;
@@ -386,7 +374,7 @@ bool KPrSlidesSorterDocumentModel::copySlides(const QList<KoPAPageBase *> &slide
 
 bool KPrSlidesSorterDocumentModel::pasteSlides()
 {
-    KoPAView *view = dynamic_cast<KoPAView *>(m_viewModeSlidesSorter->view());
+    KoPAView *view = dynamic_cast<KoPAView *>(m_panel->view());
     if (view) {
         view->pagePaste();
         return true;
@@ -396,11 +384,17 @@ bool KPrSlidesSorterDocumentModel::pasteSlides()
 
 bool KPrSlidesSorterDocumentModel::moveSlides(const QList<KoPAPageBase *> &slides, KoPAPageBase *pageAfter)
 {
+    if (slides.isEmpty() || slides.size() >= m_slides.size()) {
+        return false;
+    }
+    while (pageAfter && slides.contains(pageAfter)) {
+        pageAfter = m_slides.value(m_slides.indexOf(pageAfter) - 1);
+    }
     KoPAPageMoveCommand *command = new KoPAPageMoveCommand(m_document, slides, pageAfter);
     if (command) {
         m_document->addCommand(command);
-        m_viewModeSlidesSorter->view()->setActivePage(slides.first());
-        m_viewModeSlidesSorter->selectSlides(slides);
+        m_panel->view()->proxyObject->updateActivePage(slides.first());
+        m_panel->selectSlides(slides);
         return true;
     }
     return false;

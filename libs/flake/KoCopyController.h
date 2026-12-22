@@ -47,6 +47,9 @@ public Q_SLOTS:
      */
     void hasSelection(bool selection);
 
+    /// Route the action to the application's selection while its editor has focus.
+    void setApplicationSelection(bool selection, bool focused);
+
 protected:
     friend class KoCopyControllerPrivate;
     KoCopyControllerPrivate *const d;

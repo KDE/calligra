@@ -11,6 +11,7 @@
 #include "stage_export.h"
 #include <KoPAView.h>
 #include <QObject>
+#include <QPointer>
 
 class KPrDocument;
 class KPrPart;
@@ -20,7 +21,7 @@ class KPrViewAdaptor;
 #endif
 
 class KPrViewModeNotes;
-class KPrViewModeSlidesSorter;
+class KPrSlidesPanel;
 class KPrViewModePresentation;
 class KActionMenu;
 class KoPAPageBase;
@@ -53,11 +54,6 @@ public:
      * Get the presentation view mode
      */
     Q_INVOKABLE KPrViewModePresentation *presentationMode() const;
-
-    /**
-     * Get the slides sorter view mode
-     */
-    KPrViewModeSlidesSorter *slidesSorter() const;
 
     /**
      * Find whether the presentation view mode is active
@@ -119,9 +115,6 @@ public Q_SLOTS:
 
     void showNormal();
 
-    /** Change current view mode using a given index */
-    void changeViewByIndex(int index);
-
     void replaceActivePage(KoPAPageBase *page, KoPAPageBase *newActivePage);
 
     /// called if the zoom changed
@@ -134,7 +127,6 @@ protected:
 protected Q_SLOTS:
     void createAnimation();
     void showNotes();
-    void showSlidesSorter();
     void editCustomSlideShows();
     void configureSlideShow();
     void configurePresenterView();
@@ -146,12 +138,17 @@ protected Q_SLOTS:
     void showStatusBar(bool toggled);
 
 private:
+    void showCustomSlideShows(const QString &name);
+    void editPaste() override;
+    void editDeleteSelection() override;
+    void editSelectAll() override;
+    void editDeselectAll() override;
+
     KPrPart *m_part;
     QAction *m_actionStopPresentation;
     QAction *m_actionCreateAnimation;
     QAction *m_actionViewModeNormal;
     QAction *m_actionViewModeNotes;
-    QAction *m_actionViewModeSlidesSorter;
     QAction *m_actionEditCustomSlideShows;
     QAction *m_actionExportHtml;
     QAction *m_actionInsertPictures;
@@ -162,7 +159,7 @@ private:
     KPrViewModePresentation *m_presentationMode;
     KoPAViewMode *m_normalMode;
     KPrViewModeNotes *m_notesMode;
-    KPrViewModeSlidesSorter *m_slidesSorterMode;
+    QPointer<KPrSlidesPanel> m_slidesPanel;
 
 #ifdef WITH_QTDBUS
     KPrViewAdaptor *m_dbus;

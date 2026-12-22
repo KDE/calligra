@@ -54,7 +54,7 @@ QVariant KPrCustomSlideShowsModel::data(const QModelIndex &index, int role) cons
             name = page->name();
             if (name.isEmpty()) {
                 // Default case
-                name = i18n("Slide %1", index.row());
+                name = i18nc("@item Default slide name", "Slide %1", m_document->pageIndex(page) + 1);
             }
         }
         return name;
@@ -110,7 +110,7 @@ QModelIndex KPrCustomSlideShowsModel::index(int row, int column, const QModelInd
 
 QStringList KPrCustomSlideShowsModel::mimeTypes() const
 {
-    return QStringList() << "application/x-calligra-customslideshows";
+    return QStringList() << "application/x-calligra-customslideshows" << "application/x-calligra-sliderssorter";
 }
 
 QMimeData *KPrCustomSlideShowsModel::mimeData(const QModelIndexList &indexes) const

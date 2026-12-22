@@ -207,8 +207,7 @@ public Q_SLOTS:
     /// Show/hide page margins
     void setShowPageMargins(bool state);
 
-    /// FIXME Made public due to usage from KPrViewModeSlidesSorter, to reconsider
-    void editDeleteSelection();
+    virtual void editDeleteSelection();
 protected Q_SLOTS:
 
     void pageUpdated(KoPAPageBase *page);
@@ -216,8 +215,8 @@ protected Q_SLOTS:
     void viewGuides(bool show);
     void slotZoomChanged(KoZoomMode::Mode mode, qreal zoom);
 
-    void editSelectAll();
-    void editDeselectAll();
+    virtual void editSelectAll();
+    virtual void editDeselectAll();
 
     void formatMasterPage();
 

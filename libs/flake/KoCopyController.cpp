@@ -18,12 +18,11 @@ KoCopyControllerPrivate::KoCopyControllerPrivate(KoCopyController *p, KoCanvasBa
     , canvas(c)
     , action(a)
 {
-    appHasSelection = false;
 }
 
 void KoCopyControllerPrivate::copy()
 {
-    if (canvas->toolProxy()->hasSelection())
+    if (!appHasFocus && canvas->toolProxy()->hasSelection())
         // means the copy can be done by a flake tool
         canvas->toolProxy()->copy();
     else // if not; then the application gets a request to do the copy
@@ -32,7 +31,7 @@ void KoCopyControllerPrivate::copy()
 
 void KoCopyControllerPrivate::cut()
 {
-    if (canvas->toolProxy()->hasSelection()) {
+    if (!appHasFocus && canvas->toolProxy()->hasSelection()) {
         canvas->toolProxy()->cut();
     } else {
         Q_EMIT parent->copyRequested();
@@ -41,7 +40,7 @@ void KoCopyControllerPrivate::cut()
 
 void KoCopyControllerPrivate::selectionChanged(bool hasSelection)
 {
-    action->setEnabled(appHasSelection || hasSelection);
+    action->setEnabled(appHasSelection || (!appHasFocus && hasSelection));
 }
 
 // KoCopyController
@@ -65,8 +64,14 @@ KoCopyController::~KoCopyController()
 
 void KoCopyController::hasSelection(bool selection)
 {
+    setApplicationSelection(selection, false);
+}
+
+void KoCopyController::setApplicationSelection(bool selection, bool focused)
+{
     d->appHasSelection = selection;
-    d->action->setEnabled(d->appHasSelection || d->canvas->toolProxy()->hasSelection());
+    d->appHasFocus = focused;
+    d->selectionChanged(d->canvas->toolProxy()->hasSelection());
 }
 
 #include "moc_KoCopyController.cpp"

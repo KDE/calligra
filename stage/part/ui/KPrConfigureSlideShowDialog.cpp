@@ -11,7 +11,6 @@
 #include "KPrCustomSlideShows.h"
 #include "KPrDocument.h"
 #include "KPrView.h"
-#include "KPrViewModeSlidesSorter.h"
 #include "StageDebug.h"
 
 KPrConfigureSlideShowDialog::KPrConfigureSlideShowDialog(KPrDocument *document, KPrView *parent)
@@ -55,7 +54,6 @@ QString KPrConfigureSlideShowDialog::activeCustomSlideShow() const
 
 void KPrConfigureSlideShowDialog::editCustomSlideShow()
 {
-    m_view->slidesSorter()->setActiveCustomSlideShow(ui.slidesComboBox->currentIndex());
-    m_view->showSlidesSorter();
+    m_view->showCustomSlideShows(activeCustomSlideShow());
     accept();
 }

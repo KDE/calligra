@@ -46,6 +46,7 @@
 #include <QItemSelection>
 #include <QMenu>
 #include <QMimeData>
+#include <QStackedWidget>
 #include <QToolButton>
 #include <QVBoxLayout>
 
@@ -88,7 +89,7 @@ KoPADocumentStructureDocker::KoPADocumentStructureDocker(KoDocumentSectionView::
     vbox->addWidget(m_sectionView = new KoDocumentSectionView(mainWidget));
     m_sectionView->setProperty("_breeze_borders_sides", QVariant::fromValue(QFlags{Qt::BottomEdge}));
 
-    auto buttonLayout = new QHBoxLayout(this);
+    auto buttonLayout = new QHBoxLayout;
     buttonLayout->setContentsMargins(4, 4, 4, 3);
     buttonLayout->setSpacing(4);
     vbox->addLayout(buttonLayout);
@@ -155,7 +156,10 @@ KoPADocumentStructureDocker::KoPADocumentStructureDocker(KoDocumentSectionView::
     button->setText(i18n("View mode"));
     buttonLayout->addWidget(button);
 
-    setWidget(mainWidget);
+    m_structureWidget = mainWidget;
+    m_contents = new QStackedWidget(this);
+    m_contents->addWidget(mainWidget);
+    setWidget(m_contents);
 
     connect(m_buttonGroup, &QButtonGroup::idClicked, this, &KoPADocumentStructureDocker::slotButtonClicked);
 
@@ -493,7 +497,28 @@ void KoPADocumentStructureDocker::setActivePage(KoPAPageBase *page)
 
 void KoPADocumentStructureDocker::setMasterMode(bool master)
 {
+    m_masterMode = master;
     m_model->setMasterMode(master);
+    updateContents();
+}
+
+void KoPADocumentStructureDocker::setPageListWidget(QWidget *widget)
+{
+    m_pageListWidget = widget;
+    m_showDocumentStructure = false;
+    m_contents->addWidget(widget);
+    updateContents();
+}
+
+void KoPADocumentStructureDocker::setShowDocumentStructure(bool show)
+{
+    m_showDocumentStructure = show;
+    updateContents();
+}
+
+void KoPADocumentStructureDocker::updateContents()
+{
+    m_contents->setCurrentWidget(m_pageListWidget && !m_masterMode && !m_showDocumentStructure ? m_pageListWidget.data() : m_structureWidget);
 }
 
 void KoPADocumentStructureDocker::minimalView()

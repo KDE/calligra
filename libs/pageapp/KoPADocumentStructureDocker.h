@@ -7,12 +7,15 @@
 #ifndef KOPADOCUMENTSTRUCTUREDOCKER_H
 #define KOPADOCUMENTSTRUCTUREDOCKER_H
 
+#include "kopageapp_export.h"
+
 #include <KoCanvasObserverBase.h>
 #include <KoDockFactoryBase.h>
 #include <KoDocumentSectionView.h>
 #include <KoPageApp.h>
 #include <QDockWidget>
 #include <QHash>
+#include <QPointer>
 
 class KoShape;
 class KoShapeLayer;
@@ -22,6 +25,7 @@ class KoPAPageBase;
 class KoViewItemContextBar;
 class QAction;
 class QButtonGroup;
+class QStackedWidget;
 
 class KoPADocumentStructureDockerFactory : public KoDockFactoryBase
 {
@@ -41,7 +45,7 @@ private:
     KoPageApp::PageType m_pageType;
 };
 
-class KoPADocumentStructureDocker : public QDockWidget, public KoCanvasObserverBase
+class KOPAGEAPP_EXPORT KoPADocumentStructureDocker : public QDockWidget, public KoCanvasObserverBase
 {
     Q_OBJECT
 
@@ -53,6 +57,8 @@ public:
     void unsetCanvas() override;
     void setActivePage(KoPAPageBase *page);
     void setMasterMode(bool master);
+    void setPageListWidget(QWidget *widget);
+    void setShowDocumentStructure(bool show);
 
 protected:
     /// This is the context menu for the slide show in the KoPADocumentStructure docker
@@ -87,6 +93,7 @@ private Q_SLOTS:
     void editPaste();
 
 private:
+    void updateContents();
     void extractSelectedLayersAndShapes(QList<KoPAPageBase *> &pages, QList<KoShapeLayer *> &layers, QList<KoShape *> &shapes);
     void setViewMode(KoDocumentSectionView::DisplayMode mode);
     QModelIndex getRootIndex(const QModelIndex &index) const;
@@ -102,6 +109,11 @@ private:
     QButtonGroup *m_buttonGroup;
     QAction *m_addLayerAction;
     KoViewItemContextBar *m_itemsContextBar;
+    QStackedWidget *m_contents;
+    QWidget *m_structureWidget;
+    QPointer<QWidget> m_pageListWidget;
+    bool m_masterMode = false;
+    bool m_showDocumentStructure = false;
 };
 
 #endif // KOPADOCUMENTSTRUCTUREDOCKER_H

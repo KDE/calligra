@@ -7,213 +7,140 @@
 
 #include "KPrSlidesManagerView.h"
 
-// Qt headers
-#include <QDrag>
-#include <QPaintEvent>
-#include <QPainter>
-#include <QPen>
-#include <QScrollBar>
-#include <qmath.h>
-
-// KF5 headers
 #include <KIconLoader>
-#include <KLocalizedString>
+
+#include <QContextMenuEvent>
+#include <QDrag>
+#include <QMimeData>
+#include <QPainter>
+#include <QWheelEvent>
 
 KPrSlidesManagerView::KPrSlidesManagerView(QWidget *parent)
     : QListView(parent)
-    , m_draggingFlag(false)
-    , margin(23)
 {
-    setViewMode(QListView::IconMode);
-    setFlow(QListView::LeftToRight);
-    setWrapping(true);
     setResizeMode(QListView::Adjust);
+    setVerticalScrollMode(QAbstractItemView::ScrollPerPixel);
+    setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
     setDragEnabled(true);
     setAcceptDrops(true);
-    setDropIndicatorShown(true);
-    setSpacing(m_itemSize.width() / 10);
-    viewport()->installEventFilter(this);
+    setSpacing(0);
 }
 
-KPrSlidesManagerView::~KPrSlidesManagerView() = default;
+QSize KPrSlidesManagerView::sizeHint() const
+{
+    return QSize(192, QListView::sizeHint().height());
+}
 
 void KPrSlidesManagerView::paintEvent(QPaintEvent *event)
 {
-    event->accept();
     QListView::paintEvent(event);
-
-    // Paint the line where the slide should go
-    if (isDragging()) {
-        QSize size(itemSize().width() + spacing(), itemSize().height() + spacing());
-        QPair<int, int> m_pair = cursorRowAndColumn();
-        int numberColumn = m_pair.first;
-        int numberRow = m_pair.second;
-        int scrollBarValue = verticalScrollBar()->value();
-
-        QPoint point1(numberColumn * size.width() + spacing() / 2, numberRow * size.height() + spacing() - scrollBarValue);
-        QPoint point2(numberColumn * size.width() + spacing() / 2, (numberRow + 1) * size.height() - scrollBarValue);
-        QLineF line(point1, point2);
-
-        QPainter painter(this->viewport());
-        QPen pen = QPen(palette().brush(QPalette::Highlight), spacing() / 4);
-        pen.setCapStyle(Qt::RoundCap);
-        painter.setPen(pen);
-        painter.setOpacity(0.8);
-        painter.drawLine(line);
+    if (m_dropRow < 0) {
+        return;
     }
+
+    const int count = model()->rowCount();
+    int y = 1;
+    if (m_dropRow < count) {
+        y = visualRect(model()->index(m_dropRow, 0)).top();
+    } else if (count > 0) {
+        y = visualRect(model()->index(count - 1, 0)).bottom();
+    }
+
+    QPainter painter(viewport());
+    painter.setPen(QPen(palette().brush(QPalette::Highlight), 2));
+    painter.drawLine(4, y, viewport()->width() - 4, y);
 }
 
 void KPrSlidesManagerView::contextMenuEvent(QContextMenuEvent *event)
 {
-    Q_EMIT requestContextMenu(event);
-}
-
-void KPrSlidesManagerView::mouseDoubleClickEvent(QMouseEvent *event)
-{
-    event->accept();
-    // do not call QListView::mouseDoubleClickEvent(event); here as this triggers a rename command to be added
-    Q_EMIT slideDblClick();
+    Q_EMIT requestContextMenu(event->globalPos());
 }
 
 void KPrSlidesManagerView::startDrag(Qt::DropActions supportedActions)
 {
-    const QModelIndexList indexes = selectionModel()->selectedIndexes();
-    if (!indexes.isEmpty()) {
-        QMimeData *data = model()->mimeData(indexes);
-        if (!data) {
-            return;
-        }
-
-        QDrag *drag = new QDrag(this);
+    const auto indexes = selectionModel()->selectedIndexes();
+    if (indexes.isEmpty()) {
+        return;
+    }
+    if (auto *data = model()->mimeData(indexes)) {
+        auto *drag = new QDrag(this);
         drag->setPixmap(createDragPixmap());
         drag->setMimeData(data);
-
-        // m_dragSource = this;
-        drag->exec(supportedActions, Qt::CopyAction);
+        drag->exec(supportedActions, Qt::MoveAction);
     }
-}
-
-void KPrSlidesManagerView::dropEvent(QDropEvent *ev)
-{
-    setDraggingFlag(false);
-    ev->setDropAction(Qt::IgnoreAction);
-    ev->accept();
-
-    clearSelection();
-
-    if (!model()) {
-        return;
-    }
-
-    int newIndex = cursorSlideIndex();
-
-    if (newIndex >= model()->rowCount(QModelIndex())) {
-        newIndex = -1;
-    }
-
-    model()->dropMimeData(ev->mimeData(), Qt::MoveAction, newIndex, -1, QModelIndex());
-}
-
-void KPrSlidesManagerView::dragMoveEvent(QDragMoveEvent *ev)
-{
-    ev->accept();
-    if (!model()) {
-        return;
-    }
-    QListView::dragMoveEvent(ev);
-    setDraggingFlag();
-    viewport()->update();
 }
 
 void KPrSlidesManagerView::dragEnterEvent(QDragEnterEvent *event)
 {
-    event->setDropAction(Qt::MoveAction);
-    event->accept();
+    const auto *source = qobject_cast<KPrSlidesManagerView *>(event->source());
+    if (source && source->parentWidget() == parentWidget() && model()->canDropMimeData(event->mimeData(), Qt::MoveAction, -1, -1, {})) {
+        event->acceptProposedAction();
+    } else {
+        event->ignore();
+    }
 }
 
-void KPrSlidesManagerView::dragLeaveEvent(QDragLeaveEvent *e)
+void KPrSlidesManagerView::dragMoveEvent(QDragMoveEvent *event)
 {
-    Q_UNUSED(e);
-    setDraggingFlag(false);
+    QListView::dragMoveEvent(event);
+    event->acceptProposedAction();
+    m_dropRow = dropRow(event->position().y());
+    viewport()->update();
+}
+
+void KPrSlidesManagerView::dragLeaveEvent(QDragLeaveEvent *event)
+{
+    QListView::dragLeaveEvent(event);
+    m_dropRow = -1;
+    viewport()->update();
+}
+
+void KPrSlidesManagerView::dropEvent(QDropEvent *event)
+{
+    m_dropRow = -1;
+    viewport()->update();
+    if (model()->dropMimeData(event->mimeData(), Qt::MoveAction, dropRow(event->position().y()), -1, {})) {
+        // The models perform the entire move. Avoid a second removal by the drag source.
+        event->setDropAction(Qt::IgnoreAction);
+        event->accept();
+    }
+}
+
+int KPrSlidesManagerView::dropRow(int y) const
+{
+    const int count = model()->rowCount();
+    for (int row = 0; row < count; ++row) {
+        if (y < visualRect(model()->index(row, 0)).center().y()) {
+            return row;
+        }
+    }
+    return count;
 }
 
 void KPrSlidesManagerView::focusOutEvent(QFocusEvent *event)
 {
-    Q_UNUSED(event);
-    Q_EMIT focusLost();
+    QListView::focusOutEvent(event);
+    Q_EMIT focusChanged();
 }
 
 void KPrSlidesManagerView::focusInEvent(QFocusEvent *event)
 {
-    Q_UNUSED(event);
-    Q_EMIT focusGot();
+    QListView::focusInEvent(event);
+    Q_EMIT focusChanged();
 }
 
 void KPrSlidesManagerView::wheelEvent(QWheelEvent *event)
 {
-    if ((event->modifiers() & Qt::ControlModifier) == Qt::ControlModifier) {
+    if (event->modifiers() & Qt::ControlModifier) {
         if (event->angleDelta().y() > 0) {
             Q_EMIT zoomIn();
-        } else {
+        } else if (event->angleDelta().y() < 0) {
             Q_EMIT zoomOut();
         }
+        event->accept();
     } else {
         QListView::wheelEvent(event);
     }
-}
-
-void KPrSlidesManagerView::selectionChanged(const QItemSelection &selected, const QItemSelection &deselected)
-{
-    if (!this->selectionModel()->selection().isEmpty()) {
-        Q_EMIT itemSelected();
-    } else {
-        Q_EMIT selectionCleared();
-    }
-    QListView::selectionChanged(selected, deselected);
-}
-
-QRect KPrSlidesManagerView::itemSize() const
-{
-    if (model()) {
-        return (this->visualRect(model()->index(0, 0, QModelIndex())));
-    } else {
-        return QRect();
-    }
-}
-
-void KPrSlidesManagerView::setDraggingFlag(bool flag)
-{
-    m_draggingFlag = flag;
-}
-
-bool KPrSlidesManagerView::isDragging() const
-{
-    return m_draggingFlag;
-}
-
-bool KPrSlidesManagerView::eventFilter(QObject *watched, QEvent *event)
-{
-    if (watched == viewport() && model()) {
-        switch (event->type()) {
-        case QEvent::MouseButtonPress: {
-            QModelIndex item = indexAt(QWidget::mapFromGlobal(QCursor::pos()));
-            QMouseEvent *mouseEv = static_cast<QMouseEvent *>(event);
-
-            // Left button is used to deselect, but right button needs a selected item for
-            // context menu actions
-            if ((item.row() < 0) && (mouseEv->button() != Qt::LeftButton)) {
-                // Selects the last item of the row
-                QModelIndex last_index = model()->index(qMin(cursorSlideIndex(), model()->rowCount(QModelIndex()) - 1), 0, QModelIndex());
-                setCurrentIndex(last_index);
-                Q_EMIT indexChanged(last_index);
-            }
-            break;
-        }
-        default:
-            break;
-        }
-    }
-    return QObject::eventFilter(watched, event);
 }
 
 QPixmap KPrSlidesManagerView::createDragPixmap() const
@@ -270,41 +197,4 @@ QPixmap KPrSlidesManagerView::createDragPixmap() const
     }
 
     return dragPixmap;
-}
-
-int KPrSlidesManagerView::cursorSlideIndex() const
-{
-    QPair<int, int> m_pair = cursorRowAndColumn();
-    int slidesNumber = qFloor((contentsRect().width() - (margin + spacing() - contentsMargins().right())) / (itemSize().width() + spacing()));
-    slidesNumber = qMax(slidesNumber, 1);
-    return (m_pair.second * slidesNumber + qMin(slidesNumber, m_pair.first));
-}
-
-QPair<int, int> KPrSlidesManagerView::cursorRowAndColumn() const
-{
-    QSize size(itemSize().width() + spacing(), itemSize().height() + spacing());
-    int slidesNumber = qFloor((contentsRect().width() - (margin + spacing() - contentsMargins().right())) / size.width());
-    slidesNumber = qMax(slidesNumber, 1);
-    int scrollBarValue = verticalScrollBar()->value();
-    QPoint cursorPosition = QWidget::mapFromGlobal(QCursor::pos());
-    int numberColumn = qFloor(cursorPosition.x() / size.width());
-    int numberRow = qCeil((cursorPosition.y() + scrollBarValue) / (qreal)size.height()) - 1;
-    int numberMod = model()->rowCount(QModelIndex()) > 0 ? (numberColumn + slidesNumber * numberRow) % (model()->rowCount(QModelIndex())) : 0;
-
-    int totalRows = qCeil((model()->rowCount(QModelIndex())) / (qreal)slidesNumber);
-
-    if (numberColumn > slidesNumber) {
-        numberColumn = slidesNumber;
-    }
-
-    if ((numberColumn > numberMod) & (model()->rowCount(QModelIndex()) % slidesNumber != 0)) {
-        numberColumn = model()->rowCount(QModelIndex()) % slidesNumber;
-    }
-
-    if (numberRow > totalRows - 1) {
-        numberRow = totalRows - 1;
-        numberColumn = model()->rowCount(QModelIndex()) % slidesNumber != 0 ? model()->rowCount(QModelIndex()) % slidesNumber : slidesNumber;
-    }
-
-    return QPair<int, int>(numberColumn, numberRow);
 }

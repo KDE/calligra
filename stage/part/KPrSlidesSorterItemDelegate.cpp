@@ -19,8 +19,9 @@
 
 #include "KPrSlidesSorterItemDelegate.h"
 
-// Qt headers
 #include <QPainter>
+#include <QStyle>
+#include <QWidget>
 
 KPrSlidesSorterItemDelegate::KPrSlidesSorterItemDelegate(QObject *parent)
     : QStyledItemDelegate(parent)
@@ -29,21 +30,55 @@ KPrSlidesSorterItemDelegate::KPrSlidesSorterItemDelegate(QObject *parent)
 
 KPrSlidesSorterItemDelegate::~KPrSlidesSorterItemDelegate() = default;
 
+namespace
+{
+constexpr int thumbnailMargin = 8;
+
+QRect titleRect(const QStyleOptionViewItem &option)
+{
+    QRect rect = option.rect.adjusted(thumbnailMargin, 0, -thumbnailMargin, -4);
+    rect.setTop(rect.bottom() - option.fontMetrics.height() - 2);
+    return rect;
+}
+}
+
 void KPrSlidesSorterItemDelegate::paint(QPainter *painter, const QStyleOptionViewItem &option, const QModelIndex &index) const
 {
-    QStyledItemDelegate::paint(painter, option, index);
+    QStyleOptionViewItem item(option);
+    initStyleOption(&item, index);
     painter->save();
-    painter->setRenderHints(QPainter::Antialiasing | QPainter::TextAntialiasing);
-    QFont font = option.font;
-    QFontMetrics fm(font);
-    QString slideNumber = QString("%1").arg(index.row() + 1);
-    QRect slideNumberRect = option.rect;
-    slideNumberRect.setLeft(option.rect.left() + 5);
-    int offSet = option.rect.height() > 0 ? 600 / option.rect.height() : 0;
-    slideNumberRect.setTop(option.rect.top() + 5 - offSet);
-    slideNumberRect.setBottom(slideNumberRect.top() + fm.height());
-    slideNumberRect.setRight(option.rect.left() + 30);
-    painter->setFont(font);
-    painter->drawText(slideNumberRect, slideNumber);
+    if (item.state & QStyle::State_Selected) {
+        auto highlight = item.palette.color(QPalette::Highlight);
+        highlight.setAlphaF(0.16);
+        painter->fillRect(item.rect, highlight);
+        const auto leadingEdge = QRect(item.rect.topLeft(), QSize(2, item.rect.height()));
+        painter->fillRect(QStyle::visualRect(item.direction, item.rect, leadingEdge), item.palette.highlight());
+    }
+
+    QRect thumbnail = item.rect.adjusted(thumbnailMargin, thumbnailMargin, -thumbnailMargin, 0);
+    const QRect title = titleRect(item);
+    thumbnail.setBottom(title.top() - 3);
+    const QSize iconSize = item.icon.actualSize(thumbnail.size().boundedTo(item.decorationSize));
+    if (!iconSize.isEmpty()) {
+        thumbnail = QStyle::alignedRect(item.direction, Qt::AlignCenter, iconSize, thumbnail);
+        item.icon.paint(painter, thumbnail);
+        painter->setPen(item.palette.color(QPalette::Mid));
+        painter->drawRect(thumbnail.adjusted(0, 0, -1, -1));
+    }
+    painter->setFont(item.font);
+    painter->setPen(item.palette.color(QPalette::Text));
+    painter->drawText(title, Qt::AlignCenter, item.fontMetrics.elidedText(item.text, Qt::ElideRight, title.width()));
     painter->restore();
+}
+
+QSize KPrSlidesSorterItemDelegate::sizeHint(const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    QStyleOptionViewItem item(option);
+    initStyleOption(&item, index);
+    return QSize(item.decorationSize.width() + 2 * thumbnailMargin, item.decorationSize.height() + item.fontMetrics.height() + 18);
+}
+
+void KPrSlidesSorterItemDelegate::updateEditorGeometry(QWidget *editor, const QStyleOptionViewItem &option, const QModelIndex &) const
+{
+    editor->setGeometry(titleRect(option));
 }

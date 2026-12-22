@@ -1,5 +1,5 @@
 <!DOCTYPE gui SYSTEM "kpartgui.dtd">
-<gui name="stage" version="127" translationDomain="calligrastage">
+<gui name="stage" version="128" translationDomain="calligrastage">
     <MenuBar>
         <Menu name="file">
             <Action name="file_export_html" />
@@ -31,7 +31,7 @@
             <Separator/>
             <Action name="view_normal"/>
             <Action name="view_notes"/>
-            <Action name="view_slides_sorter"/>
+            <Action name="view_document_structure"/>
             <Separator/>
             <Action name="view_masterpages"/>
             <Separator/>

@@ -25,6 +25,7 @@
 #include <KoDocumentInfo.h>
 #include <KoMainWindow.h>
 #include <KoPACanvasBase.h>
+#include <KoPADocumentStructureDocker.h>
 #include <KoPageLayout.h>
 #include <KoSelection.h>
 #include <KoShapeLayer.h>
@@ -50,9 +51,9 @@
 #include "KPrPageSelectStrategyActive.h"
 #include "KPrPicturesImport.h"
 #include "KPrShapeManagerDisplayMasterStrategy.h"
+#include "KPrSlidesPanel.h"
 #include "KPrViewModeNotes.h"
 #include "KPrViewModePresentation.h"
-#include "KPrViewModeSlidesSorter.h"
 #include "commands/KPrAnimationCreateCommand.h"
 #include "ui/KPrConfigurePresenterViewDialog.h"
 #include "ui/KPrConfigureSlideShowDialog.h"
@@ -66,7 +67,6 @@ KPrView::KPrView(KPrPart *part, KPrDocument *document, QWidget *parent)
     , m_presentationMode(new KPrViewModePresentation(this, kopaCanvas()))
     , m_normalMode(viewMode())
     , m_notesMode(new KPrViewModeNotes(this, kopaCanvas()))
-    , m_slidesSorterMode(new KPrViewModeSlidesSorter(this, kopaCanvas()))
 #ifdef WITH_QTDBUS
     , m_dbus(new KPrViewAdaptor(this))
 #endif
@@ -115,7 +115,7 @@ KPrView::~KPrView()
     saveZoomConfig(zoomMode(), zoom());
     delete m_presentationMode;
     delete m_notesMode;
-    delete m_slidesSorterMode;
+    delete m_slidesPanel;
 }
 
 KoViewConverter *KPrView::viewConverter(KoPACanvasBase *canvas)
@@ -139,11 +139,6 @@ KPrViewAdaptor *KPrView::dbusObject() const
 KPrViewModePresentation *KPrView::presentationMode() const
 {
     return m_presentationMode;
-}
-
-KPrViewModeSlidesSorter *KPrView::slidesSorter() const
-{
-    return m_slidesSorterMode;
 }
 
 bool KPrView::isPresentationRunning() const
@@ -179,19 +174,16 @@ void KPrView::showStatusBar(bool toggled)
 
 void KPrView::initGUI()
 {
-    // add page effect docker to the main window
-    /*
-    if (mainWindow()) {
-        KPrPageLayoutDockerFactory pageLayoutFactory;
-        KPrPageLayoutDocker *pageLayoutDocker = qobject_cast<KPrPageLayoutDocker*>( mainWindow()->createDockWidget( &pageLayoutFactory ) );
-        pageLayoutDocker->setView( this );
-    }
-    }*/
     KoPABackgroundTool *designTool = dynamic_cast<KoPABackgroundTool *>(KoToolManager::instance()->toolById(kopaCanvas(), "KoPABackgroundTool"));
     if (designTool) {
         KPrPageLayoutWidget *plw = new KPrPageLayoutWidget();
         plw->setView(this);
         designTool->addOptionWidget(plw);
+    }
+    if (mainWindow() && koDocument()->isReadWrite()) {
+        auto *docker = documentStructureDocker();
+        m_slidesPanel = new KPrSlidesPanel(this, docker);
+        docker->setPageListWidget(m_slidesPanel);
     }
     KConfigGroup group(KSharedConfig::openConfig(), "stage");
     if (!group.hasKey("State")) {
@@ -215,15 +207,6 @@ void KPrView::initGUI()
         group.writeEntry("State", state);
     }
     initZoomConfig();
-
-    // unhide tab bar and populate with view modes
-    setTabBarPosition(Qt::Horizontal);
-    tabBar()->setDocumentMode(true);
-    tabBar()->show();
-    tabBar()->addTab(m_normalMode->name());
-    tabBar()->addTab(m_notesMode->name());
-    tabBar()->addTab(m_slidesSorterMode->name());
-    tabBar()->setCurrentIndex(0);
 }
 
 void KPrView::initActions()
@@ -246,17 +229,19 @@ void KPrView::initActions()
     actionCollection()->addAction("view_normal", m_actionViewModeNormal);
     connect(m_actionViewModeNormal, &QAction::triggered, this, &KPrView::showNormal);
 
-    m_actionViewModeNotes = new QAction(m_notesMode->name(), this);
+    m_actionViewModeNotes = new QAction(i18nc("@action:inmenu", "Notes Page"), this);
     m_actionViewModeNotes->setCheckable(true);
     actionCollection()->setDefaultShortcut(m_actionViewModeNotes, QKeySequence("CTRL+F6"));
     actionCollection()->addAction("view_notes", m_actionViewModeNotes);
     connect(m_actionViewModeNotes, &QAction::triggered, this, &KPrView::showNotes);
 
-    m_actionViewModeSlidesSorter = new QAction(m_slidesSorterMode->name(), this);
-    m_actionViewModeSlidesSorter->setCheckable(true);
-    actionCollection()->setDefaultShortcut(m_actionViewModeSlidesSorter, QKeySequence("CTRL+F7"));
-    actionCollection()->addAction("view_slides_sorter", m_actionViewModeSlidesSorter);
-    connect(m_actionViewModeSlidesSorter, &QAction::triggered, this, &KPrView::showSlidesSorter);
+    if (m_slidesPanel) {
+        auto *documentStructure = new KToggleAction(i18nc("@action:inmenu", "Show Document Structure"), this);
+        actionCollection()->addAction("view_document_structure", documentStructure);
+        auto *docker = documentStructureDocker();
+        connect(documentStructure, &QAction::toggled, docker, &KoPADocumentStructureDocker::setShowDocumentStructure);
+        connect(documentStructure, &QAction::triggered, docker, &QWidget::show);
+    }
 
     if (QAction *action = actionCollection()->action("view_masterpages"))
         actionCollection()->setDefaultShortcut(action, QKeySequence("CTRL+F8"));
@@ -268,7 +253,6 @@ void KPrView::initActions()
     QActionGroup *viewModesGroup = new QActionGroup(this);
     viewModesGroup->addAction(m_actionViewModeNormal);
     viewModesGroup->addAction(m_actionViewModeNotes);
-    viewModesGroup->addAction(m_actionViewModeSlidesSorter);
 
     m_actionCreateAnimation = new QAction(i18n("Create Appear Animation"), this);
     actionCollection()->addAction("edit_createanimation", m_actionCreateAnimation);
@@ -335,8 +319,6 @@ void KPrView::initActions()
     actionCollection()->addAction("black_presentation", m_actionBlackPresentation);
     connect(m_actionBlackPresentation, &QAction::triggered, this, &KPrView::blackPresentation);
     m_actionBlackPresentation->setEnabled(false);
-
-    connect(tabBar(), &QTabBar::currentChanged, this, &KPrView::changeViewByIndex);
 }
 
 void KPrView::startPresentation()
@@ -389,7 +371,6 @@ void KPrView::showNormal()
 {
     setViewMode(m_normalMode);
     QAction *action = actionCollection()->action("view_normal");
-    tabBar()->setCurrentIndex(0);
     if (action) {
         action->setChecked(true);
     }
@@ -403,43 +384,63 @@ void KPrView::showNotes()
         actionCollection()->action("view_masterpages")->setChecked(false);
         setMasterMode(false);
     }
-    tabBar()->setCurrentIndex(1);
     setViewMode(m_notesMode);
-}
-
-void KPrView::showSlidesSorter()
-{
-    // Make sure that we are not in master mode
-    // Sort master does not make sense
-    if (viewMode()->masterMode()) {
-        actionCollection()->action("view_masterpages")->setChecked(false);
-        setMasterMode(false);
-    }
-    tabBar()->setCurrentIndex(2);
-    setViewMode(m_slidesSorterMode);
-}
-
-void KPrView::changeViewByIndex(int index)
-{
-    switch (index) {
-    case 0:
-        m_actionViewModeNormal->trigger();
-        break;
-    case 1:
-        m_actionViewModeNotes->trigger();
-        break;
-    case 2:
-        m_actionViewModeSlidesSorter->trigger();
-        break;
-    default:
-        break;
-    }
+    m_actionViewModeNotes->setChecked(true);
 }
 
 void KPrView::editCustomSlideShows()
 {
-    slidesSorter()->setActiveCustomSlideShow(1);
-    showSlidesSorter();
+    showCustomSlideShows(kprDocument()->activeCustomSlideShow());
+}
+
+void KPrView::showCustomSlideShows(const QString &name)
+{
+    if (!m_slidesPanel) {
+        return;
+    }
+    if (viewMode()->masterMode()) {
+        actionCollection()->action("view_masterpages")->setChecked(false);
+        setMasterMode(false);
+    }
+    actionCollection()->action("view_document_structure")->setChecked(false);
+    documentStructureDocker()->show();
+    m_slidesPanel->showCustomSlideShows(name);
+}
+
+void KPrView::editPaste()
+{
+    if (m_slidesPanel && m_slidesPanel->hasListFocus()) {
+        m_slidesPanel->pasteSlides();
+    } else {
+        KoPAView::editPaste();
+    }
+}
+
+void KPrView::editDeleteSelection()
+{
+    if (m_slidesPanel && m_slidesPanel->hasListFocus()) {
+        m_slidesPanel->deleteSelection();
+    } else {
+        KoPAView::editDeleteSelection();
+    }
+}
+
+void KPrView::editSelectAll()
+{
+    if (m_slidesPanel && m_slidesPanel->hasListFocus()) {
+        m_slidesPanel->selectAllSlides();
+    } else {
+        KoPAView::editSelectAll();
+    }
+}
+
+void KPrView::editDeselectAll()
+{
+    if (m_slidesPanel && m_slidesPanel->hasListFocus()) {
+        m_slidesPanel->deselectSlides();
+    } else {
+        KoPAView::editDeselectAll();
+    }
 }
 
 void KPrView::configureSlideShow()

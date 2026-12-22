@@ -10,7 +10,7 @@
 
 #include <QAbstractListModel>
 
-class KPrViewModeSlidesSorter;
+class KPrSlidesPanel;
 class KoPADocument;
 class KoPAPageBase;
 
@@ -24,14 +24,8 @@ class KPrSlidesSorterDocumentModel : public QAbstractListModel
 {
     Q_OBJECT
 public:
-    KPrSlidesSorterDocumentModel(KPrViewModeSlidesSorter *viewModeSlidesSorter, QWidget *parent, KoPADocument *document = nullptr);
+    KPrSlidesSorterDocumentModel(KPrSlidesPanel *panel, QWidget *parent, KoPADocument *document);
     ~KPrSlidesSorterDocumentModel() override;
-
-    /**
-     * Set the current document
-     * @param document a KoPADocument that holds current document
-     */
-    void setDocument(KoPADocument *document);
 
     QModelIndex index(int row, int column, const QModelIndex &parent) const override;
 
@@ -47,8 +41,6 @@ public:
 
     Qt::DropActions supportedDragActions() const override;
     Qt::DropActions supportedDropActions() const override;
-
-    bool removeRows(int row, int count, const QModelIndex &parent) override;
 
     Qt::ItemFlags flags(const QModelIndex &index) const override;
 
@@ -110,15 +102,13 @@ public:
      */
     bool moveSlides(const QList<KoPAPageBase *> &slides, KoPAPageBase *pageAfter);
 
-public Q_SLOTS:
-    /** emit signals indicating a change in the model layout or items */
-    void update();
-
 private:
-    // A reference to current document
-    KoPADocument *m_document;
-    // A reference to Slides sorter class
-    KPrViewModeSlidesSorter *m_viewModeSlidesSorter;
+    void slideAdded(KoPAPageBase *slide);
+    void slideRemoved(KoPAPageBase *slide);
+
+    KoPADocument *const m_document;
+    KPrSlidesPanel *const m_panel;
+    QList<KoPAPageBase *> m_slides;
 };
 
 #endif // KPRSLIDESSORTERDOCUMENTMODEL_H

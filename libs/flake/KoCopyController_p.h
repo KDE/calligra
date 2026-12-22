@@ -29,7 +29,8 @@ public:
     KoCopyController *parent;
     KoCanvasBase *canvas;
     QAction *action;
-    bool appHasSelection;
+    bool appHasSelection = false;
+    bool appHasFocus = false;
 };
 
 #endif
