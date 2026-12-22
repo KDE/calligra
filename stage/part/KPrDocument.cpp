@@ -38,6 +38,8 @@
 #include <QStandardPaths>
 #include <QTimer>
 
+using namespace Qt::StringLiterals;
+
 class InitOnce
 {
 public:
@@ -271,7 +273,7 @@ KoPageApp::PageType KPrDocument::pageType() const
 
 void KPrDocument::initEmpty()
 {
-    QString fileName(QStandardPaths::locate(QStandardPaths::GenericDataLocation, QStringLiteral("calligrastage/templates/Screen/.source/emptyLandscape.otp")));
+    QString fileName(QStandardPaths::locate(QStandardPaths::GenericDataLocation, u"calligrastage/templates/Screen/.source/Empty.otp"_s));
     setModified(true);
     bool ok = loadNativeFormat(fileName);
     if (!ok) {

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Empty.otp
+Name=Empty 16:9
+Comment=An empty widescreen presentation
+Icon=.thumbnail/empty.png
+X-KDE-Thumbnail=.thumbnail/empty.png
+X-KDE-TemplateIsWideFormat=true

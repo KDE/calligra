@@ -22,10 +22,6 @@ set(desktop_FILES
     skyline_night.desktop
     skyline_night_wide.desktop
     strange_far_hills.desktop
-    cohere-blue.desktop
-    cohere-gold.desktop
-    cohere-magenta.desktop
-    cohere-red.desktop
    )
 
 set(otp_FILES
@@ -49,10 +45,6 @@ set(otp_FILES
     skyline_night.otp
     skyline_night_wide.otp
     strange_far_hills.otp
-    cohere-blue.otp
-    cohere-gold.otp
-    cohere-magenta.otp
-    cohere-red.otp
    )
 
 set(thumbnail_FILES
@@ -76,10 +68,6 @@ set(thumbnail_FILES
     skyline_night.png
     skyline_night_wide.png
     strange_far_hills.png
-    cohere-blue.png
-    cohere-gold.png
-    cohere-magenta.png
-    cohere-red.png
 )
 #file(GLOB desktop_FILES *.desktop)
 #file(GLOB otp_FILES *.otp)
@@ -105,10 +93,6 @@ ecm_install_icons( ICONS
     64-actions-skyline_night.png
     64-actions-skyline_night_wide.png
     64-actions-strange_far_hills.png
-    sc-actions-cohere-blue.svgz
-    sc-actions-cohere-gold.svgz
-    sc-actions-cohere-magenta.svgz
-    sc-actions-cohere-red.svgz
 
     DESTINATION ${KDE_INSTALL_DATADIR}/calligrastage/icons
     THEME hicolor
