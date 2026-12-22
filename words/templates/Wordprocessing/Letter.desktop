@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Letter.odt
+Name=Letter
+Comment=A formal letter with a letterhead, address block and signature
+Icon=.thumbnail/letter.png
+X-KDE-MeasureSystem=metric
+X-KDE-Thumbnail=.thumbnail/letter.png

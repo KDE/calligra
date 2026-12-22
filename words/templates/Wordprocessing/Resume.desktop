@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Resume.odt
+Name=Résumé
+Comment=A one-page résumé with sections for experience, education and skills
+Icon=.thumbnail/resume.png
+X-KDE-MeasureSystem=metric
+X-KDE-Thumbnail=.thumbnail/resume.png

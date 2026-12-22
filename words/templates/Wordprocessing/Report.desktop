@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Report.odt
+Name=Report
+Comment=A report with a cover page, headings, a callout box and a styled table
+Icon=.thumbnail/report.png
+X-KDE-MeasureSystem=metric
+X-KDE-Thumbnail=.thumbnail/report.png

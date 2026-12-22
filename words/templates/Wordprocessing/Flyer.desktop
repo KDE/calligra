@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Flyer.odt
+Name=Flyer
+Comment=A bold event flyer with a large title, event details and a call to action
+Icon=.thumbnail/flyer.png
+X-KDE-MeasureSystem=metric
+X-KDE-Thumbnail=.thumbnail/flyer.png

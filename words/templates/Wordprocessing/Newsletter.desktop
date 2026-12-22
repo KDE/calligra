@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Newsletter.odt
+Name=Newsletter
+Comment=A two-column newsletter with a masthead, drop caps and pull quotes
+Icon=.thumbnail/newsletter.png
+X-KDE-MeasureSystem=metric
+X-KDE-Thumbnail=.thumbnail/newsletter.png
