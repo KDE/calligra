@@ -25,6 +25,7 @@ class KPrSlidesPanel;
 class KPrViewModePresentation;
 class KActionMenu;
 class KoPAPageBase;
+class QDockWidget;
 
 class STAGE_EXPORT KPrView : public KoPAView
 {
@@ -121,6 +122,7 @@ public Q_SLOTS:
     void zoomChanged(KoZoomMode::Mode mode, qreal zoom);
 
 protected:
+    bool eventFilter(QObject *watched, QEvent *event) override;
     void initGUI();
     void initActions();
 
@@ -138,6 +140,7 @@ protected Q_SLOTS:
     void showStatusBar(bool toggled);
 
 private:
+    void updateSlideTools();
     void showCustomSlideShows(const QString &name);
     void editPaste() override;
     void editDeleteSelection() override;
@@ -160,6 +163,8 @@ private:
     KoPAViewMode *m_normalMode;
     KPrViewModeNotes *m_notesMode;
     QPointer<KPrSlidesPanel> m_slidesPanel;
+    QPointer<QDockWidget> m_toolsDock;
+    bool m_selectingOnCanvas = false;
 
 #ifdef WITH_QTDBUS
     KPrViewAdaptor *m_dbus;

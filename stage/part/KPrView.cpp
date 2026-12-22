@@ -9,7 +9,9 @@
 #include "KPrView.h"
 
 #include <QActionGroup>
+#include <QDockWidget>
 #include <QFileDialog>
+#include <QSinglePointEvent>
 #include <QStatusBar>
 #include <QUrl>
 
@@ -23,7 +25,9 @@
 
 #include <KoComponentData.h>
 #include <KoDocumentInfo.h>
+#include <KoInteractionTool.h>
 #include <KoMainWindow.h>
+#include <KoModeBoxFactory.h>
 #include <KoPACanvasBase.h>
 #include <KoPADocumentStructureDocker.h>
 #include <KoPageLayout.h>
@@ -60,6 +64,13 @@
 #include "ui/KPrHtmlExportDialog.h"
 
 #include "KPrPdfPrintJob.h"
+
+namespace
+{
+const auto slideDesignToolId = QStringLiteral("KoPABackgroundTool");
+const auto shapeToolId = QStringLiteral(KoInteractionTool_ID);
+const auto connectionToolId = QStringLiteral("ConnectionTool");
+}
 
 KPrView::KPrView(KPrPart *part, KPrDocument *document, QWidget *parent)
     : KoPAView(part, document, KoPAView::ModeBox, parent)
@@ -111,6 +122,9 @@ KPrView::KPrView(KPrPart *part, KPrDocument *document, QWidget *parent)
 
 KPrView::~KPrView()
 {
+    if (m_toolsDock) {
+        kopaCanvas()->canvasWidget()->removeEventFilter(this);
+    }
     stopPresentation();
     saveZoomConfig(zoomMode(), zoom());
     delete m_presentationMode;
@@ -174,11 +188,22 @@ void KPrView::showStatusBar(bool toggled)
 
 void KPrView::initGUI()
 {
-    KoPABackgroundTool *designTool = dynamic_cast<KoPABackgroundTool *>(KoToolManager::instance()->toolById(kopaCanvas(), "KoPABackgroundTool"));
+    auto *manager = KoToolManager::instance();
+    auto *designTool = dynamic_cast<KoPABackgroundTool *>(manager->toolById(kopaCanvas(), slideDesignToolId));
     if (designTool) {
         KPrPageLayoutWidget *plw = new KPrPageLayoutWidget();
         plw->setView(this);
         designTool->addOptionWidget(plw);
+        if (mainWindow() && koDocument()->isReadWrite()) {
+            m_toolsDock = mainWindow()->findChild<QDockWidget *>(QStringLiteral("ModeBox"), Qt::FindDirectChildrenOnly);
+        }
+        if (m_toolsDock) {
+            kopaCanvas()->canvasWidget()->installEventFilter(this);
+            connect(shapeManager()->selection(), &KoSelection::selectionChanged, this, &KPrView::updateSlideTools);
+            connect(manager, &KoToolManager::changedTool, this, &KPrView::updateSlideTools, Qt::QueuedConnection);
+            connect(proxyObject, &KoPAViewProxyObject::activePageChanged, this, &KPrView::updateSlideTools, Qt::QueuedConnection);
+            updateSlideTools();
+        }
     }
     if (mainWindow() && koDocument()->isReadWrite()) {
         auto *docker = documentStructureDocker();
@@ -207,6 +232,61 @@ void KPrView::initGUI()
         group.writeEntry("State", state);
     }
     initZoomConfig();
+}
+
+bool KPrView::eventFilter(QObject *watched, QEvent *event)
+{
+    if (m_toolsDock && watched == kopaCanvas()->canvasWidget()) {
+        switch (event->type()) {
+        case QEvent::MouseButtonPress:
+        case QEvent::MouseButtonDblClick:
+        case QEvent::TabletPress:
+            if (viewMode() == m_normalMode && static_cast<QSinglePointEvent *>(event)->button() == Qt::LeftButton) {
+                m_selectingOnCanvas = true;
+                auto *manager = KoToolManager::instance();
+                if (manager->activeCanvasController() == canvasController() && manager->activeToolId() == slideDesignToolId) {
+                    // Let Shape Handling receive the full gesture, including rubber-band selection.
+                    manager->switchToolRequested(shapeToolId);
+                }
+            }
+            break;
+        case QEvent::MouseButtonRelease:
+        case QEvent::TabletRelease:
+        case QEvent::UngrabMouse:
+            if (m_selectingOnCanvas && (event->type() == QEvent::UngrabMouse || static_cast<QSinglePointEvent *>(event)->button() == Qt::LeftButton)) {
+                m_selectingOnCanvas = false;
+                QMetaObject::invokeMethod(this, &KPrView::updateSlideTools, Qt::QueuedConnection);
+            }
+            break;
+        default:
+            break;
+        }
+    }
+    return KoPAView::eventFilter(watched, event);
+}
+
+void KPrView::updateSlideTools()
+{
+    auto *manager = KoToolManager::instance();
+    if (!m_toolsDock || manager->activeCanvasController() != canvasController()) {
+        return;
+    }
+
+    const bool editingSlide = viewMode() == m_normalMode && activePage();
+    const bool pageSelected = editingSlide && shapeManager()->selection()->count() == 0;
+    if (pageSelected && m_selectingOnCanvas) {
+        return;
+    }
+
+    const auto activeTool = manager->activeToolId();
+    if (pageSelected && (activeTool == shapeToolId || activeTool == connectionToolId)) {
+        manager->switchToolRequested(slideDesignToolId);
+    }
+    KoModeBoxFactory::setToolVisible(m_toolsDock, shapeToolId, !pageSelected);
+    KoModeBoxFactory::setToolVisible(m_toolsDock, connectionToolId, !pageSelected);
+    if (editingSlide && !pageSelected && activeTool == slideDesignToolId) {
+        manager->switchToolRequested(shapeToolId);
+    }
 }
 
 void KPrView::initActions()
