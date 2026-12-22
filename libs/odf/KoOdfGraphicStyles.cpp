@@ -11,6 +11,7 @@
 
 #include <QBrush>
 #include <QBuffer>
+#include <QLineF>
 #include <QPen>
 #include <QRegularExpression>
 
@@ -24,11 +25,65 @@
 
 #include "KoOdfStylesReader.h"
 
+#include <utility>
+
+namespace
+{
+constexpr auto libreOfficeNamespace = "urn:org:documentfoundation:names:experimental:office:xmlns:loext:1.0";
+
+QString savePageGradient(KoGenStyles &styles, const QBrush &brush)
+{
+    const auto *gradient = brush.gradient();
+    const auto stops = gradient->stops();
+    QColor start = stops.isEmpty() ? QColor(Qt::black) : stops.first().second;
+    QColor end = stops.isEmpty() ? QColor(Qt::white) : stops.last().second;
+    const bool radialGradient = gradient->type() == QGradient::RadialGradient;
+    KoGenStyle fallback(KoGenStyle::GradientStyle);
+    if (radialGradient) {
+        const auto *radial = static_cast<const QRadialGradient *>(gradient);
+        const QPointF center = brush.transform().map(radial->center());
+        fallback.addAttribute("draw:style", "radial");
+        fallback.addAttributePercent("draw:cx", qBound(0.0, center.x() * 100, 100.0));
+        fallback.addAttributePercent("draw:cy", qBound(0.0, center.y() * 100, 100.0));
+        std::swap(start, end);
+    } else {
+        fallback.addAttribute("draw:style", "linear");
+        if (gradient->type() == QGradient::LinearGradient) {
+            const auto *linear = static_cast<const QLinearGradient *>(gradient);
+            const QLineF direction(brush.transform().map(linear->start()), brush.transform().map(linear->finalStop()));
+            const int angleTenths = qRound((direction.angle() + 90) * 10) % 3600;
+            fallback.addAttribute("draw:angle", QStringLiteral("%1deg").arg(angleTenths / 10.0));
+        }
+    }
+    fallback.addAttribute("draw:start-color", start.name());
+    fallback.addAttribute("draw:end-color", end.name());
+    fallback.addAttributePercent("draw:start-intensity", 100);
+    fallback.addAttributePercent("draw:end-intensity", 100);
+    fallback.addAttributePercent("draw:border", 0);
+    if (!stops.isEmpty() && (stops.size() > 2 || stops.first().first != 0 || stops.last().first != 1)) {
+        fallback.addAttribute("xmlns:loext", libreOfficeNamespace);
+        QBuffer buffer;
+        buffer.open(QIODevice::WriteOnly);
+        KoXmlWriter writer(&buffer);
+        for (qsizetype i = 0; i < stops.size(); ++i) {
+            const auto &stop = stops.at(radialGradient ? stops.size() - i - 1 : i);
+            writer.startElement("loext:gradient-stop");
+            writer.addAttribute("svg:offset", QString::number(radialGradient ? 1 - stop.first : stop.first));
+            writer.addAttribute("loext:color-type", "rgb");
+            writer.addAttribute("loext:color-value", stop.second.name());
+            writer.endElement();
+        }
+        fallback.addStyleChildElement("loext:gradient-stop", QString::fromUtf8(buffer.data()));
+    }
+    return styles.insert(fallback, "pageGradient");
+}
+}
+
 void KoOdfGraphicStyles::saveOdfFillStyle(KoGenStyle &styleFill, KoGenStyles &mainStyles, const QBrush &brush)
 {
     KoGenStyle::Type type = styleFill.type();
     KoGenStyle::PropertyType propertyType = (type == KoGenStyle::GraphicStyle || type == KoGenStyle::GraphicAutoStyle || type == KoGenStyle::DrawingPageStyle
-                                             || type == KoGenStyle::DrawingPageAutoStyle)
+                                             || type == KoGenStyle::DrawingPageAutoStyle || type == KoGenStyle::PageLayoutStyle)
         ? KoGenStyle::DefaultType
         : KoGenStyle::GraphicType;
     switch (brush.style()) {
@@ -69,10 +124,17 @@ void KoOdfGraphicStyles::saveOdfFillStyle(KoGenStyle &styleFill, KoGenStyles &ma
         break;
     case Qt::LinearGradientPattern:
     case Qt::RadialGradientPattern:
-    case Qt::ConicalGradientPattern:
+    case Qt::ConicalGradientPattern: {
         styleFill.addProperty("draw:fill", "gradient", propertyType);
-        styleFill.addProperty("draw:fill-gradient-name", saveOdfGradientStyle(mainStyles, brush), propertyType);
+        const QString gradient = saveOdfGradientStyle(mainStyles, brush);
+        if (type == KoGenStyle::PageLayoutStyle) {
+            styleFill.addProperty("calligra:fill-gradient-name", gradient, propertyType);
+            styleFill.addProperty("draw:fill-gradient-name", savePageGradient(mainStyles, brush), propertyType);
+        } else {
+            styleFill.addProperty("draw:fill-gradient-name", gradient, propertyType);
+        }
         break;
+    }
     case Qt::HorPattern:
     case Qt::VerPattern:
     case Qt::CrossPattern:
@@ -257,6 +319,12 @@ QString KoOdfGraphicStyles::saveOdfGradientStyle(KoGenStyles &mainStyles, const 
 
 QBrush KoOdfGraphicStyles::loadOdfGradientStyle(const KoStyleStack &styleStack, const KoOdfStylesReader &stylesReader, const QSizeF &size)
 {
+    const QString exactGradient = styleStack.property(KoXmlNS::calligra, "fill-gradient-name");
+    if (!exactGradient.isEmpty()) {
+        const auto brush = loadOdfGradientStyleByName(stylesReader, exactGradient, size);
+        if (brush.gradient())
+            return brush;
+    }
     QString styleName = styleStack.property(KoXmlNS::draw, "fill-gradient-name");
     return loadOdfGradientStyleByName(stylesReader, styleName, size);
 }
@@ -309,8 +377,10 @@ QBrush KoOdfGraphicStyles::loadOdfGradientStyleByName(const KoOdfStylesReader &s
         } else if (type == "linear" || type == "axial") {
             QLinearGradient *lg = new QLinearGradient();
             lg->setCoordinateMode(QGradient::ObjectBoundingMode);
-            // Dividing by 10 here because OOo saves as degree * 10
-            qreal angle = 90 + e->attributeNS(KoXmlNS::draw, "angle", "0").toDouble() / 10;
+            const auto serializedAngle = e->attributeNS(KoXmlNS::draw, "angle", "0");
+            bool legacyAngle;
+            const qreal angleTenths = serializedAngle.toDouble(&legacyAngle);
+            const qreal angle = 90 + (legacyAngle ? angleTenths / 10 : KoUnit::parseAngle(serializedAngle));
             qreal radius = sqrt(0.5);
 
             qreal sx = cos(angle * M_PI / 180) * radius;
@@ -356,8 +426,26 @@ QBrush KoOdfGraphicStyles::loadOdfGradientStyleByName(const KoOdfStylesReader &s
             stops << start << middle << end;
         }
 
+        if (type == "linear" || type == "radial") {
+            QGradientStops officeStops;
+            KoXmlElement stop;
+            forEachElement(stop, (*e))
+            {
+                if (stop.namespaceURI() != QLatin1StringView(libreOfficeNamespace) || stop.localName() != QLatin1StringView("gradient-stop"))
+                    continue;
+                bool validOffset;
+                const qreal offset = stop.attributeNS(KoXmlNS::svg, "offset").toDouble(&validOffset);
+                const QColor color(stop.attributeNS(libreOfficeNamespace, "color-value"));
+                if (validOffset && offset >= 0 && offset <= 1 && color.isValid()) {
+                    const qreal position = border + (1 - border) * offset;
+                    officeStops.append({type == "radial" ? 1 - position : position, color});
+                }
+            }
+            if (!officeStops.isEmpty())
+                stops = officeStops;
+        }
         gradient->setStops(stops);
-    } else if (e->namespaceURI() == KoXmlNS::svg) {
+    } else if (e->namespaceURI() == KoXmlNS::svg || (e->namespaceURI() == KoXmlNS::calligra && e->localName() == "conicalGradient")) {
         if (e->localName() == "linearGradient") {
             QPointF start, stop;
             start.setX(percent(*e, KoXmlNS::svg, "x1", "0%", size.width()));
@@ -373,6 +461,9 @@ QBrush KoOdfGraphicStyles::loadOdfGradientStyleByName(const KoOdfStylesReader &s
             focalPoint.setX(percent(*e, KoXmlNS::svg, "fx", QString(), size.width()));
             focalPoint.setY(percent(*e, KoXmlNS::svg, "fy", QString(), size.height()));
             gradient = new QRadialGradient(center, r, focalPoint);
+        } else if (e->localName() == "conicalGradient") {
+            const QPointF center(percent(*e, KoXmlNS::svg, "cx", "50%", size.width()), percent(*e, KoXmlNS::svg, "cy", "50%", size.height()));
+            gradient = new QConicalGradient(center, e->attributeNS(KoXmlNS::draw, "angle", "0").toDouble());
         }
         if (!gradient)
             return QBrush();

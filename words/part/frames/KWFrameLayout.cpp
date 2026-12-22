@@ -471,8 +471,8 @@ void KWFrameLayout::layoutFramesOnPage(KWPage page, int pageNumber)
         footer->setSize(QSizeF(textWidth, resultingPositions[6] - resultingPositions[5]));
     }
     if (pageBackground) {
-        pageBackground->setPosition(QPointF(left + layout.leftMargin, page.offsetInDocument() + layout.topMargin));
-        pageBackground->setSize(QSizeF(width - layout.leftMargin - layout.rightMargin, page.height() - layout.topMargin - layout.bottomMargin));
+        pageBackground->setPosition(QPointF(left, page.offsetInDocument()));
+        pageBackground->setSize(QSizeF(width, page.height()));
 
         // set separator data
         KWPageBackground *bs = dynamic_cast<KWPageBackground *>(pageBackground);
@@ -482,7 +482,7 @@ void KWFrameLayout::layoutFramesOnPage(KWPage page, int pageNumber)
             QList<qreal> separatorXPositions;
             // uniform columns?
             if (columns.columnData.isEmpty()) {
-                const qreal separatorXBaseOffset = layout.leftPadding - (columns.gapWidth * 0.5);
+                const qreal separatorXBaseOffset = layout.leftMargin + layout.leftPadding - (columns.gapWidth * 0.5);
                 const qreal columnWidth = (textWidth - columns.gapWidth * (columns.count - 1)) / columns.count;
                 const qreal columnStep = columnWidth + columns.gapWidth;
                 for (int i = 1; i < columns.count; ++i) {
@@ -497,11 +497,11 @@ void KWFrameLayout::layoutFramesOnPage(KWPage page, int pageNumber)
                     relativeColumnXOffset += columnDatum.relativeWidth;
                     const qreal columnXOffset = textWidth * relativeColumnXOffset / totalRelativeWidth;
 
-                    separatorXPositions << layout.leftPadding + columnXOffset;
+                    separatorXPositions << layout.leftMargin + layout.leftPadding + columnXOffset;
                 }
             }
             const qreal separatorHeight = fullColumnHeight * columns.separatorHeight / 100.0;
-            const qreal separatorY = layout.topPadding
+            const qreal separatorY = layout.topMargin + layout.topPadding
                 + ((columns.separatorVerticalAlignment == KoColumns::AlignBottom)        ? fullColumnHeight * (100 - columns.separatorHeight) / 100.0
                        : (columns.separatorVerticalAlignment == KoColumns::AlignVCenter) ? fullColumnHeight * (100 - columns.separatorHeight) / 200.0
                                                                                          :

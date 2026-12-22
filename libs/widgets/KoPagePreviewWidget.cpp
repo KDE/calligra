@@ -10,9 +10,13 @@
 #include <KoColumns.h>
 #include <KoDpi.h>
 #include <KoPageLayout.h>
+#include <KoShapeBackground.h>
+#include <KoShapePaintingContext.h>
 #include <KoUnit.h>
+#include <KoViewConverter.h>
 
 #include <QPainter>
+#include <QPainterPath>
 #include <WidgetsDebug.h>
 
 class Q_DECL_HIDDEN KoPagePreviewWidget::Private
@@ -20,6 +24,7 @@ class Q_DECL_HIDDEN KoPagePreviewWidget::Private
 public:
     KoPageLayout pageLayout;
     KoColumns columns;
+    QSharedPointer<KoShapeBackground> background;
 };
 
 KoPagePreviewWidget::KoPagePreviewWidget(QWidget *parent)
@@ -99,6 +104,21 @@ void KoPagePreviewWidget::drawPage(QPainter &painter, qreal zoom, const QRect &d
     const auto shadowColor = QColor::fromRgbF(0, 0, 0, 0.125);
     const auto lineColor = QColor::fromRgbF(0, 0, 0, 0.5);
     renderRoundedRectShadow(&painter, shadowedRect(dimensions), shadowColor, palette().base(), 5);
+    if (d->background && !dimensions.isEmpty()) {
+        const auto &layout = d->pageLayout;
+        const qreal sheetWidth = layout.bindingSide >= 0 && layout.pageEdge >= 0 ? layout.width / 2 : layout.width;
+        if (sheetWidth > 0 && layout.height > 0) {
+            painter.save();
+            painter.translate(dimensions.topLeft());
+            painter.scale(dimensions.width() / sheetWidth, dimensions.height() / layout.height);
+            QPainterPath pagePath;
+            pagePath.addRect(QRectF(0, 0, sheetWidth, layout.height));
+            const KoViewConverter converter;
+            KoShapePaintingContext context;
+            d->background->paint(painter, converter, context, pagePath);
+            painter.restore();
+        }
+    }
 
     // draw text areas
     QRect textArea = dimensions;
@@ -162,5 +182,11 @@ void KoPagePreviewWidget::setPageLayout(const KoPageLayout &layout)
 void KoPagePreviewWidget::setColumns(const KoColumns &columns)
 {
     d->columns = columns;
+    update();
+}
+
+void KoPagePreviewWidget::setBackground(const QSharedPointer<KoShapeBackground> &background)
+{
+    d->background = background;
     update();
 }

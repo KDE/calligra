@@ -13,6 +13,7 @@
 #include <QHBoxLayout>
 #include <QLabel>
 #include <QSharedPointer>
+#include <QSignalBlocker>
 #include <QSizePolicy>
 #include <QToolButton>
 
@@ -32,6 +33,7 @@
 #include <KoGroupButton.h>
 #include <KoIcon.h>
 #include <KoImageCollection.h>
+#include <KoOdfGradientBackground.h>
 #include <KoPatternBackground.h>
 #include <KoResourcePopupAction.h>
 #include <KoSelection.h>
@@ -85,19 +87,19 @@ static const char *const buttonpattern[] = {
 class Q_DECL_HIDDEN KoFillConfigWidget::Private
 {
 public:
-    Private()
-        : canvas(nullptr)
+    explicit Private(Target target)
+        : target(target)
     {
     }
     /// Apply the gradient stops using the shape background
-    QSharedPointer<KoShapeBackground> applyFillGradientStops(KoShape *shape, const QGradientStops &stops)
+    QSharedPointer<KoShapeBackground> applyFillGradientStops(const QSharedPointer<KoShapeBackground> &background, const QGradientStops &stops)
     {
-        if (!shape || !stops.size()) {
+        if (stops.isEmpty()) {
             return QSharedPointer<KoShapeBackground>();
         }
 
         KoGradientBackground *newGradient = nullptr;
-        QSharedPointer<KoGradientBackground> oldGradient = qSharedPointerDynamicCast<KoGradientBackground>(shape->background());
+        QSharedPointer<KoGradientBackground> oldGradient = qSharedPointerDynamicCast<KoGradientBackground>(background);
         if (oldGradient) {
             // just copy the gradient and set the new stops
             QGradient *g = KoFlake::cloneGradient(oldGradient->gradient());
@@ -122,12 +124,19 @@ public:
     QButtonGroup *group;
 
     QWidget *spacer;
-    KoCanvasBase *canvas;
+    const Target target;
+    KoCanvasBase *canvas = nullptr;
+    QSharedPointer<KoShapeBackground> background;
 };
 
 KoFillConfigWidget::KoFillConfigWidget(QWidget *parent)
+    : KoFillConfigWidget(parent, Target::ShapeSelection)
+{
+}
+
+KoFillConfigWidget::KoFillConfigWidget(QWidget *parent, Target target)
     : QWidget(parent)
-    , d(new Private())
+    , d(new Private(target))
 {
     setObjectName("Fill widget");
     QHBoxLayout *layout = new QHBoxLayout(this);
@@ -167,7 +176,7 @@ KoFillConfigWidget::KoFillConfigWidget(QWidget *parent)
     // The button for pattern fill
     button = new KoGroupButton(KoGroupButton::GroupRight, this);
     button->setIcon(QPixmap((const char **)buttonpattern));
-    button->setToolTip(i18n("Pattern"));
+    button->setToolTip(target == Target::Background ? i18nc("@info:tooltip Page fill using a tiled image", "Image") : i18n("Pattern"));
     button->setCheckable(true);
     d->group->addButton(button, Pattern);
     layout->addWidget(button);
@@ -206,11 +215,11 @@ KoFillConfigWidget::KoFillConfigWidget(QWidget *parent)
     d->spacer->setObjectName("SpecialSpacer");
     layout->addWidget(d->spacer);
 
-    KoCanvasController *canvasController = KoToolManager::instance()->activeCanvasController();
-    KoSelection *selection = canvasController->canvas()->shapeManager()->selection();
-    if (selection) {
-        d->canvas = canvasController->canvas();
-        connect(selection, &KoSelection::selectionChanged, this, &KoFillConfigWidget::shapeChanged);
+    if (target == Target::ShapeSelection) {
+        if (auto *controller = KoToolManager::instance()->activeCanvasController())
+            setCanvas(controller->canvas());
+    } else {
+        setBackground({});
     }
 }
 
@@ -279,6 +288,10 @@ void KoFillConfigWidget::styleButtonPressed(int buttonId)
 
 void KoFillConfigWidget::noColorSelected()
 {
+    if (d->target == Target::Background) {
+        Q_EMIT backgroundChanged({});
+        return;
+    }
     QList<KoShape *> selectedShapes = currentShapes();
     if (selectedShapes.isEmpty()) {
         return;
@@ -289,6 +302,10 @@ void KoFillConfigWidget::noColorSelected()
 
 void KoFillConfigWidget::colorChanged()
 {
+    if (d->target == Target::Background) {
+        Q_EMIT backgroundChanged(QSharedPointer<KoColorBackground>::create(d->colorAction->currentColor()));
+        return;
+    }
     QList<KoShape *> selectedShapes = currentShapes();
     if (selectedShapes.isEmpty()) {
         return;
@@ -310,22 +327,22 @@ void KoFillConfigWidget::colorChanged()
 
 void KoFillConfigWidget::gradientChanged(QSharedPointer<KoShapeBackground> background)
 {
-    QList<KoShape *> selectedShapes = currentShapes();
-    if (selectedShapes.isEmpty()) {
-        return;
-    }
-
     QSharedPointer<KoGradientBackground> gradientBackground = qSharedPointerDynamicCast<KoGradientBackground>(background);
     if (!gradientBackground) {
         return;
     }
 
     QGradientStops newStops = gradientBackground->gradient()->stops();
-    gradientBackground.clear();
+    if (d->target == Target::Background) {
+        if (background != d->background)
+            Q_EMIT backgroundChanged(d->applyFillGradientStops(d->background, newStops));
+        return;
+    }
 
     KUndo2Command *firstCommand = nullptr;
+    const auto selectedShapes = currentShapes();
     for (KoShape *shape : std::as_const(selectedShapes)) {
-        QSharedPointer<KoShapeBackground> fill = d->applyFillGradientStops(shape, newStops);
+        QSharedPointer<KoShapeBackground> fill = d->applyFillGradientStops(shape->background(), newStops);
         if (!fill) {
             continue;
         }
@@ -335,14 +352,20 @@ void KoFillConfigWidget::gradientChanged(QSharedPointer<KoShapeBackground> backg
             new KoShapeBackgroundCommand(shape, fill, firstCommand);
         }
     }
-    KoCanvasController *canvasController = KoToolManager::instance()->activeCanvasController();
-    canvasController->canvas()->addCommand(firstCommand);
+    if (firstCommand) {
+        KoCanvasController *canvasController = KoToolManager::instance()->activeCanvasController();
+        canvasController->canvas()->addCommand(firstCommand);
+    }
 }
 
 void KoFillConfigWidget::patternChanged(QSharedPointer<KoShapeBackground> background)
 {
     QSharedPointer<KoPatternBackground> patternBackground = qSharedPointerDynamicCast<KoPatternBackground>(background);
     if (!patternBackground) {
+        return;
+    }
+    if (d->target == Target::Background) {
+        Q_EMIT backgroundChanged(background);
         return;
     }
 
@@ -372,17 +395,6 @@ void KoFillConfigWidget::shapeChanged()
         return;
     }
 
-    d->colorAction->blockSignals(true);
-    updateWidget(shape);
-    d->colorAction->blockSignals(false);
-}
-
-void KoFillConfigWidget::updateWidget(KoShape *shape)
-{
-    if (!shape) {
-        return;
-    }
-
     KoZoomHandler zoomHandler;
     const qreal realWidth = zoomHandler.resolutionX() * width();
     const qreal realHeight = zoomHandler.resolutionX() * height();
@@ -391,9 +403,14 @@ void KoFillConfigWidget::updateWidget(KoShape *shape)
     zoomHandler.setZoom(zoom);
 
     shape->waitUntilReady(zoomHandler, false);
+    setBackground(shape->background());
+}
 
+void KoFillConfigWidget::setBackground(const QSharedPointer<KoShapeBackground> &background)
+{
+    const QSignalBlocker blocker(d->colorAction);
+    d->background = background;
     d->colorButton->setEnabled(true);
-    QSharedPointer<KoShapeBackground> background = shape->background();
     if (!background) {
         // No Fill
         d->group->button(KoFillConfigWidget::None)->setChecked(true);
@@ -411,7 +428,7 @@ void KoFillConfigWidget::updateWidget(KoShape *shape)
         d->colorAction->setCurrentColor(colorBackground->color());
         d->group->button(KoFillConfigWidget::Solid)->setChecked(true);
         d->colorButton->setDefaultAction(d->colorAction);
-    } else if (gradientBackground) {
+    } else if (gradientBackground || qSharedPointerDynamicCast<KoOdfGradientBackground>(background)) {
         d->gradientAction->setCurrentBackground(background);
         d->group->button(KoFillConfigWidget::Gradient)->setChecked(true);
         d->colorButton->setDefaultAction(d->gradientAction);

@@ -12,7 +12,9 @@
 
 class KWView;
 class KoAspectButton;
+class KoFillConfigWidget;
 class KoPagePreviewWidget;
+class KoShapeBackground;
 class KoUnitDoubleSpinBox;
 class QComboBox;
 class QLabel;
@@ -38,6 +40,7 @@ private:
     void changeMargin(std::size_t index);
     void changeColumns();
     void changeDirection();
+    void changeBackground(const QSharedPointer<KoShapeBackground> &background);
     void updateStyleActions();
     void applyStyle();
     void cloneStyle();
@@ -48,6 +51,7 @@ private:
     QList<QPointer<QWidget>> m_sections;
     QAction *m_pageLayoutAction;
     KoPagePreviewWidget *m_preview;
+    KoFillConfigWidget *m_fill;
     KoUnitDoubleSpinBox *m_width;
     KoUnitDoubleSpinBox *m_height;
     KoAspectButton *m_aspect;

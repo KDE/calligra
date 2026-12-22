@@ -12,13 +12,25 @@
 #include <KoColorBackground.h>
 #include <KoImageCollection.h>
 #include <KoOdfLoadingContext.h>
+#include <KoPathShape.h>
 #include <KoPatternBackground.h>
+#include <KoShapeLoadingContext.h>
+#include <KoStyleStack.h>
 #include <KoUnit.h>
 #include <KoXmlNS.h>
 #include <KoXmlWriter.h>
 
 #include <QBuffer>
 #include <QColor>
+
+namespace
+{
+class PageFillShape : public KoPathShape
+{
+public:
+    using KoShape::loadOdfFill;
+};
+}
 
 KWPageStylePrivate::~KWPageStylePrivate() = default;
 
@@ -200,7 +212,7 @@ void KWPageStyle::setBackground(QSharedPointer<KoShapeBackground> background)
     d->fullPageBackground = background;
 }
 
-KoGenStyle KWPageStyle::saveOdf() const
+KoGenStyle KWPageStyle::saveOdf(KoShapeSavingContext &context) const
 {
     KoGenStyle pageLayout = d->pageLayout.saveOdf();
     pageLayout.setAutoStyleInStylesDotXml(true);
@@ -220,11 +232,11 @@ KoGenStyle KWPageStyle::saveOdf() const
         break;
     }
 
-    // Save background color if it is set
     if (d->fullPageBackground) {
-        KoColorBackground *colorBackground = dynamic_cast<KoColorBackground *>(d->fullPageBackground.data());
-        if (colorBackground)
-            pageLayout.addProperty("fo:background-color", colorBackground->color().name());
+        d->fullPageBackground->fillStyle(pageLayout, context);
+        const auto color = qSharedPointerDynamicCast<KoColorBackground>(d->fullPageBackground);
+        if (color && color->style() == Qt::SolidPattern && color->color().alpha() == 255)
+            pageLayout.addProperty("fo:background-color", color->color().name());
     }
 
     // save column data
@@ -326,9 +338,22 @@ void KWPageStyle::loadOdf(KoOdfLoadingContext &context, const KoXmlElement &mast
         // TODO there are quite some more properties we want to at least preserve between load and save
     }
 
-    // Load background picture
+    d->fullPageBackground.clear();
+    const auto fill = props.attributeNS(KoXmlNS::draw, "fill");
+    if (!fill.isEmpty() && fill != QLatin1StringView("none")) {
+        KoOdfLoadingContext fillContext(context.stylesReader(), context.store());
+        auto &stack = fillContext.styleStack();
+        stack.push(style);
+        stack.setTypeProperties("page-layout");
+        KoShapeLoadingContext shapeContext(fillContext, documentResources);
+        PageFillShape shape;
+        shape.setSize(QSizeF(d->pageLayout.width, d->pageLayout.height));
+        d->fullPageBackground = shape.loadOdfFill(shapeContext);
+    }
+
+    // Load the legacy page background properties.
     KoXmlElement propBackgroundImage = KoXml::namedItemNS(props, KoXmlNS::style, "background-image");
-    if (!propBackgroundImage.isNull()) {
+    if (!d->fullPageBackground && fill != QLatin1StringView("none") && !propBackgroundImage.isNull()) {
         const QString href = propBackgroundImage.attributeNS(KoXmlNS::xlink, "href", QString());
         if (!href.isEmpty()) {
             QSharedPointer<KoPatternBackground> background = QSharedPointer<KoPatternBackground>(new KoPatternBackground(documentResources->imageCollection()));
@@ -345,7 +370,7 @@ void KWPageStyle::loadOdf(KoOdfLoadingContext &context, const KoXmlElement &mast
 
     // Load background color
     QString backgroundColor = props.attributeNS(KoXmlNS::fo, "background-color", QString());
-    if (!backgroundColor.isNull() && d->fullPageBackground == nullptr) {
+    if (!backgroundColor.isNull() && !d->fullPageBackground && fill != QLatin1StringView("none")) {
         if (backgroundColor == "transparent") {
             d->fullPageBackground.clear();
         } else {

@@ -29,7 +29,13 @@ class KOWIDGETS_EXPORT KoFillConfigWidget : public QWidget
     };
 
 public:
+    enum class Target {
+        ShapeSelection,
+        Background
+    };
+
     explicit KoFillConfigWidget(QWidget *parent);
+    KoFillConfigWidget(QWidget *parent, Target target);
     ~KoFillConfigWidget() override;
 
     void setCanvas(KoCanvasBase *canvas);
@@ -42,6 +48,11 @@ public:
 
     /// Returns the first selected shape of the resource
     virtual KoShape *currentShape();
+
+    void setBackground(const QSharedPointer<KoShapeBackground> &background);
+
+Q_SIGNALS:
+    void backgroundChanged(const QSharedPointer<KoShapeBackground> &background);
 
 private Q_SLOTS:
     void styleButtonPressed(int buttonId);
@@ -61,9 +72,6 @@ protected:
     virtual void shapeChanged();
 
 private:
-    /// update the widget with the KoShape background
-    void updateWidget(KoShape *shape);
-
     class Private;
     Private *const d;
 };

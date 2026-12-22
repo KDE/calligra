@@ -7,13 +7,18 @@
 #include "KWView.h"
 #include "commands/KWChangePageStyleCommand.h"
 #include "commands/KWNewPageStyleCommand.h"
+#include "frames/KWFrameLayout.h"
 #include "frames/KWTextFrameSet.h"
 #include "ui_SimpleSetupWidget.h"
 
 #include <KLocalizedString>
 #include <KoAspectButton.h>
+#include <KoColorBackground.h>
 #include <KoColumns.h>
+#include <KoFillConfigWidget.h>
+#include <KoGradientBackground.h>
 #include <KoPagePreviewWidget.h>
+#include <KoPatternBackground.h>
 #include <KoTextDocument.h>
 #include <KoTextEditor.h>
 #include <KoUnit.h>
@@ -23,18 +28,59 @@
 #include <QAction>
 #include <QComboBox>
 #include <QFormLayout>
+#include <QGradient>
 #include <QGridLayout>
 #include <QLabel>
 #include <QLineEdit>
+#include <QLineF>
 #include <QPushButton>
 #include <QSignalBlocker>
 #include <QSpinBox>
 #include <QVBoxLayout>
 
 #include <algorithm>
+#include <cmath>
 
 namespace
 {
+QSharedPointer<KoGradientBackground> compatiblePageGradient(const KoGradientBackground &background)
+{
+    const auto *gradient = background.gradient();
+    const auto transform = background.transform();
+    QGradientStops stops = gradient->stops();
+    for (auto &stop : stops) {
+        const auto color = stop.second.toRgb();
+        // Page gradient presets are composited onto white paper.
+        const qreal alpha = color.alphaF();
+        stop.second = QColor::fromRgbF(1 - alpha * (1 - color.redF()), 1 - alpha * (1 - color.greenF()), 1 - alpha * (1 - color.blueF()));
+    }
+    const auto create = [&stops](QGradient &pageGradient) {
+        pageGradient.setStops(stops);
+        pageGradient.setCoordinateMode(QGradient::ObjectBoundingMode);
+        return QSharedPointer<KoGradientBackground>::create(pageGradient);
+    };
+
+    const qreal radius = std::sqrt(0.5);
+    if (gradient->type() == QGradient::RadialGradient) {
+        const auto *radial = static_cast<const QRadialGradient *>(gradient);
+        const QPointF mapped = transform.map(radial->center());
+        const QPointF center(qBound(0, qRound(mapped.x() * 100), 100) / 100.0, qBound(0, qRound(mapped.y() * 100), 100) / 100.0);
+        QRadialGradient pageGradient(center, radius);
+        return create(pageGradient);
+    }
+
+    qreal angle = 315;
+    if (gradient->type() == QGradient::LinearGradient) {
+        const auto *linear = static_cast<const QLinearGradient *>(gradient);
+        const QLineF direction(transform.map(linear->start()), transform.map(linear->finalStop()));
+        angle = qRound(direction.angle() * 10) / 10.0;
+    }
+    const QPointF center(0.5, 0.5);
+    const QPointF endpointOffset = QLineF::fromPolar(radius, angle).p2();
+    QLinearGradient pageGradient(center - endpointOffset, center + endpointOffset);
+    return create(pageGradient);
+}
+
 std::array<qreal *, 4> marginFields(KoPageLayout &layout)
 {
     return {layout.leftMargin < 0 ? &layout.bindingSide : &layout.leftMargin,
@@ -132,12 +178,51 @@ private:
     KWDocument *m_document;
     KWPageStyle m_style;
 };
+
+class PageBackgroundCommand : public KUndo2Command
+{
+public:
+    PageBackgroundCommand(KWDocument *document, const KWPageStyle &style, const QSharedPointer<KoShapeBackground> &background)
+        : KUndo2Command(kundo2_i18nc("Undo command for editing the page fill", "Change Page Background"))
+        , m_document(document)
+        , m_style(style)
+        , m_before(style.background())
+        , m_after(background)
+    {
+    }
+
+    void redo() override
+    {
+        apply(m_after);
+    }
+
+    void undo() override
+    {
+        apply(m_before);
+    }
+
+private:
+    void apply(const QSharedPointer<KoShapeBackground> &background)
+    {
+        m_style.setBackground(background);
+        const auto pages = m_document->pageManager()->pages(m_style.name());
+        for (const auto &page : pages)
+            m_document->frameLayout()->createNewFramesForPage(page.pageNumber());
+        m_document->firePageSetupChanged();
+    }
+
+    KWDocument *m_document;
+    KWPageStyle m_style;
+    QSharedPointer<KoShapeBackground> m_before;
+    QSharedPointer<KoShapeBackground> m_after;
+};
 }
 
 SimpleSetupWidget::SimpleSetupWidget(KWView *view, QWidget *parent)
     : QWidget(parent)
     , m_view(view)
     , m_pageLayoutAction(view->action("format_page"))
+    , m_fill(new KoFillConfigWidget(this, KoFillConfigWidget::Target::Background))
     , m_leadingMarginLabel(new QLabel(this))
     , m_trailingMarginLabel(new QLabel(this))
     , m_margins{new KoUnitDoubleSpinBox(this), new KoUnitDoubleSpinBox(this), new KoUnitDoubleSpinBox(this), new KoUnitDoubleSpinBox(this)}
@@ -194,6 +279,11 @@ SimpleSetupWidget::SimpleSetupWidget(KWView *view, QWidget *parent)
         form->setFieldGrowthPolicy(QFormLayout::AllNonFixedFieldsGrow);
         return form;
     };
+
+    auto *fillForm = addSection(i18nc("@title:group", "Fill"));
+    m_fill->setObjectName(QStringLiteral("pageBackgroundFill"));
+    fillForm->addRow(m_fill);
+    connect(m_fill, &KoFillConfigWidget::backgroundChanged, this, &SimpleSetupWidget::changeBackground);
 
     auto *marginForm = addSection(i18nc("@title:group", "Margins"));
     m_margins[0]->setObjectName(QStringLiteral("pageLeadingMargin"));
@@ -340,6 +430,9 @@ void SimpleSetupWidget::updatePage()
         layout.width *= 2;
     m_preview->setPageLayout(layout);
     m_preview->setColumns(columns);
+    m_preview->setBackground(style.background());
+    m_fill->setBackground(style.background());
+    m_fill->setEnabled(editable);
 
     const QString selectedStyle = m_activeStyleName == style.name() ? m_style->currentData().toString() : style.name();
     m_activeStyleName = style.name();
@@ -469,6 +562,34 @@ void SimpleSetupWidget::changeDirection()
 
     const auto style = page.pageStyle();
     applyLayout(style.pageLayout(), style.columns(), static_cast<KoText::Direction>(m_direction->currentData().toInt()));
+}
+
+void SimpleSetupWidget::changeBackground(const QSharedPointer<KoShapeBackground> &background)
+{
+    auto *document = m_view->kwdocument();
+    const auto page = m_view->currentPage();
+    if (!page.isValid() || !document->isReadWrite())
+        return;
+
+    const auto style = page.pageStyle();
+    const auto previous = style.background();
+    if (previous == background)
+        return;
+
+    const auto color = qSharedPointerDynamicCast<KoColorBackground>(background);
+    const auto previousColor = qSharedPointerDynamicCast<KoColorBackground>(previous);
+    if (color && previousColor && previousColor->color() == color->color() && previousColor->style() == color->style())
+        return;
+
+    if (const auto gradient = qSharedPointerDynamicCast<KoGradientBackground>(background)) {
+        document->addCommand(new PageBackgroundCommand(document, style, compatiblePageGradient(*gradient)));
+    } else if (const auto pattern = qSharedPointerDynamicCast<KoPatternBackground>(background)) {
+        const auto fill = QSharedPointer<KoPatternBackground>::create(document->resourceManager()->imageCollection());
+        fill->setPattern(pattern->pattern());
+        document->addCommand(new PageBackgroundCommand(document, style, fill));
+    } else {
+        document->addCommand(new PageBackgroundCommand(document, style, background));
+    }
 }
 
 void SimpleSetupWidget::updateStyleActions()
