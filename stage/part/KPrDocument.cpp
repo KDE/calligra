@@ -15,10 +15,10 @@
 #include "KPrShapeApplicationData.h"
 #include "KPrSoundCollection.h"
 #include "KPrView.h"
-#include "KPrViewModeNotes.h"
 #include "KPresenter.h"
 #include "commands/KPrDeleteSlidesCommand.h"
 #include "pagelayout/KPrPageLayouts.h"
+#include "tools/KPrNotesToolFactory.h"
 #include "tools/KPrPlaceholderToolFactory.h"
 #include <KoPALoadingContext.h>
 #include <KoPASavingContext.h>
@@ -47,6 +47,7 @@ public:
     {
         KoToolRegistry *toolRegistry = KoToolRegistry::instance();
         toolRegistry->add(new KPrPlaceholderToolFactory());
+        toolRegistry->add(new KPrNotesToolFactory());
         KoShapeRegistry *registry = KoShapeRegistry::instance();
         registry->addFactory(new KPrPlaceholderShapeFactory());
     }

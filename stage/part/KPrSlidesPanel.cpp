@@ -62,6 +62,7 @@ KPrSlidesPanel::KPrSlidesPanel(KPrView *view, QWidget *parent)
     m_customSlideList->setAccessibleName(i18nc("@label", "Slides in the Custom Slide Show"));
     m_customSlideList->setItemDelegate(new KPrSlidesSorterItemDelegate(m_customSlideList));
     for (auto *list : {m_slideList, m_customSlideList}) {
+        list->setProperty("_breeze_borders_sides", QVariant::fromValue(QFlags{Qt::BottomEdge}));
         list->setSelectionMode(QAbstractItemView::ExtendedSelection);
         list->setDragDropMode(QAbstractItemView::DragDrop);
         list->setEditTriggers(QAbstractItemView::EditKeyPressed);

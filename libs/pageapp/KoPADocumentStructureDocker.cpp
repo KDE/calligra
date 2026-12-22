@@ -99,6 +99,7 @@ KoPADocumentStructureDocker::KoPADocumentStructureDocker(KoDocumentSectionView::
     if (pageType == KoPageApp::Slide) {
         button->setToolTip(i18n("Add a new slide or layer"));
         setWindowTitle(i18n("Slides"));
+        setTitleBarWidget(new QWidget(this));
     } else {
         button->setToolTip(i18n("Add a new page or layer"));
         setWindowTitle(i18n("Document"));
