@@ -27,6 +27,7 @@ public:
 
     void readProperties(const KoProperties *props);
     bool isPlaceholder() const override;
+    QString toolTip() const override;
     QWidget *createOptionsWidget() override;
     void saveOdf(KoShapeSavingContext &context) override;
     bool loadOdf(const KoXmlElement &element, KoShapeLoadingContext &context) override;

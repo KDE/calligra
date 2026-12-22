@@ -674,6 +674,14 @@ void TextTool::showEditTip()
         toolTipWidth = QFontMetrics(QToolTip::font()).boundingRect(help).width();
     }
 
+    if (auto variable = qobject_cast<KoVariable *>(m_editTipPointedAt.inlineObject)) {
+        const QString help = variable->toolTip();
+        if (!help.isEmpty()) {
+            text += help.toHtmlEscaped() + "</p>";
+            toolTipWidth = QFontMetrics(QToolTip::font()).boundingRect(help).width();
+        }
+    }
+
     QToolTip::hideText();
 
     if (toolTipWidth) {
@@ -1437,6 +1445,16 @@ void TextTool::mouseMoveEvent(KoPointerEvent *event)
         mouseOver.setPosition(pointedAt.position);
 
         if (m_changeTracker && m_changeTracker->containsInlineChanges(mouseOver.charFormat())) {
+            m_editTipPointedAt = pointedAt;
+            if (QToolTip::isVisible()) {
+                QTimer::singleShot(0, this, &TextTool::showEditTip);
+            } else {
+                m_editTipTimer.start();
+            }
+        }
+
+        auto variable = qobject_cast<KoVariable *>(pointedAt.inlineObject);
+        if (variable && !variable->toolTip().isEmpty()) {
             m_editTipPointedAt = pointedAt;
             if (QToolTip::isVisible()) {
                 QTimer::singleShot(0, this, &TextTool::showEditTip);

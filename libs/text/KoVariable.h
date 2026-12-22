@@ -71,6 +71,12 @@ public:
         return false;
     }
 
+    /// @return text shown when hovering the variable, if any.
+    virtual QString toolTip() const
+    {
+        return {};
+    }
+
 protected:
     /**
      * This hook is called whenever the variable gets a new position.

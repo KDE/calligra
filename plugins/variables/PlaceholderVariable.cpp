@@ -52,6 +52,11 @@ bool PlaceholderVariable::isPlaceholder() const
     return true;
 }
 
+QString PlaceholderVariable::toolTip() const
+{
+    return m_description;
+}
+
 void PlaceholderVariable::paint(QPainter &painter,
                                 QPaintDevice *pd,
                                 const QTextDocument *document,
