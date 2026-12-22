@@ -63,6 +63,61 @@ Q_DECLARE_METATYPE(QTextDocument *)
 
 namespace
 {
+bool hasBorders(const QTextBlockFormat &format)
+{
+    KoTextBlockBorderData border(QRectF{});
+    border.setEdge(border.Left,
+                   format,
+                   KoParagraphStyle::LeftBorderStyle,
+                   KoParagraphStyle::LeftBorderWidth,
+                   KoParagraphStyle::LeftBorderColor,
+                   KoParagraphStyle::LeftBorderSpacing,
+                   KoParagraphStyle::LeftInnerBorderWidth);
+    border.setEdge(border.Right,
+                   format,
+                   KoParagraphStyle::RightBorderStyle,
+                   KoParagraphStyle::RightBorderWidth,
+                   KoParagraphStyle::RightBorderColor,
+                   KoParagraphStyle::RightBorderSpacing,
+                   KoParagraphStyle::RightInnerBorderWidth);
+    border.setEdge(border.Top,
+                   format,
+                   KoParagraphStyle::TopBorderStyle,
+                   KoParagraphStyle::TopBorderWidth,
+                   KoParagraphStyle::TopBorderColor,
+                   KoParagraphStyle::TopBorderSpacing,
+                   KoParagraphStyle::TopInnerBorderWidth);
+    border.setEdge(border.Bottom,
+                   format,
+                   KoParagraphStyle::BottomBorderStyle,
+                   KoParagraphStyle::BottomBorderWidth,
+                   KoParagraphStyle::BottomBorderColor,
+                   KoParagraphStyle::BottomBorderSpacing,
+                   KoParagraphStyle::BottomInnerBorderWidth);
+    return border.hasBorders();
+}
+
+/// Whether two borderless paragraphs form one block, dropping the padding between them as LibreOffice does.
+bool joinsWithoutBorder(const QTextBlock &first, const QTextBlock &second)
+{
+    if (!first.isValid() || !second.isValid()) {
+        return false;
+    }
+    const QTextCursor firstCursor(first);
+    const QTextCursor secondCursor(second);
+    if (firstCursor.currentTable() || secondCursor.currentTable() || firstCursor.currentFrame() != secondCursor.currentFrame()) {
+        return false;
+    }
+    const QTextBlockFormat firstFormat = first.blockFormat();
+    const QTextBlockFormat secondFormat = second.blockFormat();
+    if (firstFormat.hasProperty(KoParagraphStyle::JoinBorder) && !firstFormat.boolProperty(KoParagraphStyle::JoinBorder)) {
+        return false;
+    }
+    return qFuzzyCompare(1 + firstFormat.doubleProperty(KoParagraphStyle::LeftPadding), 1 + secondFormat.doubleProperty(KoParagraphStyle::LeftPadding))
+        && qFuzzyCompare(1 + firstFormat.doubleProperty(KoParagraphStyle::RightPadding), 1 + secondFormat.doubleProperty(KoParagraphStyle::RightPadding))
+        && !hasBorders(firstFormat) && !hasBorders(secondFormat);
+}
+
 /// Text properties of the table template for @p block, as extra formats under the text's own.
 QList<QTextLayout::FormatRange> tableTemplateFormats(const QTextBlock &block, const KoStyleManager *styleManager)
 {
@@ -1565,7 +1620,7 @@ bool KoTextLayoutArea::layoutBlock(FrameIterator *cursor)
     }
 
     d->bottomSpacing = pStyle.bottomMargin();
-    if (!blockData.border()) {
+    if (!blockData.border() && !joinsWithoutBorder(block, block.next())) {
         d->y += block.blockFormat().doubleProperty(KoParagraphStyle::BottomPadding);
     }
 
@@ -2254,7 +2309,9 @@ void KoTextLayoutArea::handleBordersAndSpacing(KoTextBlockData &blockData, QText
         d->anchoringParagraphTop += d->bottomSpacing;
         d->y += spacing;
         d->blockRects.append(QRectF(x, d->y, width, 1.0));
-        d->y += format.doubleProperty(KoParagraphStyle::TopPadding);
+        if (virginPage() || !joinsWithoutBorder(block->previous(), *block)) {
+            d->y += format.doubleProperty(KoParagraphStyle::TopPadding);
+        }
     }
     if (!paddingExpandsBorders) {
         // add padding inside the border
