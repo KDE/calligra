@@ -320,7 +320,9 @@ KWRootAreaProvider::provide(KoTextDocumentLayout *documentLayout, const RootArea
                 reallyNeededPageStyle = pageManager->defaultPageStyle().name();
             } else {
                 KWRootAreaPage *previousAreaPage = m_pageHash.value(m_rootAreaCache[requestedPosition - 1]);
-                reallyNeededPageStyle = previousAreaPage->page.pageStyle().nextStyleName();
+                // A following column on the same page keeps that page's style.
+                if (previousAreaPage != rootAreaPage || newPageForced)
+                    reallyNeededPageStyle = previousAreaPage->page.pageStyle().nextStyleName();
                 if (reallyNeededPageStyle.isNull())
                     reallyNeededPageStyle = previousAreaPage->page.pageStyle().name();
             }
