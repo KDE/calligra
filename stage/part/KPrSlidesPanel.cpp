@@ -19,7 +19,6 @@
 #include <KoPACanvasBase.h>
 #include <KoPAPageBase.h>
 #include <KoToolProxy.h>
-#include <KoViewItemContextBar.h>
 
 #include <KLocalizedString>
 #include <KMessageBox>
@@ -161,22 +160,6 @@ KPrSlidesPanel::KPrSlidesPanel(KPrView *view, QWidget *parent)
         }
     });
 
-    m_contextBar = new KoViewItemContextBar(m_slideList);
-    auto duplicate = m_contextBar->addContextButton(i18nc("@action:button", "Duplicate Slide"), QStringLiteral("edit-copy"));
-    auto remove = m_contextBar->addContextButton(i18nc("@action:button", "Delete Slide"), QStringLiteral("edit-delete"));
-    auto present = m_contextBar->addContextButton(i18nc("@action:button", "Start Slide Show Here"), QStringLiteral("view-presentation"));
-    connect(duplicate, &QToolButton::clicked, this, [this] {
-        duplicateSlide(m_slideModel->pageByIndex(m_contextBar->currentIndex()));
-    });
-    connect(remove, &QToolButton::clicked, this, [this] {
-        if (auto *slide = m_slideModel->pageByIndex(m_contextBar->currentIndex())) {
-            m_slideModel->removeSlides({slide});
-        }
-    });
-    connect(present, &QToolButton::clicked, this, [this] {
-        startSlideShow(m_slideModel->pageByIndex(m_contextBar->currentIndex()));
-    });
-    connect(view->kprDocument(), qOverload<KoPAPageBase *, int>(&KoPADocument::pageRemoved), m_contextBar, &KoViewItemContextBar::update);
     connect(m_slideModel, &QAbstractItemModel::rowsInserted, this, &KPrSlidesPanel::updateActions);
     connect(m_slideModel, &QAbstractItemModel::rowsRemoved, this, [this] {
         updateActiveSlide();

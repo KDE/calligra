@@ -14,7 +14,6 @@ class KPrSlidesManagerView;
 class KPrSlidesSorterDocumentModel;
 class KPrCustomSlideShowsModel;
 class KoPAPageBase;
-class KoViewItemContextBar;
 class QComboBox;
 class QMenu;
 class QSplitter;
@@ -68,7 +67,6 @@ private:
     KPrSlidesManagerView *m_customSlideList;
     KPrSlidesSorterDocumentModel *m_slideModel;
     KPrCustomSlideShowsModel *m_customShowModel;
-    KoViewItemContextBar *m_contextBar;
     QSplitter *m_splitter;
     QWidget *m_customShowControls;
     QComboBox *m_customShowList;
