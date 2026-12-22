@@ -841,6 +841,7 @@ bool Odf::loadColumnFormat(Sheet *sheet,
             cf->setFiltered(indexCol, indexCol + number - 1, true);
     }
 
+    indexCol += number;
     return true;
 }
 
