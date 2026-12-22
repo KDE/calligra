@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Spotlight.otp
+Name=Spotlight
+Comment=A dark presentation with large serif titles and an orange accent
+Icon=.thumbnail/spotlight.png
+X-KDE-Thumbnail=.thumbnail/spotlight.png
+X-KDE-TemplateIsWideFormat=true

@@ -2,6 +2,11 @@
 # for now only install the desktop files of the templates that are ready
 # but include all templates so that the translation team can do their work
 set(desktop_FILES
+    Boardroom.desktop
+    Editorial.desktop
+    Minimal.desktop
+    Spotlight.desktop
+    Workshop.desktop
     blue_orange_vector.desktop
     burning_desire.desktop
     business.desktop
@@ -24,6 +29,11 @@ set(desktop_FILES
    )
 
 set(otp_FILES
+    Boardroom.otp
+    Editorial.otp
+    Minimal.otp
+    Spotlight.otp
+    Workshop.otp
     blue_orange_vector.otp
     burning_desire.otp
     business.otp
@@ -46,6 +56,11 @@ set(otp_FILES
    )
 
 set(thumbnail_FILES
+    boardroom.png
+    editorial.png
+    minimal.png
+    spotlight.png
+    workshop.png
     blue_orange_vector.png
     burning_desire.png
     business.png

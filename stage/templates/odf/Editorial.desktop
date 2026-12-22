@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Editorial.otp
+Name=Editorial
+Comment=A warm paper-toned presentation with serif type, like a magazine
+Icon=.thumbnail/editorial.png
+X-KDE-Thumbnail=.thumbnail/editorial.png
+X-KDE-TemplateIsWideFormat=true

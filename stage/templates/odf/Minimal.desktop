@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Minimal.otp
+Name=Minimal
+Comment=A clean white presentation with bold sans-serif titles and a blue accent
+Icon=.thumbnail/minimal.png
+X-KDE-Thumbnail=.thumbnail/minimal.png
+X-KDE-TemplateIsWideFormat=true

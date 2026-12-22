@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Boardroom.otp
+Name=Boardroom
+Comment=A structured presentation with a teal colour band for reports and meetings
+Icon=.thumbnail/boardroom.png
+X-KDE-Thumbnail=.thumbnail/boardroom.png
+X-KDE-TemplateIsWideFormat=true

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Workshop.otp
+Name=Workshop
+Comment=A bright yellow presentation for workshops, classes and community events
+Icon=.thumbnail/workshop.png
+X-KDE-Thumbnail=.thumbnail/workshop.png
+X-KDE-TemplateIsWideFormat=true
