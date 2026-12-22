@@ -70,9 +70,9 @@ bool convertPdf(const QUrl &uIn,
     printJob->printer().setColorMode(QPrinter::Color);
 
     if (orientation == "Portrait")
-        printJob->printer().pageLayout().setOrientation(QPageLayout::Portrait);
+        printJob->printer().setPageOrientation(QPageLayout::Portrait);
     else if (orientation == "Landscape")
-        printJob->printer().pageLayout().setOrientation(QPageLayout::Landscape);
+        printJob->printer().setPageOrientation(QPageLayout::Landscape);
 
     if (papersize == "A0")
         printJob->printer().setPageSize(QPageSize::A0);

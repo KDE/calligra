@@ -236,12 +236,15 @@ PrintJob::PrintJob(View *view)
     const PrintSettings *settings = sheet->printSettings();
     const KoPageLayout pageLayout = settings->pageLayout();
     const KoPageFormat::Format pageFormat = pageLayout.format;
-    printer().setPageSize(KoPageFormat::printerPageSize(pageFormat));
-    if (pageLayout.orientation == KoPageFormat::Landscape || pageFormat == KoPageFormat::ScreenSize)
-        printer().pageLayout().setOrientation(QPageLayout::Landscape);
-    else
-        printer().pageLayout().setOrientation(QPageLayout::Portrait);
-    printer().setPageMargins({pageLayout.leftMargin, pageLayout.topMargin, pageLayout.rightMargin, pageLayout.bottomMargin}, QPageLayout::Point);
+    QPageSize pageSize = KoPageFormat::printerPageSize(pageFormat);
+    bool landscape = pageLayout.orientation == KoPageFormat::Landscape || pageFormat == KoPageFormat::ScreenSize;
+    if (pageLayout.width > 0 && pageLayout.height > 0) {
+        const QSizeF size(qMin(pageLayout.width, pageLayout.height), qMax(pageLayout.width, pageLayout.height));
+        pageSize = QPageSize(size, QPageSize::Point, QString(), QPageSize::FuzzyMatch);
+        landscape = pageLayout.width > pageLayout.height;
+    }
+    const QMarginsF margins(pageLayout.leftMargin, pageLayout.topMargin, pageLayout.rightMargin, pageLayout.bottomMargin);
+    printer().setPageLayout(QPageLayout(pageSize, landscape ? QPageLayout::Landscape : QPageLayout::Portrait, margins, QPageLayout::Point));
     printer().setFullPage(true);
 
     // debugSheetsUI <<"Iterating through available sheets and initializing list of available sheets.";
