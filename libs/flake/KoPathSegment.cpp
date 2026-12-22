@@ -5,6 +5,7 @@
  */
 
 #include "KoPathSegment.h"
+#include "FlakeDebug.h"
 #include "KoPathPoint.h"
 #include <QPoint>
 #include <QTransform>
