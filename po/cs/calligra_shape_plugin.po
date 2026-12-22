@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-21 14:36+0000\n"
 "PO-Revision-Date: 2015-08-07 12:06+0100\n"
 "Last-Translator: Vít Pelčák <vit@pelcak.org>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -27,12 +27,12 @@ msgstr "Neznámý"
 msgid "Plugin of mimetype: %1"
 msgstr "Modul typu MIME: %1"
 
-#: PluginShapeFactory.cpp:22
+#: PluginShapeFactory.cpp:23
 #, kde-format
 msgid "Plugin Placeholder"
 msgstr "Zástupný modul"
 
-#: PluginShapeFactory.cpp:24
+#: PluginShapeFactory.cpp:25
 #, kde-format
 msgid "Plugin Placeholder, embedded or fullscreen"
 msgstr "Zástupný modul, vložený, nebo na celou obrazovku"

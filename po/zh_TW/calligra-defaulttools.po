@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice-defaulttools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-05-09 06:00+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -165,7 +165,7 @@ msgstr "拖曳以新增連線。"
 msgid "Connection"
 msgstr "連線"
 
-#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1180
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1181
 #, kde-format
 msgid "Line"
 msgstr "線條"
@@ -180,124 +180,124 @@ msgstr "連線點"
 msgid "Connect shapes"
 msgstr "連接物件"
 
-#: defaulttool/DefaultTool.cpp:220
+#: defaulttool/DefaultTool.cpp:221
 #, kde-format
 msgid "Bring to &Front"
 msgstr "提升到最上層(&F)"
 
-#: defaulttool/DefaultTool.cpp:225
+#: defaulttool/DefaultTool.cpp:226
 #, kde-format
 msgid "&Raise"
 msgstr "提升(&R)"
 
-#: defaulttool/DefaultTool.cpp:230
+#: defaulttool/DefaultTool.cpp:231
 #, kde-format
 msgid "&Lower"
 msgstr "降低(&L)"
 
-#: defaulttool/DefaultTool.cpp:235
+#: defaulttool/DefaultTool.cpp:236
 #, kde-format
 msgid "Send to &Back"
 msgstr "降低到最下層(&B)"
 
-#: defaulttool/DefaultTool.cpp:240
+#: defaulttool/DefaultTool.cpp:241
 #, kde-format
 msgid "Align Left"
 msgstr "對齊左邊"
 
-#: defaulttool/DefaultTool.cpp:244
+#: defaulttool/DefaultTool.cpp:245
 #, kde-format
 msgid "Horizontally Center"
 msgstr "水平置中"
 
-#: defaulttool/DefaultTool.cpp:248
+#: defaulttool/DefaultTool.cpp:249
 #, kde-format
 msgid "Align Right"
 msgstr "對齊右邊"
 
-#: defaulttool/DefaultTool.cpp:252
+#: defaulttool/DefaultTool.cpp:253
 #, kde-format
 msgid "Align Top"
 msgstr "對齊頂端"
 
-#: defaulttool/DefaultTool.cpp:256
+#: defaulttool/DefaultTool.cpp:257
 #, kde-format
 msgid "Vertically Center"
 msgstr "垂直置中"
 
-#: defaulttool/DefaultTool.cpp:260
+#: defaulttool/DefaultTool.cpp:261
 #, kde-format
 msgid "Align Bottom"
 msgstr "對齊底部"
 
-#: defaulttool/DefaultTool.cpp:264
+#: defaulttool/DefaultTool.cpp:265
 #, kde-format
 msgid "Group"
 msgstr "群組"
 
-#: defaulttool/DefaultTool.cpp:268
+#: defaulttool/DefaultTool.cpp:269
 #, kde-format
 msgid "Ungroup"
 msgstr "解散群組"
 
-#: defaulttool/DefaultTool.cpp:462 defaulttool/DefaultTool.cpp:534
+#: defaulttool/DefaultTool.cpp:463 defaulttool/DefaultTool.cpp:535
 #, kde-format
 msgid "Click and drag to move guide line."
 msgstr "點擊並拖曳來移動導線。"
 
-#: defaulttool/DefaultTool.cpp:468
+#: defaulttool/DefaultTool.cpp:469
 #, kde-format
 msgid ""
 "Left click rotates around center, right click around highlighted position."
 msgstr "點擊左鍵可以沿中心旋轉，點擊右鍵則沿突顯位置旋轉。"
 
-#: defaulttool/DefaultTool.cpp:470
+#: defaulttool/DefaultTool.cpp:471
 #, kde-format
 msgid "Click and drag to shear selection."
 msgstr "點擊並拖曳以傾斜選取範圍。"
 
-#: defaulttool/DefaultTool.cpp:472
+#: defaulttool/DefaultTool.cpp:473
 #, kde-format
 msgid "Click and drag to resize selection."
 msgstr "點擊並拖曳來調整選擇區大小。"
 
-#: defaulttool/DefaultTool.cpp:524
+#: defaulttool/DefaultTool.cpp:525
 #, kde-format
 msgid "Click and drag to move selection."
 msgstr "點擊並拖曳來移動選擇區。"
 
-#: defaulttool/DefaultTool.cpp:529
+#: defaulttool/DefaultTool.cpp:530
 #, kde-format
 msgid ""
 "Click and drag to resize selection. Middle click to set highlighted position."
 msgstr "點擊並拖曳來調整選擇區大小。點擊中鍵設定突顯位置。"
 
-#: defaulttool/DefaultTool.cpp:1049
+#: defaulttool/DefaultTool.cpp:1050
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "群組"
 
-#: defaulttool/DefaultTool.cpp:1081
+#: defaulttool/DefaultTool.cpp:1082
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "解散群組"
 
-#: defaulttool/DefaultTool.cpp:1174
+#: defaulttool/DefaultTool.cpp:1175
 #, kde-format
 msgid "Arrange"
 msgstr "排列"
 
-#: defaulttool/DefaultTool.cpp:1177
+#: defaulttool/DefaultTool.cpp:1178
 #, kde-format
 msgid "Geometry"
 msgstr "幾何"
 
-#: defaulttool/DefaultTool.cpp:1185
+#: defaulttool/DefaultTool.cpp:1186
 #, kde-format
 msgid "Fill"
 msgstr "充填"
 
-#: defaulttool/DefaultTool.cpp:1190
+#: defaulttool/DefaultTool.cpp:1191
 #, kde-format
 msgid "Shadow"
 msgstr "陰影"

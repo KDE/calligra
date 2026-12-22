@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2016-12-08 08:22+0800\n"
 "Last-Translator: Jeff Huang <s8321414@gmail.com>\n"
 "Language-Team: Chinese <kde-i18n-doc@kde.org>\n"
@@ -96,12 +96,12 @@ msgstr "狀態"
 msgid "State:"
 msgstr "狀態："
 
-#: plugins/stateshape/StateShapeFactory.cpp:30
+#: plugins/stateshape/StateShapeFactory.cpp:31
 #, kde-format
 msgid "State Shape"
 msgstr "狀態元件"
 
-#: plugins/stateshape/StateShapeFactory.cpp:32
+#: plugins/stateshape/StateShapeFactory.cpp:33
 #, kde-format
 msgid "A state shape"
 msgstr "狀態元件"
@@ -219,12 +219,12 @@ msgstr "工具列"
 msgid "Tool Options"
 msgstr "工具選項"
 
-#: src/import/ToolDocker.cpp:70
+#: src/import/ToolDocker.cpp:72
 #, kde-format
 msgid "Toggles showing a title bar"
 msgstr "切換顯示標題列"
 
-#: src/import/ToolDocker.cpp:78
+#: src/import/ToolDocker.cpp:82
 #, kde-format
 msgid "Toggles organising the options in tabs or not"
 msgstr "切換是否能在分頁內組織選項"
@@ -294,33 +294,33 @@ msgstr "在目前的白板上新增白板。"
 msgid "Add new whiteboard as child of current."
 msgstr "新增目前白板的子白板。"
 
-#: src/View.cpp:183
+#: src/View.cpp:180
 #, kde-format
 msgid "D&elete"
 msgstr "刪除(&E)"
 
-#: src/View.cpp:190
+#: src/View.cpp:187
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "複製(&D)"
 
-#: src/View.cpp:195
+#: src/View.cpp:192
 #, kde-format
 msgid "Group Shapes"
 msgstr "群組元件"
 
-#: src/View.cpp:200
+#: src/View.cpp:197
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "取消元件群組"
 
-#: src/View.cpp:378
+#: src/View.cpp:375
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "群組元件"
 
-#: src/View.cpp:400
+#: src/View.cpp:397
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "取消元件群組"

@@ -1,7 +1,7 @@
 # translation of kpresenter.po to Slovenian
 # Translation of kpresenter.po to Slovenian
 # Copyright (C) 2001,2003, 2004, 2005, 2006 Free Software Foundation, Inc.
-# $Id: calligrastage.po 1755801 2026-12-17 01:44:51Z scripty $
+# $Id: calligrastage.po 1756141 2026-12-22 01:45:43Z scripty $
 # $Source$
 #
 # Marko Samastur <markos@elite.org>, 1999.
@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-08-23 06:25+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -342,7 +342,7 @@ msgctxt "(qtundo-format)"
 msgid "Insert Pictures"
 msgstr "Vstavi slike"
 
-#: part/KPrPlaceholderShapeFactory.cpp:32
+#: part/KPrPlaceholderShapeFactory.cpp:33
 #, kde-format
 msgid "Placeholder shape"
 msgstr "Oblika rezervacije prostora"
@@ -437,21 +437,21 @@ msgstr "Konec projekcije"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:514
 #, kde-format
 msgid "start on mouse click"
 msgstr "začni ob miškinem kliku"
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:517
 #, kde-format
 msgid "start after previous animation"
 msgstr "začni po predhodni animaciji"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:520
 #, kde-format
 msgid "start with previous animation"
 msgstr "začni s predhodno animacijo"
@@ -657,7 +657,7 @@ msgstr "Poudari predstavitev ..."
 msgid "Blackscreen on the presentation..."
 msgstr "Črn zaslon na predstavitvi..."
 
-#: part/KPrViewModeNotes.cpp:36
+#: part/KPrViewModeNotes.cpp:37
 #, kde-format
 msgid "Notes"
 msgstr "Notice"
@@ -822,7 +822,7 @@ msgid "Duration: "
 msgstr "Trajanje: "
 
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:71
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:124
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:125
 #, kde-format
 msgid "Preview Shape Animation"
 msgstr "Ustvari predstavitev v HTML"
@@ -897,44 +897,44 @@ msgstr "Dejavnost ole"
 msgid "Media Call"
 msgstr "Klic medija"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:78
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:82
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:509
 #, kde-format
 msgid "Edit animation"
 msgstr "Uredi animacijo"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:95
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:96
 #, kde-format
 msgid "Add new animation"
 msgstr "Dodaj novo animacijo"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:107
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:108
 #, kde-format
 msgid "Remove animation"
 msgstr "Odstrani animacijo"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:111
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:112
 #, kde-format
 msgid "Order: "
 msgstr "Vrstni red: "
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:114
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:115
 #, kde-format
 msgid "Move animation up"
 msgstr "Premakni animacijo navzgor"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:119
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:120
 #, kde-format
 msgid "Move animation down"
 msgstr "Premakni animacijo navzdol"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, kde-format
 msgid "Add a new animation"
 msgstr "Dodaj novo animacijo"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, kde-format
 msgid "Delete current animation"
 msgstr "Izbriši trenutno animacijo"

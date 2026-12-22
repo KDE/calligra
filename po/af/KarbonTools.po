@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karbon VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2002-11-07 11:41+0200\n"
 "Last-Translator: WEB-Translator <http://kde.af.org.za>\n"
 "Language-Team: AFRIKAANS <AF@lia.org.za>\n"
@@ -135,33 +135,33 @@ msgstr ""
 msgid "Graphics Pen"
 msgstr "Gradiënt"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:330
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:331
 #, kde-format
 msgid "Fill"
 msgstr "Opvul"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:358
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:359
 #, fuzzy, kde-format
 msgid "Calligraphy: increase width"
 msgstr "Voeg by Elipse"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:363
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:364
 #, fuzzy, kde-format
 msgid "Calligraphy: decrease width"
 msgstr "Voeg by Elipse"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:368
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:369
 #, fuzzy, kde-format
 msgid "Calligraphy: increase angle"
 msgstr "Voeg by Elipse"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:373
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:374
 #, fuzzy, kde-format
 msgid "Calligraphy: decrease angle"
 msgstr "Voeg by Elipse"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:380
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:381
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:382
 #: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
 #, fuzzy, kde-format
 msgid "Calligraphy"
@@ -173,28 +173,28 @@ msgctxt "(qtundo-format)"
 msgid "Add filter effect"
 msgstr "Laag"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:58
+#: filterEffectTool/FilterEffectEditWidget.cpp:59
 #, fuzzy, kde-format
 msgid "Add effect to current filter stack"
 msgstr "Stel Lyn Wydte"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:68
+#: filterEffectTool/FilterEffectEditWidget.cpp:69
 #, fuzzy, kde-format
 #| msgid "&Add to Predefined Gradients"
 msgid "Add to filter presets"
 msgstr "Voeg by na Vooraf gedefinieerde Gradiënte"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:72
+#: filterEffectTool/FilterEffectEditWidget.cpp:73
 #, fuzzy, kde-format
 msgid "Remove filter preset"
 msgstr "Laag"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, fuzzy, kde-format
 msgid "Effect name"
 msgstr "Eienskappe: %1"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Please enter a name for the filter effect"
 msgstr ""

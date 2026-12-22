@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2004-11-09 13:45+0100\n"
 "Last-Translator: Thierry Vignaud <tvignaud@mandriva.com>\n"
 "Language-Team: Brezhoneg <Suav.Icb@wanadoo.fr>\n"
@@ -368,7 +368,7 @@ msgctxt "(qtundo-format)"
 msgid "Insert Pictures"
 msgstr "Enlakaat ur skeudenn"
 
-#: part/KPrPlaceholderShapeFactory.cpp:32
+#: part/KPrPlaceholderShapeFactory.cpp:33
 #, kde-format
 msgid "Placeholder shape"
 msgstr ""
@@ -471,14 +471,14 @@ msgstr "Diskouezadur skeudennoù"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:514
 #, kde-format
 msgid "start on mouse click"
 msgstr ""
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:517
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "start after previous animation"
@@ -486,7 +486,7 @@ msgstr "Krouiñ un emginnig HTML"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:520
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "start with previous animation"
@@ -725,7 +725,7 @@ msgstr "Rasklañ an emginnig"
 msgid "Blackscreen on the presentation..."
 msgstr "Rasklañ an emginnig"
 
-#: part/KPrViewModeNotes.cpp:36
+#: part/KPrViewModeNotes.cpp:37
 #, fuzzy, kde-format
 #| msgid "Note"
 msgid "Notes"
@@ -919,7 +919,7 @@ msgid "Duration: "
 msgstr "Keñver"
 
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:71
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:124
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:125
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "Preview Shape Animation"
@@ -1001,50 +1001,50 @@ msgstr "Merdeadurezh"
 msgid "Media Call"
 msgstr ""
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:78
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:82
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:509
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "Edit animation"
 msgstr "Krouiñ un emginnig HTML"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:95
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:96
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "Add new animation"
 msgstr "Krouiñ un emginnig HTML"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:107
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:108
 #, fuzzy, kde-format
 #| msgid "Remove Link"
 msgid "Remove animation"
 msgstr "Lemel al liamm"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:111
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:112
 #, kde-format
 msgid "Order: "
 msgstr ""
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:114
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:115
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "Move animation up"
 msgstr "Krouiñ un emginnig HTML"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:119
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:120
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "Move animation down"
 msgstr "Krouiñ un emginnig HTML"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, fuzzy, kde-format
 #| msgid "Slideshow"
 msgid "Add a new animation"
 msgstr "Diskouezadur skeudennoù"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, fuzzy, kde-format
 #| msgid "Before Current Slide"
 msgid "Delete current animation"

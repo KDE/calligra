@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-02-04 09:42+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -330,7 +330,7 @@ msgctxt "(qtundo-format)"
 msgid "Insert Pictures"
 msgstr "Inserta photos"
 
-#: part/KPrPlaceholderShapeFactory.cpp:32
+#: part/KPrPlaceholderShapeFactory.cpp:33
 #, kde-format
 msgid "Placeholder shape"
 msgstr "Forma de substituto"
@@ -425,21 +425,21 @@ msgstr "Fin de expostion de diapositiva"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:514
 #, kde-format
 msgid "start on mouse click"
 msgstr "Initia sur click de mus"
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:517
 #, kde-format
 msgid "start after previous animation"
 msgstr "initia postea previe animation"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:520
 #, kde-format
 msgid "start with previous animation"
 msgstr "initia con previe animation"
@@ -645,7 +645,7 @@ msgstr "Evidentia le presentation..."
 msgid "Blackscreen on the presentation..."
 msgstr "Schermo nigre sur le presentation"
 
-#: part/KPrViewModeNotes.cpp:36
+#: part/KPrViewModeNotes.cpp:37
 #, kde-format
 msgid "Notes"
 msgstr "Notas"
@@ -811,7 +811,7 @@ msgid "Duration: "
 msgstr "Duration: "
 
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:71
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:124
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:125
 #, kde-format
 msgid "Preview Shape Animation"
 msgstr "Vide preliminarmente animation de forma"
@@ -886,44 +886,44 @@ msgstr "Action Ole (vetere?)"
 msgid "Media Call"
 msgstr "Appello de media"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:78
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:82
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:509
 #, kde-format
 msgid "Edit animation"
 msgstr "Modifica animation"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:95
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:96
 #, kde-format
 msgid "Add new animation"
 msgstr "Adde nove animation"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:107
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:108
 #, kde-format
 msgid "Remove animation"
 msgstr "Remove animation"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:111
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:112
 #, kde-format
 msgid "Order: "
 msgstr "Ordine:"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:114
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:115
 #, kde-format
 msgid "Move animation up"
 msgstr "Move animation in alto"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:119
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:120
 #, kde-format
 msgid "Move animation down"
 msgstr "Move animation a basso"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, kde-format
 msgid "Add a new animation"
 msgstr "Adde un nove animation"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, kde-format
 msgid "Delete current animation"
 msgstr "Dele animation currente"

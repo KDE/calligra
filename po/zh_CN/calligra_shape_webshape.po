@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-21 14:36+0000\n"
 "PO-Revision-Date: 2024-08-27 19:30\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -17,12 +17,12 @@ msgstr ""
 "X-Crowdin-File: /kf6-trunk/messages/calligra/calligra_shape_webshape.pot\n"
 "X-Crowdin-File-ID: 55750\n"
 
-#: WebShapeFactory.cpp:30
+#: WebShapeFactory.cpp:31
 #, kde-format
 msgid "Web Shape"
 msgstr "网络形状"
 
-#: WebShapeFactory.cpp:32
+#: WebShapeFactory.cpp:33
 #, kde-format
 msgid "A web shape"
 msgstr "一个网络形状"

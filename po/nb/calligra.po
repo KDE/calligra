@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2015-06-01 10:06+0200\n"
 "Last-Translator: Bjørn Steensrud <bjornst@skogkatt.homelinux.org>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -108,23 +108,23 @@ msgstr "Nøyaktighet:"
 msgid "Pencil"
 msgstr "Blyant"
 
-#: flake/commands/KoConnectionShapeTypeCommand.cpp:17
+#: flake/commands/KoConnectionShapeTypeCommand.cpp:16
 msgctxt "(qtundo-format)"
 msgid "Change Connection"
 msgstr "Endre sammenkobling"
 
-#: flake/commands/KoParameterHandleMoveCommand.cpp:26
+#: flake/commands/KoParameterHandleMoveCommand.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Change parameter"
 msgstr "Endre parameter"
 
-#: flake/commands/KoParameterToPathCommand.cpp:32
-#: flake/commands/KoParameterToPathCommand.cpp:41
+#: flake/commands/KoParameterToPathCommand.cpp:31
+#: flake/commands/KoParameterToPathCommand.cpp:40
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Konverter til bane"
 
-#: flake/commands/KoPathBreakAtPointCommand.cpp:29
+#: flake/commands/KoPathBreakAtPointCommand.cpp:28
 msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "Bryt delbane ved punkter"
@@ -134,186 +134,186 @@ msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr "Kombiner baner"
 
-#: flake/commands/KoPathControlPointMoveCommand.cpp:32
+#: flake/commands/KoPathControlPointMoveCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Move control point"
 msgstr "Flytt styringspunkt"
 
-#: flake/commands/KoPathFillRuleCommand.cpp:33
+#: flake/commands/KoPathFillRuleCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Set fill rule"
 msgstr "Angi fyllingsregel"
 
-#: flake/commands/KoPathPointInsertCommand.cpp:70
+#: flake/commands/KoPathPointInsertCommand.cpp:71
 msgctxt "(qtundo-format)"
 msgid "Insert points"
 msgstr "Sett inn punkter"
 
-#: flake/commands/KoPathPointMergeCommand.cpp:138
+#: flake/commands/KoPathPointMergeCommand.cpp:137
 msgctxt "(qtundo-format)"
 msgid "Merge points"
 msgstr "Flett sammen punkter"
 
-#: flake/commands/KoPathPointMoveCommand.cpp:36
-#: flake/commands/KoPathPointMoveCommand.cpp:52
+#: flake/commands/KoPathPointMoveCommand.cpp:38
+#: flake/commands/KoPathPointMoveCommand.cpp:54
 msgctxt "(qtundo-format)"
 msgid "Move points"
 msgstr "Flytt punkter"
 
-#: flake/commands/KoPathPointRemoveCommand.cpp:92
-#: flake/commands/KoPathPointRemoveCommand.cpp:120
+#: flake/commands/KoPathPointRemoveCommand.cpp:94
+#: flake/commands/KoPathPointRemoveCommand.cpp:122
 msgctxt "(qtundo-format)"
 msgid "Remove points"
 msgstr "Fjern punkter"
 
-#: flake/commands/KoPathPointTypeCommand.cpp:32
+#: flake/commands/KoPathPointTypeCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Set point type"
 msgstr "Angi punkttype"
 
-#: flake/commands/KoPathReverseCommand.cpp:39
+#: flake/commands/KoPathReverseCommand.cpp:38
 msgctxt "(qtundo-format)"
 msgid "Reverse paths"
 msgstr "Snu baner"
 
-#: flake/commands/KoPathSegmentBreakCommand.cpp:28
+#: flake/commands/KoPathSegmentBreakCommand.cpp:26
 msgctxt "(qtundo-format)"
 msgid "Break subpath"
 msgstr "Bryt delbane"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:118
+#: flake/commands/KoPathSegmentTypeCommand.cpp:117
 msgctxt "(qtundo-format)"
 msgid "Change segments to curves"
 msgstr "Endre segmenter til kurver"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:120
+#: flake/commands/KoPathSegmentTypeCommand.cpp:119
 msgctxt "(qtundo-format)"
 msgid "Change segments to lines"
 msgstr "Endre segmenter til linjer"
 
-#: flake/commands/KoPathShapeMarkerCommand.cpp:23
+#: flake/commands/KoPathShapeMarkerCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Set marker"
 msgstr "Oppgi markør"
 
-#: flake/commands/KoShapeAlignCommand.cpp:78
+#: flake/commands/KoShapeAlignCommand.cpp:76
 msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "Innrett former"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:50
-#: flake/commands/KoShapeBackgroundCommand.cpp:61
-#: flake/commands/KoShapeBackgroundCommand.cpp:77
+#: flake/commands/KoShapeBackgroundCommand.cpp:47
+#: flake/commands/KoShapeBackgroundCommand.cpp:58
+#: flake/commands/KoShapeBackgroundCommand.cpp:74
 msgctxt "(qtundo-format)"
 msgid "Set background"
 msgstr "Angi bakgrunn"
 
-#: flake/commands/KoShapeClipCommand.cpp:64
-#: flake/commands/KoShapeClipCommand.cpp:81
+#: flake/commands/KoShapeClipCommand.cpp:62
+#: flake/commands/KoShapeClipCommand.cpp:79
 msgctxt "(qtundo-format)"
 msgid "Clip Shape"
 msgstr "Klipp form"
 
-#: flake/commands/KoShapeCreateCommand.cpp:41
+#: flake/commands/KoShapeCreateCommand.cpp:39
 msgctxt "(qtundo-format)"
 msgid "Create shape"
 msgstr "Lag en form"
 
-#: flake/commands/KoShapeDeleteCommand.cpp:44
+#: flake/commands/KoShapeDeleteCommand.cpp:42
 msgctxt "(qtundo-format) Delete one shape"
 msgid "Delete shape"
 msgstr ""
 
-#: flake/commands/KoShapeDeleteCommand.cpp:56
+#: flake/commands/KoShapeDeleteCommand.cpp:54
 msgctxt "(qtundo-format)"
 msgid "Delete shape"
 msgid_plural "Delete shapes"
 msgstr[0] "Slett form"
 msgstr[1] "Slett former"
 
-#: flake/commands/KoShapeDistributeCommand.cpp:121
+#: flake/commands/KoShapeDistributeCommand.cpp:119
 msgctxt "(qtundo-format)"
 msgid "Distribute shapes"
 msgstr "Fordel former"
 
-#: flake/commands/KoShapeGroupCommand.cpp:85
+#: flake/commands/KoShapeGroupCommand.cpp:83
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Grupper former"
 
-#: flake/commands/KoShapeGroupCommand.cpp:87
+#: flake/commands/KoShapeGroupCommand.cpp:85
 msgctxt "(qtundo-format)"
 msgid "Add shapes to group"
 msgstr "Legg til former til en gruppe"
 
-#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:17
+#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:15
 msgctxt "(qtundo-format)"
 msgid "Keep Aspect Ratio"
 msgstr "Behold høyde/bredde-forhold"
 
-#: flake/commands/KoShapeLockCommand.cpp:23
+#: flake/commands/KoShapeLockCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Lock shapes"
 msgstr "Lås former"
 
-#: flake/commands/KoShapeMoveCommand.cpp:37
-#: flake/commands/KoShapeMoveCommand.cpp:57
+#: flake/commands/KoShapeMoveCommand.cpp:33
+#: flake/commands/KoShapeMoveCommand.cpp:53
 msgctxt "(qtundo-format)"
 msgid "Move shapes"
 msgstr "Flytt former"
 
-#: flake/commands/KoShapeRenameCommand.cpp:29
+#: flake/commands/KoShapeRenameCommand.cpp:28
 msgctxt "(qtundo-format)"
 msgid "Rename Shape"
 msgstr "Endre navn på form"
 
-#: flake/commands/KoShapeReorderCommand.cpp:40
+#: flake/commands/KoShapeReorderCommand.cpp:37
 msgctxt "(qtundo-format)"
 msgid "Reorder shapes"
 msgstr "Omordne former"
 
-#: flake/commands/KoShapeRunAroundCommand.cpp:77
+#: flake/commands/KoShapeRunAroundCommand.cpp:75
 msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "Endre omgåing av form"
 
-#: flake/commands/KoShapeShadowCommand.cpp:61
-#: flake/commands/KoShapeShadowCommand.cpp:78
-#: flake/commands/KoShapeShadowCommand.cpp:89
+#: flake/commands/KoShapeShadowCommand.cpp:59
+#: flake/commands/KoShapeShadowCommand.cpp:76
+#: flake/commands/KoShapeShadowCommand.cpp:87
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
 msgstr "Oppgi skygge"
 
-#: flake/commands/KoShapeShearCommand.cpp:43
+#: flake/commands/KoShapeShearCommand.cpp:41
 msgctxt "(qtundo-format)"
 msgid "Shear shapes"
 msgstr "Skjær former"
 
-#: flake/commands/KoShapeSizeCommand.cpp:33
+#: flake/commands/KoShapeSizeCommand.cpp:32
 msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "Endre størrelse på former"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:65
-#: flake/commands/KoShapeStrokeCommand.cpp:82
-#: flake/commands/KoShapeStrokeCommand.cpp:93
+#: flake/commands/KoShapeStrokeCommand.cpp:63
+#: flake/commands/KoShapeStrokeCommand.cpp:80
+#: flake/commands/KoShapeStrokeCommand.cpp:91
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr "Oppgi strøk"
 
-#: flake/commands/KoShapeTransparencyCommand.cpp:33
-#: flake/commands/KoShapeTransparencyCommand.cpp:44
-#: flake/commands/KoShapeTransparencyCommand.cpp:57
+#: flake/commands/KoShapeTransparencyCommand.cpp:31
+#: flake/commands/KoShapeTransparencyCommand.cpp:42
+#: flake/commands/KoShapeTransparencyCommand.cpp:55
 msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "Oppgi ugjennomsiktighet"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:115
+#: flake/commands/KoShapeUnclipCommand.cpp:113
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "U-klipp form"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:125
+#: flake/commands/KoShapeUnclipCommand.cpp:123
 msgctxt "(qtundo-format)"
 msgid "Unclip Shapes"
 msgstr "U-klipp former"
@@ -323,17 +323,17 @@ msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Løs opp formgruppe"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:36
+#: flake/commands/KoSubpathJoinCommand.cpp:35
 msgctxt "(qtundo-format)"
 msgid "Close subpath"
 msgstr "Lukk delbane"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:38
+#: flake/commands/KoSubpathJoinCommand.cpp:37
 msgctxt "(qtundo-format)"
 msgid "Join subpaths"
 msgstr "Slå sammen delbaner"
 
-#: flake/commands/KoSubpathRemoveCommand.cpp:19
+#: flake/commands/KoSubpathRemoveCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Remove subpath"
 msgstr "Fjern delbane"
@@ -367,38 +367,38 @@ msgstr "Bind"
 msgid "A connection between two other shapes"
 msgstr "En forbindelse mellom to andre former"
 
-#: flake/KoGridData.cpp:206
+#: flake/KoGridData.cpp:207
 #, kde-format
 msgid "Show Grid"
 msgstr "Vis rutenett"
 
-#: flake/KoGridData.cpp:207
+#: flake/KoGridData.cpp:208
 #, kde-format
 msgid "Shows or hides grid"
 msgstr "Viser eller skjuler rutenett"
 
-#: flake/KoPathShapeFactory.cpp:22
+#: flake/KoPathShapeFactory.cpp:21
 #, kde-format
 msgid "Simple path shape"
 msgstr "En enkel baneform"
 
-#: flake/KoPathShapeFactory.cpp:24
+#: flake/KoPathShapeFactory.cpp:23
 #, kde-format
 msgid "A simple path shape"
 msgstr "En enkel baneform"
 
-#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:45
 #, kde-format
 msgid "%1 Options"
 msgstr "%1-valg"
 
-#: flake/KoShapePaste.cpp:165
+#: flake/KoShapePaste.cpp:164
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "Lim inn former"
 
-#: flake/KoToolManager.cpp:446
+#: flake/KoToolManager.cpp:440
 #, kde-format
 msgid "Active tool: %1"
 msgstr "Aktivt verktøy: %1"
@@ -456,7 +456,7 @@ msgstr "Skjæring mellom linjer"
 msgid "Guide lines"
 msgstr "Styrelinjer"
 
-#: flake/svg/SvgShapeFactory.cpp:23
+#: flake/svg/SvgShapeFactory.cpp:24
 #, kde-format
 msgid "Embedded svg shape"
 msgstr "Innebygget svg-form"
@@ -471,114 +471,114 @@ msgstr "Opprett objekt"
 msgid "Pan"
 msgstr "Panorer"
 
-#: flake/tools/KoPathSegmentChangeStrategy.cpp:127
+#: flake/tools/KoPathSegmentChangeStrategy.cpp:124
 msgctxt "(qtundo-format)"
 msgid "Change Segment"
 msgstr "Endre segment"
 
-#: flake/tools/KoPathTool.cpp:95
+#: flake/tools/KoPathTool.cpp:93
 #, kde-format
 msgid "Corner point"
 msgstr "Hjørnepunkt"
 
-#: flake/tools/KoPathTool.cpp:100
+#: flake/tools/KoPathTool.cpp:98
 #, kde-format
 msgid "Smooth point"
 msgstr "Glatt punkt"
 
-#: flake/tools/KoPathTool.cpp:105
+#: flake/tools/KoPathTool.cpp:103
 #, kde-format
 msgid "Symmetric Point"
 msgstr "Symmetrisk punkt"
 
-#: flake/tools/KoPathTool.cpp:110
+#: flake/tools/KoPathTool.cpp:108
 #, kde-format
 msgid "Make curve point"
 msgstr "Lag kurvepunkt"
 
-#: flake/tools/KoPathTool.cpp:114
+#: flake/tools/KoPathTool.cpp:112
 #, kde-format
 msgid "Make line point"
 msgstr "Lag linjepunkt"
 
-#: flake/tools/KoPathTool.cpp:118
+#: flake/tools/KoPathTool.cpp:116
 #, kde-format
 msgid "Segment to Line"
 msgstr "Segment til linje"
 
-#: flake/tools/KoPathTool.cpp:123
+#: flake/tools/KoPathTool.cpp:121
 #, kde-format
 msgid "Segment to Curve"
 msgstr "Segment til kurve"
 
-#: flake/tools/KoPathTool.cpp:128
+#: flake/tools/KoPathTool.cpp:126
 #, kde-format
 msgid "Insert point"
 msgstr "Sett inn punkt"
 
-#: flake/tools/KoPathTool.cpp:133
+#: flake/tools/KoPathTool.cpp:131
 #, kde-format
 msgid "Remove point"
 msgstr "Fjern punkt"
 
-#: flake/tools/KoPathTool.cpp:138
+#: flake/tools/KoPathTool.cpp:136
 #, kde-format
 msgid "Break at point"
 msgstr "Bryt ved punkt"
 
-#: flake/tools/KoPathTool.cpp:142
+#: flake/tools/KoPathTool.cpp:140
 #, kde-format
 msgid "Break at segment"
 msgstr "Bryt ved segment"
 
-#: flake/tools/KoPathTool.cpp:146
+#: flake/tools/KoPathTool.cpp:144
 #, kde-format
 msgid "Join with segment"
 msgstr "Bind sammen med segment"
 
-#: flake/tools/KoPathTool.cpp:151
+#: flake/tools/KoPathTool.cpp:149
 #, kde-format
 msgid "Merge points"
 msgstr "Flett sammen punkter"
 
-#: flake/tools/KoPathTool.cpp:155
+#: flake/tools/KoPathTool.cpp:153
 #, kde-format
 msgid "To Path"
 msgstr "Til bane"
 
-#: flake/tools/KoPathTool.cpp:188
+#: flake/tools/KoPathTool.cpp:186
 #, kde-format
 msgid "Line/Curve"
 msgstr "Linje/kurve"
 
-#: flake/tools/KoPathTool.cpp:527
+#: flake/tools/KoPathTool.cpp:525
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Dra for å flytte håndtaket."
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:590
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr "Dra for å flytte punktet. Shift-trykk for å endre punkttype."
 
-#: flake/tools/KoPathTool.cpp:594
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Dra for å flytte styringspunkt."
 
-#: flake/tools/KoPathTool.cpp:619
+#: flake/tools/KoPathTool.cpp:617
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 "Dra for å endre kurve direkte. Dobbeltklikk for å sette inn nytt punkt på "
 "banen."
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:624
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Trykk B for å bryte bane ved valgt punkt"
 
-#: flake/tools/KoPathTool.cpp:628
+#: flake/tools/KoPathTool.cpp:626
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Trykk B for å bryte bane ved valgte segmenter."
@@ -1464,7 +1464,7 @@ msgstr "uten tittel"
 msgid "Open Document"
 msgstr "Åpne dokument"
 
-#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:521
 #, kde-format
 msgid "Import Document"
 msgstr "Importer dokument"
@@ -1479,7 +1479,7 @@ msgstr "Eksporter som PDF"
 msgid "Cannot export to the specified file"
 msgstr "Kan ikke eksportere til den oppgitte fila"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
 #, kde-format
 msgid "Document"
 msgstr "Dokument"
@@ -1571,8 +1571,8 @@ msgctxt "File access date and time. %1 is date time"
 msgid "<tr><td><b>Accessed:</b></td><td>%1</td></tr>"
 msgstr "<tr><td><b>Brukt:</b></td><td>%1</td></tr>"
 
-#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:95
-#: text/styles/KoStyleManager.cpp:100
+#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:96
+#: text/styles/KoStyleManager.cpp:101
 #, kde-format
 msgid "Default"
 msgstr "Standard"
@@ -1592,12 +1592,12 @@ msgstr ""
 msgid "Funny"
 msgstr ""
 
-#: main/KoStandardAction.cpp:19
+#: main/KoStandardAction.cpp:20
 #, kde-format
 msgid "Show Guides"
 msgstr "Vis styrelinjer"
 
-#: main/KoStandardAction.cpp:20
+#: main/KoStandardAction.cpp:21
 #, kde-format
 msgid "Shows or hides guides"
 msgstr "Viser eller skjuler styrelinjer"
@@ -2142,196 +2142,196 @@ msgstr "Velg en utforming for hovedside: "
 msgid "Master Page"
 msgstr "Hovedside"
 
-#: pageapp/KoPADocumentModel.cpp:170 pageapp/KoPAPageThumbnailModel.cpp:52
+#: pageapp/KoPADocumentModel.cpp:171 pageapp/KoPAPageThumbnailModel.cpp:52
 #, kde-format
 msgid "Slide %1"
 msgstr "Lysark %1"
 
-#: pageapp/KoPADocumentModel.cpp:172
+#: pageapp/KoPADocumentModel.cpp:173
 #, kde-format
 msgid "Page  %1"
 msgstr "Side %1"
 
-#: pageapp/KoPADocumentModel.cpp:175
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentModel.cpp:176
+#: pageapp/KoPADocumentStructureDocker.cpp:111
 #, kde-format
 msgid "Layer"
 msgstr "Lag"
 
-#: pageapp/KoPADocumentModel.cpp:177
+#: pageapp/KoPADocumentModel.cpp:178
 #, kde-format
 msgid "Group"
 msgstr "Gruppe"
 
-#: pageapp/KoPADocumentModel.cpp:179
+#: pageapp/KoPADocumentModel.cpp:180
 #, kde-format
 msgid "Shape"
 msgstr "Form"
 
-#: pageapp/KoPADocumentModel.cpp:268
+#: pageapp/KoPADocumentModel.cpp:269
 msgctxt "(qtundo-format)"
 msgid "Rename Slide"
 msgstr "Endre navn på lysbilde"
 
-#: pageapp/KoPADocumentModel.cpp:270
+#: pageapp/KoPADocumentModel.cpp:271
 msgctxt "(qtundo-format)"
 msgid "Rename Page"
 msgstr "Endre sidenavn"
 
-#: pageapp/KoPADocumentModel.cpp:273
+#: pageapp/KoPADocumentModel.cpp:274
 msgctxt "(qtundo-format)"
 msgid "Rename Layer"
 msgstr "Endre navn på lag"
 
-#: pageapp/KoPADocumentModel.cpp:309
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentModel.cpp:310
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #, kde-format
 msgid "Slide"
 msgstr "Lysark"
 
-#: pageapp/KoPADocumentModel.cpp:312
+#: pageapp/KoPADocumentModel.cpp:313
 #, kde-format
 msgid "Visible"
 msgstr "Synlig"
 
-#: pageapp/KoPADocumentModel.cpp:313
+#: pageapp/KoPADocumentModel.cpp:314
 #, kde-format
 msgid "Locked"
 msgstr "Låst"
 
-#: pageapp/KoPADocumentModel.cpp:525 pageapp/KoPADocumentModel.cpp:544
+#: pageapp/KoPADocumentModel.cpp:526 pageapp/KoPADocumentModel.cpp:545
 msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "Gi formene ny sammenheng"
 
-#: pageapp/KoPADocumentModel.cpp:677
+#: pageapp/KoPADocumentModel.cpp:678
 #, kde-format
 msgid "&Move Here"
 msgstr "F&lytt hit"
 
-#: pageapp/KoPADocumentModel.cpp:681
+#: pageapp/KoPADocumentModel.cpp:682
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Kopier hit"
 
-#: pageapp/KoPADocumentModel.cpp:685
+#: pageapp/KoPADocumentModel.cpp:686
 #, kde-format
 msgid "C&ancel"
 msgstr "&Avbryt"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:98
+#: pageapp/KoPADocumentStructureDocker.cpp:99
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "Legg til nytt lysark eller nytt lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, fuzzy, kde-format
 msgid "Slides"
 msgstr "Lysark"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:101
+#: pageapp/KoPADocumentStructureDocker.cpp:102
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "Legg til ny side eller nytt lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "Side"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:623
+#: pageapp/KoPADocumentStructureDocker.cpp:118
+#: pageapp/KoPADocumentStructureDocker.cpp:624
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Fjern valgte objekter"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:125
+#: pageapp/KoPADocumentStructureDocker.cpp:126
 #, kde-format
 msgid "Raise selected objects"
 msgstr "Hev valgte objekter"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:131
+#: pageapp/KoPADocumentStructureDocker.cpp:132
 #, kde-format
 msgid "Lower selected objects"
 msgstr "Senk valgte objekter"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:140
+#: pageapp/KoPADocumentStructureDocker.cpp:141
 #, kde-format
 msgid "Minimal View"
 msgstr "Minimal visning"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:142
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Detailed View"
 msgstr "Detaljert visning"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:144
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Thumbnail View"
 msgstr "Minibilde-visning"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:154
+#: pageapp/KoPADocumentStructureDocker.cpp:155
 #, kde-format
 msgid "View mode"
 msgstr "Visningsmåte"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Oppgi navn på det nye laget:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "New Layer"
 msgstr "Nytt lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "New layer"
 msgstr "Nytt lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:316
+#: pageapp/KoPADocumentStructureDocker.cpp:317
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Opprett lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:342
+#: pageapp/KoPADocumentStructureDocker.cpp:343
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Slett lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "Klarte ikke slette alle lagene. Minst ett lag er nødvendig."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Feil ved sletting av lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:619
+#: pageapp/KoPADocumentStructureDocker.cpp:620
 #, kde-format
 msgid "Add a new slide"
 msgstr "Legg til nytt lysbilde"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:621
+#: pageapp/KoPADocumentStructureDocker.cpp:622
 #, kde-format
 msgid "Add a new page"
 msgstr "Legg til en ny side"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, kde-format
 msgid "Cut"
 msgstr "Klipp ut"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, kde-format
 msgid "Copy"
 msgstr "Kopier"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:628
 #, kde-format
 msgid "Paste"
 msgstr "Lim inn"
@@ -2370,92 +2370,92 @@ msgstr "Sl&ett"
 msgid "Snap to Grid"
 msgstr "Lås til rutenettet"
 
-#: pageapp/KoPAView.cpp:369
+#: pageapp/KoPAView.cpp:370
 #, kde-format
 msgid "Show Master Pages"
 msgstr "Vis hovedsider"
 
-#: pageapp/KoPAView.cpp:373
+#: pageapp/KoPAView.cpp:374
 #, kde-format
 msgid "Show Rulers"
 msgstr "Vis linjaler"
 
-#: pageapp/KoPAView.cpp:375
+#: pageapp/KoPAView.cpp:376
 #, kde-format
 msgid "Show/hide the view's rulers"
 msgstr "Vis/skjul visningens linjaler"
 
-#: pageapp/KoPAView.cpp:379
+#: pageapp/KoPAView.cpp:380
 #, kde-format
 msgid "Show Page Margins"
 msgstr ""
 
-#: pageapp/KoPAView.cpp:381
+#: pageapp/KoPAView.cpp:382
 #, kde-format
 msgid "Show/hide the page margins"
 msgstr ""
 
-#: pageapp/KoPAView.cpp:385
+#: pageapp/KoPAView.cpp:386
 #, kde-format
 msgid "Insert Page"
 msgstr "Sett inn side"
 
-#: pageapp/KoPAView.cpp:387 pageapp/KoPAView.cpp:388
+#: pageapp/KoPAView.cpp:388 pageapp/KoPAView.cpp:389
 #, kde-format
 msgid "Insert a new page after the current one"
 msgstr "Sett inn en ny side etter den gjeldende"
 
-#: pageapp/KoPAView.cpp:391
+#: pageapp/KoPAView.cpp:392
 #, kde-format
 msgid "Copy Page"
 msgstr "Kopier side"
 
-#: pageapp/KoPAView.cpp:393 pageapp/KoPAView.cpp:394
+#: pageapp/KoPAView.cpp:394 pageapp/KoPAView.cpp:395
 #, kde-format
 msgid "Copy the current page"
 msgstr "Kopier gjeldende side"
 
-#: pageapp/KoPAView.cpp:397
+#: pageapp/KoPAView.cpp:398
 #, kde-format
 msgid "Delete Page"
 msgstr "Slett side"
 
-#: pageapp/KoPAView.cpp:400 pageapp/KoPAView.cpp:401
+#: pageapp/KoPAView.cpp:401 pageapp/KoPAView.cpp:402
 #, kde-format
 msgid "Delete the current page"
 msgstr "Slett gjeldende side"
 
-#: pageapp/KoPAView.cpp:404
+#: pageapp/KoPAView.cpp:405
 #, kde-format
 msgid "Master Page..."
 msgstr "Hovedside …"
 
-#: pageapp/KoPAView.cpp:408
+#: pageapp/KoPAView.cpp:409
 #, kde-format
 msgid "Page Layout..."
 msgstr "Sideutforming …"
 
-#: pageapp/KoPAView.cpp:418
+#: pageapp/KoPAView.cpp:419
 #, kde-format
 msgid "Variable"
 msgstr "Variabel"
 
-#: pageapp/KoPAView.cpp:424
+#: pageapp/KoPAView.cpp:425
 #, kde-format
 msgid "Import Document..."
 msgstr "Importer dokument …"
 
-#: pageapp/KoPAView.cpp:428
+#: pageapp/KoPAView.cpp:429
 #, kde-format
 msgid "Configure..."
 msgstr "Sett opp  …"
 
-#: pageapp/KoPAView.cpp:518
+#: pageapp/KoPAView.cpp:519
 #, kde-format
 msgid "Import Slideshow"
 msgstr "Importer lysbildevisning"
 
-#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
+#: pageapp/KoPAView.cpp:538 pageapp/KoPAView.cpp:550 pageapp/KoPAView.cpp:553
 #, kde-format
 msgid ""
 "Could not import\n"
@@ -2464,7 +2464,7 @@ msgstr ""
 "Kunne ikke importere\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:665
+#: pageapp/KoPAView.cpp:666
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
 msgstr "Endre sideutforming"
@@ -2642,14 +2642,14 @@ msgstr "Calligra lagring"
 msgid "The directory mode is not supported for remote locations."
 msgstr "Mappemodus støttes ikke for nettverkssteder."
 
-#: text/commands/ChangeListCommand.cpp:30
-#: text/commands/ChangeListCommand.cpp:78
-#: text/commands/ChangeListCommand.cpp:90
+#: text/commands/ChangeListCommand.cpp:29
+#: text/commands/ChangeListCommand.cpp:77
+#: text/commands/ChangeListCommand.cpp:89
 msgctxt "(qtundo-format)"
 msgid "Change List"
 msgstr "Endre liste"
 
-#: text/commands/ChangeStylesMacroCommand.cpp:23
+#: text/commands/ChangeStylesMacroCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "Endre stiler"
@@ -2659,59 +2659,59 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Slett"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
-#: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
+#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Tekst"
 
-#: text/commands/DeleteTableColumnCommand.cpp:23
+#: text/commands/DeleteTableColumnCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Delete Column"
 msgstr "Slett kolonne"
 
-#: text/commands/DeleteTableRowCommand.cpp:23
+#: text/commands/DeleteTableRowCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Delete Row"
 msgstr "Slett rad"
 
-#: text/commands/InsertNoteCommand.cpp:20
+#: text/commands/InsertNoteCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Insert Footnote"
 msgstr "Sett inn fotnote"
 
-#: text/commands/InsertNoteCommand.cpp:22
+#: text/commands/InsertNoteCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Insert Endnote"
 msgstr "Sett inn sluttnote"
 
-#: text/commands/InsertTableColumnCommand.cpp:25
+#: text/commands/InsertTableColumnCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Insert Column Right"
 msgstr "Sett inn kolonne til høyre"
 
-#: text/commands/InsertTableColumnCommand.cpp:27
+#: text/commands/InsertTableColumnCommand.cpp:23
 msgctxt "(qtundo-format)"
 msgid "Insert Column Left"
 msgstr "Sett inn kolonne til venstre"
 
-#: text/commands/InsertTableRowCommand.cpp:25
+#: text/commands/InsertTableRowCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Insert Row Below"
 msgstr "Sett inn linje under"
 
-#: text/commands/InsertTableRowCommand.cpp:27
+#: text/commands/InsertTableRowCommand.cpp:23
 msgctxt "(qtundo-format)"
 msgid "Insert Row Above"
 msgstr "Sett inn rad over"
 
-#: text/commands/ListItemNumberingCommand.cpp:22
+#: text/commands/ListItemNumberingCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Change List Numbering"
 msgstr "Endre listenummerering"
 
-#: text/commands/NewSectionCommand.cpp:22
+#: text/commands/NewSectionCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "New Section"
 msgstr "Nytt avsnitt"
@@ -2721,37 +2721,45 @@ msgctxt "(qtundo-format)"
 msgid "Direct Paragraph Formatting"
 msgstr "Direkte avsnittsformatering"
 
-#: text/commands/RenameSectionCommand.cpp:20
+#: text/commands/RenameSectionCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "Gi avsnitt nytt navn"
 
-#: text/commands/ResizeTableCommand.cpp:30
+#: text/commands/ResizeTableCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Juster kolonnebredde"
 
-#: text/commands/ResizeTableCommand.cpp:32
+#: text/commands/ResizeTableCommand.cpp:29
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Juster radhøyde"
 
-#: text/commands/SplitSectionsCommand.cpp:24
+#: text/commands/SplitSectionsCommand.cpp:22
 msgctxt "(qtundo-format)"
 msgid "Split sections startings"
 msgstr ""
 
-#: text/commands/SplitSectionsCommand.cpp:26
+#: text/commands/SplitSectionsCommand.cpp:24
 msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr ""
 
-#: text/commands/TextPasteCommand.cpp:38
+#: text/commands/SplitTableCellCommand.cpp:13
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Split Cells"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Split Cell"
+msgstr "Del opp celler"
+
+#: text/commands/TextPasteCommand.cpp:33
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "Lim inn som tekst"
 
-#: text/commands/TextPasteCommand.cpp:40
+#: text/commands/TextPasteCommand.cpp:35
 msgctxt "(qtundo-format)"
 msgid "Paste"
 msgstr "Lim inn"
@@ -2811,7 +2819,7 @@ msgstr[1] "%1 erstatninger gjort"
 msgid "Replace %1 with %2?"
 msgstr "Erstatte %1 med %2?"
 
-#: text/KoSectionModel.cpp:88
+#: text/KoSectionModel.cpp:89
 #, kde-format
 msgctxt "new numbered section name"
 msgid "New section %1"
@@ -2835,172 +2843,279 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Dobbel"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
-#: text/KoTextEditor.cpp:1485
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
+#: text/KoTextEditor.cpp:1974
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Nytt avsnitt"
 
-#: text/KoTextEditor.cpp:477
+#: text/KoTextEditor.cpp:483
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "Legg til bokmerke"
 
-#: text/KoTextEditor.cpp:492
+#: text/KoTextEditor.cpp:498
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "Legg til merknad"
 
-#: text/KoTextEditor.cpp:516
+#: text/KoTextEditor.cpp:522
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "Sett inn register"
 
-#: text/KoTextEditor.cpp:542
+#: text/KoTextEditor.cpp:548
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "Sett inn variabel"
 
-#: text/KoTextEditor.cpp:606
+#: text/KoTextEditor.cpp:612
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "Sett inn linje/sideskift"
 
-#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
-#: text/KoTextEditor.cpp:931
+#: text/KoTextEditor.cpp:969 text/KoTextEditor.cpp:971
+#: text/KoTextEditor.cpp:987
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "Sett inn tabell"
 
-#: text/KoTextEditor.cpp:1071
+#: text/KoTextEditor.cpp:1108
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "Slå sammen celler"
 
-#: text/KoTextEditor.cpp:1088
+#: text/KoTextEditor.cpp:1130
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "Del opp celler"
 
-#: text/KoTextEditor.cpp:1114
+#: text/KoTextEditor.cpp:1179
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Shadow"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Heading Rows"
+msgstr "Oppgi skygge"
+
+#: text/KoTextEditor.cpp:1192
+msgctxt "(qtundo-format) Table undo action"
+msgid "Allow Table to Split"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1214
+msgctxt "(qtundo-format) Table undo action"
+msgid "Keep Rows Together"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Insert Table"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Table"
+msgstr "Sett inn tabell"
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Insert Table"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Table"
+msgstr "Sett inn tabell"
+
+#: text/KoTextEditor.cpp:1245
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Properties"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1328
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Adjust Column Width"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Column Width"
+msgstr "Juster kolonnebredde"
+
+#: text/KoTextEditor.cpp:1350
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Adjust Row Height"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Row Height"
+msgstr "Juster radhøyde"
+
+#: text/KoTextEditor.cpp:1367
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Distribute shapes"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Distribute Columns"
+msgstr "Fordel former"
+
+#: text/KoTextEditor.cpp:1396
+#, fuzzy
+#| msgid "Page Background"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Background"
+msgstr "Sidebakgrunn"
+
+#: text/KoTextEditor.cpp:1407
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Alignment"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Alignment"
+msgstr "Endre innretting"
+
+#: text/KoTextEditor.cpp:1414
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Padding"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1487
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Styles"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Style"
+msgstr "Endre stiler"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Merge Cells"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Cells"
+msgstr "Slå sammen celler"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Split Cells"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Cells"
+msgstr "Del opp celler"
+
+#: text/KoTextEditor.cpp:1576
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "Juster tabellbredde"
 
-#: text/KoTextEditor.cpp:1130
+#: text/KoTextEditor.cpp:1595
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Endre kantformattering"
 
-#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
-#: text/KoTextEditor.cpp:1199
+#: text/KoTextEditor.cpp:1644 text/KoTextEditor.cpp:1646
+#: text/KoTextEditor.cpp:1664
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "Sett inn innholdsfortegnelse"
 
-#: text/KoTextEditor.cpp:1238
+#: text/KoTextEditor.cpp:1703
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "Rediger innholdsfortegnelse"
 
-#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
-#: text/KoTextEditor.cpp:1276
+#: text/KoTextEditor.cpp:1720 text/KoTextEditor.cpp:1722
+#: text/KoTextEditor.cpp:1741
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "Sett inn bibliografi"
 
-#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
+#: text/KoTextEditor.cpp:1778 text/KoTextEditor.cpp:1780
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "Legg til sitering"
 
-#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
-#: text/KoTextEditor.cpp:1382
+#: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
+#: text/KoTextEditor.cpp:1847
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "Skriving"
 
-#: text/KoTextEditor_format.cpp:57
+#: text/KoTextEditor_format.cpp:53
 msgctxt "(qtundo-format)"
 msgid "Bold"
 msgstr "Halvfet"
 
-#: text/KoTextEditor_format.cpp:70
+#: text/KoTextEditor_format.cpp:66
 msgctxt "(qtundo-format)"
 msgid "Italic"
 msgstr "Kursiv"
 
-#: text/KoTextEditor_format.cpp:83
+#: text/KoTextEditor_format.cpp:79
 msgctxt "(qtundo-format)"
 msgid "Underline"
 msgstr "Understrek"
 
-#: text/KoTextEditor_format.cpp:102
+#: text/KoTextEditor_format.cpp:98
 msgctxt "(qtundo-format)"
 msgid "Strike Out"
 msgstr "Strek over"
 
-#: text/KoTextEditor_format.cpp:139 text/KoTextEditor_format.cpp:140
+#: text/KoTextEditor_format.cpp:135 text/KoTextEditor_format.cpp:136
 msgctxt "(qtundo-format)"
 msgid "Change Alignment"
 msgstr "Endre innretting"
 
-#: text/KoTextEditor_format.cpp:157
+#: text/KoTextEditor_format.cpp:153
 msgctxt "(qtundo-format)"
 msgid "Set Vertical Alignment"
 msgstr "Oppgi loddrett innretting"
 
-#: text/KoTextEditor_format.cpp:192 text/KoTextEditor_format.cpp:193
+#: text/KoTextEditor_format.cpp:188 text/KoTextEditor_format.cpp:189
 msgctxt "(qtundo-format)"
 msgid "Decrease Indent"
 msgstr "Mindre innrykk"
 
-#: text/KoTextEditor_format.cpp:229 text/KoTextEditor_format.cpp:230
+#: text/KoTextEditor_format.cpp:225 text/KoTextEditor_format.cpp:226
 msgctxt "(qtundo-format)"
 msgid "Increase Indent"
 msgstr "Større innrykk"
 
-#: text/KoTextEditor_format.cpp:271 text/KoTextEditor_format.cpp:273
+#: text/KoTextEditor_format.cpp:266 text/KoTextEditor_format.cpp:268
 msgctxt "(qtundo-format)"
 msgid "Decrease font size"
 msgstr "Minsk skriftstørrelse"
 
-#: text/KoTextEditor_format.cpp:284 text/KoTextEditor_format.cpp:286
+#: text/KoTextEditor_format.cpp:279 text/KoTextEditor_format.cpp:281
 msgctxt "(qtundo-format)"
 msgid "Increase font size"
 msgstr "Øk skriftstørrelse"
 
-#: text/KoTextEditor_format.cpp:297
+#: text/KoTextEditor_format.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Set Font"
 msgstr "Oppgi skrift"
 
-#: text/KoTextEditor_format.cpp:311
+#: text/KoTextEditor_format.cpp:305
 msgctxt "(qtundo-format)"
 msgid "Set Font Size"
 msgstr "Oppgi skriftstørrelse"
 
-#: text/KoTextEditor_format.cpp:324
+#: text/KoTextEditor_format.cpp:318
 msgctxt "(qtundo-format)"
 msgid "Set Background Color"
 msgstr "Oppgi bakgrunnsfarge"
 
-#: text/KoTextEditor_format.cpp:337
+#: text/KoTextEditor_format.cpp:331
 msgctxt "(qtundo-format)"
 msgid "Set Text Color"
 msgstr "Oppgi tekstfarge"
 
-#: text/KoTextEditor_format.cpp:365 text/KoTextEditor_format.cpp:404
+#: text/KoTextEditor_format.cpp:359 text/KoTextEditor_format.cpp:398
 msgctxt "(qtundo-format)"
 msgid "Set Character Style"
 msgstr "Oppgi tegnstil"
 
-#: text/KoTextEditor_format.cpp:470
+#: text/KoTextEditor_format.cpp:464
 msgctxt "(qtundo-format)"
 msgid "Set Paragraph Style"
 msgstr "Oppgi avsnittsstil"
 
-#: text/KoTextEditor_format.cpp:532
+#: text/KoTextEditor_format.cpp:526
 msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "Formatering"
@@ -3135,7 +3250,7 @@ msgid "Generic"
 msgstr "Generisk"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:517
+#: widgets/KoModeBox.cpp:549
 #, kde-format
 msgid "Text"
 msgstr "Tekst"
@@ -3298,28 +3413,28 @@ msgstr "Importer linjer:"
 msgid "to"
 msgstr "til"
 
-#: widgets/KoDialog.cpp:256
+#: widgets/KoDialog.cpp:261
 #, kde-format
 msgid "&Try"
 msgstr ""
 
-#: widgets/KoDialog.cpp:459
+#: widgets/KoDialog.cpp:464
 #, kde-format
 msgid "modified"
 msgstr ""
 
-#: widgets/KoDialog.cpp:468
+#: widgets/KoDialog.cpp:473
 #, kde-format
 msgctxt "Document/application separator in titlebar"
 msgid " – "
 msgstr ""
 
-#: widgets/KoDialog.cpp:823
+#: widgets/KoDialog.cpp:828
 #, kde-format
 msgid "&Details"
 msgstr "&Detaljer"
 
-#: widgets/KoDialog.cpp:971
+#: widgets/KoDialog.cpp:976
 #, kde-format
 msgid "Get help..."
 msgstr ""
@@ -3742,27 +3857,27 @@ msgstr "Stopp farge."
 msgid "&Add to Predefined Gradients"
 msgstr "&Legg til forhåndsvalgte overganger"
 
-#: widgets/KoModeBox.cpp:520
+#: widgets/KoModeBox.cpp:552
 #, kde-format
 msgid "Icon and Text"
 msgstr "Ikon og tekst"
 
-#: widgets/KoModeBox.cpp:521
+#: widgets/KoModeBox.cpp:553
 #, kde-format
 msgid "Icon only"
 msgstr "Bare ikon"
 
-#: widgets/KoModeBox.cpp:524
+#: widgets/KoModeBox.cpp:556
 #, fuzzy, kde-format
 msgid "Sidebar side"
 msgstr "Enkeltsider"
 
-#: widgets/KoModeBox.cpp:533
+#: widgets/KoModeBox.cpp:565
 #, kde-format
 msgid "Left side"
 msgstr "Venstre side"
 
-#: widgets/KoModeBox.cpp:534
+#: widgets/KoModeBox.cpp:566
 #, kde-format
 msgid "Right side"
 msgstr "Høyre side"
@@ -4157,612 +4272,3 @@ msgstr "Alle støttede formater"
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
 msgstr "%1"
-
-#~ msgid "Not able to write RDF metadata. Partition full?"
-#~ msgstr "Klarer ikke å skrive RDF metadata. Er partisjonen full?"
-
-#~ msgid "Clear"
-#~ msgstr "Nullstill"
-
-#~ msgid "Subtract"
-#~ msgstr "Trekk fra"
-
-#~ msgid "Multiply"
-#~ msgstr "Multipliser"
-
-#~ msgid "Alpha mask"
-#~ msgstr "Alfamaske"
-
-#~ msgid "Alpha"
-#~ msgstr "Alfa"
-
-#~ msgid "Undefined operation in the alpha color space"
-#~ msgstr "Udefinert handling i alfa-fargerommet"
-
-#~ msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-#~ msgstr "L*a*b* (16-bit heltall/kanal, ustyrt)"
-
-#~ msgid "Lightness"
-#~ msgstr "Lyshet"
-
-#~ msgid "a*"
-#~ msgstr "a*"
-
-#~ msgid "b*"
-#~ msgstr "b*"
-
-#~ msgid "RGB (16-bit integer/channel, unmanaged)"
-#~ msgstr "RGB (16-bit heltall/kanal, ustyrt)"
-
-#~ msgid "RGB (8-bit integer/channel, unmanaged)"
-#~ msgstr "RGB (8-bit heltall/kanal, ustyrt)"
-
-#~ msgid "Blue"
-#~ msgstr "Blå"
-
-#~ msgid "Green"
-#~ msgstr "Grønn"
-
-#~ msgid "Red"
-#~ msgstr "Rød"
-
-#~ msgid "Undefined operation in the %1 space"
-#~ msgstr "Udefinert handling i %1-rommet"
-
-#~ msgid "Undefined operation in the %1 color space"
-#~ msgstr "Udefinert handling i %1-fargerommet"
-
-#~ msgid "Simple Color Conversion Engine"
-#~ msgstr "Enkel fargeomdanningsmotor"
-
-#~ msgid "Alpha darken"
-#~ msgstr "Alfa-mørkere"
-
-#~ msgid "Behind"
-#~ msgstr "Bak"
-
-#~ msgid "Dissolve"
-#~ msgstr "Oppløs"
-
-#~ msgid "Erase"
-#~ msgstr "Visk ut"
-
-#~ msgid "Normal"
-#~ msgstr "Normalt"
-
-#~ msgid "Overlay"
-#~ msgstr "Overlagre"
-
-#~ msgid "Grain Merge"
-#~ msgstr "Kornfletting"
-
-#~ msgid "Grain Extract"
-#~ msgstr "Kornuttrekk"
-
-#~ msgid "Hard Mix"
-#~ msgstr "Hard miks"
-
-#~ msgid "Geometric Mean"
-#~ msgstr "Geometrisk middel"
-
-#~ msgid "Parallel"
-#~ msgstr "Parallell"
-
-#~ msgid "Allanon"
-#~ msgstr "Allanon"
-
-#~ msgid "Screen"
-#~ msgstr "Skjerm"
-
-# Har ikke oversatt disse uttrykkene for lagblanding. Wikipedia har gode artikler.
-#~ msgid "Color Dodge"
-#~ msgstr "Color Dodge"
-
-#~ msgid "Linear Dodge"
-#~ msgstr "Linear Dodge"
-
-#~ msgid "Lighten"
-#~ msgstr "Gjør lysere"
-
-#~ msgid "Hard Light"
-#~ msgstr "Hard Light"
-
-#~ msgid "Soft Light (SVG)"
-#~ msgstr "Soft Light (SVG)"
-
-#~ msgid "Soft Light (Photoshop)"
-#~ msgstr "Soft Light (Photoshop)"
-
-#~ msgid "Gamma Light"
-#~ msgstr "Gamma Light"
-
-#~ msgid "Vivid Light"
-#~ msgstr "Vivid Light"
-
-#~ msgid "Pin Light"
-#~ msgstr "Pin Light"
-
-#~ msgid "Linear Light"
-#~ msgstr "Linear Light"
-
-#~ msgid "Color Burn"
-#~ msgstr "Color Burn"
-
-#~ msgid "Linear Burn"
-#~ msgstr "Linear Burn"
-
-#~ msgid "Darken"
-#~ msgstr "Darken"
-
-#~ msgid "Gamma Dark"
-#~ msgstr "Gamma Dark"
-
-#~ msgid "Addition"
-#~ msgstr "Addisjon"
-
-#~ msgid "Inversed-Subtract"
-#~ msgstr "Trekk fra omvendt"
-
-#~ msgid "Divide"
-#~ msgstr "Divider"
-
-#~ msgid "Arcus Tangent"
-#~ msgstr "Arctangent"
-
-#~ msgid "Difference"
-#~ msgstr "Forskjell"
-
-#~ msgid "Exclusion"
-#~ msgstr "Utelukking"
-
-#~ msgid "Equivalence"
-#~ msgstr "Ekvivalens"
-
-#~ msgid "Additive-Subtractive"
-#~ msgstr "Additiv-subtraktiv"
-
-#~ msgid "Copy Red"
-#~ msgstr "Kopier rød"
-
-#~ msgid "Copy Green"
-#~ msgstr "Kopier grønn"
-
-#~ msgid "Copy Blue"
-#~ msgstr "Kopier blå"
-
-#~ msgid "Tangent Normalmap"
-#~ msgstr "Tangent normalkart"
-
-#~ msgid "Color"
-#~ msgstr "Farge"
-
-#~ msgid "Hue"
-#~ msgstr "Fargetone"
-
-#~ msgid "Saturation"
-#~ msgstr "Metning"
-
-#~ msgid "Increase Saturation"
-#~ msgstr "Øk metning"
-
-#~ msgid "Decrease Saturation"
-#~ msgstr "Minsk metning"
-
-#~ msgid "Luminosity"
-#~ msgstr "Lysstyrke"
-
-#~ msgid "Increase Luminosity"
-#~ msgstr "Øk lysstyrke"
-
-#~ msgid "Decrease Luminosity"
-#~ msgstr "Minsk lysstyrke"
-
-#~ msgid "Darker Color"
-#~ msgstr "Mørkere farge"
-
-#~ msgid "Lighter Color"
-#~ msgstr "Lysere farge"
-
-#~ msgid "Color HSI"
-#~ msgstr "Farge HSI"
-
-#~ msgid "Hue HSI"
-#~ msgstr "Fargetone HSI"
-
-#~ msgid "Saturation HSI"
-#~ msgstr "Metning HSI"
-
-#~ msgid "Increase Saturation HSI"
-#~ msgstr "Øk metning HSI"
-
-#~ msgid "Decrease Saturation HSI"
-#~ msgstr "Minsk metning HSI"
-
-#~ msgid "Intensity"
-#~ msgstr "Intensitet"
-
-#~ msgid "Increase Intensity"
-#~ msgstr "Større intensitet"
-
-#~ msgid "Decrease Intensity"
-#~ msgstr "Mindre intensitet"
-
-#~ msgid "Color HSL"
-#~ msgstr "Farge HSL"
-
-#~ msgid "Hue HSL"
-#~ msgstr "Fargetone HSL"
-
-#~ msgid "Saturation HSL"
-#~ msgstr "Metning HSL"
-
-#~ msgid "Increase Saturation HSL"
-#~ msgstr "Øk metning HSL"
-
-#~ msgid "Decrease Saturation HSL"
-#~ msgstr "Minsk metning HSL"
-
-#~ msgid "Increase Lightness"
-#~ msgstr "Større lyshet"
-
-#~ msgid "Decrease Lightness"
-#~ msgstr "Mindre lyshet"
-
-#~ msgid "Color HSV"
-#~ msgstr "Farge HSV"
-
-#~ msgid "Hue HSV"
-#~ msgstr "Fargetone HSV"
-
-#~ msgid "Saturation HSV"
-#~ msgstr "Metning HSV"
-
-#~ msgid "Increase Saturation HSV"
-#~ msgstr "Øk metning HSV"
-
-#~ msgid "Decrease Saturation HSV"
-#~ msgstr "Minsk metning HSV"
-
-#~ msgid "Value"
-#~ msgstr "Verdi"
-
-#~ msgid "Increase Value"
-#~ msgstr "Øk verdi"
-
-#~ msgid "Decrease Value"
-#~ msgstr "Minsk verdi"
-
-#~ msgid "Generic RGB Histogram"
-#~ msgstr "Generisk RGB-histogram"
-
-#~ msgid "R"
-#~ msgstr "R"
-
-#~ msgid "G"
-#~ msgstr "G"
-
-#~ msgid "B"
-#~ msgstr "B"
-
-#~ msgid "L*a*b* Histogram"
-#~ msgstr "L*a*b* histogram"
-
-#~ msgid "L*"
-#~ msgstr "L*"
-
-#~ msgid "Generic L*a*b* Histogram"
-#~ msgstr "Generisk L*a*b*-histogram"
-
-#~ msgid "RGB"
-#~ msgstr "RGB"
-
-#~ msgid "XYZ"
-#~ msgstr "XYZ"
-
-#~ msgid "L*a*b*"
-#~ msgstr "L*a*b*"
-
-#~ msgid "CMYK"
-#~ msgstr "CMYK"
-
-#~ msgid "Grayscale"
-#~ msgstr "Gråtoner"
-
-#~ msgid "Grayscale (without transparency)"
-#~ msgstr "Gråtoner (uten gjennomsiktighet)"
-
-#~ msgid "YCbCr"
-#~ msgstr "YCbCr"
-
-#~ msgid "8 Bits"
-#~ msgstr "8 bit"
-
-#~ msgid "16 Bits"
-#~ msgstr "16 bit"
-
-#~ msgid "16 Bits Float"
-#~ msgstr "16 bit flyttall"
-
-#~ msgid "32 Bits Float"
-#~ msgstr "32 bit flyttall"
-
-#~ msgid "64 Bits Float"
-#~ msgstr "64 bit flyttall"
-
-#~ msgid "Arithmetic"
-#~ msgstr "Aritmetikk"
-
-#~ msgid "Negative"
-#~ msgstr "Negativ"
-
-#~ msgid "HSY"
-#~ msgstr "HSY"
-
-#~ msgid "HSI"
-#~ msgstr "HSI"
-
-#~ msgid "HSL"
-#~ msgstr "HSL"
-
-#~ msgid "HSV"
-#~ msgstr "HSV"
-
-#~ msgid "Mix"
-#~ msgstr "Miks"
-
-#~ msgid "Inverse Subtract"
-#~ msgstr "Trekk fra omvendt"
-
-#~ msgid "Burn"
-#~ msgstr "Brenn"
-
-#~ msgid "Additive Subtractive"
-#~ msgstr "Additiv subtraktiv"
-
-#~ msgid "Alpha Darken"
-#~ msgstr "Alfa-mørkere"
-
-#~ msgid "Bumpmap"
-#~ msgstr "Ruglekart"
-
-#~ msgid "Select the object you want to reference"
-#~ msgstr "Velg objektet du vil henvise til"
-
-#~ msgid "Reference"
-#~ msgstr "Referanse"
-
-#~ msgid "Set For All Existing"
-#~ msgstr "Oppgi for alle eksisterende"
-
-#~ msgctxt "statement is an Rdf related term"
-#~ msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
-#~ msgid_plural ""
-#~ "<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
-#~ msgstr[0] ""
-#~ "<qt>Redigeringer vil gå tapt.<p>Det er %1 ugyldig setning igjen.</qt>"
-#~ msgstr[1] ""
-#~ "<qt>Redigeringer vil gå tapt.<p>Det er %1 ugyldige setninger igjen.</qt>"
-
-#~ msgctxt "statement is an Rdf related term"
-#~ msgid "Discard invalid statements?"
-#~ msgstr "Skal ugyldige setninger slettes?"
-
-#~ msgid "Rdf"
-#~ msgstr "Rdf"
-
-#~ msgid "Triples"
-#~ msgstr "Tripler"
-
-#~ msgid "new"
-#~ msgstr "ny"
-
-#~ msgid "copy"
-#~ msgstr "kopier"
-
-#~ msgid "delete"
-#~ msgstr "slett"
-
-#~ msgid "Namespaces"
-#~ msgstr "Navnerom"
-
-#~ msgid "Prefix"
-#~ msgstr "Prefiks"
-
-#~ msgid "Namespace"
-#~ msgstr "Navnerom"
-
-#~ msgid "Semantic"
-#~ msgstr "Semantisk"
-
-#~ msgid "SPARQL"
-#~ msgstr "SPARQL"
-
-#~ msgid "Execute"
-#~ msgstr "Kjør"
-
-#~ msgid "Stylesheets"
-#~ msgstr "Stilsett"
-
-#~ msgid ""
-#~ "Set the default stylesheet for Semantic objects in this document. New RDF "
-#~ "objects will use this stylesheet automatically. The buttons allow you to "
-#~ "set the stylesheet for all existing semantic objects to the new default "
-#~ "stylesheet as well."
-#~ msgstr ""
-#~ "Angi standard stilark for semantiske objekter i dette dokumentet. Nye RDF-"
-#~ "objekter vil automatisk bruke dette stilarket. Med knappene kan du oppgi "
-#~ "det nye standard-stilarket som stilark også for alle eksisterende "
-#~ "semantiske objekter."
-
-#~ msgid "Apply Stylesheet"
-#~ msgstr "Bruk stilarket"
-
-#~ msgid "System"
-#~ msgstr "System"
-
-#~ msgid "User"
-#~ msgstr "Bruker"
-
-#~ msgid "Reapply Current"
-#~ msgstr "Bruk gjeldende på nytt"
-
-#~ msgid "Disassociate"
-#~ msgstr "Koble fra"
-
-#~ msgid "Edit %1"
-#~ msgstr "Rediger %1"
-
-#~ msgid "Stylesheet Definition"
-#~ msgstr "Stilarkdefinisjon"
-
-#~ msgid "Variables Available"
-#~ msgstr "Tilgjengelige variabler"
-
-#~ msgid "Description"
-#~ msgstr "Beskrivelse"
-
-#~ msgid "Stylesheet Name"
-#~ msgstr "Stilarknavn"
-
-#~ msgid "Empty"
-#~ msgstr "Tom"
-
-#~ msgid "URI"
-#~ msgstr "URI"
-
-#~ msgid "Literal"
-#~ msgstr "Tekst"
-
-#~ msgid "Blank"
-#~ msgstr "Tom"
-
-#~ msgid "Valid"
-#~ msgstr "Gyldig"
-
-#~ msgid "Subject"
-#~ msgstr "Emne"
-
-#~ msgid "Predicate"
-#~ msgstr "Predikat"
-
-#~ msgid "Object"
-#~ msgstr "Objekt"
-
-#~ msgid "Obj Type"
-#~ msgstr "Objtype"
-
-#~ msgid "DataType"
-#~ msgstr "Datatype"
-
-#~ msgid "Stored In"
-#~ msgstr "Lagret i"
-
-#~ msgid "Delete"
-#~ msgstr "Slett"
-
-#~ msgid "New tag"
-#~ msgstr "Ny etikett"
-
-#~ msgid "Assign to tag"
-#~ msgstr "Tilordne til etikett"
-
-#~ msgid "Remove from this tag"
-#~ msgstr "Fjern fra denne etiketten"
-
-#~ msgid "Remove from other tag"
-#~ msgstr "Fjern fra annen etikett"
-
-#~ msgid "Tags"
-#~ msgstr "Etiketter"
-
-#~ msgid "Unable to undelete tag"
-#~ msgstr "Klarte ikke angre sletting av etikett"
-
-#~ msgid ""
-#~ "<qt>The tag you are trying to undelete already exists in tag list."
-#~ "<br>Please enter a new, unique name for it.</qt>"
-#~ msgstr ""
-#~ "<qt>Etiketten du prøver å hente tilbake fra sletting finnes fra før i "
-#~ "etikettlista.<br> Oppgi et nytt, entydig navn for den.</qt>"
-
-#~ msgid "Tag was not undeleted."
-#~ msgstr "Etiketten ble ikke u-slettet."
-
-#~ msgid "Tag"
-#~ msgstr "Etikett"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid ""
-#~ "<qt>Entering search terms here will add to, or remove resources from the "
-#~ "current tag view.<para>To filter based on the partial, case insensitive "
-#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
-#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
-#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
-#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
-#~ "\"ExactMatch\"</icode>.</para>Filter results cannot be saved for the "
-#~ "<interface>All Presets</interface> view.<br>In this view, pressing "
-#~ "<interface>Enter</interface> or clearing the filter box will restore all "
-#~ "items.<br>Create and/or switch to a different tag if you want to save "
-#~ "filtered resources into named sets.</qt>"
-#~ msgstr ""
-#~ "<qt>Skriv inn søkebegreper her for å legge til, eller fjerne, ressurser "
-#~ "fra gjeldende etikettvisning.<para>For å filtrere på et delvis navn på en "
-#~ "ressurs, uten hensyn til store/små bokstaver:<br> <icode>delvisnavn</"
-#~ "icode> eller <icode>!delvisnavn</icode>,</para> <para>Ta med/utelat andre "
-#~ "etikettsett:<br> <icode>[etikettnavn]</icode> eller <icode>!"
-#~ "[etikettnavn]</icode>.</para> <para>Fullt navn og hensyn til store/små "
-#~ "bokstaver:<br> <icode>\"Eksakt navn\"</icode> eller <icode>!\"Eksakt navn"
-#~ "\"</icode>.</para> Filter-resultater kan ikke lagres for visningen "
-#~ "<interface>Alle forhåndsinnstillinger</interface>.<br> I denne visningen "
-#~ "blir alle elementer tilbakestilt ved å trykke <interface>Enter</"
-#~ "interface> eller tømme filterboksen.<br> Opprett og/eller bytt til en "
-#~ "annen etikett hvis du vil lagre filtrerte ressurser i navngitte sett.</qt>"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid ""
-#~ "<qt>Entering search terms here will add to, or remove resources from the "
-#~ "current tag view.<para>To filter based on the partial, case insensitive "
-#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
-#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
-#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
-#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
-#~ "\"ExactMatch\"</icode>.</para>Pressing <interface>Enter</interface> or "
-#~ "clicking the <interface>Save</interface> button will save the changes.</"
-#~ "qt>"
-#~ msgstr ""
-#~ "<qt>Skriv inn søkebegreper her for å legge til, eller fjerne, ressurser "
-#~ "fra gjeldende etikettvisning.<para>For å filtrere på et delvis navn på en "
-#~ "ressurs, uten hensyn til store/små bokstaver:<br> <icode>delvisnavn</"
-#~ "icode> eller <icode>!delvisnavn</icode>,</para> <para>Ta med/utelat andre "
-#~ "etikettsett:<br> <icode>[etikettnavn]</icode> eller <icode>!"
-#~ "[etikettnavn]</icode>.</para> <para>Fullt navn og hensyn til store/små "
-#~ "bokstaver:<br> <icode>\"Eksakt navn\"</icode> eller <icode>!\"Eksakt navn"
-#~ "\"</icode>.</para> Trykk <interface>Enter</interface> eller "
-#~ "<interface>Lagre</interface>-knappen for å lagre endringene.</qt>"
-
-#~ msgid "Enter resource filters here"
-#~ msgstr "Oppgi ressursfltre her"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid ""
-#~ "<qt>Save the currently filtered set as the new members of the current tag."
-#~ "</qt>"
-#~ msgstr ""
-#~ "<qt>Lagre det gjeldende filtrerte settet som nye medlemmer av gjeldende "
-#~ "etikett.</qt>"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "<qt>Show the tag box options.</qt>"
-#~ msgstr "<qt>Vis valg  for etikett-boksen.</qt>"
-
-#~ msgid "Rename tag"
-#~ msgstr "Endre navn på etikett"
-
-#~ msgid "Delete this tag"
-#~ msgstr "Slett denne etiketten"
-
-#~ msgid "Clear undelete list"
-#~ msgstr "Tøm gjenopprettingsliste"
-
-#~ msgid "Undelete"
-#~ msgstr "Gjenopprett"

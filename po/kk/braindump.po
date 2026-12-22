@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2013-09-30 03:16+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -95,12 +95,12 @@ msgstr "Күй-жайлары"
 msgid "State:"
 msgstr "Күй-жайы:"
 
-#: plugins/stateshape/StateShapeFactory.cpp:30
+#: plugins/stateshape/StateShapeFactory.cpp:31
 #, kde-format
 msgid "State Shape"
 msgstr "Күй-жай қалыпы"
 
-#: plugins/stateshape/StateShapeFactory.cpp:32
+#: plugins/stateshape/StateShapeFactory.cpp:33
 #, kde-format
 msgid "A state shape"
 msgstr "Күй-жай қалыпы"
@@ -219,12 +219,12 @@ msgstr "Құралдар панельдері"
 msgid "Tool Options"
 msgstr "Құрал параметрлері"
 
-#: src/import/ToolDocker.cpp:70
+#: src/import/ToolDocker.cpp:72
 #, kde-format
 msgid "Toggles showing a title bar"
 msgstr "Атау айдарын көрсету/жасыру"
 
-#: src/import/ToolDocker.cpp:78
+#: src/import/ToolDocker.cpp:82
 #, kde-format
 msgid "Toggles organising the options in tabs or not"
 msgstr "Қойындылар тәртібін қосу/ажырату"
@@ -294,33 +294,33 @@ msgstr "Назардағы тақтаның үстінде жаңасын қос
 msgid "Add new whiteboard as child of current."
 msgstr "Жаңа тақтаны назардағының еншілесі қылып қосу."
 
-#: src/View.cpp:183
+#: src/View.cpp:180
 #, kde-format
 msgid "D&elete"
 msgstr "Ө&шіру"
 
-#: src/View.cpp:190
+#: src/View.cpp:187
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Қосарлау"
 
-#: src/View.cpp:195
+#: src/View.cpp:192
 #, kde-format
 msgid "Group Shapes"
 msgstr "Қалыптарды топтастыру"
 
-#: src/View.cpp:200
+#: src/View.cpp:197
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "Қалыптарды ыдырату"
 
-#: src/View.cpp:378
+#: src/View.cpp:375
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Қалыптарды топтастыру"
 
-#: src/View.cpp:400
+#: src/View.cpp:397
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Қалыптарды ыдырату"

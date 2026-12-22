@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KarbonTools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2016-11-20 19:45+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -137,33 +137,33 @@ msgstr "Myš"
 msgid "Graphics Pen"
 msgstr "Grafické pero"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:330
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:331
 #, kde-format
 msgid "Fill"
 msgstr "Výplň"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:358
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:359
 #, kde-format
 msgid "Calligraphy: increase width"
 msgstr "Kaligrafia: zväčšiť šírku"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:363
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:364
 #, kde-format
 msgid "Calligraphy: decrease width"
 msgstr "Kaligrafia: zmenšiť šírku"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:368
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:369
 #, kde-format
 msgid "Calligraphy: increase angle"
 msgstr "Kaligrafia: zväčšiť uhol"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:373
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:374
 #, kde-format
 msgid "Calligraphy: decrease angle"
 msgstr "Kaligrafia: zmenšiť uhol"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:380
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:381
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:382
 #: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
 #, kde-format
 msgid "Calligraphy"
@@ -174,27 +174,27 @@ msgctxt "(qtundo-format)"
 msgid "Add filter effect"
 msgstr "Pridať efekt filtra"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:58
+#: filterEffectTool/FilterEffectEditWidget.cpp:59
 #, kde-format
 msgid "Add effect to current filter stack"
 msgstr "Pridať efekt do aktuálneho zásobníka filtrov"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:68
+#: filterEffectTool/FilterEffectEditWidget.cpp:69
 #, kde-format
 msgid "Add to filter presets"
 msgstr "Pridať do prednastavení filtra"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:72
+#: filterEffectTool/FilterEffectEditWidget.cpp:73
 #, kde-format
 msgid "Remove filter preset"
 msgstr "Odstrániť prednastavenie filtra"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Effect name"
 msgstr "Názov efektu"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Please enter a name for the filter effect"
 msgstr "Prosím, zadajte nové meno pre efekt filtra"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2014-03-13 00:38+0100\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -575,7 +575,7 @@ msgstr "Stil"
 msgid "Clone"
 msgstr "Klonen"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
 #, kde-format
 msgid "Delete"
 msgstr "Wegdoon"
@@ -1440,7 +1440,7 @@ msgstr "Kopp 3"
 msgid "Bullet List"
 msgstr "Optellpunktlist"
 
-#: part/KWGui.cpp:68
+#: part/KWGui.cpp:74
 #, kde-format
 msgid "Tools"
 msgstr "Warktüüch"
@@ -1569,35 +1569,35 @@ msgstr "Element-Egenschappen..."
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:273
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Create Template From Document..."
 msgstr ""
 
-#: part/KWView.cpp:274
+#: part/KWView.cpp:278
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:276
+#: part/KWView.cpp:280
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:295
+#: part/KWView.cpp:299
 #, fuzzy, kde-format
 #| msgid "Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "Formateren-Tekens"
 
-#: part/KWView.cpp:301
+#: part/KWView.cpp:305
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Nich-druckbor Tekens wiesen/versteken"
 
-#: part/KWView.cpp:303
+#: part/KWView.cpp:307
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1607,35 +1607,35 @@ msgstr ""
 "Nich-druckbor Tekens wiesen/versteken.<br/><br/>Wenn dit anmaakt is, warrt "
 "Tabulatoren, Freetekens, WagenRetuurs un anner nich-druckbor Tekens wiest."
 
-#: part/KWView.cpp:306
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:312
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:313
+#: part/KWView.cpp:317
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:315
+#: part/KWView.cpp:319
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "Tabellenänners fastleggen"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:320
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Rahmen an-/utmaken"
 
-#: part/KWView.cpp:323
+#: part/KWView.cpp:327
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1645,19 +1645,19 @@ msgstr ""
 "Rahmen an-/utmaken<br/><br/>De Ränners warrt nienich druckt. Dit lett sik as "
 "Druckvöransicht bruken."
 
-#: part/KWView.cpp:326
+#: part/KWView.cpp:330
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "Tabellenänners fastleggen"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:336
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of table borders"
 msgstr "Nich-druckbor Tekens wiesen/versteken"
 
-#: part/KWView.cpp:334
+#: part/KWView.cpp:338
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1670,18 +1670,18 @@ msgstr ""
 "Nich-druckbor Tekens wiesen/versteken.<br/><br/>Wenn dit anmaakt is, warrt "
 "Tabulatoren, Freetekens, WagenRetuurs un anner nich-druckbor Tekens wiest."
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:340
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:346
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of section bounds"
 msgstr "Nich-druckbor Tekens wiesen/versteken"
 
-#: part/KWView.cpp:344
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1694,17 +1694,17 @@ msgstr ""
 "Nich-druckbor Tekens wiesen/versteken.<br/><br/>Wenn dit anmaakt is, warrt "
 "Tabulatoren, Freetekens, WagenRetuurs un anner nich-druckbor Tekens wiest."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:350
 #, kde-format
 msgid "Show Rulers"
 msgstr "Linealen wiesen"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Wiest oder verstickt de Linealen"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:354
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1717,48 +1717,48 @@ msgstr ""
 "för't Positschoneren vun Tabulatoren bruken.<p>Maak dit ut, wenn Du keen "
 "Linealen wiesen wullt.</p>"
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:365
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Backig Gadder"
 
-#: part/KWView.cpp:369
+#: part/KWView.cpp:374
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Statusbalken wiesen"
 
-#: part/KWView.cpp:370
+#: part/KWView.cpp:375
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Wiest oder verstickt den Statusbalken"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:381
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:382
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:389
 #, fuzzy, kde-format
 #| msgid "Picture..."
 msgid "Configure..."
 msgstr "Bild..."
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:398
 #, kde-format
 msgid "Page Layout..."
 msgstr "Siet-Utsehn..."
 
-#: part/KWView.cpp:395
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Egenschappen vun de hele Siet ännern"
 
-#: part/KWView.cpp:397
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1767,35 +1767,35 @@ msgstr ""
 "Egenschappen vun de hele Siet ännern.<p>Opstunns kannst Du de Papeergrött, -"
 "utrichten, Kopp- un Footreeg-Grötten, un de Striepeninstellen ännern.</p>"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:405
 #, fuzzy, kde-format
 #| msgid "Create Layer"
 msgid "Create Header"
 msgstr "Laag opstellen"
 
-#: part/KWView.cpp:406
+#: part/KWView.cpp:411
 #, fuzzy, kde-format
 #| msgid "Create Layer"
 msgid "Create Footer"
 msgstr "Laag opstellen"
 
-#: part/KWView.cpp:413
+#: part/KWView.cpp:418
 #, kde-format
 msgid "Show Comments"
 msgstr ""
 
-#: part/KWView.cpp:414
+#: part/KWView.cpp:419
 #, fuzzy, kde-format
 #| msgid "No framesets in document"
 msgid "Shows comments in the document"
 msgstr "Dokment ahn Rahmensetten"
 
-#: part/KWView.cpp:420
+#: part/KWView.cpp:425
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:421
+#: part/KWView.cpp:426
 #, fuzzy, kde-format
 #| msgid "Shows or hides the status bar"
 msgid "Shows or hides word counting in status bar"

@@ -8125,10 +8125,9 @@ msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
 msgstr ""
 
 #: functions/math.xml:1314
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgid "Rows"
-msgstr "Rader fra"
+msgstr "Rader"
 
 #: functions/math.xml:1316
 #, fuzzy, kde-format
@@ -19652,6 +19651,3 @@ msgstr "Velg flere celler"
 #, kde-format
 msgid "Link %1 activated"
 msgstr "Lenke %1 aktivert"
-
-#~ msgid "You must select multiple cells."
-#~ msgstr "Du må velge flere celler."

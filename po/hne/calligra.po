@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2009-03-03 09:35+0530\n"
 "Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>\n"
 "Language-Team: Hindi <kde-i18n-doc@lists.kde.org>\n"
@@ -107,29 +107,29 @@ msgstr ""
 msgid "Pencil"
 msgstr ""
 
-#: flake/commands/KoConnectionShapeTypeCommand.cpp:17
+#: flake/commands/KoConnectionShapeTypeCommand.cpp:16
 #, fuzzy
 #| msgid "Change Connection"
 msgctxt "(qtundo-format)"
 msgid "Change Connection"
 msgstr "कनेक्सन बदलव"
 
-#: flake/commands/KoParameterHandleMoveCommand.cpp:26
+#: flake/commands/KoParameterHandleMoveCommand.cpp:25
 #, fuzzy
 #| msgid "Change parameter"
 msgctxt "(qtundo-format)"
 msgid "Change parameter"
 msgstr "पैरामीटर बदलव"
 
-#: flake/commands/KoParameterToPathCommand.cpp:32
-#: flake/commands/KoParameterToPathCommand.cpp:41
+#: flake/commands/KoParameterToPathCommand.cpp:31
+#: flake/commands/KoParameterToPathCommand.cpp:40
 #, fuzzy
 #| msgid "Convert to Path"
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "पथ मं बदलव"
 
-#: flake/commands/KoPathBreakAtPointCommand.cpp:29
+#: flake/commands/KoPathBreakAtPointCommand.cpp:28
 #, fuzzy
 #| msgid "Break subpath at points"
 msgctxt "(qtundo-format)"
@@ -143,131 +143,131 @@ msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr "पथ जोड़व"
 
-#: flake/commands/KoPathControlPointMoveCommand.cpp:32
+#: flake/commands/KoPathControlPointMoveCommand.cpp:31
 #, fuzzy
 #| msgid "Move control point"
 msgctxt "(qtundo-format)"
 msgid "Move control point"
 msgstr "नियंत्रन बिंदु खिसकाव"
 
-#: flake/commands/KoPathFillRuleCommand.cpp:33
+#: flake/commands/KoPathFillRuleCommand.cpp:31
 #, fuzzy
 #| msgid "Set fill rule"
 msgctxt "(qtundo-format)"
 msgid "Set fill rule"
 msgstr "भराव रंग सेट करव"
 
-#: flake/commands/KoPathPointInsertCommand.cpp:70
+#: flake/commands/KoPathPointInsertCommand.cpp:71
 #, fuzzy
 #| msgid "Insert point"
 msgctxt "(qtundo-format)"
 msgid "Insert points"
 msgstr "बिंदु भरव नइ करव"
 
-#: flake/commands/KoPathPointMergeCommand.cpp:138
+#: flake/commands/KoPathPointMergeCommand.cpp:137
 #, fuzzy
 #| msgid "Merge points"
 msgctxt "(qtundo-format)"
 msgid "Merge points"
 msgstr "बिन्दु ल मिलाव"
 
-#: flake/commands/KoPathPointMoveCommand.cpp:36
-#: flake/commands/KoPathPointMoveCommand.cpp:52
+#: flake/commands/KoPathPointMoveCommand.cpp:38
+#: flake/commands/KoPathPointMoveCommand.cpp:54
 #, fuzzy
 #| msgid "Move points"
 msgctxt "(qtundo-format)"
 msgid "Move points"
 msgstr "बिन्दु ल खिसकाव"
 
-#: flake/commands/KoPathPointRemoveCommand.cpp:92
-#: flake/commands/KoPathPointRemoveCommand.cpp:120
+#: flake/commands/KoPathPointRemoveCommand.cpp:94
+#: flake/commands/KoPathPointRemoveCommand.cpp:122
 #, fuzzy
 #| msgid "Remove points"
 msgctxt "(qtundo-format)"
 msgid "Remove points"
 msgstr "बिन्दु हटाव"
 
-#: flake/commands/KoPathPointTypeCommand.cpp:32
+#: flake/commands/KoPathPointTypeCommand.cpp:31
 #, fuzzy
 #| msgid "Set point type"
 msgctxt "(qtundo-format)"
 msgid "Set point type"
 msgstr "बिन्दु किसिम सेट करव"
 
-#: flake/commands/KoPathReverseCommand.cpp:39
+#: flake/commands/KoPathReverseCommand.cpp:38
 #, fuzzy
 #| msgid "Reverse paths"
 msgctxt "(qtundo-format)"
 msgid "Reverse paths"
 msgstr "पथ उलटव"
 
-#: flake/commands/KoPathSegmentBreakCommand.cpp:28
+#: flake/commands/KoPathSegmentBreakCommand.cpp:26
 #, fuzzy
 #| msgid "Break subpath"
 msgctxt "(qtundo-format)"
 msgid "Break subpath"
 msgstr "उपपथ तोड़ें"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:118
+#: flake/commands/KoPathSegmentTypeCommand.cpp:117
 #, fuzzy
 #| msgid "Change segments to curves"
 msgctxt "(qtundo-format)"
 msgid "Change segments to curves"
 msgstr "खन्ड ल वक्र के रूप मं बदलव"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:120
+#: flake/commands/KoPathSegmentTypeCommand.cpp:119
 #, fuzzy
 #| msgid "Change segments to lines"
 msgctxt "(qtundo-format)"
 msgid "Change segments to lines"
 msgstr "खन्ड ल लकीर मन के रूप मं बदलव"
 
-#: flake/commands/KoPathShapeMarkerCommand.cpp:23
+#: flake/commands/KoPathShapeMarkerCommand.cpp:20
 #, fuzzy
 #| msgid "Set border"
 msgctxt "(qtundo-format)"
 msgid "Set marker"
 msgstr "किनारा सेट करव"
 
-#: flake/commands/KoShapeAlignCommand.cpp:78
+#: flake/commands/KoShapeAlignCommand.cpp:76
 #, fuzzy
 #| msgid "Align shapes"
 msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "आकार पंक्तिबद्ध करव"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:50
-#: flake/commands/KoShapeBackgroundCommand.cpp:61
-#: flake/commands/KoShapeBackgroundCommand.cpp:77
+#: flake/commands/KoShapeBackgroundCommand.cpp:47
+#: flake/commands/KoShapeBackgroundCommand.cpp:58
+#: flake/commands/KoShapeBackgroundCommand.cpp:74
 #, fuzzy
 #| msgid "Set background"
 msgctxt "(qtundo-format)"
 msgid "Set background"
 msgstr "पिछोत अंगना सेट करव"
 
-#: flake/commands/KoShapeClipCommand.cpp:64
-#: flake/commands/KoShapeClipCommand.cpp:81
+#: flake/commands/KoShapeClipCommand.cpp:62
+#: flake/commands/KoShapeClipCommand.cpp:79
 #, fuzzy
 #| msgid "Ellipse Shape"
 msgctxt "(qtundo-format)"
 msgid "Clip Shape"
 msgstr "दीर्घवक्र आकार"
 
-#: flake/commands/KoShapeCreateCommand.cpp:41
+#: flake/commands/KoShapeCreateCommand.cpp:39
 #, fuzzy
 #| msgid "Create shape"
 msgctxt "(qtundo-format)"
 msgid "Create shape"
 msgstr "आकार बनाव"
 
-#: flake/commands/KoShapeDeleteCommand.cpp:44
+#: flake/commands/KoShapeDeleteCommand.cpp:42
 #, fuzzy
 #| msgid "Delete shape"
 msgctxt "(qtundo-format) Delete one shape"
 msgid "Delete shape"
 msgstr "आकार मेटाव"
 
-#: flake/commands/KoShapeDeleteCommand.cpp:56
+#: flake/commands/KoShapeDeleteCommand.cpp:54
 #, fuzzy
 #| msgid "Delete shape"
 msgctxt "(qtundo-format)"
@@ -276,117 +276,117 @@ msgid_plural "Delete shapes"
 msgstr[0] "आकार मेटाव"
 msgstr[1] "आकार मेटाव"
 
-#: flake/commands/KoShapeDistributeCommand.cpp:121
+#: flake/commands/KoShapeDistributeCommand.cpp:119
 #, fuzzy
 #| msgid "Distribute shapes"
 msgctxt "(qtundo-format)"
 msgid "Distribute shapes"
 msgstr "आकार वितरित करव"
 
-#: flake/commands/KoShapeGroupCommand.cpp:85
+#: flake/commands/KoShapeGroupCommand.cpp:83
 #, fuzzy
 #| msgid "Group shapes"
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "आकार समूहबद्ध करव"
 
-#: flake/commands/KoShapeGroupCommand.cpp:87
+#: flake/commands/KoShapeGroupCommand.cpp:85
 msgctxt "(qtundo-format)"
 msgid "Add shapes to group"
 msgstr ""
 
-#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:17
+#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:15
 #, fuzzy
 #| msgid "Keep Aspect Ratio"
 msgctxt "(qtundo-format)"
 msgid "Keep Aspect Ratio"
 msgstr "आस्पेक्ट रेसो बनाए रखव"
 
-#: flake/commands/KoShapeLockCommand.cpp:23
+#: flake/commands/KoShapeLockCommand.cpp:21
 #, fuzzy
 #| msgid "Lock shapes"
 msgctxt "(qtundo-format)"
 msgid "Lock shapes"
 msgstr "आकार तालाबंद करव"
 
-#: flake/commands/KoShapeMoveCommand.cpp:37
-#: flake/commands/KoShapeMoveCommand.cpp:57
+#: flake/commands/KoShapeMoveCommand.cpp:33
+#: flake/commands/KoShapeMoveCommand.cpp:53
 #, fuzzy
 #| msgid "Move shapes"
 msgctxt "(qtundo-format)"
 msgid "Move shapes"
 msgstr "आकार खिसकाव"
 
-#: flake/commands/KoShapeRenameCommand.cpp:29
+#: flake/commands/KoShapeRenameCommand.cpp:28
 #, fuzzy
 #| msgid "Create Shapes"
 msgctxt "(qtundo-format)"
 msgid "Rename Shape"
 msgstr "आकार बनाव"
 
-#: flake/commands/KoShapeReorderCommand.cpp:40
+#: flake/commands/KoShapeReorderCommand.cpp:37
 #, fuzzy
 #| msgid "Reorder shapes"
 msgctxt "(qtundo-format)"
 msgid "Reorder shapes"
 msgstr "आकारों ल नवा क्रम देव"
 
-#: flake/commands/KoShapeRunAroundCommand.cpp:77
+#: flake/commands/KoShapeRunAroundCommand.cpp:75
 #, fuzzy
 #| msgid "Change parameter"
 msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "पैरामीटर बदलव"
 
-#: flake/commands/KoShapeShadowCommand.cpp:61
-#: flake/commands/KoShapeShadowCommand.cpp:78
-#: flake/commands/KoShapeShadowCommand.cpp:89
+#: flake/commands/KoShapeShadowCommand.cpp:59
+#: flake/commands/KoShapeShadowCommand.cpp:76
+#: flake/commands/KoShapeShadowCommand.cpp:87
 #, fuzzy
 #| msgid "Set Shadow"
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
 msgstr "छइंहा सेट करव"
 
-#: flake/commands/KoShapeShearCommand.cpp:43
+#: flake/commands/KoShapeShearCommand.cpp:41
 #, fuzzy
 #| msgid "Shear shapes"
 msgctxt "(qtundo-format)"
 msgid "Shear shapes"
 msgstr "आकार काटव"
 
-#: flake/commands/KoShapeSizeCommand.cpp:33
+#: flake/commands/KoShapeSizeCommand.cpp:32
 #, fuzzy
 #| msgid "Resize shapes"
 msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "आकार बदलव"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:65
-#: flake/commands/KoShapeStrokeCommand.cpp:82
-#: flake/commands/KoShapeStrokeCommand.cpp:93
+#: flake/commands/KoShapeStrokeCommand.cpp:63
+#: flake/commands/KoShapeStrokeCommand.cpp:80
+#: flake/commands/KoShapeStrokeCommand.cpp:91
 #, fuzzy
 #| msgid "Set border"
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr "किनारा सेट करव"
 
-#: flake/commands/KoShapeTransparencyCommand.cpp:33
-#: flake/commands/KoShapeTransparencyCommand.cpp:44
-#: flake/commands/KoShapeTransparencyCommand.cpp:57
+#: flake/commands/KoShapeTransparencyCommand.cpp:31
+#: flake/commands/KoShapeTransparencyCommand.cpp:42
+#: flake/commands/KoShapeTransparencyCommand.cpp:55
 #, fuzzy
 #| msgid "Opacity"
 msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "अपार्दरसिता"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:115
+#: flake/commands/KoShapeUnclipCommand.cpp:113
 #, fuzzy
 #| msgid "Ellipse Shape"
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "दीर्घवक्र आकार"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:125
+#: flake/commands/KoShapeUnclipCommand.cpp:123
 #, fuzzy
 #| msgid "Ellipse Shape"
 msgctxt "(qtundo-format)"
@@ -400,21 +400,21 @@ msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "आकारों से समूह हटाव"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:36
+#: flake/commands/KoSubpathJoinCommand.cpp:35
 #, fuzzy
 #| msgid "Close subpath"
 msgctxt "(qtundo-format)"
 msgid "Close subpath"
 msgstr "उपपथ बंद करव"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:38
+#: flake/commands/KoSubpathJoinCommand.cpp:37
 #, fuzzy
 #| msgid "Join subpaths"
 msgctxt "(qtundo-format)"
 msgid "Join subpaths"
 msgstr "उपपथ मं सामिल हों"
 
-#: flake/commands/KoSubpathRemoveCommand.cpp:19
+#: flake/commands/KoSubpathRemoveCommand.cpp:18
 #, fuzzy
 #| msgid "Remove subpath"
 msgctxt "(qtundo-format)"
@@ -450,41 +450,41 @@ msgstr "टाई"
 msgid "A connection between two other shapes"
 msgstr "दो आकार के बीच के कनेक्सन"
 
-#: flake/KoGridData.cpp:206
+#: flake/KoGridData.cpp:207
 #, fuzzy, kde-format
 msgid "Show Grid"
 msgstr "ग्रिड देखाव (&G)"
 
-#: flake/KoGridData.cpp:207
+#: flake/KoGridData.cpp:208
 #, fuzzy, kde-format
 msgid "Shows or hides grid"
 msgstr "गाइड देखाव या लुकाव"
 
-#: flake/KoPathShapeFactory.cpp:22
+#: flake/KoPathShapeFactory.cpp:21
 #, fuzzy, kde-format
 #| msgid "A simple path shape"
 msgid "Simple path shape"
 msgstr "एक सादा रस्ता आकार"
 
-#: flake/KoPathShapeFactory.cpp:24
+#: flake/KoPathShapeFactory.cpp:23
 #, kde-format
 msgid "A simple path shape"
 msgstr "एक सादा रस्ता आकार"
 
-#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:45
 #, kde-format
 msgid "%1 Options"
 msgstr "%1 विकल्प"
 
-#: flake/KoShapePaste.cpp:165
+#: flake/KoShapePaste.cpp:164
 #, fuzzy
 #| msgid "Paste Shapes"
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "आकारों ल चिपकाव"
 
-#: flake/KoToolManager.cpp:446
+#: flake/KoToolManager.cpp:440
 #, kde-format
 msgid "Active tool: %1"
 msgstr "सक्रिय औजार: %1"
@@ -545,7 +545,7 @@ msgstr "लाइन के प्रतिक्छेदन"
 msgid "Guide lines"
 msgstr "गाइड लाइन"
 
-#: flake/svg/SvgShapeFactory.cpp:23
+#: flake/svg/SvgShapeFactory.cpp:24
 #, kde-format
 msgid "Embedded svg shape"
 msgstr ""
@@ -560,116 +560,116 @@ msgstr "चीज बनाव"
 msgid "Pan"
 msgstr "पीएएन"
 
-#: flake/tools/KoPathSegmentChangeStrategy.cpp:127
+#: flake/tools/KoPathSegmentChangeStrategy.cpp:124
 #, fuzzy
 #| msgid "Change Connection"
 msgctxt "(qtundo-format)"
 msgid "Change Segment"
 msgstr "कनेक्सन बदलव"
 
-#: flake/tools/KoPathTool.cpp:95
+#: flake/tools/KoPathTool.cpp:93
 #, kde-format
 msgid "Corner point"
 msgstr "कोने के बिन्दु"
 
-#: flake/tools/KoPathTool.cpp:100
+#: flake/tools/KoPathTool.cpp:98
 #, kde-format
 msgid "Smooth point"
 msgstr "चिकना बिन्दु"
 
-#: flake/tools/KoPathTool.cpp:105
+#: flake/tools/KoPathTool.cpp:103
 #, kde-format
 msgid "Symmetric Point"
 msgstr "सुडौल बिन्दु"
 
-#: flake/tools/KoPathTool.cpp:110
+#: flake/tools/KoPathTool.cpp:108
 #, kde-format
 msgid "Make curve point"
 msgstr "वक्र बिन्दु बनाव"
 
-#: flake/tools/KoPathTool.cpp:114
+#: flake/tools/KoPathTool.cpp:112
 #, kde-format
 msgid "Make line point"
 msgstr "लाइन बिन्दु बनाव"
 
-#: flake/tools/KoPathTool.cpp:118
+#: flake/tools/KoPathTool.cpp:116
 #, kde-format
 msgid "Segment to Line"
 msgstr "लकीर मं चाप"
 
-#: flake/tools/KoPathTool.cpp:123
+#: flake/tools/KoPathTool.cpp:121
 #, kde-format
 msgid "Segment to Curve"
 msgstr "वक्र मं चाप"
 
-#: flake/tools/KoPathTool.cpp:128
+#: flake/tools/KoPathTool.cpp:126
 #, kde-format
 msgid "Insert point"
 msgstr "बिंदु भरव नइ करव"
 
-#: flake/tools/KoPathTool.cpp:133
+#: flake/tools/KoPathTool.cpp:131
 #, kde-format
 msgid "Remove point"
 msgstr "बिन्दु मेटाव"
 
-#: flake/tools/KoPathTool.cpp:138
+#: flake/tools/KoPathTool.cpp:136
 #, kde-format
 msgid "Break at point"
 msgstr "बिन्दु मं ब्रेक करव"
 
-#: flake/tools/KoPathTool.cpp:142
+#: flake/tools/KoPathTool.cpp:140
 #, kde-format
 msgid "Break at segment"
 msgstr "खन्ड मं ब्रेक करव"
 
-#: flake/tools/KoPathTool.cpp:146
+#: flake/tools/KoPathTool.cpp:144
 #, kde-format
 msgid "Join with segment"
 msgstr "खन्ड मं जोड़व"
 
-#: flake/tools/KoPathTool.cpp:151
+#: flake/tools/KoPathTool.cpp:149
 #, kde-format
 msgid "Merge points"
 msgstr "बिन्दु ल मिलाव"
 
-#: flake/tools/KoPathTool.cpp:155
+#: flake/tools/KoPathTool.cpp:153
 #, kde-format
 msgid "To Path"
 msgstr "पथ पर"
 
-#: flake/tools/KoPathTool.cpp:188
+#: flake/tools/KoPathTool.cpp:186
 #, kde-format
 msgid "Line/Curve"
 msgstr "लाइन/वक्र"
 
-#: flake/tools/KoPathTool.cpp:527
+#: flake/tools/KoPathTool.cpp:525
 #, kde-format
 msgid "Drag to move handle."
 msgstr "हेंडल खिसकाय बर खींचव."
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:590
 #, fuzzy, kde-format
 #| msgid "Drag to move control point."
 msgid "Drag to move point. Shift click to change point type."
 msgstr "नियंत्रन बिंदु खिसकाय बर खींचव."
 
-#: flake/tools/KoPathTool.cpp:594
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move control point."
 msgstr "नियंत्रन बिंदु खिसकाय बर खींचव."
 
-#: flake/tools/KoPathTool.cpp:619
+#: flake/tools/KoPathTool.cpp:617
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:624
 #, fuzzy, kde-format
 #| msgid "Break subpath at points"
 msgid "Press B to break path at selected point."
 msgstr "उपपथ ल ए बिन्दु मं तोड़ें"
 
-#: flake/tools/KoPathTool.cpp:628
+#: flake/tools/KoPathTool.cpp:626
 #, fuzzy, kde-format
 #| msgid "Break subpath at points"
 msgid "Press B to break path at selected segments."
@@ -1582,7 +1582,7 @@ msgstr "बिना सीर्सक"
 msgid "Open Document"
 msgstr "कागद खोलव"
 
-#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:521
 #, kde-format
 msgid "Import Document"
 msgstr "कागद आयात करव"
@@ -1598,7 +1598,7 @@ msgstr "पीडीएफ मं निर्यात करव..."
 msgid "Cannot export to the specified file"
 msgstr ""
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
 #, kde-format
 msgid "Document"
 msgstr "कागद"
@@ -1690,8 +1690,8 @@ msgctxt "File access date and time. %1 is date time"
 msgid "<tr><td><b>Accessed:</b></td><td>%1</td></tr>"
 msgstr "<tr><td><b>पहुंचा गिस:</b></td><td>%1</td></tr>"
 
-#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:95
-#: text/styles/KoStyleManager.cpp:100
+#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:96
+#: text/styles/KoStyleManager.cpp:101
 #, kde-format
 msgid "Default"
 msgstr "डिफाल्ट"
@@ -1711,12 +1711,12 @@ msgstr ""
 msgid "Funny"
 msgstr ""
 
-#: main/KoStandardAction.cpp:19
+#: main/KoStandardAction.cpp:20
 #, kde-format
 msgid "Show Guides"
 msgstr "गाइड देखाव"
 
-#: main/KoStandardAction.cpp:20
+#: main/KoStandardAction.cpp:21
 #, kde-format
 msgid "Shows or hides guides"
 msgstr "गाइड देखाव या लुकाव"
@@ -2357,33 +2357,33 @@ msgstr ""
 msgid "Master Page"
 msgstr "मास्टर पेज"
 
-#: pageapp/KoPADocumentModel.cpp:170 pageapp/KoPAPageThumbnailModel.cpp:52
+#: pageapp/KoPADocumentModel.cpp:171 pageapp/KoPAPageThumbnailModel.cpp:52
 #, kde-format
 msgid "Slide %1"
 msgstr "स्लाइड %1"
 
-#: pageapp/KoPADocumentModel.cpp:172
+#: pageapp/KoPADocumentModel.cpp:173
 #, kde-format
 msgid "Page  %1"
 msgstr "पेज %1"
 
-#: pageapp/KoPADocumentModel.cpp:175
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentModel.cpp:176
+#: pageapp/KoPADocumentStructureDocker.cpp:111
 #, kde-format
 msgid "Layer"
 msgstr "लेयर"
 
-#: pageapp/KoPADocumentModel.cpp:177
+#: pageapp/KoPADocumentModel.cpp:178
 #, kde-format
 msgid "Group"
 msgstr "समूह"
 
-#: pageapp/KoPADocumentModel.cpp:179
+#: pageapp/KoPADocumentModel.cpp:180
 #, kde-format
 msgid "Shape"
 msgstr "रूप"
 
-#: pageapp/KoPADocumentModel.cpp:268
+#: pageapp/KoPADocumentModel.cpp:269
 #, fuzzy
 #| msgid "Paste Slide"
 #| msgid_plural "Paste Slides"
@@ -2391,183 +2391,183 @@ msgctxt "(qtundo-format)"
 msgid "Rename Slide"
 msgstr "स्लाइड चिपकाव"
 
-#: pageapp/KoPADocumentModel.cpp:270
+#: pageapp/KoPADocumentModel.cpp:271
 #, fuzzy
 #| msgid "Move page"
 msgctxt "(qtundo-format)"
 msgid "Rename Page"
 msgstr "पेज खिसकाव"
 
-#: pageapp/KoPADocumentModel.cpp:273
+#: pageapp/KoPADocumentModel.cpp:274
 #, fuzzy
 #| msgid "Create Layer"
 msgctxt "(qtundo-format)"
 msgid "Rename Layer"
 msgstr "परत बनाव"
 
-#: pageapp/KoPADocumentModel.cpp:309
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentModel.cpp:310
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #, kde-format
 msgid "Slide"
 msgstr "स्लाइड"
 
-#: pageapp/KoPADocumentModel.cpp:312
+#: pageapp/KoPADocumentModel.cpp:313
 #, kde-format
 msgid "Visible"
 msgstr "दिखत"
 
-#: pageapp/KoPADocumentModel.cpp:313
+#: pageapp/KoPADocumentModel.cpp:314
 #, kde-format
 msgid "Locked"
 msgstr "तालाबंद"
 
-#: pageapp/KoPADocumentModel.cpp:525 pageapp/KoPADocumentModel.cpp:544
+#: pageapp/KoPADocumentModel.cpp:526 pageapp/KoPADocumentModel.cpp:545
 #, fuzzy
 #| msgid "Reparent shapes"
 msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "रीपैरेन्ट आकार"
 
-#: pageapp/KoPADocumentModel.cpp:677
+#: pageapp/KoPADocumentModel.cpp:678
 #, fuzzy, kde-format
 #| msgid "Move page"
 msgid "&Move Here"
 msgstr "पेज खिसकाव"
 
-#: pageapp/KoPADocumentModel.cpp:681
+#: pageapp/KoPADocumentModel.cpp:682
 #, fuzzy, kde-format
 #| msgid "Green"
 msgid "&Copy Here"
 msgstr "हरा"
 
-#: pageapp/KoPADocumentModel.cpp:685
+#: pageapp/KoPADocumentModel.cpp:686
 #, fuzzy, kde-format
 #| msgid "Change"
 msgid "C&ancel"
 msgstr "बदलव"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:98
+#: pageapp/KoPADocumentStructureDocker.cpp:99
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "एक नवा स्लाइड या परत जोड़व"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, fuzzy, kde-format
 #| msgid "Slide"
 msgid "Slides"
 msgstr "स्लाइड"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:101
+#: pageapp/KoPADocumentStructureDocker.cpp:102
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "एक नवा पेज या परत जोड़व"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "पेज"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:623
+#: pageapp/KoPADocumentStructureDocker.cpp:118
+#: pageapp/KoPADocumentStructureDocker.cpp:624
 #, kde-format
 msgid "Delete selected objects"
 msgstr "चुने गे चीज मन ल मेटाव"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:125
+#: pageapp/KoPADocumentStructureDocker.cpp:126
 #, kde-format
 msgid "Raise selected objects"
 msgstr "चुने गे चीज मन ल ऊंचा करव"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:131
+#: pageapp/KoPADocumentStructureDocker.cpp:132
 #, kde-format
 msgid "Lower selected objects"
 msgstr "चुने गे चीज मन ल नीचे करव"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:140
+#: pageapp/KoPADocumentStructureDocker.cpp:141
 #, kde-format
 msgid "Minimal View"
 msgstr "सबसे कम दृस्य"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:142
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Detailed View"
 msgstr "विस्तृत दृस्य"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:144
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Thumbnail View"
 msgstr "छोटे फोटू दृस्य"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:154
+#: pageapp/KoPADocumentStructureDocker.cpp:155
 #, kde-format
 msgid "View mode"
 msgstr "मोड देखाव"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "नवा परत के नाम भरव:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "New Layer"
 msgstr "नवा परत"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "New layer"
 msgstr "नवा परत"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:316
+#: pageapp/KoPADocumentStructureDocker.cpp:317
 #, fuzzy
 #| msgid "Create Layer"
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "परत बनाव"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:342
+#: pageapp/KoPADocumentStructureDocker.cpp:343
 #, fuzzy
 #| msgid "Delete Layer"
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "परत मेटाव"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "सब्बो परतों ल मिटा नइ सकिस. कम से कम एक परत चाही."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, kde-format
 msgid "Error deleting layers"
 msgstr "परतों ल मेटाय मं गलती"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:619
+#: pageapp/KoPADocumentStructureDocker.cpp:620
 #, fuzzy, kde-format
 #| msgid "Add a new slide or layer"
 msgid "Add a new slide"
 msgstr "एक नवा स्लाइड या परत जोड़व"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:621
+#: pageapp/KoPADocumentStructureDocker.cpp:622
 #, fuzzy, kde-format
 #| msgid "Add a new slide or layer"
 msgid "Add a new page"
 msgstr "एक नवा स्लाइड या परत जोड़व"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, fuzzy, kde-format
 #| msgid "Custom"
 msgid "Cut"
 msgstr "मनमाफिक"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, fuzzy, kde-format
 #| msgid "Company:"
 msgid "Copy"
 msgstr "कम्पनी:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:628
 #, fuzzy, kde-format
 #| msgid "Date"
 msgid "Paste"
@@ -2613,98 +2613,98 @@ msgstr "मेटाव (&e)"
 msgid "Snap to Grid"
 msgstr "ग्रिड मं स्नेप करव"
 
-#: pageapp/KoPAView.cpp:369
+#: pageapp/KoPAView.cpp:370
 #, kde-format
 msgid "Show Master Pages"
 msgstr "मास्टर पेज देखाव"
 
-#: pageapp/KoPAView.cpp:373
+#: pageapp/KoPAView.cpp:374
 #, kde-format
 msgid "Show Rulers"
 msgstr "रूलर देखाव"
 
-#: pageapp/KoPAView.cpp:375
+#: pageapp/KoPAView.cpp:376
 #, kde-format
 msgid "Show/hide the view's rulers"
 msgstr "प्रदर्सक मं मापनी देखाव/लुकाव."
 
-#: pageapp/KoPAView.cpp:379
+#: pageapp/KoPAView.cpp:380
 #, fuzzy, kde-format
 #| msgid "Show Master Pages"
 msgid "Show Page Margins"
 msgstr "मास्टर पेज देखाव"
 
-#: pageapp/KoPAView.cpp:381
+#: pageapp/KoPAView.cpp:382
 #, fuzzy, kde-format
 #| msgid "Show/hide the view's rulers"
 msgid "Show/hide the page margins"
 msgstr "प्रदर्सक मं मापनी देखाव/लुकाव."
 
-#: pageapp/KoPAView.cpp:385
+#: pageapp/KoPAView.cpp:386
 #, kde-format
 msgid "Insert Page"
 msgstr "पेज भरव"
 
-#: pageapp/KoPAView.cpp:387 pageapp/KoPAView.cpp:388
+#: pageapp/KoPAView.cpp:388 pageapp/KoPAView.cpp:389
 #, kde-format
 msgid "Insert a new page after the current one"
 msgstr "अभी हाल के पेज के बाद एक नवा पेज भरव"
 
-#: pageapp/KoPAView.cpp:391
+#: pageapp/KoPAView.cpp:392
 #, kde-format
 msgid "Copy Page"
 msgstr "पेज नकल करव"
 
-#: pageapp/KoPAView.cpp:393 pageapp/KoPAView.cpp:394
+#: pageapp/KoPAView.cpp:394 pageapp/KoPAView.cpp:395
 #, kde-format
 msgid "Copy the current page"
 msgstr "अभी हाल के पेज के नकल बनाव"
 
-#: pageapp/KoPAView.cpp:397
+#: pageapp/KoPAView.cpp:398
 #, kde-format
 msgid "Delete Page"
 msgstr "पेज मेटाव"
 
-#: pageapp/KoPAView.cpp:400 pageapp/KoPAView.cpp:401
+#: pageapp/KoPAView.cpp:401 pageapp/KoPAView.cpp:402
 #, kde-format
 msgid "Delete the current page"
 msgstr "अभी हाल के पेज मेटाव"
 
-#: pageapp/KoPAView.cpp:404
+#: pageapp/KoPAView.cpp:405
 #, kde-format
 msgid "Master Page..."
 msgstr "मास्टर पेज..."
 
-#: pageapp/KoPAView.cpp:408
+#: pageapp/KoPAView.cpp:409
 #, fuzzy, kde-format
 #| msgid "Page Layout"
 msgid "Page Layout..."
 msgstr "पेज ले-आउट"
 
-#: pageapp/KoPAView.cpp:418
+#: pageapp/KoPAView.cpp:419
 #, kde-format
 msgid "Variable"
 msgstr "परिवर्तनीय"
 
-#: pageapp/KoPAView.cpp:424
+#: pageapp/KoPAView.cpp:425
 #, fuzzy, kde-format
 #| msgid "Import Document"
 msgid "Import Document..."
 msgstr "कागद आयात करव"
 
-#: pageapp/KoPAView.cpp:428
+#: pageapp/KoPAView.cpp:429
 #, fuzzy, kde-format
 #| msgid "Snap Guides"
 msgid "Configure..."
 msgstr "गाइडें स्नेप करव"
 
-#: pageapp/KoPAView.cpp:518
+#: pageapp/KoPAView.cpp:519
 #, fuzzy, kde-format
 #| msgid "Import lines:"
 msgid "Import Slideshow"
 msgstr "लकीरें आयात करव:"
 
-#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
+#: pageapp/KoPAView.cpp:538 pageapp/KoPAView.cpp:550 pageapp/KoPAView.cpp:553
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not open\n"
@@ -2716,7 +2716,7 @@ msgstr ""
 "खोल नइ सकिस:\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:665
+#: pageapp/KoPAView.cpp:666
 #, fuzzy
 #| msgid "Change parameter"
 msgctxt "(qtundo-format)"
@@ -2905,16 +2905,16 @@ msgstr ""
 msgid "The directory mode is not supported for remote locations."
 msgstr "रिमोट जगह बर डिरेक्टरी मोड समर्थित नइ हे."
 
-#: text/commands/ChangeListCommand.cpp:30
-#: text/commands/ChangeListCommand.cpp:78
-#: text/commands/ChangeListCommand.cpp:90
+#: text/commands/ChangeListCommand.cpp:29
+#: text/commands/ChangeListCommand.cpp:77
+#: text/commands/ChangeListCommand.cpp:89
 #, fuzzy
 #| msgid "Change"
 msgctxt "(qtundo-format)"
 msgid "Change List"
 msgstr "बदलव"
 
-#: text/commands/ChangeStylesMacroCommand.cpp:23
+#: text/commands/ChangeStylesMacroCommand.cpp:18
 #, fuzzy
 #| msgid "Change Filetype"
 msgctxt "(qtundo-format)"
@@ -2928,8 +2928,8 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "मेटाव"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
-#: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
+#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
 #, fuzzy
 #| msgid "Text"
@@ -2937,69 +2937,69 @@ msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "पाठ"
 
-#: text/commands/DeleteTableColumnCommand.cpp:23
+#: text/commands/DeleteTableColumnCommand.cpp:19
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Delete Column"
 msgstr "स्लाइड मेटाव"
 
-#: text/commands/DeleteTableRowCommand.cpp:23
+#: text/commands/DeleteTableRowCommand.cpp:19
 #, fuzzy
 #| msgid "Delete"
 msgctxt "(qtundo-format)"
 msgid "Delete Row"
 msgstr "मेटाव"
 
-#: text/commands/InsertNoteCommand.cpp:20
+#: text/commands/InsertNoteCommand.cpp:18
 #, fuzzy
 #| msgid "Insert point"
 msgctxt "(qtundo-format)"
 msgid "Insert Footnote"
 msgstr "बिंदु भरव नइ करव"
 
-#: text/commands/InsertNoteCommand.cpp:22
+#: text/commands/InsertNoteCommand.cpp:20
 #, fuzzy
 #| msgid "Insert Index"
 msgctxt "(qtundo-format)"
 msgid "Insert Endnote"
 msgstr "निर्देसिका भरव"
 
-#: text/commands/InsertTableColumnCommand.cpp:25
+#: text/commands/InsertTableColumnCommand.cpp:21
 #, fuzzy
 #| msgid "Insert point"
 msgctxt "(qtundo-format)"
 msgid "Insert Column Right"
 msgstr "बिंदु भरव नइ करव"
 
-#: text/commands/InsertTableColumnCommand.cpp:27
+#: text/commands/InsertTableColumnCommand.cpp:23
 #, fuzzy
 #| msgid "Insert point"
 msgctxt "(qtundo-format)"
 msgid "Insert Column Left"
 msgstr "बिंदु भरव नइ करव"
 
-#: text/commands/InsertTableRowCommand.cpp:25
+#: text/commands/InsertTableRowCommand.cpp:21
 #, fuzzy
 #| msgid "Insert Break"
 msgctxt "(qtundo-format)"
 msgid "Insert Row Below"
 msgstr "ब्रेक भरव"
 
-#: text/commands/InsertTableRowCommand.cpp:27
+#: text/commands/InsertTableRowCommand.cpp:23
 #, fuzzy
 #| msgid "Insert page"
 msgctxt "(qtundo-format)"
 msgid "Insert Row Above"
 msgstr "पेज भरव"
 
-#: text/commands/ListItemNumberingCommand.cpp:22
+#: text/commands/ListItemNumberingCommand.cpp:20
 #, fuzzy
 #| msgid "Change master page"
 msgctxt "(qtundo-format)"
 msgid "Change List Numbering"
 msgstr "मास्टर पेज बदलव"
 
-#: text/commands/NewSectionCommand.cpp:22
+#: text/commands/NewSectionCommand.cpp:20
 #, fuzzy
 #| msgid "Group shapes"
 msgctxt "(qtundo-format)"
@@ -3013,45 +3013,52 @@ msgctxt "(qtundo-format)"
 msgid "Direct Paragraph Formatting"
 msgstr "पैराग्राफ सैली सेट करव"
 
-#: text/commands/RenameSectionCommand.cpp:20
+#: text/commands/RenameSectionCommand.cpp:19
 #, fuzzy
 #| msgid "Create Shapes"
 msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "आकार बनाव"
 
-#: text/commands/ResizeTableCommand.cpp:30
+#: text/commands/ResizeTableCommand.cpp:27
 #, fuzzy
 #| msgid "Insert point"
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "बिंदु भरव नइ करव"
 
-#: text/commands/ResizeTableCommand.cpp:32
+#: text/commands/ResizeTableCommand.cpp:29
 #, fuzzy
 #| msgid "Insert point"
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "बिंदु भरव नइ करव"
 
-#: text/commands/SplitSectionsCommand.cpp:24
+#: text/commands/SplitSectionsCommand.cpp:22
 msgctxt "(qtundo-format)"
 msgid "Split sections startings"
 msgstr ""
 
-#: text/commands/SplitSectionsCommand.cpp:26
+#: text/commands/SplitSectionsCommand.cpp:24
 msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr ""
 
-#: text/commands/TextPasteCommand.cpp:38
+#: text/commands/SplitTableCellCommand.cpp:13
+#, fuzzy
+#| msgid "Vertical"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Split Cell"
+msgstr "खड़ा"
+
+#: text/commands/TextPasteCommand.cpp:33
 #, fuzzy
 #| msgid "Shadow Offset:"
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "छइंहा आफसेट:"
 
-#: text/commands/TextPasteCommand.cpp:40
+#: text/commands/TextPasteCommand.cpp:35
 #, fuzzy
 #| msgid "Date"
 msgctxt "(qtundo-format)"
@@ -3116,7 +3123,7 @@ msgstr[1] ""
 msgid "Replace %1 with %2?"
 msgstr "%1 ल %2 से बदलव?"
 
-#: text/KoSectionModel.cpp:88
+#: text/KoSectionModel.cpp:89
 #, fuzzy, kde-format
 #| msgid "Group shapes"
 msgctxt "new numbered section name"
@@ -3141,232 +3148,329 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "दोगुना"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
-#: text/KoTextEditor.cpp:1485
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
+#: text/KoTextEditor.cpp:1974
 #, fuzzy
 #| msgid "Set Paragraph Style"
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "पैराग्राफ सैली सेट करव"
 
-#: text/KoTextEditor.cpp:477
+#: text/KoTextEditor.cpp:483
 #, fuzzy
 #| msgid "Add Bookmark"
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr " निसानी  जोड़व"
 
-#: text/KoTextEditor.cpp:492
+#: text/KoTextEditor.cpp:498
 #, fuzzy
 #| msgid "Position"
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "स्थिति"
 
-#: text/KoTextEditor.cpp:516
+#: text/KoTextEditor.cpp:522
 #, fuzzy
 #| msgid "Insert Index"
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "निर्देसिका भरव"
 
-#: text/KoTextEditor.cpp:542
+#: text/KoTextEditor.cpp:548
 #, fuzzy
 #| msgid "Insert page"
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "पेज भरव"
 
-#: text/KoTextEditor.cpp:606
+#: text/KoTextEditor.cpp:612
 #, fuzzy
 #| msgid "Insert Break"
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "ब्रेक भरव"
 
-#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
-#: text/KoTextEditor.cpp:931
+#: text/KoTextEditor.cpp:969 text/KoTextEditor.cpp:971
+#: text/KoTextEditor.cpp:987
 #, fuzzy
 #| msgid "Insert page"
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "पेज भरव"
 
-#: text/KoTextEditor.cpp:1071
+#: text/KoTextEditor.cpp:1108
 #, fuzzy
 #| msgid "Merge points"
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "बिन्दु ल मिलाव"
 
-#: text/KoTextEditor.cpp:1088
+#: text/KoTextEditor.cpp:1130
 #, fuzzy
 #| msgid "Vertical"
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "खड़ा"
 
-#: text/KoTextEditor.cpp:1114
+#: text/KoTextEditor.cpp:1179
+#, fuzzy
+#| msgid "Set Shadow"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Heading Rows"
+msgstr "छइंहा सेट करव"
+
+#: text/KoTextEditor.cpp:1192
+msgctxt "(qtundo-format) Table undo action"
+msgid "Allow Table to Split"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1214
+msgctxt "(qtundo-format) Table undo action"
+msgid "Keep Rows Together"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgid "Insert page"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Table"
+msgstr "पेज भरव"
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgid "Insert page"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Table"
+msgstr "पेज भरव"
+
+#: text/KoTextEditor.cpp:1245
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Properties"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1328
+#, fuzzy
+#| msgid "Insert point"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Column Width"
+msgstr "बिंदु भरव नइ करव"
+
+#: text/KoTextEditor.cpp:1350
+#, fuzzy
+#| msgid "Insert point"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Row Height"
+msgstr "बिंदु भरव नइ करव"
+
+#: text/KoTextEditor.cpp:1367
+#, fuzzy
+#| msgid "Distribute shapes"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Distribute Columns"
+msgstr "आकार वितरित करव"
+
+#: text/KoTextEditor.cpp:1396
+#, fuzzy
+#| msgid "Set background"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Background"
+msgstr "पिछोत अंगना सेट करव"
+
+#: text/KoTextEditor.cpp:1407
+#, fuzzy
+#| msgid "Change Connection"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Alignment"
+msgstr "कनेक्सन बदलव"
+
+#: text/KoTextEditor.cpp:1414
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Padding"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1487
+#, fuzzy
+#| msgid "Line Border"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Style"
+msgstr "लकीर चौड़ाई"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgid "Merge points"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Cells"
+msgstr "बिन्दु ल मिलाव"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgid "Vertical"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Cells"
+msgstr "खड़ा"
+
+#: text/KoTextEditor.cpp:1576
 #, fuzzy
 #| msgid "Fit Page Width"
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "पेज चौड़ाई मं जमाव"
 
-#: text/KoTextEditor.cpp:1130
+#: text/KoTextEditor.cpp:1595
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr ""
 
-#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
-#: text/KoTextEditor.cpp:1199
+#: text/KoTextEditor.cpp:1644 text/KoTextEditor.cpp:1646
+#: text/KoTextEditor.cpp:1664
 #, fuzzy
 #| msgid "Insert page"
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "पेज भरव"
 
-#: text/KoTextEditor.cpp:1238
+#: text/KoTextEditor.cpp:1703
 #, fuzzy
 #| msgid "Insert page"
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "पेज भरव"
 
-#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
-#: text/KoTextEditor.cpp:1276
+#: text/KoTextEditor.cpp:1720 text/KoTextEditor.cpp:1722
+#: text/KoTextEditor.cpp:1741
 #, fuzzy
 #| msgid "Insert Break"
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "ब्रेक भरव"
 
-#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
+#: text/KoTextEditor.cpp:1778 text/KoTextEditor.cpp:1780
 #, fuzzy
 #| msgid "Position"
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "स्थिति"
 
-#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
-#: text/KoTextEditor.cpp:1382
+#: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
+#: text/KoTextEditor.cpp:1847
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr ""
 
-#: text/KoTextEditor_format.cpp:57
+#: text/KoTextEditor_format.cpp:53
 #, fuzzy
 #| msgid "Bold"
 msgctxt "(qtundo-format)"
 msgid "Bold"
 msgstr "गाढ़ा"
 
-#: text/KoTextEditor_format.cpp:70
+#: text/KoTextEditor_format.cpp:66
 #, fuzzy
 #| msgid "Italic"
 msgctxt "(qtundo-format)"
 msgid "Italic"
 msgstr "ईटैलिक"
 
-#: text/KoTextEditor_format.cpp:83
+#: text/KoTextEditor_format.cpp:79
 #, fuzzy
 #| msgid "Underline"
 msgctxt "(qtundo-format)"
 msgid "Underline"
 msgstr "रेखांकित"
 
-#: text/KoTextEditor_format.cpp:102
+#: text/KoTextEditor_format.cpp:98
 #, fuzzy
 #| msgid "Strike Out"
 msgctxt "(qtundo-format)"
 msgid "Strike Out"
 msgstr "लिखकर काटा"
 
-#: text/KoTextEditor_format.cpp:139 text/KoTextEditor_format.cpp:140
+#: text/KoTextEditor_format.cpp:135 text/KoTextEditor_format.cpp:136
 #, fuzzy
 #| msgid "Change Connection"
 msgctxt "(qtundo-format)"
 msgid "Change Alignment"
 msgstr "कनेक्सन बदलव"
 
-#: text/KoTextEditor_format.cpp:157
+#: text/KoTextEditor_format.cpp:153
 #, fuzzy
 #| msgid "Set Vertical Alignment"
 msgctxt "(qtundo-format)"
 msgid "Set Vertical Alignment"
 msgstr "खड़ी जमावट सेट करव"
 
-#: text/KoTextEditor_format.cpp:192 text/KoTextEditor_format.cpp:193
+#: text/KoTextEditor_format.cpp:188 text/KoTextEditor_format.cpp:189
 #, fuzzy
 #| msgid "Decrease Indent"
 msgctxt "(qtundo-format)"
 msgid "Decrease Indent"
 msgstr "हासिया घटाव"
 
-#: text/KoTextEditor_format.cpp:229 text/KoTextEditor_format.cpp:230
+#: text/KoTextEditor_format.cpp:225 text/KoTextEditor_format.cpp:226
 #, fuzzy
 #| msgid "Increase Indent"
 msgctxt "(qtundo-format)"
 msgid "Increase Indent"
 msgstr "हासिया बढ़ाव"
 
-#: text/KoTextEditor_format.cpp:271 text/KoTextEditor_format.cpp:273
+#: text/KoTextEditor_format.cpp:266 text/KoTextEditor_format.cpp:268
 #, fuzzy
 #| msgid "Decrease font size"
 msgctxt "(qtundo-format)"
 msgid "Decrease font size"
 msgstr "फोंट आकार घटाव"
 
-#: text/KoTextEditor_format.cpp:284 text/KoTextEditor_format.cpp:286
+#: text/KoTextEditor_format.cpp:279 text/KoTextEditor_format.cpp:281
 #, fuzzy
 #| msgid "Increase font size"
 msgctxt "(qtundo-format)"
 msgid "Increase font size"
 msgstr "फोंट आकार बढ़ाव"
 
-#: text/KoTextEditor_format.cpp:297
+#: text/KoTextEditor_format.cpp:292
 #, fuzzy
 #| msgid "Set point type"
 msgctxt "(qtundo-format)"
 msgid "Set Font"
 msgstr "बिन्दु किसिम सेट करव"
 
-#: text/KoTextEditor_format.cpp:311
+#: text/KoTextEditor_format.cpp:305
 #, fuzzy
 #| msgid "Set point type"
 msgctxt "(qtundo-format)"
 msgid "Set Font Size"
 msgstr "बिन्दु किसिम सेट करव"
 
-#: text/KoTextEditor_format.cpp:324
+#: text/KoTextEditor_format.cpp:318
 #, fuzzy
 #| msgid "Set background"
 msgctxt "(qtundo-format)"
 msgid "Set Background Color"
 msgstr "पिछोत अंगना सेट करव"
 
-#: text/KoTextEditor_format.cpp:337
+#: text/KoTextEditor_format.cpp:331
 #, fuzzy
 #| msgid "Text Color..."
 msgctxt "(qtundo-format)"
 msgid "Set Text Color"
 msgstr "पाठ रंग..."
 
-#: text/KoTextEditor_format.cpp:365 text/KoTextEditor_format.cpp:404
+#: text/KoTextEditor_format.cpp:359 text/KoTextEditor_format.cpp:398
 #, fuzzy
 #| msgid "Set Character Style"
 msgctxt "(qtundo-format)"
 msgid "Set Character Style"
 msgstr "अक्छर सैली सेट करव"
 
-#: text/KoTextEditor_format.cpp:470
+#: text/KoTextEditor_format.cpp:464
 #, fuzzy
 #| msgid "Set Paragraph Style"
 msgctxt "(qtundo-format)"
 msgid "Set Paragraph Style"
 msgstr "पैराग्राफ सैली सेट करव"
 
-#: text/KoTextEditor_format.cpp:532
+#: text/KoTextEditor_format.cpp:526
 #, fuzzy
 #| msgid "Format"
 msgctxt "(qtundo-format)"
@@ -3507,7 +3611,7 @@ msgid "Generic"
 msgstr "जेनेरिक"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:517
+#: widgets/KoModeBox.cpp:549
 #, kde-format
 msgid "Text"
 msgstr "पाठ"
@@ -3669,30 +3773,30 @@ msgstr "लकीरें आयात करव:"
 msgid "to"
 msgstr "को"
 
-#: widgets/KoDialog.cpp:256
+#: widgets/KoDialog.cpp:261
 #, kde-format
 msgid "&Try"
 msgstr ""
 
-#: widgets/KoDialog.cpp:459
+#: widgets/KoDialog.cpp:464
 #, fuzzy, kde-format
 #| msgid "Modified:"
 msgid "modified"
 msgstr "परिवर्धितः"
 
-#: widgets/KoDialog.cpp:468
+#: widgets/KoDialog.cpp:473
 #, kde-format
 msgctxt "Document/application separator in titlebar"
 msgid " – "
 msgstr ""
 
-#: widgets/KoDialog.cpp:823
+#: widgets/KoDialog.cpp:828
 #, fuzzy, kde-format
 #| msgid "Detailed View"
 msgid "&Details"
 msgstr "विस्तृत दृस्य"
 
-#: widgets/KoDialog.cpp:971
+#: widgets/KoDialog.cpp:976
 #, kde-format
 msgid "Get help..."
 msgstr ""
@@ -4124,30 +4228,30 @@ msgstr ""
 msgid "&Add to Predefined Gradients"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:520
+#: widgets/KoModeBox.cpp:552
 #, fuzzy, kde-format
 #| msgid "Text"
 msgid "Icon and Text"
 msgstr "पाठ"
 
-#: widgets/KoModeBox.cpp:521
+#: widgets/KoModeBox.cpp:553
 #, kde-format
 msgid "Icon only"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:524
+#: widgets/KoModeBox.cpp:556
 #, fuzzy, kde-format
 #| msgid "Single sided"
 msgid "Sidebar side"
 msgstr "एक साइड वाले"
 
-#: widgets/KoModeBox.cpp:533
+#: widgets/KoModeBox.cpp:565
 #, fuzzy, kde-format
 #| msgid "Left indent"
 msgid "Left side"
 msgstr "डेरी हासिया"
 
-#: widgets/KoModeBox.cpp:534
+#: widgets/KoModeBox.cpp:566
 #, fuzzy, kde-format
 #| msgid "Right indent"
 msgid "Right side"
@@ -9707,11 +9811,6 @@ msgstr "%1%"
 #~ msgid "Line Color"
 #~ msgstr "रंग"
 
-#, fuzzy
-#~| msgid "Line Border"
-#~ msgid "Line Style"
-#~ msgstr "लकीर चौड़ाई"
-
 #~ msgid "Position"
 #~ msgstr "स्थिति"
 
@@ -10294,11 +10393,6 @@ msgstr "%1%"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Insert Bookmark"
 #~ msgstr "ब्रेक भरव"
-
-#, fuzzy
-#~| msgid "Insert page"
-#~ msgid "Insert Table"
-#~ msgstr "पेज भरव"
 
 #, fuzzy
 #~| msgid "Insert page"

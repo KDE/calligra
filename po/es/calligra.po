@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-08-31 18:25+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -105,23 +105,23 @@ msgstr "Exactitud:"
 msgid "Pencil"
 msgstr "Lápiz"
 
-#: flake/commands/KoConnectionShapeTypeCommand.cpp:17
+#: flake/commands/KoConnectionShapeTypeCommand.cpp:16
 msgctxt "(qtundo-format)"
 msgid "Change Connection"
 msgstr "Cambiar la conexión"
 
-#: flake/commands/KoParameterHandleMoveCommand.cpp:26
+#: flake/commands/KoParameterHandleMoveCommand.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Change parameter"
 msgstr "Cambiar el parámetro"
 
-#: flake/commands/KoParameterToPathCommand.cpp:32
-#: flake/commands/KoParameterToPathCommand.cpp:41
+#: flake/commands/KoParameterToPathCommand.cpp:31
+#: flake/commands/KoParameterToPathCommand.cpp:40
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Convertir en una trayectoria"
 
-#: flake/commands/KoPathBreakAtPointCommand.cpp:29
+#: flake/commands/KoPathBreakAtPointCommand.cpp:28
 msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "Romper la subtrayectoria en los puntos"
@@ -131,186 +131,186 @@ msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr "Combinar las trayectorias"
 
-#: flake/commands/KoPathControlPointMoveCommand.cpp:32
+#: flake/commands/KoPathControlPointMoveCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Move control point"
 msgstr "Mover el punto de control"
 
-#: flake/commands/KoPathFillRuleCommand.cpp:33
+#: flake/commands/KoPathFillRuleCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Set fill rule"
 msgstr "Establecer la regla de relleno"
 
-#: flake/commands/KoPathPointInsertCommand.cpp:70
+#: flake/commands/KoPathPointInsertCommand.cpp:71
 msgctxt "(qtundo-format)"
 msgid "Insert points"
 msgstr "Insertar puntos"
 
-#: flake/commands/KoPathPointMergeCommand.cpp:138
+#: flake/commands/KoPathPointMergeCommand.cpp:137
 msgctxt "(qtundo-format)"
 msgid "Merge points"
 msgstr "Fusionar los puntos"
 
-#: flake/commands/KoPathPointMoveCommand.cpp:36
-#: flake/commands/KoPathPointMoveCommand.cpp:52
+#: flake/commands/KoPathPointMoveCommand.cpp:38
+#: flake/commands/KoPathPointMoveCommand.cpp:54
 msgctxt "(qtundo-format)"
 msgid "Move points"
 msgstr "Mover los puntos"
 
-#: flake/commands/KoPathPointRemoveCommand.cpp:92
-#: flake/commands/KoPathPointRemoveCommand.cpp:120
+#: flake/commands/KoPathPointRemoveCommand.cpp:94
+#: flake/commands/KoPathPointRemoveCommand.cpp:122
 msgctxt "(qtundo-format)"
 msgid "Remove points"
 msgstr "Eliminar los puntos"
 
-#: flake/commands/KoPathPointTypeCommand.cpp:32
+#: flake/commands/KoPathPointTypeCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Set point type"
 msgstr "Establecer el tipo de punto"
 
-#: flake/commands/KoPathReverseCommand.cpp:39
+#: flake/commands/KoPathReverseCommand.cpp:38
 msgctxt "(qtundo-format)"
 msgid "Reverse paths"
 msgstr "Invertir las trayectorias"
 
-#: flake/commands/KoPathSegmentBreakCommand.cpp:28
+#: flake/commands/KoPathSegmentBreakCommand.cpp:26
 msgctxt "(qtundo-format)"
 msgid "Break subpath"
 msgstr "Romper la subtrayectoria"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:118
+#: flake/commands/KoPathSegmentTypeCommand.cpp:117
 msgctxt "(qtundo-format)"
 msgid "Change segments to curves"
 msgstr "Cambiar los segmentos a curvas"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:120
+#: flake/commands/KoPathSegmentTypeCommand.cpp:119
 msgctxt "(qtundo-format)"
 msgid "Change segments to lines"
 msgstr "Cambiar los segmentos a líneas"
 
-#: flake/commands/KoPathShapeMarkerCommand.cpp:23
+#: flake/commands/KoPathShapeMarkerCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Set marker"
 msgstr "Establecer un marcador"
 
-#: flake/commands/KoShapeAlignCommand.cpp:78
+#: flake/commands/KoShapeAlignCommand.cpp:76
 msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "Alinear las formas"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:50
-#: flake/commands/KoShapeBackgroundCommand.cpp:61
-#: flake/commands/KoShapeBackgroundCommand.cpp:77
+#: flake/commands/KoShapeBackgroundCommand.cpp:47
+#: flake/commands/KoShapeBackgroundCommand.cpp:58
+#: flake/commands/KoShapeBackgroundCommand.cpp:74
 msgctxt "(qtundo-format)"
 msgid "Set background"
 msgstr "Establecer el fondo"
 
-#: flake/commands/KoShapeClipCommand.cpp:64
-#: flake/commands/KoShapeClipCommand.cpp:81
+#: flake/commands/KoShapeClipCommand.cpp:62
+#: flake/commands/KoShapeClipCommand.cpp:79
 msgctxt "(qtundo-format)"
 msgid "Clip Shape"
 msgstr "Recortar forma"
 
-#: flake/commands/KoShapeCreateCommand.cpp:41
+#: flake/commands/KoShapeCreateCommand.cpp:39
 msgctxt "(qtundo-format)"
 msgid "Create shape"
 msgstr "Crear forma"
 
-#: flake/commands/KoShapeDeleteCommand.cpp:44
+#: flake/commands/KoShapeDeleteCommand.cpp:42
 msgctxt "(qtundo-format) Delete one shape"
 msgid "Delete shape"
 msgstr "Borrar forma"
 
-#: flake/commands/KoShapeDeleteCommand.cpp:56
+#: flake/commands/KoShapeDeleteCommand.cpp:54
 msgctxt "(qtundo-format)"
 msgid "Delete shape"
 msgid_plural "Delete shapes"
 msgstr[0] "Borrar forma"
 msgstr[1] "Borrar formas"
 
-#: flake/commands/KoShapeDistributeCommand.cpp:121
+#: flake/commands/KoShapeDistributeCommand.cpp:119
 msgctxt "(qtundo-format)"
 msgid "Distribute shapes"
 msgstr "Distribuir formas"
 
-#: flake/commands/KoShapeGroupCommand.cpp:85
+#: flake/commands/KoShapeGroupCommand.cpp:83
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Agrupar formas"
 
-#: flake/commands/KoShapeGroupCommand.cpp:87
+#: flake/commands/KoShapeGroupCommand.cpp:85
 msgctxt "(qtundo-format)"
 msgid "Add shapes to group"
 msgstr "Añadir formas al grupo"
 
-#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:17
+#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:15
 msgctxt "(qtundo-format)"
 msgid "Keep Aspect Ratio"
 msgstr "Mantener la proporción"
 
-#: flake/commands/KoShapeLockCommand.cpp:23
+#: flake/commands/KoShapeLockCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Lock shapes"
 msgstr "Bloquear las formas"
 
-#: flake/commands/KoShapeMoveCommand.cpp:37
-#: flake/commands/KoShapeMoveCommand.cpp:57
+#: flake/commands/KoShapeMoveCommand.cpp:33
+#: flake/commands/KoShapeMoveCommand.cpp:53
 msgctxt "(qtundo-format)"
 msgid "Move shapes"
 msgstr "Mover las formas"
 
-#: flake/commands/KoShapeRenameCommand.cpp:29
+#: flake/commands/KoShapeRenameCommand.cpp:28
 msgctxt "(qtundo-format)"
 msgid "Rename Shape"
 msgstr "Renombrar forma"
 
-#: flake/commands/KoShapeReorderCommand.cpp:40
+#: flake/commands/KoShapeReorderCommand.cpp:37
 msgctxt "(qtundo-format)"
 msgid "Reorder shapes"
 msgstr "Reordenar las formas"
 
-#: flake/commands/KoShapeRunAroundCommand.cpp:77
+#: flake/commands/KoShapeRunAroundCommand.cpp:75
 msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "Cambiar la disposición de la forma"
 
-#: flake/commands/KoShapeShadowCommand.cpp:61
-#: flake/commands/KoShapeShadowCommand.cpp:78
-#: flake/commands/KoShapeShadowCommand.cpp:89
+#: flake/commands/KoShapeShadowCommand.cpp:59
+#: flake/commands/KoShapeShadowCommand.cpp:76
+#: flake/commands/KoShapeShadowCommand.cpp:87
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
 msgstr "Establecer sombra"
 
-#: flake/commands/KoShapeShearCommand.cpp:43
+#: flake/commands/KoShapeShearCommand.cpp:41
 msgctxt "(qtundo-format)"
 msgid "Shear shapes"
 msgstr "Proyectar las formas"
 
-#: flake/commands/KoShapeSizeCommand.cpp:33
+#: flake/commands/KoShapeSizeCommand.cpp:32
 msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "Redimensionar las formas"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:65
-#: flake/commands/KoShapeStrokeCommand.cpp:82
-#: flake/commands/KoShapeStrokeCommand.cpp:93
+#: flake/commands/KoShapeStrokeCommand.cpp:63
+#: flake/commands/KoShapeStrokeCommand.cpp:80
+#: flake/commands/KoShapeStrokeCommand.cpp:91
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr "Establecer trazo"
 
-#: flake/commands/KoShapeTransparencyCommand.cpp:33
-#: flake/commands/KoShapeTransparencyCommand.cpp:44
-#: flake/commands/KoShapeTransparencyCommand.cpp:57
+#: flake/commands/KoShapeTransparencyCommand.cpp:31
+#: flake/commands/KoShapeTransparencyCommand.cpp:42
+#: flake/commands/KoShapeTransparencyCommand.cpp:55
 msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "Establecer la opacidad"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:115
+#: flake/commands/KoShapeUnclipCommand.cpp:113
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "Deshacer el recorte de la forma"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:125
+#: flake/commands/KoShapeUnclipCommand.cpp:123
 msgctxt "(qtundo-format)"
 msgid "Unclip Shapes"
 msgstr "Deshacer el recorte de las formas"
@@ -320,17 +320,17 @@ msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Desagrupar formas"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:36
+#: flake/commands/KoSubpathJoinCommand.cpp:35
 msgctxt "(qtundo-format)"
 msgid "Close subpath"
 msgstr "Cerrar la subtrayectoria"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:38
+#: flake/commands/KoSubpathJoinCommand.cpp:37
 msgctxt "(qtundo-format)"
 msgid "Join subpaths"
 msgstr "Unir las subtrayectorias"
 
-#: flake/commands/KoSubpathRemoveCommand.cpp:19
+#: flake/commands/KoSubpathRemoveCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Remove subpath"
 msgstr "Eliminar la subtrayectoria"
@@ -364,38 +364,38 @@ msgstr "Nudo"
 msgid "A connection between two other shapes"
 msgstr "Una conexión entre otras dos formas"
 
-#: flake/KoGridData.cpp:206
+#: flake/KoGridData.cpp:207
 #, kde-format
 msgid "Show Grid"
 msgstr "Mostrar rejilla"
 
-#: flake/KoGridData.cpp:207
+#: flake/KoGridData.cpp:208
 #, kde-format
 msgid "Shows or hides grid"
 msgstr "Muestra u oculta la rejilla"
 
-#: flake/KoPathShapeFactory.cpp:22
+#: flake/KoPathShapeFactory.cpp:21
 #, kde-format
 msgid "Simple path shape"
 msgstr "Forma de trayectoria sencilla"
 
-#: flake/KoPathShapeFactory.cpp:24
+#: flake/KoPathShapeFactory.cpp:23
 #, kde-format
 msgid "A simple path shape"
 msgstr "Una forma de trayectoria sencilla"
 
-#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:45
 #, kde-format
 msgid "%1 Options"
 msgstr "Opciones de %1"
 
-#: flake/KoShapePaste.cpp:165
+#: flake/KoShapePaste.cpp:164
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "Pegar las formas"
 
-#: flake/KoToolManager.cpp:446
+#: flake/KoToolManager.cpp:440
 #, kde-format
 msgid "Active tool: %1"
 msgstr "Herramienta activa: %1"
@@ -453,7 +453,7 @@ msgstr "Intersección de líneas"
 msgid "Guide lines"
 msgstr "Líneas de guía"
 
-#: flake/svg/SvgShapeFactory.cpp:23
+#: flake/svg/SvgShapeFactory.cpp:24
 #, kde-format
 msgid "Embedded svg shape"
 msgstr "Forma svg empotrada"
@@ -468,115 +468,115 @@ msgstr "Crear un objeto"
 msgid "Pan"
 msgstr "Panorámica"
 
-#: flake/tools/KoPathSegmentChangeStrategy.cpp:127
+#: flake/tools/KoPathSegmentChangeStrategy.cpp:124
 msgctxt "(qtundo-format)"
 msgid "Change Segment"
 msgstr "Cambiar el segmento"
 
-#: flake/tools/KoPathTool.cpp:95
+#: flake/tools/KoPathTool.cpp:93
 #, kde-format
 msgid "Corner point"
 msgstr "Punto de esquina"
 
-#: flake/tools/KoPathTool.cpp:100
+#: flake/tools/KoPathTool.cpp:98
 #, kde-format
 msgid "Smooth point"
 msgstr "Punto suave"
 
-#: flake/tools/KoPathTool.cpp:105
+#: flake/tools/KoPathTool.cpp:103
 #, kde-format
 msgid "Symmetric Point"
 msgstr "Punto simétrico"
 
-#: flake/tools/KoPathTool.cpp:110
+#: flake/tools/KoPathTool.cpp:108
 #, kde-format
 msgid "Make curve point"
 msgstr "Crear un punto de la curva"
 
-#: flake/tools/KoPathTool.cpp:114
+#: flake/tools/KoPathTool.cpp:112
 #, kde-format
 msgid "Make line point"
 msgstr "Crear un punto de la línea"
 
-#: flake/tools/KoPathTool.cpp:118
+#: flake/tools/KoPathTool.cpp:116
 #, kde-format
 msgid "Segment to Line"
 msgstr "Segmento a línea"
 
-#: flake/tools/KoPathTool.cpp:123
+#: flake/tools/KoPathTool.cpp:121
 #, kde-format
 msgid "Segment to Curve"
 msgstr "Segmento a curva"
 
-#: flake/tools/KoPathTool.cpp:128
+#: flake/tools/KoPathTool.cpp:126
 #, kde-format
 msgid "Insert point"
 msgstr "Insertar un punto"
 
-#: flake/tools/KoPathTool.cpp:133
+#: flake/tools/KoPathTool.cpp:131
 #, kde-format
 msgid "Remove point"
 msgstr "Eliminar el punto"
 
-#: flake/tools/KoPathTool.cpp:138
+#: flake/tools/KoPathTool.cpp:136
 #, kde-format
 msgid "Break at point"
 msgstr "Romper en un punto"
 
-#: flake/tools/KoPathTool.cpp:142
+#: flake/tools/KoPathTool.cpp:140
 #, kde-format
 msgid "Break at segment"
 msgstr "Romper en un segmento"
 
-#: flake/tools/KoPathTool.cpp:146
+#: flake/tools/KoPathTool.cpp:144
 #, kde-format
 msgid "Join with segment"
 msgstr "Unir con un segmento"
 
-#: flake/tools/KoPathTool.cpp:151
+#: flake/tools/KoPathTool.cpp:149
 #, kde-format
 msgid "Merge points"
 msgstr "Fusionar los puntos"
 
-#: flake/tools/KoPathTool.cpp:155
+#: flake/tools/KoPathTool.cpp:153
 #, kde-format
 msgid "To Path"
 msgstr "A trayectoria"
 
-#: flake/tools/KoPathTool.cpp:188
+#: flake/tools/KoPathTool.cpp:186
 #, kde-format
 msgid "Line/Curve"
 msgstr "Línea/Curva"
 
-#: flake/tools/KoPathTool.cpp:527
+#: flake/tools/KoPathTool.cpp:525
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Arrastre para mover el asa."
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:590
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 "Arrastre para mover el punto. Mayúsculas+clic para cambiar el tipo de punto."
 
-#: flake/tools/KoPathTool.cpp:594
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Arrastre para mover el punto de control."
 
-#: flake/tools/KoPathTool.cpp:619
+#: flake/tools/KoPathTool.cpp:617
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 "Arrastrar para modificar la curva directamente. Doble clic para insertar un "
 "nuevo punto de trayectoria."
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:624
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Pulse B para romper la trayectoria en el punto seleccionado."
 
-#: flake/tools/KoPathTool.cpp:628
+#: flake/tools/KoPathTool.cpp:626
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Pulse B para romper la trayectoria en los segmentos seleccionados."
@@ -1472,7 +1472,7 @@ msgstr "sin título"
 msgid "Open Document"
 msgstr "Abrir un documento"
 
-#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:521
 #, kde-format
 msgid "Import Document"
 msgstr "Importar un documento"
@@ -1487,7 +1487,7 @@ msgstr "Exportar como PDF"
 msgid "Cannot export to the specified file"
 msgstr "No se puede exportar al archivo especificado"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
 #, kde-format
 msgid "Document"
 msgstr "Documento"
@@ -1579,8 +1579,8 @@ msgctxt "File access date and time. %1 is date time"
 msgid "<tr><td><b>Accessed:</b></td><td>%1</td></tr>"
 msgstr "<tr><td><b>Accedido:</b></td><td>%1</td></tr>"
 
-#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:95
-#: text/styles/KoStyleManager.cpp:100
+#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:96
+#: text/styles/KoStyleManager.cpp:101
 #, kde-format
 msgid "Default"
 msgstr "Predeterminado"
@@ -1600,12 +1600,12 @@ msgstr "Flechas"
 msgid "Funny"
 msgstr "Divertidas"
 
-#: main/KoStandardAction.cpp:19
+#: main/KoStandardAction.cpp:20
 #, kde-format
 msgid "Show Guides"
 msgstr "Mostrar las guías"
 
-#: main/KoStandardAction.cpp:20
+#: main/KoStandardAction.cpp:21
 #, kde-format
 msgid "Shows or hides guides"
 msgstr "Muestra u oculta las guías"
@@ -2145,196 +2145,196 @@ msgstr "Seleccione un diseño de diapositiva maestra:"
 msgid "Master Page"
 msgstr "Página maestra"
 
-#: pageapp/KoPADocumentModel.cpp:170 pageapp/KoPAPageThumbnailModel.cpp:52
+#: pageapp/KoPADocumentModel.cpp:171 pageapp/KoPAPageThumbnailModel.cpp:52
 #, kde-format
 msgid "Slide %1"
 msgstr "Diapositiva %1"
 
-#: pageapp/KoPADocumentModel.cpp:172
+#: pageapp/KoPADocumentModel.cpp:173
 #, kde-format
 msgid "Page  %1"
 msgstr "Página %1"
 
-#: pageapp/KoPADocumentModel.cpp:175
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentModel.cpp:176
+#: pageapp/KoPADocumentStructureDocker.cpp:111
 #, kde-format
 msgid "Layer"
 msgstr "Capa"
 
-#: pageapp/KoPADocumentModel.cpp:177
+#: pageapp/KoPADocumentModel.cpp:178
 #, kde-format
 msgid "Group"
 msgstr "Grupo"
 
-#: pageapp/KoPADocumentModel.cpp:179
+#: pageapp/KoPADocumentModel.cpp:180
 #, kde-format
 msgid "Shape"
 msgstr "Forma"
 
-#: pageapp/KoPADocumentModel.cpp:268
+#: pageapp/KoPADocumentModel.cpp:269
 msgctxt "(qtundo-format)"
 msgid "Rename Slide"
 msgstr "Renombrar diapositiva"
 
-#: pageapp/KoPADocumentModel.cpp:270
+#: pageapp/KoPADocumentModel.cpp:271
 msgctxt "(qtundo-format)"
 msgid "Rename Page"
 msgstr "Renombrar página"
 
-#: pageapp/KoPADocumentModel.cpp:273
+#: pageapp/KoPADocumentModel.cpp:274
 msgctxt "(qtundo-format)"
 msgid "Rename Layer"
 msgstr "Renombrar capa"
 
-#: pageapp/KoPADocumentModel.cpp:309
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentModel.cpp:310
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #, kde-format
 msgid "Slide"
 msgstr "Diapositiva"
 
-#: pageapp/KoPADocumentModel.cpp:312
+#: pageapp/KoPADocumentModel.cpp:313
 #, kde-format
 msgid "Visible"
 msgstr "Visible"
 
-#: pageapp/KoPADocumentModel.cpp:313
+#: pageapp/KoPADocumentModel.cpp:314
 #, kde-format
 msgid "Locked"
 msgstr "Bloqueado"
 
-#: pageapp/KoPADocumentModel.cpp:525 pageapp/KoPADocumentModel.cpp:544
+#: pageapp/KoPADocumentModel.cpp:526 pageapp/KoPADocumentModel.cpp:545
 msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "Cambiar los padres de las formas"
 
-#: pageapp/KoPADocumentModel.cpp:677
+#: pageapp/KoPADocumentModel.cpp:678
 #, kde-format
 msgid "&Move Here"
 msgstr "&Mover aquí"
 
-#: pageapp/KoPADocumentModel.cpp:681
+#: pageapp/KoPADocumentModel.cpp:682
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Copiar aquí"
 
-#: pageapp/KoPADocumentModel.cpp:685
+#: pageapp/KoPADocumentModel.cpp:686
 #, kde-format
 msgid "C&ancel"
 msgstr "C&ancelar"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:98
+#: pageapp/KoPADocumentStructureDocker.cpp:99
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "Añadir una nueva diapositiva o capa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, kde-format
 msgid "Slides"
 msgstr "Diapositivas"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:101
+#: pageapp/KoPADocumentStructureDocker.cpp:102
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "Añadir una nueva página o capa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "Página"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:623
+#: pageapp/KoPADocumentStructureDocker.cpp:118
+#: pageapp/KoPADocumentStructureDocker.cpp:624
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Borrar los objetos seleccionados"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:125
+#: pageapp/KoPADocumentStructureDocker.cpp:126
 #, kde-format
 msgid "Raise selected objects"
 msgstr "Alzar los objetos seleccionados"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:131
+#: pageapp/KoPADocumentStructureDocker.cpp:132
 #, kde-format
 msgid "Lower selected objects"
 msgstr "Bajar los objetos seleccionados"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:140
+#: pageapp/KoPADocumentStructureDocker.cpp:141
 #, kde-format
 msgid "Minimal View"
 msgstr "Vista mínima"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:142
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Detailed View"
 msgstr "Vista detallada"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:144
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Thumbnail View"
 msgstr "Vista en miniatura"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:154
+#: pageapp/KoPADocumentStructureDocker.cpp:155
 #, kde-format
 msgid "View mode"
 msgstr "Modo de visualización"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Introduzca el nombre de la nueva capa:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "New Layer"
 msgstr "Nueva capa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "New layer"
 msgstr "Nueva capa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:316
+#: pageapp/KoPADocumentStructureDocker.cpp:317
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Crear una capa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:342
+#: pageapp/KoPADocumentStructureDocker.cpp:343
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Borrar la capa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "No fue posible borrar todas las capas. Se precisa al menos una capa."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Error al borrar las capas"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:619
+#: pageapp/KoPADocumentStructureDocker.cpp:620
 #, kde-format
 msgid "Add a new slide"
 msgstr "Añadir una nueva diapositiva"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:621
+#: pageapp/KoPADocumentStructureDocker.cpp:622
 #, kde-format
 msgid "Add a new page"
 msgstr "Añadir una nueva página"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, kde-format
 msgid "Cut"
 msgstr "Cortar"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, kde-format
 msgid "Copy"
 msgstr "Copiar"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:628
 #, kde-format
 msgid "Paste"
 msgstr "Pegar"
@@ -2373,92 +2373,92 @@ msgstr "&Borrar"
 msgid "Snap to Grid"
 msgstr "Ajustar a la rejilla"
 
-#: pageapp/KoPAView.cpp:369
+#: pageapp/KoPAView.cpp:370
 #, kde-format
 msgid "Show Master Pages"
 msgstr "Mostrar las páginas maestras"
 
-#: pageapp/KoPAView.cpp:373
+#: pageapp/KoPAView.cpp:374
 #, kde-format
 msgid "Show Rulers"
 msgstr "Mostrar las reglas"
 
-#: pageapp/KoPAView.cpp:375
+#: pageapp/KoPAView.cpp:376
 #, kde-format
 msgid "Show/hide the view's rulers"
 msgstr "Mostrar/ocultar las reglas de la vista"
 
-#: pageapp/KoPAView.cpp:379
+#: pageapp/KoPAView.cpp:380
 #, kde-format
 msgid "Show Page Margins"
 msgstr "Mostrar márgenes de la página"
 
-#: pageapp/KoPAView.cpp:381
+#: pageapp/KoPAView.cpp:382
 #, kde-format
 msgid "Show/hide the page margins"
 msgstr "Mostrar/ocultar los márgenes de la página"
 
-#: pageapp/KoPAView.cpp:385
+#: pageapp/KoPAView.cpp:386
 #, kde-format
 msgid "Insert Page"
 msgstr "Insertar una página"
 
-#: pageapp/KoPAView.cpp:387 pageapp/KoPAView.cpp:388
+#: pageapp/KoPAView.cpp:388 pageapp/KoPAView.cpp:389
 #, kde-format
 msgid "Insert a new page after the current one"
 msgstr "Insertar una nueva página tras la actual"
 
-#: pageapp/KoPAView.cpp:391
+#: pageapp/KoPAView.cpp:392
 #, kde-format
 msgid "Copy Page"
 msgstr "Copiar la página"
 
-#: pageapp/KoPAView.cpp:393 pageapp/KoPAView.cpp:394
+#: pageapp/KoPAView.cpp:394 pageapp/KoPAView.cpp:395
 #, kde-format
 msgid "Copy the current page"
 msgstr "Copiar la página actual"
 
-#: pageapp/KoPAView.cpp:397
+#: pageapp/KoPAView.cpp:398
 #, kde-format
 msgid "Delete Page"
 msgstr "Borrar la página"
 
-#: pageapp/KoPAView.cpp:400 pageapp/KoPAView.cpp:401
+#: pageapp/KoPAView.cpp:401 pageapp/KoPAView.cpp:402
 #, kde-format
 msgid "Delete the current page"
 msgstr "Borrar la página actual"
 
-#: pageapp/KoPAView.cpp:404
+#: pageapp/KoPAView.cpp:405
 #, kde-format
 msgid "Master Page..."
 msgstr "Página maestra…"
 
-#: pageapp/KoPAView.cpp:408
+#: pageapp/KoPAView.cpp:409
 #, kde-format
 msgid "Page Layout..."
 msgstr "Disposición de la página…"
 
-#: pageapp/KoPAView.cpp:418
+#: pageapp/KoPAView.cpp:419
 #, kde-format
 msgid "Variable"
 msgstr "Variable"
 
-#: pageapp/KoPAView.cpp:424
+#: pageapp/KoPAView.cpp:425
 #, kde-format
 msgid "Import Document..."
 msgstr "Importar un documento…"
 
-#: pageapp/KoPAView.cpp:428
+#: pageapp/KoPAView.cpp:429
 #, kde-format
 msgid "Configure..."
 msgstr "Configurar…"
 
-#: pageapp/KoPAView.cpp:518
+#: pageapp/KoPAView.cpp:519
 #, kde-format
 msgid "Import Slideshow"
 msgstr "Importar una presentación"
 
-#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
+#: pageapp/KoPAView.cpp:538 pageapp/KoPAView.cpp:550 pageapp/KoPAView.cpp:553
 #, kde-format
 msgid ""
 "Could not import\n"
@@ -2467,7 +2467,7 @@ msgstr ""
 "No fue posible importar\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:665
+#: pageapp/KoPAView.cpp:666
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
 msgstr "Cambiar la disposición de la página"
@@ -2645,14 +2645,14 @@ msgstr "Almacenamiento de Calligra"
 msgid "The directory mode is not supported for remote locations."
 msgstr "No se admite el modo de directorio para ubicaciones remotas."
 
-#: text/commands/ChangeListCommand.cpp:30
-#: text/commands/ChangeListCommand.cpp:78
-#: text/commands/ChangeListCommand.cpp:90
+#: text/commands/ChangeListCommand.cpp:29
+#: text/commands/ChangeListCommand.cpp:77
+#: text/commands/ChangeListCommand.cpp:89
 msgctxt "(qtundo-format)"
 msgid "Change List"
 msgstr "Cambiar lista"
 
-#: text/commands/ChangeStylesMacroCommand.cpp:23
+#: text/commands/ChangeStylesMacroCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "Cambiar los estilos"
@@ -2662,59 +2662,59 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Borrar"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
-#: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
+#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Texto"
 
-#: text/commands/DeleteTableColumnCommand.cpp:23
+#: text/commands/DeleteTableColumnCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Delete Column"
 msgstr "Borrar columna"
 
-#: text/commands/DeleteTableRowCommand.cpp:23
+#: text/commands/DeleteTableRowCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Delete Row"
 msgstr "Borrar fila"
 
-#: text/commands/InsertNoteCommand.cpp:20
+#: text/commands/InsertNoteCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Insert Footnote"
 msgstr "Insertar nota al pie"
 
-#: text/commands/InsertNoteCommand.cpp:22
+#: text/commands/InsertNoteCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Insert Endnote"
 msgstr "Insertar nota al final"
 
-#: text/commands/InsertTableColumnCommand.cpp:25
+#: text/commands/InsertTableColumnCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Insert Column Right"
 msgstr "Insertar columna a la derecha"
 
-#: text/commands/InsertTableColumnCommand.cpp:27
+#: text/commands/InsertTableColumnCommand.cpp:23
 msgctxt "(qtundo-format)"
 msgid "Insert Column Left"
 msgstr "Insertar columna a la izquierda"
 
-#: text/commands/InsertTableRowCommand.cpp:25
+#: text/commands/InsertTableRowCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Insert Row Below"
 msgstr "Insertar fila debajo"
 
-#: text/commands/InsertTableRowCommand.cpp:27
+#: text/commands/InsertTableRowCommand.cpp:23
 msgctxt "(qtundo-format)"
 msgid "Insert Row Above"
 msgstr "Insertar fila encima"
 
-#: text/commands/ListItemNumberingCommand.cpp:22
+#: text/commands/ListItemNumberingCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Change List Numbering"
 msgstr "Cambiar la numeración de la lista"
 
-#: text/commands/NewSectionCommand.cpp:22
+#: text/commands/NewSectionCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "New Section"
 msgstr "Nueva sección"
@@ -2724,37 +2724,45 @@ msgctxt "(qtundo-format)"
 msgid "Direct Paragraph Formatting"
 msgstr "Formateo directo del párrafo"
 
-#: text/commands/RenameSectionCommand.cpp:20
+#: text/commands/RenameSectionCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "Renombrar sección"
 
-#: text/commands/ResizeTableCommand.cpp:30
+#: text/commands/ResizeTableCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Ajustar ancho de la columna"
 
-#: text/commands/ResizeTableCommand.cpp:32
+#: text/commands/ResizeTableCommand.cpp:29
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Ajustar altura de la fila"
 
-#: text/commands/SplitSectionsCommand.cpp:24
+#: text/commands/SplitSectionsCommand.cpp:22
 msgctxt "(qtundo-format)"
 msgid "Split sections startings"
 msgstr "Dividir el inicio de las secciones"
 
-#: text/commands/SplitSectionsCommand.cpp:26
+#: text/commands/SplitSectionsCommand.cpp:24
 msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr "Dividir el final de las secciones"
 
-#: text/commands/TextPasteCommand.cpp:38
+#: text/commands/SplitTableCellCommand.cpp:13
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Split Cells"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Split Cell"
+msgstr "Dividir celdas"
+
+#: text/commands/TextPasteCommand.cpp:33
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "Pegar como texto"
 
-#: text/commands/TextPasteCommand.cpp:40
+#: text/commands/TextPasteCommand.cpp:35
 msgctxt "(qtundo-format)"
 msgid "Paste"
 msgstr "Pegar"
@@ -2814,7 +2822,7 @@ msgstr[1] "Se han realizado %1 sustituciones"
 msgid "Replace %1 with %2?"
 msgstr "¿Sustituir %1 por %2?"
 
-#: text/KoSectionModel.cpp:88
+#: text/KoSectionModel.cpp:89
 #, kde-format
 msgctxt "new numbered section name"
 msgid "New section %1"
@@ -2838,172 +2846,282 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Doble"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
-#: text/KoTextEditor.cpp:1485
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
+#: text/KoTextEditor.cpp:1974
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Nuevo párrafo"
 
-#: text/KoTextEditor.cpp:477
+#: text/KoTextEditor.cpp:483
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "Añadir un marcador"
 
-#: text/KoTextEditor.cpp:492
+#: text/KoTextEditor.cpp:498
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "Añadir anotación"
 
-#: text/KoTextEditor.cpp:516
+#: text/KoTextEditor.cpp:522
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "Insertar un índice"
 
-#: text/KoTextEditor.cpp:542
+#: text/KoTextEditor.cpp:548
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "Insertar una variable"
 
-#: text/KoTextEditor.cpp:606
+#: text/KoTextEditor.cpp:612
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "Insertar un salto"
 
-#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
-#: text/KoTextEditor.cpp:931
+#: text/KoTextEditor.cpp:969 text/KoTextEditor.cpp:971
+#: text/KoTextEditor.cpp:987
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "Insertar tabla"
 
-#: text/KoTextEditor.cpp:1071
+#: text/KoTextEditor.cpp:1108
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "Fusionar celdas"
 
-#: text/KoTextEditor.cpp:1088
+#: text/KoTextEditor.cpp:1130
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "Dividir celdas"
 
-#: text/KoTextEditor.cpp:1114
+#: text/KoTextEditor.cpp:1179
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Shadow"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Heading Rows"
+msgstr "Establecer sombra"
+
+#: text/KoTextEditor.cpp:1192
+msgctxt "(qtundo-format) Table undo action"
+msgid "Allow Table to Split"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1214
+msgctxt "(qtundo-format) Table undo action"
+msgid "Keep Rows Together"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Insert Table"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Table"
+msgstr "Insertar tabla"
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Insert Table"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Table"
+msgstr "Insertar tabla"
+
+#: text/KoTextEditor.cpp:1245
+#, fuzzy
+#| msgctxt "@title:group"
+#| msgid "Shape Properties"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Properties"
+msgstr "Propiedades de la forma"
+
+#: text/KoTextEditor.cpp:1328
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Adjust Column Width"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Column Width"
+msgstr "Ajustar ancho de la columna"
+
+#: text/KoTextEditor.cpp:1350
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Adjust Row Height"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Row Height"
+msgstr "Ajustar altura de la fila"
+
+#: text/KoTextEditor.cpp:1367
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Distribute shapes"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Distribute Columns"
+msgstr "Distribuir formas"
+
+#: text/KoTextEditor.cpp:1396
+#, fuzzy
+#| msgid "Page Background"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Background"
+msgstr "Fondo de la página"
+
+#: text/KoTextEditor.cpp:1407
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Alignment"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Alignment"
+msgstr "Cambiar la alineación"
+
+#: text/KoTextEditor.cpp:1414
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Padding"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1487
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Styles"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Style"
+msgstr "Cambiar los estilos"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Merge Cells"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Cells"
+msgstr "Fusionar celdas"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Split Cells"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Cells"
+msgstr "Dividir celdas"
+
+#: text/KoTextEditor.cpp:1576
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "Ajustar el ancho de la tabla"
 
-#: text/KoTextEditor.cpp:1130
+#: text/KoTextEditor.cpp:1595
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Cambiar el formato del borde"
 
-#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
-#: text/KoTextEditor.cpp:1199
+#: text/KoTextEditor.cpp:1644 text/KoTextEditor.cpp:1646
+#: text/KoTextEditor.cpp:1664
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "Insertar tabla de contenidos"
 
-#: text/KoTextEditor.cpp:1238
+#: text/KoTextEditor.cpp:1703
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "Modificar la tabla de contenidos"
 
-#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
-#: text/KoTextEditor.cpp:1276
+#: text/KoTextEditor.cpp:1720 text/KoTextEditor.cpp:1722
+#: text/KoTextEditor.cpp:1741
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "Insertar bibliografía"
 
-#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
+#: text/KoTextEditor.cpp:1778 text/KoTextEditor.cpp:1780
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "Añadir cita"
 
-#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
-#: text/KoTextEditor.cpp:1382
+#: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
+#: text/KoTextEditor.cpp:1847
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "Escrita"
 
-#: text/KoTextEditor_format.cpp:57
+#: text/KoTextEditor_format.cpp:53
 msgctxt "(qtundo-format)"
 msgid "Bold"
 msgstr "Negrita"
 
-#: text/KoTextEditor_format.cpp:70
+#: text/KoTextEditor_format.cpp:66
 msgctxt "(qtundo-format)"
 msgid "Italic"
 msgstr "Itálica"
 
-#: text/KoTextEditor_format.cpp:83
+#: text/KoTextEditor_format.cpp:79
 msgctxt "(qtundo-format)"
 msgid "Underline"
 msgstr "Subrayado"
 
-#: text/KoTextEditor_format.cpp:102
+#: text/KoTextEditor_format.cpp:98
 msgctxt "(qtundo-format)"
 msgid "Strike Out"
 msgstr "Tachado"
 
-#: text/KoTextEditor_format.cpp:139 text/KoTextEditor_format.cpp:140
+#: text/KoTextEditor_format.cpp:135 text/KoTextEditor_format.cpp:136
 msgctxt "(qtundo-format)"
 msgid "Change Alignment"
 msgstr "Cambiar la alineación"
 
-#: text/KoTextEditor_format.cpp:157
+#: text/KoTextEditor_format.cpp:153
 msgctxt "(qtundo-format)"
 msgid "Set Vertical Alignment"
 msgstr "Establecer la alineación vertical"
 
-#: text/KoTextEditor_format.cpp:192 text/KoTextEditor_format.cpp:193
+#: text/KoTextEditor_format.cpp:188 text/KoTextEditor_format.cpp:189
 msgctxt "(qtundo-format)"
 msgid "Decrease Indent"
 msgstr "Reducir el sangrado"
 
-#: text/KoTextEditor_format.cpp:229 text/KoTextEditor_format.cpp:230
+#: text/KoTextEditor_format.cpp:225 text/KoTextEditor_format.cpp:226
 msgctxt "(qtundo-format)"
 msgid "Increase Indent"
 msgstr "Aumentar el sangrado"
 
-#: text/KoTextEditor_format.cpp:271 text/KoTextEditor_format.cpp:273
+#: text/KoTextEditor_format.cpp:266 text/KoTextEditor_format.cpp:268
 msgctxt "(qtundo-format)"
 msgid "Decrease font size"
 msgstr "Reducir el tamaño del tipo de letra"
 
-#: text/KoTextEditor_format.cpp:284 text/KoTextEditor_format.cpp:286
+#: text/KoTextEditor_format.cpp:279 text/KoTextEditor_format.cpp:281
 msgctxt "(qtundo-format)"
 msgid "Increase font size"
 msgstr "Aumentar el tamaño del tipo de letra"
 
-#: text/KoTextEditor_format.cpp:297
+#: text/KoTextEditor_format.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Set Font"
 msgstr "Establecer el tipo de letra"
 
-#: text/KoTextEditor_format.cpp:311
+#: text/KoTextEditor_format.cpp:305
 msgctxt "(qtundo-format)"
 msgid "Set Font Size"
 msgstr "Establecer el tamaño del tipo de letra"
 
-#: text/KoTextEditor_format.cpp:324
+#: text/KoTextEditor_format.cpp:318
 msgctxt "(qtundo-format)"
 msgid "Set Background Color"
 msgstr "Establecer el color de fondo"
 
-#: text/KoTextEditor_format.cpp:337
+#: text/KoTextEditor_format.cpp:331
 msgctxt "(qtundo-format)"
 msgid "Set Text Color"
 msgstr "Establecer el color del texto"
 
-#: text/KoTextEditor_format.cpp:365 text/KoTextEditor_format.cpp:404
+#: text/KoTextEditor_format.cpp:359 text/KoTextEditor_format.cpp:398
 msgctxt "(qtundo-format)"
 msgid "Set Character Style"
 msgstr "Establecer el estilo de los caracteres"
 
-#: text/KoTextEditor_format.cpp:470
+#: text/KoTextEditor_format.cpp:464
 msgctxt "(qtundo-format)"
 msgid "Set Paragraph Style"
 msgstr "Establecer el estilo del párrafo"
 
-#: text/KoTextEditor_format.cpp:532
+#: text/KoTextEditor_format.cpp:526
 msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "Formato"
@@ -3138,7 +3256,7 @@ msgid "Generic"
 msgstr "Genérico"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:517
+#: widgets/KoModeBox.cpp:549
 #, kde-format
 msgid "Text"
 msgstr "Texto"
@@ -3302,28 +3420,28 @@ msgstr "Importar las líneas:"
 msgid "to"
 msgstr "a"
 
-#: widgets/KoDialog.cpp:256
+#: widgets/KoDialog.cpp:261
 #, kde-format
 msgid "&Try"
 msgstr "&Probar"
 
-#: widgets/KoDialog.cpp:459
+#: widgets/KoDialog.cpp:464
 #, kde-format
 msgid "modified"
 msgstr "modificado"
 
-#: widgets/KoDialog.cpp:468
+#: widgets/KoDialog.cpp:473
 #, kde-format
 msgctxt "Document/application separator in titlebar"
 msgid " – "
 msgstr " – "
 
-#: widgets/KoDialog.cpp:823
+#: widgets/KoDialog.cpp:828
 #, kde-format
 msgid "&Details"
 msgstr "&Detalles"
 
-#: widgets/KoDialog.cpp:971
+#: widgets/KoDialog.cpp:976
 #, kde-format
 msgid "Get help..."
 msgstr "Obtener ayuda…"
@@ -3751,27 +3869,27 @@ msgstr "Detener color."
 msgid "&Add to Predefined Gradients"
 msgstr "&Añadir a gradientes predefinidos"
 
-#: widgets/KoModeBox.cpp:520
+#: widgets/KoModeBox.cpp:552
 #, kde-format
 msgid "Icon and Text"
 msgstr "Icono y texto"
 
-#: widgets/KoModeBox.cpp:521
+#: widgets/KoModeBox.cpp:553
 #, kde-format
 msgid "Icon only"
 msgstr "Solo icono"
 
-#: widgets/KoModeBox.cpp:524
+#: widgets/KoModeBox.cpp:556
 #, kde-format
 msgid "Sidebar side"
 msgstr "Lado de barra lateral"
 
-#: widgets/KoModeBox.cpp:533
+#: widgets/KoModeBox.cpp:565
 #, kde-format
 msgid "Left side"
 msgstr "Zona izquierda"
 
-#: widgets/KoModeBox.cpp:534
+#: widgets/KoModeBox.cpp:566
 #, kde-format
 msgid "Right side"
 msgstr "Zona derecha"

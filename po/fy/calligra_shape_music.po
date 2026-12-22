@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MusicShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2008-05-07 15:13+0200\n"
 "Last-Translator: Berend Ytsma <berendy@gmail.com>\n"
 "Language-Team: nl <kde-i18n-doc@lists.kde.org>\n"
@@ -500,20 +500,20 @@ msgid "Voice 4"
 msgstr "Stim 4"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
-#: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
-#: SimpleEntryTool.cpp:684
+#: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:88
+#: SimpleEntryTool.cpp:685
 #, kde-format
 msgid "Add measures"
 msgstr "Maten taheakje"
 
 #. i18n: ectx: property (text), widget (QToolButton, importButton)
-#: dialogs/SimpleEntryWidget.ui:387 SimpleEntryTool.cpp:79
+#: dialogs/SimpleEntryWidget.ui:387 SimpleEntryTool.cpp:80
 #, kde-format
 msgid "Import"
 msgstr "Ymportearje"
 
 #. i18n: ectx: property (text), widget (QToolButton, exportButton)
-#: dialogs/SimpleEntryWidget.ui:397 SimpleEntryTool.cpp:83
+#: dialogs/SimpleEntryWidget.ui:397 SimpleEntryTool.cpp:84
 #, kde-format
 msgid "Export"
 msgstr "Eksportearje"
@@ -524,12 +524,12 @@ msgstr "Eksportearje"
 msgid "Part 1"
 msgstr "Partijen"
 
-#: MusicShapeFactory.cpp:34
+#: MusicShapeFactory.cpp:35
 #, kde-format
 msgid "Music Shape"
 msgstr "Musyk foarm"
 
-#: MusicShapeFactory.cpp:36
+#: MusicShapeFactory.cpp:37
 #, kde-format
 msgid "A shape which provides a music editor"
 msgstr "In figuer mei in musykbewurker"
@@ -545,40 +545,40 @@ msgstr "Partijen"
 msgid "Music editing, parts"
 msgstr "Musyk bewurkark, partijen"
 
-#: SimpleEntryTool.cpp:227
+#: SimpleEntryTool.cpp:228
 #, kde-format
 msgid "Clef"
 msgstr "Sleutel"
 
-#: SimpleEntryTool.cpp:256
+#: SimpleEntryTool.cpp:257
 #, kde-format
 msgid "Time signature"
 msgstr "Maat oantsjutting"
 
-#: SimpleEntryTool.cpp:286
+#: SimpleEntryTool.cpp:287
 #, kde-format
 msgid "Key signature"
 msgstr "Foartekens"
 
-#: SimpleEntryTool.cpp:684
+#: SimpleEntryTool.cpp:685
 #, fuzzy, kde-format
 #| msgid "Add measures"
 msgid "Add how many measures?"
 msgstr "Maten taheakje"
 
-#: SimpleEntryTool.cpp:746
+#: SimpleEntryTool.cpp:747
 #, fuzzy, kde-format
 #| msgid "Import"
 msgctxt "@title:window"
 msgid "Import"
 msgstr "Ymportearje"
 
-#: SimpleEntryTool.cpp:746 SimpleEntryTool.cpp:765
+#: SimpleEntryTool.cpp:747 SimpleEntryTool.cpp:766
 #, kde-format
 msgid "MusicXML files (*.xml)"
 msgstr ""
 
-#: SimpleEntryTool.cpp:765
+#: SimpleEntryTool.cpp:766
 #, fuzzy, kde-format
 #| msgid "Export"
 msgctxt "@title:window"

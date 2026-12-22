@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2008-01-19 20:08+0700\n"
 "Last-Translator: Hoàng Đức Hiếu <hieu.d.hoang@gmail.com>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@lists.kde.org>\n"
@@ -573,7 +573,7 @@ msgstr "Kiểu:"
 msgid "Clone"
 msgstr "Lời kết"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
 #, fuzzy, kde-format
 msgid "Delete"
 msgstr "Xoá(delete)"
@@ -1447,7 +1447,7 @@ msgstr "Tiêu đề 3"
 msgid "Bullet List"
 msgstr "Danh sách không được xếp thứ tự"
 
-#: part/KWGui.cpp:68
+#: part/KWGui.cpp:74
 #, fuzzy, kde-format
 #| msgid "&Tools"
 msgid "Tools"
@@ -1580,34 +1580,34 @@ msgstr "Thuộc tính của Trang"
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:273
+#: part/KWView.cpp:277
 #, fuzzy, kde-format
 msgid "Create Template From Document..."
 msgstr "Chèn Mới "
 
-#: part/KWView.cpp:274
+#: part/KWView.cpp:278
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:276
+#: part/KWView.cpp:280
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:295
+#: part/KWView.cpp:299
 #, fuzzy, kde-format
 msgid "Show Formatting Characters"
 msgstr "Các kí tự Định dạng"
 
-#: part/KWView.cpp:301
+#: part/KWView.cpp:305
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Hiện/ẩn các kí tự không in được"
 
-#: part/KWView.cpp:303
+#: part/KWView.cpp:307
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1621,35 +1621,35 @@ msgstr ""
 "Hiện/ẩn các kí tự không in được.<br/><br/>Nếu được chọn, KWord hiện tab, "
 "khoảng trống, xuống dòng và các kí tự không in được khác."
 
-#: part/KWView.cpp:306
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:312
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:313
+#: part/KWView.cpp:317
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:315
+#: part/KWView.cpp:319
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "Cấu hình Viền Bảng"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:320
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Hiện hoặc ẩn viền khung"
 
-#: part/KWView.cpp:323
+#: part/KWView.cpp:327
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1659,19 +1659,19 @@ msgstr ""
 "Hiện hoặc ẩn viền khung.<br/><br/>Viền không bao giờ được in ra. Lựa chọn "
 "này hữu hiệu cho việc xem tài liệu sẽ in ra như thế nào."
 
-#: part/KWView.cpp:326
+#: part/KWView.cpp:330
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "Cấu hình Viền Bảng"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:336
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of table borders"
 msgstr "Hiện/ẩn các kí tự không in được"
 
-#: part/KWView.cpp:334
+#: part/KWView.cpp:338
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1684,18 +1684,18 @@ msgstr ""
 "Hiện/ẩn các kí tự không in được.<br/><br/>Nếu được chọn, KWord hiện tab, "
 "khoảng trống, xuống dòng và các kí tự không in được khác."
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:340
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:346
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of section bounds"
 msgstr "Hiện/ẩn các kí tự không in được"
 
-#: part/KWView.cpp:344
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1708,17 +1708,17 @@ msgstr ""
 "Hiện/ẩn các kí tự không in được.<br/><br/>Nếu được chọn, KWord hiện tab, "
 "khoảng trống, xuống dòng và các kí tự không in được khác."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:350
 #, kde-format
 msgid "Show Rulers"
 msgstr "Hiện Các thước kẻ"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Hiện hoặc ẩn các thước kẻ"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:354
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1731,49 +1731,49 @@ msgstr ""
 "khung, và có thể được dùng để định vị khoảng cách tab và nhiều thứ khác."
 "<p>Bỏ chọn ở đây để ẩn các thước kẻ.</p>"
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:365
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "Bắt vào Lưới"
 
-#: part/KWView.cpp:369
+#: part/KWView.cpp:374
 #, fuzzy, kde-format
 #| msgid "Status Bar"
 msgid "Show Status Bar"
 msgstr "Thanh Trạng thái"
 
-#: part/KWView.cpp:370
+#: part/KWView.cpp:375
 #, fuzzy, kde-format
 #| msgid "Show the status bar"
 msgid "Shows or hides the status bar"
 msgstr "Hiện thanh trạng thái"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:381
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:382
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:389
 #, fuzzy, kde-format
 msgid "Configure..."
 msgstr "Cấu hình"
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:398
 #, kde-format
 msgid "Page Layout..."
 msgstr "Bố trí Trang..."
 
-#: part/KWView.cpp:395
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Thay đổi thuộc tính của toàn bộ trang"
 
-#: part/KWView.cpp:397
+#: part/KWView.cpp:402
 #, fuzzy, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1782,35 +1782,35 @@ msgstr ""
 "Thay đổi thuộc tính của toàn bộ trang.<p>Hiện tại bạn có thể thay đổi khích "
 "thước trang, hướng giấy, cỡ header và footer, và thiết lập cột.</p>"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:405
 #, fuzzy, kde-format
 #| msgid "Create Frame"
 msgid "Create Header"
 msgstr "Tạo Khung"
 
-#: part/KWView.cpp:406
+#: part/KWView.cpp:411
 #, fuzzy, kde-format
 #| msgid "Create Frame"
 msgid "Create Footer"
 msgstr "Tạo Khung"
 
-#: part/KWView.cpp:413
+#: part/KWView.cpp:418
 #, fuzzy, kde-format
 msgid "Show Comments"
 msgstr "Tháo gỡ"
 
-#: part/KWView.cpp:414
+#: part/KWView.cpp:419
 #, fuzzy, kde-format
 #| msgid "No framesets in document"
 msgid "Shows comments in the document"
 msgstr "Không có bộ khung nào trong tài liệu"
 
-#: part/KWView.cpp:420
+#: part/KWView.cpp:425
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:421
+#: part/KWView.cpp:426
 #, fuzzy, kde-format
 #| msgid "Show the status bar"
 msgid "Shows or hides word counting in status bar"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-03-24 10:28+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -165,7 +165,7 @@ msgstr "اسحب لإنشاء اتّصال جديد."
 msgid "Connection"
 msgstr "الاتّصال"
 
-#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1180
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1181
 #, kde-format
 msgid "Line"
 msgstr "السّطر"
@@ -180,124 +180,124 @@ msgstr "نقطة الاتّصال"
 msgid "Connect shapes"
 msgstr "وصّل الأشكال"
 
-#: defaulttool/DefaultTool.cpp:220
+#: defaulttool/DefaultTool.cpp:221
 #, kde-format
 msgid "Bring to &Front"
 msgstr "إحضار إلى الواجهة"
 
-#: defaulttool/DefaultTool.cpp:225
+#: defaulttool/DefaultTool.cpp:226
 #, kde-format
 msgid "&Raise"
 msgstr "ا&رفع"
 
-#: defaulttool/DefaultTool.cpp:230
+#: defaulttool/DefaultTool.cpp:231
 #, kde-format
 msgid "&Lower"
 msgstr "ا&خفض"
 
-#: defaulttool/DefaultTool.cpp:235
+#: defaulttool/DefaultTool.cpp:236
 #, kde-format
 msgid "Send to &Back"
 msgstr "إرسال إلى الخلف"
 
-#: defaulttool/DefaultTool.cpp:240
+#: defaulttool/DefaultTool.cpp:241
 #, kde-format
 msgid "Align Left"
 msgstr "حاذِ يسارًا"
 
-#: defaulttool/DefaultTool.cpp:244
+#: defaulttool/DefaultTool.cpp:245
 #, kde-format
 msgid "Horizontally Center"
 msgstr "أفقيًا وسطًا"
 
-#: defaulttool/DefaultTool.cpp:248
+#: defaulttool/DefaultTool.cpp:249
 #, kde-format
 msgid "Align Right"
 msgstr "حاذِ يمينًا"
 
-#: defaulttool/DefaultTool.cpp:252
+#: defaulttool/DefaultTool.cpp:253
 #, kde-format
 msgid "Align Top"
 msgstr "حاذِ إلى الأعلى"
 
-#: defaulttool/DefaultTool.cpp:256
+#: defaulttool/DefaultTool.cpp:257
 #, kde-format
 msgid "Vertically Center"
 msgstr "التوسيط العمودي"
 
-#: defaulttool/DefaultTool.cpp:260
+#: defaulttool/DefaultTool.cpp:261
 #, kde-format
 msgid "Align Bottom"
 msgstr "حاذِ إلى الأسفل"
 
-#: defaulttool/DefaultTool.cpp:264
+#: defaulttool/DefaultTool.cpp:265
 #, kde-format
 msgid "Group"
 msgstr "جمّع"
 
-#: defaulttool/DefaultTool.cpp:268
+#: defaulttool/DefaultTool.cpp:269
 #, kde-format
 msgid "Ungroup"
 msgstr "فك التجميع"
 
-#: defaulttool/DefaultTool.cpp:462 defaulttool/DefaultTool.cpp:534
+#: defaulttool/DefaultTool.cpp:463 defaulttool/DefaultTool.cpp:535
 #, kde-format
 msgid "Click and drag to move guide line."
 msgstr "انقر واسحب لتحريك خط الدّليل."
 
-#: defaulttool/DefaultTool.cpp:468
+#: defaulttool/DefaultTool.cpp:469
 #, kde-format
 msgid ""
 "Left click rotates around center, right click around highlighted position."
 msgstr "النقر باليسار يدوّر حول المركز، والنقر باليمين يدوّر حول الموضع المميّز."
 
-#: defaulttool/DefaultTool.cpp:470
+#: defaulttool/DefaultTool.cpp:471
 #, kde-format
 msgid "Click and drag to shear selection."
 msgstr "انقر واسحب لقطع التّحديد."
 
-#: defaulttool/DefaultTool.cpp:472
+#: defaulttool/DefaultTool.cpp:473
 #, kde-format
 msgid "Click and drag to resize selection."
 msgstr "انقر واسحب لتغيير حجم التّحديد."
 
-#: defaulttool/DefaultTool.cpp:524
+#: defaulttool/DefaultTool.cpp:525
 #, kde-format
 msgid "Click and drag to move selection."
 msgstr "انقر واسحب لتحريك التّحديد."
 
-#: defaulttool/DefaultTool.cpp:529
+#: defaulttool/DefaultTool.cpp:530
 #, kde-format
 msgid ""
 "Click and drag to resize selection. Middle click to set highlighted position."
 msgstr "انقر واسحب لتغيير حجم التّحديد. انقر بالوسط لضبط الموضع المميّز."
 
-#: defaulttool/DefaultTool.cpp:1049
+#: defaulttool/DefaultTool.cpp:1050
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "جمّع الأشكال"
 
-#: defaulttool/DefaultTool.cpp:1081
+#: defaulttool/DefaultTool.cpp:1082
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "فك تجميع الأشكال"
 
-#: defaulttool/DefaultTool.cpp:1174
+#: defaulttool/DefaultTool.cpp:1175
 #, kde-format
 msgid "Arrange"
 msgstr "نظّم"
 
-#: defaulttool/DefaultTool.cpp:1177
+#: defaulttool/DefaultTool.cpp:1178
 #, kde-format
 msgid "Geometry"
 msgstr "الأبعاد"
 
-#: defaulttool/DefaultTool.cpp:1185
+#: defaulttool/DefaultTool.cpp:1186
 #, kde-format
 msgid "Fill"
 msgstr "املأ"
 
-#: defaulttool/DefaultTool.cpp:1190
+#: defaulttool/DefaultTool.cpp:1191
 #, kde-format
 msgid "Shadow"
 msgstr "ظل"

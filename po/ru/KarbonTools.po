@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karbon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2014-07-06 07:52+0400\n"
 "Last-Translator: Georgiy Syptchenko <superzhook@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -145,33 +145,33 @@ msgstr "Мышь"
 msgid "Graphics Pen"
 msgstr "Перо планшета"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:330
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:331
 #, kde-format
 msgid "Fill"
 msgstr "Заливка"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:358
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:359
 #, kde-format
 msgid "Calligraphy: increase width"
 msgstr "Каллиграфическое перо: увеличить толщину"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:363
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:364
 #, kde-format
 msgid "Calligraphy: decrease width"
 msgstr "Каллиграфическое перо: уменьшить толщину"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:368
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:369
 #, kde-format
 msgid "Calligraphy: increase angle"
 msgstr "Каллиграфическое перо: увеличить угол"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:373
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:374
 #, kde-format
 msgid "Calligraphy: decrease angle"
 msgstr "Каллиграфическое перо: уменьшить угол"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:380
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:381
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:382
 #: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
 #, kde-format
 msgid "Calligraphy"
@@ -184,27 +184,27 @@ msgstr ""
 "Добавление фильтра эффектов\n"
 "добавление фильтра эффектов"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:58
+#: filterEffectTool/FilterEffectEditWidget.cpp:59
 #, kde-format
 msgid "Add effect to current filter stack"
 msgstr "Добавление эффекта к текущему набору"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:68
+#: filterEffectTool/FilterEffectEditWidget.cpp:69
 #, kde-format
 msgid "Add to filter presets"
 msgstr "Добавление профиля фильтра"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:72
+#: filterEffectTool/FilterEffectEditWidget.cpp:73
 #, kde-format
 msgid "Remove filter preset"
 msgstr "Удаление профиля фильтра"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Effect name"
 msgstr "Название эффекта"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Please enter a name for the filter effect"
 msgstr "Введите название для фильтра"

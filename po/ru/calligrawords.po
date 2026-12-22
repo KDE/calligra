@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-12-19 08:59+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -565,7 +565,7 @@ msgstr "Стиль"
 msgid "Clone"
 msgstr "Копировать"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
 #, kde-format
 msgid "Delete"
 msgstr "Удалить"
@@ -1413,7 +1413,7 @@ msgstr "Заголовок 3"
 msgid "Bullet List"
 msgstr "Маркированный список"
 
-#: part/KWGui.cpp:68
+#: part/KWGui.cpp:74
 #, kde-format
 msgid "Tools"
 msgstr "Инструменты"
@@ -1533,17 +1533,17 @@ msgstr "Свойства объекта..."
 msgid "Change how the shape behave"
 msgstr "Изменить поведение объекта"
 
-#: part/KWView.cpp:273
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Создать шаблон из документа..."
 
-#: part/KWView.cpp:274
+#: part/KWView.cpp:278
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Сохранить документ и использовать его позднее как шаблон"
 
-#: part/KWView.cpp:276
+#: part/KWView.cpp:280
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1552,17 +1552,17 @@ msgstr ""
 "Вы можете сохранить этот документ как шаблон. <br> <br>Вы можете "
 "использовать новый шаблон при создании нового документа."
 
-#: part/KWView.cpp:295
+#: part/KWView.cpp:299
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Непечатаемые символы"
 
-#: part/KWView.cpp:301
+#: part/KWView.cpp:305
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Разрешение показа непечатаемых символов"
 
-#: part/KWView.cpp:303
+#: part/KWView.cpp:307
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1573,17 +1573,17 @@ msgstr ""
 "непечатаемых символов в документе будут показаны символы табуляции, пробела, "
 "перевода строки и другие непечатаемые символы."
 
-#: part/KWView.cpp:306
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Показать затенение полей"
 
-#: part/KWView.cpp:312
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Переключить затенённый фон полей"
 
-#: part/KWView.cpp:313
+#: part/KWView.cpp:317
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1592,17 +1592,17 @@ msgstr ""
 "Включить визуализацию полей (переменных и так далее), отрисовывая их фон "
 "контрастным цветом."
 
-#: part/KWView.cpp:315
+#: part/KWView.cpp:319
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Показать границы текстовых объектов"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:320
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Переключает показ границ врезок"
 
-#: part/KWView.cpp:323
+#: part/KWView.cpp:327
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1613,17 +1613,17 @@ msgstr ""
 "печатаются. Эта опция может понадобиться, когда вы хотите просмотреть, как "
 "будет выглядеть документ при печати."
 
-#: part/KWView.cpp:326
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Показать границы таблиц"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Разрешение показа границ таблиц"
 
-#: part/KWView.cpp:334
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1632,17 +1632,17 @@ msgstr ""
 "Переключить отображение границ таблицы.<br/><br/>Если включено, границы всех "
 "таблиц будут отображены как тонкая серая линия."
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:340
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Показать границы раздела"
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Переключить отображение границ разделов"
 
-#: part/KWView.cpp:344
+#: part/KWView.cpp:348
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1651,17 +1651,17 @@ msgstr ""
 "Переключить отображение границ раздела.<br/><br/>Если включено, границы всех "
 "разделов будут отображены как тонкая серая линия."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:350
 #, kde-format
 msgid "Show Rulers"
 msgstr "Показать линейки"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Показать или скрыть линейки"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:354
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1674,47 +1674,47 @@ msgstr ""
 "врезок и могут быть использованы для размещения позиций табуляции. "
 "<p>Выключение этой опции выключит показ линеек.</p>"
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:365
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Привязать к сетке"
 
-#: part/KWView.cpp:369
+#: part/KWView.cpp:374
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Показать строку состояния"
 
-#: part/KWView.cpp:370
+#: part/KWView.cpp:375
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Показать или скрыть строку состояния"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:381
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Полноэкранный режим"
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:382
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Задать вид в полноэкранном режиме"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:389
 #, kde-format
 msgid "Configure..."
 msgstr "Настроить Calligra Words..."
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:398
 #, kde-format
 msgid "Page Layout..."
 msgstr "Формат страницы..."
 
-#: part/KWView.cpp:395
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Изменение свойств страницы"
 
-#: part/KWView.cpp:397
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1723,32 +1723,32 @@ msgstr ""
 "Изменение свойств страницы.<p> Вы можете изменить размер бумаги, ориентацию, "
 "размеры колонтитулов и колонок.</p>"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:405
 #, kde-format
 msgid "Create Header"
 msgstr "Создать верхний колонтитул"
 
-#: part/KWView.cpp:406
+#: part/KWView.cpp:411
 #, kde-format
 msgid "Create Footer"
 msgstr "Создать нижний колонтитул"
 
-#: part/KWView.cpp:413
+#: part/KWView.cpp:418
 #, kde-format
 msgid "Show Comments"
 msgstr "Показать комментарии"
 
-#: part/KWView.cpp:414
+#: part/KWView.cpp:419
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Показать комментарии в документе"
 
-#: part/KWView.cpp:420
+#: part/KWView.cpp:425
 #, kde-format
 msgid "Word Count"
 msgstr "Подсчёт слов"
 
-#: part/KWView.cpp:421
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Показать или скрыть подсчёт слов в строке состояния"

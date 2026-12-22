@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KarbonTools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2009-04-22 00:14+0530\n"
 "Last-Translator: Sangeeta Kumari <sangeeta09@gmail.com>\n"
 "Language-Team: Maithili <maithili.sf.net>\n"
@@ -136,33 +136,33 @@ msgstr "माउस"
 msgid "Graphics Pen"
 msgstr ""
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:330
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:331
 #, kde-format
 msgid "Fill"
 msgstr "भरू"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:358
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:359
 #, kde-format
 msgid "Calligraphy: increase width"
 msgstr ""
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:363
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:364
 #, kde-format
 msgid "Calligraphy: decrease width"
 msgstr ""
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:368
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:369
 #, kde-format
 msgid "Calligraphy: increase angle"
 msgstr ""
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:373
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:374
 #, kde-format
 msgid "Calligraphy: decrease angle"
 msgstr ""
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:380
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:381
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:382
 #: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
 #, kde-format
 msgid "Calligraphy"
@@ -173,27 +173,27 @@ msgctxt "(qtundo-format)"
 msgid "Add filter effect"
 msgstr ""
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:58
+#: filterEffectTool/FilterEffectEditWidget.cpp:59
 #, kde-format
 msgid "Add effect to current filter stack"
 msgstr ""
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:68
+#: filterEffectTool/FilterEffectEditWidget.cpp:69
 #, kde-format
 msgid "Add to filter presets"
 msgstr ""
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:72
+#: filterEffectTool/FilterEffectEditWidget.cpp:73
 #, kde-format
 msgid "Remove filter preset"
 msgstr ""
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Effect name"
 msgstr ""
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Please enter a name for the filter effect"
 msgstr ""

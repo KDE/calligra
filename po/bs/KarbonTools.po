@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2015-02-15 19:45+0000\n"
 "Last-Translator: Samir Ribić <Unknown>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -133,33 +133,33 @@ msgstr "Miš"
 msgid "Graphics Pen"
 msgstr "Grafičko pero"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:330
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:331
 #, kde-format
 msgid "Fill"
 msgstr "Popuna"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:358
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:359
 #, kde-format
 msgid "Calligraphy: increase width"
 msgstr "Kaligrafija: povećaj širinu"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:363
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:364
 #, kde-format
 msgid "Calligraphy: decrease width"
 msgstr "Kaligrafija: smanji širinu"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:368
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:369
 #, kde-format
 msgid "Calligraphy: increase angle"
 msgstr "Kaligrafija: povećaj ugao"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:373
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:374
 #, kde-format
 msgid "Calligraphy: decrease angle"
 msgstr "Kaligrafija: smanji ugao"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:380
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:381
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:382
 #: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
 #, kde-format
 msgid "Calligraphy"
@@ -170,27 +170,27 @@ msgctxt "(qtundo-format)"
 msgid "Add filter effect"
 msgstr "Dodaj filter efekat"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:58
+#: filterEffectTool/FilterEffectEditWidget.cpp:59
 #, kde-format
 msgid "Add effect to current filter stack"
 msgstr "Dodaj efekat trenutnom stoku filtera"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:68
+#: filterEffectTool/FilterEffectEditWidget.cpp:69
 #, kde-format
 msgid "Add to filter presets"
 msgstr "Dodaj u filterske definicije"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:72
+#: filterEffectTool/FilterEffectEditWidget.cpp:73
 #, kde-format
 msgid "Remove filter preset"
 msgstr "Ukloni filtersku definiciju"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Effect name"
 msgstr "Ime efekta"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, kde-format
 msgid "Please enter a name for the filter effect"
 msgstr "Unesite ime za filterski efekat"

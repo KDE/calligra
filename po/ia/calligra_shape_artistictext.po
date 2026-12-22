@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2014-04-18 12:10+0200\n"
 "Last-Translator: G.Sora <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-l10n-ia@kde.org>\n"
@@ -37,92 +37,92 @@ msgstr "Un forma que monstra un singule linea de texto"
 msgid "Artistic Text"
 msgstr "Texto artistic"
 
-#: ArtisticTextTool.cpp:73
+#: ArtisticTextTool.cpp:74
 #, kde-format
 msgid "Detach Path"
 msgstr "Distacca percurso"
 
-#: ArtisticTextTool.cpp:78
+#: ArtisticTextTool.cpp:79
 #, kde-format
 msgid "Convert to Path"
 msgstr "Converte a percurso"
 
-#: ArtisticTextTool.cpp:83
+#: ArtisticTextTool.cpp:84
 #, kde-format
 msgid "Bold text"
 msgstr "Texto grasse"
 
-#: ArtisticTextTool.cpp:88
+#: ArtisticTextTool.cpp:89
 #, kde-format
 msgid "Italic text"
 msgstr "Texto cursive italic"
 
-#: ArtisticTextTool.cpp:93
+#: ArtisticTextTool.cpp:94
 #, kde-format
 msgid "Superscript"
 msgstr "Super-scribite"
 
-#: ArtisticTextTool.cpp:98
+#: ArtisticTextTool.cpp:99
 #, kde-format
 msgid "Subscript"
 msgstr "Subscribite"
 
-#: ArtisticTextTool.cpp:103
+#: ArtisticTextTool.cpp:104
 #, kde-format
 msgid "Anchor at Start"
 msgstr "Anchora al initio"
 
-#: ArtisticTextTool.cpp:108
+#: ArtisticTextTool.cpp:109
 #, kde-format
 msgid "Anchor at Middle"
 msgstr "Anchora al medie"
 
-#: ArtisticTextTool.cpp:113
+#: ArtisticTextTool.cpp:114
 #, kde-format
 msgid "Anchor at End"
 msgstr "Anchora al fin"
 
-#: ArtisticTextTool.cpp:304
+#: ArtisticTextTool.cpp:305
 #, kde-format
 msgid "Click to change cursor position."
 msgstr "Pulsa pro cambiar le position del cursor"
 
-#: ArtisticTextTool.cpp:306
+#: ArtisticTextTool.cpp:307
 #, kde-format
 msgid "Click to select text shape."
 msgstr "Pulsa pro seliger le forma de texto"
 
-#: ArtisticTextTool.cpp:309
+#: ArtisticTextTool.cpp:310
 #, kde-format
 msgid "Double click to put text on path."
 msgstr "Duple pulsa pro poner texto sur le percurso"
 
-#: ArtisticTextTool.cpp:312
+#: ArtisticTextTool.cpp:313
 #, kde-format
 msgid "Drag handle to change start offset."
 msgstr "Trahe le manipulator pro cambiar le displaciamento de initio"
 
-#: ArtisticTextTool.cpp:316
+#: ArtisticTextTool.cpp:317
 #, kde-format
 msgid "Press escape to finish editing."
 msgstr "Pressa escape pro terminar modificar."
 
-#: ArtisticTextTool.cpp:495
+#: ArtisticTextTool.cpp:496
 #, kde-format
 msgid "Press return to finish editing."
 msgstr "Pressa return pro terminar modificar"
 
-#: ArtisticTextTool.cpp:590
+#: ArtisticTextTool.cpp:591
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Converte a percurso"
 
-#: ArtisticTextTool.cpp:603
+#: ArtisticTextTool.cpp:604
 #, kde-format
 msgid "Text Properties"
 msgstr "Proprietates de texto"
 
-#: ArtisticTextTool.cpp:612
+#: ArtisticTextTool.cpp:613
 #, kde-format
 msgid "Text On Path"
 msgstr "Texto sur percurso"

@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-08-23 12:06+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -348,7 +348,7 @@ msgctxt "(qtundo-format)"
 msgid "Insert Pictures"
 msgstr "Afbeeldingen tussenvoegen"
 
-#: part/KPrPlaceholderShapeFactory.cpp:32
+#: part/KPrPlaceholderShapeFactory.cpp:33
 #, kde-format
 msgid "Placeholder shape"
 msgstr "Plaatshoudervorm"
@@ -443,21 +443,21 @@ msgstr "Einde van de diapresentatie"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:514
 #, kde-format
 msgid "start on mouse click"
 msgstr "bij muisklik beginnen"
 
 #: part/KPrShapeAnimations.cpp:212
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:517
 #, kde-format
 msgid "start after previous animation"
 msgstr "na vorige animatie beginnen"
 
 #: part/KPrShapeAnimations.cpp:214
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:519
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:520
 #, kde-format
 msgid "start with previous animation"
 msgstr "met vorige animatie beginnen"
@@ -663,7 +663,7 @@ msgstr "De presentatie markeren..."
 msgid "Blackscreen on the presentation..."
 msgstr "Zwart scherm op de presentatie..."
 
-#: part/KPrViewModeNotes.cpp:36
+#: part/KPrViewModeNotes.cpp:37
 #, kde-format
 msgid "Notes"
 msgstr "Notities"
@@ -828,7 +828,7 @@ msgid "Duration: "
 msgstr "Duur:"
 
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:71
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:124
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:125
 #, kde-format
 msgid "Preview Shape Animation"
 msgstr "Animatie van vorm bekijken"
@@ -903,44 +903,44 @@ msgstr "Ole-actie"
 msgid "Media Call"
 msgstr "Mediumoproep"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:78
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:82
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:509
 #, kde-format
 msgid "Edit animation"
 msgstr "Animatie bewerken"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:95
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:96
 #, kde-format
 msgid "Add new animation"
 msgstr "Nieuw animatie toevoegen"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:107
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:108
 #, kde-format
 msgid "Remove animation"
 msgstr "Animatie verwijderen"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:111
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:112
 #, kde-format
 msgid "Order: "
 msgstr "Volgorde: "
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:114
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:115
 #, kde-format
 msgid "Move animation up"
 msgstr "Animatie omhoog verplaatsen"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:119
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:120
 #, kde-format
 msgid "Move animation down"
 msgstr "Animatie omlaag verplaatsen"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:506
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
 #, kde-format
 msgid "Add a new animation"
 msgstr "En nieuwe animatie toevoegen"
 
-#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:507
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:508
 #, kde-format
 msgid "Delete current animation"
 msgstr "Huidige animatie verwijderen"

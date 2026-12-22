@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VideoShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -65,12 +65,12 @@ msgstr "ئۈنسىز"
 msgid "Save as part of document"
 msgstr "پۈتۈكنىڭ بىر بۆلىكى سۈپىتىدە ساقلا"
 
-#: VideoShapeFactory.cpp:24
+#: VideoShapeFactory.cpp:25
 #, kde-format
 msgid "Video"
 msgstr "سىن"
 
-#: VideoShapeFactory.cpp:26
+#: VideoShapeFactory.cpp:27
 #, kde-format
 msgid "Video, embedded or fullscreen"
 msgstr "سىن، قىستۇرۇش ۋە تولۇق ئېكران"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice-defaulttools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-05-06 19:11+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: \n"
@@ -165,7 +165,7 @@ msgstr "Přetáhnout pro vytvoření nového spojení."
 msgid "Connection"
 msgstr "Spojení"
 
-#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1180
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1181
 #, kde-format
 msgid "Line"
 msgstr "Čára"
@@ -180,72 +180,72 @@ msgstr "Bod spojení"
 msgid "Connect shapes"
 msgstr "Seskupit tvary"
 
-#: defaulttool/DefaultTool.cpp:220
+#: defaulttool/DefaultTool.cpp:221
 #, kde-format
 msgid "Bring to &Front"
 msgstr "Přenést do &popředí"
 
-#: defaulttool/DefaultTool.cpp:225
+#: defaulttool/DefaultTool.cpp:226
 #, kde-format
 msgid "&Raise"
 msgstr "&Do popředí"
 
-#: defaulttool/DefaultTool.cpp:230
+#: defaulttool/DefaultTool.cpp:231
 #, kde-format
 msgid "&Lower"
 msgstr "Dát do &pozadí"
 
-#: defaulttool/DefaultTool.cpp:235
+#: defaulttool/DefaultTool.cpp:236
 #, kde-format
 msgid "Send to &Back"
 msgstr "O&dsunout do pozadí"
 
-#: defaulttool/DefaultTool.cpp:240
+#: defaulttool/DefaultTool.cpp:241
 #, kde-format
 msgid "Align Left"
 msgstr "Zarovnat doleva"
 
-#: defaulttool/DefaultTool.cpp:244
+#: defaulttool/DefaultTool.cpp:245
 #, kde-format
 msgid "Horizontally Center"
 msgstr "Vystředit vodorovně"
 
-#: defaulttool/DefaultTool.cpp:248
+#: defaulttool/DefaultTool.cpp:249
 #, kde-format
 msgid "Align Right"
 msgstr "Zarovnat doprava"
 
-#: defaulttool/DefaultTool.cpp:252
+#: defaulttool/DefaultTool.cpp:253
 #, kde-format
 msgid "Align Top"
 msgstr "Zarovnat nahoru"
 
-#: defaulttool/DefaultTool.cpp:256
+#: defaulttool/DefaultTool.cpp:257
 #, kde-format
 msgid "Vertically Center"
 msgstr "Vystředit svisle"
 
-#: defaulttool/DefaultTool.cpp:260
+#: defaulttool/DefaultTool.cpp:261
 #, kde-format
 msgid "Align Bottom"
 msgstr "Zarovnat dolů"
 
-#: defaulttool/DefaultTool.cpp:264
+#: defaulttool/DefaultTool.cpp:265
 #, kde-format
 msgid "Group"
 msgstr "Skupina"
 
-#: defaulttool/DefaultTool.cpp:268
+#: defaulttool/DefaultTool.cpp:269
 #, kde-format
 msgid "Ungroup"
 msgstr "Zrušit seskupení"
 
-#: defaulttool/DefaultTool.cpp:462 defaulttool/DefaultTool.cpp:534
+#: defaulttool/DefaultTool.cpp:463 defaulttool/DefaultTool.cpp:535
 #, kde-format
 msgid "Click and drag to move guide line."
 msgstr "Kliknutím a tažením přesuňte vodicí čáru."
 
-#: defaulttool/DefaultTool.cpp:468
+#: defaulttool/DefaultTool.cpp:469
 #, kde-format
 msgid ""
 "Left click rotates around center, right click around highlighted position."
@@ -253,22 +253,22 @@ msgstr ""
 "Kliknutím levým tlačítkem se otáčí kolem středu, kliknutím pravým tlačítkem "
 "kolem zvýrazněné pozice."
 
-#: defaulttool/DefaultTool.cpp:470
+#: defaulttool/DefaultTool.cpp:471
 #, kde-format
 msgid "Click and drag to shear selection."
 msgstr "Kliknutím a tažením můžete výběr zkosit."
 
-#: defaulttool/DefaultTool.cpp:472
+#: defaulttool/DefaultTool.cpp:473
 #, kde-format
 msgid "Click and drag to resize selection."
 msgstr "Kliknutím a tažením změňte velikost výběru."
 
-#: defaulttool/DefaultTool.cpp:524
+#: defaulttool/DefaultTool.cpp:525
 #, kde-format
 msgid "Click and drag to move selection."
 msgstr "Kliknutím a tažením přesuňte výběr."
 
-#: defaulttool/DefaultTool.cpp:529
+#: defaulttool/DefaultTool.cpp:530
 #, kde-format
 msgid ""
 "Click and drag to resize selection. Middle click to set highlighted position."
@@ -276,32 +276,32 @@ msgstr ""
 "Kliknutím a tažením změňte velikost výběru. Kliknutím prostředním tlačítkem "
 "myši nastavte umístění zvýraznění."
 
-#: defaulttool/DefaultTool.cpp:1049
+#: defaulttool/DefaultTool.cpp:1050
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Seskupit tvary"
 
-#: defaulttool/DefaultTool.cpp:1081
+#: defaulttool/DefaultTool.cpp:1082
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Zrušit seskupení tvarů"
 
-#: defaulttool/DefaultTool.cpp:1174
+#: defaulttool/DefaultTool.cpp:1175
 #, kde-format
 msgid "Arrange"
 msgstr "Uspořádat"
 
-#: defaulttool/DefaultTool.cpp:1177
+#: defaulttool/DefaultTool.cpp:1178
 #, kde-format
 msgid "Geometry"
 msgstr "Geometrie"
 
-#: defaulttool/DefaultTool.cpp:1185
+#: defaulttool/DefaultTool.cpp:1186
 #, kde-format
 msgid "Fill"
 msgstr "Vyplnit"
 
-#: defaulttool/DefaultTool.cpp:1190
+#: defaulttool/DefaultTool.cpp:1191
 #, kde-format
 msgid "Shadow"
 msgstr "Stín"

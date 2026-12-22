@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrawords\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-08-30 10:34+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -553,7 +553,7 @@ msgstr "סגנון"
 msgid "Clone"
 msgstr "שכפול"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
 #, kde-format
 msgid "Delete"
 msgstr "מחיקה"
@@ -1399,7 +1399,7 @@ msgstr "כותרת 3"
 msgid "Bullet List"
 msgstr "רשימת תבליטים"
 
-#: part/KWGui.cpp:68
+#: part/KWGui.cpp:74
 #, kde-format
 msgid "Tools"
 msgstr "כלים"
@@ -1518,17 +1518,17 @@ msgstr "מאפייני צורה…"
 msgid "Change how the shape behave"
 msgstr "שינוי אופן התנהגות הצורה"
 
-#: part/KWView.cpp:273
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "יצירת תבנית ממסמך…"
 
-#: part/KWView.cpp:274
+#: part/KWView.cpp:278
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "שמירת המסמך הזה ושימוש בו כתבנית בהמשך"
 
-#: part/KWView.cpp:276
+#: part/KWView.cpp:280
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1537,17 +1537,17 @@ msgstr ""
 "אפשר לשמור את המסמך הזה כתבנית.<br><br>אפשר להשתמש בתבנית החדשה הזאת כנקודת "
 "התחלה למסמך אחר."
 
-#: part/KWView.cpp:295
+#: part/KWView.cpp:299
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "הצגת תווי עיצוב"
 
-#: part/KWView.cpp:301
+#: part/KWView.cpp:305
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "הצגה או הסתרה של תווים שאינם מוצגים"
 
-#: part/KWView.cpp:303
+#: part/KWView.cpp:307
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1557,34 +1557,34 @@ msgstr ""
 "החלפת מצב הצגה של תווים שלא מיועדים להצגה.<br/><br/>כשהאפשרות פעילה, „מילים” "
 "יציג טאבים, רווחים, ירידות שורה ועוד תווים שאינם להצגה."
 
-#: part/KWView.cpp:306
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "הצגת הצללת שדות"
 
-#: part/KWView.cpp:312
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "הצגת/הסתרת רקעים מוצללים של שדות"
 
-#: part/KWView.cpp:313
+#: part/KWView.cpp:317
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr "הצגת/הסתרת שדות (משתנים וכו׳) על ידי ציור הרקע שלהם בצבע מנוגד."
 
-#: part/KWView.cpp:315
+#: part/KWView.cpp:319
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "הצגת מסגרת צורת טקסט"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:320
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "הפעלת/כיבוי הצגת מסגרת"
 
-#: part/KWView.cpp:323
+#: part/KWView.cpp:327
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1594,17 +1594,17 @@ msgstr ""
 "הצגה או הסתרה של גבולות.<br/><br/>הגבולות אף פעם לא מודפסים. אפשרות זו עשויה "
 "להיות שימושית אם ברצונך לראות כיצד ייראה המסמך על גבי העמוד המודפס."
 
-#: part/KWView.cpp:326
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Table Borders"
 msgstr "הצגת מסגרת טבלה"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "הצגה או הסתרה של מסגרות הטבלה"
 
-#: part/KWView.cpp:334
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1613,17 +1613,17 @@ msgstr ""
 "הצגת או הסתרת גבולות טבלה.<br/><br/>כשהאפשרות פעילה, מילים יציג לך מסגרות "
 "נסתרות של טבלאות בקו אפור דקיק."
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:340
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "הצגת גבולות מקטע"
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "הצגת או הסתרת גבולות סעיפים"
 
-#: part/KWView.cpp:344
+#: part/KWView.cpp:348
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1632,17 +1632,17 @@ msgstr ""
 "הצגת או הסתרת גבולות סעיפים.<br/><br/>כשהאפשרות פעילה, גבולות של סעיפים "
 "יסומנו בסוגריים אופקיים אפורים דקיקים."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:350
 #, kde-format
 msgid "Show Rulers"
 msgstr "הצגת סרגלים"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "הצגת או הסתרת הסרגלים"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:354
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1654,47 +1654,47 @@ msgstr ""
 "ואת הרוחב של עמודים ושל מסגרות, והם יכולים לשמש, בין היתר, למיקום טאבולטורים."
 "<p>אם ברצונך למנוע את הצגת הסרגלים, בטל את סימון אפשרות זו.</p>"
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:365
 #, kde-format
 msgid "Snap to Grid"
 msgstr "הצמדה לרשת"
 
-#: part/KWView.cpp:369
+#: part/KWView.cpp:374
 #, kde-format
 msgid "Show Status Bar"
 msgstr "הצגת שורת מצב"
 
-#: part/KWView.cpp:370
+#: part/KWView.cpp:375
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "הצגת או הסתרת שורת המצב"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:381
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "מצב מסך מלא"
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:382
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "הגדרת תצוגה במסך מלא"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:389
 #, kde-format
 msgid "Configure..."
 msgstr "הגדרה…"
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:398
 #, kde-format
 msgid "Page Layout..."
 msgstr "הגדרות עמוד..."
 
-#: part/KWView.cpp:395
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "שינוי מאפייני העמוד כולו"
 
-#: part/KWView.cpp:397
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1703,32 +1703,32 @@ msgstr ""
 "שינוי מאפייני העמוד כולו.<p>לעת עתה אפשר לשנות את גודל הדף, את כיוון הדף, את "
 "גודלי הכותרת העליונה והכותרת התחתונה ואת הגדרות העמודות.</p>"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:405
 #, kde-format
 msgid "Create Header"
 msgstr "יצירת כותרת עליונה"
 
-#: part/KWView.cpp:406
+#: part/KWView.cpp:411
 #, kde-format
 msgid "Create Footer"
 msgstr "יצירת כותרת תחתונה"
 
-#: part/KWView.cpp:413
+#: part/KWView.cpp:418
 #, kde-format
 msgid "Show Comments"
 msgstr "הצגת הערות"
 
-#: part/KWView.cpp:414
+#: part/KWView.cpp:419
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "הצגת הערות במסמך"
 
-#: part/KWView.cpp:420
+#: part/KWView.cpp:425
 #, kde-format
 msgid "Word Count"
 msgstr "כמות מילים"
 
-#: part/KWView.cpp:421
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "הצגת או הסתרת כמות המילים בשורת המצב"

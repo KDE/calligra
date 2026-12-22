@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PluginShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-21 14:36+0000\n"
 "PO-Revision-Date: 2016-11-24 20:39+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -28,12 +28,12 @@ msgstr "Sconosciuto"
 msgid "Plugin of mimetype: %1"
 msgstr "Estensione del tipo MIME: %1"
 
-#: PluginShapeFactory.cpp:22
+#: PluginShapeFactory.cpp:23
 #, kde-format
 msgid "Plugin Placeholder"
 msgstr "Segnaposto estensione"
 
-#: PluginShapeFactory.cpp:24
+#: PluginShapeFactory.cpp:25
 #, kde-format
 msgid "Plugin Placeholder, embedded or fullscreen"
 msgstr "Segnaposto estensione, incorporato o a tutto schermo"

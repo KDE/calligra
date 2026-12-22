@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2020-01-23 15:47+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -67,12 +67,12 @@ msgstr "Utišaj"
 msgid "Save as part of document"
 msgstr "Shrani kot del dokumenta"
 
-#: VideoShapeFactory.cpp:24
+#: VideoShapeFactory.cpp:25
 #, kde-format
 msgid "Video"
 msgstr "Video"
 
-#: VideoShapeFactory.cpp:26
+#: VideoShapeFactory.cpp:27
 #, kde-format
 msgid "Video, embedded or fullscreen"
 msgstr "Video, vključen ali celozaslonski"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VideoShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2010-01-16 14:38+0100\n"
 "Last-Translator: Manfred Wiese <m.j.wiese@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -66,12 +66,12 @@ msgstr ""
 msgid "Save as part of document"
 msgstr ""
 
-#: VideoShapeFactory.cpp:24
+#: VideoShapeFactory.cpp:25
 #, kde-format
 msgid "Video"
 msgstr "Video"
 
-#: VideoShapeFactory.cpp:26
+#: VideoShapeFactory.cpp:27
 #, kde-format
 msgid "Video, embedded or fullscreen"
 msgstr "Video, inbett oder in Heelschirmbedrief"

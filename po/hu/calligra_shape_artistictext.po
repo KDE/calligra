@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2014-05-04 15:36+0200\n"
 "Last-Translator: Balázs Úr <urbalazs@gmail.com>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -38,92 +38,92 @@ msgstr "Egyszerű szövegsort megjelenítő alakzat"
 msgid "Artistic Text"
 msgstr "Művészi szöveg"
 
-#: ArtisticTextTool.cpp:73
+#: ArtisticTextTool.cpp:74
 #, kde-format
 msgid "Detach Path"
 msgstr "Nyomvonal leválasztása"
 
-#: ArtisticTextTool.cpp:78
+#: ArtisticTextTool.cpp:79
 #, kde-format
 msgid "Convert to Path"
 msgstr "Átalakítás nyomvonallá"
 
-#: ArtisticTextTool.cpp:83
+#: ArtisticTextTool.cpp:84
 #, kde-format
 msgid "Bold text"
 msgstr "Félkövér szöveg"
 
-#: ArtisticTextTool.cpp:88
+#: ArtisticTextTool.cpp:89
 #, kde-format
 msgid "Italic text"
 msgstr "Dőlt szöveg"
 
-#: ArtisticTextTool.cpp:93
+#: ArtisticTextTool.cpp:94
 #, kde-format
 msgid "Superscript"
 msgstr "Felső index"
 
-#: ArtisticTextTool.cpp:98
+#: ArtisticTextTool.cpp:99
 #, kde-format
 msgid "Subscript"
 msgstr "Alsó index"
 
-#: ArtisticTextTool.cpp:103
+#: ArtisticTextTool.cpp:104
 #, kde-format
 msgid "Anchor at Start"
 msgstr "Horgony az elején"
 
-#: ArtisticTextTool.cpp:108
+#: ArtisticTextTool.cpp:109
 #, kde-format
 msgid "Anchor at Middle"
 msgstr "Horgony a közepén"
 
-#: ArtisticTextTool.cpp:113
+#: ArtisticTextTool.cpp:114
 #, kde-format
 msgid "Anchor at End"
 msgstr "Horgony a végén"
 
-#: ArtisticTextTool.cpp:304
+#: ArtisticTextTool.cpp:305
 #, kde-format
 msgid "Click to change cursor position."
 msgstr "Kattintson a kurzor pozíciójának módosításához."
 
-#: ArtisticTextTool.cpp:306
+#: ArtisticTextTool.cpp:307
 #, kde-format
 msgid "Click to select text shape."
 msgstr "Kattintson a szöveges alakzat kiválasztásához."
 
-#: ArtisticTextTool.cpp:309
+#: ArtisticTextTool.cpp:310
 #, kde-format
 msgid "Double click to put text on path."
 msgstr "Kattintson duplán a szöveg nyomvonalra helyezéséhez."
 
-#: ArtisticTextTool.cpp:312
+#: ArtisticTextTool.cpp:313
 #, kde-format
 msgid "Drag handle to change start offset."
 msgstr "Húzza el a foggantyút a kezdeti eltolás megváltoztatásához."
 
-#: ArtisticTextTool.cpp:316
+#: ArtisticTextTool.cpp:317
 #, kde-format
 msgid "Press escape to finish editing."
 msgstr "Nyomja meg az Escape-et a szerkesztés befejezéséhez."
 
-#: ArtisticTextTool.cpp:495
+#: ArtisticTextTool.cpp:496
 #, kde-format
 msgid "Press return to finish editing."
 msgstr "Nyomja meg az Entert a szerkesztés befejezéséhez."
 
-#: ArtisticTextTool.cpp:590
+#: ArtisticTextTool.cpp:591
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Átalakítás nyomvonallá"
 
-#: ArtisticTextTool.cpp:603
+#: ArtisticTextTool.cpp:604
 #, kde-format
 msgid "Text Properties"
 msgstr "Szövegtulajdonságok"
 
-#: ArtisticTextTool.cpp:612
+#: ArtisticTextTool.cpp:613
 #, kde-format
 msgid "Text On Path"
 msgstr "Szöveg nyomvonalon"

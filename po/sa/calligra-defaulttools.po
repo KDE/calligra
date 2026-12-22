@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-12-13 19:09+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -164,7 +164,7 @@ msgstr "नूतनं संयोजनं निर्मातुं कर
 msgid "Connection"
 msgstr "संबन्धः"
 
-#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1180
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1181
 #, kde-format
 msgid "Line"
 msgstr "पंक्ति"
@@ -179,93 +179,93 @@ msgstr "संयोजन बिन्दु"
 msgid "Connect shapes"
 msgstr "आकृतयः संयोजयन्तु"
 
-#: defaulttool/DefaultTool.cpp:220
+#: defaulttool/DefaultTool.cpp:221
 #, kde-format
 msgid "Bring to &Front"
 msgstr "&Front इत्यत्र आनयन्तु"
 
-#: defaulttool/DefaultTool.cpp:225
+#: defaulttool/DefaultTool.cpp:226
 #, kde-format
 msgid "&Raise"
 msgstr "&उत्थापय"
 
-#: defaulttool/DefaultTool.cpp:230
+#: defaulttool/DefaultTool.cpp:231
 #, kde-format
 msgid "&Lower"
 msgstr "&अवच"
 
-#: defaulttool/DefaultTool.cpp:235
+#: defaulttool/DefaultTool.cpp:236
 #, kde-format
 msgid "Send to &Back"
 msgstr "&Back इत्यत्र प्रेषयन्तु"
 
-#: defaulttool/DefaultTool.cpp:240
+#: defaulttool/DefaultTool.cpp:241
 #, kde-format
 msgid "Align Left"
 msgstr "Align Left इति"
 
-#: defaulttool/DefaultTool.cpp:244
+#: defaulttool/DefaultTool.cpp:245
 #, kde-format
 msgid "Horizontally Center"
 msgstr "क्षैतिज केन्द्र"
 
-#: defaulttool/DefaultTool.cpp:248
+#: defaulttool/DefaultTool.cpp:249
 #, kde-format
 msgid "Align Right"
 msgstr "Align Right इति"
 
-#: defaulttool/DefaultTool.cpp:252
+#: defaulttool/DefaultTool.cpp:253
 #, kde-format
 msgid "Align Top"
 msgstr "Align Top"
 
-#: defaulttool/DefaultTool.cpp:256
+#: defaulttool/DefaultTool.cpp:257
 #, kde-format
 msgid "Vertically Center"
 msgstr "लंबवत केन्द्र"
 
-#: defaulttool/DefaultTool.cpp:260
+#: defaulttool/DefaultTool.cpp:261
 #, kde-format
 msgid "Align Bottom"
 msgstr "Align Bottom इति"
 
-#: defaulttool/DefaultTool.cpp:264
+#: defaulttool/DefaultTool.cpp:265
 #, kde-format
 msgid "Group"
 msgstr "समूह"
 
-#: defaulttool/DefaultTool.cpp:268
+#: defaulttool/DefaultTool.cpp:269
 #, kde-format
 msgid "Ungroup"
 msgstr "असमूहः"
 
-#: defaulttool/DefaultTool.cpp:462 defaulttool/DefaultTool.cpp:534
+#: defaulttool/DefaultTool.cpp:463 defaulttool/DefaultTool.cpp:535
 #, kde-format
 msgid "Click and drag to move guide line."
 msgstr "मार्गदर्शिकारेखां स्थानान्तरयितुं क्लिक् कृत्वा कर्षयन्तु ।"
 
-#: defaulttool/DefaultTool.cpp:468
+#: defaulttool/DefaultTool.cpp:469
 #, kde-format
 msgid ""
 "Left click rotates around center, right click around highlighted position."
 msgstr "वामक्लिक् केन्द्रं परितः परिभ्रमति, राइट् क्लिक् हाइलाइट् कृतस्थानं परितः ।"
 
-#: defaulttool/DefaultTool.cpp:470
+#: defaulttool/DefaultTool.cpp:471
 #, kde-format
 msgid "Click and drag to shear selection."
 msgstr "चयनं कतरितुं क्लिक् कृत्वा कर्षयन्तु ।"
 
-#: defaulttool/DefaultTool.cpp:472
+#: defaulttool/DefaultTool.cpp:473
 #, kde-format
 msgid "Click and drag to resize selection."
 msgstr "चयनस्य आकारं परिवर्तयितुं क्लिक् कृत्वा कर्षयन्तु ।"
 
-#: defaulttool/DefaultTool.cpp:524
+#: defaulttool/DefaultTool.cpp:525
 #, kde-format
 msgid "Click and drag to move selection."
 msgstr "चयनं स्थानान्तरयितुं क्लिक् कृत्वा कर्षयन्तु ।"
 
-#: defaulttool/DefaultTool.cpp:529
+#: defaulttool/DefaultTool.cpp:530
 #, kde-format
 msgid ""
 "Click and drag to resize selection. Middle click to set highlighted position."
@@ -273,32 +273,32 @@ msgstr ""
 "चयनस्य आकारं परिवर्तयितुं क्लिक् कृत्वा कर्षयन्तु । हाइलाइट् कृतं स्थानं सेट् कर्तुं मध्यं क्लिक् "
 "कुर्वन्तु ।"
 
-#: defaulttool/DefaultTool.cpp:1049
+#: defaulttool/DefaultTool.cpp:1050
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "समूहाकाराः"
 
-#: defaulttool/DefaultTool.cpp:1081
+#: defaulttool/DefaultTool.cpp:1082
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "आकारान् विसमूहयन्तु"
 
-#: defaulttool/DefaultTool.cpp:1174
+#: defaulttool/DefaultTool.cpp:1175
 #, kde-format
 msgid "Arrange"
 msgstr "आयुजति"
 
-#: defaulttool/DefaultTool.cpp:1177
+#: defaulttool/DefaultTool.cpp:1178
 #, kde-format
 msgid "Geometry"
 msgstr "ज्यामिति"
 
-#: defaulttool/DefaultTool.cpp:1185
+#: defaulttool/DefaultTool.cpp:1186
 #, kde-format
 msgid "Fill"
 msgstr "पूरण"
 
-#: defaulttool/DefaultTool.cpp:1190
+#: defaulttool/DefaultTool.cpp:1191
 #, kde-format
 msgid "Shadow"
 msgstr "छाया"

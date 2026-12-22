@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2022-06-05 07:46+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -37,92 +37,92 @@ msgstr "Sebuah bentuk yang menampilkan sebuah baris teks tunggal"
 msgid "Artistic Text"
 msgstr "Teks Artistik"
 
-#: ArtisticTextTool.cpp:73
+#: ArtisticTextTool.cpp:74
 #, kde-format
 msgid "Detach Path"
 msgstr "Alur Lepasan"
 
-#: ArtisticTextTool.cpp:78
+#: ArtisticTextTool.cpp:79
 #, kde-format
 msgid "Convert to Path"
 msgstr "Konversikan ke Alur"
 
-#: ArtisticTextTool.cpp:83
+#: ArtisticTextTool.cpp:84
 #, kde-format
 msgid "Bold text"
 msgstr "Teks tebal"
 
-#: ArtisticTextTool.cpp:88
+#: ArtisticTextTool.cpp:89
 #, kde-format
 msgid "Italic text"
 msgstr "Teks miring"
 
-#: ArtisticTextTool.cpp:93
+#: ArtisticTextTool.cpp:94
 #, kde-format
 msgid "Superscript"
 msgstr "Superskrip"
 
-#: ArtisticTextTool.cpp:98
+#: ArtisticTextTool.cpp:99
 #, kde-format
 msgid "Subscript"
 msgstr "Subskrip"
 
-#: ArtisticTextTool.cpp:103
+#: ArtisticTextTool.cpp:104
 #, kde-format
 msgid "Anchor at Start"
 msgstr "Jangkar di Awal"
 
-#: ArtisticTextTool.cpp:108
+#: ArtisticTextTool.cpp:109
 #, kde-format
 msgid "Anchor at Middle"
 msgstr "Jangkar di Tengah"
 
-#: ArtisticTextTool.cpp:113
+#: ArtisticTextTool.cpp:114
 #, kde-format
 msgid "Anchor at End"
 msgstr "Jangkar di Akhir"
 
-#: ArtisticTextTool.cpp:304
+#: ArtisticTextTool.cpp:305
 #, kde-format
 msgid "Click to change cursor position."
 msgstr "Klik untuk mengubah posisi kursor."
 
-#: ArtisticTextTool.cpp:306
+#: ArtisticTextTool.cpp:307
 #, kde-format
 msgid "Click to select text shape."
 msgstr "Klik untuk memilih bentuk teks."
 
-#: ArtisticTextTool.cpp:309
+#: ArtisticTextTool.cpp:310
 #, kde-format
 msgid "Double click to put text on path."
 msgstr "Klik ganda untuk menukil teks di alur."
 
-#: ArtisticTextTool.cpp:312
+#: ArtisticTextTool.cpp:313
 #, kde-format
 msgid "Drag handle to change start offset."
 msgstr "Seret pegangan untuk mengubah offset awal."
 
-#: ArtisticTextTool.cpp:316
+#: ArtisticTextTool.cpp:317
 #, kde-format
 msgid "Press escape to finish editing."
 msgstr "Tekan escape untuk menyelesaikan pengeditan."
 
-#: ArtisticTextTool.cpp:495
+#: ArtisticTextTool.cpp:496
 #, kde-format
 msgid "Press return to finish editing."
 msgstr "Tekan enter untuk menyelesaikan pengeditan."
 
-#: ArtisticTextTool.cpp:590
+#: ArtisticTextTool.cpp:591
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Konversikan ke Alur"
 
-#: ArtisticTextTool.cpp:603
+#: ArtisticTextTool.cpp:604
 #, kde-format
 msgid "Text Properties"
 msgstr "Properti Teks"
 
-#: ArtisticTextTool.cpp:612
+#: ArtisticTextTool.cpp:613
 #, kde-format
 msgid "Text On Path"
 msgstr "Teks Di Alur"

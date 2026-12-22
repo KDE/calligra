@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-11-11 20:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -102,12 +102,12 @@ msgstr "Состояние"
 msgid "State:"
 msgstr "Состояние:"
 
-#: plugins/stateshape/StateShapeFactory.cpp:30
+#: plugins/stateshape/StateShapeFactory.cpp:31
 #, kde-format
 msgid "State Shape"
 msgstr "Объект состояния"
 
-#: plugins/stateshape/StateShapeFactory.cpp:32
+#: plugins/stateshape/StateShapeFactory.cpp:33
 #, kde-format
 msgid "A state shape"
 msgstr "Объект состояния"
@@ -226,12 +226,12 @@ msgstr "Панель инструментов"
 msgid "Tool Options"
 msgstr "Параметры инструмента"
 
-#: src/import/ToolDocker.cpp:70
+#: src/import/ToolDocker.cpp:72
 #, kde-format
 msgid "Toggles showing a title bar"
 msgstr "Отображение заголовка панели"
 
-#: src/import/ToolDocker.cpp:78
+#: src/import/ToolDocker.cpp:82
 #, kde-format
 msgid "Toggles organising the options in tabs or not"
 msgstr "Режим вкладок"
@@ -301,35 +301,35 @@ msgstr "Добавить новую доску выше текущей."
 msgid "Add new whiteboard as child of current."
 msgstr "Добавить дочернюю доску для текущей."
 
-#: src/View.cpp:183
+#: src/View.cpp:180
 #, kde-format
 msgid "D&elete"
 msgstr "У&далить"
 
-#: src/View.cpp:190
+#: src/View.cpp:187
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Копировать"
 
-#: src/View.cpp:195
+#: src/View.cpp:192
 #, kde-format
 msgid "Group Shapes"
 msgstr "Группировка объектов"
 
-#: src/View.cpp:200
+#: src/View.cpp:197
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "Разгруппировка объектов"
 
-#: src/View.cpp:378
+#: src/View.cpp:375
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr ""
 "Группировка объектов\n"
 "группировку объектов"
 
-#: src/View.cpp:400
+#: src/View.cpp:397
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr ""

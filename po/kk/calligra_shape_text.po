@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TextShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2013-08-12 05:21+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -559,12 +559,12 @@ msgstr "Кіші әріп"
 msgid "Capitalize"
 msgstr "Бас әріппен"
 
-#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:281
+#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:290
 #, kde-format
 msgid "Superscript"
 msgstr "Жол үстілік"
 
-#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:287
+#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:296
 #, kde-format
 msgid "Subscript"
 msgstr "Жол астылық"
@@ -1178,7 +1178,7 @@ msgstr "Арнаулы таңбалар"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonInsert)
 #: dialogs/InsertCharacter.cpp:26 dialogs/ManageBookmark.ui:34
-#: ReferencesTool.cpp:114 TextTool.cpp:2253
+#: ReferencesTool.cpp:114 TextTool.cpp:2354
 #, kde-format
 msgid "Insert"
 msgstr "Ендіру"
@@ -2129,7 +2129,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, bDelete)
 #: dialogs/SimpleParagraphWidget.cpp:301 dialogs/SimpleParagraphWidget.cpp:356
-#: dialogs/StyleManager.ui:104 TextTool.cpp:2632
+#: dialogs/StyleManager.ui:104 TextTool.cpp:2733
 #, kde-format
 msgid "Delete"
 msgstr "Өшіру"
@@ -2198,13 +2198,13 @@ msgid "Another style named '%1' already exist. Please choose another name."
 msgstr "'%1' деп аталған стилі бар екен. Басқаша атаңыз."
 
 #. i18n: ectx: attribute (title), widget (QListView, paragraphStylesListView)
-#: dialogs/StyleManager.ui:52 TextTool.cpp:2245
+#: dialogs/StyleManager.ui:52 TextTool.cpp:2342
 #, kde-format
 msgid "Paragraph"
 msgstr "Абзац"
 
 #. i18n: ectx: attribute (title), widget (QListView, characterStylesListView)
-#: dialogs/StyleManager.ui:66 TextTool.cpp:2243
+#: dialogs/StyleManager.ui:66 TextTool.cpp:2340
 #, kde-format
 msgid "Character"
 msgstr "Таңба"
@@ -2284,6 +2284,51 @@ msgstr "Жаңа стилі"
 msgid "None"
 msgstr "Ештеңе"
 
+#: dialogs/TableCellsWidget.cpp:53
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space between the cell border and its content"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:60
+#, fuzzy, kde-format
+#| msgid "Background"
+msgctxt "@label"
+msgid "Background:"
+msgstr "Аясы"
+
+#: dialogs/TableCellsWidget.cpp:65
+#, fuzzy, kde-format
+#| msgid "Align Left"
+msgctxt "@info:tooltip"
+msgid "Align to top"
+msgstr "Солға туралау"
+
+#: dialogs/TableCellsWidget.cpp:66
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Center vertically"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align to bottom"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:79
+#, fuzzy, kde-format
+#| msgid "Alignment:"
+msgctxt "@label"
+msgid "Vertical alignment:"
+msgstr "Туралауы:"
+
+#: dialogs/TableCellsWidget.cpp:80
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Padding:"
+msgstr ""
+
 #: dialogs/TableDialog.cpp:14
 #, kde-format
 msgid "Insert Table"
@@ -2330,6 +2375,177 @@ msgstr "Мазмұнына шақтау"
 #, kde-format
 msgid "Fit to available surrounding"
 msgstr "Айналасына шақтау"
+
+#: dialogs/TableGeometryWidget.cpp:54
+#, fuzzy, kde-format
+#| msgid "Automatic Numbering:"
+msgctxt "@item:valuesuffix table size"
+msgid "Automatic"
+msgstr "Автонөмірлеу:"
+
+#: dialogs/TableGeometryWidget.cpp:64
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space above the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:68
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space below the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:69
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the selected columns"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Minimum height of the selected rows"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:75
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Full width"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:76
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Percentage"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:77
+#, fuzzy, kde-format
+#| msgctxt "Line spacing type"
+#| msgid "Fixed"
+msgctxt "@item:inlistbox table width"
+msgid "Fixed"
+msgstr "Бекітілген"
+
+#: dialogs/TableGeometryWidget.cpp:79
+#, fuzzy, kde-format
+#| msgid " %"
+msgctxt "@item:valuesuffix percent"
+msgid " %"
+msgstr " %"
+
+#: dialogs/TableGeometryWidget.cpp:81
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table, as a share of the text area"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:86
+#, fuzzy, kde-format
+#| msgid "Width"
+msgctxt "@label:listbox"
+msgid "Width:"
+msgstr "Ені"
+
+#: dialogs/TableGeometryWidget.cpp:91
+#, fuzzy, kde-format
+#| msgid "Insert a table into the document."
+msgctxt "@info:tooltip"
+msgid "Align table to the left"
+msgstr "Кестені құжатқа енгізу."
+
+#: dialogs/TableGeometryWidget.cpp:92
+#, fuzzy, kde-format
+#| msgctxt "Text alignment"
+#| msgid "Centered"
+msgctxt "@info:tooltip"
+msgid "Center table"
+msgstr "Ортаға"
+
+#: dialogs/TableGeometryWidget.cpp:93
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align table to the right"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:105
+#, fuzzy, kde-format
+#| msgid "Alignment:"
+msgctxt "@label"
+msgid "Alignment:"
+msgstr "Туралауы:"
+
+#: dialogs/TableGeometryWidget.cpp:107
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing above:"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:108
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing below:"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:116
+#, fuzzy, kde-format
+#| msgid "Fixed column width:"
+msgctxt "@label:spinbox"
+msgid "Column width:"
+msgstr "Тұрақты бағанның ені:"
+
+#: dialogs/TableGeometryWidget.cpp:117
+#, fuzzy, kde-format
+#| msgid "Right:"
+msgctxt "@label:spinbox"
+msgid "Row height:"
+msgstr "Оң жақ:"
+
+#: dialogs/TableGeometryWidget.cpp:244
+#, fuzzy, kde-format
+#| msgctxt "Name of the style"
+#| msgid "Name:"
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Атауы:"
+
+#: dialogs/TableLayoutWidget.cpp:25
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow table to split across pages"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:26
+#, fuzzy, kde-format
+#| msgid " Start of next page "
+msgctxt "@option:check"
+msgid "Keep row on one page"
+msgstr " Келесі беттің басы "
+
+#: dialogs/TableLayoutWidget.cpp:27
+#, fuzzy, kde-format
+#| msgid " Start of next page "
+msgctxt "@option:check"
+msgid "Start table on a new page"
+msgstr " Келесі беттің басы "
+
+#: dialogs/TableLayoutWidget.cpp:31
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Rows at the top of the table that are repeated on each page"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:32
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Heading rows:"
+msgstr ""
 
 #: dialogs/TableOfContentsConfigure.cpp:61
 #, kde-format
@@ -2443,12 +2659,137 @@ msgstr "Бұғатталған"
 msgid "Table Of Contents"
 msgstr "Мазмұны кестесі"
 
+#: dialogs/TableStyleWidget.cpp:101
+#, fuzzy, kde-format
+#| msgid "Minimum:"
+msgctxt "table style"
+msgid "Minimal"
+msgstr "Минимумы:"
+
+#: dialogs/TableStyleWidget.cpp:142
+#, kde-format
+msgctxt "table style"
+msgid "Invoice"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:156
+#, kde-format
+msgctxt "table style"
+msgid "Grid"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:158
+#, kde-format
+msgctxt "table style"
+msgid "Blue"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:159
+#, kde-format
+msgctxt "table style"
+msgid "Green"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:160
+#, fuzzy, kde-format
+#| msgid "Changes"
+msgctxt "table style"
+msgid "Orange"
+msgstr "Өзгерістер"
+
+#: dialogs/TableStyleWidget.cpp:161
+#, kde-format
+msgctxt "table style"
+msgid "Gray"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:162
+#, kde-format
+msgctxt "table style"
+msgid "Navy"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:163
+#, kde-format
+msgctxt "table style"
+msgid "Olive"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:164
+#, kde-format
+msgctxt "table style"
+msgid "Yellow"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:165
+#, kde-format
+msgctxt "table style"
+msgid "Ledger"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:166
+#, kde-format
+msgctxt "table style"
+msgid "Rose"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:397
+#, fuzzy, kde-format
+#| msgid "Table Title"
+msgctxt "@label"
+msgid "Table style"
+msgstr "Кестенің атауы"
+
+#: dialogs/TableStyleWidget.cpp:402
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Header row"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:403
+#, fuzzy, kde-format
+#| msgid "First Line:"
+msgctxt "@option:check table style"
+msgid "First column"
+msgstr "Алғашқы жолы:"
+
+#: dialogs/TableStyleWidget.cpp:404
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Total row"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:405
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Last column"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:406
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded rows"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:407
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded columns"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:460
+#, fuzzy, kde-format
+#| msgid "None"
+msgctxt "@item:inlistbox table style"
+msgid "None"
+msgstr "Ештеңе"
+
 #: ReferencesTool.cpp:116
 #, kde-format
 msgid "Insert a Table of Contents into the document."
 msgstr "Құжатқа мазмұны кестесін енгізу."
 
-#: ReferencesTool.cpp:118 TextTool.cpp:408
+#: ReferencesTool.cpp:118 TextTool.cpp:417
 #, kde-format
 msgid "Insert Custom..."
 msgstr "Өзгеше ендіру..."
@@ -2626,6 +2967,54 @@ msgstr "Түсініктемелер"
 msgid "Review"
 msgstr "Шолу"
 
+#: TableTool.cpp:36
+#, fuzzy, kde-format
+#| msgid "Columns and rows"
+msgctxt "@title:group table sidebar"
+msgid "Rows, Columns and Borders"
+msgstr "Баған мен жолдар"
+
+#: TableTool.cpp:40
+#, fuzzy, kde-format
+#| msgid "Page"
+msgctxt "@title:group table sidebar"
+msgid "Pages"
+msgstr "Бет"
+
+#: TableTool.cpp:53
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@title:group table sidebar"
+msgid "Style"
+msgstr "Стилі"
+
+#: TableTool.cpp:57
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Geometry"
+msgstr ""
+
+#: TableTool.cpp:61
+#, fuzzy, kde-format
+#| msgid "Merge Cells"
+msgctxt "@title:group table sidebar"
+msgid "Cells"
+msgstr "Ұяшықтарды біріктіру"
+
+#: TableTool.cpp:75
+#, fuzzy, kde-format
+#| msgid "Position"
+msgctxt "@title:group table sidebar"
+msgid "Protection"
+msgstr "Орны"
+
+#: TableTool.cpp:83
+#, fuzzy, kde-format
+#| msgid "Table"
+msgctxt "@info:tooltip"
+msgid "Table"
+msgstr "Кесте"
+
 #: TextShapeFactory.cpp:31 TextShapeFactory.cpp:41
 #, kde-format
 msgid "Text"
@@ -2641,313 +3030,377 @@ msgstr "Мәтіннің көрсететін қалып"
 msgid "Text Shape"
 msgstr "Мәтін қалыпы"
 
-#: TextTool.cpp:204
+#: TextTool.cpp:213
 #, fuzzy, kde-format
 #| msgid "Configure Settings"
 msgid "Configure current section"
 msgstr "Параметрлерін баптау"
 
-#: TextTool.cpp:208
+#: TextTool.cpp:217
 #, fuzzy, kde-format
 #| msgid "Insert Citation"
 msgid "Insert new section"
 msgstr "Сілтемені ендіру"
 
-#: TextTool.cpp:212
+#: TextTool.cpp:221
 #, fuzzy, kde-format
 #| msgid "Insert Citation"
 msgid "Insert paragraph between sections"
 msgstr "Сілтемені ендіру"
 
-#: TextTool.cpp:216
+#: TextTool.cpp:225
 #, kde-format
 msgid "Paste As Text"
 msgstr "Мәтін деп орналастыру"
 
-#: TextTool.cpp:221
+#: TextTool.cpp:230
 #, kde-format
 msgid "Bold"
 msgstr "Қалың"
 
-#: TextTool.cpp:227
+#: TextTool.cpp:236
 #, kde-format
 msgid "Italic"
 msgstr "Көлбеу"
 
-#: TextTool.cpp:233
+#: TextTool.cpp:242
 #, kde-format
 msgctxt "Text formatting"
 msgid "Underline"
 msgstr "Асты сызық"
 
-#: TextTool.cpp:239
+#: TextTool.cpp:248
 #, kde-format
 msgid "Strikethrough"
 msgstr "Сызып тастау"
 
-#: TextTool.cpp:245
+#: TextTool.cpp:254
 #, kde-format
 msgid "Align Left"
 msgstr "Солға туралау"
 
-#: TextTool.cpp:252
+#: TextTool.cpp:261
 #, kde-format
 msgid "Align Right"
 msgstr "Оңға туралау"
 
-#: TextTool.cpp:259
+#: TextTool.cpp:268
 #, kde-format
 msgid "Align Center"
 msgstr "Ортаға туралау"
 
-#: TextTool.cpp:267
+#: TextTool.cpp:276
 #, kde-format
 msgid "Align Block"
 msgstr "Енін туралау"
 
-#: TextTool.cpp:274
+#: TextTool.cpp:283
 #, kde-format
 msgid "Change text direction"
 msgstr "Мәтіннің бағытын өзгерту"
 
-#: TextTool.cpp:276
+#: TextTool.cpp:285
 #, kde-format
 msgid "Change writing direction"
 msgstr "Жазу бағытын өзгерту"
 
-#: TextTool.cpp:295
+#: TextTool.cpp:304
 #, kde-format
 msgid "Increase Indent"
 msgstr "Шегінуін үлкейту"
 
-#: TextTool.cpp:301
+#: TextTool.cpp:310
 #, kde-format
 msgid "Decrease Indent"
 msgstr "Шегінуін азайту"
 
-#: TextTool.cpp:305
+#: TextTool.cpp:314
 #, kde-format
 msgid "Toggle List or List Level Formatting"
 msgstr ""
 
-#: TextTool.cpp:306
+#: TextTool.cpp:315
 #, kde-format
 msgid "Toggle list on/off, or change format of current level"
 msgstr ""
 
-#: TextTool.cpp:309
+#: TextTool.cpp:318
 #, kde-format
 msgid "Increase Font Size"
 msgstr "Қаріп өлшемін үлкейту"
 
-#: TextTool.cpp:314
+#: TextTool.cpp:323
 #, kde-format
 msgid "Decrease Font Size"
 msgstr "Қаріп өлшемін кішірейту"
 
-#: TextTool.cpp:320
+#: TextTool.cpp:329
 #, kde-format
 msgid "Font Family"
 msgstr "Қаріп шоғыры"
 
-#: TextTool.cpp:324
+#: TextTool.cpp:333
 #, kde-format
 msgid "Variable"
 msgstr "Айнымалы"
 
-#: TextTool.cpp:328
+#: TextTool.cpp:337
 #, kde-format
 msgid "Insert Non-Breaking Space"
 msgstr "Үзілмейтін аралықты ендіру"
 
-#: TextTool.cpp:333
+#: TextTool.cpp:342
 #, kde-format
 msgid "Insert Non-Breaking Hyphen"
 msgstr "Үзілмейтін сызықшаны ендіру"
 
-#: TextTool.cpp:338
+#: TextTool.cpp:347
 #, kde-format
 msgid "Insert Index"
 msgstr "Индексті ендіру"
 
-#: TextTool.cpp:343
+#: TextTool.cpp:352
 #, kde-format
 msgid "Insert Soft Hyphen"
 msgstr "\"Жұмсақ\" тасымалдауды ендіру"
 
-#: TextTool.cpp:349
+#: TextTool.cpp:358
 #, kde-format
 msgid "Line Break"
 msgstr "Жол үзілмі"
 
-#: TextTool.cpp:354
+#: TextTool.cpp:363
 #, kde-format
 msgid "Page Break"
 msgstr "Бет үзілімі"
 
-#: TextTool.cpp:358
+#: TextTool.cpp:367
 #, kde-format
 msgid "Insert a page break"
 msgstr "Бет үзілімін енгізу"
 
-#: TextTool.cpp:359
+#: TextTool.cpp:368
 #, kde-format
 msgid "All text after this point will be moved into the next page."
 msgstr "Осыдан кейінгі мәтін келесі бетке ығыстырылады."
 
-#: TextTool.cpp:362
+#: TextTool.cpp:371
 #, kde-format
 msgid "Font..."
 msgstr "Қаріп..."
 
-#: TextTool.cpp:365
+#: TextTool.cpp:374
 #, kde-format
 msgid "Change character size, font, boldface, italics etc."
 msgstr "Таңбаның өлшемін, қаріпін,қалыңдығын, көлбеулігін және т.б. өзгерту."
 
-#: TextTool.cpp:366
+#: TextTool.cpp:375
 #, kde-format
 msgid "Change the attributes of the currently selected characters."
 msgstr "Таңдалған таңбалардың қасиеттерін өзгерту."
 
-#: TextTool.cpp:369
+#: TextTool.cpp:378
 #, kde-format
 msgid "Font Size"
 msgstr "Қаріп өлшемі"
 
-#: TextTool.cpp:375
+#: TextTool.cpp:384
 #, kde-format
 msgid "Text Color..."
 msgstr "Мәтіннің түсі..."
 
-#: TextTool.cpp:376
+#: TextTool.cpp:385
 #, kde-format
 msgid "Text Color"
 msgstr "Мәтіннің түсі"
 
-#: TextTool.cpp:382
+#: TextTool.cpp:391
 #, kde-format
 msgid "Background Color..."
 msgstr "Аясының түсі..."
 
-#: TextTool.cpp:383
+#: TextTool.cpp:392
 #, kde-format
 msgid "Background"
 msgstr "Аясы"
 
-#: TextTool.cpp:387
+#: TextTool.cpp:396
 #, kde-format
 msgid "Auto Resize To Content"
 msgstr ""
 
-#: TextTool.cpp:392
+#: TextTool.cpp:401
 #, kde-format
 msgid "Grow To Fit Width"
 msgstr "Өсіріп енің шақтау "
 
-#: TextTool.cpp:397
+#: TextTool.cpp:406
 #, kde-format
 msgid "Grow To Fit Height"
 msgstr "Өсіріп биіктігін шақтау"
 
-#: TextTool.cpp:402
+#: TextTool.cpp:411
 #, kde-format
 msgid "Shrink To Fit"
 msgstr "Сыйғызып шақтау"
 
-#: TextTool.cpp:410
+#: TextTool.cpp:419
 #, kde-format
 msgid "Insert a table into the document."
 msgstr "Кестені құжатқа енгізу."
 
-#: TextTool.cpp:413
-#, kde-format
-msgid "Row Above"
-msgstr "Жолды жоғарында"
+#: TextTool.cpp:422
+#, fuzzy, kde-format
+#| msgid "Insert Row Above"
+msgctxt "@action"
+msgid "Insert Row Above"
+msgstr "Жоғарында жолды ендіру"
 
-#: TextTool.cpp:414
+#: TextTool.cpp:423
 #, kde-format
 msgid "Insert Row Above"
 msgstr "Жоғарында жолды ендіру"
 
-#: TextTool.cpp:418
-#, kde-format
-msgid "Row Below"
-msgstr "Жолды төменінде"
+#: TextTool.cpp:427
+#, fuzzy, kde-format
+#| msgid "Insert Row Below"
+msgctxt "@action"
+msgid "Insert Row Below"
+msgstr "Төменінде жолды ендіру"
 
-#: TextTool.cpp:419
+#: TextTool.cpp:428
 #, kde-format
 msgid "Insert Row Below"
 msgstr "Төменінде жолды ендіру"
 
-#: TextTool.cpp:423
-#, kde-format
-msgid "Column Left"
-msgstr "Бағанды солға"
+#: TextTool.cpp:432
+#, fuzzy, kde-format
+#| msgid "Insert Column Left"
+msgctxt "@action"
+msgid "Insert Column Left"
+msgstr "Сол жағына бағанды ендіру"
 
-#: TextTool.cpp:424
+#: TextTool.cpp:433
 #, kde-format
 msgid "Insert Column Left"
 msgstr "Сол жағына бағанды ендіру"
 
-#: TextTool.cpp:428
-#, kde-format
-msgid "Column Right"
-msgstr "Бағанды оңға"
+#: TextTool.cpp:437
+#, fuzzy, kde-format
+#| msgid "Insert Column Right"
+msgctxt "@action"
+msgid "Insert Column Right"
+msgstr "Оң жағына бағанды ендіру"
 
-#: TextTool.cpp:429
+#: TextTool.cpp:438
 #, kde-format
 msgid "Insert Column Right"
 msgstr "Оң жағына бағанды ендіру"
 
-#: TextTool.cpp:433
-#, kde-format
-msgid "Column"
-msgstr "Баған"
+#: TextTool.cpp:442
+#, fuzzy, kde-format
+#| msgid "Delete Column"
+msgctxt "@action"
+msgid "Delete Column"
+msgstr "Бағанды өшіру"
 
-#: TextTool.cpp:434
+#: TextTool.cpp:443
 #, kde-format
 msgid "Delete Column"
 msgstr "Бағанды өшіру"
 
-#: TextTool.cpp:438
-#, kde-format
-msgid "Row"
-msgstr "Жол"
+#: TextTool.cpp:447
+#, fuzzy, kde-format
+#| msgid "Delete Row"
+msgctxt "@action"
+msgid "Delete Row"
+msgstr "Жолды өшіру"
 
-#: TextTool.cpp:439
+#: TextTool.cpp:448
 #, kde-format
 msgid "Delete Row"
 msgstr "Жолды өшіру"
 
-#: TextTool.cpp:443
+#: TextTool.cpp:452
 #, kde-format
 msgid "Merge Cells"
 msgstr "Ұяшықтарды біріктіру"
 
-#: TextTool.cpp:447
+#: TextTool.cpp:456
 #, kde-format
 msgid "Split Cells"
 msgstr "Ұяшықтарды бөлу"
 
-#: TextTool.cpp:452
+#: TextTool.cpp:460
+#, fuzzy, kde-format
+#| msgid "Merge Cells"
+msgctxt "@action"
+msgid "Protect Cells"
+msgstr "Ұяшықтарды біріктіру"
+
+#: TextTool.cpp:462
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent the selected cells from being edited"
+msgstr ""
+
+#: TextTool.cpp:469
+#, fuzzy, kde-format
+#| msgid "Insert Table"
+msgctxt "@action"
+msgid "Protect Table"
+msgstr "Кестені ендіру"
+
+#: TextTool.cpp:471
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent rows and columns from being added, removed or resized"
+msgstr ""
+
+#: TextTool.cpp:478
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgctxt "@action"
+msgid "Delete Table"
+msgstr "Өшіру"
+
+#: TextTool.cpp:485
+#, kde-format
+msgctxt "@action"
+msgid "Distribute Columns Evenly"
+msgstr ""
+
+#: TextTool.cpp:493
+#, fuzzy, kde-format
+#| msgid "Background"
+msgctxt "@action"
+msgid "Cell Background"
+msgstr "Аясы"
+
+#: TextTool.cpp:494
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Fill the selected cells with a color"
+msgstr ""
+
+#: TextTool.cpp:519
 #, kde-format
 msgid "Select a border style and paint that style onto a table"
 msgstr "Жаңа шегінің стилін таңдап кестеге қолдану"
 
-#: TextTool.cpp:456
+#: TextTool.cpp:523
 #, kde-format
 msgid "Paragraph..."
 msgstr "Абзац..."
 
-#: TextTool.cpp:459
+#: TextTool.cpp:526
 #, kde-format
 msgid "Change paragraph margins, text flow, borders, bullets, numbering etc."
 msgstr ""
 "Абзацтың жиектерін, мәтінін, шектерін, таңбалауын, нөмірлеуін және т.б. "
 "өзгерту."
 
-#: TextTool.cpp:461
+#: TextTool.cpp:528
 #, fuzzy, kde-format
 #| msgid ""
 #| "Change paragraph margins, text flow, borders, bullets, numbering etc."
@@ -2964,17 +3417,17 @@ msgstr ""
 "өзгерту.<p>Бірнеше абзацтарды таңдап барлығынын пішімін бірден өзгертіңіз."
 "<p>Егер ештеңе таңдалмаса - меңзер тұрған абзац өзгертіледі.</p>"
 
-#: TextTool.cpp:465
+#: TextTool.cpp:532
 #, kde-format
 msgid "Style Manager..."
 msgstr "Стиль менеджері..."
 
-#: TextTool.cpp:467
+#: TextTool.cpp:534
 #, kde-format
 msgid "Change attributes of styles"
 msgstr "Стильдерінің атрибуттарын өзгерту"
 
-#: TextTool.cpp:468
+#: TextTool.cpp:535
 #, fuzzy, kde-format
 #| msgid ""
 #| "Change font and paragraph attributes of styles.<p>Multiple styles can be "
@@ -2986,103 +3439,103 @@ msgstr ""
 "Стильдерінің қаріп пен абзац атрибуттарын өзгерту.<p>Диалог терезесінде "
 "бірнеше стильдерді өзгертуге болады."
 
-#: TextTool.cpp:475
+#: TextTool.cpp:542
 #, kde-format
 msgid "Special Character..."
 msgstr "Арнаулы таңба..."
 
-#: TextTool.cpp:479
+#: TextTool.cpp:546
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard"
 msgstr "Пернетақтада жоқ бір не бірнеше таңбаны келтіріңіз"
 
-#: TextTool.cpp:480
+#: TextTool.cpp:547
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard."
 msgstr "Пернетақтада жоқ бір не бірнеше таңбаны келтіріңіз."
 
-#: TextTool.cpp:483
+#: TextTool.cpp:550
 #, kde-format
 msgid "Repaint"
 msgstr "Қайта бояу"
 
-#: TextTool.cpp:488
+#: TextTool.cpp:555
 #, fuzzy, kde-format
 #| msgid "Insert Column Left"
 msgid "Insert Comment"
 msgstr "Сол жағына бағанды ендіру"
 
-#: TextTool.cpp:572
+#: TextTool.cpp:639
 #, kde-format
 msgid "Insertion"
 msgstr "Ендіру"
 
-#: TextTool.cpp:574
+#: TextTool.cpp:641
 #, kde-format
 msgid "Deletion"
 msgstr "Өшіру"
 
-#: TextTool.cpp:576
+#: TextTool.cpp:643
 #, kde-format
 msgid "Formatting"
 msgstr "Пішімдеу"
 
-#: TextTool.cpp:591
+#: TextTool.cpp:658
 #, kde-format
 msgid "Ctrl+click to go to link "
 msgstr "Сілтемеге еру үшін Ctrl+түрту"
 
-#: TextTool.cpp:598
+#: TextTool.cpp:665
 #, kde-format
 msgid "Ctrl+click to go to the note "
 msgstr "Сілтемеге еру үшін Ctrl+түрту"
 
-#: TextTool.cpp:604
+#: TextTool.cpp:671
 #, kde-format
 msgid "Ctrl+click to go to the note reference"
 msgstr "Сілтемеге еру үшін Ctrl+түрту"
 
-#: TextTool.cpp:701
+#: TextTool.cpp:768
 #, kde-format
 msgid "follows along"
 msgstr "мына бойынша"
 
-#: TextTool.cpp:731
+#: TextTool.cpp:798
 #, kde-format
 msgid "Press shift to not resize this"
 msgstr "Өлшемін өзгертпеу үшін shift-ті басыңыз"
 
-#: TextTool.cpp:932
+#: TextTool.cpp:999
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Шегінің пішімін өзгерту"
 
-#: TextTool.cpp:1145
+#: TextTool.cpp:1212
 msgctxt "(qtundo-format)"
 msgid "Cut"
 msgstr "Қиып алу"
 
-#: TextTool.cpp:1405
+#: TextTool.cpp:1472
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Бағанның енін шақтау"
 
-#: TextTool.cpp:1449
+#: TextTool.cpp:1516
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Жол биіктігін келтіру"
 
-#: TextTool.cpp:2251
+#: TextTool.cpp:2351
 #, kde-format
 msgid "Table"
 msgstr "Кесте"
 
-#: TextTool.cpp:2627 TextTool.cpp:2632
+#: TextTool.cpp:2728 TextTool.cpp:2733
 #, kde-format
 msgid "Autocorrection"
 msgstr "Автотүзету"
 
-#: TextTool.cpp:2627
+#: TextTool.cpp:2728
 #, kde-format
 msgid "Key Press"
 msgstr "Пернені басу"
@@ -3092,6 +3545,24 @@ msgstr "Пернені басу"
 msgid "Text editing"
 msgstr "Мәтінді өңдеу"
 
+#~ msgid "Row Above"
+#~ msgstr "Жолды жоғарында"
+
+#~ msgid "Row Below"
+#~ msgstr "Жолды төменінде"
+
+#~ msgid "Column Left"
+#~ msgstr "Бағанды солға"
+
+#~ msgid "Column Right"
+#~ msgstr "Бағанды оңға"
+
+#~ msgid "Column"
+#~ msgstr "Баған"
+
+#~ msgid "Row"
+#~ msgstr "Жол"
+
 #~ msgid "Number of characters:"
 #~ msgstr "Таңбалар саны:"
 
@@ -3100,9 +3571,6 @@ msgstr "Мәтінді өңдеу"
 
 #~ msgid "Left:"
 #~ msgstr "Сол жақ:"
-
-#~ msgid "Right:"
-#~ msgstr "Оң жақ:"
 
 #~ msgid "Before:"
 #~ msgstr "Алдында:"
@@ -4594,12 +5062,6 @@ msgstr "Мәтінді өңдеу"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Right:"
 #~ msgstr "Оң жақ:"
-
-#, fuzzy
-#~| msgid "First Line:"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "First Line:"
-#~ msgstr "Алғашқы жолы:"
 
 #, fuzzy
 #~| msgid "Auto-infer from text size"
@@ -6194,9 +6656,6 @@ msgstr "Мәтінді өңдеу"
 #~ msgid "Configure Change Tracking..."
 #~ msgstr "Өзгерістерді қадағалауын баптау..."
 
-#~ msgid "Changes"
-#~ msgstr "Өзгерістер"
-
 #~ msgid "Paragraph Settings"
 #~ msgstr "Абзац параметрлері"
 
@@ -6237,9 +6696,6 @@ msgstr "Мәтінді өңдеу"
 #~ msgid " End of Footnote "
 #~ msgstr " Астылық сілтеме соңы "
 
-#~ msgid " Start of next page "
-#~ msgstr " Келесі беттің басы "
-
 #~ msgid "Inherit style:"
 #~ msgstr "Мұра ететін стилі:"
 
@@ -6260,9 +6716,6 @@ msgstr "Мәтінді өңдеу"
 
 #~ msgid "Create"
 #~ msgstr "Құру"
-
-#~ msgid "Minimum:"
-#~ msgstr "Минимумы:"
 
 #~ msgid "Highlighting"
 #~ msgstr "Бояулауы"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-04-23 19:30\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -459,20 +459,20 @@ msgid "Voice 4"
 msgstr "第四声部"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
-#: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
-#: SimpleEntryTool.cpp:684
+#: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:88
+#: SimpleEntryTool.cpp:685
 #, kde-format
 msgid "Add measures"
 msgstr "添加小节"
 
 #. i18n: ectx: property (text), widget (QToolButton, importButton)
-#: dialogs/SimpleEntryWidget.ui:387 SimpleEntryTool.cpp:79
+#: dialogs/SimpleEntryWidget.ui:387 SimpleEntryTool.cpp:80
 #, kde-format
 msgid "Import"
 msgstr "导入"
 
 #. i18n: ectx: property (text), widget (QToolButton, exportButton)
-#: dialogs/SimpleEntryWidget.ui:397 SimpleEntryTool.cpp:83
+#: dialogs/SimpleEntryWidget.ui:397 SimpleEntryTool.cpp:84
 #, kde-format
 msgid "Export"
 msgstr "导出"
@@ -482,12 +482,12 @@ msgstr "导出"
 msgid "Part 1"
 msgstr "第一声部"
 
-#: MusicShapeFactory.cpp:34
+#: MusicShapeFactory.cpp:35
 #, kde-format
 msgid "Music Shape"
 msgstr "音乐形状"
 
-#: MusicShapeFactory.cpp:36
+#: MusicShapeFactory.cpp:37
 #, kde-format
 msgid "A shape which provides a music editor"
 msgstr "提供音乐编辑器的形状"
@@ -502,38 +502,38 @@ msgstr "部件"
 msgid "Music editing, parts"
 msgstr "音乐编辑，声部"
 
-#: SimpleEntryTool.cpp:227
+#: SimpleEntryTool.cpp:228
 #, kde-format
 msgid "Clef"
 msgstr "谱号"
 
-#: SimpleEntryTool.cpp:256
+#: SimpleEntryTool.cpp:257
 #, kde-format
 msgid "Time signature"
 msgstr "拍子记号"
 
-#: SimpleEntryTool.cpp:286
+#: SimpleEntryTool.cpp:287
 #, kde-format
 msgid "Key signature"
 msgstr "调号"
 
-#: SimpleEntryTool.cpp:684
+#: SimpleEntryTool.cpp:685
 #, kde-format
 msgid "Add how many measures?"
 msgstr "添加多少小节？"
 
-#: SimpleEntryTool.cpp:746
+#: SimpleEntryTool.cpp:747
 #, kde-format
 msgctxt "@title:window"
 msgid "Import"
 msgstr "导入"
 
-#: SimpleEntryTool.cpp:746 SimpleEntryTool.cpp:765
+#: SimpleEntryTool.cpp:747 SimpleEntryTool.cpp:766
 #, kde-format
 msgid "MusicXML files (*.xml)"
 msgstr "MusicXML 文件 (*.xml)"
 
-#: SimpleEntryTool.cpp:765
+#: SimpleEntryTool.cpp:766
 #, kde-format
 msgctxt "@title:window"
 msgid "Export"

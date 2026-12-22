@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TextShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-09-19 14:13+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -550,12 +550,12 @@ msgstr "Πεζά"
 msgid "Capitalize"
 msgstr "Μετατροπή σε κεφαλαία"
 
-#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:281
+#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:290
 #, kde-format
 msgid "Superscript"
 msgstr "Εκθέτης"
 
-#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:287
+#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:296
 #, kde-format
 msgid "Subscript"
 msgstr "Δείκτης"
@@ -1166,7 +1166,7 @@ msgstr "Ειδικοί χαρακτήρες"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonInsert)
 #: dialogs/InsertCharacter.cpp:26 dialogs/ManageBookmark.ui:34
-#: ReferencesTool.cpp:114 TextTool.cpp:2253
+#: ReferencesTool.cpp:114 TextTool.cpp:2354
 #, kde-format
 msgid "Insert"
 msgstr "Εισαγωγή"
@@ -2107,7 +2107,7 @@ msgstr "Βιβλιοθήκη μορφών επιπέδων"
 
 #. i18n: ectx: property (text), widget (QPushButton, bDelete)
 #: dialogs/SimpleParagraphWidget.cpp:301 dialogs/SimpleParagraphWidget.cpp:356
-#: dialogs/StyleManager.ui:104 TextTool.cpp:2632
+#: dialogs/StyleManager.ui:104 TextTool.cpp:2733
 #, kde-format
 msgid "Delete"
 msgstr "Διαγραφή"
@@ -2176,13 +2176,13 @@ msgid "Another style named '%1' already exist. Please choose another name."
 msgstr "Ένα άλλο στιλ με όνομα '%1' ήδη υπάρχει. Επιλέξτε άλλο όνομα."
 
 #. i18n: ectx: attribute (title), widget (QListView, paragraphStylesListView)
-#: dialogs/StyleManager.ui:52 TextTool.cpp:2245
+#: dialogs/StyleManager.ui:52 TextTool.cpp:2342
 #, kde-format
 msgid "Paragraph"
 msgstr "Παράγραφος"
 
 #. i18n: ectx: attribute (title), widget (QListView, characterStylesListView)
-#: dialogs/StyleManager.ui:66 TextTool.cpp:2243
+#: dialogs/StyleManager.ui:66 TextTool.cpp:2340
 #, kde-format
 msgid "Character"
 msgstr "Χαρακτήρας"
@@ -2265,6 +2265,51 @@ msgstr "Νέο στιλ"
 msgid "None"
 msgstr "Κανένα"
 
+#: dialogs/TableCellsWidget.cpp:53
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space between the cell border and its content"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:60
+#, fuzzy, kde-format
+#| msgid "Background"
+msgctxt "@label"
+msgid "Background:"
+msgstr "Φόντο"
+
+#: dialogs/TableCellsWidget.cpp:65
+#, fuzzy, kde-format
+#| msgid "Align Left"
+msgctxt "@info:tooltip"
+msgid "Align to top"
+msgstr "Στοίχιση αριστερά"
+
+#: dialogs/TableCellsWidget.cpp:66
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Center vertically"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align to bottom"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:79
+#, fuzzy, kde-format
+#| msgid "Alignment:"
+msgctxt "@label"
+msgid "Vertical alignment:"
+msgstr "Στοίχιση:"
+
+#: dialogs/TableCellsWidget.cpp:80
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Padding:"
+msgstr ""
+
 #: dialogs/TableDialog.cpp:14
 #, kde-format
 msgid "Insert Table"
@@ -2311,6 +2356,177 @@ msgstr "Προσαρμογή στα περιεχόμενα"
 #, kde-format
 msgid "Fit to available surrounding"
 msgstr "Προσαρμογή στο διαθέσιμο περιβάλλον"
+
+#: dialogs/TableGeometryWidget.cpp:54
+#, fuzzy, kde-format
+#| msgid "Automatic Numbering:"
+msgctxt "@item:valuesuffix table size"
+msgid "Automatic"
+msgstr "Αυτόματη αρίθμηση:"
+
+#: dialogs/TableGeometryWidget.cpp:64
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space above the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:68
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space below the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:69
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the selected columns"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Minimum height of the selected rows"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:75
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Full width"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:76
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Percentage"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:77
+#, fuzzy, kde-format
+#| msgctxt "Line spacing type"
+#| msgid "Fixed"
+msgctxt "@item:inlistbox table width"
+msgid "Fixed"
+msgstr "Σταθερό"
+
+#: dialogs/TableGeometryWidget.cpp:79
+#, fuzzy, kde-format
+#| msgid " %"
+msgctxt "@item:valuesuffix percent"
+msgid " %"
+msgstr " %"
+
+#: dialogs/TableGeometryWidget.cpp:81
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table, as a share of the text area"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:86
+#, fuzzy, kde-format
+#| msgid "Width"
+msgctxt "@label:listbox"
+msgid "Width:"
+msgstr "Πλάτος"
+
+#: dialogs/TableGeometryWidget.cpp:91
+#, fuzzy, kde-format
+#| msgid "Insert a table into the document."
+msgctxt "@info:tooltip"
+msgid "Align table to the left"
+msgstr "Εισαγωγή πίνακα στο έγγραφο."
+
+#: dialogs/TableGeometryWidget.cpp:92
+#, fuzzy, kde-format
+#| msgctxt "Text alignment"
+#| msgid "Centered"
+msgctxt "@info:tooltip"
+msgid "Center table"
+msgstr "Στο κέντρο"
+
+#: dialogs/TableGeometryWidget.cpp:93
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align table to the right"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:105
+#, fuzzy, kde-format
+#| msgid "Alignment:"
+msgctxt "@label"
+msgid "Alignment:"
+msgstr "Στοίχιση:"
+
+#: dialogs/TableGeometryWidget.cpp:107
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing above:"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:108
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing below:"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:116
+#, fuzzy, kde-format
+#| msgid "Fixed column width:"
+msgctxt "@label:spinbox"
+msgid "Column width:"
+msgstr "Σταθερό πλάτος στήλης:"
+
+#: dialogs/TableGeometryWidget.cpp:117
+#, fuzzy, kde-format
+#| msgid "Right:"
+msgctxt "@label:spinbox"
+msgid "Row height:"
+msgstr "Δεξιά:"
+
+#: dialogs/TableGeometryWidget.cpp:244
+#, fuzzy, kde-format
+#| msgctxt "Name of the style"
+#| msgid "Name:"
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Όνομα:"
+
+#: dialogs/TableLayoutWidget.cpp:25
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow table to split across pages"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:26
+#, fuzzy, kde-format
+#| msgid " Start of next page "
+msgctxt "@option:check"
+msgid "Keep row on one page"
+msgstr " Αρχή επόμενης σελίδας "
+
+#: dialogs/TableLayoutWidget.cpp:27
+#, fuzzy, kde-format
+#| msgid " Start of next page "
+msgctxt "@option:check"
+msgid "Start table on a new page"
+msgstr " Αρχή επόμενης σελίδας "
+
+#: dialogs/TableLayoutWidget.cpp:31
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Rows at the top of the table that are repeated on each page"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:32
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Heading rows:"
+msgstr ""
 
 #: dialogs/TableOfContentsConfigure.cpp:61
 #, kde-format
@@ -2424,12 +2640,137 @@ msgstr "Ανενεργό"
 msgid "Table Of Contents"
 msgstr "Πίνακας περιεχομένων"
 
+#: dialogs/TableStyleWidget.cpp:101
+#, fuzzy, kde-format
+#| msgid "Minimum:"
+msgctxt "table style"
+msgid "Minimal"
+msgstr "Ελάχιστο:"
+
+#: dialogs/TableStyleWidget.cpp:142
+#, kde-format
+msgctxt "table style"
+msgid "Invoice"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:156
+#, kde-format
+msgctxt "table style"
+msgid "Grid"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:158
+#, kde-format
+msgctxt "table style"
+msgid "Blue"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:159
+#, kde-format
+msgctxt "table style"
+msgid "Green"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:160
+#, fuzzy, kde-format
+#| msgid "Changes"
+msgctxt "table style"
+msgid "Orange"
+msgstr "Τροποποιήσεις"
+
+#: dialogs/TableStyleWidget.cpp:161
+#, kde-format
+msgctxt "table style"
+msgid "Gray"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:162
+#, kde-format
+msgctxt "table style"
+msgid "Navy"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:163
+#, kde-format
+msgctxt "table style"
+msgid "Olive"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:164
+#, kde-format
+msgctxt "table style"
+msgid "Yellow"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:165
+#, kde-format
+msgctxt "table style"
+msgid "Ledger"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:166
+#, kde-format
+msgctxt "table style"
+msgid "Rose"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:397
+#, fuzzy, kde-format
+#| msgid "Table Title"
+msgctxt "@label"
+msgid "Table style"
+msgstr "Τίτλος πίνακα"
+
+#: dialogs/TableStyleWidget.cpp:402
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Header row"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:403
+#, fuzzy, kde-format
+#| msgid "First Line:"
+msgctxt "@option:check table style"
+msgid "First column"
+msgstr "Πρώτη γραμμή:"
+
+#: dialogs/TableStyleWidget.cpp:404
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Total row"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:405
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Last column"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:406
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded rows"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:407
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded columns"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:460
+#, fuzzy, kde-format
+#| msgid "None"
+msgctxt "@item:inlistbox table style"
+msgid "None"
+msgstr "Κανένα"
+
 #: ReferencesTool.cpp:116
 #, kde-format
 msgid "Insert a Table of Contents into the document."
 msgstr "Εισαγωγή πίνακα περιεχομένων στο έγγραφο."
 
-#: ReferencesTool.cpp:118 TextTool.cpp:408
+#: ReferencesTool.cpp:118 TextTool.cpp:417
 #, kde-format
 msgid "Insert Custom..."
 msgstr "Εισαγωγή προσαρμογής..."
@@ -2606,6 +2947,54 @@ msgstr "Σχόλια"
 msgid "Review"
 msgstr "Επιθεώρηση"
 
+#: TableTool.cpp:36
+#, fuzzy, kde-format
+#| msgid "Columns and rows"
+msgctxt "@title:group table sidebar"
+msgid "Rows, Columns and Borders"
+msgstr "Στήλες και γραμμές"
+
+#: TableTool.cpp:40
+#, fuzzy, kde-format
+#| msgid "Page"
+msgctxt "@title:group table sidebar"
+msgid "Pages"
+msgstr "Σελίδα"
+
+#: TableTool.cpp:53
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@title:group table sidebar"
+msgid "Style"
+msgstr "Στιλ"
+
+#: TableTool.cpp:57
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Geometry"
+msgstr ""
+
+#: TableTool.cpp:61
+#, fuzzy, kde-format
+#| msgid "Merge Cells"
+msgctxt "@title:group table sidebar"
+msgid "Cells"
+msgstr "Συγχώνευση κελιών"
+
+#: TableTool.cpp:75
+#, fuzzy, kde-format
+#| msgid "Position"
+msgctxt "@title:group table sidebar"
+msgid "Protection"
+msgstr "Θέση"
+
+#: TableTool.cpp:83
+#, fuzzy, kde-format
+#| msgid "Table"
+msgctxt "@info:tooltip"
+msgid "Table"
+msgstr "Πίνακας"
+
 #: TextShapeFactory.cpp:31 TextShapeFactory.cpp:41
 #, kde-format
 msgid "Text"
@@ -2621,311 +3010,375 @@ msgstr "Ένα σχήμα που εμφανίζει κάποιο κείμενο"
 msgid "Text Shape"
 msgstr "Text Shape"
 
-#: TextTool.cpp:204
+#: TextTool.cpp:213
 #, kde-format
 msgid "Configure current section"
 msgstr "Διαμόρφωση τρέχουσας ενότητας"
 
-#: TextTool.cpp:208
+#: TextTool.cpp:217
 #, kde-format
 msgid "Insert new section"
 msgstr "Εισαγωγή τρέχουσας ενότητας"
 
-#: TextTool.cpp:212
+#: TextTool.cpp:221
 #, kde-format
 msgid "Insert paragraph between sections"
 msgstr "Εισαγωγή παραγράφου μεταξύ ενοτήτων"
 
-#: TextTool.cpp:216
+#: TextTool.cpp:225
 #, kde-format
 msgid "Paste As Text"
 msgstr "Επικόλληση ως κείμενο"
 
-#: TextTool.cpp:221
+#: TextTool.cpp:230
 #, kde-format
 msgid "Bold"
 msgstr "Έντονα"
 
-#: TextTool.cpp:227
+#: TextTool.cpp:236
 #, kde-format
 msgid "Italic"
 msgstr "Πλάγια"
 
-#: TextTool.cpp:233
+#: TextTool.cpp:242
 #, kde-format
 msgctxt "Text formatting"
 msgid "Underline"
 msgstr "Υπογράμμιση"
 
-#: TextTool.cpp:239
+#: TextTool.cpp:248
 #, kde-format
 msgid "Strikethrough"
 msgstr "Επιγράμμιση"
 
-#: TextTool.cpp:245
+#: TextTool.cpp:254
 #, kde-format
 msgid "Align Left"
 msgstr "Στοίχιση αριστερά"
 
-#: TextTool.cpp:252
+#: TextTool.cpp:261
 #, kde-format
 msgid "Align Right"
 msgstr "Στοίχιση δεξιά"
 
-#: TextTool.cpp:259
+#: TextTool.cpp:268
 #, kde-format
 msgid "Align Center"
 msgstr "Στοίχιση στο κέντρο"
 
-#: TextTool.cpp:267
+#: TextTool.cpp:276
 #, kde-format
 msgid "Align Block"
 msgstr "Στοίχιση τμήματος"
 
-#: TextTool.cpp:274
+#: TextTool.cpp:283
 #, kde-format
 msgid "Change text direction"
 msgstr "Αλλαγή κατεύθυνσης κειμένου"
 
-#: TextTool.cpp:276
+#: TextTool.cpp:285
 #, kde-format
 msgid "Change writing direction"
 msgstr "Αλλαγή κατεύθυνσης γραφής"
 
-#: TextTool.cpp:295
+#: TextTool.cpp:304
 #, kde-format
 msgid "Increase Indent"
 msgstr "Αύξηση εσοχής"
 
-#: TextTool.cpp:301
+#: TextTool.cpp:310
 #, kde-format
 msgid "Decrease Indent"
 msgstr "Μείωση εσοχής"
 
-#: TextTool.cpp:305
+#: TextTool.cpp:314
 #, kde-format
 msgid "Toggle List or List Level Formatting"
 msgstr "Εναλλαγή λίστας ή μορφής επιπέδου λίστας"
 
-#: TextTool.cpp:306
+#: TextTool.cpp:315
 #, kde-format
 msgid "Toggle list on/off, or change format of current level"
 msgstr "Εναλλαγή λίστας on/off, ή αλλαγή μορφής του τρέχοντος επιπέδου"
 
-#: TextTool.cpp:309
+#: TextTool.cpp:318
 #, kde-format
 msgid "Increase Font Size"
 msgstr "Αύξηση μεγέθους γραμματοσειράς"
 
-#: TextTool.cpp:314
+#: TextTool.cpp:323
 #, kde-format
 msgid "Decrease Font Size"
 msgstr "Μείωση μεγέθους γραμματοσειράς"
 
-#: TextTool.cpp:320
+#: TextTool.cpp:329
 #, kde-format
 msgid "Font Family"
 msgstr "Οικογένεια γραμματοσειράς"
 
-#: TextTool.cpp:324
+#: TextTool.cpp:333
 #, kde-format
 msgid "Variable"
 msgstr "Μεταβλητή"
 
-#: TextTool.cpp:328
+#: TextTool.cpp:337
 #, kde-format
 msgid "Insert Non-Breaking Space"
 msgstr "Εισαγωγή κενού χωρίς διακοπή"
 
-#: TextTool.cpp:333
+#: TextTool.cpp:342
 #, kde-format
 msgid "Insert Non-Breaking Hyphen"
 msgstr "Εισαγωγή παύλας χωρίς διακοπή"
 
-#: TextTool.cpp:338
+#: TextTool.cpp:347
 #, kde-format
 msgid "Insert Index"
 msgstr "Εισαγωγή ευρετηρίου"
 
-#: TextTool.cpp:343
+#: TextTool.cpp:352
 #, kde-format
 msgid "Insert Soft Hyphen"
 msgstr "Εισαγωγή παύλας συλλαβισμού"
 
-#: TextTool.cpp:349
+#: TextTool.cpp:358
 #, kde-format
 msgid "Line Break"
 msgstr "Αλλαγή γραμμής"
 
-#: TextTool.cpp:354
+#: TextTool.cpp:363
 #, kde-format
 msgid "Page Break"
 msgstr "Αλλαγή σελίδας"
 
-#: TextTool.cpp:358
+#: TextTool.cpp:367
 #, kde-format
 msgid "Insert a page break"
 msgstr "Εισαγωγή χαρακτήρα αλλαγής σελίδας"
 
-#: TextTool.cpp:359
+#: TextTool.cpp:368
 #, kde-format
 msgid "All text after this point will be moved into the next page."
 msgstr ""
 "Όλο το κείμενο μετά από το σημείο αυτό θα μεταφερθεί στην επόμενη σελίδα."
 
-#: TextTool.cpp:362
+#: TextTool.cpp:371
 #, kde-format
 msgid "Font..."
 msgstr "Γραμματοσειρά..."
 
-#: TextTool.cpp:365
+#: TextTool.cpp:374
 #, kde-format
 msgid "Change character size, font, boldface, italics etc."
 msgstr "Τροποποίηση μεγέθους, γραμματοσειράς, έντονων, πλαγίων χαρακτήρων κτλ."
 
-#: TextTool.cpp:366
+#: TextTool.cpp:375
 #, kde-format
 msgid "Change the attributes of the currently selected characters."
 msgstr "Τροποποίηση των ιδιοτήτων των τρεχόντων επιλεγμένων χαρακτήρων."
 
-#: TextTool.cpp:369
+#: TextTool.cpp:378
 #, kde-format
 msgid "Font Size"
 msgstr "Μέγεθος γραμματοσειράς"
 
-#: TextTool.cpp:375
+#: TextTool.cpp:384
 #, kde-format
 msgid "Text Color..."
 msgstr "Χρώμα κειμένου..."
 
-#: TextTool.cpp:376
+#: TextTool.cpp:385
 #, kde-format
 msgid "Text Color"
 msgstr "Χρώμα κειμένου"
 
-#: TextTool.cpp:382
+#: TextTool.cpp:391
 #, kde-format
 msgid "Background Color..."
 msgstr "Χρώμα φόντου..."
 
-#: TextTool.cpp:383
+#: TextTool.cpp:392
 #, kde-format
 msgid "Background"
 msgstr "Φόντο"
 
-#: TextTool.cpp:387
+#: TextTool.cpp:396
 #, kde-format
 msgid "Auto Resize To Content"
 msgstr "Αυτόματη προσαρμογή μεγέθους στο περιεχόμενο"
 
-#: TextTool.cpp:392
+#: TextTool.cpp:401
 #, kde-format
 msgid "Grow To Fit Width"
 msgstr "Ανάπτυξη για προσαρμογή στο πλάτος"
 
-#: TextTool.cpp:397
+#: TextTool.cpp:406
 #, kde-format
 msgid "Grow To Fit Height"
 msgstr "Ανάπτυξη για προσαρμογή στο ύψος"
 
-#: TextTool.cpp:402
+#: TextTool.cpp:411
 #, kde-format
 msgid "Shrink To Fit"
 msgstr "Συρρίκνωση για προσαρμογή"
 
-#: TextTool.cpp:410
+#: TextTool.cpp:419
 #, kde-format
 msgid "Insert a table into the document."
 msgstr "Εισαγωγή πίνακα στο έγγραφο."
 
-#: TextTool.cpp:413
-#, kde-format
-msgid "Row Above"
-msgstr "Προηγούμενη γραμμή"
+#: TextTool.cpp:422
+#, fuzzy, kde-format
+#| msgid "Insert Row Above"
+msgctxt "@action"
+msgid "Insert Row Above"
+msgstr "Εισαγωγή προηγούμενης γραμμής"
 
-#: TextTool.cpp:414
+#: TextTool.cpp:423
 #, kde-format
 msgid "Insert Row Above"
 msgstr "Εισαγωγή προηγούμενης γραμμής"
 
-#: TextTool.cpp:418
-#, kde-format
-msgid "Row Below"
-msgstr "Επόμενη γραμμή"
+#: TextTool.cpp:427
+#, fuzzy, kde-format
+#| msgid "Insert Row Below"
+msgctxt "@action"
+msgid "Insert Row Below"
+msgstr "Εισαγωγή επόμενης γραμμής"
 
-#: TextTool.cpp:419
+#: TextTool.cpp:428
 #, kde-format
 msgid "Insert Row Below"
 msgstr "Εισαγωγή επόμενης γραμμής"
 
-#: TextTool.cpp:423
-#, kde-format
-msgid "Column Left"
-msgstr "Στήλη αριστερά"
+#: TextTool.cpp:432
+#, fuzzy, kde-format
+#| msgid "Insert Column Left"
+msgctxt "@action"
+msgid "Insert Column Left"
+msgstr "Εισαγωγή στήλης αριστερά"
 
-#: TextTool.cpp:424
+#: TextTool.cpp:433
 #, kde-format
 msgid "Insert Column Left"
 msgstr "Εισαγωγή στήλης αριστερά"
 
-#: TextTool.cpp:428
-#, kde-format
-msgid "Column Right"
-msgstr "Στήλη δεξιά"
+#: TextTool.cpp:437
+#, fuzzy, kde-format
+#| msgid "Insert Column Right"
+msgctxt "@action"
+msgid "Insert Column Right"
+msgstr "Εισαγωγή στήλης δεξιά"
 
-#: TextTool.cpp:429
+#: TextTool.cpp:438
 #, kde-format
 msgid "Insert Column Right"
 msgstr "Εισαγωγή στήλης δεξιά"
 
-#: TextTool.cpp:433
-#, kde-format
-msgid "Column"
-msgstr "Στήλη"
+#: TextTool.cpp:442
+#, fuzzy, kde-format
+#| msgid "Delete Column"
+msgctxt "@action"
+msgid "Delete Column"
+msgstr "Διαγραφή στήλης"
 
-#: TextTool.cpp:434
+#: TextTool.cpp:443
 #, kde-format
 msgid "Delete Column"
 msgstr "Διαγραφή στήλης"
 
-#: TextTool.cpp:438
-#, kde-format
-msgid "Row"
-msgstr "Γραμμή"
+#: TextTool.cpp:447
+#, fuzzy, kde-format
+#| msgid "Delete Row"
+msgctxt "@action"
+msgid "Delete Row"
+msgstr "Διαγραφή γραμμής"
 
-#: TextTool.cpp:439
+#: TextTool.cpp:448
 #, kde-format
 msgid "Delete Row"
 msgstr "Διαγραφή γραμμής"
 
-#: TextTool.cpp:443
+#: TextTool.cpp:452
 #, kde-format
 msgid "Merge Cells"
 msgstr "Συγχώνευση κελιών"
 
-#: TextTool.cpp:447
+#: TextTool.cpp:456
 #, kde-format
 msgid "Split Cells"
 msgstr "Διαχωρισμός κελιών"
 
-#: TextTool.cpp:452
+#: TextTool.cpp:460
+#, fuzzy, kde-format
+#| msgid "Merge Cells"
+msgctxt "@action"
+msgid "Protect Cells"
+msgstr "Συγχώνευση κελιών"
+
+#: TextTool.cpp:462
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent the selected cells from being edited"
+msgstr ""
+
+#: TextTool.cpp:469
+#, fuzzy, kde-format
+#| msgid "Insert Table"
+msgctxt "@action"
+msgid "Protect Table"
+msgstr "Εισαγωγή πίνακα"
+
+#: TextTool.cpp:471
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent rows and columns from being added, removed or resized"
+msgstr ""
+
+#: TextTool.cpp:478
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgctxt "@action"
+msgid "Delete Table"
+msgstr "Διαγραφή"
+
+#: TextTool.cpp:485
+#, kde-format
+msgctxt "@action"
+msgid "Distribute Columns Evenly"
+msgstr ""
+
+#: TextTool.cpp:493
+#, fuzzy, kde-format
+#| msgid "Background"
+msgctxt "@action"
+msgid "Cell Background"
+msgstr "Φόντο"
+
+#: TextTool.cpp:494
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Fill the selected cells with a color"
+msgstr ""
+
+#: TextTool.cpp:519
 #, kde-format
 msgid "Select a border style and paint that style onto a table"
 msgstr "Επιλέξτε στιλ περιγράμματος και ζωγραφίστε το στιλ αυτό σε έναν πίνακα"
 
-#: TextTool.cpp:456
+#: TextTool.cpp:523
 #, kde-format
 msgid "Paragraph..."
 msgstr "Παράγραφος..."
 
-#: TextTool.cpp:459
+#: TextTool.cpp:526
 #, kde-format
 msgid "Change paragraph margins, text flow, borders, bullets, numbering etc."
 msgstr ""
 "Τροποποίηση των περιθωρίων, της ροής κειμένου, των περιγραμμάτων, των "
 "κουκίδων, της αρίθμησης, κτλ της παραγράφου."
 
-#: TextTool.cpp:461
+#: TextTool.cpp:528
 #, kde-format
 msgid ""
 "<p>Change paragraph margins, text flow, borders, bullets, numbering etc.</"
@@ -2939,17 +3392,17 @@ msgstr ""
 "p><p>Αν δεν επιλεγεί κείμενο, θα γίνει τροποποίηση της παραγράφου στην οποία "
 "βρίσκεται ο δρομέας.</p>"
 
-#: TextTool.cpp:465
+#: TextTool.cpp:532
 #, kde-format
 msgid "Style Manager..."
 msgstr "Διαχειριστής στιλ..."
 
-#: TextTool.cpp:467
+#: TextTool.cpp:534
 #, kde-format
 msgid "Change attributes of styles"
 msgstr "Τροποποίηση ιδιοτήτων των στιλ"
 
-#: TextTool.cpp:468
+#: TextTool.cpp:535
 #, kde-format
 msgid ""
 "<p>Change font and paragraph attributes of styles.</p><p>Multiple styles can "
@@ -2959,106 +3412,106 @@ msgstr ""
 "p><p>Μπορεί να γίνει τροποποίηση πολλαπλών στιλ με αυτό το πλαίσιο διαλόγου."
 "</p>"
 
-#: TextTool.cpp:475
+#: TextTool.cpp:542
 #, kde-format
 msgid "Special Character..."
 msgstr "Ειδικός χαρακτήρας..."
 
-#: TextTool.cpp:479
+#: TextTool.cpp:546
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard"
 msgstr ""
 "Εισαγωγή ενός ή περισσότερων συμβόλων ή χαρακτήρων που δε βρίσκονται στο "
 "πληκτρολόγιο"
 
-#: TextTool.cpp:480
+#: TextTool.cpp:547
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard."
 msgstr ""
 "Εισαγωγή ενός ή περισσότερων συμβόλων ή χαρακτήρων που δε βρίσκονται στο "
 "πληκτρολόγιο."
 
-#: TextTool.cpp:483
+#: TextTool.cpp:550
 #, kde-format
 msgid "Repaint"
 msgstr "Ανασχεδίαση"
 
-#: TextTool.cpp:488
+#: TextTool.cpp:555
 #, kde-format
 msgid "Insert Comment"
 msgstr "Εισαγωγή σχολίου"
 
-#: TextTool.cpp:572
+#: TextTool.cpp:639
 #, kde-format
 msgid "Insertion"
 msgstr "Εισαγωγή"
 
-#: TextTool.cpp:574
+#: TextTool.cpp:641
 #, kde-format
 msgid "Deletion"
 msgstr "Διαγραφή"
 
-#: TextTool.cpp:576
+#: TextTool.cpp:643
 #, kde-format
 msgid "Formatting"
 msgstr "Μορφοποίηση"
 
-#: TextTool.cpp:591
+#: TextTool.cpp:658
 #, kde-format
 msgid "Ctrl+click to go to link "
 msgstr "Ctrl και κλικ για μετάβαση στο σύνδεσμο "
 
-#: TextTool.cpp:598
+#: TextTool.cpp:665
 #, kde-format
 msgid "Ctrl+click to go to the note "
 msgstr "Ctrl και κλικ για μετάβαση στη σημείωση "
 
-#: TextTool.cpp:604
+#: TextTool.cpp:671
 #, kde-format
 msgid "Ctrl+click to go to the note reference"
 msgstr "Ctrl και κλικ για μετάβαση στην παραπομπή σημείωσης"
 
-#: TextTool.cpp:701
+#: TextTool.cpp:768
 #, kde-format
 msgid "follows along"
 msgstr "ακολουθεί την"
 
-#: TextTool.cpp:731
+#: TextTool.cpp:798
 #, kde-format
 msgid "Press shift to not resize this"
 msgstr "Πιέστε shift για να μη γίνει αλλαγή μεγέθους"
 
-#: TextTool.cpp:932
+#: TextTool.cpp:999
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Αλλαγή διαμόρφωσης περιγράμματος"
 
-#: TextTool.cpp:1145
+#: TextTool.cpp:1212
 msgctxt "(qtundo-format)"
 msgid "Cut"
 msgstr "Αποκοπή"
 
-#: TextTool.cpp:1405
+#: TextTool.cpp:1472
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Προσαρμογή πλάτους στήλης"
 
-#: TextTool.cpp:1449
+#: TextTool.cpp:1516
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Προσαρμογή ύψους γραμμής"
 
-#: TextTool.cpp:2251
+#: TextTool.cpp:2351
 #, kde-format
 msgid "Table"
 msgstr "Πίνακας"
 
-#: TextTool.cpp:2627 TextTool.cpp:2632
+#: TextTool.cpp:2728 TextTool.cpp:2733
 #, kde-format
 msgid "Autocorrection"
 msgstr "Αυτόματη διόρθωση"
 
-#: TextTool.cpp:2627
+#: TextTool.cpp:2728
 #, kde-format
 msgid "Key Press"
 msgstr "Πίεση πλήκτρου"
@@ -3067,6 +3520,24 @@ msgstr "Πίεση πλήκτρου"
 #, kde-format
 msgid "Text editing"
 msgstr "Επεξεργασία κειμένου"
+
+#~ msgid "Row Above"
+#~ msgstr "Προηγούμενη γραμμή"
+
+#~ msgid "Row Below"
+#~ msgstr "Επόμενη γραμμή"
+
+#~ msgid "Column Left"
+#~ msgstr "Στήλη αριστερά"
+
+#~ msgid "Column Right"
+#~ msgstr "Στήλη δεξιά"
+
+#~ msgid "Column"
+#~ msgstr "Στήλη"
+
+#~ msgid "Row"
+#~ msgstr "Γραμμή"
 
 #~ msgid "Number of characters:"
 #~ msgstr "Αριθμός χαρακτήρων:"
@@ -3079,9 +3550,6 @@ msgstr "Επεξεργασία κειμένου"
 
 #~ msgid "Left:"
 #~ msgstr "Αριστερά:"
-
-#~ msgid "Right:"
-#~ msgstr "Δεξιά:"
 
 #~ msgid "Before:"
 #~ msgstr "Πριν:"
@@ -4574,12 +5042,6 @@ msgstr "Επεξεργασία κειμένου"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Right:"
 #~ msgstr "Δεξιά:"
-
-#, fuzzy
-#~| msgid "First Line:"
-#~ msgctxt "(qtundo-format)"
-#~ msgid "First Line:"
-#~ msgstr "Πρώτη γραμμή:"
 
 #, fuzzy
 #~| msgid "Auto-infer from text size"
@@ -6185,9 +6647,6 @@ msgstr "Επεξεργασία κειμένου"
 #~ msgid "Configure Change Tracking..."
 #~ msgstr "Διαμόρφωση ιχνηλάτησης αλλαγών..."
 
-#~ msgid "Changes"
-#~ msgstr "Τροποποιήσεις"
-
 #~ msgid "Paragraph Settings"
 #~ msgstr "Ρυθμίσεις παραγράφου"
 
@@ -6226,9 +6685,6 @@ msgstr "Επεξεργασία κειμένου"
 #~ msgid " End of Footnote "
 #~ msgstr " Τέλος υποσημείωσης "
 
-#~ msgid " Start of next page "
-#~ msgstr " Αρχή επόμενης σελίδας "
-
 #~ msgid "Inherit style:"
 #~ msgstr "Κληρονόμηση στιλ:"
 
@@ -6252,9 +6708,6 @@ msgstr "Επεξεργασία κειμένου"
 
 #~ msgid "Force the remainder of the text into the next page"
 #~ msgstr "Εξαναγκασμός του υπόλοιπου κειμένου στην επόμενη σελίδα"
-
-#~ msgid "Minimum:"
-#~ msgstr "Ελάχιστο:"
 
 #~ msgid "Highlighting"
 #~ msgstr "Τονισμός"

@@ -1,7 +1,7 @@
 # translation of koffice.po to Slovenian
 # Translation of koffice.po to Slovenian
 # Copyright (C) 2001,2002,2003, 2004, 2005, 2006, 2007 Free Software Foundation, Inc.
-# $Id: calligra.po 1755801 2026-12-17 01:44:51Z scripty $
+# $Id: calligra.po 1756141 2026-12-22 01:45:43Z scripty $
 # $Source$
 #
 #
@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-08-31 11:33+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -113,23 +113,23 @@ msgstr "Točnost:"
 msgid "Pencil"
 msgstr "Svinčnik"
 
-#: flake/commands/KoConnectionShapeTypeCommand.cpp:17
+#: flake/commands/KoConnectionShapeTypeCommand.cpp:16
 msgctxt "(qtundo-format)"
 msgid "Change Connection"
 msgstr "Spremeni povezavo"
 
-#: flake/commands/KoParameterHandleMoveCommand.cpp:26
+#: flake/commands/KoParameterHandleMoveCommand.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Change parameter"
 msgstr "Spremeni parameter"
 
-#: flake/commands/KoParameterToPathCommand.cpp:32
-#: flake/commands/KoParameterToPathCommand.cpp:41
+#: flake/commands/KoParameterToPathCommand.cpp:31
+#: flake/commands/KoParameterToPathCommand.cpp:40
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Pretvori v pot"
 
-#: flake/commands/KoPathBreakAtPointCommand.cpp:29
+#: flake/commands/KoPathBreakAtPointCommand.cpp:28
 msgctxt "(qtundo-format)"
 msgid "Break subpath at points"
 msgstr "Prelomi pot v točki"
@@ -139,97 +139,97 @@ msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr "Združi poti"
 
-#: flake/commands/KoPathControlPointMoveCommand.cpp:32
+#: flake/commands/KoPathControlPointMoveCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Move control point"
 msgstr "Premakni kontrolno točko"
 
-#: flake/commands/KoPathFillRuleCommand.cpp:33
+#: flake/commands/KoPathFillRuleCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Set fill rule"
 msgstr "Nastavi pravilo polnjenja"
 
-#: flake/commands/KoPathPointInsertCommand.cpp:70
+#: flake/commands/KoPathPointInsertCommand.cpp:71
 msgctxt "(qtundo-format)"
 msgid "Insert points"
 msgstr "Vstavi točke"
 
-#: flake/commands/KoPathPointMergeCommand.cpp:138
+#: flake/commands/KoPathPointMergeCommand.cpp:137
 msgctxt "(qtundo-format)"
 msgid "Merge points"
 msgstr "Združi točke"
 
-#: flake/commands/KoPathPointMoveCommand.cpp:36
-#: flake/commands/KoPathPointMoveCommand.cpp:52
+#: flake/commands/KoPathPointMoveCommand.cpp:38
+#: flake/commands/KoPathPointMoveCommand.cpp:54
 msgctxt "(qtundo-format)"
 msgid "Move points"
 msgstr "Premakni točke"
 
-#: flake/commands/KoPathPointRemoveCommand.cpp:92
-#: flake/commands/KoPathPointRemoveCommand.cpp:120
+#: flake/commands/KoPathPointRemoveCommand.cpp:94
+#: flake/commands/KoPathPointRemoveCommand.cpp:122
 msgctxt "(qtundo-format)"
 msgid "Remove points"
 msgstr "Odstrani točke"
 
-#: flake/commands/KoPathPointTypeCommand.cpp:32
+#: flake/commands/KoPathPointTypeCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Set point type"
 msgstr "Nastavi vrsto točke"
 
-#: flake/commands/KoPathReverseCommand.cpp:39
+#: flake/commands/KoPathReverseCommand.cpp:38
 msgctxt "(qtundo-format)"
 msgid "Reverse paths"
 msgstr "Povratne poti"
 
-#: flake/commands/KoPathSegmentBreakCommand.cpp:28
+#: flake/commands/KoPathSegmentBreakCommand.cpp:26
 msgctxt "(qtundo-format)"
 msgid "Break subpath"
 msgstr "Prelomi pot"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:118
+#: flake/commands/KoPathSegmentTypeCommand.cpp:117
 msgctxt "(qtundo-format)"
 msgid "Change segments to curves"
 msgstr "Spremeni odseke v krivulje"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:120
+#: flake/commands/KoPathSegmentTypeCommand.cpp:119
 msgctxt "(qtundo-format)"
 msgid "Change segments to lines"
 msgstr "Spremeni odseke v črte"
 
-#: flake/commands/KoPathShapeMarkerCommand.cpp:23
+#: flake/commands/KoPathShapeMarkerCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Set marker"
 msgstr "Nastavi označevalnik"
 
-#: flake/commands/KoShapeAlignCommand.cpp:78
+#: flake/commands/KoShapeAlignCommand.cpp:76
 msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "Poravnaj oblike"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:50
-#: flake/commands/KoShapeBackgroundCommand.cpp:61
-#: flake/commands/KoShapeBackgroundCommand.cpp:77
+#: flake/commands/KoShapeBackgroundCommand.cpp:47
+#: flake/commands/KoShapeBackgroundCommand.cpp:58
+#: flake/commands/KoShapeBackgroundCommand.cpp:74
 msgctxt "(qtundo-format)"
 msgid "Set background"
 msgstr "Nastavi ozadje"
 
-#: flake/commands/KoShapeClipCommand.cpp:64
-#: flake/commands/KoShapeClipCommand.cpp:81
+#: flake/commands/KoShapeClipCommand.cpp:62
+#: flake/commands/KoShapeClipCommand.cpp:79
 msgctxt "(qtundo-format)"
 msgid "Clip Shape"
 msgstr "Oblika posnetka"
 
-#: flake/commands/KoShapeCreateCommand.cpp:41
+#: flake/commands/KoShapeCreateCommand.cpp:39
 msgctxt "(qtundo-format)"
 msgid "Create shape"
 msgstr "Ustvari obliko"
 
-#: flake/commands/KoShapeDeleteCommand.cpp:44
+#: flake/commands/KoShapeDeleteCommand.cpp:42
 msgctxt "(qtundo-format) Delete one shape"
 msgid "Delete shape"
 msgstr "Izbriši lik"
 
-#: flake/commands/KoShapeDeleteCommand.cpp:56
+#: flake/commands/KoShapeDeleteCommand.cpp:54
 msgctxt "(qtundo-format)"
 msgid "Delete shape"
 msgid_plural "Delete shapes"
@@ -238,89 +238,89 @@ msgstr[1] "Izbriši %1 obliki"
 msgstr[2] "Izbriši %1 oblike"
 msgstr[3] "Izbriši %1 oblik"
 
-#: flake/commands/KoShapeDistributeCommand.cpp:121
+#: flake/commands/KoShapeDistributeCommand.cpp:119
 msgctxt "(qtundo-format)"
 msgid "Distribute shapes"
 msgstr "Razporedi oblike"
 
-#: flake/commands/KoShapeGroupCommand.cpp:85
+#: flake/commands/KoShapeGroupCommand.cpp:83
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Združi oblike"
 
-#: flake/commands/KoShapeGroupCommand.cpp:87
+#: flake/commands/KoShapeGroupCommand.cpp:85
 msgctxt "(qtundo-format)"
 msgid "Add shapes to group"
 msgstr "Dodaj oblike v skupino"
 
-#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:17
+#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:15
 msgctxt "(qtundo-format)"
 msgid "Keep Aspect Ratio"
 msgstr "Ohrani proporce"
 
-#: flake/commands/KoShapeLockCommand.cpp:23
+#: flake/commands/KoShapeLockCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Lock shapes"
 msgstr "Zakleni oblike"
 
-#: flake/commands/KoShapeMoveCommand.cpp:37
-#: flake/commands/KoShapeMoveCommand.cpp:57
+#: flake/commands/KoShapeMoveCommand.cpp:33
+#: flake/commands/KoShapeMoveCommand.cpp:53
 msgctxt "(qtundo-format)"
 msgid "Move shapes"
 msgstr "Premakni oblike"
 
-#: flake/commands/KoShapeRenameCommand.cpp:29
+#: flake/commands/KoShapeRenameCommand.cpp:28
 msgctxt "(qtundo-format)"
 msgid "Rename Shape"
 msgstr "Preimenuj oblike"
 
-#: flake/commands/KoShapeReorderCommand.cpp:40
+#: flake/commands/KoShapeReorderCommand.cpp:37
 msgctxt "(qtundo-format)"
 msgid "Reorder shapes"
 msgstr "Prerazporedi oblike"
 
-#: flake/commands/KoShapeRunAroundCommand.cpp:77
+#: flake/commands/KoShapeRunAroundCommand.cpp:75
 msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "Spremeni okolico oblik"
 
-#: flake/commands/KoShapeShadowCommand.cpp:61
-#: flake/commands/KoShapeShadowCommand.cpp:78
-#: flake/commands/KoShapeShadowCommand.cpp:89
+#: flake/commands/KoShapeShadowCommand.cpp:59
+#: flake/commands/KoShapeShadowCommand.cpp:76
+#: flake/commands/KoShapeShadowCommand.cpp:87
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
 msgstr "Nastavi senco"
 
-#: flake/commands/KoShapeShearCommand.cpp:43
+#: flake/commands/KoShapeShearCommand.cpp:41
 msgctxt "(qtundo-format)"
 msgid "Shear shapes"
 msgstr "Strižne oblike"
 
-#: flake/commands/KoShapeSizeCommand.cpp:33
+#: flake/commands/KoShapeSizeCommand.cpp:32
 msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "Spremeni velikost oblik"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:65
-#: flake/commands/KoShapeStrokeCommand.cpp:82
-#: flake/commands/KoShapeStrokeCommand.cpp:93
+#: flake/commands/KoShapeStrokeCommand.cpp:63
+#: flake/commands/KoShapeStrokeCommand.cpp:80
+#: flake/commands/KoShapeStrokeCommand.cpp:91
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr "Nastavi potezo"
 
-#: flake/commands/KoShapeTransparencyCommand.cpp:33
-#: flake/commands/KoShapeTransparencyCommand.cpp:44
-#: flake/commands/KoShapeTransparencyCommand.cpp:57
+#: flake/commands/KoShapeTransparencyCommand.cpp:31
+#: flake/commands/KoShapeTransparencyCommand.cpp:42
+#: flake/commands/KoShapeTransparencyCommand.cpp:55
 msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "Nastavi motnost"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:115
+#: flake/commands/KoShapeUnclipCommand.cpp:113
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "Odkleni obliko"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:125
+#: flake/commands/KoShapeUnclipCommand.cpp:123
 msgctxt "(qtundo-format)"
 msgid "Unclip Shapes"
 msgstr "Odkleni oblike"
@@ -330,17 +330,17 @@ msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Razdruži oblike"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:36
+#: flake/commands/KoSubpathJoinCommand.cpp:35
 msgctxt "(qtundo-format)"
 msgid "Close subpath"
 msgstr "Zapri del poti"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:38
+#: flake/commands/KoSubpathJoinCommand.cpp:37
 msgctxt "(qtundo-format)"
 msgid "Join subpaths"
 msgstr "Združi dele poti"
 
-#: flake/commands/KoSubpathRemoveCommand.cpp:19
+#: flake/commands/KoSubpathRemoveCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Remove subpath"
 msgstr "Odstrani dele poti"
@@ -374,38 +374,38 @@ msgstr "Kravata"
 msgid "A connection between two other shapes"
 msgstr "Povezava med dvema drugima oblikama"
 
-#: flake/KoGridData.cpp:206
+#: flake/KoGridData.cpp:207
 #, kde-format
 msgid "Show Grid"
 msgstr "Prikaži mrežo"
 
-#: flake/KoGridData.cpp:207
+#: flake/KoGridData.cpp:208
 #, kde-format
 msgid "Shows or hides grid"
 msgstr "Prikaže ali skrije mrežo"
 
-#: flake/KoPathShapeFactory.cpp:22
+#: flake/KoPathShapeFactory.cpp:21
 #, kde-format
 msgid "Simple path shape"
 msgstr "Preprosta oblika poti"
 
-#: flake/KoPathShapeFactory.cpp:24
+#: flake/KoPathShapeFactory.cpp:23
 #, kde-format
 msgid "A simple path shape"
 msgstr "Preprosta oblika poti"
 
-#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:45
 #, kde-format
 msgid "%1 Options"
 msgstr "Možnosti za %1"
 
-#: flake/KoShapePaste.cpp:165
+#: flake/KoShapePaste.cpp:164
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "Prilepi oblike"
 
-#: flake/KoToolManager.cpp:446
+#: flake/KoToolManager.cpp:440
 #, kde-format
 msgid "Active tool: %1"
 msgstr "Aktivno orodje: %1"
@@ -463,7 +463,7 @@ msgstr "Presečišče vrstic"
 msgid "Guide lines"
 msgstr "Vodilne črte"
 
-#: flake/svg/SvgShapeFactory.cpp:23
+#: flake/svg/SvgShapeFactory.cpp:24
 #, kde-format
 msgid "Embedded svg shape"
 msgstr "Vstavljena oblika svg"
@@ -478,114 +478,114 @@ msgstr "Ustvari predmet"
 msgid "Pan"
 msgstr "Pan"
 
-#: flake/tools/KoPathSegmentChangeStrategy.cpp:127
+#: flake/tools/KoPathSegmentChangeStrategy.cpp:124
 msgctxt "(qtundo-format)"
 msgid "Change Segment"
 msgstr "Spremeni segment"
 
-#: flake/tools/KoPathTool.cpp:95
+#: flake/tools/KoPathTool.cpp:93
 #, kde-format
 msgid "Corner point"
 msgstr "Vogelna točka"
 
-#: flake/tools/KoPathTool.cpp:100
+#: flake/tools/KoPathTool.cpp:98
 #, kde-format
 msgid "Smooth point"
 msgstr "Pogladi točko"
 
-#: flake/tools/KoPathTool.cpp:105
+#: flake/tools/KoPathTool.cpp:103
 #, kde-format
 msgid "Symmetric Point"
 msgstr "Simetrična točka"
 
-#: flake/tools/KoPathTool.cpp:110
+#: flake/tools/KoPathTool.cpp:108
 #, kde-format
 msgid "Make curve point"
 msgstr "Naredi točko na krivulji"
 
-#: flake/tools/KoPathTool.cpp:114
+#: flake/tools/KoPathTool.cpp:112
 #, kde-format
 msgid "Make line point"
 msgstr "Naredi točko črte"
 
-#: flake/tools/KoPathTool.cpp:118
+#: flake/tools/KoPathTool.cpp:116
 #, kde-format
 msgid "Segment to Line"
 msgstr "Odsek v črto"
 
-#: flake/tools/KoPathTool.cpp:123
+#: flake/tools/KoPathTool.cpp:121
 #, kde-format
 msgid "Segment to Curve"
 msgstr "Odsek v krivuljo"
 
-#: flake/tools/KoPathTool.cpp:128
+#: flake/tools/KoPathTool.cpp:126
 #, kde-format
 msgid "Insert point"
 msgstr "Vstavi točko"
 
-#: flake/tools/KoPathTool.cpp:133
+#: flake/tools/KoPathTool.cpp:131
 #, kde-format
 msgid "Remove point"
 msgstr "Odstrani točko"
 
-#: flake/tools/KoPathTool.cpp:138
+#: flake/tools/KoPathTool.cpp:136
 #, kde-format
 msgid "Break at point"
 msgstr "Prelomi pri točki"
 
-#: flake/tools/KoPathTool.cpp:142
+#: flake/tools/KoPathTool.cpp:140
 #, kde-format
 msgid "Break at segment"
 msgstr "Prelomi pri odseku"
 
-#: flake/tools/KoPathTool.cpp:146
+#: flake/tools/KoPathTool.cpp:144
 #, kde-format
 msgid "Join with segment"
 msgstr "Združi z odsekom"
 
-#: flake/tools/KoPathTool.cpp:151
+#: flake/tools/KoPathTool.cpp:149
 #, kde-format
 msgid "Merge points"
 msgstr "Združi točke"
 
-#: flake/tools/KoPathTool.cpp:155
+#: flake/tools/KoPathTool.cpp:153
 #, kde-format
 msgid "To Path"
 msgstr "V pot"
 
-#: flake/tools/KoPathTool.cpp:188
+#: flake/tools/KoPathTool.cpp:186
 #, kde-format
 msgid "Line/Curve"
 msgstr "Črta/krivulja"
 
-#: flake/tools/KoPathTool.cpp:527
+#: flake/tools/KoPathTool.cpp:525
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Potegnite, da premaknete ročico."
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:590
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr "Potegnite, da premaknete točko. Shift+klik, da spremenite vrsto točke."
 
-#: flake/tools/KoPathTool.cpp:594
+#: flake/tools/KoPathTool.cpp:592
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Povleci, da premakneš kontrolno točko."
 
-#: flake/tools/KoPathTool.cpp:619
+#: flake/tools/KoPathTool.cpp:617
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 "Povleci, da neposredno spremeniš krivuljo. Dvakrat klikni, da vstaviš novo "
 "točko poti."
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:624
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Pritisni B, da prelomiš pot na izbrani točki."
 
-#: flake/tools/KoPathTool.cpp:628
+#: flake/tools/KoPathTool.cpp:626
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Pritisni B, da prelomiš pot na izbranem segmentu."
@@ -1475,7 +1475,7 @@ msgstr "brez naslova"
 msgid "Open Document"
 msgstr "Odpri dokument"
 
-#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:521
 #, kde-format
 msgid "Import Document"
 msgstr "Uvozi dokument"
@@ -1490,7 +1490,7 @@ msgstr "Izvoz kot PDF"
 msgid "Cannot export to the specified file"
 msgstr "Ni moč izvoziti v podano datoteko"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
 #, kde-format
 msgid "Document"
 msgstr "Dokument"
@@ -1582,8 +1582,8 @@ msgctxt "File access date and time. %1 is date time"
 msgid "<tr><td><b>Accessed:</b></td><td>%1</td></tr>"
 msgstr "<tr><td><b>Dostopano:</b></td><td>%1</td></tr>"
 
-#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:95
-#: text/styles/KoStyleManager.cpp:100
+#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:96
+#: text/styles/KoStyleManager.cpp:101
 #, kde-format
 msgid "Default"
 msgstr "Privzeto"
@@ -1603,12 +1603,12 @@ msgstr "Puščice"
 msgid "Funny"
 msgstr "Smešno"
 
-#: main/KoStandardAction.cpp:19
+#: main/KoStandardAction.cpp:20
 #, kde-format
 msgid "Show Guides"
 msgstr "Prikaži vodila"
 
-#: main/KoStandardAction.cpp:20
+#: main/KoStandardAction.cpp:21
 #, kde-format
 msgid "Shows or hides guides"
 msgstr "Prikaže ali skrije vodila"
@@ -2156,196 +2156,196 @@ msgstr "Izberi obliko glavne strani:"
 msgid "Master Page"
 msgstr "Glavna stran"
 
-#: pageapp/KoPADocumentModel.cpp:170 pageapp/KoPAPageThumbnailModel.cpp:52
+#: pageapp/KoPADocumentModel.cpp:171 pageapp/KoPAPageThumbnailModel.cpp:52
 #, kde-format
 msgid "Slide %1"
 msgstr "Prosojnica %1"
 
-#: pageapp/KoPADocumentModel.cpp:172
+#: pageapp/KoPADocumentModel.cpp:173
 #, kde-format
 msgid "Page  %1"
 msgstr "Stran %1"
 
-#: pageapp/KoPADocumentModel.cpp:175
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentModel.cpp:176
+#: pageapp/KoPADocumentStructureDocker.cpp:111
 #, kde-format
 msgid "Layer"
 msgstr "Plast"
 
-#: pageapp/KoPADocumentModel.cpp:177
+#: pageapp/KoPADocumentModel.cpp:178
 #, kde-format
 msgid "Group"
 msgstr "Skupina"
 
-#: pageapp/KoPADocumentModel.cpp:179
+#: pageapp/KoPADocumentModel.cpp:180
 #, kde-format
 msgid "Shape"
 msgstr "Oblika"
 
-#: pageapp/KoPADocumentModel.cpp:268
+#: pageapp/KoPADocumentModel.cpp:269
 msgctxt "(qtundo-format)"
 msgid "Rename Slide"
 msgstr "Preimenuj prosojnico"
 
-#: pageapp/KoPADocumentModel.cpp:270
+#: pageapp/KoPADocumentModel.cpp:271
 msgctxt "(qtundo-format)"
 msgid "Rename Page"
 msgstr "Preimenuj stran"
 
-#: pageapp/KoPADocumentModel.cpp:273
+#: pageapp/KoPADocumentModel.cpp:274
 msgctxt "(qtundo-format)"
 msgid "Rename Layer"
 msgstr "Preimenuj plast"
 
-#: pageapp/KoPADocumentModel.cpp:309
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentModel.cpp:310
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #, kde-format
 msgid "Slide"
 msgstr "Prosojnica"
 
-#: pageapp/KoPADocumentModel.cpp:312
+#: pageapp/KoPADocumentModel.cpp:313
 #, kde-format
 msgid "Visible"
 msgstr "Vidna"
 
-#: pageapp/KoPADocumentModel.cpp:313
+#: pageapp/KoPADocumentModel.cpp:314
 #, kde-format
 msgid "Locked"
 msgstr "Zaklenjena"
 
-#: pageapp/KoPADocumentModel.cpp:525 pageapp/KoPADocumentModel.cpp:544
+#: pageapp/KoPADocumentModel.cpp:526 pageapp/KoPADocumentModel.cpp:545
 msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "HIerarhično uredi oblike"
 
-#: pageapp/KoPADocumentModel.cpp:677
+#: pageapp/KoPADocumentModel.cpp:678
 #, kde-format
 msgid "&Move Here"
 msgstr "Pre&makni sem"
 
-#: pageapp/KoPADocumentModel.cpp:681
+#: pageapp/KoPADocumentModel.cpp:682
 #, kde-format
 msgid "&Copy Here"
 msgstr "Kopiraj sem"
 
-#: pageapp/KoPADocumentModel.cpp:685
+#: pageapp/KoPADocumentModel.cpp:686
 #, kde-format
 msgid "C&ancel"
 msgstr "Prekliči"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:98
+#: pageapp/KoPADocumentStructureDocker.cpp:99
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "Dodaj novo prosojnico ali plast"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, kde-format
 msgid "Slides"
 msgstr "Prosojnice"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:101
+#: pageapp/KoPADocumentStructureDocker.cpp:102
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "Dodaj novo stran ali plast"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "Stran"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:623
+#: pageapp/KoPADocumentStructureDocker.cpp:118
+#: pageapp/KoPADocumentStructureDocker.cpp:624
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Izbriši izbrane predmete"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:125
+#: pageapp/KoPADocumentStructureDocker.cpp:126
 #, kde-format
 msgid "Raise selected objects"
 msgstr "Dvigni izbrane predmete"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:131
+#: pageapp/KoPADocumentStructureDocker.cpp:132
 #, kde-format
 msgid "Lower selected objects"
 msgstr "Spusti izbrane predmete"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:140
+#: pageapp/KoPADocumentStructureDocker.cpp:141
 #, kde-format
 msgid "Minimal View"
 msgstr "Minimalni pogled"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:142
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Detailed View"
 msgstr "Podrobni pogled"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:144
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Thumbnail View"
 msgstr "Pogled sličic"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:154
+#: pageapp/KoPADocumentStructureDocker.cpp:155
 #, kde-format
 msgid "View mode"
 msgstr "Način prikaza"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Vnesite ime nove plasti:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "New Layer"
 msgstr "Nova plast"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "New layer"
 msgstr "Nova plast"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:316
+#: pageapp/KoPADocumentStructureDocker.cpp:317
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Ustvari plast"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:342
+#: pageapp/KoPADocumentStructureDocker.cpp:343
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Zbriši plast"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "Ne morem zbrisati vseh plasti. Vsaj ene plast mora ostati."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Napaka pri brisanju plasti"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:619
+#: pageapp/KoPADocumentStructureDocker.cpp:620
 #, kde-format
 msgid "Add a new slide"
 msgstr "Dodaj novo prosojnico"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:621
+#: pageapp/KoPADocumentStructureDocker.cpp:622
 #, kde-format
 msgid "Add a new page"
 msgstr "Dodaj novo stran"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, kde-format
 msgid "Cut"
 msgstr "Izreži"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, kde-format
 msgid "Copy"
 msgstr "Kopiraj"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:628
 #, kde-format
 msgid "Paste"
 msgstr "Prilepi"
@@ -2388,92 +2388,92 @@ msgstr "Zbriši"
 msgid "Snap to Grid"
 msgstr "Pripni k mreži"
 
-#: pageapp/KoPAView.cpp:369
+#: pageapp/KoPAView.cpp:370
 #, kde-format
 msgid "Show Master Pages"
 msgstr "Prikaži glavno stran"
 
-#: pageapp/KoPAView.cpp:373
+#: pageapp/KoPAView.cpp:374
 #, kde-format
 msgid "Show Rulers"
 msgstr "Prikaži ravnila"
 
-#: pageapp/KoPAView.cpp:375
+#: pageapp/KoPAView.cpp:376
 #, kde-format
 msgid "Show/hide the view's rulers"
 msgstr "Prikaži/skrij ravnila v pogledu"
 
-#: pageapp/KoPAView.cpp:379
+#: pageapp/KoPAView.cpp:380
 #, kde-format
 msgid "Show Page Margins"
 msgstr "Prikaži robove strani"
 
-#: pageapp/KoPAView.cpp:381
+#: pageapp/KoPAView.cpp:382
 #, kde-format
 msgid "Show/hide the page margins"
 msgstr "Prikaži/skrij robove strani"
 
-#: pageapp/KoPAView.cpp:385
+#: pageapp/KoPAView.cpp:386
 #, kde-format
 msgid "Insert Page"
 msgstr "Vstavi stran"
 
-#: pageapp/KoPAView.cpp:387 pageapp/KoPAView.cpp:388
+#: pageapp/KoPAView.cpp:388 pageapp/KoPAView.cpp:389
 #, kde-format
 msgid "Insert a new page after the current one"
 msgstr "Vstavi novo stran za trenutno"
 
-#: pageapp/KoPAView.cpp:391
+#: pageapp/KoPAView.cpp:392
 #, kde-format
 msgid "Copy Page"
 msgstr "Kopiraj stran"
 
-#: pageapp/KoPAView.cpp:393 pageapp/KoPAView.cpp:394
+#: pageapp/KoPAView.cpp:394 pageapp/KoPAView.cpp:395
 #, kde-format
 msgid "Copy the current page"
 msgstr "Kopiraj trenutno stran"
 
-#: pageapp/KoPAView.cpp:397
+#: pageapp/KoPAView.cpp:398
 #, kde-format
 msgid "Delete Page"
 msgstr "Zbriši stran"
 
-#: pageapp/KoPAView.cpp:400 pageapp/KoPAView.cpp:401
+#: pageapp/KoPAView.cpp:401 pageapp/KoPAView.cpp:402
 #, kde-format
 msgid "Delete the current page"
 msgstr "Zbriši trenutno stran"
 
-#: pageapp/KoPAView.cpp:404
+#: pageapp/KoPAView.cpp:405
 #, kde-format
 msgid "Master Page..."
 msgstr "Glavna stran..."
 
-#: pageapp/KoPAView.cpp:408
+#: pageapp/KoPAView.cpp:409
 #, kde-format
 msgid "Page Layout..."
 msgstr "Postavitev strani..."
 
-#: pageapp/KoPAView.cpp:418
+#: pageapp/KoPAView.cpp:419
 #, kde-format
 msgid "Variable"
 msgstr "Spremenljivka"
 
-#: pageapp/KoPAView.cpp:424
+#: pageapp/KoPAView.cpp:425
 #, kde-format
 msgid "Import Document..."
 msgstr "Uvozi dokument..."
 
-#: pageapp/KoPAView.cpp:428
+#: pageapp/KoPAView.cpp:429
 #, kde-format
 msgid "Configure..."
 msgstr "Nastavitve ..."
 
-#: pageapp/KoPAView.cpp:518
+#: pageapp/KoPAView.cpp:519
 #, kde-format
 msgid "Import Slideshow"
 msgstr "Uvozi predstavitev"
 
-#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
+#: pageapp/KoPAView.cpp:538 pageapp/KoPAView.cpp:550 pageapp/KoPAView.cpp:553
 #, kde-format
 msgid ""
 "Could not import\n"
@@ -2482,7 +2482,7 @@ msgstr ""
 "Ni moč uvoziti\n"
 "%1"
 
-#: pageapp/KoPAView.cpp:665
+#: pageapp/KoPAView.cpp:666
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
 msgstr "Spremeni postavitev strani"
@@ -2660,14 +2660,14 @@ msgstr "Calligra Storage"
 msgid "The directory mode is not supported for remote locations."
 msgstr "Imeniški način ni podprt za oddaljene lokacije."
 
-#: text/commands/ChangeListCommand.cpp:30
-#: text/commands/ChangeListCommand.cpp:78
-#: text/commands/ChangeListCommand.cpp:90
+#: text/commands/ChangeListCommand.cpp:29
+#: text/commands/ChangeListCommand.cpp:77
+#: text/commands/ChangeListCommand.cpp:89
 msgctxt "(qtundo-format)"
 msgid "Change List"
 msgstr "Spremeni seznam"
 
-#: text/commands/ChangeStylesMacroCommand.cpp:23
+#: text/commands/ChangeStylesMacroCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Change Styles"
 msgstr "Spremeni sloge"
@@ -2677,59 +2677,59 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Zbriši"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
-#: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
+#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Besedilo"
 
-#: text/commands/DeleteTableColumnCommand.cpp:23
+#: text/commands/DeleteTableColumnCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Delete Column"
 msgstr "Zbriši stolpec"
 
-#: text/commands/DeleteTableRowCommand.cpp:23
+#: text/commands/DeleteTableRowCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Delete Row"
 msgstr "Zbriši vrstico"
 
-#: text/commands/InsertNoteCommand.cpp:20
+#: text/commands/InsertNoteCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Insert Footnote"
 msgstr "Vstavi nožno opombo"
 
-#: text/commands/InsertNoteCommand.cpp:22
+#: text/commands/InsertNoteCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Insert Endnote"
 msgstr "Vstavi zaključno opombo"
 
-#: text/commands/InsertTableColumnCommand.cpp:25
+#: text/commands/InsertTableColumnCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Insert Column Right"
 msgstr "Vstavi stolpec desno"
 
-#: text/commands/InsertTableColumnCommand.cpp:27
+#: text/commands/InsertTableColumnCommand.cpp:23
 msgctxt "(qtundo-format)"
 msgid "Insert Column Left"
 msgstr "Vstavi stolpec levo"
 
-#: text/commands/InsertTableRowCommand.cpp:25
+#: text/commands/InsertTableRowCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Insert Row Below"
 msgstr "Vstavi vrstico pod"
 
-#: text/commands/InsertTableRowCommand.cpp:27
+#: text/commands/InsertTableRowCommand.cpp:23
 msgctxt "(qtundo-format)"
 msgid "Insert Row Above"
 msgstr "Vstavi vrstico nad"
 
-#: text/commands/ListItemNumberingCommand.cpp:22
+#: text/commands/ListItemNumberingCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Change List Numbering"
 msgstr "Spremeni številčenje seznama"
 
-#: text/commands/NewSectionCommand.cpp:22
+#: text/commands/NewSectionCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "New Section"
 msgstr "Nova sekcija"
@@ -2739,37 +2739,45 @@ msgctxt "(qtundo-format)"
 msgid "Direct Paragraph Formatting"
 msgstr "Neposredno oblikovanje odstavkov"
 
-#: text/commands/RenameSectionCommand.cpp:20
+#: text/commands/RenameSectionCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "Preimenuj sekcijo"
 
-#: text/commands/ResizeTableCommand.cpp:30
+#: text/commands/ResizeTableCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Prilagodi širino stolpca"
 
-#: text/commands/ResizeTableCommand.cpp:32
+#: text/commands/ResizeTableCommand.cpp:29
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Prilagodi višino vrstice"
 
-#: text/commands/SplitSectionsCommand.cpp:24
+#: text/commands/SplitSectionsCommand.cpp:22
 msgctxt "(qtundo-format)"
 msgid "Split sections startings"
 msgstr "Začetki razdeljenih odsekov"
 
-#: text/commands/SplitSectionsCommand.cpp:26
+#: text/commands/SplitSectionsCommand.cpp:24
 msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr "Konci razdeljenih odsekov"
 
-#: text/commands/TextPasteCommand.cpp:38
+#: text/commands/SplitTableCellCommand.cpp:13
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Split Cells"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Split Cell"
+msgstr "Razdruži celice"
+
+#: text/commands/TextPasteCommand.cpp:33
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "Prilepi kot besedilo"
 
-#: text/commands/TextPasteCommand.cpp:40
+#: text/commands/TextPasteCommand.cpp:35
 msgctxt "(qtundo-format)"
 msgid "Paste"
 msgstr "Prilepi"
@@ -2833,7 +2841,7 @@ msgstr[3] "Opravljeno %1 zamenjav"
 msgid "Replace %1 with %2?"
 msgstr "Zamenjam %1 z %2?"
 
-#: text/KoSectionModel.cpp:88
+#: text/KoSectionModel.cpp:89
 #, kde-format
 msgctxt "new numbered section name"
 msgid "New section %1"
@@ -2857,172 +2865,282 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Dvojni"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
-#: text/KoTextEditor.cpp:1485
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
+#: text/KoTextEditor.cpp:1974
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Nov odstavek"
 
-#: text/KoTextEditor.cpp:477
+#: text/KoTextEditor.cpp:483
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "Dodaj zaznamek"
 
-#: text/KoTextEditor.cpp:492
+#: text/KoTextEditor.cpp:498
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "Dodaj zaznamek"
 
-#: text/KoTextEditor.cpp:516
+#: text/KoTextEditor.cpp:522
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "Vstavi stvarno kazalo"
 
-#: text/KoTextEditor.cpp:542
+#: text/KoTextEditor.cpp:548
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "Vstavi spremenljivko"
 
-#: text/KoTextEditor.cpp:606
+#: text/KoTextEditor.cpp:612
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "Vstavi prelom"
 
-#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
-#: text/KoTextEditor.cpp:931
+#: text/KoTextEditor.cpp:969 text/KoTextEditor.cpp:971
+#: text/KoTextEditor.cpp:987
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "Vstavi tabelo"
 
-#: text/KoTextEditor.cpp:1071
+#: text/KoTextEditor.cpp:1108
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "Združi celice"
 
-#: text/KoTextEditor.cpp:1088
+#: text/KoTextEditor.cpp:1130
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "Razdruži celice"
 
-#: text/KoTextEditor.cpp:1114
+#: text/KoTextEditor.cpp:1179
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Shadow"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Heading Rows"
+msgstr "Nastavi senco"
+
+#: text/KoTextEditor.cpp:1192
+msgctxt "(qtundo-format) Table undo action"
+msgid "Allow Table to Split"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1214
+msgctxt "(qtundo-format) Table undo action"
+msgid "Keep Rows Together"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Insert Table"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Table"
+msgstr "Vstavi tabelo"
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Insert Table"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Table"
+msgstr "Vstavi tabelo"
+
+#: text/KoTextEditor.cpp:1245
+#, fuzzy
+#| msgctxt "@title:group"
+#| msgid "Shape Properties"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Properties"
+msgstr "Lastnosti oblike"
+
+#: text/KoTextEditor.cpp:1328
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Adjust Column Width"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Column Width"
+msgstr "Prilagodi širino stolpca"
+
+#: text/KoTextEditor.cpp:1350
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Adjust Row Height"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Row Height"
+msgstr "Prilagodi višino vrstice"
+
+#: text/KoTextEditor.cpp:1367
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Distribute shapes"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Distribute Columns"
+msgstr "Razporedi oblike"
+
+#: text/KoTextEditor.cpp:1396
+#, fuzzy
+#| msgid "Page Background"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Background"
+msgstr "Ozadje strani"
+
+#: text/KoTextEditor.cpp:1407
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Alignment"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Alignment"
+msgstr "Spremeni poravnavo"
+
+#: text/KoTextEditor.cpp:1414
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Padding"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1487
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Styles"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Style"
+msgstr "Spremeni sloge"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Merge Cells"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Cells"
+msgstr "Združi celice"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Split Cells"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Cells"
+msgstr "Razdruži celice"
+
+#: text/KoTextEditor.cpp:1576
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "Prilagojena širino tabele"
 
-#: text/KoTextEditor.cpp:1130
+#: text/KoTextEditor.cpp:1595
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Spremeni oblikovanje obrobe"
 
-#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
-#: text/KoTextEditor.cpp:1199
+#: text/KoTextEditor.cpp:1644 text/KoTextEditor.cpp:1646
+#: text/KoTextEditor.cpp:1664
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "Vstavi kazalo vsebine"
 
-#: text/KoTextEditor.cpp:1238
+#: text/KoTextEditor.cpp:1703
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "Spremeni kazalo vsebine"
 
-#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
-#: text/KoTextEditor.cpp:1276
+#: text/KoTextEditor.cpp:1720 text/KoTextEditor.cpp:1722
+#: text/KoTextEditor.cpp:1741
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "Vstavi bibliografijo"
 
-#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
+#: text/KoTextEditor.cpp:1778 text/KoTextEditor.cpp:1780
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "Dodaj navedek"
 
-#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
-#: text/KoTextEditor.cpp:1382
+#: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
+#: text/KoTextEditor.cpp:1847
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "Tipkam"
 
-#: text/KoTextEditor_format.cpp:57
+#: text/KoTextEditor_format.cpp:53
 msgctxt "(qtundo-format)"
 msgid "Bold"
 msgstr "Polkrepko"
 
-#: text/KoTextEditor_format.cpp:70
+#: text/KoTextEditor_format.cpp:66
 msgctxt "(qtundo-format)"
 msgid "Italic"
 msgstr "Ležeče"
 
-#: text/KoTextEditor_format.cpp:83
+#: text/KoTextEditor_format.cpp:79
 msgctxt "(qtundo-format)"
 msgid "Underline"
 msgstr "Podčrtano"
 
-#: text/KoTextEditor_format.cpp:102
+#: text/KoTextEditor_format.cpp:98
 msgctxt "(qtundo-format)"
 msgid "Strike Out"
 msgstr "Prečrtaj"
 
-#: text/KoTextEditor_format.cpp:139 text/KoTextEditor_format.cpp:140
+#: text/KoTextEditor_format.cpp:135 text/KoTextEditor_format.cpp:136
 msgctxt "(qtundo-format)"
 msgid "Change Alignment"
 msgstr "Spremeni poravnavo"
 
-#: text/KoTextEditor_format.cpp:157
+#: text/KoTextEditor_format.cpp:153
 msgctxt "(qtundo-format)"
 msgid "Set Vertical Alignment"
 msgstr "Nastavi navpično poravnavo"
 
-#: text/KoTextEditor_format.cpp:192 text/KoTextEditor_format.cpp:193
+#: text/KoTextEditor_format.cpp:188 text/KoTextEditor_format.cpp:189
 msgctxt "(qtundo-format)"
 msgid "Decrease Indent"
 msgstr "Zmanjšaj zamik"
 
-#: text/KoTextEditor_format.cpp:229 text/KoTextEditor_format.cpp:230
+#: text/KoTextEditor_format.cpp:225 text/KoTextEditor_format.cpp:226
 msgctxt "(qtundo-format)"
 msgid "Increase Indent"
 msgstr "Povečaj zamik"
 
-#: text/KoTextEditor_format.cpp:271 text/KoTextEditor_format.cpp:273
+#: text/KoTextEditor_format.cpp:266 text/KoTextEditor_format.cpp:268
 msgctxt "(qtundo-format)"
 msgid "Decrease font size"
 msgstr "Zmanjšaj velikost pisave"
 
-#: text/KoTextEditor_format.cpp:284 text/KoTextEditor_format.cpp:286
+#: text/KoTextEditor_format.cpp:279 text/KoTextEditor_format.cpp:281
 msgctxt "(qtundo-format)"
 msgid "Increase font size"
 msgstr "Povečaj velikost pisave"
 
-#: text/KoTextEditor_format.cpp:297
+#: text/KoTextEditor_format.cpp:292
 msgctxt "(qtundo-format)"
 msgid "Set Font"
 msgstr "Nastavi pisavo"
 
-#: text/KoTextEditor_format.cpp:311
+#: text/KoTextEditor_format.cpp:305
 msgctxt "(qtundo-format)"
 msgid "Set Font Size"
 msgstr "Nastavi velikost pisave"
 
-#: text/KoTextEditor_format.cpp:324
+#: text/KoTextEditor_format.cpp:318
 msgctxt "(qtundo-format)"
 msgid "Set Background Color"
 msgstr "Nastavi barvo ozadja"
 
-#: text/KoTextEditor_format.cpp:337
+#: text/KoTextEditor_format.cpp:331
 msgctxt "(qtundo-format)"
 msgid "Set Text Color"
 msgstr "Nastavi barvo besedila"
 
-#: text/KoTextEditor_format.cpp:365 text/KoTextEditor_format.cpp:404
+#: text/KoTextEditor_format.cpp:359 text/KoTextEditor_format.cpp:398
 msgctxt "(qtundo-format)"
 msgid "Set Character Style"
 msgstr "Nastavi slog znakov"
 
-#: text/KoTextEditor_format.cpp:470
+#: text/KoTextEditor_format.cpp:464
 msgctxt "(qtundo-format)"
 msgid "Set Paragraph Style"
 msgstr "Nastavi slog odstavka"
 
-#: text/KoTextEditor_format.cpp:532
+#: text/KoTextEditor_format.cpp:526
 msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "Oblikovanje"
@@ -3157,7 +3275,7 @@ msgid "Generic"
 msgstr "Splošno"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:517
+#: widgets/KoModeBox.cpp:549
 #, kde-format
 msgid "Text"
 msgstr "Besedilo"
@@ -3320,28 +3438,28 @@ msgstr "Uvozi črte:"
 msgid "to"
 msgstr "do"
 
-#: widgets/KoDialog.cpp:256
+#: widgets/KoDialog.cpp:261
 #, kde-format
 msgid "&Try"
 msgstr "Poskusi"
 
-#: widgets/KoDialog.cpp:459
+#: widgets/KoDialog.cpp:464
 #, kde-format
 msgid "modified"
 msgstr "spremenjeno"
 
-#: widgets/KoDialog.cpp:468
+#: widgets/KoDialog.cpp:473
 #, kde-format
 msgctxt "Document/application separator in titlebar"
 msgid " – "
 msgstr " – "
 
-#: widgets/KoDialog.cpp:823
+#: widgets/KoDialog.cpp:828
 #, kde-format
 msgid "&Details"
 msgstr "Podrobnosti"
 
-#: widgets/KoDialog.cpp:971
+#: widgets/KoDialog.cpp:976
 #, kde-format
 msgid "Get help..."
 msgstr "Priskrbite si pomoč..."
@@ -3767,27 +3885,27 @@ msgstr "Postanek barve."
 msgid "&Add to Predefined Gradients"
 msgstr "Dodaj v vnaprej določene gradiente"
 
-#: widgets/KoModeBox.cpp:520
+#: widgets/KoModeBox.cpp:552
 #, kde-format
 msgid "Icon and Text"
 msgstr "Ikona in besedilo"
 
-#: widgets/KoModeBox.cpp:521
+#: widgets/KoModeBox.cpp:553
 #, kde-format
 msgid "Icon only"
 msgstr "Samo ikona"
 
-#: widgets/KoModeBox.cpp:524
+#: widgets/KoModeBox.cpp:556
 #, kde-format
 msgid "Sidebar side"
 msgstr "Stran stranske vrstice"
 
-#: widgets/KoModeBox.cpp:533
+#: widgets/KoModeBox.cpp:565
 #, kde-format
 msgid "Left side"
 msgstr "Na levi"
 
-#: widgets/KoModeBox.cpp:534
+#: widgets/KoModeBox.cpp:566
 #, kde-format
 msgid "Right side"
 msgstr "Na desni"

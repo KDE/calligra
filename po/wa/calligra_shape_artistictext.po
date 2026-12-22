@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ArtisticTextShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2012-08-26 14:22+0200\n"
 "Last-Translator: Jean Cayron <jean.cayron@base.be>\n"
 "Language-Team: Walloon <linux-wa@walon.org>\n"
@@ -37,92 +37,92 @@ msgstr "Ene fôme ki mostere ene simpe roye di tecse"
 msgid "Artistic Text"
 msgstr "Tecse årtistike"
 
-#: ArtisticTextTool.cpp:73
+#: ArtisticTextTool.cpp:74
 #, kde-format
 msgid "Detach Path"
 msgstr "Distaetchî tchmin"
 
-#: ArtisticTextTool.cpp:78
+#: ArtisticTextTool.cpp:79
 #, kde-format
 msgid "Convert to Path"
 msgstr "Covierser e tchmin"
 
-#: ArtisticTextTool.cpp:83
+#: ArtisticTextTool.cpp:84
 #, kde-format
 msgid "Bold text"
 msgstr "Crås tecse"
 
-#: ArtisticTextTool.cpp:88
+#: ArtisticTextTool.cpp:89
 #, kde-format
 msgid "Italic text"
 msgstr "Tecse di clintchî"
 
-#: ArtisticTextTool.cpp:93
+#: ArtisticTextTool.cpp:94
 #, kde-format
 msgid "Superscript"
 msgstr "Espôzant"
 
-#: ArtisticTextTool.cpp:98
+#: ArtisticTextTool.cpp:99
 #, kde-format
 msgid "Subscript"
 msgstr "Indice"
 
-#: ArtisticTextTool.cpp:103
+#: ArtisticTextTool.cpp:104
 #, kde-format
 msgid "Anchor at Start"
 msgstr "Anke å cominçmint"
 
-#: ArtisticTextTool.cpp:108
+#: ArtisticTextTool.cpp:109
 #, kde-format
 msgid "Anchor at Middle"
 msgstr "Anke å mitan"
 
-#: ArtisticTextTool.cpp:113
+#: ArtisticTextTool.cpp:114
 #, kde-format
 msgid "Anchor at End"
 msgstr "Anke al difén"
 
-#: ArtisticTextTool.cpp:304
+#: ArtisticTextTool.cpp:305
 #, kde-format
 msgid "Click to change cursor position."
 msgstr "Clitchîz po candjî li pôzucion do cursoe."
 
-#: ArtisticTextTool.cpp:306
+#: ArtisticTextTool.cpp:307
 #, kde-format
 msgid "Click to select text shape."
 msgstr "Clitchîz po tchoezi l' fôme di tecse."
 
-#: ArtisticTextTool.cpp:309
+#: ArtisticTextTool.cpp:310
 #, kde-format
 msgid "Double click to put text on path."
 msgstr "Dobe-clitchîz po mete li tecse sol tchimin"
 
-#: ArtisticTextTool.cpp:312
+#: ArtisticTextTool.cpp:313
 #, kde-format
 msgid "Drag handle to change start offset."
 msgstr "Clitchîz eyet bodjîz po candjî l' displaeçmint di cmince."
 
-#: ArtisticTextTool.cpp:316
+#: ArtisticTextTool.cpp:317
 #, kde-format
 msgid "Press escape to finish editing."
 msgstr "Tchôkî so Esc po fini l' candjaedje."
 
-#: ArtisticTextTool.cpp:495
+#: ArtisticTextTool.cpp:496
 #, kde-format
 msgid "Press return to finish editing."
 msgstr "Tchôkî ritour po fini l' candjaedje."
 
-#: ArtisticTextTool.cpp:590
+#: ArtisticTextTool.cpp:591
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Covierser e tchmin"
 
-#: ArtisticTextTool.cpp:603
+#: ArtisticTextTool.cpp:604
 #, kde-format
 msgid "Text Properties"
 msgstr "Prôpietés do tchmin"
 
-#: ArtisticTextTool.cpp:612
+#: ArtisticTextTool.cpp:613
 #, kde-format
 msgid "Text On Path"
 msgstr "Tecse so tchmin"

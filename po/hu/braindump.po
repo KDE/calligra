@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2017-02-14 23:26+0100\n"
 "Last-Translator: Kiszel Kristóf <kiszel.kristof@gmail.com>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -97,12 +97,12 @@ msgstr "Állapotok"
 msgid "State:"
 msgstr "Állapot:"
 
-#: plugins/stateshape/StateShapeFactory.cpp:30
+#: plugins/stateshape/StateShapeFactory.cpp:31
 #, kde-format
 msgid "State Shape"
 msgstr "Állapotalakzat"
 
-#: plugins/stateshape/StateShapeFactory.cpp:32
+#: plugins/stateshape/StateShapeFactory.cpp:33
 #, kde-format
 msgid "A state shape"
 msgstr "Egy állapotalakzat"
@@ -221,12 +221,12 @@ msgstr "Eszköztárak"
 msgid "Tool Options"
 msgstr "Eszközbeállítások"
 
-#: src/import/ToolDocker.cpp:70
+#: src/import/ToolDocker.cpp:72
 #, kde-format
 msgid "Toggles showing a title bar"
 msgstr "A címsor megjelenítésének kapcsolása"
 
-#: src/import/ToolDocker.cpp:78
+#: src/import/ToolDocker.cpp:82
 #, kde-format
 msgid "Toggles organising the options in tabs or not"
 msgstr "A beállítások lapokba szervezésének ki- vagy bekapcsolása"
@@ -296,33 +296,33 @@ msgstr "Új faliújság hozzáadása az aktuális fölé."
 msgid "Add new whiteboard as child of current."
 msgstr "Új faliújság hozzáadása az aktuális gyermekeként."
 
-#: src/View.cpp:183
+#: src/View.cpp:180
 #, kde-format
 msgid "D&elete"
 msgstr "&Törlés"
 
-#: src/View.cpp:190
+#: src/View.cpp:187
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Megkettőzés"
 
-#: src/View.cpp:195
+#: src/View.cpp:192
 #, kde-format
 msgid "Group Shapes"
 msgstr "Alakzatok csoportosítása"
 
-#: src/View.cpp:200
+#: src/View.cpp:197
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "Alakzatcsoport felbontása"
 
-#: src/View.cpp:378
+#: src/View.cpp:375
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Alakzatok csoportosítása"
 
-#: src/View.cpp:400
+#: src/View.cpp:397
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Alakzatcsoport felbontása"

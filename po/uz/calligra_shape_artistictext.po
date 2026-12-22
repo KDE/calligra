@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra_shape_artistictext\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -36,92 +36,92 @@ msgstr "Bitta matn satrini körsatuvçi şakl"
 msgid "Artistic Text"
 msgstr "Badiiy matn"
 
-#: ArtisticTextTool.cpp:73
+#: ArtisticTextTool.cpp:74
 #, kde-format
 msgid "Detach Path"
 msgstr "Yöldan ajratiş"
 
-#: ArtisticTextTool.cpp:78
+#: ArtisticTextTool.cpp:79
 #, kde-format
 msgid "Convert to Path"
 msgstr "Yölga aylantiriş"
 
-#: ArtisticTextTool.cpp:83
+#: ArtisticTextTool.cpp:84
 #, kde-format
 msgid "Bold text"
 msgstr "Qalin matn"
 
-#: ArtisticTextTool.cpp:88
+#: ArtisticTextTool.cpp:89
 #, kde-format
 msgid "Italic text"
 msgstr "Qiya matn"
 
-#: ArtisticTextTool.cpp:93
+#: ArtisticTextTool.cpp:94
 #, kde-format
 msgid "Superscript"
 msgstr "Yuqori indeks"
 
-#: ArtisticTextTool.cpp:98
+#: ArtisticTextTool.cpp:99
 #, kde-format
 msgid "Subscript"
 msgstr "Pastki indeks"
 
-#: ArtisticTextTool.cpp:103
+#: ArtisticTextTool.cpp:104
 #, kde-format
 msgid "Anchor at Start"
 msgstr "Boşiga boğlaş"
 
-#: ArtisticTextTool.cpp:108
+#: ArtisticTextTool.cpp:109
 #, kde-format
 msgid "Anchor at Middle"
 msgstr "Örtasiga boğlaş"
 
-#: ArtisticTextTool.cpp:113
+#: ArtisticTextTool.cpp:114
 #, kde-format
 msgid "Anchor at End"
 msgstr "Oxiriga boğlaş"
 
-#: ArtisticTextTool.cpp:304
+#: ArtisticTextTool.cpp:305
 #, kde-format
 msgid "Click to change cursor position."
 msgstr "Kursor joyini özgartiriş uçun bosing."
 
-#: ArtisticTextTool.cpp:306
+#: ArtisticTextTool.cpp:307
 #, kde-format
 msgid "Click to select text shape."
 msgstr "Matn şaklini tanlaş uçun bosing."
 
-#: ArtisticTextTool.cpp:309
+#: ArtisticTextTool.cpp:310
 #, kde-format
 msgid "Double click to put text on path."
 msgstr "Matnni yölga joylaştiriş uçun ikki marta bosing."
 
-#: ArtisticTextTool.cpp:312
+#: ArtisticTextTool.cpp:313
 #, kde-format
 msgid "Drag handle to change start offset."
 msgstr "Boşlaniş siljişini özgartiriş uçun tutqiçni sudrang."
 
-#: ArtisticTextTool.cpp:316
+#: ArtisticTextTool.cpp:317
 #, kde-format
 msgid "Press escape to finish editing."
 msgstr "Tahrirlaşni yakunlaş uçun Escape tugmasini bosing."
 
-#: ArtisticTextTool.cpp:495
+#: ArtisticTextTool.cpp:496
 #, kde-format
 msgid "Press return to finish editing."
 msgstr "Tahrirlaşni yakunlaş uçun Enter tugmasini bosing."
 
-#: ArtisticTextTool.cpp:590
+#: ArtisticTextTool.cpp:591
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Yölga aylantiriş"
 
-#: ArtisticTextTool.cpp:603
+#: ArtisticTextTool.cpp:604
 #, kde-format
 msgid "Text Properties"
 msgstr "Matn xususiyatlari"
 
-#: ArtisticTextTool.cpp:612
+#: ArtisticTextTool.cpp:613
 #, kde-format
 msgid "Text On Path"
 msgstr "Yöldagi matn"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MusicShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2017-04-29 00:28+0200\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -462,20 +462,20 @@ msgid "Voice 4"
 msgstr "Φωνή 4"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
-#: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
-#: SimpleEntryTool.cpp:684
+#: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:88
+#: SimpleEntryTool.cpp:685
 #, kde-format
 msgid "Add measures"
 msgstr "Προσθήκη μέτρων"
 
 #. i18n: ectx: property (text), widget (QToolButton, importButton)
-#: dialogs/SimpleEntryWidget.ui:387 SimpleEntryTool.cpp:79
+#: dialogs/SimpleEntryWidget.ui:387 SimpleEntryTool.cpp:80
 #, kde-format
 msgid "Import"
 msgstr "Εισαγωγή"
 
 #. i18n: ectx: property (text), widget (QToolButton, exportButton)
-#: dialogs/SimpleEntryWidget.ui:397 SimpleEntryTool.cpp:83
+#: dialogs/SimpleEntryWidget.ui:397 SimpleEntryTool.cpp:84
 #, kde-format
 msgid "Export"
 msgstr "Εξαγωγή"
@@ -485,12 +485,12 @@ msgstr "Εξαγωγή"
 msgid "Part 1"
 msgstr "Τμήμα 1"
 
-#: MusicShapeFactory.cpp:34
+#: MusicShapeFactory.cpp:35
 #, kde-format
 msgid "Music Shape"
 msgstr "Μουσικό σχήμα"
 
-#: MusicShapeFactory.cpp:36
+#: MusicShapeFactory.cpp:37
 #, kde-format
 msgid "A shape which provides a music editor"
 msgstr "Ένα σχήμα που προσφέρει έναν επεξεργαστή μουσικής"
@@ -505,38 +505,38 @@ msgstr "Τμήματα"
 msgid "Music editing, parts"
 msgstr "Επεξεργασία μουσικής, τμήματα"
 
-#: SimpleEntryTool.cpp:227
+#: SimpleEntryTool.cpp:228
 #, kde-format
 msgid "Clef"
 msgstr "Κλειδί"
 
-#: SimpleEntryTool.cpp:256
+#: SimpleEntryTool.cpp:257
 #, kde-format
 msgid "Time signature"
 msgstr "Χρονική υπογραφή"
 
-#: SimpleEntryTool.cpp:286
+#: SimpleEntryTool.cpp:287
 #, kde-format
 msgid "Key signature"
 msgstr "Υπογραφή κλειδιού"
 
-#: SimpleEntryTool.cpp:684
+#: SimpleEntryTool.cpp:685
 #, kde-format
 msgid "Add how many measures?"
 msgstr "Προσθήκη πόσων μέτρων;"
 
-#: SimpleEntryTool.cpp:746
+#: SimpleEntryTool.cpp:747
 #, kde-format
 msgctxt "@title:window"
 msgid "Import"
 msgstr "Εισαγωγή"
 
-#: SimpleEntryTool.cpp:746 SimpleEntryTool.cpp:765
+#: SimpleEntryTool.cpp:747 SimpleEntryTool.cpp:766
 #, kde-format
 msgid "MusicXML files (*.xml)"
 msgstr "MusicXML αρχεία (*.xml)"
 
-#: SimpleEntryTool.cpp:765
+#: SimpleEntryTool.cpp:766
 #, kde-format
 msgctxt "@title:window"
 msgid "Export"

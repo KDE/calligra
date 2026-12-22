@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2014-10-04 10:35+0200\n"
 "Last-Translator: Bjørn Steensrud <bjornst@skogkatt.homelinux.org>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -552,7 +552,7 @@ msgstr "Stil"
 msgid "Clone"
 msgstr "Klon"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
 #, kde-format
 msgid "Delete"
 msgstr "Slett"
@@ -1402,7 +1402,7 @@ msgstr "Overskrift 3"
 msgid "Bullet List"
 msgstr "Punktliste"
 
-#: part/KWGui.cpp:68
+#: part/KWGui.cpp:74
 #, kde-format
 msgid "Tools"
 msgstr "Verktøy"
@@ -1522,17 +1522,17 @@ msgstr "Formegenskaper …"
 msgid "Change how the shape behave"
 msgstr "Endre hvordan formen oppfører seg"
 
-#: part/KWView.cpp:273
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Lag mal fra dokument …"
 
-#: part/KWView.cpp:274
+#: part/KWView.cpp:278
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Lagre dette dokumentet og bruk det som mal senere"
 
-#: part/KWView.cpp:276
+#: part/KWView.cpp:280
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1541,17 +1541,17 @@ msgstr ""
 "Du kan lagre dette sokumentet som en mal.<br> <br> Du kan bruke denne nye "
 "malen som utgangspunkt for et annet dokument."
 
-#: part/KWView.cpp:295
+#: part/KWView.cpp:299
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Vis formatteringstegn"
 
-#: part/KWView.cpp:301
+#: part/KWView.cpp:305
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Slå av og på visning av tegn som ikke skrives ut"
 
-#: part/KWView.cpp:303
+#: part/KWView.cpp:307
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1562,17 +1562,17 @@ msgstr ""
 "slått på viser Words tabulatorer, mellomrom, vognretur og andre tegn som "
 "ikke skrives ut."
 
-#: part/KWView.cpp:306
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Vis feltskygger"
 
-#: part/KWView.cpp:312
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Slå på/av skyggebakgrunn for felter"
 
-#: part/KWView.cpp:313
+#: part/KWView.cpp:317
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1581,17 +1581,17 @@ msgstr ""
 "Slå på/av visualisering av felter (variabler osv.) ved å tegne bakgrunnen "
 "deres i en kontrastfarge."
 
-#: part/KWView.cpp:315
+#: part/KWView.cpp:319
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Vis tekstformkanter"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:320
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Slår kantvisningen av og på"
 
-#: part/KWView.cpp:323
+#: part/KWView.cpp:327
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1601,17 +1601,17 @@ msgstr ""
 "Slår kantvisningen av og på.<br/> <br/> Kantene skrives aldri ut. Dette "
 "valget er nyttig for å vise hvordan dokumentet ser ut på utskrifta."
 
-#: part/KWView.cpp:326
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Vis tabellrammer"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Slå av og på visning av tabellrammer"
 
-#: part/KWView.cpp:334
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1620,17 +1620,17 @@ msgstr ""
 "Slå av og på visning av tabellrammer.<br/><br/>Når dette er slått på viser "
 "Words usynlige tabellrammer med en tynn grå linje."
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:340
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Vis avsnittsgrenser"
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Slå av og på visning av avsnittsgrenser"
 
-#: part/KWView.cpp:344
+#: part/KWView.cpp:348
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1639,17 +1639,17 @@ msgstr ""
 "Slå av og på visning av avsnittsgrenser.<br/><br/>Når dette er slått på "
 "vises avsnittskanter med en tynn grå vannrett linje."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:350
 #, kde-format
 msgid "Show Rulers"
 msgstr "Vis linjaler"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Viser eller skjuler linjaler"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:354
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1662,47 +1662,47 @@ msgstr ""
 "til å plassere tabulatorer. <p>Ta bort kryss her for å hindre at linjalene "
 "vises.</p>"
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:365
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Lås til rutenenettet"
 
-#: part/KWView.cpp:369
+#: part/KWView.cpp:374
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Vis statuslinja"
 
-#: part/KWView.cpp:370
+#: part/KWView.cpp:375
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Viser eller skjuler statuslinja"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:381
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:382
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:389
 #, kde-format
 msgid "Configure..."
 msgstr "Tilpass . …"
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:398
 #, kde-format
 msgid "Page Layout..."
 msgstr "Sideutforming …"
 
-#: part/KWView.cpp:395
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Endre egenskaper for hele siden"
 
-#: part/KWView.cpp:397
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1712,32 +1712,32 @@ msgstr ""
 "papirets orientering, størrelse på topp- og bunntekst, og "
 "spalteinnstillinger.</p>"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:405
 #, kde-format
 msgid "Create Header"
 msgstr "Opprett topptekst"
 
-#: part/KWView.cpp:406
+#: part/KWView.cpp:411
 #, kde-format
 msgid "Create Footer"
 msgstr "Opprett bunntekst"
 
-#: part/KWView.cpp:413
+#: part/KWView.cpp:418
 #, kde-format
 msgid "Show Comments"
 msgstr "Vis kommentarer"
 
-#: part/KWView.cpp:414
+#: part/KWView.cpp:419
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Viser kommentarer i dokumentet"
 
-#: part/KWView.cpp:420
+#: part/KWView.cpp:425
 #, kde-format
 msgid "Word Count"
 msgstr "Antall ord"
 
-#: part/KWView.cpp:421
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Viser eller skjuler antall ord i statuslinja"
@@ -1862,18 +1862,3 @@ msgstr "Hovedtekst"
 #, kde-format
 msgid "Other text"
 msgstr "Annen tekst"
-
-#~ msgid "RDF"
-#~ msgstr "RDF"
-
-#~ msgid "Semantic Stylesheets..."
-#~ msgstr "Semantiske stilark …"
-
-#~ msgid "Modify and add semantic stylesheets"
-#~ msgstr "Endre og legg til semantiske stilark"
-
-#~ msgid ""
-#~ "Stylesheets are used to format the display of information which is stored "
-#~ "in RDF."
-#~ msgstr ""
-#~ "Stilark brukes til å formatere visning av informasjon som er lagret i RDF."

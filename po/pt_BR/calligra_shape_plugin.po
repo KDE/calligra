@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra_shape_plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-21 14:36+0000\n"
 "PO-Revision-Date: 2025-09-14 08:37-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -29,12 +29,12 @@ msgstr "Desconhecido"
 msgid "Plugin of mimetype: %1"
 msgstr "Plugin com tipo MIME: %1"
 
-#: PluginShapeFactory.cpp:22
+#: PluginShapeFactory.cpp:23
 #, kde-format
 msgid "Plugin Placeholder"
 msgstr "Substituição do Plugin"
 
-#: PluginShapeFactory.cpp:24
+#: PluginShapeFactory.cpp:25
 #, kde-format
 msgid "Plugin Placeholder, embedded or fullscreen"
 msgstr "Substituição do plugin, incorporado ou tela cheia"

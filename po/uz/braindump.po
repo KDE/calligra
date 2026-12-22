@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: braindump\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -96,12 +96,12 @@ msgstr "Holatlar"
 msgid "State:"
 msgstr "Viloyat/Ştat:"
 
-#: plugins/stateshape/StateShapeFactory.cpp:30
+#: plugins/stateshape/StateShapeFactory.cpp:31
 #, kde-format
 msgid "State Shape"
 msgstr "Holat şakli"
 
-#: plugins/stateshape/StateShapeFactory.cpp:32
+#: plugins/stateshape/StateShapeFactory.cpp:33
 #, kde-format
 msgid "A state shape"
 msgstr "Holat şakli"
@@ -220,12 +220,12 @@ msgstr "Vositalar panellari"
 msgid "Tool Options"
 msgstr "Vosita parametrlari"
 
-#: src/import/ToolDocker.cpp:70
+#: src/import/ToolDocker.cpp:72
 #, kde-format
 msgid "Toggles showing a title bar"
 msgstr "Sarlavha satrini körsatişni yoqiş/öçiriş"
 
-#: src/import/ToolDocker.cpp:78
+#: src/import/ToolDocker.cpp:82
 #, kde-format
 msgid "Toggles organising the options in tabs or not"
 msgstr "Parametrlarni varaqlarda taşkil qilişni yoqiş/öçiriş"
@@ -295,33 +295,33 @@ msgstr "Joriy doska ustiga yangisini qöşiş."
 msgid "Add new whiteboard as child of current."
 msgstr "Joriy doskaga quyi doska sifatida yangisini qöşiş."
 
-#: src/View.cpp:183
+#: src/View.cpp:180
 #, kde-format
 msgid "D&elete"
 msgstr "&Öçiriş"
 
-#: src/View.cpp:190
+#: src/View.cpp:187
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Nusxa oliş"
 
-#: src/View.cpp:195
+#: src/View.cpp:192
 #, kde-format
 msgid "Group Shapes"
 msgstr "Şakllarni guruhlaş"
 
-#: src/View.cpp:200
+#: src/View.cpp:197
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "Şakllar guruhini ajratiş"
 
-#: src/View.cpp:378
+#: src/View.cpp:375
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Şakllarni guruhlaş"
 
-#: src/View.cpp:400
+#: src/View.cpp:397
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Şakllar guruhini ajratiş"

@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Calligra Suite\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-17 20:58+0300\n"
+"PO-Revision-Date: 2026-12-21 17:21+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n:
 #. Please use the same words (even upper/lower case) as in
@@ -8913,29 +8913,28 @@ msgid ""
 "Returns the rows or columns selected by a Boolean array. Use the optional "
 "third argument when no records match."
 msgstr ""
+"Boole dizisi tarafından seçilen satırları veya sütunları döndürür. Hiçbir "
+"kayıt eşleşmediğinde isteğe bağlı üçüncü argümanı kullanın."
 
 #: functions/reference.xml:449
 #, kde-format
 msgid "FILTER(array; include; if empty)"
-msgstr ""
+msgstr "FILTER(dizi; içer; boşsa)"
 
 #: functions/reference.xml:457
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort indices (optional)"
-msgstr "Sıralanmış (seçimlik)"
+msgstr "İndisleri sırala (isteğe bağlı)"
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "Sıralanmış (seçimlik)"
+msgstr "Sıralama düzenleri (isteğe bağlı)"
 
 #: functions/reference.xml:459
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort by column (optional)"
-msgstr "Sıralanmış (seçimlik)"
+msgstr "Sütuna göre sırala (isteğe bağlı)"
 
 #: functions/reference.xml:461
 #, kde-format
@@ -8943,23 +8942,24 @@ msgid ""
 "Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
 "order is 1 for ascending and -1 for descending."
 msgstr ""
+"Satırları, varsayılan ayara göre sıralar. Sütunları sıralamak için son "
+"argümanı TRUE olarak ayarlayın. Sıralama düzeni; artan için 1 ve azalan için "
+"−1 olarak geçer."
 
 #: functions/reference.xml:462
 #, kde-format
 msgid "SORT(array; sort index; sort order; by column)"
-msgstr ""
+msgstr "SORT(dizi; sıralama indeksi; sıralama düzeni; sütuna göre)"
 
 #: functions/reference.xml:470
-#, fuzzy, kde-format
-#| msgid "Sorted by"
+#, kde-format
 msgid "Sort key"
-msgstr "Sıralama ölçütü"
+msgstr "Sıralama anahtarı"
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "Sıralanmış (seçimlik)"
+msgstr "Sıralama düzeni (isteğe bağlı)"
 
 #: functions/reference.xml:473
 #, kde-format
@@ -8967,23 +8967,23 @@ msgid ""
 "Sorts an array by one or more matching key arrays. Each key can have an "
 "ascending or descending sort order."
 msgstr ""
+"Bir diziyi bir veya daha fazla eşleşen anahtar diziye göre sıralar. Her "
+"anahtarın artan veya azalan sıralama düzeni olabilir."
 
 #: functions/reference.xml:474
 #, kde-format
 msgid "SORTBY(array; key; sort order; ...)"
-msgstr ""
+msgstr "SORTBY(dizi; anahtar; sıralama düzeni; …)"
 
 #: functions/reference.xml:482
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Compare columns (optional)"
-msgstr "Sütun hücresi (isteğe bağlı)"
+msgstr "Sütunları karşılaştır (isteğe bağlı)"
 
 #: functions/reference.xml:483
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "Return values occurring once (optional)"
-msgstr "Gelecekteki değer (seçmeli)"
+msgstr "Yalnızca bir kez görünen değerleri döndür (isteğe bağlı)"
 
 #: functions/reference.xml:485
 #, kde-format
@@ -8991,23 +8991,23 @@ msgid ""
 "Returns distinct rows or columns in their original order. Set the last "
 "argument to TRUE to return only records that occur once."
 msgstr ""
+"Farklı satırları veya sütunları özgün sıralarında döndürür. Yalnızca bir kez "
+"gerçekleşen kayıtları döndürmek için son argümanı DOĞRU olarak ayarlayın."
 
 #: functions/reference.xml:486
 #, kde-format
 msgid "UNIQUE(array; by column; exactly once)"
-msgstr ""
+msgstr "UNIQUE(dizi; sütuna göre; kesinlikle bir kez)"
 
 #: functions/reference.xml:494 functions/reference.xml:506
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Values to ignore (optional)"
-msgstr "Mutlak Değer (seçmeli)"
+msgstr "Yok sayılacak değerler (isteğe bağlı)"
 
 #: functions/reference.xml:495 functions/reference.xml:507
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Scan by column (optional)"
-msgstr "Sütun hücresi (isteğe bağlı)"
+msgstr "Sütuna göre tara (isteğe bağlı)"
 
 #: functions/reference.xml:497
 #, kde-format
@@ -9015,11 +9015,13 @@ msgid ""
 "Returns the values of an array in a single row. The ignore argument can be 1 "
 "for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Bir dizinin değerlerini tek bir satırda döndürür. Yok sayma argümanı boş "
+"hücreler için 1, hatalar için 2 veya her ikisi için de 3 olabilir."
 
 #: functions/reference.xml:498
 #, kde-format
 msgid "TOROW(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOROW(dizi; yok say; sütuna göre tara)"
 
 #: functions/reference.xml:509
 #, kde-format
@@ -9027,11 +9029,13 @@ msgid ""
 "Returns the values of an array in a single column. The ignore argument can "
 "be 1 for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Bir dizinin değerlerini tek bir sütunda döndürür. Yok sayma argümanı boş "
+"hücreler için 1, hatalar için 2 veya her ikisi için de 3 olabilir."
 
 #: functions/reference.xml:510
 #, kde-format
 msgid "TOCOL(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOCOL(dizi; yok say; sütuna göre tara)"
 
 #: functions/reference.xml:522
 #, kde-format
@@ -9039,11 +9043,14 @@ msgid ""
 "Returns the one-based position of a match in a single row or column. The "
 "optional modes control what counts as a match and how the array is searched."
 msgstr ""
+"Tek bir satır veya sütundaki bir eşleşmenin tek tabanlı konumunu döndürür. "
+"İsteğe bağlı kipler, neyin eşleşme olarak sayılacağını ve dizinin nasıl "
+"aranacağını denetler."
 
 #: functions/reference.xml:523
 #, kde-format
 msgid "XMATCH(value; lookup array; match mode; search mode)"
-msgstr ""
+msgstr "XMATCH(değer; bakılacak dizi; eşleşme kipi; arama kipi)"
 
 #: functions/statistical.xml:5
 #, kde-format

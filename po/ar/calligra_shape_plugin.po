@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-21 14:36+0000\n"
 "PO-Revision-Date: 2025-10-05 13:09+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -29,12 +29,12 @@ msgstr "مجهول"
 msgid "Plugin of mimetype: %1"
 msgstr "ملحق نوع الملف: %1"
 
-#: PluginShapeFactory.cpp:22
+#: PluginShapeFactory.cpp:23
 #, kde-format
 msgid "Plugin Placeholder"
 msgstr "ملحق عنصر نائب"
 
-#: PluginShapeFactory.cpp:24
+#: PluginShapeFactory.cpp:25
 #, kde-format
 msgid "Plugin Placeholder, embedded or fullscreen"
 msgstr "ملحق عنصر نائب مضمن أو ملء الشاشة"

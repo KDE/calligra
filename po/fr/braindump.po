@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-12-17 04:30+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -105,13 +105,13 @@ msgstr "États"
 msgid "State:"
 msgstr "État :"
 
-#: plugins/stateshape/StateShapeFactory.cpp:30
+#: plugins/stateshape/StateShapeFactory.cpp:31
 #, fuzzy, kde-format
 #| msgid "State Shape"
 msgid "State Shape"
 msgstr "Forme d'état"
 
-#: plugins/stateshape/StateShapeFactory.cpp:32
+#: plugins/stateshape/StateShapeFactory.cpp:33
 #, fuzzy, kde-format
 #| msgid "A state shape"
 msgid "A state shape"
@@ -255,13 +255,13 @@ msgstr "Barres d'outils"
 msgid "Tool Options"
 msgstr "Options de l'outil"
 
-#: src/import/ToolDocker.cpp:70
+#: src/import/ToolDocker.cpp:72
 #, fuzzy, kde-format
 #| msgid "Toggles showing a title bar"
 msgid "Toggles showing a title bar"
 msgstr "Affiche ou non une barre de titre"
 
-#: src/import/ToolDocker.cpp:78
+#: src/import/ToolDocker.cpp:82
 #, fuzzy, kde-format
 #| msgid "Toggles organising the options in tabs or not"
 msgid "Toggles organising the options in tabs or not"
@@ -345,13 +345,13 @@ msgstr "Ajouter un nouveau tableau blanc au dessus du tableau courant."
 msgid "Add new whiteboard as child of current."
 msgstr "Ajouter un nouveau tableau blanc comme fils du tableau courant."
 
-#: src/View.cpp:183
+#: src/View.cpp:180
 #, fuzzy, kde-format
 #| msgid "D&elete"
 msgid "D&elete"
 msgstr "Supprim&er"
 
-#: src/View.cpp:190
+#: src/View.cpp:187
 #, fuzzy, kde-format
 #| msgctxt "Duplicate selection"
 #| msgid "&Duplicate"
@@ -359,19 +359,19 @@ msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Dupliquer"
 
-#: src/View.cpp:195
+#: src/View.cpp:192
 #, fuzzy, kde-format
 #| msgid "Group Shapes"
 msgid "Group Shapes"
 msgstr "Grouper des formes"
 
-#: src/View.cpp:200
+#: src/View.cpp:197
 #, fuzzy, kde-format
 #| msgid "Ungroup Shapes"
 msgid "Ungroup Shapes"
 msgstr "Dégrouper des formes"
 
-#: src/View.cpp:378
+#: src/View.cpp:375
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Group shapes"
@@ -379,7 +379,7 @@ msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Grouper des formes"
 
-#: src/View.cpp:400
+#: src/View.cpp:397
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Ungroup shapes"

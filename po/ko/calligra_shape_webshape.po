@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-21 14:36+0000\n"
 "PO-Revision-Date: 2026-10-03 23:38+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 25.12.3\n"
 
-#: WebShapeFactory.cpp:30
+#: WebShapeFactory.cpp:31
 #, kde-format
 msgid "Web Shape"
 msgstr "웹 도형"
 
-#: WebShapeFactory.cpp:32
+#: WebShapeFactory.cpp:33
 #, kde-format
 msgid "A web shape"
 msgstr "웹 도형"

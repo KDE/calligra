@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-21 14:36+0000\n"
 "PO-Revision-Date: 2024-12-13 19:09+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -28,12 +28,12 @@ msgstr "अज्ञात"
 msgid "Plugin of mimetype: %1"
 msgstr "mimetype इत्यस्य प्लगिन्: %1"
 
-#: PluginShapeFactory.cpp:22
+#: PluginShapeFactory.cpp:23
 #, kde-format
 msgid "Plugin Placeholder"
 msgstr "प्लगिन् प्लेसहोल्डर"
 
-#: PluginShapeFactory.cpp:24
+#: PluginShapeFactory.cpp:25
 #, kde-format
 msgid "Plugin Placeholder, embedded or fullscreen"
 msgstr "प्लगिन् प्लेसहोल्डर्, एम्बेडेड् अथवा पूर्णस्क्रीन्"

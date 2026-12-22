@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice/TextShape.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-03-06 13:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Irish \n"
@@ -546,12 +546,12 @@ msgstr "Cás Íochtair"
 msgid "Capitalize"
 msgstr "Cás Uachtair"
 
-#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:281
+#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:290
 #, kde-format
 msgid "Superscript"
 msgstr "Forscript"
 
-#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:287
+#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:296
 #, kde-format
 msgid "Subscript"
 msgstr "Foscript"
@@ -1162,7 +1162,7 @@ msgstr "Carachtair Speisialta"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonInsert)
 #: dialogs/InsertCharacter.cpp:26 dialogs/ManageBookmark.ui:34
-#: ReferencesTool.cpp:114 TextTool.cpp:2253
+#: ReferencesTool.cpp:114 TextTool.cpp:2354
 #, kde-format
 msgid "Insert"
 msgstr "Ionsáigh"
@@ -2091,7 +2091,7 @@ msgstr "Leabharlann na bhFormáidí Leibhéal"
 
 #. i18n: ectx: property (text), widget (QPushButton, bDelete)
 #: dialogs/SimpleParagraphWidget.cpp:301 dialogs/SimpleParagraphWidget.cpp:356
-#: dialogs/StyleManager.ui:104 TextTool.cpp:2632
+#: dialogs/StyleManager.ui:104 TextTool.cpp:2733
 #, kde-format
 msgid "Delete"
 msgstr "Scrios"
@@ -2161,13 +2161,13 @@ msgstr ""
 "Tá stíl eile darb ainm '%1' ann cheana féin. Roghnaigh ainm eile le do thoil."
 
 #. i18n: ectx: attribute (title), widget (QListView, paragraphStylesListView)
-#: dialogs/StyleManager.ui:52 TextTool.cpp:2245
+#: dialogs/StyleManager.ui:52 TextTool.cpp:2342
 #, kde-format
 msgid "Paragraph"
 msgstr "Paragraf"
 
 #. i18n: ectx: attribute (title), widget (QListView, characterStylesListView)
-#: dialogs/StyleManager.ui:66 TextTool.cpp:2243
+#: dialogs/StyleManager.ui:66 TextTool.cpp:2340
 #, kde-format
 msgid "Character"
 msgstr "Carachtar"
@@ -2250,6 +2250,51 @@ msgstr "Stíl nua"
 msgid "None"
 msgstr "Neamhní"
 
+#: dialogs/TableCellsWidget.cpp:53
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space between the cell border and its content"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:60
+#, fuzzy, kde-format
+#| msgid "Background"
+msgctxt "@label"
+msgid "Background:"
+msgstr "Cúlra"
+
+#: dialogs/TableCellsWidget.cpp:65
+#, fuzzy, kde-format
+#| msgid "Align Left"
+msgctxt "@info:tooltip"
+msgid "Align to top"
+msgstr "Ailínigh Ar Chlé"
+
+#: dialogs/TableCellsWidget.cpp:66
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Center vertically"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align to bottom"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:79
+#, fuzzy, kde-format
+#| msgid "Alignment:"
+msgctxt "@label"
+msgid "Vertical alignment:"
+msgstr "Ailíniú:"
+
+#: dialogs/TableCellsWidget.cpp:80
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Padding:"
+msgstr ""
+
 #: dialogs/TableDialog.cpp:14
 #, kde-format
 msgid "Insert Table"
@@ -2296,6 +2341,176 @@ msgstr "Oiriúnach don ábhar"
 #, kde-format
 msgid "Fit to available surrounding"
 msgstr "Oiriúnach don timpeallacht atá ar fáil"
+
+#: dialogs/TableGeometryWidget.cpp:54
+#, fuzzy, kde-format
+#| msgid "Automatic Numbering:"
+msgctxt "@item:valuesuffix table size"
+msgid "Automatic"
+msgstr "Uimhriú Uathoibríoch:"
+
+#: dialogs/TableGeometryWidget.cpp:64
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space above the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:68
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space below the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:69
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the selected columns"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Minimum height of the selected rows"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:75
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Full width"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:76
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Percentage"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:77
+#, fuzzy, kde-format
+#| msgctxt "Line spacing type"
+#| msgid "Fixed"
+msgctxt "@item:inlistbox table width"
+msgid "Fixed"
+msgstr "Socraithe"
+
+#: dialogs/TableGeometryWidget.cpp:79
+#, fuzzy, kde-format
+#| msgid " %"
+msgctxt "@item:valuesuffix percent"
+msgid " %"
+msgstr " %"
+
+#: dialogs/TableGeometryWidget.cpp:81
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table, as a share of the text area"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:86
+#, fuzzy, kde-format
+#| msgid "Width"
+msgctxt "@label:listbox"
+msgid "Width:"
+msgstr "Leithead"
+
+#: dialogs/TableGeometryWidget.cpp:91
+#, fuzzy, kde-format
+#| msgid "Insert a table into the document."
+msgctxt "@info:tooltip"
+msgid "Align table to the left"
+msgstr "Cuir tábla isteach sa doiciméad."
+
+#: dialogs/TableGeometryWidget.cpp:92
+#, fuzzy, kde-format
+#| msgctxt "Text alignment"
+#| msgid "Centered"
+msgctxt "@info:tooltip"
+msgid "Center table"
+msgstr "Láraithe"
+
+#: dialogs/TableGeometryWidget.cpp:93
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align table to the right"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:105
+#, fuzzy, kde-format
+#| msgid "Alignment:"
+msgctxt "@label"
+msgid "Alignment:"
+msgstr "Ailíniú:"
+
+#: dialogs/TableGeometryWidget.cpp:107
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing above:"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:108
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing below:"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:116
+#, fuzzy, kde-format
+#| msgid "Fixed column width:"
+msgctxt "@label:spinbox"
+msgid "Column width:"
+msgstr "Leithead colún seasta:"
+
+#: dialogs/TableGeometryWidget.cpp:117
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Adjust Row Height"
+msgctxt "@label:spinbox"
+msgid "Row height:"
+msgstr "Coigeartaigh Airde na Ró"
+
+#: dialogs/TableGeometryWidget.cpp:244
+#, fuzzy, kde-format
+#| msgctxt "Name of the style"
+#| msgid "Name:"
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Ainm:"
+
+#: dialogs/TableLayoutWidget.cpp:25
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow table to split across pages"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:26
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep row on one page"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:27
+#, kde-format
+msgctxt "@option:check"
+msgid "Start table on a new page"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:31
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Rows at the top of the table that are repeated on each page"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:32
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Heading rows:"
+msgstr ""
 
 #: dialogs/TableOfContentsConfigure.cpp:61
 #, kde-format
@@ -2409,12 +2624,134 @@ msgstr "Díchumasaithe"
 msgid "Table Of Contents"
 msgstr "Clár Ábhair"
 
+#: dialogs/TableStyleWidget.cpp:101
+#, kde-format
+msgctxt "table style"
+msgid "Minimal"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:142
+#, kde-format
+msgctxt "table style"
+msgid "Invoice"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:156
+#, kde-format
+msgctxt "table style"
+msgid "Grid"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:158
+#, kde-format
+msgctxt "table style"
+msgid "Blue"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:159
+#, kde-format
+msgctxt "table style"
+msgid "Green"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:160
+#, kde-format
+msgctxt "table style"
+msgid "Orange"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:161
+#, kde-format
+msgctxt "table style"
+msgid "Gray"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:162
+#, kde-format
+msgctxt "table style"
+msgid "Navy"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:163
+#, kde-format
+msgctxt "table style"
+msgid "Olive"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:164
+#, kde-format
+msgctxt "table style"
+msgid "Yellow"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:165
+#, kde-format
+msgctxt "table style"
+msgid "Ledger"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:166
+#, kde-format
+msgctxt "table style"
+msgid "Rose"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:397
+#, fuzzy, kde-format
+#| msgid "Table Title"
+msgctxt "@label"
+msgid "Table style"
+msgstr "Teideal an Tábla"
+
+#: dialogs/TableStyleWidget.cpp:402
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Header row"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:403
+#, kde-format
+msgctxt "@option:check table style"
+msgid "First column"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:404
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Total row"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:405
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Last column"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:406
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded rows"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:407
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded columns"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:460
+#, fuzzy, kde-format
+#| msgid "None"
+msgctxt "@item:inlistbox table style"
+msgid "None"
+msgstr "Neamhní"
+
 #: ReferencesTool.cpp:116
 #, kde-format
 msgid "Insert a Table of Contents into the document."
 msgstr "Cuir Clár Ábhair isteach sa doiciméad."
 
-#: ReferencesTool.cpp:118 TextTool.cpp:408
+#: ReferencesTool.cpp:118 TextTool.cpp:417
 #, kde-format
 msgid "Insert Custom..."
 msgstr "Cuir Saincheaptha isteach..."
@@ -2591,6 +2928,54 @@ msgstr "Nótaí"
 msgid "Review"
 msgstr "Athbhreithniú"
 
+#: TableTool.cpp:36
+#, fuzzy, kde-format
+#| msgid "Columns and rows"
+msgctxt "@title:group table sidebar"
+msgid "Rows, Columns and Borders"
+msgstr "Colúin agus rónna"
+
+#: TableTool.cpp:40
+#, fuzzy, kde-format
+#| msgid "Page"
+msgctxt "@title:group table sidebar"
+msgid "Pages"
+msgstr "Leathanach"
+
+#: TableTool.cpp:53
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@title:group table sidebar"
+msgid "Style"
+msgstr "Stíl"
+
+#: TableTool.cpp:57
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Geometry"
+msgstr ""
+
+#: TableTool.cpp:61
+#, fuzzy, kde-format
+#| msgid "Merge Cells"
+msgctxt "@title:group table sidebar"
+msgid "Cells"
+msgstr "Cumaisc Cealla"
+
+#: TableTool.cpp:75
+#, fuzzy, kde-format
+#| msgid "Position"
+msgctxt "@title:group table sidebar"
+msgid "Protection"
+msgstr "Seasamh"
+
+#: TableTool.cpp:83
+#, fuzzy, kde-format
+#| msgid "Table"
+msgctxt "@info:tooltip"
+msgid "Table"
+msgstr "Tábla"
+
 #: TextShapeFactory.cpp:31 TextShapeFactory.cpp:41
 #, kde-format
 msgid "Text"
@@ -2606,313 +2991,377 @@ msgstr "Giuirléid a thaispeánann téacs"
 msgid "Text Shape"
 msgstr "Giuirléid Téacs"
 
-#: TextTool.cpp:204
+#: TextTool.cpp:213
 #, kde-format
 msgid "Configure current section"
 msgstr "Cumraigh an chuid reatha"
 
-#: TextTool.cpp:208
+#: TextTool.cpp:217
 #, kde-format
 msgid "Insert new section"
 msgstr "Cuir alt nua isteach"
 
-#: TextTool.cpp:212
+#: TextTool.cpp:221
 #, kde-format
 msgid "Insert paragraph between sections"
 msgstr "Cuir mír isteach idir ailt"
 
-#: TextTool.cpp:216
+#: TextTool.cpp:225
 #, kde-format
 msgid "Paste As Text"
 msgstr "Greamaigh Mar Théacs"
 
-#: TextTool.cpp:221
+#: TextTool.cpp:230
 #, kde-format
 msgid "Bold"
 msgstr "Trom"
 
-#: TextTool.cpp:227
+#: TextTool.cpp:236
 #, kde-format
 msgid "Italic"
 msgstr "Cló Iodálach"
 
-#: TextTool.cpp:233
+#: TextTool.cpp:242
 #, kde-format
 msgctxt "Text formatting"
 msgid "Underline"
 msgstr "Líne Faoi"
 
-#: TextTool.cpp:239
+#: TextTool.cpp:248
 #, kde-format
 msgid "Strikethrough"
 msgstr "Stríoc tríd"
 
-#: TextTool.cpp:245
+#: TextTool.cpp:254
 #, kde-format
 msgid "Align Left"
 msgstr "Ailínigh Ar Chlé"
 
-#: TextTool.cpp:252
+#: TextTool.cpp:261
 #, kde-format
 msgid "Align Right"
 msgstr "Ailínigh Ar Dheis"
 
-#: TextTool.cpp:259
+#: TextTool.cpp:268
 #, kde-format
 msgid "Align Center"
 msgstr "Ailínigh Sa Lár"
 
-#: TextTool.cpp:267
+#: TextTool.cpp:276
 #, kde-format
 msgid "Align Block"
 msgstr "Ailínigh Bloc"
 
-#: TextTool.cpp:274
+#: TextTool.cpp:283
 #, kde-format
 msgid "Change text direction"
 msgstr "Athraigh treo an téacs"
 
-#: TextTool.cpp:276
+#: TextTool.cpp:285
 #, kde-format
 msgid "Change writing direction"
 msgstr "Athraigh treo na scríbhneoireachta"
 
-#: TextTool.cpp:295
+#: TextTool.cpp:304
 #, kde-format
 msgid "Increase Indent"
 msgstr "Méadaigh Eangú"
 
-#: TextTool.cpp:301
+#: TextTool.cpp:310
 #, kde-format
 msgid "Decrease Indent"
 msgstr "Laghdaigh Eangú"
 
-#: TextTool.cpp:305
+#: TextTool.cpp:314
 #, kde-format
 msgid "Toggle List or List Level Formatting"
 msgstr "Athraigh Formáidiú Liosta nó Leibhéal Liosta"
 
-#: TextTool.cpp:306
+#: TextTool.cpp:315
 #, kde-format
 msgid "Toggle list on/off, or change format of current level"
 msgstr ""
 "Scoránaigh an liosta ar siúl/as, nó athraigh formáid an leibhéil reatha"
 
-#: TextTool.cpp:309
+#: TextTool.cpp:318
 #, kde-format
 msgid "Increase Font Size"
 msgstr "Cló Níos Mó"
 
-#: TextTool.cpp:314
+#: TextTool.cpp:323
 #, kde-format
 msgid "Decrease Font Size"
 msgstr "Cló Níos Lú"
 
-#: TextTool.cpp:320
+#: TextTool.cpp:329
 #, kde-format
 msgid "Font Family"
 msgstr "Teaghlach Clónna"
 
-#: TextTool.cpp:324
+#: TextTool.cpp:333
 #, kde-format
 msgid "Variable"
 msgstr "Athróg"
 
-#: TextTool.cpp:328
+#: TextTool.cpp:337
 #, kde-format
 msgid "Insert Non-Breaking Space"
 msgstr "Ionsáigh Spás Neamhbhristeach"
 
-#: TextTool.cpp:333
+#: TextTool.cpp:342
 #, kde-format
 msgid "Insert Non-Breaking Hyphen"
 msgstr "Ionsáigh Fleiscín Neamhbhristeach"
 
-#: TextTool.cpp:338
+#: TextTool.cpp:347
 #, kde-format
 msgid "Insert Index"
 msgstr "Ionsáigh Innéacs"
 
-#: TextTool.cpp:343
+#: TextTool.cpp:352
 #, kde-format
 msgid "Insert Soft Hyphen"
 msgstr "Ionsáigh Fleiscín Bog"
 
-#: TextTool.cpp:349
+#: TextTool.cpp:358
 #, kde-format
 msgid "Line Break"
 msgstr "Briseadh Líne"
 
-#: TextTool.cpp:354
+#: TextTool.cpp:363
 #, kde-format
 msgid "Page Break"
 msgstr "Briseadh Leathanaigh"
 
-#: TextTool.cpp:358
+#: TextTool.cpp:367
 #, kde-format
 msgid "Insert a page break"
 msgstr "Cuir briseadh leathanaigh isteach"
 
-#: TextTool.cpp:359
+#: TextTool.cpp:368
 #, kde-format
 msgid "All text after this point will be moved into the next page."
 msgstr ""
 "Bogfar an téacs go léir i ndiaidh an phointe seo go dtí an chéad leathanach "
 "eile."
 
-#: TextTool.cpp:362
+#: TextTool.cpp:371
 #, kde-format
 msgid "Font..."
 msgstr "Cló..."
 
-#: TextTool.cpp:365
+#: TextTool.cpp:374
 #, kde-format
 msgid "Change character size, font, boldface, italics etc."
 msgstr "Athraigh méid na gcarachtar, an cló, an cló trom, an cló iodálach srl."
 
-#: TextTool.cpp:366
+#: TextTool.cpp:375
 #, kde-format
 msgid "Change the attributes of the currently selected characters."
 msgstr "Athraigh tréithe na gcarachtar atá roghnaithe faoi láthair."
 
-#: TextTool.cpp:369
+#: TextTool.cpp:378
 #, kde-format
 msgid "Font Size"
 msgstr "Clómhéid"
 
-#: TextTool.cpp:375
+#: TextTool.cpp:384
 #, kde-format
 msgid "Text Color..."
 msgstr "Dath Téacs..."
 
-#: TextTool.cpp:376
+#: TextTool.cpp:385
 #, kde-format
 msgid "Text Color"
 msgstr "Dath an Téacs"
 
-#: TextTool.cpp:382
+#: TextTool.cpp:391
 #, kde-format
 msgid "Background Color..."
 msgstr "Dath an Chúlra..."
 
-#: TextTool.cpp:383
+#: TextTool.cpp:392
 #, kde-format
 msgid "Background"
 msgstr "Cúlra"
 
-#: TextTool.cpp:387
+#: TextTool.cpp:396
 #, kde-format
 msgid "Auto Resize To Content"
 msgstr "Athraigh Méid go hInneachar go hUathoibríoch"
 
-#: TextTool.cpp:392
+#: TextTool.cpp:401
 #, kde-format
 msgid "Grow To Fit Width"
 msgstr "Fás chun Oiriúnú don Leithead"
 
-#: TextTool.cpp:397
+#: TextTool.cpp:406
 #, kde-format
 msgid "Grow To Fit Height"
 msgstr "Fás chun Airde a Oiriúnú"
 
-#: TextTool.cpp:402
+#: TextTool.cpp:411
 #, kde-format
 msgid "Shrink To Fit"
 msgstr "Laghdaigh go cuí"
 
-#: TextTool.cpp:410
+#: TextTool.cpp:419
 #, kde-format
 msgid "Insert a table into the document."
 msgstr "Cuir tábla isteach sa doiciméad."
 
-#: TextTool.cpp:413
-#, kde-format
-msgid "Row Above"
-msgstr "Ró Thuas"
+#: TextTool.cpp:422
+#, fuzzy, kde-format
+#| msgid "Insert Row Above"
+msgctxt "@action"
+msgid "Insert Row Above"
+msgstr "Cuir Ró Thuas"
 
-#: TextTool.cpp:414
+#: TextTool.cpp:423
 #, kde-format
 msgid "Insert Row Above"
 msgstr "Cuir Ró Thuas"
 
-#: TextTool.cpp:418
-#, kde-format
-msgid "Row Below"
-msgstr "Ró thíos"
+#: TextTool.cpp:427
+#, fuzzy, kde-format
+#| msgid "Insert Row Below"
+msgctxt "@action"
+msgid "Insert Row Below"
+msgstr "Cuir Ró Thíos"
 
-#: TextTool.cpp:419
+#: TextTool.cpp:428
 #, kde-format
 msgid "Insert Row Below"
 msgstr "Cuir Ró Thíos"
 
-#: TextTool.cpp:423
-#, kde-format
-msgid "Column Left"
-msgstr "Colún Ar Chlé"
+#: TextTool.cpp:432
+#, fuzzy, kde-format
+#| msgid "Insert Column Left"
+msgctxt "@action"
+msgid "Insert Column Left"
+msgstr "Cuir Colún Ar Chlé Isteach"
 
-#: TextTool.cpp:424
+#: TextTool.cpp:433
 #, kde-format
 msgid "Insert Column Left"
 msgstr "Cuir Colún Ar Chlé Isteach"
 
-#: TextTool.cpp:428
-#, kde-format
-msgid "Column Right"
-msgstr "Colún ar Dheis"
+#: TextTool.cpp:437
+#, fuzzy, kde-format
+#| msgid "Insert Column Right"
+msgctxt "@action"
+msgid "Insert Column Right"
+msgstr "Cuir isteach Colún ar Dheis"
 
-#: TextTool.cpp:429
+#: TextTool.cpp:438
 #, kde-format
 msgid "Insert Column Right"
 msgstr "Cuir isteach Colún ar Dheis"
 
-#: TextTool.cpp:433
-#, kde-format
-msgid "Column"
-msgstr "Colún"
+#: TextTool.cpp:442
+#, fuzzy, kde-format
+#| msgid "Delete Column"
+msgctxt "@action"
+msgid "Delete Column"
+msgstr "Scrios Colún"
 
-#: TextTool.cpp:434
+#: TextTool.cpp:443
 #, kde-format
 msgid "Delete Column"
 msgstr "Scrios Colún"
 
-#: TextTool.cpp:438
-#, kde-format
-msgid "Row"
-msgstr "Ró"
+#: TextTool.cpp:447
+#, fuzzy, kde-format
+#| msgid "Delete Row"
+msgctxt "@action"
+msgid "Delete Row"
+msgstr "Scrios an Ró"
 
-#: TextTool.cpp:439
+#: TextTool.cpp:448
 #, kde-format
 msgid "Delete Row"
 msgstr "Scrios an Ró"
 
-#: TextTool.cpp:443
+#: TextTool.cpp:452
 #, kde-format
 msgid "Merge Cells"
 msgstr "Cumaisc Cealla"
 
-#: TextTool.cpp:447
+#: TextTool.cpp:456
 #, kde-format
 msgid "Split Cells"
 msgstr "Roinn Cealla"
 
-#: TextTool.cpp:452
+#: TextTool.cpp:460
+#, fuzzy, kde-format
+#| msgid "Merge Cells"
+msgctxt "@action"
+msgid "Protect Cells"
+msgstr "Cumaisc Cealla"
+
+#: TextTool.cpp:462
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent the selected cells from being edited"
+msgstr ""
+
+#: TextTool.cpp:469
+#, fuzzy, kde-format
+#| msgid "Insert Table"
+msgctxt "@action"
+msgid "Protect Table"
+msgstr "Ionsáigh Tábla"
+
+#: TextTool.cpp:471
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent rows and columns from being added, removed or resized"
+msgstr ""
+
+#: TextTool.cpp:478
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgctxt "@action"
+msgid "Delete Table"
+msgstr "Scrios"
+
+#: TextTool.cpp:485
+#, kde-format
+msgctxt "@action"
+msgid "Distribute Columns Evenly"
+msgstr ""
+
+#: TextTool.cpp:493
+#, fuzzy, kde-format
+#| msgid "Background"
+msgctxt "@action"
+msgid "Cell Background"
+msgstr "Cúlra"
+
+#: TextTool.cpp:494
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Fill the selected cells with a color"
+msgstr ""
+
+#: TextTool.cpp:519
 #, kde-format
 msgid "Select a border style and paint that style onto a table"
 msgstr "Roghnaigh stíl imlíne agus péinteáil an stíl sin ar thábla"
 
-#: TextTool.cpp:456
+#: TextTool.cpp:523
 #, kde-format
 msgid "Paragraph..."
 msgstr "Alt..."
 
-#: TextTool.cpp:459
+#: TextTool.cpp:526
 #, kde-format
 msgid "Change paragraph margins, text flow, borders, bullets, numbering etc."
 msgstr ""
 "Athraigh corrlaigh mhír, sreabhadh téacs, teorainneacha, urchair, uimhriú "
 "srl."
 
-#: TextTool.cpp:461
+#: TextTool.cpp:528
 #, kde-format
 msgid ""
 "<p>Change paragraph margins, text flow, borders, bullets, numbering etc.</"
@@ -2925,17 +3374,17 @@ msgstr ""
 "míreanna roghnaithe go léir a athrú.</p><p>Mura roghnaítear aon téacs, "
 "athrófar an mhír ina bhfuil an cúrsóir suite.</p>"
 
-#: TextTool.cpp:465
+#: TextTool.cpp:532
 #, kde-format
 msgid "Style Manager..."
 msgstr "Bainisteoir Stíle..."
 
-#: TextTool.cpp:467
+#: TextTool.cpp:534
 #, kde-format
 msgid "Change attributes of styles"
 msgstr "Athraigh tréithe stíleanna"
 
-#: TextTool.cpp:468
+#: TextTool.cpp:535
 #, kde-format
 msgid ""
 "<p>Change font and paragraph attributes of styles.</p><p>Multiple styles can "
@@ -2944,102 +3393,102 @@ msgstr ""
 "<p>Athraigh tréithe cló agus míre stíleanna.</p><p>Is féidir stíleanna "
 "iolracha a athrú ag baint úsáide as an mbosca dialóige.</p>"
 
-#: TextTool.cpp:475
+#: TextTool.cpp:542
 #, kde-format
 msgid "Special Character..."
 msgstr "Carachtar Speisialta..."
 
-#: TextTool.cpp:479
+#: TextTool.cpp:546
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard"
 msgstr "Ionsáigh siombailí nó carachtair nach bhfuil ar an méarchlár"
 
-#: TextTool.cpp:480
+#: TextTool.cpp:547
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard."
 msgstr "Ionsáigh siombailí nó carachtair nach bhfuil ar an méarchlár."
 
-#: TextTool.cpp:483
+#: TextTool.cpp:550
 #, kde-format
 msgid "Repaint"
 msgstr "Athphéinteáil"
 
-#: TextTool.cpp:488
+#: TextTool.cpp:555
 #, kde-format
 msgid "Insert Comment"
 msgstr "Cuir Trácht isteach"
 
-#: TextTool.cpp:572
+#: TextTool.cpp:639
 #, kde-format
 msgid "Insertion"
 msgstr "Ionsá"
 
-#: TextTool.cpp:574
+#: TextTool.cpp:641
 #, kde-format
 msgid "Deletion"
 msgstr "Scriosadh"
 
-#: TextTool.cpp:576
+#: TextTool.cpp:643
 #, kde-format
 msgid "Formatting"
 msgstr "Formáidiú"
 
-#: TextTool.cpp:591
+#: TextTool.cpp:658
 #, kde-format
 msgid "Ctrl+click to go to link "
 msgstr "Ctrl+cliceáil chun dul chuig an nasc "
 
-#: TextTool.cpp:598
+#: TextTool.cpp:665
 #, kde-format
 msgid "Ctrl+click to go to the note "
 msgstr "Ctrl+cliceáil chun dul chuig an nóta "
 
-#: TextTool.cpp:604
+#: TextTool.cpp:671
 #, kde-format
 msgid "Ctrl+click to go to the note reference"
 msgstr "Ctrl+cliceáil chun dul chuig tagairt an nóta"
 
-#: TextTool.cpp:701
+#: TextTool.cpp:768
 #, kde-format
 msgid "follows along"
 msgstr "leanann ar aghaidh"
 
-#: TextTool.cpp:731
+#: TextTool.cpp:798
 #, kde-format
 msgid "Press shift to not resize this"
 msgstr "Brúigh shift chun gan an méid seo a athrú"
 
-#: TextTool.cpp:932
+#: TextTool.cpp:999
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Athraigh Formáidiú Teorann"
 
-#: TextTool.cpp:1145
+#: TextTool.cpp:1212
 msgctxt "(qtundo-format)"
 msgid "Cut"
 msgstr "Gearr"
 
-#: TextTool.cpp:1405
+#: TextTool.cpp:1472
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Coigeartaigh Leithead an Cholúin"
 
-#: TextTool.cpp:1449
+#: TextTool.cpp:1516
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Coigeartaigh Airde na Ró"
 
-#: TextTool.cpp:2251
+#: TextTool.cpp:2351
 #, kde-format
 msgid "Table"
 msgstr "Tábla"
 
-#: TextTool.cpp:2627 TextTool.cpp:2632
+#: TextTool.cpp:2728 TextTool.cpp:2733
 #, kde-format
 msgid "Autocorrection"
 msgstr "Uathcheartú"
 
-#: TextTool.cpp:2627
+#: TextTool.cpp:2728
 #, kde-format
 msgid "Key Press"
 msgstr "Eochairbhrú"
@@ -3048,3 +3497,21 @@ msgstr "Eochairbhrú"
 #, kde-format
 msgid "Text editing"
 msgstr "Eagarthóireacht téacs"
+
+#~ msgid "Row Above"
+#~ msgstr "Ró Thuas"
+
+#~ msgid "Row Below"
+#~ msgstr "Ró thíos"
+
+#~ msgid "Column Left"
+#~ msgstr "Colún Ar Chlé"
+
+#~ msgid "Column Right"
+#~ msgstr "Colún ar Dheis"
+
+#~ msgid "Column"
+#~ msgstr "Colún"
+
+#~ msgid "Row"
+#~ msgstr "Ró"

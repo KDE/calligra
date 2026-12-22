@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-21 14:36+0000\n"
 "PO-Revision-Date: 2026-12-17 04:30+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -13,13 +13,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: WebShapeFactory.cpp:30
+#: WebShapeFactory.cpp:31
 #, fuzzy, kde-format
 #| msgid "Web Shape"
 msgid "Web Shape"
 msgstr "Forme pour Internet"
 
-#: WebShapeFactory.cpp:32
+#: WebShapeFactory.cpp:33
 #, fuzzy, kde-format
 #| msgid "A web shape"
 msgid "A web shape"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-08-25 05:09+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -541,7 +541,7 @@ msgstr "სტილი"
 msgid "Clone"
 msgstr "კლონირება"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
 #, kde-format
 msgid "Delete"
 msgstr "წაშლა"
@@ -1387,7 +1387,7 @@ msgstr "თავი 3"
 msgid "Bullet List"
 msgstr "დაუნომრავი სია"
 
-#: part/KWGui.cpp:68
+#: part/KWGui.cpp:74
 #, kde-format
 msgid "Tools"
 msgstr "ხელსაწყოები"
@@ -1507,17 +1507,17 @@ msgstr "ფორმის თვისებები..."
 msgid "Change how the shape behave"
 msgstr "კონტურის ქცევის შეცვლა"
 
-#: part/KWView.cpp:273
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "ნიმუშის შექმნა დოკუმენტიდან..."
 
-#: part/KWView.cpp:274
+#: part/KWView.cpp:278
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "დოკუმენტის შენახვა და მოგვიანებით ნიმუშად გამოყენება"
 
-#: part/KWView.cpp:276
+#: part/KWView.cpp:280
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1526,17 +1526,17 @@ msgstr ""
 "შეგიძლიათ, ეს დოკუმენტი ნიმუშად შეინახოთ. <br><br>შეგიძლიათ, ეს ნიმუში სხვა "
 "დოკუმენტის საწყის წერტილად გამოიყენოთ."
 
-#: part/KWView.cpp:295
+#: part/KWView.cpp:299
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "დაფორმატების სიმბოლოების ჩვენება"
 
-#: part/KWView.cpp:301
+#: part/KWView.cpp:305
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "არაბეჭდვადი სიმბოლოების ჩვენების გადართვა"
 
-#: part/KWView.cpp:303
+#: part/KWView.cpp:307
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1547,17 +1547,17 @@ msgstr ""
 "გაჩვენებთ ტაბულაციის, ჰარეს, გადატანის და სხვა სიმბოლოებს, რომელიც არ "
 "იბეჭდება."
 
-#: part/KWView.cpp:306
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "ველის დაჩრდილვების ჩვენება"
 
-#: part/KWView.cpp:312
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "ველების დაჩრდილული ფონის გადართვა"
 
-#: part/KWView.cpp:313
+#: part/KWView.cpp:317
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1566,17 +1566,17 @@ msgstr ""
 "ველების (ცვლადების, ა.შ.) ვიზუალიზაციის გადართვა მათი ფონის კონტრასტული "
 "ფერის დახატვით."
 
-#: part/KWView.cpp:315
+#: part/KWView.cpp:319
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "ტექსტს ბლოკის საზღვრების ჩვენება"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:320
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "გადართავს საზღვრის ჩვენებას"
 
-#: part/KWView.cpp:323
+#: part/KWView.cpp:327
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1587,17 +1587,17 @@ msgstr ""
 "პარამეტრი სასარგებლოა, რომ დაინახოთ, როგორ გამოჩნდება დოკუმენტი დაბეჭდილ "
 "გვერდზე."
 
-#: part/KWView.cpp:326
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Table Borders"
 msgstr "ცხრილის საზღვრების ჩვენება"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "ცხრილის საზღვრების ჩვენების გადართვა"
 
-#: part/KWView.cpp:334
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1606,17 +1606,17 @@ msgstr ""
 "ცხრილის საზღვრების ჩვენების გადართვა.<br/><br/>როცა ეს ჩართულია, Words "
 "უჩინარი ცხრილის საზღვრებს თხელი ნაცრისფერი ხაზით გაჩვენებთ."
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:340
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "ნაწილის საზღვრების ჩვენება"
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "ნაწილის საზღვრების ჩვენების გადრთვა"
 
-#: part/KWView.cpp:344
+#: part/KWView.cpp:348
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1625,17 +1625,17 @@ msgstr ""
 "ნაწილის საზღვრების ჩვენების გადართვა.<br/><br/>როცა ეს ჩართულია, ყველა "
 "ნაწილის საზღვარი თხელი ჰორიზონტალური ბრჭყალებით მოინიშნება."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:350
 #, kde-format
 msgid "Show Rulers"
 msgstr "სახაზავების ჩვენება"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "სახაზავების ჩვენება/დამალვა"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:354
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1648,47 +1648,47 @@ msgstr ""
 "შეგიძლიათ გამოიყენოთ ტაბულატორების განსათავსებლად და ა.შ.<p>გამორთეთ, რომ "
 "სახაზავები ნაჩვენები აღარ იყოს.</p>"
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:365
 #, kde-format
 msgid "Snap to Grid"
 msgstr "ბადეზე მიბმა"
 
-#: part/KWView.cpp:369
+#: part/KWView.cpp:374
 #, kde-format
 msgid "Show Status Bar"
 msgstr "მდგომარეობის ზოლის ჩვენება"
 
-#: part/KWView.cpp:370
+#: part/KWView.cpp:375
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "სტატუსის ზოლის ჩვენება/დამალვა"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:381
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "სრული ეკრანის რეჟიმი"
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:382
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "ხედის დაყენება სრული ეკრანის რეჟიმში"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:389
 #, kde-format
 msgid "Configure..."
 msgstr "გამართვა..."
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:398
 #, kde-format
 msgid "Page Layout..."
 msgstr "გვერდის განლაგება..."
 
-#: part/KWView.cpp:395
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "მთელი გვერდის თვისებების შეცვლა"
 
-#: part/KWView.cpp:397
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1698,32 +1698,32 @@ msgstr ""
 "გვერდის ორიენტაცია, თავსართისა და ქვედა კოლონტიტულის ზომები და სვეტის "
 "პარამეტრები.</p>"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:405
 #, kde-format
 msgid "Create Header"
 msgstr "თავსართის შექმნა"
 
-#: part/KWView.cpp:406
+#: part/KWView.cpp:411
 #, kde-format
 msgid "Create Footer"
 msgstr "ქვესართის შექმნა"
 
-#: part/KWView.cpp:413
+#: part/KWView.cpp:418
 #, kde-format
 msgid "Show Comments"
 msgstr "კომენტარების ჩვენება"
 
-#: part/KWView.cpp:414
+#: part/KWView.cpp:419
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "აჩვენებს კომტენტარებს დოკუმენტში"
 
-#: part/KWView.cpp:420
+#: part/KWView.cpp:425
 #, kde-format
 msgid "Word Count"
 msgstr "სიტყვების რაოდენობა"
 
-#: part/KWView.cpp:421
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "აჩვენებს ან დამალავს სიტყვების რაოდენობას სტატუსის ზოლში"

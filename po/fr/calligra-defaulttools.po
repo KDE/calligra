@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-12-17 04:30+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -195,7 +195,7 @@ msgstr "Effectuez un glisser pour créer une nouvelle connexion."
 msgid "Connection"
 msgstr "Connexion"
 
-#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1180
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1181
 #, fuzzy, kde-format
 #| msgid "Line"
 msgid "Line"
@@ -213,85 +213,85 @@ msgstr "Point de connexion"
 msgid "Connect shapes"
 msgstr "Relier des formes"
 
-#: defaulttool/DefaultTool.cpp:220
+#: defaulttool/DefaultTool.cpp:221
 #, fuzzy, kde-format
 #| msgid "Bring to &Front"
 msgid "Bring to &Front"
 msgstr "Mettre au &premier plan"
 
-#: defaulttool/DefaultTool.cpp:225
+#: defaulttool/DefaultTool.cpp:226
 #, fuzzy, kde-format
 #| msgid "&Raise"
 msgid "&Raise"
 msgstr "Augmente&r"
 
-#: defaulttool/DefaultTool.cpp:230
+#: defaulttool/DefaultTool.cpp:231
 #, fuzzy, kde-format
 #| msgid "&Lower"
 msgid "&Lower"
 msgstr "&Diminuer"
 
-#: defaulttool/DefaultTool.cpp:235
+#: defaulttool/DefaultTool.cpp:236
 #, fuzzy, kde-format
 #| msgid "Send to &Back"
 msgid "Send to &Back"
 msgstr "Mettre en a&rrière-plan"
 
-#: defaulttool/DefaultTool.cpp:240
+#: defaulttool/DefaultTool.cpp:241
 #, fuzzy, kde-format
 #| msgid "Align Left"
 msgid "Align Left"
 msgstr "Aligner à gauche"
 
-#: defaulttool/DefaultTool.cpp:244
+#: defaulttool/DefaultTool.cpp:245
 #, fuzzy, kde-format
 #| msgid "Horizontally Center"
 msgid "Horizontally Center"
 msgstr "Centrer horizontalement"
 
-#: defaulttool/DefaultTool.cpp:248
+#: defaulttool/DefaultTool.cpp:249
 #, fuzzy, kde-format
 #| msgid "Align Right"
 msgid "Align Right"
 msgstr "Aligner à droite"
 
-#: defaulttool/DefaultTool.cpp:252
+#: defaulttool/DefaultTool.cpp:253
 #, fuzzy, kde-format
 #| msgid "Align Top"
 msgid "Align Top"
 msgstr "Aligner en haut"
 
-#: defaulttool/DefaultTool.cpp:256
+#: defaulttool/DefaultTool.cpp:257
 #, fuzzy, kde-format
 #| msgid "Vertically Center"
 msgid "Vertically Center"
 msgstr "Centrer verticalement"
 
-#: defaulttool/DefaultTool.cpp:260
+#: defaulttool/DefaultTool.cpp:261
 #, fuzzy, kde-format
 #| msgid "Align Bottom"
 msgid "Align Bottom"
 msgstr "Aligner en bas"
 
-#: defaulttool/DefaultTool.cpp:264
+#: defaulttool/DefaultTool.cpp:265
 #, fuzzy, kde-format
 #| msgid "Group"
 msgid "Group"
 msgstr "Grouper"
 
-#: defaulttool/DefaultTool.cpp:268
+#: defaulttool/DefaultTool.cpp:269
 #, fuzzy, kde-format
 #| msgid "Ungroup"
 msgid "Ungroup"
 msgstr "Dégrouper"
 
-#: defaulttool/DefaultTool.cpp:462 defaulttool/DefaultTool.cpp:534
+#: defaulttool/DefaultTool.cpp:463 defaulttool/DefaultTool.cpp:535
 #, fuzzy, kde-format
 #| msgid "Click and drag to move guide line."
 msgid "Click and drag to move guide line."
 msgstr "Cliquer et faire glisser pour déplacer une ligne de guidage."
 
-#: defaulttool/DefaultTool.cpp:468
+#: defaulttool/DefaultTool.cpp:469
 #, fuzzy, kde-format
 #| msgid ""
 #| "Left click rotates around center, right click around highlighted position."
@@ -301,25 +301,25 @@ msgstr ""
 "Un clic gauche fait tourner autour du centre, un clic droit autour de la "
 "position sélectionnée."
 
-#: defaulttool/DefaultTool.cpp:470
+#: defaulttool/DefaultTool.cpp:471
 #, fuzzy, kde-format
 #| msgid "Click and drag to shear selection."
 msgid "Click and drag to shear selection."
 msgstr "Cliquer et faire glisser pour détacher la sélection."
 
-#: defaulttool/DefaultTool.cpp:472
+#: defaulttool/DefaultTool.cpp:473
 #, fuzzy, kde-format
 #| msgid "Click and drag to resize selection."
 msgid "Click and drag to resize selection."
 msgstr "Cliquer et faire glisser pour re-dimensionner la sélection."
 
-#: defaulttool/DefaultTool.cpp:524
+#: defaulttool/DefaultTool.cpp:525
 #, fuzzy, kde-format
 #| msgid "Click and drag to move selection."
 msgid "Click and drag to move selection."
 msgstr "Cliquer et faire glisser pour déplacer la sélection."
 
-#: defaulttool/DefaultTool.cpp:529
+#: defaulttool/DefaultTool.cpp:530
 #, fuzzy, kde-format
 #| msgid ""
 #| "Click and drag to resize selection. Middle click to set highlighted "
@@ -330,7 +330,7 @@ msgstr ""
 "Cliquer et faire glisser pour re-dimensionner la sélection. Le clic du "
 "milieu permet de fixer la position mis en évidence."
 
-#: defaulttool/DefaultTool.cpp:1049
+#: defaulttool/DefaultTool.cpp:1050
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Group shapes"
@@ -338,7 +338,7 @@ msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Grouper des formes"
 
-#: defaulttool/DefaultTool.cpp:1081
+#: defaulttool/DefaultTool.cpp:1082
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Ungroup shapes"
@@ -346,25 +346,25 @@ msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Dégrouper des formes"
 
-#: defaulttool/DefaultTool.cpp:1174
+#: defaulttool/DefaultTool.cpp:1175
 #, fuzzy, kde-format
 #| msgid "Arrange"
 msgid "Arrange"
 msgstr "Organiser"
 
-#: defaulttool/DefaultTool.cpp:1177
+#: defaulttool/DefaultTool.cpp:1178
 #, fuzzy, kde-format
 #| msgid "Geometry"
 msgid "Geometry"
 msgstr "Géométrie"
 
-#: defaulttool/DefaultTool.cpp:1185
+#: defaulttool/DefaultTool.cpp:1186
 #, fuzzy, kde-format
 #| msgid "Fill"
 msgid "Fill"
 msgstr "Remplir"
 
-#: defaulttool/DefaultTool.cpp:1190
+#: defaulttool/DefaultTool.cpp:1191
 #, fuzzy, kde-format
 #| msgid "Shadow"
 msgid "Shadow"

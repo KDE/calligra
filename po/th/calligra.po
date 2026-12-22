@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2008-04-29 15:10+0700\n"
 "Last-Translator: Thanomsub Noppaburana <donga.nb@gmail.com>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -101,27 +101,27 @@ msgstr ""
 msgid "Pencil"
 msgstr ""
 
-#: flake/commands/KoConnectionShapeTypeCommand.cpp:17
+#: flake/commands/KoConnectionShapeTypeCommand.cpp:16
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Change Connection"
 msgstr "เปลี่ยนอักขระเป็นสัญลักษณ์"
 
-#: flake/commands/KoParameterHandleMoveCommand.cpp:26
+#: flake/commands/KoParameterHandleMoveCommand.cpp:25
 #, fuzzy
 #| msgid "Change Alignment"
 msgctxt "(qtundo-format)"
 msgid "Change parameter"
 msgstr "เปลี่ยนทิศทางจัดวาง"
 
-#: flake/commands/KoParameterToPathCommand.cpp:32
-#: flake/commands/KoParameterToPathCommand.cpp:41
+#: flake/commands/KoParameterToPathCommand.cpp:31
+#: flake/commands/KoParameterToPathCommand.cpp:40
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "แปลงเป็นภาษากรีก"
 
-#: flake/commands/KoPathBreakAtPointCommand.cpp:29
+#: flake/commands/KoPathBreakAtPointCommand.cpp:28
 #, fuzzy
 #| msgid "Margins"
 msgctxt "(qtundo-format)"
@@ -134,238 +134,238 @@ msgctxt "(qtundo-format)"
 msgid "Combine paths"
 msgstr "แปลงเป็นภาษากรีก"
 
-#: flake/commands/KoPathControlPointMoveCommand.cpp:32
+#: flake/commands/KoPathControlPointMoveCommand.cpp:31
 #, fuzzy
 #| msgid "Margins"
 msgctxt "(qtundo-format)"
 msgid "Move control point"
 msgstr "ขอบกระดาษ"
 
-#: flake/commands/KoPathFillRuleCommand.cpp:33
+#: flake/commands/KoPathFillRuleCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Set fill rule"
 msgstr ""
 
-#: flake/commands/KoPathPointInsertCommand.cpp:70
+#: flake/commands/KoPathPointInsertCommand.cpp:71
 #, fuzzy
 #| msgid "Insert Link"
 msgctxt "(qtundo-format)"
 msgid "Insert points"
 msgstr "แทรกการเชื่อมโยง"
 
-#: flake/commands/KoPathPointMergeCommand.cpp:138
+#: flake/commands/KoPathPointMergeCommand.cpp:137
 #, fuzzy
 #| msgid "Margins"
 msgctxt "(qtundo-format)"
 msgid "Merge points"
 msgstr "ขอบกระดาษ"
 
-#: flake/commands/KoPathPointMoveCommand.cpp:36
-#: flake/commands/KoPathPointMoveCommand.cpp:52
+#: flake/commands/KoPathPointMoveCommand.cpp:38
+#: flake/commands/KoPathPointMoveCommand.cpp:54
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Move points"
 msgstr "ลบสดมภ์"
 
-#: flake/commands/KoPathPointRemoveCommand.cpp:92
-#: flake/commands/KoPathPointRemoveCommand.cpp:120
+#: flake/commands/KoPathPointRemoveCommand.cpp:94
+#: flake/commands/KoPathPointRemoveCommand.cpp:122
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Remove points"
 msgstr "ลบสดมภ์"
 
-#: flake/commands/KoPathPointTypeCommand.cpp:32
+#: flake/commands/KoPathPointTypeCommand.cpp:31
 #, fuzzy
 #| msgid "Select Font"
 msgctxt "(qtundo-format)"
 msgid "Set point type"
 msgstr "เลือกรูปแบบตัวอักษร"
 
-#: flake/commands/KoPathReverseCommand.cpp:39
+#: flake/commands/KoPathReverseCommand.cpp:38
 #, fuzzy
 #| msgid "Remove Group"
 msgctxt "(qtundo-format)"
 msgid "Reverse paths"
 msgstr "ลบกลุ่ม"
 
-#: flake/commands/KoPathSegmentBreakCommand.cpp:28
+#: flake/commands/KoPathSegmentBreakCommand.cpp:26
 #, fuzzy
 #| msgid "Remove Group"
 msgctxt "(qtundo-format)"
 msgid "Break subpath"
 msgstr "ลบกลุ่ม"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:118
+#: flake/commands/KoPathSegmentTypeCommand.cpp:117
 #, fuzzy
 #| msgid "Change Alignment"
 msgctxt "(qtundo-format)"
 msgid "Change segments to curves"
 msgstr "เปลี่ยนทิศทางจัดวาง"
 
-#: flake/commands/KoPathSegmentTypeCommand.cpp:120
+#: flake/commands/KoPathSegmentTypeCommand.cpp:119
 #, fuzzy
 #| msgid "Change Alignment"
 msgctxt "(qtundo-format)"
 msgid "Change segments to lines"
 msgstr "เปลี่ยนทิศทางจัดวาง"
 
-#: flake/commands/KoPathShapeMarkerCommand.cpp:23
+#: flake/commands/KoPathShapeMarkerCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Set marker"
 msgstr ""
 
-#: flake/commands/KoShapeAlignCommand.cpp:78
+#: flake/commands/KoShapeAlignCommand.cpp:76
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Align shapes"
 msgstr "การจัดวาง"
 
-#: flake/commands/KoShapeBackgroundCommand.cpp:50
-#: flake/commands/KoShapeBackgroundCommand.cpp:61
-#: flake/commands/KoShapeBackgroundCommand.cpp:77
+#: flake/commands/KoShapeBackgroundCommand.cpp:47
+#: flake/commands/KoShapeBackgroundCommand.cpp:58
+#: flake/commands/KoShapeBackgroundCommand.cpp:74
 #, fuzzy
 #| msgid "Background color:"
 msgctxt "(qtundo-format)"
 msgid "Set background"
 msgstr "สีพื้นหลัง:"
 
-#: flake/commands/KoShapeClipCommand.cpp:64
-#: flake/commands/KoShapeClipCommand.cpp:81
+#: flake/commands/KoShapeClipCommand.cpp:62
+#: flake/commands/KoShapeClipCommand.cpp:79
 #, fuzzy
 #| msgid "Shape"
 msgctxt "(qtundo-format)"
 msgid "Clip Shape"
 msgstr "รูปทรง"
 
-#: flake/commands/KoShapeCreateCommand.cpp:41
+#: flake/commands/KoShapeCreateCommand.cpp:39
 #, fuzzy
 #| msgid "Change List Type"
 msgctxt "(qtundo-format)"
 msgid "Create shape"
 msgstr "เปลี่ยนประเภทของรายการ"
 
-#: flake/commands/KoShapeDeleteCommand.cpp:44
+#: flake/commands/KoShapeDeleteCommand.cpp:42
 #, fuzzy
 msgctxt "(qtundo-format) Delete one shape"
 msgid "Delete shape"
 msgstr "ลบภาพนิ่ง"
 
-#: flake/commands/KoShapeDeleteCommand.cpp:56
+#: flake/commands/KoShapeDeleteCommand.cpp:54
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Delete shape"
 msgid_plural "Delete shapes"
 msgstr[0] "ลบภาพนิ่ง"
 
-#: flake/commands/KoShapeDistributeCommand.cpp:121
+#: flake/commands/KoShapeDistributeCommand.cpp:119
 #, fuzzy
 #| msgid "Change List Type"
 msgctxt "(qtundo-format)"
 msgid "Distribute shapes"
 msgstr "เปลี่ยนประเภทของรายการ"
 
-#: flake/commands/KoShapeGroupCommand.cpp:85
+#: flake/commands/KoShapeGroupCommand.cpp:83
 #, fuzzy
 #| msgid "Current Section"
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "เซ็กชันปัจจุบัน"
 
-#: flake/commands/KoShapeGroupCommand.cpp:87
+#: flake/commands/KoShapeGroupCommand.cpp:85
 msgctxt "(qtundo-format)"
 msgid "Add shapes to group"
 msgstr ""
 
-#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:17
+#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:15
 #, fuzzy
 #| msgid "Keep &aspect ratio"
 msgctxt "(qtundo-format)"
 msgid "Keep Aspect Ratio"
 msgstr "รักษาสัดส่วนพ"
 
-#: flake/commands/KoShapeLockCommand.cpp:23
+#: flake/commands/KoShapeLockCommand.cpp:21
 #, fuzzy
 #| msgid "Fit Page"
 msgctxt "(qtundo-format)"
 msgid "Lock shapes"
 msgstr "พอดีกับหน้า"
 
-#: flake/commands/KoShapeMoveCommand.cpp:37
-#: flake/commands/KoShapeMoveCommand.cpp:57
+#: flake/commands/KoShapeMoveCommand.cpp:33
+#: flake/commands/KoShapeMoveCommand.cpp:53
 #, fuzzy
 #| msgid "Fit Page"
 msgctxt "(qtundo-format)"
 msgid "Move shapes"
 msgstr "พอดีกับหน้า"
 
-#: flake/commands/KoShapeRenameCommand.cpp:29
+#: flake/commands/KoShapeRenameCommand.cpp:28
 #, fuzzy
 #| msgid "Fit Page"
 msgctxt "(qtundo-format)"
 msgid "Rename Shape"
 msgstr "พอดีกับหน้า"
 
-#: flake/commands/KoShapeReorderCommand.cpp:40
+#: flake/commands/KoShapeReorderCommand.cpp:37
 #, fuzzy
 #| msgid "Change List Type"
 msgctxt "(qtundo-format)"
 msgid "Reorder shapes"
 msgstr "เปลี่ยนประเภทของรายการ"
 
-#: flake/commands/KoShapeRunAroundCommand.cpp:77
+#: flake/commands/KoShapeRunAroundCommand.cpp:75
 #, fuzzy
 #| msgid "Change Tabulator"
 msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
 msgstr "เปลี่ยนระยะแท็บ"
 
-#: flake/commands/KoShapeShadowCommand.cpp:61
-#: flake/commands/KoShapeShadowCommand.cpp:78
-#: flake/commands/KoShapeShadowCommand.cpp:89
+#: flake/commands/KoShapeShadowCommand.cpp:59
+#: flake/commands/KoShapeShadowCommand.cpp:76
+#: flake/commands/KoShapeShadowCommand.cpp:87
 #, fuzzy
 #| msgid "Show Shadow"
 msgctxt "(qtundo-format)"
 msgid "Set Shadow"
 msgstr "แสดงเงา"
 
-#: flake/commands/KoShapeShearCommand.cpp:43
+#: flake/commands/KoShapeShearCommand.cpp:41
 #, fuzzy
 #| msgid "Change List Type"
 msgctxt "(qtundo-format)"
 msgid "Shear shapes"
 msgstr "เปลี่ยนประเภทของรายการ"
 
-#: flake/commands/KoShapeSizeCommand.cpp:33
+#: flake/commands/KoShapeSizeCommand.cpp:32
 #, fuzzy
 #| msgid "Resize"
 msgctxt "(qtundo-format)"
 msgid "Resize shapes"
 msgstr "ปรับขนาด"
 
-#: flake/commands/KoShapeStrokeCommand.cpp:65
-#: flake/commands/KoShapeStrokeCommand.cpp:82
-#: flake/commands/KoShapeStrokeCommand.cpp:93
+#: flake/commands/KoShapeStrokeCommand.cpp:63
+#: flake/commands/KoShapeStrokeCommand.cpp:80
+#: flake/commands/KoShapeStrokeCommand.cpp:91
 msgctxt "(qtundo-format)"
 msgid "Set stroke"
 msgstr ""
 
-#: flake/commands/KoShapeTransparencyCommand.cpp:33
-#: flake/commands/KoShapeTransparencyCommand.cpp:44
-#: flake/commands/KoShapeTransparencyCommand.cpp:57
+#: flake/commands/KoShapeTransparencyCommand.cpp:31
+#: flake/commands/KoShapeTransparencyCommand.cpp:42
+#: flake/commands/KoShapeTransparencyCommand.cpp:55
 #, fuzzy
 #| msgid "Opacity"
 msgctxt "(qtundo-format)"
 msgid "Set opacity"
 msgstr "ความทึบแสง"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:115
+#: flake/commands/KoShapeUnclipCommand.cpp:113
 #, fuzzy
 #| msgid "Shape"
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
 msgstr "รูปทรง"
 
-#: flake/commands/KoShapeUnclipCommand.cpp:125
+#: flake/commands/KoShapeUnclipCommand.cpp:123
 #, fuzzy
 #| msgid "Shape"
 msgctxt "(qtundo-format)"
@@ -379,20 +379,20 @@ msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "เซ็กชันปัจจุบัน"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:36
+#: flake/commands/KoSubpathJoinCommand.cpp:35
 #, fuzzy
 #| msgid "Remove Group"
 msgctxt "(qtundo-format)"
 msgid "Close subpath"
 msgstr "ลบกลุ่ม"
 
-#: flake/commands/KoSubpathJoinCommand.cpp:38
+#: flake/commands/KoSubpathJoinCommand.cpp:37
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Join subpaths"
 msgstr "แปลงเป็นภาษากรีก"
 
-#: flake/commands/KoSubpathRemoveCommand.cpp:19
+#: flake/commands/KoSubpathRemoveCommand.cpp:18
 #, fuzzy
 #| msgid "Remove Group"
 msgctxt "(qtundo-format)"
@@ -429,44 +429,44 @@ msgstr "เวลา"
 msgid "A connection between two other shapes"
 msgstr ""
 
-#: flake/KoGridData.cpp:206
+#: flake/KoGridData.cpp:207
 #, fuzzy, kde-format
 #| msgid "Show &Grid"
 msgid "Show Grid"
 msgstr "แสดงเส้นกริด"
 
-#: flake/KoGridData.cpp:207
+#: flake/KoGridData.cpp:208
 #, fuzzy, kde-format
 #| msgid "Show &Grid"
 msgid "Shows or hides grid"
 msgstr "แสดงเส้นกริด"
 
-#: flake/KoPathShapeFactory.cpp:22
+#: flake/KoPathShapeFactory.cpp:21
 #, fuzzy, kde-format
 #| msgid "Change List Type"
 msgid "Simple path shape"
 msgstr "เปลี่ยนประเภทของรายการ"
 
-#: flake/KoPathShapeFactory.cpp:24
+#: flake/KoPathShapeFactory.cpp:23
 #, fuzzy, kde-format
 #| msgid "Change List Type"
 msgid "A simple path shape"
 msgstr "เปลี่ยนประเภทของรายการ"
 
-#: flake/KoShapeController.cpp:61 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:46
+#: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
+#: text/InsertVariableAction.cpp:45
 #, kde-format
 msgid "%1 Options"
 msgstr "%1 ตัวเลือก"
 
-#: flake/KoShapePaste.cpp:165
+#: flake/KoShapePaste.cpp:164
 #, fuzzy
 #| msgid "Fit Page"
 msgctxt "(qtundo-format)"
 msgid "Paste Shapes"
 msgstr "พอดีกับหน้า"
 
-#: flake/KoToolManager.cpp:446
+#: flake/KoToolManager.cpp:440
 #, kde-format
 msgid "Active tool: %1"
 msgstr "เครื่องมือที่ใช้อยู่: %1"
@@ -528,7 +528,7 @@ msgstr ""
 msgid "Guide lines"
 msgstr "เส้นนำ"
 
-#: flake/svg/SvgShapeFactory.cpp:23
+#: flake/svg/SvgShapeFactory.cpp:24
 #, kde-format
 msgid "Embedded svg shape"
 msgstr ""
@@ -543,125 +543,125 @@ msgstr "สร้างวัตถุ"
 msgid "Pan"
 msgstr ""
 
-#: flake/tools/KoPathSegmentChangeStrategy.cpp:127
+#: flake/tools/KoPathSegmentChangeStrategy.cpp:124
 #, fuzzy
 #| msgid "Change Alignment"
 msgctxt "(qtundo-format)"
 msgid "Change Segment"
 msgstr "เปลี่ยนทิศทางจัดวาง"
 
-#: flake/tools/KoPathTool.cpp:95
+#: flake/tools/KoPathTool.cpp:93
 #, fuzzy, kde-format
 #| msgid "Insert Link"
 msgid "Corner point"
 msgstr "แทรกการเชื่อมโยง"
 
-#: flake/tools/KoPathTool.cpp:100
+#: flake/tools/KoPathTool.cpp:98
 #, fuzzy, kde-format
 msgid "Smooth point"
 msgstr "ลบสดมภ์"
 
-#: flake/tools/KoPathTool.cpp:105
+#: flake/tools/KoPathTool.cpp:103
 #, kde-format
 msgid "Symmetric Point"
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:110
+#: flake/tools/KoPathTool.cpp:108
 #, fuzzy, kde-format
 #| msgid "Margins"
 msgid "Make curve point"
 msgstr "ขอบกระดาษ"
 
-#: flake/tools/KoPathTool.cpp:114
+#: flake/tools/KoPathTool.cpp:112
 #, fuzzy, kde-format
 #| msgid "Margins"
 msgid "Make line point"
 msgstr "ขอบกระดาษ"
 
-#: flake/tools/KoPathTool.cpp:118
+#: flake/tools/KoPathTool.cpp:116
 #, fuzzy, kde-format
 #| msgid "Change Alignment"
 msgid "Segment to Line"
 msgstr "เปลี่ยนทิศทางจัดวาง"
 
-#: flake/tools/KoPathTool.cpp:123
+#: flake/tools/KoPathTool.cpp:121
 #, fuzzy, kde-format
 #| msgid "Change Alignment"
 msgid "Segment to Curve"
 msgstr "เปลี่ยนทิศทางจัดวาง"
 
-#: flake/tools/KoPathTool.cpp:128
+#: flake/tools/KoPathTool.cpp:126
 #, fuzzy, kde-format
 #| msgid "Insert Link"
 msgid "Insert point"
 msgstr "แทรกการเชื่อมโยง"
 
-#: flake/tools/KoPathTool.cpp:133
+#: flake/tools/KoPathTool.cpp:131
 #, fuzzy, kde-format
 msgid "Remove point"
 msgstr "ลบสดมภ์"
 
-#: flake/tools/KoPathTool.cpp:138
+#: flake/tools/KoPathTool.cpp:136
 #, fuzzy, kde-format
 #| msgid "Margins"
 msgid "Break at point"
 msgstr "ขอบกระดาษ"
 
-#: flake/tools/KoPathTool.cpp:142
+#: flake/tools/KoPathTool.cpp:140
 #, kde-format
 msgid "Break at segment"
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:146
+#: flake/tools/KoPathTool.cpp:144
 #, kde-format
 msgid "Join with segment"
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:151
+#: flake/tools/KoPathTool.cpp:149
 #, fuzzy, kde-format
 #| msgid "Margins"
 msgid "Merge points"
 msgstr "ขอบกระดาษ"
 
-#: flake/tools/KoPathTool.cpp:155
+#: flake/tools/KoPathTool.cpp:153
 #, fuzzy, kde-format
 msgid "To Path"
 msgstr "พาธ:"
 
-#: flake/tools/KoPathTool.cpp:188
+#: flake/tools/KoPathTool.cpp:186
 #, fuzzy, kde-format
 #| msgid "Curve"
 msgid "Line/Curve"
 msgstr "เส้นโค้ง"
 
-#: flake/tools/KoPathTool.cpp:527
+#: flake/tools/KoPathTool.cpp:525
 #, kde-format
 msgid "Drag to move handle."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:590
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:594
+#: flake/tools/KoPathTool.cpp:592
 #, fuzzy, kde-format
 #| msgid "Margins"
 msgid "Drag to move control point."
 msgstr "ขอบกระดาษ"
 
-#: flake/tools/KoPathTool.cpp:619
+#: flake/tools/KoPathTool.cpp:617
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:624
 #, fuzzy, kde-format
 #| msgid "Margins"
 msgid "Press B to break path at selected point."
 msgstr "ขอบกระดาษ"
 
-#: flake/tools/KoPathTool.cpp:628
+#: flake/tools/KoPathTool.cpp:626
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr ""
@@ -1570,7 +1570,7 @@ msgstr "ยังไม่กำหนดชื่อ"
 msgid "Open Document"
 msgstr "เปิดเอกสาร"
 
-#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:520
+#: main/KoMainWindow.cpp:1207 pageapp/KoPAView.cpp:521
 #, kde-format
 msgid "Import Document"
 msgstr "นำเข้าเอกสาร"
@@ -1586,7 +1586,7 @@ msgstr "ส่งออกเป็นเอกสาร PDF..."
 msgid "Cannot export to the specified file"
 msgstr ""
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:102
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
 #, kde-format
 msgid "Document"
 msgstr "เอกสาร"
@@ -1679,8 +1679,8 @@ msgctxt "File access date and time. %1 is date time"
 msgid "<tr><td><b>Accessed:</b></td><td>%1</td></tr>"
 msgstr "<tr><td><b>เข้าใช้เมื่อ:</b></td><td>%1</td></tr>"
 
-#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:95
-#: text/styles/KoStyleManager.cpp:100
+#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:96
+#: text/styles/KoStyleManager.cpp:101
 #, kde-format
 msgid "Default"
 msgstr "ค่าปริยาย"
@@ -1700,13 +1700,13 @@ msgstr ""
 msgid "Funny"
 msgstr ""
 
-#: main/KoStandardAction.cpp:19
+#: main/KoStandardAction.cpp:20
 #, fuzzy, kde-format
 #| msgid "Show &Grid"
 msgid "Show Guides"
 msgstr "แสดงเส้นกริด"
 
-#: main/KoStandardAction.cpp:20
+#: main/KoStandardAction.cpp:21
 #, fuzzy, kde-format
 #| msgid "Show &Grid"
 msgid "Shows or hides guides"
@@ -2338,218 +2338,218 @@ msgstr ""
 msgid "Master Page"
 msgstr "พอดีกับหน้า"
 
-#: pageapp/KoPADocumentModel.cpp:170 pageapp/KoPAPageThumbnailModel.cpp:52
+#: pageapp/KoPADocumentModel.cpp:171 pageapp/KoPAPageThumbnailModel.cpp:52
 #, fuzzy, kde-format
 msgid "Slide %1"
 msgstr "แสดงแถบเครื่องมือ %1"
 
-#: pageapp/KoPADocumentModel.cpp:172
+#: pageapp/KoPADocumentModel.cpp:173
 #, fuzzy, kde-format
 msgid "Page  %1"
 msgstr "วันที่"
 
-#: pageapp/KoPADocumentModel.cpp:175
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentModel.cpp:176
+#: pageapp/KoPADocumentStructureDocker.cpp:111
 #, fuzzy, kde-format
 #| msgid "Create Template"
 msgid "Layer"
 msgstr "สร้างเอกสารต้นแบบ"
 
-#: pageapp/KoPADocumentModel.cpp:177
+#: pageapp/KoPADocumentModel.cpp:178
 #, kde-format
 msgid "Group"
 msgstr "กลุ่ม"
 
-#: pageapp/KoPADocumentModel.cpp:179
+#: pageapp/KoPADocumentModel.cpp:180
 #, kde-format
 msgid "Shape"
 msgstr "รูปทรง"
 
-#: pageapp/KoPADocumentModel.cpp:268
+#: pageapp/KoPADocumentModel.cpp:269
 #, fuzzy
 #| msgid "Fit Page"
 msgctxt "(qtundo-format)"
 msgid "Rename Slide"
 msgstr "พอดีกับหน้า"
 
-#: pageapp/KoPADocumentModel.cpp:270
+#: pageapp/KoPADocumentModel.cpp:271
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Rename Page"
 msgstr "คัดลอกภาพนิ่ง"
 
-#: pageapp/KoPADocumentModel.cpp:273
+#: pageapp/KoPADocumentModel.cpp:274
 #, fuzzy
 #| msgid "Create Template"
 msgctxt "(qtundo-format)"
 msgid "Rename Layer"
 msgstr "สร้างเอกสารต้นแบบ"
 
-#: pageapp/KoPADocumentModel.cpp:309
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentModel.cpp:310
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #, fuzzy, kde-format
 #| msgid "Size:"
 msgid "Slide"
 msgstr "ขนาด:"
 
-#: pageapp/KoPADocumentModel.cpp:312
+#: pageapp/KoPADocumentModel.cpp:313
 #, kde-format
 msgid "Visible"
 msgstr "มองเห็น"
 
-#: pageapp/KoPADocumentModel.cpp:313
+#: pageapp/KoPADocumentModel.cpp:314
 #, kde-format
 msgid "Locked"
 msgstr "ถูกล็อค"
 
-#: pageapp/KoPADocumentModel.cpp:525 pageapp/KoPADocumentModel.cpp:544
+#: pageapp/KoPADocumentModel.cpp:526 pageapp/KoPADocumentModel.cpp:545
 #, fuzzy
 #| msgid "Change List Type"
 msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
 msgstr "เปลี่ยนประเภทของรายการ"
 
-#: pageapp/KoPADocumentModel.cpp:677
+#: pageapp/KoPADocumentModel.cpp:678
 #, fuzzy, kde-format
 #| msgid "Fit Page"
 msgid "&Move Here"
 msgstr "พอดีกับหน้า"
 
-#: pageapp/KoPADocumentModel.cpp:681
+#: pageapp/KoPADocumentModel.cpp:682
 #, fuzzy, kde-format
 #| msgid "Green"
 msgid "&Copy Here"
 msgstr "สีเขียว"
 
-#: pageapp/KoPADocumentModel.cpp:685
+#: pageapp/KoPADocumentModel.cpp:686
 #, fuzzy, kde-format
 msgid "C&ancel"
 msgstr "เปลี่ยนตัวพิมพ์"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:98
+#: pageapp/KoPADocumentStructureDocker.cpp:99
 #, fuzzy, kde-format
 msgid "Add a new slide or layer"
 msgstr "ตัวขีดเส้นใต้:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, fuzzy, kde-format
 #| msgid "Size:"
 msgid "Slides"
 msgstr "ขนาด:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:101
+#: pageapp/KoPADocumentStructureDocker.cpp:102
 #, fuzzy, kde-format
 msgid "Add a new page or layer"
 msgstr "ตัวขีดเส้นใต้:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: pageapp/KoPADocumentStructureDocker.cpp:110
 #: widgets/KoPageLayoutDialog.cpp:40
 #, fuzzy, kde-format
 msgid "Page"
 msgstr "ภาพนิ่ง"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:117
-#: pageapp/KoPADocumentStructureDocker.cpp:623
+#: pageapp/KoPADocumentStructureDocker.cpp:118
+#: pageapp/KoPADocumentStructureDocker.cpp:624
 #, fuzzy, kde-format
 msgid "Delete selected objects"
 msgstr "ลบข้อความ"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:125
+#: pageapp/KoPADocumentStructureDocker.cpp:126
 #, fuzzy, kde-format
 #| msgid "Remove Selected Text"
 msgid "Raise selected objects"
 msgstr "ลบข้อความที่เลือกไว้"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:131
+#: pageapp/KoPADocumentStructureDocker.cpp:132
 #, fuzzy, kde-format
 #| msgid "Create object"
 msgid "Lower selected objects"
 msgstr "สร้างวัตถุ"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:140
+#: pageapp/KoPADocumentStructureDocker.cpp:141
 #, kde-format
 msgid "Minimal View"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:142
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Detailed View"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:144
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Thumbnail View"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:154
+#: pageapp/KoPADocumentStructureDocker.cpp:155
 #, kde-format
 msgid "View mode"
 msgstr "โหมดมุมมอง"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, fuzzy, kde-format
 #| msgid "Create Template"
 msgid "New Layer"
 msgstr "สร้างเอกสารต้นแบบ"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:303
+#: pageapp/KoPADocumentStructureDocker.cpp:304
 #, fuzzy, kde-format
 #| msgid "Create Template"
 msgid "New layer"
 msgstr "สร้างเอกสารต้นแบบ"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:316
+#: pageapp/KoPADocumentStructureDocker.cpp:317
 #, fuzzy
 #| msgid "Create Template"
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "สร้างเอกสารต้นแบบ"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:342
+#: pageapp/KoPADocumentStructureDocker.cpp:343
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "ลบภาพนิ่ง"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:344
+#: pageapp/KoPADocumentStructureDocker.cpp:345
 #, fuzzy, kde-format
 #| msgid "Create Template"
 msgid "Error deleting layers"
 msgstr "สร้างเอกสารต้นแบบ"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:619
+#: pageapp/KoPADocumentStructureDocker.cpp:620
 #, fuzzy, kde-format
 msgid "Add a new slide"
 msgstr "ตัวขีดเส้นใต้:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:621
+#: pageapp/KoPADocumentStructureDocker.cpp:622
 #, fuzzy, kde-format
 msgid "Add a new page"
 msgstr "ตัวขีดเส้นใต้:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:625
+#: pageapp/KoPADocumentStructureDocker.cpp:626
 #, fuzzy, kde-format
 #| msgid "Custom"
 msgid "Cut"
 msgstr "กำหนดเอง"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:627
 #, fuzzy, kde-format
 #| msgid "Company"
 msgid "Copy"
 msgstr "บริษัท"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:628
 #, fuzzy, kde-format
 #| msgid "Date"
 msgid "Paste"
@@ -2592,98 +2592,98 @@ msgstr "ลบ"
 msgid "Snap to Grid"
 msgstr "แสดงเส้นกริด"
 
-#: pageapp/KoPAView.cpp:369
+#: pageapp/KoPAView.cpp:370
 #, fuzzy, kde-format
 #| msgid "Change List Type"
 msgid "Show Master Pages"
 msgstr "เปลี่ยนประเภทของรายการ"
 
-#: pageapp/KoPAView.cpp:373
+#: pageapp/KoPAView.cpp:374
 #, kde-format
 msgid "Show Rulers"
 msgstr "แสดงไม้บรรทัด"
 
-#: pageapp/KoPAView.cpp:375
+#: pageapp/KoPAView.cpp:376
 #, kde-format
 msgid "Show/hide the view's rulers"
 msgstr "แสดง/ซ่อนไม้บรรทัดของมุมมอง"
 
-#: pageapp/KoPAView.cpp:379
+#: pageapp/KoPAView.cpp:380
 #, fuzzy, kde-format
 #| msgid "Change List Type"
 msgid "Show Page Margins"
 msgstr "เปลี่ยนประเภทของรายการ"
 
-#: pageapp/KoPAView.cpp:381
+#: pageapp/KoPAView.cpp:382
 #, fuzzy, kde-format
 #| msgid "Show/hide the view's rulers"
 msgid "Show/hide the page margins"
 msgstr "แสดง/ซ่อนไม้บรรทัดของมุมมอง"
 
-#: pageapp/KoPAView.cpp:385
+#: pageapp/KoPAView.cpp:386
 #, kde-format
 msgid "Insert Page"
 msgstr "แทรกหน้า"
 
-#: pageapp/KoPAView.cpp:387 pageapp/KoPAView.cpp:388
+#: pageapp/KoPAView.cpp:388 pageapp/KoPAView.cpp:389
 #, fuzzy, kde-format
 msgid "Insert a new page after the current one"
 msgstr "ลบภาพนิ่งหน้าที่ถัดจากหน้าปัจจุบัน"
 
-#: pageapp/KoPAView.cpp:391
+#: pageapp/KoPAView.cpp:392
 #, fuzzy, kde-format
 msgid "Copy Page"
 msgstr "คัดลอกภาพนิ่ง"
 
-#: pageapp/KoPAView.cpp:393 pageapp/KoPAView.cpp:394
+#: pageapp/KoPAView.cpp:394 pageapp/KoPAView.cpp:395
 #, fuzzy, kde-format
 msgid "Copy the current page"
 msgstr "คัดลอกภาพนิ่งหน้าปัจจุบัน"
 
-#: pageapp/KoPAView.cpp:397
+#: pageapp/KoPAView.cpp:398
 #, fuzzy, kde-format
 msgid "Delete Page"
 msgstr "ลบภาพนิ่ง"
 
-#: pageapp/KoPAView.cpp:400 pageapp/KoPAView.cpp:401
+#: pageapp/KoPAView.cpp:401 pageapp/KoPAView.cpp:402
 #, fuzzy, kde-format
 msgid "Delete the current page"
 msgstr "คัดลอกภาพนิ่งหน้าปัจจุบัน"
 
-#: pageapp/KoPAView.cpp:404
+#: pageapp/KoPAView.cpp:405
 #, fuzzy, kde-format
 #| msgid "&Mail Merge..."
 msgid "Master Page..."
 msgstr "ต้นแบบหลักภาพนิ่ง..."
 
-#: pageapp/KoPAView.cpp:408
+#: pageapp/KoPAView.cpp:409
 #, kde-format
 msgid "Page Layout..."
 msgstr "การจัดวางหน้ากระดาษ..."
 
-#: pageapp/KoPAView.cpp:418
+#: pageapp/KoPAView.cpp:419
 #, kde-format
 msgid "Variable"
 msgstr "ตัวแปร"
 
-#: pageapp/KoPAView.cpp:424
+#: pageapp/KoPAView.cpp:425
 #, fuzzy, kde-format
 #| msgid "Import Document"
 msgid "Import Document..."
 msgstr "นำเข้าเอกสาร"
 
-#: pageapp/KoPAView.cpp:428
+#: pageapp/KoPAView.cpp:429
 #, fuzzy, kde-format
 #| msgid "Confirm Save"
 msgid "Configure..."
 msgstr "ยืนยันการบันทึก"
 
-#: pageapp/KoPAView.cpp:518
+#: pageapp/KoPAView.cpp:519
 #, fuzzy, kde-format
 msgid "Import Slideshow"
 msgstr "นำเข้ารูปแบบ"
 
-#: pageapp/KoPAView.cpp:537 pageapp/KoPAView.cpp:549 pageapp/KoPAView.cpp:552
+#: pageapp/KoPAView.cpp:538 pageapp/KoPAView.cpp:550 pageapp/KoPAView.cpp:553
 #, fuzzy, kde-format
 #| msgid ""
 #| "Could not open\n"
@@ -2695,7 +2695,7 @@ msgstr ""
 "ไม่สามารถเปิด\n"
 "%1 ได้"
 
-#: pageapp/KoPAView.cpp:665
+#: pageapp/KoPAView.cpp:666
 #, fuzzy
 #| msgid "Change Tabulator"
 msgctxt "(qtundo-format)"
@@ -2880,16 +2880,16 @@ msgstr ""
 msgid "The directory mode is not supported for remote locations."
 msgstr ""
 
-#: text/commands/ChangeListCommand.cpp:30
-#: text/commands/ChangeListCommand.cpp:78
-#: text/commands/ChangeListCommand.cpp:90
+#: text/commands/ChangeListCommand.cpp:29
+#: text/commands/ChangeListCommand.cpp:77
+#: text/commands/ChangeListCommand.cpp:89
 #, fuzzy
 #| msgid "Change Case"
 msgctxt "(qtundo-format)"
 msgid "Change List"
 msgstr "เปลี่ยนตัวพิมพ์"
 
-#: text/commands/ChangeStylesMacroCommand.cpp:23
+#: text/commands/ChangeStylesMacroCommand.cpp:18
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Change Styles"
@@ -2902,8 +2902,8 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "ลบ"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
-#: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
+#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
 #: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
 #, fuzzy
 #| msgid "Text"
@@ -2911,70 +2911,70 @@ msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "ข้อความ"
 
-#: text/commands/DeleteTableColumnCommand.cpp:23
+#: text/commands/DeleteTableColumnCommand.cpp:19
 #, fuzzy
 #| msgid "Insert Column"
 msgctxt "(qtundo-format)"
 msgid "Delete Column"
 msgstr "แทรกสดมภ์"
 
-#: text/commands/DeleteTableRowCommand.cpp:23
+#: text/commands/DeleteTableRowCommand.cpp:19
 #, fuzzy
 #| msgid "Delete"
 msgctxt "(qtundo-format)"
 msgid "Delete Row"
 msgstr "ลบ"
 
-#: text/commands/InsertNoteCommand.cpp:20
+#: text/commands/InsertNoteCommand.cpp:18
 #, fuzzy
 #| msgid "Insert Index"
 msgctxt "(qtundo-format)"
 msgid "Insert Footnote"
 msgstr "แทรกดัชนี"
 
-#: text/commands/InsertNoteCommand.cpp:22
+#: text/commands/InsertNoteCommand.cpp:20
 #, fuzzy
 #| msgid "Insert Index"
 msgctxt "(qtundo-format)"
 msgid "Insert Endnote"
 msgstr "แทรกดัชนี"
 
-#: text/commands/InsertTableColumnCommand.cpp:25
+#: text/commands/InsertTableColumnCommand.cpp:21
 #, fuzzy
 #| msgid "Insert Column"
 msgctxt "(qtundo-format)"
 msgid "Insert Column Right"
 msgstr "แทรกสดมภ์"
 
-#: text/commands/InsertTableColumnCommand.cpp:27
+#: text/commands/InsertTableColumnCommand.cpp:23
 #, fuzzy
 #| msgid "Insert Column"
 msgctxt "(qtundo-format)"
 msgid "Insert Column Left"
 msgstr "แทรกสดมภ์"
 
-#: text/commands/InsertTableRowCommand.cpp:25
+#: text/commands/InsertTableRowCommand.cpp:21
 #, fuzzy
 #| msgid "Insert Row"
 msgctxt "(qtundo-format)"
 msgid "Insert Row Below"
 msgstr "แทรกแถว"
 
-#: text/commands/InsertTableRowCommand.cpp:27
+#: text/commands/InsertTableRowCommand.cpp:23
 #, fuzzy
 #| msgid "Insert Row"
 msgctxt "(qtundo-format)"
 msgid "Insert Row Above"
 msgstr "แทรกแถว"
 
-#: text/commands/ListItemNumberingCommand.cpp:22
+#: text/commands/ListItemNumberingCommand.cpp:20
 #, fuzzy
 #| msgid "Change Line Spacing"
 msgctxt "(qtundo-format)"
 msgid "Change List Numbering"
 msgstr "เปลี่ยนระยะห่างระหว่างบรรทัด"
 
-#: text/commands/NewSectionCommand.cpp:22
+#: text/commands/NewSectionCommand.cpp:20
 #, fuzzy
 #| msgid "Current Section"
 msgctxt "(qtundo-format)"
@@ -2988,43 +2988,50 @@ msgctxt "(qtundo-format)"
 msgid "Direct Paragraph Formatting"
 msgstr "เปลี่ยนระยะห่างระหว่างย่อหน้า"
 
-#: text/commands/RenameSectionCommand.cpp:20
+#: text/commands/RenameSectionCommand.cpp:19
 #, fuzzy
 #| msgid "Fit Page"
 msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "พอดีกับหน้า"
 
-#: text/commands/ResizeTableCommand.cpp:30
+#: text/commands/ResizeTableCommand.cpp:27
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "สัญลักษณ์กำหนดเอง"
 
-#: text/commands/ResizeTableCommand.cpp:32
+#: text/commands/ResizeTableCommand.cpp:29
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "สัญลักษณ์กำหนดเอง"
 
-#: text/commands/SplitSectionsCommand.cpp:24
+#: text/commands/SplitSectionsCommand.cpp:22
 msgctxt "(qtundo-format)"
 msgid "Split sections startings"
 msgstr ""
 
-#: text/commands/SplitSectionsCommand.cpp:26
+#: text/commands/SplitSectionsCommand.cpp:24
 msgctxt "(qtundo-format)"
 msgid "Split sections endings"
 msgstr ""
 
-#: text/commands/TextPasteCommand.cpp:38
+#: text/commands/SplitTableCellCommand.cpp:13
+#, fuzzy
+#| msgid "Vertical"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Split Cell"
+msgstr "แนวตั้ง"
+
+#: text/commands/TextPasteCommand.cpp:33
 #, fuzzy
 #| msgid "Shadow Offset:"
 msgctxt "(qtundo-format)"
 msgid "Paste As Text"
 msgstr "ระยะเลื่อนของเงา:"
 
-#: text/commands/TextPasteCommand.cpp:40
+#: text/commands/TextPasteCommand.cpp:35
 #, fuzzy
 #| msgid "Date"
 msgctxt "(qtundo-format)"
@@ -3083,7 +3090,7 @@ msgstr[0] "แทนที่ %1 ตำแหน่ง"
 msgid "Replace %1 with %2?"
 msgstr "แทนที่ %1 ด้วย %2 หรือไม่ ?"
 
-#: text/KoSectionModel.cpp:88
+#: text/KoSectionModel.cpp:89
 #, fuzzy, kde-format
 #| msgid "Current Section"
 msgctxt "new numbered section name"
@@ -3108,232 +3115,327 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "เส้นคู่"
 
-#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1483
-#: text/KoTextEditor.cpp:1485
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
+#: text/KoTextEditor.cpp:1974
 #, fuzzy
 #| msgid "Set Paragraph Style"
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "ตั้งค่ารูปแบบย่อหน้า"
 
-#: text/KoTextEditor.cpp:477
+#: text/KoTextEditor.cpp:483
 #, fuzzy
 #| msgid "Add Bookmark"
 msgctxt "(qtundo-format)"
 msgid "Add Bookmark"
 msgstr "เพิ่มคั่นหน้า"
 
-#: text/KoTextEditor.cpp:492
+#: text/KoTextEditor.cpp:498
 #, fuzzy
 #| msgid "Add Fraction"
 msgctxt "(qtundo-format)"
 msgid "Add Annotation"
 msgstr "เพิ่มเศษส่วน"
 
-#: text/KoTextEditor.cpp:516
+#: text/KoTextEditor.cpp:522
 #, fuzzy
 #| msgid "Insert Index"
 msgctxt "(qtundo-format)"
 msgid "Insert Index"
 msgstr "แทรกดัชนี"
 
-#: text/KoTextEditor.cpp:542
+#: text/KoTextEditor.cpp:548
 #, fuzzy
 #| msgid "Insert Page"
 msgctxt "(qtundo-format)"
 msgid "Insert Variable"
 msgstr "แทรกหน้า"
 
-#: text/KoTextEditor.cpp:606
+#: text/KoTextEditor.cpp:612
 #, fuzzy
 #| msgid "Insert Break"
 msgctxt "(qtundo-format)"
 msgid "Insert Break"
 msgstr "แทรกตัวหยุด"
 
-#: text/KoTextEditor.cpp:914 text/KoTextEditor.cpp:916
-#: text/KoTextEditor.cpp:931
+#: text/KoTextEditor.cpp:969 text/KoTextEditor.cpp:971
+#: text/KoTextEditor.cpp:987
 #, fuzzy
 #| msgid "Insert Page"
 msgctxt "(qtundo-format)"
 msgid "Insert Table"
 msgstr "แทรกหน้า"
 
-#: text/KoTextEditor.cpp:1071
+#: text/KoTextEditor.cpp:1108
 #, fuzzy
 #| msgid "Margins"
 msgctxt "(qtundo-format)"
 msgid "Merge Cells"
 msgstr "ขอบกระดาษ"
 
-#: text/KoTextEditor.cpp:1088
+#: text/KoTextEditor.cpp:1130
 #, fuzzy
 #| msgid "Vertical"
 msgctxt "(qtundo-format)"
 msgid "Split Cells"
 msgstr "แนวตั้ง"
 
-#: text/KoTextEditor.cpp:1114
+#: text/KoTextEditor.cpp:1179
+#, fuzzy
+#| msgid "Show Shadow"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Heading Rows"
+msgstr "แสดงเงา"
+
+#: text/KoTextEditor.cpp:1192
+msgctxt "(qtundo-format) Table undo action"
+msgid "Allow Table to Split"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1214
+#, fuzzy
+msgctxt "(qtundo-format) Table undo action"
+msgid "Keep Rows Together"
+msgstr "รักษาบรรทัดไว้ด้วย"
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgid "Insert Page"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Table"
+msgstr "แทรกหน้า"
+
+#: text/KoTextEditor.cpp:1225
+#, fuzzy
+#| msgid "Insert Page"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Table"
+msgstr "แทรกหน้า"
+
+#: text/KoTextEditor.cpp:1245
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Properties"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1328
+#, fuzzy
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Column Width"
+msgstr "สัญลักษณ์กำหนดเอง"
+
+#: text/KoTextEditor.cpp:1350
+#, fuzzy
+msgctxt "(qtundo-format) Table undo action"
+msgid "Set Row Height"
+msgstr "สัญลักษณ์กำหนดเอง"
+
+#: text/KoTextEditor.cpp:1367
+#, fuzzy
+#| msgid "Change List Type"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Distribute Columns"
+msgstr "เปลี่ยนประเภทของรายการ"
+
+#: text/KoTextEditor.cpp:1396
+#, fuzzy
+#| msgid "Background color:"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Background"
+msgstr "สีพื้นหลัง:"
+
+#: text/KoTextEditor.cpp:1407
+#, fuzzy
+#| msgid "Change Alignment"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Alignment"
+msgstr "เปลี่ยนทิศทางจัดวาง"
+
+#: text/KoTextEditor.cpp:1414
+msgctxt "(qtundo-format) Table undo action"
+msgid "Cell Padding"
+msgstr ""
+
+#: text/KoTextEditor.cpp:1487
+#, fuzzy
+msgctxt "(qtundo-format) Table undo action"
+msgid "Table Style"
+msgstr "รูปแบบ"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgid "Margins"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Protect Cells"
+msgstr "ขอบกระดาษ"
+
+#: text/KoTextEditor.cpp:1546
+#, fuzzy
+#| msgid "Vertical"
+msgctxt "(qtundo-format) Table undo action"
+msgid "Unprotect Cells"
+msgstr "แนวตั้ง"
+
+#: text/KoTextEditor.cpp:1576
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Adjust Table Width"
 msgstr "สัญลักษณ์กำหนดเอง"
 
-#: text/KoTextEditor.cpp:1130
+#: text/KoTextEditor.cpp:1595
 #, fuzzy
 #| msgid "Change Text Format"
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "เปลี่ยนรูปแบบข้อความ"
 
-#: text/KoTextEditor.cpp:1179 text/KoTextEditor.cpp:1181
-#: text/KoTextEditor.cpp:1199
+#: text/KoTextEditor.cpp:1644 text/KoTextEditor.cpp:1646
+#: text/KoTextEditor.cpp:1664
 #, fuzzy
 #| msgid "Insert Page"
 msgctxt "(qtundo-format)"
 msgid "Insert Table Of Contents"
 msgstr "แทรกหน้า"
 
-#: text/KoTextEditor.cpp:1238
+#: text/KoTextEditor.cpp:1703
 #, fuzzy
 #| msgid "Insert Page"
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
 msgstr "แทรกหน้า"
 
-#: text/KoTextEditor.cpp:1255 text/KoTextEditor.cpp:1257
-#: text/KoTextEditor.cpp:1276
+#: text/KoTextEditor.cpp:1720 text/KoTextEditor.cpp:1722
+#: text/KoTextEditor.cpp:1741
 #, fuzzy
 #| msgid "Insert Break"
 msgctxt "(qtundo-format)"
 msgid "Insert Bibliography"
 msgstr "แทรกตัวหยุด"
 
-#: text/KoTextEditor.cpp:1313 text/KoTextEditor.cpp:1315
+#: text/KoTextEditor.cpp:1778 text/KoTextEditor.cpp:1780
 #, fuzzy
 #| msgid "Add Fraction"
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
 msgstr "เพิ่มเศษส่วน"
 
-#: text/KoTextEditor.cpp:1342 text/KoTextEditor.cpp:1344
-#: text/KoTextEditor.cpp:1382
+#: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
+#: text/KoTextEditor.cpp:1847
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr ""
 
-#: text/KoTextEditor_format.cpp:57
+#: text/KoTextEditor_format.cpp:53
 #, fuzzy
 #| msgid "Bold"
 msgctxt "(qtundo-format)"
 msgid "Bold"
 msgstr "ตัวหนา"
 
-#: text/KoTextEditor_format.cpp:70
+#: text/KoTextEditor_format.cpp:66
 #, fuzzy
 #| msgid "Italic"
 msgctxt "(qtundo-format)"
 msgid "Italic"
 msgstr "ตัวเอียง"
 
-#: text/KoTextEditor_format.cpp:83
+#: text/KoTextEditor_format.cpp:79
 #, fuzzy
 #| msgid "Underline"
 msgctxt "(qtundo-format)"
 msgid "Underline"
 msgstr "ตัวขีดเส้นใต้"
 
-#: text/KoTextEditor_format.cpp:102
+#: text/KoTextEditor_format.cpp:98
 #, fuzzy
 #| msgid "Strike Out"
 msgctxt "(qtundo-format)"
 msgid "Strike Out"
 msgstr "เส้นพาดกลาง"
 
-#: text/KoTextEditor_format.cpp:139 text/KoTextEditor_format.cpp:140
+#: text/KoTextEditor_format.cpp:135 text/KoTextEditor_format.cpp:136
 #, fuzzy
 #| msgid "Change Alignment"
 msgctxt "(qtundo-format)"
 msgid "Change Alignment"
 msgstr "เปลี่ยนทิศทางจัดวาง"
 
-#: text/KoTextEditor_format.cpp:157
+#: text/KoTextEditor_format.cpp:153
 #, fuzzy
 #| msgid "Set Vertical Alignment"
 msgctxt "(qtundo-format)"
 msgid "Set Vertical Alignment"
 msgstr "จัดวางในแนวตั้ง"
 
-#: text/KoTextEditor_format.cpp:192 text/KoTextEditor_format.cpp:193
+#: text/KoTextEditor_format.cpp:188 text/KoTextEditor_format.cpp:189
 #, fuzzy
 #| msgid "Decrease Indent"
 msgctxt "(qtundo-format)"
 msgid "Decrease Indent"
 msgstr "ลดระยะเยื้อง"
 
-#: text/KoTextEditor_format.cpp:229 text/KoTextEditor_format.cpp:230
+#: text/KoTextEditor_format.cpp:225 text/KoTextEditor_format.cpp:226
 #, fuzzy
 #| msgid "Increase Indent"
 msgctxt "(qtundo-format)"
 msgid "Increase Indent"
 msgstr "เพิ่มระยะเยื้อง"
 
-#: text/KoTextEditor_format.cpp:271 text/KoTextEditor_format.cpp:273
+#: text/KoTextEditor_format.cpp:266 text/KoTextEditor_format.cpp:268
 #, fuzzy
 #| msgid "Decrease font size"
 msgctxt "(qtundo-format)"
 msgid "Decrease font size"
 msgstr "ลดขนาดแบบอักษร"
 
-#: text/KoTextEditor_format.cpp:284 text/KoTextEditor_format.cpp:286
+#: text/KoTextEditor_format.cpp:279 text/KoTextEditor_format.cpp:281
 #, fuzzy
 #| msgid "Increase font size"
 msgctxt "(qtundo-format)"
 msgid "Increase font size"
 msgstr "เพิ่มขนาดแบบอักษร"
 
-#: text/KoTextEditor_format.cpp:297
+#: text/KoTextEditor_format.cpp:292
 #, fuzzy
 #| msgid "Select Font"
 msgctxt "(qtundo-format)"
 msgid "Set Font"
 msgstr "เลือกรูปแบบตัวอักษร"
 
-#: text/KoTextEditor_format.cpp:311
+#: text/KoTextEditor_format.cpp:305
 #, fuzzy
 #| msgid "Select Font"
 msgctxt "(qtundo-format)"
 msgid "Set Font Size"
 msgstr "เลือกรูปแบบตัวอักษร"
 
-#: text/KoTextEditor_format.cpp:324
+#: text/KoTextEditor_format.cpp:318
 #, fuzzy
 #| msgid "Background color:"
 msgctxt "(qtundo-format)"
 msgid "Set Background Color"
 msgstr "สีพื้นหลัง:"
 
-#: text/KoTextEditor_format.cpp:337
+#: text/KoTextEditor_format.cpp:331
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Set Text Color"
 msgstr "สีปริยาย"
 
-#: text/KoTextEditor_format.cpp:365 text/KoTextEditor_format.cpp:404
+#: text/KoTextEditor_format.cpp:359 text/KoTextEditor_format.cpp:398
 #, fuzzy
 #| msgid "Set Character Style"
 msgctxt "(qtundo-format)"
 msgid "Set Character Style"
 msgstr "ตั้งค่ารูปแบบอักขระ"
 
-#: text/KoTextEditor_format.cpp:470
+#: text/KoTextEditor_format.cpp:464
 #, fuzzy
 #| msgid "Set Paragraph Style"
 msgctxt "(qtundo-format)"
 msgid "Set Paragraph Style"
 msgstr "ตั้งค่ารูปแบบย่อหน้า"
 
-#: text/KoTextEditor_format.cpp:532
+#: text/KoTextEditor_format.cpp:526
 #, fuzzy
 #| msgid "Format"
 msgctxt "(qtundo-format)"
@@ -3472,7 +3574,7 @@ msgid "Generic"
 msgstr "ค่าทั่วไป"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
-#: widgets/KoModeBox.cpp:517
+#: widgets/KoModeBox.cpp:549
 #, kde-format
 msgid "Text"
 msgstr "ข้อความ"
@@ -3636,30 +3738,30 @@ msgstr "นำเข้ารูปแบบ"
 msgid "to"
 msgstr "หยุด"
 
-#: widgets/KoDialog.cpp:256
+#: widgets/KoDialog.cpp:261
 #, kde-format
 msgid "&Try"
 msgstr ""
 
-#: widgets/KoDialog.cpp:459
+#: widgets/KoDialog.cpp:464
 #, fuzzy, kde-format
 #| msgid "Modified:"
 msgid "modified"
 msgstr "แก้ไขเมื่อ:"
 
-#: widgets/KoDialog.cpp:468
+#: widgets/KoDialog.cpp:473
 #, kde-format
 msgctxt "Document/application separator in titlebar"
 msgid " – "
 msgstr ""
 
-#: widgets/KoDialog.cpp:823
+#: widgets/KoDialog.cpp:828
 #, fuzzy, kde-format
 #| msgid "Default"
 msgid "&Details"
 msgstr "ค่าปริยาย"
 
-#: widgets/KoDialog.cpp:971
+#: widgets/KoDialog.cpp:976
 #, kde-format
 msgid "Get help..."
 msgstr ""
@@ -4089,31 +4191,31 @@ msgstr ""
 msgid "&Add to Predefined Gradients"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:520
+#: widgets/KoModeBox.cpp:552
 #, fuzzy, kde-format
 #| msgid "Text"
 msgid "Icon and Text"
 msgstr "ข้อความ"
 
-#: widgets/KoModeBox.cpp:521
+#: widgets/KoModeBox.cpp:553
 #, kde-format
 msgid "Icon only"
 msgstr ""
 
-#: widgets/KoModeBox.cpp:524
+#: widgets/KoModeBox.cpp:556
 #, fuzzy, kde-format
 #| msgctxt "Underline Style"
 #| msgid "Single"
 msgid "Sidebar side"
 msgstr "เส้นเดี่ยว"
 
-#: widgets/KoModeBox.cpp:533
+#: widgets/KoModeBox.cpp:565
 #, fuzzy, kde-format
 #| msgid "Left indent"
 msgid "Left side"
 msgstr "เยื้องทางซ้าย"
 
-#: widgets/KoModeBox.cpp:534
+#: widgets/KoModeBox.cpp:566
 #, fuzzy, kde-format
 #| msgid "Right indent"
 msgid "Right side"
@@ -9220,10 +9322,6 @@ msgstr "%1%"
 #~ msgid "Line Color"
 #~ msgstr "สีเส้นอื่น ๆ..."
 
-#, fuzzy
-#~ msgid "Line Style"
-#~ msgstr "รูปแบบ"
-
 #~ msgid "Position"
 #~ msgstr "ตำแหน่ง"
 
@@ -9783,11 +9881,6 @@ msgstr "%1%"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Insert Bookmark"
 #~ msgstr "แทรกตัวหยุด"
-
-#, fuzzy
-#~| msgid "Insert Page"
-#~ msgid "Insert Table"
-#~ msgstr "แทรกหน้า"
 
 #, fuzzy
 #~| msgid "Insert Row"
@@ -11131,10 +11224,6 @@ msgstr "%1%"
 #, fuzzy
 #~ msgid "Behavior at &End of Frame/Page"
 #~ msgstr "พฤติกรรมในส่วนสุดท้ายของกรอบ/หน้ากระดาษ"
-
-#, fuzzy
-#~ msgid "&Keep lines together"
-#~ msgstr "รักษาบรรทัดไว้ด้วย"
 
 #~ msgid "Insert break before paragraph"
 #~ msgstr "แทรกตัวหยุดก่อนจบย่อหน้า"

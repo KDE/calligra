@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: braindump\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2017-04-28 13:40+0200\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -98,12 +98,12 @@ msgstr "Καταστάσεις"
 msgid "State:"
 msgstr "Κατάσταση:"
 
-#: plugins/stateshape/StateShapeFactory.cpp:30
+#: plugins/stateshape/StateShapeFactory.cpp:31
 #, kde-format
 msgid "State Shape"
 msgstr "Σχήμα κατάστασης"
 
-#: plugins/stateshape/StateShapeFactory.cpp:32
+#: plugins/stateshape/StateShapeFactory.cpp:33
 #, kde-format
 msgid "A state shape"
 msgstr "Ένα σχήμα κατάστασης"
@@ -222,12 +222,12 @@ msgstr "Γραμμές εργαλείων"
 msgid "Tool Options"
 msgstr "Επιλογές εργαλείου"
 
-#: src/import/ToolDocker.cpp:70
+#: src/import/ToolDocker.cpp:72
 #, kde-format
 msgid "Toggles showing a title bar"
 msgstr "Η εναλλαγή εμφανίζει μια γραμμή τίτλου"
 
-#: src/import/ToolDocker.cpp:78
+#: src/import/ToolDocker.cpp:82
 #, kde-format
 msgid "Toggles organising the options in tabs or not"
 msgstr "Η εναλλαγή οργανώνει ή όχι τις επιλογές σε καρτέλες"
@@ -297,33 +297,33 @@ msgstr "Προσθήκη νέας επιφάνειας πάνω από την τ
 msgid "Add new whiteboard as child of current."
 msgstr "Προσθήκη νέας επιφάνειας με τις ιδιότητες της τρέχουσας."
 
-#: src/View.cpp:183
+#: src/View.cpp:180
 #, kde-format
 msgid "D&elete"
 msgstr "Δ&ιαγραφή"
 
-#: src/View.cpp:190
+#: src/View.cpp:187
 #, kde-format
 msgctxt "Duplicate selection"
 msgid "&Duplicate"
 msgstr "&Διπλασιασμός"
 
-#: src/View.cpp:195
+#: src/View.cpp:192
 #, kde-format
 msgid "Group Shapes"
 msgstr "Ομαδοποίηση Σχημάτων"
 
-#: src/View.cpp:200
+#: src/View.cpp:197
 #, kde-format
 msgid "Ungroup Shapes"
 msgstr "Διαχωρισμός Σχημάτων"
 
-#: src/View.cpp:378
+#: src/View.cpp:375
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Ομαδοποίηση σχημάτων"
 
-#: src/View.cpp:400
+#: src/View.cpp:397
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Διαχωρισμός σχημάτων"

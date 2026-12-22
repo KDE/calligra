@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra_shape_text\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2019-10-06 19:22+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -545,12 +545,12 @@ msgstr "Malé písmená"
 msgid "Capitalize"
 msgstr "Veľké prvé písmená"
 
-#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:281
+#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:290
 #, kde-format
 msgid "Superscript"
 msgstr "Horný index"
 
-#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:287
+#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:296
 #, kde-format
 msgid "Subscript"
 msgstr "Dolný index"
@@ -1161,7 +1161,7 @@ msgstr "Špeciálne znaky"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonInsert)
 #: dialogs/InsertCharacter.cpp:26 dialogs/ManageBookmark.ui:34
-#: ReferencesTool.cpp:114 TextTool.cpp:2253
+#: ReferencesTool.cpp:114 TextTool.cpp:2354
 #, kde-format
 msgid "Insert"
 msgstr "Vložiť"
@@ -2089,7 +2089,7 @@ msgstr "Knižnica formátov úrovní"
 
 #. i18n: ectx: property (text), widget (QPushButton, bDelete)
 #: dialogs/SimpleParagraphWidget.cpp:301 dialogs/SimpleParagraphWidget.cpp:356
-#: dialogs/StyleManager.ui:104 TextTool.cpp:2632
+#: dialogs/StyleManager.ui:104 TextTool.cpp:2733
 #, kde-format
 msgid "Delete"
 msgstr "Vymazať"
@@ -2158,13 +2158,13 @@ msgid "Another style named '%1' already exist. Please choose another name."
 msgstr "Iný štýl pomenovaný '%1' už existuje. Prosím zvoľte iný názov."
 
 #. i18n: ectx: attribute (title), widget (QListView, paragraphStylesListView)
-#: dialogs/StyleManager.ui:52 TextTool.cpp:2245
+#: dialogs/StyleManager.ui:52 TextTool.cpp:2342
 #, kde-format
 msgid "Paragraph"
 msgstr "Odstavec"
 
 #. i18n: ectx: attribute (title), widget (QListView, characterStylesListView)
-#: dialogs/StyleManager.ui:66 TextTool.cpp:2243
+#: dialogs/StyleManager.ui:66 TextTool.cpp:2340
 #, kde-format
 msgid "Character"
 msgstr "Znak"
@@ -2244,6 +2244,51 @@ msgstr "Nový štýl"
 msgid "None"
 msgstr "Žiadne"
 
+#: dialogs/TableCellsWidget.cpp:53
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space between the cell border and its content"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:60
+#, fuzzy, kde-format
+#| msgid "Background"
+msgctxt "@label"
+msgid "Background:"
+msgstr "Pozadie"
+
+#: dialogs/TableCellsWidget.cpp:65
+#, fuzzy, kde-format
+#| msgid "Align Left"
+msgctxt "@info:tooltip"
+msgid "Align to top"
+msgstr "Zarovnať vľavo"
+
+#: dialogs/TableCellsWidget.cpp:66
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Center vertically"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align to bottom"
+msgstr ""
+
+#: dialogs/TableCellsWidget.cpp:79
+#, fuzzy, kde-format
+#| msgid "Alignment:"
+msgctxt "@label"
+msgid "Vertical alignment:"
+msgstr "Zarovnanie:"
+
+#: dialogs/TableCellsWidget.cpp:80
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Padding:"
+msgstr ""
+
 #: dialogs/TableDialog.cpp:14
 #, kde-format
 msgid "Insert Table"
@@ -2290,6 +2335,175 @@ msgstr "Prispôsobiť podľa obsahu"
 #, kde-format
 msgid "Fit to available surrounding"
 msgstr "Zväčšiť k dostupnému okoliu"
+
+#: dialogs/TableGeometryWidget.cpp:54
+#, fuzzy, kde-format
+#| msgid "Automatic Numbering:"
+msgctxt "@item:valuesuffix table size"
+msgid "Automatic"
+msgstr "Automatické číslovanie:"
+
+#: dialogs/TableGeometryWidget.cpp:64
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space above the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:68
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space below the table"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:69
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the selected columns"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Minimum height of the selected rows"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:75
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Full width"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:76
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Percentage"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:77
+#, fuzzy, kde-format
+#| msgctxt "Line spacing type"
+#| msgid "Fixed"
+msgctxt "@item:inlistbox table width"
+msgid "Fixed"
+msgstr "Pevné"
+
+#: dialogs/TableGeometryWidget.cpp:79
+#, fuzzy, kde-format
+#| msgid " %"
+msgctxt "@item:valuesuffix percent"
+msgid " %"
+msgstr " %"
+
+#: dialogs/TableGeometryWidget.cpp:81
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table, as a share of the text area"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:86
+#, fuzzy, kde-format
+#| msgid "Width"
+msgctxt "@label:listbox"
+msgid "Width:"
+msgstr "Šírka"
+
+#: dialogs/TableGeometryWidget.cpp:91
+#, fuzzy, kde-format
+#| msgid "Insert a table into the document."
+msgctxt "@info:tooltip"
+msgid "Align table to the left"
+msgstr "Vložiť tabuľku do dokumentu."
+
+#: dialogs/TableGeometryWidget.cpp:92
+#, fuzzy, kde-format
+#| msgctxt "Text alignment"
+#| msgid "Centered"
+msgctxt "@info:tooltip"
+msgid "Center table"
+msgstr "Vycentrovať"
+
+#: dialogs/TableGeometryWidget.cpp:93
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align table to the right"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:105
+#, fuzzy, kde-format
+#| msgid "Alignment:"
+msgctxt "@label"
+msgid "Alignment:"
+msgstr "Zarovnanie:"
+
+#: dialogs/TableGeometryWidget.cpp:107
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing above:"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:108
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing below:"
+msgstr ""
+
+#: dialogs/TableGeometryWidget.cpp:116
+#, fuzzy, kde-format
+#| msgid "Fixed column width:"
+msgctxt "@label:spinbox"
+msgid "Column width:"
+msgstr "Pevná šírka stĺpca:"
+
+#: dialogs/TableGeometryWidget.cpp:117
+#, fuzzy, kde-format
+#| msgid "Right:"
+msgctxt "@label:spinbox"
+msgid "Row height:"
+msgstr "Vpravo:"
+
+#: dialogs/TableGeometryWidget.cpp:244
+#, fuzzy, kde-format
+#| msgctxt "Name of the style"
+#| msgid "Name:"
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Názov:"
+
+#: dialogs/TableLayoutWidget.cpp:25
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow table to split across pages"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:26
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep row on one page"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:27
+#, kde-format
+msgctxt "@option:check"
+msgid "Start table on a new page"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:31
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Rows at the top of the table that are repeated on each page"
+msgstr ""
+
+#: dialogs/TableLayoutWidget.cpp:32
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Heading rows:"
+msgstr ""
 
 #: dialogs/TableOfContentsConfigure.cpp:61
 #, kde-format
@@ -2403,12 +2617,136 @@ msgstr "Vypnuté"
 msgid "Table Of Contents"
 msgstr "Obsah"
 
+#: dialogs/TableStyleWidget.cpp:101
+#, kde-format
+msgctxt "table style"
+msgid "Minimal"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:142
+#, kde-format
+msgctxt "table style"
+msgid "Invoice"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:156
+#, kde-format
+msgctxt "table style"
+msgid "Grid"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:158
+#, kde-format
+msgctxt "table style"
+msgid "Blue"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:159
+#, kde-format
+msgctxt "table style"
+msgid "Green"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:160
+#, kde-format
+msgctxt "table style"
+msgid "Orange"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:161
+#, kde-format
+msgctxt "table style"
+msgid "Gray"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:162
+#, kde-format
+msgctxt "table style"
+msgid "Navy"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:163
+#, kde-format
+msgctxt "table style"
+msgid "Olive"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:164
+#, kde-format
+msgctxt "table style"
+msgid "Yellow"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:165
+#, kde-format
+msgctxt "table style"
+msgid "Ledger"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:166
+#, kde-format
+msgctxt "table style"
+msgid "Rose"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:397
+#, fuzzy, kde-format
+#| msgid "Table Title"
+msgctxt "@label"
+msgid "Table style"
+msgstr "Titulok tabuľky"
+
+#: dialogs/TableStyleWidget.cpp:402
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Header row"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:403
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "First Line:"
+msgctxt "@option:check table style"
+msgid "First column"
+msgstr "Prvá čiara:"
+
+#: dialogs/TableStyleWidget.cpp:404
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Total row"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:405
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Last column"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:406
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded rows"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:407
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded columns"
+msgstr ""
+
+#: dialogs/TableStyleWidget.cpp:460
+#, fuzzy, kde-format
+#| msgid "None"
+msgctxt "@item:inlistbox table style"
+msgid "None"
+msgstr "Žiadne"
+
 #: ReferencesTool.cpp:116
 #, kde-format
 msgid "Insert a Table of Contents into the document."
 msgstr "Vložiť obsah do dokumentu."
 
-#: ReferencesTool.cpp:118 TextTool.cpp:408
+#: ReferencesTool.cpp:118 TextTool.cpp:417
 #, kde-format
 msgid "Insert Custom..."
 msgstr "Vložiť vlastné..."
@@ -2584,6 +2922,54 @@ msgstr "Komentáre"
 msgid "Review"
 msgstr "Revízia"
 
+#: TableTool.cpp:36
+#, fuzzy, kde-format
+#| msgid "Columns and rows"
+msgctxt "@title:group table sidebar"
+msgid "Rows, Columns and Borders"
+msgstr "Riadky a stĺpce"
+
+#: TableTool.cpp:40
+#, fuzzy, kde-format
+#| msgid "Page"
+msgctxt "@title:group table sidebar"
+msgid "Pages"
+msgstr "Strana"
+
+#: TableTool.cpp:53
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@title:group table sidebar"
+msgid "Style"
+msgstr "Štýl"
+
+#: TableTool.cpp:57
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Geometry"
+msgstr ""
+
+#: TableTool.cpp:61
+#, fuzzy, kde-format
+#| msgid "Merge Cells"
+msgctxt "@title:group table sidebar"
+msgid "Cells"
+msgstr "Spojiť bunky"
+
+#: TableTool.cpp:75
+#, fuzzy, kde-format
+#| msgid "Position"
+msgctxt "@title:group table sidebar"
+msgid "Protection"
+msgstr "Umiestnenie"
+
+#: TableTool.cpp:83
+#, fuzzy, kde-format
+#| msgid "Table"
+msgctxt "@info:tooltip"
+msgid "Table"
+msgstr "Tabuľka"
+
 #: TextShapeFactory.cpp:31 TextShapeFactory.cpp:41
 #, kde-format
 msgid "Text"
@@ -2599,308 +2985,372 @@ msgstr "Tvar, ktorý zobrazí text"
 msgid "Text Shape"
 msgstr "Tvar textu"
 
-#: TextTool.cpp:204
+#: TextTool.cpp:213
 #, kde-format
 msgid "Configure current section"
 msgstr "Nastaviť aktuálnu sekciu"
 
-#: TextTool.cpp:208
+#: TextTool.cpp:217
 #, kde-format
 msgid "Insert new section"
 msgstr "Pridať novú sekciu"
 
-#: TextTool.cpp:212
+#: TextTool.cpp:221
 #, kde-format
 msgid "Insert paragraph between sections"
 msgstr "Vložiť odstavec pred sekciami"
 
-#: TextTool.cpp:216
+#: TextTool.cpp:225
 #, kde-format
 msgid "Paste As Text"
 msgstr "Vložiť ako text"
 
-#: TextTool.cpp:221
+#: TextTool.cpp:230
 #, kde-format
 msgid "Bold"
 msgstr "Tučné"
 
-#: TextTool.cpp:227
+#: TextTool.cpp:236
 #, kde-format
 msgid "Italic"
 msgstr "Kurzíva"
 
-#: TextTool.cpp:233
+#: TextTool.cpp:242
 #, kde-format
 msgctxt "Text formatting"
 msgid "Underline"
 msgstr "Podčiarknuté"
 
-#: TextTool.cpp:239
+#: TextTool.cpp:248
 #, kde-format
 msgid "Strikethrough"
 msgstr "Prečiarknuté"
 
-#: TextTool.cpp:245
+#: TextTool.cpp:254
 #, kde-format
 msgid "Align Left"
 msgstr "Zarovnať vľavo"
 
-#: TextTool.cpp:252
+#: TextTool.cpp:261
 #, kde-format
 msgid "Align Right"
 msgstr "Zarovnať vpravo"
 
-#: TextTool.cpp:259
+#: TextTool.cpp:268
 #, kde-format
 msgid "Align Center"
 msgstr "Zarovnať na stred"
 
-#: TextTool.cpp:267
+#: TextTool.cpp:276
 #, kde-format
 msgid "Align Block"
 msgstr "Zarovnať bloku"
 
-#: TextTool.cpp:274
+#: TextTool.cpp:283
 #, kde-format
 msgid "Change text direction"
 msgstr "Zmeniť smer textu"
 
-#: TextTool.cpp:276
+#: TextTool.cpp:285
 #, kde-format
 msgid "Change writing direction"
 msgstr "Zmeniť smer písania"
 
-#: TextTool.cpp:295
+#: TextTool.cpp:304
 #, kde-format
 msgid "Increase Indent"
 msgstr "Zväčšiť odsadenie"
 
-#: TextTool.cpp:301
+#: TextTool.cpp:310
 #, kde-format
 msgid "Decrease Indent"
 msgstr "Zmenšiť odsadenie"
 
-#: TextTool.cpp:305
+#: TextTool.cpp:314
 #, kde-format
 msgid "Toggle List or List Level Formatting"
 msgstr "Prepnúť zoznam alebo formátovanie úrovne zoznamu"
 
-#: TextTool.cpp:306
+#: TextTool.cpp:315
 #, kde-format
 msgid "Toggle list on/off, or change format of current level"
 msgstr "Prepnúť zoznam alebo zmeniť formát aktuálnej úrovne"
 
-#: TextTool.cpp:309
+#: TextTool.cpp:318
 #, kde-format
 msgid "Increase Font Size"
 msgstr "Zväčšiť veľkosť písma"
 
-#: TextTool.cpp:314
+#: TextTool.cpp:323
 #, kde-format
 msgid "Decrease Font Size"
 msgstr "Zmenšiť veľkosť písma"
 
-#: TextTool.cpp:320
+#: TextTool.cpp:329
 #, kde-format
 msgid "Font Family"
 msgstr "Rodina písma"
 
-#: TextTool.cpp:324
+#: TextTool.cpp:333
 #, kde-format
 msgid "Variable"
 msgstr "Premenná"
 
-#: TextTool.cpp:328
+#: TextTool.cpp:337
 #, kde-format
 msgid "Insert Non-Breaking Space"
 msgstr "Vložiť nedeliteľnú medzeru"
 
-#: TextTool.cpp:333
+#: TextTool.cpp:342
 #, kde-format
 msgid "Insert Non-Breaking Hyphen"
 msgstr "Vložiť nedeliteľný spojovník"
 
-#: TextTool.cpp:338
+#: TextTool.cpp:347
 #, kde-format
 msgid "Insert Index"
 msgstr "Vložiť index"
 
-#: TextTool.cpp:343
+#: TextTool.cpp:352
 #, kde-format
 msgid "Insert Soft Hyphen"
 msgstr "Vložiť zalomiteľný spojovník"
 
-#: TextTool.cpp:349
+#: TextTool.cpp:358
 #, kde-format
 msgid "Line Break"
 msgstr "Koniec riadku"
 
-#: TextTool.cpp:354
+#: TextTool.cpp:363
 #, kde-format
 msgid "Page Break"
 msgstr "Koniec strany"
 
-#: TextTool.cpp:358
+#: TextTool.cpp:367
 #, kde-format
 msgid "Insert a page break"
 msgstr "Vložiť koniec strany"
 
-#: TextTool.cpp:359
+#: TextTool.cpp:368
 #, kde-format
 msgid "All text after this point will be moved into the next page."
 msgstr "Všetok text za týmto bodom bude presunutý na ďalšiu stránku."
 
-#: TextTool.cpp:362
+#: TextTool.cpp:371
 #, kde-format
 msgid "Font..."
 msgstr "Písmo..."
 
-#: TextTool.cpp:365
+#: TextTool.cpp:374
 #, kde-format
 msgid "Change character size, font, boldface, italics etc."
 msgstr "Zmeniť veľkosť, písmo, hrúbku, sklon znaku."
 
-#: TextTool.cpp:366
+#: TextTool.cpp:375
 #, kde-format
 msgid "Change the attributes of the currently selected characters."
 msgstr "Zmeniť atribúty aktuálne vybraných znakov."
 
-#: TextTool.cpp:369
+#: TextTool.cpp:378
 #, kde-format
 msgid "Font Size"
 msgstr "Veľkosť písma"
 
-#: TextTool.cpp:375
+#: TextTool.cpp:384
 #, kde-format
 msgid "Text Color..."
 msgstr "Farba textu..."
 
-#: TextTool.cpp:376
+#: TextTool.cpp:385
 #, kde-format
 msgid "Text Color"
 msgstr "Farba textu"
 
-#: TextTool.cpp:382
+#: TextTool.cpp:391
 #, kde-format
 msgid "Background Color..."
 msgstr "Farba pozadia..."
 
-#: TextTool.cpp:383
+#: TextTool.cpp:392
 #, kde-format
 msgid "Background"
 msgstr "Pozadie"
 
-#: TextTool.cpp:387
+#: TextTool.cpp:396
 #, kde-format
 msgid "Auto Resize To Content"
 msgstr "Automaticky zmeniť veľkosť podľa obsahu"
 
-#: TextTool.cpp:392
+#: TextTool.cpp:401
 #, kde-format
 msgid "Grow To Fit Width"
 msgstr "Zväčšiť na prispôsobenie šírky"
 
-#: TextTool.cpp:397
+#: TextTool.cpp:406
 #, kde-format
 msgid "Grow To Fit Height"
 msgstr "Zväčšiť na prispôsobenie výšky"
 
-#: TextTool.cpp:402
+#: TextTool.cpp:411
 #, kde-format
 msgid "Shrink To Fit"
 msgstr "Zmenšiť na prispôsobenie"
 
-#: TextTool.cpp:410
+#: TextTool.cpp:419
 #, kde-format
 msgid "Insert a table into the document."
 msgstr "Vložiť tabuľku do dokumentu."
 
-#: TextTool.cpp:413
-#, kde-format
-msgid "Row Above"
-msgstr "Riadok nad"
+#: TextTool.cpp:422
+#, fuzzy, kde-format
+#| msgid "Insert Row Above"
+msgctxt "@action"
+msgid "Insert Row Above"
+msgstr "Vložiť riadok nad"
 
-#: TextTool.cpp:414
+#: TextTool.cpp:423
 #, kde-format
 msgid "Insert Row Above"
 msgstr "Vložiť riadok nad"
 
-#: TextTool.cpp:418
-#, kde-format
-msgid "Row Below"
-msgstr "Riadok pod"
+#: TextTool.cpp:427
+#, fuzzy, kde-format
+#| msgid "Insert Row Below"
+msgctxt "@action"
+msgid "Insert Row Below"
+msgstr "Vložiť riadok pod"
 
-#: TextTool.cpp:419
+#: TextTool.cpp:428
 #, kde-format
 msgid "Insert Row Below"
 msgstr "Vložiť riadok pod"
 
-#: TextTool.cpp:423
-#, kde-format
-msgid "Column Left"
-msgstr "Stĺpec vľavo"
+#: TextTool.cpp:432
+#, fuzzy, kde-format
+#| msgid "Insert Column Left"
+msgctxt "@action"
+msgid "Insert Column Left"
+msgstr "Vložiť stĺpec vľavo"
 
-#: TextTool.cpp:424
+#: TextTool.cpp:433
 #, kde-format
 msgid "Insert Column Left"
 msgstr "Vložiť stĺpec vľavo"
 
-#: TextTool.cpp:428
-#, kde-format
-msgid "Column Right"
-msgstr "Stĺpec vpravo"
+#: TextTool.cpp:437
+#, fuzzy, kde-format
+#| msgid "Insert Column Right"
+msgctxt "@action"
+msgid "Insert Column Right"
+msgstr "Vložiť stĺpec vpravo"
 
-#: TextTool.cpp:429
+#: TextTool.cpp:438
 #, kde-format
 msgid "Insert Column Right"
 msgstr "Vložiť stĺpec vpravo"
 
-#: TextTool.cpp:433
-#, kde-format
-msgid "Column"
-msgstr "Stĺpec"
+#: TextTool.cpp:442
+#, fuzzy, kde-format
+#| msgid "Delete Column"
+msgctxt "@action"
+msgid "Delete Column"
+msgstr "Zmazať stĺpec"
 
-#: TextTool.cpp:434
+#: TextTool.cpp:443
 #, kde-format
 msgid "Delete Column"
 msgstr "Zmazať stĺpec"
 
-#: TextTool.cpp:438
-#, kde-format
-msgid "Row"
-msgstr "Riadok"
+#: TextTool.cpp:447
+#, fuzzy, kde-format
+#| msgid "Delete Row"
+msgctxt "@action"
+msgid "Delete Row"
+msgstr "Odstrániť riadok"
 
-#: TextTool.cpp:439
+#: TextTool.cpp:448
 #, kde-format
 msgid "Delete Row"
 msgstr "Odstrániť riadok"
 
-#: TextTool.cpp:443
+#: TextTool.cpp:452
 #, kde-format
 msgid "Merge Cells"
 msgstr "Spojiť bunky"
 
-#: TextTool.cpp:447
+#: TextTool.cpp:456
 #, kde-format
 msgid "Split Cells"
 msgstr "Rozdeliť bunky"
 
-#: TextTool.cpp:452
+#: TextTool.cpp:460
+#, fuzzy, kde-format
+#| msgid "Merge Cells"
+msgctxt "@action"
+msgid "Protect Cells"
+msgstr "Spojiť bunky"
+
+#: TextTool.cpp:462
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent the selected cells from being edited"
+msgstr ""
+
+#: TextTool.cpp:469
+#, fuzzy, kde-format
+#| msgid "Insert Table"
+msgctxt "@action"
+msgid "Protect Table"
+msgstr "Vložiť tabuľku"
+
+#: TextTool.cpp:471
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent rows and columns from being added, removed or resized"
+msgstr ""
+
+#: TextTool.cpp:478
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgctxt "@action"
+msgid "Delete Table"
+msgstr "Vymazať"
+
+#: TextTool.cpp:485
+#, kde-format
+msgctxt "@action"
+msgid "Distribute Columns Evenly"
+msgstr ""
+
+#: TextTool.cpp:493
+#, fuzzy, kde-format
+#| msgid "Background"
+msgctxt "@action"
+msgid "Cell Background"
+msgstr "Pozadie"
+
+#: TextTool.cpp:494
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Fill the selected cells with a color"
+msgstr ""
+
+#: TextTool.cpp:519
 #, kde-format
 msgid "Select a border style and paint that style onto a table"
 msgstr "Vyberte štýl okraja a kresliaci štýl do tabuľky"
 
-#: TextTool.cpp:456
+#: TextTool.cpp:523
 #, kde-format
 msgid "Paragraph..."
 msgstr "Odstavec..."
 
-#: TextTool.cpp:459
+#: TextTool.cpp:526
 #, kde-format
 msgid "Change paragraph margins, text flow, borders, bullets, numbering etc."
 msgstr "Zmeniť okraje, tok textu, rámy, odrážky, číslovanie odseku."
 
-#: TextTool.cpp:461
+#: TextTool.cpp:528
 #, kde-format
 msgid ""
 "<p>Change paragraph margins, text flow, borders, bullets, numbering etc.</"
@@ -2913,17 +3363,17 @@ msgstr ""
 "vybraných odsekov.</p> <p>Ak nie je vybratý žiadny text, zmení sa odsek, v "
 "ktorom je kurzor.</p>"
 
-#: TextTool.cpp:465
+#: TextTool.cpp:532
 #, kde-format
 msgid "Style Manager..."
 msgstr "Správca štýlov..."
 
-#: TextTool.cpp:467
+#: TextTool.cpp:534
 #, kde-format
 msgid "Change attributes of styles"
 msgstr "Zmeniť atribúty štýlov"
 
-#: TextTool.cpp:468
+#: TextTool.cpp:535
 #, kde-format
 msgid ""
 "<p>Change font and paragraph attributes of styles.</p><p>Multiple styles can "
@@ -2932,104 +3382,104 @@ msgstr ""
 "<p>Zmeniť písmo a atribúty odseku štýlov.</p> <p>Pomocou tohto dialógu sa dá "
 "zmeniť viac štýlov.</p>"
 
-#: TextTool.cpp:475
+#: TextTool.cpp:542
 #, kde-format
 msgid "Special Character..."
 msgstr "Špeciálny &znak..."
 
-#: TextTool.cpp:479
+#: TextTool.cpp:546
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard"
 msgstr ""
 "Vložiť jeden alebo viac symbolov alebo písmen, ktoré nie sú na klávesnici"
 
-#: TextTool.cpp:480
+#: TextTool.cpp:547
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard."
 msgstr ""
 "Vložiť jeden alebo viac symbolov alebo písmen, ktoré nie sú na klávesnici"
 
-#: TextTool.cpp:483
+#: TextTool.cpp:550
 #, kde-format
 msgid "Repaint"
 msgstr "Prekresliť"
 
-#: TextTool.cpp:488
+#: TextTool.cpp:555
 #, kde-format
 msgid "Insert Comment"
 msgstr "Vložiť poznámku"
 
-#: TextTool.cpp:572
+#: TextTool.cpp:639
 #, kde-format
 msgid "Insertion"
 msgstr "Vloženie"
 
-#: TextTool.cpp:574
+#: TextTool.cpp:641
 #, kde-format
 msgid "Deletion"
 msgstr "Odstránenie"
 
-#: TextTool.cpp:576
+#: TextTool.cpp:643
 #, kde-format
 msgid "Formatting"
 msgstr "Formátovanie"
 
-#: TextTool.cpp:591
+#: TextTool.cpp:658
 #, kde-format
 msgid "Ctrl+click to go to link "
 msgstr "Ctrl+klik na prechod na odkaz"
 
-#: TextTool.cpp:598
+#: TextTool.cpp:665
 #, kde-format
 msgid "Ctrl+click to go to the note "
 msgstr "Ctrl+klik na prechod na poznámku"
 
-#: TextTool.cpp:604
+#: TextTool.cpp:671
 #, kde-format
 msgid "Ctrl+click to go to the note reference"
 msgstr "Ctrl+klik na prechod na referenciu poznámky"
 
-#: TextTool.cpp:701
+#: TextTool.cpp:768
 #, kde-format
 msgid "follows along"
 msgstr "nasleduje po"
 
-#: TextTool.cpp:731
+#: TextTool.cpp:798
 #, kde-format
 msgid "Press shift to not resize this"
 msgstr "Stlačte shift na zachovanie veľkosti"
 
-#: TextTool.cpp:932
+#: TextTool.cpp:999
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Zmeniť formátovanie okraja"
 
-#: TextTool.cpp:1145
+#: TextTool.cpp:1212
 msgctxt "(qtundo-format)"
 msgid "Cut"
 msgstr "Vystrihnúť"
 
-#: TextTool.cpp:1405
+#: TextTool.cpp:1472
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Upraviť šírku stĺpca"
 
-#: TextTool.cpp:1449
+#: TextTool.cpp:1516
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Upraviť výšku riadku"
 
-#: TextTool.cpp:2251
+#: TextTool.cpp:2351
 #, kde-format
 msgid "Table"
 msgstr "Tabuľka"
 
-#: TextTool.cpp:2627 TextTool.cpp:2632
+#: TextTool.cpp:2728 TextTool.cpp:2733
 #, kde-format
 msgid "Autocorrection"
 msgstr "Automatické opravy"
 
-#: TextTool.cpp:2627
+#: TextTool.cpp:2728
 #, kde-format
 msgid "Key Press"
 msgstr "Stlačenie klávesy"
@@ -3039,6 +3489,24 @@ msgstr "Stlačenie klávesy"
 msgid "Text editing"
 msgstr "Úprava textu"
 
+#~ msgid "Row Above"
+#~ msgstr "Riadok nad"
+
+#~ msgid "Row Below"
+#~ msgstr "Riadok pod"
+
+#~ msgid "Column Left"
+#~ msgstr "Stĺpec vľavo"
+
+#~ msgid "Column Right"
+#~ msgstr "Stĺpec vpravo"
+
+#~ msgid "Column"
+#~ msgstr "Stĺpec"
+
+#~ msgid "Row"
+#~ msgstr "Riadok"
+
 #~ msgid "Number of characters:"
 #~ msgstr "Počet znakov:"
 
@@ -3047,9 +3515,6 @@ msgstr "Úprava textu"
 
 #~ msgid "Left:"
 #~ msgstr "Vľavo:"
-
-#~ msgid "Right:"
-#~ msgstr "Vpravo:"
 
 #~ msgid "Before:"
 #~ msgstr "Pred:"
@@ -4088,10 +4553,6 @@ msgstr "Úprava textu"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Right:"
 #~ msgstr "Vpravo:"
-
-#~ msgctxt "(qtundo-format)"
-#~ msgid "First Line:"
-#~ msgstr "Prvá čiara:"
 
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Auto-infer from text size"

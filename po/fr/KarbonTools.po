@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-12-17 04:30+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -156,38 +156,38 @@ msgstr "Souris"
 msgid "Graphics Pen"
 msgstr "Stylet graphique"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:330
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:331
 #, fuzzy, kde-format
 #| msgid "Fill"
 msgid "Fill"
 msgstr "Remplir"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:358
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:359
 #, fuzzy, kde-format
 #| msgid "Calligraphy: increase width"
 msgid "Calligraphy: increase width"
 msgstr "Calligraphie : augmenter l'épaisseur"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:363
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:364
 #, fuzzy, kde-format
 #| msgid "Calligraphy: decrease width"
 msgid "Calligraphy: decrease width"
 msgstr "Calligraphie : diminuer l'épaisseur"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:368
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:369
 #, fuzzy, kde-format
 #| msgid "Calligraphy: increase angle"
 msgid "Calligraphy: increase angle"
 msgstr "Calligraphie : augmenter l'angle"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:373
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:374
 #, fuzzy, kde-format
 #| msgid "Calligraphy: decrease angle"
 msgid "Calligraphy: decrease angle"
 msgstr "Calligraphie : diminuer l'angle"
 
-#: CalligraphyTool/KarbonCalligraphyTool.cpp:380
 #: CalligraphyTool/KarbonCalligraphyTool.cpp:381
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:382
 #: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
 #, fuzzy, kde-format
 #| msgid "Calligraphy"
@@ -202,31 +202,31 @@ msgctxt "(qtundo-format)"
 msgid "Add filter effect"
 msgstr "Ajouter un effet de filtre"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:58
+#: filterEffectTool/FilterEffectEditWidget.cpp:59
 #, fuzzy, kde-format
 #| msgid "Add effect to current filter stack"
 msgid "Add effect to current filter stack"
 msgstr "Ajouter un effet à la pile courante d'effets"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:68
+#: filterEffectTool/FilterEffectEditWidget.cpp:69
 #, fuzzy, kde-format
 #| msgid "Add to filter presets"
 msgid "Add to filter presets"
 msgstr "Ajouter aux présélections de filtres"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:72
+#: filterEffectTool/FilterEffectEditWidget.cpp:73
 #, fuzzy, kde-format
 #| msgid "Remove filter preset"
 msgid "Remove filter preset"
 msgstr "Enlever un filtre de la présélection"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, fuzzy, kde-format
 #| msgid "Effect name"
 msgid "Effect name"
 msgstr "Nom de l'effet"
 
-#: filterEffectTool/FilterEffectEditWidget.cpp:334
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
 #, fuzzy, kde-format
 #| msgid "Please enter a name for the filter effect"
 msgid "Please enter a name for the filter effect"

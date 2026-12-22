@@ -19109,6 +19109,3 @@ msgstr ""
 #, kde-format
 msgid "Link %1 activated"
 msgstr ""
-
-#~ msgid "You must select multiple cells."
-#~ msgstr "Du må velja fleire celler."

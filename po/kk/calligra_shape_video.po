@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2012-12-25 05:06+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -65,12 +65,12 @@ msgstr "Үнін өшіру"
 msgid "Save as part of document"
 msgstr "Құжаттың бөлігі деп сақтау"
 
-#: VideoShapeFactory.cpp:24
+#: VideoShapeFactory.cpp:25
 #, kde-format
 msgid "Video"
 msgstr "Видео"
 
-#: VideoShapeFactory.cpp:26
+#: VideoShapeFactory.cpp:27
 #, kde-format
 msgid "Video, embedded or fullscreen"
 msgstr "Видео, панеліндегі не толық экранды"

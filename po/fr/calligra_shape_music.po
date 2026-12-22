@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-12-17 04:30+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -587,22 +587,22 @@ msgid "Voice 4"
 msgstr "Voix 4"
 
 #. i18n: ectx: property (text), widget (QToolButton, addBarsButton)
-#: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:87
-#: SimpleEntryTool.cpp:684
+#: dialogs/SimpleEntryWidget.ui:360 SimpleEntryTool.cpp:88
+#: SimpleEntryTool.cpp:685
 #, fuzzy, kde-format
 #| msgid "Add measures"
 msgid "Add measures"
 msgstr "Ajouter des mesures"
 
 #. i18n: ectx: property (text), widget (QToolButton, importButton)
-#: dialogs/SimpleEntryWidget.ui:387 SimpleEntryTool.cpp:79
+#: dialogs/SimpleEntryWidget.ui:387 SimpleEntryTool.cpp:80
 #, fuzzy, kde-format
 #| msgid "Import"
 msgid "Import"
 msgstr "Importer"
 
 #. i18n: ectx: property (text), widget (QToolButton, exportButton)
-#: dialogs/SimpleEntryWidget.ui:397 SimpleEntryTool.cpp:83
+#: dialogs/SimpleEntryWidget.ui:397 SimpleEntryTool.cpp:84
 #, fuzzy, kde-format
 #| msgid "Export"
 msgid "Export"
@@ -614,13 +614,13 @@ msgstr "Exporter"
 msgid "Part 1"
 msgstr "Partition 1"
 
-#: MusicShapeFactory.cpp:34
+#: MusicShapeFactory.cpp:35
 #, fuzzy, kde-format
 #| msgid "Music Shape"
 msgid "Music Shape"
 msgstr "Forme de musique"
 
-#: MusicShapeFactory.cpp:36
+#: MusicShapeFactory.cpp:37
 #, fuzzy, kde-format
 #| msgid "A shape which provides a music editor"
 msgid "A shape which provides a music editor"
@@ -638,31 +638,31 @@ msgstr "Partitions"
 msgid "Music editing, parts"
 msgstr "Édition de musique : partitions"
 
-#: SimpleEntryTool.cpp:227
+#: SimpleEntryTool.cpp:228
 #, fuzzy, kde-format
 #| msgid "Clef"
 msgid "Clef"
 msgstr "Clé"
 
-#: SimpleEntryTool.cpp:256
+#: SimpleEntryTool.cpp:257
 #, fuzzy, kde-format
 #| msgid "Time signature"
 msgid "Time signature"
 msgstr "Signature du temps"
 
-#: SimpleEntryTool.cpp:286
+#: SimpleEntryTool.cpp:287
 #, fuzzy, kde-format
 #| msgid "Key signature"
 msgid "Key signature"
 msgstr "Signature du ton"
 
-#: SimpleEntryTool.cpp:684
+#: SimpleEntryTool.cpp:685
 #, fuzzy, kde-format
 #| msgid "Add how many measures?"
 msgid "Add how many measures?"
 msgstr "Combien de mesures à ajouter ?"
 
-#: SimpleEntryTool.cpp:746
+#: SimpleEntryTool.cpp:747
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Import"
@@ -670,13 +670,13 @@ msgctxt "@title:window"
 msgid "Import"
 msgstr "Importer"
 
-#: SimpleEntryTool.cpp:746 SimpleEntryTool.cpp:765
+#: SimpleEntryTool.cpp:747 SimpleEntryTool.cpp:766
 #, fuzzy, kde-format
 #| msgid "MusicXML files (*.xml)"
 msgid "MusicXML files (*.xml)"
 msgstr "Fichiers MusicXML (*.xml)"
 
-#: SimpleEntryTool.cpp:765
+#: SimpleEntryTool.cpp:766
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Export"

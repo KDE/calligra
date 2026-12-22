@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: words\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-09-19 14:26+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -550,7 +550,7 @@ msgstr "Στιλ"
 msgid "Clone"
 msgstr "Κλώνος"
 
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:288
+#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
 #, kde-format
 msgid "Delete"
 msgstr "Διαγραφή"
@@ -1398,7 +1398,7 @@ msgstr "Κεφαλή 3"
 msgid "Bullet List"
 msgstr "Λίστα κουκκίδων"
 
-#: part/KWGui.cpp:68
+#: part/KWGui.cpp:74
 #, kde-format
 msgid "Tools"
 msgstr "Εργαλεία"
@@ -1523,18 +1523,18 @@ msgstr "Ιδιότητες σχήματος..."
 msgid "Change how the shape behave"
 msgstr "Τροποποίηση συμπεριφοράς σχήματος"
 
-#: part/KWView.cpp:273
+#: part/KWView.cpp:277
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Δημιουργία προτύπου από έγγραφο..."
 
-#: part/KWView.cpp:274
+#: part/KWView.cpp:278
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 "Να αποθηκευθεί αυτό το έγγραφο και να χρησιμοποιηθεί αργότερα ως πρότυπο"
 
-#: part/KWView.cpp:276
+#: part/KWView.cpp:280
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1543,17 +1543,17 @@ msgstr ""
 "Μπορείτε να αποθηκεύσετε αυτό το έγγραφο ως πρότυπο. <br><br>Μπορείτε να "
 "χρησιμοποιήσετε αυτό το νέο πρότυπο ως σημείο εκκίνησης για άλλο έγγραφο."
 
-#: part/KWView.cpp:295
+#: part/KWView.cpp:299
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Εμφάνιση χαρακτήρων σχηματοποίησης"
 
-#: part/KWView.cpp:301
+#: part/KWView.cpp:305
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Εναλλαγή της εμφάνισης μη εκτυπώσιμων χαρακτήρων"
 
-#: part/KWView.cpp:303
+#: part/KWView.cpp:307
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1564,17 +1564,17 @@ msgstr ""
 "το Words εμφανίζει τους στηλοθέτες, κενά, αλλαγές γραμμών και άλλους μη-"
 "εκτυπώσιμους χαρακτήρες."
 
-#: part/KWView.cpp:306
+#: part/KWView.cpp:310
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Εμφάνιση σκιάσεων πεδίων"
 
-#: part/KWView.cpp:312
+#: part/KWView.cpp:316
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Εναλλαγή στο σκιασμένο φόντο των πεδίων"
 
-#: part/KWView.cpp:313
+#: part/KWView.cpp:317
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1583,17 +1583,17 @@ msgstr ""
 "Εναλλαγή της οπτικοποίησης των πεδίων (μεταβλητές κτλ.) σχεδιάζοντας το "
 "φόντο τους με χρωματική αντίθεση."
 
-#: part/KWView.cpp:315
+#: part/KWView.cpp:319
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Εμφάνιση περιγραμμάτων σχήματος κειμένου"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:320
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Εναλλαγή εμφάνισης των περιγραμμάτων"
 
-#: part/KWView.cpp:323
+#: part/KWView.cpp:327
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1604,17 +1604,17 @@ msgstr ""
 "εκτυπώνονται ποτέ. Αυτή η επιλογή είναι χρήσιμη όταν επιθυμείτε να "
 "εμφανιστεί το έγγραφο με τη μορφή που θα εκτυπωθεί."
 
-#: part/KWView.cpp:326
+#: part/KWView.cpp:330
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Εμφάνιση περιγραμμάτων πίνακα"
 
-#: part/KWView.cpp:332
+#: part/KWView.cpp:336
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Εναλλαγή της εμφάνισης περιγραμμάτων πίνακα"
 
-#: part/KWView.cpp:334
+#: part/KWView.cpp:338
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1623,17 +1623,17 @@ msgstr ""
 "Εναλλαγή της εμφάνισης περιγραμμάτων πίνακα.<br/><br/>Αν είναι ενεργό, το "
 "Words εμφανίζει κάθε αόρατο περίγραμμα πίνακα με μια λεπτή γκρίζα γραμμή."
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:340
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Εμφάνιση περιγραμμάτων ενοτήτων"
 
-#: part/KWView.cpp:342
+#: part/KWView.cpp:346
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Εναλλαγή της εμφάνισης περιγραμμάτων ενοτήτων"
 
-#: part/KWView.cpp:344
+#: part/KWView.cpp:348
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1642,17 +1642,17 @@ msgstr ""
 "Εναλλαγή της εμφάνισης περιγραμμάτων ενοτήτων.<br/><br/>Αν είναι ενεργό, τα "
 "περιγράμματα ενοτήτων θα δηλώνονται με με λεπτές γκρίζες οριζόντιες αγκύλες."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:350
 #, kde-format
 msgid "Show Rulers"
 msgstr "Εμφάνιση κανόνων"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Εμφάνιση ή απόκρυψη κανόνων"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:354
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1665,47 +1665,47 @@ msgstr ""
 "και μπορούν να χρησιμοποιηθούν για την τοποθέτηση των στηλοθετών."
 "<p>Απενεργοποιήστε αυτήν την επιλογή για την απόκρυψη των κανόνων.</p>"
 
-#: part/KWView.cpp:361
+#: part/KWView.cpp:365
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Προσαρμογή στον κάνναβο"
 
-#: part/KWView.cpp:369
+#: part/KWView.cpp:374
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Εμφάνιση γραμμής κατάστασης"
 
-#: part/KWView.cpp:370
+#: part/KWView.cpp:375
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Εμφάνιση ή απόκρυψη της γραμμής κατάστασης"
 
-#: part/KWView.cpp:376
+#: part/KWView.cpp:381
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Λειτουργία πλήρους οθόνης"
 
-#: part/KWView.cpp:377
+#: part/KWView.cpp:382
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Ορισμός προβολής σε λειτουργία πλήρους οθόνης"
 
-#: part/KWView.cpp:384
+#: part/KWView.cpp:389
 #, kde-format
 msgid "Configure..."
 msgstr "Διαμόρφωση..."
 
-#: part/KWView.cpp:393
+#: part/KWView.cpp:398
 #, kde-format
 msgid "Page Layout..."
 msgstr "Σελιδοποίηση..."
 
-#: part/KWView.cpp:395
+#: part/KWView.cpp:400
 #, kde-format
 msgid "Change properties of entire page"
 msgstr "Τροποποίηση ιδιοτήτων ολόκληρης της σελίδας"
 
-#: part/KWView.cpp:397
+#: part/KWView.cpp:402
 #, kde-format
 msgid ""
 "Change properties of the entire page.<p>Currently you can change paper size, "
@@ -1715,32 +1715,32 @@ msgstr ""
 "τροποποιήσετε το μέγεθος χαρτιού, τον προσανατολισμό, τα μεγέθη κεφαλίδας "
 "και υποσέλιδου και τις ρυθμίσεις των στηλών.</p>"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:405
 #, kde-format
 msgid "Create Header"
 msgstr "Δημιουργία κεφαλίδας"
 
-#: part/KWView.cpp:406
+#: part/KWView.cpp:411
 #, kde-format
 msgid "Create Footer"
 msgstr "Δημιουργία υποσέλιδου"
 
-#: part/KWView.cpp:413
+#: part/KWView.cpp:418
 #, kde-format
 msgid "Show Comments"
 msgstr "Εμφάνιση σχολίων"
 
-#: part/KWView.cpp:414
+#: part/KWView.cpp:419
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Εμφάνιση σχολίων στο έγγραφο"
 
-#: part/KWView.cpp:420
+#: part/KWView.cpp:425
 #, kde-format
 msgid "Word Count"
 msgstr "Καταμέτρηση λέξεων"
 
-#: part/KWView.cpp:421
+#: part/KWView.cpp:426
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Εμφάνιση ή απόκρυψη της καταμέτρησης λέξεων στη γραμμή κατάστασης"

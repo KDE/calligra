@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-12-17 04:30+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -39,97 +39,97 @@ msgstr "Une forme affichant une seule ligne de texte"
 msgid "Artistic Text"
 msgstr "Texte artistique"
 
-#: ArtisticTextTool.cpp:73
+#: ArtisticTextTool.cpp:74
 #, fuzzy, kde-format
 #| msgid "Detach Path"
 msgid "Detach Path"
 msgstr "Détacher un emplacement"
 
-#: ArtisticTextTool.cpp:78
+#: ArtisticTextTool.cpp:79
 #, fuzzy, kde-format
 #| msgid "Convert to Path"
 msgid "Convert to Path"
 msgstr "Convertir en emplacement"
 
-#: ArtisticTextTool.cpp:83
+#: ArtisticTextTool.cpp:84
 #, fuzzy, kde-format
 #| msgid "Bold text"
 msgid "Bold text"
 msgstr "Texte gras"
 
-#: ArtisticTextTool.cpp:88
+#: ArtisticTextTool.cpp:89
 #, fuzzy, kde-format
 #| msgid "Italic text"
 msgid "Italic text"
 msgstr "Texte italique"
 
-#: ArtisticTextTool.cpp:93
+#: ArtisticTextTool.cpp:94
 #, fuzzy, kde-format
 #| msgid "Superscript"
 msgid "Superscript"
 msgstr "Exposant"
 
-#: ArtisticTextTool.cpp:98
+#: ArtisticTextTool.cpp:99
 #, fuzzy, kde-format
 #| msgid "Subscript"
 msgid "Subscript"
 msgstr "Indice"
 
-#: ArtisticTextTool.cpp:103
+#: ArtisticTextTool.cpp:104
 #, fuzzy, kde-format
 #| msgid "Anchor at Start"
 msgid "Anchor at Start"
 msgstr "Ancrage au début"
 
-#: ArtisticTextTool.cpp:108
+#: ArtisticTextTool.cpp:109
 #, fuzzy, kde-format
 #| msgid "Anchor at Middle"
 msgid "Anchor at Middle"
 msgstr "Ancrage au milieu"
 
-#: ArtisticTextTool.cpp:113
+#: ArtisticTextTool.cpp:114
 #, fuzzy, kde-format
 #| msgid "Anchor at End"
 msgid "Anchor at End"
 msgstr "Ancrage au centre"
 
-#: ArtisticTextTool.cpp:304
+#: ArtisticTextTool.cpp:305
 #, fuzzy, kde-format
 #| msgid "Click to change cursor position."
 msgid "Click to change cursor position."
 msgstr "Cliquez pour changer la position du curseur."
 
-#: ArtisticTextTool.cpp:306
+#: ArtisticTextTool.cpp:307
 #, fuzzy, kde-format
 #| msgid "Click to select text shape."
 msgid "Click to select text shape."
 msgstr "Cliquez pour sélectionner une forme du texte."
 
-#: ArtisticTextTool.cpp:309
+#: ArtisticTextTool.cpp:310
 #, fuzzy, kde-format
 #| msgid "Double click to put text on path."
 msgid "Double click to put text on path."
 msgstr "Double-cliquez pour mettre le texte sur un emplacement"
 
-#: ArtisticTextTool.cpp:312
+#: ArtisticTextTool.cpp:313
 #, fuzzy, kde-format
 #| msgid "Drag handle to change start offset."
 msgid "Drag handle to change start offset."
 msgstr "Déplacez la poignée pour changer le décalage de départ."
 
-#: ArtisticTextTool.cpp:316
+#: ArtisticTextTool.cpp:317
 #, fuzzy, kde-format
 #| msgid "Press escape to finish editing."
 msgid "Press escape to finish editing."
 msgstr "Appuyez sur la touche « Échap » pour finir la modification."
 
-#: ArtisticTextTool.cpp:495
+#: ArtisticTextTool.cpp:496
 #, fuzzy, kde-format
 #| msgid "Press return to finish editing."
 msgid "Press return to finish editing."
 msgstr "Appuyez sur la touche « Entrée » pour terminer la modification."
 
-#: ArtisticTextTool.cpp:590
+#: ArtisticTextTool.cpp:591
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Convert to Path"
@@ -137,13 +137,13 @@ msgctxt "(qtundo-format)"
 msgid "Convert to Path"
 msgstr "Convertir en emplacement"
 
-#: ArtisticTextTool.cpp:603
+#: ArtisticTextTool.cpp:604
 #, fuzzy, kde-format
 #| msgid "Text Properties"
 msgid "Text Properties"
 msgstr "Propriétés du texte"
 
-#: ArtisticTextTool.cpp:612
+#: ArtisticTextTool.cpp:613
 #, fuzzy, kde-format
 #| msgid "Text On Path"
 msgid "Text On Path"
