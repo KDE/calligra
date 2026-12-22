@@ -65,6 +65,12 @@ public:
         return nullptr;
     }
 
+    /// @return true for placeholder fields that the text tool selects as a whole on click.
+    virtual bool isPlaceholder() const
+    {
+        return false;
+    }
+
 protected:
     /**
      * This hook is called whenever the variable gets a new position.
@@ -83,8 +89,7 @@ protected:
     /// reimplemented
     void resize(const QTextDocument *document, QTextInlineObject &object, int posInDocument, const QTextCharFormat &format, QPaintDevice *pd) override;
 
-private:
-    void updatePosition(const QTextDocument *document, int posInDocument, const QTextCharFormat &format) override;
+    /// reimplemented
     void paint(QPainter &painter,
                QPaintDevice *pd,
                const QTextDocument *document,
@@ -92,6 +97,9 @@ private:
                const QTextInlineObject &object,
                int posInDocument,
                const QTextCharFormat &format) override;
+
+private:
+    void updatePosition(const QTextDocument *document, int posInDocument, const QTextCharFormat &format) override;
 
 private Q_SLOTS:
     void documentDestroyed();

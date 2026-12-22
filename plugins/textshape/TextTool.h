@@ -321,6 +321,8 @@ private:
     void repaintCaret();
     void repaintSelection();
     KoPointedAt hitTest(const QPointF &point) const;
+    /// Selects the placeholder field under the pointer, if any.
+    bool selectPlaceholder(const KoPointedAt &pointedAt);
     void updateStyleManager();
     void updateSelectedShape(const QPointF &point, bool noDocumentChange);
     void updateSelectionHandler();

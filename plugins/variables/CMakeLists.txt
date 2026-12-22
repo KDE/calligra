@@ -24,6 +24,8 @@ set(textvariables_SRCS
     InfoVariableFactory.cpp
     ChapterVariable.cpp
     ChapterVariableFactory.cpp
+    PlaceholderVariable.cpp
+    PlaceholderVariableFactory.cpp
 )
 
 
@@ -39,3 +41,7 @@ target_link_libraries(calligra_textinlineobject_variables
 )
 
 install(TARGETS calligra_textinlineobject_variables DESTINATION ${KDE_INSTALL_PLUGINDIR}/calligra/textinlineobjects)
+
+if(BUILD_TESTING)
+    add_subdirectory(tests)
+endif()

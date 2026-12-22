@@ -1826,6 +1826,8 @@ void KoTextEditor::insertText(const QString &text, const QString &hRef)
     if (format.hasProperty(KoCharacterStyle::ChangeTrackerId)) {
         format.clearProperty(KoCharacterStyle::ChangeTrackerId);
     }
+    // Typing over a selected inline object (e.g. a placeholder) must not inherit its id.
+    format.clearProperty(KoCharacterStyle::InlineInstanceId);
     static QRegularExpression urlScanner("\\S+://\\S+");
     if (!hRef.isEmpty()) {
         format.setAnchor(true);

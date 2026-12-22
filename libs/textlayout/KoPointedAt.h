@@ -18,6 +18,7 @@ class QTextTable;
 class KoInlineTextObjectManager;
 class KoTextRangeManager;
 class KoInlineNote;
+class KoInlineObject;
 
 class KOTEXTLAYOUT_EXPORT KoPointedAt
 {
@@ -36,6 +37,8 @@ public:
     KoBookmark *bookmark;
     QString externalHRef;
     KoInlineNote *note;
+    KoInlineObject *inlineObject = nullptr; ///< Inline object under the point, if any
+    int inlineObjectPosition = -1;
     int noteReference;
     QTextTable *table;
     TableHit tableHit;

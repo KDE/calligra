@@ -30,6 +30,8 @@ KoPointedAt::KoPointedAt(KoPointedAt *other)
     position = other->position;
     bookmark = other->bookmark;
     note = other->note;
+    inlineObject = other->inlineObject;
+    inlineObjectPosition = other->inlineObjectPosition;
     noteReference = other->noteReference;
     externalHRef = other->externalHRef;
     tableHit = other->tableHit;
@@ -45,9 +47,16 @@ void KoPointedAt::fillInLinks(const QTextCursor &cursor, KoInlineTextObjectManag
     bookmark = nullptr;
     externalHRef.clear();
     note = nullptr;
+    inlineObject = nullptr;
+    inlineObjectPosition = -1;
 
     if (!inlineManager)
         return;
+
+    inlineObject = inlineManager->inlineTextObject(cursor);
+    if (inlineObject) {
+        inlineObjectPosition = cursor.position() - 1;
+    }
 
     // Is there an href here ?
     if (cursor.charFormat().isAnchor()) {

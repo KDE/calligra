@@ -63,6 +63,7 @@
 #include <KoTextOdfSaveHelper.h>
 #include <KoTextRangeManager.h>
 #include <KoToolSelection.h>
+#include <KoVariable.h>
 #include <QColor>
 // #include <ResizeTableCommand.h>
 #include <KoIcon.h>
@@ -977,7 +978,9 @@ void TextTool::mousePressEvent(KoPointerEvent *event)
             m_clickWithinSelection = true;
             m_draggingOrigin = event->position(); // we store the pixel pos
         } else if (!(event->button() == Qt::RightButton && m_textEditor.data()->hasSelection() && m_textEditor.data()->isWithinSelection(pointedAt.position))) {
-            m_textEditor.data()->setPosition(pointedAt.position, shiftPressed ? QTextCursor::KeepAnchor : QTextCursor::MoveAnchor);
+            if (shiftPressed || event->button() != Qt::LeftButton || !selectPlaceholder(pointedAt)) {
+                m_textEditor.data()->setPosition(pointedAt.position, shiftPressed ? QTextCursor::KeepAnchor : QTextCursor::MoveAnchor);
+            }
             useCursor(Qt::IBeamCursor);
         }
         m_tableDragInfo.tableHit = KoPointedAt::None;
@@ -1335,6 +1338,17 @@ KoPointedAt TextTool::hitTest(const QPointF &point) const
     return rootArea ? rootArea->hitTest(p, Qt::FuzzyHit) : KoPointedAt();
 }
 
+bool TextTool::selectPlaceholder(const KoPointedAt &pointedAt)
+{
+    auto variable = qobject_cast<KoVariable *>(pointedAt.inlineObject);
+    if (!variable || !variable->isPlaceholder()) {
+        return false;
+    }
+    m_textEditor.data()->setPosition(pointedAt.inlineObjectPosition);
+    m_textEditor.data()->setPosition(pointedAt.inlineObjectPosition + 1, QTextCursor::KeepAnchor);
+    return true;
+}
+
 void TextTool::mouseDoubleClickEvent(KoPointerEvent *event)
 {
     if (canvas()->shapeManager()->shapeAt(event->point) != m_textShape) {
@@ -1612,7 +1626,9 @@ void TextTool::mouseReleaseEvent(KoPointerEvent *event)
         }
         repaintCaret(); // will erase caret
         repaintSelection(); // will erase selection
-        m_textEditor.data()->setPosition(pointedAt.position);
+        if (!selectPlaceholder(pointedAt)) {
+            m_textEditor.data()->setPosition(pointedAt.position);
+        }
         repaintCaret(); // will paint caret in new spot
     }
 

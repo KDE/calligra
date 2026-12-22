@@ -9,6 +9,7 @@
 #include "DateVariableFactory.h"
 #include "InfoVariableFactory.h"
 #include "PageVariableFactory.h"
+#include "PlaceholderVariableFactory.h"
 #include "UserVariableFactory.h"
 #include <KPluginFactory>
 
@@ -24,6 +25,7 @@ VariablesPlugin::VariablesPlugin(QObject *parent, const QVariantList &)
     KoInlineObjectRegistry::instance()->add(new InfoVariableFactory());
     KoInlineObjectRegistry::instance()->add(new ChapterVariableFactory());
     KoInlineObjectRegistry::instance()->add(new UserVariableFactory());
+    KoInlineObjectRegistry::instance()->add(new PlaceholderVariableFactory());
 }
 
 #include <VariablesPlugin.moc>

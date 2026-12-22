@@ -38,9 +38,6 @@ KoInlineObject *InsertVariableAction::createInlineObject()
     variable->setManager(objManager);
     QWidget *widget = variable->createOptionsWidget();
     if (widget) {
-        if (widget->layout()) {
-            widget->layout()->setContentsMargins({});
-        }
         KPageDialog *dialog = new KPageDialog(m_canvas->canvasWidget());
         dialog->setWindowTitle(i18n("%1 Options", m_templateName));
         dialog->addPage(widget, QString());
