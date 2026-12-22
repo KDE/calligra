@@ -608,7 +608,9 @@ void KoTableCellStyle::loadOdf(const KoXmlElement *element, KoShapeLoadingContex
 
 void KoTableCellStyle::loadOdfProperties(KoShapeLoadingContext &context, KoStyleStack &styleStack)
 {
-    // Padding
+    // Padding: the shorthand first, so that the sides override it
+    if (styleStack.hasProperty(KoXmlNS::fo, "padding"))
+        setPadding(KoUnit::parseValue(styleStack.property(KoXmlNS::fo, "padding")));
     if (styleStack.hasProperty(KoXmlNS::fo, "padding-left"))
         setLeftPadding(KoUnit::parseValue(styleStack.property(KoXmlNS::fo, "padding-left")));
     if (styleStack.hasProperty(KoXmlNS::fo, "padding-right"))
@@ -617,8 +619,6 @@ void KoTableCellStyle::loadOdfProperties(KoShapeLoadingContext &context, KoStyle
         setTopPadding(KoUnit::parseValue(styleStack.property(KoXmlNS::fo, "padding-top")));
     if (styleStack.hasProperty(KoXmlNS::fo, "padding-bottom"))
         setBottomPadding(KoUnit::parseValue(styleStack.property(KoXmlNS::fo, "padding-bottom")));
-    if (styleStack.hasProperty(KoXmlNS::fo, "padding"))
-        setPadding(KoUnit::parseValue(styleStack.property(KoXmlNS::fo, "padding")));
 
     if (styleStack.hasProperty(KoXmlNS::style, "shadow")) {
         KoShadowStyle shadow;
