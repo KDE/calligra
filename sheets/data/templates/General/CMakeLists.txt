@@ -1,12 +1,12 @@
-install( FILES  Worksheet.kst StudentIDCard.kst  DESTINATION ${KDE_INSTALL_DATADIR}/calligrasheets/templates/General/.source)
-install( FILES  .directory Worksheet.desktop StudentIDCard.desktop  DESTINATION ${KDE_INSTALL_DATADIR}/calligrasheets/templates/General)
+set(templates Blank Budget ExpenseReport Invoice MealPlanner ProjectTracker TravelChecklist)
 
-ecm_install_icons( ICONS
-    48-actions-template_studentidcard.png
-    48-actions-template_worksheet.png
-    sc-actions-template_studentidcard.svgz
-    sc-actions-template_worksheet.svgz
+foreach(template ${templates})
+    string(TOLOWER ${template} thumbnail)
+    list(APPEND template_sources ${template}.ots)
+    list(APPEND template_desktops ${template}.desktop)
+    list(APPEND template_thumbnails ${thumbnail}.png)
+endforeach()
 
-    DESTINATION ${KDE_INSTALL_DATADIR}/calligrasheets/icons
-    THEME hicolor
-)
+install(FILES ${template_sources} DESTINATION ${KDE_INSTALL_DATADIR}/calligrasheets/templates/General/.source)
+install(FILES ${template_thumbnails} DESTINATION ${KDE_INSTALL_DATADIR}/calligrasheets/templates/General/.thumbnail)
+install(FILES .directory ${template_desktops} DESTINATION ${KDE_INSTALL_DATADIR}/calligrasheets/templates/General)

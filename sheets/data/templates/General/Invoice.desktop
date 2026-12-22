@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Link
+URL=.source/Invoice.ots
+Name=Invoice
+Comment=An invoice with line items, tax and a total due
+Icon=.thumbnail/invoice.png
+X-KDE-Thumbnail=.thumbnail/invoice.png

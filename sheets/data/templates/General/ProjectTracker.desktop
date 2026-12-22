@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Link
+URL=.source/ProjectTracker.ots
+Name=Project Tracker
+Comment=Tasks with owners, dates, status and progress
+Icon=.thumbnail/projecttracker.png
+X-KDE-Thumbnail=.thumbnail/projecttracker.png

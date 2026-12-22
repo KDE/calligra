@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Link
+URL=.source/ExpenseReport.ots
+Name=Expense Report
+Comment=Travel and business expenses with an amount due and signatures
+Icon=.thumbnail/expensereport.png
+X-KDE-Thumbnail=.thumbnail/expensereport.png
