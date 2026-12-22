@@ -609,18 +609,11 @@ Style StyleStorage::composeStyle(const QList<SharedSubStyle> &subStyles) const
             parentStyles.prepend(parentStyle);
             parentStyle = styleManager()->style(parentStyle->parentName());
         }
-        Style tmpStyle;
+        // Merge from the root down, so that a style overrides the attributes of its parents.
         for (int i = 0; i < parentStyles.count(); ++i) {
-            // debugSheetsStyle <<"StyleStorage: merging" << parentStyles[i]->name() <<" in.";
-            tmpStyle = *parentStyles[i];
-            tmpStyle.merge(style); // insert/replace substyles in tmpStyle with substyles from style
-            style = tmpStyle;
+            style.merge(*parentStyles[i]);
         }
-        // second, merge the other attributes in
-        // debugSheetsStyle <<"StyleStorage: merging" << namedStyle->name() <<" in.";
-        tmpStyle = *namedStyle;
-        tmpStyle.merge(style); // insert/replace substyles in tmpStyle with substyles from style
-        style = tmpStyle;
+        style.merge(*namedStyle);
         // not the default anymore
         style.clearAttribute(Style::DefaultStyleKey);
         // reset the parent name
