@@ -2140,11 +2140,19 @@ void KoTextLayoutArea::handleBordersAndSpacing(KoTextBlockData &blockData, QText
     bool paraTableSpacingAtStart = KoTextDocument(d->documentLayout->document()).paraTableSpacingAtStart();
     bool paddingExpandsBorders = false; // KoTextDocument(d->documentLayout->document()).paddingExpandsBorders();
 
+    // Like other office suites, drop the top margin of a paragraph that flowed onto a new page or column.
+    const QTextBlock previous = block->previous();
+    const bool hardBreak = format.intProperty(KoParagraphStyle::BreakBefore) != KoText::NoBreak
+        || !format.property(KoParagraphStyle::MasterPageName).toString().isEmpty()
+        || (previous.isValid() && previous.blockFormat().intProperty(KoParagraphStyle::BreakAfter) != KoText::NoBreak);
+    const bool flowedOntoNewArea = !d->parent && virginPage() && previous.isValid() && !hardBreak;
+
     qreal topMargin = 0;
-    if (paraTableSpacingAtStart || block->previous().isValid()) {
+    if ((paraTableSpacingAtStart || previous.isValid()) && !flowedOntoNewArea) {
         topMargin = formatStyle.topMargin();
     }
-    qreal spacing = qMax(d->bottomSpacing, topMargin);
+    // Vertical margins of adjacent paragraphs add up, as in other office suites.
+    qreal spacing = d->bottomSpacing + topMargin;
     qreal dx = 0.0;
     qreal x = d->x;
     qreal width = d->width;
@@ -2194,9 +2202,7 @@ void KoTextLayoutArea::handleBordersAndSpacing(KoTextBlockData &blockData, QText
             blockData.setBorder(d->prevBorder);
             // Merged mean we don't have inserts inbetween the blocks
             d->anchoringParagraphTop = d->y;
-            if (d->bottomSpacing + topMargin) {
-                d->anchoringParagraphTop += spacing * d->bottomSpacing / (d->bottomSpacing + topMargin);
-            }
+            d->anchoringParagraphTop += d->bottomSpacing;
             if (!d->blockRects.isEmpty()) {
                 d->blockRects.last().setBottom(d->anchoringParagraphTop);
             }
@@ -2215,9 +2221,7 @@ void KoTextLayoutArea::handleBordersAndSpacing(KoTextBlockData &blockData, QText
                 d->blockRects.last().setBottom(d->y);
             }
             d->anchoringParagraphTop = d->y;
-            if (d->bottomSpacing + topMargin) {
-                d->anchoringParagraphTop += spacing * d->bottomSpacing / (d->bottomSpacing + topMargin);
-            }
+            d->anchoringParagraphTop += d->bottomSpacing;
             d->y += spacing;
             if (paddingExpandsBorders) {
                 d->blockRects.append(
@@ -2247,9 +2251,7 @@ void KoTextLayoutArea::handleBordersAndSpacing(KoTextBlockData &blockData, QText
             d->blockRects.last().setBottom(d->y);
         }
         d->anchoringParagraphTop = d->y;
-        if (d->bottomSpacing + topMargin) {
-            d->anchoringParagraphTop += spacing * d->bottomSpacing / (d->bottomSpacing + topMargin);
-        }
+        d->anchoringParagraphTop += d->bottomSpacing;
         d->y += spacing;
         d->blockRects.append(QRectF(x, d->y, width, 1.0));
         d->y += format.doubleProperty(KoParagraphStyle::TopPadding);

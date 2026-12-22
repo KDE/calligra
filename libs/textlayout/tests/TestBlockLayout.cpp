@@ -558,11 +558,11 @@ void TestBlockLayout::testBlockSpacing()
                             }
 
                             // Between 1st and 2nd block is max of spaces
-                            QVERIFY(qAbs((block2Layout->lineAt(0).y() - block1Layout->lineAt(lastLineNum).y() - lineSpacing) - qMax(spaces[b1], spaces[t2]))
+                            QVERIFY(qAbs((block2Layout->lineAt(0).y() - block1Layout->lineAt(lastLineNum).y() - lineSpacing) - (spaces[b1] + spaces[t2]))
                                     < ROUNDING);
 
                             // Between 2nd and 3rd block is max of spaces
-                            QVERIFY(qAbs((block3Layout->lineAt(0).y() - block2Layout->lineAt(lastLineNum).y() - lineSpacing) - qMax(spaces[b2], spaces[t3]))
+                            QVERIFY(qAbs((block3Layout->lineAt(0).y() - block2Layout->lineAt(lastLineNum).y() - lineSpacing) - (spaces[b2] + spaces[t3]))
                                     < ROUNDING);
 
                             // Below 3rd block is just plain
@@ -603,11 +603,11 @@ void TestBlockLayout::testBlockSpacing()
                             }
 
                             // Between 1st and 2nd block is max of spaces
-                            QVERIFY(qAbs((block2Layout->lineAt(0).y() - block1Layout->lineAt(lastLineNum).y() - lineSpacing) - qMax(spaces[b1], spaces[t2]))
+                            QVERIFY(qAbs((block2Layout->lineAt(0).y() - block1Layout->lineAt(lastLineNum).y() - lineSpacing) - (spaces[b1] + spaces[t2]))
                                     < ROUNDING);
 
                             // Between 2nd and 3rd block is max of spaces
-                            QVERIFY(qAbs((block3Layout->lineAt(0).y() - block2Layout->lineAt(lastLineNum).y() - lineSpacing) - qMax(spaces[b2], spaces[t3]))
+                            QVERIFY(qAbs((block3Layout->lineAt(0).y() - block2Layout->lineAt(lastLineNum).y() - lineSpacing) - (spaces[b2] + spaces[t3]))
                                     < ROUNDING);
 
                             // Below 3rd block is just plain
@@ -1038,7 +1038,7 @@ void TestBlockLayout::testParagraphMargins()
 
     block = block.next();
     KoTextBlockData data4(block);
-    QCOMPARE(data4.counterPosition(), QPointF(3 + 100.0, (lineHeight(12.0) + 10.0) * 2 + 100.0)); // same y as before as we take max spacing
+    QCOMPARE(data4.counterPosition(), QPointF(3 + 100.0, (lineHeight(12.0) + 10.0) * 2 + 5.0 + 100.0)); // bottom and top margins add up
 }
 
 void TestBlockLayout::testEmptyParag()
