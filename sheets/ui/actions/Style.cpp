@@ -92,7 +92,7 @@ void Bold::executeToggled(bool selected, Selection *selection, Sheet *sheet, QWi
     command->setSheet(sheet);
     command->setText(kundo2_i18n("Change Font"));
     Style s;
-    s.setFontBold(selected);
+    s.setFontWeight(selected ? QFont::Bold : QFont::Normal);
     command->setStyle(s);
     command->add(*selection);
     command->execute(selection->canvas());
@@ -105,7 +105,7 @@ void Bold::executeToggled(bool selected, Selection *selection, Sheet *sheet, QWi
 bool Bold::checkedForSelection(Selection *, const Cell &activeCell)
 {
     const Style style = activeCell.style();
-    return style.bold();
+    return style.fontWeight() >= QFont::DemiBold;
 }
 
 Italic::Italic(Actions *actions)

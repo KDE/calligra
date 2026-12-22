@@ -34,6 +34,8 @@
 #include "engine/Localization.h"
 #include "engine/MapBase.h"
 
+using namespace Qt::StringLiterals;
+
 // This file contains functionality to load/save styles
 
 namespace Calligra
@@ -612,10 +614,11 @@ void Odf::loadTextProperties(Style *style, KoOdfStylesReader &stylesReader, cons
         }
     }
     if (styleStack.hasProperty(KoXmlNS::fo, "font-weight")) {
-        if (styleStack.property(KoXmlNS::fo, "font-weight") == "bold") { // "normal", "100", "200", ...
-            style->setFontBold(true);
-            debugSheetsODF << "\t\t fo:font-weight:"
-                           << "bold";
+        const QString weight = styleStack.property(KoXmlNS::fo, "font-weight");
+        const int value = weight == "bold"_L1 ? QFont::Bold : weight == "normal"_L1 ? QFont::Normal : weight.toInt();
+        if (value > 0) {
+            style->setFontWeight(value);
+            debugSheetsODF << "\t\t fo:font-weight:" << value;
         }
     }
     if (styleStack.hasProperty(KoXmlNS::style, "text-underline-style")) {
@@ -843,8 +846,11 @@ void Odf::saveStyle(const Style *style,
         xmlstyle.addPropertyPt("fo:font-size", style->fontSize(), KoGenStyle::TextType);
     }
 
-    if (keysToStore.contains(Style::FontBold) && style->bold())
-        xmlstyle.addProperty("fo:font-weight", "bold", KoGenStyle::TextType);
+    if (keysToStore.contains(Style::FontWeight)) {
+        const int weight = style->fontWeight();
+        if (weight != QFont::Normal)
+            xmlstyle.addProperty("fo:font-weight", weight == QFont::Bold ? u"bold"_s : QString::number(weight), KoGenStyle::TextType);
+    }
 
     if (keysToStore.contains(Style::FontItalic) && style->italic())
         xmlstyle.addProperty("fo:font-style", "italic", KoGenStyle::TextType);

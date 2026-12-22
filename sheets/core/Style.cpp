@@ -161,8 +161,8 @@ QString SubStyle::name(Style::Key key)
     case Style::FontSize:
         name = "Font size";
         break;
-    case Style::FontBold:
-        name = "Font bold";
+    case Style::FontWeight:
+        name = "Font weight";
         break;
     case Style::FontItalic:
         name = "Font italic";
@@ -423,11 +423,18 @@ QFont Style::font() const
     QFont font;
     font.setFamily(fontFamily());
     font.setPointSize(fontSize());
-    font.setBold(bold());
+    font.setWeight(QFont::Weight(fontWeight()));
     font.setItalic(italic());
     font.setUnderline(underline());
     font.setStrikeOut(strikeOut());
     return font;
+}
+
+int Style::fontWeight() const
+{
+    if (!d->subStyles.contains(FontWeight))
+        return QFont::Normal;
+    return static_cast<const SubStyleOne<int> *>(d->subStyles[FontWeight].data())->value1;
 }
 
 int Style::fontSize() const
@@ -472,7 +479,7 @@ void Style::setFont(QFont const &font)
 {
     insertSubStyle(FontFamily, font.family());
     insertSubStyle(FontSize, font.pointSize());
-    insertSubStyle(FontBold, font.bold());
+    setFontWeight(font.weight());
     insertSubStyle(FontItalic, font.italic());
     insertSubStyle(FontStrike, font.strikeOut());
     insertSubStyle(FontUnderline, font.underline());
@@ -574,8 +581,8 @@ bool Style::compare(const SubStyle *one, const SubStyle *two)
     case FontFamily:
         return static_cast<const SubStyleOne<QString> *>(one)->value1 == static_cast<const SubStyleOne<QString> *>(two)->value1;
     case FontSize:
+    case FontWeight:
         return static_cast<const SubStyleOne<int> *>(one)->value1 == static_cast<const SubStyleOne<int> *>(two)->value1;
-    case FontBold:
     case FontItalic:
     case FontStrike:
     case FontUnderline:
@@ -664,7 +671,7 @@ QTextCharFormat Style::asCharFormat() const
 {
     QTextCharFormat format;
     format.setFont(font());
-    format.setFontWeight(bold() ? QFont::Bold : QFont::Normal);
+    format.setFontWeight(fontWeight());
     format.setFontItalic(italic());
     format.setFontUnderline(underline());
     format.setFontStrikeOut(strikeOut());
@@ -720,7 +727,6 @@ SharedSubStyle Style::createSubStyle(Key key, const QVariant &value)
     case VerticalText:
     case ShrinkToFit:
     case ThousandsSep:
-    case FontBold:
     case FontItalic:
     case FontStrike:
     case FontUnderline:
@@ -734,6 +740,7 @@ SharedSubStyle Style::createSubStyle(Key key, const QVariant &value)
     case Indentation:
     case Precision:
     case FontSize:
+    case FontWeight:
         newSubStyle = new SubStyleOne<int>(key, value.value<int>());
         break;
     case Prefix:

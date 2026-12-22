@@ -321,7 +321,7 @@ void HTMLExport::convertSheet(Sheet *sheet, QString &str, int iMaxUsedRow, int i
             }
             line += ">\n";
 
-            if (style.bold()) {
+            if (style.fontWeight() >= QFont::DemiBold) {
                 text.insert(0, '<' + html_bold + '>');
                 text.append("</" + html_bold + '>');
             }

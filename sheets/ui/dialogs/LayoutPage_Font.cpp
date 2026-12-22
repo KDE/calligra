@@ -76,8 +76,14 @@ void LayoutPageFont::apply(Style *style, bool partial)
 
     // bold and italic
     idx = weight_combo->currentIndex();
-    if (idx && shouldApplyLayoutChange(idx == 1, true, partial))
-        style->setFontBold(idx == 2);
+    const bool customWeight = m_weight != QFont::Normal && m_weight != QFont::Bold;
+    if (idx && customWeight && (idx == 2) == (m_weight >= QFont::DemiBold)) {
+        // The combo only knows normal and bold: keep other weights unless it was changed.
+        if (!partial)
+            style->setFontWeight(m_weight);
+    } else if (idx && shouldApplyLayoutChange(idx == 1, true, partial)) {
+        style->setFontWeight(idx == 2 ? QFont::Bold : QFont::Normal);
+    }
     idx = style_combo->currentIndex();
     if (idx && shouldApplyLayoutChange(idx == 1, true, partial))
         style->setFontItalic(idx == 2);
@@ -121,10 +127,11 @@ void LayoutPageFont::loadFrom(const Style &style, bool partial)
     }
 
     // bold and italic
-    if (partial && (!style.hasAttribute(Style::FontBold))) {
+    m_weight = style.fontWeight();
+    if (partial && (!style.hasAttribute(Style::FontWeight))) {
         weight_combo->setCurrentIndex(0);
     } else {
-        bool val = style.bold();
+        bool val = style.fontWeight() >= QFont::DemiBold;
         weight_combo->setCurrentIndex(val ? 2 : 1);
     }
     if (partial && (!style.hasAttribute(Style::FontItalic))) {

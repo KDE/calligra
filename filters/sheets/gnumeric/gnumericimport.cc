@@ -1562,7 +1562,7 @@ void GNUMERICFilter::setStyleInfo(QDomNode * sheet, Sheet * table)
                             }
 
                             if (font_element.attribute("Bold") == "1") {
-                                style.setFontBold(true);
+                                style.setFontWeight(QFont::Bold);
                             }
 
                             if (font_element.hasAttribute("Underline") && (font_element.attribute("Underline") != "0")) {

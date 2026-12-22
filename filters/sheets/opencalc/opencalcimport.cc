@@ -1645,8 +1645,10 @@ void OpenCalcImport::loadFontStyle(Style * layout, KoXmlElement const * font) co
         qDebug() << "italic";
         layout->setFontItalic(true);   // only thing we support
     }
-    if (font->hasAttributeNS(ooNS::fo, "font-weight"))
-        layout->setFontBold(true);   // only thing we support
+    if (font->hasAttributeNS(ooNS::fo, "font-weight")) {
+        const QString weight = font->attributeNS(ooNS::fo, "font-weight", QString());
+        layout->setFontWeight(weight == QLatin1String("bold") ? QFont::Bold : weight == QLatin1String("normal") ? QFont::Normal : weight.toInt());
+    }
     if (font->hasAttributeNS(ooNS::fo, "text-underline") || font->hasAttributeNS(ooNS::style, "text-underline"))
         layout->setFontUnderline(true);   // only thing we support
     if (font->hasAttributeNS(ooNS::style, "text-crossing-out"))

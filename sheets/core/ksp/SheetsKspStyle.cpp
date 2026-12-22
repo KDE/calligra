@@ -169,7 +169,7 @@ void Ksp::saveStyle(const Style &style, QDomDocument &doc, QDomElement &format, 
         format.setAttribute("hideformula", style.hideFormula() ? "yes" : "no");
 
     if (style.type() == Style::AUTO) {
-        if (keysToStore.contains(Style::FontFamily) || keysToStore.contains(Style::FontSize) || keysToStore.contains(Style::FontBold)
+        if (keysToStore.contains(Style::FontFamily) || keysToStore.contains(Style::FontSize) || keysToStore.contains(Style::FontWeight)
             || keysToStore.contains(Style::FontItalic) || keysToStore.contains(Style::FontStrike) || keysToStore.contains(Style::FontUnderline)) {
             format.appendChild(createElement("font", style.font(), doc));
         }
@@ -178,7 +178,7 @@ void Ksp::saveStyle(const Style &style, QDomDocument &doc, QDomElement &format, 
             format.setAttribute("font-family", style.fontFamily());
         if (keysToStore.contains(Style::FontSize))
             format.setAttribute("font-size", QString::number(style.fontSize()));
-        if (keysToStore.contains(Style::FontBold) || keysToStore.contains(Style::FontItalic) || keysToStore.contains(Style::FontUnderline)
+        if (keysToStore.contains(Style::FontWeight) || keysToStore.contains(Style::FontItalic) || keysToStore.contains(Style::FontUnderline)
             || keysToStore.contains(Style::FontStrike)) {
             enum FontFlags {
                 FBold = 0x01,
@@ -187,7 +187,7 @@ void Ksp::saveStyle(const Style &style, QDomDocument &doc, QDomElement &format, 
                 FStrike = 0x08
             };
             int fontFlags = 0;
-            fontFlags |= style.bold() ? FBold : 0;
+            fontFlags |= style.fontWeight() >= QFont::DemiBold ? FBold : 0;
             fontFlags |= style.italic() ? FItalic : 0;
             fontFlags |= style.underline() ? FUnderline : 0;
             fontFlags |= style.strikeOut() ? FStrike : 0;
@@ -366,7 +366,7 @@ bool Ksp::loadStyle(Style *style, KoXmlElement &format)
             if (font.italic())
                 style->setFontItalic(true);
             if (font.bold())
-                style->setFontBold(true);
+                style->setFontWeight(QFont::Bold);
             if (font.underline())
                 style->setFontUnderline(true);
             if (font.strikeOut())
@@ -391,7 +391,7 @@ bool Ksp::loadStyle(Style *style, KoXmlElement &format)
                 FItalic = 0x04,
                 FStrike = 0x08
             };
-            style->setFontBold(fontFlags & FBold);
+            style->setFontWeight(fontFlags & FBold ? QFont::Bold : QFont::Normal);
             style->setFontItalic(fontFlags & FItalic);
             style->setFontUnderline(fontFlags & FUnderline);
             style->setFontStrikeOut(fontFlags & FStrike);

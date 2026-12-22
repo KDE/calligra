@@ -728,7 +728,7 @@ void ExcelImport::Private::processSheetForConditionals(Sheet *is, Calligra::Shee
                 style->setFontStrikeOut(c.font().strikeout());
             }
             if (c.hasFontBold()) {
-                style->setFontBold(c.font().bold());
+                style->setFontWeight(c.font().bold() ? QFont::Bold : QFont::Normal);
             }
             // TODO: sub/superscript
             if (c.hasFontUnderline()) {

@@ -454,7 +454,7 @@ QDomElement GNUMERICExport::GetFontStyle(QDomDocument gnumeric_doc, const Cell& 
     if (style.italic() || (isLink && isLinkItalic)) {
         font_style.setAttribute("Italic", "1");
     }
-    if (style.bold() || (isLink && isLinkBold)) {
+    if (style.fontWeight() >= QFont::DemiBold || (isLink && isLinkBold)) {
         font_style.setAttribute("Bold", "1");
     }
     if (style.underline()) {

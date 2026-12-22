@@ -320,7 +320,7 @@ Style SubtotalsManipulator::newFormat(Element *, int col, int row)
     if (i.isSubtotalRow) {
         Style s;
         s.setDefault();
-        s.setFontBold(true);
+        s.setFontWeight(QFont::Bold);
         s.setFontItalic(true);
         s.setFontUnderline(true);
         return s;

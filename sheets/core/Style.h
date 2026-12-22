@@ -11,6 +11,7 @@
 
 #include <QBrush>
 #include <QColor>
+#include <QFont>
 #include <QPen>
 #include <QSharedDataPointer>
 #include <QVariant>
@@ -36,7 +37,6 @@ static inline size_t qHash(const QBrush &brush, size_t seed = 0)
     return qHashMulti(seed, brush.color(), uint(brush.style()));
 }
 
-class QFont;
 class QTextCharFormat;
 
 namespace Calligra
@@ -149,7 +149,7 @@ public:
         FontColor,
         FontFamily,
         FontSize,
-        FontBold,
+        FontWeight,
         FontItalic,
         FontStrike,
         FontUnderline,
@@ -201,10 +201,6 @@ public:
 
     QFont font() const;
 
-    bool bold() const
-    {
-        return getBoolValue(FontBold);
-    }
     bool italic() const
     {
         return getBoolValue(FontItalic);
@@ -220,6 +216,8 @@ public:
 
     uint fontFlags() const;
     int fontSize() const;
+    /// The CSS-like font weight, from 100 to 900.
+    int fontWeight() const;
     int precision() const;
     bool thousandsSep() const
     {
@@ -274,9 +272,9 @@ public:
     {
         insertSubStyle(VerticalAlignment, align);
     }
-    void setFontBold(bool enable)
+    void setFontWeight(int weight)
     {
-        insertSubStyle(FontBold, enable);
+        insertSubStyle(FontWeight, weight);
     }
     void setFontItalic(bool enable)
     {

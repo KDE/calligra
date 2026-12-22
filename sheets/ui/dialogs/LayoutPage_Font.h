@@ -49,6 +49,7 @@ private Q_SLOTS:
 private:
     QString m_family;
     int m_size;
+    int m_weight = QFont::Normal;
     QColor m_color;
     bool m_colorChanged;
 };
