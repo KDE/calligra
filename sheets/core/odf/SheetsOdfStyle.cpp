@@ -656,7 +656,11 @@ void Odf::loadTextProperties(Style *style, KoOdfStylesReader &stylesReader, cons
         // TODO: sanity check that it is a font-face style?
         debugSheetsODF << "\t\t\t style:" << xmlstyle;
         if (xmlstyle) {
-            style->setFontFamily(xmlstyle->attributeNS(KoXmlNS::svg, "font-family"));
+            // svg:font-family quotes names that contain spaces.
+            QString family = xmlstyle->attributeNS(KoXmlNS::svg, "font-family");
+            if (family.size() > 1 && (family.startsWith(u'\'') || family.startsWith(u'"')) && family.endsWith(family.front()))
+                family = family.mid(1, family.size() - 2);
+            style->setFontFamily(family);
             debugSheetsODF << "\t\t\t svg:font-family:" << style->fontFamily();
         }
     }
