@@ -38,6 +38,7 @@
 
 #include <QList>
 #include <QTextBlock>
+#include <QTextObjectInterface>
 #include <QTextTable>
 #include <QTimer>
 #include <TextLayoutDebug.h>
@@ -130,6 +131,26 @@ public:
 };
 
 // ------------------- KoTextDocumentLayout --------------------
+namespace
+{
+class InlineObjectHandler : public QObject, public QTextObjectInterface
+{
+    Q_OBJECT
+    Q_INTERFACES(QTextObjectInterface)
+public:
+    using QObject::QObject;
+
+    QSizeF intrinsicSize(QTextDocument *, int, const QTextFormat &) override
+    {
+        return {};
+    }
+
+    void drawObject(QPainter *, const QRectF &, QTextDocument *, int, const QTextFormat &) override
+    {
+    }
+};
+}
+
 KoTextDocumentLayout::KoTextDocumentLayout(QTextDocument *doc, KoTextLayoutRootAreaProvider *provider)
     : QAbstractTextDocumentLayout(doc)
     , d(new Private(this))
@@ -146,6 +167,8 @@ KoTextDocumentLayout::KoTextDocumentLayout(QTextDocument *doc, KoTextLayoutRootA
     setTabSpacing(MM_TO_POINT(23)); // use same default as open office
 
     d->layoutPosition = new FrameIterator(doc->rootFrame());
+
+    registerHandler(QTextFormat::UserObject + 1, new InlineObjectHandler(this));
 }
 
 KoTextDocumentLayout::~KoTextDocumentLayout()
@@ -1034,3 +1057,5 @@ void KoTextDocumentLayout::updateProgress(const QTextFrame::iterator &it)
         Q_EMIT layoutProgressChanged(percent);
     }
 }
+
+#include "KoTextDocumentLayout.moc"
