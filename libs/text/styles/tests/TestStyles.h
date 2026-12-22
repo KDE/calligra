@@ -23,6 +23,8 @@ private Q_SLOTS: // tests
     void testUnapplyStyle();
     void testSaveFlattenedParagraphStyle_data();
     void testSaveFlattenedParagraphStyle();
+    void testSaveFontWeight_data();
+    void testSaveFontWeight();
 };
 
 #endif

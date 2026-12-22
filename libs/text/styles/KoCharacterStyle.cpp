@@ -1977,8 +1977,7 @@ void KoCharacterStyle::saveOdf(KoGenStyle &style) const
                 } else if (boldness == QFont::Bold) {
                     style.addProperty("fo:font-weight", "bold", KoGenStyle::TextType);
                 } else {
-                    // Remember : Qt and CSS/XSL doesn't have the same scale. Its 100-900 instead of Qts 0-100
-                    style.addProperty("fo:font-weight", qBound(10, boldness, 90) * 10, KoGenStyle::TextType);
+                    style.addProperty("fo:font-weight", qBound(100, boldness, 900), KoGenStyle::TextType);
                 }
             }
         } else if (key == QTextFormat::FontItalic) {

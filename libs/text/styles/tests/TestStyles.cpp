@@ -19,9 +19,12 @@
 #include <QTextCursor>
 #include <QTextDocument>
 #include <QTextLength>
+#include <styles/KoCharacterStyle.h>
 #include <styles/KoParagraphStyle.h>
 
 #include <QTest>
+
+using namespace Qt::StringLiterals;
 
 void TestStyles::testStyleInheritance()
 {
@@ -458,6 +461,29 @@ void TestStyles::testSaveFlattenedParagraphStyle()
     QVERIFY(!parent->isApplied());
     QVERIFY(!child->isApplied());
     QCOMPARE(parent->fontPointSize(), 60.0);
+}
+
+void TestStyles::testSaveFontWeight_data()
+{
+    QTest::addColumn<int>("weight");
+    QTest::addColumn<QString>("expected");
+
+    QTest::newRow("normal") << int(QFont::Normal) << u"normal"_s;
+    QTest::newRow("medium") << int(QFont::Medium) << u"500"_s;
+    QTest::newRow("bold") << int(QFont::Bold) << u"bold"_s;
+    QTest::newRow("black") << int(QFont::Black) << u"900"_s;
+}
+
+void TestStyles::testSaveFontWeight()
+{
+    QFETCH(int, weight);
+    QFETCH(QString, expected);
+
+    KoCharacterStyle style;
+    style.setFontWeight(QFont::Weight(weight));
+    KoGenStyle genStyle(KoGenStyle::TextStyle, "text");
+    style.saveOdf(genStyle);
+    QCOMPARE(genStyle.property(u"fo:font-weight"_s, KoGenStyle::TextType), expected);
 }
 
 QTEST_MAIN(TestStyles)
