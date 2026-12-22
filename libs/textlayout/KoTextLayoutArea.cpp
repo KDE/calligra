@@ -1693,6 +1693,15 @@ qreal KoTextLayoutArea::verticalAlignOffset() const
     return d->verticalAlignOffset;
 }
 
+qreal KoTextLayoutArea::fontLineHeight(const QTextCharFormat &format, bool useFontProperties) const
+{
+    if (useFontProperties) {
+        // stretch line height to powerpoint size
+        return format.fontPointSize() * PresenterFontStretch;
+    }
+    return QFontMetricsF(QFont(format.font(), d->documentLayout->paintDevice())).height();
+}
+
 qreal KoTextLayoutArea::addLine(QTextLine &line, FrameIterator *cursor, const QTextBlock &block, const KoParagraphStyle &style, KoTextBlockData &blockData)
 {
     if (block.textList() && block.layout()->lineCount() == 1) {
@@ -1731,7 +1740,6 @@ qreal KoTextLayoutArea::addLine(QTextLine &line, FrameIterator *cursor, const QT
     const bool useFontProperties = style.value(KoParagraphStyle::LineSpacingFromFont).toBool();
 
     if (cursor->fragmentIterator.atEnd()) { // no text in parag.
-        qreal fontStretch = 1;
         QTextCharFormat charFormat = block.charFormat();
         if (style.hasProperty(KoParagraphStyle::EndCharStyle)) {
             QVariant v = style.value(KoParagraphStyle::EndCharStyle);
@@ -1742,26 +1750,10 @@ qreal KoTextLayoutArea::addLine(QTextLine &line, FrameIterator *cursor, const QT
             }
         }
 
-        if (useFontProperties) {
-            // stretch line height to powerpoint size
-            fontStretch = PresenterFontStretch;
-        } else if (style.hasProperty(KoCharacterStyle::FontYStretch)) {
-            // stretch line height to ms-word size
-            fontStretch = charFormat.property(KoCharacterStyle::FontYStretch).toDouble();
-        }
-        height = charFormat.fontPointSize() * fontStretch;
+        height = fontLineHeight(charFormat, useFontProperties);
     } else {
-        qreal fontStretch = 1;
         QTextFragment fragment = cursor->fragmentIterator.fragment();
-        if (useFontProperties) {
-            // stretch line height to powerpoint size
-            fontStretch = PresenterFontStretch;
-        } else if (fragment.charFormat().hasProperty(KoCharacterStyle::FontYStretch)) {
-            // stretch line height to ms-word size
-            fontStretch = fragment.charFormat().property(KoCharacterStyle::FontYStretch).toDouble();
-        }
-        // read max font height
-        height = qMax(height, fragment.charFormat().fontPointSize() * fontStretch);
+        height = qMax(height, fontLineHeight(fragment.charFormat(), useFontProperties));
 
         KoInlineObjectExtent pos = d->documentLayout->inlineObjectExtent(fragment);
         ascent = qMax(ascent, pos.m_ascent);
@@ -1793,16 +1785,7 @@ qreal KoTextLayoutArea::addLine(QTextLine &line, FrameIterator *cursor, const QT
                 || (d->documentLayout->changeTracker()->elementById(fragment.charFormat().property(KoCharacterStyle::ChangeTrackerId).toInt())->getChangeType()
                     != KoGenChange::DeleteChange)
                 || d->documentLayout->changeTracker()->displayChanges()) {
-                qreal fontStretch = 1;
-                if (useFontProperties) {
-                    // stretch line height to powerpoint size
-                    fontStretch = PresenterFontStretch;
-                } else if (fragment.charFormat().hasProperty(KoCharacterStyle::FontYStretch)) {
-                    // stretch line height to ms-word size
-                    fontStretch = fragment.charFormat().property(KoCharacterStyle::FontYStretch).toDouble();
-                }
-                // read max font height
-                height = qMax(height, fragment.charFormat().fontPointSize() * fontStretch);
+                height = qMax(height, fontLineHeight(fragment.charFormat(), useFontProperties));
 
                 KoInlineObjectExtent pos = d->documentLayout->inlineObjectExtent(fragment);
                 ascent = qMax(ascent, pos.m_ascent);
@@ -1831,8 +1814,7 @@ qreal KoTextLayoutArea::addLine(QTextLine &line, FrameIterator *cursor, const QT
                 if (!cursor->fragmentIterator.atEnd()) {
                     fragment = cursor->fragmentIterator.fragment();
 
-                    // read max font height
-                    breakHeight = qMax(breakHeight, fragment.charFormat().fontPointSize() * fontStretch);
+                    breakHeight = qMax(breakHeight, fontLineHeight(fragment.charFormat(), useFontProperties));
 
                     KoInlineObjectExtent pos = d->documentLayout->inlineObjectExtent(fragment);
                     breakAscent = qMax(breakAscent, pos.m_ascent);
@@ -1875,7 +1857,9 @@ qreal KoTextLayoutArea::addLine(QTextLine &line, FrameIterator *cursor, const QT
                 if (percent != 0) {
                     height *= percent / 100.0;
                 }
-                height *= 1.16; // default
+                if (useFontProperties) {
+                    height *= 1.16;
+                }
             }
             height += lineSpacing;
         }
@@ -1886,7 +1870,9 @@ qreal KoTextLayoutArea::addLine(QTextLine &line, FrameIterator *cursor, const QT
         }
     } else {
         // for drop caps we just work with a basic linespacing for the dropped characters
-        height *= 1.16;
+        if (useFontProperties) {
+            height *= 1.16;
+        }
     }
     // rounding problems due to Qt-scribe internally using ints.
     // also used when line was moved down because of intersections with other shapes

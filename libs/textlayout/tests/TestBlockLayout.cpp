@@ -19,14 +19,26 @@
 #include <KoTextBlockData.h>
 #include <KoTextDocument.h>
 
+#include <KoPostscriptPaintDevice.h>
+
+#include <QFontMetricsF>
 #include <QSharedPointer>
 #include <QTest>
 #include <QVariant>
 
 #include <TextLayoutDebug.h>
 
+using namespace Qt::StringLiterals;
+
 #define FRAME_SPACING 10.0
-#define LINESPACING_FACTOR 1.16
+
+static qreal lineHeight(qreal pointSize)
+{
+    KoPostscriptPaintDevice device;
+    QFont font(u"Sans Serif"_s);
+    font.setPointSizeF(pointSize);
+    return QFontMetricsF(QFont(font, &device)).height();
+}
 
 void TestBlockLayout::initTestCase()
 {
@@ -131,9 +143,9 @@ void TestBlockLayout::testBasicLineSpacing()
     QTextLayout *blockLayout = m_block.layout();
 
     const qreal fontHeight12 = 12.0;
-    qreal lineSpacing12 = fontHeight12 * LINESPACING_FACTOR;
+    qreal lineSpacing12 = lineHeight(fontHeight12);
     const qreal fontHeight18 = 18.0;
-    qreal lineSpacing18 = fontHeight18 * LINESPACING_FACTOR;
+    qreal lineSpacing18 = lineHeight(fontHeight18);
 
     // QCOMPARE(blockLayout->lineCount(), 15);
     QTextLine line;
@@ -198,7 +210,7 @@ void TestBlockLayout::testBasicLineSpacing2()
     QVERIFY(block.isValid());
     blockLayout = block.layout();
     // qDebug() << blockLayout->lineAt(0).y();
-    QVERIFY(qAbs(blockLayout->lineAt(0).y() - (2 * 12.0 * LINESPACING_FACTOR + 100.0)) < ROUNDING);
+    QVERIFY(qAbs(blockLayout->lineAt(0).y() - (2 * lineHeight(12.0) + 100.0)) < ROUNDING);
 }
 
 void TestBlockLayout::testFixedLineSpacing()
@@ -218,9 +230,10 @@ void TestBlockLayout::testFixedLineSpacing()
 
     // lines with fontsize less than the fixed height are bottom aligned, resulting in
     // positive y for first line
-    QCOMPARE(blockLayout->lineAt(0).y(), 28.0 - 12.0 + 100.0);
-    QCOMPARE(blockLayout->lineAt(1).y(), 28.0 + 28.0 - 12.0 + 100.0);
-    QCOMPARE(blockLayout->lineAt(2).y(), 56.0 + 28.0 - 12.0 + 100.0);
+    const qreal lineheight = lineHeight(12.0);
+    QCOMPARE(blockLayout->lineAt(0).y(), 28.0 - lineheight + 100.0);
+    QCOMPARE(blockLayout->lineAt(1).y(), 28.0 + 28.0 - lineheight + 100.0);
+    QCOMPARE(blockLayout->lineAt(2).y(), 56.0 + 28.0 - lineheight + 100.0);
 
     style.setLineHeightAbsolute(8.0);
     style.applyStyle(block);
@@ -232,9 +245,9 @@ void TestBlockLayout::testFixedLineSpacing()
 
     // lines with fontsize more than the fixed height are bottom aligned, resulting in
     // negative y for first line
-    QCOMPARE(blockLayout->lineAt(0).y(), 8.0 - 12.0 + 100.0);
-    QCOMPARE(blockLayout->lineAt(1).y(), 8.0 - 12.0 + 8.0 + 100.0);
-    QCOMPARE(blockLayout->lineAt(2).y(), 8.0 - 12.0 + 8.0 + 8.0 + 100.0);
+    QCOMPARE(blockLayout->lineAt(0).y(), 8.0 - lineheight + 100.0);
+    QCOMPARE(blockLayout->lineAt(1).y(), 8.0 - lineheight + 8.0 + 100.0);
+    QCOMPARE(blockLayout->lineAt(2).y(), 8.0 - lineheight + 8.0 + 8.0 + 100.0);
 }
 
 void TestBlockLayout::testPercentageLineSpacing()
@@ -252,7 +265,7 @@ void TestBlockLayout::testPercentageLineSpacing()
     m_layout->layout();
     QTextLayout *blockLayout = block.layout();
 
-    const qreal origlineheight = 12.0 * LINESPACING_FACTOR;
+    const qreal origlineheight = lineHeight(12.0);
     qreal newlineheight = origlineheight * 1.5;
 
     QCOMPARE(blockLayout->lineAt(0).y(), 0.0 + 100.0);
@@ -319,7 +332,7 @@ void TestBlockLayout::testAdvancedLineSpacing()
     style.remove(KoParagraphStyle::LineSpacing);
     style.applyStyle(block);
 
-    const qreal lineheight = 12.0 * LINESPACING_FACTOR;
+    const qreal lineheight = lineHeight(12.0);
 
     m_layout->layout();
 
@@ -352,7 +365,6 @@ void TestBlockLayout::testAdvancedLineSpacing()
     QVERIFY(block.isValid());
     blockLayout = block.layout();
     // qDebug() << blockLayout->lineAt(0).y();
-    QEXPECT_FAIL("", "FIXME: Should not this calculate with lineheight and not fontsize?", Continue);
     QVERIFY2(qAbs(blockLayout->lineAt(0).y() - line2_y) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(0).y()).arg(line2_y).toLatin1());
 
     block = block.next(); // line3
@@ -380,7 +392,6 @@ void TestBlockLayout::testAdvancedLineSpacing()
     QVERIFY(block.isValid());
     blockLayout = block.layout();
     // qDebug() << blockLayout->lineAt(0).y();
-    QEXPECT_FAIL("", "FIXME: Should not this calculate with lineheight and not fontsize?", Continue);
     QVERIFY2(qAbs(blockLayout->lineAt(0).y() - line6_y) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(0).y()).arg(line6_y).toLatin1());
 
     block = block.next(); // line 7
@@ -425,15 +436,15 @@ void TestBlockLayout::testEmptyLineHeights()
     QTextLayout *blockLayout = block.layout();
     QCOMPARE(blockLayout->lineAt(0).y(), 0.0 + 100.0);
 
-    qreal exp = (20.0 * LINESPACING_FACTOR) + 100.0;
+    qreal exp = (lineHeight(20.0)) + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(1).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(1).y()).arg(exp).toLatin1());
 
-    exp = (20.0 * LINESPACING_FACTOR) + (8.0 * LINESPACING_FACTOR) + 100.0;
+    exp = (lineHeight(20.0)) + (lineHeight(8.0)) + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(2).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(2).y()).arg(exp).toLatin1());
     block = block.next();
     QVERIFY(block.isValid());
     blockLayout = block.layout();
-    exp = (20.0 * LINESPACING_FACTOR) + (8.0 * LINESPACING_FACTOR) + (12.0 * LINESPACING_FACTOR) + 100.0;
+    exp = (lineHeight(20.0)) + (lineHeight(8.0)) + (lineHeight(12.0)) + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(0).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(0).y()).arg(exp).toLatin1());
 
     // Now do the test again but with last line having bigger font
@@ -448,14 +459,14 @@ void TestBlockLayout::testEmptyLineHeights()
     m_layout->layout();
     blockLayout = block.layout();
     QCOMPARE(blockLayout->lineAt(0).y(), 0.0 + 100.0);
-    exp = (20.0 * LINESPACING_FACTOR) + 100.0;
+    exp = (lineHeight(20.0)) + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(1).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(1).y()).arg(exp).toLatin1());
-    exp = (20.0 * LINESPACING_FACTOR) + (8.0 * LINESPACING_FACTOR) + 100.0;
+    exp = (lineHeight(20.0)) + (lineHeight(8.0)) + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(2).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(2).y()).arg(exp).toLatin1());
     block = block.next();
     QVERIFY(block.isValid());
     blockLayout = block.layout();
-    exp = (20.0 + 8.0 + 20.0) * LINESPACING_FACTOR + 100.0;
+    exp = lineHeight(20.0) + lineHeight(8.0) + lineHeight(20.0) + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(0).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(0).y()).arg(exp).toLatin1());
 
     // Now do the test again but with last line having a small font
@@ -469,14 +480,14 @@ void TestBlockLayout::testEmptyLineHeights()
     m_layout->layout();
     blockLayout = block.layout();
     QCOMPARE(blockLayout->lineAt(0).y(), 0.0 + 100.0);
-    exp = (20.0 * LINESPACING_FACTOR) + 100.0;
+    exp = (lineHeight(20.0)) + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(1).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(1).y()).arg(exp).toLatin1());
-    exp = (20.0 * LINESPACING_FACTOR) + (8.0 * LINESPACING_FACTOR) + 100.0;
+    exp = (lineHeight(20.0)) + (lineHeight(8.0)) + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(2).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(2).y()).arg(exp).toLatin1());
     block = block.next();
     QVERIFY(block.isValid());
     blockLayout = block.layout();
-    exp = (20.0 * LINESPACING_FACTOR) + (8.0 * LINESPACING_FACTOR) + (6.0 * LINESPACING_FACTOR) + 100.0;
+    exp = (lineHeight(20.0)) + (lineHeight(8.0)) + (lineHeight(6.0)) + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(0).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(0).y()).arg(exp).toLatin1());
 }
 
@@ -516,7 +527,7 @@ void TestBlockLayout::testBlockSpacing()
     QTextBlockFormat bf3 = cursor3.blockFormat();
     QTextLayout *block3Layout = block3.layout();
     int lastLineNum = block1Layout->lineCount() - 1;
-    const qreal lineSpacing = 12.0 * LINESPACING_FACTOR;
+    const qreal lineSpacing = lineHeight(12.0);
     KoTextDocument(m_doc).setParaTableSpacingAtStart(false);
     bool paraTableSpacingAtStart = KoTextDocument(m_doc).paraTableSpacingAtStart();
 
@@ -901,7 +912,7 @@ void TestBlockLayout::testParagraphBorders()
     block = block.next();
     blockLayout = block.layout();
     // warnTextLayout << "blockLayout->lineAt(0).y() "<<blockLayout->lineAt(0).y();
-    qreal exp = 9.0 + (12.0 * LINESPACING_FACTOR) + 10.0 + 100.0;
+    qreal exp = 9.0 + (lineHeight(12.0)) + 10.0 + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(0).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(0).y()).arg(exp).toLatin1());
 
     // borders + padding create the total inset.
@@ -920,7 +931,7 @@ void TestBlockLayout::testParagraphBorders()
     block = block.next();
     blockLayout = block.layout();
     // qDebug() << blockLayout->lineAt(0).y() << (9.0 + 14.4 + 10 + 5.0 * 2);
-    exp = 9.0 + (12.0 * LINESPACING_FACTOR) + 10 + 5.0 * 2 + 100.0;
+    exp = 9.0 + (lineHeight(12.0)) + 10 + 5.0 * 2 + 100.0;
     QVERIFY2(qAbs(blockLayout->lineAt(0).y() - exp) < ROUNDING, QString("Actual: %1 Expected: %2").arg(blockLayout->lineAt(0).y()).arg(exp).toLatin1());
 
     // borders are positioned outside the padding, lets check that to be the case.
@@ -956,7 +967,7 @@ void TestBlockLayout::testParagraphBorders()
     block = block.next();
     blockLayout = block.layout();
     // qDebug() << blockLayout->lineAt(0).y();
-    QVERIFY(qAbs(blockLayout->lineAt(0).y() - (9.0 + (12.0 * LINESPACING_FACTOR) + 10 + (5.0 + 2.0) * 2 + 100.0)) < ROUNDING);
+    QVERIFY(qAbs(blockLayout->lineAt(0).y() - (9.0 + (lineHeight(12.0)) + 10 + (5.0 + 2.0) * 2 + 100.0)) < ROUNDING);
 
     // and last, make the 2 qreal border have a blank space in the middle.
     bf.setProperty(KoParagraphStyle::LeftBorderSpacing, 3.0);
@@ -974,7 +985,7 @@ void TestBlockLayout::testParagraphBorders()
     block = block.next();
     blockLayout = block.layout();
     // qDebug() << blockLayout->lineAt(0).y();
-    QVERIFY(qAbs(blockLayout->lineAt(0).y() - (9.0 + (12.0 * LINESPACING_FACTOR) + 10 + (5.0 + 2.0 + 3.0) * 2 + 100.0)) < ROUNDING);
+    QVERIFY(qAbs(blockLayout->lineAt(0).y() - (9.0 + (lineHeight(12.0)) + 10 + (5.0 + 2.0 + 3.0) * 2 + 100.0)) < ROUNDING);
 }
 
 void TestBlockLayout::testParagraphMargins()
@@ -1004,11 +1015,11 @@ void TestBlockLayout::testParagraphMargins()
     KoTextBlockData data(block);
     KoTextBlockBorderData *border = data.border();
     QVERIFY(border);
-    QCOMPARE(data.counterPosition(), QPointF(3 + 100.0, (12.0 * LINESPACING_FACTOR) + 10.0 + 100.0));
+    QCOMPARE(data.counterPosition(), QPointF(3 + 100.0, (lineHeight(12.0)) + 10.0 + 100.0));
 
     block = block.next();
     KoTextBlockData data2(block);
-    QCOMPARE(data2.counterPosition(), QPointF(3 + 100.0, (12.0 * LINESPACING_FACTOR + 10) * 2 + 100.0));
+    QCOMPARE(data2.counterPosition(), QPointF(3 + 100.0, (lineHeight(12.0) + 10) * 2 + 100.0));
 
     style.setBottomMargin(QTextLength(QTextLength::FixedLength, 5)); // bottom spacing
     // manually reapply and relayout to force immediate reaction.
@@ -1023,11 +1034,11 @@ void TestBlockLayout::testParagraphMargins()
     QVERIFY(border);
 
     KoTextBlockData data3(block);
-    QCOMPARE(data3.counterPosition(), QPointF(3 + 100.0, (12.0 * LINESPACING_FACTOR) + 10.0 + 100.0));
+    QCOMPARE(data3.counterPosition(), QPointF(3 + 100.0, (lineHeight(12.0)) + 10.0 + 100.0));
 
     block = block.next();
     KoTextBlockData data4(block);
-    QCOMPARE(data4.counterPosition(), QPointF(3 + 100.0, (12.0 * LINESPACING_FACTOR + 10.0) * 2 + 100.0)); // same y as before as we take max spacing
+    QCOMPARE(data4.counterPosition(), QPointF(3 + 100.0, (lineHeight(12.0) + 10.0) * 2 + 100.0)); // same y as before as we take max spacing
 }
 
 void TestBlockLayout::testEmptyParag()
@@ -1046,7 +1057,7 @@ void TestBlockLayout::testEmptyParag()
     QCOMPARE(lay->lineCount(), 1);
     QVERIFY(lay->lineAt(0).position().y() > y);
     qInfo() << lay->lineAt(0).position().y();
-    QVERIFY(qAbs(lay->lineAt(0).position().y() - (12.0 * LINESPACING_FACTOR + 100.0)) < ROUNDING);
+    QVERIFY(qAbs(lay->lineAt(0).position().y() - (lineHeight(12.0) + 100.0)) < ROUNDING);
 }
 
 void TestBlockLayout::testDropCapsLongText()

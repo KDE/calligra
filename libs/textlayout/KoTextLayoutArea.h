@@ -201,6 +201,7 @@ private:
 
     bool presentationListTabWorkaround(qreal indent, qreal labelBoxWidth, qreal presentationListTabValue);
 
+    qreal fontLineHeight(const QTextCharFormat &format, bool useFontProperties) const;
     /// Returns vertical height of line
     qreal addLine(QTextLine &line, FrameIterator *cursor, const QTextBlock &currentBlock, const KoParagraphStyle &currentStyle, KoTextBlockData &blockData);
 

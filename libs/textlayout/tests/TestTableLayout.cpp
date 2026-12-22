@@ -30,6 +30,9 @@
 #include <KoTextTableTemplate.h>
 #include <TableIterator.h>
 
+#include <KoPostscriptPaintDevice.h>
+
+#include <QFontMetricsF>
 #include <QImage>
 #include <QPainter>
 #include <QRegularExpression>
@@ -47,6 +50,17 @@
 #define TABLE_OFFSET 10.
 #define BLOCK_HEIGHT 13.2
 #define TABLE_OFFSET_FIRST_AREA BLOCK_HEIGHT + 6
+
+using namespace Qt::StringLiterals;
+
+// Scales heights tuned for a 13.92pt line to the line height of the test font.
+static qreal scaled(qreal height)
+{
+    KoPostscriptPaintDevice device;
+    QFont font(u"Sans Serif"_s);
+    font.setPointSizeF(12.0);
+    return height * QFontMetricsF(QFont(font, &device)).height() / 13.92;
+}
 
 namespace
 {
@@ -680,7 +694,7 @@ void TestTableLayout::testTwoTablesMergedRowsSpansAreas()
 
     MockRootAreaProvider *provider = dynamic_cast<MockRootAreaProvider *>(m_layout->provider());
     QVERIFY(provider);
-    provider->setSuggestedRect(QRect(100, 100, 200, 90));
+    provider->setSuggestedRect(QRectF(100, 100, 200, scaled(90)));
     provider->maxPosition = 10; // guard against loop
 
     table2->mergeCells(0, 0, 2, 1);
@@ -717,7 +731,7 @@ void TestTableLayout::testTwoTablesMergedRowsSpansThreeAreas()
 
     MockRootAreaProvider *provider = dynamic_cast<MockRootAreaProvider *>(m_layout->provider());
     QVERIFY(provider);
-    provider->setSuggestedRect(QRect(100, 100, 200, 90));
+    provider->setSuggestedRect(QRectF(100, 100, 200, scaled(90)));
     provider->maxPosition = 10; // guard against loop
 
     table2->mergeCells(0, 0, 2, 1);
@@ -999,7 +1013,7 @@ void TestTableLayout::testKeepTableTogether()
     table->cellAt(0, 0).firstCursorPosition().insertText(QStringLiteral("First row"));
     table->cellAt(1, 0).firstCursorPosition().insertText(QStringLiteral("Second row"));
 
-    m_provider->setSuggestedRect(QRectF(0, 0, 400, 32));
+    m_provider->setSuggestedRect(QRectF(0, 0, 400, scaled(32)));
     m_provider->maxPosition = 10;
     bool newArea = false;
     auto *page = m_provider->provide(m_layout, RootAreaConstraint(), 0, &newArea);
@@ -1217,7 +1231,7 @@ void TestTableLayout::testKeepRowTogether()
             rowStyle.setKeepTogether(keepTogether);
             KoTableColumnAndRowStyleManager::getManager(table).setRowStyle(1, rowStyle);
 
-            m_provider->setSuggestedRect(QRectF(0, 0, 200, height));
+            m_provider->setSuggestedRect(QRectF(0, 0, 200, scaled(height)));
             m_provider->maxPosition = 20;
             m_layout->layout();
 
