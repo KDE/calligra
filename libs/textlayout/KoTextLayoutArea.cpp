@@ -1565,6 +1565,9 @@ bool KoTextLayoutArea::layoutBlock(FrameIterator *cursor)
     }
 
     d->bottomSpacing = pStyle.bottomMargin();
+    if (!blockData.border()) {
+        d->y += block.blockFormat().doubleProperty(KoParagraphStyle::BottomPadding);
+    }
 
     layout->endLayout();
     setVirginPage(false);
@@ -2263,6 +2266,7 @@ void KoTextLayoutArea::handleBordersAndSpacing(KoTextBlockData &blockData, QText
         }
         d->y += spacing;
         d->blockRects.append(QRectF(x, d->y, width, 1.0));
+        d->y += format.doubleProperty(KoParagraphStyle::TopPadding);
     }
     if (!paddingExpandsBorders) {
         // add padding inside the border
@@ -2275,6 +2279,7 @@ void KoTextLayoutArea::handleBordersAndSpacing(KoTextBlockData &blockData, QText
         blockData.setCounterPosition(QPointF(blockData.counterPosition().x() + dx, d->y));
     }
     d->prevBorder = blockData.border();
-    d->prevBorderPadding = format.doubleProperty(KoParagraphStyle::BottomPadding);
+    // Without a border the bottom padding is added once the paragraph is laid out.
+    d->prevBorderPadding = d->prevBorder ? format.doubleProperty(KoParagraphStyle::BottomPadding) : 0;
     d->anchoringParagraphContentTop = d->y;
 }
