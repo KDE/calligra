@@ -96,8 +96,11 @@ void KWPart::setupViewInstance(KWDocument *document, KWView *view)
 QGraphicsItem *KWPart::createCanvasItem(KoDocument *document)
 {
     // caller owns the canvas item
-    KWCanvasItem *item = new KWCanvasItem(QString(), qobject_cast<KWDocument *>(document));
-    const auto allFrameSets = qobject_cast<KWDocument *>(document)->frameSets();
+    auto kwdocument = qobject_cast<KWDocument *>(document);
+    KWCanvasItem *item = new KWCanvasItem(QString(), kwdocument);
+    connect(kwdocument, &KWDocument::shapeAdded, item->shapeManager(), &KoShapeManager::addShape);
+    connect(kwdocument, &KWDocument::shapeRemoved, item->shapeManager(), &KoShapeManager::remove);
+    const auto allFrameSets = kwdocument->frameSets();
     for (KWFrameSet *fs : allFrameSets) {
         if (fs->shapeCount() == 0) {
             continue;
