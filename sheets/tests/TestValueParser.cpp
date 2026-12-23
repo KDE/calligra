@@ -718,8 +718,8 @@ void TestValueParser::testParse()
     }
 
     Value result = m_parser->parse(str);
-    if (result.format() == Value::fmt_Time && expected.format() == Value::fmt_String
-        || result.format() == Value::fmt_Date && expected.format() == Value::fmt_Time) {
+    if ((result.format() == Value::fmt_Time && expected.format() == Value::fmt_String)
+        || (result.format() == Value::fmt_Date && expected.format() == Value::fmt_Time)) {
         // NOTE: Some tests may not work because e.g. an invalid date might be a valid time.
         // E.g: In Danish 13.13.05 is a valid time but an invalid date.
         qDebug() << "Skip test";

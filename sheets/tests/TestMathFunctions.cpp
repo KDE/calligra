@@ -49,12 +49,6 @@ Value TestMathFunctions::TestDouble(const QString &formula, const Value &v2, int
 }
 
 // round to get at most 10-digits number
-inline static Value RoundNumber(double f)
-{
-    return Value(ROUND(f));
-}
-
-// round to get at most 10-digits number
 inline static Value RoundNumber(const Value &v)
 {
     if (v.isNumber()) {

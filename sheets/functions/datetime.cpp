@@ -539,7 +539,7 @@ Value func_days(valVector args, ValueCalc *calc, FuncExtra *)
             return calc->conv()->asDate(value).asDate(calc->settings());
         if (value.asString().contains(u',')) {
             const QString text = value.asString();
-            for (const QString &format : {"MMM d, yyyy"_L1, "MMM d,yyyy"_L1}) {
+            for (const QString &format : {u"MMM d, yyyy"_s, u"MMM d,yyyy"_s}) {
                 const QDate date = QDate::fromString(text, format);
                 if (date.isValid())
                     return date;
