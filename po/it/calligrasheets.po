@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: sheets\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-11-10 18:24+0100\n"
+"PO-Revision-Date: 2026-12-18 15:11+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n:
 #. Please use the same words (even upper/lower case) as in
@@ -1276,7 +1276,7 @@ msgstr "Data"
 #: functions/datetime.xml:15 functions/datetime.xml:607
 #, kde-format
 msgid "Method (optional)"
-msgstr "Metodo (facoltativo)"
+msgstr "Metodo (opzionale)"
 
 #: functions/datetime.xml:19
 #, kde-format
@@ -4342,7 +4342,7 @@ msgstr "EURO(\"DEM\") è uguale a 1,95583"
 #: functions/financial.xml:536
 #, kde-format
 msgid "Source currency"
-msgstr "Valuta origine"
+msgstr "Valuta di origine"
 
 #: functions/financial.xml:540
 #, kde-format
@@ -8592,7 +8592,7 @@ msgstr "Vettore di restituzione"
 #: functions/reference.xml:259
 #, kde-format
 msgid "If not found (optional)"
-msgstr "Se non trovato (facoltativo)"
+msgstr "Se non trovato (opzionale)"
 
 #: functions/reference.xml:261
 #, kde-format
@@ -12071,7 +12071,7 @@ msgstr "FINDB(testo_cercato;in_testo;PosizioneByte_avvio)"
 #: functions/text.xml:634 functions/text.xml:649 functions/text.xml:666
 #, kde-format
 msgid "Source string"
-msgstr "Stringa di partenza"
+msgstr "Stringa di origine"
 
 #: functions/text.xml:352 ui/dialogs/LayoutDialog.cpp:144
 #, kde-format
@@ -15902,7 +15902,7 @@ msgstr ""
 #: ui/actions/dialogs/ConsolidateDialog.cpp:155
 #, kde-format
 msgid "The source range intersects the destination range."
-msgstr "L'intervallo sorgente interseca quello di destinazione."
+msgstr "L'intervallo di origine interseca quello di destinazione."
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:199
 #, kde-format
@@ -16650,7 +16650,7 @@ msgstr "Incolla inserendo celle"
 #: ui/actions/dialogs/pivot.cpp:29
 #, kde-format
 msgid "Select Source"
-msgstr "Seleziona fonte"
+msgstr "Seleziona origine"
 
 #: ui/actions/dialogs/pivotmain.cpp:47
 #, kde-format

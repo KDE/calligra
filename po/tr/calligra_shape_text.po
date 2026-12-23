@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2026-11-16 18:56+0300\n"
+"PO-Revision-Date: 2026-12-22 18:07+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: AnnotationTextShapeFactory.cpp:31 AnnotationTextShapeFactory.cpp:39
 #, kde-format
@@ -2413,7 +2413,7 @@ msgstr "İçindekiler Tablosu"
 #: ReferencesTool.cpp:116
 #, kde-format
 msgid "Insert a Table of Contents into the document."
-msgstr "Belgeye bir İçindekiler Tablosu ekler."
+msgstr "Belgeye bir İçindekiler Tablosu ekleyin."
 
 #: ReferencesTool.cpp:118 TextTool.cpp:407
 #, kde-format
@@ -2841,7 +2841,7 @@ msgstr "Alta Satır"
 #: TextTool.cpp:418
 #, kde-format
 msgid "Insert Row Below"
-msgstr "Alta Satır Ekle"
+msgstr "Aşağıya Satır Ekle"
 
 #: TextTool.cpp:422
 #, kde-format
@@ -2871,7 +2871,7 @@ msgstr "Sütun"
 #: TextTool.cpp:433
 #, kde-format
 msgid "Delete Column"
-msgstr "Sütun Sil"
+msgstr "Sütunu Sil"
 
 #: TextTool.cpp:437
 #, kde-format

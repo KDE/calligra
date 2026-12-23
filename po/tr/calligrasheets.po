@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Calligra Suite\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-12-17 20:55+0300\n"
+"PO-Revision-Date: 2026-12-22 18:15+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n:
 #. Please use the same words (even upper/lower case) as in
@@ -8469,7 +8469,7 @@ msgstr "Veri kaynağı"
 #: functions/reference.xml:282 functions/reference.xml:308
 #, kde-format
 msgid "Sorted (optional)"
-msgstr "Sıralanmış (seçimlik)"
+msgstr "Sıralanmış (isteğe bağlı)"
 
 #: functions/reference.xml:286
 #, kde-format
@@ -13778,7 +13778,7 @@ msgstr "Aşağı, İlk Sütun"
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:112
 #, kde-format
 msgid "None"
-msgstr "Hiçbiri"
+msgstr "Yok"
 
 #: part/dialogs/PreferenceDialog.cpp:301 part/View.cpp:395
 #: ui/actions/dialogs/ConsolidateDialog.cpp:65
@@ -14184,7 +14184,7 @@ msgstr "Tüm sayfaları seç"
 #: part/dialogs/SheetSelectWidget.ui:167
 #, kde-format
 msgid "Move selected sheet to the top"
-msgstr "Seçilen sayfaları en üste taşı"
+msgstr "Seçili sayfaları en üste taşı"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, ButtonSelect)
 #: part/dialogs/SheetSelectWidget.ui:180
@@ -14296,7 +14296,7 @@ msgstr "Sayfanın Kopyasını Oluştur"
 #: part/View.cpp:239
 #, kde-format
 msgid "Duplicate the selected sheet"
-msgstr "Seçilen sayfayı çoğalt"
+msgstr "Seçili sayfayı çoğalt"
 
 #: part/View.cpp:244 part/View.cpp:1828 part/View.cpp:1833 part/View.cpp:2025
 #, kde-format
@@ -15108,7 +15108,7 @@ msgstr "Sol Kenarlık"
 #: ui/actions/Border.cpp:24
 #, kde-format
 msgid "Set a left border to the selected area"
-msgstr "Seçilen bölgenin soluna kenarlık yerleştir"
+msgstr "Seçili bölgenin soluna kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:56
 #, kde-format
@@ -15118,7 +15118,7 @@ msgstr "Sağ Kenarlık"
 #: ui/actions/Border.cpp:56
 #, kde-format
 msgid "Set a right border to the selected area"
-msgstr "Seçilen bölgenin sağına kenarlık yerleştir"
+msgstr "Seçili bölgenin sağına kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:88
 #, kde-format
@@ -15128,7 +15128,7 @@ msgstr "Üst Kenarlık"
 #: ui/actions/Border.cpp:88
 #, kde-format
 msgid "Set a top border to the selected area"
-msgstr "Seçilen bölgenin üstüne kenarlık yerleştir"
+msgstr "Seçili bölgenin üstüne kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:117
 #, kde-format
@@ -15138,7 +15138,7 @@ msgstr "Alt Kenarlık"
 #: ui/actions/Border.cpp:117
 #, kde-format
 msgid "Set a bottom border to the selected area"
-msgstr "Seçilen bölgenin altına kenarlık yerleştir"
+msgstr "Seçili bölgenin altına kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:146
 #, kde-format
@@ -15148,7 +15148,7 @@ msgstr "Tüm Kenarlıklar"
 #: ui/actions/Border.cpp:146
 #, kde-format
 msgid "Set a border around all cells in the selected area"
-msgstr "Seçilen bölgedeki tüm hücrelerin etrafına kenarlık yerleştir"
+msgstr "Seçili bölgedeki tüm hücrelerin etrafına kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:155 ui/actions/dialogs/FormulaDialog.cpp:82
 #: ui/actions/dialogs/FormulaDialog.cpp:185
@@ -15166,7 +15166,7 @@ msgstr "Kenarlık Yok"
 #: ui/actions/Border.cpp:180
 #, kde-format
 msgid "Remove all borders in the selected area"
-msgstr "Seçilen bölgedeki tüm kenarlıkları kaldır"
+msgstr "Seçili bölgedeki tüm kenarlıkları kaldır"
 
 #: ui/actions/Border.cpp:213
 #, kde-format
@@ -15501,7 +15501,7 @@ msgstr "Hücre Yorumu"
 #: ui/actions/dialogs/ConditionalDialog.cpp:203
 #, kde-format
 msgid "<none>"
-msgstr "<hiçbiri>"
+msgstr "<yok>"
 
 #. i18ncheckarg
 #: ui/actions/dialogs/ConditionalDialog.cpp:130
