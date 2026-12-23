@@ -9,12 +9,12 @@
 
 #include <KoGenericRegistry.h>
 
+#include "KoFilterEffectFactoryBase.h"
 #include "flake_export.h"
 
 class KoXmlElement;
 class KoFilterEffectLoadingContext;
 class KoFilterEffect;
-class KoFilterEffectFactoryBase;
 
 class FLAKE_EXPORT KoFilterEffectRegistry : public KoGenericRegistry<KoFilterEffectFactoryBase *>
 {

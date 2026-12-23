@@ -7,6 +7,7 @@
 #ifndef KOINLINEOBJECTREGISTRY_H
 #define KOINLINEOBJECTREGISTRY_H
 
+#include "KoInlineObjectFactoryBase.h"
 #include "kotext_export.h"
 #include <KoGenericRegistry.h>
 #include <KoXmlReaderForward.h>
@@ -16,7 +17,6 @@ class KoCanvasBase;
 class QAction;
 class KoShapeLoadingContext;
 class KoInlineObject;
-class KoInlineObjectFactoryBase;
 
 /**
  * This singleton class keeps a register of all available InlineObject factories.

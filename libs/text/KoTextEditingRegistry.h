@@ -9,9 +9,8 @@
 
 #include <KoGenericRegistry.h>
 
+#include "KoTextEditingFactory.h"
 #include "kotext_export.h"
-
-class KoTextEditingFactory;
 
 /**
  * This singleton class keeps a register of all available text editing plugins.

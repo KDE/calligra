@@ -9,9 +9,8 @@
 #define KO_TOOL_REGISTRY_H_
 
 #include "KoGenericRegistry.h"
+#include "KoToolFactoryBase.h"
 #include "flake_export.h"
-
-class KoToolFactoryBase;
 
 /**
  * This singleton class keeps a register of all available flake tools,
