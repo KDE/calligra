@@ -15,7 +15,7 @@ if (POLICY CMP0071)
     cmake_policy(SET CMP0071 NEW)
 endif()
 
-set(REQUIRED_KF6_VERSION "6.0.0")
+set(REQUIRED_KF6_VERSION "6.33.0")
 set(REQUIRED_QT_VERSION "6.5.0")
 
 set(CMAKE_CXX_STANDARD 20)
@@ -210,14 +210,15 @@ add_definitions(
     -DQT_NO_FOREACH
     )
 
+# Keep the Frameworks deprecation cutoff separate from the minimum supported version.
 ecm_set_disabled_deprecation_versions(
     QT ${REQUIRED_QT_VERSION}
-    KF ${REQUIRED_KF6_VERSION}
+    KF 6.0.0
 )
 
 if(UNIX AND NOT APPLE AND NOT ANDROID AND NOT CALLIGRA_FLATPAK)
     add_definitions(-DWITH_QTDBUS)
-    find_package(Qt6 ${REQUIRED_KF6_VERSION} REQUIRED
+    find_package(Qt6 ${REQUIRED_QT_VERSION} REQUIRED
         COMPONENTS
         DBus
     )

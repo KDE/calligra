@@ -34,9 +34,11 @@
 class InsertCharacter;
 class KoChangeTracker;
 class KoCharacterStyle;
+Q_MOC_INCLUDE("KoCharacterStyle.h")
 #include <QColor>
 class KoColorPopupAction;
 class KoParagraphStyle;
+Q_MOC_INCLUDE("KoParagraphStyle.h")
 class KoStyleManager;
 class KoTextEditor;
 class UndoTextCommand;

@@ -12,6 +12,7 @@
 class KoOpenPanePrivate;
 class QPixmap;
 class KoTemplatesPane;
+Q_MOC_INCLUDE("KoTemplatesPane.h")
 class KoDetailsPane;
 class QUrl;
 class QTreeWidgetItem;

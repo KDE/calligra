@@ -179,7 +179,7 @@ void KarbonCalligraphyOptionWidget::loadProfile(const QString &name)
     KConfig config(RCFILENAME);
     KConfigGroup generalGroup(&config, "General");
     generalGroup.writeEntry("profile", name);
-    config.sync();
+    config.syncNow();
 
     // and load it
     loadCurrentProfile();
@@ -365,7 +365,7 @@ void KarbonCalligraphyOptionWidget::addDefaultProfiles()
     generalGroup.writeEntry("profile", i18n("Mouse"));
     generalGroup.writeEntry("defaultProfilesAdded", true);
 
-    config.sync();
+    config.syncNow();
 }
 
 void KarbonCalligraphyOptionWidget::loadProfiles()
@@ -502,7 +502,7 @@ void KarbonCalligraphyOptionWidget::saveProfile(const QString &name)
     KConfigGroup generalGroup(&config, "General");
     generalGroup.writeEntry("profile", name);
 
-    config.sync();
+    config.syncNow();
     qDebug() << name;
 
     int pos = profilePosition(name);
@@ -525,7 +525,7 @@ void KarbonCalligraphyOptionWidget::removeProfile(const QString &name)
     QString deletedGroup = "Profile" + QString::number(deletedIndex);
     qDebug() << deletedGroup;
     config.deleteGroup(deletedGroup);
-    config.sync();
+    config.syncNow();
 
     // and from profiles
     m_profiles.remove(name);
@@ -567,7 +567,7 @@ void KarbonCalligraphyOptionWidget::removeProfile(const QString &name)
     profileGroup.writeEntry("caps", profile->caps);
     profileGroup.writeEntry("mass", profile->mass);
     profileGroup.writeEntry("drag", profile->drag);
-    config.sync();
+    config.syncNow();
 
     profile->index = deletedIndex;
 }

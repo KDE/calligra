@@ -374,7 +374,7 @@ void KoView::changeAuthorProfile(const QString &profileName)
     } else {
         appAuthorGroup.writeEntry("active-profile", profileName);
     }
-    appAuthorGroup.sync();
+    appAuthorGroup.syncNow();
     d->document->documentInfo()->updateParameters();
 }
 

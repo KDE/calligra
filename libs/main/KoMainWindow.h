@@ -19,6 +19,7 @@ class KoDocument;
 class KoPart;
 class KoView;
 class KoPrintJob;
+Q_MOC_INCLUDE("KoPrintJob.h")
 class KoDockFactoryBase;
 class KRecentFilesAction;
 class KoComponentData;

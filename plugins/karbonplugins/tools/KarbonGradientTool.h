@@ -17,6 +17,7 @@ class KoGradientEditWidget;
 class KUndo2Command;
 class KoShape;
 class KoResource;
+Q_MOC_INCLUDE("KoResource.h")
 
 /**
  * A tool for editing gradient backgrounds of shapes.

@@ -591,7 +591,7 @@ void KoMainWindow::saveRecentFiles()
     KSharedConfigPtr config = componentData().config();
     debugMain << this << " Saving recent files list into config. componentData()=" << componentData().componentName();
     d->recent->saveEntries(config->group("RecentFiles"));
-    config->sync();
+    config->syncNow();
 
     // Tell all windows to reload their list, after saving
     // Doesn't work multi-process, but it's a start
@@ -1089,7 +1089,7 @@ void KoMainWindow::saveWindowSettings()
         debugMain << "KoMainWindow::saveWindowSettings";
         KConfigGroup mainWindowConfigGroup = config->group("MainWindow");
         KWindowConfig::saveWindowSize(windowHandle(), mainWindowConfigGroup);
-        config->sync();
+        config->syncNow();
         d->windowSizeDirty = false;
     }
 
@@ -1110,7 +1110,7 @@ void KoMainWindow::saveWindowSettings()
         }
     }
 
-    KSharedConfig::openConfig()->sync();
+    KSharedConfig::openConfig()->syncNow();
     resetAutoSaveSettings(); // Don't let KMainWindow override the good stuff we wrote down
 }
 
@@ -1881,7 +1881,7 @@ void KoMainWindow::newView()
 void KoMainWindow::createMainwindowGUI()
 {
     if (isHelpMenuEnabled() && !d->m_helpMenu) {
-        d->m_helpMenu = new KHelpMenu(this, componentData().aboutData(), true);
+        d->m_helpMenu = new KHelpMenu(this, componentData().aboutData());
 
         KActionCollection *actions = actionCollection();
         QAction *helpContentsAction = d->m_helpMenu->action(KHelpMenu::menuHelpContents);
