@@ -435,9 +435,11 @@ void ViewController::zoomTimeout()
     d->view->setZoom(newZoom);
     d->ignoreOffsetChange = false;
 
-    d->flickable->setProperty("contentX", newOffset.x());
-    d->flickable->setProperty("contentY", newOffset.y());
-    QMetaObject::invokeMethod(d->flickable, "returnToBounds");
+    // Zooming out can leave the document
+    const qreal maximumX = qMax(0.0, d->flickable->property("contentWidth").toReal() - d->flickable->width());
+    const qreal maximumY = qMax(0.0, d->flickable->property("contentHeight").toReal() - d->flickable->height());
+    d->flickable->setProperty("contentX", qBound(0.0, newOffset.x(), maximumX));
+    d->flickable->setProperty("contentY", qBound(0.0, newOffset.y(), maximumY));
 
     d->view->setVisible(true);
     d->zoomCenter = QVector3D{};
