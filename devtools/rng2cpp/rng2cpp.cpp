@@ -1205,7 +1205,7 @@ void defineGroup(QTextStream &out, const RNGItemPtr &item)
     }
     out << " {\n";
     out << "private:\n";
-    out << "    OdfWriter& xml;\n";
+    out << "    [[maybe_unused]] OdfWriter& xml;\n";
     out << "public:\n";
     RequiredArgsList r = makeFullRequiredArgsList(item);
     if (r.args.length()) {

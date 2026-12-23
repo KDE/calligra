@@ -26,6 +26,7 @@
 #include <QPainterPath>
 #include <QTransform>
 #include <QUrl>
+#include <QtEndian>
 
 #include <cmath>
 
@@ -1061,25 +1062,19 @@ void ODrawToOdf::setEnhancedGeometry(const MSO::OfficeArtSpContainer &o, Writer 
     if (!_v.data.isEmpty() && !segmentInfo.data.isEmpty()) {
         QVector<QPoint> verticesPoints;
 
-        //_v.data is an array of POINTs, MS-ODRAW, page 89
-        QByteArray xArray(sizeof(int), 0), yArray(sizeof(int), 0);
-        int step = _v.cbElem;
-        if (step == 0xfff0) {
-            step = 4;
+        // The POINT array may store two 16-bit coordinates instead of two 32-bit coordinates.
+        const int pointSize = _v.cbElem == 0xfff0 ? 4 : _v.cbElem;
+        constexpr int segmentSize = sizeof(quint16);
+        if ((pointSize != 4 && pointSize != 8) || _v.nElems > _v.data.size() / pointSize || segmentInfo.nElems > segmentInfo.data.size() / segmentSize) {
+            return;
         }
 
         int maxX = 0, minX = INT_MAX, maxY = 0, minY = INT_MAX;
-        int x, y;
-
-        // get vertice points
-        for (int i = 0, offset = 0; i < _v.nElems; i++, offset += step) {
-            // x coordinate of this point
-            xArray.replace(0, step / 2, _v.data.mid(offset, step / 2));
-            x = *(int *)xArray.data();
-
-            // y coordinate of this point
-            yArray.replace(0, step / 2, _v.data.mid(offset + step / 2, step / 2));
-            y = *(int *)yArray.data();
+        const int coordinateSize = pointSize / 2;
+        for (int i = 0; i < _v.nElems; ++i) {
+            const char *point = _v.data.constData() + i * pointSize;
+            const int x = pointSize == 4 ? qFromLittleEndian<quint16>(point) : qFromLittleEndian<qint32>(point);
+            const int y = pointSize == 4 ? qFromLittleEndian<quint16>(point + coordinateSize) : qFromLittleEndian<qint32>(point + coordinateSize);
 
             verticesPoints.append(QPoint(x, y));
 
@@ -1103,11 +1098,10 @@ void ODrawToOdf::setEnhancedGeometry(const MSO::OfficeArtSpContainer &o, Writer 
 
         // combine segmentationInfoData and verticePoints into enhanced-path string
         QString enhancedPath;
-        ushort msopathtype;
         bool nOffRange = false;
 
         for (int i = 0, n = 0; ((i < segmentInfo.nElems) && !nOffRange); i++) {
-            msopathtype = (((*(ushort *)(segmentInfo.data.data() + i * 2)) >> 13) & 0x7);
+            const auto msopathtype = qFromLittleEndian<quint16>(segmentInfo.data.constData() + i * segmentSize) >> 13;
 
             switch (msopathtype) {
             case msopathLineTo: {

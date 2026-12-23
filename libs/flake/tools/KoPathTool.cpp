@@ -15,6 +15,7 @@
 #include "KoPathPoint.h"
 #include "KoPathPointRubberSelectStrategy.h"
 #include "KoPathSegmentChangeStrategy.h"
+#include "KoPathShape_p.h"
 #include "KoPathToolHandle.h"
 #include "KoPointerEvent.h"
 #include "KoSelection.h"
