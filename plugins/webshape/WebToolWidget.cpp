@@ -85,7 +85,7 @@ WebToolWidget::WebToolWidget(WebTool *_tool)
 {
     m_widget.setupUi(this);
     connect(m_widget.urlEdit, &QLineEdit::editingFinished, this, &WebToolWidget::save);
-    connect(m_widget.useCache, &QCheckBox::stateChanged, this, &WebToolWidget::save);
+    connect(m_widget.useCache, &QCheckBox::checkStateChanged, this, &WebToolWidget::save);
     connect(m_tool, &WebTool::shapeChanged, this, &WebToolWidget::open);
 }
 
