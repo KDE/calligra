@@ -22,7 +22,7 @@ void fastbluralpha(QImage &img, int radius)
         return;
     }
 
-    QRgb *pix = (QRgb *)img.bits();
+    QRgb *pix = static_cast<QRgb *>(static_cast<void *>(img.bits()));
     int w = img.width();
     int h = img.height();
     int wm = w - 1;

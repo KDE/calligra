@@ -50,8 +50,8 @@ QImage GammaFilterEffect::processImage(const QImage &image, const KoFilterEffect
     const int left = context.filterRegion().left();
     const int right = context.filterRegion().right();
     const int width = result.width();
-    const QRgb *src = (const QRgb *)image.constBits();
-    QRgb *dst = (QRgb *)result.bits();
+    const QRgb *src = static_cast<const QRgb *>(static_cast<const void *>(image.constBits()));
+    QRgb *dst = static_cast<QRgb *>(static_cast<void *>(result.bits()));
 
     const int max = 255;
     const qreal invMax = 1.0 / max;

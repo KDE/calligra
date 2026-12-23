@@ -28,7 +28,7 @@ bool MonoFilterEffect::load(const KoXmlElement & /*element*/, const KoFilterEffe
 QImage MonoFilterEffect::processImage(const QImage &image, const KoFilterEffectRenderContext &context) const
 {
     QImage result = image.convertToFormat(QImage::Format_ARGB32);
-    QRgb *pixel = reinterpret_cast<QRgb *>(result.bits());
+    QRgb *pixel = static_cast<QRgb *>(static_cast<void *>(result.bits()));
     const int right = context.filterRegion().right();
     const int bottom = context.filterRegion().bottom();
     const int width = result.width();

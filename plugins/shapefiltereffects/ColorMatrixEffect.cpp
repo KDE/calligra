@@ -147,8 +147,8 @@ QImage ColorMatrixEffect::processImage(const QImage &image, const KoFilterEffect
 {
     QImage result = image;
 
-    const QRgb *src = (const QRgb *)image.constBits();
-    QRgb *dst = (QRgb *)result.bits();
+    const QRgb *src = static_cast<const QRgb *>(static_cast<const void *>(image.constBits()));
+    QRgb *dst = static_cast<QRgb *>(static_cast<void *>(result.bits()));
     int w = result.width();
 
     const qreal *m = m_matrix.data();

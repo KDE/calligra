@@ -61,8 +61,8 @@ QImage CompositeEffect::processImages(const QVector<QImage> &images, const KoFil
     }
 
     if (m_operation == Arithmetic) {
-        const QRgb *src = (QRgb *)images[1].constBits();
-        QRgb *dst = (QRgb *)result.bits();
+        const QRgb *src = static_cast<const QRgb *>(static_cast<const void *>(images[1].constBits()));
+        QRgb *dst = static_cast<QRgb *>(static_cast<void *>(result.bits()));
         int w = result.width();
 
         qreal sa, sr, sg, sb;

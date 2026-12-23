@@ -94,8 +94,8 @@ QImage ComponentTransferEffect::processImage(const QImage &image, const KoFilter
 {
     QImage result = image;
 
-    const QRgb *src = (const QRgb *)image.constBits();
-    QRgb *dst = (QRgb *)result.bits();
+    const QRgb *src = static_cast<const QRgb *>(static_cast<const void *>(image.constBits()));
+    QRgb *dst = static_cast<QRgb *>(static_cast<void *>(result.bits()));
     int w = result.width();
 
     qreal sa, sr, sg, sb;

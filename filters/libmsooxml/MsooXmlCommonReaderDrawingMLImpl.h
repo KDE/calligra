@@ -3815,7 +3815,7 @@ KoFilter::ConversionStatus MSOOXML_CURRENT_CLASS::read_duotone()
 
         image = image.convertToFormat(QImage::Format_ARGB32_Premultiplied);
         for (int y = 0; y < image.height(); y++) {
-            QRgb *scanline = reinterpret_cast<QRgb *>(image.scanLine(y));
+            QRgb *scanline = static_cast<QRgb *>(static_cast<void *>(image.scanLine(y)));
             for (int x = 0; x < image.width(); x++) {
                 QRgb c = scanline[x];
                 int luminosity = (5036060U * quint32(qRed(c)) + 9886846U * quint32(qGreen(c)) + 1920103U * quint32(qBlue(c))) >> 24;

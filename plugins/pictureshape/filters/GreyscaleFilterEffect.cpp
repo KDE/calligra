@@ -34,8 +34,8 @@ QImage GreyscaleFilterEffect::processImage(const QImage &image, const KoFilterEf
     const int left = context.filterRegion().left();
     const int right = context.filterRegion().right();
     const int width = result.width();
-    const QRgb *src = (const QRgb *)image.constBits();
-    QRgb *dst = (QRgb *)result.bits();
+    const QRgb *src = static_cast<const QRgb *>(static_cast<const void *>(image.constBits()));
+    QRgb *dst = static_cast<QRgb *>(static_cast<void *>(result.bits()));
 
     for (int row = context.filterRegion().top(); row < bottom; ++row) {
         for (int col = left; col < right; ++col) {

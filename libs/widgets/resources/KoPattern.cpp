@@ -256,7 +256,7 @@ bool KoPattern::init(QByteArray &bytes)
         // Grayscale
         qint32 val;
         for (quint32 y = 0; y < bh.height; ++y) {
-            QRgb *pixels = reinterpret_cast<QRgb *>(pattern.scanLine(y));
+            QRgb *pixels = static_cast<QRgb *>(static_cast<void *>(pattern.scanLine(y)));
             for (quint32 x = 0; x < bh.width; ++x, ++k) {
                 if (k > dataSize) {
                     qWarning() << "failed to load grayscale pattern" << filename();
@@ -275,7 +275,7 @@ bool KoPattern::init(QByteArray &bytes)
         qint32 val;
         qint32 alpha;
         for (quint32 y = 0; y < bh.height; ++y) {
-            QRgb *pixels = reinterpret_cast<QRgb *>(pattern.scanLine(y));
+            QRgb *pixels = static_cast<QRgb *>(static_cast<void *>(pattern.scanLine(y)));
             for (quint32 x = 0; x < bh.width; ++x, ++k) {
                 if (k + 2 > dataSize) {
                     qWarning() << "failed to load grayscale +_ alpha pattern" << filename();
@@ -290,7 +290,7 @@ bool KoPattern::init(QByteArray &bytes)
     } else if (bh.bytes == 3) {
         // RGB without alpha
         for (quint32 y = 0; y < bh.height; ++y) {
-            QRgb *pixels = reinterpret_cast<QRgb *>(pattern.scanLine(y));
+            QRgb *pixels = static_cast<QRgb *>(static_cast<void *>(pattern.scanLine(y)));
             for (quint32 x = 0; x < bh.width; ++x) {
                 if (k + 3 > dataSize) {
                     qWarning() << "failed to load RGB pattern" << filename();
@@ -303,7 +303,7 @@ bool KoPattern::init(QByteArray &bytes)
     } else if (bh.bytes == 4) {
         // Has alpha
         for (quint32 y = 0; y < bh.height; ++y) {
-            QRgb *pixels = reinterpret_cast<QRgb *>(pattern.scanLine(y));
+            QRgb *pixels = static_cast<QRgb *>(static_cast<void *>(pattern.scanLine(y)));
             for (quint32 x = 0; x < bh.width; ++x) {
                 if (k + 4 > dataSize) {
                     qWarning() << "failed to load RGB + Alpha pattern" << filename();

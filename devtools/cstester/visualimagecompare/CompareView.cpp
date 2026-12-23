@@ -73,7 +73,6 @@ void CompareView::update(const QImage &image1, const QImage &image2, const QStri
 void CompareView::setLabelText()
 {
     QSize stackSize(m_stack->size());
-    QSize diffSize(m_diffLabel->size());
     // the maximum size of the images can be the width of the widget - 4 / 2 and the height of the stack
     int minLength = qMin((size().width() - 4) / 2, stackSize.height());
     QSize newSize(minLength, minLength);
@@ -100,9 +99,9 @@ QImage CompareView::difference(const QImage &image1, const QImage &image2)
     quint32 height = size.height();
     QImage result(width, height, QImage::Format_ARGB32);
     for (quint32 y = 0; y < height; ++y) {
-        QRgb *scanLineRes = (QRgb *)result.scanLine(y);
-        QRgb *scanLineIn1 = (QRgb *)image1.scanLine(y);
-        QRgb *scanLineIn2 = (QRgb *)image2.scanLine(y);
+        QRgb *scanLineRes = static_cast<QRgb *>(static_cast<void *>(result.scanLine(y)));
+        const QRgb *scanLineIn1 = static_cast<const QRgb *>(static_cast<const void *>(image1.scanLine(y)));
+        const QRgb *scanLineIn2 = static_cast<const QRgb *>(static_cast<const void *>(image2.scanLine(y)));
         for (quint32 x = 0; x < width; ++x) {
             if (scanLineIn1[x] == scanLineIn2[x]) {
                 scanLineRes[x] = qRgb(lighten(qRed(scanLineIn1[x])), lighten(qGreen(scanLineIn1[x])), lighten(qBlue(scanLineIn1[x])));

@@ -73,8 +73,8 @@ QImage KoAbstractGradient::generatePreview(int width, int height) const
     const int darkBackground = 128;
     const int lightBackground = 128 + 63;
 
-    QRgb *lineA = reinterpret_cast<QRgb *>(image.scanLine(0));
-    QRgb *lineB = reinterpret_cast<QRgb *>(image.scanLine(checkerSize));
+    QRgb *lineA = static_cast<QRgb *>(static_cast<void *>(image.scanLine(0)));
+    QRgb *lineB = static_cast<QRgb *>(static_cast<void *>(image.scanLine(checkerSize)));
 
     // first create the two reference lines
     for (int x = 0; x < image.width(); ++x) {
@@ -103,7 +103,7 @@ QImage KoAbstractGradient::generatePreview(int width, int height) const
     // now copy lines accordingly
     for (int y = 0; y < image.height(); ++y) {
         bool firstLine = (y % checkerSize_2) < checkerSize;
-        QRgb *line = reinterpret_cast<QRgb *>(image.scanLine(y));
+        QRgb *line = static_cast<QRgb *>(static_cast<void *>(image.scanLine(y)));
         if (line == lineA || line == lineB)
             continue;
 

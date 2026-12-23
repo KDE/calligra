@@ -150,8 +150,8 @@ QImage ConvolveMatrixEffect::processImage(const QImage &image, const KoFilterEff
 
     int dstPixel, srcPixel;
     qreal sumA, sumR, sumG, sumB;
-    const QRgb *src = (const QRgb *)image.constBits();
-    QRgb *dst = (QRgb *)result.bits();
+    const QRgb *src = static_cast<const QRgb *>(static_cast<const void *>(image.constBits()));
+    QRgb *dst = static_cast<QRgb *>(static_cast<void *>(result.bits()));
 
     const QRect roi = context.filterRegion().toRect();
     const int minX = roi.left();
