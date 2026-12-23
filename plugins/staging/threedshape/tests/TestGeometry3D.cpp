@@ -211,7 +211,7 @@ private Q_SLOTS:
     void testLatheOpenProfile()
     {
         // A cone: a line from the axis to the rim; faces touching the axis become triangles.
-        const Mesh3D mesh = Geometry3D::lathe({QPolygonF({{0, 100}, {50, 0}})}, 12, 2 * M_PI, true, true);
+        const Mesh3D mesh = Geometry3D::lathe({QPolygonF{{0, 100}, {50, 0}}}, 12, 2 * M_PI, true, true);
         QCOMPARE(mesh.faces.size(), 12);
         for (const Face3D &face : mesh.faces) {
             QCOMPARE(face.contours.first().size(), 3);
