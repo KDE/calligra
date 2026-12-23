@@ -35,7 +35,6 @@ class CALLIGRA_SHEETS_ENGINE_EXPORT FunctionParameter
 {
 public:
     FunctionParameter();
-    FunctionParameter(const FunctionParameter &param);
     explicit FunctionParameter(const QDomElement &element);
 
     QString helpText() const

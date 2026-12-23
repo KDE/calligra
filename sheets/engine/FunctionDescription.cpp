@@ -72,13 +72,6 @@ FunctionParameter::FunctionParameter()
     m_range = false;
 }
 
-FunctionParameter::FunctionParameter(const FunctionParameter &param)
-{
-    m_help = param.m_help;
-    m_type = param.m_type;
-    m_range = param.m_range;
-}
-
 FunctionParameter::FunctionParameter(const QDomElement &element)
 {
     m_type = KSpread_Float;
