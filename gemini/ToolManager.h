@@ -8,6 +8,7 @@
 #pragma once
 
 #include <QObject>
+#include <QPointF>
 #include <QString>
 #include <qqmlregistration.h>
 
@@ -27,6 +28,12 @@ public:
     QString currentToolId() const;
 
     Q_INVOKABLE void requestToolChange(const QString &toolId);
+    Q_INVOKABLE bool startEditingPage(QObject *document, int pageNumber);
+
+    /// Switch between the text and shape tools of a text document, depending on what is at @p position in the view
+    Q_INVOKABLE void selectToolAt(const QPointF &position);
+    /// Whether @p position in the view of a text document is on the selected shapes or their handles
+    Q_INVOKABLE bool isOnSelectedShape(const QPointF &position) const;
 
 Q_SIGNALS:
     void currentToolChanged();

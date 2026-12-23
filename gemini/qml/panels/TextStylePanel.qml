@@ -17,6 +17,8 @@ import org.kde.ki18n
 QQC2.ScrollView {
     id: root
 
+    property string title: KI18n.i18nc("@title", "Paragraph Styles")
+    property bool showHeading: true
     property alias document: paragraphStyles.document
     property alias textEditor: paragraphStyles.textEditor
 
@@ -34,9 +36,15 @@ QQC2.ScrollView {
             id: paragraphStyles
         }
 
-        header: Kirigami.ListSectionHeader {
-            width: ListView.view.width
-            text: KI18n.i18nc("@title", "Paragraph Styles")
+        header: root.showHeading ? heading : null
+
+        Component {
+            id: heading
+
+            Kirigami.ListSectionHeader {
+                width: ListView.view.width
+                text: root.title
+            }
         }
 
         delegate: Delegates.RoundedItemDelegate {

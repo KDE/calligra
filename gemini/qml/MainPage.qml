@@ -9,12 +9,14 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Dialogs as Dialogs
+import QtQuick.Layouts
 import QtCore
 import "components"
 import "panels"
 import org.kde.calligra.gemini
 import org.kde.calligra 1.0 as Calligra
 import org.kde.kirigami 2.7 as Kirigami
+import org.kde.kirigamiaddons.components as Addons
 import org.kde.ki18n
 
 Kirigami.Page {
@@ -30,7 +32,24 @@ Kirigami.Page {
     readonly property bool loaded: documentPage !== null && documentPage.loaded
 
     readonly property bool textToolActive: ToolManager.currentToolId === "TextToolFactory_ID";
-    readonly property bool imageToolActive: ToolManager.currentToolId === "InteractionTool";
+    // Shapes can have their own tools, for example to edit the points of a path
+    readonly property bool shapeToolActive: !["", "TextToolFactory_ID", "PageToolFactory_ID", "KSpreadCellToolId"].includes(ToolManager.currentToolId);
+
+    readonly property bool editing: base.loaded && !base.documentPage.navigateMode
+    readonly property bool textFormattingAvailable: base.editing && base.textToolActive && textFormatting.textEditor !== null
+    /// Phone layout: read first, then edit with the tools at the bottom
+    readonly property bool compact: width < Kirigami.Units.gridUnit * 50
+    readonly property bool drawerAvailable: base.compact && (base.textFormattingAvailable || (base.editing && base.shapeToolActive))
+    /// Always there when it fits, so that the document does not move when editing starts
+    readonly property bool sidebarVisible: base.loaded && !base.compact && !base.isSpreadsheet
+    readonly property Component currentPanel: (base.isPresentation ? !base.textToolActive : base.editing && base.shapeToolActive)
+        ? shapePanel : formattingPanel
+
+    onDrawerAvailableChanged: {
+        if (!drawerAvailable) {
+            formattingDrawer.close();
+        }
+    }
 
     title: ApplicationController.windowTitle;
 
@@ -43,10 +62,29 @@ Kirigami.Page {
     topPadding: 0;
     leftPadding: 0;
     rightPadding: 0;
-    bottomPadding: 0;
+    // Keep the edited part of the document above the drawer
+    bottomPadding: formattingDrawer.opened ? Math.max(0, formattingDrawer.height - (editingToolBar.visible ? editingToolBar.height : 0)) : 0;
+
+    footer: EditingToolBar {
+        id: editingToolBar;
+        visible: base.drawerAvailable;
+        actions: [
+            formatAction, boldAction, italicAction, underlineAction, bulletListAction, alignmentAction,
+            insertImageAction, fillAction, outlineAction, arrangeAction, deleteAction
+        ]
+    }
 
     onBackRequested: event => {
-        base.closeToolbarMenus();
+        if (formattingDrawer.opened) {
+            event.accepted = true;
+            formattingDrawer.close();
+            return;
+        }
+        if (Kirigami.Settings.isMobile && base.editing) {
+            event.accepted = true;
+            base.documentPage.navigateMode = true;
+            return;
+        }
         if (ApplicationController.isDocumentModified()) {
             event.accepted = true;
             saveBeforeExitDialog.open();
@@ -55,16 +93,26 @@ Kirigami.Page {
 
     // Apply a format change and give the keyboard focus back to the document
     function applyFormat(change) {
-        base.closeToolbarMenus();
         change();
         if (base.documentPage) {
             base.documentPage.canvas.forceActiveFocus();
         }
     }
 
+    function leavePanel(): void {
+        formattingDrawer.close();
+        base.focusDocument();
+    }
+
+    // Type in the document again after using the sidebar, the drawer keeps the focus
+    function focusDocument(): void {
+        if (!formattingDrawer.visible && base.documentPage) {
+            Qt.callLater(base.documentPage.canvas.forceActiveFocus);
+        }
+    }
+
     // Ask for a color, then pass it to onAccepted
     function pickColor(title, color, onAccepted) {
-        base.closeToolbarMenus();
         colorDialog.title = title;
         colorDialog.selectedColor = color.valid ? color : "black";
         colorDialog.acceptCallback = onAccepted;
@@ -72,7 +120,6 @@ Kirigami.Page {
     }
 
     function openFind(): void {
-        base.closeToolbarMenus();
         findBar.visible = true;
         findBar.focusSearchField();
     }
@@ -104,91 +151,37 @@ Kirigami.Page {
         onActivated: base.documentPage.setZoom(1)
     }
 
-    function closeToolbarMenus(): void {
-        textStylePopup.close();
-        imageToolsPopup.close();
+    // At the top on phones too, the bottom is for the editing tools
+    globalToolBarStyle: Kirigami.ApplicationHeaderStyle.ToolBar
+    actions: base.compact ? base.compactActions : base.wideActions
+
+    titleDelegate: Kirigami.Heading {
+        // Leave room for all the compact actions
+        Layout.maximumWidth: base.compact ? base.width - Kirigami.Units.gridUnit * 13 : implicitWidth;
+        Layout.minimumWidth: 0;
+        maximumLineCount: 1;
+        elide: Text.ElideMiddle;
+        text: base.title;
     }
 
-    actions: [
-        Kirigami.Action {
-            text: base.isPresentation
-                ? KI18n.i18nc("@action:intoolbar", "Slides")
-                : KI18n.i18nc("@action:intoolbar", "Pages");
-            icon.name: base.documentPage?.thumbnailDrawer?.visible
-                ? "sidebar-collapse-left-symbolic"
-                : "sidebar-expand-left-symbolic";
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            visible: Kirigami.Settings.isMobile && base.loaded && base.documentPage.compactLayout && base.documentPage.thumbnailDrawer !== null;
-            onTriggered: {
-                base.closeToolbarMenus();
-                const drawer = base.documentPage.thumbnailDrawer;
-                if (drawer.visible) {
-                    drawer.close();
-                } else {
-                    drawer.open();
-                }
-            }
-        },
-        Kirigami.Action {
-            text: KI18n.i18nc("@action:intoolbar", "Save");
-            icon.name: "document-save";
-            onTriggered: {
-                base.closeToolbarMenus();
-                base.application.saveDocument(null);
-            }
-        },
-        Kirigami.Action {
-            text: KI18n.i18nc("@action:intoolbar", "Undo");
-            icon.name: "edit-undo";
-            enabled: ApplicationController.canUndo;
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: {
-                base.closeToolbarMenus();
-                ApplicationController.undo();
-            }
-        },
-        Kirigami.Action {
-            text: KI18n.i18nc("@action:intoolbar", "Redo");
-            icon.name: "edit-redo";
-            enabled: ApplicationController.canRedo;
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: {
-                base.closeToolbarMenus();
-                ApplicationController.redo();
-            }
-        },
-        Kirigami.Action {
-            text: KI18n.i18nc("@action:intoolbar Stop editing the document", "Done");
-            icon.name: "dialog-ok";
-            visible: base.documentPage ? !base.documentPage.navigateMode : false;
-            onTriggered: {
-                base.closeToolbarMenus();
-                base.documentPage.navigateMode = true;
-            }
-        },
+    readonly property list<Kirigami.Action> compactActions: [
+        pagesAction, undoAction, redoAction, findAction, presentAction, doneAction, moreAction
+    ]
 
-        // Text tool
+    // Only on phones, the sidebar has these otherwise
+    readonly property list<Kirigami.Action> quickActions: [
         Kirigami.Action {
-            separator: true;
-            visible: base.textToolActive;
-        },
-        Kirigami.Action {
-            text: KI18n.i18nc("@action:intoolbar", "Text Style");
-            icon.name: "draw-text";
-            visible: base.textToolActive;
-            displayHint: Kirigami.DisplayHint.IconOnly;
+            id: formatAction;
+            text: KI18n.i18nc("@action:intoolbar", "Format");
+            icon.name: base.textToolActive ? "draw-text" : "document-properties";
+            displayHint: Kirigami.DisplayHint.IconOnly | Kirigami.DisplayHint.KeepVisible;
             onTriggered: {
-                base.closeToolbarMenus();
-                textStylePopup.open();
-            }
-        },
-        Kirigami.Action {
-            visible: base.textToolActive;
-            displayComponent: QQC2.Label {
-                text: textFormatting.fontFamily.length > 0 ? KI18n.i18nc("@info:status font family and point size", "%1 %2", textFormatting.fontFamily, textFormatting.fontSize) : "";
+                Qt.inputMethod.hide();
+                formattingDrawer.open();
             }
         },
         FormatAction {
+            id: boldAction;
             text: KI18n.i18nc("@action:intoolbar", "Bold");
             icon.name: "format-text-bold";
             visible: base.textToolActive;
@@ -196,6 +189,7 @@ Kirigami.Page {
             onFormatToggled: active => base.applyFormat(() => textFormatting.bold = active);
         },
         FormatAction {
+            id: italicAction;
             text: KI18n.i18nc("@action:intoolbar", "Italic");
             icon.name: "format-text-italic";
             visible: base.textToolActive;
@@ -203,6 +197,7 @@ Kirigami.Page {
             onFormatToggled: active => base.applyFormat(() => textFormatting.italic = active);
         },
         FormatAction {
+            id: underlineAction;
             text: KI18n.i18nc("@action:intoolbar", "Underline");
             icon.name: "format-text-underline";
             visible: base.textToolActive;
@@ -210,6 +205,7 @@ Kirigami.Page {
             onFormatToggled: active => base.applyFormat(() => textFormatting.underline = active);
         },
         FormatAction {
+            id: bulletListAction;
             text: KI18n.i18nc("@action:intoolbar", "Bullet List");
             icon.name: "format-list-unordered";
             visible: base.textToolActive;
@@ -217,6 +213,7 @@ Kirigami.Page {
             onFormatToggled: active => base.applyFormat(() => textFormatting.bulletList = active);
         },
         Kirigami.Action {
+            id: alignmentAction;
             text: KI18n.i18nc("@action:intoolbar", "Alignment");
             icon.name: ["format-justify-left", "format-justify-center", "format-justify-right", "format-justify-fill"][textFormatting.alignment];
             visible: base.textToolActive;
@@ -247,26 +244,11 @@ Kirigami.Page {
                 onFormatToggled: base.applyFormat(() => textFormatting.alignment = TextFormat.AlignJustify);
             }
         },
-
-        // Image tool
         Kirigami.Action {
-            separator: true;
-            visible: base.imageToolActive;
-        },
-        Kirigami.Action {
-            text: KI18n.i18nc("@action:intoolbar", "Insert Image…");
-            icon.name: "insert-image";
-            visible: base.imageToolActive && shapeFormat.canInsertImage;
-            displayHint: Kirigami.DisplayHint.IconOnly;
-            onTriggered: {
-                base.closeToolbarMenus();
-                insertImageDialog.open();
-            }
-        },
-        Kirigami.Action {
+            id: fillAction;
             text: KI18n.i18nc("@action:intoolbar", "Fill");
             icon.name: "format-fill-color";
-            visible: base.imageToolActive;
+            visible: base.shapeToolActive;
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
 
@@ -282,9 +264,10 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
+            id: outlineAction;
             text: KI18n.i18nc("@action:intoolbar", "Outline");
             icon.name: "draw-line";
-            visible: base.imageToolActive;
+            visible: base.shapeToolActive;
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
 
@@ -299,20 +282,11 @@ Kirigami.Page {
                 onTriggered: shapeFormat.removeStroke();
             }
         },
-        FormatAction {
-            text: KI18n.i18nc("@action:intoolbar", "Shadow");
-            icon.name: "";
-            // No shadow icon in Breeze
-            displayHint: Kirigami.DisplayHint.NoPreference;
-            visible: base.imageToolActive;
-            enabled: shapeFormat.hasSelection;
-            formatActive: shapeFormat.shadow;
-            onFormatToggled: active => shapeFormat.shadow = active;
-        },
         Kirigami.Action {
+            id: arrangeAction;
             text: KI18n.i18nc("@action:intoolbar", "Arrange");
             icon.name: "object-order-front";
-            visible: base.imageToolActive;
+            visible: base.shapeToolActive;
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
 
@@ -336,26 +310,102 @@ Kirigami.Page {
                 icon.name: "object-order-back";
                 onTriggered: shapeFormat.sendToBack();
             }
-        },
+        }
+    ]
+
+    readonly property list<Kirigami.Action> wideActions: [
         Kirigami.Action {
-            text: KI18n.i18nc("@action:intoolbar", "Opacity");
-            icon.name: "edit-opacity";
-            visible: base.imageToolActive;
-            enabled: shapeFormat.hasSelection;
+            id: pagesAction;
+            text: base.isPresentation
+                ? KI18n.i18nc("@action:intoolbar", "Slides")
+                : KI18n.i18nc("@action:intoolbar", "Pages");
+            icon.name: base.documentPage?.thumbnailDrawer?.visible
+                ? "sidebar-collapse-left-symbolic"
+                : "sidebar-expand-left-symbolic";
             displayHint: Kirigami.DisplayHint.IconOnly;
+            visible: base.compact && base.loaded && !base.editing && base.documentPage.thumbnailDrawer !== null;
             onTriggered: {
-                base.closeToolbarMenus();
-                imageToolsPopup.open();
+                const drawer = base.documentPage.thumbnailDrawer;
+                if (drawer.visible) {
+                    drawer.close();
+                } else {
+                    drawer.open();
+                }
             }
         },
         Kirigami.Action {
+            id: saveAction;
+            text: KI18n.i18nc("@action:intoolbar", "Save");
+            icon.name: "document-save";
+            onTriggered: {
+                base.application.saveDocument(null);
+            }
+        },
+        Kirigami.Action {
+            id: undoAction;
+            text: KI18n.i18nc("@action:intoolbar", "Undo");
+            icon.name: "edit-undo";
+            enabled: ApplicationController.canUndo;
+            visible: !base.compact || base.editing;
+            displayHint: Kirigami.DisplayHint.IconOnly | (base.compact ? Kirigami.DisplayHint.KeepVisible : 0);
+            onTriggered: {
+                ApplicationController.undo();
+            }
+        },
+        Kirigami.Action {
+            id: redoAction;
+            text: KI18n.i18nc("@action:intoolbar", "Redo");
+            icon.name: "edit-redo";
+            enabled: ApplicationController.canRedo;
+            visible: !base.compact || base.editing;
+            displayHint: Kirigami.DisplayHint.IconOnly | (base.compact ? Kirigami.DisplayHint.KeepVisible : 0);
+            onTriggered: {
+                ApplicationController.redo();
+            }
+        },
+        Kirigami.Action {
+            id: editAction;
+            text: KI18n.i18nc("@action:intoolbar Start editing the document", "Edit");
+            // For the floating button, which only shows the icon
+            tooltip: text;
+            icon.name: "document-edit-symbolic";
+            visible: base.loaded && !base.editing;
+            onTriggered: base.documentPage.startEditing();
+        },
+        Kirigami.Action {
+            id: doneAction;
+            text: KI18n.i18nc("@action:intoolbar Stop editing the document", "Done");
+            icon.name: "dialog-ok";
+            visible: base.editing;
+            displayHint: base.compact ? Kirigami.DisplayHint.KeepVisible | Kirigami.DisplayHint.IconOnly : Kirigami.DisplayHint.NoPreference;
+            onTriggered: {
+                base.documentPage.navigateMode = true;
+            }
+        },
+
+        // Everything else about shapes and text is in the sidebar
+        Kirigami.Action {
+            separator: true;
+            visible: base.editing && base.shapeToolActive;
+        },
+        Kirigami.Action {
+            id: insertImageAction;
+            text: KI18n.i18nc("@action:intoolbar", "Insert Image…");
+            icon.name: "insert-image";
+            visible: base.editing && base.shapeToolActive && shapeFormat.canInsertImage;
+            displayHint: base.compact ? Kirigami.DisplayHint.IconOnly : Kirigami.DisplayHint.NoPreference;
+            onTriggered: {
+                insertImageDialog.open();
+            }
+        },
+        Kirigami.Action {
+            id: deleteAction;
             text: KI18n.i18nc("@action:intoolbar", "Delete");
             icon.name: "edit-delete";
-            visible: base.imageToolActive;
+            visible: base.editing && base.shapeToolActive;
             enabled: shapeFormat.hasSelection;
             displayHint: Kirigami.DisplayHint.IconOnly;
             onTriggered: {
-                base.closeToolbarMenus();
                 shapeFormat.deleteSelection();
             }
         },
@@ -364,6 +414,7 @@ Kirigami.Page {
             separator: true;
         },
         Kirigami.Action {
+            id: zoomAction;
             text: base.documentPage ? KI18n.i18nc("@action:intoolbar %1 is the zoom level", "%1%", Math.round(base.documentPage.zoom * 100)) : "";
             tooltip: KI18n.i18nc("@info:tooltip", "Zoom");
             icon.name: "zoom";
@@ -403,11 +454,12 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
+            id: presentAction;
             text: KI18n.i18nc("@action:intoolbar", "Present");
             icon.name: "view-presentation";
-            visible: base.isPresentation;
+            visible: base.isPresentation && !(base.compact && base.editing);
+            displayHint: base.compact ? Kirigami.DisplayHint.IconOnly : Kirigami.DisplayHint.NoPreference;
             onTriggered: {
-                base.closeToolbarMenus();
                 base.application.pageStack.layers.push(presentationDJMode);
                 // With an external screen the slides are shown there (see PresentationDJMode),
                 // and this window becomes the full screen presenter console.
@@ -418,22 +470,22 @@ Kirigami.Page {
         },
 
         Kirigami.Action {
+            id: saveAsAction;
             text: KI18n.i18nc("@action:inmenu", "Save As…");
             icon.name: "document-save-as";
             shortcut: StandardKey.SaveAs;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
             onTriggered: {
-                base.closeToolbarMenus();
                 base.application.saveDocumentAs();
             }
         },
         Kirigami.Action {
+            id: exportAction;
             text: KI18n.i18nc("@action:inmenu", "Export as PDF…");
             icon.name: "application-pdf";
             visible: !base.isSpreadsheet;
             displayHint: Kirigami.DisplayHint.AlwaysHide;
             onTriggered: {
-                base.closeToolbarMenus();
                 base.application.exportToPdf();
             }
         },
@@ -450,10 +502,12 @@ Kirigami.Page {
             displayHint: Kirigami.DisplayHint.AlwaysHide;
         },
         Kirigami.Action {
+            id: findAction;
             text: KI18n.i18nc("@action:inmenu", "Find…");
             icon.name: "edit-find";
             enabled: base.documentPage !== null && !base.isSpreadsheet;
-            displayHint: Kirigami.DisplayHint.AlwaysHide;
+            visible: !base.compact || (!base.editing && !base.isSpreadsheet);
+            displayHint: base.compact ? Kirigami.DisplayHint.IconOnly : Kirigami.DisplayHint.AlwaysHide;
             onTriggered: base.openFind();
         },
         Kirigami.Action {
@@ -464,6 +518,26 @@ Kirigami.Page {
         }
     ]
 
+    Kirigami.Action {
+        id: moreAction;
+        text: KI18n.i18nc("@action:intoolbar", "More");
+        icon.name: "overflow-menu-symbolic";
+        displayHint: Kirigami.DisplayHint.KeepVisible | Kirigami.DisplayHint.IconOnly;
+        onTriggered: {
+            formattingDrawer.close();
+            documentMenu.popup();
+        }
+    }
+    Addons.ConvergentContextMenu {
+        id: documentMenu;
+        displayMode: Addons.ConvergentContextMenu.BottomDrawer;
+        actions: [saveAction, saveAsAction, exportAction, zoomAction]
+        headerContentItem: Kirigami.Heading {
+            level: 2;
+            text: base.title;
+            elide: Text.ElideMiddle;
+        }
+    }
     ShapeFormat {
         id: shapeFormat;
     }
@@ -510,7 +584,12 @@ Kirigami.Page {
     }
     Loader {
         id: viewLoader;
-        anchors.fill: parent;
+        anchors {
+            top: parent.top
+            left: parent.left
+            right: formattingSeparator.left
+            bottom: parent.bottom
+        }
         // Loading blocks the event loop, so only start once the page and its placeholder are shown
         active: false;
         sourceComponent: base.isPresentation ? stageView : base.isSpreadsheet ? sheetsView : wordsView;
@@ -544,9 +623,6 @@ Kirigami.Page {
                 base.application.pageStack.layers.pop();
             });
         }
-        function onCanvasInteractionStarted(): void {
-            base.closeToolbarMenus();
-        }
     }
     Component { id: stageView; StageDocumentPage {} }
     Component { id: sheetsView; SheetsDocumentPage {} }
@@ -577,43 +653,140 @@ Kirigami.Page {
         thumbnailSize: Qt.size(base.width, base.height);
     }
 
-    QQC2.Popup {
-        id: textStylePopup;
-        x: Kirigami.Units.smallSpacing;
-        y: Kirigami.Units.smallSpacing;
-        padding: 0;
-        contentItem: TextStylePanel {
-            document: base.documentPage ? base.documentPage.document.document : null;
-            textEditor: base.documentPage ? base.documentPage.textEditor : null;
-            onStyleActivated: textStylePopup.close()
+    Kirigami.Separator {
+        id: formattingSeparator
+
+        anchors {
+            top: formattingSidebar.top
+            right: formattingSidebar.left
+            bottom: formattingSidebar.bottom
         }
+        visible: formattingSidebar.visible
+        width: visible ? implicitWidth : 0
     }
-    QQC2.Popup {
-        id: imageToolsPopup;
-        x: base.width - width - Kirigami.Units.smallSpacing;
-        y: Kirigami.Units.smallSpacing;
-        padding: Kirigami.Units.largeSpacing;
-        contentItem: ImageToolsPanel {
-            shapeFormat: shapeFormat;
+
+    Rectangle {
+        id: formattingSidebar
+
+        anchors {
+            top: parent.top
+            right: parent.right
+            bottom: parent.bottom
+        }
+        visible: base.sidebarVisible
+        width: visible ? Kirigami.Units.gridUnit * 16 : 0
+        color: Kirigami.Theme.backgroundColor
+
+        Kirigami.Theme.colorSet: Kirigami.Theme.View
+        Kirigami.Theme.inherit: false
+
+        ColumnLayout {
+            anchors.fill: parent
+            spacing: 0
+
+            Loader {
+                Layout.fillWidth: true
+                Layout.margins: Kirigami.Units.largeSpacing
+                Layout.minimumHeight: Kirigami.Units.gridUnit * 2
+                sourceComponent: sidebarPanel.item?.headerComponent ?? null
+            }
+
+            Kirigami.Separator {
+                Layout.fillWidth: true
+            }
+
+            Loader {
+                id: sidebarPanel
+
+                Layout.fillWidth: true
+                Layout.fillHeight: true
+                active: base.sidebarVisible
+                enabled: base.editing
+                sourceComponent: base.currentPanel
+            }
         }
     }
 
-    QQC2.Dialog {
+    Addons.FloatingButton {
+        anchors {
+            right: parent.right
+            bottom: parent.bottom
+            bottomMargin: base.documentPage?.footerHeight ?? 0
+        }
+        margins: Kirigami.Units.gridUnit
+        visible: base.compact && base.loaded && !base.editing
+        action: editAction
+    }
+
+    Addons.BottomDrawer {
+        id: formattingDrawer
+
+        parent: QQC2.Overlay.overlay
+        focus: true
+        // The document stays usable, to change what is selected
+        modal: false
+        dim: false
+        closePolicy: QQC2.Popup.CloseOnEscape
+        // Leave at least half of the window to the document
+        height: Math.min(contentItem.implicitHeight, Math.round(base.Window.height * 0.5))
+
+        onClosed: {
+            if (base.editing) {
+                base.documentPage.canvas.forceActiveFocus();
+            }
+        }
+
+        headerContentItem: Loader {
+            active: drawerPanel.status === Loader.Ready
+            sourceComponent: active ? drawerPanel.item?.headerComponent ?? null : null
+        }
+
+        Loader {
+            id: drawerPanel
+
+            active: formattingDrawer.visible
+            sourceComponent: base.currentPanel
+
+            // Shortcuts outside of the drawer do not get the back key while it has focus
+            Shortcut {
+                sequence: "Back"
+                onActivated: formattingDrawer.close()
+            }
+        }
+    }
+
+    Component {
+        id: formattingPanel
+
+        TextFormattingPanel {
+            format: textFormatting
+            document: base.documentPage ? base.documentPage.document.document : null
+            onCloseRequested: base.leavePanel()
+            onApplied: base.focusDocument()
+        }
+    }
+
+    Component {
+        id: shapePanel
+
+        ShapeFormattingPanel {
+            format: shapeFormat
+            onApplied: base.focusDocument()
+        }
+    }
+
+    Addons.MessageDialog {
         id: saveBeforeExitDialog
         parent: QQC2.Overlay.overlay
-        anchors.centerIn: parent
-        modal: true
+        dialogType: Addons.MessageDialog.Warning
         title: KI18n.i18nc("@title:window", "Save Changes")
+        subtitle: KI18n.i18nc("@info", "The document was modified. Do you want to save it before closing?")
         standardButtons: QQC2.Dialog.Save | QQC2.Dialog.Discard | QQC2.Dialog.Cancel
-
-        contentItem: QQC2.Label {
-            text: KI18n.i18nc("@info", "The document was modified. Do you want to save it before closing?")
-            wrapMode: Text.WordWrap
-        }
 
         onAccepted: base.application.saveDocument(() => base.application.pageStack.layers.pop())
         onDiscarded: {
             ApplicationController.discardChanges()
+            saveBeforeExitDialog.close()
             base.application.pageStack.layers.pop()
         }
     }

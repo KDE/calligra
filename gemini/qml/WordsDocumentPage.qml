@@ -38,6 +38,20 @@ DocumentPage {
         wordsDocument.currentIndex = page - 1;
     }
 
+    function startEditing(): void {
+        if (!ToolManager.startEditingPage(wordsDocument.document, currentPage)) {
+            return;
+        }
+        enterEditMode();
+    }
+
+    function enterEditMode(): void {
+        navigateMode = false;
+        wordsCanvas.forceActiveFocus();
+        Qt.inputMethod.show();
+        canvasInteractionStarted();
+    }
+
     onNavigateModeChanged: {
         if (navigateMode) {
             // Back from editing, so drop the selection
@@ -161,6 +175,12 @@ DocumentPage {
         }
         clip: true
 
+        // The virtual keyboard or the format drawer opened
+        onHeightChanged: {
+            if (!base.navigateMode) {
+                Qt.callLater(wordsCanvas.ensureCursorVisible);
+            }
+        }
         onWidthChanged: {
             if (base.zoomFits) {
                 Qt.callLater(base.zoomToFit);
@@ -202,12 +222,17 @@ DocumentPage {
                 id: wordsCanvas
                 anchors.fill: parent
                 document: wordsDocument
+                onAboutToPress: position => {
+                    if (!base.navigateMode) {
+                        ToolManager.selectToolAt(position);
+                    }
+                }
             }
 
             Flickable {
                 id: controllerFlickable
 
-                enabled: base.navigateMode
+                enabled: base.navigateMode || base.touchEditing
 
                 anchors.fill: parent
                 boundsBehavior: Flickable.StopAtBounds
@@ -215,27 +240,26 @@ DocumentPage {
                 onContentXChanged: bgScrollArea.contentX = contentX
                 onContentYChanged: bgScrollArea.contentY = contentY
 
-                PinchArea {
-                    x: controllerFlickable.contentX
-                    y: controllerFlickable.contentY
-                    width: controllerFlickable.width
-                    height: controllerFlickable.height
-
-                    onPinchStarted: base.canvasInteractionStarted()
-                    onPinchUpdated: pinch => {
-                        const center = mapToItem(controllerFlickable, pinch.center.x, pinch.center.y);
-                        controllerItem.zoomAroundPoint(controllerItem.zoom * (pinch.scale / pinch.previousScale - 1), center.x, center.y);
-                        base.zoomFits = false;
+                CanvasTouchArea {
+                    flickable: controllerFlickable
+                    viewController: controllerItem
+                    canvas: wordsCanvas
+                    editing: !base.navigateMode
+                    selectWords: ToolManager.currentToolId === "TextToolFactory_ID"
+                    movesAt: point => ToolManager.isOnSelectedShape(point)
+                    onTapped: {
+                        if (ToolManager.currentToolId === "TextToolFactory_ID") {
+                            Qt.inputMethod.show();
+                        } else {
+                            Qt.inputMethod.hide();
+                        }
                     }
-                    onPinchFinished: controllerFlickable.returnToBounds()
-
-                    MouseArea {
-                        anchors.fill: parent
-                        onClicked: base.canvasInteractionStarted()
-                        onDoubleClicked: {
-                            ToolManager.requestToolChange("TextToolFactory_ID");
-                            base.navigateMode = false;
-                            base.canvasInteractionStarted();
+                    onInteractionStarted: base.canvasInteractionStarted()
+                    onZoomed: base.zoomFits = false
+                    onEditRequested: position => {
+                        base.startEditing();
+                        if (!base.navigateMode) {
+                            wordsCanvas.click(position);
                         }
                     }
                 }

@@ -119,6 +119,13 @@ void CellInput::apply(const QString &text)
     m_selection->initialize(QPoint(cursor.x(), cursor.y() + 1), sheet);
 }
 
+void CellInput::finishEditing()
+{
+    if (m_selection) {
+        m_selection->emitCloseEditor(true);
+    }
+}
+
 bool CellInput::goToCell(const QString &name)
 {
     if (!isActive()) {

@@ -88,11 +88,13 @@ QQC2.ToolBar {
         }
         QQC2.ToolButton {
             text: KI18n.i18nc("@option:check", "Match Case")
+            visible: root.width >= Kirigami.Units.gridUnit * 30
             checkable: true
             checked: root.search.caseSensitive
             onToggled: root.search.caseSensitive = checked
         }
         Item {
+            visible: root.width >= Kirigami.Units.gridUnit * 30
             Layout.fillWidth: true
         }
         QQC2.ToolButton {

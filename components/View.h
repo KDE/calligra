@@ -88,6 +88,21 @@ public:
      */
     void setZoom(float newValue);
 
+    /**
+     * Click on the canvas at \p position, for touch input handled outside of the view.
+     */
+    Q_INVOKABLE void click(const QPointF &position);
+    /**
+     * Start selecting at \p position, or select the word there when \p word is true.
+     */
+    Q_INVOKABLE void beginSelection(const QPointF &position, bool word);
+    Q_INVOKABLE void extendSelection(const QPointF &position);
+    Q_INVOKABLE void endSelection(const QPointF &position);
+    /**
+     * Scroll to the text cursor when it is outside of the view.
+     */
+    Q_INVOKABLE void ensureCursorVisible();
+
 Q_SIGNALS:
     /**
      * \brief Emitted when a link in the document is clicked.
@@ -96,6 +111,11 @@ Q_SIGNALS:
      * `document://` will be used.
      */
     void linkClicked(const QUrl &url);
+
+    /**
+     * Emitted before a press at \p position is delivered to the canvas, so that the tool can still change.
+     */
+    void aboutToPress(const QPointF &position);
 
     /**
      * Notify signal for property #document.

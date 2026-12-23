@@ -32,6 +32,13 @@ DocumentPage {
         }
     }
 
+    function startEditing(): void {
+        ToolManager.requestToolChange("InteractionTool");
+        navigateMode = false;
+        stageCanvas.forceActiveFocus();
+        canvasInteractionStarted();
+    }
+
     onNavigateModeChanged: {
         if (navigateMode) {
             // Back from editing, so drop the selection
@@ -218,29 +225,13 @@ DocumentPage {
                     }
                 }
 
-                PinchArea {
-                    x: controllerFlickable.contentX
-                    y: controllerFlickable.contentY
-                    width: controllerFlickable.width
-                    height: controllerFlickable.height
-
-                    onPinchStarted: base.canvasInteractionStarted()
-                    onPinchUpdated: pinch => {
-                        const center = mapToItem(controllerFlickable, pinch.center.x, pinch.center.y);
-                        controllerItem.zoomAroundPoint(controllerItem.zoom * (pinch.scale / pinch.previousScale - 1), center.x, center.y);
-                        base.zoomFits = false;
-                    }
-                    onPinchFinished: controllerFlickable.returnToBounds()
-
-                    MouseArea {
-                        anchors.fill: parent
-                        onClicked: base.canvasInteractionStarted()
-                        onDoubleClicked: {
-                            ToolManager.requestToolChange("InteractionTool");
-                            base.navigateMode = false;
-                            base.canvasInteractionStarted();
-                        }
-                    }
+                CanvasTouchArea {
+                    flickable: controllerFlickable
+                    viewController: controllerItem
+                    canvas: stageCanvas
+                    onInteractionStarted: base.canvasInteractionStarted()
+                    onZoomed: base.zoomFits = false
+                    onEditRequested: base.startEditing()
                 }
             }
         }

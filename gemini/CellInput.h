@@ -43,6 +43,9 @@ public:
     /// Set the input of the current cell to @p text, then go to the cell below
     Q_INVOKABLE void apply(const QString &text);
 
+    /// Close the editor in the cell, keeping what was typed
+    Q_INVOKABLE void finishEditing();
+
     /// Select the cell or range named @p name, returns whether the name is valid
     Q_INVOKABLE bool goToCell(const QString &name);
 

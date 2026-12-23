@@ -7,7 +7,7 @@ import org.kde.kirigami as Kirigami
 import org.kde.calligra as Calligra
 
 /**
- * What the Words and Stage document pages have in common.
+ * What the document pages have in common.
  */
 Item {
     id: root
@@ -17,11 +17,15 @@ Item {
     property Calligra.ViewController viewController
     /// Whether input scrolls the document instead of editing it
     property bool navigateMode: true
+    /// Whether dragging scrolls while editing, instead of selecting like a mouse does
+    readonly property bool touchEditing: !navigateMode && (Kirigami.Settings.isMobile || Kirigami.Settings.hasTransientTouchInput)
     /// Whether the zoom follows the size of the view
     property bool zoomFits: false
 
     readonly property bool compactLayout: width < Kirigami.Units.gridUnit * 50
     property QQC2.Drawer thumbnailDrawer
+    /// Height of what is shown below the document
+    property real footerHeight: 0
 
     onCompactLayoutChanged: {
         if (!compactLayout && thumbnailDrawer) {
@@ -39,6 +43,10 @@ Item {
     signal loadingFailed(message: string)
     /// The zoom has to be fitted to the size of the view
     signal fitRequested()
+
+    /// Leave the navigate mode, implemented by each kind of document
+    function startEditing(): void {
+    }
 
     function setZoom(value: real): void {
         zoomFits = false;

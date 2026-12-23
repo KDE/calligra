@@ -7,6 +7,7 @@ import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
+import "components"
 import org.kde.calligra as Calligra
 import org.kde.calligra.gemini
 import org.kde.ki18n
@@ -17,8 +18,9 @@ DocumentPage {
     document: sheetsDocument
     canvas: sheetsCanvas
     viewController: controllerItem
-    // Cells are selected and edited with the pointer, so start in edit mode
-    navigateMode: false
+    footerHeight: sheetTabs.visible ? sheetTabs.height : 0
+    // Cells are selected and edited with the pointer, so start in edit mode on the desktop
+    navigateMode: Kirigami.Settings.isMobile
 
     onFitRequested: controllerItem.zoomToFitWidth(documentArea.width)
 
@@ -30,7 +32,15 @@ DocumentPage {
     onNavigateModeChanged: {
         if (!navigateMode) {
             ToolManager.requestToolChange("KSpreadCellToolId");
+        } else {
+            cellInput.finishEditing();
         }
+    }
+
+    function startEditing(): void {
+        navigateMode = false;
+        focusCanvas();
+        canvasInteractionStarted();
     }
 
     Calligra.Document {
@@ -61,11 +71,14 @@ DocumentPage {
         id: formulaBar
 
         anchors {
-            top: parent.top
+            // Close to the keyboard on phones
+            top: base.compactLayout ? undefined : parent.top
+            bottom: base.compactLayout ? parent.bottom : undefined
             left: parent.left
             right: parent.right
         }
-        visible: base.loaded
+        position: base.compactLayout ? QQC2.ToolBar.Footer : QQC2.ToolBar.Header
+        visible: base.loaded && !(base.compactLayout && base.navigateMode)
 
         contentItem: RowLayout {
             spacing: Kirigami.Units.smallSpacing
@@ -75,23 +88,32 @@ DocumentPage {
 
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 5
                 enabled: cellInput.active
-                text: cellInput.cellName
                 horizontalAlignment: TextInput.AlignHCenter
                 Accessible.name: KI18n.i18nc("@label:textbox", "Cell")
                 QQC2.ToolTip.text: KI18n.i18nc("@info:tooltip", "Type a cell, such as B5, to go to it")
                 QQC2.ToolTip.visible: hovered
                 QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-                onAccepted: {
-                    if (!cellInput.goToCell(text)) {
-                        text = Qt.binding(() => cellInput.cellName);
+                // The cell can notify while typing, which must not reset the text
+                readonly property bool editing: formulaBar.focus && focus
+
+                Binding on text {
+                    value: cellInput.cellName
+                    when: !cellNameField.editing
+                    restoreMode: Binding.RestoreNone
+                }
+
+                // Typing replaces the name
+                onActiveFocusChanged: {
+                    if (activeFocus) {
+                        Qt.callLater(selectAll);
                     }
+                }
+                onAccepted: {
+                    cellInput.goToCell(text);
                     base.focusCanvas();
                 }
-                Keys.onEscapePressed: {
-                    text = Qt.binding(() => cellInput.cellName);
-                    base.focusCanvas();
-                }
+                Keys.onEscapePressed: base.focusCanvas()
             }
 
             QQC2.Label {
@@ -106,19 +128,48 @@ DocumentPage {
                 Layout.fillWidth: true
                 enabled: cellInput.active
                 readOnly: cellInput.readOnly
-                text: cellInput.text
                 placeholderText: KI18n.i18nc("@info:placeholder", "Cell contents or formula")
                 Accessible.name: KI18n.i18nc("@label:textbox", "Cell contents")
 
+                // The cell can notify while typing, which must not reset the text
+                readonly property bool editing: formulaBar.focus && focus
+
+                Binding on text {
+                    value: cellInput.text
+                    when: !cellContentField.editing
+                    restoreMode: Binding.RestoreNone
+                }
+
                 onAccepted: {
                     cellInput.apply(text);
-                    text = Qt.binding(() => cellInput.text);
                     base.focusCanvas();
                 }
-                Keys.onEscapePressed: {
-                    text = Qt.binding(() => cellInput.text);
-                    base.focusCanvas();
-                }
+                Keys.onEscapePressed: base.focusCanvas()
+            }
+
+            QQC2.ToolButton {
+                text: KI18n.i18nc("@action:button Discard what was typed in the cell", "Cancel")
+                icon.name: "dialog-cancel-symbolic"
+                display: QQC2.AbstractButton.IconOnly
+                focusPolicy: Qt.NoFocus
+                visible: base.compactLayout && cellContentField.editing
+                onClicked: base.focusCanvas()
+
+                QQC2.ToolTip.text: text
+                QQC2.ToolTip.visible: hovered
+                QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+            }
+            QQC2.ToolButton {
+                text: KI18n.i18nc("@action:button Keep what was typed in the cell", "Accept")
+                icon.name: "dialog-ok-symbolic"
+                display: QQC2.AbstractButton.IconOnly
+                focusPolicy: Qt.NoFocus
+                visible: base.compactLayout && cellContentField.editing
+                onClicked: cellContentField.accepted()
+
+                QQC2.ToolTip.text: text
+                QQC2.ToolTip.visible: hovered
+                QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
             }
         }
     }
@@ -127,7 +178,7 @@ DocumentPage {
         id: documentArea
 
         anchors {
-            top: formulaBar.visible ? formulaBar.bottom : parent.top
+            top: formulaBar.visible && !base.compactLayout ? formulaBar.bottom : parent.top
             left: parent.left
             right: parent.right
             bottom: sheetTabs.top
@@ -192,7 +243,7 @@ DocumentPage {
         Flickable {
             id: controllerFlickable
 
-            enabled: base.navigateMode
+            enabled: base.navigateMode || base.touchEditing
 
             anchors {
                 top: parent.top
@@ -203,28 +254,14 @@ DocumentPage {
             }
             boundsBehavior: Flickable.StopAtBounds
 
-            PinchArea {
-                x: controllerFlickable.contentX
-                y: controllerFlickable.contentY
-                width: controllerFlickable.width
-                height: controllerFlickable.height
-
-                onPinchStarted: base.canvasInteractionStarted()
-                onPinchUpdated: pinch => {
-                    const center = mapToItem(controllerFlickable, pinch.center.x, pinch.center.y);
-                    controllerItem.zoomAroundPoint(controllerItem.zoom * (pinch.scale / pinch.previousScale - 1), center.x, center.y);
-                    base.zoomFits = false;
-                }
-                onPinchFinished: controllerFlickable.returnToBounds()
-
-                MouseArea {
-                    anchors.fill: parent
-                    onClicked: base.canvasInteractionStarted()
-                    onDoubleClicked: {
-                        base.navigateMode = false;
-                        base.canvasInteractionStarted();
-                    }
-                }
+            CanvasTouchArea {
+                flickable: controllerFlickable
+                viewController: controllerItem
+                canvas: sheetsCanvas
+                editing: !base.navigateMode
+                onInteractionStarted: base.canvasInteractionStarted()
+                onZoomed: base.zoomFits = false
+                onEditRequested: base.startEditing()
             }
 
             Calligra.ViewController {
@@ -268,7 +305,7 @@ DocumentPage {
         anchors {
             left: parent.left
             right: parent.right
-            bottom: parent.bottom
+            bottom: formulaBar.visible && base.compactLayout ? formulaBar.top : parent.bottom
         }
         position: QQC2.TabBar.Footer
         currentIndex: sheetsDocument.currentIndex

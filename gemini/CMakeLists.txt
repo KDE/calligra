@@ -1,7 +1,9 @@
 project(calligragemini)
 
 include(ECMFindQmlModule)
+ecm_find_qmlmodule(org.kde.kirigamiaddons.components REQUIRED)
 ecm_find_qmlmodule(org.kde.kirigamiaddons.delegates REQUIRED)
+ecm_find_qmlmodule(org.kde.kirigamiaddons.formcard REQUIRED)
 ecm_find_qmlmodule(org.kde.ki18n REQUIRED)
 
 include_directories(${KOMAIN_INCLUDES}
@@ -70,11 +72,16 @@ qt_add_qml_module(calligragemini
         qml/WelcomePage.qml
         qml/WordsDocumentPage.qml
         qml/components/DocumentTile.qml
+        qml/components/CanvasTouchArea.qml
+        qml/components/EditingToolBar.qml
         qml/components/FindBar.qml
         qml/components/FormatAction.qml
+        qml/components/FormatButtons.qml
         qml/components/Thumbnail.qml
         qml/components/ZoomWheelHandler.qml
         qml/panels/ImageToolsPanel.qml
+        qml/panels/ShapeFormattingPanel.qml
+        qml/panels/TextFormattingPanel.qml
         qml/panels/TextStylePanel.qml
         qml/welcomepages/CustomDocWords.qml
         qml/welcomepages/TemplateGrid.qml

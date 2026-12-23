@@ -43,6 +43,7 @@ public:
     bool sendEvent(QEvent *event);
     void setActive(bool newActive);
     void sendMouseEvent(QMouseEvent *event, QEvent::Type type);
+    void sendLeftButtonEvent(const QPointF &position, QEvent::Type type);
 
     View *q;
 
@@ -144,6 +145,42 @@ void View::setZoom(float newValue)
     if (d->document && d->document->zoomController()) {
         d->document->zoomController()->setZoom(KoZoomMode::ZOOM_CONSTANT, newValue);
         update();
+    }
+}
+
+void View::click(const QPointF &position)
+{
+    forceActiveFocus(Qt::MouseFocusReason);
+    d->sendLeftButtonEvent(position, QEvent::GraphicsSceneMousePress);
+    d->sendLeftButtonEvent(position, QEvent::GraphicsSceneMouseRelease);
+}
+
+void View::beginSelection(const QPointF &position, bool word)
+{
+    if (word) {
+        // The tool proxy turns the second press into a double click
+        click(position);
+    } else {
+        forceActiveFocus(Qt::MouseFocusReason);
+    }
+    d->sendLeftButtonEvent(position, QEvent::GraphicsSceneMousePress);
+}
+
+void View::extendSelection(const QPointF &position)
+{
+    d->sendLeftButtonEvent(position, QEvent::GraphicsSceneMouseMove);
+}
+
+void View::endSelection(const QPointF &position)
+{
+    d->sendLeftButtonEvent(position, QEvent::GraphicsSceneMouseRelease);
+}
+
+void View::ensureCursorVisible()
+{
+    const QRect cursor = inputMethodQuery(Qt::ImCursorRectangle).toRect();
+    if (cursor.height() > 0 && d->document && d->document->canvasController()) {
+        d->document->canvasController()->ensureVisible(cursor.adjusted(0, 0, 1, 0), false);
     }
 }
 
@@ -293,6 +330,10 @@ bool View::Private::sendEvent(QEvent *event)
 
 void View::Private::sendMouseEvent(QMouseEvent *event, QEvent::Type type)
 {
+    if (type == QEvent::GraphicsSceneMousePress) {
+        Q_EMIT q->aboutToPress(event->position());
+    }
+
     // The canvas is at our origin
     QGraphicsSceneMouseEvent sceneEvent(type);
     sceneEvent.setPos(event->position());
@@ -307,4 +348,13 @@ void View::Private::sendMouseEvent(QMouseEvent *event, QEvent::Type type)
         sceneEvent.setButtonDownScreenPos(event->button(), event->globalPosition().toPoint());
     }
     sendEvent(&sceneEvent);
+}
+
+void View::Private::sendLeftButtonEvent(const QPointF &position, QEvent::Type type)
+{
+    const bool move = type == QEvent::GraphicsSceneMouseMove;
+    const Qt::MouseButtons buttons = type == QEvent::GraphicsSceneMouseRelease ? Qt::NoButton : Qt::LeftButton;
+    // Only carries the position and buttons to the scene event
+    QMouseEvent event(QEvent::MouseMove, position, q->mapToGlobal(position), move ? Qt::NoButton : Qt::LeftButton, buttons, Qt::NoModifier);
+    sendMouseEvent(&event, type);
 }
