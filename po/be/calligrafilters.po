@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2007-05-25 12:32+0300\n"
 "Last-Translator: Darafei Praliaskouski <komzpa@licei2.com>\n"
 "Language-Team: Belarusian <i18n@mova.org>\n"
@@ -741,7 +741,7 @@ msgstr "Магчыма, файл пашкоджаны. Ліст будзе пр�
 msgid "Skipping a table."
 msgstr "Пропуск ліста."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, fuzzy, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -754,7 +754,7 @@ msgstr ""
 "праграмы, яе аварыйнае завяршэнне або паказ няслушных дадзеных. Вы жадаеце "
 "працягнуць адкрыццё гэтага дакумента?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, fuzzy, kde-format
 msgid "Unsupported document version"
 msgstr "Непадтрымоўваная версія дакумента"

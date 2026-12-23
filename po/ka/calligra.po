@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2026-08-31 06:02+0200\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"PO-Revision-Date: 2026-12-22 07:20+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -379,7 +379,7 @@ msgid "A simple path shape"
 msgstr "უბრალო კონტური"
 
 #: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:45
+#: text/InsertVariableAction.cpp:42
 #, kde-format
 msgid "%1 Options"
 msgstr "%1-ის მორგება"
@@ -1477,7 +1477,7 @@ msgstr "PDF-ად გატანა"
 msgid "Cannot export to the specified file"
 msgstr "მითითებულ ფაილში გატანის შეცდომა"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:105
 #, kde-format
 msgid "Document"
 msgstr "დოკუმენტი"
@@ -2146,7 +2146,7 @@ msgid "Page  %1"
 msgstr "გვერდი  %1"
 
 #: pageapp/KoPADocumentModel.cpp:176
-#: pageapp/KoPADocumentStructureDocker.cpp:111
+#: pageapp/KoPADocumentStructureDocker.cpp:113
 #, kde-format
 msgid "Layer"
 msgstr "ფენა"
@@ -2177,7 +2177,7 @@ msgid "Rename Layer"
 msgstr "ფენის სახელის შეცვლა"
 
 #: pageapp/KoPADocumentModel.cpp:310
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #, kde-format
 msgid "Slide"
 msgstr "სლაიდი"
@@ -2212,119 +2212,119 @@ msgstr "აქ ჩაკოპირება"
 msgid "C&ancel"
 msgstr "&გაუქმება"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "ახალი სლაიდის ან ფენის დამატება"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:100
+#: pageapp/KoPADocumentStructureDocker.cpp:101
 #, kde-format
 msgid "Slides"
 msgstr "სლაიდები"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:102
+#: pageapp/KoPADocumentStructureDocker.cpp:104
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "ახალი გვერდის ან ფენის დამატება"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "გვერდი"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:118
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:120
+#: pageapp/KoPADocumentStructureDocker.cpp:650
 #, kde-format
 msgid "Delete selected objects"
 msgstr "მონიშნული ობიექტების წაშლა"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:126
+#: pageapp/KoPADocumentStructureDocker.cpp:128
 #, kde-format
 msgid "Raise selected objects"
 msgstr "მონიშნული ობიექტების აწევა"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:132
+#: pageapp/KoPADocumentStructureDocker.cpp:134
 #, kde-format
 msgid "Lower selected objects"
 msgstr "მონიშნული ობიექტების დაწევა"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:141
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Minimal View"
 msgstr "მინიმალური ხედი"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:143
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Detailed View"
 msgstr "დეტალური ხედი"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:145
+#: pageapp/KoPADocumentStructureDocker.cpp:147
 #, kde-format
 msgid "Thumbnail View"
 msgstr "მინიატურის ხედი"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:155
+#: pageapp/KoPADocumentStructureDocker.cpp:157
 #, kde-format
 msgid "View mode"
 msgstr "ხედის რეჟიმი"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "შეიყვანეთ ახალი ფენის სახელი:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New Layer"
 msgstr "ახალი ფენა"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New layer"
 msgstr "ახალი ფენა"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:317
+#: pageapp/KoPADocumentStructureDocker.cpp:322
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "ახალი ფენა"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:348
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "ფენის წაშლა"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "ყველა ფენის წაშლა შეუძლებელია. საჭიროა, ერთი ფენა მაინც გქონდეთ."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Error deleting layers"
 msgstr "ფენების წაშლის შეცდომა"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:646
 #, kde-format
 msgid "Add a new slide"
 msgstr "ახალი სლაიდის დამატება"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:648
 #, kde-format
 msgid "Add a new page"
 msgstr "ახალი გვერდის დამატება"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:652
 #, kde-format
 msgid "Cut"
 msgstr "ამოჭრა"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:653
 #, kde-format
 msgid "Copy"
 msgstr "დააკოპირე"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:628
+#: pageapp/KoPADocumentStructureDocker.cpp:654
 #, kde-format
 msgid "Paste"
 msgstr "ჩასმა"
@@ -2739,12 +2739,9 @@ msgid "Split sections endings"
 msgstr "მონიშნულის დასასრულების დაყოფა"
 
 #: text/commands/SplitTableCellCommand.cpp:13
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Split Cell"
-msgstr "უჯრედების დაყოფა"
+msgstr "უჯრედების გაყოფა"
 
 #: text/commands/TextPasteCommand.cpp:33
 msgctxt "(qtundo-format)"
@@ -2835,8 +2832,8 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "ორმაგი"
 
-#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
-#: text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:1976
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "ახალი პარაგრაფი"
@@ -2883,114 +2880,79 @@ msgid "Split Cells"
 msgstr "უჯრედების დაყოფა"
 
 #: text/KoTextEditor.cpp:1179
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Shadow"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Heading Rows"
-msgstr "ჩრდილის დაყენება"
+msgstr "სათაურის მწკრივების დაყენება"
 
 #: text/KoTextEditor.cpp:1192
 msgctxt "(qtundo-format) Table undo action"
 msgid "Allow Table to Split"
-msgstr ""
+msgstr "ცხრილის გაყოფის დაშვება"
 
 #: text/KoTextEditor.cpp:1214
 msgctxt "(qtundo-format) Table undo action"
 msgid "Keep Rows Together"
-msgstr ""
+msgstr "მწკრივების ერთად შენარჩუნება"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Table"
-msgstr "ცხრილის ჩასმა"
+msgstr "ცხრილის დაცვა"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Table"
-msgstr "ცხრილის ჩასმა"
+msgstr "ცხრილის დაცვის მოხსნა"
 
 #: text/KoTextEditor.cpp:1245
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Shape Properties"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Properties"
-msgstr "ფორმის თვისებები"
+msgstr "ცხრილის თვისებები"
 
 #: text/KoTextEditor.cpp:1328
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Column Width"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Column Width"
-msgstr "სვეტის სიგანის მორგება"
+msgstr "სვეტის სიგანის დაყენება"
 
 #: text/KoTextEditor.cpp:1350
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Row Height"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Row Height"
-msgstr "მწკრივის სიმაღლის მორგება"
+msgstr "მწკრივის სიმაღლის დაყენება"
 
 #: text/KoTextEditor.cpp:1367
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Distribute shapes"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Distribute Columns"
-msgstr "განაწილებული ფორმები"
+msgstr "სვეტების განაწილება"
 
 #: text/KoTextEditor.cpp:1396
-#, fuzzy
-#| msgid "Page Background"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Background"
-msgstr "გვერდის ფონი"
+msgstr "უჯრედის ფონი"
 
 #: text/KoTextEditor.cpp:1407
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Alignment"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Alignment"
-msgstr "გასწორების შეცვლა"
+msgstr "უჯრედის სწორება"
 
 #: text/KoTextEditor.cpp:1414
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Padding"
-msgstr ""
+msgstr "უჯრედის შევსება"
 
 #: text/KoTextEditor.cpp:1487
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Styles"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Style"
-msgstr "სტილების შეცვლა"
+msgstr "ცხრილის სტილი"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Merge Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Cells"
-msgstr "უჯრედების შერწყმა"
+msgstr "უჯრედების დაცვა"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Cells"
-msgstr "უჯრედების დაყოფა"
+msgstr "უჯრედების დაცვის მოხსნა"
 
 #: text/KoTextEditor.cpp:1576
 msgctxt "(qtundo-format)"
@@ -3025,7 +2987,7 @@ msgid "Add Citation"
 msgstr "ციტატის დამატება"
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
-#: text/KoTextEditor.cpp:1847
+#: text/KoTextEditor.cpp:1849
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "აკრეფა"
@@ -3749,39 +3711,47 @@ msgstr "პალიტრა"
 msgid "Add/Remove Colors"
 msgstr "ფერების დამატება/წაშლა"
 
-#: widgets/KoFillConfigWidget.cpp:146
+#: widgets/KoFillConfigWidget.cpp:155
 #, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "არაფერი"
 
-#: widgets/KoFillConfigWidget.cpp:154
+#: widgets/KoFillConfigWidget.cpp:163
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "მყარი"
 
-#: widgets/KoFillConfigWidget.cpp:162
+#: widgets/KoFillConfigWidget.cpp:171
 #, kde-format
 msgid "Gradient"
 msgstr "გრადაცია"
 
-#: widgets/KoFillConfigWidget.cpp:170
+#: widgets/KoFillConfigWidget.cpp:179
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Paste Image"
+msgctxt "@info:tooltip Page fill using a tiled image"
+msgid "Image"
+msgstr "გამოსახულების ჩასმა"
+
+#: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
 msgid "Pattern"
 msgstr "შაბლონი"
 
-#: widgets/KoFillConfigWidget.cpp:184
+#: widgets/KoFillConfigWidget.cpp:193
 #, kde-format
 msgid "Change the filling color"
 msgstr "შევსების ფერის შეცვლა"
 
-#: widgets/KoFillConfigWidget.cpp:194
+#: widgets/KoFillConfigWidget.cpp:203
 #, kde-format
 msgid "Change the filling gradient"
 msgstr "შევსების გრადიენტის შეცვლა"
 
-#: widgets/KoFillConfigWidget.cpp:200
+#: widgets/KoFillConfigWidget.cpp:209
 #, kde-format
 msgid "Change the filling pattern"
 msgstr "შევსების ნიმუშის შეცვლა"

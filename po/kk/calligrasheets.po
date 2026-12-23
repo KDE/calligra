@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2013-10-17 04:56+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -14900,7 +14900,7 @@ msgstr "Қ&ортындылар..."
 msgid "Sheet %1 could not be found for printing"
 msgstr "Басып шығаратын %1 беті табылған жоқ"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, kde-format
 msgid "Nothing to print for sheet(s) %1."
 msgstr "%1 бет(тер)інде басып шығаратын ештеңе жоқ."

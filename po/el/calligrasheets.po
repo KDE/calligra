@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tables\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2024-09-19 14:25+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -15116,7 +15116,7 @@ msgstr "Συγκεντρωτικοί (&pivot) πίνακες..."
 msgid "Sheet %1 could not be found for printing"
 msgstr "Το φύλλο %1 δεν μπορεί να βρεθεί για εκτύπωση"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, kde-format
 msgid "Nothing to print for sheet(s) %1."
 msgstr "Δεν υπάρχει τίποτα για εκτύπωση στο φύλλο(α) %1."

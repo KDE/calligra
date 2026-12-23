@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs_colors4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2022-12-23 20:49+0000\n"
 "Last-Translator: Pedro Morais <morais@kde.org>\n"
 "Language-Team: pt <kde-i18n-pt@kde.org>\n"
@@ -403,7 +403,7 @@ msgid "A simple path shape"
 msgstr "Uma forma simples de caminho"
 
 #: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:45
+#: text/InsertVariableAction.cpp:42
 #, kde-format
 msgid "%1 Options"
 msgstr "Opções do %1"
@@ -1510,7 +1510,7 @@ msgstr "Exportar como PDF"
 msgid "Cannot export to the specified file"
 msgstr "Não é possível exportar para o ficheiro indicado"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:105
 #, kde-format
 msgid "Document"
 msgstr "Documento"
@@ -2186,7 +2186,7 @@ msgid "Page  %1"
 msgstr "Página %1"
 
 #: pageapp/KoPADocumentModel.cpp:176
-#: pageapp/KoPADocumentStructureDocker.cpp:111
+#: pageapp/KoPADocumentStructureDocker.cpp:113
 #, kde-format
 msgid "Layer"
 msgstr "Camada"
@@ -2217,7 +2217,7 @@ msgid "Rename Layer"
 msgstr "Mudar o Nome da Camada"
 
 #: pageapp/KoPADocumentModel.cpp:310
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #, kde-format
 msgid "Slide"
 msgstr "Deslizar"
@@ -2252,121 +2252,121 @@ msgstr "&Copiar para Aqui"
 msgid "C&ancel"
 msgstr "C&ancelar"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "Adicionar um 'slide' ou camada novo"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:100
+#: pageapp/KoPADocumentStructureDocker.cpp:101
 #, fuzzy, kde-format
 #| msgid "Slide"
 msgid "Slides"
 msgstr "Deslizar"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:102
+#: pageapp/KoPADocumentStructureDocker.cpp:104
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "Adicionar uma página ou camada nova"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "Página"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:118
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:120
+#: pageapp/KoPADocumentStructureDocker.cpp:650
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Apagar os objectos seleccionados"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:126
+#: pageapp/KoPADocumentStructureDocker.cpp:128
 #, kde-format
 msgid "Raise selected objects"
 msgstr "Elevar os objectos seleccionados"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:132
+#: pageapp/KoPADocumentStructureDocker.cpp:134
 #, kde-format
 msgid "Lower selected objects"
 msgstr "Baixar os objectos seleccionados"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:141
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Minimal View"
 msgstr "Vista Mínima"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:143
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Detailed View"
 msgstr "Vista Detalhada"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:145
+#: pageapp/KoPADocumentStructureDocker.cpp:147
 #, kde-format
 msgid "Thumbnail View"
 msgstr "Vista em Miniaturas"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:155
+#: pageapp/KoPADocumentStructureDocker.cpp:157
 #, kde-format
 msgid "View mode"
 msgstr "Modo de visualização"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Indique o nome da camada nova:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New Layer"
 msgstr "Nova Camada"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New layer"
 msgstr "Nova camada"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:317
+#: pageapp/KoPADocumentStructureDocker.cpp:322
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Criar uma Camada"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:348
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Apagar a Camada"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 "Não é possível remover todas as camadas. É necessária pelo menos uma camada."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Erro ao apagar as camadas"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:646
 #, kde-format
 msgid "Add a new slide"
 msgstr "Adicionar um 'slide' novo"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:648
 #, kde-format
 msgid "Add a new page"
 msgstr "Adicionar uma página nova"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:652
 #, kde-format
 msgid "Cut"
 msgstr "Cortar"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:653
 #, kde-format
 msgid "Copy"
 msgstr "Copiar"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:628
+#: pageapp/KoPADocumentStructureDocker.cpp:654
 #, kde-format
 msgid "Paste"
 msgstr "Colar"
@@ -2881,8 +2881,8 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Duplo"
 
-#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
-#: text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:1976
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Novo Parágrafo"
@@ -3068,7 +3068,7 @@ msgid "Add Citation"
 msgstr "Adicionar uma Citação"
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
-#: text/KoTextEditor.cpp:1847
+#: text/KoTextEditor.cpp:1849
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "Escrita"
@@ -3795,39 +3795,47 @@ msgstr "Paleta"
 msgid "Add/Remove Colors"
 msgstr "Adicionar/Remover Cores"
 
-#: widgets/KoFillConfigWidget.cpp:146
+#: widgets/KoFillConfigWidget.cpp:155
 #, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Nenhum"
 
-#: widgets/KoFillConfigWidget.cpp:154
+#: widgets/KoFillConfigWidget.cpp:163
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "Sólido"
 
-#: widgets/KoFillConfigWidget.cpp:162
+#: widgets/KoFillConfigWidget.cpp:171
 #, kde-format
 msgid "Gradient"
 msgstr "Gradiente"
 
-#: widgets/KoFillConfigWidget.cpp:170
+#: widgets/KoFillConfigWidget.cpp:179
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Paste Image"
+msgctxt "@info:tooltip Page fill using a tiled image"
+msgid "Image"
+msgstr "Colar a Imagem"
+
+#: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
 msgid "Pattern"
 msgstr "Padrão"
 
-#: widgets/KoFillConfigWidget.cpp:184
+#: widgets/KoFillConfigWidget.cpp:193
 #, kde-format
 msgid "Change the filling color"
 msgstr "Mudar a cor de preenchimento"
 
-#: widgets/KoFillConfigWidget.cpp:194
+#: widgets/KoFillConfigWidget.cpp:203
 #, kde-format
 msgid "Change the filling gradient"
 msgstr "Mudar o gradiente de preenchimento"
 
-#: widgets/KoFillConfigWidget.cpp:200
+#: widgets/KoFillConfigWidget.cpp:209
 #, kde-format
 msgid "Change the filling pattern"
 msgstr "Mudar o padrão de preenchimento"

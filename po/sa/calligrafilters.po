@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2024-12-20 21:51+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -742,7 +742,7 @@ msgstr "सञ्चिका दूषिता इव दृश्यते।
 msgid "Skipping a table."
 msgstr "एकं सारणीं त्यक्त्वा।"
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -754,7 +754,7 @@ msgstr ""
 "कृते लिखितम् आसीत् । एतां सञ्चिकां पठित्वा विचित्रव्यवहारः, दुर्घटना वा दत्तांशस्य "
 "अशुद्धप्रदर्शनं वा भवितुम् अर्हति । किं भवान् दस्तावेजस्य परिवर्तनं निरन्तरं कर्तुम् इच्छति ?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "असमर्थितं दस्तावेजसंस्करणम्"

@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2008-05-05 23:52+0100\n"
 "Last-Translator: Berend Ytsma <berendy@gmail.com>\n"
 "Language-Team: Frysk <kde-i18n-fry@kde.org>\n"
@@ -15490,7 +15490,7 @@ msgstr "&Subtotalen..."
 msgid "Sheet %1 could not be found for printing"
 msgstr "Koe út te printsjen wurkblêd %1 net fine"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, fuzzy, kde-format
 #| msgid "Nothing to print for sheet %1."
 msgid "Nothing to print for sheet(s) %1."

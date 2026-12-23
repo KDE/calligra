@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2022-05-29 19:42+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -14711,7 +14711,7 @@ msgstr "&Pivot-tabeller …"
 msgid "Sheet %1 could not be found for printing"
 msgstr "Ark %1 fantes ikke for utskrift"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, kde-format
 msgid "Nothing to print for sheet(s) %1."
 msgstr "Ingenting å skrive ut for ark %1"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-12-17 20:36+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -14946,7 +14946,7 @@ msgstr "Taula dinàmica"
 msgid "Sheet %1 could not be found for printing"
 msgstr "No s'ha pogut trobar el full %1 per a imprimir-lo"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, kde-format
 msgid "Nothing to print for sheet(s) %1."
 msgstr "No hi ha res a imprimir pel/s full/s %1."

@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2008-04-14 19:04+0100\n"
 "Last-Translator: Berend Ytsma <berendy@gmail.com>\n"
 "Language-Team: Frysk <kde-i18n-fry@kde.org>\n"
@@ -333,15 +333,16 @@ msgid "Your names"
 msgstr "Douwe,Berend Ytsma,Rinse de Vries"
 
 #: part/KPrCustomSlideShowsModel.cpp:52
-#: part/KPrSlidesSorterDocumentModel.cpp:83
+#: part/KPrSlidesSorterDocumentModel.cpp:91
 #, fuzzy, kde-format
 #| msgid "Unknown subtype"
 msgid "Unknown"
 msgstr "Unbekend subtype"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#: part/KPrSlidesSorterDocumentModel.cpp:88 part/ui/KPrHtmlExportDialog.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide %1"
+msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "Dia %1"
 
@@ -452,7 +453,7 @@ msgstr ""
 msgid "Yellow"
 msgstr ""
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:105
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Next Slide"
@@ -515,214 +516,404 @@ msgstr "Foarmanimaasje oanmeitsje"
 msgid "Shape"
 msgstr "Foarm"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:280
+#: part/KPrSlidesPanel.cpp:58
+#, fuzzy, kde-format
+#| msgid "Slide %1"
+msgctxt "@label"
+msgid "Slides"
+msgstr "Dia %1"
+
+#: part/KPrSlidesPanel.cpp:61
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@label"
+msgid "Slides in the Custom Slide Show"
+msgstr "Eigen diapresintaasje bewurkje..."
+
+#: part/KPrSlidesPanel.cpp:94
+#, fuzzy, kde-format
+#| msgid "Add new slideshow"
+msgctxt "@label:listbox"
+msgid "Custom slide show"
+msgstr "In nije diapresintaasje taheakje"
+
+#: part/KPrSlidesPanel.cpp:98
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@action:button"
+msgid "New Custom Slide Show"
+msgstr "Eigen diapresintaasje bewurkje..."
+
+#: part/KPrSlidesPanel.cpp:99
+#, fuzzy, kde-format
+#| msgid "Delete slideshow"
+msgctxt "@action:button"
+msgid "Delete Custom Slide Show"
+msgstr "Diapresintaasje wiskje"
+
+#: part/KPrSlidesPanel.cpp:101
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:button"
+msgid "Add Selected Slides to Custom Show"
+msgstr "Dia  wiskje"
+
+#: part/KPrSlidesPanel.cpp:102
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:button"
+msgid "Remove Selected Slides from Custom Show"
+msgstr "Dia  wiskje"
+
+#: part/KPrSlidesPanel.cpp:109
+#, fuzzy, kde-format
+#| msgid "Add Slide"
+msgctxt "@action:button"
+msgid "Add Slide"
+msgstr "Dia taheakje"
+
+#: part/KPrSlidesPanel.cpp:110
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:button"
+msgid "Delete Selected Slides"
+msgstr "Dia  wiskje"
+
+#: part/KPrSlidesPanel.cpp:112
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:button"
+msgid "Move Selected Slides Up"
+msgstr "Dia  wiskje"
+
+#: part/KPrSlidesPanel.cpp:113
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:button"
+msgid "Move Selected Slides Down"
+msgstr "Dia  wiskje"
+
+#: part/KPrSlidesPanel.cpp:114
+#, fuzzy, kde-format
+#| msgid "Create shape animation"
+msgctxt "@action:button"
+msgid "More Slide Actions"
+msgstr "Foarmanimaasje oanmeitsje"
+
+#: part/KPrSlidesPanel.cpp:355
+#, fuzzy, kde-format
+#| msgid "Add Slide"
+msgctxt "@action:inmenu"
+msgid "Add Slide"
+msgstr "Dia taheakje"
+
+#: part/KPrSlidesPanel.cpp:356
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Delete Selected Slides"
+msgstr "Dia  wiskje"
+
+#: part/KPrSlidesPanel.cpp:359
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Rename Slide"
+msgstr "Dia  wiskje"
+
+#: part/KPrSlidesPanel.cpp:362
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Duplicate Slide"
+msgstr "Dia  wiskje"
+
+#: part/KPrSlidesPanel.cpp:365
+#, fuzzy, kde-format
+#| msgid "Current Slideshow:"
+msgctxt "@action:inmenu"
+msgid "Start Slide Show Here"
+msgstr "Aktive diapresintaasje:"
+
+#: part/KPrSlidesPanel.cpp:370
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr ""
+
+#: part/KPrSlidesPanel.cpp:371
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr ""
+
+#: part/KPrSlidesPanel.cpp:372
+#, fuzzy, kde-format
+#| msgid "&Page"
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "&Side"
+
+#: part/KPrSlidesPanel.cpp:374
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@action:inmenu"
+msgid "Custom Slide Shows"
+msgstr "Eigen diapresintaasje bewurkje..."
+
+#: part/KPrSlidesPanel.cpp:386
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Remove Selected Slides"
+msgstr "Dia  wiskje"
+
+#: part/KPrSlidesPanel.cpp:403
+#, fuzzy, kde-format
+#| msgid "Available Slides"
+msgctxt "@item:inlistbox"
+msgid "All slides"
+msgstr "Beskibere dia's"
+
+#: part/KPrSlidesPanel.cpp:428
+#, fuzzy, kde-format
+#| msgid "Slide Show"
+msgctxt "@item:inlistbox Default name for a new custom slide show"
+msgid "Slide Show %1"
+msgstr "Diapresintaasje"
+
+#: part/KPrSlidesPanel.cpp:447
+#, fuzzy, kde-format
+#| msgid "Customs Slideshows"
+msgctxt "@info"
+msgid "Enter a unique name for the custom slide show."
+msgstr "Oanpaste diapresintaasje"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
+#, kde-format
+msgid "Slide %1"
+msgstr "Dia %1"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:270
 #, fuzzy, kde-format
 #| msgid "Slide %1"
 msgid "&Move Here"
 msgstr "Dia %1"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:284
+#: part/KPrSlidesSorterDocumentModel.cpp:274
 #, fuzzy, kde-format
 #| msgid "Slide %1"
 msgid "&Copy Here"
 msgstr "Dia %1"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:288
+#: part/KPrSlidesSorterDocumentModel.cpp:278
 #, fuzzy, kde-format
 #| msgid "&Cancel"
 msgid "C&ancel"
 msgstr "Ofbre&kke"
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:85
 #, fuzzy, kde-format
 #| msgid "Format"
 msgid "Normal"
 msgstr "Opmaak"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:90
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Show Master Slides"
 msgstr "Dia  wiskje"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:91
 #, fuzzy, kde-format
 #| msgid "Edit Custom Slide Shows..."
 msgid "Import Slideshow..."
 msgstr "Eigen diapresintaasje bewurkje..."
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:92
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Insert Slide"
 msgstr "Dia  wiskje"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr ""
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:95
 #, fuzzy, kde-format
 #| msgid "Slide %1"
 msgid "Copy Slide"
 msgstr "Dia %1"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, fuzzy, kde-format
 #| msgid "Current Slideshow:"
 msgid "Copy the current slide"
 msgstr "Aktive diapresintaasje:"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:98
 #, kde-format
 msgid "Delete Slide"
 msgstr "Dia  wiskje"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Delete the current slide"
 msgstr "Dia  wiskje"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:101
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Master Slide..."
 msgstr "Dia  wiskje"
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:102
 #, fuzzy, kde-format
 #| msgid "Presentation"
 msgid "Previous Slide"
 msgstr "Presintaasje"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:103 part/KPrView.cpp:104
 #, fuzzy, kde-format
 #| msgid "Presentation"
 msgid "Go to previous slide"
 msgstr "Presintaasje"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:106 part/KPrView.cpp:107
 #, fuzzy, kde-format
 #| msgid "Add new slideshow"
 msgid "Go to next slide"
 msgstr "In nije diapresintaasje taheakje"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:108
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "First Slide"
 msgstr "Dia  wiskje"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:109 part/KPrView.cpp:110
 #, fuzzy, kde-format
 #| msgid "From First Page"
 msgid "Go to first slide"
 msgstr "Fan earste side"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:111
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Last Slide"
 msgstr "Dia  wiskje"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:112 part/KPrView.cpp:113
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Go to last slide"
 msgstr "Dia  wiskje"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:114
 #, fuzzy, kde-format
 #| msgid "Edit Custom Slide Shows..."
 msgid "Configure Stage..."
 msgstr "Eigen diapresintaasje bewurkje..."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Export as HTML..."
 msgstr ""
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:312
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Notes Page"
+msgstr ""
+
+#: part/KPrView.cpp:319
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Document Structure"
+msgstr ""
+
+#: part/KPrView.cpp:329
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Insert Pictures as Slides..."
 msgstr "Dia  wiskje"
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:337
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "Ferskynanimaasje oanmeitsje"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:341
 #, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "Eigen diapresintaasje bewurkje..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:345
 #, kde-format
 msgid "Start Presentation"
 msgstr "Presentaasje úteinsette"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:348
 #, fuzzy, kde-format
 #| msgid "From Current Page"
 msgid "From Current Slide"
 msgstr "Fan aktive side"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:352
 #, fuzzy, kde-format
 #| msgid "From First Page"
 msgid "From First Slide"
 msgstr "Fan earste side"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:357
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Stop presentation"
 msgstr "Presentaasje úteinsette"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:363
 #, kde-format
 msgid "Show Status Bar"
 msgstr ""
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:364
 #, kde-format
 msgid "Hide Status Bar"
 msgstr ""
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:365
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr ""
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:374
 #, fuzzy, kde-format
 #| msgid "Edit Custom Slide Shows..."
 msgid "Configure Slide Show..."
 msgstr "Eigen diapresintaasje bewurkje..."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:378
 #, fuzzy, kde-format
 #| msgid "Edit Custom Slide Shows..."
 msgid "Configure Presenter View..."
 msgstr "Eigen diapresintaasje bewurkje..."
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:382
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Draw on the presentation..."
 msgstr "Presentaasje úteinsette"
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:389
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Highlight the presentation..."
 msgstr "Presentaasje úteinsette"
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:396
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Blackscreen on the presentation..."
@@ -731,111 +922,6 @@ msgstr "Presentaasje úteinsette"
 #: part/KPrViewModeNotes.cpp:37
 #, kde-format
 msgid "Notes"
-msgstr ""
-
-#: part/KPrViewModeSlidesSorter.cpp:64
-#, fuzzy, kde-format
-#| msgid "Slide Show"
-msgid "Slides Sorter"
-msgstr "Diapresintaasje"
-
-#: part/KPrViewModeSlidesSorter.cpp:74
-#, fuzzy, kde-format
-#| msgid "Slide Show"
-msgid "Slide Show: "
-msgstr "Diapresintaasje"
-
-#: part/KPrViewModeSlidesSorter.cpp:83
-#, fuzzy, kde-format
-#| msgid "Add new slideshow"
-msgid "Add a new custom slide show"
-msgstr "In nije diapresintaasje taheakje"
-
-#: part/KPrViewModeSlidesSorter.cpp:88
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
-msgid "Delete current custom slide show"
-msgstr "Dia  wiskje"
-
-#: part/KPrViewModeSlidesSorter.cpp:92
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
-msgid "Add slides to current custom slide show"
-msgstr "Dia  wiskje"
-
-#: part/KPrViewModeSlidesSorter.cpp:97
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
-msgid "Remove slides from current custom slide show"
-msgstr "Dia  wiskje"
-
-#: part/KPrViewModeSlidesSorter.cpp:173
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
-msgid "Duplicate Slide"
-msgstr "Dia  wiskje"
-
-#: part/KPrViewModeSlidesSorter.cpp:175
-#, fuzzy, kde-format
-#| msgid "Current Slideshow:"
-msgid "Start Slideshow"
-msgstr "Aktive diapresintaasje:"
-
-#: part/KPrViewModeSlidesSorter.cpp:532
-#, fuzzy, kde-format
-#| msgid "Add new slideshow"
-msgid "Add a new slide"
-msgstr "In nije diapresintaasje taheakje"
-
-#: part/KPrViewModeSlidesSorter.cpp:533 part/KPrViewModeSlidesSorter.cpp:551
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
-msgid "Delete selected slides"
-msgstr "Dia  wiskje"
-
-#: part/KPrViewModeSlidesSorter.cpp:537
-#, kde-format
-msgid "Rename"
-msgstr ""
-
-#: part/KPrViewModeSlidesSorter.cpp:541
-#, kde-format
-msgid "Cut"
-msgstr ""
-
-#: part/KPrViewModeSlidesSorter.cpp:542
-#, kde-format
-msgid "Copy"
-msgstr ""
-
-#: part/KPrViewModeSlidesSorter.cpp:543
-#, fuzzy, kde-format
-#| msgid "&Page"
-msgid "Paste"
-msgstr "&Side"
-
-#: part/KPrViewModeSlidesSorter.cpp:638 part/KPrViewModeSlidesSorter.cpp:642
-#, fuzzy, kde-format
-#| msgid "Slide Show"
-msgid "Slide Show %1"
-msgstr "Diapresintaasje"
-
-#: part/KPrViewModeSlidesSorter.cpp:655
-#: part/ui/KPrConfigureSlideShowDialog.cpp:26
-#, fuzzy, kde-format
-#| msgid "Available Slides"
-msgid "All slides"
-msgstr "Beskibere dia's"
-
-#: part/KPrViewModeSlidesSorter.cpp:682 part/ui/KPrHtmlExportDialog.cpp:153
-#: part/ui/KPrHtmlExportDialog.cpp:207
-#, kde-format
-msgid "Error"
-msgstr "Flater"
-
-#: part/KPrViewModeSlidesSorter.cpp:682
-#, kde-format
-msgid "There cannot be two slideshows with the same name."
 msgstr ""
 
 #: part/pagelayout/KPrPlaceholders.cpp:46
@@ -1124,6 +1210,24 @@ msgstr "&Side"
 msgid "&Crop"
 msgstr ""
 
+#: part/tools/KPrNotesToolFactory.cpp:96
+#, kde-format
+msgctxt "@label"
+msgid "Speaker Notes"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:97
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add speaker notes for this slide"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:194
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Speaker Notes"
+msgstr ""
+
 #: part/tools/KPrPlaceholderTool.cpp:90
 #, fuzzy
 #| msgid "Shape"
@@ -1169,7 +1273,7 @@ msgstr "Eigen diapresintaasje bewurkje..."
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrConfigureSlideShow)
 #: part/ui/KPrConfigureSlideShow.ui:13
-#: part/ui/KPrConfigureSlideShowDialog.cpp:32
+#: part/ui/KPrConfigureSlideShowDialog.cpp:31
 #, fuzzy, kde-format
 #| msgid "Current Slideshow:"
 msgid "Configure Slide Show"
@@ -1195,6 +1299,12 @@ msgstr "Presintaasje"
 #| msgid "Edit Custom Slide Shows..."
 msgid "Edit Custom Slide Shows ..."
 msgstr "Eigen diapresintaasje bewurkje..."
+
+#: part/ui/KPrConfigureSlideShowDialog.cpp:25
+#, fuzzy, kde-format
+#| msgid "Available Slides"
+msgid "All slides"
+msgstr "Beskibere dia's"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrHtmlExport)
 #: part/ui/KPrHtmlExport.ui:20
@@ -1281,6 +1391,11 @@ msgstr ""
 #, kde-format
 msgid "Export"
 msgstr ""
+
+#: part/ui/KPrHtmlExportDialog.cpp:153 part/ui/KPrHtmlExportDialog.cpp:207
+#, kde-format
+msgid "Error"
+msgstr "Flater"
 
 #: part/ui/KPrHtmlExportDialog.cpp:153
 #, kde-format
@@ -2528,6 +2643,31 @@ msgstr ""
 #| msgid "Format"
 msgid "Footer"
 msgstr "Opmaak"
+
+#, fuzzy
+#~| msgid "Slide Show"
+#~ msgid "Slides Sorter"
+#~ msgstr "Diapresintaasje"
+
+#, fuzzy
+#~| msgid "Slide Show"
+#~ msgid "Slide Show: "
+#~ msgstr "Diapresintaasje"
+
+#, fuzzy
+#~| msgid "Add new slideshow"
+#~ msgid "Add a new custom slide show"
+#~ msgstr "In nije diapresintaasje taheakje"
+
+#, fuzzy
+#~| msgid "Delete Slide"
+#~ msgid "Delete current custom slide show"
+#~ msgstr "Dia  wiskje"
+
+#, fuzzy
+#~| msgid "Add new slideshow"
+#~ msgid "Add a new slide"
+#~ msgstr "In nije diapresintaasje taheakje"
 
 #, fuzzy
 #~| msgid "&Edit"
@@ -4241,9 +4381,6 @@ msgstr "Opmaak"
 
 #~ msgid "Available Slides"
 #~ msgstr "Beskibere dia's"
-
-#~ msgid "Add Slide"
-#~ msgstr "Dia taheakje"
 
 #~ msgid "Undo"
 #~ msgstr "Ungedien meitsje"

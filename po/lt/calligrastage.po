@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: stage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2013-04-12 18:40+0300\n"
 "Last-Translator: Liudas Ališauskas <liudas@akmc.lt>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -320,14 +320,15 @@ msgid "Your names"
 msgstr "Andrius Štikonas"
 
 #: part/KPrCustomSlideShowsModel.cpp:52
-#: part/KPrSlidesSorterDocumentModel.cpp:83
+#: part/KPrSlidesSorterDocumentModel.cpp:91
 #, kde-format
 msgid "Unknown"
 msgstr "Nežinoma"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#: part/KPrSlidesSorterDocumentModel.cpp:88 part/ui/KPrHtmlExportDialog.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide %1"
+msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "Skaidrės %1"
 
@@ -442,7 +443,7 @@ msgstr "Mėlyna"
 msgid "Yellow"
 msgstr "Geltona"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:105
 #, kde-format
 msgid "Next Slide"
 msgstr "Kita skaidrė"
@@ -502,196 +503,369 @@ msgstr "Animacija"
 msgid "Shape"
 msgstr "Forma"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:280
+#: part/KPrSlidesPanel.cpp:58
+#, fuzzy, kde-format
+#| msgid "Slides"
+msgctxt "@label"
+msgid "Slides"
+msgstr "Skaidrės"
+
+#: part/KPrSlidesPanel.cpp:61
+#, fuzzy, kde-format
+msgctxt "@label"
+msgid "Slides in the Custom Slide Show"
+msgstr "Skaidrės pavadinimas"
+
+#: part/KPrSlidesPanel.cpp:94
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Custom slide show"
+msgstr "Skaidrės pavadinimas"
+
+#: part/KPrSlidesPanel.cpp:98
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "New Custom Slide Show"
+msgstr "Skaidrės pavadinimas"
+
+#: part/KPrSlidesPanel.cpp:99
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete Custom Slide Show"
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesPanel.cpp:101
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Add Selected Slides to Custom Show"
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesPanel.cpp:102
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Remove Selected Slides from Custom Show"
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesPanel.cpp:109
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Add Slide"
+msgstr "Lapas"
+
+#: part/KPrSlidesPanel.cpp:110
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete Selected Slides"
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesPanel.cpp:112
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Move Selected Slides Up"
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesPanel.cpp:113
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Move Selected Slides Down"
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesPanel.cpp:114
+#, fuzzy, kde-format
+#| msgid "Navigation"
+msgctxt "@action:button"
+msgid "More Slide Actions"
+msgstr "Navigacija"
+
+#: part/KPrSlidesPanel.cpp:355
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Add Slide"
+msgstr "Lapas"
+
+#: part/KPrSlidesPanel.cpp:356
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete Selected Slides"
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesPanel.cpp:359
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Rename Slide"
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesPanel.cpp:362
+#, fuzzy, kde-format
+#| msgid "Duplicate Slide"
+msgctxt "@action:inmenu"
+msgid "Duplicate Slide"
+msgstr "Lapo kopija"
+
+#: part/KPrSlidesPanel.cpp:365
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Start Slide Show Here"
+msgstr "Paleisti skaidrių rodymą"
+
+#: part/KPrSlidesPanel.cpp:370
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "Iškirpti"
+
+#: part/KPrSlidesPanel.cpp:371
+#, fuzzy, kde-format
+#| msgid "Copy"
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Kopijuoti"
+
+#: part/KPrSlidesPanel.cpp:372
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Padėti"
+
+#: part/KPrSlidesPanel.cpp:374
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Custom Slide Shows"
+msgstr "Skaidrės pavadinimas"
+
+#: part/KPrSlidesPanel.cpp:386
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove Selected Slides"
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesPanel.cpp:403
+#, fuzzy, kde-format
+#| msgid "All slides"
+msgctxt "@item:inlistbox"
+msgid "All slides"
+msgstr "Visos skaidrės"
+
+#: part/KPrSlidesPanel.cpp:428
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox Default name for a new custom slide show"
+msgid "Slide Show %1"
+msgstr "Demonstravimas"
+
+#: part/KPrSlidesPanel.cpp:447
+#, fuzzy, kde-format
+msgctxt "@info"
+msgid "Enter a unique name for the custom slide show."
+msgstr "Trinti skaidrę"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
+#, kde-format
+msgid "Slide %1"
+msgstr "Skaidrės %1"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:270
 #, kde-format
 msgid "&Move Here"
 msgstr "&Perkelti čia"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:284
+#: part/KPrSlidesSorterDocumentModel.cpp:274
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Kopijuoti čia"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:288
+#: part/KPrSlidesSorterDocumentModel.cpp:278
 #, fuzzy, kde-format
 msgid "C&ancel"
 msgstr "A&tšaukti"
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Normal"
 msgstr "Normalus"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:90
 #, fuzzy, kde-format
 #| msgid "Last Slide"
 msgid "Show Master Slides"
 msgstr "Paskutinė skaidrė"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:91
 #, fuzzy, kde-format
 msgid "Import Slideshow..."
 msgstr "Skaidrės pavadinimas"
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:92
 #, kde-format
 msgid "Insert Slide"
 msgstr "Lapo įterpimas"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr ""
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:95
 #, fuzzy, kde-format
 msgid "Copy Slide"
 msgstr "Skaidrės pavadinimas"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, fuzzy, kde-format
 msgid "Copy the current slide"
 msgstr "Trinti skaidrę"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:98
 #, kde-format
 msgid "Delete Slide"
 msgstr "Trinti skaidrę"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, fuzzy, kde-format
 msgid "Delete the current slide"
 msgstr "Trinti skaidrę"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:101
 #, fuzzy, kde-format
 #| msgid "Last Slide"
 msgid "Master Slide..."
 msgstr "Paskutinė skaidrė"
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:102
 #, kde-format
 msgid "Previous Slide"
 msgstr "Ankstesnė skaidrė"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:103 part/KPrView.cpp:104
 #, kde-format
 msgid "Go to previous slide"
 msgstr "Pereiti į ankstesnę skaidrę"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:106 part/KPrView.cpp:107
 #, kde-format
 msgid "Go to next slide"
 msgstr "Pereiti į kitą skaidrę"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:108
 #, kde-format
 msgid "First Slide"
 msgstr "Pirmoji skaidrė"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:109 part/KPrView.cpp:110
 #, kde-format
 msgid "Go to first slide"
 msgstr "Pereiti į pirmą skaidrę"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:111
 #, kde-format
 msgid "Last Slide"
 msgstr "Paskutinė skaidrė"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:112 part/KPrView.cpp:113
 #, kde-format
 msgid "Go to last slide"
 msgstr "Pereiti į paskutinę skaidrę"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:114
 #, fuzzy, kde-format
 msgid "Configure Stage..."
 msgstr "Skaidrės pavadinimas"
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:301
 #, fuzzy, kde-format
 msgid "Export as HTML..."
 msgstr "E&kportuoti į HTML..."
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:312
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Notes Page"
+msgstr "Pastabos"
+
+#: part/KPrView.cpp:319
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Document Structure"
+msgstr ""
+
+#: part/KPrView.cpp:329
 #, fuzzy, kde-format
 msgid "Insert Pictures as Slides..."
 msgstr "Kita skaidrė"
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:337
 #, fuzzy, kde-format
 #| msgid "Navigation"
 msgid "Create Appear Animation"
 msgstr "Navigacija"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:341
 #, fuzzy, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "Skaidrės pavadinimas"
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:345
 #, kde-format
 msgid "Start Presentation"
 msgstr "Pradėti pristatymą"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:348
 #, fuzzy, kde-format
 #| msgid "First Slide"
 msgid "From Current Slide"
 msgstr "Pirmoji skaidrė"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:352
 #, fuzzy, kde-format
 #| msgid "First Slide"
 msgid "From First Slide"
 msgstr "Pirmoji skaidrė"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:357
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Stop presentation"
 msgstr "Pradėti pristatymą"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:363
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Rodyti būsenos juostą"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:364
 #, fuzzy, kde-format
 #| msgid "Show Status Bar"
 msgid "Hide Status Bar"
 msgstr "Rodyti būsenos juostą"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:365
 #, fuzzy, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Parodys arba paslėps būsenos juostą."
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:374
 #, fuzzy, kde-format
 msgid "Configure Slide Show..."
 msgstr "Skaidrės pavadinimas"
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:378
 #, fuzzy, kde-format
 msgid "Configure Presenter View..."
 msgstr "Skaidrės pavadinimas"
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:382
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Draw on the presentation..."
 msgstr "Pradėti pristatymą"
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:389
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Highlight the presentation..."
 msgstr "Pradėti pristatymą"
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:396
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Blackscreen on the presentation..."
@@ -701,101 +875,6 @@ msgstr "Pradėti pristatymą"
 #, fuzzy, kde-format
 msgid "Notes"
 msgstr "Pastabos"
-
-#: part/KPrViewModeSlidesSorter.cpp:64
-#, fuzzy, kde-format
-#| msgid "Slides"
-msgid "Slides Sorter"
-msgstr "Skaidrės"
-
-#: part/KPrViewModeSlidesSorter.cpp:74
-#, fuzzy, kde-format
-msgid "Slide Show: "
-msgstr "Pateikties demonstravimas"
-
-#: part/KPrViewModeSlidesSorter.cpp:83
-#, fuzzy, kde-format
-#| msgid "Add Slide"
-msgid "Add a new custom slide show"
-msgstr "Pridėti skaidrę"
-
-#: part/KPrViewModeSlidesSorter.cpp:88
-#, fuzzy, kde-format
-msgid "Delete current custom slide show"
-msgstr "Trinti skaidrę"
-
-#: part/KPrViewModeSlidesSorter.cpp:92
-#, fuzzy, kde-format
-msgid "Add slides to current custom slide show"
-msgstr "Trinti skaidrę"
-
-#: part/KPrViewModeSlidesSorter.cpp:97
-#, fuzzy, kde-format
-msgid "Remove slides from current custom slide show"
-msgstr "Trinti skaidrę"
-
-#: part/KPrViewModeSlidesSorter.cpp:173
-#, kde-format
-msgid "Duplicate Slide"
-msgstr "Lapo kopija"
-
-#: part/KPrViewModeSlidesSorter.cpp:175
-#, fuzzy, kde-format
-msgid "Start Slideshow"
-msgstr "Paleisti skaidrių rodymą"
-
-#: part/KPrViewModeSlidesSorter.cpp:532
-#, fuzzy, kde-format
-#| msgid "Add Slide"
-msgid "Add a new slide"
-msgstr "Pridėti skaidrę"
-
-#: part/KPrViewModeSlidesSorter.cpp:533 part/KPrViewModeSlidesSorter.cpp:551
-#, fuzzy, kde-format
-msgid "Delete selected slides"
-msgstr "Trinti skaidrę"
-
-#: part/KPrViewModeSlidesSorter.cpp:537
-#, fuzzy, kde-format
-msgid "Rename"
-msgstr "Pervadinti"
-
-#: part/KPrViewModeSlidesSorter.cpp:541
-#, fuzzy, kde-format
-msgid "Cut"
-msgstr "Iškirpti"
-
-#: part/KPrViewModeSlidesSorter.cpp:542
-#, kde-format
-msgid "Copy"
-msgstr "Kopijuoti"
-
-#: part/KPrViewModeSlidesSorter.cpp:543
-#, fuzzy, kde-format
-msgid "Paste"
-msgstr "Padėti"
-
-#: part/KPrViewModeSlidesSorter.cpp:638 part/KPrViewModeSlidesSorter.cpp:642
-#, fuzzy, kde-format
-msgid "Slide Show %1"
-msgstr "Demonstravimas"
-
-#: part/KPrViewModeSlidesSorter.cpp:655
-#: part/ui/KPrConfigureSlideShowDialog.cpp:26
-#, kde-format
-msgid "All slides"
-msgstr "Visos skaidrės"
-
-#: part/KPrViewModeSlidesSorter.cpp:682 part/ui/KPrHtmlExportDialog.cpp:153
-#: part/ui/KPrHtmlExportDialog.cpp:207
-#, kde-format
-msgid "Error"
-msgstr "Klaida"
-
-#: part/KPrViewModeSlidesSorter.cpp:682
-#, kde-format
-msgid "There cannot be two slideshows with the same name."
-msgstr ""
 
 #: part/pagelayout/KPrPlaceholders.cpp:46
 #: part/pagelayout/KPrPlaceholders.cpp:47
@@ -1078,6 +1157,24 @@ msgstr "Paveikslėlis"
 msgid "&Crop"
 msgstr "Apkirpti"
 
+#: part/tools/KPrNotesToolFactory.cpp:96
+#, kde-format
+msgctxt "@label"
+msgid "Speaker Notes"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:97
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add speaker notes for this slide"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:194
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Speaker Notes"
+msgstr ""
+
 #: part/tools/KPrPlaceholderTool.cpp:90
 #, fuzzy
 msgctxt "(qtundo-format)"
@@ -1119,7 +1216,7 @@ msgstr "Skaidrės pavadinimas"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrConfigureSlideShow)
 #: part/ui/KPrConfigureSlideShow.ui:13
-#: part/ui/KPrConfigureSlideShowDialog.cpp:32
+#: part/ui/KPrConfigureSlideShowDialog.cpp:31
 #, fuzzy, kde-format
 msgid "Configure Slide Show"
 msgstr "Skaidrės pavadinimas"
@@ -1141,6 +1238,11 @@ msgstr "Pristatymas"
 #, fuzzy, kde-format
 msgid "Edit Custom Slide Shows ..."
 msgstr "Skaidrės pavadinimas"
+
+#: part/ui/KPrConfigureSlideShowDialog.cpp:25
+#, kde-format
+msgid "All slides"
+msgstr "Visos skaidrės"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrHtmlExport)
 #: part/ui/KPrHtmlExport.ui:20
@@ -1227,6 +1329,11 @@ msgstr "HTML eksportas"
 #, kde-format
 msgid "Export"
 msgstr "Eksportavimas"
+
+#: part/ui/KPrHtmlExportDialog.cpp:153 part/ui/KPrHtmlExportDialog.cpp:207
+#, kde-format
+msgid "Error"
+msgstr "Klaida"
 
 #: part/ui/KPrHtmlExportDialog.cpp:153
 #, kde-format
@@ -2445,6 +2552,33 @@ msgstr "Puslapinė antraštė"
 #, fuzzy, kde-format
 msgid "Footer"
 msgstr "Puslapinė poraštė"
+
+#, fuzzy
+#~| msgid "Slides"
+#~ msgid "Slides Sorter"
+#~ msgstr "Skaidrės"
+
+#, fuzzy
+#~ msgid "Slide Show: "
+#~ msgstr "Pateikties demonstravimas"
+
+#, fuzzy
+#~| msgid "Add Slide"
+#~ msgid "Add a new custom slide show"
+#~ msgstr "Pridėti skaidrę"
+
+#, fuzzy
+#~ msgid "Delete current custom slide show"
+#~ msgstr "Trinti skaidrę"
+
+#, fuzzy
+#~| msgid "Add Slide"
+#~ msgid "Add a new slide"
+#~ msgstr "Pridėti skaidrę"
+
+#, fuzzy
+#~ msgid "Rename"
+#~ msgstr "Pervadinti"
 
 #, fuzzy
 #~| msgid "&Edit"

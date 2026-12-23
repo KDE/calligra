@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2009-03-03 09:22+0530\n"
 "Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>\n"
 "Language-Team: Hindi <kde-i18n-doc@lists.kde.org>\n"
@@ -747,7 +747,7 @@ msgstr "फाइल लगथे  कि खराब हे. टेबल छ�
 msgid "Skipping a table."
 msgstr "टेबल छोड़त हे."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -756,7 +756,7 @@ msgid ""
 "the document?"
 msgstr ""
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "असमर्थित कागद संस्करन"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2024-04-22 16:03\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -377,7 +377,7 @@ msgid "A simple path shape"
 msgstr "一个简单的路径形状"
 
 #: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:45
+#: text/InsertVariableAction.cpp:42
 #, kde-format
 msgid "%1 Options"
 msgstr "%1 选项"
@@ -1457,7 +1457,7 @@ msgstr "导出为 PDF"
 msgid "Cannot export to the specified file"
 msgstr "无法导出到指定文件"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:105
 #, kde-format
 msgid "Document"
 msgstr "文档"
@@ -2122,7 +2122,7 @@ msgid "Page  %1"
 msgstr "页面 %1"
 
 #: pageapp/KoPADocumentModel.cpp:176
-#: pageapp/KoPADocumentStructureDocker.cpp:111
+#: pageapp/KoPADocumentStructureDocker.cpp:113
 #, kde-format
 msgid "Layer"
 msgstr "图层"
@@ -2153,7 +2153,7 @@ msgid "Rename Layer"
 msgstr "重命名图层"
 
 #: pageapp/KoPADocumentModel.cpp:310
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #, kde-format
 msgid "Slide"
 msgstr "幻灯片"
@@ -2188,119 +2188,119 @@ msgstr "复制到此处(&C)"
 msgid "C&ancel"
 msgstr "取消(&A)"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "添加新幻灯片或图层"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:100
+#: pageapp/KoPADocumentStructureDocker.cpp:101
 #, kde-format
 msgid "Slides"
 msgstr "幻灯片"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:102
+#: pageapp/KoPADocumentStructureDocker.cpp:104
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "添加新页面或图层"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "页面"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:118
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:120
+#: pageapp/KoPADocumentStructureDocker.cpp:650
 #, kde-format
 msgid "Delete selected objects"
 msgstr "删除所选对象"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:126
+#: pageapp/KoPADocumentStructureDocker.cpp:128
 #, kde-format
 msgid "Raise selected objects"
 msgstr "提升所选对象"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:132
+#: pageapp/KoPADocumentStructureDocker.cpp:134
 #, kde-format
 msgid "Lower selected objects"
 msgstr "降低所选对象"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:141
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Minimal View"
 msgstr "最小视图"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:143
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Detailed View"
 msgstr "详情视图"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:145
+#: pageapp/KoPADocumentStructureDocker.cpp:147
 #, kde-format
 msgid "Thumbnail View"
 msgstr "缩略图视图"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:155
+#: pageapp/KoPADocumentStructureDocker.cpp:157
 #, kde-format
 msgid "View mode"
 msgstr "查看模式"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "输入新图层的名称："
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New Layer"
 msgstr "新图层"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New layer"
 msgstr "新图层"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:317
+#: pageapp/KoPADocumentStructureDocker.cpp:322
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "创建图层"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:348
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "删除图层"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "无法删除全部图层。至少需要一个图层。"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Error deleting layers"
 msgstr "删除图层出错"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:646
 #, kde-format
 msgid "Add a new slide"
 msgstr "添加新幻灯片"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:648
 #, kde-format
 msgid "Add a new page"
 msgstr "添加新幻灯片"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:652
 #, kde-format
 msgid "Cut"
 msgstr "剪切"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:653
 #, kde-format
 msgid "Copy"
 msgstr "复制"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:628
+#: pageapp/KoPADocumentStructureDocker.cpp:654
 #, kde-format
 msgid "Paste"
 msgstr "粘贴"
@@ -2801,8 +2801,8 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "双线"
 
-#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
-#: text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:1976
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "新建段落"
@@ -2991,7 +2991,7 @@ msgid "Add Citation"
 msgstr "添加引用"
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
-#: text/KoTextEditor.cpp:1847
+#: text/KoTextEditor.cpp:1849
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "输入"
@@ -3704,39 +3704,47 @@ msgstr "调色板"
 msgid "Add/Remove Colors"
 msgstr "添加/删除颜色"
 
-#: widgets/KoFillConfigWidget.cpp:146
+#: widgets/KoFillConfigWidget.cpp:155
 #, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "无"
 
-#: widgets/KoFillConfigWidget.cpp:154
+#: widgets/KoFillConfigWidget.cpp:163
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "实心"
 
-#: widgets/KoFillConfigWidget.cpp:162
+#: widgets/KoFillConfigWidget.cpp:171
 #, kde-format
 msgid "Gradient"
 msgstr "渐变"
 
-#: widgets/KoFillConfigWidget.cpp:170
+#: widgets/KoFillConfigWidget.cpp:179
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Paste Image"
+msgctxt "@info:tooltip Page fill using a tiled image"
+msgid "Image"
+msgstr "粘贴图像"
+
+#: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
 msgid "Pattern"
 msgstr "图案"
 
-#: widgets/KoFillConfigWidget.cpp:184
+#: widgets/KoFillConfigWidget.cpp:193
 #, kde-format
 msgid "Change the filling color"
 msgstr "更改填充颜色"
 
-#: widgets/KoFillConfigWidget.cpp:194
+#: widgets/KoFillConfigWidget.cpp:203
 #, kde-format
 msgid "Change the filling gradient"
 msgstr "更改填充渐变"
 
-#: widgets/KoFillConfigWidget.cpp:200
+#: widgets/KoFillConfigWidget.cpp:209
 #, kde-format
 msgid "Change the filling pattern"
 msgstr "更改填充纹理"

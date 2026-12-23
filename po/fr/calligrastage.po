@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2024-08-26 11:04+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -305,14 +305,15 @@ msgstr ""
 "Jakse, Thomas Vergnaud"
 
 #: part/KPrCustomSlideShowsModel.cpp:52
-#: part/KPrSlidesSorterDocumentModel.cpp:83
+#: part/KPrSlidesSorterDocumentModel.cpp:91
 #, kde-format
 msgid "Unknown"
 msgstr "Inconnu"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#: part/KPrSlidesSorterDocumentModel.cpp:88 part/ui/KPrHtmlExportDialog.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide %1"
+msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "Diapositive %1"
 
@@ -423,7 +424,7 @@ msgstr "Bleu"
 msgid "Yellow"
 msgstr "Jaune"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:105
 #, kde-format
 msgid "Next Slide"
 msgstr "Diapositive suivante"
@@ -480,187 +481,383 @@ msgstr "Animation"
 msgid "Shape"
 msgstr "Forme"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:280
+#: part/KPrSlidesPanel.cpp:58
+#, fuzzy, kde-format
+#| msgid "Slides"
+msgctxt "@label"
+msgid "Slides"
+msgstr "Diapositives"
+
+#: part/KPrSlidesPanel.cpp:61
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@label"
+msgid "Slides in the Custom Slide Show"
+msgstr "Éditer des diaporamas personnalisés..."
+
+#: part/KPrSlidesPanel.cpp:94
+#, fuzzy, kde-format
+#| msgid "Customs Slideshows"
+msgctxt "@label:listbox"
+msgid "Custom slide show"
+msgstr "Diaporamas personnalisés"
+
+#: part/KPrSlidesPanel.cpp:98
+#, fuzzy, kde-format
+#| msgid "Customs Slideshows"
+msgctxt "@action:button"
+msgid "New Custom Slide Show"
+msgstr "Diaporamas personnalisés"
+
+#: part/KPrSlidesPanel.cpp:99
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Delete custom slide show"
+msgctxt "@action:button"
+msgid "Delete Custom Slide Show"
+msgstr "Supprimer un diaporama personnalisé"
+
+#: part/KPrSlidesPanel.cpp:101
+#, fuzzy, kde-format
+#| msgid "Add slides to current custom slide show"
+msgctxt "@action:button"
+msgid "Add Selected Slides to Custom Show"
+msgstr "Ajouter des diapositives au diaporama personnalisé courant"
+
+#: part/KPrSlidesPanel.cpp:102
+#, fuzzy, kde-format
+#| msgid "Remove slides from current custom slide show"
+msgctxt "@action:button"
+msgid "Remove Selected Slides from Custom Show"
+msgstr "Supprimer des diapositives du diaporama personnalisé courant"
+
+#: part/KPrSlidesPanel.cpp:109
+#, fuzzy, kde-format
+#| msgid "Add Slide"
+msgctxt "@action:button"
+msgid "Add Slide"
+msgstr "Ajouter une diapositive"
+
+#: part/KPrSlidesPanel.cpp:110
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Delete Selected Slides"
+msgstr "Supprimer les diapositives sélectionnées"
+
+#: part/KPrSlidesPanel.cpp:112
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Move Selected Slides Up"
+msgstr "Supprimer les diapositives sélectionnées"
+
+#: part/KPrSlidesPanel.cpp:113
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Move Selected Slides Down"
+msgstr "Supprimer les diapositives sélectionnées"
+
+#: part/KPrSlidesPanel.cpp:114
+#, fuzzy, kde-format
+#| msgid "Shape Click Actions"
+msgctxt "@action:button"
+msgid "More Slide Actions"
+msgstr "Définir les actions sur clic"
+
+#: part/KPrSlidesPanel.cpp:355
+#, fuzzy, kde-format
+#| msgid "Add Slide"
+msgctxt "@action:inmenu"
+msgid "Add Slide"
+msgstr "Ajouter une diapositive"
+
+#: part/KPrSlidesPanel.cpp:356
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:inmenu"
+msgid "Delete Selected Slides"
+msgstr "Supprimer les diapositives sélectionnées"
+
+#: part/KPrSlidesPanel.cpp:359
+#, fuzzy, kde-format
+#| msgid "Rename Slide"
+msgctxt "@action:inmenu"
+msgid "Rename Slide"
+msgstr "Renommer la diapositive"
+
+#: part/KPrSlidesPanel.cpp:362
+#, fuzzy, kde-format
+#| msgid "Duplicate Slide"
+msgctxt "@action:inmenu"
+msgid "Duplicate Slide"
+msgstr "Dupliquer la diapositive"
+
+#: part/KPrSlidesPanel.cpp:365
+#, fuzzy, kde-format
+#| msgid "Start Slideshow"
+msgctxt "@action:inmenu"
+msgid "Start Slide Show Here"
+msgstr "Démarrer un diaporama"
+
+#: part/KPrSlidesPanel.cpp:370
+#, fuzzy, kde-format
+#| msgid "Cut"
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "Couper"
+
+#: part/KPrSlidesPanel.cpp:371
+#, fuzzy, kde-format
+#| msgid "Copy"
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Copier"
+
+#: part/KPrSlidesPanel.cpp:372
+#, fuzzy, kde-format
+#| msgid "Paste"
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Coller"
+
+#: part/KPrSlidesPanel.cpp:374
+#, fuzzy, kde-format
+#| msgid "Customs Slideshows"
+msgctxt "@action:inmenu"
+msgid "Custom Slide Shows"
+msgstr "Diaporamas personnalisés"
+
+#: part/KPrSlidesPanel.cpp:386
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:inmenu"
+msgid "Remove Selected Slides"
+msgstr "Supprimer les diapositives sélectionnées"
+
+#: part/KPrSlidesPanel.cpp:403
+#, fuzzy, kde-format
+#| msgid "All slides"
+msgctxt "@item:inlistbox"
+msgid "All slides"
+msgstr "Toutes les diapositives"
+
+#: part/KPrSlidesPanel.cpp:428
+#, fuzzy, kde-format
+#| msgid "Slide Show %1"
+msgctxt "@item:inlistbox Default name for a new custom slide show"
+msgid "Slide Show %1"
+msgstr "Diaporama %1"
+
+#: part/KPrSlidesPanel.cpp:447
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Rename custom slide show"
+msgctxt "@info"
+msgid "Enter a unique name for the custom slide show."
+msgstr "Renommer un diaporama personnalisé"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
+#, kde-format
+msgid "Slide %1"
+msgstr "Diapositive %1"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:270
 #, kde-format
 msgid "&Move Here"
 msgstr "&Déplacer ici"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:284
+#: part/KPrSlidesSorterDocumentModel.cpp:274
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Copier ici"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:288
+#: part/KPrSlidesSorterDocumentModel.cpp:278
 #, kde-format
 msgid "C&ancel"
 msgstr "&Annuler"
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Normal"
 msgstr "Normal"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:90
 #, kde-format
 msgid "Show Master Slides"
 msgstr "Afficher les diapositives maîtres"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:91
 #, kde-format
 msgid "Import Slideshow..."
 msgstr "Importer un diaporama..."
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:92
 #, kde-format
 msgid "Insert Slide"
 msgstr "Insérer une diapositive"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr "Insérer une nouvelle diapositive après la diapositive courante"
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:95
 #, kde-format
 msgid "Copy Slide"
 msgstr "Copier la diapositive"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, kde-format
 msgid "Copy the current slide"
 msgstr "Copier la diapositive courante"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:98
 #, kde-format
 msgid "Delete Slide"
 msgstr "Supprimer la diapositive"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, kde-format
 msgid "Delete the current slide"
 msgstr "Supprimer la diapositive courante"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:101
 #, kde-format
 msgid "Master Slide..."
 msgstr "Diapositive maître..."
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:102
 #, kde-format
 msgid "Previous Slide"
 msgstr "Diapositive précédente"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:103 part/KPrView.cpp:104
 #, kde-format
 msgid "Go to previous slide"
 msgstr "Aller à la diapositive précédente"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:106 part/KPrView.cpp:107
 #, kde-format
 msgid "Go to next slide"
 msgstr "Aller à la diapositive suivante"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:108
 #, kde-format
 msgid "First Slide"
 msgstr "Première diapositive"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:109 part/KPrView.cpp:110
 #, kde-format
 msgid "Go to first slide"
 msgstr "Aller à la première diapositive"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:111
 #, kde-format
 msgid "Last Slide"
 msgstr "Dernière diapositive"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:112 part/KPrView.cpp:113
 #, kde-format
 msgid "Go to last slide"
 msgstr "Aller à la dernière diapositive"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:114
 #, kde-format
 msgid "Configure Stage..."
 msgstr "Configurer Stage..."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Export as HTML..."
 msgstr "Exporter en HTML..."
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:312
+#, fuzzy, kde-format
+#| msgid "Notes"
+msgctxt "@action:inmenu"
+msgid "Notes Page"
+msgstr "Notes"
+
+#: part/KPrView.cpp:319
+#, fuzzy, kde-format
+#| msgid "Document Settings"
+msgctxt "@action:inmenu"
+msgid "Show Document Structure"
+msgstr "Configuration du document"
+
+#: part/KPrView.cpp:329
 #, kde-format
 msgid "Insert Pictures as Slides..."
 msgstr "Insérer des images en tant que diapos..."
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:337
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "Créer une animation de transition"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:341
 #, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "Éditer des diaporamas personnalisés..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:345
 #, kde-format
 msgid "Start Presentation"
 msgstr "Démarrer la présentation"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:348
 #, kde-format
 msgid "From Current Slide"
 msgstr "À partir de la diapositive courante"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:352
 #, kde-format
 msgid "From First Slide"
 msgstr "À partir de la première diapositive"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:357
 #, kde-format
 msgid "Stop presentation"
 msgstr "Arrêter la présentation"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:363
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Afficher la barre d'état"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:364
 #, kde-format
 msgid "Hide Status Bar"
 msgstr "Cacher la barre d'état"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:365
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Affiche ou cache la barre d'état"
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:374
 #, kde-format
 msgid "Configure Slide Show..."
 msgstr "Configurer un diaporama..."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:378
 #, kde-format
 msgid "Configure Presenter View..."
 msgstr "Configurer l'affichage des présentations..."
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:382
 #, kde-format
 msgid "Draw on the presentation..."
 msgstr "Dessiner sur la présentation..."
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:389
 #, kde-format
 msgid "Highlight the presentation..."
 msgstr "Mettre en valeur la présentation..."
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:396
 #, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "Écran noir sur la présentation..."
@@ -669,98 +866,6 @@ msgstr "Écran noir sur la présentation..."
 #, kde-format
 msgid "Notes"
 msgstr "Notes"
-
-#: part/KPrViewModeSlidesSorter.cpp:64
-#, kde-format
-msgid "Slides Sorter"
-msgstr "Trieuse de diapositives"
-
-#: part/KPrViewModeSlidesSorter.cpp:74
-#, kde-format
-msgid "Slide Show: "
-msgstr "Diaporama :"
-
-#: part/KPrViewModeSlidesSorter.cpp:83
-#, kde-format
-msgid "Add a new custom slide show"
-msgstr "Ajouter un nouveau diaporama personnalisé"
-
-#: part/KPrViewModeSlidesSorter.cpp:88
-#, kde-format
-msgid "Delete current custom slide show"
-msgstr "Supprimer le diaporama personnalisé courant"
-
-#: part/KPrViewModeSlidesSorter.cpp:92
-#, kde-format
-msgid "Add slides to current custom slide show"
-msgstr "Ajouter des diapositives au diaporama personnalisé courant"
-
-#: part/KPrViewModeSlidesSorter.cpp:97
-#, kde-format
-msgid "Remove slides from current custom slide show"
-msgstr "Supprimer des diapositives du diaporama personnalisé courant"
-
-#: part/KPrViewModeSlidesSorter.cpp:173
-#, kde-format
-msgid "Duplicate Slide"
-msgstr "Dupliquer la diapositive"
-
-#: part/KPrViewModeSlidesSorter.cpp:175
-#, kde-format
-msgid "Start Slideshow"
-msgstr "Démarrer un diaporama"
-
-#: part/KPrViewModeSlidesSorter.cpp:532
-#, kde-format
-msgid "Add a new slide"
-msgstr "Ajouter une nouvelle diapositive"
-
-#: part/KPrViewModeSlidesSorter.cpp:533 part/KPrViewModeSlidesSorter.cpp:551
-#, kde-format
-msgid "Delete selected slides"
-msgstr "Supprimer les diapositives sélectionnées"
-
-#: part/KPrViewModeSlidesSorter.cpp:537
-#, kde-format
-msgid "Rename"
-msgstr "Renommer"
-
-#: part/KPrViewModeSlidesSorter.cpp:541
-#, kde-format
-msgid "Cut"
-msgstr "Couper"
-
-#: part/KPrViewModeSlidesSorter.cpp:542
-#, kde-format
-msgid "Copy"
-msgstr "Copier"
-
-#: part/KPrViewModeSlidesSorter.cpp:543
-#, kde-format
-msgid "Paste"
-msgstr "Coller"
-
-#: part/KPrViewModeSlidesSorter.cpp:638 part/KPrViewModeSlidesSorter.cpp:642
-#, kde-format
-msgid "Slide Show %1"
-msgstr "Diaporama %1"
-
-#: part/KPrViewModeSlidesSorter.cpp:655
-#: part/ui/KPrConfigureSlideShowDialog.cpp:26
-#, kde-format
-msgid "All slides"
-msgstr "Toutes les diapositives"
-
-#: part/KPrViewModeSlidesSorter.cpp:682 part/ui/KPrHtmlExportDialog.cpp:153
-#: part/ui/KPrHtmlExportDialog.cpp:207
-#, kde-format
-msgid "Error"
-msgstr "Erreur"
-
-#: part/KPrViewModeSlidesSorter.cpp:682
-#, kde-format
-msgid "There cannot be two slideshows with the same name."
-msgstr "Il ne peut pas y avoir deux diaporamas de même nom."
 
 #: part/pagelayout/KPrPlaceholders.cpp:46
 #: part/pagelayout/KPrPlaceholders.cpp:47
@@ -1024,6 +1129,26 @@ msgstr "Image"
 msgid "&Crop"
 msgstr "&Rogner"
 
+#: part/tools/KPrNotesToolFactory.cpp:96
+#, fuzzy, kde-format
+#| msgid "Speaker Notes"
+msgctxt "@label"
+msgid "Speaker Notes"
+msgstr "Notes du présentateur"
+
+#: part/tools/KPrNotesToolFactory.cpp:97
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add speaker notes for this slide"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:194
+#, fuzzy, kde-format
+#| msgid "Speaker Notes"
+msgctxt "@info:tooltip"
+msgid "Speaker Notes"
+msgstr "Notes du présentateur"
+
 #: part/tools/KPrPlaceholderTool.cpp:90
 msgctxt "(qtundo-format)"
 msgid "Edit Shape"
@@ -1064,7 +1189,7 @@ msgstr "Configurer l'affichage de la présentation"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrConfigureSlideShow)
 #: part/ui/KPrConfigureSlideShow.ui:13
-#: part/ui/KPrConfigureSlideShowDialog.cpp:32
+#: part/ui/KPrConfigureSlideShowDialog.cpp:31
 #, kde-format
 msgid "Configure Slide Show"
 msgstr "Configurer un diaporama"
@@ -1086,6 +1211,11 @@ msgstr "Diapositives de présentation :"
 #, kde-format
 msgid "Edit Custom Slide Shows ..."
 msgstr "Éditer des diaporamas personnalisés..."
+
+#: part/ui/KPrConfigureSlideShowDialog.cpp:25
+#, kde-format
+msgid "All slides"
+msgstr "Toutes les diapositives"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrHtmlExport)
 #: part/ui/KPrHtmlExport.ui:20
@@ -1169,6 +1299,11 @@ msgstr "Exporter au format « HTML »"
 #, kde-format
 msgid "Export"
 msgstr "Exporter"
+
+#: part/ui/KPrHtmlExportDialog.cpp:153 part/ui/KPrHtmlExportDialog.cpp:207
+#, kde-format
+msgid "Error"
+msgstr "Erreur"
 
 #: part/ui/KPrHtmlExportDialog.cpp:153
 #, kde-format
@@ -2223,6 +2358,27 @@ msgstr "En-tête"
 #, kde-format
 msgid "Footer"
 msgstr "Pied de page"
+
+#~ msgid "Slides Sorter"
+#~ msgstr "Trieuse de diapositives"
+
+#~ msgid "Slide Show: "
+#~ msgstr "Diaporama :"
+
+#~ msgid "Add a new custom slide show"
+#~ msgstr "Ajouter un nouveau diaporama personnalisé"
+
+#~ msgid "Delete current custom slide show"
+#~ msgstr "Supprimer le diaporama personnalisé courant"
+
+#~ msgid "Add a new slide"
+#~ msgstr "Ajouter une nouvelle diapositive"
+
+#~ msgid "Rename"
+#~ msgstr "Renommer"
+
+#~ msgid "There cannot be two slideshows with the same name."
+#~ msgstr "Il ne peut pas y avoir deux diaporamas de même nom."
 
 #~ msgid ""
 #~ "Unmaintained at the time of release of this version. The Calligra "
@@ -4831,14 +4987,8 @@ msgstr "Pied de page"
 #~ msgid "Custom Slideshows editor"
 #~ msgstr "Éditeur de diaporamas personnalisés"
 
-#~ msgid "Customs Slideshows"
-#~ msgstr "Diaporamas personnalisés"
-
 #~ msgid "Available Slides"
 #~ msgstr "Diapositives disponibles"
-
-#~ msgid "Add Slide"
-#~ msgstr "Ajouter une diapositive"
 
 #~ msgid "Undo"
 #~ msgstr "Annuler"
@@ -5681,9 +5831,6 @@ msgstr "Pied de page"
 
 #~ msgid "Document"
 #~ msgstr "Document"
-
-#~ msgid "Document Settings"
-#~ msgstr "Configuration du document"
 
 #~ msgid "Default Tools Settings"
 #~ msgstr "Configuration par défaut des outils"
@@ -6689,9 +6836,6 @@ msgstr "Pied de page"
 
 #~ msgid "(%1)"
 #~ msgstr "(%1)"
-
-#~ msgid "Rename Slide"
-#~ msgstr "Renommer la diapositive"
 
 #~ msgid "Slide title:"
 #~ msgstr "Titre de la diapositive :"

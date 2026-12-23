@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-12-19 09:15+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -14895,7 +14895,7 @@ msgstr "Сводная таблица"
 msgid "Sheet %1 could not be found for printing"
 msgstr "Не найден лист %1 для печати"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, kde-format
 msgid "Nothing to print for sheet(s) %1."
 msgstr "Нечего печатать на листе %1."

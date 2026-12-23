@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-04-30 21:05+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -36,7 +37,7 @@ msgid ""
 "current version of the comment shape."
 msgstr ""
 "Komentāru parādīšanai nepieciešamais spraudnis nav saderīgs ar pašreizējo "
-"komentāru objekta versiju"
+"komentāru objekta versiju."
 
 #: CommentShape.cpp:53
 #, kde-format

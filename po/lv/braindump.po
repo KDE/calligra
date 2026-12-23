@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2024-05-11 11:11+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -223,7 +224,7 @@ msgstr "Rīku opcijas"
 #: src/import/ToolDocker.cpp:72
 #, kde-format
 msgid "Toggles showing a title bar"
-msgstr "Pārslēdz rīkjoslu parādīšanu"
+msgstr "Pārslēdz virsraksta joslas rādīšanu"
 
 #: src/import/ToolDocker.cpp:82
 #, kde-format
@@ -268,7 +269,7 @@ msgstr "Minimāls skats"
 #: src/SectionsBoxDock.cpp:58
 #, kde-format
 msgid "Detailed View"
-msgstr "Informatīvs skats"
+msgstr "Detalizēts skats"
 
 #: src/SectionsBoxDock.cpp:59
 #, kde-format

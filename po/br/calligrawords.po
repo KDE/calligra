@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2004-11-09 13:46+0100\n"
 "Last-Translator: Thierry Vignaud <tvignaud@mandriva.com>\n"
 "Language-Team: Brezhoneg <Suav.Icb@wanadoo.fr>\n"
@@ -100,10 +100,10 @@ msgstr "Kemmañ bevennoù ar stern"
 msgid "&Tools"
 msgstr ""
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
+#: part/commands/KWChangePageStyleCommand.cpp:22
 #, fuzzy
 #| msgid "Framestyle:"
-msgctxt "(qtundo-format)"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Giz ar stern :"
 
@@ -113,13 +113,6 @@ msgstr "Giz ar stern :"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "Enlakaat ur bajenn"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-#| msgid "Frame Properties"
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "Perzhioù ar stern"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 #, fuzzy
@@ -577,47 +570,6 @@ msgstr ""
 msgid "Distance Between Shape and Text:"
 msgstr ""
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, kde-format
-msgid "Columns"
-msgstr "Bannoù"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Style:"
-msgid "Style"
-msgstr "Giz :"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-#| msgid "Closing"
-msgid "Clone"
-msgstr "Emaon o serriñ"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, fuzzy, kde-format
-msgid "Delete"
-msgstr "Lemel ul linenn"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-#, fuzzy
-#| msgid "Framestyle:"
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "Giz ar stern :"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, fuzzy, kde-format
-#| msgid "Framestyle:"
-msgid "Clone Page Style"
-msgstr "Giz ar stern :"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -709,6 +661,12 @@ msgstr "Mentoniezh"
 #, kde-format
 msgid "Page Size && Margins"
 msgstr "Ment ha bevennoù ar bajenn"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, kde-format
+msgid "Columns"
+msgstr "Bannoù"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1482,7 +1440,7 @@ msgstr "Titl 3"
 msgid "Bullet List"
 msgstr ""
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr ""
@@ -1595,52 +1553,57 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 #| msgid "Frame Properties"
 msgid "Shape Properties..."
 msgstr "Perzhioù ar stern"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, fuzzy, kde-format
 #| msgid "&Create Template From Document..."
 msgid "Create Template From Document..."
 msgstr "&Krouiñ ur patrom eus an teul ..."
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, fuzzy, kde-format
+msgid "Delete"
+msgstr "Lemel ul linenn"
+
+#: part/KWView.cpp:311
 #, fuzzy, kde-format
 #| msgid "Format Frameset"
 msgid "Show Formatting Characters"
 msgstr "Furmad an heuliad sternioù"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr ""
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1648,35 +1611,35 @@ msgid ""
 "printing characters."
 msgstr ""
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "Kefluniañ bevennoù an daolenn"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr ""
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1684,52 +1647,52 @@ msgid ""
 "page."
 msgstr ""
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "Kefluniañ bevennoù an daolenn"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr ""
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
 "shows you any invisible table borders with a thin gray line."
 msgstr ""
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, fuzzy, kde-format
 msgid "Show Section Bounds"
 msgstr "Cheñchiñ dibarzhoù ar reizhañ ent emgefreek."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr ""
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
 "section bounds will be indicated with a thin gray horizontal brackets."
 msgstr ""
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "Diskouez ar reolennoù"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Diskouez pe kuzhat ar reolennoù"
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1738,99 +1701,88 @@ msgid ""
 "being displayed.</p>"
 msgstr ""
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, fuzzy, kde-format
 #| msgid "Show Grid"
 msgid "Snap to Grid"
 msgstr "Diskouez ar gael"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Show Status Bar"
 msgstr "Diskouez ar barrenn a &stad"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides the status bar"
 msgstr "Diskouez ar barrenn a &stad"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 #| msgid "C&onfigure..."
 msgid "Configure..."
 msgstr "K&efluniañ ..."
 
-#: part/KWView.cpp:398
+#: part/KWView.cpp:410
 #, fuzzy, kde-format
 #| msgid "Page &Layout..."
-msgid "Page Layout..."
+msgctxt "@action"
+msgid "Page Layout"
 msgstr "Pajen&naozañ ..."
 
-#: part/KWView.cpp:400
-#, fuzzy, kde-format
-msgid "Change properties of entire page"
-msgstr "Kemmañ dibarzhoù ar bajenn holl."
-
-#: part/KWView.cpp:402
+#: part/KWView.cpp:412
 #, kde-format
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Header"
 msgstr "Krouiñ ur stern skrid"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Footer"
 msgstr "Krouiñ ur stern skrid"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 #| msgid "Remove Comment"
 msgid "Show Comments"
 msgstr "Dilemel an askelenn"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, fuzzy, kde-format
 msgid "Shows comments in the document"
 msgstr "Diskouez a ra skrid an teul hepken."
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides word counting in status bar"
 msgstr "Diskouez ar barrenn a &stad"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Change Text Size"
-msgid "Page Setup"
-msgstr "Kemmañ ment ar skrid"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, fuzzy, kde-format
 #| msgid "Even Pages Footer"
 msgid "Header & Footer"
@@ -1838,16 +1790,265 @@ msgstr "Traoñ ar pajennoù par"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
 #, fuzzy, kde-format
+#| msgid "&Page"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "&Pajenn"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgid "Change Layout"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "Kemmañ an doare"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgid "Framestyle:"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "Giz ar stern :"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgid "Background"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "Drekleur"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "Apply Framestyle"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "Arloañ ar c'hiz stern"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Closing"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Emaon o serriñ"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Lemel ul linenn"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+#| msgid "&Port:"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "&Porzh :"
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+#| msgid "&Automatic"
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "&Emgefreek"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+#| msgctxt "Style name"
+#| msgid "Light Blue"
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "Glas sklaer"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+#| msgid "Margins"
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Bevennoù"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "Top:"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "Laez :"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "Bottom:"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "Traoñ :"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Bannoù"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "Bannoù"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, fuzzy, kde-format
+#| msgid "Line Spacing &1"
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr "Etrelinenn &1"
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "Framestyle:"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "Giz ar stern :"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Style:"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "Giz :"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr "Merour gizioù ar stern"
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr "Merour gizioù ar stern"
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+#| msgctxt "Position"
+#| msgid "Left"
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "A-Gleiz"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+#| msgctxt "Position"
+#| msgid "Right"
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "A-zehoù"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+#| msgid "Delete all selected cells?"
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "Lemel al logoù dibabet ?"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+#| msgid "Attention:"
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "Ho evezh :"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
 #| msgid "Page &Layout..."
-msgid "Page layout"
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "Pajen&naozañ ..."
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
 #, fuzzy, kde-format
-#| msgid "New..."
-msgid "..."
-msgstr "Nevez ..."
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "Ledander :"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "Uhelder :"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, kde-format
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, fuzzy, kde-format
+#| msgid "&Units:"
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr "&Unanennoù :"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+#| msgid "Edit Text"
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "Aozañ ar skrid"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1957,6 +2158,42 @@ msgstr "Skrid eeun"
 #| msgid "Insert Page"
 msgid "Other text"
 msgstr "Enlakaat ur bajenn"
+
+#, fuzzy
+#~| msgid "Frame Properties"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "Perzhioù ar stern"
+
+#, fuzzy
+#~| msgid "Framestyle:"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Change Page Style"
+#~ msgstr "Giz ar stern :"
+
+#, fuzzy
+#~| msgid "Framestyle:"
+#~ msgid "Clone Page Style"
+#~ msgstr "Giz ar stern :"
+
+#, fuzzy
+#~| msgid "Page &Layout..."
+#~ msgid "Page Layout..."
+#~ msgstr "Pajen&naozañ ..."
+
+#, fuzzy
+#~ msgid "Change properties of entire page"
+#~ msgstr "Kemmañ dibarzhoù ar bajenn holl."
+
+#, fuzzy
+#~| msgid "Change Text Size"
+#~ msgid "Page Setup"
+#~ msgstr "Kemmañ ment ar skrid"
+
+#, fuzzy
+#~| msgid "New..."
+#~ msgid "..."
+#~ msgstr "Nevez ..."
 
 #, fuzzy
 #~| msgid "Import Styles..."
@@ -3154,11 +3391,6 @@ msgstr "Enlakaat ur bajenn"
 #~ msgstr "Klokadur"
 
 #, fuzzy
-#~| msgid "Edit Text"
-#~ msgid "Edit section"
-#~ msgstr "Aozañ ar skrid"
-
-#, fuzzy
 #~| msgid "Plain text"
 #~ msgid "Main"
 #~ msgstr "Skrid eeun"
@@ -3251,20 +3483,8 @@ msgstr "Enlakaat ur bajenn"
 #~ msgid "Y:"
 #~ msgstr "Y :"
 
-#~ msgid "Width:"
-#~ msgstr "Ledander :"
-
-#~ msgid "Height:"
-#~ msgstr "Uhelder :"
-
-#~ msgid "Margins"
-#~ msgstr "Bevennoù"
-
 #~ msgid "Bottom:"
 #~ msgstr "Traoñ :"
-
-#~ msgid "Top:"
-#~ msgstr "Laez :"
 
 #~ msgid "Right:"
 #~ msgstr "Dehoù :"
@@ -3511,11 +3731,6 @@ msgstr "Enlakaat ur bajenn"
 #~ msgstr "Niverennadur"
 
 #, fuzzy
-#~| msgid "&Automatic"
-#~ msgid "Automatic"
-#~ msgstr "&Emgefreek"
-
-#, fuzzy
 #~| msgid "F&rame/Frameset Properties"
 #~ msgid "Frame/Frameset Properties"
 #~ msgstr "Dibarzhoù ar ste&rnioù/heuliad sternioù"
@@ -3589,11 +3804,6 @@ msgstr "Enlakaat ur bajenn"
 #~ msgid "Insert Picture..."
 #~ msgstr "Enlakaat ur skeudenn"
 
-#, fuzzy
-#~| msgid "Background"
-#~ msgid "Page Background"
-#~ msgstr "Drekleur"
-
 #~ msgid "If Text is Too Long for Frame"
 #~ msgstr "Ma z'eo re hir ar skrid evit ar stern"
 
@@ -3647,11 +3857,6 @@ msgstr "Enlakaat ur bajenn"
 #~| msgid "Create a new page"
 #~ msgid "Add a new page"
 #~ msgstr "Krouiñ ur pajenn nevez"
-
-#, fuzzy
-#~| msgid "Delete all selected cells?"
-#~ msgid "Delete selected pages"
-#~ msgstr "Lemel al logoù dibabet ?"
 
 #, fuzzy
 #~| msgid "Delete Page"
@@ -3880,11 +4085,6 @@ msgstr "Enlakaat ur bajenn"
 #~ msgstr "&Anv an ostiz :"
 
 #, fuzzy
-#~| msgid "&Port:"
-#~ msgid "Port:"
-#~ msgstr "&Porzh :"
-
-#, fuzzy
 #~| msgid "&Time"
 #~ msgid "Timeout:"
 #~ msgstr "&Eur"
@@ -3941,19 +4141,9 @@ msgstr "Enlakaat ur bajenn"
 #~ msgstr "Traoñ ar bajenn kentañ"
 
 #, fuzzy
-#~| msgid "&Units:"
-#~ msgid "Unit:"
-#~ msgstr "&Unanennoù :"
-
-#, fuzzy
 #~| msgid "Size (%1):"
 #~ msgid "Size:"
 #~ msgstr "Ment (%1) :"
-
-#, fuzzy
-#~| msgid "Attention:"
-#~ msgid "Orientation:"
-#~ msgstr "Ho evezh :"
 
 #, fuzzy
 #~| msgid "Single Entries"
@@ -3964,12 +4154,6 @@ msgstr "Enlakaat ur bajenn"
 #~| msgid "Document"
 #~ msgid "Whole document:"
 #~ msgstr "Teul"
-
-#, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Light Blue"
-#~ msgid "Right to left"
-#~ msgstr "Glas sklaer"
 
 #, fuzzy
 #~| msgid "Left:"
@@ -4085,14 +4269,6 @@ msgstr "Enlakaat ur bajenn"
 
 #~ msgid "Separator Line"
 #~ msgstr "Linenn troc'h"
-
-#~ msgctxt "Position"
-#~ msgid "Left"
-#~ msgstr "A-Gleiz"
-
-#~ msgctxt "Position"
-#~ msgid "Right"
-#~ msgstr "A-zehoù"
 
 #~ msgid " %"
 #~ msgstr " %"
@@ -4265,9 +4441,6 @@ msgstr "Enlakaat ur bajenn"
 
 #~ msgid "&Reconnect"
 #~ msgstr "&Adkevreañ"
-
-#~ msgid "Frame Style Manager"
-#~ msgstr "Merour gizioù ar stern"
 
 #~ msgid "Import From File..."
 #~ msgstr "Enporzh eus ar restr ..."
@@ -4569,9 +4742,6 @@ msgstr "Enlakaat ur bajenn"
 #~ msgid "Align &Right"
 #~ msgstr "Steudañ d'a-&zehou"
 
-#~ msgid "Line Spacing &1"
-#~ msgstr "Etrelinenn &1"
-
 #~ msgid "Line Spacing 1.&5"
 #~ msgstr "Etrelinenn &1.5"
 
@@ -4834,9 +5004,6 @@ msgstr "Enlakaat ur bajenn"
 #~ msgid "Change Font"
 #~ msgstr "Kemmañ an nodrezh"
 
-#~ msgid "Change Layout"
-#~ msgstr "Kemmañ an doare"
-
 #~ msgid "You must select a frame first."
 #~ msgstr "Ret eo deoc'h dibab ur stern da gentañ."
 
@@ -4878,9 +5045,6 @@ msgstr "Enlakaat ur bajenn"
 
 #~ msgid "Apply Framestyle to Frames"
 #~ msgstr "Arloañ ar c'hiz stern d'ar sternioù"
-
-#~ msgid "Apply Framestyle"
-#~ msgstr "Arloañ ar c'hiz stern"
 
 #~ msgid "Apply Tablestyle to Frame"
 #~ msgstr "Arloañ ar c'hiz taolenn d'ar stern"

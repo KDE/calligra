@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligragemini\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-12-05 14:30+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -1029,12 +1029,6 @@ msgctxt "@label:spinbox"
 msgid "Right:"
 msgstr "Öng:"
 
-#: qml/welcomepages/VariantSelector.qml:27
-#, kde-format
-msgctxt "@title:window"
-msgid "Select a Template Style"
-msgstr "Andoza uslubini tanlaş"
-
 #: qml/welcomepages/WelcomePageFilebrowser.qml:21
 #, kde-format
 msgctxt "@title"
@@ -1120,23 +1114,11 @@ msgctxt "@action:button"
 msgid "Empty Spreadsheet"
 msgstr "Böş elektron jadval"
 
-#: qml/welcomepages/WelcomePageStage.qml:20
+#: qml/welcomepages/WelcomePageStage.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Pick a Presentation Template"
 msgstr "Taqdimot andozasini tanlang"
-
-#: qml/welcomepages/WelcomePageStage.qml:24
-#, kde-format
-msgctxt "@option:radio slide format"
-msgid "Classic"
-msgstr "Klassik"
-
-#: qml/welcomepages/WelcomePageStage.qml:30
-#, kde-format
-msgctxt "@option:radio slide format"
-msgid "Wide"
-msgstr "Keng"
 
 #: qml/welcomepages/WelcomePageWords.qml:18
 #, kde-format
@@ -1185,3 +1167,15 @@ msgstr "Eskizning piksellardagi eni"
 #, kde-format
 msgid "The height in pixels of the thumbnail"
 msgstr "Eskizning piksellardagi balandligi"
+
+#~ msgctxt "@title:window"
+#~ msgid "Select a Template Style"
+#~ msgstr "Andoza uslubini tanlaş"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Classic"
+#~ msgstr "Klassik"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Wide"
+#~ msgstr "Keng"

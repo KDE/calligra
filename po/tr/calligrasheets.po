@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Calligra Suite\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-21 17:21+0300\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"PO-Revision-Date: 2026-12-22 18:18+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -8632,7 +8632,7 @@ msgstr "Veri kaynağı"
 #: functions/reference.xml:284 functions/reference.xml:310
 #, kde-format
 msgid "Sorted (optional)"
-msgstr "Sıralanmış (seçimlik)"
+msgstr "Sıralanmış (isteğe bağlı)"
 
 #: functions/reference.xml:288
 #, kde-format
@@ -12823,34 +12823,29 @@ msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\"
 msgstr "BAHTTEXT(23), “ยี่สิบสามบาทถ้วน” döndürür"
 
 #: functions/text.xml:851
-#, fuzzy, kde-format
-#| msgid "Text to display:"
+#, kde-format
 msgid "Text to split"
-msgstr "Görüntülenecek metin:"
+msgstr "Bölünecek metin"
 
 #: functions/text.xml:852
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgid "Column delimiters"
-msgstr "Sütun numarası"
+msgstr "Sütun sınırlayıcıları"
 
 #: functions/text.xml:853
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Row delimiters (optional)"
-msgstr "Kip (isteğe bağlı)"
+msgstr "Satır sınırlayıcıları (isteğe bağlı)"
 
 #: functions/text.xml:854
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Ignore empty fields (optional)"
-msgstr "Sıralanmış (seçimlik)"
+msgstr "Boş alanları yok say (isteğe bağlı)"
 
 #: functions/text.xml:856
-#, fuzzy, kde-format
-#| msgid "Default value (optional)"
+#, kde-format
 msgid "Padding value (optional)"
-msgstr "Varsayılan değer (isteğe bağlı)"
+msgstr "Dolgu değeri (isteğe bağlı)"
 
 #: functions/text.xml:858
 #, kde-format
@@ -12858,6 +12853,9 @@ msgid ""
 "Splits text into an array using column delimiters, row delimiters, or both. "
 "Ragged rows are padded with #N/A by default."
 msgstr ""
+"Sütun sınırlayıcıları, satır sınırlayıcıları veya her ikisini birden "
+"kullanarak metni bir diziye böler. Düzensiz satırlar varsayılan olarak #YOK "
+"ile doldurulur."
 
 #: functions/text.xml:859
 #, kde-format
@@ -12865,6 +12863,8 @@ msgid ""
 "TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
 "pad with)"
 msgstr ""
+"TEXTSPLIT(metin; sütun sınırlayıcısı; satır sınırlayıcısı; boşları yok say; "
+"eşleşme kimi; şununla dolgula)"
 
 #: functions/trig.xml:4
 #, kde-format
@@ -14143,7 +14143,7 @@ msgstr "Aşağı, İlk Sütun"
 #: ui/actions/dialogs/DocumentSettingsDialog.cpp:112
 #, kde-format
 msgid "None"
-msgstr "Hiçbiri"
+msgstr "Yok"
 
 #: part/dialogs/PreferenceDialog.cpp:301 part/View.cpp:396
 #: ui/actions/dialogs/ConsolidateDialog.cpp:65
@@ -14549,7 +14549,7 @@ msgstr "Tüm sayfaları seç"
 #: part/dialogs/SheetSelectWidget.ui:167
 #, kde-format
 msgid "Move selected sheet to the top"
-msgstr "Seçilen sayfaları en üste taşı"
+msgstr "Seçili sayfaları en üste taşı"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, ButtonSelect)
 #: part/dialogs/SheetSelectWidget.ui:180
@@ -14624,181 +14624,165 @@ msgid "Area is too large."
 msgstr "Alan çok büyük."
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "Geçerli çalışma tablosundaki tüm hücreleri seçer"
+msgstr "Özet tablodaki bir hücreyi seçin."
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
 msgctxt "Pivot table sidebar message"
 msgid "Editing and refreshing imported pivot tables is currently unavailable."
 msgstr ""
+"İçe aktarılmış özet tabloları düzenlemek ve yenilemek şu anda kullanılabilir "
+"değildir."
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "Kaynak dizge"
+msgstr "Kaynak"
 
 #: part/PivotTableTool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Rows"
 msgstr "Satırlar"
 
 #: part/PivotTableTool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Columns"
 msgstr "Sütunlar"
 
 #: part/PivotTableTool.cpp:90
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Values"
 msgstr "Değerler"
 
 #: part/PivotTableTool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table value field list"
 msgid "Value fields"
-msgstr "Değerler"
+msgstr "Değer alanları"
 
 #: part/PivotTableTool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Add"
 msgstr "Ekle"
 
 #: part/PivotTableTool.cpp:98
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Remove"
 msgstr "Kaldır"
 
 #: part/PivotTableTool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Grand Total"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Grand Totals"
-msgstr "Ana Toplam"
+msgstr "Genel Toplamlar"
 
 #: part/PivotTableTool.cpp:107
-#, fuzzy, kde-format
-#| msgid "Rows"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Rows"
 msgstr "Satırlar"
 
 #: part/PivotTableTool.cpp:108
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Columns"
 msgstr "Sütunlar"
 
 #: part/PivotTableTool.cpp:114
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table sidebar button"
 msgid "Refresh Pivot Table"
-msgstr "Özet Tablolar Oluştur"
+msgstr "Özet Tabloyu Yenile"
 
 #: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
 #, kde-format
 msgctxt "Column and header for a pivot field"
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: part/PivotTableTool.cpp:220
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Row field"
-msgstr "Satır hücresi"
+msgstr "Satır alanı"
 
 #: part/PivotTableTool.cpp:221
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Column field"
-msgstr "Sütun Başlığı"
+msgstr "Sütun alanı"
 
 #: part/PivotTableTool.cpp:226
 #, kde-format
 msgctxt "Pivot measure with its aggregation"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No pivot grouping field"
 msgid "None"
-msgstr "Hiçbiri"
+msgstr "Yok"
 
 #: part/PivotTableTool.cpp:292
-#, fuzzy, kde-format
-#| msgid "Base Field"
+#, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Add Value Field"
-msgstr "Temel Alan"
+msgstr "Değer Alanı Ekle"
 
 #: part/PivotTableTool.cpp:292
-#, fuzzy, kde-format
-#| msgid "Base Field"
+#, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Edit Value Field"
-msgstr "Temel Alan"
+msgstr "Değer Alanını Düzenle"
 
 #: part/PivotTableTool.cpp:300
-#, fuzzy, kde-format
-#| msgid "Field"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Field:"
-msgstr "Alan"
+msgstr "Alan:"
 
 #: part/PivotTableTool.cpp:306
-#, fuzzy, kde-format
-#| msgid "Summary &only"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Summarize by:"
-msgstr "Yalnızca ö&zet"
+msgstr "Şöyle özetle:"
 
 #: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table could not be calculated. Check its source range."
-msgstr ""
+msgstr "Özet tablo hesaplanamadı. Kaynak erimini denetleyin."
 
 #: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table overlaps other cells, merged cells, or protected data."
 msgstr ""
+"Özet tablo; diğer hücreler, birleştirilmiş hücreler veya korunan veri ile "
+"kesişiyor."
 
 #: part/PivotTableTool.cpp:411
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Spreadsheet tool"
 msgid "Pivot Table"
-msgstr "Ö&zet Tablolar…"
+msgstr "Özet Tablo"
 
 #: part/PrintJob.cpp:88
 #, kde-format
 msgid "Sheet %1 could not be found for printing"
 msgstr "%1 sayfası yazdırmak için bulunamadı"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, kde-format
 msgid "Nothing to print for sheet(s) %1."
 msgstr "Sayfa(lar) için yazdırılacak bir şey yok %1."
@@ -14831,7 +14815,7 @@ msgstr "Sayfanın Kopyasını Oluştur"
 #: part/View.cpp:240
 #, kde-format
 msgid "Duplicate the selected sheet"
-msgstr "Seçilen sayfayı çoğalt"
+msgstr "Seçili sayfayı çoğalt"
 
 #: part/View.cpp:245 part/View.cpp:1839 part/View.cpp:1844 part/View.cpp:2036
 #, kde-format
@@ -15643,7 +15627,7 @@ msgstr "Sol Kenarlık"
 #: ui/actions/Border.cpp:24
 #, kde-format
 msgid "Set a left border to the selected area"
-msgstr "Seçilen bölgenin soluna kenarlık yerleştir"
+msgstr "Seçili bölgenin soluna kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:56
 #, kde-format
@@ -15653,7 +15637,7 @@ msgstr "Sağ Kenarlık"
 #: ui/actions/Border.cpp:56
 #, kde-format
 msgid "Set a right border to the selected area"
-msgstr "Seçilen bölgenin sağına kenarlık yerleştir"
+msgstr "Seçili bölgenin sağına kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:88
 #, kde-format
@@ -15663,7 +15647,7 @@ msgstr "Üst Kenarlık"
 #: ui/actions/Border.cpp:88
 #, kde-format
 msgid "Set a top border to the selected area"
-msgstr "Seçilen bölgenin üstüne kenarlık yerleştir"
+msgstr "Seçili bölgenin üstüne kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:117
 #, kde-format
@@ -15673,7 +15657,7 @@ msgstr "Alt Kenarlık"
 #: ui/actions/Border.cpp:117
 #, kde-format
 msgid "Set a bottom border to the selected area"
-msgstr "Seçilen bölgenin altına kenarlık yerleştir"
+msgstr "Seçili bölgenin altına kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:146
 #, kde-format
@@ -15683,7 +15667,7 @@ msgstr "Tüm Kenarlıklar"
 #: ui/actions/Border.cpp:146
 #, kde-format
 msgid "Set a border around all cells in the selected area"
-msgstr "Seçilen bölgedeki tüm hücrelerin etrafına kenarlık yerleştir"
+msgstr "Seçili bölgedeki tüm hücrelerin etrafına kenarlık yerleştir"
 
 #: ui/actions/Border.cpp:155 ui/actions/dialogs/FormulaDialog.cpp:82
 #: ui/actions/dialogs/FormulaDialog.cpp:185
@@ -15701,7 +15685,7 @@ msgstr "Kenarlık Yok"
 #: ui/actions/Border.cpp:180
 #, kde-format
 msgid "Remove all borders in the selected area"
-msgstr "Seçilen bölgedeki tüm kenarlıkları kaldır"
+msgstr "Seçili bölgedeki tüm kenarlıkları kaldır"
 
 #: ui/actions/Border.cpp:213
 #, kde-format
@@ -16036,7 +16020,7 @@ msgstr "Hücre Yorumu"
 #: ui/actions/dialogs/ConditionalDialog.cpp:203
 #, kde-format
 msgid "<none>"
-msgstr "<hiçbiri>"
+msgstr "<yok>"
 
 #. i18ncheckarg
 #: ui/actions/dialogs/ConditionalDialog.cpp:130
@@ -17867,149 +17851,129 @@ msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "Panodan bir hücreyi hesap tablosuna ekler"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Create Pivot Table"
-msgstr "Özet Tablolar Oluştur"
+msgstr "Özet Tablo Oluştur"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Edit Pivot Table"
-msgstr "Özet Tablolar Oluştur"
+msgstr "Özet Tabloyu Düzenle"
 
 #: ui/actions/Pivot.cpp:58
-#, fuzzy, kde-format
-#| msgid "Sheet:"
+#, kde-format
 msgctxt "Pivot source range example"
 msgid "Sheet1!A1:D20"
-msgstr "Sayfa:"
+msgstr "Sayfa1!A1:D20"
 
 #: ui/actions/Pivot.cpp:59
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Source range:"
-msgstr "Kaynak dizge"
+msgstr "Kaynak erim:"
 
 #: ui/actions/Pivot.cpp:63
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "Pivot destination placeholder"
 msgid "Leave blank to create a new sheet"
-msgstr "Sonraki sayfaya taşı"
+msgstr "Yeni bir sayfa oluşturmak için boş bırakın"
 
 #: ui/actions/Pivot.cpp:64
-#, fuzzy, kde-format
-#| msgid "Set cell:"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Destination cell:"
-msgstr "Hücreyi ayarla:"
+msgstr "Hedef hücre:"
 
 #: ui/actions/Pivot.cpp:70
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Row field:"
-msgstr "Satır hücresi"
+msgstr "Satır alanı:"
 
 #: ui/actions/Pivot.cpp:71
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Column field:"
-msgstr "Sütun Başlığı"
+msgstr "Sütun alanı:"
 
 #: ui/actions/Pivot.cpp:72
-#, fuzzy, kde-format
-#| msgid "Value in X"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Value field:"
-msgstr "X türünden değer"
+msgstr "Değer alanı:"
 
 #: ui/actions/Pivot.cpp:73
-#, fuzzy, kde-format
-#| msgid "Summary &only"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Summarize by:"
-msgstr "Yalnızca ö&zet"
+msgstr "Şöyle özetle:"
 
 #: ui/actions/Pivot.cpp:126
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Select a source range with a header row and at least one data row."
-msgstr ""
+msgstr "Bir başlık satırı ile bir kaynak erim ve en az bir veri satırı seçin."
 
 #: ui/actions/Pivot.cpp:134
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Choose a single cell outside an existing pivot table."
-msgstr ""
+msgstr "Var olan özet tablonun dışında tek bir hücre seçin."
 
 #: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Create Pivot Table…"
-msgstr "Özet Tablolar Oluştur"
+msgstr "Özet Tablo Oluştur…"
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "Özet Tablolar Oluştur"
+msgstr "Bir özet tablo oluştur veya onu düzenle"
 
 #: ui/actions/Pivot.cpp:157
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Edit Pivot Table…"
-msgstr "Özet Tablolar Oluştur"
+msgstr "Özet Tabloyu Düzenle…"
 
 #: ui/actions/Pivot.cpp:172
 #, kde-format
 msgctxt "Pivot table error"
 msgid "A pivot sheet cannot be added to a protected workbook."
-msgstr ""
+msgstr "Korunan bir çalışma kitabına bir özet tablo eklenemez."
 
 #: ui/actions/Pivot.cpp:197
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Default pivot result sheet name"
 msgid "Pivot Table"
-msgstr "Ö&zet Tablolar…"
+msgstr "Özet Tablo"
 
 #: ui/actions/Pivot.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Numbered pivot result sheet name"
 msgid "Pivot Table %1"
-msgstr "Ö&zet Tablolar…"
+msgstr "Özet Tablo %1"
 
 #: ui/actions/Pivot.cpp:208
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Create Pivot Table"
-msgstr "Özet Tablolar Oluştur"
+msgstr "Özet Tablo Oluştur"
 
 #: ui/actions/Pivot.cpp:216
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Refresh Pivot Table"
-msgstr "Özet Tablolar Oluştur"
+msgstr "Özet Tabloyu Yenile"
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr ""
-"Geçerli çalışma sayfasında bulunan tüm hücrelerdeki değerleri yeniden hesapla"
+msgstr "Kaynak erimini kullanarak özet tabloyu yeniden hesapla"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18742,11 +18706,9 @@ msgid "Remove Named Area"
 msgstr "Adlandırılmış Alanı Kaldır"
 
 #: ui/commands/PivotTableCommand.cpp:23
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Update Pivot Table"
-msgstr "Özet Tablolar Oluştur"
+msgstr "Özet Tabloyu Güncelle"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"

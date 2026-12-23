@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tables\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2015-12-29 21:19+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: lt <kde-i18n-lt@kde.org>\n"
@@ -13890,7 +13890,7 @@ msgstr "Daliniai rezultatai"
 msgid "Sheet %1 could not be found for printing"
 msgstr ""
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, fuzzy, kde-format
 msgid "Nothing to print for sheet(s) %1."
 msgstr "Nėra ką spausdinti."

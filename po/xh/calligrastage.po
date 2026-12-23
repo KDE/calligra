@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2002-11-08 16:02+0200\n"
 "Last-Translator: Thelma Lungcuzo <thelma@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -323,14 +323,15 @@ msgid "Your names"
 msgstr "Thelma Lungcuzo"
 
 #: part/KPrCustomSlideShowsModel.cpp:52
-#: part/KPrSlidesSorterDocumentModel.cpp:83
+#: part/KPrSlidesSorterDocumentModel.cpp:91
 #, kde-format
 msgid "Unknown"
 msgstr ""
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#: part/KPrSlidesSorterDocumentModel.cpp:88 part/ui/KPrHtmlExportDialog.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide %1"
+msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "Tyibilika %1"
 
@@ -440,7 +441,7 @@ msgstr "Iluhlaza okwe sibhaka-bhaka"
 msgid "Yellow"
 msgstr "Slideshow"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:105
 #, fuzzy, kde-format
 #| msgid "&Next Slide"
 msgid "Next Slide"
@@ -502,195 +503,371 @@ msgstr "Yenza Isiboniso se HTML"
 msgid "Shape"
 msgstr "&Ukumila"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:280
+#: part/KPrSlidesPanel.cpp:58
+#, fuzzy, kde-format
+msgctxt "@label"
+msgid "Slides"
+msgstr "Utyibiliko"
+
+#: part/KPrSlidesPanel.cpp:61
+#, fuzzy, kde-format
+msgctxt "@label"
+msgid "Slides in the Custom Slide Show"
+msgstr "&Qwalasela Ugqibo..."
+
+#: part/KPrSlidesPanel.cpp:94
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Custom slide show"
+msgstr "Slideshow"
+
+#: part/KPrSlidesPanel.cpp:98
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "New Custom Slide Show"
+msgstr "Slideshow"
+
+#: part/KPrSlidesPanel.cpp:99
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete Custom Slide Show"
+msgstr "&Imityibilizi Ekhethiweyo"
+
+#: part/KPrSlidesPanel.cpp:101
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Add Selected Slides to Custom Show"
+msgstr "Slideshow"
+
+#: part/KPrSlidesPanel.cpp:102
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Remove Selected Slides from Custom Show"
+msgstr "Slideshow"
+
+#: part/KPrSlidesPanel.cpp:109
+#, fuzzy, kde-format
+#| msgid "Slide"
+msgctxt "@action:button"
+msgid "Add Slide"
+msgstr "Utyibiliko"
+
+#: part/KPrSlidesPanel.cpp:110
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete Selected Slides"
+msgstr "&Imityibilizi Ekhethiweyo"
+
+#: part/KPrSlidesPanel.cpp:112
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Move Selected Slides Up"
+msgstr "&Imityibilizi Ekhethiweyo"
+
+#: part/KPrSlidesPanel.cpp:113
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Move Selected Slides Down"
+msgstr "&Imityibilizi Ekhethiweyo"
+
+#: part/KPrSlidesPanel.cpp:114
+#, fuzzy, kde-format
+#| msgid "Create HTML Presentation"
+msgctxt "@action:button"
+msgid "More Slide Actions"
+msgstr "Yenza Isiboniso se HTML"
+
+#: part/KPrSlidesPanel.cpp:355
+#, fuzzy, kde-format
+#| msgid "Slide"
+msgctxt "@action:inmenu"
+msgid "Add Slide"
+msgstr "Utyibiliko"
+
+#: part/KPrSlidesPanel.cpp:356
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete Selected Slides"
+msgstr "&Imityibilizi Ekhethiweyo"
+
+#: part/KPrSlidesPanel.cpp:359
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename Slide"
+msgstr "Nika igama kwakhona Iphepha"
+
+#: part/KPrSlidesPanel.cpp:362
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Duplicate Slide"
+msgstr "&Imityibilizi Ekhethiweyo"
+
+#: part/KPrSlidesPanel.cpp:365
+#, fuzzy, kde-format
+#| msgid "Create HTML Slideshow"
+msgctxt "@action:inmenu"
+msgid "Start Slide Show Here"
+msgstr "Yenza i Slideshow se HTML"
+
+#: part/KPrSlidesPanel.cpp:370
+#, fuzzy, kde-format
+#| msgid "&Custom"
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "&Isiko"
+
+#: part/KPrSlidesPanel.cpp:371
+#, fuzzy, kde-format
+#| msgid "Group"
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Iqela"
+
+#: part/KPrSlidesPanel.cpp:372
+#, fuzzy, kde-format
+#| msgid "Path"
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Umendo"
+
+#: part/KPrSlidesPanel.cpp:374
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Custom Slide Shows"
+msgstr "Slideshow"
+
+#: part/KPrSlidesPanel.cpp:386
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove Selected Slides"
+msgstr "&Imityibilizi Ekhethiweyo"
+
+#: part/KPrSlidesPanel.cpp:403
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox"
+msgid "All slides"
+msgstr "Zonke iifayile"
+
+#: part/KPrSlidesPanel.cpp:428
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox Default name for a new custom slide show"
+msgid "Slide Show %1"
+msgstr "Slideshow"
+
+#: part/KPrSlidesPanel.cpp:447
+#, fuzzy, kde-format
+msgctxt "@info"
+msgid "Enter a unique name for the custom slide show."
+msgstr "Slideshow"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
+#, kde-format
+msgid "Slide %1"
+msgstr "Tyibilika %1"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:270
 #, fuzzy, kde-format
 msgid "&Move Here"
 msgstr "Utyibiliko"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:284
+#: part/KPrSlidesSorterDocumentModel.cpp:274
 #, fuzzy, kde-format
 msgid "&Copy Here"
 msgstr "Utyibiliko"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:288
+#: part/KPrSlidesSorterDocumentModel.cpp:278
 #, kde-format
 msgid "C&ancel"
 msgstr ""
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Normal"
 msgstr "Eqhelekileyo"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:90
 #, fuzzy, kde-format
 msgid "Show Master Slides"
 msgstr "Nika igama kwakhona Iphepha"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:91
 #, fuzzy, kde-format
 msgid "Import Slideshow..."
 msgstr "Yiya Ephepheni..."
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:92
 #, fuzzy, kde-format
 msgid "Insert Slide"
 msgstr "Faka Umgca"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr ""
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:95
 #, fuzzy, kde-format
 msgid "Copy Slide"
 msgstr "Utyibiliko"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, fuzzy, kde-format
 msgid "Copy the current slide"
 msgstr "Phambi Kwephepha Langoku"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:98
 #, fuzzy, kde-format
 msgid "Delete Slide"
 msgstr "&Imityibilizi Ekhethiweyo"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, fuzzy, kde-format
 msgid "Delete the current slide"
 msgstr "Phambi Kwephepha Langoku"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:101
 #, fuzzy, kde-format
 msgid "Master Slide..."
 msgstr "Faka Umgca"
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:102
 #, fuzzy, kde-format
 #| msgid "&Previous Slide"
 msgid "Previous Slide"
 msgstr "&Utyibiliko Oludlulileyo"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:103 part/KPrView.cpp:104
 #, fuzzy, kde-format
 msgid "Go to previous slide"
 msgstr "&Utyibiliko Oludlulileyo"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:106 part/KPrView.cpp:107
 #, fuzzy, kde-format
 msgid "Go to next slide"
 msgstr "Yiya Ephepheni..."
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:108
 #, fuzzy, kde-format
 msgid "First Slide"
 msgstr "Nika igama kwakhona Iphepha"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:109 part/KPrView.cpp:110
 #, fuzzy, kde-format
 msgid "Go to first slide"
 msgstr "Yiya Ephepheni..."
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:111
 #, fuzzy, kde-format
 msgid "Last Slide"
 msgstr "Nika igama kwakhona Iphepha"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:112 part/KPrView.cpp:113
 #, fuzzy, kde-format
 msgid "Go to last slide"
 msgstr "Yiya Ephepheni..."
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:114
 #, fuzzy, kde-format
 msgid "Configure Stage..."
 msgstr "&Qwalasela Ugqibo..."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Export as HTML..."
 msgstr ""
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:312
+#, fuzzy, kde-format
+#| msgid "Note"
+msgctxt "@action:inmenu"
+msgid "Notes Page"
+msgstr "Qaphela"
+
+#: part/KPrView.cpp:319
+#, fuzzy, kde-format
+#| msgid "Document Settings"
+msgctxt "@action:inmenu"
+msgid "Show Document Structure"
+msgstr "Izicwangciso Zoxwebhu"
+
+#: part/KPrView.cpp:329
 #, fuzzy, kde-format
 #| msgid "Insert Picture"
 msgid "Insert Pictures as Slides..."
 msgstr "Faka Umfanekiso"
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:337
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "Create Appear Animation"
 msgstr "Yenza Isiboniso se HTML"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:341
 #, fuzzy, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "&Qwalasela Ugqibo..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:345
 #, fuzzy, kde-format
 #| msgid "Presentation"
 msgid "Start Presentation"
 msgstr "Isiboniso"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:348
 #, fuzzy, kde-format
 msgid "From Current Slide"
 msgstr "Emva Kwephepha Langoku"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:352
 #, fuzzy, kde-format
 msgid "From First Slide"
 msgstr "Sondeza Iphepha Lonke"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:357
 #, fuzzy, kde-format
 msgid "Stop presentation"
 msgstr "Isiboniso"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:363
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Show Status Bar"
 msgstr "Bonisa isimo sebar"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:364
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Hide Status Bar"
 msgstr "Bonisa isimo sebar"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:365
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Shows or hides the status bar"
 msgstr "Bonisa isimo sebar"
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:374
 #, fuzzy, kde-format
 msgid "Configure Slide Show..."
 msgstr "&Qwalasela Ugqibo..."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:378
 #, fuzzy, kde-format
 #| msgid "Configure KPresenter..."
 msgid "Configure Presenter View..."
 msgstr "Qwalasela i KPresenter..."
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:382
 #, fuzzy, kde-format
 msgid "Draw on the presentation..."
 msgstr "&Isiboniso Sophumo"
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:389
 #, fuzzy, kde-format
 msgid "Highlight the presentation..."
 msgstr "&Isiboniso Sophumo"
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:396
 #, fuzzy, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "&Isiboniso Sophumo"
@@ -700,105 +877,6 @@ msgstr "&Isiboniso Sophumo"
 #| msgid "Note"
 msgid "Notes"
 msgstr "Qaphela"
-
-#: part/KPrViewModeSlidesSorter.cpp:64
-#, fuzzy, kde-format
-msgid "Slides Sorter"
-msgstr "Isihloko Somtyibilizi"
-
-#: part/KPrViewModeSlidesSorter.cpp:74
-#, fuzzy, kde-format
-msgid "Slide Show: "
-msgstr "Slideshow"
-
-#: part/KPrViewModeSlidesSorter.cpp:83
-#, fuzzy, kde-format
-#| msgid "Slideshow"
-msgid "Add a new custom slide show"
-msgstr "Slideshow"
-
-#: part/KPrViewModeSlidesSorter.cpp:88
-#, fuzzy, kde-format
-msgid "Delete current custom slide show"
-msgstr "Phambi Kwephepha Langoku"
-
-#: part/KPrViewModeSlidesSorter.cpp:92
-#, fuzzy, kde-format
-msgid "Add slides to current custom slide show"
-msgstr "Slideshow"
-
-#: part/KPrViewModeSlidesSorter.cpp:97
-#, fuzzy, kde-format
-msgid "Remove slides from current custom slide show"
-msgstr "Slideshow"
-
-#: part/KPrViewModeSlidesSorter.cpp:173
-#, fuzzy, kde-format
-msgid "Duplicate Slide"
-msgstr "&Imityibilizi Ekhethiweyo"
-
-#: part/KPrViewModeSlidesSorter.cpp:175
-#, fuzzy, kde-format
-#| msgid "Create HTML Slideshow"
-msgid "Start Slideshow"
-msgstr "Yenza i Slideshow se HTML"
-
-#: part/KPrViewModeSlidesSorter.cpp:532
-#, fuzzy, kde-format
-#| msgid "Slideshow"
-msgid "Add a new slide"
-msgstr "Slideshow"
-
-#: part/KPrViewModeSlidesSorter.cpp:533 part/KPrViewModeSlidesSorter.cpp:551
-#, fuzzy, kde-format
-msgid "Delete selected slides"
-msgstr "&Imityibilizi Ekhethiweyo"
-
-#: part/KPrViewModeSlidesSorter.cpp:537
-#, fuzzy, kde-format
-msgid "Rename"
-msgstr "Susa Ikhonkco"
-
-#: part/KPrViewModeSlidesSorter.cpp:541
-#, fuzzy, kde-format
-#| msgid "&Custom"
-msgid "Cut"
-msgstr "&Isiko"
-
-#: part/KPrViewModeSlidesSorter.cpp:542
-#, fuzzy, kde-format
-#| msgid "Group"
-msgid "Copy"
-msgstr "Iqela"
-
-#: part/KPrViewModeSlidesSorter.cpp:543
-#, fuzzy, kde-format
-#| msgid "Path"
-msgid "Paste"
-msgstr "Umendo"
-
-#: part/KPrViewModeSlidesSorter.cpp:638 part/KPrViewModeSlidesSorter.cpp:642
-#, fuzzy, kde-format
-msgid "Slide Show %1"
-msgstr "Slideshow"
-
-#: part/KPrViewModeSlidesSorter.cpp:655
-#: part/ui/KPrConfigureSlideShowDialog.cpp:26
-#, fuzzy, kde-format
-msgid "All slides"
-msgstr "Zonke iifayile"
-
-#: part/KPrViewModeSlidesSorter.cpp:682 part/ui/KPrHtmlExportDialog.cpp:153
-#: part/ui/KPrHtmlExportDialog.cpp:207
-#, fuzzy, kde-format
-#| msgid "Arrow"
-msgid "Error"
-msgstr "Utolo"
-
-#: part/KPrViewModeSlidesSorter.cpp:682
-#, kde-format
-msgid "There cannot be two slideshows with the same name."
-msgstr ""
 
 #: part/pagelayout/KPrPlaceholders.cpp:46
 #: part/pagelayout/KPrPlaceholders.cpp:47
@@ -1084,6 +1162,24 @@ msgstr "&Iphepha"
 msgid "&Crop"
 msgstr "Phezulu:"
 
+#: part/tools/KPrNotesToolFactory.cpp:96
+#, kde-format
+msgctxt "@label"
+msgid "Speaker Notes"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:97
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add speaker notes for this slide"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:194
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Speaker Notes"
+msgstr ""
+
 #: part/tools/KPrPlaceholderTool.cpp:90
 #, fuzzy
 msgctxt "(qtundo-format)"
@@ -1127,7 +1223,7 @@ msgstr "Qwalasela i KPresenter"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrConfigureSlideShow)
 #: part/ui/KPrConfigureSlideShow.ui:13
-#: part/ui/KPrConfigureSlideShowDialog.cpp:32
+#: part/ui/KPrConfigureSlideShowDialog.cpp:31
 #, fuzzy, kde-format
 msgid "Configure Slide Show"
 msgstr "Qwalasela ipayi/&Arc/ilayini edibanisa isiphelo se arc..."
@@ -1150,6 +1246,11 @@ msgstr "Isiboniso"
 #, fuzzy, kde-format
 msgid "Edit Custom Slide Shows ..."
 msgstr "&Qwalasela Ugqibo..."
+
+#: part/ui/KPrConfigureSlideShowDialog.cpp:25
+#, fuzzy, kde-format
+msgid "All slides"
+msgstr "Zonke iifayile"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrHtmlExport)
 #: part/ui/KPrHtmlExport.ui:20
@@ -1236,6 +1337,12 @@ msgstr ""
 #, kde-format
 msgid "Export"
 msgstr ""
+
+#: part/ui/KPrHtmlExportDialog.cpp:153 part/ui/KPrHtmlExportDialog.cpp:207
+#, fuzzy, kde-format
+#| msgid "Arrow"
+msgid "Error"
+msgstr "Utolo"
 
 #: part/ui/KPrHtmlExportDialog.cpp:153
 #, kde-format
@@ -2627,6 +2734,32 @@ msgstr "Umbhalo ophezulu ephepheni"
 #, kde-format
 msgid "Footer"
 msgstr "Umbhalo osezantsi ephepheni"
+
+#, fuzzy
+#~ msgid "Slides Sorter"
+#~ msgstr "Isihloko Somtyibilizi"
+
+#, fuzzy
+#~ msgid "Slide Show: "
+#~ msgstr "Slideshow"
+
+#, fuzzy
+#~| msgid "Slideshow"
+#~ msgid "Add a new custom slide show"
+#~ msgstr "Slideshow"
+
+#, fuzzy
+#~ msgid "Delete current custom slide show"
+#~ msgstr "Phambi Kwephepha Langoku"
+
+#, fuzzy
+#~| msgid "Slideshow"
+#~ msgid "Add a new slide"
+#~ msgstr "Slideshow"
+
+#, fuzzy
+#~ msgid "Rename"
+#~ msgstr "Susa Ikhonkco"
 
 #, fuzzy
 #~ msgctxt "(qtundo-format)"
@@ -4409,17 +4542,8 @@ msgstr "Umbhalo osezantsi ephepheni"
 #~ msgstr "Slideshow"
 
 #, fuzzy
-#~ msgid "Customs Slideshows"
-#~ msgstr "Slideshow"
-
-#, fuzzy
 #~ msgid "Available Slides"
 #~ msgstr "Yenza kabini iphepha"
-
-#, fuzzy
-#~| msgid "Slide"
-#~ msgid "Add Slide"
-#~ msgstr "Utyibiliko"
 
 #, fuzzy
 #~ msgid "Close"
@@ -5213,9 +5337,6 @@ msgstr "Umbhalo osezantsi ephepheni"
 #~ msgid "Document"
 #~ msgstr "Uxwebhu"
 
-#~ msgid "Document Settings"
-#~ msgstr "Izicwangciso Zoxwebhu"
-
 #~ msgid "Default Tools Settings"
 #~ msgstr "Izicwangciso Zezixhobo Zendalo"
 
@@ -5805,10 +5926,6 @@ msgstr "Umbhalo osezantsi ephepheni"
 #, fuzzy
 #~ msgid "(%1)"
 #~ msgstr "Ilayini (%1)"
-
-#, fuzzy
-#~ msgid "Rename Slide"
-#~ msgstr "Nika igama kwakhona Iphepha"
 
 #~ msgid "Slide title:"
 #~ msgstr "Isihloko sokutyibilika:"

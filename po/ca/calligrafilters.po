@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-09-06 18:46+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -758,7 +758,7 @@ msgstr "El fitxer sembla que està corrupte. Se saltarà la taula."
 msgid "Skipping a table."
 msgstr "S'està saltant la taula."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -771,7 +771,7 @@ msgstr ""
 "comportament estrany, penjades o que les dades no es mostrin correctament. "
 "Voleu continuar convertint el document?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Versió del document no permesa"

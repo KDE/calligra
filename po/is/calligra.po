@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2015-01-29 09:07+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic <kde-isl@molar.is>\n"
@@ -411,7 +411,7 @@ msgid "A simple path shape"
 msgstr ""
 
 #: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:45
+#: text/InsertVariableAction.cpp:42
 #, kde-format
 msgid "%1 Options"
 msgstr "Valmöguleikar %1"
@@ -1518,7 +1518,7 @@ msgstr "Flytja út sem PDF..."
 msgid "Cannot export to the specified file"
 msgstr ""
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:105
 #, fuzzy, kde-format
 msgid "Document"
 msgstr "Skjal"
@@ -2234,7 +2234,7 @@ msgid "Page  %1"
 msgstr "Síða %1"
 
 #: pageapp/KoPADocumentModel.cpp:176
-#: pageapp/KoPADocumentStructureDocker.cpp:111
+#: pageapp/KoPADocumentStructureDocker.cpp:113
 #, fuzzy, kde-format
 msgid "Layer"
 msgstr "Lag"
@@ -2268,7 +2268,7 @@ msgid "Rename Layer"
 msgstr "Nýtt lag"
 
 #: pageapp/KoPADocumentModel.cpp:310
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #, fuzzy, kde-format
 msgid "Slide"
 msgstr "Skyggna"
@@ -2304,121 +2304,121 @@ msgstr "Flytja skyggnu"
 msgid "C&ancel"
 msgstr "&Hætta við"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:100
+#: pageapp/KoPADocumentStructureDocker.cpp:101
 #, fuzzy, kde-format
 msgid "Slides"
 msgstr "Skyggna"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:102
+#: pageapp/KoPADocumentStructureDocker.cpp:104
 #, kde-format
 msgid "Add a new page or layer"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #: widgets/KoPageLayoutDialog.cpp:40
 #, fuzzy, kde-format
 msgid "Page"
 msgstr "Síða"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:118
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:120
+#: pageapp/KoPADocumentStructureDocker.cpp:650
 #, fuzzy, kde-format
 msgid "Delete selected objects"
 msgstr "Eyða síðu"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:126
+#: pageapp/KoPADocumentStructureDocker.cpp:128
 #, kde-format
 msgid "Raise selected objects"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:132
+#: pageapp/KoPADocumentStructureDocker.cpp:134
 #, fuzzy, kde-format
 msgid "Lower selected objects"
 msgstr "Búa til sniðmát"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:141
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, fuzzy, kde-format
 msgid "Minimal View"
 msgstr "Smámyndasýn"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:143
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, fuzzy, kde-format
 msgid "Detailed View"
 msgstr "Nákvæmur listi"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:145
+#: pageapp/KoPADocumentStructureDocker.cpp:147
 #, fuzzy, kde-format
 msgid "Thumbnail View"
 msgstr "Smámyndasýn"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:155
+#: pageapp/KoPADocumentStructureDocker.cpp:157
 #, kde-format
 msgid "View mode"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, fuzzy, kde-format
 msgid "New Layer"
 msgstr "Nýtt lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, fuzzy, kde-format
 msgid "New layer"
 msgstr "Nýtt lag"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:317
+#: pageapp/KoPADocumentStructureDocker.cpp:322
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Eyða lagi"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:348
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Eyða lagi"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, fuzzy, kde-format
 msgid "Error deleting layers"
 msgstr "Búa til afrit"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:646
 #, kde-format
 msgid "Add a new slide"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:648
 #, kde-format
 msgid "Add a new page"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:652
 #, fuzzy, kde-format
 msgid "Cut"
 msgstr "Klippa"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:653
 #, fuzzy, kde-format
 msgid "Copy"
 msgstr "Afrita"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:628
+#: pageapp/KoPADocumentStructureDocker.cpp:654
 #, fuzzy, kde-format
 msgid "Paste"
 msgstr "Líma"
@@ -2943,8 +2943,8 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Tvöföld"
 
-#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
-#: text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:1976
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
@@ -3123,7 +3123,7 @@ msgid "Add Citation"
 msgstr "Bæta við"
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
-#: text/KoTextEditor.cpp:1847
+#: text/KoTextEditor.cpp:1849
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr ""
@@ -3854,39 +3854,45 @@ msgstr "Litaspjald"
 msgid "Add/Remove Colors"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:146
+#: widgets/KoFillConfigWidget.cpp:155
 #, fuzzy, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Ekkert"
 
-#: widgets/KoFillConfigWidget.cpp:154
+#: widgets/KoFillConfigWidget.cpp:163
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:162
+#: widgets/KoFillConfigWidget.cpp:171
 #, kde-format
 msgid "Gradient"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:170
+#: widgets/KoFillConfigWidget.cpp:179
+#, fuzzy, kde-format
+msgctxt "@info:tooltip Page fill using a tiled image"
+msgid "Image"
+msgstr "Mynd"
+
+#: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
 msgid "Pattern"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:184
+#: widgets/KoFillConfigWidget.cpp:193
 #, fuzzy, kde-format
 msgid "Change the filling color"
 msgstr "Breyta"
 
-#: widgets/KoFillConfigWidget.cpp:194
+#: widgets/KoFillConfigWidget.cpp:203
 #, fuzzy, kde-format
 msgid "Change the filling gradient"
 msgstr "Breyta"
 
-#: widgets/KoFillConfigWidget.cpp:200
+#: widgets/KoFillConfigWidget.cpp:209
 #, fuzzy, kde-format
 msgid "Change the filling pattern"
 msgstr "Breyta"
@@ -7460,10 +7466,6 @@ msgstr "%1%"
 #, fuzzy
 #~ msgid "Thai"
 #~ msgstr "Tælenska"
-
-#, fuzzy
-#~ msgid "Image"
-#~ msgstr "Mynd"
 
 #, fuzzy
 #~ msgid "Open File"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice/koffice.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-03-06 13:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Irish \n"
@@ -383,7 +383,7 @@ msgid "A simple path shape"
 msgstr "Giuirléid shimplí chonaire"
 
 #: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:45
+#: text/InsertVariableAction.cpp:42
 #, kde-format
 msgid "%1 Options"
 msgstr "Roghanna %1"
@@ -1488,7 +1488,7 @@ msgstr "Easpórtáil mar PDF"
 msgid "Cannot export to the specified file"
 msgstr "Ní féidir é a onnmhairiú chuig an gcomhad sonraithe"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:105
 #, kde-format
 msgid "Document"
 msgstr "Cáipéis"
@@ -2177,7 +2177,7 @@ msgid "Page  %1"
 msgstr "Leathanach  %1"
 
 #: pageapp/KoPADocumentModel.cpp:176
-#: pageapp/KoPADocumentStructureDocker.cpp:111
+#: pageapp/KoPADocumentStructureDocker.cpp:113
 #, kde-format
 msgid "Layer"
 msgstr "Sraith"
@@ -2208,7 +2208,7 @@ msgid "Rename Layer"
 msgstr "Athainmnigh an Sraith"
 
 #: pageapp/KoPADocumentModel.cpp:310
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #, kde-format
 msgid "Slide"
 msgstr "Sleamhnán"
@@ -2243,120 +2243,120 @@ msgstr "&Cóipeáil Anseo"
 msgid "C&ancel"
 msgstr "Ce&alaigh"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "Cuir sleamhnán nó sraith nua leis"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:100
+#: pageapp/KoPADocumentStructureDocker.cpp:101
 #, kde-format
 msgid "Slides"
 msgstr "Sleamhnáin"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:102
+#: pageapp/KoPADocumentStructureDocker.cpp:104
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "Cuir leathanach nó sraith nua leis"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "Leathanach"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:118
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:120
+#: pageapp/KoPADocumentStructureDocker.cpp:650
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Scrios na réada roghnaithe"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:126
+#: pageapp/KoPADocumentStructureDocker.cpp:128
 #, kde-format
 msgid "Raise selected objects"
 msgstr "Ardaigh na réada roghnaithe"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:132
+#: pageapp/KoPADocumentStructureDocker.cpp:134
 #, kde-format
 msgid "Lower selected objects"
 msgstr "Ísligh na réada roghnaithe"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:141
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Minimal View"
 msgstr "Amharc Íosta"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:143
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Detailed View"
 msgstr "Amharc Mionsonraithe"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:145
+#: pageapp/KoPADocumentStructureDocker.cpp:147
 #, kde-format
 msgid "Thumbnail View"
 msgstr "Amharc Mionsamhlacha"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:155
+#: pageapp/KoPADocumentStructureDocker.cpp:157
 #, kde-format
 msgid "View mode"
 msgstr "Mód amhairc"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Iontráil ainm na sraithe nuaí:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New Layer"
 msgstr "Sraith Nua"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New layer"
 msgstr "Sraith nua"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:317
+#: pageapp/KoPADocumentStructureDocker.cpp:322
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Cruthaigh Sraith"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:348
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Scrios an Sraith"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 "Ní féidir gach sraith a scriosadh. Tá sraith amháin ar a laghad de dhíth."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Earráid agus sraitheanna á scriosadh"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:646
 #, kde-format
 msgid "Add a new slide"
 msgstr "Cuir sleamhnán nua leis"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:648
 #, kde-format
 msgid "Add a new page"
 msgstr "Cuir leathanach nua leis"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:652
 #, kde-format
 msgid "Cut"
 msgstr "Gearr"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:653
 #, kde-format
 msgid "Copy"
 msgstr "Cóipeáil"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:628
+#: pageapp/KoPADocumentStructureDocker.cpp:654
 #, kde-format
 msgid "Paste"
 msgstr "Greamaigh"
@@ -2881,8 +2881,8 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Dúbail"
 
-#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
-#: text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:1976
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Paragraf Nua"
@@ -3071,7 +3071,7 @@ msgid "Add Citation"
 msgstr "Cuir Lua leis"
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
-#: text/KoTextEditor.cpp:1847
+#: text/KoTextEditor.cpp:1849
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "Clóscríobh"
@@ -3798,39 +3798,47 @@ msgstr "Pailéad"
 msgid "Add/Remove Colors"
 msgstr "Cuir Dathanna Leis/Bain Dathanna"
 
-#: widgets/KoFillConfigWidget.cpp:146
+#: widgets/KoFillConfigWidget.cpp:155
 #, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Dada"
 
-#: widgets/KoFillConfigWidget.cpp:154
+#: widgets/KoFillConfigWidget.cpp:163
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "Soladach"
 
-#: widgets/KoFillConfigWidget.cpp:162
+#: widgets/KoFillConfigWidget.cpp:171
 #, kde-format
 msgid "Gradient"
 msgstr "Grádán"
 
-#: widgets/KoFillConfigWidget.cpp:170
+#: widgets/KoFillConfigWidget.cpp:179
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Paste Image"
+msgctxt "@info:tooltip Page fill using a tiled image"
+msgid "Image"
+msgstr "Greamaigh Íomhá"
+
+#: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
 msgid "Pattern"
 msgstr "Patrún"
 
-#: widgets/KoFillConfigWidget.cpp:184
+#: widgets/KoFillConfigWidget.cpp:193
 #, kde-format
 msgid "Change the filling color"
 msgstr "Athraigh dath an líonta"
 
-#: widgets/KoFillConfigWidget.cpp:194
+#: widgets/KoFillConfigWidget.cpp:203
 #, kde-format
 msgid "Change the filling gradient"
 msgstr "Athraigh an grádán líonta"
 
-#: widgets/KoFillConfigWidget.cpp:200
+#: widgets/KoFillConfigWidget.cpp:209
 #, kde-format
 msgid "Change the filling pattern"
 msgstr "Athraigh an patrún líonta"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2006-12-17 13:47+0000\n"
 "Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
@@ -13725,7 +13725,7 @@ msgstr "С&аралаш..."
 msgid "Sheet %1 could not be found for printing"
 msgstr "Босиб чиқариш учун '%1' варағи топилмади"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, fuzzy, kde-format
 #| msgid "Nothing to print for sheet %1."
 msgid "Nothing to print for sheet(s) %1."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2011-09-29 07:20+0200\n"
 "Last-Translator: Manfred Wiese <m.j.wiese@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -763,7 +763,7 @@ msgstr "As dat lett is de Datei schaadhaftig. En Tabell warrt övergahn."
 msgid "Skipping a table."
 msgstr "Tabell warrt övergahn."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -776,7 +776,7 @@ msgstr ""
 "snaaksch Bedregen, Afstörten oder leeg Dorstellen vun Daten föhren. Wullt Du "
 "dat Dokment wieder ümwanneln?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Nich ünnerstütt Dokment-Verschoon"

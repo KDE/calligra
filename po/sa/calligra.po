@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2024-12-25 19:37+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -380,7 +380,7 @@ msgid "A simple path shape"
 msgstr "एकः सरलः मार्गाकारः"
 
 #: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:45
+#: text/InsertVariableAction.cpp:42
 #, kde-format
 msgid "%1 Options"
 msgstr "%1 विकल्पाः"
@@ -1476,7 +1476,7 @@ msgstr "PDF रूपेण निर्यातयन्तु"
 msgid "Cannot export to the specified file"
 msgstr "निर्दिष्टसञ्चिकायां निर्यातं कर्तुं न शक्यते"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:105
 #, kde-format
 msgid "Document"
 msgstr "प्रलेख"
@@ -2150,7 +2150,7 @@ msgid "Page  %1"
 msgstr "पृष्ठं %1"
 
 #: pageapp/KoPADocumentModel.cpp:176
-#: pageapp/KoPADocumentStructureDocker.cpp:111
+#: pageapp/KoPADocumentStructureDocker.cpp:113
 #, kde-format
 msgid "Layer"
 msgstr "स्तर"
@@ -2181,7 +2181,7 @@ msgid "Rename Layer"
 msgstr "Layer इत्यस्य नाम परिवर्तनं कुर्वन्तु"
 
 #: pageapp/KoPADocumentModel.cpp:310
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #, kde-format
 msgid "Slide"
 msgstr "च्यु"
@@ -2216,119 +2216,119 @@ msgstr "&अत्र प्रतिलिपि कुरुत"
 msgid "C&ancel"
 msgstr "निरसयतु"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "नूतनं स्लाइड् अथवा लेयर योजयन्तु"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:100
+#: pageapp/KoPADocumentStructureDocker.cpp:101
 #, kde-format
 msgid "Slides"
 msgstr "स्लाइड्स्"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:102
+#: pageapp/KoPADocumentStructureDocker.cpp:104
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "नूतनं पृष्ठं वा स्तरं वा योजयन्तु"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "पृष्ठ"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:118
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:120
+#: pageapp/KoPADocumentStructureDocker.cpp:650
 #, kde-format
 msgid "Delete selected objects"
 msgstr "चयनितवस्तूनि विलोपयन्तु"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:126
+#: pageapp/KoPADocumentStructureDocker.cpp:128
 #, kde-format
 msgid "Raise selected objects"
 msgstr "चयनितवस्तूनि उत्थापयन्तु"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:132
+#: pageapp/KoPADocumentStructureDocker.cpp:134
 #, kde-format
 msgid "Lower selected objects"
 msgstr "चयनितवस्तूनि न्यूनीकरोतु"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:141
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Minimal View"
 msgstr "न्यूनतम दृश्य"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:143
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Detailed View"
 msgstr "विस्तृत दृश्य"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:145
+#: pageapp/KoPADocumentStructureDocker.cpp:147
 #, kde-format
 msgid "Thumbnail View"
 msgstr "लघुचित्र दृश्य"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:155
+#: pageapp/KoPADocumentStructureDocker.cpp:157
 #, kde-format
 msgid "View mode"
 msgstr "दृश्यविधिः"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "नूतनस्तरस्य नाम प्रविशतु :"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New Layer"
 msgstr "नवीन स्तर"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New layer"
 msgstr "नवीन स्तर"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:317
+#: pageapp/KoPADocumentStructureDocker.cpp:322
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "लेयर रचयन्तु"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:348
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Delete Layer इति"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "सर्वाणि स्तराः विलोपयितुं न शक्तवान् । न्यूनातिन्यूनम् एकः स्तरः आवश्यकः ।"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Error deleting layers"
 msgstr "स्तरं विलोपयन् त्रुटिः"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:646
 #, kde-format
 msgid "Add a new slide"
 msgstr "नूतनं स्लाइड् योजयन्तु"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:648
 #, kde-format
 msgid "Add a new page"
 msgstr "नूतनं पृष्ठं योजयन्तु"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:652
 #, kde-format
 msgid "Cut"
 msgstr "छिन्न"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:653
 #, kde-format
 msgid "Copy"
 msgstr "प्रतिलिपि"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:628
+#: pageapp/KoPADocumentStructureDocker.cpp:654
 #, kde-format
 msgid "Paste"
 msgstr "चिनोतु"
@@ -2834,8 +2834,8 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "द्विद्वार"
 
-#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
-#: text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:1976
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "नवीनः अनुच्छेदः"
@@ -3024,7 +3024,7 @@ msgid "Add Citation"
 msgstr "प्रशस्तिपत्रं योजयतु"
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
-#: text/KoTextEditor.cpp:1847
+#: text/KoTextEditor.cpp:1849
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "टङ्कनम्"
@@ -3746,39 +3746,47 @@ msgstr "पॅलेट्"
 msgid "Add/Remove Colors"
 msgstr "रङ्गं योजयतु/निष्कासयतु"
 
-#: widgets/KoFillConfigWidget.cpp:146
+#: widgets/KoFillConfigWidget.cpp:155
 #, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "न कश्चित्"
 
-#: widgets/KoFillConfigWidget.cpp:154
+#: widgets/KoFillConfigWidget.cpp:163
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "ठोस"
 
-#: widgets/KoFillConfigWidget.cpp:162
+#: widgets/KoFillConfigWidget.cpp:171
 #, kde-format
 msgid "Gradient"
 msgstr "ढाल"
 
-#: widgets/KoFillConfigWidget.cpp:170
+#: widgets/KoFillConfigWidget.cpp:179
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Paste Image"
+msgctxt "@info:tooltip Page fill using a tiled image"
+msgid "Image"
+msgstr "चित्रं चिनोतु"
+
+#: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
 msgid "Pattern"
 msgstr "प्रतिमानम्‌"
 
-#: widgets/KoFillConfigWidget.cpp:184
+#: widgets/KoFillConfigWidget.cpp:193
 #, kde-format
 msgid "Change the filling color"
 msgstr "पूरणवर्णं परिवर्तयन्तु"
 
-#: widgets/KoFillConfigWidget.cpp:194
+#: widgets/KoFillConfigWidget.cpp:203
 #, kde-format
 msgid "Change the filling gradient"
 msgstr "पूरण-ढालं परिवर्तयन्तु"
 
-#: widgets/KoFillConfigWidget.cpp:200
+#: widgets/KoFillConfigWidget.cpp:209
 #, kde-format
 msgid "Change the filling pattern"
 msgstr "पूरणप्रतिमानं परिवर्तयन्तु"

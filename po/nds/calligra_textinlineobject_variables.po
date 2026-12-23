@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VariablesPlugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2011-06-15 10:13+0200\n"
 "Last-Translator: Manfred Wiese <m.j.wiese@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -267,6 +267,74 @@ msgstr "Siettall"
 #, kde-format
 msgid "Page Number"
 msgstr "Sietnummer"
+
+#: PlaceholderVariable.cpp:87
+#, kde-format
+msgctxt "@label:textbox Text shown by a placeholder field"
+msgid "Text:"
+msgstr ""
+
+#: PlaceholderVariable.cpp:90
+#, fuzzy, kde-format
+#| msgid "TextLabel"
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Text"
+msgstr "TextBeteker"
+
+#: PlaceholderVariable.cpp:91
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Text box"
+msgstr ""
+
+#: PlaceholderVariable.cpp:92
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Image"
+msgstr ""
+
+#: PlaceholderVariable.cpp:93
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Table"
+msgstr ""
+
+#: PlaceholderVariable.cpp:94
+#, fuzzy, kde-format
+#| msgid "Subject"
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Object"
+msgstr "Bedraap"
+
+#: PlaceholderVariable.cpp:96
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Type:"
+msgstr ""
+
+#: PlaceholderVariable.cpp:99
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Hint telling what to enter here"
+msgstr ""
+
+#: PlaceholderVariable.cpp:100
+#, kde-format
+msgctxt "@label:textbox Hint shown for a placeholder field"
+msgid "Description:"
+msgstr ""
+
+#: PlaceholderVariableFactory.cpp:22
+#, kde-format
+msgctxt "@action:inmenu Insert a placeholder field"
+msgid "Placeholder"
+msgstr ""
+
+#: PlaceholderVariableFactory.cpp:24
+#, kde-format
+msgctxt "@info Default text of a placeholder field"
+msgid "Click to replace"
+msgstr ""
 
 #: UserVariableFactory.cpp:22
 #, fuzzy, kde-format
@@ -615,6 +683,3 @@ msgstr ""
 
 #~ msgid "Fixed"
 #~ msgstr "Fastsett"
-
-#~ msgid "TextLabel"
-#~ msgstr "TextBeteker"

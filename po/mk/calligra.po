@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2000-10-02 22:00+0100\n"
 "Last-Translator: Damjan Janevski <miopa@usa.net>\n"
 "Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>\n"
@@ -421,7 +421,7 @@ msgid "A simple path shape"
 msgstr "Создади шаблон"
 
 #: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:45
+#: text/InsertVariableAction.cpp:42
 #, fuzzy, kde-format
 msgid "%1 Options"
 msgstr "Зачувај документ како"
@@ -1509,7 +1509,7 @@ msgstr "Отстрани приказ"
 msgid "Cannot export to the specified file"
 msgstr ""
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:105
 #, fuzzy, kde-format
 msgid "Document"
 msgstr "&Отвори документ"
@@ -2238,7 +2238,7 @@ msgid "Page  %1"
 msgstr "Избери..."
 
 #: pageapp/KoPADocumentModel.cpp:176
-#: pageapp/KoPADocumentStructureDocker.cpp:111
+#: pageapp/KoPADocumentStructureDocker.cpp:113
 #, fuzzy, kde-format
 msgid "Layer"
 msgstr "Создади шаблон"
@@ -2273,7 +2273,7 @@ msgid "Rename Layer"
 msgstr "Создади шаблон"
 
 #: pageapp/KoPADocumentModel.cpp:310
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #, fuzzy, kde-format
 msgid "Slide"
 msgstr "Наслов :"
@@ -2309,122 +2309,122 @@ msgstr "Екран"
 msgid "C&ancel"
 msgstr "Рабови на страна"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, fuzzy, kde-format
 msgid "Add a new slide or layer"
 msgstr "Насловна линија:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:100
+#: pageapp/KoPADocumentStructureDocker.cpp:101
 #, fuzzy, kde-format
 msgid "Slides"
 msgstr "Наслов :"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:102
+#: pageapp/KoPADocumentStructureDocker.cpp:104
 #, fuzzy, kde-format
 msgid "Add a new page or layer"
 msgstr "Насловна линија:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #: widgets/KoPageLayoutDialog.cpp:40
 #, fuzzy, kde-format
 msgid "Page"
 msgstr "Преглед на страна"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:118
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:120
+#: pageapp/KoPADocumentStructureDocker.cpp:650
 #, fuzzy, kde-format
 msgid "Delete selected objects"
 msgstr "Отстрани шаблон"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:126
+#: pageapp/KoPADocumentStructureDocker.cpp:128
 #, fuzzy, kde-format
 msgid "Raise selected objects"
 msgstr "Отстрани шаблон"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:132
+#: pageapp/KoPADocumentStructureDocker.cpp:134
 #, fuzzy, kde-format
 msgid "Lower selected objects"
 msgstr "&Отвори документ"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:141
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Minimal View"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:143
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Detailed View"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:145
+#: pageapp/KoPADocumentStructureDocker.cpp:147
 #, kde-format
 msgid "Thumbnail View"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:155
+#: pageapp/KoPADocumentStructureDocker.cpp:157
 #, fuzzy, kde-format
 msgid "View mode"
 msgstr "Рабови на страна"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, fuzzy, kde-format
 msgid "New Layer"
 msgstr "Создади шаблон"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, fuzzy, kde-format
 msgid "New layer"
 msgstr "Создади шаблон"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:317
+#: pageapp/KoPADocumentStructureDocker.cpp:322
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Создади шаблон"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:348
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Отстрани шаблон"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, fuzzy, kde-format
 msgid "Error deleting layers"
 msgstr "Создади шаблон"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:646
 #, fuzzy, kde-format
 msgid "Add a new slide"
 msgstr "Насловна линија:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:648
 #, fuzzy, kde-format
 msgid "Add a new page"
 msgstr "Насловна линија:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:652
 #, fuzzy, kde-format
 #| msgid "Custom"
 msgid "Cut"
 msgstr "По Избор"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:653
 #, fuzzy, kde-format
 msgid "Copy"
 msgstr "Фирма :"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:628
+#: pageapp/KoPADocumentStructureDocker.cpp:654
 #, fuzzy, kde-format
 msgid "Paste"
 msgstr "Преглед на страна"
@@ -2957,8 +2957,8 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr ""
 
-#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
-#: text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:1976
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
@@ -3138,7 +3138,7 @@ msgid "Add Citation"
 msgstr "&Додади група..."
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
-#: text/KoTextEditor.cpp:1847
+#: text/KoTextEditor.cpp:1849
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr ""
@@ -3881,39 +3881,45 @@ msgstr "Преглед на страна"
 msgid "Add/Remove Colors"
 msgstr "Отстрани група"
 
-#: widgets/KoFillConfigWidget.cpp:146
+#: widgets/KoFillConfigWidget.cpp:155
 #, fuzzy, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "&Не"
 
-#: widgets/KoFillConfigWidget.cpp:154
+#: widgets/KoFillConfigWidget.cpp:163
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:162
+#: widgets/KoFillConfigWidget.cpp:171
 #, kde-format
 msgid "Gradient"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:170
+#: widgets/KoFillConfigWidget.cpp:179
+#, fuzzy, kde-format
+msgctxt "@info:tooltip Page fill using a tiled image"
+msgid "Image"
+msgstr "Преглед на страна"
+
+#: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
 msgid "Pattern"
 msgstr ""
 
-#: widgets/KoFillConfigWidget.cpp:184
+#: widgets/KoFillConfigWidget.cpp:193
 #, fuzzy, kde-format
 msgid "Change the filling color"
 msgstr "Рабови на страна"
 
-#: widgets/KoFillConfigWidget.cpp:194
+#: widgets/KoFillConfigWidget.cpp:203
 #, fuzzy, kde-format
 msgid "Change the filling gradient"
 msgstr "Рабови на страна"
 
-#: widgets/KoFillConfigWidget.cpp:200
+#: widgets/KoFillConfigWidget.cpp:209
 #, fuzzy, kde-format
 msgid "Change the filling pattern"
 msgstr "Рабови на страна"
@@ -7202,10 +7208,6 @@ msgstr ""
 #, fuzzy
 #~ msgid "Tibetan"
 #~ msgstr "inch"
-
-#, fuzzy
-#~ msgid "Image"
-#~ msgstr "Преглед на страна"
 
 #, fuzzy
 #~ msgid "Open File"

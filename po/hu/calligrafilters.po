@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KOffice 1.6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2025-11-06 21:17+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -746,7 +746,7 @@ msgstr "A fájl valószínűleg hibás, egy táblázat ki lesz hagyva."
 msgid "Skipping a table."
 msgstr "Táblázat kihagyása."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -759,7 +759,7 @@ msgstr ""
 "léphetnek fel, például lefagyás vagy hibás megjelenítés. Biztosan át "
 "szeretné konvertálni a dokumentumot?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Nem támogatott dokumentumverzió"

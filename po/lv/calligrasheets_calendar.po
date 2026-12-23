@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-05-11 11:53+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -47,13 +48,13 @@ msgid ""
 "Start and end dates are equal! Only one day will be inserted, do you want to "
 "continue?"
 msgstr ""
-"Sākuma un beigu datums sakrīt! Kalendārā būt ievietota tikai viena diena. "
+"Sākuma un beigu datums sakrīt! Kalendārā tiks ievietota tikai viena diena. "
 "Vai vēlaties turpināt?"
 
 #: CalendarTool.cpp:77 CalendarTool.cpp:87 CalendarTool.cpp:111
 #, kde-format
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: CalendarTool.cpp:86
 #, kde-format
@@ -61,8 +62,8 @@ msgid ""
 "Creating a calendar for a longer period than a year can take up a lot of "
 "space, do you want to continue?"
 msgstr ""
-"Tādu kalendāru veidošana, kas radīs garākus periodus par vienu gadu var "
-"aizņemt daudz vietas. Vai vēlaties turpināt?"
+"Kalendāra veidošana periodam, kas garāks par gadu, var aizņemt daudz vietas. "
+"Vai vēlaties turpināt?"
 
 #: CalendarTool.cpp:109
 #, kde-format
@@ -72,10 +73,10 @@ msgid ""
 "be required for the desired calendar will be selected so you can see what "
 "data would be overwritten."
 msgstr ""
-"Apgabals, kurā ir ievietots kalendārs NAV tukša. Vai tiešām vēlaties "
-"turpināt un pārrakstīt esošos datus? Izvēloties „Nē“, apgabals, kas būtu "
-"nepieciešams vēlamajam kalendāram tiks atlasīts, lai Jūs varētu redzēt, kādi "
-"dati tiks pārrakstīti."
+"Apgabals, kurā tiks ievietots kalendārs, NAV tukšs. Vai tiešām vēlaties "
+"turpināt un pārrakstīt esošos datus? Izvēloties „Nē“, tiks atlasīts "
+"vēlamajam kalendāram nepieciešamais apgabals, lai jūs varētu redzēt, kādi "
+"dati tiktu pārrakstīti."
 
 #: CalendarTool.cpp:120
 msgctxt "(qtundo-format)"
@@ -107,7 +108,7 @@ msgstr "Kalendāra rīks"
 #: CalendarToolWidget.ui:20
 #, kde-format
 msgid "Insert"
-msgstr "Ievietos"
+msgstr "Ievietot"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: CalendarToolWidget.ui:27

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligragemini\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-12-18 01:08+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -1028,12 +1028,6 @@ msgctxt "@label:spinbox"
 msgid "Right:"
 msgstr "Derecho:"
 
-#: qml/welcomepages/VariantSelector.qml:27
-#, kde-format
-msgctxt "@title:window"
-msgid "Select a Template Style"
-msgstr "Seleccione estilo de plantilla"
-
 #: qml/welcomepages/WelcomePageFilebrowser.qml:21
 #, kde-format
 msgctxt "@title"
@@ -1119,23 +1113,11 @@ msgctxt "@action:button"
 msgid "Empty Spreadsheet"
 msgstr "Hoja de cálculo vacía"
 
-#: qml/welcomepages/WelcomePageStage.qml:20
+#: qml/welcomepages/WelcomePageStage.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Pick a Presentation Template"
 msgstr "Seleccione una plantilla de presentación"
-
-#: qml/welcomepages/WelcomePageStage.qml:24
-#, kde-format
-msgctxt "@option:radio slide format"
-msgid "Classic"
-msgstr "Clásica"
-
-#: qml/welcomepages/WelcomePageStage.qml:30
-#, kde-format
-msgctxt "@option:radio slide format"
-msgid "Wide"
-msgstr "Grande"
 
 #: qml/welcomepages/WelcomePageWords.qml:18
 #, kde-format
@@ -1184,3 +1166,15 @@ msgstr "Anchura de la miniatura en píxeles"
 #, kde-format
 msgid "The height in pixels of the thumbnail"
 msgstr "Altura de la miniatura en píxeles"
+
+#~ msgctxt "@title:window"
+#~ msgid "Select a Template Style"
+#~ msgstr "Seleccione estilo de plantilla"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Classic"
+#~ msgstr "Clásica"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Wide"
+#~ msgstr "Grande"

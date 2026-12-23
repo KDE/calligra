@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2024-05-25 10:37+0300\n"
-"Last-Translator: Māris Nartišs <maris.kde@gmail.com>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: \n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -225,7 +226,7 @@ msgstr "Tenora"
 #: actions/SetClefAction.cpp:52
 #, kde-format
 msgid "C clef on line %1"
-msgstr "Do atslēga uz rindas %1"
+msgstr "Do atslēga uz %1. līnijas"
 
 #: actions/SetClefAction.cpp:55
 #, kde-format
@@ -250,7 +251,7 @@ msgstr "Pievienot punktu"
 #: commands/AddNoteCommand.cpp:34
 msgctxt "(qtundo-format)"
 msgid "Set chord duration"
-msgstr "Noteikt akordu ilgumu"
+msgstr "Iestatīt akorda ilgumu"
 
 #: commands/AddNoteCommand.cpp:36
 msgctxt "(qtundo-format)"
@@ -320,12 +321,12 @@ msgstr "Noņemt atslēgu"
 #: commands/RemoveStaffElementCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Remove staff element"
-msgstr "Noņemt nošu līniju"
+msgstr "Noņemt nošu līnijas elementu"
 
 #: commands/SetAccidentalsCommand.cpp:22
 msgctxt "(qtundo-format)"
 msgid "Set accidentals"
-msgstr "Pievienot alterācijas zīmes"
+msgstr "Iestatīt alterācijas zīmes"
 
 #: commands/SetClefCommand.cpp:22
 msgctxt "(qtundo-format)"
@@ -351,7 +352,7 @@ msgstr "Pārslēgt nots līgu"
 #: dialogs/KeySignatureDialog.cpp:15
 #, kde-format
 msgid "Set key signature"
-msgstr "Norādīt atslēgas zīmi"
+msgstr "Iestatīt atslēgas zīmi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: dialogs/KeySignatureDialog.ui:63
@@ -512,12 +513,12 @@ msgstr "Atslēga"
 #: SimpleEntryTool.cpp:257
 #, kde-format
 msgid "Time signature"
-msgstr "Takts apzīmējums"
+msgstr "Taktsmērs"
 
 #: SimpleEntryTool.cpp:287
 #, kde-format
 msgid "Key signature"
-msgstr "Atslēgas apzīmējums"
+msgstr "Atslēgas zīme"
 
 #: SimpleEntryTool.cpp:685
 #, kde-format

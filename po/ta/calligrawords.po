@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2008-02-08 20:05+0530\n"
 "Last-Translator: ஸ்ரீராமதாஸ் <shriramadhas@gmail.com>\n"
 "Language-Team: தமிழ் <ubuntu-l10n-tam@lists.ubuntu.com>\n"
@@ -104,10 +104,10 @@ msgstr "மாறிகளை மாற்றுக..."
 msgid "&Tools"
 msgstr ""
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
+#: part/commands/KWChangePageStyleCommand.cpp:22
 #, fuzzy
 #| msgid "&Page Mode"
-msgctxt "(qtundo-format)"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "&பக்க முறை"
 
@@ -117,13 +117,6 @@ msgstr "&பக்க முறை"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "பக்கத்தை செருகு"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-#| msgid "Frame Properties"
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "சட்ட பண்புகள்"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 #, fuzzy
@@ -570,48 +563,6 @@ msgstr ""
 msgid "Distance Between Shape and Text:"
 msgstr "சட்டம் மற்றும் உரையின் இடைவெளி (%1)"
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, fuzzy, kde-format
-msgid "Columns"
-msgstr "நெடுக்கை:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "&Page Mode"
-msgid "Style"
-msgstr "&பக்க முறை"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-#| msgid "Closing"
-msgid "Clone"
-msgstr "மூடப்படுகிறது"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, fuzzy, kde-format
-#| msgid "Delete Page"
-msgid "Delete"
-msgstr "பக்கத்தை நீக்கு"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-#, fuzzy
-#| msgid "&Page Mode"
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "&பக்க முறை"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, fuzzy, kde-format
-#| msgid "&Page Mode"
-msgid "Clone Page Style"
-msgstr "&பக்க முறை"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -708,6 +659,12 @@ msgstr "வடிவியல்"
 #| msgid "Page Break"
 msgid "Page Size && Margins"
 msgstr "பக்க முறிவு "
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, fuzzy, kde-format
+msgid "Columns"
+msgstr "நெடுக்கை:"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1479,7 +1436,7 @@ msgstr "தலைப்பு 3"
 msgid "Bullet List"
 msgstr "பொட்டு பட்டியல்"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr ""
@@ -1590,51 +1547,57 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 #| msgid "Frame Properties"
 msgid "Shape Properties..."
 msgstr "சட்ட பண்புகள்"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Create Template From Document..."
 msgstr ""
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, fuzzy, kde-format
+#| msgid "Delete Page"
+msgid "Delete"
+msgstr "பக்கத்தை நீக்கு"
+
+#: part/KWView.cpp:311
 #, fuzzy, kde-format
 #| msgid "&Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "வடிவ எழுத்துக்கள்"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, fuzzy, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்."
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1648,35 +1611,35 @@ msgstr ""
 "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்.<br><br>இது செயலாக்கப்பட்ட பின், தத்தல், "
 "இடைவெளிகள், நகர்த்தி திரும்புகை மற்றும் மற்ற அச்சிடப்படாத எழுத்துகளை KWord காண்பிக்கும்."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "அட்டவணை ஓரங்களை உள்ளமை"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, fuzzy, kde-format
 msgid "Turns the border display on and off"
 msgstr "எல்லை காட்சி நிறுத்து/தொடங்கு "
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, fuzzy, kde-format
 #| msgid ""
 #| "Turns the border display on and off.<br><br>The borders are never "
@@ -1690,18 +1653,18 @@ msgstr ""
 "எல்லை காட்சியை காட்டுக மற்றும் மறைக்க செய்யும்.<br><br>எல்லைகள் அச்சிடப்படாது. ஆவணங்கள் "
 "அச்சிட்ட பக்கத்தில் எப்படி இருக்கும் என்பதை இந்த தேர்வு காண்பிக்க உபயோகிக்கலாம்."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "அட்டவணை ஓரங்களை உள்ளமை"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 msgid "Toggle the display of table borders"
 msgstr "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்."
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1714,17 +1677,17 @@ msgstr ""
 "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்.<br><br>இது செயலாக்கப்பட்ட பின், தத்தல், "
 "இடைவெளிகள், நகர்த்தி திரும்புகை மற்றும் மற்ற அச்சிடப்படாத எழுத்துகளை KWord காண்பிக்கும்."
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, fuzzy, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்."
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1737,17 +1700,17 @@ msgstr ""
 "அச்சிடப்படாத எழுத்துகளை நிலைமாற்றி காண்பிக்கவும்.<br><br>இது செயலாக்கப்பட்ட பின், தத்தல், "
 "இடைவெளிகள், நகர்த்தி திரும்புகை மற்றும் மற்ற அச்சிடப்படாத எழுத்துகளை KWord காண்பிக்கும்."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "அளவுகோல்களை காட்டு."
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "அளவுகோல்களை  காட்டு அல்லது மறை."
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, fuzzy, kde-format
 #| msgid ""
 #| "The rulers are the white measuring spaces top and left of the document. "
@@ -1764,102 +1727,86 @@ msgstr ""
 "பக்கங்களின் இடம் மற்றும் அகல்த்தை காட்டும். பட்டியலாக்கியின் இடத்தையும் மற்றும் பலவற்றுக்கு "
 "உதவும்.<p>வரைகோல்களை நீக்க இந்த குறிப்புப்பெட்டியின் குறியை நீக்குக."
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "முடிப்பியை காட்டு"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Show Status Bar"
 msgstr "நிலைப்பட்டையை காட்டு"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides the status bar"
 msgstr "நிலைப்பட்டையை காட்டு"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 #| msgid "Insert Page"
 msgid "Configure..."
 msgstr "பக்கத்தை செருகு"
 
-#: part/KWView.cpp:398
+#: part/KWView.cpp:410
 #, fuzzy, kde-format
 #| msgid "Page &Layout..."
-msgid "Page Layout..."
+msgctxt "@action"
+msgid "Page Layout"
 msgstr "பக்கம் உருவரை"
 
-#: part/KWView.cpp:400
-#, fuzzy, kde-format
-msgid "Change properties of entire page"
-msgstr "முழு பக்கத்தின் பண்புகளை மாற்று."
-
-#: part/KWView.cpp:402
-#, fuzzy, kde-format
-#| msgid ""
-#| "Change properties of the entire page.<p>Currently you can change paper "
-#| "size, paper orientation, header and footer sizes, and column settings."
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+#: part/KWView.cpp:412
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
-"முழு பக்கத்தின் பண்புகளை மாற்று.<p>தற்போது உங்களால் பக்கத்தின் அளவு, பக்கத்தின் "
-"ஆற்றுபடுத்தல், தலைப்பு மற்றும் முடிப்பு அளவுகள், மற்றும் நெடுக்கை அமைப்புகள் மாற்றலாம்."
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Header"
 msgstr "உரை சட்டத்தை உருவாக்குக"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Footer"
 msgstr "உரை சட்டத்தை உருவாக்குக"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Show Comments"
 msgstr ""
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, kde-format
 msgid "Shows comments in the document"
 msgstr ""
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides word counting in status bar"
 msgstr "நிலைப்பட்டையை காட்டு"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Page Break"
-msgid "Page Setup"
-msgstr "பக்க முறிவு "
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, fuzzy, kde-format
 #| msgid "Even Pages Footer"
 msgid "Header & Footer"
@@ -1867,16 +1814,255 @@ msgstr "இரட்டைப்படையான பக்கங்கள் �
 
 #: part/pagetool/KWPageToolFactory.cpp:17
 #, fuzzy, kde-format
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "&பக்கம் "
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgid "&Page Mode"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "&பக்க முறை"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgid "&Page Mode"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "&பக்க முறை"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgid "Page Break"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "பக்க முறிவு "
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "&Page Mode"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "&பக்க முறை"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Closing"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "மூடப்படுகிறது"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+#| msgid "Delete Page"
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "பக்கத்தை நீக்கு"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+#| msgid "&Port:"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "துறை:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+#| msgid "Automatic"
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "தன்னியக்க"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+#| msgctxt "Style name"
+#| msgid "Light Blue"
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "வெளிர் நீலம்"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Margins"
+msgstr " %1ல் ஓரப்பகுதி"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "Top:"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "மேல்:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "Bottom:"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "கீழ்:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "நெடுக்கை:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "நெடுக்கை:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "&Page Mode"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "&பக்க முறை"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "&Page Mode"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "&பக்க முறை"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, kde-format
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "இடது"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "வலது"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "அட்டவணையில் இருந்து நெடுவரியை நீக்கு. தேர்ந்தெடுத்த சட்டத்தை நீக்கு "
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+#| msgid "Attention:"
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "கவனம்:"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
 #| msgid "Page &Layout..."
-msgid "Page layout"
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "பக்கம் உருவரை"
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
 #, fuzzy, kde-format
-#| msgid "New..."
-msgid "..."
-msgstr "புதிய... "
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "அகலம்:"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "உயரம்:"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, fuzzy, kde-format
+#| msgid "Retain original aspect ratio"
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr "மூல வடிவ-விகிதத்தை தக்கவை"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, fuzzy, kde-format
+#| msgid "&Units:"
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr "&அலகுகள்:"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+#| msgid "Instructions"
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "ஆணைகள் "
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1979,6 +2165,47 @@ msgstr "உரையை ஒட்டு"
 #| msgid "Insert Page"
 msgid "Other text"
 msgstr "பக்கத்தை செருகு"
+
+#, fuzzy
+#~| msgid "Frame Properties"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "சட்ட பண்புகள்"
+
+#, fuzzy
+#~| msgid "&Page Mode"
+#~ msgid "Clone Page Style"
+#~ msgstr "&பக்க முறை"
+
+#, fuzzy
+#~| msgid "Page &Layout..."
+#~ msgid "Page Layout..."
+#~ msgstr "பக்கம் உருவரை"
+
+#, fuzzy
+#~ msgid "Change properties of entire page"
+#~ msgstr "முழு பக்கத்தின் பண்புகளை மாற்று."
+
+#, fuzzy
+#~| msgid ""
+#~| "Change properties of the entire page.<p>Currently you can change paper "
+#~| "size, paper orientation, header and footer sizes, and column settings."
+#~ msgid ""
+#~ "Change properties of the entire page.<p>Currently you can change paper "
+#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
+#~ msgstr ""
+#~ "முழு பக்கத்தின் பண்புகளை மாற்று.<p>தற்போது உங்களால் பக்கத்தின் அளவு, பக்கத்தின் "
+#~ "ஆற்றுபடுத்தல், தலைப்பு மற்றும் முடிப்பு அளவுகள், மற்றும் நெடுக்கை அமைப்புகள் மாற்றலாம்."
+
+#, fuzzy
+#~| msgid "Page Break"
+#~ msgid "Page Setup"
+#~ msgstr "பக்க முறிவு "
+
+#, fuzzy
+#~| msgid "New..."
+#~ msgid "..."
+#~ msgstr "புதிய... "
 
 #, fuzzy
 #~| msgid "Left:"
@@ -3229,11 +3456,6 @@ msgstr "பக்கத்தை செருகு"
 #~ msgstr "முகவரி தேர்வு"
 
 #, fuzzy
-#~| msgid "Instructions"
-#~ msgid "Edit section"
-#~ msgstr "ஆணைகள் "
-
-#, fuzzy
 #~ msgid "Main"
 #~ msgstr "உரையை ஒட்டு"
 
@@ -3294,24 +3516,11 @@ msgstr "பக்கத்தை செருகு"
 #~ msgid "Position"
 #~ msgstr "நிலை"
 
-#~ msgid "Width:"
-#~ msgstr "அகலம்:"
-
-#~ msgid "Height:"
-#~ msgstr "உயரம்:"
-
-#, fuzzy
-#~ msgid "Margins"
-#~ msgstr " %1ல் ஓரப்பகுதி"
-
 #~ msgid "Synchronize changes"
 #~ msgstr "ஒத்தியக்கு மாறுதல்"
 
 #~ msgid "Bottom:"
 #~ msgstr "கீழ்:"
-
-#~ msgid "Top:"
-#~ msgstr "மேல்:"
 
 #~ msgid "Right:"
 #~ msgstr "வலது:"
@@ -3349,9 +3558,6 @@ msgstr "பக்கத்தை செருகு"
 
 #~ msgid "Changes will be applied to all frames in frameset"
 #~ msgstr "சட்டத்தொகுதியில் உள்ள அனைத்து சட்டங்களும் மாற்றப்படும்"
-
-#~ msgid "Retain original aspect ratio"
-#~ msgstr "மூல வடிவ-விகிதத்தை தக்கவை"
 
 #, fuzzy
 #~| msgid "Select All Frames"
@@ -3701,11 +3907,6 @@ msgstr "பக்கத்தை செருகு"
 #~ msgstr "நிலைப்பட்டையை காட்டு"
 
 #, fuzzy
-#~| msgid "Automatic"
-#~ msgid "Automatic"
-#~ msgstr "தன்னியக்க"
-
-#, fuzzy
 #~| msgid "Endnotes"
 #~ msgid "Endnote"
 #~ msgstr "முடிவுக்குறிப்புகள்"
@@ -3807,11 +4008,6 @@ msgstr "பக்கத்தை செருகு"
 #~ msgid "KWord"
 #~ msgstr "Kசொல்"
 
-#, fuzzy
-#~| msgid "Page Break"
-#~ msgid "Page Background"
-#~ msgstr "பக்க முறிவு "
-
 #~ msgid "If Text is Too Long for Frame"
 #~ msgstr "சட்டத்தை விட உரை மிக நீளமாக இருந்தால்:"
 
@@ -3870,10 +4066,6 @@ msgstr "பக்கத்தை செருகு"
 #~| msgid "Create a new page"
 #~ msgid "Add a new page"
 #~ msgstr "புதிய பக்கத்தை படை"
-
-#, fuzzy
-#~ msgid "Delete selected pages"
-#~ msgstr "அட்டவணையில் இருந்து நெடுவரியை நீக்கு. தேர்ந்தெடுத்த சட்டத்தை நீக்கு "
 
 #, fuzzy
 #~| msgid "Delete Page"
@@ -4175,11 +4367,6 @@ msgstr "பக்கத்தை செருகு"
 #~ msgstr "புரவன் பெயர் :"
 
 #, fuzzy
-#~| msgid "&Port:"
-#~ msgid "Port:"
-#~ msgstr "துறை:"
-
-#, fuzzy
 #~| msgid "&Time"
 #~ msgid "Timeout:"
 #~ msgstr "நேரம்"
@@ -4225,19 +4412,9 @@ msgstr "பக்கத்தை செருகு"
 #~ msgstr "முதல் பக்கம் அடிகுறிப்பு"
 
 #, fuzzy
-#~| msgid "&Units:"
-#~ msgid "Unit:"
-#~ msgstr "&அலகுகள்:"
-
-#, fuzzy
 #~| msgid "Size (%1):"
 #~ msgid "Size:"
 #~ msgstr "அளவு ( %1 ):"
-
-#, fuzzy
-#~| msgid "Attention:"
-#~ msgid "Orientation:"
-#~ msgstr "கவனம்:"
 
 #, fuzzy
 #~| msgid "Single Entries"
@@ -4248,12 +4425,6 @@ msgstr "பக்கத்தை செருகு"
 #~| msgid "Document"
 #~ msgid "Whole document:"
 #~ msgstr "ஆவணம்"
-
-#, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Light Blue"
-#~ msgid "Right to left"
-#~ msgstr "வெளிர் நீலம்"
 
 #, fuzzy
 #~| msgid "Left:"

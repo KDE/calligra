@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mimos\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2006-10-05 19:47+0800\n"
 "Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>\n"
 "Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
@@ -15154,7 +15154,7 @@ msgstr "&Subjumlah..."
 msgid "Sheet %1 could not be found for printing"
 msgstr ""
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, fuzzy, kde-format
 msgid "Nothing to print for sheet(s) %1."
 msgstr "Tiada bahan hendak dicetak."

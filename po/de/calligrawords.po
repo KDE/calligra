@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrawords\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-08-16 16:11+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -102,8 +102,11 @@ msgstr "Variable ändern in"
 msgid "&Tools"
 msgstr "E&xtras"
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
-msgctxt "(qtundo-format)"
+#: part/commands/KWChangePageStyleCommand.cpp:22
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Page Style"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Seitenstil einstellen"
 
@@ -111,11 +114,6 @@ msgstr "Seitenstil einstellen"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "Seitenstil einfügen"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "Seiteneigenschaften"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 msgctxt "(qtundo-format)"
@@ -531,42 +529,6 @@ msgstr "Text auf Seiten die breiter sind als:"
 msgid "Distance Between Shape and Text:"
 msgstr "Abstand zwischen Objekt und Text:"
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, kde-format
-msgid "Columns"
-msgstr "Spalten"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, kde-format
-msgid "Style"
-msgstr "Design"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, kde-format
-msgid "Clone"
-msgstr "Klonen"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, kde-format
-msgid "Delete"
-msgstr "Löschen"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "Seitenstil ändern"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, kde-format
-msgid "Clone Page Style"
-msgstr "Seitenstil klonen"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr "Ein neuen Seitenstile mit dem Namen hinzufügen:"
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -657,6 +619,12 @@ msgstr "Geometrie"
 #, kde-format
 msgid "Page Size && Margins"
 msgstr "Seitengröße && Ränder"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, kde-format
+msgid "Columns"
+msgstr "Spalten"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1394,7 +1362,7 @@ msgstr "Überschrift 3"
 msgid "Bullet List"
 msgstr "Aufzählungszeichen"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr "Extras"
@@ -1503,32 +1471,32 @@ msgstr "Mauszeiger X:Y"
 msgid "Zoom Controller"
 msgstr "Zoom-Steuerung"
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Vollbildmodus beenden"
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Objekteigenschaften …"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Ändert das Verhalten des Objekts"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Vorlage aus Dokument erstellen …"
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Dieses Dokument speichern und es später als Vorlage verwenden"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1537,17 +1505,22 @@ msgstr ""
 "Sie können dieses Dokument als Vorlage speichern.<br><br>Dann können Sie "
 "diese neue Vorlage als Ausgangspunkt für ein anderes Dokument verwenden."
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, kde-format
+msgid "Delete"
+msgstr "Löschen"
+
+#: part/KWView.cpp:311
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "Formatierungszeichen anzeigen"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Anzeige von Formatierungszeichen ein-/ausschalten"
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1558,17 +1531,17 @@ msgstr ""
 "werden Symbole für Tabulatoren, Leerzeichen, Zeilenumbrüche und andere "
 "Elemente angezeigt, die nicht mit gedruckt werden."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Schattierung der Felder anzeigen"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Schaltet den schattierten Hintergrund von Feldern ein oder aus."
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1577,17 +1550,17 @@ msgstr ""
 "Schaltet bei der Darstellung von Felder wie zum Beispiel von Variablen für "
 "den Hintergrund eine Kontrast ein oder aus,"
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Ränder des Textobjekts anzeigen"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Anzeige der Umrandung ein-/ausschalten"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1598,17 +1571,17 @@ msgstr ""
 "generell nicht mit ausgedruckt. Diese Option ist nützlich, um zu sehen, wie "
 "sich das Dokument im Druck ausnimmt."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Show Table Borders"
 msgstr "Tabellenumrandungen anzeigen"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Anzeige von Tabellenumrandungen ein-/ausschalten"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1617,17 +1590,17 @@ msgstr ""
 "Anzeige von Tabellenumrandungen ein-/ausschalten.<br/><br/>Bei Aktivierung "
 "werden alle unsichtbaren Tabellenumrandungen als dünne graue Linie angezeigt."
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Abschnittsgrenzen anzeigen"
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Anzeige von Abschnittsgrenzen ein-/ausschalten"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1636,17 +1609,17 @@ msgstr ""
 "Anzeige von Abschnittsgrenzen ein-/ausschalten.<br/><br/>Bei Aktivierung "
 "werden alle Abschnittsgrenzen als dünne graue waagerechte Klammern angezeigt."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "Lineale anzeigen"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Lineale anzeigen oder ausblenden"
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1659,106 +1632,347 @@ msgstr ""
 "Positionierung von Tabulatoren verwenden.<p>Deaktivieren Sie diese Option, "
 "wenn Sie die Lineale ausblenden möchten.</p>"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Snap to Grid"
 msgstr "An Gitter ausrichten"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Statusleiste anzeigen"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Statusleiste anzeigen bzw. ausblenden"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Vollbildmodus"
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Ansicht im Vollbildmodus einstellen"
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Configure..."
 msgstr "Einrichten …"
 
-#: part/KWView.cpp:398
-#, kde-format
-msgid "Page Layout..."
-msgstr "Seitenlayout …"
+#: part/KWView.cpp:410
+#, fuzzy, kde-format
+#| msgid "Page layout"
+msgctxt "@action"
+msgid "Page Layout"
+msgstr "Seitenlayout"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:412
 #, kde-format
-msgid "Change properties of entire page"
-msgstr "Eigenschaften der ganzen Seite ändern"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
-"Eigenschaften der ganzen Seite ändern.<p>Gegenwärtig lassen sich "
-"Papierformat und -ausrichtung, die Größen der Kopf- und Fußzeilenrahmen "
-"sowie die Spalten-Einstellungen ändern.</p>"
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, kde-format
 msgid "Create Header"
 msgstr "Kopfzeile erstellen"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Create Footer"
 msgstr "Fußzeile erstellen"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Show Comments"
 msgstr "Kommentare anzeigen"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Zeigt alle Kommentare im Dokument an"
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr "Wortanzahl"
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Wortanzahl in der Statusleiste anzeigen oder ausblenden"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, kde-format
-msgid "Page Setup"
-msgstr "Seiteneinrichtung"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, kde-format
 msgid "Header & Footer"
 msgstr "Kopf- & Fußzeilen"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
+#, fuzzy, kde-format
+#| msgid "&Page"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "&Seite"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Page Style"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "Seitenstil ändern"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Page Style"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "Seitenstil einstellen"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgid "Page Break"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "Seitenumbruch"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "Design"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Clone"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Klonen"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Löschen"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+#| msgid "Portrait"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "Hochformat"
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, fuzzy, kde-format
+#| msgid "Landscape"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr "Querformat"
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+#| msgid "Automatic"
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "Automatisch"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, fuzzy, kde-format
+#| msgid "Left to right"
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr "Von Links nach Rechts"
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+#| msgid "Right to left"
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "Von Rechts nach Links"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
 #, kde-format
-msgid "Page layout"
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+#| msgid "Margins"
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Ränder"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "&Top"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "&Oben"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "&Bottom"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "&Unten"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Spalten"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "Spalten"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "Page Style"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "Seitenstil"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "Design"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, fuzzy, kde-format
+#| msgid "New layer"
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr "Neue Ebene"
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, fuzzy, kde-format
+#| msgid "New layer"
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr "Neue Ebene"
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+#| msgid "&Left"
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "&Links"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+#| msgid "&Right"
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "&Rechts"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+#| msgid "Delete selected pages"
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "Ausgewählte Seiten löschen"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+#| msgid "Orientation:"
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "Ausrichtung:"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
+#| msgid "Page layout"
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "Seitenlayout"
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
-#, kde-format
-msgid "..."
-msgstr "..."
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
+#, fuzzy, kde-format
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "Breite:"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "Höhe:"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, fuzzy, kde-format
+#| msgid "Retain original aspect ratio"
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr "Originales Größenverhältnis beibehalten"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, fuzzy, kde-format
+#| msgid "Unit:"
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr "Einheit:"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+#| msgid "Text Direction:"
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "Textrichtung:"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1859,6 +2073,36 @@ msgstr "Haupttext"
 #, kde-format
 msgid "Other text"
 msgstr "Anderer Text"
+
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "Seiteneigenschaften"
+
+#~ msgid "Clone Page Style"
+#~ msgstr "Seitenstil klonen"
+
+#~ msgid "Add a new page style with the name:"
+#~ msgstr "Ein neuen Seitenstile mit dem Namen hinzufügen:"
+
+#~ msgid "Page Layout..."
+#~ msgstr "Seitenlayout …"
+
+#~ msgid "Change properties of entire page"
+#~ msgstr "Eigenschaften der ganzen Seite ändern"
+
+#~ msgid ""
+#~ "Change properties of the entire page.<p>Currently you can change paper "
+#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
+#~ msgstr ""
+#~ "Eigenschaften der ganzen Seite ändern.<p>Gegenwärtig lassen sich "
+#~ "Papierformat und -ausrichtung, die Größen der Kopf- und Fußzeilenrahmen "
+#~ "sowie die Spalten-Einstellungen ändern.</p>"
+
+#~ msgid "Page Setup"
+#~ msgstr "Seiteneinrichtung"
+
+#~ msgid "..."
+#~ msgstr "..."
 
 #~ msgid "RDF"
 #~ msgstr "RDF"
@@ -4138,15 +4382,6 @@ msgstr "Anderer Text"
 #~ msgid "Y:"
 #~ msgstr "Y:"
 
-#~ msgid "Width:"
-#~ msgstr "Breite:"
-
-#~ msgid "Height:"
-#~ msgstr "Höhe:"
-
-#~ msgid "Margins"
-#~ msgstr "Ränder"
-
 #~ msgid "Synchronize changes"
 #~ msgstr "Gleichzeitig ändern"
 
@@ -4197,9 +4432,6 @@ msgstr "Anderer Text"
 
 #~ msgid "Changes will be applied to all frames in frameset"
 #~ msgstr "Änderungen werden auf alle Rahmen eines Rahmensatzes angewendet."
-
-#~ msgid "Retain original aspect ratio"
-#~ msgstr "Originales Größenverhältnis beibehalten"
 
 #~ msgid "Select All Shapes"
 #~ msgstr "Alle Objekte auswählen"
@@ -4522,9 +4754,6 @@ msgstr "Anderer Text"
 #~ msgid "Numbering"
 #~ msgstr "Nummerierung"
 
-#~ msgid "Automatic"
-#~ msgstr "Automatisch"
-
 #~ msgid "Footnote"
 #~ msgstr "Fußnote"
 
@@ -4652,11 +4881,6 @@ msgstr "Anderer Text"
 #~ msgid "KWord"
 #~ msgstr "KWord"
 
-#, fuzzy
-#~| msgid "Page Break"
-#~ msgid "Page Background"
-#~ msgstr "Seitenumbruch"
-
 #~ msgid "If Text is Too Long for Frame"
 #~ msgstr "Falls Text nicht in Rahmen passt"
 
@@ -4712,17 +4936,11 @@ msgstr "Anderer Text"
 #~ msgid "Add a new page"
 #~ msgstr "Eine neue Seite hinzufügen"
 
-#~ msgid "Delete selected pages"
-#~ msgstr "Ausgewählte Seiten löschen"
-
 #~ msgid "New Layer"
 #~ msgstr "Neue Ebene"
 
 #~ msgid "Enter the name of the new layer:"
 #~ msgstr "Geben Sie den Namen der neuen Ebene ein:"
-
-#~ msgid "New layer"
-#~ msgstr "Neue Ebene"
 
 #~ msgid "Delete Layer"
 #~ msgstr "Ebene löschen"
@@ -5141,20 +5359,8 @@ msgstr "Anderer Text"
 #~ "für die Erstellung des Dokumentes verwendet wurde, folgt nicht den OASIS-"
 #~ "Richtlinien."
 
-#~ msgid "Unit:"
-#~ msgstr "Einheit:"
-
 #~ msgid "Size:"
 #~ msgstr "Größe:"
-
-#~ msgid "Orientation:"
-#~ msgstr "Ausrichtung:"
-
-#~ msgid "Portrait"
-#~ msgstr "Hochformat"
-
-#~ msgid "Landscape"
-#~ msgstr "Querformat"
 
 #, fuzzy
 #~| msgid "Facing pages"
@@ -5176,17 +5382,6 @@ msgstr "Anderer Text"
 #~| msgid "Whole Document:"
 #~ msgid "Whole document:"
 #~ msgstr "Ganzes Dokument:"
-
-#, fuzzy
-#~| msgid "Text Direction:"
-#~ msgid "Text direction:"
-#~ msgstr "Textrichtung:"
-
-#~ msgid "Left to right"
-#~ msgstr "Von Links nach Rechts"
-
-#~ msgid "Right to left"
-#~ msgstr "Von Rechts nach Links"
 
 #~ msgid "Left Edge:"
 #~ msgstr "Links:"

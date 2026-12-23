@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2007-07-29 13:39+0545\n"
 "Last-Translator: Manisha Sharma <manisha@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -774,7 +774,7 @@ msgstr "फाइल अनुपोगी जस्तो देखिन्छ
 msgid "Skipping a table."
 msgstr "तालिका फड्काइदैछ ।"
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -786,7 +786,7 @@ msgstr ""
 "व्यवहार देखाउनु सक्छ, जस्तै डेटाको विन्याश वा गलत प्रदर्शन । तपाईँ कागजात रूपान्तरण जारी "
 "राख्न चाहनुहुन्छ ?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "समर्थन नगरिएको कागजात संस्करण"

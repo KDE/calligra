@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-05-08 18:40+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -33,7 +34,7 @@ msgstr "toms.trasuns@posteo.net"
 #, kde-format
 msgctxt "@info"
 msgid "Mimetype for <filename>%1</filename> not found!"
-msgstr "„<filename>%1</filename>“ MIME tips nav atrasts!"
+msgstr "<filename>%1</filename> MIME tips nav atrasts!"
 
 #: main.cpp:118
 #, kde-format
@@ -49,7 +50,7 @@ msgid ""
 "filename>.<nl/>Do you want to open the file using default application "
 "<application>%2</application>?"
 msgstr ""
-"Neizdodas atvērt „Calligra“ programmu, lai atvērtu „<filename>%1</filename>“."
+"Neizdevās atrast „Calligra“ programmu, ar ko atvērt <filename>%1</filename>."
 "<nl/>Vai vēlaties atvērt šo datni ar noklusējuma programmu „<application>%2</"
 "application>“?"
 
@@ -72,7 +73,7 @@ msgstr "„Calligra“ dokumentu atvērējs"
 #: main.cpp:160
 #, kde-format
 msgid "Copyright 2010-%1 Calligra developers"
-msgstr "Autortiesības 2010—%1 „Calligra“ izstrādātāji"
+msgstr "Autortiesības 2010–%1 „Calligra“ izstrādātāji"
 
 #: main.cpp:161
 #, kde-format

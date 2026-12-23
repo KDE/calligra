@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2025-07-01 20:22+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -102,8 +102,11 @@ msgstr "變更變數到"
 msgid "&Tools"
 msgstr "工具(&T)"
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
-msgctxt "(qtundo-format)"
+#: part/commands/KWChangePageStyleCommand.cpp:22
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Page Style"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "設定頁面樣式"
 
@@ -111,11 +114,6 @@ msgstr "設定頁面樣式"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "插入頁面樣式"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "頁面屬性"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 msgctxt "(qtundo-format)"
@@ -530,42 +528,6 @@ msgstr "跑在寬度大於此值的一側："
 msgid "Distance Between Shape and Text:"
 msgstr "從元件到文字的距離："
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, kde-format
-msgid "Columns"
-msgstr "欄位"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, kde-format
-msgid "Style"
-msgstr "樣式"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, kde-format
-msgid "Clone"
-msgstr "複製"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, kde-format
-msgid "Delete"
-msgstr "刪除"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "變更頁面樣式"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, kde-format
-msgid "Clone Page Style"
-msgstr "複製頁面樣式"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr "新增頁面樣式，名稱為："
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -656,6 +618,12 @@ msgstr "幾何"
 #, kde-format
 msgid "Page Size && Margins"
 msgstr "頁面大小與邊界"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, kde-format
+msgid "Columns"
+msgstr "欄位"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1394,7 +1362,7 @@ msgstr "標頭 3"
 msgid "Bullet List"
 msgstr "圓鈕列表"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr "工具"
@@ -1497,32 +1465,32 @@ msgstr "滑鼠位置 X:Y"
 msgid "Zoom Controller"
 msgstr "縮放控制器"
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "離開全螢幕模式"
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Shape Properties..."
 msgstr "元件屬性..."
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "改變元件的行為"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "從文件建立樣本..."
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "儲存此文件，並且以它做為樣本"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1530,17 +1498,22 @@ msgid ""
 msgstr ""
 "您可以將此文件存成樣本。<br/><br/> 您可以用此新的樣本來開始編輯新的文件。"
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, kde-format
+msgid "Delete"
+msgstr "刪除"
+
+#: part/KWView.cpp:311
 #, kde-format
 msgid "Show Formatting Characters"
 msgstr "顯示格式化字元"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "切換是否顯示無法印出的字元"
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1550,34 +1523,34 @@ msgstr ""
 "切換是否顯示無法印出的字元。<br /><br /> 當開啟此選項時，Words 會顯示定位點、"
 "空白、積架返回等等無法列印的字元。"
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "顯示欄位陰影"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "切換欄位背景陰影"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr "切換是否用對比較強烈的色彩繪製欄位（變數等等）背景。"
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, kde-format
 msgid "Show Text Shape Borders"
 msgstr "顯示文字元件邊框"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "切換邊框顯示開關"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1587,17 +1560,17 @@ msgstr ""
 "切換邊框顯示開關。<br /><br /> 邊框不會被列印。此選項用於觀看文件是如何在列印"
 "頁面中顯示。"
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Show Table Borders"
 msgstr "顯示表格邊框"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr "切換是否顯示表格邊框"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1606,17 +1579,17 @@ msgstr ""
 "切換是否顯示表格邊框。<br /><br /> 當開啟此選項時，Words 會用一條細灰線顯示出"
 "未劃線的表格邊框。"
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "顯示小節邊框"
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "切換是否顯示小節邊框"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1625,17 +1598,17 @@ msgstr ""
 "切換是否顯示小節邊框<br/><br/>當此選項開啟時，所有小節邊框都會用細的灰色水平"
 "括號標示出來。"
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "顯示尺規"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "顯示或隱藏尺規"
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1646,105 +1619,337 @@ msgstr ""
 "尺規放在文件的上方與左方的空白處。尺規顯示頁面與框架的位置與寬度，也可以用於"
 "定位表格。 <p>取消此選項則不顯示尺規。</p>"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Snap to Grid"
 msgstr "貼齊格線"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, kde-format
 msgid "Show Status Bar"
 msgstr "顯示狀態列"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "顯示或隱藏狀態列"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "全螢幕模式"
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "進入全螢幕模式檢視"
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Configure..."
 msgstr "設定..."
 
-#: part/KWView.cpp:398
-#, kde-format
-msgid "Page Layout..."
-msgstr "頁面佈局..."
+#: part/KWView.cpp:410
+#, fuzzy, kde-format
+#| msgid "Page layout"
+msgctxt "@action"
+msgid "Page Layout"
+msgstr "頁面佈局"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:412
 #, kde-format
-msgid "Change properties of entire page"
-msgstr "變更整個頁面的屬性"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
-"變更整個頁面的屬性。 <p>目前您可以變更頁面大小、方向、標頭與註腳的大小，以及"
-"欄位設定。</p>"
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, kde-format
 msgid "Create Header"
 msgstr "建立標頭"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Create Footer"
 msgstr "建立註腳"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Show Comments"
 msgstr "顯示註解"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "顯示文件中的註解"
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr "單字計數"
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "顯示或隱藏狀態列中的單字計數"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, kde-format
-msgid "Page Setup"
-msgstr "頁面設定"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, kde-format
 msgid "Header & Footer"
 msgstr "標頭與註腳"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
+#, fuzzy, kde-format
+#| msgid "&Page"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "頁面(&P)"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Page Style"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "變更頁面樣式"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Page Style"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "設定頁面樣式"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Page Style"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "變更頁面樣式"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "樣式"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Clone"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "複製"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "刪除"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
 #, kde-format
-msgid "Page layout"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+#| msgctxt "Style name"
+#| msgid "Light Blue"
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "亮藍色"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, kde-format
+msgctxt "@title:group"
+msgid "Margins"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "&Top"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "置頂(&T)"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "&Bottom"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "置底(&B)"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "欄位"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "欄位"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "Page Style"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "頁面樣式"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "樣式"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, kde-format
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+#| msgid "&Left"
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "置左(&L)"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+#| msgid "&Right"
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "置右(&R)"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+#| msgid "Change the page style"
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "變更頁面樣式"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr ""
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
+#| msgid "Page layout"
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "頁面佈局"
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
 #, kde-format
-msgid "..."
-msgstr "..."
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "&Right"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "置右(&R)"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, kde-format
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr ""
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1844,6 +2049,35 @@ msgstr "主要文字"
 #, kde-format
 msgid "Other text"
 msgstr "其他文字"
+
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "頁面屬性"
+
+#~ msgid "Clone Page Style"
+#~ msgstr "複製頁面樣式"
+
+#~ msgid "Add a new page style with the name:"
+#~ msgstr "新增頁面樣式，名稱為："
+
+#~ msgid "Page Layout..."
+#~ msgstr "頁面佈局..."
+
+#~ msgid "Change properties of entire page"
+#~ msgstr "變更整個頁面的屬性"
+
+#~ msgid ""
+#~ "Change properties of the entire page.<p>Currently you can change paper "
+#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
+#~ msgstr ""
+#~ "變更整個頁面的屬性。 <p>目前您可以變更頁面大小、方向、標頭與註腳的大小，以"
+#~ "及欄位設定。</p>"
+
+#~ msgid "Page Setup"
+#~ msgstr "頁面設定"
+
+#~ msgid "..."
+#~ msgstr "..."
 
 #~ msgid "RDF"
 #~ msgstr "RDF"

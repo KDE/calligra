@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-12-17 20:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -1028,12 +1028,6 @@ msgctxt "@label:spinbox"
 msgid "Right:"
 msgstr "Sağ:"
 
-#: qml/welcomepages/VariantSelector.qml:27
-#, kde-format
-msgctxt "@title:window"
-msgid "Select a Template Style"
-msgstr "Şablon Stili Seç"
-
 #: qml/welcomepages/WelcomePageFilebrowser.qml:21
 #, kde-format
 msgctxt "@title"
@@ -1119,23 +1113,11 @@ msgctxt "@action:button"
 msgid "Empty Spreadsheet"
 msgstr "Boş Hesap Tablosu"
 
-#: qml/welcomepages/WelcomePageStage.qml:20
+#: qml/welcomepages/WelcomePageStage.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Pick a Presentation Template"
 msgstr "Sunu Şablonu Seç"
-
-#: qml/welcomepages/WelcomePageStage.qml:24
-#, kde-format
-msgctxt "@option:radio slide format"
-msgid "Classic"
-msgstr "Klasik"
-
-#: qml/welcomepages/WelcomePageStage.qml:30
-#, kde-format
-msgctxt "@option:radio slide format"
-msgid "Wide"
-msgstr "Geniş"
 
 #: qml/welcomepages/WelcomePageWords.qml:18
 #, kde-format
@@ -1184,6 +1166,18 @@ msgstr "Küçük görselin piksel türünden genişliği"
 #, kde-format
 msgid "The height in pixels of the thumbnail"
 msgstr "Küçük görselin piksel türünden yüksekliği"
+
+#~ msgctxt "@title:window"
+#~ msgid "Select a Template Style"
+#~ msgstr "Şablon Stili Seç"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Classic"
+#~ msgstr "Klasik"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Wide"
+#~ msgstr "Geniş"
 
 #~ msgctxt "@action:intoolbar"
 #~ msgid "Notes"

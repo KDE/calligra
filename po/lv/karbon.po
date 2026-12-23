@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2024-08-27 12:18+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -124,7 +125,7 @@ msgstr "Pievienot objektu"
 #: data/karbon_readonly.rc:25
 #, kde-format
 msgid "View"
-msgstr "Skatīt"
+msgstr "Skats"
 
 #: plugins/flattenpath/FlattenPathPlugin.cpp:49
 #, kde-format
@@ -162,7 +163,7 @@ msgstr "Uzlabot ceļu"
 #: plugins/refinepath/RefinePathPlugin.cpp:49
 #, kde-format
 msgid "&Refine Path..."
-msgstr "&Uzlabot ceļu"
+msgstr "&Uzlabot ceļu..."
 
 #: plugins/refinepath/RefinePathPlugin.cpp:85
 #, kde-format
@@ -178,17 +179,17 @@ msgstr "Apakšvienības:"
 #: plugins/roundcorners/RoundCornersPlugin.cpp:79
 msgctxt "(qtundo-format)"
 msgid "Round Corners"
-msgstr "Noapaļoti stūri"
+msgstr "Noapaļot stūrus"
 
 #: plugins/roundcorners/RoundCornersPlugin.cpp:52
 #, kde-format
 msgid "&Round Corners..."
-msgstr "&Noapaļoti stūri..."
+msgstr "&Noapaļot stūrus..."
 
 #: plugins/roundcorners/RoundCornersPlugin.cpp:95
 #, kde-format
 msgid "Round Corners"
-msgstr "Noapaļoti stūri"
+msgstr "Noapaļot stūrus"
 
 #: plugins/roundcorners/RoundCornersPlugin.cpp:111
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:129
@@ -204,7 +205,7 @@ msgstr "Virpuļot un sakniebt"
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:53
 #, kde-format
 msgid "&Whirl/Pinch..."
-msgstr "&Virpuļot/sakniebt"
+msgstr "&Virpuļot/sakniebt..."
 
 #: plugins/whirlpinch/WhirlPinchPlugin.cpp:94
 #, kde-format
@@ -239,7 +240,7 @@ msgstr "Sakniebšana:"
 #: ui/commands/KarbonLayerReorderCommand.cpp:38
 msgctxt "(qtundo-format)"
 msgid "Raise Layer"
-msgstr "Pacelt slāni:"
+msgstr "Pacelt slāni"
 
 #: ui/commands/KarbonLayerReorderCommand.cpp:28
 #: ui/commands/KarbonLayerReorderCommand.cpp:40
@@ -306,7 +307,7 @@ msgstr "Vektoru grafikas zīmēšanas programma."
 #: ui/KarbonAboutData.h:24
 #, kde-format
 msgid "(c) 2001-%1, The Karbon Developers"
-msgstr "(c) 2001—%1, „Karbon“ izstrādātāji"
+msgstr "(c) 2001–%1, „Karbon“ izstrādātāji"
 
 #: ui/KarbonAboutData.h:29
 #, kde-format
@@ -326,7 +327,7 @@ msgstr "Carl Schwan"
 #: ui/KarbonAboutData.h:31
 #, kde-format
 msgid "Port to Qt6"
-msgstr "Ports uz „Qt6“"
+msgstr "Pārnese uz „Qt6“"
 
 #: ui/KarbonAboutData.h:35
 #, kde-format
@@ -392,7 +393,7 @@ msgstr "Alan Horkan"
 #: ui/KarbonAboutData.h:44
 #, kde-format
 msgid "Helpful patches and advice"
-msgstr "Noderīgi uzlabojumi un padomi"
+msgstr "Noderīgi ielāpi un padomi"
 
 #. i18n translator strings
 #: ui/KarbonAboutData.h:47
@@ -410,7 +411,7 @@ msgstr "toms.trasuns@posteo.net"
 #: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:435
 msgctxt "(qtundo-format)"
 msgid "Insert graphics"
-msgstr "Ievietot grafikas"
+msgstr "Ievietot grafiku"
 
 #: ui/KarbonView.cpp:370
 #, kde-format
@@ -506,12 +507,12 @@ msgstr "Sadalīt atstarpes (vertikāli)"
 #: ui/KarbonView.cpp:924
 #, kde-format
 msgid "Distribute Bottom Borders"
-msgstr "Sadalīt apakšējās malas"
+msgstr "Sadalīt pēc apakšējās malas"
 
 #: ui/KarbonView.cpp:928
 #, kde-format
 msgid "Distribute Top Borders"
-msgstr "Sadalīt augšējās malas"
+msgstr "Sadalīt pēc augšējās malas"
 
 #: ui/KarbonView.cpp:932
 #, kde-format
@@ -521,17 +522,17 @@ msgstr "Rādīt krāsu paleti"
 #: ui/KarbonView.cpp:934
 #, kde-format
 msgid "Show or hide color palette"
-msgstr "Parādīt vai slēpt krāsu paleti"
+msgstr "Rādīt vai slēpt krāsu paleti"
 
 #: ui/KarbonView.cpp:938
 #, kde-format
 msgid "&Clip Object"
-msgstr "&Piespraust objektu"
+msgstr "A&pgriezt objektu"
 
 #: ui/KarbonView.cpp:942
 #, kde-format
 msgid "&Unclip Objects"
-msgstr "&Atspraust objektu"
+msgstr "&Atcelt objektu apgriešanu"
 
 #: ui/KarbonView.cpp:946
 #, kde-format
@@ -546,7 +547,7 @@ msgstr "Spoguļot horizontāli"
 #: ui/KarbonView.cpp:957
 #, kde-format
 msgid "&Close Path"
-msgstr "&Aizvērt ceļu"
+msgstr "&Noslēgt ceļu"
 
 #: ui/KarbonView.cpp:963
 #, kde-format
@@ -626,7 +627,7 @@ msgstr "Atlasīt paleti"
 #: ui/widgets/KarbonSmallStylePreview.cpp:46
 #, kde-format
 msgid "Press to apply fill to selection"
-msgstr "Spiediet, lai atlasei pielietotu aizpildījumu"
+msgstr "Spiediet, lai atlasei piemērotu aizpildījumu"
 
 #: ui/widgets/KarbonSmallStylePreview.cpp:88
 #, kde-format
@@ -637,7 +638,7 @@ msgstr "Nav"
 #: ui/widgets/KarbonSmallStylePreview.cpp:110
 #, kde-format
 msgid "Press to apply stroke to selection"
-msgstr "Spiediet, lai atlasei pievienotu līniju"
+msgstr "Spiediet, lai atlasei piemērotu līniju"
 
 #: ui/widgets/KarbonSmallStylePreview.cpp:159
 #, kde-format

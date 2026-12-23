@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-12-17 19:49+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -1026,12 +1026,6 @@ msgctxt "@label:spinbox"
 msgid "Right:"
 msgstr "Праворуч:"
 
-#: qml/welcomepages/VariantSelector.qml:27
-#, kde-format
-msgctxt "@title:window"
-msgid "Select a Template Style"
-msgstr "Виберіть стиль шаблона"
-
 #: qml/welcomepages/WelcomePageFilebrowser.qml:21
 #, kde-format
 msgctxt "@title"
@@ -1117,23 +1111,11 @@ msgctxt "@action:button"
 msgid "Empty Spreadsheet"
 msgstr "Порожня електронна таблиця"
 
-#: qml/welcomepages/WelcomePageStage.qml:20
+#: qml/welcomepages/WelcomePageStage.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Pick a Presentation Template"
 msgstr "Виберіть шаблон презентації"
-
-#: qml/welcomepages/WelcomePageStage.qml:24
-#, kde-format
-msgctxt "@option:radio slide format"
-msgid "Classic"
-msgstr "Класичний"
-
-#: qml/welcomepages/WelcomePageStage.qml:30
-#, kde-format
-msgctxt "@option:radio slide format"
-msgid "Wide"
-msgstr "Широкий"
 
 #: qml/welcomepages/WelcomePageWords.qml:18
 #, kde-format
@@ -1184,6 +1166,18 @@ msgstr "Ширина мініатюри у пікселях"
 #, kde-format
 msgid "The height in pixels of the thumbnail"
 msgstr "Висота мініатюри у пікселях"
+
+#~ msgctxt "@title:window"
+#~ msgid "Select a Template Style"
+#~ msgstr "Виберіть стиль шаблона"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Classic"
+#~ msgstr "Класичний"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Wide"
+#~ msgstr "Широкий"
 
 #~ msgctxt "@action:intoolbar"
 #~ msgid "Notes"

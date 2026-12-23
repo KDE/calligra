@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2023-08-07 23:25+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -748,7 +748,7 @@ msgstr "파일이 손상 된 것 같습니다. 테이블 건너뛰기."
 msgid "Skipping a table."
 msgstr "테이블 건너뛰기."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -760,7 +760,7 @@ msgstr ""
 "로 작성되었습니다. 이 파일을 읽으면 비정상적인 동작, 충돌 또는 잘못된 데이터 "
 "표시가 발생할 수 있습니다. 문서를 계속 변환 하시겠습니까?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "지원되지 않는 문서 버전"

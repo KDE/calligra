@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrastage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -290,14 +290,15 @@ msgid "Your names"
 msgstr "Mashrab Quvatov, Nurali Abdurahmonov, Mirzobek Idiyev"
 
 #: part/KPrCustomSlideShowsModel.cpp:52
-#: part/KPrSlidesSorterDocumentModel.cpp:83
+#: part/KPrSlidesSorterDocumentModel.cpp:91
 #, kde-format
 msgid "Unknown"
 msgstr "Nomaʼlum"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#: part/KPrSlidesSorterDocumentModel.cpp:88 part/ui/KPrHtmlExportDialog.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide %1"
+msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "%1-slayd"
 
@@ -404,7 +405,7 @@ msgstr "Kök"
 msgid "Yellow"
 msgstr "Sariq"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:105
 #, kde-format
 msgid "Next Slide"
 msgstr "Keyingi slayd"
@@ -461,187 +462,383 @@ msgstr "Animatsiya"
 msgid "Shape"
 msgstr "Şakl"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:280
+#: part/KPrSlidesPanel.cpp:58
+#, fuzzy, kde-format
+#| msgid "Slides"
+msgctxt "@label"
+msgid "Slides"
+msgstr "Slaydlar"
+
+#: part/KPrSlidesPanel.cpp:61
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@label"
+msgid "Slides in the Custom Slide Show"
+msgstr "Maxsus slayd-şoularni tahrirlaş..."
+
+#: part/KPrSlidesPanel.cpp:94
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Add custom slide show"
+msgctxt "@label:listbox"
+msgid "Custom slide show"
+msgstr "Maxsus slayd-şou qöşiş"
+
+#: part/KPrSlidesPanel.cpp:98
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@action:button"
+msgid "New Custom Slide Show"
+msgstr "Maxsus slayd-şoularni tahrirlaş..."
+
+#: part/KPrSlidesPanel.cpp:99
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Delete custom slide show"
+msgctxt "@action:button"
+msgid "Delete Custom Slide Show"
+msgstr "Maxsus slayd-şouni öçiriş"
+
+#: part/KPrSlidesPanel.cpp:101
+#, fuzzy, kde-format
+#| msgid "Add slides to current custom slide show"
+msgctxt "@action:button"
+msgid "Add Selected Slides to Custom Show"
+msgstr "Joriy maxsus slayd-şouga slaydlarni qöşiş"
+
+#: part/KPrSlidesPanel.cpp:102
+#, fuzzy, kde-format
+#| msgid "Remove slides from current custom slide show"
+msgctxt "@action:button"
+msgid "Remove Selected Slides from Custom Show"
+msgstr "Joriy maxsus slayd-şoudan slaydlarni olib taşlaş"
+
+#: part/KPrSlidesPanel.cpp:109
+#, fuzzy, kde-format
+#| msgid "Slide"
+msgctxt "@action:button"
+msgid "Add Slide"
+msgstr "Suriş"
+
+#: part/KPrSlidesPanel.cpp:110
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Delete Selected Slides"
+msgstr "Tanlangan slaydlarni öçiriş"
+
+#: part/KPrSlidesPanel.cpp:112
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Move Selected Slides Up"
+msgstr "Tanlangan slaydlarni öçiriş"
+
+#: part/KPrSlidesPanel.cpp:113
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Move Selected Slides Down"
+msgstr "Tanlangan slaydlarni öçiriş"
+
+#: part/KPrSlidesPanel.cpp:114
+#, fuzzy, kde-format
+#| msgid "Shape Click Actions"
+msgctxt "@action:button"
+msgid "More Slide Actions"
+msgstr "Şakl bosiliş amallari"
+
+#: part/KPrSlidesPanel.cpp:355
+#, fuzzy, kde-format
+#| msgid "Slide"
+msgctxt "@action:inmenu"
+msgid "Add Slide"
+msgstr "Suriş"
+
+#: part/KPrSlidesPanel.cpp:356
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:inmenu"
+msgid "Delete Selected Slides"
+msgstr "Tanlangan slaydlarni öçiriş"
+
+#: part/KPrSlidesPanel.cpp:359
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Rename Slide"
+msgstr "Slaydni öçiriş"
+
+#: part/KPrSlidesPanel.cpp:362
+#, fuzzy, kde-format
+#| msgid "Duplicate Slide"
+msgctxt "@action:inmenu"
+msgid "Duplicate Slide"
+msgstr "Slayddan nusxa köçiriş"
+
+#: part/KPrSlidesPanel.cpp:365
+#, fuzzy, kde-format
+#| msgid "Start Slideshow"
+msgctxt "@action:inmenu"
+msgid "Start Slide Show Here"
+msgstr "Slayd-şouni boşlaş"
+
+#: part/KPrSlidesPanel.cpp:370
+#, fuzzy, kde-format
+#| msgid "Cut"
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "Kesiş"
+
+#: part/KPrSlidesPanel.cpp:371
+#, fuzzy, kde-format
+#| msgid "Copy"
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: part/KPrSlidesPanel.cpp:372
+#, fuzzy, kde-format
+#| msgid "Paste"
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: part/KPrSlidesPanel.cpp:374
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@action:inmenu"
+msgid "Custom Slide Shows"
+msgstr "Maxsus slayd-şoularni tahrirlaş..."
+
+#: part/KPrSlidesPanel.cpp:386
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:inmenu"
+msgid "Remove Selected Slides"
+msgstr "Tanlangan slaydlarni öçiriş"
+
+#: part/KPrSlidesPanel.cpp:403
+#, fuzzy, kde-format
+#| msgid "All slides"
+msgctxt "@item:inlistbox"
+msgid "All slides"
+msgstr "Barça slaydlar"
+
+#: part/KPrSlidesPanel.cpp:428
+#, fuzzy, kde-format
+#| msgid "Slide Show %1"
+msgctxt "@item:inlistbox Default name for a new custom slide show"
+msgid "Slide Show %1"
+msgstr "Slayd-şou %1"
+
+#: part/KPrSlidesPanel.cpp:447
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Rename custom slide show"
+msgctxt "@info"
+msgid "Enter a unique name for the custom slide show."
+msgstr "Maxsus slayd-şou nomini özgantiriş"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
+#, kde-format
+msgid "Slide %1"
+msgstr "%1-slayd"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:270
 #, kde-format
 msgid "&Move Here"
 msgstr "Bu yerga &köçiriş"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:284
+#: part/KPrSlidesSorterDocumentModel.cpp:274
 #, kde-format
 msgid "&Copy Here"
 msgstr "Bu yerga &nusxalaş"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:288
+#: part/KPrSlidesSorterDocumentModel.cpp:278
 #, kde-format
 msgid "C&ancel"
 msgstr "&Bekor qiliş"
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Normal"
 msgstr "Oddiy (Normal)"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:90
 #, kde-format
 msgid "Show Master Slides"
 msgstr "Asosiy slaydlarni körsatiş"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:91
 #, kde-format
 msgid "Import Slideshow..."
 msgstr "Slayd-şouni import qiliş..."
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:92
 #, kde-format
 msgid "Insert Slide"
 msgstr "Slayd qöşiş"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr "Joriy slayddan keyin yangi slayd qöşiş"
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:95
 #, kde-format
 msgid "Copy Slide"
 msgstr "Slayddan nusxa oliş"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, kde-format
 msgid "Copy the current slide"
 msgstr "Joriy slayddan nusxa oliş"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:98
 #, kde-format
 msgid "Delete Slide"
 msgstr "Slaydni öçiriş"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, kde-format
 msgid "Delete the current slide"
 msgstr "Joriy slaydni öçiriş"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:101
 #, kde-format
 msgid "Master Slide..."
 msgstr "Asosiy slayd..."
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:102
 #, kde-format
 msgid "Previous Slide"
 msgstr "Oldingi slayd"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:103 part/KPrView.cpp:104
 #, kde-format
 msgid "Go to previous slide"
 msgstr "Oldingi slaydga ötiş"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:106 part/KPrView.cpp:107
 #, kde-format
 msgid "Go to next slide"
 msgstr "Keyingi slaydga ötiş"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:108
 #, kde-format
 msgid "First Slide"
 msgstr "Birinçi slayd"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:109 part/KPrView.cpp:110
 #, kde-format
 msgid "Go to first slide"
 msgstr "Birinçi slaydga ötiş"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:111
 #, kde-format
 msgid "Last Slide"
 msgstr "Oxirgi slayd"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:112 part/KPrView.cpp:113
 #, kde-format
 msgid "Go to last slide"
 msgstr "Oxirgi slaydga ötiş"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:114
 #, kde-format
 msgid "Configure Stage..."
 msgstr "Stage ni sozlaş..."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Export as HTML..."
 msgstr "HTML sifatida eksport qiliş..."
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:312
+#, fuzzy, kde-format
+#| msgid "Notes"
+msgctxt "@action:inmenu"
+msgid "Notes Page"
+msgstr "Eslatmalar"
+
+#: part/KPrView.cpp:319
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Document Structure"
+msgstr ""
+
+#: part/KPrView.cpp:329
 #, kde-format
 msgid "Insert Pictures as Slides..."
 msgstr "Rasmlarni slaydlar sifatida qöşiş..."
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:337
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "Paydo böliş animatsiyasini yaratiş"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:341
 #, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "Maxsus slayd-şoularni tahrirlaş..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:345
 #, kde-format
 msgid "Start Presentation"
 msgstr "Taqdimotni boşlaş"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:348
 #, kde-format
 msgid "From Current Slide"
 msgstr "Joriy slayddan"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:352
 #, kde-format
 msgid "From First Slide"
 msgstr "Birinçi slayddan"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:357
 #, kde-format
 msgid "Stop presentation"
 msgstr "Taqdimotni töxtatiş"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:363
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Holat panelini körsatiş"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:364
 #, kde-format
 msgid "Hide Status Bar"
 msgstr "Holat panelini yaşiriş"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:365
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Holat satrini körsatadi yoki yaşiradi"
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:374
 #, kde-format
 msgid "Configure Slide Show..."
 msgstr "Slayd-şouni sozlaş..."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:378
 #, kde-format
 msgid "Configure Presenter View..."
 msgstr "Taqdimotçi körinişini sozlaş..."
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:382
 #, kde-format
 msgid "Draw on the presentation..."
 msgstr "Taqdimot ustida çiziş..."
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:389
 #, kde-format
 msgid "Highlight the presentation..."
 msgstr "Taqdimotni ajratib körsatiş..."
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:396
 #, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "Taqdimotda qora ekran..."
@@ -650,98 +847,6 @@ msgstr "Taqdimotda qora ekran..."
 #, kde-format
 msgid "Notes"
 msgstr "Eslatmalar"
-
-#: part/KPrViewModeSlidesSorter.cpp:64
-#, kde-format
-msgid "Slides Sorter"
-msgstr "Slaydlar saralagiçi"
-
-#: part/KPrViewModeSlidesSorter.cpp:74
-#, kde-format
-msgid "Slide Show: "
-msgstr "Slayd-şou: "
-
-#: part/KPrViewModeSlidesSorter.cpp:83
-#, kde-format
-msgid "Add a new custom slide show"
-msgstr "Yangi maxsus slayd-şou qöşiş"
-
-#: part/KPrViewModeSlidesSorter.cpp:88
-#, kde-format
-msgid "Delete current custom slide show"
-msgstr "Joriy maxsus slayd-şouni öçiriş"
-
-#: part/KPrViewModeSlidesSorter.cpp:92
-#, kde-format
-msgid "Add slides to current custom slide show"
-msgstr "Joriy maxsus slayd-şouga slaydlarni qöşiş"
-
-#: part/KPrViewModeSlidesSorter.cpp:97
-#, kde-format
-msgid "Remove slides from current custom slide show"
-msgstr "Joriy maxsus slayd-şoudan slaydlarni olib taşlaş"
-
-#: part/KPrViewModeSlidesSorter.cpp:173
-#, kde-format
-msgid "Duplicate Slide"
-msgstr "Slayddan nusxa köçiriş"
-
-#: part/KPrViewModeSlidesSorter.cpp:175
-#, kde-format
-msgid "Start Slideshow"
-msgstr "Slayd-şouni boşlaş"
-
-#: part/KPrViewModeSlidesSorter.cpp:532
-#, kde-format
-msgid "Add a new slide"
-msgstr "Yangi slayd qöşiş"
-
-#: part/KPrViewModeSlidesSorter.cpp:533 part/KPrViewModeSlidesSorter.cpp:551
-#, kde-format
-msgid "Delete selected slides"
-msgstr "Tanlangan slaydlarni öçiriş"
-
-#: part/KPrViewModeSlidesSorter.cpp:537
-#, kde-format
-msgid "Rename"
-msgstr "Qayta nomlaş"
-
-#: part/KPrViewModeSlidesSorter.cpp:541
-#, kde-format
-msgid "Cut"
-msgstr "Kesiş"
-
-#: part/KPrViewModeSlidesSorter.cpp:542
-#, kde-format
-msgid "Copy"
-msgstr "Nusxalaş"
-
-#: part/KPrViewModeSlidesSorter.cpp:543
-#, kde-format
-msgid "Paste"
-msgstr "Qöyiş"
-
-#: part/KPrViewModeSlidesSorter.cpp:638 part/KPrViewModeSlidesSorter.cpp:642
-#, kde-format
-msgid "Slide Show %1"
-msgstr "Slayd-şou %1"
-
-#: part/KPrViewModeSlidesSorter.cpp:655
-#: part/ui/KPrConfigureSlideShowDialog.cpp:26
-#, kde-format
-msgid "All slides"
-msgstr "Barça slaydlar"
-
-#: part/KPrViewModeSlidesSorter.cpp:682 part/ui/KPrHtmlExportDialog.cpp:153
-#: part/ui/KPrHtmlExportDialog.cpp:207
-#, kde-format
-msgid "Error"
-msgstr "Xato"
-
-#: part/KPrViewModeSlidesSorter.cpp:682
-#, kde-format
-msgid "There cannot be two slideshows with the same name."
-msgstr "Bir xil nomdagi ikkita slayd-şou bölişi mumkin emas."
 
 #: part/pagelayout/KPrPlaceholders.cpp:46
 #: part/pagelayout/KPrPlaceholders.cpp:47
@@ -1005,6 +1110,26 @@ msgstr "Rasm"
 msgid "&Crop"
 msgstr "&Qirqiş"
 
+#: part/tools/KPrNotesToolFactory.cpp:96
+#, fuzzy, kde-format
+#| msgid "Speaker Notes"
+msgctxt "@label"
+msgid "Speaker Notes"
+msgstr "Maʼruzaçi qaydlari"
+
+#: part/tools/KPrNotesToolFactory.cpp:97
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add speaker notes for this slide"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:194
+#, fuzzy, kde-format
+#| msgid "Speaker Notes"
+msgctxt "@info:tooltip"
+msgid "Speaker Notes"
+msgstr "Maʼruzaçi qaydlari"
+
 #: part/tools/KPrPlaceholderTool.cpp:90
 msgctxt "(qtundo-format)"
 msgid "Edit Shape"
@@ -1045,7 +1170,7 @@ msgstr "Taqdimotçi körinişini sozlaş"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrConfigureSlideShow)
 #: part/ui/KPrConfigureSlideShow.ui:13
-#: part/ui/KPrConfigureSlideShowDialog.cpp:32
+#: part/ui/KPrConfigureSlideShowDialog.cpp:31
 #, kde-format
 msgid "Configure Slide Show"
 msgstr "Slayd-şouni sozlaş"
@@ -1067,6 +1192,11 @@ msgstr "Taqdimot slaydlari:"
 #, kde-format
 msgid "Edit Custom Slide Shows ..."
 msgstr "Maxsus slayd-şoularni tahrirlaş..."
+
+#: part/ui/KPrConfigureSlideShowDialog.cpp:25
+#, kde-format
+msgid "All slides"
+msgstr "Barça slaydlar"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrHtmlExport)
 #: part/ui/KPrHtmlExport.ui:20
@@ -1150,6 +1280,11 @@ msgstr "HTML eksport"
 #, kde-format
 msgid "Export"
 msgstr "Eksport qiliş"
+
+#: part/ui/KPrHtmlExportDialog.cpp:153 part/ui/KPrHtmlExportDialog.cpp:207
+#, kde-format
+msgid "Error"
+msgstr "Xato"
 
 #: part/ui/KPrHtmlExportDialog.cpp:153
 #, kde-format
@@ -2204,3 +2339,24 @@ msgstr "Sarlavha"
 #, kde-format
 msgid "Footer"
 msgstr "Pastki sarlavha"
+
+#~ msgid "Slides Sorter"
+#~ msgstr "Slaydlar saralagiçi"
+
+#~ msgid "Slide Show: "
+#~ msgstr "Slayd-şou: "
+
+#~ msgid "Add a new custom slide show"
+#~ msgstr "Yangi maxsus slayd-şou qöşiş"
+
+#~ msgid "Delete current custom slide show"
+#~ msgstr "Joriy maxsus slayd-şouni öçiriş"
+
+#~ msgid "Add a new slide"
+#~ msgstr "Yangi slayd qöşiş"
+
+#~ msgid "Rename"
+#~ msgstr "Qayta nomlaş"
+
+#~ msgid "There cannot be two slideshows with the same name."
+#~ msgstr "Bir xil nomdagi ikkita slayd-şou bölişi mumkin emas."

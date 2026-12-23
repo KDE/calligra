@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2019-09-29 12:21+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -327,14 +327,15 @@ msgid "Your names"
 msgstr "Марина КолючеваВиктор Ибрагимов"
 
 #: part/KPrCustomSlideShowsModel.cpp:52
-#: part/KPrSlidesSorterDocumentModel.cpp:83
+#: part/KPrSlidesSorterDocumentModel.cpp:91
 #, kde-format
 msgid "Unknown"
 msgstr ""
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#: part/KPrSlidesSorterDocumentModel.cpp:88 part/ui/KPrHtmlExportDialog.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide %1"
+msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "Слайд %1"
 
@@ -447,7 +448,7 @@ msgstr "Кабуд"
 msgid "Yellow"
 msgstr "Оҳиста"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:105
 #, fuzzy, kde-format
 #| msgid "&Next Slide"
 msgid "Next Slide"
@@ -510,214 +511,406 @@ msgstr "Сохтани Тақдими HTML"
 msgid "Shape"
 msgstr "Андом"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:280
+#: part/KPrSlidesPanel.cpp:58
+#, fuzzy, kde-format
+#| msgid "&Slides"
+msgctxt "@label"
+msgid "Slides"
+msgstr "&Слайдҳо"
+
+#: part/KPrSlidesPanel.cpp:61
+#, fuzzy, kde-format
+#| msgid "Custom Slide Show..."
+msgctxt "@label"
+msgid "Slides in the Custom Slide Show"
+msgstr "Намоиши Слайд..."
+
+#: part/KPrSlidesPanel.cpp:94
+#, fuzzy, kde-format
+#| msgid "Custom Slide Show"
+msgctxt "@label:listbox"
+msgid "Custom slide show"
+msgstr "Намоиши Слайди муқаррарӣ"
+
+#: part/KPrSlidesPanel.cpp:98
+#, fuzzy, kde-format
+#| msgid "Custom Slide Show"
+msgctxt "@action:button"
+msgid "New Custom Slide Show"
+msgstr "Намоиши Слайди муқаррарӣ"
+
+#: part/KPrSlidesPanel.cpp:99
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:button"
+msgid "Delete Custom Slide Show"
+msgstr "Нобудкардани Слайд"
+
+#: part/KPrSlidesPanel.cpp:101
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Add Selected Slides to Custom Show"
+msgstr "Намоиши Слайди муқаррарӣ"
+
+#: part/KPrSlidesPanel.cpp:102
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Remove Selected Slides from Custom Show"
+msgstr "Намоиши Слайди муқаррарӣ"
+
+#: part/KPrSlidesPanel.cpp:109
+#, fuzzy, kde-format
+#| msgid "Slide"
+msgctxt "@action:button"
+msgid "Add Slide"
+msgstr "Слайд"
+
+#: part/KPrSlidesPanel.cpp:110
+#, fuzzy, kde-format
+#| msgid "Selected slides:"
+msgctxt "@action:button"
+msgid "Delete Selected Slides"
+msgstr "Слайдҳои интихоботӣ:"
+
+#: part/KPrSlidesPanel.cpp:112
+#, fuzzy, kde-format
+#| msgid "Selected slides:"
+msgctxt "@action:button"
+msgid "Move Selected Slides Up"
+msgstr "Слайдҳои интихоботӣ:"
+
+#: part/KPrSlidesPanel.cpp:113
+#, fuzzy, kde-format
+#| msgid "Selected slides:"
+msgctxt "@action:button"
+msgid "Move Selected Slides Down"
+msgstr "Слайдҳои интихоботӣ:"
+
+#: part/KPrSlidesPanel.cpp:114
+#, fuzzy, kde-format
+#| msgid "Create HTML Presentation"
+msgctxt "@action:button"
+msgid "More Slide Actions"
+msgstr "Сохтани Тақдими HTML"
+
+#: part/KPrSlidesPanel.cpp:355
+#, fuzzy, kde-format
+#| msgid "Slide"
+msgctxt "@action:inmenu"
+msgid "Add Slide"
+msgstr "Слайд"
+
+#: part/KPrSlidesPanel.cpp:356
+#, fuzzy, kde-format
+#| msgid "Selected slides:"
+msgctxt "@action:inmenu"
+msgid "Delete Selected Slides"
+msgstr "Слайдҳои интихоботӣ:"
+
+#: part/KPrSlidesPanel.cpp:359
+#, fuzzy, kde-format
+#| msgid "Rename Slide"
+msgctxt "@action:inmenu"
+msgid "Rename Slide"
+msgstr "Слайди ба номи дигар кунед"
+
+#: part/KPrSlidesPanel.cpp:362
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Duplicate Slide"
+msgstr "Нобудкардани Слайд"
+
+#: part/KPrSlidesPanel.cpp:365
+#, fuzzy, kde-format
+#| msgid "Create HTML Slideshow"
+msgctxt "@action:inmenu"
+msgid "Start Slide Show Here"
+msgstr "Сохтани Намоиши слайд HTML"
+
+#: part/KPrSlidesPanel.cpp:370
+#, fuzzy, kde-format
+#| msgid "&Custom"
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "&Оддӣ"
+
+#: part/KPrSlidesPanel.cpp:371
+#, fuzzy, kde-format
+#| msgid "Co&py"
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Нусх&а кардан"
+
+#: part/KPrSlidesPanel.cpp:372
+#, fuzzy, kde-format
+#| msgid "Path"
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Роҳча"
+
+#: part/KPrSlidesPanel.cpp:374
+#, fuzzy, kde-format
+#| msgid "Custom Slide Show"
+msgctxt "@action:inmenu"
+msgid "Custom Slide Shows"
+msgstr "Намоиши Слайди муқаррарӣ"
+
+#: part/KPrSlidesPanel.cpp:386
+#, fuzzy, kde-format
+#| msgid "Selected slides:"
+msgctxt "@action:inmenu"
+msgid "Remove Selected Slides"
+msgstr "Слайдҳои интихоботӣ:"
+
+#: part/KPrSlidesPanel.cpp:403
+#, fuzzy, kde-format
+#| msgid "All Files"
+msgctxt "@item:inlistbox"
+msgid "All slides"
+msgstr "Ҳаммаи Файлҳо"
+
+#: part/KPrSlidesPanel.cpp:428
+#, fuzzy, kde-format
+#| msgid "Slide Show"
+msgctxt "@item:inlistbox Default name for a new custom slide show"
+msgid "Slide Show %1"
+msgstr "Намоиши Слайд"
+
+#: part/KPrSlidesPanel.cpp:447
+#, fuzzy, kde-format
+#| msgid "Define Custom Slide Show"
+msgctxt "@info"
+msgid "Enter a unique name for the custom slide show."
+msgstr "Намоиши Слайди муқаррарӣ таъин кунед"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
+#, kde-format
+msgid "Slide %1"
+msgstr "Слайд %1"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:270
 #, fuzzy, kde-format
 #| msgid "Move Slide"
 msgid "&Move Here"
 msgstr "Слайдро Монед"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:284
+#: part/KPrSlidesSorterDocumentModel.cpp:274
 #, fuzzy, kde-format
 #| msgid "Copy Slide"
 msgid "&Copy Here"
 msgstr "Нусха бардоштани Слайд"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:288
+#: part/KPrSlidesSorterDocumentModel.cpp:278
 #, kde-format
 msgid "C&ancel"
 msgstr ""
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Normal"
 msgstr "Мукаррарӣ"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:90
 #, fuzzy, kde-format
 #| msgid "Paste Slide"
 msgid "Show Master Slides"
 msgstr "Слайдро Монед"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:91
 #, fuzzy, kde-format
 #| msgid "Goto Slide..."
 msgid "Import Slideshow..."
 msgstr "Рав ба Слайд..."
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:92
 #, kde-format
 msgid "Insert Slide"
 msgstr "Слайд Монед"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr ""
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:95
 #, kde-format
 msgid "Copy Slide"
 msgstr "Нусха бардоштани Слайд"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, fuzzy, kde-format
 #| msgid "Before Current Slide"
 msgid "Copy the current slide"
 msgstr "Дар пеши Слайди Ҳозира"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:98
 #, fuzzy, kde-format
 #| msgid "Delete Slide"
 msgid "Delete Slide"
 msgstr "Нобудкардани Слайд"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, fuzzy, kde-format
 #| msgid "Before Current Slide"
 msgid "Delete the current slide"
 msgstr "Дар пеши Слайди Ҳозира"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:101
 #, fuzzy, kde-format
 #| msgid "Insert &Slide..."
 msgid "Master Slide..."
 msgstr "Слайд &Монед..."
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:102
 #, fuzzy, kde-format
 #| msgid "&Previous Slide"
 msgid "Previous Slide"
 msgstr "Слайди &Пешина"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:103 part/KPrView.cpp:104
 #, fuzzy, kde-format
 #| msgid "Previous slide"
 msgid "Go to previous slide"
 msgstr "Слайди Пешина"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:106 part/KPrView.cpp:107
 #, fuzzy, kde-format
 #| msgid "Go to slide:"
 msgid "Go to next slide"
 msgstr "Рав ба Слайд:"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:108
 #, fuzzy, kde-format
 #| msgid "Paste Slide"
 msgid "First Slide"
 msgstr "Слайдро Монед"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:109 part/KPrView.cpp:110
 #, fuzzy, kde-format
 #| msgid "Go to slide:"
 msgid "Go to first slide"
 msgstr "Рав ба Слайд:"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:111
 #, fuzzy, kde-format
 #| msgid "Paste Slide"
 msgid "Last Slide"
 msgstr "Слайдро Монед"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:112 part/KPrView.cpp:113
 #, fuzzy, kde-format
 #| msgid "Go to slide:"
 msgid "Go to last slide"
 msgstr "Рав ба Слайд:"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:114
 #, fuzzy, kde-format
 #| msgid "&Configure Slide Show..."
 msgid "Configure Stage..."
 msgstr "&Танзими Намоиши Слайд..."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Export as HTML..."
 msgstr ""
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:312
+#, fuzzy, kde-format
+#| msgid "Note"
+msgctxt "@action:inmenu"
+msgid "Notes Page"
+msgstr "Аломат"
+
+#: part/KPrView.cpp:319
+#, fuzzy, kde-format
+#| msgid "Document Settings"
+msgctxt "@action:inmenu"
+msgid "Show Document Structure"
+msgstr "Танзимотҳои Ҳуҷҷат"
+
+#: part/KPrView.cpp:329
 #, fuzzy, kde-format
 #| msgid "Insert Picture"
 msgid "Insert Pictures as Slides..."
 msgstr "Суратро Монед"
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:337
 #, fuzzy, kde-format
 #| msgid "Create HTML Presentation"
 msgid "Create Appear Animation"
 msgstr "Сохтани Тақдими HTML"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:341
 #, fuzzy, kde-format
 #| msgid "Custom Slide Show..."
 msgid "Edit Custom Slide Shows..."
 msgstr "Намоиши Слайд..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:345
 #, fuzzy, kde-format
 #| msgid "Presentation"
 msgid "Start Presentation"
 msgstr "Тасаввурот"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:348
 #, fuzzy, kde-format
 #| msgid "After Current Slide"
 msgid "From Current Slide"
 msgstr "Баъди Слайди Ҳозира"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:352
 #, fuzzy, kde-format
 #| msgid "Start From &First Slide"
 msgid "From First Slide"
 msgstr "Сар кунед Аз Якум Сл&айд"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:357
 #, fuzzy, kde-format
 msgid "Stop presentation"
 msgstr "Тасаввурот"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:363
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Show Status Bar"
 msgstr "Намоиши пайраҳаи мазмунҳо"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:364
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Hide Status Bar"
 msgstr "Намоиши пайраҳаи мазмунҳо"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:365
 #, fuzzy, kde-format
 #| msgid "Show status bar"
 msgid "Shows or hides the status bar"
 msgstr "Намоиши пайраҳаи мазмунҳо"
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:374
 #, fuzzy, kde-format
 #| msgid "&Configure Slide Show..."
 msgid "Configure Slide Show..."
 msgstr "&Танзими Намоиши Слайд..."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:378
 #, fuzzy, kde-format
 #| msgid "Configure KPresenter..."
 msgid "Configure Presenter View..."
 msgstr "Танзими KPresenter..."
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:382
 #, fuzzy, kde-format
 msgid "Draw on the presentation..."
 msgstr "Бознависии Тақдим"
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:389
 #, fuzzy, kde-format
 msgid "Highlight the presentation..."
 msgstr "Бознависии Тақдим"
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:396
 #, fuzzy, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "Бознависии Тақдим"
@@ -727,111 +920,6 @@ msgstr "Бознависии Тақдим"
 #| msgid "Note"
 msgid "Notes"
 msgstr "Аломат"
-
-#: part/KPrViewModeSlidesSorter.cpp:64
-#, fuzzy, kde-format
-msgid "Slides Sorter"
-msgstr "Устоди &Слайд"
-
-#: part/KPrViewModeSlidesSorter.cpp:74
-#, fuzzy, kde-format
-#| msgid "Slide Show"
-msgid "Slide Show: "
-msgstr "Намоиши Слайд"
-
-#: part/KPrViewModeSlidesSorter.cpp:83
-#, fuzzy, kde-format
-#| msgid "Slideshow"
-msgid "Add a new custom slide show"
-msgstr "Намоиши слайд"
-
-#: part/KPrViewModeSlidesSorter.cpp:88
-#, fuzzy, kde-format
-#| msgid "Before Current Slide"
-msgid "Delete current custom slide show"
-msgstr "Дар пеши Слайди Ҳозира"
-
-#: part/KPrViewModeSlidesSorter.cpp:92
-#, fuzzy, kde-format
-msgid "Add slides to current custom slide show"
-msgstr "Намоиши Слайди муқаррарӣ"
-
-#: part/KPrViewModeSlidesSorter.cpp:97
-#, fuzzy, kde-format
-msgid "Remove slides from current custom slide show"
-msgstr "Намоиши Слайди муқаррарӣ"
-
-#: part/KPrViewModeSlidesSorter.cpp:173
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
-msgid "Duplicate Slide"
-msgstr "Нобудкардани Слайд"
-
-#: part/KPrViewModeSlidesSorter.cpp:175
-#, fuzzy, kde-format
-#| msgid "Create HTML Slideshow"
-msgid "Start Slideshow"
-msgstr "Сохтани Намоиши слайд HTML"
-
-#: part/KPrViewModeSlidesSorter.cpp:532
-#, fuzzy, kde-format
-#| msgid "Slideshow"
-msgid "Add a new slide"
-msgstr "Намоиши слайд"
-
-#: part/KPrViewModeSlidesSorter.cpp:533 part/KPrViewModeSlidesSorter.cpp:551
-#, fuzzy, kde-format
-#| msgid "Selected slides:"
-msgid "Delete selected slides"
-msgstr "Слайдҳои интихоботӣ:"
-
-#: part/KPrViewModeSlidesSorter.cpp:537
-#, fuzzy, kde-format
-msgid "Rename"
-msgstr "Нобудкардани Банд"
-
-#: part/KPrViewModeSlidesSorter.cpp:541
-#, fuzzy, kde-format
-#| msgid "&Custom"
-msgid "Cut"
-msgstr "&Оддӣ"
-
-#: part/KPrViewModeSlidesSorter.cpp:542
-#, fuzzy, kde-format
-#| msgid "Co&py"
-msgid "Copy"
-msgstr "Нусх&а кардан"
-
-#: part/KPrViewModeSlidesSorter.cpp:543
-#, fuzzy, kde-format
-#| msgid "Path"
-msgid "Paste"
-msgstr "Роҳча"
-
-#: part/KPrViewModeSlidesSorter.cpp:638 part/KPrViewModeSlidesSorter.cpp:642
-#, fuzzy, kde-format
-#| msgid "Slide Show"
-msgid "Slide Show %1"
-msgstr "Намоиши Слайд"
-
-#: part/KPrViewModeSlidesSorter.cpp:655
-#: part/ui/KPrConfigureSlideShowDialog.cpp:26
-#, fuzzy, kde-format
-#| msgid "All Files"
-msgid "All slides"
-msgstr "Ҳаммаи Файлҳо"
-
-#: part/KPrViewModeSlidesSorter.cpp:682 part/ui/KPrHtmlExportDialog.cpp:153
-#: part/ui/KPrHtmlExportDialog.cpp:207
-#, fuzzy, kde-format
-#| msgid "Arrow"
-msgid "Error"
-msgstr "Ақрабак"
-
-#: part/KPrViewModeSlidesSorter.cpp:682
-#, kde-format
-msgid "There cannot be two slideshows with the same name."
-msgstr ""
 
 #: part/pagelayout/KPrPlaceholders.cpp:46
 #: part/pagelayout/KPrPlaceholders.cpp:47
@@ -1125,6 +1213,24 @@ msgstr "&Саҳифа"
 msgid "&Crop"
 msgstr "&Боло:"
 
+#: part/tools/KPrNotesToolFactory.cpp:96
+#, kde-format
+msgctxt "@label"
+msgid "Speaker Notes"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:97
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add speaker notes for this slide"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:194
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Speaker Notes"
+msgstr ""
+
 #: part/tools/KPrPlaceholderTool.cpp:90
 #, fuzzy
 #| msgid "Shape"
@@ -1170,7 +1276,7 @@ msgstr "Танзими KPresenter"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrConfigureSlideShow)
 #: part/ui/KPrConfigureSlideShow.ui:13
-#: part/ui/KPrConfigureSlideShowDialog.cpp:32
+#: part/ui/KPrConfigureSlideShowDialog.cpp:31
 #, kde-format
 msgid "Configure Slide Show"
 msgstr "Танзими Намоиши Слайд"
@@ -1195,6 +1301,12 @@ msgstr "Тасаввурот"
 #| msgid "Custom Slide Show..."
 msgid "Edit Custom Slide Shows ..."
 msgstr "Намоиши Слайд..."
+
+#: part/ui/KPrConfigureSlideShowDialog.cpp:25
+#, fuzzy, kde-format
+#| msgid "All Files"
+msgid "All slides"
+msgstr "Ҳаммаи Файлҳо"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrHtmlExport)
 #: part/ui/KPrHtmlExport.ui:20
@@ -1286,6 +1398,12 @@ msgstr ""
 #, kde-format
 msgid "Export"
 msgstr ""
+
+#: part/ui/KPrHtmlExportDialog.cpp:153 part/ui/KPrHtmlExportDialog.cpp:207
+#, fuzzy, kde-format
+#| msgid "Arrow"
+msgid "Error"
+msgstr "Ақрабак"
 
 #: part/ui/KPrHtmlExportDialog.cpp:153
 #, kde-format
@@ -2691,6 +2809,34 @@ msgstr "Сарлавҳа"
 #, kde-format
 msgid "Footer"
 msgstr "Поҳо"
+
+#, fuzzy
+#~ msgid "Slides Sorter"
+#~ msgstr "Устоди &Слайд"
+
+#, fuzzy
+#~| msgid "Slide Show"
+#~ msgid "Slide Show: "
+#~ msgstr "Намоиши Слайд"
+
+#, fuzzy
+#~| msgid "Slideshow"
+#~ msgid "Add a new custom slide show"
+#~ msgstr "Намоиши слайд"
+
+#, fuzzy
+#~| msgid "Before Current Slide"
+#~ msgid "Delete current custom slide show"
+#~ msgstr "Дар пеши Слайди Ҳозира"
+
+#, fuzzy
+#~| msgid "Slideshow"
+#~ msgid "Add a new slide"
+#~ msgstr "Намоиши слайд"
+
+#, fuzzy
+#~ msgid "Rename"
+#~ msgstr "Нобудкардани Банд"
 
 #, fuzzy
 #~ msgctxt "(qtundo-format)"
@@ -4539,19 +4685,9 @@ msgstr "Поҳо"
 #~ msgstr "Намоиши Слайди муқаррарӣ"
 
 #, fuzzy
-#~| msgid "Custom Slide Show"
-#~ msgid "Customs Slideshows"
-#~ msgstr "Намоиши Слайди муқаррарӣ"
-
-#, fuzzy
 #~| msgid "Duplicate Slide"
 #~ msgid "Available Slides"
 #~ msgstr "Дучанда кардани Слайд"
-
-#, fuzzy
-#~| msgid "Slide"
-#~ msgid "Add Slide"
-#~ msgstr "Слайд"
 
 #, fuzzy
 #~| msgid "C&olors:"
@@ -5310,9 +5446,6 @@ msgstr "Поҳо"
 #~ msgid "Document"
 #~ msgstr "Ҳуҷҷат"
 
-#~ msgid "Document Settings"
-#~ msgstr "Танзимотҳои Ҳуҷҷат"
-
 #~ msgid "Default Tools Settings"
 #~ msgstr "Танзимотҳои Асбобҳо Пешфарз"
 
@@ -6023,9 +6156,6 @@ msgstr "Поҳо"
 
 #~ msgid "(%1)"
 #~ msgstr "(%1)"
-
-#~ msgid "Rename Slide"
-#~ msgstr "Слайди ба номи дигар кунед"
 
 #~ msgid "Slide title:"
 #~ msgstr "Сарлавҳаи слайд:"

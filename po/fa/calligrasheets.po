@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2011-09-26 14:19+0330\n"
 "Last-Translator: Mohamad Reza Mirdamadi <mohi@ubuntu.ir>\n"
 "Language-Team: Farsi (Persian) <>\n"
@@ -15144,7 +15144,7 @@ msgstr "&جمعهای جزئی...‌"
 msgid "Sheet %1 could not be found for printing"
 msgstr "برگه %1 را نتوانست برای چاپ پیدا کند"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, fuzzy, kde-format
 #| msgid "Nothing to print for sheet %1."
 msgid "Nothing to print for sheet(s) %1."

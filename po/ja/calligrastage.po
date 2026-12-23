@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2012-06-09 22:56-0700\n"
 "Last-Translator: Fumiaki Okushi <okushi@kde.gr.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -315,14 +315,15 @@ msgid "Your names"
 msgstr "Taiki Komoda,Yukiko Bando"
 
 #: part/KPrCustomSlideShowsModel.cpp:52
-#: part/KPrSlidesSorterDocumentModel.cpp:83
+#: part/KPrSlidesSorterDocumentModel.cpp:91
 #, kde-format
 msgid "Unknown"
 msgstr "未知"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#: part/KPrSlidesSorterDocumentModel.cpp:88 part/ui/KPrHtmlExportDialog.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide %1"
+msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "スライド %1"
 
@@ -430,7 +431,7 @@ msgstr "青"
 msgid "Yellow"
 msgstr "黄"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:105
 #, kde-format
 msgid "Next Slide"
 msgstr "次のスライド"
@@ -491,195 +492,388 @@ msgstr "アニメーション"
 msgid "Shape"
 msgstr "図形"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:280
+#: part/KPrSlidesPanel.cpp:58
+#, fuzzy, kde-format
+#| msgid "Slides"
+msgctxt "@label"
+msgid "Slides"
+msgstr "スライド"
+
+#: part/KPrSlidesPanel.cpp:61
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@label"
+msgid "Slides in the Custom Slide Show"
+msgstr "カスタムスライドショーを編集..."
+
+#: part/KPrSlidesPanel.cpp:94
+#, fuzzy, kde-format
+#| msgid "Add custom slide show"
+msgctxt "@label:listbox"
+msgid "Custom slide show"
+msgstr "新しいカスタムスライドショーを追加"
+
+#: part/KPrSlidesPanel.cpp:98
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@action:button"
+msgid "New Custom Slide Show"
+msgstr "カスタムスライドショーを編集..."
+
+#: part/KPrSlidesPanel.cpp:99
+#, fuzzy, kde-format
+#| msgid "Delete custom slide show"
+msgctxt "@action:button"
+msgid "Delete Custom Slide Show"
+msgstr "カスタムスライドショーを削除"
+
+#: part/KPrSlidesPanel.cpp:101
+#, fuzzy, kde-format
+#| msgid "Add slides to current custom slide show"
+msgctxt "@action:button"
+msgid "Add Selected Slides to Custom Show"
+msgstr "現在のカスタムスライドショーにスライドを追加"
+
+#: part/KPrSlidesPanel.cpp:102
+#, fuzzy, kde-format
+#| msgid "Remove slides from current custom slide show"
+msgctxt "@action:button"
+msgid "Remove Selected Slides from Custom Show"
+msgstr "現在のカスタムスライドショーからスライドを削除"
+
+#: part/KPrSlidesPanel.cpp:109
+#, fuzzy, kde-format
+#| msgid "Slide"
+msgctxt "@action:button"
+msgid "Add Slide"
+msgstr "スライド"
+
+#: part/KPrSlidesPanel.cpp:110
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Delete Selected Slides"
+msgstr "選択したスライドを削除します"
+
+#: part/KPrSlidesPanel.cpp:112
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Move Selected Slides Up"
+msgstr "選択したスライドを削除します"
+
+#: part/KPrSlidesPanel.cpp:113
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Move Selected Slides Down"
+msgstr "選択したスライドを削除します"
+
+#: part/KPrSlidesPanel.cpp:114
+#, fuzzy, kde-format
+#| msgid "Shape Click Actions"
+msgctxt "@action:button"
+msgid "More Slide Actions"
+msgstr "シェイプのクリックアクション"
+
+#: part/KPrSlidesPanel.cpp:355
+#, fuzzy, kde-format
+#| msgid "Slide"
+msgctxt "@action:inmenu"
+msgid "Add Slide"
+msgstr "スライド"
+
+#: part/KPrSlidesPanel.cpp:356
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:inmenu"
+msgid "Delete Selected Slides"
+msgstr "選択したスライドを削除します"
+
+#: part/KPrSlidesPanel.cpp:359
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Rename Slide"
+msgstr "スライドを削除"
+
+#: part/KPrSlidesPanel.cpp:362
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Duplicate Slide"
+msgstr "スライドを削除"
+
+#: part/KPrSlidesPanel.cpp:365
+#, fuzzy, kde-format
+#| msgid "Import Slideshow..."
+msgctxt "@action:inmenu"
+msgid "Start Slide Show Here"
+msgstr "スライドショーをインポート..."
+
+#: part/KPrSlidesPanel.cpp:370
+#, fuzzy, kde-format
+#| msgid "Cut"
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "切り取り"
+
+#: part/KPrSlidesPanel.cpp:371
+#, fuzzy, kde-format
+#| msgid "Copy"
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "コピー"
+
+#: part/KPrSlidesPanel.cpp:372
+#, fuzzy, kde-format
+#| msgid "Paste"
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "貼り付け"
+
+#: part/KPrSlidesPanel.cpp:374
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@action:inmenu"
+msgid "Custom Slide Shows"
+msgstr "カスタムスライドショーを編集..."
+
+#: part/KPrSlidesPanel.cpp:386
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:inmenu"
+msgid "Remove Selected Slides"
+msgstr "選択したスライドを削除します"
+
+#: part/KPrSlidesPanel.cpp:403
+#, fuzzy, kde-format
+#| msgid "All slides"
+msgctxt "@item:inlistbox"
+msgid "All slides"
+msgstr "すべてのスライド"
+
+#: part/KPrSlidesPanel.cpp:428
+#, fuzzy, kde-format
+#| msgid "Slide Show %1"
+msgctxt "@item:inlistbox Default name for a new custom slide show"
+msgid "Slide Show %1"
+msgstr "スライドショー %1"
+
+#: part/KPrSlidesPanel.cpp:447
+#, fuzzy, kde-format
+#| msgid "Rename custom slide show"
+msgctxt "@info"
+msgid "Enter a unique name for the custom slide show."
+msgstr "カスタムスライドショーの名前変更"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
+#, kde-format
+msgid "Slide %1"
+msgstr "スライド %1"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:270
 #, kde-format
 msgid "&Move Here"
 msgstr "ここに移動(&M)"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:284
+#: part/KPrSlidesSorterDocumentModel.cpp:274
 #, kde-format
 msgid "&Copy Here"
 msgstr "ここにコピー(&C)"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:288
+#: part/KPrSlidesSorterDocumentModel.cpp:278
 #, kde-format
 msgid "C&ancel"
 msgstr "キャンセル(&A)"
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Normal"
 msgstr "標準"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:90
 #, kde-format
 msgid "Show Master Slides"
 msgstr "マスタースライドを表示"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:91
 #, kde-format
 msgid "Import Slideshow..."
 msgstr "スライドショーをインポート..."
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:92
 #, kde-format
 msgid "Insert Slide"
 msgstr "スライドを挿入"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr "現在のスライドの後に新しいスライドを挿入します"
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:95
 #, kde-format
 msgid "Copy Slide"
 msgstr "スライドをコピー"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, kde-format
 msgid "Copy the current slide"
 msgstr "現在のスライドをコピーします"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:98
 #, kde-format
 msgid "Delete Slide"
 msgstr "スライドを削除"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, kde-format
 msgid "Delete the current slide"
 msgstr "現在のスライドを削除します"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:101
 #, kde-format
 msgid "Master Slide..."
 msgstr "マスタースライド..."
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:102
 #, kde-format
 msgid "Previous Slide"
 msgstr "前のスライド"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:103 part/KPrView.cpp:104
 #, fuzzy, kde-format
 #| msgid "Previous Slide"
 msgid "Go to previous slide"
 msgstr "前のスライド"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:106 part/KPrView.cpp:107
 #, fuzzy, kde-format
 #| msgid "Add a new slide"
 msgid "Go to next slide"
 msgstr "新しいスライドを追加"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:108
 #, kde-format
 msgid "First Slide"
 msgstr "最初のスライド"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:109 part/KPrView.cpp:110
 #, fuzzy, kde-format
 #| msgid "From First Slide"
 msgid "Go to first slide"
 msgstr "最初のスライドから"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:111
 #, kde-format
 msgid "Last Slide"
 msgstr "最後のスライド"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:112 part/KPrView.cpp:113
 #, fuzzy, kde-format
 #| msgid "Last Slide"
 msgid "Go to last slide"
 msgstr "最後のスライド"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:114
 #, kde-format
 msgid "Configure Stage..."
 msgstr "Stage を設定..."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Export as HTML..."
 msgstr "HTML としてエクスポート..."
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:312
+#, fuzzy, kde-format
+#| msgid "Notes"
+msgctxt "@action:inmenu"
+msgid "Notes Page"
+msgstr "メモ"
+
+#: part/KPrView.cpp:319
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Document Structure"
+msgstr ""
+
+#: part/KPrView.cpp:329
 #, fuzzy, kde-format
 #| msgid "Insert Pictures..."
 msgid "Insert Pictures as Slides..."
 msgstr "絵を挿入..."
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:337
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "登場アニメーションを作成"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:341
 #, kde-format
 msgid "Edit Custom Slide Shows..."
 msgstr "カスタムスライドショーを編集..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:345
 #, kde-format
 msgid "Start Presentation"
 msgstr "プレゼンテーションを開始"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:348
 #, kde-format
 msgid "From Current Slide"
 msgstr "現在のスライドから"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:352
 #, kde-format
 msgid "From First Slide"
 msgstr "最初のスライドから"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:357
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Stop presentation"
 msgstr "プレゼンテーションを開始"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:363
 #, kde-format
 msgid "Show Status Bar"
 msgstr ""
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:364
 #, kde-format
 msgid "Hide Status Bar"
 msgstr ""
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:365
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr ""
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:374
 #, kde-format
 msgid "Configure Slide Show..."
 msgstr "カスタムスライドショーを設定..."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:378
 #, kde-format
 msgid "Configure Presenter View..."
 msgstr "プレゼンテーションビューを設定..."
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:382
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Draw on the presentation..."
 msgstr "プレゼンテーションを開始"
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:389
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Highlight the presentation..."
 msgstr "プレゼンテーションを開始"
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:396
 #, fuzzy, kde-format
 #| msgid "Start Presentation"
 msgid "Blackscreen on the presentation..."
@@ -689,101 +883,6 @@ msgstr "プレゼンテーションを開始"
 #, kde-format
 msgid "Notes"
 msgstr "メモ"
-
-#: part/KPrViewModeSlidesSorter.cpp:64
-#, fuzzy, kde-format
-#| msgid "Slide Show"
-msgid "Slides Sorter"
-msgstr "スライドショー"
-
-#: part/KPrViewModeSlidesSorter.cpp:74
-#, kde-format
-msgid "Slide Show: "
-msgstr "スライドショー:"
-
-#: part/KPrViewModeSlidesSorter.cpp:83
-#, kde-format
-msgid "Add a new custom slide show"
-msgstr "新しいカスタムスライドショーを追加"
-
-#: part/KPrViewModeSlidesSorter.cpp:88
-#, kde-format
-msgid "Delete current custom slide show"
-msgstr "現在のカスタムスライドショーを削除"
-
-#: part/KPrViewModeSlidesSorter.cpp:92
-#, kde-format
-msgid "Add slides to current custom slide show"
-msgstr "現在のカスタムスライドショーにスライドを追加"
-
-#: part/KPrViewModeSlidesSorter.cpp:97
-#, kde-format
-msgid "Remove slides from current custom slide show"
-msgstr "現在のカスタムスライドショーからスライドを削除"
-
-#: part/KPrViewModeSlidesSorter.cpp:173
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
-msgid "Duplicate Slide"
-msgstr "スライドを削除"
-
-#: part/KPrViewModeSlidesSorter.cpp:175
-#, fuzzy, kde-format
-#| msgid "Import Slideshow..."
-msgid "Start Slideshow"
-msgstr "スライドショーをインポート..."
-
-#: part/KPrViewModeSlidesSorter.cpp:532
-#, kde-format
-msgid "Add a new slide"
-msgstr "新しいスライドを追加"
-
-#: part/KPrViewModeSlidesSorter.cpp:533 part/KPrViewModeSlidesSorter.cpp:551
-#, kde-format
-msgid "Delete selected slides"
-msgstr "選択したスライドを削除します"
-
-#: part/KPrViewModeSlidesSorter.cpp:537
-#, kde-format
-msgid "Rename"
-msgstr "名前変更"
-
-#: part/KPrViewModeSlidesSorter.cpp:541
-#, kde-format
-msgid "Cut"
-msgstr "切り取り"
-
-#: part/KPrViewModeSlidesSorter.cpp:542
-#, kde-format
-msgid "Copy"
-msgstr "コピー"
-
-#: part/KPrViewModeSlidesSorter.cpp:543
-#, kde-format
-msgid "Paste"
-msgstr "貼り付け"
-
-#: part/KPrViewModeSlidesSorter.cpp:638 part/KPrViewModeSlidesSorter.cpp:642
-#, kde-format
-msgid "Slide Show %1"
-msgstr "スライドショー %1"
-
-#: part/KPrViewModeSlidesSorter.cpp:655
-#: part/ui/KPrConfigureSlideShowDialog.cpp:26
-#, kde-format
-msgid "All slides"
-msgstr "すべてのスライド"
-
-#: part/KPrViewModeSlidesSorter.cpp:682 part/ui/KPrHtmlExportDialog.cpp:153
-#: part/ui/KPrHtmlExportDialog.cpp:207
-#, kde-format
-msgid "Error"
-msgstr "エラー"
-
-#: part/KPrViewModeSlidesSorter.cpp:682
-#, kde-format
-msgid "There cannot be two slideshows with the same name."
-msgstr "同じ名前の 2 つのスライドショーは許されていません。"
 
 #: part/pagelayout/KPrPlaceholders.cpp:46
 #: part/pagelayout/KPrPlaceholders.cpp:47
@@ -1068,6 +1167,26 @@ msgstr "画像"
 msgid "&Crop"
 msgstr "切り取り(&C)"
 
+#: part/tools/KPrNotesToolFactory.cpp:96
+#, fuzzy, kde-format
+#| msgid "Speaker Notes"
+msgctxt "@label"
+msgid "Speaker Notes"
+msgstr "発表者の注釈"
+
+#: part/tools/KPrNotesToolFactory.cpp:97
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add speaker notes for this slide"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:194
+#, fuzzy, kde-format
+#| msgid "Speaker Notes"
+msgctxt "@info:tooltip"
+msgid "Speaker Notes"
+msgstr "発表者の注釈"
+
 #: part/tools/KPrPlaceholderTool.cpp:90
 msgctxt "(qtundo-format)"
 msgid "Edit Shape"
@@ -1108,7 +1227,7 @@ msgstr "発表者ビューを設定"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrConfigureSlideShow)
 #: part/ui/KPrConfigureSlideShow.ui:13
-#: part/ui/KPrConfigureSlideShowDialog.cpp:32
+#: part/ui/KPrConfigureSlideShowDialog.cpp:31
 #, kde-format
 msgid "Configure Slide Show"
 msgstr "スライドショーの設定"
@@ -1130,6 +1249,11 @@ msgstr "プレゼンテーションスライド:"
 #, kde-format
 msgid "Edit Custom Slide Shows ..."
 msgstr "カスタムスライドショーを編集..."
+
+#: part/ui/KPrConfigureSlideShowDialog.cpp:25
+#, kde-format
+msgid "All slides"
+msgstr "すべてのスライド"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrHtmlExport)
 #: part/ui/KPrHtmlExport.ui:20
@@ -1214,6 +1338,11 @@ msgstr ""
 #, kde-format
 msgid "Export"
 msgstr ""
+
+#: part/ui/KPrHtmlExportDialog.cpp:153 part/ui/KPrHtmlExportDialog.cpp:207
+#, kde-format
+msgid "Error"
+msgstr "エラー"
 
 #: part/ui/KPrHtmlExportDialog.cpp:153
 #, kde-format
@@ -2269,3 +2398,26 @@ msgstr "ヘッダ"
 #, kde-format
 msgid "Footer"
 msgstr "フッタ"
+
+#, fuzzy
+#~| msgid "Slide Show"
+#~ msgid "Slides Sorter"
+#~ msgstr "スライドショー"
+
+#~ msgid "Slide Show: "
+#~ msgstr "スライドショー:"
+
+#~ msgid "Add a new custom slide show"
+#~ msgstr "新しいカスタムスライドショーを追加"
+
+#~ msgid "Delete current custom slide show"
+#~ msgstr "現在のカスタムスライドショーを削除"
+
+#~ msgid "Add a new slide"
+#~ msgstr "新しいスライドを追加"
+
+#~ msgid "Rename"
+#~ msgstr "名前変更"
+
+#~ msgid "There cannot be two slideshows with the same name."
+#~ msgstr "同じ名前の 2 つのスライドショーは許されていません。"

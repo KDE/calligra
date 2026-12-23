@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2024-05-11 11:12+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -335,12 +336,12 @@ msgstr "Grēdota laukuma diagramma"
 #: ChartShapeFactory.cpp:165
 #, kde-format
 msgid "Percent Area Chart"
-msgstr "Procentuāli grēdota zonas diagramma"
+msgstr "Procentuāli grēdota laukuma diagramma"
 
 #: ChartShapeFactory.cpp:166
 #, kde-format
 msgid "Percent area chart"
-msgstr "Procentuāli grēdota zonas diagramma"
+msgstr "Procentuāli grēdota laukuma diagramma"
 
 #: ChartShapeFactory.cpp:176 DataSetConfigWidget.cpp:214
 #: PlotAreaConfigWidget.cpp:250
@@ -379,12 +380,12 @@ msgstr "Burbuļu diagramma"
 #: PlotAreaConfigWidget.cpp:263
 #, kde-format
 msgid "Scatter Chart"
-msgstr "Izkaisīta diagramma"
+msgstr "Izkliedes diagramma"
 
 #: ChartShapeFactory.cpp:210
 #, kde-format
 msgid "Scatter chart"
-msgstr "Izkaisīta diagramma"
+msgstr "Izkliedes diagramma"
 
 #: ChartShapeFactory.cpp:220
 #, kde-format
@@ -409,12 +410,12 @@ msgstr "Aizpildīta radara diagramma"
 #: ChartShapeFactory.cpp:242
 #, kde-format
 msgid "Candle Stick Stock Chart"
-msgstr "Sveces biržas diagramma"
+msgstr "Sveču biržas diagramma"
 
 #: ChartShapeFactory.cpp:243
 #, kde-format
 msgid "Japanese candle stick stock chart"
-msgstr "Japāņu sveces biržas diagramma"
+msgstr "Japāņu sveču biržas diagramma"
 
 #: ChartShapeFactory.cpp:253
 #, kde-format
@@ -537,7 +538,7 @@ msgstr "Apzīmējumi"
 #: ChartTool.cpp:300
 #, kde-format
 msgid "Plot Area"
-msgstr "Datu diapazons"
+msgstr "Diagrammas laukums"
 
 #: ChartTool.cpp:1065
 msgctxt "(qtundo-format)"
@@ -632,12 +633,12 @@ msgstr "Iestatīt ass soļa lielumu"
 #: commands/AxisCommand.cpp:199
 msgctxt "(qtundo-format)"
 msgid "Set Axis Substep Width"
-msgstr "Noteikt ass apakšsoļa lielumu"
+msgstr "Iestatīt ass apakšsoļa lielumu"
 
 #: commands/AxisCommand.cpp:207
 msgctxt "(qtundo-format)"
 msgid "Set Automatic Step Width"
-msgstr "Noteikt automātisku soļa lielumu"
+msgstr "Iestatīt automātisku soļa lielumu"
 
 #: commands/AxisCommand.cpp:209
 msgctxt "(qtundo-format)"
@@ -712,7 +713,7 @@ msgstr "Procentuāli grēdota līniju diagramma"
 #: commands/ChartTypeCommand.cpp:105
 msgctxt "(qtundo-format)"
 msgid "Normal Area Chart"
-msgstr "Parasta zonas diagramma"
+msgstr "Parasta laukuma diagramma"
 
 #: commands/ChartTypeCommand.cpp:108
 msgctxt "(qtundo-format)"
@@ -722,7 +723,7 @@ msgstr "Grēdota laukuma diagramma"
 #: commands/ChartTypeCommand.cpp:111
 msgctxt "(qtundo-format)"
 msgid "Percent Area Chart"
-msgstr "Procentuāli grēdota zonas diagramma"
+msgstr "Procentuāli grēdota laukuma diagramma"
 
 #: commands/ChartTypeCommand.cpp:118
 msgctxt "(qtundo-format)"
@@ -737,7 +738,7 @@ msgstr "Gredzena diagramma"
 #: commands/ChartTypeCommand.cpp:124
 msgctxt "(qtundo-format)"
 msgid "Scatter Chart"
-msgstr "Izkaisīta diagramma"
+msgstr "Izkliedes diagramma"
 
 #: commands/ChartTypeCommand.cpp:127
 msgctxt "(qtundo-format)"
@@ -772,12 +773,12 @@ msgstr "Ganta diagramma"
 #: commands/DatasetCommand.cpp:135
 msgctxt "(qtundo-format)"
 msgid "Set Dataset Chart Type"
-msgstr "Noteikt datu kopas diagrammas tipu"
+msgstr "Iestatīt datu kopas diagrammas tipu"
 
 #: commands/DatasetCommand.cpp:143
 msgctxt "(qtundo-format)"
 msgid "Show Dataset Category"
-msgstr "Parādīt datu kopas kategoriju"
+msgstr "Rādīt datu kopas kategoriju"
 
 #: commands/DatasetCommand.cpp:145
 msgctxt "(qtundo-format)"
@@ -817,12 +818,12 @@ msgstr "Slēpt datu kopas simbolu"
 #: commands/DatasetCommand.cpp:186
 msgctxt "(qtundo-format)"
 msgid "Set Dataset Brush Color"
-msgstr "Norādīt datu kopas otas krāsu"
+msgstr "Iestatīt datu kopas otas krāsu"
 
 #: commands/DatasetCommand.cpp:193
 msgctxt "(qtundo-format)"
 msgid "Set Dataset Pen Color"
-msgstr "Norādīt datu kopas pildspalvas krāsu"
+msgstr "Iestatīt datu kopas pildspalvas krāsu"
 
 #: commands/DatasetCommand.cpp:202
 msgctxt "(qtundo-format)"
@@ -837,52 +838,52 @@ msgstr "Rādīt datu kopas marķiera simbolu"
 #: commands/DatasetCommand.cpp:212
 msgctxt "(qtundo-format)"
 msgid "Set Dataset Axis"
-msgstr "Norādīt datu kopas asi"
+msgstr "Iestatīt datu kopas asi"
 
 #: commands/GapCommand.cpp:58
 msgctxt "(qtundo-format)"
 msgid "Set Gap Between Bars"
-msgstr "Norādīt spraugas starp joslām"
+msgstr "Iestatīt spraugu starp joslām"
 
 #: commands/GapCommand.cpp:65
 msgctxt "(qtundo-format)"
 msgid "Set Gap Between Sets"
-msgstr "Norādīt spraugas starp kopām"
+msgstr "Iestatīt spraugu starp kopām"
 
 #: commands/LegendCommand.cpp:73
 msgctxt "(qtundo-format)"
 msgid "Set Legend Title"
-msgstr "Norādīt apzīmējumu nosaukumu"
+msgstr "Iestatīt apzīmējumu nosaukumu"
 
 #: commands/LegendCommand.cpp:81
 msgctxt "(qtundo-format)"
 msgid "Set Legend Font"
-msgstr "Norādīt apzīmējumu fontu"
+msgstr "Iestatīt apzīmējumu fontu"
 
 #: commands/LegendCommand.cpp:88
 msgctxt "(qtundo-format)"
 msgid "Set Legend Font size"
-msgstr "Norādīt apzīmējumu fonta izmēru"
+msgstr "Iestatīt apzīmējumu fonta izmēru"
 
 #: commands/LegendCommand.cpp:95
 msgctxt "(qtundo-format)"
 msgid "Set Legend Orientation"
-msgstr "Norādīt apzīmējumu orientāciju"
+msgstr "Iestatīt apzīmējumu orientāciju"
 
 #: commands/PlotAreaCommand.cpp:56
 msgctxt "(qtundo-format)"
 msgid "Set Horizontal Bars"
-msgstr "Norādīt horizontālās joslas"
+msgstr "Iestatīt horizontālas joslas"
 
 #: commands/PlotAreaCommand.cpp:58
 msgctxt "(qtundo-format)"
 msgid "Set Vertical Bars"
-msgstr "Norādīt vertikālās joslas"
+msgstr "Iestatīt vertikālas joslas"
 
 #: DataSet.cpp:272
 #, kde-format
 msgid "Series %1"
-msgstr "Sērijas %1"
+msgstr "Sērija %1"
 
 #: DataSetConfigWidget.cpp:194 PlotAreaConfigWidget.cpp:226
 #, kde-format
@@ -929,12 +930,12 @@ msgstr "Aizpildīta"
 #: DataSetConfigWidget.cpp:221 PlotAreaConfigWidget.cpp:269
 #, kde-format
 msgid "Stock Chart"
-msgstr "Grēdota diagramma"
+msgstr "Biržas diagramma"
 
 #: DataSetConfigWidget.cpp:222 PlotAreaConfigWidget.cpp:270
 #, kde-format
 msgid "Candlestick"
-msgstr "Sveces"
+msgstr "Sveču"
 
 #: DataSetConfigWidget.cpp:223 PlotAreaConfigWidget.cpp:271
 #, kde-format
@@ -998,7 +999,7 @@ msgstr "Atlasīt datu kopu"
 #: DataSetConfigWidget.ui:33
 #, kde-format
 msgid "Use Plot Type"
-msgstr "Izmantot apgabala tipu"
+msgstr "Izmantot diagrammas tipu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: DataSetConfigWidget.ui:78
@@ -1274,7 +1275,7 @@ msgstr "X vērtību šūnu apgabals: %1"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Default values used"
-msgstr "Izmantotās noklusējuma vērtības"
+msgstr "Izmantotas noklusējuma vērtības"
 
 #: dialogs/BubbleDataSetTableModel.cpp:163
 #: dialogs/ScatterDataSetTableModel.cpp:158
@@ -1299,13 +1300,13 @@ msgstr "Y vērtības:"
 #: dialogs/CellRegionDialog.ui:59
 #, kde-format
 msgid "X Values:"
-msgstr "X vērtības"
+msgstr "X vērtības:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: dialogs/CellRegionDialog.ui:72
 #, kde-format
 msgid "<b>Choose a Data Set</b>"
-msgstr "<b>Izvēlēties datu kopu</b>"
+msgstr "<b>Izvēlieties datu kopu</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: dialogs/CellRegionDialog.ui:82
@@ -1428,7 +1429,7 @@ msgstr "Standartnovirze"
 #: dialogs/FormatErrorBarDialog.ui:114
 #, kde-format
 msgid "Variance"
-msgstr "Novirze"
+msgstr "Dispersija"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, errorType)
 #: dialogs/FormatErrorBarDialog.ui:119
@@ -1550,7 +1551,7 @@ msgstr "%1. rinda"
 #: dialogs/ScatterDataEditor.cpp:115
 #, kde-format
 msgid "Scatter Data Editor"
-msgstr "Izkaisīto datu redaktors"
+msgstr "Izkliedes datu redaktors"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, StockDataEditor)
 #: dialogs/StockDataEditor.cpp:90 dialogs/StockDataEditor.ui:26
@@ -1771,7 +1772,7 @@ msgstr "Diapazona līnija"
 #: StockConfigWidget.ui:47
 #, kde-format
 msgid "Gain marker"
-msgstr "Iegūšanas marķieris"
+msgstr "Pieauguma marķieris"
 
 #. i18n: ectx: property (text), widget (QLabel, datasetColorLabel_2)
 #: StockConfigWidget.ui:73
@@ -1800,17 +1801,17 @@ msgstr "Kategorijas"
 #: widgets/StrokeConfigWidget.cpp:91
 #, kde-format
 msgid "Butt cap"
-msgstr "Gala vāciņš"
+msgstr "Strups gals"
 
 #: widgets/StrokeConfigWidget.cpp:98
 #, kde-format
 msgid "Round cap"
-msgstr "Apakšā vāciņš"
+msgstr "Apaļš gals"
 
 #: widgets/StrokeConfigWidget.cpp:105
 #, kde-format
 msgid "Square cap"
-msgstr "Kvadrātveida vāciņš"
+msgstr "Kvadrātveida gals"
 
 #: widgets/StrokeConfigWidget.cpp:116
 #, kde-format
@@ -1835,7 +1836,7 @@ msgstr "Stūra robeža"
 #: widgets/StrokeConfigWidget.cpp:196
 #, kde-format
 msgid "Set line width of actual selection"
-msgstr "Noteikt faktiskās atlases līnijas platumu"
+msgstr "Iestatīt pašreizējās atlases līnijas platumu"
 
 #: widgets/StrokeConfigWidget.cpp:210
 #, kde-format

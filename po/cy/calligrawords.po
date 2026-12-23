@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2004-08-16 18:16+0100\n"
 "Last-Translator: Kyfieithu <kyfieithu@dotmon.com>\n"
 "Language-Team: Cymraeg <cy@li.org>\n"
@@ -104,10 +104,10 @@ msgstr "Newid Newidyn i"
 msgid "&Tools"
 msgstr ""
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
+#: part/commands/KWChangePageStyleCommand.cpp:22
 #, fuzzy
 #| msgid "Framestyle:"
-msgctxt "(qtundo-format)"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Arddull Ffrâm:"
 
@@ -117,13 +117,6 @@ msgstr "Arddull Ffrâm:"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "Mewnosod Tudalen"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-#| msgid "Frame Properties"
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "Priodweddau Fframiau"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 #, fuzzy
@@ -585,47 +578,6 @@ msgstr ""
 msgid "Distance Between Shape and Text:"
 msgstr "Pellder Rhwng Ffrâm a Thestun"
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, kde-format
-msgid "Columns"
-msgstr "Colofnau"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Style:"
-msgid "Style"
-msgstr "Arddull:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-#| msgid "Closing"
-msgid "Clone"
-msgstr "Yn cau"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, fuzzy, kde-format
-msgid "Delete"
-msgstr "Dileu Rhes"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-#, fuzzy
-#| msgid "Framestyle:"
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "Arddull Ffrâm:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, fuzzy, kde-format
-#| msgid "Framestyle:"
-msgid "Clone Page Style"
-msgstr "Arddull Ffrâm:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -719,6 +671,12 @@ msgstr "Geometreg"
 #, kde-format
 msgid "Page Size && Margins"
 msgstr "Maint Tudalen && Ymylon"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, kde-format
+msgid "Columns"
+msgstr "Colofnau"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1492,7 +1450,7 @@ msgstr "Pennawd 3"
 msgid "Bullet List"
 msgstr "Rhestr efo Bwledi"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr ""
@@ -1606,34 +1564,34 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 #| msgid "Frame Properties"
 msgid "Shape Properties..."
 msgstr "Priodweddau Fframiau"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, fuzzy, kde-format
 #| msgid "&Create Template From Document..."
 msgid "Create Template From Document..."
 msgstr "&Creu Patrymlun o Ddogfen..."
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Cadw'r patrymlun yma a'i ddefnyddio yn hwyrach fel patrymlun"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1642,18 +1600,23 @@ msgstr ""
 "Gallwch gadw'r ddogfen yma fel patrymlun.  <br> <br>Gallwch ddefnyddio'r "
 "patrymlun newydd yma fel man cychwyn ar gyfer dogfen arall."
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, fuzzy, kde-format
+msgid "Delete"
+msgstr "Dileu Rhes"
+
+#: part/KWView.cpp:311
 #, fuzzy, kde-format
 #| msgid "&Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "Noda&u Fformatio"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, fuzzy, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Dangos/cuddio nodau di-argraffu."
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1667,35 +1630,35 @@ msgstr ""
 "Dangos/cuddio nodau di-argraffu. <br> <br> Os yn alluog, mae KWord yn dangos "
 "i chi tabnodau, gofodnodau, dychwelnodau, a nodau eraill di-argraffu."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "Ffurfio Ffiniau'r Tabl"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, fuzzy, kde-format
 msgid "Turns the border display on and off"
 msgstr "Dangos/cuddio borderi."
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, fuzzy, kde-format
 #| msgid ""
 #| "Turns the border display on and off.<br><br>The borders are never "
@@ -1710,18 +1673,18 @@ msgstr ""
 "dewisiad yma o ddefnydd wrth weld sut bydd y ddogfen yn ymddangos ar y "
 "dudalen wedi'i hargraffu."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "Ffurfio Ffiniau'r Tabl"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Dangos/cuddio nodau di-argraffu."
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1734,17 +1697,17 @@ msgstr ""
 "Dangos/cuddio nodau di-argraffu. <br> <br> Os yn alluog, mae KWord yn dangos "
 "i chi tabnodau, gofodnodau, dychwelnodau, a nodau eraill di-argraffu."
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, fuzzy, kde-format
 msgid "Show Section Bounds"
 msgstr "Newid dewisiadau hunangywiro."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, fuzzy, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Dangos/cuddio nodau di-argraffu."
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1757,17 +1720,17 @@ msgstr ""
 "Dangos/cuddio nodau di-argraffu. <br> <br> Os yn alluog, mae KWord yn dangos "
 "i chi tabnodau, gofodnodau, dychwelnodau, a nodau eraill di-argraffu."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "Dangos Mesuryddion"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "Dangos neu guddio mesuryddion."
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, fuzzy, kde-format
 #| msgid ""
 #| "The rulers are the white measuring spaces top and left of the document. "
@@ -1785,103 +1748,87 @@ msgstr ""
 "eu defnyddio i leoli tablyddion a phethau o'r fath. <p>Dadfrithwch hyn i "
 "atal dangos y mesuryddion."
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Snapio i'r Grid"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Show Status Bar"
 msgstr "Dangos bar &cyflwr"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides the status bar"
 msgstr "Dangos bar &cyflwr"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 #| msgid "C&onfigure..."
 msgid "Configure..."
 msgstr "&Ffurfweddu..."
 
-#: part/KWView.cpp:398
+#: part/KWView.cpp:410
 #, fuzzy, kde-format
 #| msgid "Page &Layout..."
-msgid "Page Layout..."
+msgctxt "@action"
+msgid "Page Layout"
 msgstr "Haenlun Tu&dalen..."
 
-#: part/KWView.cpp:400
-#, fuzzy, kde-format
-msgid "Change properties of entire page"
-msgstr "Newid priodweddau tudalen gyfan."
-
-#: part/KWView.cpp:402
-#, fuzzy, kde-format
-#| msgid ""
-#| "Change properties of the entire page.<p>Currently you can change paper "
-#| "size, paper orientation, header and footer sizes, and column settings."
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+#: part/KWView.cpp:412
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
-"Newid priodweddau'r dudalen gyfan.<p>Yn gyfredol, gallwch newid maint papur, "
-"cyfeiriadaeth y papur, maint y pennawd a'r troedyn, a gosodiadau colofn."
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Header"
 msgstr "Creu Ffrâm Testun"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Footer"
 msgstr "Creu Ffrâm Testun"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 #| msgid "Remove Comment"
 msgid "Show Comments"
 msgstr "Gwaredu Sylwad"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, fuzzy, kde-format
 msgid "Shows comments in the document"
 msgstr "Dangos testun y ddogfen yn unig."
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides word counting in status bar"
 msgstr "Dangos bar &cyflwr"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Protect Size"
-msgid "Page Setup"
-msgstr "Diogelu Maint"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, fuzzy, kde-format
 #| msgid "Even Pages Footer"
 msgid "Header & Footer"
@@ -1889,16 +1836,260 @@ msgstr "Troedyn Tudalennau Eilrif"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
 #, fuzzy, kde-format
+#| msgid "&Page"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "&Tudalen"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgid "Change Layout"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "Newid Haenlun"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgid "Framestyle:"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "Arddull Ffrâm:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgid "Background"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "Cefndir"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "Apply Framestyle"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "Gweithredu Arddull Ffrâm"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Closing"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Yn cau"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Dileu Rhes"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+#| msgid "&Port:"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "&Porth:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+#| msgid "Automatic"
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "Ymysgogol"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+#| msgctxt "Style name"
+#| msgid "Light Blue"
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "Glas Ysgafn"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+#| msgid "Margins"
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Ymylon"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "Top:"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "Pen:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "Bottom:"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "Gwaelod:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Colofnau"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "Colofnau"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "Framestyle:"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "Arddull Ffrâm:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Style:"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "Arddull:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr "Rheolydd Arddull Ffrâm"
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr "Rheolydd Arddull Ffrâm"
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "I'r Chwith"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "I'r Dde"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+#| msgid "Delete all selected cells?"
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "Dileu pob cell ddetholedig?"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+#| msgid "Attention:"
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "Sylwer:"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
 #| msgid "Page &Layout..."
-msgid "Page layout"
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "Haenlun Tu&dalen..."
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
 #, fuzzy, kde-format
-#| msgid "New..."
-msgid "..."
-msgstr "Newydd ..."
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "Lled:"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "Uchder:"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, fuzzy, kde-format
+#| msgid "Retain original aspect ratio"
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr "Cadw cymhareb ymddangosiad gwreiddiol"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, fuzzy, kde-format
+#| msgid "&Units:"
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr "&Unedau:"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "Trefnu Testun"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -2007,6 +2198,54 @@ msgstr "Testun Plaen"
 #| msgid "Insert Page"
 msgid "Other text"
 msgstr "Mewnosod Tudalen"
+
+#, fuzzy
+#~| msgid "Frame Properties"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "Priodweddau Fframiau"
+
+#, fuzzy
+#~| msgid "Framestyle:"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Change Page Style"
+#~ msgstr "Arddull Ffrâm:"
+
+#, fuzzy
+#~| msgid "Framestyle:"
+#~ msgid "Clone Page Style"
+#~ msgstr "Arddull Ffrâm:"
+
+#, fuzzy
+#~| msgid "Page &Layout..."
+#~ msgid "Page Layout..."
+#~ msgstr "Haenlun Tu&dalen..."
+
+#, fuzzy
+#~ msgid "Change properties of entire page"
+#~ msgstr "Newid priodweddau tudalen gyfan."
+
+#, fuzzy
+#~| msgid ""
+#~| "Change properties of the entire page.<p>Currently you can change paper "
+#~| "size, paper orientation, header and footer sizes, and column settings."
+#~ msgid ""
+#~ "Change properties of the entire page.<p>Currently you can change paper "
+#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
+#~ msgstr ""
+#~ "Newid priodweddau'r dudalen gyfan.<p>Yn gyfredol, gallwch newid maint "
+#~ "papur, cyfeiriadaeth y papur, maint y pennawd a'r troedyn, a gosodiadau "
+#~ "colofn."
+
+#, fuzzy
+#~| msgid "Protect Size"
+#~ msgid "Page Setup"
+#~ msgstr "Diogelu Maint"
+
+#, fuzzy
+#~| msgid "New..."
+#~ msgid "..."
+#~ msgstr "Newydd ..."
 
 #, fuzzy
 #~ msgid "Semantic Stylesheets..."
@@ -3495,10 +3734,6 @@ msgstr "Mewnosod Tudalen"
 #~ msgstr "Amlinell Ffin"
 
 #, fuzzy
-#~ msgid "Edit section"
-#~ msgstr "Trefnu Testun"
-
-#, fuzzy
 #~| msgid "Plain text"
 #~ msgid "Main"
 #~ msgstr "Testun Plaen"
@@ -3600,23 +3835,11 @@ msgstr "Mewnosod Tudalen"
 #~ msgid "Position"
 #~ msgstr "Lleoliad"
 
-#~ msgid "Width:"
-#~ msgstr "Lled:"
-
-#~ msgid "Height:"
-#~ msgstr "Uchder:"
-
-#~ msgid "Margins"
-#~ msgstr "Ymylon"
-
 #~ msgid "Synchronize changes"
 #~ msgstr "Cydamseru newidiadau"
 
 #~ msgid "Bottom:"
 #~ msgstr "Gwaelod:"
-
-#~ msgid "Top:"
-#~ msgstr "Pen:"
 
 #~ msgid "Right:"
 #~ msgstr "De:"
@@ -3653,9 +3876,6 @@ msgstr "Mewnosod Tudalen"
 
 #~ msgid "Changes will be applied to all frames in frameset"
 #~ msgstr "Gweithredir y newidiadau i bob ffrâm yn y set fframiau"
-
-#~ msgid "Retain original aspect ratio"
-#~ msgstr "Cadw cymhareb ymddangosiad gwreiddiol"
 
 #, fuzzy
 #~| msgid "Select All Frames"
@@ -4046,9 +4266,6 @@ msgstr "Mewnosod Tudalen"
 #~ msgid "Numbering"
 #~ msgstr "Rhifo"
 
-#~ msgid "Automatic"
-#~ msgstr "Ymysgogol"
-
 #~ msgid "Footnote"
 #~ msgstr "Troednodyn"
 
@@ -4148,14 +4365,6 @@ msgstr "Mewnosod Tudalen"
 #~ msgstr "Rhedeg I'r Ochr"
 
 #, fuzzy
-#~ msgid "Left"
-#~ msgstr "I'r Chwith"
-
-#, fuzzy
-#~ msgid "Right"
-#~ msgstr "I'r Dde"
-
-#, fuzzy
 #~| msgctxt "Run Around"
 #~| msgid "Lon&gest side"
 #~ msgid "Longest side"
@@ -4201,11 +4410,6 @@ msgstr "Mewnosod Tudalen"
 #~| msgid "Insert Picture"
 #~ msgid "Insert Picture..."
 #~ msgstr "Mewnosod Llun"
-
-#, fuzzy
-#~| msgid "Background"
-#~ msgid "Page Background"
-#~ msgstr "Cefndir"
 
 #~ msgid "If Text is Too Long for Frame"
 #~ msgstr "Os yw'r Testun yn Rhy Hir i'r Ffrâm"
@@ -4268,11 +4472,6 @@ msgstr "Mewnosod Tudalen"
 #~| msgid "Create a new page"
 #~ msgid "Add a new page"
 #~ msgstr "Creu tudalen newydd"
-
-#, fuzzy
-#~| msgid "Delete all selected cells?"
-#~ msgid "Delete selected pages"
-#~ msgstr "Dileu pob cell ddetholedig?"
 
 #, fuzzy
 #~| msgid "Delete Page"
@@ -4559,11 +4758,6 @@ msgstr "Mewnosod Tudalen"
 #~ msgstr "&Enw Gwesteiwr:"
 
 #, fuzzy
-#~| msgid "&Port:"
-#~ msgid "Port:"
-#~ msgstr "&Porth:"
-
-#, fuzzy
 #~| msgid "&Time"
 #~ msgid "Timeout:"
 #~ msgstr "&Amser"
@@ -4621,19 +4815,9 @@ msgstr "Mewnosod Tudalen"
 #~ "gynhyrchodd y ddogfen yma yn gydymffurfiol ag OASIS."
 
 #, fuzzy
-#~| msgid "&Units:"
-#~ msgid "Unit:"
-#~ msgstr "&Unedau:"
-
-#, fuzzy
 #~| msgid "Size (%1):"
 #~ msgid "Size:"
 #~ msgstr "Maint (%1):"
-
-#, fuzzy
-#~| msgid "Attention:"
-#~ msgid "Orientation:"
-#~ msgstr "Sylwer:"
 
 #, fuzzy
 #~| msgid "Single Entries"
@@ -4644,12 +4828,6 @@ msgstr "Mewnosod Tudalen"
 #~| msgid "Document"
 #~ msgid "Whole document:"
 #~ msgstr "Dogfen"
-
-#, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Light Blue"
-#~ msgid "Right to left"
-#~ msgstr "Glas Ysgafn"
 
 #, fuzzy
 #~| msgid "Left:"
@@ -5416,9 +5594,6 @@ msgstr "Mewnosod Tudalen"
 #~ msgstr ""
 #~ "<b>Cysoni newidiadau:</b><br/>Os brithir yma, bydd unrhyw newid yn yr "
 #~ "ymylon yn cael ei ddefnyddio ar gyfer pob cyfeiriad."
-
-#~ msgid "Frame Style Manager"
-#~ msgstr "Rheolydd Arddull Ffrâm"
 
 #~ msgid "Import From File..."
 #~ msgstr "Mewnforio o Ffeil..."
@@ -6543,9 +6718,6 @@ msgstr "Mewnosod Tudalen"
 #~ msgid "Change Font"
 #~ msgstr "Newid Wynebfath"
 
-#~ msgid "Change Layout"
-#~ msgstr "Newid Haenlun"
-
 #~ msgid "You must select a frame first."
 #~ msgstr "Rhaid i chi ddewis ffrâm yn gyntaf."
 
@@ -6608,9 +6780,6 @@ msgstr "Mewnosod Tudalen"
 
 #~ msgid "Apply Framestyle to Frames"
 #~ msgstr "Gweithredu Arddull Ffrâm i Fframiau"
-
-#~ msgid "Apply Framestyle"
-#~ msgstr "Gweithredu Arddull Ffrâm"
 
 #~ msgid "Apply Tablestyle to Frame"
 #~ msgstr "Gweithredu Arddull Tabl i Ffrâm"

@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-05-11 11:08+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -26,12 +27,12 @@ msgstr "Mainīt elipsi"
 #: ellipse/EllipseShapeConfigWidget.cpp:16
 #, kde-format
 msgid "Arc"
-msgstr "Arka"
+msgstr "Loks"
 
 #: ellipse/EllipseShapeConfigWidget.cpp:17
 #, kde-format
 msgid "Pie"
-msgstr "Pīrāgs"
+msgstr "Sektors"
 
 #: ellipse/EllipseShapeConfigWidget.cpp:18
 #, kde-format
@@ -54,7 +55,7 @@ msgstr "Tips:"
 #: ellipse/EllipseShapeConfigWidget.ui:29
 #, kde-format
 msgid "Start angle:"
-msgstr "Sākuma leņķis;"
+msgstr "Sākuma leņķis:"
 
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, startAngle)
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, endAngle)
@@ -68,13 +69,13 @@ msgstr "°"
 #: ellipse/EllipseShapeConfigWidget.ui:46
 #, kde-format
 msgid "End angle:"
-msgstr "Beigu leņķis"
+msgstr "Beigu leņķis:"
 
 #. i18n: ectx: property (text), widget (QPushButton, closeEllipse)
 #: ellipse/EllipseShapeConfigWidget.ui:63
 #, kde-format
 msgid "Close ellipse"
-msgstr "Aizvērt elipsi"
+msgstr "Noslēgt elipsi"
 
 #: ellipse/EllipseShapeFactory.cpp:20
 #, kde-format
@@ -182,13 +183,13 @@ msgstr "Zobratgalva"
 #: rectangle/RectangleShapeConfigCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Change rectangle"
-msgstr "Mainīt četrstūri"
+msgstr "Mainīt taisnstūri"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, RectangleShapeConfigWidget)
 #: rectangle/RectangleShapeConfigWidget.ui:5
 #, kde-format
 msgid "Rectangle Shape"
-msgstr "Četrstūra forma"
+msgstr "Taisnstūra forma"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: rectangle/RectangleShapeConfigWidget.ui:21
@@ -205,12 +206,12 @@ msgstr "Stūra rādiuss y:"
 #: rectangle/RectangleShapeFactory.cpp:20
 #, kde-format
 msgid "Rectangle"
-msgstr "Četrstūris"
+msgstr "Taisnstūris"
 
 #: rectangle/RectangleShapeFactory.cpp:22
 #, kde-format
 msgid "A rectangle"
-msgstr "Četrstūris"
+msgstr "Taisnstūris"
 
 #: spiral/SpiralShapeConfigCommand.cpp:19
 msgctxt "(qtundo-format)"
@@ -292,7 +293,7 @@ msgstr "Stūri:"
 #: star/StarShapeConfigWidget.ui:46
 #, kde-format
 msgid "Inner radius:"
-msgstr "Iekšējais rādiuss"
+msgstr "Iekšējais rādiuss:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: star/StarShapeConfigWidget.ui:60

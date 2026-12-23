@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2006-10-05 19:47+0800\n"
 "Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>\n"
 "Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
@@ -98,10 +98,10 @@ msgstr "Ubah Variabel Ke"
 msgid "&Tools"
 msgstr ""
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
+#: part/commands/KWChangePageStyleCommand.cpp:22
 #, fuzzy
 #| msgid "Framestyle:"
-msgctxt "(qtundo-format)"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Gaya Bingkai:"
 
@@ -111,13 +111,6 @@ msgstr "Gaya Bingkai:"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "Selitkan Halaman"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-#| msgid "Frame Properties"
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "Ciri Bingkai"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 #, fuzzy
@@ -572,47 +565,6 @@ msgstr ""
 msgid "Distance Between Shape and Text:"
 msgstr "Jarak Antara Bingkai && Teks (%1)"
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, fuzzy, kde-format
-msgid "Columns"
-msgstr "Kolum"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Style:"
-msgid "Style"
-msgstr "Gaya:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-#| msgid "Closing"
-msgid "Clone"
-msgstr "Penutup"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, fuzzy, kde-format
-msgid "Delete"
-msgstr "Hapuskan Baris"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-#, fuzzy
-#| msgid "Framestyle:"
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "Gaya Bingkai:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, fuzzy, kde-format
-#| msgid "Framestyle:"
-msgid "Clone Page Style"
-msgstr "Gaya Bingkai:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -707,6 +659,12 @@ msgstr "Geometri"
 #| msgid "Protect Size"
 msgid "Page Size && Margins"
 msgstr "Lindungi Saiz"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, fuzzy, kde-format
+msgid "Columns"
+msgstr "Kolum"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1480,7 +1438,7 @@ msgstr "Kepala 3"
 msgid "Bullet List"
 msgstr "Senarai Bulet"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr ""
@@ -1591,34 +1549,34 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 #| msgid "Frame Properties"
 msgid "Shape Properties..."
 msgstr "Ciri Bingkai"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, fuzzy, kde-format
 #| msgid "&Create Template From Document..."
 msgid "Create Template From Document..."
 msgstr "&Cipta Templat Dari Dokumen..."
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Simpan dokumen ini dan gunakannya kemudian sebagai templat"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1627,18 +1585,23 @@ msgstr ""
 "Anda boleh simpan dokumen ini sebagai templat.<br><br>Anda boleh gunakan "
 "templat baru ini sebagai titik mula untuk dokumen lain. "
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, fuzzy, kde-format
+msgid "Delete"
+msgstr "Hapuskan Baris"
+
+#: part/KWView.cpp:311
 #, fuzzy, kde-format
 #| msgid "&Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "&Memformatkan Aksara"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, fuzzy, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Toggel paparan aksara tak cetak."
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1653,35 +1616,35 @@ msgstr ""
 "memaparkan tab, jarak, kembalian penyorong dan aksara tak cetak lain kepada "
 "anda."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "Konfigur Sempadan Jadual"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, fuzzy, kde-format
 msgid "Turns the border display on and off"
 msgstr "Buka dan tutup paparan sempadan."
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, fuzzy, kde-format
 #| msgid ""
 #| "Turns the border display on and off.<br><br>The borders are never "
@@ -1695,18 +1658,18 @@ msgstr ""
 "Buka dan tutup paparan sempadan.<br><br>Sempadan tidak akan dicetak. Pilihan "
 "ini berguna untuk melihat bagaimana rupa dokumen pada halaman bercetak. "
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "Konfigur Sempadan Jadual"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Toggel paparan aksara tak cetak."
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1720,17 +1683,17 @@ msgstr ""
 "memaparkan tab, jarak, kembalian penyorong dan aksara tak cetak lain kepada "
 "anda."
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, fuzzy, kde-format
 msgid "Show Section Bounds"
 msgstr "Ubah pilihan autopembetulan."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, fuzzy, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Toggel paparan aksara tak cetak."
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1744,17 +1707,17 @@ msgstr ""
 "memaparkan tab, jarak, kembalian penyorong dan aksara tak cetak lain kepada "
 "anda."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "Papar Pembaris"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "Papar atau sembunyikan pembaris."
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, fuzzy, kde-format
 #| msgid ""
 #| "The rulers are the white measuring spaces top and left of the document. "
@@ -1772,103 +1735,87 @@ msgstr ""
 "digunakan untuk menentukan posisi penjadual.<p>Nyahsemak ini untuk "
 "menyahaktifkan pembaris dari dipaparkan."
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "Papar Pengaki"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Show Status Bar"
 msgstr "Papar bar &status"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides the status bar"
 msgstr "Papar bar &status"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 #| msgid "C&onfigure..."
 msgid "Configure..."
 msgstr "&Konfigur..."
 
-#: part/KWView.cpp:398
+#: part/KWView.cpp:410
 #, fuzzy, kde-format
 #| msgid "Page &Layout..."
-msgid "Page Layout..."
+msgctxt "@action"
+msgid "Page Layout"
 msgstr "&Bentangan Halaman..."
 
-#: part/KWView.cpp:400
-#, fuzzy, kde-format
-msgid "Change properties of entire page"
-msgstr "Ubah ciri seluruh halaman."
-
-#: part/KWView.cpp:402
-#, fuzzy, kde-format
-#| msgid ""
-#| "Change properties of the entire page.<p>Currently you can change paper "
-#| "size, paper orientation, header and footer sizes, and column settings."
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+#: part/KWView.cpp:412
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
-"Ubah ciri seluruh halaman.<p>Kini anda boleh ubah saiz kertas, orientasi "
-"kertas, saiz pengepala dan pengaki, dan seting lajur."
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Header"
 msgstr "Cipta Bingkai Teks"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Footer"
 msgstr "Cipta Bingkai Teks"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 #| msgid "Remove Comment"
 msgid "Show Comments"
 msgstr "Alih Keluar Komen"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, fuzzy, kde-format
 msgid "Shows comments in the document"
 msgstr "Papar teks dokumen sahaja."
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides word counting in status bar"
 msgstr "Papar bar &status"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Protect Size"
-msgid "Page Setup"
-msgstr "Lindungi Saiz"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, fuzzy, kde-format
 #| msgid "Even Pages Footer"
 msgid "Header & Footer"
@@ -1876,16 +1823,257 @@ msgstr "Pengaki Halaman Genap"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
 #, fuzzy, kde-format
+#| msgid "&Page"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "&Halaman"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgid "Change Layout"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "Ubah Bentangan"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgid "Framestyle:"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "Gaya Bingkai:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgid "Background"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "Latar belakang"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "Apply Framestyle"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "Guna Gaya Bingkai"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Closing"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Penutup"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Hapuskan Baris"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+#| msgid "&Port:"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "&Port:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+#| msgid "Automatic"
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "Automatik"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+#| msgctxt "Style name"
+#| msgid "Light Blue"
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "Biru Muda"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Jidar (%1)"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "Top:"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "Atas:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "Bottom:"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "Bawah:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Kolum"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "Kolum"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "Framestyle:"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "Gaya Bingkai:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Style:"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "Gaya:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr "Pengurus Gaya Bingkai"
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr "Pengurus Gaya Bingkai"
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "Kiri"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "Kanan"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+#| msgid "Delete all selected cells?"
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "Hapuskan semua sel yang dipilih?"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+#| msgid "Attention:"
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "Perhatian:"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
 #| msgid "Page &Layout..."
-msgid "Page layout"
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "&Bentangan Halaman..."
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
 #, fuzzy, kde-format
-#| msgid "New..."
-msgid "..."
-msgstr "Baru..."
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "Lebar:"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "Tinggi:"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, fuzzy, kde-format
+#| msgid "Retain original aspect ratio"
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr "Kekalkan nisbah aspek asal"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, fuzzy, kde-format
+#| msgid "&Units:"
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr "&Unit:"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "Isih Teks"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1994,6 +2182,53 @@ msgstr "Teks mudah"
 #| msgid "Insert Page"
 msgid "Other text"
 msgstr "Selitkan Halaman"
+
+#, fuzzy
+#~| msgid "Frame Properties"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "Ciri Bingkai"
+
+#, fuzzy
+#~| msgid "Framestyle:"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Change Page Style"
+#~ msgstr "Gaya Bingkai:"
+
+#, fuzzy
+#~| msgid "Framestyle:"
+#~ msgid "Clone Page Style"
+#~ msgstr "Gaya Bingkai:"
+
+#, fuzzy
+#~| msgid "Page &Layout..."
+#~ msgid "Page Layout..."
+#~ msgstr "&Bentangan Halaman..."
+
+#, fuzzy
+#~ msgid "Change properties of entire page"
+#~ msgstr "Ubah ciri seluruh halaman."
+
+#, fuzzy
+#~| msgid ""
+#~| "Change properties of the entire page.<p>Currently you can change paper "
+#~| "size, paper orientation, header and footer sizes, and column settings."
+#~ msgid ""
+#~ "Change properties of the entire page.<p>Currently you can change paper "
+#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
+#~ msgstr ""
+#~ "Ubah ciri seluruh halaman.<p>Kini anda boleh ubah saiz kertas, orientasi "
+#~ "kertas, saiz pengepala dan pengaki, dan seting lajur."
+
+#, fuzzy
+#~| msgid "Protect Size"
+#~ msgid "Page Setup"
+#~ msgstr "Lindungi Saiz"
+
+#, fuzzy
+#~| msgid "New..."
+#~ msgid "..."
+#~ msgstr "Baru..."
 
 #, fuzzy
 #~| msgid "Import Styles..."
@@ -3462,10 +3697,6 @@ msgstr "Selitkan Halaman"
 #~ msgstr "Garis Luar Sempadan"
 
 #, fuzzy
-#~ msgid "Edit section"
-#~ msgstr "Isih Teks"
-
-#, fuzzy
 #~| msgid "Plain text"
 #~ msgid "Main"
 #~ msgstr "Teks mudah"
@@ -3567,24 +3798,11 @@ msgstr "Selitkan Halaman"
 #~ msgid "Position"
 #~ msgstr "Posisi"
 
-#~ msgid "Width:"
-#~ msgstr "Lebar:"
-
-#~ msgid "Height:"
-#~ msgstr "Tinggi:"
-
-#, fuzzy
-#~ msgid "Margins"
-#~ msgstr "Jidar (%1)"
-
 #~ msgid "Synchronize changes"
 #~ msgstr "Segerakkan perubahan"
 
 #~ msgid "Bottom:"
 #~ msgstr "Bawah:"
-
-#~ msgid "Top:"
-#~ msgstr "Atas:"
 
 #~ msgid "Right:"
 #~ msgstr "Kanan:"
@@ -3621,9 +3839,6 @@ msgstr "Selitkan Halaman"
 
 #~ msgid "Changes will be applied to all frames in frameset"
 #~ msgstr "Perubahan akan digunakan untuk semua bingkai dalam set bingkai"
-
-#~ msgid "Retain original aspect ratio"
-#~ msgstr "Kekalkan nisbah aspek asal"
 
 #, fuzzy
 #~| msgid "Select All Frames"
@@ -4011,9 +4226,6 @@ msgstr "Selitkan Halaman"
 #~ msgid "Numbering"
 #~ msgstr "Penomboran"
 
-#~ msgid "Automatic"
-#~ msgstr "Automatik"
-
 #~ msgid "Footnote"
 #~ msgstr "Nota kaki"
 
@@ -4101,14 +4313,6 @@ msgstr "Selitkan Halaman"
 #~ msgstr "Berada Di sisi"
 
 #, fuzzy
-#~ msgid "Left"
-#~ msgstr "Kiri"
-
-#, fuzzy
-#~ msgid "Right"
-#~ msgstr "Kanan"
-
-#, fuzzy
 #~| msgctxt "Run Around"
 #~| msgid "Lon&gest side"
 #~ msgid "Longest side"
@@ -4154,11 +4358,6 @@ msgstr "Selitkan Halaman"
 #~| msgid "Insert Picture"
 #~ msgid "Insert Picture..."
 #~ msgstr "Selitkan Gambar"
-
-#, fuzzy
-#~| msgid "Background"
-#~ msgid "Page Background"
-#~ msgstr "Latar belakang"
 
 #~ msgid "If Text is Too Long for Frame"
 #~ msgstr "Jika Teks terlalu Panjang untuk Bingkai"
@@ -4222,11 +4421,6 @@ msgstr "Selitkan Halaman"
 #~| msgid "Create a new page"
 #~ msgid "Add a new page"
 #~ msgstr "Cipta halaman baru"
-
-#, fuzzy
-#~| msgid "Delete all selected cells?"
-#~ msgid "Delete selected pages"
-#~ msgstr "Hapuskan semua sel yang dipilih?"
 
 #, fuzzy
 #~| msgid "Delete Page"
@@ -4537,11 +4731,6 @@ msgstr "Selitkan Halaman"
 #~ msgstr "&Nama hos:"
 
 #, fuzzy
-#~| msgid "&Port:"
-#~ msgid "Port:"
-#~ msgstr "&Port:"
-
-#, fuzzy
 #~| msgid "&Time"
 #~ msgid "Timeout:"
 #~ msgstr "&Masa"
@@ -4599,19 +4788,9 @@ msgstr "Selitkan Halaman"
 #~ "dokumen ini tidak mematuhi OASIS."
 
 #, fuzzy
-#~| msgid "&Units:"
-#~ msgid "Unit:"
-#~ msgstr "&Unit:"
-
-#, fuzzy
 #~| msgid "Size (%1):"
 #~ msgid "Size:"
 #~ msgstr "Saiz (%1):"
-
-#, fuzzy
-#~| msgid "Attention:"
-#~ msgid "Orientation:"
-#~ msgstr "Perhatian:"
 
 #, fuzzy
 #~| msgid "Single Entries"
@@ -4622,12 +4801,6 @@ msgstr "Selitkan Halaman"
 #~| msgid "Document"
 #~ msgid "Whole document:"
 #~ msgstr "Dokumen "
-
-#, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Light Blue"
-#~ msgid "Right to left"
-#~ msgstr "Biru Muda"
 
 #, fuzzy
 #~| msgid "Left:"
@@ -5341,9 +5514,6 @@ msgstr "Selitkan Halaman"
 #~ msgstr ""
 #~ "<b>Segerakkan perubahan:</b><br/>Apabila ini disemak apa-apa perubahan "
 #~ "dalam jidar akan digunakan untuk semua arah."
-
-#~ msgid "Frame Style Manager"
-#~ msgstr "Pengurus Gaya Bingkai"
 
 #~ msgid "Import From File..."
 #~ msgstr "Import Dari Fail..."
@@ -6465,9 +6635,6 @@ msgstr "Selitkan Halaman"
 #~ msgid "Change Font"
 #~ msgstr "Ubah Fon"
 
-#~ msgid "Change Layout"
-#~ msgstr "Ubah Bentangan"
-
 #~ msgid "You must select a frame first."
 #~ msgstr "Anda mesti pilih bingkai dahulu."
 
@@ -6530,9 +6697,6 @@ msgstr "Selitkan Halaman"
 
 #~ msgid "Apply Framestyle to Frames"
 #~ msgstr "Guna Gaya Bingkai pada Bingkai"
-
-#~ msgid "Apply Framestyle"
-#~ msgstr "Guna Gaya Bingkai"
 
 #~ msgid "Apply Tablestyle to Frame"
 #~ msgstr "Guna Gaya Jadual pada Bingkai"

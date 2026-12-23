@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2009.
 # Maris Nartiss <maris.kde@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2024-10-18 19:56+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -100,8 +101,11 @@ msgstr "Mainīt mainīgo uz"
 msgid "&Tools"
 msgstr "&Rīki"
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
-msgctxt "(qtundo-format)"
+#: part/commands/KWChangePageStyleCommand.cpp:22
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Page Style"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Iestatīt lapas stilu"
 
@@ -109,11 +113,6 @@ msgstr "Iestatīt lapas stilu"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "Ievietot lapas stilu"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "Lapas īpašības"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 msgctxt "(qtundo-format)"
@@ -163,7 +162,7 @@ msgstr "Rindkopas teksta apgabals"
 #: part/dialogs/KWAnchoringProperties.cpp:427
 #, kde-format
 msgid "Left page border"
-msgstr "Kreisā lapas mala"
+msgstr "Lapas kreisā mala"
 
 #: part/dialogs/KWAnchoringProperties.cpp:428
 #, kde-format
@@ -190,7 +189,7 @@ msgstr "Objekta attiecība pret tekstu ir:"
 #: part/dialogs/KWAnchoringProperties.ui:23
 #, kde-format
 msgid "Inline with text (behaves as a character)"
-msgstr "Vienā rindā ar tekstu (uzvesties kā rakstzīmei)"
+msgstr "Vienā rindā ar tekstu (uzvedas kā rakstzīme)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rAnchorToCharacter)
 #: part/dialogs/KWAnchoringProperties.ui:30
@@ -321,8 +320,8 @@ msgid ""
 "Bookmarks allow you to jump between parts of your document.\n"
 "Please provide the name of your bookmark."
 msgstr ""
-"Grāmatzīmes atļauj ātri pārvietoties starp dokumenta daļām.\n"
-"Nosauciet grāmatzīmi."
+"Grāmatzīmes ļauj ātri pārvietoties starp dokumenta daļām.\n"
+"Ievadiet grāmatzīmes nosaukumu."
 
 #. i18n: ectx: property (text), widget (QLabel, lName)
 #: part/dialogs/KWCreateBookmark.ui:38
@@ -340,7 +339,7 @@ msgstr "Kolonnas:"
 #: part/dialogs/KWDocumentColumns.ui:41
 #, kde-format
 msgid "Column spacing:"
-msgstr "Noklusētais attālums starp kolonnām:"
+msgstr "Attālums starp kolonnām:"
 
 #: part/dialogs/KWFrameConnectSelector.cpp:99
 #, kde-format
@@ -528,42 +527,6 @@ msgstr "Pusēs, kas ir platākas par:"
 msgid "Distance Between Shape and Text:"
 msgstr "Attālums starp objektu un tekstu:"
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, kde-format
-msgid "Columns"
-msgstr "Kolonnas"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, kde-format
-msgid "Style"
-msgstr "Stils"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, kde-format
-msgid "Clone"
-msgstr "Klonēt"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, kde-format
-msgid "Delete"
-msgstr "Dzēst"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "Mainīt lapas stilu"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, kde-format
-msgid "Clone Page Style"
-msgstr "Klonēt lapas stilu"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr "Pievienot jaunu lapas stilu ar nosaukumu:"
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -627,7 +590,7 @@ msgstr "&Dzēst"
 #: part/dialogs/KWSelectBookmarkDialog.cpp:66
 #, kde-format
 msgid "Please provide a new name for the bookmark"
-msgstr "Sniedziet grāmatzīmei jaunu nosaukumu"
+msgstr "Ievadiet jaunu grāmatzīmes nosaukumu"
 
 #: part/dialogs/KWSelectBookmarkDialog.cpp:66
 #, kde-format
@@ -653,7 +616,13 @@ msgstr "Ģeometrija"
 #: part/dialogs/KWStartupWidget.ui:32
 #, kde-format
 msgid "Page Size && Margins"
-msgstr "Lapas izmērs un apmales"
+msgstr "Lapas izmērs un malas"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, kde-format
+msgid "Columns"
+msgstr "Kolonnas"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -724,7 +693,7 @@ msgstr "Lasāmība:"
 #: part/dockers/KWStatisticsWidget.cpp:145
 #, kde-format
 msgid "Flesch reading ease"
-msgstr "Fleša lasīšanas atvieglināšana"
+msgstr "Fleša lasāmības indekss"
 
 #: part/dockers/KWStatisticsWidget.cpp:147
 #, kde-format
@@ -759,7 +728,7 @@ msgstr "Rindas"
 #: part/dockers/StatisticsPreferencesPopup.ui:45
 #, kde-format
 msgid "Characters With Spaces"
-msgstr "Rakstzīmes bez atstarpēm"
+msgstr "Rakstzīmes ar atstarpēm"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_charnospace)
 #: part/dockers/StatisticsPreferencesPopup.ui:52
@@ -777,7 +746,7 @@ msgstr "Austrumāzijas rakstzīmes"
 #: part/dockers/StatisticsPreferencesPopup.ui:66
 #, kde-format
 msgid "Flesch Reading Ease"
-msgstr "Fleša lasīšanas atvieglināšana"
+msgstr "Fleša lasāmības indekss"
 
 #: part/i18n/stylenames.cpp:8
 #, kde-format
@@ -819,7 +788,7 @@ msgstr "Alfabētisks saraksts"
 #, kde-format
 msgctxt "Style name"
 msgid "Bullet List"
-msgstr "Atzīmju saraksts"
+msgstr "Aizzīmju saraksts"
 
 #: part/i18n/stylenames.cpp:15
 #, kde-format
@@ -1047,7 +1016,7 @@ msgstr "Tradicionāli zils"
 #, kde-format
 msgctxt "Style name"
 msgid "Gray Traditional"
-msgstr "Standarta pelēkais"
+msgstr "Tradicionāli pelēks"
 
 #: part/i18n/stylenames.cpp:59
 #, kde-format
@@ -1075,7 +1044,7 @@ msgstr "Teksta apstrādes programma"
 #: part/KWAboutData.h:22
 #, kde-format
 msgid "Copyright 1998-%1, The Words Team"
-msgstr "Autortiesības 1998—%1, „Words“ komanda"
+msgstr "Autortiesības 1998–%1, „Words“ komanda"
 
 #: part/KWAboutData.h:28
 #, kde-format
@@ -1085,7 +1054,7 @@ msgstr "Carl Schwan"
 #: part/KWAboutData.h:29
 #, kde-format
 msgid "Co Maintainer/Port to Qt6"
-msgstr "Līdzuzturētājs/portēja uz „Qt6“"
+msgstr "Līdzuzturētājs/pārnese uz „Qt6“"
 
 #: part/KWAboutData.h:33 part/KWAboutData.h:34 part/KWAboutData.h:35
 #, kde-format
@@ -1170,7 +1139,7 @@ msgstr "Shreya Pandit"
 #: part/KWAboutData.h:43
 #, kde-format
 msgid "Statistics docker"
-msgstr "Statistikas pievienojums"
+msgstr "Statistikas dokeris"
 
 #: part/KWAboutData.h:44
 #, kde-format
@@ -1180,7 +1149,7 @@ msgstr "Brijesh Patel"
 #: part/KWAboutData.h:44
 #, kde-format
 msgid "Foot and endnotes"
-msgstr "Kājene un beigu vēres"
+msgstr "Vēres un beigu vēres"
 
 #: part/KWAboutData.h:45
 #, kde-format
@@ -1340,7 +1309,7 @@ msgstr "„Fatcow“ tīmekļa mitināšana"
 #: part/KWAboutData.h:71
 #, kde-format
 msgid "Page break icon"
-msgstr "Lapas atdalītāja ikona"
+msgstr "Lapas pārtraukuma ikona"
 
 #: part/KWAboutData.h:73
 #, kde-format
@@ -1391,9 +1360,9 @@ msgstr "Virsraksts 3"
 #: part/KWDocument.cpp:564
 #, kde-format
 msgid "Bullet List"
-msgstr "Atzīmju saraksts"
+msgstr "Aizzīmju saraksts"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr "Rīki"
@@ -1451,7 +1420,7 @@ msgstr "%1. lapa no %2"
 #: part/KWStatusBar.cpp:38
 #, kde-format
 msgid "Page %1-%2 of %3"
-msgstr "%1.—%2. lapa no %3"
+msgstr "%1.–%2. lapa no %3"
 
 #: part/KWStatusBar.cpp:39
 #, kde-format
@@ -1496,34 +1465,34 @@ msgstr "Peles kursors: X:Y"
 #: part/KWStatusBar.cpp:220
 #, kde-format
 msgid "Zoom Controller"
-msgstr "Tālummaiņas kontrolieris"
+msgstr "Tālummaiņas vadīkla"
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr "Iziet no pilnekrāna režīma"
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, kde-format
 msgid "Shape Properties..."
 msgstr "Objekta īpašības..."
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr "Mainīt objekta uzvedību"
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "Izveidot veidni no dokumenta..."
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Saglabāt šo dokumentu, lai to vēlāk izmantotu kā veidni"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1532,38 +1501,43 @@ msgstr ""
 "Varat saglabāt šo dokumentu kā veidni.<br><br>Varat izmantot šo jauno veidni "
 "kā sākuma punktu citam dokumentam."
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, kde-format
+msgid "Delete"
+msgstr "Dzēst"
+
+#: part/KWView.cpp:311
 #, kde-format
 msgid "Show Formatting Characters"
-msgstr "Rādīt formatēšanas atzīmes"
+msgstr "Rādīt formatēšanas rakstzīmes"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Pārslēgt nedrukājamo rakstzīmju rādīšanu"
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
 "enabled, Words shows you tabs, spaces, carriage returns and other non-"
 "printing characters."
 msgstr ""
-"Pārslēgt nedrukājamo rakstzīmju rādīšanu. <br/><br/> Kad šis ir ieslēgts, "
-"„Words“ rāda tabulācijas, atstarpju, jaunas rindas un citas nedrukājamās "
+"Pārslēgt nedrukājamo rakstzīmju rādīšanu.<br/><br/>Kad šis ir ieslēgts, "
+"„Words“ rāda tabulācijas, atstarpes, rindu beigas un citas nedrukājamās "
 "rakstzīmes."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr "Rādīt lauku ēnojumus"
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr "Pārslēgt lauku izēnotu fonu"
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
@@ -1572,57 +1546,57 @@ msgstr ""
 "Pārslēgt lauku vizualizāciju (mainīgie u.c.), zīmējot to fonu kontrastējošā "
 "krāsā."
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, kde-format
 msgid "Show Text Shape Borders"
-msgstr "Rādīt tekstlodziņa malas"
+msgstr "Rādīt teksta objektu apmales"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Turns the border display on and off"
-msgstr "Ieslēdz un izslēdz robežu attēlošanu"
+msgstr "Ieslēdz un izslēdz apmaļu attēlošanu"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
 "This option is useful to see how the document will appear on the printed "
 "page."
 msgstr ""
-"Ieslēdz un izslēdz robežu attēlošanu <br/><br/>Robežas nekad netiek "
+"Ieslēdz un izslēdz apmaļu attēlošanu.<br/><br/>Apmales nekad netiek "
 "drukātas. Šī iespēja ir noderīga, lai redzētu, kā dokuments izskatīsies uz "
 "drukātas lapas."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, kde-format
 msgid "Show Table Borders"
-msgstr "Rādīt tabulu malas"
+msgstr "Rādīt tabulu apmales"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Toggle the display of table borders"
-msgstr "Pārslēgt tabulu malu rādīšanu"
+msgstr "Pārslēgt tabulu apmaļu rādīšanu"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
 "shows you any invisible table borders with a thin gray line."
 msgstr ""
-"Pārslēgt tabulu malu rādīšanu.<br/><br/>To ieslēdzot, „Words“ parādīs "
-"jebkādas citādi neredzamas tabulu malas ar smalku pelēku līniju."
+"Pārslēgt tabulu apmaļu rādīšanu.<br/><br/>To ieslēdzot, „Words“ parādīs "
+"jebkādas citādi neredzamas tabulu apmales ar smalku pelēku līniju."
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Show Section Bounds"
 msgstr "Rādīt sadaļu robežas"
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Pārslēgt sadaļu robežu rādīšanu"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1631,17 +1605,17 @@ msgstr ""
 "Pārslēgt sadaļu robežu rādīšanu.<br/><br/> Šo ieslēdzot, visas sadaļu "
 "robežas programma parādīs ar smalkām pelēkām horizontālām iekavām."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "Rādīt lineālus"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Rāda vai slēpj lineālus"
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1653,111 +1627,347 @@ msgstr ""
 "lapas un ietvara pozīciju un platumu, kā arī tos var izmantot tabulatoru "
 "novietošanai. <p> Noņemiet atzīmi, lai lineālus nerādītu.</p>"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Fiksēt pie režģa"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Rādīt statusa joslu"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Rāda vai slēpj statusa joslu"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr "Pilnekrāna režīms"
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr "Ieslēgt skata pilnekrāna režīmu"
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, kde-format
 msgid "Configure..."
 msgstr "Konfigurēt..."
 
-#: part/KWView.cpp:398
-#, kde-format
-msgid "Page Layout..."
-msgstr "Lapas izkārtojums..."
+#: part/KWView.cpp:410
+#, fuzzy, kde-format
+#| msgid "Page layout"
+msgctxt "@action"
+msgid "Page Layout"
+msgstr "Lapas izkārtojums"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:412
 #, kde-format
-msgid "Change properties of entire page"
-msgstr "Mainīt visas lapas īpašības"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
-"Mainīt visas lapas īpašības. <p> Pagaidām varat mainīt tikai lapas izmēru, "
-"orientāciju, augšmalas un apakšmalas izmēru un kolonnu iestatījumus.</p>"
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, kde-format
 msgid "Create Header"
 msgstr "Izveidot galveni"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, kde-format
 msgid "Create Footer"
 msgstr "Izveidot kājeni"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Show Comments"
 msgstr "Rādīt komentārus"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, kde-format
 msgid "Shows comments in the document"
 msgstr "Dokumentā rādīt komentārus"
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr "Vārdu skaits"
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Rāda vai slēpj vārdu skaitu statusa joslā"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, kde-format
-msgid "Page Setup"
-msgstr "Lapas sagatavošana"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, kde-format
 msgid "Header & Footer"
-msgstr "Galvena un kājene"
+msgstr "Galvene un kājene"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
+#, fuzzy, kde-format
+#| msgid "&Page"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "&Lapas"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Page Style"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "Mainīt lapas stilu"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Set Page Style"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "Iestatīt lapas stilu"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgctxt "(qtundo-format)"
+#| msgid "Change Page Style"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "Mainīt lapas stilu"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "Stils"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Clone"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Klonēt"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Dzēst"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
 #, kde-format
-msgid "Page layout"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+#| msgid "Automatically refresh data"
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "Automātiski atjaunot datus"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+#| msgctxt "Style name"
+#| msgid "Light Blue"
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "Gaiši zils"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+#| msgid "Margins"
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Apmales"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "&Top"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "&Augšā"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "&Bottom"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "&Apakšā"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Kolonnas"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "Kolonnas"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "Page Style"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "Lapas stils"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Style"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "Stils"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, kde-format
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+#| msgid "&Left"
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "Pa &kreisi"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+#| msgid "&Right"
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "Pa &labi"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+#| msgid "Change the page style"
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "Mainīt lapas stilu"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr ""
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
+#| msgid "Page layout"
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "Lapas izkārtojums"
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
+#, fuzzy, kde-format
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "Platums:"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "Augstums:"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, fuzzy, kde-format
+#| msgid "Retain original aspect ratio"
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr "Saglabāt orģinālo malu attiecību"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
 #, kde-format
-msgid "..."
-msgstr "..."
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr ""
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
 msgctxt "Label for the Find text input box"
 msgid "Find:"
-msgstr "Meklēt..."
+msgstr "Meklēt:"
 
 #: part/widgets/KoFindToolbar.cpp:81
 #, kde-format
@@ -1853,6 +2063,35 @@ msgstr "Pamata teksts"
 #, kde-format
 msgid "Other text"
 msgstr "Cits teksts"
+
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "Lapas īpašības"
+
+#~ msgid "Clone Page Style"
+#~ msgstr "Klonēt lapas stilu"
+
+#~ msgid "Add a new page style with the name:"
+#~ msgstr "Pievienot jaunu lapas stilu ar nosaukumu:"
+
+#~ msgid "Page Layout..."
+#~ msgstr "Lapas izkārtojums..."
+
+#~ msgid "Change properties of entire page"
+#~ msgstr "Mainīt visas lapas īpašības"
+
+#~ msgid ""
+#~ "Change properties of the entire page.<p>Currently you can change paper "
+#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
+#~ msgstr ""
+#~ "Mainīt visas lapas īpašības. <p>Pašlaik varat mainīt papīra izmēru, "
+#~ "orientāciju, galvenes un kājenes izmēru un kolonnu iestatījumus.</p>"
+
+#~ msgid "Page Setup"
+#~ msgstr "Lapas iestatīšana"
+
+#~ msgid "..."
+#~ msgstr "..."
 
 #~ msgid "RDF"
 #~ msgstr "RDF"
@@ -3423,15 +3662,6 @@ msgstr "Cits teksts"
 #~ msgid "Y:"
 #~ msgstr "Y:"
 
-#~ msgid "Width:"
-#~ msgstr "Platums:"
-
-#~ msgid "Height:"
-#~ msgstr "Augstums:"
-
-#~ msgid "Margins"
-#~ msgstr "Apmales"
-
 #~ msgid "Synchronize changes"
 #~ msgstr "Sinhronizēt izmaiņas"
 
@@ -3478,9 +3708,6 @@ msgstr "Cits teksts"
 
 #~ msgid "Changes will be applied to all frames in frameset"
 #~ msgstr "Izmaiņas tiks pielietotas visiem rāmjiem komplektā"
-
-#~ msgid "Retain original aspect ratio"
-#~ msgstr "Saglabāt orģinālo malu attiecību"
 
 #, fuzzy
 #~| msgid "Select All Frames"
@@ -3802,11 +4029,6 @@ msgstr "Cits teksts"
 #~| msgid "Status Bar"
 #~ msgid "Hide Status Bar"
 #~ msgstr "Statusa josla"
-
-#, fuzzy
-#~| msgid "Automatically refresh data"
-#~ msgid "Automatic"
-#~ msgstr "Automātiski atjaunot datus"
 
 #, fuzzy
 #~| msgid "Enno Bartels"

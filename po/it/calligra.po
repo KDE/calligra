@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2026-09-01 09:00+0200\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"PO-Revision-Date: 2026-12-22 14:10+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -381,7 +381,7 @@ msgid "A simple path shape"
 msgstr "Una forma semplice per tracciati"
 
 #: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:45
+#: text/InsertVariableAction.cpp:42
 #, kde-format
 msgid "%1 Options"
 msgstr "Opzioni %1"
@@ -1481,7 +1481,7 @@ msgstr "Esporta come PDF"
 msgid "Cannot export to the specified file"
 msgstr "Impossibile esportare nel file specificato"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:105
 #, kde-format
 msgid "Document"
 msgstr "Documento"
@@ -2150,7 +2150,7 @@ msgid "Page  %1"
 msgstr "Pagina %1"
 
 #: pageapp/KoPADocumentModel.cpp:176
-#: pageapp/KoPADocumentStructureDocker.cpp:111
+#: pageapp/KoPADocumentStructureDocker.cpp:113
 #, kde-format
 msgid "Layer"
 msgstr "Livello"
@@ -2181,7 +2181,7 @@ msgid "Rename Layer"
 msgstr "Rinomina livello"
 
 #: pageapp/KoPADocumentModel.cpp:310
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #, kde-format
 msgid "Slide"
 msgstr "Diapositiva"
@@ -2216,119 +2216,119 @@ msgstr "&Copia qui"
 msgid "C&ancel"
 msgstr "&Annulla"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, kde-format
 msgid "Add a new slide or layer"
 msgstr "Aggiungi una nuova diapositiva o livello"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:100
+#: pageapp/KoPADocumentStructureDocker.cpp:101
 #, kde-format
 msgid "Slides"
 msgstr "Diapositive"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:102
+#: pageapp/KoPADocumentStructureDocker.cpp:104
 #, kde-format
 msgid "Add a new page or layer"
 msgstr "Aggiungi una nuova pagina o livello"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #: widgets/KoPageLayoutDialog.cpp:40
 #, kde-format
 msgid "Page"
 msgstr "Pagina"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:118
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:120
+#: pageapp/KoPADocumentStructureDocker.cpp:650
 #, kde-format
 msgid "Delete selected objects"
 msgstr "Elimina oggetti selezionati"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:126
+#: pageapp/KoPADocumentStructureDocker.cpp:128
 #, kde-format
 msgid "Raise selected objects"
 msgstr "Alza gli oggetti selezionati"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:132
+#: pageapp/KoPADocumentStructureDocker.cpp:134
 #, kde-format
 msgid "Lower selected objects"
 msgstr "Abbassa gli oggetti selezionati"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:141
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, kde-format
 msgid "Minimal View"
 msgstr "Vista minimale"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:143
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Detailed View"
 msgstr "Vista dettagliata"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:145
+#: pageapp/KoPADocumentStructureDocker.cpp:147
 #, kde-format
 msgid "Thumbnail View"
 msgstr "Vista a miniature"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:155
+#: pageapp/KoPADocumentStructureDocker.cpp:157
 #, kde-format
 msgid "View mode"
 msgstr "Modalità di vista"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "Enter the name of the new layer:"
 msgstr "Inserisci il nome del nuovo livello:"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New Layer"
 msgstr "Nuovo livello"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, kde-format
 msgid "New layer"
 msgstr "Nuovo livello"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:317
+#: pageapp/KoPADocumentStructureDocker.cpp:322
 msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Crea livello"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:348
 msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Elimina livello"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Could not delete all layers. At least one layer is required."
 msgstr "Impossibile eliminare tutti i livelli. Se ne richiede almeno uno."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, kde-format
 msgid "Error deleting layers"
 msgstr "Errore nell'eliminazione dei livelli"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:646
 #, kde-format
 msgid "Add a new slide"
 msgstr "Aggiungi una nuova diapositiva"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:648
 #, kde-format
 msgid "Add a new page"
 msgstr "Aggiungi una nuova pagina"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:652
 #, kde-format
 msgid "Cut"
 msgstr "Taglia"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:653
 #, kde-format
 msgid "Copy"
 msgstr "Copia"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:628
+#: pageapp/KoPADocumentStructureDocker.cpp:654
 #, kde-format
 msgid "Paste"
 msgstr "Incolla"
@@ -2744,12 +2744,9 @@ msgid "Split sections endings"
 msgstr "Dividi alla fine delle sezioni"
 
 #: text/commands/SplitTableCellCommand.cpp:13
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Split Cell"
-msgstr "Dividi celle"
+msgstr "Dividi le celle"
 
 #: text/commands/TextPasteCommand.cpp:33
 msgctxt "(qtundo-format)"
@@ -2840,8 +2837,8 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Doppia"
 
-#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
-#: text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:1976
 msgctxt "(qtundo-format)"
 msgid "New Paragraph"
 msgstr "Nuovo paragrafo"
@@ -2888,111 +2885,79 @@ msgid "Split Cells"
 msgstr "Dividi celle"
 
 #: text/KoTextEditor.cpp:1179
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Shadow"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Heading Rows"
-msgstr "Imposta ombra"
+msgstr "Imposta le righe di intestazione"
 
 #: text/KoTextEditor.cpp:1192
 msgctxt "(qtundo-format) Table undo action"
 msgid "Allow Table to Split"
-msgstr ""
+msgstr "Consenti la suddivisione della tabella"
 
 #: text/KoTextEditor.cpp:1214
 msgctxt "(qtundo-format) Table undo action"
 msgid "Keep Rows Together"
-msgstr ""
+msgstr "Mantieni le righe unite"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Table"
-msgstr "Inserisci tabella"
+msgstr "Proteggi la tabella"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Table"
-msgstr "Inserisci tabella"
+msgstr "Rimuovi la protezione della tabella"
 
 #: text/KoTextEditor.cpp:1245
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Shape Properties"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Properties"
-msgstr "Proprietà della forma"
+msgstr "Proprietà della tabella"
 
 #: text/KoTextEditor.cpp:1328
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Column Width"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Column Width"
-msgstr "Adatta larghezza colonna"
+msgstr "Imposta la larghezza della colonna"
 
 #: text/KoTextEditor.cpp:1350
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Row Height"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Row Height"
-msgstr "Adatta altezza riga"
+msgstr "Imposta l'altezza della riga"
 
 #: text/KoTextEditor.cpp:1367
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Distribute shapes"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Distribute Columns"
-msgstr "Distribuisci le forme"
+msgstr "Distribuisci le colonne"
 
 #: text/KoTextEditor.cpp:1396
-#, fuzzy
-#| msgid "Page Background"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Background"
-msgstr "Sfondo pagina"
+msgstr "Sfondo delle celle"
 
 #: text/KoTextEditor.cpp:1407
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Alignment"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Alignment"
-msgstr "Cambia allineamento"
+msgstr "Allineamento delle celle"
 
 #: text/KoTextEditor.cpp:1414
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Padding"
-msgstr ""
+msgstr "Spaziatura delle cella"
 
 #: text/KoTextEditor.cpp:1487
-#, fuzzy
-#| msgid "Line Style"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Style"
-msgstr "Stile della linea"
+msgstr "Stile della tabella"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Merge Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Cells"
-msgstr "Unisci celle"
+msgstr "Proteggi le celle"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Cells"
-msgstr "Dividi celle"
+msgstr "Rimuovi la protezione delle celle"
 
 #: text/KoTextEditor.cpp:1576
 msgctxt "(qtundo-format)"
@@ -3027,7 +2992,7 @@ msgid "Add Citation"
 msgstr "Aggiungi citazione"
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
-#: text/KoTextEditor.cpp:1847
+#: text/KoTextEditor.cpp:1849
 msgctxt "(qtundo-format)"
 msgid "Typing"
 msgstr "Digitazione"
@@ -3753,39 +3718,46 @@ msgstr "Tavolozza"
 msgid "Add/Remove Colors"
 msgstr "Aggiungi/rimuovi colori"
 
-#: widgets/KoFillConfigWidget.cpp:146
+#: widgets/KoFillConfigWidget.cpp:155
 #, kde-format
 msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Nessuno"
 
-#: widgets/KoFillConfigWidget.cpp:154
+#: widgets/KoFillConfigWidget.cpp:163
 #, kde-format
 msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "Solido"
 
-#: widgets/KoFillConfigWidget.cpp:162
+#: widgets/KoFillConfigWidget.cpp:171
 #, kde-format
 msgid "Gradient"
 msgstr "Sfumatura"
 
-#: widgets/KoFillConfigWidget.cpp:170
+#: widgets/KoFillConfigWidget.cpp:179
+#, fuzzy, kde-format
+#| msgid "Image"
+msgctxt "@info:tooltip Page fill using a tiled image"
+msgid "Image"
+msgstr "Immagine"
+
+#: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
 msgid "Pattern"
 msgstr "Motivo"
 
-#: widgets/KoFillConfigWidget.cpp:184
+#: widgets/KoFillConfigWidget.cpp:193
 #, kde-format
 msgid "Change the filling color"
 msgstr "Cambia il colore di riempimento"
 
-#: widgets/KoFillConfigWidget.cpp:194
+#: widgets/KoFillConfigWidget.cpp:203
 #, kde-format
 msgid "Change the filling gradient"
 msgstr "Cambia la sfumatura di riempimento"
 
-#: widgets/KoFillConfigWidget.cpp:200
+#: widgets/KoFillConfigWidget.cpp:209
 #, kde-format
 msgid "Change the filling pattern"
 msgstr "Cambia il motivo di riempimento"
@@ -8963,9 +8935,6 @@ msgstr "%1"
 
 #~ msgid "ArabicAlphabet"
 #~ msgstr "Alfabeto arabo"
-
-#~ msgid "Image"
-#~ msgstr "Immagine"
 
 #~ msgid "Open File"
 #~ msgstr "Apri file"

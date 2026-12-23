@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-12-17 04:30+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -532,7 +532,7 @@ msgid "A simple path shape"
 msgstr "Un simple emplacement de forme"
 
 #: flake/KoShapeController.cpp:60 text/InsertTextReferenceAction.cpp:50
-#: text/InsertVariableAction.cpp:45
+#: text/InsertVariableAction.cpp:42
 #, fuzzy, kde-format
 #| msgid "%1 Options"
 msgid "%1 Options"
@@ -1891,7 +1891,7 @@ msgstr "Exporter comme PDF"
 msgid "Cannot export to the specified file"
 msgstr "Impossible d'exporter vers le fichier précisé"
 
-#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:103
+#: main/KoMainWindow.cpp:1617 pageapp/KoPADocumentStructureDocker.cpp:105
 #, fuzzy, kde-format
 #| msgid "Document"
 msgid "Document"
@@ -2794,7 +2794,7 @@ msgid "Page  %1"
 msgstr "Page  %1"
 
 #: pageapp/KoPADocumentModel.cpp:176
-#: pageapp/KoPADocumentStructureDocker.cpp:111
+#: pageapp/KoPADocumentStructureDocker.cpp:113
 #, fuzzy, kde-format
 #| msgid "Layer"
 msgid "Layer"
@@ -2837,7 +2837,7 @@ msgid "Rename Layer"
 msgstr "Renommer une mise en page"
 
 #: pageapp/KoPADocumentModel.cpp:310
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #, fuzzy, kde-format
 #| msgid "Slide"
 msgid "Slide"
@@ -2881,93 +2881,93 @@ msgstr "&Copier ici"
 msgid "C&ancel"
 msgstr "&Annuler"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:99
+#: pageapp/KoPADocumentStructureDocker.cpp:100
 #, fuzzy, kde-format
 #| msgid "Add a new slide or layer"
 msgid "Add a new slide or layer"
 msgstr "Ajouter une nouvelle diapositive ou une nouvelle calque"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:100
+#: pageapp/KoPADocumentStructureDocker.cpp:101
 #, fuzzy, kde-format
 #| msgid "Slides"
 msgid "Slides"
 msgstr "Diapositives"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:102
+#: pageapp/KoPADocumentStructureDocker.cpp:104
 #, fuzzy, kde-format
 #| msgid "Add a new page or layer"
 msgid "Add a new page or layer"
 msgstr "Ajouter une nouvelle page ou une nouvelle calque"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:110
+#: pageapp/KoPADocumentStructureDocker.cpp:112
 #: widgets/KoPageLayoutDialog.cpp:40
 #, fuzzy, kde-format
 #| msgid "Page"
 msgid "Page"
 msgstr "Page"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:118
-#: pageapp/KoPADocumentStructureDocker.cpp:624
+#: pageapp/KoPADocumentStructureDocker.cpp:120
+#: pageapp/KoPADocumentStructureDocker.cpp:650
 #, fuzzy, kde-format
 #| msgid "Delete selected objects"
 msgid "Delete selected objects"
 msgstr "Supprimer les objets sélectionnés"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:126
+#: pageapp/KoPADocumentStructureDocker.cpp:128
 #, fuzzy, kde-format
 #| msgid "Raise selected objects"
 msgid "Raise selected objects"
 msgstr "Avancer les objets sélectionnés"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:132
+#: pageapp/KoPADocumentStructureDocker.cpp:134
 #, fuzzy, kde-format
 #| msgid "Lower selected objects"
 msgid "Lower selected objects"
 msgstr "Reculer les objets sélectionnés"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:141
+#: pageapp/KoPADocumentStructureDocker.cpp:143
 #, fuzzy, kde-format
 #| msgid "Minimal View"
 msgid "Minimal View"
 msgstr "Vue minimale"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:143
+#: pageapp/KoPADocumentStructureDocker.cpp:145
 #, fuzzy, kde-format
 #| msgid "Detailed View"
 msgid "Detailed View"
 msgstr "Vue détaillée"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:145
+#: pageapp/KoPADocumentStructureDocker.cpp:147
 #, fuzzy, kde-format
 #| msgid "Thumbnail View"
 msgid "Thumbnail View"
 msgstr "Vue en vignettes"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:155
+#: pageapp/KoPADocumentStructureDocker.cpp:157
 #, fuzzy, kde-format
 #| msgid "View mode"
 msgid "View mode"
 msgstr "Mode vue"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, fuzzy, kde-format
 #| msgid "Enter the name of the new layer:"
 msgid "Enter the name of the new layer:"
 msgstr "Saisir le nom de la nouvelle calque"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, fuzzy, kde-format
 #| msgid "New Layer"
 msgid "New Layer"
 msgstr "Nouvelle calque"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:304
+#: pageapp/KoPADocumentStructureDocker.cpp:309
 #, fuzzy, kde-format
 #| msgid "New layer"
 msgid "New layer"
 msgstr "Nouvelle calque"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:317
+#: pageapp/KoPADocumentStructureDocker.cpp:322
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Create Layer"
@@ -2975,7 +2975,7 @@ msgctxt "(qtundo-format)"
 msgid "Create Layer"
 msgstr "Créer une calque"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:343
+#: pageapp/KoPADocumentStructureDocker.cpp:348
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Delete Layer"
@@ -2983,44 +2983,44 @@ msgctxt "(qtundo-format)"
 msgid "Delete Layer"
 msgstr "Supprimer une calque"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, fuzzy, kde-format
 #| msgid "Could not delete all layers. At least one layer is required."
 msgid "Could not delete all layers. At least one layer is required."
 msgstr ""
 "Impossible de supprimer toutes les calques. Une calque est exigée au minimum."
 
-#: pageapp/KoPADocumentStructureDocker.cpp:345
+#: pageapp/KoPADocumentStructureDocker.cpp:350
 #, fuzzy, kde-format
 #| msgid "Error deleting layers"
 msgid "Error deleting layers"
 msgstr "Erreur en supprimant les calques"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:620
+#: pageapp/KoPADocumentStructureDocker.cpp:646
 #, fuzzy, kde-format
 #| msgid "Add a new slide"
 msgid "Add a new slide"
 msgstr "Ajouter une nouvelle diapositive"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:622
+#: pageapp/KoPADocumentStructureDocker.cpp:648
 #, fuzzy, kde-format
 #| msgid "Add a new page"
 msgid "Add a new page"
 msgstr "Ajouter une nouvelle page"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:626
+#: pageapp/KoPADocumentStructureDocker.cpp:652
 #, fuzzy, kde-format
 #| msgid "Cut"
 msgid "Cut"
 msgstr "Couper"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:627
+#: pageapp/KoPADocumentStructureDocker.cpp:653
 #, fuzzy, kde-format
 #| msgid "Copy"
 msgid "Copy"
 msgstr "Copier"
 
-#: pageapp/KoPADocumentStructureDocker.cpp:628
+#: pageapp/KoPADocumentStructureDocker.cpp:654
 #, fuzzy, kde-format
 #| msgid "Paste"
 msgid "Paste"
@@ -3703,8 +3703,8 @@ msgctxt "Underline Style"
 msgid "Double"
 msgstr "Double"
 
-#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1972
-#: text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:184 text/KoTextEditor.cpp:1974
+#: text/KoTextEditor.cpp:1976
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "New Paragraph"
@@ -3935,7 +3935,7 @@ msgid "Add Citation"
 msgstr "ajouter une citation"
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
-#: text/KoTextEditor.cpp:1847
+#: text/KoTextEditor.cpp:1849
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Typing"
@@ -4851,7 +4851,7 @@ msgstr "Palette"
 msgid "Add/Remove Colors"
 msgstr "Ajouter/Supprimer des couleurs"
 
-#: widgets/KoFillConfigWidget.cpp:146
+#: widgets/KoFillConfigWidget.cpp:155
 #, fuzzy, kde-format
 #| msgctxt "No stroke or fill"
 #| msgid "None"
@@ -4859,7 +4859,7 @@ msgctxt "No stroke or fill"
 msgid "None"
 msgstr "Aucun"
 
-#: widgets/KoFillConfigWidget.cpp:154
+#: widgets/KoFillConfigWidget.cpp:163
 #, fuzzy, kde-format
 #| msgctxt "Solid color stroke or fill"
 #| msgid "Solid"
@@ -4867,31 +4867,38 @@ msgctxt "Solid color stroke or fill"
 msgid "Solid"
 msgstr "Plein"
 
-#: widgets/KoFillConfigWidget.cpp:162
+#: widgets/KoFillConfigWidget.cpp:171
 #, fuzzy, kde-format
 #| msgid "Gradient"
 msgid "Gradient"
 msgstr "Dégradé"
 
-#: widgets/KoFillConfigWidget.cpp:170
+#: widgets/KoFillConfigWidget.cpp:179
+#, fuzzy, kde-format
+#| msgid "Image"
+msgctxt "@info:tooltip Page fill using a tiled image"
+msgid "Image"
+msgstr "Image"
+
+#: widgets/KoFillConfigWidget.cpp:179
 #, fuzzy, kde-format
 #| msgid "Pattern"
 msgid "Pattern"
 msgstr "Motifs"
 
-#: widgets/KoFillConfigWidget.cpp:184
+#: widgets/KoFillConfigWidget.cpp:193
 #, fuzzy, kde-format
 #| msgid "Change the filling color"
 msgid "Change the filling color"
 msgstr "Modifier la couleur du filtre"
 
-#: widgets/KoFillConfigWidget.cpp:194
+#: widgets/KoFillConfigWidget.cpp:203
 #, fuzzy, kde-format
 #| msgid "Change the filling gradient"
 msgid "Change the filling gradient"
 msgstr "Modifier le dégradé de remplissage"
 
-#: widgets/KoFillConfigWidget.cpp:200
+#: widgets/KoFillConfigWidget.cpp:209
 #, fuzzy, kde-format
 #| msgid "Change the filling pattern"
 msgid "Change the filling pattern"
@@ -11947,9 +11954,6 @@ msgstr "%1"
 
 #~ msgid "ArabicAlphabet"
 #~ msgstr "Alphabet arabe"
-
-#~ msgid "Image"
-#~ msgstr "Image"
 
 #~ msgid "Open File"
 #~ msgstr "Ouvrir fichier"

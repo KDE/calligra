@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TextShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2022-02-26 11:47+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: Hindi <kde-l10n-hi@kde.org>\n"
@@ -549,12 +549,12 @@ msgstr "लोअरकेस"
 msgid "Capitalize"
 msgstr "केपिटलाइज़"
 
-#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:290
+#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:291
 #, kde-format
 msgid "Superscript"
 msgstr "सुपरस्क्रिप्ट"
 
-#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:296
+#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:297
 #, kde-format
 msgid "Subscript"
 msgstr "सब्स्क्रिप्ट"
@@ -1209,7 +1209,7 @@ msgstr "विशिष्ट अक्षर"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonInsert)
 #: dialogs/InsertCharacter.cpp:26 dialogs/ManageBookmark.ui:34
-#: ReferencesTool.cpp:114 TextTool.cpp:2354
+#: ReferencesTool.cpp:114 TextTool.cpp:2388
 #, kde-format
 msgid "Insert"
 msgstr "प्रविष्ट"
@@ -2189,7 +2189,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, bDelete)
 #: dialogs/SimpleParagraphWidget.cpp:301 dialogs/SimpleParagraphWidget.cpp:356
-#: dialogs/StyleManager.ui:104 TextTool.cpp:2733
+#: dialogs/StyleManager.ui:104 TextTool.cpp:2767
 #, kde-format
 msgid "Delete"
 msgstr "मिटाएँ"
@@ -2263,14 +2263,14 @@ msgid "Another style named '%1' already exist. Please choose another name."
 msgstr ""
 
 #. i18n: ectx: attribute (title), widget (QListView, paragraphStylesListView)
-#: dialogs/StyleManager.ui:52 TextTool.cpp:2342
+#: dialogs/StyleManager.ui:52 TextTool.cpp:2376
 #, fuzzy, kde-format
 #| msgid "Paragraph..."
 msgid "Paragraph"
 msgstr "अनुच्छेद..."
 
 #. i18n: ectx: attribute (title), widget (QListView, characterStylesListView)
-#: dialogs/StyleManager.ui:66 TextTool.cpp:2340
+#: dialogs/StyleManager.ui:66 TextTool.cpp:2374
 #, fuzzy, kde-format
 #| msgid "Character style"
 msgid "Character"
@@ -2862,7 +2862,7 @@ msgstr "कुछ नहीं"
 msgid "Insert a Table of Contents into the document."
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: ReferencesTool.cpp:118 TextTool.cpp:417
+#: ReferencesTool.cpp:118 TextTool.cpp:418
 #, fuzzy, kde-format
 #| msgid "Insert Index"
 msgid "Insert Custom..."
@@ -3119,392 +3119,392 @@ msgstr "आकार जो पाठ दिखाता है"
 msgid "Text Shape"
 msgstr "पाठ आकार"
 
-#: TextTool.cpp:213
+#: TextTool.cpp:214
 #, fuzzy, kde-format
 #| msgid "Paragraph Settings\n"
 msgid "Configure current section"
 msgstr "अनुच्छेद विन्यास\n"
 
-#: TextTool.cpp:217
+#: TextTool.cpp:218
 #, fuzzy, kde-format
 #| msgid "Insert"
 msgid "Insert new section"
 msgstr "प्रविष्ट"
 
-#: TextTool.cpp:221
+#: TextTool.cpp:222
 #, fuzzy, kde-format
 #| msgid "Insert"
 msgid "Insert paragraph between sections"
 msgstr "प्रविष्ट"
 
-#: TextTool.cpp:225
+#: TextTool.cpp:226
 #, kde-format
 msgid "Paste As Text"
 msgstr ""
 
-#: TextTool.cpp:230
+#: TextTool.cpp:231
 #, kde-format
 msgid "Bold"
 msgstr "गाढ़ा"
 
-#: TextTool.cpp:236
+#: TextTool.cpp:237
 #, kde-format
 msgid "Italic"
 msgstr "ईटैलिक"
 
-#: TextTool.cpp:242
+#: TextTool.cpp:243
 #, kde-format
 msgctxt "Text formatting"
 msgid "Underline"
 msgstr "रेखांकित"
 
-#: TextTool.cpp:248
+#: TextTool.cpp:249
 #, fuzzy, kde-format
 #| msgid "Strikethrough"
 msgid "Strikethrough"
 msgstr "लिखकर काट दें"
 
-#: TextTool.cpp:254
+#: TextTool.cpp:255
 #, kde-format
 msgid "Align Left"
 msgstr "बायाँ पंक्तिबद्ध करें "
 
-#: TextTool.cpp:261
+#: TextTool.cpp:262
 #, kde-format
 msgid "Align Right"
 msgstr "दायाँ पंक्तिबद्ध करें"
 
-#: TextTool.cpp:268
+#: TextTool.cpp:269
 #, kde-format
 msgid "Align Center"
 msgstr "क्रमबद्ध बीच में"
 
-#: TextTool.cpp:276
+#: TextTool.cpp:277
 #, kde-format
 msgid "Align Block"
 msgstr "ब्लॉक क्रमबद्ध करें"
 
-#: TextTool.cpp:283
+#: TextTool.cpp:284
 #, fuzzy, kde-format
 #| msgid "Change List"
 msgid "Change text direction"
 msgstr "सूची बदलें"
 
-#: TextTool.cpp:285
+#: TextTool.cpp:286
 #, fuzzy, kde-format
 #| msgid "Change List"
 msgid "Change writing direction"
 msgstr "सूची बदलें"
 
-#: TextTool.cpp:304
+#: TextTool.cpp:305
 #, kde-format
 msgid "Increase Indent"
 msgstr "हाशिया बढ़ाएँ"
 
-#: TextTool.cpp:310
+#: TextTool.cpp:311
 #, kde-format
 msgid "Decrease Indent"
 msgstr "हाशिया घटाएँ"
 
-#: TextTool.cpp:314
+#: TextTool.cpp:315
 #, kde-format
 msgid "Toggle List or List Level Formatting"
 msgstr ""
 
-#: TextTool.cpp:315
+#: TextTool.cpp:316
 #, kde-format
 msgid "Toggle list on/off, or change format of current level"
 msgstr ""
 
-#: TextTool.cpp:318
+#: TextTool.cpp:319
 #, kde-format
 msgid "Increase Font Size"
 msgstr "फ़ॉन्ट आकार बढ़ाएं"
 
-#: TextTool.cpp:323
+#: TextTool.cpp:324
 #, kde-format
 msgid "Decrease Font Size"
 msgstr "फ़ॉन्ट आकार घटाएं"
 
-#: TextTool.cpp:329
+#: TextTool.cpp:330
 #, fuzzy, kde-format
 #| msgid "Layout"
 msgid "Font Family"
 msgstr "ले-आउट"
 
-#: TextTool.cpp:333
+#: TextTool.cpp:334
 #, fuzzy, kde-format
 #| msgid "Distance:"
 msgid "Variable"
 msgstr "दूरीः"
 
-#: TextTool.cpp:337
+#: TextTool.cpp:338
 #, kde-format
 msgid "Insert Non-Breaking Space"
 msgstr "नॉन-ब्रेकिंग स्पेस प्रविष्ट करें"
 
-#: TextTool.cpp:342
+#: TextTool.cpp:343
 #, kde-format
 msgid "Insert Non-Breaking Hyphen"
 msgstr "नॉन-ब्रेकिंग हायफन प्रविष्ट करें"
 
-#: TextTool.cpp:347
+#: TextTool.cpp:348
 #, kde-format
 msgid "Insert Index"
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:352
+#: TextTool.cpp:353
 #, kde-format
 msgid "Insert Soft Hyphen"
 msgstr "सॉफ़्ट हॉयफन प्रविष्ट करें"
 
-#: TextTool.cpp:358
+#: TextTool.cpp:359
 #, kde-format
 msgid "Line Break"
 msgstr "लाइन ब्रेक"
 
-#: TextTool.cpp:363
+#: TextTool.cpp:364
 #, fuzzy, kde-format
 #| msgid "Line Break"
 msgid "Page Break"
 msgstr "लाइन ब्रेक"
 
-#: TextTool.cpp:367
+#: TextTool.cpp:368
 #, fuzzy, kde-format
 #| msgid "Insert Index"
 msgid "Insert a page break"
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:368
+#: TextTool.cpp:369
 #, kde-format
 msgid "All text after this point will be moved into the next page."
 msgstr ""
 
-#: TextTool.cpp:371
+#: TextTool.cpp:372
 #, kde-format
 msgid "Font..."
 msgstr "फ़ॉन्ट..."
 
-#: TextTool.cpp:374
+#: TextTool.cpp:375
 #, kde-format
 msgid "Change character size, font, boldface, italics etc."
 msgstr "अक्षर आकार, फ़ॉन्ट, बोल्डफ़ेस, इटेलिक्स इत्यादि बदलें."
 
-#: TextTool.cpp:375
+#: TextTool.cpp:376
 #, kde-format
 msgid "Change the attributes of the currently selected characters."
 msgstr "वर्तमान में चयनित अक्षरों के गुण बदलें."
 
-#: TextTool.cpp:378
+#: TextTool.cpp:379
 #, kde-format
 msgid "Font Size"
 msgstr "फ़ॉन्ट आकार"
 
-#: TextTool.cpp:384
+#: TextTool.cpp:385
 #, fuzzy, kde-format
 #| msgid "Text color:"
 msgid "Text Color..."
 msgstr "पाठ रंगः"
 
-#: TextTool.cpp:385
+#: TextTool.cpp:386
 #, fuzzy, kde-format
 #| msgid "Text color:"
 msgid "Text Color"
 msgstr "पाठ रंगः"
 
-#: TextTool.cpp:391
+#: TextTool.cpp:392
 #, fuzzy, kde-format
 #| msgid "Background color:"
 msgid "Background Color..."
 msgstr "पृष्ठभूमि का रंगः"
 
-#: TextTool.cpp:392
+#: TextTool.cpp:393
 #, kde-format
 msgid "Background"
 msgstr "पृष्ठभूमि"
 
-#: TextTool.cpp:396
+#: TextTool.cpp:397
 #, kde-format
 msgid "Auto Resize To Content"
 msgstr ""
 
-#: TextTool.cpp:401
+#: TextTool.cpp:402
 #, kde-format
 msgid "Grow To Fit Width"
 msgstr ""
 
-#: TextTool.cpp:406
+#: TextTool.cpp:407
 #, kde-format
 msgid "Grow To Fit Height"
 msgstr ""
 
-#: TextTool.cpp:411
+#: TextTool.cpp:412
 #, kde-format
 msgid "Shrink To Fit"
 msgstr ""
 
-#: TextTool.cpp:419
+#: TextTool.cpp:420
 #, fuzzy, kde-format
 #| msgid "Insert Index"
 msgid "Insert a table into the document."
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:422
-#, fuzzy, kde-format
-#| msgid "Insert Index"
-msgctxt "@action"
-msgid "Insert Row Above"
-msgstr "निर्देशिका प्रविष्ट करें"
-
 #: TextTool.cpp:423
 #, fuzzy, kde-format
 #| msgid "Insert Index"
+msgctxt "@action"
 msgid "Insert Row Above"
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:427
+#: TextTool.cpp:424
 #, fuzzy, kde-format
 #| msgid "Insert Index"
-msgctxt "@action"
-msgid "Insert Row Below"
+msgid "Insert Row Above"
 msgstr "निर्देशिका प्रविष्ट करें"
 
 #: TextTool.cpp:428
 #, fuzzy, kde-format
 #| msgid "Insert Index"
+msgctxt "@action"
 msgid "Insert Row Below"
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:432
+#: TextTool.cpp:429
 #, fuzzy, kde-format
 #| msgid "Insert Index"
-msgctxt "@action"
-msgid "Insert Column Left"
+msgid "Insert Row Below"
 msgstr "निर्देशिका प्रविष्ट करें"
 
 #: TextTool.cpp:433
 #, fuzzy, kde-format
 #| msgid "Insert Index"
+msgctxt "@action"
 msgid "Insert Column Left"
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:437
+#: TextTool.cpp:434
 #, fuzzy, kde-format
 #| msgid "Insert Index"
-msgctxt "@action"
-msgid "Insert Column Right"
+msgid "Insert Column Left"
 msgstr "निर्देशिका प्रविष्ट करें"
 
 #: TextTool.cpp:438
 #, fuzzy, kde-format
 #| msgid "Insert Index"
+msgctxt "@action"
 msgid "Insert Column Right"
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:442
+#: TextTool.cpp:439
 #, fuzzy, kde-format
-#| msgid "Delete"
-msgctxt "@action"
-msgid "Delete Column"
-msgstr "मिटाएँ"
+#| msgid "Insert Index"
+msgid "Insert Column Right"
+msgstr "निर्देशिका प्रविष्ट करें"
 
 #: TextTool.cpp:443
 #, fuzzy, kde-format
 #| msgid "Delete"
+msgctxt "@action"
 msgid "Delete Column"
 msgstr "मिटाएँ"
 
-#: TextTool.cpp:447
+#: TextTool.cpp:444
 #, fuzzy, kde-format
 #| msgid "Delete"
-msgctxt "@action"
-msgid "Delete Row"
+msgid "Delete Column"
 msgstr "मिटाएँ"
 
 #: TextTool.cpp:448
 #, fuzzy, kde-format
 #| msgid "Delete"
+msgctxt "@action"
 msgid "Delete Row"
 msgstr "मिटाएँ"
 
-#: TextTool.cpp:452
+#: TextTool.cpp:449
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgid "Delete Row"
+msgstr "मिटाएँ"
+
+#: TextTool.cpp:453
 #, kde-format
 msgid "Merge Cells"
 msgstr ""
 
-#: TextTool.cpp:456
+#: TextTool.cpp:457
 #, fuzzy, kde-format
 #| msgid "Paragraph Settings\n"
 msgid "Split Cells"
 msgstr "अनुच्छेद विन्यास\n"
 
-#: TextTool.cpp:460
+#: TextTool.cpp:461
 #, kde-format
 msgctxt "@action"
 msgid "Protect Cells"
 msgstr ""
 
-#: TextTool.cpp:462
+#: TextTool.cpp:463
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prevent the selected cells from being edited"
 msgstr ""
 
-#: TextTool.cpp:469
+#: TextTool.cpp:470
 #, fuzzy, kde-format
 #| msgid "Insert Index"
 msgctxt "@action"
 msgid "Protect Table"
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:471
+#: TextTool.cpp:472
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prevent rows and columns from being added, removed or resized"
 msgstr ""
 
-#: TextTool.cpp:478
+#: TextTool.cpp:479
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgctxt "@action"
 msgid "Delete Table"
 msgstr "मिटाएँ"
 
-#: TextTool.cpp:485
+#: TextTool.cpp:486
 #, kde-format
 msgctxt "@action"
 msgid "Distribute Columns Evenly"
 msgstr ""
 
-#: TextTool.cpp:493
+#: TextTool.cpp:494
 #, fuzzy, kde-format
 #| msgid "Background"
 msgctxt "@action"
 msgid "Cell Background"
 msgstr "पृष्ठभूमि"
 
-#: TextTool.cpp:494
+#: TextTool.cpp:495
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Fill the selected cells with a color"
 msgstr ""
 
-#: TextTool.cpp:519
+#: TextTool.cpp:520
 #, kde-format
 msgid "Select a border style and paint that style onto a table"
 msgstr ""
 
-#: TextTool.cpp:523
+#: TextTool.cpp:524
 #, kde-format
 msgid "Paragraph..."
 msgstr "अनुच्छेद..."
 
-#: TextTool.cpp:526
+#: TextTool.cpp:527
 #, kde-format
 msgid "Change paragraph margins, text flow, borders, bullets, numbering etc."
 msgstr "अनुच्छेद हाशिया, पाठ प्रवाह, किनारा, बुलेट, क्रमांकन इत्यादि बदलें."
 
-#: TextTool.cpp:528
+#: TextTool.cpp:529
 #, kde-format
 msgid ""
 "<p>Change paragraph margins, text flow, borders, bullets, numbering etc.</"
@@ -3513,132 +3513,132 @@ msgid ""
 "cursor is located will be changed.</p>"
 msgstr ""
 
-#: TextTool.cpp:532
+#: TextTool.cpp:533
 #, fuzzy, kde-format
 #| msgid "Style Manager"
 msgid "Style Manager..."
 msgstr "शैली प्रबंधक"
 
-#: TextTool.cpp:534
+#: TextTool.cpp:535
 #, kde-format
 msgid "Change attributes of styles"
 msgstr "शैली का गुण बदलें"
 
-#: TextTool.cpp:535
+#: TextTool.cpp:536
 #, kde-format
 msgid ""
 "<p>Change font and paragraph attributes of styles.</p><p>Multiple styles can "
 "be changed using the dialog box.</p>"
 msgstr ""
 
-#: TextTool.cpp:542
+#: TextTool.cpp:543
 #, kde-format
 msgid "Special Character..."
 msgstr "विशिष्ट अक्षर..."
 
-#: TextTool.cpp:546
+#: TextTool.cpp:547
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard"
 msgstr "कुंजीपट में अनुपलब्ध एकाधिक प्रतीक या अक्षर प्रविष्ट करें"
 
-#: TextTool.cpp:547
+#: TextTool.cpp:548
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard."
 msgstr "कुंजीपट में अनुपलब्ध एकाधिक प्रतीक या अक्षर प्रविष्ट करें."
 
-#: TextTool.cpp:550
+#: TextTool.cpp:551
 #, kde-format
 msgid "Repaint"
 msgstr ""
 
-#: TextTool.cpp:555
+#: TextTool.cpp:556
 #, fuzzy, kde-format
 #| msgid "Insert Index"
 msgid "Insert Comment"
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:639
+#: TextTool.cpp:640
 #, fuzzy, kde-format
 #| msgid "Insert"
 msgid "Insertion"
 msgstr "प्रविष्ट"
 
-#: TextTool.cpp:641
+#: TextTool.cpp:642
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgid "Deletion"
 msgstr "मिटाएँ"
 
-#: TextTool.cpp:643
+#: TextTool.cpp:644
 #, fuzzy, kde-format
 #| msgid "Decoration"
 msgid "Formatting"
 msgstr "सजावट"
 
-#: TextTool.cpp:658
+#: TextTool.cpp:659
 #, kde-format
 msgid "Ctrl+click to go to link "
 msgstr ""
 
-#: TextTool.cpp:665
+#: TextTool.cpp:666
 #, kde-format
 msgid "Ctrl+click to go to the note "
 msgstr ""
 
-#: TextTool.cpp:671
+#: TextTool.cpp:672
 #, kde-format
 msgid "Ctrl+click to go to the note reference"
 msgstr ""
 
-#: TextTool.cpp:768
+#: TextTool.cpp:777
 #, kde-format
 msgid "follows along"
 msgstr ""
 
-#: TextTool.cpp:798
+#: TextTool.cpp:807
 #, kde-format
 msgid "Press shift to not resize this"
 msgstr ""
 
-#: TextTool.cpp:999
+#: TextTool.cpp:1010
 #, fuzzy
 #| msgid "Paragraph style"
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "अनुच्छेद शैली"
 
-#: TextTool.cpp:1212
+#: TextTool.cpp:1223
 #, fuzzy
 #| msgid "Custom"
 msgctxt "(qtundo-format)"
 msgid "Cut"
 msgstr "मनपसंद"
 
-#: TextTool.cpp:1472
+#: TextTool.cpp:1504
 #, fuzzy
 #| msgid "Insert Index"
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "निर्देशिका प्रविष्ट करें"
 
-#: TextTool.cpp:1516
+#: TextTool.cpp:1548
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr ""
 
-#: TextTool.cpp:2351
+#: TextTool.cpp:2385
 #, fuzzy, kde-format
 #| msgid "Tamil"
 msgid "Table"
 msgstr "तमिल"
 
-#: TextTool.cpp:2728 TextTool.cpp:2733
+#: TextTool.cpp:2762 TextTool.cpp:2767
 #, fuzzy, kde-format
 #| msgid "Insert"
 msgid "Autocorrection"
 msgstr "प्रविष्ट"
 
-#: TextTool.cpp:2728
+#: TextTool.cpp:2762
 #, fuzzy, kde-format
 #| msgid "Key press"
 msgid "Key Press"

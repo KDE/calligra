@@ -4,13 +4,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2006.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: koconverter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-04-30 22:33+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -45,7 +46,7 @@ msgstr "„Calligra“ dokumentu pārveidotājs"
 #: calligraconverter.cpp:183
 #, kde-format
 msgid "Copyright 2001-%1 Calligra developers"
-msgstr "Autortiesības 2001—%1 „Calligra“ izstrādātāji"
+msgstr "Autortiesības 2001–%1 „Calligra“ izstrādātāji"
 
 #: calligraconverter.cpp:184
 #, kde-format
@@ -75,7 +76,7 @@ msgstr "Izvades datne"
 #: calligraconverter.cpp:195
 #, kde-format
 msgid "Make a backup of the destination file"
-msgstr "Izveidot mērķa datne dublējumu"
+msgstr "Izveidot galamērķa datnes dublējumu"
 
 #: calligraconverter.cpp:196
 #, kde-format
@@ -100,12 +101,12 @@ msgstr "Drukāšanas orientācija. Tā var būt portreta vai ainavas."
 #: calligraconverter.cpp:205
 #, kde-format
 msgid "The paper size. A4, Legal, Letter, ..."
-msgstr "Papīra izmērs. A4, ASV juridisks, vēstule, ..."
+msgstr "Papīra izmērs. A4, Legal, Letter, ..."
 
 #: calligraconverter.cpp:207
 #, kde-format
 msgid "The size of the paper margin. By default this is 0.2."
-msgstr "Lapas apmales lielums. Pēc noklusējuma tā ir 0,2."
+msgstr "Lapas malas lielums. Pēc noklusējuma tas ir 0,2."
 
 #: calligraconverter.cpp:215
 #, kde-format

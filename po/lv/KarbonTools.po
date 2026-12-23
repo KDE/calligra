@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2024-05-11 11:40+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -103,13 +104,13 @@ msgstr "Profila nosaukums"
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:208
 #, kde-format
 msgid "Please insert the name by which you want to save this profile:"
-msgstr "Ierakstiet nosaukumu, ar kādu profilu saglabāt:"
+msgstr "Ierakstiet nosaukumu, ar kuru saglabāt šo profilu:"
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
 #, kde-format
 msgctxt "invalid profile name"
 msgid "Invalid name."
-msgstr "Nederīgs nosaukums"
+msgstr "Nederīgs nosaukums."
 
 #: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
 #, kde-format
@@ -309,20 +310,20 @@ msgstr "Velciet, lai mainītu gradienta novietojumu."
 #, kde-format
 msgid "Drag to move color stop. Double click to remove color stop."
 msgstr ""
-"Velciet, lai pārvietotu krāsas beigas. Veiciet dubultklikšķi, lai noņemtu "
-"krāsas beigas."
+"Velciet, lai pārvietotu krāsas punktu. Veiciet dubultklikšķi, lai noņemtu "
+"krāsas punktu."
 
 #: KarbonGradientTool.cpp:209
 #, kde-format
 msgid "Drag to move color stop."
-msgstr "Velciet, lai pārvietotu krāsas beigas."
+msgstr "Velciet, lai pārvietotu krāsas punktu."
 
 #: KarbonGradientTool.cpp:216
 #, kde-format
 msgid "Drag to move gradient position. Double click to insert color stop."
 msgstr ""
-"Velciet, lai pārvietotu gradienta beigas. Veiciet dubultklikšķi, lai "
-"ievietotu krāsas beigas"
+"Velciet, lai pārvietotu gradienta novietojumu. Veiciet dubultklikšķi, lai "
+"ievietotu krāsas punktu."
 
 #: KarbonGradientTool.cpp:492
 #, kde-format
@@ -347,7 +348,7 @@ msgstr "Sākotnējais"
 #: KarbonPatternOptionsWidget.cpp:23
 #, kde-format
 msgid "Tiled"
-msgstr "Flīzēts"
+msgstr "Mozaīka"
 
 #: KarbonPatternOptionsWidget.cpp:24
 #, kde-format

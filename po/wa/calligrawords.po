@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2011-09-21 20:33+0200\n"
 "Last-Translator: Jean Cayron <jean.cayron@base.be>\n"
 "Language-Team: Walloon <linux-wa@walon.org>\n"
@@ -101,10 +101,10 @@ msgstr "Candjî l' valixhance del variåve e"
 msgid "&Tools"
 msgstr "&Usteyes"
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
+#: part/commands/KWChangePageStyleCommand.cpp:22
 #, fuzzy
 #| msgid "Set Page Style"
-msgctxt "(qtundo-format)"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Defini stîle del pådje"
 
@@ -114,13 +114,6 @@ msgstr "Defini stîle del pådje"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "Sititchî stîle del pådje"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-#| msgid "Page Properties"
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "Prôpietés del pådje"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 #, fuzzy
@@ -572,47 +565,6 @@ msgstr "Irè so les costés ki sont pus lådjes ki :"
 msgid "Distance Between Shape and Text:"
 msgstr "Plaece inte cåde eyet tecse:"
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, kde-format
-msgid "Columns"
-msgstr "Colones"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Style:"
-msgid "Style"
-msgstr "Stîle:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-#| msgid "Closing"
-msgid "Clone"
-msgstr "Cloyant"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, kde-format
-msgid "Delete"
-msgstr "Disfacer"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-#, fuzzy
-#| msgid "Set Page Style"
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "Defini stîle del pådje"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, fuzzy, kde-format
-#| msgid "Set Page Style"
-msgid "Clone Page Style"
-msgstr "Defini stîle del pådje"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -704,6 +656,12 @@ msgstr "Djeyometreye"
 #, kde-format
 msgid "Page Size && Margins"
 msgstr "Grandeu del pådje && Mådjes"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, kde-format
+msgid "Columns"
+msgstr "Colones"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1462,7 +1420,7 @@ msgstr "Tite 3"
 msgid "Bullet List"
 msgstr "Djivêye a ponts"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr "&Usteyes"
@@ -1584,52 +1542,57 @@ msgstr "Eplaeçmint del sori: X:Y"
 msgid "Zoom Controller"
 msgstr "Controleu do zoumaedje"
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 #| msgid "Page Properties"
 msgid "Shape Properties..."
 msgstr "Prôpietés del pådje"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, fuzzy, kde-format
 #| msgid "&Create Template From Document..."
 msgid "Create Template From Document..."
 msgstr "&Fé on modele a pårti di ci documint ci..."
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, kde-format
+msgid "Delete"
+msgstr "Disfacer"
+
+#: part/KWView.cpp:311
 #, fuzzy, kde-format
 #| msgid "Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "Abwesnaedje des caracteres"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "(Dis)mete li håynaedje des caracteres nén imprimåves"
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1644,35 +1607,35 @@ msgstr ""
 "est metou, KWord vos mostere les tabulåcions, les espåces, les féns d' roye "
 "et d' ôtes caracteres nén imprimåve."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "Apontyî les boirdeures do tåvlea"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "Mete/dismete li håynaedje del boirdeure"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1683,19 +1646,19 @@ msgstr ""
 "imprimêye. Cisse tchuze est ahessåve po vey comint çk' el documint aparexhrè "
 "sol pådje rexhowe."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "Apontyî les boirdeures do tåvlea"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of table borders"
 msgstr "(Dis)mete li håynaedje des caracteres nén imprimåves"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1709,18 +1672,18 @@ msgstr ""
 "est metou, KWord vos mostere les tabulåcions, les espåces, les féns d' roye "
 "et d' ôtes caracteres nén imprimåve."
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of section bounds"
 msgstr "(Dis)mete li håynaedje des caracteres nén imprimåves"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1734,17 +1697,17 @@ msgstr ""
 "est metou, KWord vos mostere les tabulåcions, les espåces, les féns d' roye "
 "et d' ôtes caracteres nén imprimåve."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "Mostrer rîles"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "Mostere ou catche les rîles"
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1757,99 +1720,86 @@ msgstr ""
 "cådes eyet ploeur esse eployî po mete des tabulåcions.<p>Diclitchî çoula po "
 "dismete li håynaedje des rîles.</p>"
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Snap to Grid"
 msgstr "Claper al grile"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Mostrer li bår ås messaedjes"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Mostere ou catche li bår ås messaedjes"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 #| msgid "C&onfigure..."
 msgid "Configure..."
 msgstr "&Apontyî..."
 
-#: part/KWView.cpp:398
-#, kde-format
-msgid "Page Layout..."
-msgstr "Adjinçmint del pådje..."
+#: part/KWView.cpp:410
+#, fuzzy, kde-format
+#| msgid "Page Layout:"
+msgctxt "@action"
+msgid "Page Layout"
+msgstr "&Arindjmint del pådje..."
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:412
 #, kde-format
-msgid "Change properties of entire page"
-msgstr "Candjî les prôpietés di tote li pådje"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
-"Candjî les prôpietés di tote li pådje.<p>Vos savoz pol moumint candjî l' "
-"grandeu do papî, l' ashidaedje do papî, les grandeus des tiestires et pîs d' "
-"pådjes eyet les apontiaedjes des colones.</p>"
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, fuzzy, kde-format
 #| msgid "Create Layer"
 msgid "Create Header"
 msgstr "Ahiver cåde di tecse"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 #| msgid "Create Layer"
 msgid "Create Footer"
 msgstr "Ahiver cåde di tecse"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 #| msgid "Remove Comment"
 msgid "Show Comments"
 msgstr "Oister rawete"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, fuzzy, kde-format
 #| msgid "No framesets in document"
 msgid "Shows comments in the document"
 msgstr "Nol eshonna di cådes e documint"
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, fuzzy, kde-format
 #| msgid "Shows or hides the status bar"
 msgid "Shows or hides word counting in status bar"
 msgstr "Mostere ou catche li bår ås messaedjes"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Change Text Size"
-msgid "Page Setup"
-msgstr "Candjî l' grandeu do tecse"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, fuzzy, kde-format
 #| msgid "Even Pages Footer"
 msgid "Header & Footer"
@@ -1857,15 +1807,264 @@ msgstr "Pî d' pådje des pådjes paires"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
 #, fuzzy, kde-format
+#| msgid "Pages"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "Pådjes"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgid "Change Layout"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "Candjî Arindjmint"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgid "Set Page Style"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "Defini stîle del pådje"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgid "Background"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "Fond"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "Style:"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "Stîle:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Closing"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Cloyant"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Disfacer"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+#| msgid "Port:"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "Pôrt:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+#| msgid "Automatic"
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "Tot seu"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+#| msgid "Right to left"
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "Bleu clair"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+#| msgid "Margins"
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Mådjes"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "Top:"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "Copete:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "Bottom:"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "Valeye:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Colones"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "Colones"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "Page style:"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "Stîle del pådje :"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Style:"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "Stîle:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr "Manaedjeu di stîle des cådes"
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr "Manaedjeu di stîle des cådes"
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+#| msgctxt "Run Around"
+#| msgid "&Left"
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "&hintche"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+#| msgctxt "Run Around"
+#| msgid "&Right"
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "&droet"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+#| msgid "Delete selected pages"
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "Disfacer les pådjes di tchoezeyes"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+#| msgid "Attention"
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "Atincion"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
 #| msgid "Page Layout:"
-msgid "Page layout"
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "&Arindjmint del pådje..."
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
+#, fuzzy, kde-format
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "Lårdjeu:"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "Hôteu:"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, fuzzy, kde-format
+#| msgid "Retain original aspect ratio"
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr "Wårder rapoirt lårdjeur/hôteur d' oridjinne"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
 #, kde-format
-msgid "..."
-msgstr "..."
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+#| msgid "Functions"
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "Fonccions"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1974,6 +2173,45 @@ msgstr "Mwaisse tecse"
 #| msgid "Other Pages"
 msgid "Other text"
 msgstr "Ôtès pådjes"
+
+#, fuzzy
+#~| msgid "Page Properties"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "Prôpietés del pådje"
+
+#, fuzzy
+#~| msgid "Set Page Style"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Change Page Style"
+#~ msgstr "Defini stîle del pådje"
+
+#, fuzzy
+#~| msgid "Set Page Style"
+#~ msgid "Clone Page Style"
+#~ msgstr "Defini stîle del pådje"
+
+#~ msgid "Page Layout..."
+#~ msgstr "Adjinçmint del pådje..."
+
+#~ msgid "Change properties of entire page"
+#~ msgstr "Candjî les prôpietés di tote li pådje"
+
+#~ msgid ""
+#~ "Change properties of the entire page.<p>Currently you can change paper "
+#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
+#~ msgstr ""
+#~ "Candjî les prôpietés di tote li pådje.<p>Vos savoz pol moumint candjî l' "
+#~ "grandeu do papî, l' ashidaedje do papî, les grandeus des tiestires et pîs "
+#~ "d' pådjes eyet les apontiaedjes des colones.</p>"
+
+#, fuzzy
+#~| msgid "Change Text Size"
+#~ msgid "Page Setup"
+#~ msgstr "Candjî l' grandeu do tecse"
+
+#~ msgid "..."
+#~ msgstr "..."
 
 #~ msgid "RDF"
 #~ msgstr "RDF"
@@ -3666,11 +3904,6 @@ msgstr "Ôtès pådjes"
 #~ msgstr "Håyner Boirdeure"
 
 #, fuzzy
-#~| msgid "Functions"
-#~ msgid "Edit section"
-#~ msgstr "Fonccions"
-
-#, fuzzy
 #~| msgid "Main text"
 #~ msgid "Main"
 #~ msgstr "Mwaisse tecse"
@@ -3781,23 +4014,11 @@ msgstr "Ôtès pådjes"
 #~ msgid "Y:"
 #~ msgstr "Y:"
 
-#~ msgid "Width:"
-#~ msgstr "Lårdjeu:"
-
-#~ msgid "Height:"
-#~ msgstr "Hôteu:"
-
-#~ msgid "Margins"
-#~ msgstr "Mådjes"
-
 #~ msgid "Synchronize changes"
 #~ msgstr "Sincronijhî les candjmints"
 
 #~ msgid "Bottom:"
 #~ msgstr "Valeye:"
-
-#~ msgid "Top:"
-#~ msgstr "Copete:"
 
 #~ msgid "Right:"
 #~ msgstr "Droete:"
@@ -3842,9 +4063,6 @@ msgstr "Ôtès pådjes"
 #~ msgstr ""
 #~ "Les candjmints seront metous en ouve po tos les cådes di l' eshonna d' "
 #~ "cådes"
-
-#~ msgid "Retain original aspect ratio"
-#~ msgstr "Wårder rapoirt lårdjeur/hôteur d' oridjinne"
 
 #, fuzzy
 #~| msgid "Select All Frames"
@@ -4194,9 +4412,6 @@ msgstr "Ôtès pådjes"
 #~ msgid "Numbering"
 #~ msgstr "Limerotaedje"
 
-#~ msgid "Automatic"
-#~ msgstr "Tot seu"
-
 #~ msgid "Footnote"
 #~ msgstr "Pînote"
 
@@ -4334,11 +4549,6 @@ msgstr "Ôtès pådjes"
 #~ msgid "Insert Picture..."
 #~ msgstr "Sititchî imådje..."
 
-#, fuzzy
-#~| msgid "Background"
-#~ msgid "Page Background"
-#~ msgstr "Fond"
-
 #~ msgid "If Text is Too Long for Frame"
 #~ msgstr "Si l' tecse est trop long pol cåde"
 
@@ -4396,9 +4606,6 @@ msgstr "Ôtès pådjes"
 
 #~ msgid "Add a new page"
 #~ msgstr "Radjouter ene novele pådje"
-
-#~ msgid "Delete selected pages"
-#~ msgstr "Disfacer les pådjes di tchoezeyes"
 
 #~ msgid "New Layer"
 #~ msgstr "Novele coûtche"
@@ -4572,9 +4779,6 @@ msgstr "Ôtès pådjes"
 #~ msgid "Ladies and Gentlemen:"
 #~ msgstr "Monsieus Dames,"
 
-#~ msgid "Attention"
-#~ msgstr "Atincion"
-
 #~ msgid "Attention:"
 #~ msgstr "Atincion:"
 
@@ -4647,9 +4851,6 @@ msgstr "Ôtès pådjes"
 #~ msgid "localhost"
 #~ msgstr "localhost"
 
-#~ msgid "Port:"
-#~ msgstr "Pôrt:"
-
 #~ msgid "Timeout:"
 #~ msgstr "Astådje:"
 
@@ -4703,9 +4904,6 @@ msgstr "Ôtès pådjes"
 
 #~ msgid "Whole document:"
 #~ msgstr "Documint"
-
-#~ msgid "Right to left"
-#~ msgstr "Bleu clair"
 
 #~ msgid "Left Edge:"
 #~ msgstr "Hintche:"
@@ -4985,9 +5183,6 @@ msgstr "Ôtès pådjes"
 
 #~ msgid "Change Bottom Border Frame"
 #~ msgstr "Candjî l' boirdeure do dzo do cåde"
-
-#~ msgid "Frame Style Manager"
-#~ msgstr "Manaedjeu di stîle des cådes"
 
 #, fuzzy
 #~ msgid "Frame background color:"
@@ -5519,9 +5714,6 @@ msgstr "Ôtès pådjes"
 
 #~ msgid "Change Font"
 #~ msgstr "Candjî fonte"
-
-#~ msgid "Change Layout"
-#~ msgstr "Candjî Arindjmint"
 
 #~ msgid "You must select a frame first."
 #~ msgstr "Vos dvoz tchoezi on cåde d' aprume."

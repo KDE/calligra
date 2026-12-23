@@ -4,20 +4,20 @@
 #
 # Rinse de Vries <rinsedevries@kde.nl>, 2007, 2008.
 # Kristof Bal <kristof.bal@gmail.com>, 2008, 2009.
-# SPDX-FileCopyrightText: 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2024 Freek de Kruijf <freekdekruijf@kde.nl>
+# SPDX-FileCopyrightText: 2008-2016, 2018-2019, 2024, 2026 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: TextShape\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2024-08-23 12:05+0200\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"PO-Revision-Date: 2026-12-22 13:57+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: AnnotationTextShapeFactory.cpp:31 AnnotationTextShapeFactory.cpp:39
@@ -547,12 +547,12 @@ msgstr "Kleine letters"
 msgid "Capitalize"
 msgstr "Elk woord met hoofdletter beginnen"
 
-#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:290
+#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:291
 #, kde-format
 msgid "Superscript"
 msgstr "Superscript"
 
-#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:296
+#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:297
 #, kde-format
 msgid "Subscript"
 msgstr "Subscript"
@@ -1163,7 +1163,7 @@ msgstr "Speciale tekens"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonInsert)
 #: dialogs/InsertCharacter.cpp:26 dialogs/ManageBookmark.ui:34
-#: ReferencesTool.cpp:114 TextTool.cpp:2354
+#: ReferencesTool.cpp:114 TextTool.cpp:2388
 #, kde-format
 msgid "Insert"
 msgstr "Invoegen"
@@ -2095,7 +2095,7 @@ msgstr "Bibliotheek van formats van niveaus"
 
 #. i18n: ectx: property (text), widget (QPushButton, bDelete)
 #: dialogs/SimpleParagraphWidget.cpp:301 dialogs/SimpleParagraphWidget.cpp:356
-#: dialogs/StyleManager.ui:104 TextTool.cpp:2733
+#: dialogs/StyleManager.ui:104 TextTool.cpp:2767
 #, kde-format
 msgid "Delete"
 msgstr "Verwijderen"
@@ -2164,13 +2164,13 @@ msgid "Another style named '%1' already exist. Please choose another name."
 msgstr "Een andere stijl genaamd '%1' bestaat al. Kies een andere naam."
 
 #. i18n: ectx: attribute (title), widget (QListView, paragraphStylesListView)
-#: dialogs/StyleManager.ui:52 TextTool.cpp:2342
+#: dialogs/StyleManager.ui:52 TextTool.cpp:2376
 #, kde-format
 msgid "Paragraph"
 msgstr "Paragraaf"
 
 #. i18n: ectx: attribute (title), widget (QListView, characterStylesListView)
-#: dialogs/StyleManager.ui:66 TextTool.cpp:2340
+#: dialogs/StyleManager.ui:66 TextTool.cpp:2374
 #, kde-format
 msgid "Character"
 msgstr "Teken"
@@ -2256,46 +2256,43 @@ msgstr "Geen"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space between the cell border and its content"
-msgstr ""
+msgstr "Ruimte tussen de celrand en de inhoud ervan"
 
 #: dialogs/TableCellsWidget.cpp:60
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgctxt "@label"
 msgid "Background:"
-msgstr "Achtergrond"
+msgstr "Achtergrond:"
 
 #: dialogs/TableCellsWidget.cpp:65
-#, fuzzy, kde-format
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align to top"
-msgstr "Links uitlijnen"
+msgstr "Bovenaan uitlijnen"
 
 #: dialogs/TableCellsWidget.cpp:66
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Center vertically"
-msgstr ""
+msgstr "Verticaal centreren"
 
 #: dialogs/TableCellsWidget.cpp:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Align to bottom"
-msgstr ""
+msgstr "Onderaan uitlijnen"
 
 #: dialogs/TableCellsWidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Alignment:"
+#, kde-format
 msgctxt "@label"
 msgid "Vertical alignment:"
-msgstr "Uitlijning:"
+msgstr "Verticale uitlijning:"
 
 #: dialogs/TableCellsWidget.cpp:80
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Padding:"
-msgstr ""
+msgstr "Opvulling:"
 
 #: dialogs/TableDialog.cpp:14
 #, kde-format
@@ -2345,65 +2342,61 @@ msgid "Fit to available surrounding"
 msgstr "Aan de beschikbare omgeving aanpassen"
 
 #: dialogs/TableGeometryWidget.cpp:54
-#, fuzzy, kde-format
-#| msgid "Automatic Numbering:"
+#, kde-format
 msgctxt "@item:valuesuffix table size"
 msgid "Automatic"
-msgstr "Automatische nummering:"
+msgstr "Automatisch"
 
 #: dialogs/TableGeometryWidget.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Width of the table"
-msgstr ""
+msgstr "Breedte in van de tabel"
 
 #: dialogs/TableGeometryWidget.cpp:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space above the table"
-msgstr ""
+msgstr "Ruimte boven de tabel"
 
 #: dialogs/TableGeometryWidget.cpp:68
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space below the table"
-msgstr ""
+msgstr "Ruimte onder de tabel"
 
 #: dialogs/TableGeometryWidget.cpp:69
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Width of the selected columns"
-msgstr ""
+msgstr "Breedte van de geselecteerde kolommen"
 
 #: dialogs/TableGeometryWidget.cpp:70
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Minimum height of the selected rows"
-msgstr ""
+msgstr "Minimum hoogte van de geselecteerde rijen"
 
 #: dialogs/TableGeometryWidget.cpp:75
 #, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Full width"
-msgstr ""
+msgstr "Volledige breedte"
 
 #: dialogs/TableGeometryWidget.cpp:76
 #, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Percentage"
-msgstr ""
+msgstr "Percentage"
 
 #: dialogs/TableGeometryWidget.cpp:77
-#, fuzzy, kde-format
-#| msgctxt "Line spacing type"
-#| msgid "Fixed"
+#, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Fixed"
 msgstr "Vast"
 
 #: dialogs/TableGeometryWidget.cpp:79
-#, fuzzy, kde-format
-#| msgid " %"
+#, kde-format
 msgctxt "@item:valuesuffix percent"
 msgid " %"
 msgstr " %"
@@ -2412,39 +2405,34 @@ msgstr " %"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Width of the table, as a share of the text area"
-msgstr ""
+msgstr "Breedte in van de tabel, als onderdeel van het tekstgebied"
 
 #: dialogs/TableGeometryWidget.cpp:86
-#, fuzzy, kde-format
-#| msgid "Width"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Width:"
-msgstr "Breedte"
+msgstr "Breedte:"
 
 #: dialogs/TableGeometryWidget.cpp:91
-#, fuzzy, kde-format
-#| msgid "Insert a table into the document."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align table to the left"
-msgstr "Een tabel in het document invoegen."
+msgstr "Tabel links uitlijnen"
 
 #: dialogs/TableGeometryWidget.cpp:92
-#, fuzzy, kde-format
-#| msgctxt "Text alignment"
-#| msgid "Centered"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Center table"
-msgstr "Gecentreerd"
+msgstr "Tabel centreren"
 
 #: dialogs/TableGeometryWidget.cpp:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Align table to the right"
-msgstr ""
+msgstr "Tabel rechts uitlijnen"
 
 #: dialogs/TableGeometryWidget.cpp:105
-#, fuzzy, kde-format
-#| msgid "Alignment:"
+#, kde-format
 msgctxt "@label"
 msgid "Alignment:"
 msgstr "Uitlijning:"
@@ -2453,32 +2441,28 @@ msgstr "Uitlijning:"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing above:"
-msgstr ""
+msgstr "Spatiëring boven:"
 
 #: dialogs/TableGeometryWidget.cpp:108
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing below:"
-msgstr ""
+msgstr "Spatiëring onder:"
 
 #: dialogs/TableGeometryWidget.cpp:116
-#, fuzzy, kde-format
-#| msgid "Fixed column width:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Column width:"
-msgstr "Vaste kolombreedte:"
+msgstr "Kolombreedte:"
 
 #: dialogs/TableGeometryWidget.cpp:117
-#, fuzzy, kde-format
-#| msgid "Right:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Row height:"
-msgstr "Rechts:"
+msgstr "Rijhoogte:"
 
 #: dialogs/TableGeometryWidget.cpp:244
-#, fuzzy, kde-format
-#| msgctxt "Name of the style"
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Naam:"
@@ -2487,33 +2471,31 @@ msgstr "Naam:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow table to split across pages"
-msgstr ""
+msgstr "Toestaan ​​dat een tabel over pagina's wordt gesplitst"
 
 #: dialogs/TableLayoutWidget.cpp:26
-#, fuzzy, kde-format
-#| msgid " Start of next page "
+#, kde-format
 msgctxt "@option:check"
 msgid "Keep row on one page"
-msgstr " Begin van de volgende pagina "
+msgstr "Houd de rij op één pagina"
 
 #: dialogs/TableLayoutWidget.cpp:27
-#, fuzzy, kde-format
-#| msgid " Start of next page "
+#, kde-format
 msgctxt "@option:check"
 msgid "Start table on a new page"
-msgstr " Begin van de volgende pagina "
+msgstr "Begin tabel op nieuwe pagina"
 
 #: dialogs/TableLayoutWidget.cpp:31
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Rows at the top of the table that are repeated on each page"
-msgstr ""
+msgstr "Rijen bovenaan de tabel die op elke pagina worden herhaald"
 
 #: dialogs/TableLayoutWidget.cpp:32
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Heading rows:"
-msgstr ""
+msgstr "Koprijen:"
 
 #: dialogs/TableOfContentsConfigure.cpp:61
 #, kde-format
@@ -2628,127 +2610,121 @@ msgid "Table Of Contents"
 msgstr "Inhoudsopgave"
 
 #: dialogs/TableStyleWidget.cpp:101
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgctxt "table style"
 msgid "Minimal"
-msgstr "Minimum:"
+msgstr "Minimaal"
 
 #: dialogs/TableStyleWidget.cpp:142
 #, kde-format
 msgctxt "table style"
 msgid "Invoice"
-msgstr ""
+msgstr "Rekening"
 
 #: dialogs/TableStyleWidget.cpp:156
 #, kde-format
 msgctxt "table style"
 msgid "Grid"
-msgstr ""
+msgstr "Raster"
 
 #: dialogs/TableStyleWidget.cpp:158
 #, kde-format
 msgctxt "table style"
 msgid "Blue"
-msgstr ""
+msgstr "Blauw"
 
 #: dialogs/TableStyleWidget.cpp:159
 #, kde-format
 msgctxt "table style"
 msgid "Green"
-msgstr ""
+msgstr "Groen"
 
 #: dialogs/TableStyleWidget.cpp:160
-#, fuzzy, kde-format
-#| msgid "Changes"
+#, kde-format
 msgctxt "table style"
 msgid "Orange"
-msgstr "Wijzigen"
+msgstr "Oranje"
 
 #: dialogs/TableStyleWidget.cpp:161
 #, kde-format
 msgctxt "table style"
 msgid "Gray"
-msgstr ""
+msgstr "Grijs"
 
 #: dialogs/TableStyleWidget.cpp:162
 #, kde-format
 msgctxt "table style"
 msgid "Navy"
-msgstr ""
+msgstr "Navy"
 
 #: dialogs/TableStyleWidget.cpp:163
 #, kde-format
 msgctxt "table style"
 msgid "Olive"
-msgstr ""
+msgstr "Olijf"
 
 #: dialogs/TableStyleWidget.cpp:164
 #, kde-format
 msgctxt "table style"
 msgid "Yellow"
-msgstr ""
+msgstr "Geel"
 
 #: dialogs/TableStyleWidget.cpp:165
 #, kde-format
 msgctxt "table style"
 msgid "Ledger"
-msgstr ""
+msgstr "Grootboek"
 
 #: dialogs/TableStyleWidget.cpp:166
 #, kde-format
 msgctxt "table style"
 msgid "Rose"
-msgstr ""
+msgstr "Rose"
 
 #: dialogs/TableStyleWidget.cpp:397
-#, fuzzy, kde-format
-#| msgid "Table Title"
+#, kde-format
 msgctxt "@label"
 msgid "Table style"
-msgstr "Tabeltitel"
+msgstr "Tabelstijl"
 
 #: dialogs/TableStyleWidget.cpp:402
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Header row"
-msgstr ""
+msgstr "Koprij"
 
 #: dialogs/TableStyleWidget.cpp:403
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "First Line:"
+#, kde-format
 msgctxt "@option:check table style"
 msgid "First column"
-msgstr "Eerste regel:"
+msgstr "Eerste kolom"
 
 #: dialogs/TableStyleWidget.cpp:404
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Total row"
-msgstr ""
+msgstr "Totaalrij"
 
 #: dialogs/TableStyleWidget.cpp:405
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Last column"
-msgstr ""
+msgstr "Laatste kolom"
 
 #: dialogs/TableStyleWidget.cpp:406
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Banded rows"
-msgstr ""
+msgstr "Rijen met banden"
 
 #: dialogs/TableStyleWidget.cpp:407
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Banded columns"
-msgstr ""
+msgstr "Kolommen met banden"
 
 #: dialogs/TableStyleWidget.cpp:460
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox table style"
 msgid "None"
 msgstr "Geen"
@@ -2758,7 +2734,7 @@ msgstr "Geen"
 msgid "Insert a Table of Contents into the document."
 msgstr "Een inhoudsopgave in het document invoegen."
 
-#: ReferencesTool.cpp:118 TextTool.cpp:417
+#: ReferencesTool.cpp:118 TextTool.cpp:418
 #, kde-format
 msgid "Insert Custom..."
 msgstr "Eigen invoegen..."
@@ -2936,22 +2912,19 @@ msgid "Review"
 msgstr "Nakijken"
 
 #: TableTool.cpp:36
-#, fuzzy, kde-format
-#| msgid "Columns and rows"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Rows, Columns and Borders"
-msgstr "Kolommen en rijen"
+msgstr "Rijen, kolommen en randen"
 
 #: TableTool.cpp:40
-#, fuzzy, kde-format
-#| msgid "Page"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Pages"
-msgstr "Pagina"
+msgstr "Pagina's"
 
 #: TableTool.cpp:53
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Style"
 msgstr "Stijl"
@@ -2960,25 +2933,22 @@ msgstr "Stijl"
 #, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Geometry"
-msgstr ""
+msgstr "Geometrie"
 
 #: TableTool.cpp:61
-#, fuzzy, kde-format
-#| msgid "Merge Cells"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Cells"
-msgstr "Cellen samenvoegen"
+msgstr "Cellen"
 
 #: TableTool.cpp:75
-#, fuzzy, kde-format
-#| msgid "Position"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Protection"
-msgstr "Positie"
+msgstr "Bescherming"
 
 #: TableTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Table"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Table"
 msgstr "Tabel"
@@ -2998,376 +2968,368 @@ msgstr "Een vorm die tekst weergeeft"
 msgid "Text Shape"
 msgstr "Tekstvorm"
 
-#: TextTool.cpp:213
+#: TextTool.cpp:214
 #, kde-format
 msgid "Configure current section"
 msgstr "Huidige sectie configureren"
 
-#: TextTool.cpp:217
+#: TextTool.cpp:218
 #, kde-format
 msgid "Insert new section"
 msgstr "Nieuwe sectie invoegen"
 
-#: TextTool.cpp:221
+#: TextTool.cpp:222
 #, kde-format
 msgid "Insert paragraph between sections"
 msgstr "Alinea invoegen tussen secties"
 
-#: TextTool.cpp:225
+#: TextTool.cpp:226
 #, kde-format
 msgid "Paste As Text"
 msgstr "Als tekst plakken"
 
-#: TextTool.cpp:230
+#: TextTool.cpp:231
 #, kde-format
 msgid "Bold"
 msgstr "Vet"
 
-#: TextTool.cpp:236
+#: TextTool.cpp:237
 #, kde-format
 msgid "Italic"
 msgstr "Cursief"
 
-#: TextTool.cpp:242
+#: TextTool.cpp:243
 #, kde-format
 msgctxt "Text formatting"
 msgid "Underline"
 msgstr "Onderstrepen"
 
-#: TextTool.cpp:248
+#: TextTool.cpp:249
 #, kde-format
 msgid "Strikethrough"
 msgstr "Doorhalen"
 
-#: TextTool.cpp:254
+#: TextTool.cpp:255
 #, kde-format
 msgid "Align Left"
 msgstr "Links uitlijnen"
 
-#: TextTool.cpp:261
+#: TextTool.cpp:262
 #, kde-format
 msgid "Align Right"
 msgstr "Rechts uitlijnen"
 
-#: TextTool.cpp:268
+#: TextTool.cpp:269
 #, kde-format
 msgid "Align Center"
 msgstr "Centreren"
 
-#: TextTool.cpp:276
+#: TextTool.cpp:277
 #, kde-format
 msgid "Align Block"
 msgstr "Als blok uitlijnen"
 
-#: TextTool.cpp:283
+#: TextTool.cpp:284
 #, kde-format
 msgid "Change text direction"
 msgstr "Tekstrichting wijzigen"
 
-#: TextTool.cpp:285
+#: TextTool.cpp:286
 #, kde-format
 msgid "Change writing direction"
 msgstr "Schrijfrichting wijzigen"
 
-#: TextTool.cpp:304
+#: TextTool.cpp:305
 #, kde-format
 msgid "Increase Indent"
 msgstr "Meer inspringen"
 
-#: TextTool.cpp:310
+#: TextTool.cpp:311
 #, kde-format
 msgid "Decrease Indent"
 msgstr "Minder inspringen"
 
-#: TextTool.cpp:314
+#: TextTool.cpp:315
 #, kde-format
 msgid "Toggle List or List Level Formatting"
 msgstr "Lijst of formattering van lijstniveau omschakelen"
 
-#: TextTool.cpp:315
+#: TextTool.cpp:316
 #, kde-format
 msgid "Toggle list on/off, or change format of current level"
 msgstr "Lijst aan/uit, of wijzig format van huidige niveau"
 
-#: TextTool.cpp:318
+#: TextTool.cpp:319
 #, kde-format
 msgid "Increase Font Size"
 msgstr "Tekengrootte groter"
 
-#: TextTool.cpp:323
+#: TextTool.cpp:324
 #, kde-format
 msgid "Decrease Font Size"
 msgstr "Tekengrootte kleiner"
 
-#: TextTool.cpp:329
+#: TextTool.cpp:330
 #, kde-format
 msgid "Font Family"
 msgstr "Lettertypefamilie"
 
-#: TextTool.cpp:333
+#: TextTool.cpp:334
 #, kde-format
 msgid "Variable"
 msgstr "Variabele"
 
-#: TextTool.cpp:337
+#: TextTool.cpp:338
 #, kde-format
 msgid "Insert Non-Breaking Space"
 msgstr "Niet af te breken spatie invoegen"
 
-#: TextTool.cpp:342
+#: TextTool.cpp:343
 #, kde-format
 msgid "Insert Non-Breaking Hyphen"
 msgstr "Vast koppelteken invoegen"
 
-#: TextTool.cpp:347
+#: TextTool.cpp:348
 #, kde-format
 msgid "Insert Index"
 msgstr "Index invoegen"
 
-#: TextTool.cpp:352
+#: TextTool.cpp:353
 #, kde-format
 msgid "Insert Soft Hyphen"
 msgstr "Zacht koppelteken invoegen"
 
-#: TextTool.cpp:358
+#: TextTool.cpp:359
 #, kde-format
 msgid "Line Break"
 msgstr "Regelafbreking"
 
-#: TextTool.cpp:363
+#: TextTool.cpp:364
 #, kde-format
 msgid "Page Break"
 msgstr "Pagina-einde"
 
-#: TextTool.cpp:367
+#: TextTool.cpp:368
 #, kde-format
 msgid "Insert a page break"
 msgstr "Einde pagina invoegen"
 
-#: TextTool.cpp:368
+#: TextTool.cpp:369
 #, kde-format
 msgid "All text after this point will be moved into the next page."
 msgstr ""
 "Alle tekst die na dit punt is ingevoerd zal naar de volgende pagina worden "
 "verplaatst."
 
-#: TextTool.cpp:371
+#: TextTool.cpp:372
 #, kde-format
 msgid "Font..."
 msgstr "Lettertype..."
 
-#: TextTool.cpp:374
+#: TextTool.cpp:375
 #, kde-format
 msgid "Change character size, font, boldface, italics etc."
 msgstr ""
 "Wijzig de tekengrootte, het lettertype, de opmaak van het lettertype, etc."
 
-#: TextTool.cpp:375
+#: TextTool.cpp:376
 #, kde-format
 msgid "Change the attributes of the currently selected characters."
 msgstr "Wijzig de attributen voor de geselecteerde tekens."
 
-#: TextTool.cpp:378
+#: TextTool.cpp:379
 #, kde-format
 msgid "Font Size"
 msgstr "Tekengrootte"
 
-#: TextTool.cpp:384
+#: TextTool.cpp:385
 #, kde-format
 msgid "Text Color..."
 msgstr "Tekstkleur..."
 
-#: TextTool.cpp:385
+#: TextTool.cpp:386
 #, kde-format
 msgid "Text Color"
 msgstr "Tekstkleur"
 
-#: TextTool.cpp:391
+#: TextTool.cpp:392
 #, kde-format
 msgid "Background Color..."
 msgstr "Achtergrondkleur..."
 
-#: TextTool.cpp:392
+#: TextTool.cpp:393
 #, kde-format
 msgid "Background"
 msgstr "Achtergrond"
 
-#: TextTool.cpp:396
+#: TextTool.cpp:397
 #, kde-format
 msgid "Auto Resize To Content"
 msgstr "Automatisch grootte wijzigen naar inhoud"
 
-#: TextTool.cpp:401
+#: TextTool.cpp:402
 #, kde-format
 msgid "Grow To Fit Width"
 msgstr "Groter maken om in de breedte te passen"
 
-#: TextTool.cpp:406
+#: TextTool.cpp:407
 #, kde-format
 msgid "Grow To Fit Height"
 msgstr "Groter maken om in de hoogte te passen"
 
-#: TextTool.cpp:411
+#: TextTool.cpp:412
 #, kde-format
 msgid "Shrink To Fit"
 msgstr "Kleiner maken om te passen"
 
-#: TextTool.cpp:419
+#: TextTool.cpp:420
 #, kde-format
 msgid "Insert a table into the document."
 msgstr "Een tabel in het document invoegen."
 
-#: TextTool.cpp:422
-#, fuzzy, kde-format
-#| msgid "Insert Row Above"
+#: TextTool.cpp:423
+#, kde-format
 msgctxt "@action"
 msgid "Insert Row Above"
 msgstr "Rij erboven invoegen"
 
-#: TextTool.cpp:423
+#: TextTool.cpp:424
 #, kde-format
 msgid "Insert Row Above"
 msgstr "Rij erboven invoegen"
-
-#: TextTool.cpp:427
-#, fuzzy, kde-format
-#| msgid "Insert Row Below"
-msgctxt "@action"
-msgid "Insert Row Below"
-msgstr "Rij eronder invoegen"
 
 #: TextTool.cpp:428
 #, kde-format
+msgctxt "@action"
 msgid "Insert Row Below"
 msgstr "Rij eronder invoegen"
 
-#: TextTool.cpp:432
-#, fuzzy, kde-format
-#| msgid "Insert Column Left"
-msgctxt "@action"
-msgid "Insert Column Left"
-msgstr "Kolom links invoegen"
+#: TextTool.cpp:429
+#, kde-format
+msgid "Insert Row Below"
+msgstr "Rij eronder invoegen"
 
 #: TextTool.cpp:433
 #, kde-format
+msgctxt "@action"
 msgid "Insert Column Left"
 msgstr "Kolom links invoegen"
 
-#: TextTool.cpp:437
-#, fuzzy, kde-format
-#| msgid "Insert Column Right"
-msgctxt "@action"
-msgid "Insert Column Right"
-msgstr "Kolom rechts invoegen"
+#: TextTool.cpp:434
+#, kde-format
+msgid "Insert Column Left"
+msgstr "Kolom links invoegen"
 
 #: TextTool.cpp:438
 #, kde-format
+msgctxt "@action"
 msgid "Insert Column Right"
 msgstr "Kolom rechts invoegen"
 
-#: TextTool.cpp:442
-#, fuzzy, kde-format
-#| msgid "Delete Column"
-msgctxt "@action"
-msgid "Delete Column"
-msgstr "Kolom verwijderen"
+#: TextTool.cpp:439
+#, kde-format
+msgid "Insert Column Right"
+msgstr "Kolom rechts invoegen"
 
 #: TextTool.cpp:443
 #, kde-format
+msgctxt "@action"
 msgid "Delete Column"
 msgstr "Kolom verwijderen"
 
-#: TextTool.cpp:447
-#, fuzzy, kde-format
-#| msgid "Delete Row"
+#: TextTool.cpp:444
+#, kde-format
+msgid "Delete Column"
+msgstr "Kolom verwijderen"
+
+#: TextTool.cpp:448
+#, kde-format
 msgctxt "@action"
 msgid "Delete Row"
 msgstr "Rij verwijderen"
 
-#: TextTool.cpp:448
+#: TextTool.cpp:449
 #, kde-format
 msgid "Delete Row"
 msgstr "Rij verwijderen"
 
-#: TextTool.cpp:452
+#: TextTool.cpp:453
 #, kde-format
 msgid "Merge Cells"
 msgstr "Cellen samenvoegen"
 
-#: TextTool.cpp:456
+#: TextTool.cpp:457
 #, kde-format
 msgid "Split Cells"
 msgstr "Cellen opsplitsen"
 
-#: TextTool.cpp:460
-#, fuzzy, kde-format
-#| msgid "Merge Cells"
+#: TextTool.cpp:461
+#, kde-format
 msgctxt "@action"
 msgid "Protect Cells"
-msgstr "Cellen samenvoegen"
+msgstr "Cellen beschermen"
 
-#: TextTool.cpp:462
+#: TextTool.cpp:463
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prevent the selected cells from being edited"
-msgstr ""
+msgstr "Voorkom dat de geselecteerde cellen kunnen worden bewerkt"
 
-#: TextTool.cpp:469
-#, fuzzy, kde-format
-#| msgid "Insert Table"
+#: TextTool.cpp:470
+#, kde-format
 msgctxt "@action"
 msgid "Protect Table"
-msgstr "Tabel invoegen"
+msgstr "Tabel beschermen"
 
-#: TextTool.cpp:471
+#: TextTool.cpp:472
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prevent rows and columns from being added, removed or resized"
 msgstr ""
+"Voorkomen dat rijen en kolommen worden toegevoegd, verwijderd of van grootte "
+"worden gewijzigd"
 
-#: TextTool.cpp:478
-#, fuzzy, kde-format
-#| msgid "Delete"
+#: TextTool.cpp:479
+#, kde-format
 msgctxt "@action"
 msgid "Delete Table"
-msgstr "Verwijderen"
+msgstr "Tabel verwijderen"
 
-#: TextTool.cpp:485
+#: TextTool.cpp:486
 #, kde-format
 msgctxt "@action"
 msgid "Distribute Columns Evenly"
-msgstr ""
-
-#: TextTool.cpp:493
-#, fuzzy, kde-format
-#| msgid "Background"
-msgctxt "@action"
-msgid "Cell Background"
-msgstr "Achtergrond"
+msgstr "Kolommen gelijkmatig verdelen"
 
 #: TextTool.cpp:494
 #, kde-format
+msgctxt "@action"
+msgid "Cell Background"
+msgstr "Celachtergrond"
+
+#: TextTool.cpp:495
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Fill the selected cells with a color"
-msgstr ""
+msgstr "Vul de geselecteerde cellen met een kleur"
 
-#: TextTool.cpp:519
+#: TextTool.cpp:520
 #, kde-format
 msgid "Select a border style and paint that style onto a table"
 msgstr "Selecteer een stijl voor de rand pas die stijl toe op een tabel"
 
-#: TextTool.cpp:523
+#: TextTool.cpp:524
 #, kde-format
 msgid "Paragraph..."
 msgstr "Alinea..."
 
-#: TextTool.cpp:526
+#: TextTool.cpp:527
 #, kde-format
 msgid "Change paragraph margins, text flow, borders, bullets, numbering etc."
 msgstr ""
 "Wijzig de alineamarges, tekstloop, randen, opsommingen, nummering, etc."
 
-#: TextTool.cpp:528
+#: TextTool.cpp:529
 #, kde-format
 msgid ""
 "<p>Change paragraph margins, text flow, borders, bullets, numbering etc.</"
@@ -3380,17 +3342,17 @@ msgstr ""
 "te wijzigen.</p><p>Als er geen tekst is geselecteerd zal de alinea waarin de "
 "cursor zich bevindt worden gewijzigd.</p>"
 
-#: TextTool.cpp:532
+#: TextTool.cpp:533
 #, kde-format
 msgid "Style Manager..."
 msgstr "Stijlenbeheer..."
 
-#: TextTool.cpp:534
+#: TextTool.cpp:535
 #, kde-format
 msgid "Change attributes of styles"
 msgstr "Stijlattributen wijzigen"
 
-#: TextTool.cpp:535
+#: TextTool.cpp:536
 #, kde-format
 msgid ""
 "<p>Change font and paragraph attributes of styles.</p><p>Multiple styles can "
@@ -3399,106 +3361,106 @@ msgstr ""
 "<p>Wijzig de lettertype- en alinea-attributen van de stijlen.</p><p>Meerdere "
 "stijlen kunnen worden gewijzigd via het dialoogvenster.</p>"
 
-#: TextTool.cpp:542
+#: TextTool.cpp:543
 #, kde-format
 msgid "Special Character..."
 msgstr "Speciaal teken..."
 
-#: TextTool.cpp:546
+#: TextTool.cpp:547
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard"
 msgstr ""
 "Voeg één of meerdere speciale tekens in die u niet op uw toetsenbord terug "
 "kunt vinden"
 
-#: TextTool.cpp:547
+#: TextTool.cpp:548
 #, kde-format
 msgid "Insert one or more symbols or characters not found on the keyboard."
 msgstr ""
 "Voeg één of meerdere speciale tekens in die u niet op uw toetsenbord terug "
 "kunt vinden."
 
-#: TextTool.cpp:550
+#: TextTool.cpp:551
 #, kde-format
 msgid "Repaint"
 msgstr "Opnieuw tekenen"
 
-#: TextTool.cpp:555
+#: TextTool.cpp:556
 #, kde-format
 msgid "Insert Comment"
 msgstr "Commentaar invoegen"
 
-#: TextTool.cpp:639
+#: TextTool.cpp:640
 #, kde-format
 msgid "Insertion"
 msgstr "Invoeging"
 
-#: TextTool.cpp:641
+#: TextTool.cpp:642
 #, kde-format
 msgid "Deletion"
 msgstr "Verwijdering"
 
-#: TextTool.cpp:643
+#: TextTool.cpp:644
 #, kde-format
 msgid "Formatting"
 msgstr "Opmaak"
 
-#: TextTool.cpp:658
+#: TextTool.cpp:659
 #, kde-format
 msgid "Ctrl+click to go to link "
 msgstr "Ctrl+klik om naar de koppeling te gaan "
 
-#: TextTool.cpp:665
+#: TextTool.cpp:666
 #, kde-format
 msgid "Ctrl+click to go to the note "
 msgstr "Ctrl+klik om naar de notitie te gaan "
 
-#: TextTool.cpp:671
+#: TextTool.cpp:672
 #, kde-format
 msgid "Ctrl+click to go to the note reference"
 msgstr "Ctrl+klik om naar de referentie van de notitie te gaan "
 
-#: TextTool.cpp:768
+#: TextTool.cpp:777
 #, kde-format
 msgid "follows along"
 msgstr "volgt langs"
 
-#: TextTool.cpp:798
+#: TextTool.cpp:807
 #, kde-format
 msgid "Press shift to not resize this"
 msgstr "Druk Shift in om dit niet van grootte te wijzigen"
 
-#: TextTool.cpp:999
+#: TextTool.cpp:1010
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
 msgstr "Randformattering wijzigen"
 
-#: TextTool.cpp:1212
+#: TextTool.cpp:1223
 msgctxt "(qtundo-format)"
 msgid "Cut"
 msgstr "Knippen"
 
-#: TextTool.cpp:1472
+#: TextTool.cpp:1504
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Kolombreedte aanpassen"
 
-#: TextTool.cpp:1516
+#: TextTool.cpp:1548
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Rijhoogte aanpassen"
 
-#: TextTool.cpp:2351
+#: TextTool.cpp:2385
 #, kde-format
 msgid "Table"
 msgstr "Tabel"
 
-#: TextTool.cpp:2728 TextTool.cpp:2733
+#: TextTool.cpp:2762 TextTool.cpp:2767
 #, kde-format
 msgid "Autocorrection"
 msgstr "Autocorrectie"
 
-#: TextTool.cpp:2728
+#: TextTool.cpp:2762
 #, kde-format
 msgid "Key Press"
 msgstr "Toetsaanslag"

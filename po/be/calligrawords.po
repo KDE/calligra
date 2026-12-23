@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2007-01-26 06:23+0100\n"
 "Last-Translator: Siarhei Liantsevich <serzh.by@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -97,9 +97,9 @@ msgstr "Змяніць значэнне поля на"
 msgid "&Tools"
 msgstr ""
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
+#: part/commands/KWChangePageStyleCommand.cpp:22
 #, fuzzy
-msgctxt "(qtundo-format)"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Стыль урэзкі:"
 
@@ -108,12 +108,6 @@ msgstr "Стыль урэзкі:"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "Уставіць старонку"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "Уласцівасці ўрэзкі"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 #, fuzzy
@@ -530,43 +524,6 @@ msgstr ""
 msgid "Distance Between Shape and Text:"
 msgstr "Адлегласць паміж урэзкай і тэкстам"
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, fuzzy, kde-format
-msgid "Columns"
-msgstr "Слупкі"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-msgid "Style"
-msgstr "Стыль:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-msgid "Clone"
-msgstr "Развітанне"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, fuzzy, kde-format
-msgid "Delete"
-msgstr "Выдаліць радок"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-#, fuzzy
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "Стыль урэзкі:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, fuzzy, kde-format
-msgid "Clone Page Style"
-msgstr "Стыль урэзкі:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -657,6 +614,12 @@ msgstr "Памер і становішча"
 #, fuzzy, kde-format
 msgid "Page Size && Margins"
 msgstr "Старонка"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, fuzzy, kde-format
+msgid "Columns"
+msgstr "Слупкі"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1393,7 +1356,7 @@ msgstr "Загаловак 3"
 msgid "Bullet List"
 msgstr "Маркіраваны спіс"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr ""
@@ -1498,32 +1461,32 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 msgid "Shape Properties..."
 msgstr "Уласцівасці ўрэзкі"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, fuzzy, kde-format
 msgid "Create Template From Document..."
 msgstr "Стварыць шаблон з дакумента..."
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, fuzzy, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Захаваць дакумент і выкарыстаць яго пазней як шаблон"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, fuzzy, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1532,17 +1495,22 @@ msgstr ""
 "Вы можаце захаваць гэты дакумент як шаблон. <br> <br>Вы можаце выкарыстаць "
 "новы шаблон пры стварэнні новага дакумента."
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, fuzzy, kde-format
+msgid "Delete"
+msgstr "Выдаліць радок"
+
+#: part/KWView.cpp:311
 #, fuzzy, kde-format
 msgid "Show Formatting Characters"
 msgstr "Недрукавальныя знакі"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, fuzzy, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Пераключэнне паказу недрукавальных знакаў"
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, fuzzy, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1553,34 +1521,34 @@ msgstr ""
 "недрукавальных знакаў у дакуменце будуць паказаныя знакі табуляцыі, прабелу, "
 "перакладу радкі і іншыя недрукавальныя знакі."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Межы табліцы"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, fuzzy, kde-format
 msgid "Turns the border display on and off"
 msgstr "Перамыкае паказ меж урэзак"
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, fuzzy, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1591,17 +1559,17 @@ msgstr ""
 "опцыя можа спатрэбіцца, калі вы жадаеце праглядзець, як будзе выглядаць "
 "дакумент пры друку."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 msgid "Show Table Borders"
 msgstr "Межы табліцы"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Пераключэнне паказу недрукавальных знакаў"
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, fuzzy, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -1611,17 +1579,17 @@ msgstr ""
 "недрукавальных знакаў у дакуменце будуць паказаныя знакі табуляцыі, прабелу, "
 "перакладу радкі і іншыя недрукавальныя знакі."
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, fuzzy, kde-format
 msgid "Show Section Bounds"
 msgstr "Змена опцый аўтавыпраўлення"
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, fuzzy, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Пераключэнне паказу недрукавальных знакаў"
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, fuzzy, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -1631,17 +1599,17 @@ msgstr ""
 "недрукавальных знакаў у дакуменце будуць паказаныя знакі табуляцыі, прабелу, "
 "перакладу радкі і іншыя недрукавальныя знакі."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, fuzzy, kde-format
 msgid "Show Rulers"
 msgstr "Паказаць лінейкі"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "Паказаць або схаваць лінейкі"
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, fuzzy, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1654,105 +1622,313 @@ msgstr ""
 "могуць быць скарыстаныя для размяшчэння пазіцый табуляцыі. <p>Выключэнне "
 "гэтай опцыі выключыць паказ лінеек."
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "Прывязаць да сеткі"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, fuzzy, kde-format
 msgid "Show Status Bar"
 msgstr "Паказаць радок стану"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, fuzzy, kde-format
 msgid "Shows or hides the status bar"
 msgstr "Паказаць радок стану"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 msgid "Configure..."
 msgstr "Налада..."
 
-#: part/KWView.cpp:398
+#: part/KWView.cpp:410
 #, fuzzy, kde-format
-msgid "Page Layout..."
+msgctxt "@action"
+msgid "Page Layout"
 msgstr "Старонка..."
 
-#: part/KWView.cpp:400
-#, fuzzy, kde-format
-msgid "Change properties of entire page"
-msgstr "Змена ўласцівасцяў старонкі"
-
-#: part/KWView.cpp:402
-#, fuzzy, kde-format
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+#: part/KWView.cpp:412
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
-"Змена ўласцівасцяў старонкі.<p> Вы можаце змяніць памер паперы, арыентацыю, "
-"памеры калантытулаў і калонак."
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, fuzzy, kde-format
 msgid "Create Header"
 msgstr "Стварыць тэкставую ўрэзку"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 msgid "Create Footer"
 msgstr "Стварыць тэкставую ўрэзку"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 msgid "Show Comments"
 msgstr "Выдаліць каментар"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, fuzzy, kde-format
 msgid "Shows comments in the document"
 msgstr "Паказваць толькі тэкст дакумента"
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, fuzzy, kde-format
 msgid "Shows or hides word counting in status bar"
 msgstr "Паказаць радок стану"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-msgid "Page Setup"
-msgstr "Заблакаваць змену памеру"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, fuzzy, kde-format
 msgid "Header & Footer"
 msgstr "Ніжні калантытул цотных старонак"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
 #, fuzzy, kde-format
-msgid "Page layout"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "Нумар старонкі"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "Змяніць налады старонкі"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "Стыль урэзкі:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "Фон"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "Ужыць стыль урэзак"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Развітанне"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Выдаліць радок"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "Порт:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "Аўта"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "Галубай"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Водступы"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "Зверху:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "Знізу:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Слупкі"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "Слупкі"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr "Адзінарны інтэрвал"
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "Стыль урэзкі:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "Стыль:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, fuzzy, kde-format
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr "Мэнэджэр стылю ўрэзак"
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, fuzzy, kde-format
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr "Мэнэджэр стылю ўрэзак"
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "Злева"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "Справа"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "Выдаліць вылучаныя вочкі?"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "Увага:"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "Старонка..."
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
 #, fuzzy, kde-format
-msgid "..."
-msgstr "Новы..."
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "Шырыня:"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "Вышыня:"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr "Захоўваць прапорцыі малюнка"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr "Адзінкі вымярэння:"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "Змяніць"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1854,6 +2030,44 @@ msgstr "Толькі тэкст"
 #, fuzzy, kde-format
 msgid "Other text"
 msgstr "Уставіць старонку"
+
+#, fuzzy
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "Уласцівасці ўрэзкі"
+
+#, fuzzy
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Change Page Style"
+#~ msgstr "Стыль урэзкі:"
+
+#, fuzzy
+#~ msgid "Clone Page Style"
+#~ msgstr "Стыль урэзкі:"
+
+#, fuzzy
+#~ msgid "Page Layout..."
+#~ msgstr "Старонка..."
+
+#, fuzzy
+#~ msgid "Change properties of entire page"
+#~ msgstr "Змена ўласцівасцяў старонкі"
+
+#, fuzzy
+#~ msgid ""
+#~ "Change properties of the entire page.<p>Currently you can change paper "
+#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
+#~ msgstr ""
+#~ "Змена ўласцівасцяў старонкі.<p> Вы можаце змяніць памер паперы, "
+#~ "арыентацыю, памеры калантытулаў і калонак."
+
+#, fuzzy
+#~ msgid "Page Setup"
+#~ msgstr "Заблакаваць змену памеру"
+
+#, fuzzy
+#~ msgid "..."
+#~ msgstr "Новы..."
 
 #, fuzzy
 #~ msgid "Semantic Stylesheets..."
@@ -3066,10 +3280,6 @@ msgstr "Уставіць старонку"
 #~ msgstr "Мяжа"
 
 #, fuzzy
-#~ msgid "Edit section"
-#~ msgstr "Змяніць"
-
-#, fuzzy
 #~ msgid "Main"
 #~ msgstr "Толькі тэкст"
 
@@ -3161,28 +3371,12 @@ msgstr "Уставіць старонку"
 #~ msgstr "Пазіцыя"
 
 #, fuzzy
-#~ msgid "Width:"
-#~ msgstr "Шырыня:"
-
-#, fuzzy
-#~ msgid "Height:"
-#~ msgstr "Вышыня:"
-
-#, fuzzy
-#~ msgid "Margins"
-#~ msgstr "Водступы"
-
-#, fuzzy
 #~ msgid "Synchronize changes"
 #~ msgstr "Сінхранізаваць змены"
 
 #, fuzzy
 #~ msgid "Bottom:"
 #~ msgstr "Знізу:"
-
-#, fuzzy
-#~ msgid "Top:"
-#~ msgstr "Зверху:"
 
 #, fuzzy
 #~ msgid "Right:"
@@ -3227,10 +3421,6 @@ msgstr "Уставіць старонку"
 #, fuzzy
 #~ msgid "Changes will be applied to all frames in frameset"
 #~ msgstr "Змены будуць ужытыя да ўсіх урэзак у наборы"
-
-#, fuzzy
-#~ msgid "Retain original aspect ratio"
-#~ msgstr "Захоўваць прапорцыі малюнка"
 
 #, fuzzy
 #~ msgid "Select All Shapes"
@@ -3576,10 +3766,6 @@ msgstr "Уставіць старонку"
 #~ msgstr "Нумарацыя"
 
 #, fuzzy
-#~ msgid "Automatic"
-#~ msgstr "Аўта"
-
-#, fuzzy
 #~ msgid "Footnote"
 #~ msgstr "Зноска"
 
@@ -3664,14 +3850,6 @@ msgstr "Уставіць старонку"
 #~ msgstr "Бок обцяканне тэкстам"
 
 #, fuzzy
-#~ msgid "Left"
-#~ msgstr "Злева"
-
-#, fuzzy
-#~ msgid "Right"
-#~ msgstr "Справа"
-
-#, fuzzy
 #~ msgid "Longest side"
 #~ msgstr "Па найбольшым боку"
 
@@ -3718,10 +3896,6 @@ msgstr "Уставіць старонку"
 #, fuzzy
 #~ msgid "Insert Picture..."
 #~ msgstr "Уставіць малюнак"
-
-#, fuzzy
-#~ msgid "Page Background"
-#~ msgstr "Фон"
 
 #, fuzzy
 #~ msgid "If Text is Too Long for Frame"
@@ -3790,10 +3964,6 @@ msgstr "Уставіць старонку"
 #, fuzzy
 #~ msgid "Add a new page"
 #~ msgstr "Стварыць новую старонку"
-
-#, fuzzy
-#~ msgid "Delete selected pages"
-#~ msgstr "Выдаліць вылучаныя вочкі?"
 
 #, fuzzy
 #~ msgid "Delete Layer"
@@ -4191,10 +4361,6 @@ msgstr "Уставіць старонку"
 #~ msgstr "Сервер:"
 
 #, fuzzy
-#~ msgid "Port:"
-#~ msgstr "Порт:"
-
-#, fuzzy
 #~ msgid "Timeout:"
 #~ msgstr "Час"
 
@@ -4252,16 +4418,8 @@ msgstr "Уставіць старонку"
 #~ "OASIS-сумяшчальным."
 
 #, fuzzy
-#~ msgid "Unit:"
-#~ msgstr "Адзінкі вымярэння:"
-
-#, fuzzy
 #~ msgid "Size:"
 #~ msgstr "Памер (%1):"
-
-#, fuzzy
-#~ msgid "Orientation:"
-#~ msgstr "Увага:"
 
 #, fuzzy
 #~ msgid "Single sided"
@@ -4270,10 +4428,6 @@ msgstr "Уставіць старонку"
 #, fuzzy
 #~ msgid "Whole document:"
 #~ msgstr "Дакумент"
-
-#, fuzzy
-#~ msgid "Right to left"
-#~ msgstr "Галубай"
 
 #, fuzzy
 #~ msgid "Left Edge:"
@@ -5234,10 +5388,6 @@ msgstr "Уставіць старонку"
 #~ "ўсіх кірунках."
 
 #, fuzzy
-#~ msgid "Frame Style Manager"
-#~ msgstr "Мэнэджэр стылю ўрэзак"
-
-#, fuzzy
 #~ msgid "Import From File..."
 #~ msgstr "Імпарт з файла..."
 
@@ -5968,10 +6118,6 @@ msgstr "Уставіць старонку"
 #~ msgstr "Па шырыні"
 
 #, fuzzy
-#~ msgid "Line Spacing &1"
-#~ msgstr "Адзінарны інтэрвал"
-
-#, fuzzy
 #~ msgid "Line Spacing 1.&5"
 #~ msgstr "Паўтарачны інтэрвал"
 
@@ -6626,10 +6772,6 @@ msgstr "Уставіць старонку"
 #~ msgstr "Змяніць шрыфт"
 
 #, fuzzy
-#~ msgid "Change Layout"
-#~ msgstr "Змяніць налады старонкі"
-
-#, fuzzy
 #~ msgid "You must select a frame first."
 #~ msgstr "Вы павінны вылучыць урэзку."
 
@@ -6713,10 +6855,6 @@ msgstr "Уставіць старонку"
 #, fuzzy
 #~ msgid "Apply Framestyle to Frames"
 #~ msgstr "Ужыць стыль урэзак да ўрэзак"
-
-#, fuzzy
-#~ msgid "Apply Framestyle"
-#~ msgstr "Ужыць стыль урэзак"
 
 #, fuzzy
 #~ msgid "Apply Tablestyle to Frame"

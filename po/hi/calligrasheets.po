@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2021-08-21 16:25+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: kde-hindi\n"
@@ -14367,7 +14367,7 @@ msgstr "उप-योग...(&S)"
 msgid "Sheet %1 could not be found for printing"
 msgstr "छापने के लिए शीट %1 नहीं मिला"
 
-#: part/PrintJob.cpp:286
+#: part/PrintJob.cpp:289
 #, fuzzy, kde-format
 #| msgid "Nothing to print for sheet %1."
 msgid "Nothing to print for sheet(s) %1."

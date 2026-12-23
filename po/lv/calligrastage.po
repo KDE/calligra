@@ -3,13 +3,14 @@
 #
 # Maris Nartiss <maris.kde@gmail.com>, 2006, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2024-10-18 19:53+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -53,7 +54,7 @@ msgstr "&Slaids"
 #: part/calligrastage.rc:74
 #, kde-format
 msgid "Sli&de Show"
-msgstr "Slī&drāde"
+msgstr "Slai&drāde"
 
 #. i18n: ectx: Menu (settings)
 #: part/calligrastage.rc:81
@@ -64,7 +65,7 @@ msgstr "&Iestatījumi"
 #: part/commands/KPrAddCustomSlideShowCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Add custom slide show"
-msgstr "Pievienot pielāgotu slīdrādi"
+msgstr "Pievienot pielāgotu slaidrādi"
 
 #: part/commands/KPrAnimationCreateCommand.cpp:32
 msgctxt "(qtundo-format)"
@@ -74,7 +75,7 @@ msgstr "Izveidot objekta animāciju"
 #: part/commands/KPrAnimationEditNodeTypeCommand.cpp:34
 msgctxt "(qtundo-format)"
 msgid "Edit animation trigger event"
-msgstr "Rediģēt animāciju palaišanas notikumu"
+msgstr "Rediģēt animācijas palaišanas notikumu"
 
 #: part/commands/KPrAnimationRemoveCommand.cpp:30
 msgctxt "(qtundo-format)"
@@ -84,7 +85,7 @@ msgstr "Noņemt objekta animāciju"
 #: part/commands/KPrDelCustomSlideShowCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Delete custom slide show"
-msgstr "Dzēst pielāgoto slīdrādi"
+msgstr "Dzēst pielāgoto slaidrādi"
 
 #: part/commands/KPrDeleteSlidesCommand.cpp:25
 msgctxt "(qtundo-format) Delete one slide"
@@ -107,12 +108,12 @@ msgstr "Rediģēt animācijas aizturi/ilgumu"
 #: part/commands/KPrEditCustomSlideShowsCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Edit custom slide show"
-msgstr "Rediģēt pielāgoto slīdrādi"
+msgstr "Rediģēt pielāgoto slaidrādi"
 
 #: part/commands/KPrPageEffectSetCommand.cpp:38
 msgctxt "(qtundo-format)"
 msgid "Create Slide Effect"
-msgstr "Izveidot slaidu efektu"
+msgstr "Izveidot slaida efektu"
 
 #: part/commands/KPrPageEffectSetCommand.cpp:40
 msgctxt "(qtundo-format)"
@@ -132,7 +133,7 @@ msgstr "Mainīt slaida pāreju"
 #: part/commands/KPrRenameCustomSlideShowCommand.cpp:24
 msgctxt "(qtundo-format)"
 msgid "Rename custom slide show"
-msgstr "Pārdēvēt pielāgoto slīdrādi"
+msgstr "Pārdēvēt pielāgoto slaidrādi"
 
 #: part/commands/KPrReorderAnimationCommand.cpp:34
 msgctxt "(qtundo-format)"
@@ -153,7 +154,7 @@ msgstr "Prezentāciju rīks"
 #: part/KPrAboutData.h:23
 #, kde-format
 msgid "Copyright 1998-%1, The Stage Team"
-msgstr "Autortiesības 1998—%1, „Stage“ komanda"
+msgstr "Autortiesības 1998–%1, „Stage“ komanda"
 
 #: part/KPrAboutData.h:29
 #, kde-format
@@ -163,7 +164,7 @@ msgstr "Carl Schwan"
 #: part/KPrAboutData.h:30
 #, kde-format
 msgid "Maintainer/Port to Qt6"
-msgstr "Uzturētājs/portēja uz „Qt6“"
+msgstr "Uzturētājs/pārnese uz „Qt6“"
 
 #: part/KPrAboutData.h:34 part/KPrAboutData.h:35
 #, kde-format
@@ -291,14 +292,15 @@ msgid "Your names"
 msgstr "Andris Maziks, Gints Polis, Māris Nartišs, Toms Trasūns"
 
 #: part/KPrCustomSlideShowsModel.cpp:52
-#: part/KPrSlidesSorterDocumentModel.cpp:83
+#: part/KPrSlidesSorterDocumentModel.cpp:91
 #, kde-format
 msgid "Unknown"
 msgstr "Nezināms"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#: part/KPrSlidesSorterDocumentModel.cpp:88 part/ui/KPrHtmlExportDialog.cpp:114
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Slide %1"
+msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "%1. slaids"
 
@@ -322,7 +324,7 @@ msgstr ""
 #, kde-format
 msgid "Can not find needed picture component, Calligra Stage will quit now."
 msgstr ""
-"Nevarēja atrast nepieciešamu attēlu komponenti. „Calligra Stage“ tagad izies."
+"Nevarēja atrast nepieciešamo attēlu komponenti. „Calligra Stage“ tagad izies."
 
 #: part/KPrPart.cpp:87
 #, kde-format
@@ -345,7 +347,7 @@ msgstr "Dubultklikšķis, lai pievienotu virsrakstu"
 
 #: part/KPrPlaceholderStrategy.cpp:35
 msgid "Double click to add an outline"
-msgstr "Dubultklikšķis, lai pievienotu rāmi"
+msgstr "Dubultklikšķis, lai pievienotu izklāstu"
 
 #: part/KPrPlaceholderStrategy.cpp:36 part/KPrPlaceholderStrategy.cpp:37
 msgid "Double click to add a text"
@@ -407,7 +409,7 @@ msgstr "Zila"
 msgid "Yellow"
 msgstr "Dzeltena"
 
-#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:94
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:105
 #, kde-format
 msgid "Next Slide"
 msgstr "Nākamais slaids"
@@ -420,12 +422,12 @@ msgstr "Runātāja piezīmes"
 #: part/KPrPresenterViewInterface.cpp:87
 #, kde-format
 msgid "Current Slide %1 of %2"
-msgstr "Pašreizējais slaids: %1. no %2"
+msgstr "Pašreizējais slaids: %1 no %2"
 
 #: part/KPrPresenterViewInterface.cpp:87
 #, kde-format
 msgid "End of Slide Show"
-msgstr "Slīdrādes beigas"
+msgstr "Slaidrādes beigas"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
@@ -464,187 +466,383 @@ msgstr "Animācija"
 msgid "Shape"
 msgstr "Objekts"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:280
+#: part/KPrSlidesPanel.cpp:58
+#, fuzzy, kde-format
+#| msgid "Slides"
+msgctxt "@label"
+msgid "Slides"
+msgstr "Slaidi"
+
+#: part/KPrSlidesPanel.cpp:61
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@label"
+msgid "Slides in the Custom Slide Show"
+msgstr "Rediģēt pielāgotās slaidrādes..."
+
+#: part/KPrSlidesPanel.cpp:94
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Add custom slide show"
+msgctxt "@label:listbox"
+msgid "Custom slide show"
+msgstr "Pievienot pielāgotu slaidrādi"
+
+#: part/KPrSlidesPanel.cpp:98
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@action:button"
+msgid "New Custom Slide Show"
+msgstr "Rediģēt pielāgotās slaidrādes..."
+
+#: part/KPrSlidesPanel.cpp:99
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Delete custom slide show"
+msgctxt "@action:button"
+msgid "Delete Custom Slide Show"
+msgstr "Dzēst pielāgoto slaidrādi"
+
+#: part/KPrSlidesPanel.cpp:101
+#, fuzzy, kde-format
+#| msgid "Add slides to current custom slide show"
+msgctxt "@action:button"
+msgid "Add Selected Slides to Custom Show"
+msgstr "Pievienot slaidus aktīvajai pielāgotajai slaidrādei"
+
+#: part/KPrSlidesPanel.cpp:102
+#, fuzzy, kde-format
+#| msgid "Remove slides from current custom slide show"
+msgctxt "@action:button"
+msgid "Remove Selected Slides from Custom Show"
+msgstr "Noņemt slaidus no aktīvās pielāgotās slaidrādes"
+
+#: part/KPrSlidesPanel.cpp:109
+#, fuzzy, kde-format
+#| msgid "Add Slide"
+msgctxt "@action:button"
+msgid "Add Slide"
+msgstr "Pievienot slaidu"
+
+#: part/KPrSlidesPanel.cpp:110
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Delete Selected Slides"
+msgstr "Dzēst atlasītos slaidus"
+
+#: part/KPrSlidesPanel.cpp:112
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Move Selected Slides Up"
+msgstr "Dzēst atlasītos slaidus"
+
+#: part/KPrSlidesPanel.cpp:113
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:button"
+msgid "Move Selected Slides Down"
+msgstr "Dzēst atlasītos slaidus"
+
+#: part/KPrSlidesPanel.cpp:114
+#, fuzzy, kde-format
+#| msgid "Shape Click Actions"
+msgctxt "@action:button"
+msgid "More Slide Actions"
+msgstr "Objekta klikšķa darbības"
+
+#: part/KPrSlidesPanel.cpp:355
+#, fuzzy, kde-format
+#| msgid "Add Slide"
+msgctxt "@action:inmenu"
+msgid "Add Slide"
+msgstr "Pievienot slaidu"
+
+#: part/KPrSlidesPanel.cpp:356
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:inmenu"
+msgid "Delete Selected Slides"
+msgstr "Dzēst atlasītos slaidus"
+
+#: part/KPrSlidesPanel.cpp:359
+#, fuzzy, kde-format
+#| msgid "Delete Slide"
+msgctxt "@action:inmenu"
+msgid "Rename Slide"
+msgstr "Dzēst slaidu"
+
+#: part/KPrSlidesPanel.cpp:362
+#, fuzzy, kde-format
+#| msgid "Duplicate Slide"
+msgctxt "@action:inmenu"
+msgid "Duplicate Slide"
+msgstr "Dublēt slaidu"
+
+#: part/KPrSlidesPanel.cpp:365
+#, fuzzy, kde-format
+#| msgid "Start Slideshow"
+msgctxt "@action:inmenu"
+msgid "Start Slide Show Here"
+msgstr "Sākt slaidrādi"
+
+#: part/KPrSlidesPanel.cpp:370
+#, fuzzy, kde-format
+#| msgid "Cut"
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "Izgriezt"
+
+#: part/KPrSlidesPanel.cpp:371
+#, fuzzy, kde-format
+#| msgid "Copy"
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Kopēt"
+
+#: part/KPrSlidesPanel.cpp:372
+#, fuzzy, kde-format
+#| msgid "Paste"
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Ielīmēt"
+
+#: part/KPrSlidesPanel.cpp:374
+#, fuzzy, kde-format
+#| msgid "Edit Custom Slide Shows..."
+msgctxt "@action:inmenu"
+msgid "Custom Slide Shows"
+msgstr "Rediģēt pielāgotās slaidrādes..."
+
+#: part/KPrSlidesPanel.cpp:386
+#, fuzzy, kde-format
+#| msgid "Delete selected slides"
+msgctxt "@action:inmenu"
+msgid "Remove Selected Slides"
+msgstr "Dzēst atlasītos slaidus"
+
+#: part/KPrSlidesPanel.cpp:403
+#, fuzzy, kde-format
+#| msgid "All slides"
+msgctxt "@item:inlistbox"
+msgid "All slides"
+msgstr "Visi slaidi"
+
+#: part/KPrSlidesPanel.cpp:428
+#, fuzzy, kde-format
+#| msgid "Slide Show %1"
+msgctxt "@item:inlistbox Default name for a new custom slide show"
+msgid "Slide Show %1"
+msgstr "%1 slaidrāde"
+
+#: part/KPrSlidesPanel.cpp:447
+#, fuzzy, kde-format
+#| msgctxt "(qtundo-format)"
+#| msgid "Rename custom slide show"
+msgctxt "@info"
+msgid "Enter a unique name for the custom slide show."
+msgstr "Pārdēvēt pielāgoto slaidrādi"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
+#, kde-format
+msgid "Slide %1"
+msgstr "%1. slaids"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:270
 #, kde-format
 msgid "&Move Here"
 msgstr "&Pārvietot te"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:284
+#: part/KPrSlidesSorterDocumentModel.cpp:274
 #, kde-format
 msgid "&Copy Here"
 msgstr "&Kopēt te"
 
-#: part/KPrSlidesSorterDocumentModel.cpp:288
+#: part/KPrSlidesSorterDocumentModel.cpp:278
 #, kde-format
 msgid "C&ancel"
 msgstr "&Atcelt"
 
-#: part/KPrView.cpp:74
+#: part/KPrView.cpp:85
 #, kde-format
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
-#: part/KPrView.cpp:79
+#: part/KPrView.cpp:90
 #, kde-format
 msgid "Show Master Slides"
 msgstr "Rādīt šablona slaidus"
 
-#: part/KPrView.cpp:80
+#: part/KPrView.cpp:91
 #, kde-format
 msgid "Import Slideshow..."
-msgstr "Konfigurēt slīdrādi..."
+msgstr "Importēt slaidrādi..."
 
-#: part/KPrView.cpp:81
+#: part/KPrView.cpp:92
 #, kde-format
 msgid "Insert Slide"
 msgstr "Ievietot slaidu"
 
-#: part/KPrView.cpp:82 part/KPrView.cpp:83
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
 #, kde-format
 msgid "Insert a new slide after the current one"
 msgstr "Ievieto jaunu slaidu pēc aktīvā"
 
-#: part/KPrView.cpp:84
+#: part/KPrView.cpp:95
 #, kde-format
 msgid "Copy Slide"
 msgstr "Kopēt slaidu"
 
-#: part/KPrView.cpp:85 part/KPrView.cpp:86
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
 #, kde-format
 msgid "Copy the current slide"
 msgstr "Kopē aktīvo slaidu"
 
-#: part/KPrView.cpp:87 part/KPrViewModeSlidesSorter.cpp:174
+#: part/KPrView.cpp:98
 #, kde-format
 msgid "Delete Slide"
 msgstr "Dzēst slaidu"
 
-#: part/KPrView.cpp:88 part/KPrView.cpp:89
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
 #, kde-format
 msgid "Delete the current slide"
 msgstr "Dzēš aktīvo slaidu"
 
-#: part/KPrView.cpp:90
+#: part/KPrView.cpp:101
 #, kde-format
 msgid "Master Slide..."
 msgstr "Šablona slaids..."
 
-#: part/KPrView.cpp:91
+#: part/KPrView.cpp:102
 #, kde-format
 msgid "Previous Slide"
 msgstr "Iepriekšējais slaids"
 
-#: part/KPrView.cpp:92 part/KPrView.cpp:93
+#: part/KPrView.cpp:103 part/KPrView.cpp:104
 #, kde-format
 msgid "Go to previous slide"
 msgstr "Iet uz iepriekšējo slaidu"
 
-#: part/KPrView.cpp:95 part/KPrView.cpp:96
+#: part/KPrView.cpp:106 part/KPrView.cpp:107
 #, kde-format
 msgid "Go to next slide"
 msgstr "Iet uz nākamo slaidu"
 
-#: part/KPrView.cpp:97
+#: part/KPrView.cpp:108
 #, kde-format
 msgid "First Slide"
 msgstr "Pirmais slaids"
 
-#: part/KPrView.cpp:98 part/KPrView.cpp:99
+#: part/KPrView.cpp:109 part/KPrView.cpp:110
 #, kde-format
 msgid "Go to first slide"
 msgstr "Iet uz pirmo slaidu"
 
-#: part/KPrView.cpp:100
+#: part/KPrView.cpp:111
 #, kde-format
 msgid "Last Slide"
 msgstr "Pēdējais slaids"
 
-#: part/KPrView.cpp:101 part/KPrView.cpp:102
+#: part/KPrView.cpp:112 part/KPrView.cpp:113
 #, kde-format
 msgid "Go to last slide"
 msgstr "Iet uz pēdējo slaidu"
 
-#: part/KPrView.cpp:103
+#: part/KPrView.cpp:114
 #, kde-format
 msgid "Configure Stage..."
 msgstr "Konfigurēt „Stage“..."
 
-#: part/KPrView.cpp:238
+#: part/KPrView.cpp:301
 #, kde-format
 msgid "Export as HTML..."
 msgstr "Eksportēt kā HTML..."
 
-#: part/KPrView.cpp:264
+#: part/KPrView.cpp:312
+#, fuzzy, kde-format
+#| msgid "Notes"
+msgctxt "@action:inmenu"
+msgid "Notes Page"
+msgstr "Piezīmes"
+
+#: part/KPrView.cpp:319
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Document Structure"
+msgstr ""
+
+#: part/KPrView.cpp:329
 #, kde-format
 msgid "Insert Pictures as Slides..."
 msgstr "Ievietot attēlus kā slaidus..."
 
-#: part/KPrView.cpp:273
+#: part/KPrView.cpp:337
 #, kde-format
 msgid "Create Appear Animation"
 msgstr "Izveidot parādīšanās animāciju"
 
-#: part/KPrView.cpp:277
+#: part/KPrView.cpp:341
 #, kde-format
 msgid "Edit Custom Slide Shows..."
-msgstr "Rediģēt pielāgotās slīdrādes..."
+msgstr "Rediģēt pielāgotās slaidrādes..."
 
-#: part/KPrView.cpp:281
+#: part/KPrView.cpp:345
 #, kde-format
 msgid "Start Presentation"
 msgstr "Sākt prezentāciju"
 
-#: part/KPrView.cpp:284
+#: part/KPrView.cpp:348
 #, kde-format
 msgid "From Current Slide"
 msgstr "No pašreizējā slaida"
 
-#: part/KPrView.cpp:288
+#: part/KPrView.cpp:352
 #, kde-format
 msgid "From First Slide"
 msgstr "No pirmā slaida"
 
-#: part/KPrView.cpp:293
+#: part/KPrView.cpp:357
 #, kde-format
 msgid "Stop presentation"
 msgstr "Apturēt prezentāciju"
 
-#: part/KPrView.cpp:299
+#: part/KPrView.cpp:363
 #, kde-format
 msgid "Show Status Bar"
 msgstr "Rādīt statusa joslu"
 
-#: part/KPrView.cpp:300
+#: part/KPrView.cpp:364
 #, kde-format
 msgid "Hide Status Bar"
 msgstr "Slēpt statusa joslu"
 
-#: part/KPrView.cpp:301
+#: part/KPrView.cpp:365
 #, kde-format
 msgid "Shows or hides the status bar"
-msgstr "Rādīt vai slēpt statusa joslu"
+msgstr "Rāda vai slēpj statusa joslu"
 
-#: part/KPrView.cpp:310
+#: part/KPrView.cpp:374
 #, kde-format
 msgid "Configure Slide Show..."
-msgstr "Konfigurēt slīdrādi..."
+msgstr "Konfigurēt slaidrādi..."
 
-#: part/KPrView.cpp:314
+#: part/KPrView.cpp:378
 #, kde-format
 msgid "Configure Presenter View..."
 msgstr "Konfigurēt prezentācijas skatu..."
 
-#: part/KPrView.cpp:318
+#: part/KPrView.cpp:382
 #, kde-format
 msgid "Draw on the presentation..."
 msgstr "Zīmēt uz prezentācijas..."
 
-#: part/KPrView.cpp:325
+#: part/KPrView.cpp:389
 #, kde-format
 msgid "Highlight the presentation..."
 msgstr "Izcelt prezentāciju..."
 
-#: part/KPrView.cpp:332
+#: part/KPrView.cpp:396
 #, kde-format
 msgid "Blackscreen on the presentation..."
 msgstr "Tumšs ekrāns uz prezentācijas..."
@@ -654,103 +852,11 @@ msgstr "Tumšs ekrāns uz prezentācijas..."
 msgid "Notes"
 msgstr "Piezīmes"
 
-#: part/KPrViewModeSlidesSorter.cpp:64
-#, kde-format
-msgid "Slides Sorter"
-msgstr "Slaidu kārtotājs"
-
-#: part/KPrViewModeSlidesSorter.cpp:74
-#, kde-format
-msgid "Slide Show: "
-msgstr "Slīdrāde: "
-
-#: part/KPrViewModeSlidesSorter.cpp:83
-#, kde-format
-msgid "Add a new custom slide show"
-msgstr "Pievienot jaunu pielāgotu slīdrādi"
-
-#: part/KPrViewModeSlidesSorter.cpp:88
-#, kde-format
-msgid "Delete current custom slide show"
-msgstr "Dzēst aktīvo pielāgoto slīdrādi"
-
-#: part/KPrViewModeSlidesSorter.cpp:92
-#, kde-format
-msgid "Add slides to current custom slide show"
-msgstr "Pievienot slaidus aktīvajai pielāgotajai slīdrādei"
-
-#: part/KPrViewModeSlidesSorter.cpp:97
-#, kde-format
-msgid "Remove slides from current custom slide show"
-msgstr "Noņemt slaidus no aktīvās pielāgotās slīdrādes"
-
-#: part/KPrViewModeSlidesSorter.cpp:173
-#, kde-format
-msgid "Duplicate Slide"
-msgstr "Dublēt slaidu"
-
-#: part/KPrViewModeSlidesSorter.cpp:175
-#, kde-format
-msgid "Start Slideshow"
-msgstr "Sākt slīdrādi"
-
-#: part/KPrViewModeSlidesSorter.cpp:532
-#, kde-format
-msgid "Add a new slide"
-msgstr "Pievienot jaunu slaidu"
-
-#: part/KPrViewModeSlidesSorter.cpp:533 part/KPrViewModeSlidesSorter.cpp:551
-#, kde-format
-msgid "Delete selected slides"
-msgstr "Dzēst atlasītos slaidus"
-
-#: part/KPrViewModeSlidesSorter.cpp:537
-#, kde-format
-msgid "Rename"
-msgstr "Pārdēvēt"
-
-#: part/KPrViewModeSlidesSorter.cpp:541
-#, kde-format
-msgid "Cut"
-msgstr "Izgriezt"
-
-#: part/KPrViewModeSlidesSorter.cpp:542
-#, kde-format
-msgid "Copy"
-msgstr "Kopēt"
-
-#: part/KPrViewModeSlidesSorter.cpp:543
-#, kde-format
-msgid "Paste"
-msgstr "Ielīmēt"
-
-#: part/KPrViewModeSlidesSorter.cpp:638 part/KPrViewModeSlidesSorter.cpp:642
-#, kde-format
-msgid "Slide Show %1"
-msgstr "%1 slīdrāde"
-
-#: part/KPrViewModeSlidesSorter.cpp:655
-#: part/ui/KPrConfigureSlideShowDialog.cpp:26
-#, kde-format
-msgid "All slides"
-msgstr "Visi slaidi"
-
-#: part/KPrViewModeSlidesSorter.cpp:682 part/ui/KPrHtmlExportDialog.cpp:153
-#: part/ui/KPrHtmlExportDialog.cpp:207
-#, kde-format
-msgid "Error"
-msgstr "Kļūda"
-
-#: part/KPrViewModeSlidesSorter.cpp:682
-#, kde-format
-msgid "There cannot be two slideshows with the same name."
-msgstr "Nevar būt divas slīdrādes ar vienādu nosaukumu."
-
 #: part/pagelayout/KPrPlaceholders.cpp:46
 #: part/pagelayout/KPrPlaceholders.cpp:47
 msgctxt "(qtundo-format)"
 msgid "Set Layout"
-msgstr "Izkārtot"
+msgstr "Iestatīt izkārtojumu"
 
 #: part/tools/animationtool/KPrAnimationSelectorWidget.cpp:54
 #, kde-format
@@ -761,7 +867,7 @@ msgstr "Automātisks animācijas priekšskatījums"
 #: part/tools/animationtool/KPrAnimationSelectorWidget.cpp:309
 #, kde-format
 msgid "Preview animation"
-msgstr "Priekšskatījuma animācija"
+msgstr "Priekšskatīt animāciju"
 
 #: part/tools/animationtool/KPrAnimationTool.cpp:217
 #, kde-format
@@ -817,7 +923,7 @@ msgstr "Ilgums: "
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:125
 #, kde-format
 msgid "Preview Shape Animation"
-msgstr "Priekšskatījuma objekta animācija"
+msgstr "Priekšskatīt objekta animāciju"
 
 #: part/tools/animationtool/KPrPageEffectDocker.cpp:50
 #, kde-format
@@ -847,12 +953,12 @@ msgstr "Slaida pāreja:"
 #: part/tools/animationtool/KPrPageEffectDocker.cpp:98
 #, kde-format
 msgid "Apply To All Slides"
-msgstr "Pielietot visiem slaidiem"
+msgstr "Piemērot visiem slaidiem"
 
 #: part/tools/animationtool/KPrPageEffectDocker.cpp:253
 msgctxt "(qtundo-format)"
 msgid "Apply Slide Effect to all Slides"
-msgstr "Pielietot slaida efektu visiem slaidiem"
+msgstr "Piemērot slaida efektu visiem slaidiem"
 
 #: part/tools/animationtool/KPrPredefinedAnimationsLoader.cpp:158
 #, kde-format
@@ -887,7 +993,7 @@ msgstr "OLE darbība"
 #: part/tools/animationtool/KPrPredefinedAnimationsLoader.cpp:189
 #, kde-format
 msgid "Media Call"
-msgstr "Multivides zvans"
+msgstr "Multivides izsaukums"
 
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:78
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:82
@@ -909,7 +1015,7 @@ msgstr "Noņemt animāciju"
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:112
 #, kde-format
 msgid "Order: "
-msgstr "Kārtība: "
+msgstr "Secība: "
 
 #: part/tools/animationtool/KPrShapeAnimationDocker.cpp:115
 #, kde-format
@@ -958,7 +1064,7 @@ msgstr "&Platums:"
 #: part/tools/animationtool/wdg_tool_crop.ui:63
 #, kde-format
 msgid "Will keep the width of the crop constant"
-msgstr "Kadrējot platumu paturēs nemainīgu"
+msgstr "Kadrējot paturēs nemainīgu platumu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, boolHeight)
 #: part/tools/animationtool/wdg_tool_crop.ui:84
@@ -970,7 +1076,7 @@ msgstr "&Augstums:"
 #: part/tools/animationtool/wdg_tool_crop.ui:87
 #, kde-format
 msgid "Will keep the height of the crop constant"
-msgstr "Kadrējot augstumu paturēs nemainīgu"
+msgstr "Kadrējot paturēs nemainīgu augstumu"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: part/tools/animationtool/wdg_tool_crop.ui:94
@@ -1008,6 +1114,26 @@ msgstr "Attēls"
 msgid "&Crop"
 msgstr "Ka&drēt"
 
+#: part/tools/KPrNotesToolFactory.cpp:96
+#, fuzzy, kde-format
+#| msgid "Speaker Notes"
+msgctxt "@label"
+msgid "Speaker Notes"
+msgstr "Runātāja piezīmes"
+
+#: part/tools/KPrNotesToolFactory.cpp:97
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Add speaker notes for this slide"
+msgstr ""
+
+#: part/tools/KPrNotesToolFactory.cpp:194
+#, fuzzy, kde-format
+#| msgid "Speaker Notes"
+msgctxt "@info:tooltip"
+msgid "Speaker Notes"
+msgstr "Runātāja piezīmes"
+
 #: part/tools/KPrPlaceholderTool.cpp:90
 msgctxt "(qtundo-format)"
 msgid "Edit Shape"
@@ -1034,12 +1160,12 @@ msgstr "Ieslēgt prezentācijas skatu"
 #: part/ui/KPrConfigurePresenterViewDialog.cpp:27
 #, kde-format
 msgid "Monitor %1 (primary)"
-msgstr "„%1“ monitors (primārais)"
+msgstr "%1. monitors (primārais)"
 
 #: part/ui/KPrConfigurePresenterViewDialog.cpp:29
 #, kde-format
 msgid "Monitor %1"
-msgstr "„%1“ monitors"
+msgstr "%1. monitors"
 
 #: part/ui/KPrConfigurePresenterViewDialog.cpp:38
 #, kde-format
@@ -1048,10 +1174,10 @@ msgstr "Konfigurēt prezentācijas skatu"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrConfigureSlideShow)
 #: part/ui/KPrConfigureSlideShow.ui:13
-#: part/ui/KPrConfigureSlideShowDialog.cpp:32
+#: part/ui/KPrConfigureSlideShowDialog.cpp:31
 #, kde-format
 msgid "Configure Slide Show"
-msgstr "Konfigurēt slīdrādi"
+msgstr "Konfigurēt slaidrādi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: part/ui/KPrConfigureSlideShow.ui:19
@@ -1069,7 +1195,12 @@ msgstr "Prezentācijas slaidi:"
 #: part/ui/KPrConfigureSlideShow.ui:54
 #, kde-format
 msgid "Edit Custom Slide Shows ..."
-msgstr "Rediģēt pielāgotās slīdrādes..."
+msgstr "Rediģēt pielāgotās slaidrādes..."
+
+#: part/ui/KPrConfigureSlideShowDialog.cpp:25
+#, kde-format
+msgid "All slides"
+msgstr "Visi slaidi"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KPrHtmlExport)
 #: part/ui/KPrHtmlExport.ui:20
@@ -1081,7 +1212,7 @@ msgstr "HTML eksports"
 #: part/ui/KPrHtmlExport.ui:29
 #, kde-format
 msgid "Tick the slide should be exported :"
-msgstr "Atzīmējiet eksportējamo slaidu:"
+msgstr "Atzīmējiet eksportējamos slaidus:"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton_selectAll)
 #: part/ui/KPrHtmlExport.ui:55
@@ -1099,7 +1230,7 @@ msgstr "Atlasīt veidni (.css):"
 #: part/ui/KPrHtmlExport.ui:78
 #, kde-format
 msgid "Deselect all"
-msgstr "Noņemt atlasi visam"
+msgstr "Noņemt atlasi visiem"
 
 #. i18n: ectx: property (text), widget (QLabel, textlable_top)
 #: part/ui/KPrHtmlExport.ui:101
@@ -1154,15 +1285,20 @@ msgstr "HTML eksports"
 msgid "Export"
 msgstr "Eksportēt"
 
+#: part/ui/KPrHtmlExportDialog.cpp:153 part/ui/KPrHtmlExportDialog.cpp:207
+#, kde-format
+msgid "Error"
+msgstr "Kļūda"
+
 #: part/ui/KPrHtmlExportDialog.cpp:153
 #, kde-format
 msgid "There is already a favorite file with this name"
-msgstr "Jau pastāv iecienīta datnes ar šādu nosaukumu"
+msgstr "Jau pastāv iecienītā datne ar šādu nosaukumu"
 
 #: part/ui/KPrHtmlExportDialog.cpp:198
 #, kde-format
 msgid "Incorrect file, .zip only or corrupted zip"
-msgstr "Nepareiza datne. tikai .zip vai bojāts ZIP"
+msgstr "Nepareiza datne: tikai .zip vai bojāts ZIP"
 
 #: part/ui/KPrHtmlExportDialog.cpp:203
 #, kde-format
@@ -1177,7 +1313,7 @@ msgstr "Dzēst veidni"
 #: part/ui/KPrHtmlExportDialog.cpp:309
 #, kde-format
 msgid "You may not remove the templates provided with the application"
-msgstr "Jūs nevarat noņemt veidni, kas ir piedāvāta kopā ar programmu"
+msgstr "Jūs nevarat noņemt veidnes, kas piedāvātas kopā ar programmu"
 
 #: part/ui/KPrHtmlExportDialog.cpp:315
 #, kde-format
@@ -1223,7 +1359,7 @@ msgstr "Josla"
 #: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:40
 #: plugins/pageeffects/spacerotation/KPrSpaceRotationEffectFactory.cpp:29
 msgid "From Bottom"
-msgstr "No pogas"
+msgstr "No apakšas"
 
 #: plugins/pageeffects/barwipe/KPrBarWipeEffectFactory.cpp:31
 #: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:32
@@ -1461,7 +1597,7 @@ msgstr "Vēdeklītis uz āru no kreisās"
 
 #: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:45
 msgid "Fan In Top"
-msgstr "Vēdeklīti uz iekšu no augšas"
+msgstr "Vēdeklītis uz iekšu no augšas"
 
 #: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:46
 msgid "Fan In Right"
@@ -1469,7 +1605,7 @@ msgstr "Vēdeklītis uz iekšu no labās"
 
 #: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:47
 msgid "Fan In Bottom"
-msgstr "Vēdeklīti uz iekšu no apakšas"
+msgstr "Vēdeklītis uz iekšu no apakšas"
 
 #: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:48
 msgid "Fan In Left"
@@ -1494,11 +1630,11 @@ msgstr "Četri asmeņi horizontāli pulksteņrādītāja virzienā"
 
 #: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:31
 msgid "Two Blades Vertical Counterclockwise"
-msgstr "Divi asmeņi vertikāli pulksteņrādītāja virzienā"
+msgstr "Divi asmeņi vertikāli pretēji pulksteņrādītāja virzienam"
 
 #: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:32
 msgid "Two Blades Horizontal Counterclockwise"
-msgstr "Divi asmeņi horizontāli pretēji pulksteņrādītāja virzienā"
+msgstr "Divi asmeņi horizontāli pretēji pulksteņrādītāja virzienam"
 
 #: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:33
 msgid "Four Blades Horizontal Counterclockwise"
@@ -1556,7 +1692,7 @@ msgstr "Pulksteņrādītāja virzienā augšā pa kreisi"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:44
 msgid "Counterclockwise Bottom Left"
-msgstr "Pulksteņrādītāja virzienā apakšā pa kreisi"
+msgstr "Pretēji pulksteņrādītāja virzienam apakšā pa kreisi"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:45
 msgid "Clockwise Bottom Right"
@@ -1564,35 +1700,35 @@ msgstr "Pulksteņrādītāja virzienā apakšā pa labi"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:46
 msgid "Counterclockwise Top Right"
-msgstr "Pulksteņrādītāja virzienā augšā pa labi"
+msgstr "Pretēji pulksteņrādītāja virzienam augšā pa labi"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:47
 msgid "Counterclockwise Top"
-msgstr "Pulksteņrādītāja virzienā augšā"
+msgstr "Pretēji pulksteņrādītāja virzienam augšā"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:48
 msgid "Counterclockwise Right"
-msgstr "Pulksteņrādītāja virzienā pa labi"
+msgstr "Pretēji pulksteņrādītāja virzienam pa labi"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:49
 msgid "Counterclockwise Bottom"
-msgstr "Pulksteņrādītāja virzienā apakšā"
+msgstr "Pretēji pulksteņrādītāja virzienam apakšā"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:50
 msgid "Counterclockwise Left"
-msgstr "Pulksteņrādītāja virzienā pa kreisi"
+msgstr "Pretēji pulksteņrādītāja virzienam pa kreisi"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:51
 msgid "Counterclockwise Top Left"
-msgstr "Pulksteņrādītāja virzienā augšā pa kreisi"
+msgstr "Pretēji pulksteņrādītāja virzienam augšā pa kreisi"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:52
 msgid "Clockwise Bottom Left"
-msgstr "Pulksteņrādītāja virzienā pa kreisi"
+msgstr "Pulksteņrādītāja virzienā apakšā pa kreisi"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:53
 msgid "Counterclockwise Bottom Right"
-msgstr "Pulksteņrādītāja virzienā apakšā pa labi"
+msgstr "Pretēji pulksteņrādītāja virzienam apakšā pa labi"
 
 #: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:54
 msgid "Clockwise Top Right"
@@ -1675,19 +1811,19 @@ msgstr "Šķūņa durvis"
 
 #: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:34
 msgid "Diagonal Bottom Left"
-msgstr "Diagonāli augšup pa kreisi"
+msgstr "Diagonāli no apakšas pa kreisi"
 
 #: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:35
 msgid "Diagonal Bottom Left Reverse"
-msgstr "Diagonāli lejup pa labi reversi"
+msgstr "Diagonāli no apakšas pa kreisi (reversi)"
 
 #: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:36
 msgid "Diagonal Top Left"
-msgstr "Diagonāli augšup pa kreisi"
+msgstr "Diagonāli no augšas pa kreisi"
 
 #: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:37
 msgid "Diagonal Top Left Reverse"
-msgstr "Diagonāli lejup pa kreisi reversi"
+msgstr "Diagonāli no augšas pa kreisi (reversi)"
 
 #: plugins/pageeffects/edgewipe/barnveewipe/BarnVeeWipeEffectFactory.cpp:16
 #, kde-format
@@ -1752,7 +1888,7 @@ msgstr "Stūri uz iekšu"
 
 #: plugins/pageeffects/edgewipe/fourboxwipe/FourBoxWipeEffectFactory.cpp:27
 msgid "Corners In Reverse"
-msgstr "Stūri reversi"
+msgstr "Stūri uz iekšu reversi"
 
 #: plugins/pageeffects/edgewipe/fourboxwipe/FourBoxWipeEffectFactory.cpp:27
 msgid "Corners Out"
@@ -1792,7 +1928,7 @@ msgstr "Izgaist"
 
 #: plugins/pageeffects/fade/KPrFadeEffectFactory.cpp:26
 msgid "Crossfade"
-msgstr "Izgaist"
+msgstr "Savstarpēja izgaišana"
 
 #: plugins/pageeffects/fade/KPrFadeEffectFactory.cpp:26
 msgid "Fade over Color"
@@ -1863,11 +1999,11 @@ msgstr "Dimants reversi"
 
 #: plugins/pageeffects/iriswipe/irisWipe/KPrIrisWipeEffectFactory.cpp:43
 msgid "Rectangular"
-msgstr "Četrstūris"
+msgstr "Taisnstūris"
 
 #: plugins/pageeffects/iriswipe/irisWipe/KPrIrisWipeEffectFactory.cpp:43
 msgid "Rectangular Reverse"
-msgstr "Četrstūris reversi"
+msgstr "Taisnstūris reversi"
 
 #: plugins/pageeffects/iriswipe/miscShapeWipe/KPrMiscShapeWipeEffectFactory.cpp:14
 #, kde-format
@@ -1898,7 +2034,7 @@ msgstr "Piecstūris"
 #: plugins/pageeffects/iriswipe/roundRectWipe/KPrRoundRectWipeEffectFactory.cpp:14
 #, kde-format
 msgid "RoundRect"
-msgstr "Noapaļots četrstūris"
+msgstr "Noapaļots taisnstūris"
 
 #: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:23
 #, kde-format
@@ -1941,7 +2077,7 @@ msgstr "Kvadrātainas čūskas"
 
 #: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:34
 msgid "Two Box Top In"
-msgstr "Divas kastes viena uz otras"
+msgstr "Divas kastes no augšas iekšā"
 
 #: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:35
 msgid "Two Box Bottom In"
@@ -2100,11 +2236,11 @@ msgstr "Pulksteņrādītāja virzienā augšā no labās ārā"
 
 #: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:42
 msgid "Clockwise Bottom Left In"
-msgstr "Pulksteņrādītāja virzienā augšā no kreisās iekšā"
+msgstr "Pulksteņrādītāja virzienā apakšā no kreisās iekšā"
 
 #: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:43
 msgid "Clockwise Bottom Left Out"
-msgstr "Pulksteņrādītāja virzienā augšā no kreisās ārā"
+msgstr "Pulksteņrādītāja virzienā apakšā no kreisās ārā"
 
 #: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:44
 msgid "Clockwise Bottom Right In"
@@ -2153,7 +2289,7 @@ msgstr "Ūdenskritums"
 
 #: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:33
 msgid "Top Left Vertical"
-msgstr "Augšā no kreisās vertiāli"
+msgstr "Augšā no kreisās vertikāli"
 
 #: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:34
 msgid "Top Left Horizontal"
@@ -2207,6 +2343,27 @@ msgstr "Galvene"
 #, kde-format
 msgid "Footer"
 msgstr "Kājene"
+
+#~ msgid "Slides Sorter"
+#~ msgstr "Slaidu kārtotājs"
+
+#~ msgid "Slide Show: "
+#~ msgstr "Slaidrāde: "
+
+#~ msgid "Add a new custom slide show"
+#~ msgstr "Pievienot jaunu pielāgotu slaidrādi"
+
+#~ msgid "Delete current custom slide show"
+#~ msgstr "Dzēst aktīvo pielāgoto slaidrādi"
+
+#~ msgid "Add a new slide"
+#~ msgstr "Pievienot jaunu slaidu"
+
+#~ msgid "Rename"
+#~ msgstr "Pārdēvēt"
+
+#~ msgid "There cannot be two slideshows with the same name."
+#~ msgstr "Nevar būt divas slaidrādes ar vienādu nosaukumu."
 
 #, fuzzy
 #~| msgid "&Edit"
@@ -3830,9 +3987,6 @@ msgstr "Kājene"
 
 #~ msgid "Available Slides"
 #~ msgstr "Pieejamās slīdrādes"
-
-#~ msgid "Add Slide"
-#~ msgstr "Pievienot slaidu"
 
 #~ msgid "Undo"
 #~ msgstr "Atsaukt"

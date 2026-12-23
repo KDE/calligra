@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2024-05-16 17:06+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -130,7 +131,7 @@ msgstr "Velciet, lai rediģētu savienojumu."
 #, kde-format
 msgid "Double click connection or press delete to remove it."
 msgstr ""
-"Veiciet dubultklikšķi, lai savienotu, vai spiediet „Delete“ taustiņu, lai "
+"Veiciet dubultklikšķi uz savienojuma vai spiediet „Delete“ taustiņu, lai to "
 "noņemtu."
 
 #: connectionTool/ConnectionTool.cpp:775
@@ -151,7 +152,7 @@ msgstr ""
 #, kde-format
 msgid "Double click connection point or press delete to remove it."
 msgstr ""
-"Veiciet dubultklikšķi, lai savienotu punktu vai spiediet „Delete“ taustiņu, "
+"Veiciet dubultklikšķi uz savienojuma punkta vai spiediet „Delete“ taustiņu, "
 "lai to noņemtu."
 
 #: connectionTool/ConnectionTool.cpp:793
@@ -212,7 +213,7 @@ msgstr "Izlīdzināt pa kreisi"
 #: defaulttool/DefaultTool.cpp:245
 #, kde-format
 msgid "Horizontally Center"
-msgstr "Horizontāli centrā"
+msgstr "Centrēt horizontāli"
 
 #: defaulttool/DefaultTool.cpp:249
 #, kde-format
@@ -313,7 +314,7 @@ msgstr "Ēna"
 #: defaulttool/DefaultToolFactory.cpp:17
 #, kde-format
 msgid "Shape handling"
-msgstr "Objektu īpašības"
+msgstr "Objektu apstrāde"
 
 #: defaulttool/DefaultToolTransformWidget.cpp:97
 #: defaulttool/ShapeRotateStrategy.cpp:140
@@ -411,12 +412,12 @@ msgstr "Y:"
 #: defaulttool/ShapeMoveStrategy.cpp:53
 #, kde-format
 msgid "Press ALT to hold x- or y-position."
-msgstr "Spiediet ALT, lai nemainītu x- vai y- pozīciju."
+msgstr "Spiediet ALT, lai nemainītu x vai y pozīciju."
 
 #: defaulttool/ShapeResizeStrategy.cpp:123
 #, kde-format
 msgid "Press CTRL to resize from center."
-msgstr "Spiediet CRTL, lai mainītu izmēru no centra."
+msgstr "Spiediet CTRL, lai mainītu izmēru no centra."
 
 #: defaulttool/ShapeRotateStrategy.cpp:49
 #, kde-format
@@ -431,7 +432,7 @@ msgstr "Nobīdīt"
 #: guidestool/GuidesTool.cpp:131
 #, kde-format
 msgid "Double click to add guide line."
-msgstr "Dubultklikšķis, lai pievienotu palīglīniju."
+msgstr "Veiciet dubultklikšķi, lai pievienotu palīglīniju."
 
 #: guidestool/GuidesTool.cpp:134
 #, kde-format
@@ -453,7 +454,7 @@ msgstr "Palīglīniju ievietotājs"
 #: guidestool/GuidesToolFactory.cpp:14
 #, kde-format
 msgid "Edit guidelines"
-msgstr "Rediģēt palīglīniju"
+msgstr "Rediģēt palīglīnijas"
 
 #. i18n: ectx: property (text), widget (QLabel, label1)
 #: guidestool/GuidesToolOptionWidget.cpp:18

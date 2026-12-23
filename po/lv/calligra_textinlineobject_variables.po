@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2024-05-13 19:16+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -118,12 +119,12 @@ msgstr "Sekunde"
 #: FixedDateFormat.cpp:129
 #, kde-format
 msgid "Flexible Digits (1-31)"
-msgstr "Ierasti cipari (1—31)"
+msgstr "Mainīgs ciparu skaits (1–31)"
 
 #: FixedDateFormat.cpp:130
 #, kde-format
 msgid "2 Digits (01-31)"
-msgstr "Divciparu (01—31)"
+msgstr "Divciparu (01–31)"
 
 #: FixedDateFormat.cpp:131 FixedDateFormat.cpp:135
 #, kde-format
@@ -138,12 +139,12 @@ msgstr "Garais nosaukums"
 #: FixedDateFormat.cpp:133
 #, kde-format
 msgid "Flexible Digits (1-12)"
-msgstr "Ierasti cipari (1—12)"
+msgstr "Mainīgs ciparu skaits (1–12)"
 
 #: FixedDateFormat.cpp:134
 #, kde-format
 msgid "2 Digits (01-12)"
-msgstr "Divciparu (01—12)"
+msgstr "Divciparu (01–12)"
 
 #: FixedDateFormat.cpp:137
 #, kde-format
@@ -158,7 +159,7 @@ msgstr "Garā nosaukuma piederības forma"
 #: FixedDateFormat.cpp:139
 #, kde-format
 msgid "2 Digits (01-99)"
-msgstr "Divciparu (01—99)"
+msgstr "Divciparu (01–99)"
 
 #: FixedDateFormat.cpp:140
 #, kde-format
@@ -168,22 +169,22 @@ msgstr "Četru ciparu"
 #: FixedDateFormat.cpp:141
 #, kde-format
 msgid "Flexible Digits (1-23)"
-msgstr "Ierasti cipari (1—23)"
+msgstr "Mainīgs ciparu skaits (1–23)"
 
 #: FixedDateFormat.cpp:142
 #, kde-format
 msgid "2 Digits (01-23)"
-msgstr "Divciparu (01—23)"
+msgstr "Divciparu (01–23)"
 
 #: FixedDateFormat.cpp:143 FixedDateFormat.cpp:145
 #, kde-format
 msgid "Flexible Digits (1-59)"
-msgstr "Ierasti cipari (1—59)"
+msgstr "Mainīgs ciparu skaits (1–59)"
 
 #: FixedDateFormat.cpp:144 FixedDateFormat.cpp:146
 #, kde-format
 msgid "2 Digits (01-59)"
-msgstr "Divciparu (01—59)"
+msgstr "Divciparu (01–59)"
 
 #: FixedDateFormat.cpp:147
 #, kde-format
@@ -211,7 +212,7 @@ msgstr " dienas"
 #: FixedDateFormat.ui:53
 #, kde-format
 msgid "Select the way the date should be displayed:"
-msgstr "Izvēlieties datu parādīšanas veidu:"
+msgstr "Izvēlieties datuma parādīšanas veidu:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, custom)
 #: FixedDateFormat.ui:60
@@ -238,7 +239,7 @@ msgstr "Virsraksts"
 #: InfoVariableFactory.cpp:40
 #, kde-format
 msgid "Subject"
-msgstr "Tēma"
+msgstr "Temats"
 
 #: InfoVariableFactory.cpp:48
 #, kde-format
@@ -264,6 +265,73 @@ msgstr "Lapu skaits"
 #, kde-format
 msgid "Page Number"
 msgstr "Lapas numurs"
+
+#: PlaceholderVariable.cpp:87
+#, kde-format
+msgctxt "@label:textbox Text shown by a placeholder field"
+msgid "Text:"
+msgstr ""
+
+#: PlaceholderVariable.cpp:90
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Text"
+msgstr ""
+
+#: PlaceholderVariable.cpp:91
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Text box"
+msgstr ""
+
+#: PlaceholderVariable.cpp:92
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Image"
+msgstr ""
+
+#: PlaceholderVariable.cpp:93
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Table"
+msgstr ""
+
+#: PlaceholderVariable.cpp:94
+#, fuzzy, kde-format
+#| msgid "Subject"
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Object"
+msgstr "Temats"
+
+#: PlaceholderVariable.cpp:96
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Type:"
+msgstr ""
+
+#: PlaceholderVariable.cpp:99
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Hint telling what to enter here"
+msgstr ""
+
+#: PlaceholderVariable.cpp:100
+#, kde-format
+msgctxt "@label:textbox Hint shown for a placeholder field"
+msgid "Description:"
+msgstr ""
+
+#: PlaceholderVariableFactory.cpp:22
+#, kde-format
+msgctxt "@action:inmenu Insert a placeholder field"
+msgid "Placeholder"
+msgstr ""
+
+#: PlaceholderVariableFactory.cpp:24
+#, kde-format
+msgctxt "@info Default text of a placeholder field"
+msgid "Click to replace"
+msgstr ""
 
 #: UserVariableFactory.cpp:22
 #, kde-format
@@ -298,7 +366,7 @@ msgstr "Būla"
 #: UserVariableOptionsWidget.cpp:64
 #, kde-format
 msgid "Float"
-msgstr "Peldošs"
+msgstr "Peldošā komata skaitlis"
 
 #: UserVariableOptionsWidget.cpp:65
 #, kde-format
@@ -328,7 +396,7 @@ msgstr "Formula"
 #: UserVariableOptionsWidget.cpp:70
 #, kde-format
 msgid "Void"
-msgstr "Nederīgs"
+msgstr "Tukšs"
 
 #: UserVariableOptionsWidget.cpp:75
 #, kde-format

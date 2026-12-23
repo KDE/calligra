@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2013-10-20 23:15+0000\n"
 "Last-Translator: Samir Ribić <Unknown>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -260,6 +260,73 @@ msgstr "Ukupno strana"
 #, kde-format
 msgid "Page Number"
 msgstr "Broj stranice"
+
+#: PlaceholderVariable.cpp:87
+#, kde-format
+msgctxt "@label:textbox Text shown by a placeholder field"
+msgid "Text:"
+msgstr ""
+
+#: PlaceholderVariable.cpp:90
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Text"
+msgstr ""
+
+#: PlaceholderVariable.cpp:91
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Text box"
+msgstr ""
+
+#: PlaceholderVariable.cpp:92
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Image"
+msgstr ""
+
+#: PlaceholderVariable.cpp:93
+#, kde-format
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Table"
+msgstr ""
+
+#: PlaceholderVariable.cpp:94
+#, fuzzy, kde-format
+#| msgid "Subject"
+msgctxt "@item:inlistbox Placeholder content type"
+msgid "Object"
+msgstr "Tema"
+
+#: PlaceholderVariable.cpp:96
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Type:"
+msgstr ""
+
+#: PlaceholderVariable.cpp:99
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Hint telling what to enter here"
+msgstr ""
+
+#: PlaceholderVariable.cpp:100
+#, kde-format
+msgctxt "@label:textbox Hint shown for a placeholder field"
+msgid "Description:"
+msgstr ""
+
+#: PlaceholderVariableFactory.cpp:22
+#, kde-format
+msgctxt "@action:inmenu Insert a placeholder field"
+msgid "Placeholder"
+msgstr ""
+
+#: PlaceholderVariableFactory.cpp:24
+#, kde-format
+msgctxt "@info Default text of a placeholder field"
+msgid "Click to replace"
+msgstr ""
 
 #: UserVariableFactory.cpp:22
 #, kde-format

@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2002-11-08 16:06+0200\n"
 "Last-Translator: Thelma Lungcuzo <thelma@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -109,10 +109,10 @@ msgstr "Tshintsha Okutshintshayo Kwi"
 msgid "&Tools"
 msgstr ""
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
+#: part/commands/KWChangePageStyleCommand.cpp:22
 #, fuzzy
 #| msgid "Framestyle:"
-msgctxt "(qtundo-format)"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Uhlobo lwesakhelo:"
 
@@ -121,13 +121,6 @@ msgstr "Uhlobo lwesakhelo:"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "Faka I Table"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-#| msgid "Frame Properties"
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "Izinto zobumnini Zesakhelo"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 #, fuzzy
@@ -573,46 +566,6 @@ msgstr ""
 msgid "Distance Between Shape and Text:"
 msgstr "Umgama phakathi kwesakhelo nombhalo (%1):"
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, fuzzy, kde-format
-msgid "Columns"
-msgstr "Umhlathi"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Style:"
-msgid "Style"
-msgstr "Uhlobo:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-msgid "Clone"
-msgstr "Iyavala:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, fuzzy, kde-format
-msgid "Delete"
-msgstr "Cima Umqolo"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-#, fuzzy
-#| msgid "Framestyle:"
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "Uhlobo lwesakhelo:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, fuzzy, kde-format
-#| msgid "Framestyle:"
-msgid "Clone Page Style"
-msgstr "Uhlobo lwesakhelo:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -708,6 +661,12 @@ msgstr "Geometry"
 #| msgid "Protect Size"
 msgid "Page Size && Margins"
 msgstr "Khusela Ubungakanani"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, fuzzy, kde-format
+msgid "Columns"
+msgstr "Umhlathi"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1477,7 +1436,7 @@ msgstr "Isihloko 3"
 msgid "Bullet List"
 msgstr "Uluhlu Lwesingxi"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, kde-format
 msgid "Tools"
 msgstr ""
@@ -1587,34 +1546,34 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 #| msgid "Frame Properties"
 msgid "Shape Properties..."
 msgstr "Izinto zobumnini Zesakhelo"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, fuzzy, kde-format
 #| msgid "&Create Template From Document..."
 msgid "Create Template From Document..."
 msgstr "&Yenza i Template Esuka Kuxwebhu..."
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr "Gcina olu xwebhu kwaye ulusebenzise mva njenge template"
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
@@ -1623,18 +1582,23 @@ msgstr ""
 "Ungagcina olu xwebhu njenge template. <br><br>Ungasebenzisa le template "
 "intsha njengenqaku lokuqala lolunye uxwebhu."
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, fuzzy, kde-format
+msgid "Delete"
+msgstr "Cima Umqolo"
+
+#: part/KWView.cpp:311
 #, fuzzy, kde-format
 #| msgid "&Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "&Ifomatha Iimpawu"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, fuzzy, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "Qhobosha umboniso weempawu ezinga-shicilelwayo."
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1649,35 +1613,35 @@ msgstr ""
 "KWord ikubonisa i tabs, izithuba, ubuyiselo labagcwalisi kunye nabanye "
 "abasebenzi abanga-shicilelwayo."
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "Qwalasela Imida ye table"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, fuzzy, kde-format
 msgid "Turns the border display on and off"
 msgstr "Ijika umboniso womda ngokuvula nokuvala."
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, fuzzy, kde-format
 #| msgid ""
 #| "Turns the border display on and off.<br><br>The borders are never "
@@ -1692,18 +1656,18 @@ msgstr ""
 "khetho luyasebenziseka ukubona indlela uxwebhu lizakuvela ngalo kwiphepha "
 "elishicilelweyo."
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "Qwalasela Imida ye table"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 msgid "Toggle the display of table borders"
 msgstr "Qhobosha umboniso weempawu ezinga-shicilelwayo."
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1717,17 +1681,17 @@ msgstr ""
 "KWord ikubonisa i tabs, izithuba, ubuyiselo labagcwalisi kunye nabanye "
 "abasebenzi abanga-shicilelwayo."
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, fuzzy, kde-format
 msgid "Show Section Bounds"
 msgstr "Tshintsha iinketho zolungiso oluzenzekelayo."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, fuzzy, kde-format
 msgid "Toggle the display of section bounds"
 msgstr "Qhobosha umboniso weempawu ezinga-shicilelwayo."
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, fuzzy, kde-format
 #| msgid ""
 #| "Toggle the display of non-printing characters.<br><br>When this is "
@@ -1741,17 +1705,17 @@ msgstr ""
 "KWord ikubonisa i tabs, izithuba, ubuyiselo labagcwalisi kunye nabanye "
 "abasebenzi abanga-shicilelwayo."
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "Bonisa Iirula"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "Bonisa okanye fihla iirula."
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, fuzzy, kde-format
 #| msgid ""
 #| "The rulers are the white measuring spaces top and left of the document. "
@@ -1769,103 +1733,86 @@ msgstr ""
 "zingasetyenziswa ukubeka iziniki zithuba phakathi kwezinye.<p>Sukukhangela "
 "le ukuze ukhubazise iirula ukuba zingaboniswa."
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "Bonisa Umbhalo ozantsi ephepheni"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Show Status Bar"
 msgstr "Bonisa &Imo yebar "
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides the status bar"
 msgstr "Bonisa &Imo yebar "
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 #| msgid "C&onfigure..."
 msgid "Configure..."
 msgstr "Q&walasela..."
 
-#: part/KWView.cpp:398
+#: part/KWView.cpp:410
 #, fuzzy, kde-format
-msgid "Page Layout..."
+msgctxt "@action"
+msgid "Page Layout"
 msgstr "Tshintsha Ubeko"
 
-#: part/KWView.cpp:400
-#, fuzzy, kde-format
-msgid "Change properties of entire page"
-msgstr "Tshintsha izinto zobumnini zephepha lonke."
-
-#: part/KWView.cpp:402
-#, fuzzy, kde-format
-#| msgid ""
-#| "Change properties of the entire page.<p>Currently you can change paper "
-#| "size, paper orientation, header and footer sizes, and column settings."
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+#: part/KWView.cpp:412
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
-"Tshintsha izinto zobumnini zephepha lonke.<p> Okwangoku ungatshintsha "
-"ubungakanani bephepha, ulungiso kakuhle lephepha, umbhalo ophezulu ephepheni "
-"nombhalo osezantsi ephepheni, kunye nezicwangciso zomhlathi."
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Header"
 msgstr "Yenza Isakhelo Sombhalo"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 #| msgid "Create Text Frame"
 msgid "Create Footer"
 msgstr "Yenza Isakhelo Sombhalo"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 #| msgid "Remove Comment"
 msgid "Show Comments"
 msgstr "Susa Ugqabazo"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, fuzzy, kde-format
 msgid "Shows comments in the document"
 msgstr "Bonisa kuphela umbhalo woxwebhu."
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides word counting in status bar"
 msgstr "Bonisa &Imo yebar "
 
-#: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Protect Size"
-msgid "Page Setup"
-msgstr "Khusela Ubungakanani"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, fuzzy, kde-format
 #| msgid "Even Pages Footer"
 msgid "Header & Footer"
@@ -1873,15 +1820,251 @@ msgstr "Umbhalo osezantsi ephepheni Wamaphepha Afanayo"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
 #, fuzzy, kde-format
-msgid "Page layout"
+#| msgid "&Page"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "&Iphepha"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgid "Change Layout"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
 msgstr "Tshintsha Ubeko"
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgid "Framestyle:"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "Uhlobo lwesakhelo:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgid "Background"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "Indawo yangasemva"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
 #, fuzzy, kde-format
-#| msgid "New..."
-msgid "..."
-msgstr "Entsha..."
+#| msgid "Apply Framestyle"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "Faka Uhlobo lwesakhelo"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Iyavala:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Cima Umqolo"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+#| msgid "&Port:"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "&Ungeniso:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, kde-format
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+#| msgid "Automatic"
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "Ngokuzenzekelayo"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "Okukhaphukhaphu Oluhlaza"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Imigca ngaphakathi %1"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "Top:"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "Phezu:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "Bottom:"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "Ezantsi:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Umhlathi"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "Umhlathi"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "Framestyle:"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "Uhlobo lwesakhelo:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Style:"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "Uhlobo:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr "Umphathi Wohlobo Lwesakhelo"
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, fuzzy, kde-format
+#| msgid "Frame Style Manager"
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr "Umphathi Wohlobo Lwesakhelo"
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "Ekhohlo"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "Ekunene"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "Cima zonke iseli ezikhethiweyo"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+#| msgid "Attention:"
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "Inyameko/Ingqalelo:"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
+msgctxt "@label"
+msgid "Page layout preview"
+msgstr "Tshintsha Ubeko"
+
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
+#, fuzzy, kde-format
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "Ububanzi:"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "Ubude:"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, fuzzy, kde-format
+#| msgid "Retain original aspect ratio"
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr "Gcina umlinganiselo wengxenye engundoqo"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr "Iingxenye:"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "Beka Umbhalo kakuhle"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1983,6 +2166,53 @@ msgstr "Cola Umbhalo"
 #, fuzzy, kde-format
 msgid "Other text"
 msgstr "Faka I Table"
+
+#, fuzzy
+#~| msgid "Frame Properties"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "Izinto zobumnini Zesakhelo"
+
+#, fuzzy
+#~| msgid "Framestyle:"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Change Page Style"
+#~ msgstr "Uhlobo lwesakhelo:"
+
+#, fuzzy
+#~| msgid "Framestyle:"
+#~ msgid "Clone Page Style"
+#~ msgstr "Uhlobo lwesakhelo:"
+
+#, fuzzy
+#~ msgid "Page Layout..."
+#~ msgstr "Tshintsha Ubeko"
+
+#, fuzzy
+#~ msgid "Change properties of entire page"
+#~ msgstr "Tshintsha izinto zobumnini zephepha lonke."
+
+#, fuzzy
+#~| msgid ""
+#~| "Change properties of the entire page.<p>Currently you can change paper "
+#~| "size, paper orientation, header and footer sizes, and column settings."
+#~ msgid ""
+#~ "Change properties of the entire page.<p>Currently you can change paper "
+#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
+#~ msgstr ""
+#~ "Tshintsha izinto zobumnini zephepha lonke.<p> Okwangoku ungatshintsha "
+#~ "ubungakanani bephepha, ulungiso kakuhle lephepha, umbhalo ophezulu "
+#~ "ephepheni nombhalo osezantsi ephepheni, kunye nezicwangciso zomhlathi."
+
+#, fuzzy
+#~| msgid "Protect Size"
+#~ msgid "Page Setup"
+#~ msgstr "Khusela Ubungakanani"
+
+#, fuzzy
+#~| msgid "New..."
+#~ msgid "..."
+#~ msgstr "Entsha..."
 
 #, fuzzy
 #~ msgid "Semantic Stylesheets..."
@@ -3375,10 +3605,6 @@ msgstr "Faka I Table"
 #~ msgstr "Umgca ongaphandle Womda"
 
 #, fuzzy
-#~ msgid "Edit section"
-#~ msgstr "Beka Umbhalo kakuhle"
-
-#, fuzzy
 #~ msgid "Main"
 #~ msgstr "Cola Umbhalo"
 
@@ -3475,24 +3701,11 @@ msgstr "Faka I Table"
 #~ msgid "Position"
 #~ msgstr "Indawo"
 
-#~ msgid "Width:"
-#~ msgstr "Ububanzi:"
-
-#~ msgid "Height:"
-#~ msgstr "Ubude:"
-
-#, fuzzy
-#~ msgid "Margins"
-#~ msgstr "Imigca ngaphakathi %1"
-
 #~ msgid "Synchronize changes"
 #~ msgstr "Intshintsho ezihamba ngexesha elinye"
 
 #~ msgid "Bottom:"
 #~ msgstr "Ezantsi:"
-
-#~ msgid "Top:"
-#~ msgstr "Phezu:"
 
 #~ msgid "Right:"
 #~ msgstr "Ekunene:"
@@ -3530,9 +3743,6 @@ msgstr "Faka I Table"
 
 #~ msgid "Changes will be applied to all frames in frameset"
 #~ msgstr "Utshintsho luzakufakwa kuzo zonke izakhelo kwiqela lesakhelo"
-
-#~ msgid "Retain original aspect ratio"
-#~ msgstr "Gcina umlinganiselo wengxenye engundoqo"
 
 #, fuzzy
 #~ msgid "Select All Shapes"
@@ -3904,9 +4114,6 @@ msgstr "Faka I Table"
 #~ msgid "Numbering"
 #~ msgstr "Yenza amanani"
 
-#~ msgid "Automatic"
-#~ msgstr "Ngokuzenzekelayo"
-
 #~ msgid "Footnote"
 #~ msgstr "Isaziso esisezantsi embhalweni"
 
@@ -3993,14 +4200,6 @@ msgstr "Faka I Table"
 #~ msgstr "Sebenza Ngokujikeleza Kwicala"
 
 #, fuzzy
-#~ msgid "Left"
-#~ msgstr "Ekhohlo"
-
-#, fuzzy
-#~ msgid "Right"
-#~ msgstr "Ekunene"
-
-#, fuzzy
 #~ msgid "Longest side"
 #~ msgstr "Sebenza Ngokujikeleza Kwicala"
 
@@ -4044,11 +4243,6 @@ msgstr "Faka I Table"
 #~| msgid "Insert Picture"
 #~ msgid "Insert Picture..."
 #~ msgstr "Faka Umfanekiso"
-
-#, fuzzy
-#~| msgid "Background"
-#~ msgid "Page Background"
-#~ msgstr "Indawo yangasemva"
 
 #, fuzzy
 #~ msgid "If Text is Too Long for Frame"
@@ -4116,10 +4310,6 @@ msgstr "Faka I Table"
 #~| msgid "Create a new page"
 #~ msgid "Add a new page"
 #~ msgstr "Yenza iphepha elitsha"
-
-#, fuzzy
-#~ msgid "Delete selected pages"
-#~ msgstr "Cima zonke iseli ezikhethiweyo"
 
 #, fuzzy
 #~ msgid "Delete Layer"
@@ -4403,11 +4593,6 @@ msgstr "Faka I Table"
 #~ msgstr "&Igama lomamkeli:"
 
 #, fuzzy
-#~| msgid "&Port:"
-#~ msgid "Port:"
-#~ msgstr "&Ungeniso:"
-
-#, fuzzy
 #~| msgid "&Time"
 #~ msgid "Timeout:"
 #~ msgstr "&Ixesha"
@@ -4458,18 +4643,9 @@ msgstr "Faka I Table"
 #~ msgstr "Umbhalo osezantsi ephepheni Wephepha Lokuqala"
 
 #, fuzzy
-#~ msgid "Unit:"
-#~ msgstr "Iingxenye:"
-
-#, fuzzy
 #~| msgid "Size (%1):"
 #~ msgid "Size:"
 #~ msgstr "Ubungakanani (%1):"
-
-#, fuzzy
-#~| msgid "Attention:"
-#~ msgid "Orientation:"
-#~ msgstr "Inyameko/Ingqalelo:"
 
 #, fuzzy
 #~ msgid "Single sided"
@@ -4479,10 +4655,6 @@ msgstr "Faka I Table"
 #~| msgid "Document"
 #~ msgid "Whole document:"
 #~ msgstr "Uxwebhu"
-
-#, fuzzy
-#~ msgid "Right to left"
-#~ msgstr "Okukhaphukhaphu Oluhlaza"
 
 #, fuzzy
 #~| msgid "Left:"
@@ -5176,9 +5348,6 @@ msgstr "Faka I Table"
 #~ msgstr ""
 #~ "Xa oku kukhangelwe naluphi na utshintsho kwimida izakusebenziswa kuzo "
 #~ "zonke iindlela"
-
-#~ msgid "Frame Style Manager"
-#~ msgstr "Umphathi Wohlobo Lwesakhelo"
 
 #~ msgid "Import From File..."
 #~ msgstr "Rhweba ngaphakathi Ukusuka Kwifayile..."
@@ -6367,9 +6536,6 @@ msgstr "Faka I Table"
 #~ msgid "Change Font"
 #~ msgstr "Tshintsha Uhlobo lwamagama"
 
-#~ msgid "Change Layout"
-#~ msgstr "Tshintsha Ubeko"
-
 #~ msgid "You must select a frame first."
 #~ msgstr "Kufuneka ukhethe isakhelo kuqala."
 
@@ -6434,9 +6600,6 @@ msgstr "Faka I Table"
 
 #~ msgid "Apply Framestyle to Frames"
 #~ msgstr "Faka Uhlobo lwesakhelo Kwizakhelo"
-
-#~ msgid "Apply Framestyle"
-#~ msgstr "Faka Uhlobo lwesakhelo"
 
 #~ msgid "Apply Tablestyle to Frame"
 #~ msgstr "Faka Uhlobo lwe table Kwisakhelo"

@@ -3,13 +3,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2024-08-27 12:17+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -169,7 +170,7 @@ msgstr "Ierakstiet paroli"
 #: libmsooxml/MsooXmlImport.cpp:330 libmsooxml/MsooXmlImport.cpp:453
 #, kde-format
 msgid "This document is encrypted, please enter the password to decrypt it:"
-msgstr "Dokuments ir šifrēts. Ierakstiet paroli, lai to atšifrētu."
+msgstr "Dokuments ir šifrēts. Ierakstiet paroli, lai to atšifrētu:"
 
 #: libmsooxml/MsooXmlImport.cpp:331 libmsooxml/MsooXmlImport.cpp:454
 #, kde-format
@@ -214,7 +215,7 @@ msgstr "Negaidīts otrs „%1“ elements"
 #: libmsooxml/MsooXmlReader.cpp:190 libmsooxml/MsooXmlReader.cpp:242
 #, kde-format
 msgid "Expected closing of element \"%1\""
-msgstr "Negaidīta „%1“ elementa aizvēršana"
+msgstr "Gaidīta „%1“ elementa aizvēršana"
 
 #: libmsooxml/MsooXmlReader.cpp:233
 #, kde-format
@@ -243,8 +244,8 @@ msgid ""
 "Parsing error in the main document at line %1, column %2.\n"
 "Error message: %3"
 msgstr ""
-"Parsēšanas kļūda pamatdokumenta %1. rindas, %2. kolonnā.\n"
-"Kļūda ziņojums: %3"
+"Parsēšanas kļūda pamatdokumenta %1. rindā, %2. kolonnā.\n"
+"Kļūdas ziņojums: %3"
 
 #: libmsooxml/MsooXmlUtils.cpp:213
 #, kde-format
@@ -266,7 +267,7 @@ msgstr "Nevarēja rakstīšanai atvērt ierakstu „%1“."
 #: libmsooxml/MsooXmlUtils.cpp:390
 #, kde-format
 msgid "Could not write block"
-msgstr "Nevarēja rakstīt blokā"
+msgstr "Neizdevās ierakstīt bloku"
 
 #: sheets/csv/csvexport.cc:253
 #, kde-format
@@ -535,13 +536,13 @@ msgstr "Izkārtojums"
 #: sheets/html/exportwidget.ui:131
 #, kde-format
 msgid "Use this option to enable or disable borders around the cells."
-msgstr "Izmantojiet šo opciju, lai ieslēgtu vai izslēgt malas ap šūnām."
+msgstr "Izmantojiet šo opciju, lai ieslēgtu vai izslēgtu apmales ap šūnām."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mUseBorders)
 #: sheets/html/exportwidget.ui:134
 #, kde-format
 msgid "Use &borders"
-msgstr "Izmantot &malas"
+msgstr "Iz&mantot apmales"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1_2)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mPixelsBetweenCells)
@@ -551,9 +552,8 @@ msgid ""
 "Use this option to define how many pixels there should be between the cells. "
 "This effect is better visible if you check <b>Use borders</b> too."
 msgstr ""
-"Izmantojiet šo opciju, lai definētu, cik daudz pikseļiem ir jābūt starp "
-"šūnām. Šis efekts ir pamanāmāks, ja vienlaikus ieslēdzat <b>Izmantot malas</"
-"b> opciju."
+"Izmantojiet šo opciju, lai definētu, cik pikseļu jābūt starp šūnām. Šis "
+"efekts ir pamanāmāks, ja vienlaikus ieslēdzat <b>Izmantot apmales</b> opciju."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
 #: sheets/html/exportwidget.ui:149
@@ -605,7 +605,7 @@ msgstr "Dokumenta tips:"
 #: sheets/latex/export/latexexportwidget.ui:75
 #, kde-format
 msgid "The document will be able to be compiled alone"
-msgstr "Dokumentu varēs kompilēt vienu"
+msgstr "Dokumentu varēs kompilēt atsevišķi"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, fullDocButton)
 #: sheets/latex/export/latexexportwidget.ui:78
@@ -664,7 +664,7 @@ msgstr "Kvalitāte:"
 #: sheets/latex/export/latexexportwidget.ui:141
 #, kde-format
 msgid "Final"
-msgstr "Beigu"
+msgstr "Galīgā"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, qualityComboBox)
 #: sheets/latex/export/latexexportwidget.ui:146
@@ -756,7 +756,7 @@ msgstr "Neeksportēt"
 #: sheets/latex/export/latexexportwidget.ui:381
 #, kde-format
 msgid "Export notes in margin notes"
-msgstr "Eksportēt malu piezīmes"
+msgstr "Eksportēt piezīmes kā malu piezīmes"
 
 #. i18n: ectx: property (text), widget (QRadioButton, RadioButton6)
 #: sheets/latex/export/latexexportwidget.ui:388
@@ -779,7 +779,7 @@ msgstr "Datne izskatās bojāta. Izlaiž tabulu."
 msgid "Skipping a table."
 msgstr "Izlaiž tabulu."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -792,7 +792,7 @@ msgstr ""
 "programmas avārijas vai kļūdainas datu atveides. Vai vēlaties turpināt "
 "dokumenta pārveidošanu?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Neatbalstīta dokumenta versija"
@@ -808,7 +808,7 @@ msgid ""
 "Unable to open password protected files.\n"
 "The password algorithm has not been published"
 msgstr ""
-"Šīs ar paroli aizsargātas datnes nevar atvērt.\n"
+"Ar paroli aizsargātas datnes nevar atvērt.\n"
 "Paroles algoritms nav publicēts"
 
 #: sheets/xlsx/XlsxImport.cpp:577 stage/pptx/PptxImport.cpp:1314
@@ -849,7 +849,7 @@ msgstr ""
 #: sheets/xlsx/XlsxXmlWorksheetReader.cpp:1403
 #, kde-format
 msgid "Expected integer or floating point number"
-msgstr "Gaidīts vesels skaitlis vai daļskaitlis"
+msgstr "Gaidīts vesels skaitlis vai peldošā komata skaitlis"
 
 #: stage/pptx/PptxXmlDocumentReader.cpp:289
 #, kde-format
@@ -950,7 +950,7 @@ msgstr "„Words“ RTF importa filtrs"
 #: words/rtf/import/rtfimport.cpp:70 words/rtf/import/rtfimport.cpp:78
 #, kde-format
 msgid "The file cannot be loaded."
-msgstr "Datni nevar ielādēt"
+msgstr "Datni nevar ielādēt."
 
 #~ msgid "Encoding"
 #~ msgstr "Kodējums"

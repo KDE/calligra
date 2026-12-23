@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2024-08-27 12:13+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -189,7 +190,7 @@ msgstr "Ievietot norobežotu elementu"
 #: KoFormulaTool.cpp:406
 #, kde-format
 msgid "Insert enclosed element"
-msgstr "Ievietot iežogotu elementu"
+msgstr "Ievietot ietvertu elementu"
 
 #: KoFormulaTool.cpp:408
 #, kde-format
@@ -204,12 +205,12 @@ msgstr "Ievietot kvadrātsakni"
 #: KoFormulaTool.cpp:411
 #, kde-format
 msgid "Insert fraction"
-msgstr "Ievietot daļu"
+msgstr "Ievietot daļskaitli"
 
 #: KoFormulaTool.cpp:412
 #, kde-format
 msgid "Insert bevelled fraction"
-msgstr "Ievietot slīpu daļu"
+msgstr "Ievietot slīpu daļskaitli"
 
 #: KoFormulaTool.cpp:417
 #, kde-format
@@ -304,7 +305,7 @@ msgstr "Rediģēt formulu ar „LaTeX“/„Matlab“ sintaksi"
 #: KoM2MMLForumulaTool.cpp:207
 #, kde-format
 msgid "Edit formula with LaTeX syntax"
-msgstr "Rediģēt formulu ar LaTeX sintaksi"
+msgstr "Rediģēt formulu ar „LaTeX“ sintaksi"
 
 #~ msgid "General options"
 #~ msgstr "Pamata opcijas"

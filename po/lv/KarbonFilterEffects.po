@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the calligra package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-05-23 09:39+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -32,7 +33,7 @@ msgstr "Maisīšanas režīms"
 #: BlendEffectConfigWidget.cpp:25
 #, kde-format
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #: BlendEffectConfigWidget.cpp:26
 #, kde-format
@@ -72,7 +73,7 @@ msgstr "Krāsu matrica"
 #: ColorMatrixEffectConfigWidget.cpp:29
 #, kde-format
 msgid "Apply color matrix"
-msgstr "Pielietot krāsu matricu"
+msgstr "Piemērot krāsu matricu"
 
 #: ColorMatrixEffectConfigWidget.cpp:30
 #, kde-format
@@ -153,7 +154,7 @@ msgstr "Slīpums"
 #: ComponentTransferEffectConfigWidget.cpp:90
 #, kde-format
 msgid "Intercept"
-msgstr "Pārtvert"
+msgstr "Krustpunkts"
 
 #: ComponentTransferEffectConfigWidget.cpp:102
 #, kde-format
@@ -184,7 +185,7 @@ msgstr "Darbība"
 #: ConvolveMatrixEffect.cpp:22 ConvolveMatrixEffectFactory.cpp:14
 #, kde-format
 msgid "Convolve Matrix"
-msgstr "Konvolvēt matricu"
+msgstr "Konvolūcijas matrica"
 
 #: ConvolveMatrixEffectConfigWidget.cpp:33
 #, kde-format
@@ -239,7 +240,7 @@ msgstr "Rediģēt kodolu"
 #: FloodEffect.cpp:16 FloodEffectFactory.cpp:14
 #, kde-format
 msgid "Flood fill"
-msgstr "Kontūras aizpildījums"
+msgstr "Vienlaidu aizpildījums"
 
 #: FloodEffectConfigWidget.cpp:25
 #, kde-format

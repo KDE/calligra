@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kofficefilters\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-04-21 19:12+0200\n"
 "Last-Translator: Libor Filípek <filipek.libor@protonmail.com>\n"
 "Language-Team: \n"
@@ -745,7 +745,7 @@ msgstr "Soubor se zdá být poškozený. Přeskakuji tabulku."
 msgid "Skipping a table."
 msgstr "Přeskakuji tabulku."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -758,7 +758,7 @@ msgstr ""
 "aplikace nebo špatně zpracovaná data. Přejete si pokračovat v konverzi "
 "dokumentu?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Nepodporovaná verze dokumentu"

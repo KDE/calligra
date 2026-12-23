@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2009-03-03 11:08+0530\n"
 "Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>\n"
 "Language-Team: Hindi <kde-i18n-doc@lists.kde.org>\n"
@@ -101,10 +101,10 @@ msgstr "चर ये मां बदलव"
 msgid "&Tools"
 msgstr "औजार (&T)"
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
+#: part/commands/KWChangePageStyleCommand.cpp:22
 #, fuzzy
 #| msgid "Page edge:"
-msgctxt "(qtundo-format)"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "पेज किनारा:"
 
@@ -114,13 +114,6 @@ msgstr "पेज किनारा:"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "पेज भरव"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-#| msgid "Page Properties"
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "पेज गुन"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 #, fuzzy
@@ -578,47 +571,6 @@ msgstr ""
 msgid "Distance Between Shape and Text:"
 msgstr "पाठ अउ फ्रेम के बीच के दूरी:"
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, kde-format
-msgid "Columns"
-msgstr "खंभा"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Page edge:"
-msgid "Style"
-msgstr "पेज किनारा:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-#| msgid "Closing"
-msgid "Clone"
-msgstr "बंद करना"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, kde-format
-msgid "Delete"
-msgstr "मेटाव"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-#, fuzzy
-#| msgid "Page edge:"
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "पेज किनारा:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, fuzzy, kde-format
-#| msgid "Page edge:"
-msgid "Clone Page Style"
-msgstr "पेज किनारा:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -712,6 +664,12 @@ msgstr "ज्यामिति"
 #, kde-format
 msgid "Page Size && Margins"
 msgstr "पेज आकार अउ हासिए (&&)"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, kde-format
+msgid "Columns"
+msgstr "खंभा"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1470,7 +1428,7 @@ msgstr "सीर्सक ३"
 msgid "Bullet List"
 msgstr "बुलेट सूची"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, fuzzy, kde-format
 #| msgid "&Tools"
 msgid "Tools"
@@ -1587,51 +1545,56 @@ msgstr "मुसुवास्थिति: X:Y"
 msgid "Zoom Controller"
 msgstr "जूम नियंत्रक"
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 #| msgid "Page Properties"
 msgid "Shape Properties..."
 msgstr "पेज गुन"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, kde-format
 msgid "Create Template From Document..."
 msgstr ""
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, kde-format
+msgid "Delete"
+msgstr "मेटाव"
+
+#: part/KWView.cpp:311
 #, fuzzy, kde-format
 #| msgid "Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "फारमेटिंग अक्छर"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr "छपाई के अजा सके अक्छर के प्रदर्सन ल टागल करथे "
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1639,35 +1602,35 @@ msgid ""
 "printing characters."
 msgstr ""
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Text Shape Borders"
 msgstr "टेबल किनारा कान्फिगर करव"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr "किनारा प्रदर्सन दिखाना चालू या बन्द करथे "
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1675,54 +1638,54 @@ msgid ""
 "page."
 msgstr ""
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 #| msgid "Configure Table Borders"
 msgid "Show Table Borders"
 msgstr "टेबल किनारा कान्फिगर करव"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of table borders"
 msgstr "छपाई के अजा सके अक्छर के प्रदर्सन ल टागल करथे "
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
 "shows you any invisible table borders with a thin gray line."
 msgstr ""
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, kde-format
 msgid "Show Section Bounds"
 msgstr ""
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, fuzzy, kde-format
 #| msgid "Toggle the display of non-printing characters"
 msgid "Toggle the display of section bounds"
 msgstr "छपाई के अजा सके अक्छर के प्रदर्सन ल टागल करथे "
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
 "section bounds will be indicated with a thin gray horizontal brackets."
 msgstr ""
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "रूलर देखाव"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, kde-format
 msgid "Shows or hides rulers"
 msgstr "मापनी दिखाता या छुपाथे "
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1731,96 +1694,86 @@ msgid ""
 "being displayed.</p>"
 msgstr ""
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, kde-format
 msgid "Snap to Grid"
 msgstr "ग्रिड मं स्नेप करव"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, fuzzy, kde-format
 #| msgid "Status Bar"
 msgid "Show Status Bar"
 msgstr "स्थिति पट्टी"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, kde-format
 msgid "Shows or hides the status bar"
 msgstr "स्थिति पट्टी देखाव या लुकाव"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 #| msgid "Insert Page"
 msgid "Configure..."
 msgstr "पेज भरव"
 
-#: part/KWView.cpp:398
-#, kde-format
-msgid "Page Layout..."
-msgstr "पेज ले-आउट..."
+#: part/KWView.cpp:410
+#, fuzzy, kde-format
+#| msgid "Page Layout:"
+msgctxt "@action"
+msgid "Page Layout"
+msgstr "पेज खाका:"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:412
 #, kde-format
-msgid "Change properties of entire page"
-msgstr "पूरा पेज के गुन बदलव"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, fuzzy, kde-format
 #| msgid "Create Layer"
 msgid "Create Header"
 msgstr "परत बनाव"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 #| msgid "Create Layer"
 msgid "Create Footer"
 msgstr "परत बनाव"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, kde-format
 msgid "Show Comments"
 msgstr ""
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, fuzzy, kde-format
 #| msgid "No framesets in document"
 msgid "Shows comments in the document"
 msgstr "कागद तिर कोनो फ्रेमसेट नइ हे"
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, fuzzy, kde-format
 #| msgid "Shows or hides the status bar"
 msgid "Shows or hides word counting in status bar"
 msgstr "स्थिति पट्टी देखाव या लुकाव"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Page Break"
-msgid "Page Setup"
-msgstr "पेज ब्रेक"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, fuzzy, kde-format
 #| msgid "Even Pages Footer"
 msgid "Header & Footer"
@@ -1828,15 +1781,265 @@ msgstr "सम पेज पाद-सूचना"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
 #, fuzzy, kde-format
+#| msgid "Pages"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "पेज"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+#| msgid "Page edge:"
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
+msgstr "पेज किनारा:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+#| msgid "Page edge:"
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "पेज किनारा:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgid "Page Break"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "पेज ब्रेक"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "Page edge:"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "पेज किनारा:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Closing"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "बंद करना"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "मेटाव"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+#| msgid "Portrait"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "खड़ा "
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
+#, fuzzy, kde-format
+#| msgid "Landscape"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr "आड़ा"
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+#| msgid "Automatic"
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "अपने अपन"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, fuzzy, kde-format
+#| msgid "Left to right"
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr "डेरी से जेवनी"
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, fuzzy, kde-format
+#| msgid "Right to left"
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr "जेवनी से डेरी"
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+#| msgid "Margins"
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "हासिए"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "Top:"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "सीर्स:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "Bottom:"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "निचला:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "खंभा"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "खंभा"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+#| msgid "Page edge:"
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "पेज किनारा:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Page edge:"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "पेज किनारा:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, fuzzy, kde-format
+#| msgid "New layer"
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr "नवा परत"
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, fuzzy, kde-format
+#| msgid "New layer"
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr "नवा परत"
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+#| msgid "Left"
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "डेरी"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+#| msgid "Right"
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "जेवनी"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+#| msgid "Delete selected pages"
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "चुने गे पेज मन ल मेटाव"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+#| msgid "Orientation:"
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "दिसा निर्धारनः"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
 #| msgid "Page Layout:"
-msgid "Page layout"
+msgctxt "@label"
+msgid "Page layout preview"
 msgstr "पेज खाका:"
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
-#, kde-format
-msgid "..."
-msgstr "..."
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
+#, fuzzy, kde-format
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "चौडाईः"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "ऊँचाईः"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, fuzzy, kde-format
+#| msgid "Retain original aspect ratio"
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr "मूल ओस्पेक्ट रेसो बनाए रखव"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, fuzzy, kde-format
+#| msgid "Unit:"
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr "इकाईः"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+#| msgid "Text direction:"
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "पाठ दिसा:"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1940,6 +2143,31 @@ msgstr "मुख्य पाठ"
 #| msgid "Other Pages"
 msgid "Other text"
 msgstr "अऊ दूसर पेज"
+
+#, fuzzy
+#~| msgid "Page Properties"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "पेज गुन"
+
+#, fuzzy
+#~| msgid "Page edge:"
+#~ msgid "Clone Page Style"
+#~ msgstr "पेज किनारा:"
+
+#~ msgid "Page Layout..."
+#~ msgstr "पेज ले-आउट..."
+
+#~ msgid "Change properties of entire page"
+#~ msgstr "पूरा पेज के गुन बदलव"
+
+#, fuzzy
+#~| msgid "Page Break"
+#~ msgid "Page Setup"
+#~ msgstr "पेज ब्रेक"
+
+#~ msgid "..."
+#~ msgstr "..."
 
 #, fuzzy
 #~| msgid "Left:"
@@ -3416,23 +3644,11 @@ msgstr "अऊ दूसर पेज"
 #~ msgid "Y:"
 #~ msgstr "वाय:"
 
-#~ msgid "Width:"
-#~ msgstr "चौडाईः"
-
-#~ msgid "Height:"
-#~ msgstr "ऊँचाईः"
-
-#~ msgid "Margins"
-#~ msgstr "हासिए"
-
 #~ msgid "Synchronize changes"
 #~ msgstr "बदलाव मन ल सिंक्रोनाइज करव"
 
 #~ msgid "Bottom:"
 #~ msgstr "निचला:"
-
-#~ msgid "Top:"
-#~ msgstr "सीर्स:"
 
 #~ msgid "Right:"
 #~ msgstr "जेवनी:"
@@ -3471,9 +3687,6 @@ msgstr "अऊ दूसर पेज"
 
 #~ msgid "Changes will be applied to all frames in frameset"
 #~ msgstr "फ्रेमसेट मं सब्बो फ्रेमों मं बदलाव मन ल लागू करे जाही"
-
-#~ msgid "Retain original aspect ratio"
-#~ msgstr "मूल ओस्पेक्ट रेसो बनाए रखव"
 
 #, fuzzy
 #~| msgid "Select All Frames"
@@ -3721,9 +3934,6 @@ msgstr "अऊ दूसर पेज"
 #~ msgid "Hide Status Bar"
 #~ msgstr "स्थिति पट्टी"
 
-#~ msgid "Automatic"
-#~ msgstr "अपने अपन"
-
 #, fuzzy
 #~| msgid "Enno Bartels"
 #~ msgid "Endnote"
@@ -3805,11 +4015,6 @@ msgstr "अऊ दूसर पेज"
 
 #~ msgid "KWord"
 #~ msgstr "के-वर्ड"
-
-#, fuzzy
-#~| msgid "Page Break"
-#~ msgid "Page Background"
-#~ msgstr "पेज ब्रेक"
 
 #~ msgid "If Text is Too Long for Frame"
 #~ msgstr "फ्रेम बर ए पाठ बहुत बड़ा हे"
@@ -4202,17 +4407,11 @@ msgstr "अऊ दूसर पेज"
 #~ msgid "Add a new page"
 #~ msgstr "नवा पेज जोड़व"
 
-#~ msgid "Delete selected pages"
-#~ msgstr "चुने गे पेज मन ल मेटाव"
-
 #~ msgid "New Layer"
 #~ msgstr "नवा परत"
 
 #~ msgid "Enter the name of the new layer:"
 #~ msgstr "नवा परत के नाम भरव:"
-
-#~ msgid "New layer"
-#~ msgstr "नवा परत"
 
 #~ msgid "Delete Layer"
 #~ msgstr "परत मेटाव"
@@ -4257,20 +4456,8 @@ msgstr "अऊ दूसर पेज"
 #~ msgid "First Page Footer"
 #~ msgstr "पहिली पेज पाद-सूचना"
 
-#~ msgid "Unit:"
-#~ msgstr "इकाईः"
-
 #~ msgid "Size:"
 #~ msgstr "आकारः"
-
-#~ msgid "Orientation:"
-#~ msgstr "दिसा निर्धारनः"
-
-#~ msgid "Portrait"
-#~ msgstr "खड़ा "
-
-#~ msgid "Landscape"
-#~ msgstr "आड़ा"
 
 #~ msgid "Facing pages:"
 #~ msgstr "आमने सामने के पेज:"
@@ -4286,15 +4473,6 @@ msgstr "अऊ दूसर पेज"
 
 #~ msgid "Whole document:"
 #~ msgstr "पूरा कागद:"
-
-#~ msgid "Text direction:"
-#~ msgstr "पाठ दिसा:"
-
-#~ msgid "Left to right"
-#~ msgstr "डेरी से जेवनी"
-
-#~ msgid "Right to left"
-#~ msgstr "जेवनी से डेरी"
 
 #~ msgid "Left Edge:"
 #~ msgstr "डेरी किनारा:"

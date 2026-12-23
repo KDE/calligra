@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword 0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2009-09-29 21:20+0200\n"
 "Last-Translator: Marko Dimjasevic <marko@dimjasevic.net>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -98,9 +98,9 @@ msgstr "&Korisničke varijable..."
 msgid "&Tools"
 msgstr "Ala&ti"
 
-#: part/commands/KWChangePageStyleCommand.cpp:11
+#: part/commands/KWChangePageStyleCommand.cpp:22
 #, fuzzy
-msgctxt "(qtundo-format)"
+msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Ime skupa okvira"
 
@@ -110,13 +110,6 @@ msgstr "Ime skupa okvira"
 msgctxt "(qtundo-format)"
 msgid "Insert Page Style"
 msgstr "Umetni stranicu"
-
-#: part/commands/KWPageStylePropertiesCommand.cpp:19
-#, fuzzy
-#| msgid "Page Properties"
-msgctxt "(qtundo-format)"
-msgid "Page Properties"
-msgstr "Svojstva stranice"
 
 #: part/commands/KWShapeCreateCommand.cpp:42
 #, fuzzy
@@ -565,45 +558,6 @@ msgstr ""
 msgid "Distance Between Shape and Text:"
 msgstr ""
 
-#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
-#: part/dialogs/KWPageSettingsDialog.cpp:38 part/dialogs/KWStartupWidget.ui:37
-#, kde-format
-msgid "Columns"
-msgstr "Stupci"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Style:"
-msgid "Style"
-msgstr "Stil:"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:60
-#, fuzzy, kde-format
-#| msgid "Closing"
-msgid "Clone"
-msgstr "Zatvaram"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:65 part/KWView.cpp:292
-#, fuzzy, kde-format
-msgid "Delete"
-msgstr "Obriši Red"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:155
-#, fuzzy
-msgctxt "(qtundo-format)"
-msgid "Change Page Style"
-msgstr "Ime skupa okvira"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:236
-#, fuzzy, kde-format
-msgid "Clone Page Style"
-msgstr "Ime skupa okvira"
-
-#: part/dialogs/KWPageSettingsDialog.cpp:237
-#, kde-format
-msgid "Add a new page style with the name:"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel)
 #: part/dialogs/KWRunAroundProperties.ui:19
 #, kde-format
@@ -695,6 +649,12 @@ msgstr "Geometrija"
 #, fuzzy, kde-format
 msgid "Page Size && Margins"
 msgstr "Spoji ćelije"
+
+#. i18n: ectx: attribute (title), widget (QWidget, columnsTab)
+#: part/dialogs/KWStartupWidget.ui:37
+#, kde-format
+msgid "Columns"
+msgstr "Stupci"
 
 #. i18n: ectx: property (text), widget (QPushButton, createButton)
 #: part/dialogs/KWStartupWidget.ui:91
@@ -1458,7 +1418,7 @@ msgstr "Naslov 3"
 msgid "Bullet List"
 msgstr "Grafička oznaka"
 
-#: part/KWGui.cpp:74
+#: part/KWGui.cpp:76
 #, fuzzy, kde-format
 #| msgid "&Tools"
 msgid "Tools"
@@ -1565,52 +1525,57 @@ msgstr ""
 msgid "Zoom Controller"
 msgstr ""
 
-#: part/KWView.cpp:179
+#: part/KWView.cpp:191
 #, kde-format
 msgid "Exit Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:262
+#: part/KWView.cpp:274
 #, fuzzy, kde-format
 #| msgid "Page Properties"
 msgid "Shape Properties..."
 msgstr "Svojstva stranice"
 
-#: part/KWView.cpp:264
+#: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
 msgstr ""
 
-#: part/KWView.cpp:277
+#: part/KWView.cpp:289
 #, fuzzy, kde-format
 #| msgid "&Create Template From Document..."
 msgid "Create Template From Document..."
 msgstr "&Stvori predložak na osnovu dokumenta..."
 
-#: part/KWView.cpp:278
+#: part/KWView.cpp:290
 #, kde-format
 msgid "Save this document and use it later as a template"
 msgstr ""
 
-#: part/KWView.cpp:280
+#: part/KWView.cpp:292
 #, kde-format
 msgid ""
 "You can save this document as a template.<br><br>You can use this new "
 "template as a starting point for another document."
 msgstr ""
 
-#: part/KWView.cpp:299
+#: part/KWView.cpp:304
+#, fuzzy, kde-format
+msgid "Delete"
+msgstr "Obriši Red"
+
+#: part/KWView.cpp:311
 #, fuzzy, kde-format
 #| msgid "&Formatting Characters"
 msgid "Show Formatting Characters"
 msgstr "&Formatiranje znakova"
 
-#: part/KWView.cpp:305
+#: part/KWView.cpp:317
 #, kde-format
 msgid "Toggle the display of non-printing characters"
 msgstr ""
 
-#: part/KWView.cpp:307
+#: part/KWView.cpp:319
 #, kde-format
 msgid ""
 "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -1618,34 +1583,34 @@ msgid ""
 "printing characters."
 msgstr ""
 
-#: part/KWView.cpp:310
+#: part/KWView.cpp:322
 #, kde-format
 msgid "Show Field Shadings"
 msgstr ""
 
-#: part/KWView.cpp:316
+#: part/KWView.cpp:328
 #, kde-format
 msgid "Toggle the shaded background of fields"
 msgstr ""
 
-#: part/KWView.cpp:317
+#: part/KWView.cpp:329
 #, kde-format
 msgid ""
 "Toggle the visualization of fields (variables etc.) by drawing their "
 "background in a contrasting color."
 msgstr ""
 
-#: part/KWView.cpp:319
+#: part/KWView.cpp:331
 #, fuzzy, kde-format
 msgid "Show Text Shape Borders"
 msgstr "Podesi krajnju bilješku"
 
-#: part/KWView.cpp:320
+#: part/KWView.cpp:332
 #, kde-format
 msgid "Turns the border display on and off"
 msgstr ""
 
-#: part/KWView.cpp:327
+#: part/KWView.cpp:339
 #, kde-format
 msgid ""
 "Turns the border display on and off.<br/><br/>The borders are never printed. "
@@ -1653,51 +1618,51 @@ msgid ""
 "page."
 msgstr ""
 
-#: part/KWView.cpp:330
+#: part/KWView.cpp:342
 #, fuzzy, kde-format
 msgid "Show Table Borders"
 msgstr "Podesi krajnju bilješku"
 
-#: part/KWView.cpp:336
+#: part/KWView.cpp:348
 #, kde-format
 msgid "Toggle the display of table borders"
 msgstr ""
 
-#: part/KWView.cpp:338
+#: part/KWView.cpp:350
 #, kde-format
 msgid ""
 "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
 "shows you any invisible table borders with a thin gray line."
 msgstr ""
 
-#: part/KWView.cpp:340
+#: part/KWView.cpp:352
 #, fuzzy, kde-format
 msgid "Show Section Bounds"
 msgstr "Samo&ispravljanje..."
 
-#: part/KWView.cpp:346
+#: part/KWView.cpp:358
 #, kde-format
 msgid "Toggle the display of section bounds"
 msgstr ""
 
-#: part/KWView.cpp:348
+#: part/KWView.cpp:360
 #, kde-format
 msgid ""
 "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
 "section bounds will be indicated with a thin gray horizontal brackets."
 msgstr ""
 
-#: part/KWView.cpp:350
+#: part/KWView.cpp:362
 #, kde-format
 msgid "Show Rulers"
 msgstr "P&odnožje"
 
-#: part/KWView.cpp:352
+#: part/KWView.cpp:364
 #, fuzzy, kde-format
 msgid "Shows or hides rulers"
 msgstr "P&odnožje"
 
-#: part/KWView.cpp:354
+#: part/KWView.cpp:366
 #, kde-format
 msgid ""
 "The rulers are the white measuring spaces top and left of the document. The "
@@ -1706,95 +1671,85 @@ msgid ""
 "being displayed.</p>"
 msgstr ""
 
-#: part/KWView.cpp:365
+#: part/KWView.cpp:377
 #, fuzzy, kde-format
 msgid "Snap to Grid"
 msgstr "P&odnožje"
 
-#: part/KWView.cpp:374
+#: part/KWView.cpp:386
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Show Status Bar"
 msgstr "&Prikaži traku stanja"
 
-#: part/KWView.cpp:375
+#: part/KWView.cpp:387
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides the status bar"
 msgstr "&Prikaži traku stanja"
 
-#: part/KWView.cpp:381
+#: part/KWView.cpp:393
 #, kde-format
 msgid "Fullscreen Mode"
 msgstr ""
 
-#: part/KWView.cpp:382
+#: part/KWView.cpp:394
 #, kde-format
 msgid "Set view in fullscreen mode"
 msgstr ""
 
-#: part/KWView.cpp:389
+#: part/KWView.cpp:401
 #, fuzzy, kde-format
 #| msgid "C&onfigure..."
 msgid "Configure..."
 msgstr "&Podešavanje..."
 
-#: part/KWView.cpp:398
+#: part/KWView.cpp:410
 #, fuzzy, kde-format
 #| msgid "Page &Layout..."
-msgid "Page Layout..."
+msgctxt "@action"
+msgid "Page Layout"
 msgstr "Osvježi tabulatore"
 
-#: part/KWView.cpp:400
+#: part/KWView.cpp:412
 #, kde-format
-msgid "Change properties of entire page"
-msgstr "Promijeni svojstva cijele stranice"
-
-#: part/KWView.cpp:402
-#, kde-format
-msgid ""
-"Change properties of the entire page.<p>Currently you can change paper size, "
-"paper orientation, header and footer sizes, and column settings.</p>"
+msgctxt "@info:tooltip"
+msgid "Show the page layout controls in the sidebar"
 msgstr ""
 
-#: part/KWView.cpp:405
+#: part/KWView.cpp:415
 #, fuzzy, kde-format
 msgid "Create Header"
 msgstr "&Napravi tekstualni okvir"
 
-#: part/KWView.cpp:411
+#: part/KWView.cpp:421
 #, fuzzy, kde-format
 msgid "Create Footer"
 msgstr "&Napravi tekstualni okvir"
 
-#: part/KWView.cpp:418
+#: part/KWView.cpp:428
 #, fuzzy, kde-format
 #| msgid "Remove Comment"
 msgid "Show Comments"
 msgstr "Ukloni slog"
 
-#: part/KWView.cpp:419
+#: part/KWView.cpp:429
 #, fuzzy, kde-format
 msgid "Shows comments in the document"
 msgstr "Ne prikazuj dodatni tekst"
 
-#: part/KWView.cpp:425
+#: part/KWView.cpp:435
 #, kde-format
 msgid "Word Count"
 msgstr ""
 
-#: part/KWView.cpp:426
+#: part/KWView.cpp:436
 #, fuzzy, kde-format
 #| msgid "Show &status bar"
 msgid "Shows or hides word counting in status bar"
 msgstr "&Prikaži traku stanja"
 
-#: part/pagetool/KWPageTool.cpp:83
-#, fuzzy, kde-format
-msgid "Page Setup"
-msgstr "Spoji ćelije"
-
-#: part/pagetool/KWPageTool.cpp:87
+#: part/pagetool/KWPageTool.cpp:104
 #, fuzzy, kde-format
 #| msgid "Even Pages Footer"
 msgid "Header & Footer"
@@ -1802,15 +1757,251 @@ msgstr "Podnožje parnih stranica"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
 #, fuzzy, kde-format
-#| msgid "Page &Layout..."
-msgid "Page layout"
+msgctxt "@title:tab Words sidebar tool"
+msgid "Page"
+msgstr "Broj &stranice"
+
+#: part/pagetool/SimpleSetupWidget.cpp:114
+#, fuzzy
+msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
+msgid "Change Page Layout"
 msgstr "Osvježi tabulatore"
 
-#. i18n: ectx: property (text), widget (QToolButton, setup)
-#: part/pagetool/SimpleSetupWidget.ui:32
+#: part/pagetool/SimpleSetupWidget.cpp:159
+#, fuzzy
+msgctxt "(qtundo-format) Undo command for deleting an unused page style"
+msgid "Delete Page Style"
+msgstr "Ime skupa okvira"
+
+#: part/pagetool/SimpleSetupWidget.cpp:186
+#, fuzzy
+#| msgid "Background"
+msgctxt "(qtundo-format) Undo command for editing the page fill"
+msgid "Change Page Background"
+msgstr "Pozadina"
+
+#: part/pagetool/SimpleSetupWidget.cpp:232
+#, fuzzy, kde-format
+#| msgid "Apply Framestyle"
+msgctxt "@action:button"
+msgid "Apply Style"
+msgstr "Primjeni na zaglavlje"
+
+#: part/pagetool/SimpleSetupWidget.cpp:234
+#, fuzzy, kde-format
+#| msgid "Closing"
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Zatvaram"
+
+#: part/pagetool/SimpleSetupWidget.cpp:235
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Obriši Red"
+
+#: part/pagetool/SimpleSetupWidget.cpp:258
+#, fuzzy, kde-format
+#| msgid "&Port:"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Portrait"
+msgstr "&Port:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:259
 #, kde-format
-msgid "..."
-msgstr "…"
+msgctxt "@item:inlistbox Page orientation"
+msgid "Landscape"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:261
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Automatic"
+msgstr "Automatski"
+
+#: part/pagetool/SimpleSetupWidget.cpp:262
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Left to right"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:263
+#, kde-format
+msgctxt "@item:inlistbox Text direction"
+msgid "Right to left"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:283
+#, kde-format
+msgctxt "@title:group"
+msgid "Fill"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:288
+#, fuzzy, kde-format
+#| msgid "Margins"
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Margine"
+
+#: part/pagetool/SimpleSetupWidget.cpp:295
+#, fuzzy, kde-format
+#| msgid "Top:"
+msgctxt "@label:spinbox"
+msgid "Top"
+msgstr "Vrh:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:296
+#, fuzzy, kde-format
+#| msgid "Bottom:"
+msgctxt "@label:spinbox"
+msgid "Bottom"
+msgstr "Dno:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:310
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Stupci"
+
+#: part/pagetool/SimpleSetupWidget.cpp:321
+#, fuzzy, kde-format
+#| msgid "Columns"
+msgctxt "@label:spinbox"
+msgid "Columns"
+msgstr "Stupci"
+
+#: part/pagetool/SimpleSetupWidget.cpp:322
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:332
+#, fuzzy, kde-format
+msgctxt "@title:group"
+msgid "Page Style"
+msgstr "Ime skupa okvira"
+
+#: part/pagetool/SimpleSetupWidget.cpp:335
+#, fuzzy, kde-format
+#| msgid "Style:"
+msgctxt "@label:listbox"
+msgid "Style"
+msgstr "Stil:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:340
+#, fuzzy, kde-format
+msgctxt "@info:placeholder"
+msgid "New style name"
+msgstr "Postavke okvira"
+
+#: part/pagetool/SimpleSetupWidget.cpp:341
+#, fuzzy, kde-format
+msgctxt "@label:textbox"
+msgid "New style name"
+msgstr "Postavke okvira"
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Inner"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:404
+#, fuzzy, kde-format
+#| msgid "Left"
+msgctxt "@label:spinbox"
+msgid "Left"
+msgstr "Lijevo:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Outer"
+msgstr ""
+
+#: part/pagetool/SimpleSetupWidget.cpp:405
+#, fuzzy, kde-format
+#| msgid "Right"
+msgctxt "@label:spinbox"
+msgid "Right"
+msgstr "Desno:"
+
+#: part/pagetool/SimpleSetupWidget.cpp:610
+#, fuzzy, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete an unused page style"
+msgstr "Obriši okvir"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
+#: part/pagetool/SimpleSetupWidget.ui:11
+#, kde-format
+msgctxt "@title:group"
+msgid "Paper"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
+#: part/pagetool/SimpleSetupWidget.ui:25
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Paper size"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, orientationLabel)
+#: part/pagetool/SimpleSetupWidget.ui:37
+#, fuzzy, kde-format
+#| msgid "Attention:"
+msgctxt "@label:listbox"
+msgid "Orientation"
+msgstr "Poštovanje:"
+
+#. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
+#: part/pagetool/SimpleSetupWidget.ui:54
+#, fuzzy, kde-format
+#| msgid "Page &Layout..."
+msgctxt "@label"
+msgid "Page layout preview"
+msgstr "Osvježi tabulatore"
+
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: part/pagetool/SimpleSetupWidget.ui:61
+#, fuzzy, kde-format
+#| msgid "Width:"
+msgctxt "@label:spinbox"
+msgid "Width"
+msgstr "Širina:"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: part/pagetool/SimpleSetupWidget.ui:69
+#, fuzzy, kde-format
+#| msgid "Height:"
+msgctxt "@label:spinbox"
+msgid "Height"
+msgstr "Visina:"
+
+#. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
+#: part/pagetool/SimpleSetupWidget.ui:81
+#, kde-format
+msgctxt "@action:button"
+msgid "Lock aspect ratio"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: part/pagetool/SimpleSetupWidget.ui:98
+#, fuzzy, kde-format
+#| msgid "&Units:"
+msgctxt "@label:listbox"
+msgid "Units"
+msgstr "&Mjere:"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: part/pagetool/SimpleSetupWidget.ui:104
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "Text direction"
+msgstr "&Promijeni tekst"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -1920,6 +2111,36 @@ msgstr "Glavni tekst"
 #| msgid "Insert Page"
 msgid "Other text"
 msgstr "Umetni stranicu"
+
+#, fuzzy
+#~| msgid "Page Properties"
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Page Properties"
+#~ msgstr "Svojstva stranice"
+
+#, fuzzy
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Change Page Style"
+#~ msgstr "Ime skupa okvira"
+
+#, fuzzy
+#~ msgid "Clone Page Style"
+#~ msgstr "Ime skupa okvira"
+
+#, fuzzy
+#~| msgid "Page &Layout..."
+#~ msgid "Page Layout..."
+#~ msgstr "Osvježi tabulatore"
+
+#~ msgid "Change properties of entire page"
+#~ msgstr "Promijeni svojstva cijele stranice"
+
+#, fuzzy
+#~ msgid "Page Setup"
+#~ msgstr "Spoji ćelije"
+
+#~ msgid "..."
+#~ msgstr "…"
 
 #, fuzzy
 #~ msgid "Semantic Stylesheets..."
@@ -3058,10 +3279,6 @@ msgstr "Umetni stranicu"
 #~ msgstr "Kontura ruba"
 
 #, fuzzy
-#~ msgid "Edit section"
-#~ msgstr "&Promijeni tekst"
-
-#, fuzzy
 #~| msgid "Main text"
 #~ msgid "Main"
 #~ msgstr "Glavni tekst"
@@ -3146,15 +3363,6 @@ msgstr "Umetni stranicu"
 #~ msgid "Y:"
 #~ msgstr "Y:"
 
-#~ msgid "Width:"
-#~ msgstr "Širina:"
-
-#~ msgid "Height:"
-#~ msgstr "Visina:"
-
-#~ msgid "Margins"
-#~ msgstr "Margine"
-
 #~ msgid "Synchronize changes"
 #~ msgstr "Uskladi promjene"
 
@@ -3200,10 +3408,6 @@ msgstr "Umetni stranicu"
 #, fuzzy
 #~ msgid "Numbering"
 #~ msgstr "Numeriranje"
-
-#, fuzzy
-#~ msgid "Automatic"
-#~ msgstr "Automatski"
 
 #, fuzzy
 #~ msgid "Footnote"
@@ -3535,11 +3739,6 @@ msgstr "Umetni stranicu"
 #~ msgid "Insert Picture..."
 #~ msgstr "Umetni sliku …"
 
-#, fuzzy
-#~| msgid "Background"
-#~ msgid "Page Background"
-#~ msgstr "Pozadina"
-
 #~ msgid "If Text is Too Long for Frame"
 #~ msgstr "Ako je tekst predug za okvir:"
 
@@ -3598,10 +3797,6 @@ msgstr "Umetni stranicu"
 #~| msgid "Create a new page"
 #~ msgid "Add a new page"
 #~ msgstr "Dodaj novu stranicu"
-
-#, fuzzy
-#~ msgid "Delete selected pages"
-#~ msgstr "Obriši okvir"
 
 #, fuzzy
 #~| msgid "Delete Page"
@@ -3777,11 +3972,6 @@ msgstr "Umetni stranicu"
 #~ msgstr "&Ime računala:"
 
 #, fuzzy
-#~| msgid "&Port:"
-#~ msgid "Port:"
-#~ msgstr "&Port:"
-
-#, fuzzy
 #~| msgid "&Time"
 #~ msgid "Timeout:"
 #~ msgstr "&Vrijeme"
@@ -3832,18 +4022,8 @@ msgstr "Umetni stranicu"
 #~ msgstr "Podnožje prve stranice"
 
 #, fuzzy
-#~| msgid "&Units:"
-#~ msgid "Unit:"
-#~ msgstr "&Mjere:"
-
-#, fuzzy
 #~ msgid "Size:"
 #~ msgstr "Veličina ( %1 ):"
-
-#, fuzzy
-#~| msgid "Attention:"
-#~ msgid "Orientation:"
-#~ msgstr "Poštovanje:"
 
 #, fuzzy
 #~| msgid "Document"
@@ -4269,10 +4449,6 @@ msgstr "Umetni stranicu"
 #, fuzzy
 #~ msgid "&Reconnect"
 #~ msgstr "Ponovo spoji okvir"
-
-#, fuzzy
-#~ msgid "Frame Style Manager"
-#~ msgstr "Postavke okvira"
 
 #, fuzzy
 #~ msgid "Frame background color:"
@@ -5053,10 +5229,6 @@ msgstr "Umetni stranicu"
 #~ msgstr "Promijeni pismo"
 
 #, fuzzy
-#~ msgid "Change Layout"
-#~ msgstr "Osvježi tabulatore"
-
-#, fuzzy
 #~ msgid "You must select a frame first."
 #~ msgstr "Žalim međutim morate prvo izabrati okvir."
 
@@ -5101,9 +5273,6 @@ msgstr "Umetni stranicu"
 
 #~ msgid "Apply Framestyle to Frames"
 #~ msgstr "Primijeni stil okvira na okvire"
-
-#~ msgid "Apply Framestyle"
-#~ msgstr "Primjeni na zaglavlje"
 
 #~ msgid "Apply Tablestyle to Frame"
 #~ msgstr "Primijeni stil tablice na okvir"

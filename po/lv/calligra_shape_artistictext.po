@@ -3,13 +3,14 @@
 #
 # Nauris <mreloads@yahoo.co.uk>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2024-05-11 11:08+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -57,7 +58,7 @@ msgstr "Treknraksts"
 #: ArtisticTextTool.cpp:89
 #, kde-format
 msgid "Italic text"
-msgstr "Kursīvs"
+msgstr "Slīpraksts"
 
 #: ArtisticTextTool.cpp:94
 #, kde-format
@@ -102,17 +103,17 @@ msgstr "Veiciet dubultklikšķi, lai uzliktu tekstu uz ceļa."
 #: ArtisticTextTool.cpp:313
 #, kde-format
 msgid "Drag handle to change start offset."
-msgstr "Velciet turi, lai mainītu sākuma nobīdi"
+msgstr "Velciet turi, lai mainītu sākuma nobīdi."
 
 #: ArtisticTextTool.cpp:317
 #, kde-format
 msgid "Press escape to finish editing."
-msgstr "Spiediet „Esc“ taustiņu, lai beigtu rediģēt"
+msgstr "Spiediet „Esc“ taustiņu, lai beigtu rediģēt."
 
 #: ArtisticTextTool.cpp:496
 #, kde-format
 msgid "Press return to finish editing."
-msgstr "Spiediet „Enter“, lai pabeigtu rediģēšanu"
+msgstr "Spiediet „Enter“, lai pabeigtu rediģēšanu."
 
 #: ArtisticTextTool.cpp:591
 msgctxt "(qtundo-format)"
@@ -168,7 +169,7 @@ msgstr "Noņemt teksta diapazonu"
 #: ReplaceTextRangeCommand.cpp:57
 msgctxt "(qtundo-format)"
 msgid "Replace text range"
-msgstr "Aizvietot teksta diapazonu"
+msgstr "Aizstāt teksta diapazonu"
 
 #, fuzzy
 #~| msgid "ArtisticTextShape"

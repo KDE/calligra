@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice/kofficefilters.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-03-06 13:28+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish \n"
@@ -756,7 +756,7 @@ msgstr "Is cosúil go bhfuil an comhad truaillithe. Ag scipeáil tábla."
 msgid "Skipping a table."
 msgstr "Ag scipeáil boird."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, kde-format
 msgid ""
 "This document was created with OpenOffice.org version '%1'. This filter was "
@@ -769,7 +769,7 @@ msgstr ""
 "taispeáint mhícheart na sonraí a bheith mar thoradh ar an gcomhad seo a "
 "léamh. Ar mhaith leat leanúint ar aghaidh ag comhshó an doiciméid?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, kde-format
 msgid "Unsupported document version"
 msgstr "Leagan cáipéise gan tacaíocht"

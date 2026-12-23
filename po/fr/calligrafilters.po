@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
 "PO-Revision-Date: 2026-12-17 04:30+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -890,7 +890,7 @@ msgstr "Le fichier semble corrompu. Omission d'un tableau."
 msgid "Skipping a table."
 msgstr "Omission d'un tableau."
 
-#: sheets/opencalc/opencalcimport.cc:1915
+#: sheets/opencalc/opencalcimport.cc:1917
 #, fuzzy, kde-format
 #| msgid ""
 #| "This document was created with OpenOffice.org version '%1'. This filter "
@@ -908,7 +908,7 @@ msgstr ""
 "comportement étrange, des pannes ou un affichage incorrect des données. "
 "Voulez-vous poursuivre la conversion de ce document ?"
 
-#: sheets/opencalc/opencalcimport.cc:1916
+#: sheets/opencalc/opencalcimport.cc:1918
 #, fuzzy, kde-format
 #| msgid "Unsupported document version"
 msgid "Unsupported document version"
