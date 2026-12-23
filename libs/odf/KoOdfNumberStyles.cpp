@@ -104,10 +104,6 @@ QString formatNumber(qreal value, const QString &format, int precision)
             int decimalPlaces = 0;
             int integerDigits = 0;
             int optionalDecimalPlaces = 0;
-            int optionalIntegerDigits = 0;
-            int exponentDigits = 0;
-            int numeratorDigits = 0;
-            int denominatorDigits = 0;
             char ch = format[i].toLatin1();
             do {
                 if (ch == '.') {
@@ -124,20 +120,12 @@ QString formatNumber(qreal value, const QString &format, int precision)
                         gotE = true;
                         ++i;
                     }
-                } else if (ch == '0' && gotE) {
-                    ++exponentDigits;
-                } else if (ch == '0' && !gotDot && !gotFraction) {
+                } else if (ch == '0' && !gotE && !gotDot && !gotFraction) {
                     ++integerDigits;
-                } else if (ch == '#' && !gotDot && !gotFraction) {
-                    ++optionalIntegerDigits;
-                } else if (ch == '0' && gotDot && !gotFraction) {
+                } else if (ch == '0' && !gotE && gotDot && !gotFraction) {
                     ++decimalPlaces;
                 } else if (ch == '#' && gotDot && !gotFraction) {
                     ++optionalDecimalPlaces;
-                } else if (ch == '?' && !gotFraction) {
-                    ++numeratorDigits;
-                } else if (ch == '?' && gotFraction) {
-                    ++denominatorDigits;
                 } else if (ch == '/') {
                     // SET_TYPE_OR_RETURN(KoGenStyle::NumericFractionStyle);
                     if (gotDot)
