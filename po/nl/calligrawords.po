@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2024-08-25 15:13+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -1400,13 +1400,13 @@ msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Standaard"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
 "Kan het noodzakelijke tekstcomponent niet vinden. Words wordt nu afgesloten."
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Installation Error"
 msgstr "Installatiefout"

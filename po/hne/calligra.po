@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2009-03-03 09:35+0530\n"
 "Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>\n"
 "Language-Team: Hindi <kde-i18n-doc@lists.kde.org>\n"
@@ -567,109 +567,109 @@ msgctxt "(qtundo-format)"
 msgid "Change Segment"
 msgstr "कनेक्सन बदलव"
 
-#: flake/tools/KoPathTool.cpp:93
+#: flake/tools/KoPathTool.cpp:94
 #, kde-format
 msgid "Corner point"
 msgstr "कोने के बिन्दु"
 
-#: flake/tools/KoPathTool.cpp:98
+#: flake/tools/KoPathTool.cpp:99
 #, kde-format
 msgid "Smooth point"
 msgstr "चिकना बिन्दु"
 
-#: flake/tools/KoPathTool.cpp:103
+#: flake/tools/KoPathTool.cpp:104
 #, kde-format
 msgid "Symmetric Point"
 msgstr "सुडौल बिन्दु"
 
-#: flake/tools/KoPathTool.cpp:108
+#: flake/tools/KoPathTool.cpp:109
 #, kde-format
 msgid "Make curve point"
 msgstr "वक्र बिन्दु बनाव"
 
-#: flake/tools/KoPathTool.cpp:112
+#: flake/tools/KoPathTool.cpp:113
 #, kde-format
 msgid "Make line point"
 msgstr "लाइन बिन्दु बनाव"
 
-#: flake/tools/KoPathTool.cpp:116
+#: flake/tools/KoPathTool.cpp:117
 #, kde-format
 msgid "Segment to Line"
 msgstr "लकीर मं चाप"
 
-#: flake/tools/KoPathTool.cpp:121
+#: flake/tools/KoPathTool.cpp:122
 #, kde-format
 msgid "Segment to Curve"
 msgstr "वक्र मं चाप"
 
-#: flake/tools/KoPathTool.cpp:126
+#: flake/tools/KoPathTool.cpp:127
 #, kde-format
 msgid "Insert point"
 msgstr "बिंदु भरव नइ करव"
 
-#: flake/tools/KoPathTool.cpp:131
+#: flake/tools/KoPathTool.cpp:132
 #, kde-format
 msgid "Remove point"
 msgstr "बिन्दु मेटाव"
 
-#: flake/tools/KoPathTool.cpp:136
+#: flake/tools/KoPathTool.cpp:137
 #, kde-format
 msgid "Break at point"
 msgstr "बिन्दु मं ब्रेक करव"
 
-#: flake/tools/KoPathTool.cpp:140
+#: flake/tools/KoPathTool.cpp:141
 #, kde-format
 msgid "Break at segment"
 msgstr "खन्ड मं ब्रेक करव"
 
-#: flake/tools/KoPathTool.cpp:144
+#: flake/tools/KoPathTool.cpp:145
 #, kde-format
 msgid "Join with segment"
 msgstr "खन्ड मं जोड़व"
 
-#: flake/tools/KoPathTool.cpp:149
+#: flake/tools/KoPathTool.cpp:150
 #, kde-format
 msgid "Merge points"
 msgstr "बिन्दु ल मिलाव"
 
-#: flake/tools/KoPathTool.cpp:153
+#: flake/tools/KoPathTool.cpp:154
 #, kde-format
 msgid "To Path"
 msgstr "पथ पर"
 
-#: flake/tools/KoPathTool.cpp:186
+#: flake/tools/KoPathTool.cpp:187
 #, kde-format
 msgid "Line/Curve"
 msgstr "लाइन/वक्र"
 
-#: flake/tools/KoPathTool.cpp:525
+#: flake/tools/KoPathTool.cpp:526
 #, kde-format
 msgid "Drag to move handle."
 msgstr "हेंडल खिसकाय बर खींचव."
 
-#: flake/tools/KoPathTool.cpp:590
+#: flake/tools/KoPathTool.cpp:591
 #, fuzzy, kde-format
 #| msgid "Drag to move control point."
 msgid "Drag to move point. Shift click to change point type."
 msgstr "नियंत्रन बिंदु खिसकाय बर खींचव."
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:593
 #, kde-format
 msgid "Drag to move control point."
 msgstr "नियंत्रन बिंदु खिसकाय बर खींचव."
 
-#: flake/tools/KoPathTool.cpp:617
+#: flake/tools/KoPathTool.cpp:618
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 
-#: flake/tools/KoPathTool.cpp:624
+#: flake/tools/KoPathTool.cpp:625
 #, fuzzy, kde-format
 #| msgid "Break subpath at points"
 msgid "Press B to break path at selected point."
 msgstr "उपपथ ल ए बिन्दु मं तोड़ें"
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:627
 #, fuzzy, kde-format
 #| msgid "Break subpath at points"
 msgid "Press B to break path at selected segments."

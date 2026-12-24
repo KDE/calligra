@@ -14,8 +14,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2026-12-22 07:47+0200\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"PO-Revision-Date: 2026-12-23 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -583,111 +583,111 @@ msgstr ""
 "Изменение сегмента\n"
 "изменение сегмента"
 
-#: flake/tools/KoPathTool.cpp:93
+#: flake/tools/KoPathTool.cpp:94
 #, kde-format
 msgid "Corner point"
 msgstr "Угловая точка"
 
-#: flake/tools/KoPathTool.cpp:98
+#: flake/tools/KoPathTool.cpp:99
 #, kde-format
 msgid "Smooth point"
 msgstr "Сглаженная точка"
 
-#: flake/tools/KoPathTool.cpp:103
+#: flake/tools/KoPathTool.cpp:104
 #, kde-format
 msgid "Symmetric Point"
 msgstr "Симметричная точка"
 
-#: flake/tools/KoPathTool.cpp:108
+#: flake/tools/KoPathTool.cpp:109
 #, kde-format
 msgid "Make curve point"
 msgstr "Сделать отрезок точки кривым"
 
-#: flake/tools/KoPathTool.cpp:112
+#: flake/tools/KoPathTool.cpp:113
 #, kde-format
 msgid "Make line point"
 msgstr "Сделать отрезок точки прямым"
 
-#: flake/tools/KoPathTool.cpp:116
+#: flake/tools/KoPathTool.cpp:117
 #, kde-format
 msgid "Segment to Line"
 msgstr "Сегмент в линию"
 
-#: flake/tools/KoPathTool.cpp:121
+#: flake/tools/KoPathTool.cpp:122
 #, kde-format
 msgid "Segment to Curve"
 msgstr "Сегмент в кривую"
 
-#: flake/tools/KoPathTool.cpp:126
+#: flake/tools/KoPathTool.cpp:127
 #, kde-format
 msgid "Insert point"
 msgstr "Вставить точку"
 
-#: flake/tools/KoPathTool.cpp:131
+#: flake/tools/KoPathTool.cpp:132
 #, kde-format
 msgid "Remove point"
 msgstr "Удалить точку"
 
-#: flake/tools/KoPathTool.cpp:136
+#: flake/tools/KoPathTool.cpp:137
 #, kde-format
 msgid "Break at point"
 msgstr "Разбить в точке"
 
-#: flake/tools/KoPathTool.cpp:140
+#: flake/tools/KoPathTool.cpp:141
 #, kde-format
 msgid "Break at segment"
 msgstr "Разбить на сегменты"
 
-#: flake/tools/KoPathTool.cpp:144
+#: flake/tools/KoPathTool.cpp:145
 #, kde-format
 msgid "Join with segment"
 msgstr "Объединить с сегментом"
 
-#: flake/tools/KoPathTool.cpp:149
+#: flake/tools/KoPathTool.cpp:150
 #, kde-format
 msgid "Merge points"
 msgstr "Объединить точки"
 
-#: flake/tools/KoPathTool.cpp:153
+#: flake/tools/KoPathTool.cpp:154
 #, kde-format
 msgid "To Path"
 msgstr "В контур"
 
-#: flake/tools/KoPathTool.cpp:186
+#: flake/tools/KoPathTool.cpp:187
 #, kde-format
 msgid "Line/Curve"
 msgstr "Линия/кривая"
 
-#: flake/tools/KoPathTool.cpp:525
+#: flake/tools/KoPathTool.cpp:526
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Чтобы переместить точку управления, перетащите её."
 
-#: flake/tools/KoPathTool.cpp:590
+#: flake/tools/KoPathTool.cpp:591
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 "Чтобы переместить точку, перетащите её. Чтобы изменить тип точки, щёлкните "
 "по ней с нажатой клавишей Shift."
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:593
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Чтобы переместить точку управления, перетащите её."
 
-#: flake/tools/KoPathTool.cpp:617
+#: flake/tools/KoPathTool.cpp:618
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 "Перетащите для изменения направления кривой. Двойное нажатие добавляет новую "
 "точку."
 
-#: flake/tools/KoPathTool.cpp:624
+#: flake/tools/KoPathTool.cpp:625
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Нажмите клавишу «B», чтобы разбить контур в выбранной точке."
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:627
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Нажмите клавишу «B», чтобы разбить контур на выбранные сегменты."
@@ -4103,8 +4103,7 @@ msgid "Gradient"
 msgstr "Градиент"
 
 #: widgets/KoFillConfigWidget.cpp:179
-#, fuzzy, kde-format
-#| msgid "Image"
+#, kde-format
 msgctxt "@info:tooltip Page fill using a tiled image"
 msgid "Image"
 msgstr "Изображение"

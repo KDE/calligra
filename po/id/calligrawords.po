@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2024-11-06 00:46+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -1392,14 +1392,14 @@ msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Standar"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
 "Tidak bisa menemukan komponen teks yang diperlukan, Words akan diberhentikan "
 "sekarang juga"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Installation Error"
 msgstr "Error Penginstalan"

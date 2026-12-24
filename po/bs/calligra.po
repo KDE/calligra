@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2015-02-26 18:25+0100\n"
 "Last-Translator: Samir Ribić <megaribi@epn.ba>\n"
 "Language-Team: Bosnian <kde-i18n-doc@kde.org>\n"
@@ -472,109 +472,109 @@ msgctxt "(qtundo-format)"
 msgid "Change Segment"
 msgstr "Segment promjene"
 
-#: flake/tools/KoPathTool.cpp:93
+#: flake/tools/KoPathTool.cpp:94
 #, kde-format
 msgid "Corner point"
 msgstr "Ugaona tačka"
 
-#: flake/tools/KoPathTool.cpp:98
+#: flake/tools/KoPathTool.cpp:99
 #, kde-format
 msgid "Smooth point"
 msgstr "Glatka tačka"
 
-#: flake/tools/KoPathTool.cpp:103
+#: flake/tools/KoPathTool.cpp:104
 #, kde-format
 msgid "Symmetric Point"
 msgstr "Simetrična tačka"
 
-#: flake/tools/KoPathTool.cpp:108
+#: flake/tools/KoPathTool.cpp:109
 #, kde-format
 msgid "Make curve point"
 msgstr "Napravite tačku krive"
 
-#: flake/tools/KoPathTool.cpp:112
+#: flake/tools/KoPathTool.cpp:113
 #, kde-format
 msgid "Make line point"
 msgstr "Napravite linijsku tačku"
 
-#: flake/tools/KoPathTool.cpp:116
+#: flake/tools/KoPathTool.cpp:117
 #, kde-format
 msgid "Segment to Line"
 msgstr "Segment do linije"
 
-#: flake/tools/KoPathTool.cpp:121
+#: flake/tools/KoPathTool.cpp:122
 #, kde-format
 msgid "Segment to Curve"
 msgstr "Segment do krive"
 
-#: flake/tools/KoPathTool.cpp:126
+#: flake/tools/KoPathTool.cpp:127
 #, kde-format
 msgid "Insert point"
 msgstr "Umetnite tačku"
 
-#: flake/tools/KoPathTool.cpp:131
+#: flake/tools/KoPathTool.cpp:132
 #, kde-format
 msgid "Remove point"
 msgstr "Uklonite tačku"
 
-#: flake/tools/KoPathTool.cpp:136
+#: flake/tools/KoPathTool.cpp:137
 #, kde-format
 msgid "Break at point"
 msgstr "Prelom na tački"
 
-#: flake/tools/KoPathTool.cpp:140
+#: flake/tools/KoPathTool.cpp:141
 #, kde-format
 msgid "Break at segment"
 msgstr "Prelom na segmentu"
 
-#: flake/tools/KoPathTool.cpp:144
+#: flake/tools/KoPathTool.cpp:145
 #, kde-format
 msgid "Join with segment"
 msgstr "Spoj sa segmentom"
 
-#: flake/tools/KoPathTool.cpp:149
+#: flake/tools/KoPathTool.cpp:150
 #, kde-format
 msgid "Merge points"
 msgstr "Spoji tačke"
 
-#: flake/tools/KoPathTool.cpp:153
+#: flake/tools/KoPathTool.cpp:154
 #, kde-format
 msgid "To Path"
 msgstr "Put do"
 
-#: flake/tools/KoPathTool.cpp:186
+#: flake/tools/KoPathTool.cpp:187
 #, kde-format
 msgid "Line/Curve"
 msgstr "Linija/Kriva"
 
-#: flake/tools/KoPathTool.cpp:525
+#: flake/tools/KoPathTool.cpp:526
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Povlačenje do držača za premještanje."
 
-#: flake/tools/KoPathTool.cpp:590
+#: flake/tools/KoPathTool.cpp:591
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr "Povucite da promijenite tačku. Klikni shift da promjenite tip tačke."
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:593
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Povucite da pomjerite kontrolnu tačku."
 
-#: flake/tools/KoPathTool.cpp:617
+#: flake/tools/KoPathTool.cpp:618
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 "Povucite za direktnu promjenu krivulje. Dvaput kliknite da biste umetnuli "
 "novu  tačku."
 
-#: flake/tools/KoPathTool.cpp:624
+#: flake/tools/KoPathTool.cpp:625
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Pritisnite B za prelom puta u označenoj tački."
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:627
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Pritisnite B za prelom puta u označenom segmentu."

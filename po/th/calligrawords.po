@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2008-04-29 13:35+0700\n"
 "Last-Translator:  <donga.nb@gmail.com>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -1409,12 +1409,12 @@ msgctxt "Default page style display name"
 msgid "Standard"
 msgstr ""
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Installation Error"
 msgstr ""

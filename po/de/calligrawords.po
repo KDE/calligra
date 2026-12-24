@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligrawords\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2026-08-16 16:11+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -1394,14 +1394,14 @@ msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Standard"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
 "Die benötigte Textkomponente kann nicht gefunden werden. Words wird jetzt "
 "beendet."
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Installation Error"
 msgstr "Installationsfehler"

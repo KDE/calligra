@@ -1,7 +1,7 @@
 # translation of kpresenter.po to Slovenian
 # Translation of kpresenter.po to Slovenian
 # Copyright (C) 2001,2003, 2004, 2005, 2006 Free Software Foundation, Inc.
-# $Id: calligrastage.po 1756196 2026-12-23 01:55:46Z scripty $
+# $Id: calligrastage.po 1756245 2026-12-24 01:43:43Z scripty $
 # $Source$
 #
 # Marko Samastur <markos@elite.org>, 1999.
@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2024-08-23 06:25+0200\n"
+"PO-Revision-Date: 2026-12-23 10:29+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Vernekar <andrej.vernekar@gmail.com>\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: Menu (edit)
 #: part/calligrastage.rc:10
@@ -305,8 +305,7 @@ msgid "Unknown"
 msgstr "Neznano"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#, fuzzy, kde-format
-#| msgid "Slide %1"
+#, kde-format
 msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "Prosojnica %1"
@@ -474,182 +473,154 @@ msgid "Shape"
 msgstr "Oblika"
 
 #: part/KPrSlidesPanel.cpp:58
-#, fuzzy, kde-format
-#| msgid "Slides"
+#, kde-format
 msgctxt "@label"
 msgid "Slides"
 msgstr "Prosojnice"
 
 #: part/KPrSlidesPanel.cpp:61
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@label"
 msgid "Slides in the Custom Slide Show"
-msgstr "Uredi projekcije po meri ..."
+msgstr "Prosojnice v predstavitvi po meri"
 
 #: part/KPrSlidesPanel.cpp:94
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Add custom slide show"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Custom slide show"
-msgstr "Dodaj projekcijo po meri"
+msgstr "Predstavitev po meri"
 
 #: part/KPrSlidesPanel.cpp:98
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:button"
 msgid "New Custom Slide Show"
-msgstr "Uredi projekcije po meri ..."
+msgstr "Nova predstavitev po meri"
 
 #: part/KPrSlidesPanel.cpp:99
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Delete custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Custom Slide Show"
-msgstr "Izbriši projekcijo po meri"
+msgstr "Izbriši predstavitev po meri"
 
 #: part/KPrSlidesPanel.cpp:101
-#, fuzzy, kde-format
-#| msgid "Add slides to current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Selected Slides to Custom Show"
-msgstr "Dodaj prosojnice k trenutni projekciji po meri"
+msgstr "Dodaj izbrane prosojnice v predstavitev po meri"
 
 #: part/KPrSlidesPanel.cpp:102
-#, fuzzy, kde-format
-#| msgid "Remove slides from current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Selected Slides from Custom Show"
-msgstr "Odstrani prosojnice iz trenutne predstavitve"
+msgstr "Odstrani izbrane prosojnice v predstavitev po meri"
 
 #: part/KPrSlidesPanel.cpp:109
-#, fuzzy, kde-format
-#| msgid "Slide"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Slide"
-msgstr "Prosojnica"
+msgstr "Dodaj prosojnico"
 
 #: part/KPrSlidesPanel.cpp:110
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Selected Slides"
 msgstr "Izbriši izbrane prosojnice"
 
 #: part/KPrSlidesPanel.cpp:112
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Up"
-msgstr "Izbriši izbrane prosojnice"
+msgstr "Premakni izbrane prosojnice navzgor"
 
 #: part/KPrSlidesPanel.cpp:113
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Down"
-msgstr "Izbriši izbrane prosojnice"
+msgstr "Premakni izbrane prosojnice navzdol"
 
 #: part/KPrSlidesPanel.cpp:114
-#, fuzzy, kde-format
-#| msgid "Shape Click Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Slide Actions"
-msgstr "Dejanja ob kliku na obliko"
+msgstr "Več dejanj prosojnice"
 
 #: part/KPrSlidesPanel.cpp:355
-#, fuzzy, kde-format
-#| msgid "Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Slide"
-msgstr "Prosojnica"
+msgstr "Dodaj prosojnico"
 
 #: part/KPrSlidesPanel.cpp:356
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete Selected Slides"
 msgstr "Izbriši izbrane prosojnice"
 
 #: part/KPrSlidesPanel.cpp:359
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename Slide"
-msgstr "Izbriši prosojnico"
+msgstr "Preimenuj prosojnico"
 
 #: part/KPrSlidesPanel.cpp:362
-#, fuzzy, kde-format
-#| msgid "Duplicate Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Duplicate Slide"
 msgstr "Podvoji prosojnico"
 
 #: part/KPrSlidesPanel.cpp:365
-#, fuzzy, kde-format
-#| msgid "Start Slideshow"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Start Slide Show Here"
-msgstr "Začni predstavitev"
+msgstr "Zaženi predstavitev tukaj"
 
 #: part/KPrSlidesPanel.cpp:370
-#, fuzzy, kde-format
-#| msgid "Cut"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
 msgstr "Izreži"
 
 #: part/KPrSlidesPanel.cpp:371
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "Kopiraj"
 
 #: part/KPrSlidesPanel.cpp:372
-#, fuzzy, kde-format
-#| msgid "Paste"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"
 msgstr "Prilepi"
 
 #: part/KPrSlidesPanel.cpp:374
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Custom Slide Shows"
-msgstr "Uredi projekcije po meri ..."
+msgstr "Predstavitve po meri"
 
 #: part/KPrSlidesPanel.cpp:386
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Selected Slides"
-msgstr "Izbriši izbrane prosojnice"
+msgstr "Odstrani izbrane prosojnice"
 
 #: part/KPrSlidesPanel.cpp:403
-#, fuzzy, kde-format
-#| msgid "All slides"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "All slides"
 msgstr "Vse prosojnice"
 
 #: part/KPrSlidesPanel.cpp:428
-#, fuzzy, kde-format
-#| msgid "Slide Show %1"
+#, kde-format
 msgctxt "@item:inlistbox Default name for a new custom slide show"
 msgid "Slide Show %1"
-msgstr "Projekcija %1"
+msgstr "Predstavitev %1"
 
 #: part/KPrSlidesPanel.cpp:447
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Rename custom slide show"
+#, kde-format
 msgctxt "@info"
 msgid "Enter a unique name for the custom slide show."
-msgstr "Preimenuj projekcijo po meri"
+msgstr "Vnesite edinstveno ime za predstavitev po meri."
 
 #: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
 #, kde-format
@@ -767,17 +738,16 @@ msgid "Export as HTML..."
 msgstr "Izvozi kot HTML ..."
 
 #: part/KPrView.cpp:312
-#, fuzzy, kde-format
-#| msgid "Notes"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Notes Page"
-msgstr "Notice"
+msgstr "Stran opomb"
 
 #: part/KPrView.cpp:319
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Document Structure"
-msgstr ""
+msgstr "Prikaži strukturo dokumenta"
 
 #: part/KPrView.cpp:329
 #, kde-format
@@ -1122,24 +1092,22 @@ msgid "&Crop"
 msgstr "Obreži"
 
 #: part/tools/KPrNotesToolFactory.cpp:96
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@label"
 msgid "Speaker Notes"
-msgstr "Notice za predavatelja"
+msgstr "Opombe za predavatelja"
 
 #: part/tools/KPrNotesToolFactory.cpp:97
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add speaker notes for this slide"
-msgstr ""
+msgstr "Dodaj opombe predavatelja za to prosojnico"
 
 #: part/tools/KPrNotesToolFactory.cpp:194
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Speaker Notes"
-msgstr "Notice za predavatelja"
+msgstr "Opombe za predavatelja"
 
 #: part/tools/KPrPlaceholderTool.cpp:90
 msgctxt "(qtundo-format)"

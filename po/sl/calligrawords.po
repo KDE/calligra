@@ -1,7 +1,7 @@
 # translation of kword.po to Slovenian
 # Translation of kword.po to Slovenian
 # Copyright (C) 2001,2003, 2004, 2005, 2006 Free Software Foundation, Inc.
-# $Id: calligrawords.po 1756196 2026-12-23 01:55:46Z scripty $
+# $Id: calligrawords.po 1756245 2026-12-24 01:43:43Z scripty $
 # $Source$
 #
 # Marko Samastur <markos@elite.org>, 2000.
@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2024-08-25 08:04+0200\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"PO-Revision-Date: 2026-12-23 09:38+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Vernekar <andrej.vernekar@gmail.com>\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: Menu (file)
 #: part/calligrawords.rc:4 part/calligrawords_readonly.rc:4
@@ -106,9 +106,6 @@ msgid "&Tools"
 msgstr "Orodja"
 
 #: part/commands/KWChangePageStyleCommand.cpp:22
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Nastavi slog strani"
@@ -1396,13 +1393,13 @@ msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Standard"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr ""
 "Ni bilo moč najti potrebne besedilne komponente, Words bo sedaj zaključil"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Installation Error"
 msgstr "Napaka pri namestitvi"
@@ -1663,8 +1660,7 @@ msgid "Configure..."
 msgstr "Nastavi..."
 
 #: part/KWView.cpp:410
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@action"
 msgid "Page Layout"
 msgstr "Postavitev strani"
@@ -1673,7 +1669,7 @@ msgstr "Postavitev strani"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the page layout controls in the sidebar"
-msgstr ""
+msgstr "Prikaži kontrolnike za postavitev strani v stranski vrstici"
 
 #: part/KWView.cpp:415
 #, kde-format
@@ -1711,53 +1707,40 @@ msgid "Header & Footer"
 msgstr "Glava in noga"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
-#, fuzzy, kde-format
-#| msgid "&Page"
+#, kde-format
 msgctxt "@title:tab Words sidebar tool"
 msgid "Page"
 msgstr "Stran"
 
 #: part/pagetool/SimpleSetupWidget.cpp:114
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
 msgid "Change Page Layout"
-msgstr "Spremeni slog strani"
+msgstr "Spremeni postavitev strani"
 
 #: part/pagetool/SimpleSetupWidget.cpp:159
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for deleting an unused page style"
 msgid "Delete Page Style"
-msgstr "Nastavi slog strani"
+msgstr "Zbriši slog strani"
 
 #: part/pagetool/SimpleSetupWidget.cpp:186
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing the page fill"
 msgid "Change Page Background"
-msgstr "Spremeni slog strani"
+msgstr "Spremeni ozadje strani"
 
 #: part/pagetool/SimpleSetupWidget.cpp:232
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply Style"
-msgstr "Slog"
+msgstr "Uveljavi slog"
 
 #: part/pagetool/SimpleSetupWidget.cpp:234
-#, fuzzy, kde-format
-#| msgid "Clone"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clone"
 msgstr "Kloniraj"
 
 #: part/pagetool/SimpleSetupWidget.cpp:235
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Izbriši"
@@ -1766,71 +1749,64 @@ msgstr "Izbriši"
 #, kde-format
 msgctxt "@item:inlistbox Page orientation"
 msgid "Portrait"
-msgstr ""
+msgstr "Pokončno"
 
 #: part/pagetool/SimpleSetupWidget.cpp:259
 #, kde-format
 msgctxt "@item:inlistbox Page orientation"
 msgid "Landscape"
-msgstr ""
+msgstr "Ležeče"
 
 #: part/pagetool/SimpleSetupWidget.cpp:261
 #, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Automatic"
-msgstr ""
+msgstr "Samodejno"
 
 #: part/pagetool/SimpleSetupWidget.cpp:262
 #, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Left to right"
-msgstr ""
+msgstr "Z leve na desno"
 
 #: part/pagetool/SimpleSetupWidget.cpp:263
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Light Blue"
+#, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Right to left"
-msgstr "Svetlo modra"
+msgstr "Z desne na levo"
 
 #: part/pagetool/SimpleSetupWidget.cpp:283
 #, kde-format
 msgctxt "@title:group"
 msgid "Fill"
-msgstr ""
+msgstr "Napolni"
 
 #: part/pagetool/SimpleSetupWidget.cpp:288
-#, fuzzy, kde-format
-#| msgid "Margins"
+#, kde-format
 msgctxt "@title:group"
 msgid "Margins"
 msgstr "Robovi"
 
 #: part/pagetool/SimpleSetupWidget.cpp:295
-#, fuzzy, kde-format
-#| msgid "&Top"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Top"
-msgstr "Zgoraj"
+msgstr "Vrh"
 
 #: part/pagetool/SimpleSetupWidget.cpp:296
-#, fuzzy, kde-format
-#| msgid "&Bottom"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Bottom"
-msgstr "Spodaj"
+msgstr "Dno"
 
 #: part/pagetool/SimpleSetupWidget.cpp:310
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Columns"
 msgstr "Stolpci"
 
 #: part/pagetool/SimpleSetupWidget.cpp:321
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Columns"
 msgstr "Stolpci"
@@ -1839,18 +1815,16 @@ msgstr "Stolpci"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing"
-msgstr ""
+msgstr "Razmik"
 
 #: part/pagetool/SimpleSetupWidget.cpp:332
-#, fuzzy, kde-format
-#| msgid "Page Style"
+#, kde-format
 msgctxt "@title:group"
 msgid "Page Style"
 msgstr "Slog strani"
 
 #: part/pagetool/SimpleSetupWidget.cpp:335
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Style"
 msgstr "Slog"
@@ -1859,113 +1833,106 @@ msgstr "Slog"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "New style name"
-msgstr ""
+msgstr "Ime novega sloga"
 
 #: part/pagetool/SimpleSetupWidget.cpp:341
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New style name"
-msgstr ""
+msgstr "Ime novega sloga"
 
 #: part/pagetool/SimpleSetupWidget.cpp:404
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Inner"
-msgstr ""
+msgstr "Notranji"
 
 #: part/pagetool/SimpleSetupWidget.cpp:404
-#, fuzzy, kde-format
-#| msgid "&Left"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Left"
-msgstr "&Levo"
+msgstr "Levo"
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Outer"
-msgstr ""
+msgstr "Zunanji"
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
-#, fuzzy, kde-format
-#| msgid "&Right"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Right"
 msgstr "Desno"
 
 #: part/pagetool/SimpleSetupWidget.cpp:610
-#, fuzzy, kde-format
-#| msgid "Change the page style"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete an unused page style"
-msgstr "Zamenjaj slog strani"
+msgstr "Izbriši neuporabljen slog strani"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
 #: part/pagetool/SimpleSetupWidget.ui:11
 #, kde-format
 msgctxt "@title:group"
 msgid "Paper"
-msgstr ""
+msgstr "Papir"
 
 #. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
 #: part/pagetool/SimpleSetupWidget.ui:25
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Paper size"
-msgstr ""
+msgstr "Velikost papirja"
 
 #. i18n: ectx: property (text), widget (QLabel, orientationLabel)
 #: part/pagetool/SimpleSetupWidget.ui:37
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Orientation"
-msgstr ""
+msgstr "Orientacija"
 
 #. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
 #: part/pagetool/SimpleSetupWidget.ui:54
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@label"
 msgid "Page layout preview"
-msgstr "Postavitev strani"
+msgstr "Predogled postavitve strani"
 
 #. i18n: ectx: property (text), widget (QLabel, widthLabel)
 #: part/pagetool/SimpleSetupWidget.ui:61
-#, fuzzy, kde-format
-#| msgid "Width:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Width"
-msgstr "Širina:"
+msgstr "Širina"
 
 #. i18n: ectx: property (text), widget (QLabel, heightLabel)
 #: part/pagetool/SimpleSetupWidget.ui:69
-#, fuzzy, kde-format
-#| msgid "Height:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Height"
-msgstr "Višina:"
+msgstr "Višina"
 
 #. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
 #: part/pagetool/SimpleSetupWidget.ui:81
-#, fuzzy, kde-format
-#| msgid "Retain original aspect ratio"
+#, kde-format
 msgctxt "@action:button"
 msgid "Lock aspect ratio"
-msgstr "Ohrani prvotno razmerje pogleda"
+msgstr "Zakleni razmerje stranic"
 
 #. i18n: ectx: property (text), widget (QLabel, unitsLabel)
 #: part/pagetool/SimpleSetupWidget.ui:98
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Units"
-msgstr ""
+msgstr "Enote"
 
 #. i18n: ectx: property (text), widget (QLabel, directionLabel)
 #: part/pagetool/SimpleSetupWidget.ui:104
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text direction"
-msgstr ""
+msgstr "Smer besedila"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format

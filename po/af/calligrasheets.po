@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2002-11-07 11:41+0200\n"
 "Last-Translator: WEB-Translator <http://kde.af.org.za>\n"
 "Language-Team: AFRIKAANS <AF@lia.org.za>\n"
@@ -334,41 +334,41 @@ msgid ""
 "A string representing a range of dates (like \"2/22/2012\"-\"5/22/2012\")"
 msgstr ""
 
-#: engine/FunctionDescription.cpp:165
+#: engine/FunctionDescription.cpp:158
 #, fuzzy, kde-format
 #| msgid "<p><b>Return type: </b>"
 msgid "<p><b>Return type:</b> %1</p>"
 msgstr "<p><b>Terug tipe: </b>"
 
-#: engine/FunctionDescription.cpp:168
+#: engine/FunctionDescription.cpp:161
 #, kde-format
 msgid "Syntax"
 msgstr ""
 
-#: engine/FunctionDescription.cpp:177 ui/actions/dialogs/FormulaDialog.cpp:169
+#: engine/FunctionDescription.cpp:170 ui/actions/dialogs/FormulaDialog.cpp:169
 #: ui/actions/dialogs/SeriesDialog.cpp:67
 #, kde-format
 msgid "Parameters"
 msgstr "Parameters"
 
-#: engine/FunctionDescription.cpp:180
+#: engine/FunctionDescription.cpp:173
 #, fuzzy, kde-format
 #| msgid "<br><b>Type:</b> "
 msgid "<br><b>Type:</b> %1"
 msgstr "<br><b>Tipe:</b> "
 
-#: engine/FunctionDescription.cpp:180
+#: engine/FunctionDescription.cpp:173
 #, fuzzy, kde-format
 #| msgid "<li><b>Comment:</b> "
 msgid "<li><b>Comment:</b> %1"
 msgstr "<li><b>Kommentaar:</b> "
 
-#: engine/FunctionDescription.cpp:186
+#: engine/FunctionDescription.cpp:179
 #, kde-format
 msgid "Examples"
 msgstr ""
 
-#: engine/FunctionDescription.cpp:195
+#: engine/FunctionDescription.cpp:188
 #, fuzzy, kde-format
 msgid "Related Functions"
 msgstr "<h2>Verwanter Funksie</h2><ul>"

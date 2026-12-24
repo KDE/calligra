@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2026-10-14 12:24+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -473,111 +473,111 @@ msgctxt "(qtundo-format)"
 msgid "Change Segment"
 msgstr "Canvia el segment"
 
-#: flake/tools/KoPathTool.cpp:93
+#: flake/tools/KoPathTool.cpp:94
 #, kde-format
 msgid "Corner point"
 msgstr "Punt de cantó"
 
-#: flake/tools/KoPathTool.cpp:98
+#: flake/tools/KoPathTool.cpp:99
 #, kde-format
 msgid "Smooth point"
 msgstr "Punt suau"
 
-#: flake/tools/KoPathTool.cpp:103
+#: flake/tools/KoPathTool.cpp:104
 #, kde-format
 msgid "Symmetric Point"
 msgstr "Punt simètric"
 
-#: flake/tools/KoPathTool.cpp:108
+#: flake/tools/KoPathTool.cpp:109
 #, kde-format
 msgid "Make curve point"
 msgstr "Fes punt de corba"
 
-#: flake/tools/KoPathTool.cpp:112
+#: flake/tools/KoPathTool.cpp:113
 #, kde-format
 msgid "Make line point"
 msgstr "Fes punt de línia"
 
-#: flake/tools/KoPathTool.cpp:116
+#: flake/tools/KoPathTool.cpp:117
 #, kde-format
 msgid "Segment to Line"
 msgstr "Segment a la línia"
 
-#: flake/tools/KoPathTool.cpp:121
+#: flake/tools/KoPathTool.cpp:122
 #, kde-format
 msgid "Segment to Curve"
 msgstr "Segment a la corba"
 
-#: flake/tools/KoPathTool.cpp:126
+#: flake/tools/KoPathTool.cpp:127
 #, kde-format
 msgid "Insert point"
 msgstr "Inserix un punt"
 
-#: flake/tools/KoPathTool.cpp:131
+#: flake/tools/KoPathTool.cpp:132
 #, kde-format
 msgid "Remove point"
 msgstr "Elimina el punt"
 
-#: flake/tools/KoPathTool.cpp:136
+#: flake/tools/KoPathTool.cpp:137
 #, kde-format
 msgid "Break at point"
 msgstr "Trenca al punt"
 
-#: flake/tools/KoPathTool.cpp:140
+#: flake/tools/KoPathTool.cpp:141
 #, kde-format
 msgid "Break at segment"
 msgstr "Trenca al segment"
 
-#: flake/tools/KoPathTool.cpp:144
+#: flake/tools/KoPathTool.cpp:145
 #, kde-format
 msgid "Join with segment"
 msgstr "Unix amb el segment"
 
-#: flake/tools/KoPathTool.cpp:149
+#: flake/tools/KoPathTool.cpp:150
 #, kde-format
 msgid "Merge points"
 msgstr "Fusiona els punts"
 
-#: flake/tools/KoPathTool.cpp:153
+#: flake/tools/KoPathTool.cpp:154
 #, kde-format
 msgid "To Path"
 msgstr "Al camí"
 
-#: flake/tools/KoPathTool.cpp:186
+#: flake/tools/KoPathTool.cpp:187
 #, kde-format
 msgid "Line/Curve"
 msgstr "Línia/Corba"
 
-#: flake/tools/KoPathTool.cpp:525
+#: flake/tools/KoPathTool.cpp:526
 #, kde-format
 msgid "Drag to move handle."
 msgstr "Arrossegueu per a moure el gestor."
 
-#: flake/tools/KoPathTool.cpp:590
+#: flake/tools/KoPathTool.cpp:591
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
 "Arrossegueu per a moure el punt. Majúscules i clic per a canviar el tipus de "
 "punt."
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:593
 #, kde-format
 msgid "Drag to move control point."
 msgstr "Arrossegueu per a moure el punt de control."
 
-#: flake/tools/KoPathTool.cpp:617
+#: flake/tools/KoPathTool.cpp:618
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
 "Arrossegueu per a canviar directament la corba. Feu doble clic per a inserir "
 "un punt de camí nou."
 
-#: flake/tools/KoPathTool.cpp:624
+#: flake/tools/KoPathTool.cpp:625
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "Premeu «B» per a trencar el traç al punt seleccionat."
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:627
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "Teclegeu B per a trencar el traç als segments seleccionats."

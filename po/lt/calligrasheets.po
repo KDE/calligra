@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tables\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2015-12-29 21:19+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: lt <kde-i18n-lt@kde.org>\n"
@@ -329,38 +329,38 @@ msgid ""
 "A string representing a range of dates (like \"2/22/2012\"-\"5/22/2012\")"
 msgstr ""
 
-#: engine/FunctionDescription.cpp:165
+#: engine/FunctionDescription.cpp:158
 #, fuzzy, kde-format
 msgid "<p><b>Return type:</b> %1</p>"
 msgstr "savaitės pradžia"
 
-#: engine/FunctionDescription.cpp:168
+#: engine/FunctionDescription.cpp:161
 #, kde-format
 msgid "Syntax"
 msgstr "Sintaksė"
 
-#: engine/FunctionDescription.cpp:177 ui/actions/dialogs/FormulaDialog.cpp:169
+#: engine/FunctionDescription.cpp:170 ui/actions/dialogs/FormulaDialog.cpp:169
 #: ui/actions/dialogs/SeriesDialog.cpp:67
 #, kde-format
 msgid "Parameters"
 msgstr "Parametrai"
 
-#: engine/FunctionDescription.cpp:180
+#: engine/FunctionDescription.cpp:173
 #, kde-format
 msgid "<br><b>Type:</b> %1"
 msgstr "<br><b>Tipas:</b> %1"
 
-#: engine/FunctionDescription.cpp:180
+#: engine/FunctionDescription.cpp:173
 #, kde-format
 msgid "<li><b>Comment:</b> %1"
 msgstr "<li><b>Komentaras:</b> %1"
 
-#: engine/FunctionDescription.cpp:186
+#: engine/FunctionDescription.cpp:179
 #, kde-format
 msgid "Examples"
 msgstr "Pavyzdžiai"
 
-#: engine/FunctionDescription.cpp:195
+#: engine/FunctionDescription.cpp:188
 #, kde-format
 msgid "Related Functions"
 msgstr "Susijusios funkcijos"

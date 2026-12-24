@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Calligra Suite\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2026-12-22 18:18+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -325,38 +325,38 @@ msgid ""
 "A string representing a range of dates (like \"2/22/2012\"-\"5/22/2012\")"
 msgstr "Tarih erimini gösteren bir dizge (“2/2/2012”–“5/2/2012” gibi)"
 
-#: engine/FunctionDescription.cpp:165
+#: engine/FunctionDescription.cpp:158
 #, kde-format
 msgid "<p><b>Return type:</b> %1</p>"
 msgstr "<p><b>Dönüş türü:</b> %1</p>"
 
-#: engine/FunctionDescription.cpp:168
+#: engine/FunctionDescription.cpp:161
 #, kde-format
 msgid "Syntax"
 msgstr "Söz dizimi"
 
-#: engine/FunctionDescription.cpp:177 ui/actions/dialogs/FormulaDialog.cpp:169
+#: engine/FunctionDescription.cpp:170 ui/actions/dialogs/FormulaDialog.cpp:169
 #: ui/actions/dialogs/SeriesDialog.cpp:67
 #, kde-format
 msgid "Parameters"
 msgstr "Parametreler"
 
-#: engine/FunctionDescription.cpp:180
+#: engine/FunctionDescription.cpp:173
 #, kde-format
 msgid "<br><b>Type:</b> %1"
 msgstr "<br><b>Tür:</b> %1"
 
-#: engine/FunctionDescription.cpp:180
+#: engine/FunctionDescription.cpp:173
 #, kde-format
 msgid "<li><b>Comment:</b> %1"
 msgstr "<li><b>Yorum:</b> %1"
 
-#: engine/FunctionDescription.cpp:186
+#: engine/FunctionDescription.cpp:179
 #, kde-format
 msgid "Examples"
 msgstr "Örnekler"
 
-#: engine/FunctionDescription.cpp:195
+#: engine/FunctionDescription.cpp:188
 #, kde-format
 msgid "Related Functions"
 msgstr "İlgili İşlevler"

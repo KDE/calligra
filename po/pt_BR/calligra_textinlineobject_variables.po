@@ -2,7 +2,7 @@
 # Copyright (C) 2007-2015 This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Marcus Gama <marcus.gama@kde.org>, 2007, 2011.
+# SPDX-FileCopyrightText: 2007, 2011, 2026 Marcus Gama <marcus.gama@kde.org>
 # Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2009.
 # Marcus Vinícius de Andrade Gama <marcus.gama@kde.org>, 2010, 2012.
 # André Marcelo Alvarenga <alvarenga@kde.org>, 2011, 2012, 2014, 2015.
@@ -11,15 +11,15 @@ msgstr ""
 "Project-Id-Version: calligra_textinlineobject_variables\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2015-06-28 09:41-0300\n"
-"Last-Translator: André Marcelo Alvarenga <alvarenga@kde.org>\n"
-"Language-Team: Brazilian Portuguese <kde-i18n-pt_br@kde.org>\n"
+"PO-Revision-Date: 2026-12-23 05:14-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
+"Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 1.5\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ChapterVariable.cpp:196 UserVariableOptionsWidget.cpp:56
 #, kde-format
@@ -271,68 +271,67 @@ msgstr "Número da página"
 #, kde-format
 msgctxt "@label:textbox Text shown by a placeholder field"
 msgid "Text:"
-msgstr ""
+msgstr "Texto:"
 
 #: PlaceholderVariable.cpp:90
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Text"
-msgstr ""
+msgstr "Texto"
 
 #: PlaceholderVariable.cpp:91
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Text box"
-msgstr ""
+msgstr "Caixa de texto"
 
 #: PlaceholderVariable.cpp:92
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Image"
-msgstr ""
+msgstr "Imagem"
 
 #: PlaceholderVariable.cpp:93
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Table"
-msgstr ""
+msgstr "Tabela"
 
 #: PlaceholderVariable.cpp:94
-#, fuzzy, kde-format
-#| msgid "Subject"
+#, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Object"
-msgstr "Assunto"
+msgstr "Objeto"
 
 #: PlaceholderVariable.cpp:96
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Type:"
-msgstr ""
+msgstr "Tipo:"
 
 #: PlaceholderVariable.cpp:99
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Hint telling what to enter here"
-msgstr ""
+msgstr "Dica indicando o que inserir aqui"
 
 #: PlaceholderVariable.cpp:100
 #, kde-format
 msgctxt "@label:textbox Hint shown for a placeholder field"
 msgid "Description:"
-msgstr ""
+msgstr "Descrição:"
 
 #: PlaceholderVariableFactory.cpp:22
 #, kde-format
 msgctxt "@action:inmenu Insert a placeholder field"
 msgid "Placeholder"
-msgstr ""
+msgstr "Espaço reservado"
 
 #: PlaceholderVariableFactory.cpp:24
 #, kde-format
 msgctxt "@info Default text of a placeholder field"
 msgid "Click to replace"
-msgstr ""
+msgstr "Clique para substituir"
 
 #: UserVariableFactory.cpp:22
 #, kde-format

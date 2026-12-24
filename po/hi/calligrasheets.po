@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kspread\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2021-08-21 16:25+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: kde-hindi\n"
@@ -335,41 +335,41 @@ msgid ""
 "A string representing a range of dates (like \"2/22/2012\"-\"5/22/2012\")"
 msgstr ""
 
-#: engine/FunctionDescription.cpp:165
+#: engine/FunctionDescription.cpp:158
 #, fuzzy, kde-format
 #| msgid "Return type: "
 msgid "<p><b>Return type:</b> %1</p>"
 msgstr "रिटर्न क़िस्म:"
 
-#: engine/FunctionDescription.cpp:168
+#: engine/FunctionDescription.cpp:161
 #, kde-format
 msgid "Syntax"
 msgstr "सिंटेक्स"
 
-#: engine/FunctionDescription.cpp:177 ui/actions/dialogs/FormulaDialog.cpp:169
+#: engine/FunctionDescription.cpp:170 ui/actions/dialogs/FormulaDialog.cpp:169
 #: ui/actions/dialogs/SeriesDialog.cpp:67
 #, kde-format
 msgid "Parameters"
 msgstr "पैरामीटर्स"
 
-#: engine/FunctionDescription.cpp:180
+#: engine/FunctionDescription.cpp:173
 #, fuzzy, kde-format
 #| msgid "Return type: "
 msgid "<br><b>Type:</b> %1"
 msgstr "रिटर्न क़िस्म:"
 
-#: engine/FunctionDescription.cpp:180
+#: engine/FunctionDescription.cpp:173
 #, fuzzy, kde-format
 #| msgid "Return type: "
 msgid "<li><b>Comment:</b> %1"
 msgstr "रिटर्न क़िस्म:"
 
-#: engine/FunctionDescription.cpp:186
+#: engine/FunctionDescription.cpp:179
 #, kde-format
 msgid "Examples"
 msgstr "उदाहरण"
 
-#: engine/FunctionDescription.cpp:195
+#: engine/FunctionDescription.cpp:188
 #, kde-format
 msgid "Related Functions"
 msgstr "सम्बन्धित फ़ंक्शन"

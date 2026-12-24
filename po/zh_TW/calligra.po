@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2026-08-04 05:40+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -473,107 +473,107 @@ msgctxt "(qtundo-format)"
 msgid "Change Segment"
 msgstr "變更段落"
 
-#: flake/tools/KoPathTool.cpp:93
+#: flake/tools/KoPathTool.cpp:94
 #, kde-format
 msgid "Corner point"
 msgstr "角落點"
 
-#: flake/tools/KoPathTool.cpp:98
+#: flake/tools/KoPathTool.cpp:99
 #, kde-format
 msgid "Smooth point"
 msgstr "平滑點"
 
-#: flake/tools/KoPathTool.cpp:103
+#: flake/tools/KoPathTool.cpp:104
 #, kde-format
 msgid "Symmetric Point"
 msgstr "對稱點"
 
-#: flake/tools/KoPathTool.cpp:108
+#: flake/tools/KoPathTool.cpp:109
 #, kde-format
 msgid "Make curve point"
 msgstr "產生曲線點"
 
-#: flake/tools/KoPathTool.cpp:112
+#: flake/tools/KoPathTool.cpp:113
 #, kde-format
 msgid "Make line point"
 msgstr "產生線點"
 
-#: flake/tools/KoPathTool.cpp:116
+#: flake/tools/KoPathTool.cpp:117
 #, kde-format
 msgid "Segment to Line"
 msgstr "線段"
 
-#: flake/tools/KoPathTool.cpp:121
+#: flake/tools/KoPathTool.cpp:122
 #, kde-format
 msgid "Segment to Curve"
 msgstr "曲線線段"
 
-#: flake/tools/KoPathTool.cpp:126
+#: flake/tools/KoPathTool.cpp:127
 #, kde-format
 msgid "Insert point"
 msgstr "插入點"
 
-#: flake/tools/KoPathTool.cpp:131
+#: flake/tools/KoPathTool.cpp:132
 #, kde-format
 msgid "Remove point"
 msgstr "移除點"
 
-#: flake/tools/KoPathTool.cpp:136
+#: flake/tools/KoPathTool.cpp:137
 #, kde-format
 msgid "Break at point"
 msgstr "中斷點"
 
-#: flake/tools/KoPathTool.cpp:140
+#: flake/tools/KoPathTool.cpp:141
 #, kde-format
 msgid "Break at segment"
 msgstr "中斷線段"
 
-#: flake/tools/KoPathTool.cpp:144
+#: flake/tools/KoPathTool.cpp:145
 #, kde-format
 msgid "Join with segment"
 msgstr "合併線段"
 
-#: flake/tools/KoPathTool.cpp:149
+#: flake/tools/KoPathTool.cpp:150
 #, kde-format
 msgid "Merge points"
 msgstr "合併點"
 
-#: flake/tools/KoPathTool.cpp:153
+#: flake/tools/KoPathTool.cpp:154
 #, kde-format
 msgid "To Path"
 msgstr "到路徑"
 
-#: flake/tools/KoPathTool.cpp:186
+#: flake/tools/KoPathTool.cpp:187
 #, kde-format
 msgid "Line/Curve"
 msgstr "直線/曲線"
 
-#: flake/tools/KoPathTool.cpp:525
+#: flake/tools/KoPathTool.cpp:526
 #, kde-format
 msgid "Drag to move handle."
 msgstr "拖曳以移動把手。"
 
-#: flake/tools/KoPathTool.cpp:590
+#: flake/tools/KoPathTool.cpp:591
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr "拖曳以移動點。按住 Shift 再點擊可以改變點的型態。"
 
-#: flake/tools/KoPathTool.cpp:592
+#: flake/tools/KoPathTool.cpp:593
 #, kde-format
 msgid "Drag to move control point."
 msgstr "拖曳以移動控制點。"
 
-#: flake/tools/KoPathTool.cpp:617
+#: flake/tools/KoPathTool.cpp:618
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr "拖曳以直接修改曲線。點兩下插入新路徑點。"
 
-#: flake/tools/KoPathTool.cpp:624
+#: flake/tools/KoPathTool.cpp:625
 #, kde-format
 msgid "Press B to break path at selected point."
 msgstr "按下 B 中斷路徑於選取的點。"
 
-#: flake/tools/KoPathTool.cpp:626
+#: flake/tools/KoPathTool.cpp:627
 #, kde-format
 msgid "Press B to break path at selected segments."
 msgstr "按下 B 中斷路徑於選取的線段。"

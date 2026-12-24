@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2026-12-12 14:01\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -17,41 +17,41 @@ msgstr ""
 "X-Crowdin-File: /kf6-trunk/messages/calligra/calligralauncher.pot\n"
 "X-Crowdin-File-ID: 55742\n"
 
-#: main.cpp:51
+#: main.cpp:50
 #, kde-format
 msgctxt "@title"
 msgid "Calligra Launcher"
 msgstr "Calligra 启动器"
 
-#: main.cpp:53
+#: main.cpp:52
 #, kde-format
 msgid "Calligra Launcher"
 msgstr "Calligra 启动器"
 
-#: main.cpp:55
+#: main.cpp:54
 #, kde-format
 msgid "(c) 2024"
 msgstr "(c) 2024"
 
-#: main.cpp:56
+#: main.cpp:55
 #, kde-format
 msgctxt "@info:credit"
 msgid "Carl Schwan"
 msgstr "Carl Schwan"
 
-#: main.cpp:56
+#: main.cpp:55
 #, kde-format
 msgctxt "@info:credit"
 msgid "Maintainer"
 msgstr "维护人员"
 
-#: main.cpp:57
+#: main.cpp:56
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "KDE China, Eric Zhao"
 
-#: main.cpp:57
+#: main.cpp:56
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"

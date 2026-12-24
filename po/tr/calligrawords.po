@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2026-11-10 21:38+0300\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"PO-Revision-Date: 2026-12-23 17:39+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: Menu (file)
 #: part/calligrawords.rc:4 part/calligrawords_readonly.rc:4
@@ -103,9 +103,6 @@ msgid "&Tools"
 msgstr "&Araçlar"
 
 #: part/commands/KWChangePageStyleCommand.cpp:22
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Sayfa Stilini Ayarla"
@@ -1393,12 +1390,12 @@ msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Standart"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Can not find needed text component, Words will quit now"
 msgstr "Gereken metin bileşeni bulunamadı. Sözcükler şimdi çıkacak"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Installation Error"
 msgstr "Kurulum Hatası"
@@ -1661,17 +1658,16 @@ msgid "Configure..."
 msgstr "Yapılandır…"
 
 #: part/KWView.cpp:410
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@action"
 msgid "Page Layout"
-msgstr "Sayfa düzeni"
+msgstr "Sayfa Yerleşimi"
 
 #: part/KWView.cpp:412
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the page layout controls in the sidebar"
-msgstr ""
+msgstr "Kenar çubuğunda sayfa yerleşimi denetimlerini göster"
 
 #: part/KWView.cpp:415
 #, kde-format
@@ -1709,53 +1705,40 @@ msgid "Header & Footer"
 msgstr "Üst Bilgi ve Alt Bilgi"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
-#, fuzzy, kde-format
-#| msgid "&Page"
+#, kde-format
 msgctxt "@title:tab Words sidebar tool"
 msgid "Page"
-msgstr "&Sayfa"
+msgstr "Sayfa"
 
 #: part/pagetool/SimpleSetupWidget.cpp:114
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
 msgid "Change Page Layout"
-msgstr "Sayfa Stilini Değiştir"
+msgstr "Sayfa Yerleşimini Değiştir"
 
 #: part/pagetool/SimpleSetupWidget.cpp:159
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for deleting an unused page style"
 msgid "Delete Page Style"
-msgstr "Sayfa Stilini Ayarla"
+msgstr "Sayfa Stilini Sil"
 
 #: part/pagetool/SimpleSetupWidget.cpp:186
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing the page fill"
 msgid "Change Page Background"
-msgstr "Sayfa Stilini Değiştir"
+msgstr "Sayfa Arka Planını Değiştir"
 
 #: part/pagetool/SimpleSetupWidget.cpp:232
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply Style"
-msgstr "Stil"
+msgstr "Stili Uygula"
 
 #: part/pagetool/SimpleSetupWidget.cpp:234
-#, fuzzy, kde-format
-#| msgid "Clone"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clone"
 msgstr "Klonla"
 
 #: part/pagetool/SimpleSetupWidget.cpp:235
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Sil"
@@ -1764,70 +1747,64 @@ msgstr "Sil"
 #, kde-format
 msgctxt "@item:inlistbox Page orientation"
 msgid "Portrait"
-msgstr ""
+msgstr "Dikey"
 
 #: part/pagetool/SimpleSetupWidget.cpp:259
 #, kde-format
 msgctxt "@item:inlistbox Page orientation"
 msgid "Landscape"
-msgstr ""
+msgstr "Yatay"
 
 #: part/pagetool/SimpleSetupWidget.cpp:261
 #, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Automatic"
-msgstr ""
+msgstr "Otomatik"
 
 #: part/pagetool/SimpleSetupWidget.cpp:262
 #, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Left to right"
-msgstr ""
+msgstr "Soldan sağa"
 
 #: part/pagetool/SimpleSetupWidget.cpp:263
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Light Blue"
+#, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Right to left"
-msgstr "Açık Mavi"
+msgstr "Sağdan sola"
 
 #: part/pagetool/SimpleSetupWidget.cpp:283
 #, kde-format
 msgctxt "@title:group"
 msgid "Fill"
-msgstr ""
+msgstr "Dolgu"
 
 #: part/pagetool/SimpleSetupWidget.cpp:288
 #, kde-format
 msgctxt "@title:group"
 msgid "Margins"
-msgstr ""
+msgstr "Kenar Boşlukları"
 
 #: part/pagetool/SimpleSetupWidget.cpp:295
-#, fuzzy, kde-format
-#| msgid "&Top"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Top"
-msgstr "&Üst"
+msgstr "Üst"
 
 #: part/pagetool/SimpleSetupWidget.cpp:296
-#, fuzzy, kde-format
-#| msgid "&Bottom"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Bottom"
-msgstr "&Alt"
+msgstr "Alt"
 
 #: part/pagetool/SimpleSetupWidget.cpp:310
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Columns"
 msgstr "Sütunlar"
 
 #: part/pagetool/SimpleSetupWidget.cpp:321
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Columns"
 msgstr "Sütunlar"
@@ -1836,18 +1813,16 @@ msgstr "Sütunlar"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing"
-msgstr ""
+msgstr "Boşluklandırma"
 
 #: part/pagetool/SimpleSetupWidget.cpp:332
-#, fuzzy, kde-format
-#| msgid "Page Style"
+#, kde-format
 msgctxt "@title:group"
 msgid "Page Style"
 msgstr "Sayfa Stili"
 
 #: part/pagetool/SimpleSetupWidget.cpp:335
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Style"
 msgstr "Stil"
@@ -1856,117 +1831,112 @@ msgstr "Stil"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "New style name"
-msgstr ""
+msgstr "Yeni stil adı"
 
 #: part/pagetool/SimpleSetupWidget.cpp:341
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New style name"
-msgstr ""
+msgstr "Yeni stil adı"
 
 #: part/pagetool/SimpleSetupWidget.cpp:404
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Inner"
-msgstr ""
+msgstr "İç"
 
 #: part/pagetool/SimpleSetupWidget.cpp:404
-#, fuzzy, kde-format
-#| msgid "&Left"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Left"
-msgstr "So&l"
+msgstr "Sol"
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Outer"
-msgstr ""
+msgstr "Dış"
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
-#, fuzzy, kde-format
-#| msgid "&Right"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Right"
-msgstr "Sa&ğ"
+msgstr "Sağ"
 
 #: part/pagetool/SimpleSetupWidget.cpp:610
-#, fuzzy, kde-format
-#| msgid "Change the page style"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete an unused page style"
-msgstr "Sayfa stilini değiştir"
+msgstr "Kullanılmayan bir sayfa stilini sil"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
 #: part/pagetool/SimpleSetupWidget.ui:11
 #, kde-format
 msgctxt "@title:group"
 msgid "Paper"
-msgstr ""
+msgstr "Kâğıt"
 
 #. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
 #: part/pagetool/SimpleSetupWidget.ui:25
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Paper size"
-msgstr ""
+msgstr "Kâğıt boyutu"
 
 #. i18n: ectx: property (text), widget (QLabel, orientationLabel)
 #: part/pagetool/SimpleSetupWidget.ui:37
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Orientation"
-msgstr ""
+msgstr "Yönelim"
 
 #. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
 #: part/pagetool/SimpleSetupWidget.ui:54
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@label"
 msgid "Page layout preview"
-msgstr "Sayfa düzeni"
+msgstr "Sayfa yerleşimi ön izlemesi"
 
 #. i18n: ectx: property (text), widget (QLabel, widthLabel)
 #: part/pagetool/SimpleSetupWidget.ui:61
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Width"
-msgstr ""
+msgstr "Genişlik"
 
 #. i18n: ectx: property (text), widget (QLabel, heightLabel)
 #: part/pagetool/SimpleSetupWidget.ui:69
-#, fuzzy, kde-format
-#| msgid "&Right"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Height"
-msgstr "Sa&ğ"
+msgstr "Yükseklik"
 
 #. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
 #: part/pagetool/SimpleSetupWidget.ui:81
 #, kde-format
 msgctxt "@action:button"
 msgid "Lock aspect ratio"
-msgstr ""
+msgstr "En–boy oranını kilitle"
 
 #. i18n: ectx: property (text), widget (QLabel, unitsLabel)
 #: part/pagetool/SimpleSetupWidget.ui:98
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Units"
-msgstr ""
+msgstr "Birimler"
 
 #. i18n: ectx: property (text), widget (QLabel, directionLabel)
 #: part/pagetool/SimpleSetupWidget.ui:104
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text direction"
-msgstr ""
+msgstr "Metin yönü"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
 msgctxt "Label for the Find text input box"
 msgid "Find:"
-msgstr "Ara:"
+msgstr "Bul:"
 
 #: part/widgets/KoFindToolbar.cpp:81
 #, kde-format

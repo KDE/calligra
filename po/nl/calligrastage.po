@@ -9,7 +9,7 @@
 # Sander Koning <sanderkoning@kde.nl>, 2005.
 # Bram Schoenmakers <bramschoenmakers@kde.nl>, 2005.
 # Rinse de Vries <RinseDeVries@home.nl>, 2005.
-# SPDX-FileCopyrightText: 2006, 2009, 2024 Freek de Kruijf <f.de.kruijf@hetnet.nl>
+# SPDX-FileCopyrightText: 2006, 2009, 2024, 2026 Freek de Kruijf <f.de.kruijf@hetnet.nl>
 # Natalie Koning <nat@switch.demon.nl>, 2006.
 # Kristof Bal <kristof.bal@gmail.com>, 2008, 2009.
 # Freek de Kruijf <freekdekruijf@kde.nl>, 2009, 2010.
@@ -20,14 +20,14 @@ msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2024-08-23 12:06+0200\n"
+"PO-Revision-Date: 2026-12-23 18:06+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. i18n: ectx: Menu (edit)
@@ -309,8 +309,7 @@ msgid "Unknown"
 msgstr "Onbekend"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#, fuzzy, kde-format
-#| msgid "Slide %1"
+#, kde-format
 msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "Dia %1"
@@ -650,12 +649,10 @@ msgid "Slide Show %1"
 msgstr "Diapresentatie %1"
 
 #: part/KPrSlidesPanel.cpp:447
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Rename custom slide show"
+#, kde-format
 msgctxt "@info"
 msgid "Enter a unique name for the custom slide show."
-msgstr "Eigen diapresentatie hernoemen"
+msgstr "Voer een unieke naam in voor de aangepaste diapresentatie."
 
 #: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
 #, kde-format
@@ -773,17 +770,16 @@ msgid "Export as HTML..."
 msgstr "Als HTML exporteren..."
 
 #: part/KPrView.cpp:312
-#, fuzzy, kde-format
-#| msgid "Notes"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Notes Page"
-msgstr "Notities"
+msgstr "Notitiepagina's"
 
 #: part/KPrView.cpp:319
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Document Structure"
-msgstr ""
+msgstr "Documentstructuur tonen"
 
 #: part/KPrView.cpp:329
 #, kde-format
@@ -1128,8 +1124,7 @@ msgid "&Crop"
 msgstr "&Uitsnijden"
 
 #: part/tools/KPrNotesToolFactory.cpp:96
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@label"
 msgid "Speaker Notes"
 msgstr "Notities voor de spreker"
@@ -1138,7 +1133,7 @@ msgstr "Notities voor de spreker"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add speaker notes for this slide"
-msgstr ""
+msgstr "Notities voor de spreker toevoegen aan deze dia"
 
 #: part/tools/KPrNotesToolFactory.cpp:194
 #, fuzzy, kde-format

@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2019-10-05 08:14+0300\n"
-"Last-Translator: Alexander Potashev <aspotashev@gmail.com>\n"
+"PO-Revision-Date: 2026-12-23 07:49+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -187,7 +187,7 @@ msgstr "Обычные числа (1-59)"
 #: FixedDateFormat.cpp:144 FixedDateFormat.cpp:146
 #, kde-format
 msgid "2 Digits (01-59)"
-msgstr "Двузначные числа (01-23)"
+msgstr "Двузначные числа (01-59)"
 
 #: FixedDateFormat.cpp:147
 #, kde-format
@@ -273,68 +273,67 @@ msgstr "Номер страницы"
 #, kde-format
 msgctxt "@label:textbox Text shown by a placeholder field"
 msgid "Text:"
-msgstr ""
+msgstr "Текст:"
 
 #: PlaceholderVariable.cpp:90
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Text"
-msgstr ""
+msgstr "Текст"
 
 #: PlaceholderVariable.cpp:91
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Text box"
-msgstr ""
+msgstr "Текстовый блок"
 
 #: PlaceholderVariable.cpp:92
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Image"
-msgstr ""
+msgstr "Изображение"
 
 #: PlaceholderVariable.cpp:93
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Table"
-msgstr ""
+msgstr "Таблица"
 
 #: PlaceholderVariable.cpp:94
-#, fuzzy, kde-format
-#| msgid "Subject"
+#, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Object"
-msgstr "Тема"
+msgstr "Объект"
 
 #: PlaceholderVariable.cpp:96
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Type:"
-msgstr ""
+msgstr "Тип:"
 
 #: PlaceholderVariable.cpp:99
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Hint telling what to enter here"
-msgstr ""
+msgstr "Подсказка о том, что сюда ввести"
 
 #: PlaceholderVariable.cpp:100
 #, kde-format
 msgctxt "@label:textbox Hint shown for a placeholder field"
 msgid "Description:"
-msgstr ""
+msgstr "Описание:"
 
 #: PlaceholderVariableFactory.cpp:22
 #, kde-format
 msgctxt "@action:inmenu Insert a placeholder field"
 msgid "Placeholder"
-msgstr ""
+msgstr "Заполнитель"
 
 #: PlaceholderVariableFactory.cpp:24
 #, kde-format
 msgctxt "@info Default text of a placeholder field"
 msgid "Click to replace"
-msgstr ""
+msgstr "Нажмите, чтобы заменить"
 
 #: UserVariableFactory.cpp:22
 #, kde-format

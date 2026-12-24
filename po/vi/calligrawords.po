@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2008-01-19 20:08+0700\n"
 "Last-Translator: Hoàng Đức Hiếu <hieu.d.hoang@gmail.com>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@lists.kde.org>\n"
@@ -1445,13 +1445,13 @@ msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Tiêu chuẩn"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, fuzzy, kde-format
 #| msgid "Can not find needed text component, KWord will quit now"
 msgid "Can not find needed text component, Words will quit now"
 msgstr "Không thể tìm thấy thành phần văn bản cần thiết, KWord sẽ thoát ngay"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Installation Error"
 msgstr "Lỗi Cài đặt"

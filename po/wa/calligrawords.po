@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2011-09-21 20:33+0200\n"
 "Last-Translator: Jean Cayron <jean.cayron@base.be>\n"
 "Language-Team: Walloon <linux-wa@walon.org>\n"
@@ -1456,7 +1456,7 @@ msgctxt "Default page style display name"
 msgid "Standard"
 msgstr "Sitandård"
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, fuzzy, kde-format
 #| msgid "Can not find needed text component, KWord will quit now"
 msgid "Can not find needed text component, Words will quit now"
@@ -1464,7 +1464,7 @@ msgstr ""
 "Dji n' sai trover les componints d' sicrijhaedje ki dj' a dandjî, KWord va "
 "moussî foû do côp."
 
-#: part/KWPart.cpp:143
+#: part/KWPart.cpp:146
 #, kde-format
 msgid "Installation Error"
 msgstr "Aroke d' astalaedje"

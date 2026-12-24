@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2026-12-17 04:30+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: main.cpp:51
+#: main.cpp:50
 #, fuzzy, kde-format
 #| msgctxt "@title"
 #| msgid "Calligra Launcher"
@@ -21,19 +21,19 @@ msgctxt "@title"
 msgid "Calligra Launcher"
 msgstr "Lanceur de Calligra"
 
-#: main.cpp:53
+#: main.cpp:52
 #, fuzzy, kde-format
 #| msgid "Calligra Launcher"
 msgid "Calligra Launcher"
 msgstr "Lanceur de Calligra"
 
-#: main.cpp:55
+#: main.cpp:54
 #, fuzzy, kde-format
 #| msgid "(c) 2024"
 msgid "(c) 2024"
 msgstr "(c) 2024"
 
-#: main.cpp:56
+#: main.cpp:55
 #, fuzzy, kde-format
 #| msgctxt "@info:credit"
 #| msgid "Carl Schwan"
@@ -41,7 +41,7 @@ msgctxt "@info:credit"
 msgid "Carl Schwan"
 msgstr "Carl Schwan"
 
-#: main.cpp:56
+#: main.cpp:55
 #, fuzzy, kde-format
 #| msgctxt "@info:credit"
 #| msgid "Maintainer"
@@ -49,7 +49,7 @@ msgctxt "@info:credit"
 msgid "Maintainer"
 msgstr "Mainteneur"
 
-#: main.cpp:57
+#: main.cpp:56
 #, fuzzy, kde-format
 #| msgctxt "NAME OF TRANSLATORS"
 #| msgid "Your names"
@@ -57,7 +57,7 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Xavier Besnard"
 
-#: main.cpp:57
+#: main.cpp:56
 #, fuzzy, kde-format
 #| msgctxt "EMAIL OF TRANSLATORS"
 #| msgid "Your emails"

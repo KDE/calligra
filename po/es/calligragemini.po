@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligragemini\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
 "PO-Revision-Date: 2026-12-18 01:08+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -128,319 +128,313 @@ msgctxt "@option:check"
 msgid "Match Case"
 msgstr "Distinguir entre mayúsculas y minúsculas"
 
-#: qml/components/FindBar.qml:100
+#: qml/components/FindBar.qml:102
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
 msgstr "Cerrar"
 
-#: qml/MainPage.qml:115
+#: qml/MainPage.qml:175
 #, kde-format
 msgctxt "@action:intoolbar"
-msgid "Slides"
-msgstr "Dispositivas"
+msgid "Format"
+msgstr ""
 
-#: qml/MainPage.qml:116
-#, kde-format
-msgctxt "@action:intoolbar"
-msgid "Pages"
-msgstr "Páginas"
-
-#: qml/MainPage.qml:133
-#, kde-format
-msgctxt "@action:intoolbar"
-msgid "Save"
-msgstr "Guardar"
-
-#: qml/MainPage.qml:141
-#, kde-format
-msgctxt "@action:intoolbar"
-msgid "Undo"
-msgstr "Deshacer"
-
-#: qml/MainPage.qml:151
-#, kde-format
-msgctxt "@action:intoolbar"
-msgid "Redo"
-msgstr "Rehacer"
-
-#: qml/MainPage.qml:161
-#, kde-format
-msgctxt "@action:intoolbar Stop editing the document"
-msgid "Done"
-msgstr "Terminado"
-
-#: qml/MainPage.qml:176
-#, kde-format
-msgctxt "@action:intoolbar"
-msgid "Text Style"
-msgstr "Estilo del texto"
-
-#: qml/MainPage.qml:188
-#, kde-format
-msgctxt "@info:status font family and point size"
-msgid "%1 %2"
-msgstr "%1 %2"
-
-#: qml/MainPage.qml:192
+#: qml/MainPage.qml:185
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Bold"
 msgstr "Negrita"
 
-#: qml/MainPage.qml:199
+#: qml/MainPage.qml:193
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Italic"
 msgstr "Cursiva"
 
-#: qml/MainPage.qml:206
+#: qml/MainPage.qml:201
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Underline"
 msgstr "Subrayado"
 
-#: qml/MainPage.qml:213
+#: qml/MainPage.qml:209
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Bullet List"
 msgstr "Lista de viñetas"
 
-#: qml/MainPage.qml:220
+#: qml/MainPage.qml:217
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Alignment"
 msgstr "Alineación"
 
-#: qml/MainPage.qml:226
+#: qml/MainPage.qml:223
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Align Left"
 msgstr "Alinear a la izquierda"
 
-#: qml/MainPage.qml:232
+#: qml/MainPage.qml:229
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Align Center"
 msgstr "Alinear al centro"
 
-#: qml/MainPage.qml:238
+#: qml/MainPage.qml:235
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Align Right"
 msgstr "Alinear a la derecha"
 
-#: qml/MainPage.qml:244
+#: qml/MainPage.qml:241
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Justify"
 msgstr "Justificar"
 
-#: qml/MainPage.qml:257
-#, kde-format
-msgctxt "@action:intoolbar"
-msgid "Insert Image…"
-msgstr "Insertar imagen…"
-
-#: qml/MainPage.qml:267
+#: qml/MainPage.qml:249
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Fill"
 msgstr "Rellenar"
 
-#: qml/MainPage.qml:274
+#: qml/MainPage.qml:256
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Fill Color…"
 msgstr "Color de relleno…"
 
-#: qml/MainPage.qml:276
+#: qml/MainPage.qml:258
 #, kde-format
 msgctxt "@title:window"
 msgid "Fill Color"
 msgstr "Color de relleno"
 
-#: qml/MainPage.qml:279
+#: qml/MainPage.qml:261
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "No Fill"
 msgstr "Sin relleno"
 
-#: qml/MainPage.qml:285
+#: qml/MainPage.qml:268
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Outline"
 msgstr "Contorno"
 
-#: qml/MainPage.qml:292
+#: qml/MainPage.qml:275
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Outline Color…"
 msgstr "Color del contorno…"
 
-#: qml/MainPage.qml:294
+#: qml/MainPage.qml:277
 #, kde-format
 msgctxt "@title:window"
 msgid "Outline Color"
 msgstr "Color del contorno"
 
-#: qml/MainPage.qml:297
+#: qml/MainPage.qml:280
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "No Outline"
 msgstr "Sin contorno"
 
-#: qml/MainPage.qml:303
-#, kde-format
-msgctxt "@action:intoolbar"
-msgid "Shadow"
-msgstr "Sombra"
-
-#: qml/MainPage.qml:313
+#: qml/MainPage.qml:287
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Arrange"
 msgstr "Organizar"
 
-#: qml/MainPage.qml:320
+#: qml/MainPage.qml:294
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Bring to Front"
 msgstr "Enviar al frente"
 
-#: qml/MainPage.qml:325
+#: qml/MainPage.qml:299
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Raise"
 msgstr "Pasar al frente"
 
-#: qml/MainPage.qml:330
+#: qml/MainPage.qml:304
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Lower"
 msgstr "Pasar atrás"
 
-#: qml/MainPage.qml:335
+#: qml/MainPage.qml:309
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send to Back"
 msgstr "Enviar al fondo"
 
-#: qml/MainPage.qml:341
+#: qml/MainPage.qml:320
 #, kde-format
 msgctxt "@action:intoolbar"
-msgid "Opacity"
-msgstr "Opacidad"
+msgid "Slides"
+msgstr "Dispositivas"
 
-#: qml/MainPage.qml:352
+#: qml/MainPage.qml:321
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Pages"
+msgstr "Páginas"
+
+#: qml/MainPage.qml:338
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Save"
+msgstr "Guardar"
+
+#: qml/MainPage.qml:346
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Undo"
+msgstr "Deshacer"
+
+#: qml/MainPage.qml:357
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Redo"
+msgstr "Rehacer"
+
+#: qml/MainPage.qml:368
+#, kde-format
+msgctxt "@action:intoolbar Start editing the document"
+msgid "Edit"
+msgstr ""
+
+#: qml/MainPage.qml:377
+#, kde-format
+msgctxt "@action:intoolbar Stop editing the document"
+msgid "Done"
+msgstr "Terminado"
+
+#: qml/MainPage.qml:393
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Insert Image…"
+msgstr "Insertar imagen…"
+
+#: qml/MainPage.qml:403
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Delete"
 msgstr "Borrar"
 
-#: qml/MainPage.qml:367
+#: qml/MainPage.qml:418
 #, kde-format
 msgctxt "@action:intoolbar %1 is the zoom level"
 msgid "%1%"
 msgstr "%1 %"
 
-#: qml/MainPage.qml:368
+#: qml/MainPage.qml:419
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Zoom"
 msgstr "Ampliación"
 
-#: qml/MainPage.qml:373
+#: qml/MainPage.qml:424
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Zoom In"
 msgstr "Acercar"
 
-#: qml/MainPage.qml:379
+#: qml/MainPage.qml:430
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Zoom Out"
 msgstr "Alejar"
 
-#: qml/MainPage.qml:388
+#: qml/MainPage.qml:439
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Actual Size"
 msgstr "Tamaño real"
 
-#: qml/MainPage.qml:394
+#: qml/MainPage.qml:445
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Fit Slide"
 msgstr "Ajustar a la diapositiva"
 
-#: qml/MainPage.qml:395
+#: qml/MainPage.qml:446
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Fit Width"
 msgstr "Ajustar a la anchura"
 
-#: qml/MainPage.qml:406
+#: qml/MainPage.qml:458
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Present"
 msgstr "Mostrar"
 
-#: qml/MainPage.qml:421
+#: qml/MainPage.qml:474
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save As…"
 msgstr "Guardar como…"
 
-#: qml/MainPage.qml:431
+#: qml/MainPage.qml:484
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export as PDF…"
 msgstr "Exportar como PDF…"
 
-#: qml/MainPage.qml:447
+#: qml/MainPage.qml:499
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Help"
 msgstr "Ayuda"
 
-#: qml/MainPage.qml:453
+#: qml/MainPage.qml:506
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Find…"
 msgstr "Buscar…"
 
-#: qml/MainPage.qml:460
+#: qml/MainPage.qml:514
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Check Spelling"
 msgstr "Comprobar la ortografía"
 
-#: qml/MainPage.qml:502
+#: qml/MainPage.qml:523
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "More"
+msgstr ""
+
+#: qml/MainPage.qml:576
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Image"
 msgstr "Insertar imagen"
 
-#: qml/MainPage.qml:504
+#: qml/MainPage.qml:578
 #, kde-format
 msgctxt "@item:inlistbox file dialog filter"
 msgid "Images (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
 msgstr "Imágenes (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
 
-#: qml/MainPage.qml:534
+#: qml/MainPage.qml:613
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Loading document…"
 msgstr "Cargando documento…"
 
-#: qml/MainPage.qml:606 qml/WelcomePage.qml:331
+#: qml/MainPage.qml:782 qml/WelcomePage.qml:331
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Changes"
 msgstr "Guardar cambios"
 
-#: qml/MainPage.qml:610 qml/WelcomePage.qml:335
+#: qml/MainPage.qml:783 qml/WelcomePage.qml:335
 #, kde-format
 msgctxt "@info"
 msgid "The document was modified. Do you want to save it before closing?"
@@ -458,7 +452,267 @@ msgctxt "@info opacity in percent"
 msgid "%1%"
 msgstr "%1 %"
 
-#: qml/panels/TextStylePanel.qml:39
+#: qml/panels/ShapeFormattingPanel.qml:31
+#, kde-format
+msgctxt "@title"
+msgid "Shape"
+msgstr ""
+
+#: qml/panels/ShapeFormattingPanel.qml:48
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Bring to Front"
+msgctxt "@action:button"
+msgid "Bring to Front"
+msgstr "Enviar al frente"
+
+#: qml/panels/ShapeFormattingPanel.qml:54
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Raise"
+msgctxt "@action:button"
+msgid "Raise"
+msgstr "Pasar al frente"
+
+#: qml/panels/ShapeFormattingPanel.qml:60
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Lower"
+msgctxt "@action:button"
+msgid "Lower"
+msgstr "Pasar atrás"
+
+#: qml/panels/ShapeFormattingPanel.qml:66
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Send to Back"
+msgctxt "@action:button"
+msgid "Send to Back"
+msgstr "Enviar al fondo"
+
+#: qml/panels/ShapeFormattingPanel.qml:77
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Fill Color"
+msgctxt "@action:button"
+msgid "Fill Color"
+msgstr "Color de relleno"
+
+#: qml/panels/ShapeFormattingPanel.qml:91
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "No Fill"
+msgctxt "@action:button"
+msgid "Remove Fill"
+msgstr "Sin relleno"
+
+#: qml/panels/ShapeFormattingPanel.qml:100
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Outline Color"
+msgctxt "@action:button"
+msgid "Outline Color"
+msgstr "Color del contorno"
+
+#: qml/panels/ShapeFormattingPanel.qml:114
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "No Outline"
+msgctxt "@action:button"
+msgid "Remove Outline"
+msgstr "Sin contorno"
+
+#: qml/panels/ShapeFormattingPanel.qml:125
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Shadow"
+msgctxt "@option:check"
+msgid "Shadow"
+msgstr "Sombra"
+
+#: qml/panels/TextFormattingPanel.qml:39
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Send to Back"
+msgctxt "@action:button"
+msgid "Go Back"
+msgstr "Enviar al fondo"
+
+#: qml/panels/TextFormattingPanel.qml:68
+#, kde-format
+msgctxt "@option:radio"
+msgid "Text"
+msgstr ""
+
+#: qml/panels/TextFormattingPanel.qml:71
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Paragraph Styles"
+msgctxt "@option:radio"
+msgid "Paragraph"
+msgstr "Estilos de párrafo"
+
+#: qml/panels/TextFormattingPanel.qml:102
+#, kde-format
+msgctxt "@title"
+msgid "Format"
+msgstr ""
+
+#: qml/panels/TextFormattingPanel.qml:117
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Bold"
+msgctxt "@action:button"
+msgid "Bold"
+msgstr "Negrita"
+
+#: qml/panels/TextFormattingPanel.qml:123
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Italic"
+msgctxt "@action:button"
+msgid "Italic"
+msgstr "Cursiva"
+
+#: qml/panels/TextFormattingPanel.qml:129
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Underline"
+msgctxt "@action:button"
+msgid "Underline"
+msgstr "Subrayado"
+
+#: qml/panels/TextFormattingPanel.qml:135
+#, kde-format
+msgctxt "@action:button"
+msgid "Strikethrough"
+msgstr ""
+
+#: qml/panels/TextFormattingPanel.qml:148
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Font"
+msgstr ""
+
+#: qml/panels/TextFormattingPanel.qml:165
+#, fuzzy, kde-format
+#| msgctxt "@label:listbox"
+#| msgid "Size:"
+msgctxt "@label:spinbox"
+msgid "Size"
+msgstr "Tamaño:"
+
+#: qml/panels/TextFormattingPanel.qml:180
+#, fuzzy, kde-format
+#| msgctxt "@title:window"
+#| msgid "Outline Color"
+msgctxt "@action:button"
+msgid "Text Color"
+msgstr "Color del contorno"
+
+#: qml/panels/TextFormattingPanel.qml:192
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Highlighter"
+msgctxt "@action:button"
+msgid "Highlight Color"
+msgstr "Resaltador"
+
+#: qml/panels/TextFormattingPanel.qml:206
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Highlighter"
+msgctxt "@action:button"
+msgid "Remove Highlight"
+msgstr "Resaltador"
+
+#: qml/panels/TextFormattingPanel.qml:217
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Paragraph Styles"
+msgctxt "@action:button"
+msgid "Paragraph Styles"
+msgstr "Estilos de párrafo"
+
+#: qml/panels/TextFormattingPanel.qml:227
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Align Left"
+msgctxt "@action:button"
+msgid "Align Left"
+msgstr "Alinear a la izquierda"
+
+#: qml/panels/TextFormattingPanel.qml:233
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Align Center"
+msgctxt "@action:button"
+msgid "Align Center"
+msgstr "Alinear al centro"
+
+#: qml/panels/TextFormattingPanel.qml:239
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Align Right"
+msgctxt "@action:button"
+msgid "Align Right"
+msgstr "Alinear a la derecha"
+
+#: qml/panels/TextFormattingPanel.qml:245
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Justify"
+msgctxt "@action:button"
+msgid "Justify"
+msgstr "Justificar"
+
+#: qml/panels/TextFormattingPanel.qml:258
+#, kde-format
+msgctxt "@action:button"
+msgid "Decrease Indent"
+msgstr ""
+
+#: qml/panels/TextFormattingPanel.qml:264
+#, kde-format
+msgctxt "@action:button"
+msgid "Increase Indent"
+msgstr ""
+
+#: qml/panels/TextFormattingPanel.qml:274
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "No List"
+msgstr ""
+
+#: qml/panels/TextFormattingPanel.qml:275
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Bullet List"
+msgctxt "@option:radio list style"
+msgid "• Bullets"
+msgstr "Lista de viñetas"
+
+#: qml/panels/TextFormattingPanel.qml:276
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "- Dashes"
+msgstr ""
+
+#: qml/panels/TextFormattingPanel.qml:277
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "1. Numbers"
+msgstr ""
+
+#: qml/panels/TextFormattingPanel.qml:278
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox paper size"
+#| msgid "US Letter"
+msgctxt "@option:radio list style"
+msgid "A. Letters"
+msgstr "Carta EE. UU."
+
+#: qml/panels/TextFormattingPanel.qml:314 qml/panels/TextStylePanel.qml:20
 #, kde-format
 msgctxt "@title"
 msgid "Paragraph Styles"
@@ -524,37 +778,49 @@ msgctxt "@title:window"
 msgid "Presentation"
 msgstr "Presentación"
 
-#: qml/SheetsDocumentPage.qml:80
+#: qml/SheetsDocumentPage.qml:92
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Cell"
 msgstr "Celda"
 
-#: qml/SheetsDocumentPage.qml:81
+#: qml/SheetsDocumentPage.qml:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Type a cell, such as B5, to go to it"
 msgstr "Escriba una celda, como B5, para ir a ella"
 
-#: qml/SheetsDocumentPage.qml:98
+#: qml/SheetsDocumentPage.qml:120
 #, kde-format
 msgctxt "@label formula bar, short for function"
 msgid "fx"
 msgstr "fx"
 
-#: qml/SheetsDocumentPage.qml:110
+#: qml/SheetsDocumentPage.qml:131
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Cell contents or formula"
 msgstr "Contenido de la celda o fórmula"
 
-#: qml/SheetsDocumentPage.qml:111
+#: qml/SheetsDocumentPage.qml:132
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Cell contents"
 msgstr "Contenido de la celda"
 
-#: qml/StageDocumentPage.qml:118
+#: qml/SheetsDocumentPage.qml:151
+#, kde-format
+msgctxt "@action:button Discard what was typed in the cell"
+msgid "Cancel"
+msgstr ""
+
+#: qml/SheetsDocumentPage.qml:163
+#, kde-format
+msgctxt "@action:button Keep what was typed in the cell"
+msgid "Accept"
+msgstr ""
+
+#: qml/StageDocumentPage.qml:125
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Slide %1"
@@ -1131,7 +1397,7 @@ msgctxt "@action:button"
 msgid "Create Custom Document…"
 msgstr "Crear documento personalizado…"
 
-#: qml/WordsDocumentPage.qml:117
+#: qml/WordsDocumentPage.qml:131
 #, kde-format
 msgctxt "@info:tooltip page number"
 msgid "Page %1"
@@ -1166,6 +1432,18 @@ msgstr "Anchura de la miniatura en píxeles"
 #, kde-format
 msgid "The height in pixels of the thumbnail"
 msgstr "Altura de la miniatura en píxeles"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Text Style"
+#~ msgstr "Estilo del texto"
+
+#~ msgctxt "@info:status font family and point size"
+#~ msgid "%1 %2"
+#~ msgstr "%1 %2"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Opacity"
+#~ msgstr "Opacidad"
 
 #~ msgctxt "@title:window"
 #~ msgid "Select a Template Style"
