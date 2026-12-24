@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2019-10-05 08:14+0300\n"
-"Last-Translator: Alexander Potashev <aspotashev@gmail.com>\n"
+"PO-Revision-Date: 2026-12-23 07:49+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -187,7 +187,7 @@ msgstr "Обычные числа (1-59)"
 #: FixedDateFormat.cpp:144 FixedDateFormat.cpp:146
 #, kde-format
 msgid "2 Digits (01-59)"
-msgstr "Двузначные числа (01-23)"
+msgstr "Двузначные числа (01-59)"
 
 #: FixedDateFormat.cpp:147
 #, kde-format
