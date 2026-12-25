@@ -3,13 +3,13 @@
 # Sayed Jaffer Al-Mosawi <mosawi@arabeyes.org>, 2002.
 # IBRAHIM ALIBRAHIM <iki2@eudoramail.com>, 2003.
 # Youssef Chahibi <chahibi@gmail.com>, 2007, 2008.
-# SPDX-FileCopyrightText: 2024, 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2024-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2026-03-24 10:18+0400\n"
+"PO-Revision-Date: 2026-12-24 10:14+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #. i18n: ectx: Menu (edit)
 #: part/calligrastage.rc:10
@@ -299,8 +299,7 @@ msgid "Unknown"
 msgstr "مجهول"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#, fuzzy, kde-format
-#| msgid "Slide %1"
+#, kde-format
 msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "الشريحة %1"
@@ -466,182 +465,154 @@ msgid "Shape"
 msgstr "شكل"
 
 #: part/KPrSlidesPanel.cpp:58
-#, fuzzy, kde-format
-#| msgid "Slides"
+#, kde-format
 msgctxt "@label"
 msgid "Slides"
 msgstr "الشرائح"
 
 #: part/KPrSlidesPanel.cpp:61
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@label"
 msgid "Slides in the Custom Slide Show"
-msgstr "عدّل عروض الشرائح المخصصة..."
+msgstr "الشرائح في عرض الشرائح المخصص"
 
 #: part/KPrSlidesPanel.cpp:94
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Add custom slide show"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Custom slide show"
-msgstr "أضف عرض شرائح مخصصًا"
+msgstr "عرض شرائح مخصص"
 
 #: part/KPrSlidesPanel.cpp:98
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:button"
 msgid "New Custom Slide Show"
-msgstr "عدّل عروض الشرائح المخصصة..."
+msgstr "عرض شرائح مخصص جديد"
 
 #: part/KPrSlidesPanel.cpp:99
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Delete custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Custom Slide Show"
 msgstr "احذف عرض الشرائح المخصص"
 
 #: part/KPrSlidesPanel.cpp:101
-#, fuzzy, kde-format
-#| msgid "Add slides to current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Selected Slides to Custom Show"
-msgstr "أضف شرائح إلى عرض الشرائح المخصص الحالي"
+msgstr "أضف الشرائح المحددة إلى العرض المخصص"
 
 #: part/KPrSlidesPanel.cpp:102
-#, fuzzy, kde-format
-#| msgid "Remove slides from current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Selected Slides from Custom Show"
-msgstr "أزل شرائح من عرض الشرائح المخصص الحالي"
+msgstr "أزل الشرائح المحددة من العرض المخصص"
 
 #: part/KPrSlidesPanel.cpp:109
-#, fuzzy, kde-format
-#| msgid "Slide"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Slide"
-msgstr "أزْلِق"
+msgstr "أضف شريحة"
 
 #: part/KPrSlidesPanel.cpp:110
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Selected Slides"
 msgstr "احذف الشرائح المحددة"
 
 #: part/KPrSlidesPanel.cpp:112
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Up"
-msgstr "احذف الشرائح المحددة"
+msgstr "انقل الشرائح المحددة لأعلى"
 
 #: part/KPrSlidesPanel.cpp:113
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Down"
-msgstr "احذف الشرائح المحددة"
+msgstr "انقل الشرائح المحددة لأسفل"
 
 #: part/KPrSlidesPanel.cpp:114
-#, fuzzy, kde-format
-#| msgid "Shape Click Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Slide Actions"
-msgstr "إجراءات نقر الشكل"
+msgstr "المزيد من إجراءات الشرائح"
 
 #: part/KPrSlidesPanel.cpp:355
-#, fuzzy, kde-format
-#| msgid "Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Slide"
-msgstr "أزْلِق"
+msgstr "أضف شريحة"
 
 #: part/KPrSlidesPanel.cpp:356
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete Selected Slides"
 msgstr "احذف الشرائح المحددة"
 
 #: part/KPrSlidesPanel.cpp:359
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename Slide"
-msgstr "احذف الشريحة"
+msgstr "أعِد تسمية الشريحة"
 
 #: part/KPrSlidesPanel.cpp:362
-#, fuzzy, kde-format
-#| msgid "Duplicate Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Duplicate Slide"
 msgstr "كرر الشريحة"
 
 #: part/KPrSlidesPanel.cpp:365
-#, fuzzy, kde-format
-#| msgid "Start Slideshow"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Start Slide Show Here"
-msgstr "ابدأ عرض الشرائح"
+msgstr "ابدأ عرض الشرائح من هنا"
 
 #: part/KPrSlidesPanel.cpp:370
-#, fuzzy, kde-format
-#| msgid "Cut"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
 msgstr "قصّ"
 
 #: part/KPrSlidesPanel.cpp:371
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "انسخ"
 
 #: part/KPrSlidesPanel.cpp:372
-#, fuzzy, kde-format
-#| msgid "Paste"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"
 msgstr "ألصق"
 
 #: part/KPrSlidesPanel.cpp:374
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Custom Slide Shows"
-msgstr "عدّل عروض الشرائح المخصصة..."
+msgstr "عروض الشرائح المخصصة"
 
 #: part/KPrSlidesPanel.cpp:386
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Selected Slides"
-msgstr "احذف الشرائح المحددة"
+msgstr "أزل الشرائح المحددة"
 
 #: part/KPrSlidesPanel.cpp:403
-#, fuzzy, kde-format
-#| msgid "All slides"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "All slides"
 msgstr "كل الشرائح"
 
 #: part/KPrSlidesPanel.cpp:428
-#, fuzzy, kde-format
-#| msgid "Slide Show %1"
+#, kde-format
 msgctxt "@item:inlistbox Default name for a new custom slide show"
 msgid "Slide Show %1"
 msgstr "عرض الشرائح %1"
 
 #: part/KPrSlidesPanel.cpp:447
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Rename custom slide show"
+#, kde-format
 msgctxt "@info"
 msgid "Enter a unique name for the custom slide show."
-msgstr "أعد تسمية عرض الشرائح المخصص"
+msgstr "أدخل اسمًا فريدًا لعرض الشرائح المخصص."
 
 #: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
 #, kde-format
@@ -759,17 +730,16 @@ msgid "Export as HTML..."
 msgstr "صدّر ك‍HTML..."
 
 #: part/KPrView.cpp:312
-#, fuzzy, kde-format
-#| msgid "Notes"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Notes Page"
-msgstr "ملاحظات"
+msgstr "صفحة الملاحظات"
 
 #: part/KPrView.cpp:319
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Document Structure"
-msgstr ""
+msgstr "أظهر بنية المستند"
 
 #: part/KPrView.cpp:329
 #, kde-format
@@ -1114,8 +1084,7 @@ msgid "&Crop"
 msgstr "ا&قتصّ"
 
 #: part/tools/KPrNotesToolFactory.cpp:96
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@label"
 msgid "Speaker Notes"
 msgstr "ملاحظات المتحدث"
@@ -1124,11 +1093,10 @@ msgstr "ملاحظات المتحدث"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add speaker notes for this slide"
-msgstr ""
+msgstr "أضف ملاحظات المتحدث لهذه الشريحة"
 
 #: part/tools/KPrNotesToolFactory.cpp:194
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Speaker Notes"
 msgstr "ملاحظات المتحدث"

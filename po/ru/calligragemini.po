@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: calligragemini\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-17 07:47+0200\n"
+"PO-Revision-Date: 2026-12-24 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -135,7 +135,7 @@ msgstr "Закрыть"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Format"
-msgstr ""
+msgstr "Формат"
 
 #: qml/MainPage.qml:185
 #, kde-format
@@ -303,7 +303,7 @@ msgstr "Повторить"
 #, kde-format
 msgctxt "@action:intoolbar Start editing the document"
 msgid "Edit"
-msgstr ""
+msgstr "Изменить"
 
 #: qml/MainPage.qml:377
 #, kde-format
@@ -405,7 +405,7 @@ msgstr "Проверка орфографии"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "More"
-msgstr ""
+msgstr "Ещё"
 
 #: qml/MainPage.qml:576
 #, kde-format
@@ -453,128 +453,100 @@ msgstr "%1 %"
 #, kde-format
 msgctxt "@title"
 msgid "Shape"
-msgstr ""
+msgstr "Фигура"
 
 #: qml/panels/ShapeFormattingPanel.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Bring to Front"
+#, kde-format
 msgctxt "@action:button"
 msgid "Bring to Front"
 msgstr "На передний план"
 
 #: qml/panels/ShapeFormattingPanel.qml:54
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Raise"
+#, kde-format
 msgctxt "@action:button"
 msgid "Raise"
 msgstr "Поднять"
 
 #: qml/panels/ShapeFormattingPanel.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Lower"
+#, kde-format
 msgctxt "@action:button"
 msgid "Lower"
 msgstr "Опустить"
 
 #: qml/panels/ShapeFormattingPanel.qml:66
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Send to Back"
+#, kde-format
 msgctxt "@action:button"
 msgid "Send to Back"
 msgstr "На задний план"
 
 #: qml/panels/ShapeFormattingPanel.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Fill Color"
+#, kde-format
 msgctxt "@action:button"
 msgid "Fill Color"
 msgstr "Цвет заливки"
 
 #: qml/panels/ShapeFormattingPanel.qml:91
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "No Fill"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Fill"
-msgstr "Без заливки"
+msgstr "Убрать заливку"
 
 #: qml/panels/ShapeFormattingPanel.qml:100
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Outline Color"
+#, kde-format
 msgctxt "@action:button"
 msgid "Outline Color"
 msgstr "Цвет контура"
 
 #: qml/panels/ShapeFormattingPanel.qml:114
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "No Outline"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Outline"
-msgstr "Без контура"
+msgstr "Убрать контур"
 
 #: qml/panels/ShapeFormattingPanel.qml:125
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Shadow"
+#, kde-format
 msgctxt "@option:check"
 msgid "Shadow"
 msgstr "Тень"
 
 #: qml/panels/TextFormattingPanel.qml:39
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Send to Back"
+#, kde-format
 msgctxt "@action:button"
 msgid "Go Back"
-msgstr "На задний план"
+msgstr "Назад"
 
 #: qml/panels/TextFormattingPanel.qml:68
 #, kde-format
 msgctxt "@option:radio"
 msgid "Text"
-msgstr ""
+msgstr "Текст"
 
 #: qml/panels/TextFormattingPanel.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Paragraph Styles"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Paragraph"
-msgstr "Стили абзацев"
+msgstr "Абзац"
 
 #: qml/panels/TextFormattingPanel.qml:102
 #, kde-format
 msgctxt "@title"
 msgid "Format"
-msgstr ""
+msgstr "Формат"
 
 #: qml/panels/TextFormattingPanel.qml:117
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Bold"
+#, kde-format
 msgctxt "@action:button"
 msgid "Bold"
 msgstr "Полужирный"
 
 #: qml/panels/TextFormattingPanel.qml:123
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Italic"
+#, kde-format
 msgctxt "@action:button"
 msgid "Italic"
 msgstr "Курсив"
 
 #: qml/panels/TextFormattingPanel.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Underline"
+#, kde-format
 msgctxt "@action:button"
 msgid "Underline"
 msgstr "Подчёркнутый"
@@ -583,82 +555,64 @@ msgstr "Подчёркнутый"
 #, kde-format
 msgctxt "@action:button"
 msgid "Strikethrough"
-msgstr ""
+msgstr "Зачёркнутый"
 
 #: qml/panels/TextFormattingPanel.qml:148
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Font"
-msgstr ""
+msgstr "Шрифт"
 
 #: qml/panels/TextFormattingPanel.qml:165
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Size:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Size"
-msgstr "Размер:"
+msgstr "Размер"
 
 #: qml/panels/TextFormattingPanel.qml:180
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Outline Color"
+#, kde-format
 msgctxt "@action:button"
 msgid "Text Color"
-msgstr "Цвет контура"
+msgstr "Цвет текста"
 
 #: qml/panels/TextFormattingPanel.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Highlighter"
+#, kde-format
 msgctxt "@action:button"
 msgid "Highlight Color"
-msgstr "Маркер"
+msgstr "Цвет выделения"
 
 #: qml/panels/TextFormattingPanel.qml:206
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Highlighter"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Highlight"
-msgstr "Маркер"
+msgstr "Убрать цвет выделения"
 
 #: qml/panels/TextFormattingPanel.qml:217
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Paragraph Styles"
+#, kde-format
 msgctxt "@action:button"
 msgid "Paragraph Styles"
 msgstr "Стили абзацев"
 
 #: qml/panels/TextFormattingPanel.qml:227
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@action:button"
 msgid "Align Left"
 msgstr "По левому краю"
 
 #: qml/panels/TextFormattingPanel.qml:233
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Align Center"
+#, kde-format
 msgctxt "@action:button"
 msgid "Align Center"
 msgstr "По центру"
 
 #: qml/panels/TextFormattingPanel.qml:239
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Align Right"
+#, kde-format
 msgctxt "@action:button"
 msgid "Align Right"
 msgstr "По правому краю"
 
 #: qml/panels/TextFormattingPanel.qml:245
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Justify"
+#, kde-format
 msgctxt "@action:button"
 msgid "Justify"
 msgstr "По ширине"
@@ -667,47 +621,43 @@ msgstr "По ширине"
 #, kde-format
 msgctxt "@action:button"
 msgid "Decrease Indent"
-msgstr ""
+msgstr "Уменьшить отступ"
 
 #: qml/panels/TextFormattingPanel.qml:264
 #, kde-format
 msgctxt "@action:button"
 msgid "Increase Indent"
-msgstr ""
+msgstr "Увеличить отступ"
 
 #: qml/panels/TextFormattingPanel.qml:274
 #, kde-format
 msgctxt "@option:radio list style"
 msgid "No List"
-msgstr ""
+msgstr "Без списка"
 
 #: qml/panels/TextFormattingPanel.qml:275
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Bullet List"
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "• Bullets"
-msgstr "Маркированный список"
+msgstr "• Маркеры"
 
 #: qml/panels/TextFormattingPanel.qml:276
 #, kde-format
 msgctxt "@option:radio list style"
 msgid "- Dashes"
-msgstr ""
+msgstr "- Тире"
 
 #: qml/panels/TextFormattingPanel.qml:277
 #, kde-format
 msgctxt "@option:radio list style"
 msgid "1. Numbers"
-msgstr ""
+msgstr "1. Цифры"
 
 #: qml/panels/TextFormattingPanel.qml:278
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox paper size"
-#| msgid "US Letter"
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "A. Letters"
-msgstr "US Letter"
+msgstr "A. Буквы"
 
 #: qml/panels/TextFormattingPanel.qml:314 qml/panels/TextStylePanel.qml:20
 #, kde-format
@@ -809,13 +759,13 @@ msgstr "Содержимое ячейки"
 #, kde-format
 msgctxt "@action:button Discard what was typed in the cell"
 msgid "Cancel"
-msgstr ""
+msgstr "Отменить"
 
 #: qml/SheetsDocumentPage.qml:163
 #, kde-format
 msgctxt "@action:button Keep what was typed in the cell"
 msgid "Accept"
-msgstr ""
+msgstr "Принять"
 
 #: qml/StageDocumentPage.qml:125
 #, kde-format

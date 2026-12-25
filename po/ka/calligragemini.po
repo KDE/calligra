@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-18 04:42+0100\n"
+"PO-Revision-Date: 2026-12-24 08:07+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -136,7 +136,7 @@ msgstr "დახურვა"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Format"
-msgstr ""
+msgstr "დაფორმატება"
 
 #: qml/MainPage.qml:185
 #, kde-format
@@ -232,7 +232,7 @@ msgstr "კონტურის ფერი…"
 #, kde-format
 msgctxt "@title:window"
 msgid "Outline Color"
-msgstr "კიდის ფერი"
+msgstr "კონტური ფერი"
 
 #: qml/MainPage.qml:280
 #, kde-format
@@ -268,7 +268,7 @@ msgstr "დაწევა"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send to Back"
-msgstr "უკან გადაგზავნა"
+msgstr "უკან გაგზავნა"
 
 #: qml/MainPage.qml:320
 #, kde-format
@@ -304,7 +304,7 @@ msgstr "გამეორება"
 #, kde-format
 msgctxt "@action:intoolbar Start editing the document"
 msgid "Edit"
-msgstr ""
+msgstr "ჩასწორება"
 
 #: qml/MainPage.qml:377
 #, kde-format
@@ -406,7 +406,7 @@ msgstr "მართლწერის შემოწმება"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "More"
-msgstr ""
+msgstr "მეტი"
 
 #: qml/MainPage.qml:576
 #, kde-format
@@ -454,128 +454,100 @@ msgstr "%1%"
 #, kde-format
 msgctxt "@title"
 msgid "Shape"
-msgstr ""
+msgstr "მოხაზულობა"
 
 #: qml/panels/ShapeFormattingPanel.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Bring to Front"
+#, kde-format
 msgctxt "@action:button"
 msgid "Bring to Front"
 msgstr "წინა პლანზე გადმოტანა"
 
 #: qml/panels/ShapeFormattingPanel.qml:54
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Raise"
+#, kde-format
 msgctxt "@action:button"
 msgid "Raise"
 msgstr "აწევა"
 
 #: qml/panels/ShapeFormattingPanel.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Lower"
+#, kde-format
 msgctxt "@action:button"
 msgid "Lower"
 msgstr "დაწევა"
 
 #: qml/panels/ShapeFormattingPanel.qml:66
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Send to Back"
+#, kde-format
 msgctxt "@action:button"
 msgid "Send to Back"
-msgstr "უკან გადაგზავნა"
+msgstr "უკან გაგზავნა"
 
 #: qml/panels/ShapeFormattingPanel.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Fill Color"
+#, kde-format
 msgctxt "@action:button"
 msgid "Fill Color"
 msgstr "შემვსები ფერი"
 
 #: qml/panels/ShapeFormattingPanel.qml:91
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "No Fill"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Fill"
-msgstr "შევსების გარეშე"
+msgstr "შევსების მოცილება"
 
 #: qml/panels/ShapeFormattingPanel.qml:100
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Outline Color"
+#, kde-format
 msgctxt "@action:button"
 msgid "Outline Color"
-msgstr "კიდის ფერი"
+msgstr "კონტური ფერი"
 
 #: qml/panels/ShapeFormattingPanel.qml:114
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "No Outline"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Outline"
-msgstr "კონტურის გარეშე"
+msgstr "კონტურის მოცილება"
 
 #: qml/panels/ShapeFormattingPanel.qml:125
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Shadow"
+#, kde-format
 msgctxt "@option:check"
 msgid "Shadow"
 msgstr "ჩრდილი"
 
 #: qml/panels/TextFormattingPanel.qml:39
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Send to Back"
+#, kde-format
 msgctxt "@action:button"
 msgid "Go Back"
-msgstr "უკან გადაგზავნა"
+msgstr "უკან გადასვლა"
 
 #: qml/panels/TextFormattingPanel.qml:68
 #, kde-format
 msgctxt "@option:radio"
 msgid "Text"
-msgstr ""
+msgstr "ტექსტი"
 
 #: qml/panels/TextFormattingPanel.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Paragraph Styles"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Paragraph"
-msgstr "აბზაცის სტილები"
+msgstr "აბზაცი"
 
 #: qml/panels/TextFormattingPanel.qml:102
 #, kde-format
 msgctxt "@title"
 msgid "Format"
-msgstr ""
+msgstr "ფორმატი"
 
 #: qml/panels/TextFormattingPanel.qml:117
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Bold"
+#, kde-format
 msgctxt "@action:button"
 msgid "Bold"
 msgstr "სქელი"
 
 #: qml/panels/TextFormattingPanel.qml:123
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Italic"
+#, kde-format
 msgctxt "@action:button"
 msgid "Italic"
 msgstr "კურსივი"
 
 #: qml/panels/TextFormattingPanel.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Underline"
+#, kde-format
 msgctxt "@action:button"
 msgid "Underline"
 msgstr "ხაზგასმული"
@@ -584,82 +556,64 @@ msgstr "ხაზგასმული"
 #, kde-format
 msgctxt "@action:button"
 msgid "Strikethrough"
-msgstr ""
+msgstr "გადახაზული"
 
 #: qml/panels/TextFormattingPanel.qml:148
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Font"
-msgstr ""
+msgstr "ფონტი"
 
 #: qml/panels/TextFormattingPanel.qml:165
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Size:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Size"
-msgstr "ზომა:"
+msgstr "ზომა"
 
 #: qml/panels/TextFormattingPanel.qml:180
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Outline Color"
+#, kde-format
 msgctxt "@action:button"
 msgid "Text Color"
-msgstr "კიდის ფერი"
+msgstr "ტექსტის ფერი"
 
 #: qml/panels/TextFormattingPanel.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Highlighter"
+#, kde-format
 msgctxt "@action:button"
 msgid "Highlight Color"
-msgstr "გამომკვეთი"
+msgstr "გამოკვეთის ფერი"
 
 #: qml/panels/TextFormattingPanel.qml:206
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Highlighter"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Highlight"
-msgstr "გამომკვეთი"
+msgstr "გამოკვეთის მოცილება"
 
 #: qml/panels/TextFormattingPanel.qml:217
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Paragraph Styles"
+#, kde-format
 msgctxt "@action:button"
 msgid "Paragraph Styles"
 msgstr "აბზაცის სტილები"
 
 #: qml/panels/TextFormattingPanel.qml:227
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@action:button"
 msgid "Align Left"
 msgstr "სწორება მარცხნივ"
 
 #: qml/panels/TextFormattingPanel.qml:233
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Align Center"
+#, kde-format
 msgctxt "@action:button"
 msgid "Align Center"
 msgstr "სწორება ცენტრზე"
 
 #: qml/panels/TextFormattingPanel.qml:239
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Align Right"
+#, kde-format
 msgctxt "@action:button"
 msgid "Align Right"
 msgstr "სწორება მარჯვნივ"
 
 #: qml/panels/TextFormattingPanel.qml:245
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Justify"
+#, kde-format
 msgctxt "@action:button"
 msgid "Justify"
 msgstr "სწორება"
@@ -668,47 +622,43 @@ msgstr "სწორება"
 #, kde-format
 msgctxt "@action:button"
 msgid "Decrease Indent"
-msgstr ""
+msgstr "შეწევის შემცირება"
 
 #: qml/panels/TextFormattingPanel.qml:264
 #, kde-format
 msgctxt "@action:button"
 msgid "Increase Indent"
-msgstr ""
+msgstr "შეწევის გაზრდა"
 
 #: qml/panels/TextFormattingPanel.qml:274
 #, kde-format
 msgctxt "@option:radio list style"
 msgid "No List"
-msgstr ""
+msgstr "სიის გარეშე"
 
 #: qml/panels/TextFormattingPanel.qml:275
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Bullet List"
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "• Bullets"
-msgstr "დაუნომრავი სია"
+msgstr "• მარკერები"
 
 #: qml/panels/TextFormattingPanel.qml:276
 #, kde-format
 msgctxt "@option:radio list style"
 msgid "- Dashes"
-msgstr ""
+msgstr "- ტირეები"
 
 #: qml/panels/TextFormattingPanel.qml:277
 #, kde-format
 msgctxt "@option:radio list style"
 msgid "1. Numbers"
-msgstr ""
+msgstr "1. წერტილები"
 
 #: qml/panels/TextFormattingPanel.qml:278
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox paper size"
-#| msgid "US Letter"
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "A. Letters"
-msgstr "US წერილი"
+msgstr "A. წერილები"
 
 #: qml/panels/TextFormattingPanel.qml:314 qml/panels/TextStylePanel.qml:20
 #, kde-format
@@ -810,13 +760,13 @@ msgstr "უჯრედის შემცველობა"
 #, kde-format
 msgctxt "@action:button Discard what was typed in the cell"
 msgid "Cancel"
-msgstr ""
+msgstr "გაუქმება"
 
 #: qml/SheetsDocumentPage.qml:163
 #, kde-format
 msgctxt "@action:button Keep what was typed in the cell"
 msgid "Accept"
-msgstr ""
+msgstr "მიღება"
 
 #: qml/StageDocumentPage.qml:125
 #, kde-format

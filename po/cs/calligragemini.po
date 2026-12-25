@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-17 23:11+0100\n"
+"PO-Revision-Date: 2026-12-24 11:38+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -137,7 +137,7 @@ msgstr "Zavřít"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Format"
-msgstr ""
+msgstr "Formát"
 
 #: qml/MainPage.qml:185
 #, kde-format
@@ -305,7 +305,7 @@ msgstr "Znovu"
 #, kde-format
 msgctxt "@action:intoolbar Start editing the document"
 msgid "Edit"
-msgstr ""
+msgstr "Upravit"
 
 #: qml/MainPage.qml:377
 #, kde-format
@@ -407,7 +407,7 @@ msgstr "Zkontrolovat pravopis"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "More"
-msgstr ""
+msgstr "Více"
 
 #: qml/MainPage.qml:576
 #, kde-format
@@ -455,128 +455,100 @@ msgstr "%1%"
 #, kde-format
 msgctxt "@title"
 msgid "Shape"
-msgstr ""
+msgstr "Tvar"
 
 #: qml/panels/ShapeFormattingPanel.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Bring to Front"
+#, kde-format
 msgctxt "@action:button"
 msgid "Bring to Front"
 msgstr "Přenést do popředí"
 
 #: qml/panels/ShapeFormattingPanel.qml:54
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Raise"
+#, kde-format
 msgctxt "@action:button"
 msgid "Raise"
 msgstr "Do popředí"
 
 #: qml/panels/ShapeFormattingPanel.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Lower"
+#, kde-format
 msgctxt "@action:button"
 msgid "Lower"
 msgstr "Do pozadí"
 
 #: qml/panels/ShapeFormattingPanel.qml:66
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Send to Back"
+#, kde-format
 msgctxt "@action:button"
 msgid "Send to Back"
 msgstr "Odeslat na pozadí"
 
 #: qml/panels/ShapeFormattingPanel.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Fill Color"
+#, kde-format
 msgctxt "@action:button"
 msgid "Fill Color"
 msgstr "Barva výplně"
 
 #: qml/panels/ShapeFormattingPanel.qml:91
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "No Fill"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Fill"
-msgstr "Bez výplně"
+msgstr "Odstranit výplň"
 
 #: qml/panels/ShapeFormattingPanel.qml:100
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Outline Color"
+#, kde-format
 msgctxt "@action:button"
 msgid "Outline Color"
 msgstr "Barva ohraničení"
 
 #: qml/panels/ShapeFormattingPanel.qml:114
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "No Outline"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Outline"
-msgstr "Bez obrysu"
+msgstr "Odstranit ohraničení"
 
 #: qml/panels/ShapeFormattingPanel.qml:125
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Shadow"
+#, kde-format
 msgctxt "@option:check"
 msgid "Shadow"
 msgstr "Stín"
 
 #: qml/panels/TextFormattingPanel.qml:39
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Send to Back"
+#, kde-format
 msgctxt "@action:button"
 msgid "Go Back"
-msgstr "Odeslat na pozadí"
+msgstr "Jít zpět"
 
 #: qml/panels/TextFormattingPanel.qml:68
 #, kde-format
 msgctxt "@option:radio"
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: qml/panels/TextFormattingPanel.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Paragraph Styles"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Paragraph"
-msgstr "Styly odstavců"
+msgstr "Odstavec"
 
 #: qml/panels/TextFormattingPanel.qml:102
 #, kde-format
 msgctxt "@title"
 msgid "Format"
-msgstr ""
+msgstr "Formát"
 
 #: qml/panels/TextFormattingPanel.qml:117
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Bold"
+#, kde-format
 msgctxt "@action:button"
 msgid "Bold"
 msgstr "Tučné"
 
 #: qml/panels/TextFormattingPanel.qml:123
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Italic"
+#, kde-format
 msgctxt "@action:button"
 msgid "Italic"
 msgstr "Kurzíva"
 
 #: qml/panels/TextFormattingPanel.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Underline"
+#, kde-format
 msgctxt "@action:button"
 msgid "Underline"
 msgstr "Podtržené"
@@ -585,82 +557,64 @@ msgstr "Podtržené"
 #, kde-format
 msgctxt "@action:button"
 msgid "Strikethrough"
-msgstr ""
+msgstr "Přeškrtnutí"
 
 #: qml/panels/TextFormattingPanel.qml:148
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Font"
-msgstr ""
+msgstr "Písmo"
 
 #: qml/panels/TextFormattingPanel.qml:165
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Size:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Size"
-msgstr "Velikost:"
+msgstr "Velikost"
 
 #: qml/panels/TextFormattingPanel.qml:180
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Outline Color"
+#, kde-format
 msgctxt "@action:button"
 msgid "Text Color"
-msgstr "Barva ohraničení"
+msgstr "Barva textu"
 
 #: qml/panels/TextFormattingPanel.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Highlighter"
+#, kde-format
 msgctxt "@action:button"
 msgid "Highlight Color"
-msgstr "Zvýraznění"
+msgstr "Barva zvýraznění"
 
 #: qml/panels/TextFormattingPanel.qml:206
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Highlighter"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Highlight"
-msgstr "Zvýraznění"
+msgstr "Odstranit zvýraznění"
 
 #: qml/panels/TextFormattingPanel.qml:217
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Paragraph Styles"
+#, kde-format
 msgctxt "@action:button"
 msgid "Paragraph Styles"
 msgstr "Styly odstavců"
 
 #: qml/panels/TextFormattingPanel.qml:227
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@action:button"
 msgid "Align Left"
 msgstr "Zarovnat doleva"
 
 #: qml/panels/TextFormattingPanel.qml:233
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Align Center"
+#, kde-format
 msgctxt "@action:button"
 msgid "Align Center"
 msgstr "Zarovnat doprostřed"
 
 #: qml/panels/TextFormattingPanel.qml:239
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Align Right"
+#, kde-format
 msgctxt "@action:button"
 msgid "Align Right"
 msgstr "Zarovnat doprava"
 
 #: qml/panels/TextFormattingPanel.qml:245
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Justify"
+#, kde-format
 msgctxt "@action:button"
 msgid "Justify"
 msgstr "Do bloku"
@@ -669,47 +623,43 @@ msgstr "Do bloku"
 #, kde-format
 msgctxt "@action:button"
 msgid "Decrease Indent"
-msgstr ""
+msgstr "Snížit odsazení"
 
 #: qml/panels/TextFormattingPanel.qml:264
 #, kde-format
 msgctxt "@action:button"
 msgid "Increase Indent"
-msgstr ""
+msgstr "Zvýšit odsazení"
 
 #: qml/panels/TextFormattingPanel.qml:274
 #, kde-format
 msgctxt "@option:radio list style"
 msgid "No List"
-msgstr ""
+msgstr "Žádný seznam"
 
 #: qml/panels/TextFormattingPanel.qml:275
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Bullet List"
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "• Bullets"
-msgstr "Seznam s odrážkami"
+msgstr "• Odrážky"
 
 #: qml/panels/TextFormattingPanel.qml:276
 #, kde-format
 msgctxt "@option:radio list style"
 msgid "- Dashes"
-msgstr ""
+msgstr "- Pomlčky"
 
 #: qml/panels/TextFormattingPanel.qml:277
 #, kde-format
 msgctxt "@option:radio list style"
 msgid "1. Numbers"
-msgstr ""
+msgstr "1. Čísla"
 
 #: qml/panels/TextFormattingPanel.qml:278
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox paper size"
-#| msgid "US Letter"
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "A. Letters"
-msgstr "US Letter"
+msgstr "A. Písmena"
 
 #: qml/panels/TextFormattingPanel.qml:314 qml/panels/TextStylePanel.qml:20
 #, kde-format
@@ -811,13 +761,13 @@ msgstr "Obsah buňky"
 #, kde-format
 msgctxt "@action:button Discard what was typed in the cell"
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušit"
 
 #: qml/SheetsDocumentPage.qml:163
 #, kde-format
 msgctxt "@action:button Keep what was typed in the cell"
 msgid "Accept"
-msgstr ""
+msgstr "Přijmout"
 
 #: qml/StageDocumentPage.qml:125
 #, kde-format
