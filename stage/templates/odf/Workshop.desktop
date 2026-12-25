@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Workshop.otp
 Name=Workshop
+Name[ar]=ورشة عمل
 Name[ca]=Taller
 Name[cs]=Workshop
 Name[ka]=სახელოსნო
@@ -10,6 +11,7 @@ Name[ru]=Мастер-класс
 Name[sl]=Delavnica
 Name[tr]=Çalıştay
 Comment=A bright yellow presentation for workshops, classes and community events
+Comment[ar]=عرض أصفر زاهٍ لورش العمل والفصول والفعاليات المجتمعية
 Comment[ca]=Una presentació de color groc brillant per a tallers, classes i esdeveniments comunitaris
 Comment[cs]=Zářivě žlutá prezentace pro workshopy, kurzy a komunitní akce
 Comment[ka]=ნათელი ყვითელი პრეზენტაცია სახელოსნოებისთვის, კლასებისთვის და საზოგადოებრივი ღონისძიებებისთვის

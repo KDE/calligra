@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Report.odt
 Name=Report
+Name[ar]=تقرير
 Name[bs]=Izvještaj
 Name[ca]=Informe
 Name[cs]=Hlášení
@@ -29,6 +30,7 @@ Name[sv]=Rapport
 Name[tr]=Rapor
 Name[ug]=دوكلات
 Comment=A report with a cover page, headings, a callout box and a styled table
+Comment[ar]=تقرير بصفحة غلاف وعناوين ومربع تنبيه وجدول منسق
 Comment[ca]=Un informe amb una portada, encapçalaments, un quadre de bafarada i una taula d'estil
 Comment[cs]=Hlášení s titulní stránkou, nadpisy, rámečkem s textem a formátovanou tabulkou
 Comment[ka]=ანგარიში ყდის გვერდით, სათაურებით, გამოძახების ყუთით და სტილიზებული ცხრილით

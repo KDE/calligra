@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/TravelChecklist.ots
 Name=Travel Checklist
+Name[ar]=قائمة تحقق السفر
 Name[ca]=Llista de comprovació de viatge
 Name[cs]=Seznam věcí na cestu
 Name[ka]=მოგზაურობისთვის მოსამზადებელი სია
@@ -10,6 +11,7 @@ Name[ru]=Сборы в поездку
 Name[sl]=Seznam za potovanje
 Name[tr]=Yolculuk Kontrol Listesi
 Comment=A packing list to tick off before a trip
+Comment[ar]=قائمة تغليف للتأشير عليها قبل الرحلة
 Comment[ca]=Una llista d'elements a empaquetar per marcar abans d'un viatge
 Comment[cs]=Seznam věcí, které je třeba zkontrolovat před cestou
 Comment[ka]=შეფუთვის სია, რომელიც მოგზაურობამდე უნდა მონიშნოთ

@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Resume.odt
 Name=Résumé
+Name[ar]=سيرة ذاتية
 Name[ca]=Currículum
 Name[cs]=Shrnutí
 Name[ka]=რეზიუმე
@@ -10,6 +11,7 @@ Name[ru]=Резюме
 Name[sl]=Življanjepis
 Name[tr]=Özgeçmiş
 Comment=A one-page résumé with sections for experience, education and skills
+Comment[ar]=سيرة ذاتية من صفحة واحدة بأقسام للخبرة والتعليم والمهارات
 Comment[ca]=Un currículum d'una pàgina amb seccions per a l'educació, experiència i habilitats
 Comment[cs]=Jednostránkové shrnutí s oddíly věnovanými zkušenostem, vzdělání a dovednostem
 Comment[ka]=ერთგვერდიანი რეზიუმე გამოცდილების, განათლებისა და უნარების განყოფილებებით

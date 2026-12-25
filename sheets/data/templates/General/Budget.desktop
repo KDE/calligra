@@ -2,14 +2,17 @@
 Type=Link
 URL=.source/Budget.ots
 Name=Monthly Budget
+Name[ar]=ميزانية شهرية
 Name[ca]=Pressupost mensual
 Name[cs]=Měsíční rozpočet
 Name[ka]=თვის ბიუჯეტი
+Name[nl]=Maandelijks budget
 Name[pt_BR]=Orçamento mensal
 Name[ru]=Бюджет на месяц
 Name[sl]=Mesečni proračun
 Name[tr]=Aylık Bütçe
 Comment=Planned and actual income and expenses for one month
+Comment[ar]=الدخل والنفقات المخططة والفعلية لشهر واحد
 Comment[ca]=Ingressos i despeses planificades i reals durant un mes
 Comment[cs]=Plánované a skutečné příjmy a výdaje za jeden měsíc
 Comment[ka]=დაგეგმილი და რეალური შემოსავალი და ხარჯები ერთი თვისთვის

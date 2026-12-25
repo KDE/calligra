@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Spotlight.otp
 Name=Spotlight
+Name[ar]=الأضواء
 Name[ca]=Cercle de llum
 Name[cs]=V centru pozornosti
 Name[ka]=პროჟექტორი
@@ -10,6 +11,7 @@ Name[ru]=Луч прожектора
 Name[sl]=V središču pozornosti
 Name[tr]=Sahne Işığı
 Comment=A dark presentation with large serif titles and an orange accent
+Comment[ar]=عرض داكن بعناوين كبيرة ذات زوائد ولمسة برتقالية
 Comment[ca]=Una presentació fosca amb títols serif grans i un accent taronja
 Comment[cs]=Tmavá prezentace s velkými patkovými titulky a oranžovými akcenty
 Comment[ka]=მუქი პრეზენტაცია დიდი serif სათაურებით და ნარინჯისფერი აქცენტით

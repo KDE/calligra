@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Empty.otp
 Name=Empty 16:9
+Name[ar]=فارغ 16:9
 Name[ca]=Buit 16:9
 Name[cs]=Prázdné 16:9
 Name[ka]=ცარიელი 16:9
@@ -10,6 +11,7 @@ Name[ru]=Пустая 16:9
 Name[sl]=Prazno 16:9
 Name[tr]=Boş 16:9
 Comment=An empty widescreen presentation
+Comment[ar]=عرض فارغ عريض الشاشة
 Comment[ca]=Una presentació buida panoràmica
 Comment[cs]=Prázdná prezentace na širokoúhlé obrazovce
 Comment[ka]=ცარიელი ფართოეკრანიანი პრეზენტაცია

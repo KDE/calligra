@@ -2,14 +2,17 @@
 Type=Link
 URL=.source/Minimal.otp
 Name=Minimal
+Name[ar]=بسيط
 Name[ca]=Mínim
 Name[cs]=Minimální
 Name[ka]=მინიმალური
+Name[nl]=Minimaal
 Name[pt_BR]=Minimalista
 Name[ru]=Минимализм
 Name[sl]=Minimalna
 Name[tr]=Minimal
 Comment=A clean white presentation with bold sans-serif titles and a blue accent
+Comment[ar]=عرض أبيض نقي بعناوين عريضة دون زوائد ولمسة زرقاء
 Comment[ca]=Una presentació en blanc net amb títols sans-serif en negreta i accent blau
 Comment[cs]=Čistá bílá prezentace s výraznými bezpatkovými nadpisy a modrými akcenty
 Comment[ka]=სუფთა, თეთრი პრეზენტაცია სქელი sans-serif სათაურებით და ლურჯი აქცენტით

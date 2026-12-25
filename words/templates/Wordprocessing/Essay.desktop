@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Essay.odt
 Name=Essay
+Name[ar]=مقالة
 Name[ca]=Assaig
 Name[cs]=Esej
 Name[ka]=ესე
@@ -10,6 +11,7 @@ Name[ru]=Эссе
 Name[sl]=Esej
 Name[tr]=Makale
 Comment=An essay with a centered title, footnotes and a list of works cited
+Comment[ar]=مقالة بعنوان في الوسط وحواشٍ وقائمة مراجع
 Comment[ca]=Un assaig amb un títol centrat, notes a peu de pàgina i una llista d'obres citades
 Comment[cs]=Esej s vycentrovaným názvem, poznámkami pod čarou a seznamem citované literatury
 Comment[ka]=ესე სათაურით ცენტრში, ძირითადი ტექსტის ქვეშ ჩამოტანილი შენიშვნებითა და ციტირებული ნაშრომების სიით

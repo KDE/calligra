@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Editorial.otp
 Name=Editorial
+Name[ar]=تحريري
 Name[ca]=Editorial
 Name[cs]=Úvodník
 Name[ka]=რედაქციული
@@ -10,6 +11,7 @@ Name[ru]=Журнальный разворот
 Name[sl]=Uredniški uvodnik
 Name[tr]=Başyazı
 Comment=A warm paper-toned presentation with serif type, like a magazine
+Comment[ar]=عرض بلون ورقي دافئ بخط ذي زوائد، مثل مجلة
 Comment[ca]=Una presentació càlida amb to de paper amb lletra serif, com una revista
 Comment[cs]=Příjemná prezentace v papírových tónech se patkovým písmem, jako v časopise
 Comment[ka]=თბილი ქაღალდის ტონალობის პრეზენტაცია serif ფონტით, როგორც ჟურნალშია

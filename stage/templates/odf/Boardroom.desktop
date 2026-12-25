@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Boardroom.otp
 Name=Boardroom
+Name[ar]=قاعة الاجتماعات
 Name[ca]=Sala de comitè
 Name[cs]=Zasedací místnost
 Name[ka]=საბჭოს ოთახი
@@ -10,6 +11,7 @@ Name[ru]=Зал заседаний
 Name[sl]=Sejna soba
 Name[tr]=Kurul Odası
 Comment=A structured presentation with a teal colour band for reports and meetings
+Comment[ar]=عرض منظم مع شريط بلون أزرق مخضر للتقارير والاجتماعات
 Comment[ca]=Una presentació estructurada amb una banda de color blau ànec per a informes i reunions
 Comment[cs]=Strukturovaná prezentace s tyrkysovým pruhem pro zprávy a schůzky
 Comment[ka]=სტრუქტურირებული პრეზენტაცია ცისფერი ზოლით ანგარიშებისა და შეხვედრებისთვის

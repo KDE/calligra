@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Flyer.odt
 Name=Flyer
+Name[ar]=منشور
 Name[ca]=Full de mà
 Name[cs]=Leták
 Name[ka]=ფლაერი
@@ -10,6 +11,7 @@ Name[ru]=Листовка
 Name[sl]=Letak
 Name[tr]=Broşür
 Comment=A bold event flyer with a large title, event details and a call to action
+Comment[ar]=منشور فعالية جريء بعنوان كبير وتفاصيل الفعالية ودعوة إلى الإجراء
 Comment[ca]=Un full de mà d'esdeveniment en negreta amb un títol gran, detalls de l'esdeveniment i una crida a l'acció
 Comment[cs]=Výrazný leták k akci s velkým nadpisem, podrobnostmi o akci a výzvou k akci
 Comment[ka]=სქელი ღონისძიების ფლაერი დიდი სათაურით, დეტალებით და მოქმედებისკენ მოწოდებით

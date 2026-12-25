@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/Newsletter.odt
 Name=Newsletter
+Name[ar]=نشرة إخبارية
 Name[ca]=Butlletí
 Name[cs]=Zpravodaj
 Name[ka]=სიახლეები
@@ -10,6 +11,7 @@ Name[ru]=Информационный бюллетень
 Name[sl]=Novica
 Name[tr]=Bülten
 Comment=A two-column newsletter with a masthead, drop caps and pull quotes
+Comment[ar]=نشرة إخبارية بعمودين مع ترويسة وحروف استهلالية واقتباسات بارزة
 Comment[ca]=Un butlletí de dues columnes amb una capçalera, caplletres i cites destacades
 Comment[cs]=Dvousloupcový zpravodaj s hlavičkou, iniciálami a citáty
 Comment[ka]=ორი სვეტის საინფორმაციო ბიულეტენი სათაურით, კაპიტებით და ციტატების ამოღებით

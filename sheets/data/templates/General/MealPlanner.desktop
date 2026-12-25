@@ -2,6 +2,7 @@
 Type=Link
 URL=.source/MealPlanner.ots
 Name=Weekly Meal Planner
+Name[ar]=مخطط الوجبات الأسبوعي
 Name[ca]=Planificador setmanal d'àpats
 Name[cs]=Týdenní plán jídel
 Name[ka]=კვირის კვების დაგეგმვა
@@ -10,6 +11,7 @@ Name[ru]=Меню на неделю
 Name[sl]=Tedenski planer obrokov
 Name[tr]=Haftalık Öğün Planlayıcısı
 Comment=Meals for the week with a shopping list
+Comment[ar]=وجبات الأسبوع مع قائمة تسوق
 Comment[ca]=Àpats de la setmana amb una llista de la compra
 Comment[cs]=Jídla na celý týden s nákupním seznamem
 Comment[ka]=კვირის კვება საყიდლების სიით
