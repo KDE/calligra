@@ -33,6 +33,10 @@
   <name xml:lang="sa">कैलिग्रा शीट्स</name>
   <name xml:lang="sk">Calligra Sheets</name>
   <name xml:lang="sl">Calligra Sheets</name>
+  <name xml:lang="sr">Калигрини Листови</name>
+  <name xml:lang="sr-Latn">Calligrini Listovi</name>
+  <name xml:lang="sr-ijekavian">Калигрини Листови</name>
+  <name xml:lang="sr-ijekavianlatin">Calligrini Listovi</name>
   <name xml:lang="sv">Calligra Sheets</name>
   <name xml:lang="tr">Calligra Tablolar</name>
   <name xml:lang="ug">Calligra ۋاراقلار</name>
@@ -73,6 +77,10 @@
   <summary xml:lang="sa">स्प्रेडशीट</summary>
   <summary xml:lang="sk">Zošit</summary>
   <summary xml:lang="sl">Preglednica</summary>
+  <summary xml:lang="sr">Табеларни прорачун</summary>
+  <summary xml:lang="sr-Latn">Tabelarni proračun</summary>
+  <summary xml:lang="sr-ijekavian">Табеларни прорачун</summary>
+  <summary xml:lang="sr-ijekavianlatin">Tabelarni proračun</summary>
   <summary xml:lang="sv">Kalkylark</summary>
   <summary xml:lang="tr">Hesap Tablosu</summary>
   <summary xml:lang="ug">ئېلېكترونلۇق جەدۋەل</summary>
@@ -117,6 +125,10 @@
     <p xml:lang="sa">Calligra Sheets इति पूर्णविशेषतायुक्तं गणना-स्प्रेड्शीट्-उपकरणम् अस्ति । तस्य उपयोगं शीघ्रं विविधव्यापारसम्बद्धानि स्प्रेडशीट्-निर्माणार्थं गणनायाश्च कुर्वन्तु, यथा आयव्ययः, कर्मचारीकार्यसमयः इत्यादयः ।</p>
     <p xml:lang="sk">Calligra Sheets je plnohodnotný tabuľkový a výpočtový nástroj. Použite ho na rýchle vytvorenie a výpočet rôznych obchodných tabuliek, ako príjmy a výdavky, pracovné hodiny zamestnancov, atď.</p>
     <p xml:lang="sl">Calligra Sheets je orodje z mnogo možnostmi izračuna in urejanja preglednic. Uporabno je za hitro ustvarjanje in izračun različnih poslovnih preglednic, kot so kot prihodki in odhodki, delovni čas zaposlenih itd.</p>
+    <p xml:lang="sr">Калигрини Листови су потпуна алатка за рачунање и табеларне прорачуне. Помоћу њих можете брзо да направите и израчунате разне пословне прорачуне, као што су приходи и расходи, радни сати запослених итд.</p>
+    <p xml:lang="sr-Latn">Calligrini Listovi su potpuna alatka za računanje i tabelarne proračune. Pomoću njih možete brzo da napravite i izračunate razne poslovne proračune, kao što su prihodi i rashodi, radni sati zaposlenih itd.</p>
+    <p xml:lang="sr-ijekavian">Калигрини Листови су потпуна алатка за рачунање и табеларне прорачуне. Помоћу њих можете брзо да направите и израчунате разне пословне прорачуне, као што су приходи и расходи, радни сати запослених итд.</p>
+    <p xml:lang="sr-ijekavianlatin">Calligrini Listovi su potpuna alatka za računanje i tabelarne proračune. Pomoću njih možete brzo da napravite i izračunate razne poslovne proračune, kao što su prihodi i rashodi, radni sati zaposlenih itd.</p>
     <p xml:lang="sv">Calligra Sheets är ett fullfjädrat beräknings- och kalkylarksverktyg. Använd det för att snabbt skapa och beräkna diverse affärsrelaterade kalkylark, såsom inkomster och utgifter, anställdas arbetstimmar, etc.</p>
     <p xml:lang="tr">Calligra Tablolar, tam özellikli bir hesap tablosu uygulamasıdır. Bu uygulamayı, çeşitli iş ile ilgili birçok hesap tablosunu; örneğin gelir/gider, çalışan mesai saatleri gibi, yaratmak için kullanabilirsiniz.</p>
     <p xml:lang="uk">Calligra Sheets — повноцінне середовище для обчислень та роботи з електронними таблицями. Програмою можна скористатися для швидкого створення та обчислень на різноманітних пов’язаних із бізнесом електронних таблицях, зокрема вхідних та вихідних рахунках, табелів робочого часу тощо.</p>
@@ -156,6 +168,10 @@
     <p xml:lang="sa">गुणाः:</p>
     <p xml:lang="sk">Funkcie:</p>
     <p xml:lang="sl">Možnosti:</p>
+    <p xml:lang="sr">Могућности:</p>
+    <p xml:lang="sr-Latn">Mogućnosti:</p>
+    <p xml:lang="sr-ijekavian">Могућности:</p>
+    <p xml:lang="sr-ijekavianlatin">Mogućnosti:</p>
     <p xml:lang="sv">Funktioner:</p>
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
@@ -197,6 +213,10 @@
       <li xml:lang="sa">टिप्पणीं कर्तुं वा मनःचित्रं ग्रहीतुं आकृतीनां उपयोगं कुर्वन्तु</li>
       <li xml:lang="sk">Použite tvary na vytváranie poznámok alebo myšlienkových máp</li>
       <li xml:lang="sl">Uporablja oblike za zbiranje opomb ali miselnih vzorcev</li>
+      <li xml:lang="sr">Користите облике за бележење или прављење мапа ума</li>
+      <li xml:lang="sr-Latn">Koristite oblike za beleženje ili pravljenje mapa uma</li>
+      <li xml:lang="sr-ijekavian">Користите облике за биљежење или прављење мапа ума</li>
+      <li xml:lang="sr-ijekavianlatin">Koristite oblike za bilježenje ili pravljenje mapa uma</li>
       <li xml:lang="sv">Använd former för att göra anteckningar eller tankekartor</li>
       <li xml:lang="tr">Notlar tutmak veya düşünce haritaları oluşturmak için şekilleri kullanın</li>
       <li xml:lang="uk">Використання форм для зберігання нотаток або записів на пам’ять.</li>
@@ -235,6 +255,10 @@
       <li xml:lang="sa">पूर्वनिर्धारितसारूप्यानां विशालपरिधिः</li>
       <li xml:lang="sk">Veľký rozsah preddefinovaných šablón</li>
       <li xml:lang="sl">Velik nabor vnaprej določenih predlog</li>
+      <li xml:lang="sr">Велики избор предефинисаних шаблона</li>
+      <li xml:lang="sr-Latn">Veliki izbor predefinisanih šablona</li>
+      <li xml:lang="sr-ijekavian">Велики избор предефинисаних шаблона</li>
+      <li xml:lang="sr-ijekavianlatin">Veliki izbor predefinisanih šablona</li>
       <li xml:lang="sv">Stort antal fördefinierade mallar</li>
       <li xml:lang="tr">Birçok amaç için önceden tanımlanmış şablonlar</li>
       <li xml:lang="uk">Широкий діапазон попередньо визначених шаблонів.</li>
@@ -273,6 +297,10 @@
       <li xml:lang="sa">शक्तिशाली एवं व्यापक सूत्र सूची</li>
       <li xml:lang="sk">Silný a úplný zoznam vzorcov</li>
       <li xml:lang="sl">Zmogljiv in široko obsegajoč seznam formul</li>
+      <li xml:lang="sr">Моћан и свеобухватан списак формула</li>
+      <li xml:lang="sr-Latn">Moćan i sveobuhvatan spisak formula</li>
+      <li xml:lang="sr-ijekavian">Моћан и свеобухватан списак формула</li>
+      <li xml:lang="sr-ijekavianlatin">Moćan i sveobuhvatan spisak formula</li>
       <li xml:lang="sv">Kraftfull och omfattande formellista</li>
       <li xml:lang="tr">Güçlü ve anlaşılabilir formüller listesi</li>
       <li xml:lang="uk">Потужний і повний список функцій.</li>
@@ -311,6 +339,10 @@
       <li xml:lang="sa">परिचिते वातावरणे कार्यं कुर्वन्तु</li>
       <li xml:lang="sk">Práca v známom prostredí</li>
       <li xml:lang="sl">Delo v že znanem okolju</li>
+      <li xml:lang="sr">Радите у познатом окружењу</li>
+      <li xml:lang="sr-Latn">Radite u poznatom okruženju</li>
+      <li xml:lang="sr-ijekavian">Радите у познатом окружењу</li>
+      <li xml:lang="sr-ijekavianlatin">Radite u poznatom okruženju</li>
       <li xml:lang="sv">Arbeta i en välbekant omgivning</li>
       <li xml:lang="tr">Tanıdık bir çevrede çalışın</li>
       <li xml:lang="uk">Робота у знайомому середовищі.</li>
@@ -355,6 +387,10 @@
           <li xml:lang="pt-BR">Melhoria da compatibilidade com planilhas do LibreOffice adicionando suporte a FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY e SEQUENCE, e ampliando o suporte ao XLOOKUP.</li>
           <li xml:lang="ru">Улучшена совместимость с электронными таблицами LibreOffice: добавлена поддержка FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY и SEQUENCE, расширены возможности XLOOKUP.</li>
           <li xml:lang="sl">Izboljša združljivost s preglednicami LibreOffice z dodajanjem podpore za funkcije FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY in SEQUENCE ter razširi funkcijo XLOOKUP.</li>
+          <li xml:lang="sr">Побољшана сагласност са табеларним прорачунима Либреофиса додавањем подршке за FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY и SEQUENCE, и проширена функција XLOOKUP.</li>
+          <li xml:lang="sr-Latn">Poboljšana saglasnost sa tabelarnim proračunima LibreOfficea dodavanjem podrške za FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY i SEQUENCE, i proširena funkcija XLOOKUP.</li>
+          <li xml:lang="sr-ijekavian">Побољшана сагласност са табеларним прорачунима Либреофиса додавањем подршке за FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY и SEQUENCE, и проширена функција XLOOKUP.</li>
+          <li xml:lang="sr-ijekavianlatin">Poboljšana saglasnost sa tabelarnim proračunima LibreOfficea dodavanjem podrške za FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY i SEQUENCE, i proširena funkcija XLOOKUP.</li>
           <li xml:lang="tr">FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY ve SEQUENCE işlevleri için destek eklenerek ve XLOOKUP genişletilerek LibreOffice hesap tabloları ile uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено сумісність з електронними таблицями LibreOffice додаванням підтримки FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY і SEQUENCE, а також розширенням XLOOKUP.</li>
         </ul>
@@ -376,6 +412,10 @@
           <li xml:lang="ru">Улучшена совместимость с OpenDocument 1.4, добавлена поддержка открытия электронных таблиц OpenDocument в одном XML-файле (FODS).</li>
           <li xml:lang="sk">Zlepšená kompatibilita s OpenDocument 1.4 a pridaná podpora otvárania plochých tabuliek OpenDocument (FODS).</li>
           <li xml:lang="sl">Izboljša združljivost s standardom OpenDocument 1.4 in doda podporo za odpiranje ravnih datotek OpenDocument v obliki (FODS).</li>
+          <li xml:lang="sr">Побољшана сагласност са стандардом отвореног документа 1.4 и додата подршка за отварање равних отворенодокументских табеларних прорачуна (FODS).</li>
+          <li xml:lang="sr-Latn">Poboljšana saglasnost sa standardom otvorenog dokumenta 1.4 i dodata podrška za otvaranje ravnih otvorenodokumentskih tabelarnih proračuna (FODS).</li>
+          <li xml:lang="sr-ijekavian">Побољшана сагласност са стандардом отвореног документа 1.4 и додата подршка за отварање равних отворенодокументских табеларних прорачуна (FODS).</li>
+          <li xml:lang="sr-ijekavianlatin">Poboljšana saglasnost sa standardom otvorenog dokumenta 1.4 i dodata podrška za otvaranje ravnih otvorenodokumentskih tabelarnih proračuna (FODS).</li>
           <li xml:lang="tr">OpenDocument 1.4 standardıyla uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено сумісність із OpenDocument 1.4 і додано підтримку відкривання електронних таблиць OpenDocument у простому форматі (FODS).</li>
           <li xml:lang="uz">OpenDocument 1.4 mosligi yaxşilandi va tekis OpenDocument jadvallarini (FODS) oçiş qöllab-quvvatlovi qöşildi.</li>
@@ -392,6 +432,10 @@
           <li xml:lang="ru">Расширена поддержка функций электронных таблиц, в том числе LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC и YIELD, улучшена совместимость с LibreOffice.</li>
           <li xml:lang="sk">Rozšírená podpora tabuľkových funkcií vrátane LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC a YIELD a zlepšená kompatibilita s LibreOffice.</li>
           <li xml:lang="sl">Razširi podporo za funkcije v preglednicah, vključno z LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC in YIELD, ter izboljša združljivost s programom LibreOffice.</li>
+          <li xml:lang="sr">Проширена подршка за функције табеларног прорачуна, укључујући LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC и YIELD, и побољшана сагласност са Либреофисом.</li>
+          <li xml:lang="sr-Latn">Proširena podrška za funkcije tabelarnog proračuna, uključujući LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC i YIELD, i poboljšana saglasnost sa LibreOfficeom.</li>
+          <li xml:lang="sr-ijekavian">Проширена подршка за функције табеларног прорачуна, укључујући LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC и YIELD, и побољшана сагласност са Либреофисом.</li>
+          <li xml:lang="sr-ijekavianlatin">Proširena podrška za funkcije tabelarnog proračuna, uključujući LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC i YIELD, i poboljšana saglasnost sa LibreOfficeom.</li>
           <li xml:lang="tr">LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC ve YIELD içerilmek üzere hesap tablosu işlev desteği ve LibreOffice ile uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Розширено підтримку функцій електронних таблиць, зокрема LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC та YIELD, а також удосконалено сумісність із LibreOffice.</li>
           <li xml:lang="uz">LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC va YIELD kabi jadval funksiyalari qöllab-quvvatlovi kengaytirildi hamda LibreOffice bilan moslik yaxşilandi.</li>
@@ -408,6 +452,10 @@
           <li xml:lang="ru">Исправлены вычисление формул, импорт матриц, расчёты с массивами и пересчёт зависимых формул. Ускорены вычисления, устранены аварийные завершения, бесконечные циклы и деление на ноль в финансовых функциях.</li>
           <li xml:lang="sk">Opravené vyhodnocovanie vzorcov, import matíc, výpočty polí a prepočet závislých vzorcov. Zlepšený výkon výpočtov a zabránenie pádom, nekonečným slučkám a deleniu nulou vo finančných funkciách.</li>
           <li xml:lang="sl">Popravi vrednotenje formul, uvoz matrik, izračune polj in ponovni izračun odvisnih formul. Izboljša učinkovitost izračuna in preprečuje sesutja, neskončne zanke in deljenje z ničlo v finančnih funkcijah.</li>
+          <li xml:lang="sr">Поправљено израчунавање формула, увоз матрица, рачунање са низовима и поновно израчунавање зависних формула. Побољшане перформансе рачунања и спречена рушења, бесконачне петље и дељење нулом у финансијским функцијама.</li>
+          <li xml:lang="sr-Latn">Popravljeno izračunavanje formula, uvoz matrica, računanje sa nizovima i ponovno izračunavanje zavisnih formula. Poboljšane performanse računanja i sprečena rušenja, beskonačne petlje i deljenje nulom u finansijskim funkcijama.</li>
+          <li xml:lang="sr-ijekavian">Поправљено израчунавање формула, увоз матрица, рачунање са низовима и поновно израчунавање зависних формула. Побољшане перформансе рачунања и спријечена рушења, бесконачне петље и дијељење нулом у финансијским функцијама.</li>
+          <li xml:lang="sr-ijekavianlatin">Popravljeno izračunavanje formula, uvoz matrica, računanje sa nizovima i ponovno izračunavanje zavisnih formula. Poboljšane performanse računanja i spriječena rušenja, beskonačne petlje i dijeljenje nulom u finansijskim funkcijama.</li>
           <li xml:lang="tr">Formül değerlendirmesi, matris içe aktarma, dizi hesaplamaları ve bağımlı formüllerin yeniden hesaplanmasındaki sorunlar düzeltildi. Finansal fonksiyonlarda hesaplama performansını iyileştirildi ve çökmeler, sonsuz döngüler ve sıfıra bölme önleniyor.</li>
           <li xml:lang="uk">Виправлено обчислення формул, імпортування матриць, операції з масивами та перерахунок залежних формул. Підвищено продуктивність обчислень, а також усунено причини аварій, виникнення нескінченних циклів і ділення на нуль у фінансових функціях.</li>
           <li xml:lang="uz">Formulalarni hisoblaş, matritsa importi, massiv hisob-kitoblari va boğliq formulalarni qayta hisoblaş tuzatildi. Hisoblaş unumdorligi oşirildi.</li>
@@ -424,6 +472,10 @@
           <li xml:lang="ru">В свойства документа возвращена защита паролем, добавлена поддержка шифрования AES-256 для файлов OpenDocument.</li>
           <li xml:lang="sk">Obnovená ochrana heslom vo vlastnostiach dokumentu a podpora šifrovania AES-256 pre súbory OpenDocument.</li>
           <li xml:lang="sl">Obnovi zaščito z geslom v lastnostih dokumenta in zagotovi podporo za šifriranje AES-256 za datoteke OpenDocument.</li>
+          <li xml:lang="sr">Враћена заштита лозинком у својствима документа и додата подршка за АЕС‑256 шифровање отворенодокументских фајлова.</li>
+          <li xml:lang="sr-Latn">Vraćena zaštita lozinkom u svojstvima dokumenta i dodata podrška za AES‑256 šifrovanje otvorenodokumentskih fajlova.</li>
+          <li xml:lang="sr-ijekavian">Враћена заштита лозинком у својствима документа и додата подршка за АЕС‑256 шифровање отворенодокументских фајлова.</li>
+          <li xml:lang="sr-ijekavianlatin">Vraćena zaštita lozinkom u svojstvima dokumenta i dodata podrška za AES‑256 šifrovanje otvorenodokumentskih fajlova.</li>
           <li xml:lang="tr">OpenDocument dosyaları için AES-256 şifrelemesi desteği ve belge özelliklerinde parola koruması özellikleri geri getirildi.</li>
           <li xml:lang="uk">Відновлено захист паролем у властивостях документа і додано підтримку шифрування AES-256 для файлів OpenDocument.</li>
           <li xml:lang="uz">Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi.</li>
@@ -440,6 +492,10 @@
           <li xml:lang="ru">Исправлены утечки памяти при редактировании документов и работе с фигурами.</li>
           <li xml:lang="sk">Opravené úniky pamäte pri úprave dokumentov a práci s tvarmi.</li>
           <li xml:lang="sl">Odpravi uhajanje pomnilnika pri urejanju dokumentov in delu z liki.</li>
+          <li xml:lang="sr">Поправљена цурења меморије при уређивању докумената и раду са облицима.</li>
+          <li xml:lang="sr-Latn">Popravljena curenja memorije pri uređivanju dokumenata i radu sa oblicima.</li>
+          <li xml:lang="sr-ijekavian">Поправљена цурења меморије при уређивању докумената и раду са облицима.</li>
+          <li xml:lang="sr-ijekavianlatin">Popravljena curenja memorije pri uređivanju dokumenata i radu sa oblicima.</li>
           <li xml:lang="tr">Belge düzenlerken ve şekillerle çalışırken oluşan bellek sızıntıları giderildi.</li>
           <li xml:lang="uk">Виправлено витоки пам’яті під час редагування документів і роботи з формами.</li>
           <li xml:lang="uz">Hujjatlarni tahrirlaş va şakllar bilan işlaşdagi xotira sizib çiqişlari tuzatildi.</li>
@@ -491,6 +547,10 @@
         <p xml:lang="ru">В этом выпуске добавлена поддержка Flatpak для офисного пакета Calligra.</p>
         <p xml:lang="sk">Toto vydanie pridáva podporu flatpak do kancelárskeho balíka Calligra.</p>
         <p xml:lang="sl">Ta izdaja dodaja podporo za flatpak v paket Calligra Office.</p>
+        <p xml:lang="sr">Ово издање додаје подршку за флатпак у канцеларијски пакет Калигра.</p>
+        <p xml:lang="sr-Latn">Ovo izdanje dodaje podršku za Flatpak u kancelarijski paket Calligra.</p>
+        <p xml:lang="sr-ijekavian">Ово издање додаје подршку за флатпак у канцеларијски пакет Калигра.</p>
+        <p xml:lang="sr-ijekavianlatin">Ovo izdanje dodaje podršku za Flatpak u kancelarijski paket Calligra.</p>
         <p xml:lang="sv">Den här utgåvan lägger till stöd för flatpak i Calligra-kontorssviten.</p>
         <p xml:lang="tr">Bu yayım, Calligra ofis paketine Flatpak desteği ekler.</p>
         <p xml:lang="uk">У цьому випуску додано підтримку flatpak для усього комплекту програм Calligra Office.</p>
@@ -519,6 +579,10 @@
         <p xml:lang="ru">Наиболее значительные изменения: полный перевод Calligra на Qt6 и KF6, а также масштабная переработка пользовательского интерфейса.</p>
         <p xml:lang="sk">Najvýznamnejšie zmeny sú, že Calligra bola úplne prevedená na Qt6 a KF6, spolu s výraznou prestavbou používateľského rozhrania.</p>
         <p xml:lang="sl">Najpomembnejše spremembe so, da je bila Calligra v celoti preusmerjena na Qt6 in KF6, skupaj z obsežno prenovo uporabniškega vmesnika.</p>
+        <p xml:lang="sr">Најзначајније измене су потпун прелазак Калигре на КуТ 6 и Радне оквире КДЕ‑а 6 и темељна прерада корисничког сучеља.</p>
+        <p xml:lang="sr-Latn">Najznačajnije izmene su potpun prelazak Calligre na Qt 6 i Radne okvire KDE‑a 6 i temeljna prerada korisničkog sučelja.</p>
+        <p xml:lang="sr-ijekavian">Најзначајније измјене су потпун прелазак Калигре на КуТ 6 и Радне оквире КДЕ‑а 6 и темељна прерада корисничког сучеља.</p>
+        <p xml:lang="sr-ijekavianlatin">Najznačajnije izmjene su potpun prelazak Calligre na Qt 6 i Radne okvire KDE‑a 6 i temeljna prerada korisničkog sučelja.</p>
         <p xml:lang="sv">De viktigaste förändringarna är att Calligra har helt övergått till Qt6 och KF6, tillsammans med en större översyn av användargränssnittet.</p>
         <p xml:lang="tr">En önemli değişikliklerden biri, Calligra’nın artık Qt6’ya ve KF6’ya tümüyle geçmiş olması ve kullanıcı arayüzünün tümüyle elden geçirilmesidir.</p>
         <p xml:lang="uk">Найбільш суттєвими змінами є повний перехід Calligra на Qt6 та KF6, а також значний перегляд інтерфейсу користувача.</p>
@@ -542,6 +606,10 @@
         <p xml:lang="ru">В рамках перехода на Qt6 в Sheets была удалена система сценариев, основанная на более не поддерживаемом фреймворке Kross. Заметным визуальным изменением стало перемещение редактора ячеек из панели, по умолчанию расположенной слева от представления электронной таблицы, в обычный виджет сверху. Это занимает значительно меньше места, которое теперь может использоваться электронной таблицей.</p>
         <p xml:lang="sk">Ako súčasť portu na Qt6, Sheets stratil svoj skriptovací systém založený na neudržiavanom frameworku Kross. Vizuálne výraznou zmenou je, že editor buniek sa teraz zobrazuje v hornej časti editovacej oblasti a nie ako súčasť panela nástrojov.</p>
         <p xml:lang="sl">Kot del prenosa na Qt6 je Sheets izgubil svoj skriptni sistem, ki je temeljil na nevzdrževanem ogrodju Kross. Vizualno opazna sprememba je, da se je urejevalnik celic premaknil iz priklopnega okna, ki je bilo privzeto nameščeno na levi strani pogleda preglednice, v običajen pripomoček na vrhu. To zavzame veliko manj prostora, ki ga lahko uporabi preglednica.</p>
+        <p xml:lang="sr">При преласку на КуТ 6, Калигрини Листови су изгубили систем за скриптовање, заснован на радном оквиру Крос, који се више не одржава. Видљива измена је то што се уређивач ћелије преселио из сидришта, које је подразумевано било лево од приказа табеларног прорачуна, у обичан виџет на врху. Тако заузима много мање простора, који сада може да користи табеларни прорачун.</p>
+        <p xml:lang="sr-Latn">Pri prelasku na Qt 6, Calligrini Listovi su izgubili sistem za skriptovanje, zasnovan na radnom okviru Kross, koji se više ne održava. Vidljiva izmena je to što se uređivač ćelije preselio iz sidrišta, koje je podrazumevano bilo levo od prikaza tabelarnog proračuna, u običan vidžet na vrhu. Tako zauzima mnogo manje prostora, koji sada može da koristi tabelarni proračun.</p>
+        <p xml:lang="sr-ijekavian">При преласку на КуТ 6, Калигрини Листови су изгубили систем за скриптовање, заснован на радном оквиру Крос, који се више не одржава. Видљива измјена је то што се уређивач ћелије преселио из сидришта, које је подразумијевано било лијево од приказа табеларног прорачуна, у обичан виџет на врху. Тако заузима много мање простора, који сада може да користи табеларни прорачун.</p>
+        <p xml:lang="sr-ijekavianlatin">Pri prelasku na Qt 6, Calligrini Listovi su izgubili sistem za skriptovanje, zasnovan na radnom okviru Kross, koji se više ne održava. Vidljiva izmjena je to što se uređivač ćelije preselio iz sidrišta, koje je podrazumijevano bilo lijevo od prikaza tabelarnog proračuna, u običan vidžet na vrhu. Tako zauzima mnogo manje prostora, koji sada može da koristi tabelarni proračun.</p>
         <p xml:lang="sv">Som en del av konverteringen till Qt6 förlorade Sheets sitt skriptsystem baserat på det Kross-ramverket som inte längre underhålls. Visuellt sett är en märkbar förändring att celleditorn flyttats från en panel placerad till vänster på kalkylbladet till en vanlig grafisk komponent längst upp. Det tar upp mycket mindre utrymme som kan användas av kalkylbladet.</p>
         <p xml:lang="tr">Qt6 aktarımının bir parçası olarak Tablolar, artık bakımı yapılmayan Kross çatısının sağladığı betik yazımı desteğini kaybetti. Görsel bir değişiklik olarak, hücre düzenleyicisi soldaki panel konumundan üstteki normal bir konuma taşındı. Bu, hesap sayfasının kullanabileceği bayağı bir alan açtı.</p>
         <p xml:lang="uk">У рамках портування Qt6, Таблиці втратили свою систему скриптів, засновану на непідтримуваних бібліотеках Kross. Візуально помітною зміною є те, що редактор комірок перемістився з бічної панелі, типово розташованої ліворуч від панелі перегляду електронної таблиці, до звичайного віджета згори. Це набагато зменшує займане місце, яке може використати для електронної таблиці.</p>
