@@ -13,11 +13,7 @@
 #include "SvgParser.h"
 #include "KoFilterEffectLoadingContext.h"
 #include "KoFilterEffectStack.h"
-#include "SvgClipPathHelper.h"
-#include "SvgFilterHelper.h"
-#include "SvgGradientHelper.h"
 #include "SvgGraphicContext.h"
-#include "SvgPatternHelper.h"
 #include "SvgShape.h"
 #include "SvgUtil.h"
 #include <KoClipPath.h>
