@@ -42,6 +42,10 @@
   <name xml:lang="sa">ब्रैण्डम्प</name>
   <name xml:lang="sk">Braindump</name>
   <name xml:lang="sl">Braindump</name>
+  <name xml:lang="sr">Braindump</name>
+  <name xml:lang="sr-Latn">Braindump</name>
+  <name xml:lang="sr-ijekavian">Braindump</name>
+  <name xml:lang="sr-ijekavianlatin">Braindump</name>
   <name xml:lang="sv">Braindump</name>
   <name xml:lang="tr">Braindump</name>
   <name xml:lang="uk">Braindump</name>
@@ -80,6 +84,10 @@
   <summary xml:lang="sa">टिप्पण्यानि विचारसङ्ग्रहः च</summary>
   <summary xml:lang="sk">Zbieranie poznámok a nápadov</summary>
   <summary xml:lang="sl">Zbiranje zapiskov in idej</summary>
+  <summary xml:lang="sr">Прикупљање бележака и идеја</summary>
+  <summary xml:lang="sr-Latn">Prikupljanje beležaka i ideja</summary>
+  <summary xml:lang="sr-ijekavian">Прикупљање биљежака и идеја</summary>
+  <summary xml:lang="sr-ijekavianlatin">Prikupljanje bilježaka i ideja</summary>
   <summary xml:lang="sv">Anteckningar och idéinsamling</summary>
   <summary xml:lang="tr">Notları ve fikirleri toplama</summary>
   <summary xml:lang="ug">خاتىرە ۋە پىكىر توپلاش</summary>
@@ -123,6 +131,10 @@
     <p xml:lang="sa">Braindump इति भवतः मस्तिष्कस्य सामग्रीं (विचाराः, रेखाचित्रं, चित्राणि, पाठाः…) भवतः सङ्गणके डम्प् कृत्वा व्यवस्थितं कर्तुं एकं साधनम् अस्ति । इदं श्वेतफलकानां निर्माणं सम्पादनं च कर्तुं अनुमतिं दत्त्वा कार्यं करोति, ये अनन्ताः कैनवासाः सन्ति यस्मिन् भवान् पाठाः, चित्राणि, चार्ट्स्, रेखाचित्रम् इत्यादीन् योजयितुं शक्नोति ।</p>
     <p xml:lang="sk">Braindump je nástroj na prenos a organizáciu obsahu vášho mozgu (nápady, kresby, obrázky, texty...) do vášho počítača. Umožňuje vytvárať a upravovať tabule, ktoré sú neurčitým plátnom, kam môžete pridávať texty, obrázky, grafy, kresby atď.</p>
     <p xml:lang="sl">Braindump je orodje za zajem in organiziranje vsebine vaših možganov (ideje, risbe, slike, besedila…) v računalnik. Deluje tako, da omogoča ustvarjanje in ureditev tabel, ki so neskončno platno, na katerega lahko dodate besedila, slike, grafikone, risbe itd.</p>
+    <p xml:lang="sr">Braindump је алатка помоћу које садржај својих мисли (идеје, цртеже, слике, текстове…) можете да пренесете на рачунар и средите. Омогућава прављење и уређивање табли, које су бесконачна платна на која можете да додајете текстове, слике, графиконе, цртеже итд.</p>
+    <p xml:lang="sr-Latn">Braindump je alatka pomoću koje sadržaj svojih misli (ideje, crteže, slike, tekstove…) možete da prenesete na računar i sredite. Omogućava pravljenje i uređivanje tabli, koje su beskonačna platna na koja možete da dodajete tekstove, slike, grafikone, crteže itd.</p>
+    <p xml:lang="sr-ijekavian">Braindump је алатка помоћу које садржај својих мисли (идеје, цртеже, слике, текстове…) можете да пренесете на рачунар и средите. Омогућава прављење и уређивање табли, које су бесконачна платна на која можете да додајете текстове, слике, графиконе, цртеже итд.</p>
+    <p xml:lang="sr-ijekavianlatin">Braindump je alatka pomoću koje sadržaj svojih misli (ideje, crteže, slike, tekstove…) možete da prenesete na računar i sredite. Omogućava pravljenje i uređivanje tabli, koje su beskonačna platna na koja možete da dodajete tekstove, slike, grafikone, crteže itd.</p>
     <p xml:lang="sv">Braindump är ett verktyg för att hämta och organisera innehållet i din hjärna (idéer, ritningar, bilder, texter …) på datorn. Det fungerar genom att låta dig skapa och redigera skrivtavlor, som är oändliga ytor där du kan lägga till texter, bilder, diagram, ritningar, etc.</p>
     <p xml:lang="tr">Braindump, aklınızdaki içerikleri (fikirler, çizimler, görseller, metinler…) bilgisayarına dökmenize ve organize etmenize yardımcı olan bir araçtır. Metin, görsel, çizelge, çizimler, vb. ekleyebileceğiniz sonsuz tuval olan beyaz tahtalar oluşturup düzenlemenize izin vererek çalışır.</p>
     <p xml:lang="uk">Braindump — програма для запису та упорядкування ваших думок (ідей, креслень, зображень, фрагментів тексту…) за допомогою вашого комп’ютера. У цій програмі ви можете створювати та редагувати так звані «дошки» — нескінченні полотна, на які можна додавати фрагменти тексту, зображення, діаграми, креслення тощо.</p>
@@ -160,6 +172,10 @@
       <caption xml:lang="sa">Braindump इत्यस्य मुख्यविण्डो यत्र संगीतविभाजनं अन्ये च बहवः आकाराः दृश्यन्ते</caption>
       <caption xml:lang="sk">Hlavné okno Braindump zobrazujúce hudobnú partitúru a mnoho iných tvarov</caption>
       <caption xml:lang="sl">Glavno okno Braindumpa, ki prikazuje glasbeno particijo in številne druge oblike</caption>
+      <caption xml:lang="sr">Главни прозор програма Braindump са партитуром и многим другим облицима</caption>
+      <caption xml:lang="sr-Latn">Glavni prozor programa Braindump sa partiturom i mnogim drugim oblicima</caption>
+      <caption xml:lang="sr-ijekavian">Главни прозор програма Braindump са партитуром и многим другим облицима</caption>
+      <caption xml:lang="sr-ijekavianlatin">Glavni prozor programa Braindump sa partiturom i mnogim drugim oblicima</caption>
       <caption xml:lang="sv">Huvudfönster i Braindump som visar en musikpartition och många andra former</caption>
       <caption xml:lang="tr">Braindump’ın bir müzik partisyonu ve birçok başka şekli gösteren ana penceresi</caption>
       <caption xml:lang="uk">Головне вікно Braindump із показаною музичною партитурою та багатьма іншими формами</caption>
@@ -228,6 +244,10 @@
         <p xml:lang="ru">В этом выпуске добавлена поддержка Flatpak для офисного пакета Calligra.</p>
         <p xml:lang="sk">Toto vydanie pridáva podporu flatpak do kancelárskeho balíka Calligra.</p>
         <p xml:lang="sl">Ta izdaja dodaja podporo za flatpak v paket Calligra Office.</p>
+        <p xml:lang="sr">Ово издање додаје подршку за флатпак у канцеларијски пакет Калигра.</p>
+        <p xml:lang="sr-Latn">Ovo izdanje dodaje podršku za Flatpak u kancelarijski paket Calligra.</p>
+        <p xml:lang="sr-ijekavian">Ово издање додаје подршку за флатпак у канцеларијски пакет Калигра.</p>
+        <p xml:lang="sr-ijekavianlatin">Ovo izdanje dodaje podršku za Flatpak u kancelarijski paket Calligra.</p>
         <p xml:lang="sv">Den här utgåvan lägger till stöd för flatpak i Calligra-kontorssviten.</p>
         <p xml:lang="tr">Bu yayım, Calligra ofis paketine Flatpak desteği ekler.</p>
         <p xml:lang="uk">У цьому випуску додано підтримку flatpak для усього комплекту програм Calligra Office.</p>
@@ -257,6 +277,10 @@
         <p xml:lang="ru">Наиболее значительные изменения: полный перевод Calligra на Qt6 и KF6, а также значительная переработка пользовательского интерфейса.</p>
         <p xml:lang="sk">Najvýznamnejšie zmeny sú, že Calligra bola úplne prevedená na Qt6 a KF6, spolu s výraznou prestavbou používateľského rozhrania.</p>
         <p xml:lang="sl">Najpomembnejše spremembe so, da je bila Calligra v celoti preusmerjena na Qt6 in KF6, skupaj z obsežno prenovo uporabniškega vmesnika.</p>
+        <p xml:lang="sr">Најзначајније измене су потпун прелазак Калигре на КуТ 6 и Радне оквире КДЕ‑а 6 и темељна прерада корисничког сучеља.</p>
+        <p xml:lang="sr-Latn">Najznačajnije izmene su potpun prelazak Calligre na Qt 6 i Radne okvire KDE‑a 6 i temeljna prerada korisničkog sučelja.</p>
+        <p xml:lang="sr-ijekavian">Најзначајније измјене су потпун прелазак Калигре на КуТ 6 и Радне оквире КДЕ‑а 6 и темељна прерада корисничког сучеља.</p>
+        <p xml:lang="sr-ijekavianlatin">Najznačajnije izmjene su potpun prelazak Calligre na Qt 6 i Radne okvire KDE‑a 6 i temeljna prerada korisničkog sučelja.</p>
         <p xml:lang="sv">De viktigaste förändringarna är att Calligra har helt övergått till Qt6 och KF6, tillsammans med en större översyn av användargränssnittet.</p>
         <p xml:lang="tr">En önemli değişikliklerden biri, Calligra’nın artık Qt6’ya ve KF6’ya tümüyle geçmiş olması ve kullanıcı arayüzünün tümüyle elden geçirilmesidir.</p>
         <p xml:lang="uk">Найбільш суттєвими змінами є повний перехід Calligra на Qt6 та KF6, а також значний перегляд інтерфейсу користувача.</p>
