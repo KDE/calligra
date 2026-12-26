@@ -3,20 +3,20 @@
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2008, 2010, 2011, 2012.
+# SPDX-FileCopyrightText: 2008, 2010, 2011, 2012, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligra_textinlineobject_variables\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2012-04-20 07:30+0300\n"
+"PO-Revision-Date: 2026-12-25 16:36+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
-"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
+"Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 1.5\n"
+"X-Generator: Lokalize 25.12.1\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 
@@ -270,69 +270,67 @@ msgstr "Номер сторінки"
 #, kde-format
 msgctxt "@label:textbox Text shown by a placeholder field"
 msgid "Text:"
-msgstr ""
+msgstr "Текст:"
 
 #: PlaceholderVariable.cpp:90
-#, fuzzy, kde-format
-#| msgid "TextLabel"
+#, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Text"
-msgstr "ТекстоваМітка"
+msgstr "Текст"
 
 #: PlaceholderVariable.cpp:91
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Text box"
-msgstr ""
+msgstr "Текстовий блок"
 
 #: PlaceholderVariable.cpp:92
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Image"
-msgstr ""
+msgstr "Зображення"
 
 #: PlaceholderVariable.cpp:93
 #, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Table"
-msgstr ""
+msgstr "Таблиця"
 
 #: PlaceholderVariable.cpp:94
-#, fuzzy, kde-format
-#| msgid "Subject"
+#, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Object"
-msgstr "Тема"
+msgstr "Об'єкт"
 
 #: PlaceholderVariable.cpp:96
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Type:"
-msgstr ""
+msgstr "Тип:"
 
 #: PlaceholderVariable.cpp:99
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Hint telling what to enter here"
-msgstr ""
+msgstr "Підказка щодо того, що тут слід ввести"
 
 #: PlaceholderVariable.cpp:100
 #, kde-format
 msgctxt "@label:textbox Hint shown for a placeholder field"
 msgid "Description:"
-msgstr ""
+msgstr "Опис:"
 
 #: PlaceholderVariableFactory.cpp:22
 #, kde-format
 msgctxt "@action:inmenu Insert a placeholder field"
 msgid "Placeholder"
-msgstr ""
+msgstr "Заповнювач"
 
 #: PlaceholderVariableFactory.cpp:24
 #, kde-format
 msgctxt "@info Default text of a placeholder field"
 msgid "Click to replace"
-msgstr ""
+msgstr "Клацніть, щоб замінити"
 
 #: UserVariableFactory.cpp:22
 #, kde-format

@@ -5,20 +5,20 @@
 #
 # Andriy Rysin <rysin@kde.org>, 2002.
 # Ivan Petrouchtchak <fr.ivan@ukrainian-orthodox.org>, 2006, 2007, 2008.
-# Yuri Chornoivan <yurchor@ukr.net>, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2020, 2021, 2024.
+# SPDX-FileCopyrightText: 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2020, 2021, 2024, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligrastage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2024-08-23 09:15+0300\n"
+"PO-Revision-Date: 2026-12-25 16:45+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 25.12.1\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 
@@ -333,8 +333,7 @@ msgid "Unknown"
 msgstr "Невідомо"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#, fuzzy, kde-format
-#| msgid "Slide %1"
+#, kde-format
 msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "Слайд %1"
@@ -506,188 +505,156 @@ msgid "Shape"
 msgstr "Форма"
 
 #: part/KPrSlidesPanel.cpp:58
-#, fuzzy, kde-format
-#| msgid "Slides"
+#, kde-format
 msgctxt "@label"
 msgid "Slides"
 msgstr "Слайди"
 
 #: part/KPrSlidesPanel.cpp:61
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@label"
 msgid "Slides in the Custom Slide Show"
-msgstr "Змінити спеціальні покази слайдів…"
+msgstr "Слайди у нетиповому показі слайдів"
 
 #: part/KPrSlidesPanel.cpp:94
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Add custom slide show"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Custom slide show"
-msgstr ""
-"Додати нетиповий показ слайдів\n"
-"додавання нетипового показу слайдів"
+msgstr "Нетиповий показ слайдів"
 
 #: part/KPrSlidesPanel.cpp:98
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:button"
 msgid "New Custom Slide Show"
-msgstr "Змінити спеціальні покази слайдів…"
+msgstr "Створити нетиповий показ слайдів"
 
 #: part/KPrSlidesPanel.cpp:99
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Delete custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Custom Slide Show"
-msgstr ""
-"Вилучити нетиповий показ слайдів\n"
-"вилучення нетипового показу слайдів"
+msgstr "Вилучити нетиповий показ слайдів"
 
 #: part/KPrSlidesPanel.cpp:101
-#, fuzzy, kde-format
-#| msgid "Add slides to current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Selected Slides to Custom Show"
-msgstr "Додати слайди до поточного нетипового показу слайдів"
+msgstr "Додати позначені слайди до нетипового показу слайдів"
 
 #: part/KPrSlidesPanel.cpp:102
-#, fuzzy, kde-format
-#| msgid "Remove slides from current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Selected Slides from Custom Show"
-msgstr "Вилучити слайди з поточного нетипового показу слайдів"
+msgstr "Вилучити позначені слайди з нетипового показу слайдів"
 
 #: part/KPrSlidesPanel.cpp:109
-#, fuzzy, kde-format
-#| msgid "Slide"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Slide"
-msgstr "Слайд"
+msgstr "Додати слайд"
 
 #: part/KPrSlidesPanel.cpp:110
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Selected Slides"
 msgstr "Вилучити позначені слайди"
 
 #: part/KPrSlidesPanel.cpp:112
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Up"
-msgstr "Вилучити позначені слайди"
+msgstr "Пересунути позначені слайди вище"
 
 #: part/KPrSlidesPanel.cpp:113
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Down"
-msgstr "Вилучити позначені слайди"
+msgstr "Пересунути позначені слайди нижче"
 
 #: part/KPrSlidesPanel.cpp:114
-#, fuzzy, kde-format
-#| msgid "Shape Click Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Slide Actions"
-msgstr "Дії на клацання кнопкою на формі"
+msgstr "Додаткові дії зі слайдами"
 
 #: part/KPrSlidesPanel.cpp:355
-#, fuzzy, kde-format
-#| msgid "Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Slide"
-msgstr "Слайд"
+msgstr "Додати слайд"
 
 #: part/KPrSlidesPanel.cpp:356
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete Selected Slides"
 msgstr "Вилучити позначені слайди"
 
 #: part/KPrSlidesPanel.cpp:359
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename Slide"
-msgstr "Вилучити слайд"
+msgstr ""
+"Перейменувати слайд\n"
+"перейменування слайда"
 
 #: part/KPrSlidesPanel.cpp:362
-#, fuzzy, kde-format
-#| msgid "Duplicate Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Duplicate Slide"
 msgstr "Дублювати слайд"
 
 #: part/KPrSlidesPanel.cpp:365
-#, fuzzy, kde-format
-#| msgid "Start Slideshow"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Start Slide Show Here"
-msgstr "Почати показ слайдів"
+msgstr "Почати показ слайдів тут"
 
 #: part/KPrSlidesPanel.cpp:370
-#, fuzzy, kde-format
-#| msgid "Cut"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
 msgstr "Вирізати"
 
 #: part/KPrSlidesPanel.cpp:371
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "Копіювати"
 
 #: part/KPrSlidesPanel.cpp:372
-#, fuzzy, kde-format
-#| msgid "Paste"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"
 msgstr "Вставити"
 
 #: part/KPrSlidesPanel.cpp:374
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Custom Slide Shows"
-msgstr "Змінити спеціальні покази слайдів…"
+msgstr "Нетипові покази слайдів"
 
 #: part/KPrSlidesPanel.cpp:386
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Selected Slides"
 msgstr "Вилучити позначені слайди"
 
 #: part/KPrSlidesPanel.cpp:403
-#, fuzzy, kde-format
-#| msgid "All slides"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "All slides"
 msgstr "Всі слайди"
 
 #: part/KPrSlidesPanel.cpp:428
-#, fuzzy, kde-format
-#| msgid "Slide Show %1"
+#, kde-format
 msgctxt "@item:inlistbox Default name for a new custom slide show"
 msgid "Slide Show %1"
 msgstr "Показ слайдів %1"
 
 #: part/KPrSlidesPanel.cpp:447
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Rename custom slide show"
+#, kde-format
 msgctxt "@info"
 msgid "Enter a unique name for the custom slide show."
-msgstr ""
-"Перейменувати нетиповий показ слайдів\n"
-"перейменування нетипового показу слайдів"
+msgstr "Введіть неповторювану назву для нетипового показу слайдів."
 
 #: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
 #, kde-format
@@ -805,17 +772,16 @@ msgid "Export as HTML..."
 msgstr "Експортувати як HTML…"
 
 #: part/KPrView.cpp:312
-#, fuzzy, kde-format
-#| msgid "Notes"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Notes Page"
-msgstr "Примітки"
+msgstr "Сторінка нотаток"
 
 #: part/KPrView.cpp:319
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Document Structure"
-msgstr ""
+msgstr "Показати структуру документа"
 
 #: part/KPrView.cpp:329
 #, kde-format
@@ -1162,21 +1128,19 @@ msgid "&Crop"
 msgstr "&Обрізати"
 
 #: part/tools/KPrNotesToolFactory.cpp:96
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@label"
 msgid "Speaker Notes"
-msgstr "Примітки промовця"
+msgstr "Примітки доповідача"
 
 #: part/tools/KPrNotesToolFactory.cpp:97
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add speaker notes for this slide"
-msgstr ""
+msgstr "Додати примітки для доповідача до цього слайда"
 
 #: part/tools/KPrNotesToolFactory.cpp:194
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Speaker Notes"
 msgstr "Примітки промовця"

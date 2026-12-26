@@ -1,0 +1,1381 @@
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: calligra\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Немања Хиршл"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "nemhirsl@gmail.com"
+
+#: ApplicationController.cpp:89
+#, kde-format
+msgctxt "@title:window name of a document which was not saved yet"
+msgid "Untitled"
+msgstr "Неименовано"
+
+#: ApplicationController.cpp:93
+#, kde-format
+msgctxt "@title:window %1 is the document name"
+msgid "%1 [modified]"
+msgstr "%1 [измијењено]"
+
+#: ApplicationController.cpp:141
+#, kde-format
+msgctxt "@info"
+msgid "The file does not exist anymore."
+msgstr "Фајл више не постоји."
+
+#: ApplicationController.cpp:144
+#, kde-format
+msgctxt "@info"
+msgid "You do not have permission to read the file."
+msgstr "Немате дозволу за читање фајла."
+
+#: ApplicationController.cpp:149
+#, kde-format
+msgctxt "@info %1 is a file type"
+msgid "Calligra Gemini cannot open files of type %1."
+msgstr "Калигра Gemini не може да отвара фајлове типа „%1“."
+
+#: ApplicationController.cpp:213
+#, kde-format
+msgctxt "@item:inlistbox file dialog filter"
+msgid "All Supported Documents (%1)"
+msgstr "сви подржани документи (%1)"
+
+#: ApplicationController.cpp:338
+#, kde-format
+msgctxt "default file name of a document which was not saved yet"
+msgid "Untitled"
+msgstr "Неименовано"
+
+#: main.cpp:48
+#, kde-format
+msgid "Calligra Gemini"
+msgstr "Калигра Gemini"
+
+#: main.cpp:50 thumbnailhelper.cpp:43
+#, kde-format
+msgid "Calligra Gemini: Writing and Presenting at Home and on the Go"
+msgstr "Калигра Gemini: писање и презентовање код куће и у покрету"
+
+#: main.cpp:52 thumbnailhelper.cpp:45
+#, kde-format
+msgid "(c) 1999-%1 The Calligra team and KO GmbH.\n"
+msgstr "© 1999–%1, тим Калигре и KO GmbH.\n"
+
+#: main.cpp:63
+#, kde-format
+msgid "Document to open"
+msgstr "Документ за отварање"
+
+#: qml/components/FindBar.qml:36
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Find in document…"
+msgstr "Нађи у документу…"
+
+#: qml/components/FindBar.qml:61
+#, kde-format
+msgctxt "@action:button"
+msgid "Previous Match"
+msgstr "Претходно поклапање"
+
+#: qml/components/FindBar.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Next Match"
+msgstr "Сљедеће поклапање"
+
+#: qml/components/FindBar.qml:84
+#, kde-format
+msgctxt "@info %1 is the current match, %2 the number of matches"
+msgid "%1 of %2"
+msgstr "%1 од %2"
+
+#: qml/components/FindBar.qml:86
+#, kde-format
+msgctxt "@info"
+msgid "No matches"
+msgstr "Нема поклапања"
+
+#: qml/components/FindBar.qml:90
+#, kde-format
+msgctxt "@option:check"
+msgid "Match Case"
+msgstr "Поклопи величину слова"
+
+#: qml/components/FindBar.qml:102
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Затвори"
+
+#: qml/MainPage.qml:175
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Format"
+msgstr "Формат"
+
+#: qml/MainPage.qml:185
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Bold"
+msgstr "Подебљано"
+
+#: qml/MainPage.qml:193
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Italic"
+msgstr "Курзив"
+
+#: qml/MainPage.qml:201
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Underline"
+msgstr "Подвучено"
+
+#: qml/MainPage.qml:209
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Bullet List"
+msgstr "Списак са предзнацима"
+
+#: qml/MainPage.qml:217
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Alignment"
+msgstr "Поравнање"
+
+#: qml/MainPage.qml:223
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Align Left"
+msgstr "Поравнај лијево"
+
+#: qml/MainPage.qml:229
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Align Center"
+msgstr "Поравнај по средини"
+
+#: qml/MainPage.qml:235
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Align Right"
+msgstr "Поравнај десно"
+
+#: qml/MainPage.qml:241
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Justify"
+msgstr "Развуци"
+
+#: qml/MainPage.qml:249
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Fill"
+msgstr "Попуна"
+
+#: qml/MainPage.qml:256
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fill Color…"
+msgstr "Боја попуне…"
+
+#: qml/MainPage.qml:258
+#, kde-format
+msgctxt "@title:window"
+msgid "Fill Color"
+msgstr "Боја попуне"
+
+#: qml/MainPage.qml:261
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "No Fill"
+msgstr "Без попуне"
+
+#: qml/MainPage.qml:268
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Outline"
+msgstr "Обрис"
+
+#: qml/MainPage.qml:275
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Outline Color…"
+msgstr "Боја обриса…"
+
+#: qml/MainPage.qml:277
+#, kde-format
+msgctxt "@title:window"
+msgid "Outline Color"
+msgstr "Боја обриса"
+
+#: qml/MainPage.qml:280
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "No Outline"
+msgstr "Без обриса"
+
+#: qml/MainPage.qml:287
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Arrange"
+msgstr "Распореди"
+
+#: qml/MainPage.qml:294
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Bring to Front"
+msgstr "Доведи испред свега"
+
+#: qml/MainPage.qml:299
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Raise"
+msgstr "Подигни"
+
+#: qml/MainPage.qml:304
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Lower"
+msgstr "Спусти"
+
+#: qml/MainPage.qml:309
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Send to Back"
+msgstr "Пошаљи иза свега"
+
+#: qml/MainPage.qml:320
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Slides"
+msgstr "Слајдови"
+
+#: qml/MainPage.qml:321
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Pages"
+msgstr "Странице"
+
+#: qml/MainPage.qml:338
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Save"
+msgstr "Сачувај"
+
+#: qml/MainPage.qml:346
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Undo"
+msgstr "Опозови"
+
+#: qml/MainPage.qml:357
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Redo"
+msgstr "Понови"
+
+#: qml/MainPage.qml:368
+#, kde-format
+msgctxt "@action:intoolbar Start editing the document"
+msgid "Edit"
+msgstr "Уреди"
+
+#: qml/MainPage.qml:377
+#, kde-format
+msgctxt "@action:intoolbar Stop editing the document"
+msgid "Done"
+msgstr "Готово"
+
+#: qml/MainPage.qml:393
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Insert Image…"
+msgstr "Уметни слику…"
+
+#: qml/MainPage.qml:403
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Delete"
+msgstr "Обриши"
+
+#: qml/MainPage.qml:418
+#, kde-format
+msgctxt "@action:intoolbar %1 is the zoom level"
+msgid "%1%"
+msgstr "%1%"
+
+#: qml/MainPage.qml:419
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Zoom"
+msgstr "Увеличање"
+
+#: qml/MainPage.qml:424
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Zoom In"
+msgstr "Увеличај"
+
+#: qml/MainPage.qml:430
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Zoom Out"
+msgstr "Умањи"
+
+#: qml/MainPage.qml:439
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Actual Size"
+msgstr "Стварна величина"
+
+#: qml/MainPage.qml:445
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fit Slide"
+msgstr "Уклопи слајд"
+
+#: qml/MainPage.qml:446
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fit Width"
+msgstr "Уклопи ширину"
+
+#: qml/MainPage.qml:458
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Present"
+msgstr "Почни презентацију"
+
+#: qml/MainPage.qml:474
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save As…"
+msgstr "Сачувај као…"
+
+#: qml/MainPage.qml:484
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export as PDF…"
+msgstr "Извези као ПДФ…"
+
+#: qml/MainPage.qml:499
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Help"
+msgstr "Помоћ"
+
+#: qml/MainPage.qml:506
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Find…"
+msgstr "Нађи…"
+
+#: qml/MainPage.qml:514
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Check Spelling"
+msgstr "Провјери правопис"
+
+#: qml/MainPage.qml:523
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "More"
+msgstr "Више"
+
+#: qml/MainPage.qml:576
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Image"
+msgstr "Уметање слике"
+
+#: qml/MainPage.qml:578
+#, kde-format
+msgctxt "@item:inlistbox file dialog filter"
+msgid "Images (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
+msgstr "слике (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
+
+#: qml/MainPage.qml:613
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Loading document…"
+msgstr "Учитавам документ…"
+
+#: qml/MainPage.qml:782 qml/WelcomePage.qml:331
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Changes"
+msgstr "Уписивање измијена"
+
+#: qml/MainPage.qml:783 qml/WelcomePage.qml:335
+#, kde-format
+msgctxt "@info"
+msgid "The document was modified. Do you want to save it before closing?"
+msgstr "Документ је измијењен. Желите ли да га сачувате прије затварања?"
+
+#: qml/panels/ImageToolsPanel.qml:37
+#, kde-format
+msgctxt "@label:slider"
+msgid "Opacity"
+msgstr "Непрозирност"
+
+#: qml/panels/ImageToolsPanel.qml:42
+#, kde-format
+msgctxt "@info opacity in percent"
+msgid "%1%"
+msgstr "%1%"
+
+#: qml/panels/ShapeFormattingPanel.qml:31
+#, kde-format
+msgctxt "@title"
+msgid "Shape"
+msgstr "Облик"
+
+#: qml/panels/ShapeFormattingPanel.qml:48
+#, kde-format
+msgctxt "@action:button"
+msgid "Bring to Front"
+msgstr "Доведи испред свега"
+
+#: qml/panels/ShapeFormattingPanel.qml:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Raise"
+msgstr "Подигни"
+
+#: qml/panels/ShapeFormattingPanel.qml:60
+#, kde-format
+msgctxt "@action:button"
+msgid "Lower"
+msgstr "Спусти"
+
+#: qml/panels/ShapeFormattingPanel.qml:66
+#, kde-format
+msgctxt "@action:button"
+msgid "Send to Back"
+msgstr "Пошаљи иза свега"
+
+#: qml/panels/ShapeFormattingPanel.qml:77
+#, kde-format
+msgctxt "@action:button"
+msgid "Fill Color"
+msgstr "Боја попуне"
+
+#: qml/panels/ShapeFormattingPanel.qml:91
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Fill"
+msgstr "Уклони попуну"
+
+#: qml/panels/ShapeFormattingPanel.qml:100
+#, kde-format
+msgctxt "@action:button"
+msgid "Outline Color"
+msgstr "Боја обриса"
+
+#: qml/panels/ShapeFormattingPanel.qml:114
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Outline"
+msgstr "Уклони обрис"
+
+#: qml/panels/ShapeFormattingPanel.qml:125
+#, kde-format
+msgctxt "@option:check"
+msgid "Shadow"
+msgstr "Сијенка"
+
+#: qml/panels/TextFormattingPanel.qml:39
+#, kde-format
+msgctxt "@action:button"
+msgid "Go Back"
+msgstr "Иди назад"
+
+#: qml/panels/TextFormattingPanel.qml:68
+#, kde-format
+msgctxt "@option:radio"
+msgid "Text"
+msgstr "Текст"
+
+#: qml/panels/TextFormattingPanel.qml:71
+#, kde-format
+msgctxt "@option:radio"
+msgid "Paragraph"
+msgstr "Пасус"
+
+#: qml/panels/TextFormattingPanel.qml:102
+#, kde-format
+msgctxt "@title"
+msgid "Format"
+msgstr "Формат"
+
+#: qml/panels/TextFormattingPanel.qml:117
+#, kde-format
+msgctxt "@action:button"
+msgid "Bold"
+msgstr "Подебљано"
+
+#: qml/panels/TextFormattingPanel.qml:123
+#, kde-format
+msgctxt "@action:button"
+msgid "Italic"
+msgstr "Курзив"
+
+#: qml/panels/TextFormattingPanel.qml:129
+#, kde-format
+msgctxt "@action:button"
+msgid "Underline"
+msgstr "Подвучено"
+
+#: qml/panels/TextFormattingPanel.qml:135
+#, kde-format
+msgctxt "@action:button"
+msgid "Strikethrough"
+msgstr "Прецртано"
+
+#: qml/panels/TextFormattingPanel.qml:148
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Font"
+msgstr "Фонт"
+
+#: qml/panels/TextFormattingPanel.qml:165
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Size"
+msgstr "Величина"
+
+#: qml/panels/TextFormattingPanel.qml:180
+#, kde-format
+msgctxt "@action:button"
+msgid "Text Color"
+msgstr "Боја текста"
+
+#: qml/panels/TextFormattingPanel.qml:192
+#, kde-format
+msgctxt "@action:button"
+msgid "Highlight Color"
+msgstr "Боја истицања"
+
+#: qml/panels/TextFormattingPanel.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Highlight"
+msgstr "Уклони истицање"
+
+#: qml/panels/TextFormattingPanel.qml:217
+#, kde-format
+msgctxt "@action:button"
+msgid "Paragraph Styles"
+msgstr "Стилови пасуса"
+
+#: qml/panels/TextFormattingPanel.qml:227
+#, kde-format
+msgctxt "@action:button"
+msgid "Align Left"
+msgstr "Поравнај лијево"
+
+#: qml/panels/TextFormattingPanel.qml:233
+#, kde-format
+msgctxt "@action:button"
+msgid "Align Center"
+msgstr "Поравнај по средини"
+
+#: qml/panels/TextFormattingPanel.qml:239
+#, kde-format
+msgctxt "@action:button"
+msgid "Align Right"
+msgstr "Поравнај десно"
+
+#: qml/panels/TextFormattingPanel.qml:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Justify"
+msgstr "Развуци"
+
+#: qml/panels/TextFormattingPanel.qml:258
+#, kde-format
+msgctxt "@action:button"
+msgid "Decrease Indent"
+msgstr "Смањи увлачење"
+
+#: qml/panels/TextFormattingPanel.qml:264
+#, kde-format
+msgctxt "@action:button"
+msgid "Increase Indent"
+msgstr "Повећај увлачење"
+
+#: qml/panels/TextFormattingPanel.qml:274
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "No List"
+msgstr "Без списка"
+
+#: qml/panels/TextFormattingPanel.qml:275
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "• Bullets"
+msgstr "• Предзнаци"
+
+#: qml/panels/TextFormattingPanel.qml:276
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "- Dashes"
+msgstr "- Цртице"
+
+#: qml/panels/TextFormattingPanel.qml:277
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "1. Numbers"
+msgstr "1. Бројеви"
+
+#: qml/panels/TextFormattingPanel.qml:278
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "A. Letters"
+msgstr "A. Слова"
+
+#: qml/panels/TextFormattingPanel.qml:314 qml/panels/TextStylePanel.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Paragraph Styles"
+msgstr "Стилови пасуса"
+
+#: qml/PresentationDJMode.qml:60
+#, kde-format
+msgctxt "@title"
+msgid "Slide %1 of %2"
+msgstr "Слајд %1 од %2"
+
+#: qml/PresentationDJMode.qml:64
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Previous Slide"
+msgstr "Претходни слајд"
+
+#: qml/PresentationDJMode.qml:71
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Next Slide"
+msgstr "Сљедећи слајд"
+
+#: qml/PresentationDJMode.qml:82
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Pointer"
+msgstr "Показивач"
+
+#: qml/PresentationDJMode.qml:90
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Highlighter"
+msgstr "Истицач"
+
+#: qml/PresentationDJMode.qml:99
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "End Presentation"
+msgstr "Заврши презентацију"
+
+#: qml/PresentationDJMode.qml:170
+#, kde-format
+msgctxt "@title:group"
+msgid "Next Slide"
+msgstr "Сљедећи слајд"
+
+#: qml/PresentationDJMode.qml:184
+#, kde-format
+msgctxt "@info"
+msgid "End of the presentation"
+msgstr "Крај презентације"
+
+#: qml/PresentationDJMode.qml:200
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Time elapsed. Click to reset."
+msgstr "Протекло вријеме. Кликните да га ресетујете."
+
+#: qml/PresentationDJMode.qml:216
+#, kde-format
+msgctxt "@title:window"
+msgid "Presentation"
+msgstr "Презентација"
+
+#: qml/SheetsDocumentPage.qml:92
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Cell"
+msgstr "Ћелија"
+
+#: qml/SheetsDocumentPage.qml:93
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Type a cell, such as B5, to go to it"
+msgstr "Унесите ћелију, на примјер B5, да бисте отишли на њу"
+
+#: qml/SheetsDocumentPage.qml:120
+#, kde-format
+msgctxt "@label formula bar, short for function"
+msgid "fx"
+msgstr "fx"
+
+#: qml/SheetsDocumentPage.qml:131
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Cell contents or formula"
+msgstr "Садржај ћелије или формула"
+
+#: qml/SheetsDocumentPage.qml:132
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Cell contents"
+msgstr "Садржај ћелије"
+
+#: qml/SheetsDocumentPage.qml:151
+#, kde-format
+msgctxt "@action:button Discard what was typed in the cell"
+msgid "Cancel"
+msgstr "Одустани"
+
+#: qml/SheetsDocumentPage.qml:163
+#, kde-format
+msgctxt "@action:button Keep what was typed in the cell"
+msgid "Accept"
+msgstr "Прихвати"
+
+#: qml/StageDocumentPage.qml:125
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Slide %1"
+msgstr "Слајд %1"
+
+#: qml/WelcomePage.qml:61 qml/WelcomePage.qml:286
+#, kde-format
+msgctxt "@info"
+msgid "Could not save the document."
+msgstr "Не могу да сачувам документ."
+
+#: qml/WelcomePage.qml:86
+#, kde-format
+msgctxt "@info"
+msgid "The document is damaged or in an unsupported format."
+msgstr "Документ је оштећен или је у неподржаном формату."
+
+#: qml/WelcomePage.qml:138
+#, kde-format
+msgctxt "@title"
+msgid "Calligra Gemini"
+msgstr "Калигра Gemini"
+
+#: qml/WelcomePage.qml:190
+#, kde-format
+msgctxt "@title:group"
+msgid "Open"
+msgstr "Отварање"
+
+#: qml/WelcomePage.qml:194
+#, kde-format
+msgctxt "@action:button"
+msgid "Recent Documents"
+msgstr "Недавни документи"
+
+#: qml/WelcomePage.qml:199
+#, kde-format
+msgctxt "@action:button"
+msgid "Library"
+msgstr "Библиотека"
+
+#: qml/WelcomePage.qml:203
+#, kde-format
+msgctxt "@title:group"
+msgid "Create New"
+msgstr "Стварање"
+
+#: qml/WelcomePage.qml:207
+#, kde-format
+msgctxt "@action:button"
+msgid "Document"
+msgstr "Документ"
+
+#: qml/WelcomePage.qml:212
+#, kde-format
+msgctxt "@action:button"
+msgid "Presentation"
+msgstr "Презентација"
+
+#: qml/WelcomePage.qml:217
+#, kde-format
+msgctxt "@action:button"
+msgid "Spreadsheet"
+msgstr "Табеларни прорачун"
+
+#: qml/WelcomePage.qml:267
+#, kde-format
+msgctxt "@title:window"
+msgid "Open Document"
+msgstr "Отварање документа"
+
+#: qml/WelcomePage.qml:277
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Document"
+msgstr "Уписивање документа"
+
+#: qml/WelcomePage.qml:295
+#, kde-format
+msgctxt "@title:window"
+msgid "Export as PDF"
+msgstr "Извоз у ПДФ"
+
+#: qml/WelcomePage.qml:298
+#, kde-format
+msgctxt "@item:inlistbox file dialog filter"
+msgid "PDF Documents (*.pdf)"
+msgstr "документи формата ПДФ (*.pdf)"
+
+#: qml/WelcomePage.qml:301
+#, kde-format
+msgctxt "@info"
+msgid "Exported to %1"
+msgstr "Извезено у %1"
+
+#: qml/WelcomePage.qml:303
+#, kde-format
+msgctxt "@info"
+msgid "Could not export the document."
+msgstr "Не могу да извезем документ."
+
+#: qml/WelcomePage.qml:313
+#, kde-format
+msgctxt "@title:dialog %1 is a file name"
+msgid "Could Not Open “%1”"
+msgstr "Не могу да отворим „%1“"
+
+#: qml/WelcomePage.qml:316
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove from Recent Documents"
+msgstr "Уклони из недавних докумената"
+
+#: qml/welcomepages/CustomDocWords.qml:46
+#, kde-format
+msgctxt "@title"
+msgid "Create Custom Document"
+msgstr "Стварање посебног документа"
+
+#: qml/welcomepages/CustomDocWords.qml:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Document"
+msgstr "Направи документ"
+
+#: qml/welcomepages/CustomDocWords.qml:58
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "Custom"
+msgstr "посебна"
+
+#: qml/welcomepages/CustomDocWords.qml:59
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "Screen"
+msgstr "екран"
+
+#: qml/welcomepages/CustomDocWords.qml:60
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A0"
+msgstr "ИСО А0"
+
+#: qml/welcomepages/CustomDocWords.qml:61
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A1"
+msgstr "ИСО А1"
+
+#: qml/welcomepages/CustomDocWords.qml:62
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A2"
+msgstr "ИСО А2"
+
+#: qml/welcomepages/CustomDocWords.qml:63
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A3"
+msgstr "ИСО А3"
+
+#: qml/welcomepages/CustomDocWords.qml:64
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A4"
+msgstr "ИСО А4"
+
+#: qml/welcomepages/CustomDocWords.qml:65
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A5"
+msgstr "ИСО А5"
+
+#: qml/welcomepages/CustomDocWords.qml:66
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A6"
+msgstr "ИСО А6"
+
+#: qml/welcomepages/CustomDocWords.qml:67
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A7"
+msgstr "ИСО А7"
+
+#: qml/welcomepages/CustomDocWords.qml:68
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A8"
+msgstr "ИСО А8"
+
+#: qml/welcomepages/CustomDocWords.qml:69
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A9"
+msgstr "ИСО А9"
+
+#: qml/welcomepages/CustomDocWords.qml:70
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B0"
+msgstr "ИСО Б0"
+
+#: qml/welcomepages/CustomDocWords.qml:71
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B1"
+msgstr "ИСО Б1"
+
+#: qml/welcomepages/CustomDocWords.qml:72
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B2"
+msgstr "ИСО Б2"
+
+#: qml/welcomepages/CustomDocWords.qml:73
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B3"
+msgstr "ИСО Б3"
+
+#: qml/welcomepages/CustomDocWords.qml:74
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B4"
+msgstr "ИСО Б4"
+
+#: qml/welcomepages/CustomDocWords.qml:75
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B5"
+msgstr "ИСО Б5"
+
+#: qml/welcomepages/CustomDocWords.qml:76
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B6"
+msgstr "ИСО Б6"
+
+#: qml/welcomepages/CustomDocWords.qml:77
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B10"
+msgstr "ИСО Б10"
+
+#: qml/welcomepages/CustomDocWords.qml:78
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO C5"
+msgstr "ИСО Ц5"
+
+#: qml/welcomepages/CustomDocWords.qml:79
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO DL"
+msgstr "ИСО ДЛ"
+
+#: qml/welcomepages/CustomDocWords.qml:80
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Letter"
+msgstr "САД летер"
+
+#: qml/welcomepages/CustomDocWords.qml:81
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Legal"
+msgstr "САД легал"
+
+#: qml/welcomepages/CustomDocWords.qml:82
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Executive"
+msgstr "САД егзекутив"
+
+#: qml/welcomepages/CustomDocWords.qml:83
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Folio"
+msgstr "САД фолио"
+
+#: qml/welcomepages/CustomDocWords.qml:84
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Ledger"
+msgstr "САД леџер"
+
+#: qml/welcomepages/CustomDocWords.qml:85
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Tabloid"
+msgstr "САД таблоид"
+
+#: qml/welcomepages/CustomDocWords.qml:86
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Common 10"
+msgstr "САД обични 10"
+
+#: qml/welcomepages/CustomDocWords.qml:100
+#, kde-format
+msgctxt "@label:spinbox value in millimeters"
+msgid "%1 mm"
+msgstr "%1 mm"
+
+#: qml/welcomepages/CustomDocWords.qml:112
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Unit:"
+msgstr "Јединице:"
+
+#: qml/welcomepages/CustomDocWords.qml:116
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Millimeters (mm)"
+msgstr "милиметри (mm)"
+
+#: qml/welcomepages/CustomDocWords.qml:117
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Centimeters (cm)"
+msgstr "центиметри (cm)"
+
+#: qml/welcomepages/CustomDocWords.qml:118
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Decimeters (dm)"
+msgstr "дециметри (dm)"
+
+#: qml/welcomepages/CustomDocWords.qml:119
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Inches (in)"
+msgstr "инчи (in)"
+
+#: qml/welcomepages/CustomDocWords.qml:120
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Pica (pi)"
+msgstr "пике (pi)"
+
+#: qml/welcomepages/CustomDocWords.qml:121
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Cicero (cc)"
+msgstr "цицеро (cc)"
+
+#: qml/welcomepages/CustomDocWords.qml:122
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Points (pt)"
+msgstr "тачке (pt)"
+
+#: qml/welcomepages/CustomDocWords.qml:129
+#, kde-format
+msgctxt "@title:group"
+msgid "Page"
+msgstr "Страница"
+
+#: qml/welcomepages/CustomDocWords.qml:135
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Size:"
+msgstr "Величина:"
+
+#: qml/welcomepages/CustomDocWords.qml:142
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Width:"
+msgstr "Ширина:"
+
+#: qml/welcomepages/CustomDocWords.qml:150
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Height:"
+msgstr "Висина:"
+
+#: qml/welcomepages/CustomDocWords.qml:156
+#, kde-format
+msgctxt "@label"
+msgid "Orientation:"
+msgstr "Усмјерење:"
+
+#: qml/welcomepages/CustomDocWords.qml:160
+#, kde-format
+msgctxt "@option:radio page orientation"
+msgid "Portrait"
+msgstr "Портрет"
+
+#: qml/welcomepages/CustomDocWords.qml:164
+#, kde-format
+msgctxt "@option:radio page orientation"
+msgid "Landscape"
+msgstr "Пејзаж"
+
+#: qml/welcomepages/CustomDocWords.qml:168
+#, kde-format
+msgctxt "@label"
+msgid "Pages:"
+msgstr "Странице:"
+
+#: qml/welcomepages/CustomDocWords.qml:171
+#, kde-format
+msgctxt "@option:radio"
+msgid "Single sided"
+msgstr "Једнострано"
+
+#: qml/welcomepages/CustomDocWords.qml:176
+#, kde-format
+msgctxt "@option:radio"
+msgid "Facing"
+msgstr "Наспрамно"
+
+#: qml/welcomepages/CustomDocWords.qml:182
+#, kde-format
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Колоне"
+
+#: qml/welcomepages/CustomDocWords.qml:188
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Number of columns:"
+msgstr "Број колона:"
+
+#: qml/welcomepages/CustomDocWords.qml:196
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing:"
+msgstr "Размак:"
+
+#: qml/welcomepages/CustomDocWords.qml:203
+#, kde-format
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Маргине"
+
+#: qml/welcomepages/CustomDocWords.qml:209
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Top:"
+msgstr "Горе:"
+
+#: qml/welcomepages/CustomDocWords.qml:215
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Bottom:"
+msgstr "Доље:"
+
+#: qml/welcomepages/CustomDocWords.qml:221
+#, kde-format
+msgctxt "@label:spinbox page margin"
+msgid "Binding:"
+msgstr "Уз повез:"
+
+#: qml/welcomepages/CustomDocWords.qml:221
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Left:"
+msgstr "Лијево:"
+
+#: qml/welcomepages/CustomDocWords.qml:227
+#, kde-format
+msgctxt "@label:spinbox page margin"
+msgid "Outside:"
+msgstr "Споља:"
+
+#: qml/welcomepages/CustomDocWords.qml:227
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Right:"
+msgstr "Десно:"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:21
+#, kde-format
+msgctxt "@title"
+msgid "Open From Your Library"
+msgstr "Отварање из библиотеке"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:27
+#: qml/welcomepages/WelcomePageRecent.qml:22
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Other…"
+msgstr "Отвори други…"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:32
+#, kde-format
+msgctxt "@action:button"
+msgid "Text Documents"
+msgstr "Текстуални документи"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Presentations"
+msgstr "Презентације"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:50
+#, kde-format
+msgctxt "@action:button"
+msgid "Spreadsheets"
+msgstr "Табеларни прорачуни"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:72
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No text documents"
+msgstr "Нема текстуалних докумената"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:74
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No presentations"
+msgstr "Нема презентација"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:76
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No spreadsheets"
+msgstr "Нема табеларних прорачуна"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:78
+#, kde-format
+msgctxt "@info:placeholder %1 is a folder"
+msgid "Add some to your Documents folder (%1)"
+msgstr "Додајте их у фасциклу са документима (%1)"
+
+#: qml/welcomepages/WelcomePageRecent.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Recent Documents"
+msgstr "Недавни документи"
+
+#: qml/welcomepages/WelcomePageRecent.qml:42
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No recent documents"
+msgstr "Нема недавних докумената"
+
+#: qml/welcomepages/WelcomePageRecent.qml:43
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Documents you open will show up here"
+msgstr "Овдје ће се појављивати документи које отворите"
+
+#: qml/welcomepages/WelcomePageSheets.qml:15
+#, kde-format
+msgctxt "@title"
+msgid "Create a Spreadsheet"
+msgstr "Стварање табеларног прорачуна"
+
+#: qml/welcomepages/WelcomePageSheets.qml:18
+#, kde-format
+msgctxt "@action:button"
+msgid "Empty Spreadsheet"
+msgstr "Празан табеларни прорачун"
+
+#: qml/welcomepages/WelcomePageStage.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Pick a Presentation Template"
+msgstr "Избор шаблона презентације"
+
+#: qml/welcomepages/WelcomePageWords.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Create a Text Document"
+msgstr "Стварање текстуалног документа"
+
+#: qml/welcomepages/WelcomePageWords.qml:21
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Custom Document…"
+msgstr "Направи посебан документ…"
+
+#: qml/WordsDocumentPage.qml:131
+#, kde-format
+msgctxt "@info:tooltip page number"
+msgid "Page %1"
+msgstr "Страница %1"
+
+#: ShapeFormat.cpp:260
+msgctxt "(qtundo-format)"
+msgid "Insert Image"
+msgstr "Уметни слику"
+
+#: thumbnailhelper.cpp:41
+#, kde-format
+msgid "Calligra Gemini Thumbnailer"
+msgstr "Прављење сличица за Калигру Gemini"
+
+#: thumbnailhelper.cpp:55
+#, kde-format
+msgid "Document to thumbnail"
+msgstr "Документ за који се прави сличица"
+
+#: thumbnailhelper.cpp:56
+#, kde-format
+msgid "The full path for the thumbnail file"
+msgstr "Пуна путања фајла сличице"
+
+#: thumbnailhelper.cpp:57
+#, kde-format
+msgid "The width in pixels of the thumbnail"
+msgstr "Ширина сличице у пикселима"
+
+#: thumbnailhelper.cpp:58
+#, kde-format
+msgid "The height in pixels of the thumbnail"
+msgstr "Висина сличице у пикселима"

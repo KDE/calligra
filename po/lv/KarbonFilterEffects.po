@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -88,7 +88,7 @@ msgstr "Rotēt toni"
 #: ColorMatrixEffectConfigWidget.cpp:32
 #, kde-format
 msgid "Luminance to alpha"
-msgstr "Spilgtums uz alfa"
+msgstr "Spožums uz alfa"
 
 #: ColorMatrixEffectConfigWidget.cpp:51
 #, kde-format

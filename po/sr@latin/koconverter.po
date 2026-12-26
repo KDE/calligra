@@ -1,0 +1,136 @@
+# translation of koconverter.po to Srpski
+# translation of koconverter.po to Serbian
+#
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2005.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2004.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: koconverter\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.9.1\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Časlav Ilić,Nemanja Hiršl"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "caslav.ilic@gmx.net,nemhirsl@gmail.com"
+
+#: calligraconverter.cpp:179
+#, kde-format
+msgid "CalligraConverter"
+msgstr "CalligraConverter"
+
+#: calligraconverter.cpp:181
+#, kde-format
+msgid "Calligra Document Converter"
+msgstr "Pretvarač dokumenata Calligre"
+
+#: calligraconverter.cpp:183
+#, kde-format
+msgid "Copyright 2001-%1 Calligra developers"
+msgstr "© 2001–%1, programeri Calligre"
+
+#: calligraconverter.cpp:184
+#, kde-format
+msgid "David Faure"
+msgstr "David For"
+
+#: calligraconverter.cpp:185
+#, kde-format
+msgid "Nicolas Goutte"
+msgstr "Nikola Gut"
+
+#: calligraconverter.cpp:186
+#, kde-format
+msgid "Dan Leinir Turthra Jensen"
+msgstr "Dan Lejnir Turtra Jensen"
+
+#: calligraconverter.cpp:193
+#, kde-format
+msgid "Input file"
+msgstr "Ulazni fajl"
+
+#: calligraconverter.cpp:194
+#, kde-format
+msgid "Output file"
+msgstr "Izlazni fajl"
+
+#: calligraconverter.cpp:195
+#, kde-format
+msgid "Make a backup of the destination file"
+msgstr "Napravi rezervnu kopiju odredišnog fajla"
+
+#: calligraconverter.cpp:196
+#, kde-format
+msgid "Batch mode: do not show dialogs"
+msgstr "Paketni režim: ne prikazuj dijaloge"
+
+#: calligraconverter.cpp:197
+#, kde-format
+msgid "Interactive mode: show dialogs (default)"
+msgstr "Interaktivni režim: prikazuj dijaloge (podrazumevano)"
+
+#: calligraconverter.cpp:198
+#, kde-format
+msgid "Mimetype of the output file"
+msgstr "MIME tip izlaznog fajla"
+
+#: calligraconverter.cpp:202
+#, kde-format
+msgid "The print orientation. This could be either Portrait or Landscape."
+msgstr ""
+"Usmerenje pri štampanju. Može biti Portrait (portret) ili Landscape (pejzaž)."
+
+#: calligraconverter.cpp:205
+#, kde-format
+msgid "The paper size. A4, Legal, Letter, ..."
+msgstr "Veličina papira. A4, Legal, Letter, ..."
+
+#: calligraconverter.cpp:207
+#, kde-format
+msgid "The size of the paper margin. By default this is 0.2."
+msgstr "Veličina margine papira. Podrazumevano je 0.2."
+
+#: calligraconverter.cpp:215
+#, kde-format
+msgid "Two arguments required"
+msgstr "Potrebna su dva argumenta"
+
+#: calligraconverter.cpp:243
+#, kde-format
+msgid "Mimetype for input file %1 not found!"
+msgstr "MIME tip za ulazni fajl %1 nije nađen!"
+
+#: calligraconverter.cpp:252
+#, kde-format
+msgid "Mimetype not found %1"
+msgstr "MIME tip nije nađen %1"
+
+#: calligraconverter.cpp:258
+#, kde-format
+msgid "Mimetype not found, try using the -mimetype option"
+msgstr "MIME tip nije nađen, pokušajte opcijom -mimetype"
+
+#: calligraconverter.cpp:282
+#, kde-format
+msgid "*** The conversion failed! ***"
+msgstr "*** Konverzija nije uspela! ***"

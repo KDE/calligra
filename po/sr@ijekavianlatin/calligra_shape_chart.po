@@ -1,0 +1,1844 @@
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: ChartShape\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavianlatin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Nemanja Hiršl"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "nemhirsl@gmail.com"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
+#: AxesConfigWidget.cpp:77 AxesConfigWidget.cpp:83 LegendConfigWidget.ui:33
+#, kde-format
+msgid "Start"
+msgstr "početak"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
+#: AxesConfigWidget.cpp:78 AxesConfigWidget.cpp:82 LegendConfigWidget.ui:43
+#, kde-format
+msgid "End"
+msgstr "kraj"
+
+#: AxesConfigWidget.cpp:80
+#, kde-format
+msgid "Near-axis"
+msgstr "uz osu"
+
+#: AxesConfigWidget.cpp:81
+#, kde-format
+msgid "Other-side"
+msgstr "s druge strane"
+
+#: AxesConfigWidget.cpp:245 AxesConfigWidget.cpp:253 ChartTool.cpp:918
+#: DataSetConfigWidget.cpp:345
+#, kde-format
+msgid "Axistitle"
+msgstr "Naslov ose"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShow)
+#: AxesConfigWidget.ui:45
+#, kde-format
+msgid "Show Axis"
+msgstr "Prikaži osu"
+
+#. i18n: ectx: property (text), widget (QToolButton, axisScalingButton)
+#: AxesConfigWidget.ui:58
+#, kde-format
+msgid "Scale"
+msgstr "Skala"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShowLabels)
+#: AxesConfigWidget.ui:65
+#, kde-format
+msgid "Show Labels"
+msgstr "Prikaži etikete"
+
+#. i18n: ectx: property (text), widget (QToolButton, axisEditFontButton)
+#: AxesConfigWidget.ui:72
+#, kde-format
+msgid "Font"
+msgstr "Font"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShowMajorGridLines)
+#: AxesConfigWidget.ui:81
+#, kde-format
+msgid "Show Major Grid"
+msgstr "Prikaži glavnu mrežu"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShowMinorGridLines)
+#: AxesConfigWidget.ui:88
+#, kde-format
+msgid "Show Minor Grid"
+msgstr "Prikaži sporednu mrežu"
+
+#. i18n: ectx: property (text), widget (QLabel, barPropertiesLabel)
+#: AxesConfigWidget.ui:119
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"size:8pt; font-weight:600;\">Bar Properties</span></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"size:8pt; font-weight:600;\">Svojstva traka</span></p></body></html>"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, explodeFactor)
+#. i18n: ectx: property (suffix), widget (QSpinBox, gapBetweenBars)
+#. i18n: ectx: property (suffix), widget (QSpinBox, gapBetweenSets)
+#: AxesConfigWidget.ui:132 AxesConfigWidget.ui:174 PieConfigWidget.ui:39
+#: widgets/RingConfigWidget.ui:147
+#, no-c-format, kde-format
+msgid "%"
+msgstr "%"
+
+#. i18n: ectx: property (text), widget (QLabel, gapBetweenSetsLabel)
+#: AxesConfigWidget.ui:154
+#, kde-format
+msgid "Gap Between Sets"
+msgstr "Razmak između skupova"
+
+#. i18n: ectx: property (text), widget (QLabel, gapBetweenBarsLabel)
+#: AxesConfigWidget.ui:167
+#, kde-format
+msgid "Gap Between Bars"
+msgstr "Razmak između traka"
+
+#. i18n: ectx: property (text), widget (QCheckBox, axisShowTitle)
+#: AxesConfigWidget.ui:193
+#, kde-format
+msgid "Show Title"
+msgstr "Prikaži naslov"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, axes)
+#: AxesConfigWidget.ui:201
+#, kde-format
+msgid "Primary X Axis"
+msgstr "primarna X osa"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, dataSetAxes)
+#. i18n: ectx: property (text), item, widget (QComboBox, axes)
+#: AxesConfigWidget.ui:206 DataSetConfigWidget.ui:95
+#, kde-format
+msgid "Primary Y Axis"
+msgstr "primarna Y osa"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, axes)
+#: AxesConfigWidget.ui:211
+#, kde-format
+msgid "Secondary X Axis"
+msgstr "sekundarna X osa"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, dataSetAxes)
+#. i18n: ectx: property (text), item, widget (QComboBox, axes)
+#: AxesConfigWidget.ui:216 DataSetConfigWidget.ui:100
+#, kde-format
+msgid "Secondary Y Axis"
+msgstr "sekundarna Y osa"
+
+#: ChartShape.cpp:300
+#, kde-format
+msgid "Plugin Missing"
+msgstr "Nedostaje priključak"
+
+#: ChartShape.cpp:300
+#, kde-format
+msgid ""
+"The plugin needed for displaying text labels in a chart is not available."
+msgstr ""
+"Priključak potreban za prikazivanje tekstualnih etiketa na grafikonu nije "
+"dostupan."
+
+#: ChartShape.cpp:304
+#, kde-format
+msgid ""
+"The plugin needed for displaying text labels is not compatible with the "
+"current version of the chart Flake shape."
+msgstr ""
+"Priključak potreban za prikazivanje tekstualnih etiketa nije saglasan sa "
+"tekućim izdanjem oblika grafikona za Flake."
+
+#: ChartShape.cpp:305
+#, kde-format
+msgid "Plugin Incompatible"
+msgstr "Nesaglasan priključak"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showTitle)
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: ChartShape.cpp:323 LegendConfigWidget.ui:123 TitlesConfigWidget.ui:44
+#, kde-format
+msgid "Title"
+msgstr "Naslov"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showSubTitle)
+#: ChartShape.cpp:353 TitlesConfigWidget.ui:85
+#, kde-format
+msgid "Subtitle"
+msgstr "Podnaslov"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showFooter)
+#: ChartShape.cpp:383 TitlesConfigWidget.ui:126
+#, kde-format
+msgid "Footer"
+msgstr "Podnožje"
+
+#: ChartShape.cpp:766
+#, kde-format
+msgid ""
+"This document contains an external link to a remote document\n"
+"%1"
+msgstr ""
+"Ovaj dokument sadrži spoljašnju vezu ka udaljenom dokumentu\n"
+"%1"
+
+#: ChartShape.cpp:767
+#, kde-format
+msgid "Confirmation Required"
+msgstr "Potrebna je potvrda"
+
+#: ChartShape.cpp:768
+#, kde-format
+msgid "Download"
+msgstr "Preuzmi"
+
+#: ChartShape.cpp:769
+#, kde-format
+msgid "Skip"
+msgstr "Preskoči"
+
+#: ChartShapeFactory.cpp:55
+#, kde-format
+msgid "Chart"
+msgstr "Grafikon"
+
+#: ChartShapeFactory.cpp:58
+#, kde-format
+msgid "Business charts"
+msgstr "Poslovni grafikoni"
+
+#: ChartShapeFactory.cpp:77 DataSetConfigWidget.cpp:199
+#: PlotAreaConfigWidget.cpp:230
+#, kde-format
+msgid "Bar Chart"
+msgstr "Trakasti grafikon"
+
+#: ChartShapeFactory.cpp:78
+#, kde-format
+msgid "Normal bar chart"
+msgstr "Običan trakasti grafikon"
+
+#: ChartShapeFactory.cpp:88
+#, kde-format
+msgid "Stacked Bar Chart"
+msgstr "Naslagan trakasti grafikon"
+
+#: ChartShapeFactory.cpp:89
+#, kde-format
+msgid "Stacked bar chart"
+msgstr "Naslagan trakasti grafikon"
+
+#: ChartShapeFactory.cpp:99
+#, kde-format
+msgid "Percent Bar Chart"
+msgstr "Procentni trakasti grafikon"
+
+#: ChartShapeFactory.cpp:100
+#, kde-format
+msgid "Percent bar chart"
+msgstr "Procentni trakasti grafikon"
+
+#: ChartShapeFactory.cpp:110 DataSetConfigWidget.cpp:204
+#: PlotAreaConfigWidget.cpp:236
+#, kde-format
+msgid "Line Chart"
+msgstr "Linijski grafikon"
+
+#: ChartShapeFactory.cpp:111
+#, kde-format
+msgid "Normal line chart"
+msgstr "Običan linijski grafikon"
+
+#: ChartShapeFactory.cpp:121
+#, kde-format
+msgid "Stacked Line Chart"
+msgstr "Naslagan linijski grafikon"
+
+#: ChartShapeFactory.cpp:122
+#, kde-format
+msgid "Stacked line chart"
+msgstr "Naslagan linijski grafikon"
+
+#: ChartShapeFactory.cpp:132
+#, kde-format
+msgid "Percent Line Chart"
+msgstr "Procentni linijski grafikon"
+
+#: ChartShapeFactory.cpp:133
+#, kde-format
+msgid "Percent line chart"
+msgstr "Procentni linijski grafikon"
+
+#: ChartShapeFactory.cpp:143 DataSetConfigWidget.cpp:209
+#: PlotAreaConfigWidget.cpp:242
+#, kde-format
+msgid "Area Chart"
+msgstr "Površinski grafikon"
+
+#: ChartShapeFactory.cpp:144
+#, kde-format
+msgid "Normal area chart"
+msgstr "Običan površinski grafikon"
+
+#: ChartShapeFactory.cpp:154
+#, kde-format
+msgid "Stacked Area Chart"
+msgstr "Naslagan površinski grafikon"
+
+#: ChartShapeFactory.cpp:155
+#, kde-format
+msgid "Stacked area chart"
+msgstr "Naslagan površinski grafikon"
+
+#: ChartShapeFactory.cpp:165
+#, kde-format
+msgid "Percent Area Chart"
+msgstr "Procentni površinski grafikon"
+
+#: ChartShapeFactory.cpp:166
+#, kde-format
+msgid "Percent area chart"
+msgstr "Procentni površinski grafikon"
+
+#: ChartShapeFactory.cpp:176 DataSetConfigWidget.cpp:214
+#: PlotAreaConfigWidget.cpp:250
+#, kde-format
+msgid "Pie Chart"
+msgstr "Pitasti grafikon"
+
+#: ChartShapeFactory.cpp:177
+#, kde-format
+msgid "Pie chart"
+msgstr "Pitasti grafikon"
+
+#: ChartShapeFactory.cpp:187 DataSetConfigWidget.cpp:215
+#: PlotAreaConfigWidget.cpp:251
+#, kde-format
+msgid "Ring Chart"
+msgstr "Prstenasti grafikon"
+
+#: ChartShapeFactory.cpp:188
+#, kde-format
+msgid "Ring chart"
+msgstr "Prstenasti grafikon"
+
+#: ChartShapeFactory.cpp:198 DataSetConfigWidget.cpp:226
+#: PlotAreaConfigWidget.cpp:264
+#, kde-format
+msgid "Bubble Chart"
+msgstr "Mjehurasti grafikon"
+
+#: ChartShapeFactory.cpp:199
+#, kde-format
+msgid "Bubble chart"
+msgstr "Mjehurasti grafikon"
+
+#: ChartShapeFactory.cpp:209 DataSetConfigWidget.cpp:228
+#: PlotAreaConfigWidget.cpp:263
+#, kde-format
+msgid "Scatter Chart"
+msgstr "Rasuti grafikon"
+
+#: ChartShapeFactory.cpp:210
+#, kde-format
+msgid "Scatter chart"
+msgstr "Rasuti grafikon"
+
+#: ChartShapeFactory.cpp:220
+#, kde-format
+msgid "Radar Chart"
+msgstr "Radarski grafikon"
+
+#: ChartShapeFactory.cpp:221
+#, kde-format
+msgid "Radar chart"
+msgstr "Radarski grafikon"
+
+#: ChartShapeFactory.cpp:231
+#, kde-format
+msgid "Filled Radar Chart"
+msgstr "Popunjeni radarski grafikon"
+
+#: ChartShapeFactory.cpp:232
+#, kde-format
+msgid "Filled radar chart"
+msgstr "Popunjeni radarski grafikon"
+
+#: ChartShapeFactory.cpp:242
+#, kde-format
+msgid "Candle Stick Stock Chart"
+msgstr "Berzanski grafikon sa svijećama"
+
+#: ChartShapeFactory.cpp:243
+#, kde-format
+msgid "Japanese candle stick stock chart"
+msgstr "Berzanski grafikon sa japanskim svijećama"
+
+#: ChartShapeFactory.cpp:253
+#, kde-format
+msgid "OHLC Stock Chart"
+msgstr "OHLC berzanski grafikon"
+
+#: ChartShapeFactory.cpp:254
+#, kde-format
+msgid "Open High Low Close stock chart"
+msgstr "Berzanski grafikon otvaranje–najviša–najniža–zatvaranje"
+
+#: ChartShapeFactory.cpp:264
+#, kde-format
+msgid "HLC Stock Chart"
+msgstr "HLC berzanski grafikon"
+
+#: ChartShapeFactory.cpp:265
+#, kde-format
+msgid "High Low Close stock chart"
+msgstr "Berzanski grafikon najviša–najniža–zatvaranje"
+
+#: ChartShapeFactory.cpp:358 ChartShapeFactory.cpp:548
+#: ChartShapeFactory.cpp:631
+#, kde-format
+msgid "January"
+msgstr "januar"
+
+#: ChartShapeFactory.cpp:359 ChartShapeFactory.cpp:549
+#: ChartShapeFactory.cpp:632
+#, kde-format
+msgid "July"
+msgstr "jul"
+
+#: ChartShapeFactory.cpp:360 ChartShapeFactory.cpp:550
+#: ChartShapeFactory.cpp:633
+#, kde-format
+msgid "December"
+msgstr "decembar"
+
+#: ChartShapeFactory.cpp:363 ChartShapeFactory.cpp:364
+#: ChartShapeFactory.cpp:365 ChartShapeFactory.cpp:366
+#: ChartShapeFactory.cpp:553 ChartShapeFactory.cpp:554
+#: ChartShapeFactory.cpp:555 ChartShapeFactory.cpp:556
+#: ChartShapeFactory.cpp:636 ChartShapeFactory.cpp:637
+#: dialogs/BubbleDataEditor.cpp:70 dialogs/ScatterDataEditor.cpp:75
+#, kde-format
+msgid "Column %1"
+msgstr "Kolona %1"
+
+#: ChartShapeFactory.cpp:390
+#, kde-format
+msgid "Month"
+msgstr "Mjesec"
+
+#: ChartShapeFactory.cpp:392
+#, kde-format
+msgid "Growth in %"
+msgstr "Rast u %"
+
+#: ChartShapeFactory.cpp:454
+#, kde-format
+msgid "Share A"
+msgstr "Akcija A"
+
+#: ChartShapeFactory.cpp:455
+#, kde-format
+msgid "Share B"
+msgstr "Akcija B"
+
+#: ChartShapeFactory.cpp:456
+#, kde-format
+msgid "Share C"
+msgstr "Akcija V"
+
+#: ChartShapeFactory.cpp:459
+#, kde-format
+msgid "Open"
+msgstr "Otvaranje"
+
+#: ChartShapeFactory.cpp:460
+#, kde-format
+msgid "High"
+msgstr "Najviša"
+
+#: ChartShapeFactory.cpp:461
+#, kde-format
+msgid "Low"
+msgstr "Najniža"
+
+#: ChartShapeFactory.cpp:462
+#, kde-format
+msgid "Close"
+msgstr "Zatvaranje"
+
+#: ChartShapeFactory.cpp:581
+#, kde-format
+msgid "Growth"
+msgstr "Rast"
+
+#: ChartTool.cpp:97
+#, kde-format
+msgid "Do something"
+msgstr "Uradi nešto"
+
+#: ChartTool.cpp:102
+#, kde-format
+msgid "Do something else"
+msgstr "Uradi nešto drugo"
+
+#: ChartTool.cpp:272
+#, kde-format
+msgid "Titles"
+msgstr "Naslovi"
+
+#: ChartTool.cpp:287
+#, kde-format
+msgid "Legend"
+msgstr "Legenda"
+
+#: ChartTool.cpp:300
+#, kde-format
+msgid "Plot Area"
+msgstr "Oblast crteža"
+
+#: ChartTool.cpp:1065
+msgctxt "(qtundo-format)"
+msgid "Show Legend"
+msgstr "Prikaži legendu"
+
+#: ChartTool.cpp:1067
+msgctxt "(qtundo-format)"
+msgid "Hide Legend"
+msgstr "Sakrij legendu"
+
+#: ChartToolFactory.cpp:26
+#, kde-format
+msgid "Chart editing"
+msgstr "Uređivanje grafikona"
+
+#: commands/AddRemoveAxisCommand.cpp:37
+msgctxt "(qtundo-format)"
+msgid "Add Axis"
+msgstr "Dodaj osu"
+
+#: commands/AddRemoveAxisCommand.cpp:40
+msgctxt "(qtundo-format)"
+msgid "Remove Axis"
+msgstr "Ukloni osu"
+
+#: commands/AxisCommand.cpp:111
+msgctxt "(qtundo-format)"
+msgid "Show Axis Title"
+msgstr "Prikaži naslov ose"
+
+#: commands/AxisCommand.cpp:113
+msgctxt "(qtundo-format)"
+msgid "Hide Axis Title"
+msgstr "Sakrij naslov ose"
+
+#: commands/AxisCommand.cpp:138
+msgctxt "(qtundo-format)"
+msgid "Show Axis"
+msgstr "Prikaži osu"
+
+#: commands/AxisCommand.cpp:140
+msgctxt "(qtundo-format)"
+msgid "Hide Axis"
+msgstr "Sakrij osu"
+
+#: commands/AxisCommand.cpp:149
+msgctxt "(qtundo-format)"
+msgid "Show Axis Labels"
+msgstr "Prikaži etikete ose"
+
+#: commands/AxisCommand.cpp:151
+msgctxt "(qtundo-format)"
+msgid "Hide Axis Labels"
+msgstr "Sakrij etikete ose"
+
+#: commands/AxisCommand.cpp:160
+msgctxt "(qtundo-format)"
+msgid "Show Axis Major Gridlines"
+msgstr "Prikaži glavne linije mreže ose"
+
+#: commands/AxisCommand.cpp:162
+msgctxt "(qtundo-format)"
+msgid "Hide Axis Major Gridlines"
+msgstr "Sakrij glavne linije mreže ose"
+
+#: commands/AxisCommand.cpp:171
+msgctxt "(qtundo-format)"
+msgid "Show Axis Minor Gridlines"
+msgstr "Prikaži sporedne linije mreže ose"
+
+#: commands/AxisCommand.cpp:173
+msgctxt "(qtundo-format)"
+msgid "Hide Axis Minor Gridlines"
+msgstr "Sakrij sporedne linije mreže ose"
+
+#: commands/AxisCommand.cpp:182
+msgctxt "(qtundo-format)"
+msgid "Logarithmic Scaling"
+msgstr "Postavi logaritamsku skalu"
+
+#: commands/AxisCommand.cpp:184
+msgctxt "(qtundo-format)"
+msgid "Linear Scaling"
+msgstr "Postavi linearnu skalu"
+
+#: commands/AxisCommand.cpp:192
+msgctxt "(qtundo-format)"
+msgid "Set Axis Step Width"
+msgstr "Postavi širinu koraka ose"
+
+#: commands/AxisCommand.cpp:199
+msgctxt "(qtundo-format)"
+msgid "Set Axis Substep Width"
+msgstr "Postavi širinu potkoraka ose"
+
+#: commands/AxisCommand.cpp:207
+msgctxt "(qtundo-format)"
+msgid "Set Automatic Step Width"
+msgstr "Postavi automatsku širinu koraka"
+
+#: commands/AxisCommand.cpp:209
+msgctxt "(qtundo-format)"
+msgid "Set Manual Step Width"
+msgstr "Postavi ručnu širinu koraka"
+
+#: commands/AxisCommand.cpp:218
+msgctxt "(qtundo-format)"
+msgid "Automatic Substep Width"
+msgstr "Postavi automatsku širinu potkoraka"
+
+#: commands/AxisCommand.cpp:220
+msgctxt "(qtundo-format)"
+msgid "Manual Substep Width"
+msgstr "Postavi ručnu širinu potkoraka"
+
+#: commands/AxisCommand.cpp:228
+msgctxt "(qtundo-format)"
+msgid "Set Axis Label Font"
+msgstr "Postavi font etiketa ose"
+
+#: commands/AxisCommand.cpp:234
+msgctxt "(qtundo-format)"
+msgid "Set Axis Position"
+msgstr "Postavi položaj ose"
+
+#: commands/AxisCommand.cpp:255
+msgctxt "(qtundo-format)"
+msgid "Set Axis Labels Position"
+msgstr "Postavi položaj etiketa ose"
+
+#: commands/ChartTextShapeCommand.cpp:36
+msgctxt "(qtundo-format)"
+msgid "Show Text Shape"
+msgstr "Prikaži tekstualni oblik"
+
+#: commands/ChartTextShapeCommand.cpp:38
+msgctxt "(qtundo-format)"
+msgid "Hide Text Shape"
+msgstr "Sakrij tekstualni oblik"
+
+#: commands/ChartTypeCommand.cpp:75
+msgctxt "(qtundo-format)"
+msgid "Normal Bar Chart"
+msgstr "Postavi običan trakasti grafikon"
+
+#: commands/ChartTypeCommand.cpp:78
+msgctxt "(qtundo-format)"
+msgid "Stacked Bar Chart"
+msgstr "Postavi naslagan trakasti grafikon"
+
+#: commands/ChartTypeCommand.cpp:81
+msgctxt "(qtundo-format)"
+msgid "Percent Bar Chart"
+msgstr "Postavi procentni trakasti grafikon"
+
+#: commands/ChartTypeCommand.cpp:90
+msgctxt "(qtundo-format)"
+msgid "Normal Line Chart"
+msgstr "Postavi običan linijski grafikon"
+
+#: commands/ChartTypeCommand.cpp:93
+msgctxt "(qtundo-format)"
+msgid "Stacked Line Chart"
+msgstr "Postavi naslagan linijski grafikon"
+
+#: commands/ChartTypeCommand.cpp:96
+msgctxt "(qtundo-format)"
+msgid "Percent Line Chart"
+msgstr "Postavi procentni linijski grafikon"
+
+#: commands/ChartTypeCommand.cpp:105
+msgctxt "(qtundo-format)"
+msgid "Normal Area Chart"
+msgstr "Postavi običan površinski grafikon"
+
+#: commands/ChartTypeCommand.cpp:108
+msgctxt "(qtundo-format)"
+msgid "Stacked Area Chart"
+msgstr "Postavi naslagan površinski grafikon"
+
+#: commands/ChartTypeCommand.cpp:111
+msgctxt "(qtundo-format)"
+msgid "Percent Area Chart"
+msgstr "Postavi procentni površinski grafikon"
+
+#: commands/ChartTypeCommand.cpp:118
+msgctxt "(qtundo-format)"
+msgid "Circle Chart"
+msgstr "Postavi kružni grafikon"
+
+#: commands/ChartTypeCommand.cpp:121
+msgctxt "(qtundo-format)"
+msgid "Ring Chart"
+msgstr "Postavi prstenasti grafikon"
+
+#: commands/ChartTypeCommand.cpp:124
+msgctxt "(qtundo-format)"
+msgid "Scatter Chart"
+msgstr "Postavi rasuti grafikon"
+
+#: commands/ChartTypeCommand.cpp:127
+msgctxt "(qtundo-format)"
+msgid "Radar Chart"
+msgstr "Postavi radarski grafikon"
+
+#: commands/ChartTypeCommand.cpp:130
+msgctxt "(qtundo-format)"
+msgid "Filled Radar Chart"
+msgstr "Postavi popunjeni radarski grafikon"
+
+#: commands/ChartTypeCommand.cpp:133
+msgctxt "(qtundo-format)"
+msgid "Stock Chart"
+msgstr "Postavi berzanski grafikon"
+
+#: commands/ChartTypeCommand.cpp:136
+msgctxt "(qtundo-format)"
+msgid "Bubble Chart"
+msgstr "Postavi mjehurasti grafikon"
+
+#: commands/ChartTypeCommand.cpp:139
+msgctxt "(qtundo-format)"
+msgid "Surface Chart"
+msgstr "Postavi grafikon površi"
+
+#: commands/ChartTypeCommand.cpp:142
+msgctxt "(qtundo-format)"
+msgid "Gantt Chart"
+msgstr "Postavi gantogram"
+
+#: commands/DatasetCommand.cpp:135
+msgctxt "(qtundo-format)"
+msgid "Set Dataset Chart Type"
+msgstr "Postavi tip grafikona skupa podataka"
+
+#: commands/DatasetCommand.cpp:143
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Category"
+msgstr "Prikaži kategoriju skupa podataka"
+
+#: commands/DatasetCommand.cpp:145
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Category"
+msgstr "Sakrij kategoriju skupa podataka"
+
+#: commands/DatasetCommand.cpp:154
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Number"
+msgstr "Prikaži brojeve skupa podataka"
+
+#: commands/DatasetCommand.cpp:156
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Number"
+msgstr "Sakrij brojeve skupa podataka"
+
+#: commands/DatasetCommand.cpp:165
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Percent"
+msgstr "Prikaži procenat skupa podataka"
+
+#: commands/DatasetCommand.cpp:167
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Percent"
+msgstr "Sakrij procenat skupa podataka"
+
+#: commands/DatasetCommand.cpp:176
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Symbol"
+msgstr "Prikaži simbol skupa podataka"
+
+#: commands/DatasetCommand.cpp:178
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Symbol"
+msgstr "Sakrij simbol skupa podataka"
+
+#: commands/DatasetCommand.cpp:186
+msgctxt "(qtundo-format)"
+msgid "Set Dataset Brush Color"
+msgstr "Postavi boju četkice skupa podataka"
+
+#: commands/DatasetCommand.cpp:193
+msgctxt "(qtundo-format)"
+msgid "Set Dataset Pen Color"
+msgstr "Postavi boju pera skupa podataka"
+
+#: commands/DatasetCommand.cpp:202
+msgctxt "(qtundo-format)"
+msgid "Hide Dataset Marker"
+msgstr "Sakrij marker skupa podataka"
+
+#: commands/DatasetCommand.cpp:204
+msgctxt "(qtundo-format)"
+msgid "Show Dataset Marker Symbol"
+msgstr "Prikaži simbol markera skupa podataka"
+
+#: commands/DatasetCommand.cpp:212
+msgctxt "(qtundo-format)"
+msgid "Set Dataset Axis"
+msgstr "Postavi osu skupa podataka"
+
+#: commands/GapCommand.cpp:58
+msgctxt "(qtundo-format)"
+msgid "Set Gap Between Bars"
+msgstr "Postavi razmak između traka"
+
+#: commands/GapCommand.cpp:65
+msgctxt "(qtundo-format)"
+msgid "Set Gap Between Sets"
+msgstr "Postavi razmak između skupova"
+
+#: commands/LegendCommand.cpp:73
+msgctxt "(qtundo-format)"
+msgid "Set Legend Title"
+msgstr "Postavi naslov legende"
+
+#: commands/LegendCommand.cpp:81
+msgctxt "(qtundo-format)"
+msgid "Set Legend Font"
+msgstr "Postavi font legende"
+
+#: commands/LegendCommand.cpp:88
+msgctxt "(qtundo-format)"
+msgid "Set Legend Font size"
+msgstr "Postavi veličinu fonta legende"
+
+#: commands/LegendCommand.cpp:95
+msgctxt "(qtundo-format)"
+msgid "Set Legend Orientation"
+msgstr "Postavi usmjerenje legende"
+
+#: commands/PlotAreaCommand.cpp:56
+msgctxt "(qtundo-format)"
+msgid "Set Horizontal Bars"
+msgstr "Postavi vodoravne trake"
+
+#: commands/PlotAreaCommand.cpp:58
+msgctxt "(qtundo-format)"
+msgid "Set Vertical Bars"
+msgstr "Postavi uspravne trake"
+
+#: DataSet.cpp:272
+#, kde-format
+msgid "Series %1"
+msgstr "Serija %1"
+
+#: DataSetConfigWidget.cpp:194 PlotAreaConfigWidget.cpp:226
+#, kde-format
+msgid "Chart Type"
+msgstr "Tip grafikona"
+
+#: DataSetConfigWidget.cpp:200 DataSetConfigWidget.cpp:205
+#: DataSetConfigWidget.cpp:210 DataSetConfigWidget.cpp:218
+#: PlotAreaConfigWidget.cpp:231 PlotAreaConfigWidget.cpp:237
+#: PlotAreaConfigWidget.cpp:243 PlotAreaConfigWidget.cpp:257
+#, kde-format
+msgid "Normal"
+msgstr "Normalno"
+
+#: DataSetConfigWidget.cpp:201 DataSetConfigWidget.cpp:206
+#: DataSetConfigWidget.cpp:211 PlotAreaConfigWidget.cpp:232
+#: PlotAreaConfigWidget.cpp:238 PlotAreaConfigWidget.cpp:244
+#, kde-format
+msgid "Stacked"
+msgstr "Naslagano"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dataPointShowPercent)
+#. i18n: ectx: property (text), widget (QCheckBox, datasetShowPercent)
+#. i18n: ectx: property (text), widget (QCheckBox, dataSetShowPercent)
+#: DataSetConfigWidget.cpp:202 DataSetConfigWidget.cpp:207
+#: DataSetConfigWidget.cpp:212 DataSetConfigWidget.ui:245
+#: PieConfigWidget.ui:189 PlotAreaConfigWidget.cpp:233
+#: PlotAreaConfigWidget.cpp:239 PlotAreaConfigWidget.cpp:245
+#: widgets/RadarDataSetConfigWidget.ui:166 widgets/RingConfigWidget.ui:120
+#, kde-format
+msgid "Percent"
+msgstr "Procenat"
+
+#: DataSetConfigWidget.cpp:217 PlotAreaConfigWidget.cpp:256
+#, kde-format
+msgid "Polar Chart"
+msgstr "Polarni grafikon"
+
+#: DataSetConfigWidget.cpp:219 PlotAreaConfigWidget.cpp:258
+#, kde-format
+msgid "Filled"
+msgstr "Popunjeno"
+
+#: DataSetConfigWidget.cpp:221 PlotAreaConfigWidget.cpp:269
+#, kde-format
+msgid "Stock Chart"
+msgstr "Berzanski grafikon"
+
+#: DataSetConfigWidget.cpp:222 PlotAreaConfigWidget.cpp:270
+#, kde-format
+msgid "Candlestick"
+msgstr "Svijeće"
+
+#: DataSetConfigWidget.cpp:223 PlotAreaConfigWidget.cpp:271
+#, kde-format
+msgid "OpenHighLowClose"
+msgstr "Otvaranje–najviša–najniža–zatvaranje"
+
+#: DataSetConfigWidget.cpp:224 PlotAreaConfigWidget.cpp:272
+#, kde-format
+msgid "HighLowClose"
+msgstr "Najviša–najniža–zatvaranje"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: DataSetConfigWidget.cpp:242 DataSetConfigWidget.cpp:379
+#: dialogs/FormatErrorBarDialog.ui:89 widgets/RadarDataSetConfigWidget.cpp:82
+#: widgets/RadarDataSetConfigWidget.cpp:180
+#, kde-format
+msgid "None"
+msgstr "Ništa"
+
+#. i18n: ectx: property (text), widget (QCheckBox, automaticStepWidth)
+#. i18n: ectx: property (text), widget (QCheckBox, automaticSubStepWidth)
+#: DataSetConfigWidget.cpp:243 dialogs/AxisScalingDialog.ui:49
+#: dialogs/AxisScalingDialog.ui:85 widgets/RadarDataSetConfigWidget.cpp:83
+#, kde-format
+msgid "Automatic"
+msgstr "Automatski"
+
+#: DataSetConfigWidget.cpp:245 widgets/RadarDataSetConfigWidget.cpp:85
+#, kde-format
+msgid "Select"
+msgstr "Izaberi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, titlePositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, titleResize)
+#. i18n: ectx: property (text), item, widget (QComboBox, subtitlePositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, subtitleResize)
+#. i18n: ectx: property (text), item, widget (QComboBox, footerPositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, footerResize)
+#: DataSetConfigWidget.cpp:388 TitlesConfigWidget.ui:52
+#: TitlesConfigWidget.ui:66 TitlesConfigWidget.ui:93 TitlesConfigWidget.ui:107
+#: TitlesConfigWidget.ui:134 TitlesConfigWidget.ui:148
+#: widgets/RadarDataSetConfigWidget.cpp:189
+#, kde-format
+msgid "Auto"
+msgstr "Automatski"
+
+#: DataSetConfigWidget.cpp:651 PlotAreaConfigWidget.cpp:625
+#: PlotAreaConfigWidget.cpp:675 PlotAreaConfigWidget.cpp:851
+#: widgets/RadarDataSetConfigWidget.cpp:295
+#, kde-format
+msgid "Data Set %1"
+msgstr "Skup podataka %1"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, dataSets)
+#: DataSetConfigWidget.ui:23 widgets/RadarDataSetConfigWidget.ui:21
+#, kde-format
+msgid "Select a data set"
+msgstr "Izaberite skup podataka"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dataSetHasChartType)
+#: DataSetConfigWidget.ui:33
+#, kde-format
+msgid "Use Plot Type"
+msgstr "Koristi tip grafikona"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: DataSetConfigWidget.ui:78
+#, kde-format
+msgid "Attach To Axis"
+msgstr "Pridružena osa"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetPenLabel)
+#: DataSetConfigWidget.ui:112 PieConfigWidget.ui:56
+#: widgets/RadarDataSetConfigWidget.ui:33 widgets/RingConfigWidget.ui:28
+#, kde-format
+msgid "Stroke"
+msgstr "Potez"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetColorLabel)
+#: DataSetConfigWidget.ui:153 PieConfigWidget.ui:97
+#: widgets/RadarDataSetConfigWidget.ui:74 widgets/RingConfigWidget.ui:69
+#, kde-format
+msgid "Fill"
+msgstr "Popuna"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetMarkerLabel)
+#: DataSetConfigWidget.ui:201 PieConfigWidget.ui:145
+#: widgets/RadarDataSetConfigWidget.ui:122
+#, kde-format
+msgid "Marker"
+msgstr "Marker"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dataPointShowCategory)
+#. i18n: ectx: property (text), widget (QCheckBox, datasetShowCategory)
+#. i18n: ectx: property (text), widget (QCheckBox, dataSetShowCategory)
+#: DataSetConfigWidget.ui:231 dialogs/PieDataEditor.cpp:35
+#: PieConfigWidget.ui:175 widgets/RadarDataSetConfigWidget.ui:152
+#: widgets/RingConfigWidget.ui:106
+#, kde-format
+msgid "Category"
+msgstr "Kategorija"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dataPointShowNumber)
+#. i18n: ectx: property (text), widget (QCheckBox, dataSetShowNumber)
+#: DataSetConfigWidget.ui:238 PieConfigWidget.ui:182
+#: widgets/RadarDataSetConfigWidget.ui:159 widgets/RingConfigWidget.ui:113
+#, kde-format
+msgid "Number"
+msgstr "Broj"
+
+#. i18n: ectx: property (text), widget (QCheckBox, datasetShowErrorBar)
+#: DataSetConfigWidget.ui:287
+#, kde-format
+msgid "Error Bars"
+msgstr "Trake greške"
+
+#. i18n: ectx: property (text), widget (QPushButton, insertRow)
+#. i18n: ectx: property (text), widget (QToolButton, formatErrorBar)
+#: DataSetConfigWidget.ui:312 dialogs/PieDataEditor.cpp:64
+#: dialogs/PieDataEditor.ui:33
+#, kde-format
+msgid "Insert"
+msgstr "Umetni"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, CellRegionDialog)
+#. i18n: ectx: property (windowTitle), widget (QDialog, AxisScalingDialog)
+#: dialogs/AxisScalingDialog.ui:13 dialogs/CellRegionDialog.ui:14
+#, kde-format
+msgid "Dialog"
+msgstr "Dijalog"
+
+#. i18n: ectx: property (text), widget (QCheckBox, logarithmicScaling)
+#: dialogs/AxisScalingDialog.ui:19
+#, kde-format
+msgid "Logarithmic Scaling"
+msgstr "Logaritamska skala"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/AxisScalingDialog.ui:32
+#, kde-format
+msgid "Step Width:"
+msgstr "Širina koraka:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/AxisScalingDialog.ui:65
+#, kde-format
+msgid "Substep Width:"
+msgstr "Širina potkoraka:"
+
+#: dialogs/BubbleDataEditor.cpp:108
+#, kde-format
+msgid "Bubble Data Editor"
+msgstr "Uređivač podataka mjehurastog grafikona"
+
+#: dialogs/BubbleDataEditor.cpp:114 dialogs/ScatterDataEditor.cpp:121
+#, kde-format
+msgid "Insert Column Before"
+msgstr "Umetni kolonu ispred"
+
+#: dialogs/BubbleDataEditor.cpp:115 dialogs/ScatterDataEditor.cpp:122
+#, kde-format
+msgid "Insert Column After"
+msgstr "Umetni kolonu iza"
+
+#: dialogs/BubbleDataEditor.cpp:116 dialogs/ScatterDataEditor.cpp:123
+#: dialogs/StockDataEditor.cpp:98
+#, kde-format
+msgid "Insert Row Above"
+msgstr "Umetni vrstu iznad"
+
+#: dialogs/BubbleDataEditor.cpp:117 dialogs/ScatterDataEditor.cpp:124
+#: dialogs/StockDataEditor.cpp:99
+#, kde-format
+msgid "Insert Row Below"
+msgstr "Umetni vrstu ispod"
+
+#. i18n: ectx: property (text), widget (QPushButton, deleteSelection)
+#: dialogs/BubbleDataEditor.cpp:118 dialogs/PieDataEditor.cpp:65
+#: dialogs/PieDataEditor.ui:46 dialogs/ScatterDataEditor.cpp:125
+#, kde-format
+msgid "Delete"
+msgstr "Obriši"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ScatterDataEditor)
+#. i18n: ectx: property (windowTitle), widget (QWidget, BubbleDataEditor)
+#: dialogs/BubbleDataEditor.ui:26 dialogs/ScatterDataEditor.ui:26
+#, kde-format
+msgid "Bubbles Editor"
+msgstr "Uređivač mjehura"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnBefore)
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnLeft)
+#: dialogs/BubbleDataEditor.ui:39 dialogs/ChartTableEditor.ui:78
+#: dialogs/ScatterDataEditor.ui:39
+#, kde-format
+msgid "Insert data column before selected column"
+msgstr "Umetni kolonu podataka ispred izabrane kolone"
+
+#. i18n: ectx: property (text), widget (QToolButton, insertColumnBefore)
+#. i18n: ectx: property (text), widget (QToolButton, insertRowBelow)
+#. i18n: ectx: property (text), widget (QToolButton, insertRowAbove)
+#. i18n: ectx: property (text), widget (QToolButton, insertColumnAfter)
+#. i18n: ectx: property (text), widget (QToolButton, deleteSelection)
+#. i18n: ectx: property (text), widget (QToolButton, addDataSetAfter)
+#. i18n: ectx: property (text), widget (QToolButton, addDataSetBefore)
+#. i18n: ectx: property (text), widget (QToolButton, insertColumnLeft)
+#. i18n: ectx: property (text), widget (QToolButton, insertColumnRight)
+#: dialogs/BubbleDataEditor.ui:42 dialogs/BubbleDataEditor.ui:62
+#: dialogs/BubbleDataEditor.ui:82 dialogs/BubbleDataEditor.ui:102
+#: dialogs/BubbleDataEditor.ui:122 dialogs/BubbleDataEditor.ui:215
+#: dialogs/BubbleDataEditor.ui:235 dialogs/ChartTableEditor.ui:55
+#: dialogs/ChartTableEditor.ui:68 dialogs/ChartTableEditor.ui:81
+#: dialogs/ChartTableEditor.ui:94 dialogs/ChartTableEditor.ui:107
+#: dialogs/ScatterDataEditor.ui:42 dialogs/ScatterDataEditor.ui:62
+#: dialogs/ScatterDataEditor.ui:82 dialogs/ScatterDataEditor.ui:102
+#: dialogs/ScatterDataEditor.ui:122 dialogs/ScatterDataEditor.ui:215
+#: dialogs/ScatterDataEditor.ui:235 dialogs/StockDataEditor.ui:42
+#: dialogs/StockDataEditor.ui:61 dialogs/StockDataEditor.ui:80
+#, kde-format
+msgid "..."
+msgstr "..."
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertRowBelow)
+#: dialogs/BubbleDataEditor.ui:59 dialogs/ChartTableEditor.ui:52
+#: dialogs/ScatterDataEditor.ui:59 dialogs/StockDataEditor.ui:39
+#, kde-format
+msgid "Insert data row below selected row"
+msgstr "Umetni vrstu podataka ispod izabrane vrste"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertRowAbove)
+#: dialogs/BubbleDataEditor.ui:79 dialogs/ChartTableEditor.ui:65
+#: dialogs/ScatterDataEditor.ui:79 dialogs/StockDataEditor.ui:58
+#, kde-format
+msgid "Insert data row above selected row"
+msgstr "Umetni vrstu podataka iznad izabrane vrste"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnAfter)
+#. i18n: ectx: property (toolTip), widget (QToolButton, insertColumnRight)
+#: dialogs/BubbleDataEditor.ui:99 dialogs/ChartTableEditor.ui:91
+#: dialogs/ScatterDataEditor.ui:99
+#, kde-format
+msgid "Insert data column after selected column"
+msgstr "Umetni kolonu podataka iza izabrane kolone"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, deleteSelection)
+#: dialogs/BubbleDataEditor.ui:119 dialogs/ChartTableEditor.ui:104
+#: dialogs/ScatterDataEditor.ui:119
+#, kde-format
+msgid "Delete selection"
+msgstr "Obriši izbor"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, manualControl)
+#: dialogs/BubbleDataEditor.ui:179 dialogs/ScatterDataEditor.ui:179
+#, kde-format
+msgid "Manual control of data sets"
+msgstr "Ručno upravljanje skupovima podataka"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, titlePositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, titleResize)
+#. i18n: ectx: property (text), item, widget (QComboBox, subtitlePositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, subtitleResize)
+#. i18n: ectx: property (text), item, widget (QComboBox, footerPositioning)
+#. i18n: ectx: property (text), item, widget (QComboBox, footerResize)
+#. i18n: ectx: property (text), widget (QCheckBox, manualControl)
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: dialogs/BubbleDataEditor.ui:182 dialogs/ScatterDataEditor.ui:182
+#: LegendConfigWidget.ui:92 TitlesConfigWidget.ui:57 TitlesConfigWidget.ui:71
+#: TitlesConfigWidget.ui:98 TitlesConfigWidget.ui:112 TitlesConfigWidget.ui:139
+#: TitlesConfigWidget.ui:153
+#, kde-format
+msgid "Manual"
+msgstr "Ručno"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, removeDataSet)
+#: dialogs/BubbleDataEditor.ui:192 dialogs/ScatterDataEditor.ui:192
+#, kde-format
+msgid "Remove data set"
+msgstr "Ukloni skup podataka"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, addDataSetAfter)
+#. i18n: ectx: property (toolTip), widget (QToolButton, addDataSetBefore)
+#: dialogs/BubbleDataEditor.ui:212 dialogs/BubbleDataEditor.ui:232
+#: dialogs/ScatterDataEditor.ui:212 dialogs/ScatterDataEditor.ui:232
+#, kde-format
+msgid "Add data set after selected data set"
+msgstr "Dodaj skup podataka iza izabranog skupa podataka"
+
+#: dialogs/BubbleDataSetTableModel.cpp:103
+#: dialogs/ScatterDataSetTableModel.cpp:103
+#, kde-format
+msgid "Dataset Name"
+msgstr "ime skupa podataka"
+
+#: dialogs/BubbleDataSetTableModel.cpp:105
+#: dialogs/ScatterDataSetTableModel.cpp:105
+#, kde-format
+msgid "X-Values"
+msgstr "X vrijednosti"
+
+#: dialogs/BubbleDataSetTableModel.cpp:107
+#: dialogs/ScatterDataSetTableModel.cpp:107
+#, kde-format
+msgid "Y-Values"
+msgstr "Y vrijednosti"
+
+#: dialogs/BubbleDataSetTableModel.cpp:109
+#, kde-format
+msgid "Bubble Size"
+msgstr "veličina mjehura"
+
+#: dialogs/BubbleDataSetTableModel.cpp:149
+#: dialogs/ScatterDataSetTableModel.cpp:144
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Label: %1"
+msgstr "Etiketa: %1"
+
+#: dialogs/BubbleDataSetTableModel.cpp:151
+#: dialogs/ScatterDataSetTableModel.cpp:146
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Default label: %1"
+msgstr "Podrazumijevana etiketa: %1"
+
+#: dialogs/BubbleDataSetTableModel.cpp:156
+#: dialogs/ScatterDataSetTableModel.cpp:151
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "X-Values cell region: %1"
+msgstr "Opseg ćelija za X vrijednosti: %1"
+
+#: dialogs/BubbleDataSetTableModel.cpp:158
+#: dialogs/BubbleDataSetTableModel.cpp:165
+#: dialogs/BubbleDataSetTableModel.cpp:172
+#: dialogs/ScatterDataSetTableModel.cpp:153
+#: dialogs/ScatterDataSetTableModel.cpp:160
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Default values used"
+msgstr "Koriste se podrazumijevane vrijednosti"
+
+#: dialogs/BubbleDataSetTableModel.cpp:163
+#: dialogs/ScatterDataSetTableModel.cpp:158
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Y-Values cell region: %1"
+msgstr "Opseg ćelija za Y vrijednosti: %1"
+
+#: dialogs/BubbleDataSetTableModel.cpp:170
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Bubble size cell region: %1"
+msgstr "Opseg ćelija za veličinu mjehura: %1"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/CellRegionDialog.ui:49
+#, kde-format
+msgid "Y Values:"
+msgstr "Y vrijednosti:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/CellRegionDialog.ui:59
+#, kde-format
+msgid "X Values:"
+msgstr "X vrijednosti:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/CellRegionDialog.ui:72
+#, kde-format
+msgid "<b>Choose a Data Set</b>"
+msgstr "<b>Izaberite skup podataka</b>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: dialogs/CellRegionDialog.ui:82
+#, kde-format
+msgid "Categories:"
+msgstr "Kategorije:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: dialogs/CellRegionDialog.ui:96
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p align=\"right\" style=\" margin-top:0px; margin-bottom:0px; margin-"
+"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+"style=\" font-weight:600;\">Name:</span></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p align=\"right\" style=\" margin-top:0px; margin-bottom:0px; margin-"
+"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+"style=\" font-weight:600;\">Ime:</span></p></body></html>"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, ChartTableEditor)
+#: dialogs/ChartTableEditor.ui:14
+#, kde-format
+msgid "Data Editor"
+msgstr "Uređivač podataka"
+
+#. i18n: ectx: property (text), widget (QRadioButton, dataSetsInRows)
+#: dialogs/ChartTableEditor.ui:29
+#, kde-format
+msgid "&Data sets in rows"
+msgstr "Skupovi podataka u &vrstama"
+
+#. i18n: ectx: property (text), widget (QRadioButton, dataSetsInColumns)
+#: dialogs/ChartTableEditor.ui:36
+#, kde-format
+msgid "Data sets in &columns"
+msgstr "Skupovi podataka u &kolonama"
+
+#: dialogs/FontEditorDialog.cpp:18
+#, kde-format
+msgid "Select Font"
+msgstr "Izbor fonta"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, FormatErrorBarDialog)
+#: dialogs/FormatErrorBarDialog.ui:29
+#, kde-format
+msgid "Format Error Bars"
+msgstr "Formatiranje traka greške"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/FormatErrorBarDialog.ui:69
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Error Category</span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
+"weight:600;\"></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Kategorija greške</span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
+"weight:600;\"></p></body></html>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:94
+#, kde-format
+msgid "Constant"
+msgstr "konstanta"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:99
+#, kde-format
+msgid "Percentage"
+msgstr "procenat"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:104
+#, kde-format
+msgid "Error Margin"
+msgstr "margina greške"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:109
+#, kde-format
+msgid "Standard Deviation"
+msgstr "standardna devijacija"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:114
+#, kde-format
+msgid "Variance"
+msgstr "varijansa"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, errorType)
+#: dialogs/FormatErrorBarDialog.ui:119
+#, kde-format
+msgid "From Data table"
+msgstr "iz tabele podataka"
+
+#. i18n: ectx: property (text), widget (QLabel, valueLabel)
+#: dialogs/FormatErrorBarDialog.ui:144
+#, kde-format
+msgid "Positive "
+msgstr "Pozitivno "
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QRadioButton, negIndicator)
+#: dialogs/FormatErrorBarDialog.ui:173 dialogs/FormatErrorBarDialog.ui:338
+#, kde-format
+msgid "Negative"
+msgstr "Negativno"
+
+#. i18n: ectx: property (text), widget (QCheckBox, sameValueForBoth)
+#: dialogs/FormatErrorBarDialog.ui:207
+#, kde-format
+msgid "Same for both"
+msgstr "Isto za obije vrijednosti"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/FormatErrorBarDialog.ui:226 dialogs/PieDataEditor.cpp:37
+#, kde-format
+msgid "Value"
+msgstr "Vrijednost"
+
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, percentageValue)
+#: dialogs/FormatErrorBarDialog.ui:233
+#, no-c-format, kde-format
+msgid " %"
+msgstr " %"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/FormatErrorBarDialog.ui:303
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Error Indicator</span></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Ubuntu'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Pokazatelj greške</span></p></body></html>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, posIndicator)
+#: dialogs/FormatErrorBarDialog.ui:325
+#, kde-format
+msgid "Positive"
+msgstr "Pozitivno"
+
+#. i18n: ectx: property (text), widget (QRadioButton, posAndNegIndicator)
+#: dialogs/FormatErrorBarDialog.ui:351
+#, kde-format
+msgid "Both"
+msgstr "Pozitivno i negativno"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, NewAxisDialog)
+#: dialogs/NewAxisDialog.ui:20
+#, kde-format
+msgid "New Axis"
+msgstr "Nova osa"
+
+#. i18n: ectx: property (text), widget (QRadioButton, dimensionIsX)
+#: dialogs/NewAxisDialog.ui:46
+#, kde-format
+msgctxt "Axis dimension"
+msgid "&X"
+msgstr "&X"
+
+#. i18n: ectx: property (text), widget (QRadioButton, dimensionIsY)
+#: dialogs/NewAxisDialog.ui:56
+#, kde-format
+msgctxt "Axis dimension"
+msgid "&Y"
+msgstr "&Y"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/NewAxisDialog.ui:72
+#, kde-format
+msgid "Title:"
+msgstr "Naslov:"
+
+#: dialogs/PieDataEditor.cpp:58
+#, kde-format
+msgid "Pie Data Editor"
+msgstr "Uređivač podataka pitastog grafikona"
+
+#. i18n: ectx: property (shortcut), widget (QPushButton, deleteSelection)
+#: dialogs/PieDataEditor.ui:52
+#, kde-format
+msgid "Del"
+msgstr "Del"
+
+#: dialogs/ScatterDataEditor.cpp:98 widgets/RingConfigWidget.cpp:98
+#, kde-format
+msgid "Row %1"
+msgstr "Vrsta %1"
+
+#: dialogs/ScatterDataEditor.cpp:115
+#, kde-format
+msgid "Scatter Data Editor"
+msgstr "Uređivač podataka rasutog grafikona"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, StockDataEditor)
+#: dialogs/StockDataEditor.cpp:90 dialogs/StockDataEditor.ui:26
+#, kde-format
+msgid "Stock Data Editor"
+msgstr "Uređivač podataka berzanskog grafikona"
+
+#: dialogs/StockDataEditor.cpp:100
+#, kde-format
+msgid "Delete Row"
+msgstr "Obriši vrstu"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, deleteSelection)
+#: dialogs/StockDataEditor.ui:77
+#, kde-format
+msgid "Delete row"
+msgstr "Obriši vrstu"
+
+#: dialogs/TableEditorDialog.cpp:56
+#, kde-format
+msgid "Insert Above"
+msgstr "Umetni iznad"
+
+#: dialogs/TableEditorDialog.cpp:57
+#, kde-format
+msgid "Insert Below"
+msgstr "Umetni ispod"
+
+#: dialogs/TableEditorDialog.cpp:58
+#, kde-format
+msgid "Insert Before"
+msgstr "Umetni ispred"
+
+#: dialogs/TableEditorDialog.cpp:59
+#, kde-format
+msgid "Insert After"
+msgstr "Umetni iza"
+
+#: dialogs/TableEditorDialog.cpp:60
+#, kde-format
+msgid "Delete Selection"
+msgstr "Obriši izbor"
+
+#: dialogs/TableEditorDialog.cpp:163 dialogs/TableEditorDialog.cpp:187
+#, kde-format
+msgid "New Row"
+msgstr "Nova vrsta"
+
+#: dialogs/TableEditorDialog.cpp:212 dialogs/TableEditorDialog.cpp:236
+#, kde-format
+msgid "New Column"
+msgstr "Nova kolona"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendOrientation)
+#: LegendConfigWidget.ui:19
+#, kde-format
+msgid "Vertical"
+msgstr "uspravno"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendOrientation)
+#: LegendConfigWidget.ui:24
+#, kde-format
+msgid "Horizontal"
+msgstr "vodoravno"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
+#: LegendConfigWidget.ui:38
+#, kde-format
+msgid "Center"
+msgstr "sredina"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:52
+#, kde-format
+msgid "Right"
+msgstr "desno"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:57
+#, kde-format
+msgid "Top"
+msgstr "vrh"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:62
+#, kde-format
+msgid "Bottom"
+msgstr "dno"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:67
+#, kde-format
+msgid "Left"
+msgstr "lijevo"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:72
+#, kde-format
+msgid "Top-left"
+msgstr "gore lijevo"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:77
+#, kde-format
+msgid "Top-right"
+msgstr "gore desno"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:82
+#, kde-format
+msgid "Bottom-left"
+msgstr "dolje lijevo"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, legendPosition)
+#: LegendConfigWidget.ui:87
+#, kde-format
+msgid "Bottom-right"
+msgstr "dolje desno"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: LegendConfigWidget.ui:100
+#, kde-format
+msgid "Position"
+msgstr "Položaj"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showLegend)
+#: LegendConfigWidget.ui:107
+#, kde-format
+msgid "Show Legend"
+msgstr "Prikaži legendu"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: LegendConfigWidget.ui:130
+#, kde-format
+msgid "Orientation"
+msgstr "Usmjerenje"
+
+#. i18n: ectx: property (text), widget (QPushButton, legendEditFontButton)
+#: LegendConfigWidget.ui:147
+#, kde-format
+msgid "Fonts..."
+msgstr "Fontovi..."
+
+#: PieConfigWidget.cpp:98
+#, kde-format
+msgid "Data Point %1"
+msgstr "Tačka podataka %1"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: PieConfigWidget.ui:29 widgets/RingConfigWidget.ui:137
+#, kde-format
+msgid "E&xplode Factor"
+msgstr "&Faktor izdvajanja"
+
+#: PlotAreaConfigWidget.cpp:275
+#, kde-format
+msgid "Surface Chart"
+msgstr "Grafikon površi"
+
+#: PlotAreaConfigWidget.cpp:277
+#, kde-format
+msgid "Gantt Chart"
+msgstr "Gantogram"
+
+#. i18n: ectx: property (text), widget (QCheckBox, threeDLook)
+#: PlotAreaConfigWidget.ui:61
+#, kde-format
+msgid "3D"
+msgstr "3D"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, chartOrientation)
+#: PlotAreaConfigWidget.ui:69
+#, kde-format
+msgid "Vertical Bars"
+msgstr "uspravne trake"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, chartOrientation)
+#: PlotAreaConfigWidget.ui:74
+#, kde-format
+msgid "Horizontal Bars"
+msgstr "vodoravne trake"
+
+#. i18n: ectx: property (text), widget (QPushButton, editData)
+#: PlotAreaConfigWidget.ui:82
+#, kde-format
+msgid "Edit Data..."
+msgstr "Uredi podatke..."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: PlotAreaConfigWidget.ui:98 PlotAreaConfigWidget.ui:181
+#, kde-format
+msgid "Axes"
+msgstr "Ose"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: PlotAreaConfigWidget.ui:111 PlotAreaConfigWidget.ui:218
+#: widgets/RingConfigWidget.ui:171
+#, kde-format
+msgid "Data Sets"
+msgstr "Skupovi podataka"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: PlotAreaConfigWidget.ui:131
+#, kde-format
+msgid "Data Points"
+msgstr "Tačke podataka"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetPenLabel)
+#: StockConfigWidget.ui:18
+#, kde-format
+msgid "Range line"
+msgstr "Linija opsega"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetColorLabel)
+#: StockConfigWidget.ui:47
+#, kde-format
+msgid "Gain marker"
+msgstr "Marker dobitka"
+
+#. i18n: ectx: property (text), widget (QLabel, datasetColorLabel_2)
+#: StockConfigWidget.ui:73
+#, kde-format
+msgid "Loss marker"
+msgstr "Marker gubitka"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: TitlesConfigWidget.ui:18
+#, kde-format
+msgid "Positioning"
+msgstr "Postavljanje"
+
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: TitlesConfigWidget.ui:28
+#, kde-format
+msgid "Resize"
+msgstr "Promjena veličine"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: widgets/RingConfigWidget.ui:18
+#, kde-format
+msgid "Categories"
+msgstr "Kategorije"
+
+#: widgets/StrokeConfigWidget.cpp:91
+#, kde-format
+msgid "Butt cap"
+msgstr "Ravan završetak"
+
+#: widgets/StrokeConfigWidget.cpp:98
+#, kde-format
+msgid "Round cap"
+msgstr "Zaobljen završetak"
+
+#: widgets/StrokeConfigWidget.cpp:105
+#, kde-format
+msgid "Square cap"
+msgstr "Kvadratan završetak"
+
+#: widgets/StrokeConfigWidget.cpp:116
+#, kde-format
+msgid "Miter join"
+msgstr "Oštar spoj"
+
+#: widgets/StrokeConfigWidget.cpp:123
+#, kde-format
+msgid "Round join"
+msgstr "Zaobljen spoj"
+
+#: widgets/StrokeConfigWidget.cpp:130
+#, kde-format
+msgid "Bevel join"
+msgstr "Zarubljen spoj"
+
+#: widgets/StrokeConfigWidget.cpp:140
+#, kde-format
+msgid "Miter limit"
+msgstr "Granica oštrog spoja"
+
+#: widgets/StrokeConfigWidget.cpp:196
+#, kde-format
+msgid "Set line width of actual selection"
+msgstr "Postavi debljinu linije trenutnog izbora"
+
+#: widgets/StrokeConfigWidget.cpp:210
+#, kde-format
+msgid "Change the color of the line"
+msgstr "Promijeni boju linije"

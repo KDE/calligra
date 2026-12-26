@@ -1,0 +1,3454 @@
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: TextShape\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-23 01:08+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: AnnotationTextShapeFactory.cpp:31 AnnotationTextShapeFactory.cpp:39
+#, kde-format
+msgid "Annotation"
+msgstr "Тумачење"
+
+#: AnnotationTextShapeFactory.cpp:33
+#, kde-format
+msgid "Annotation shape to show annotation content"
+msgstr "Облик тумачења који приказује његов садржај"
+
+#: AnnotationTextShapeFactory.cpp:41
+#, kde-format
+msgid "Annotation Shape"
+msgstr "Облик тумачења"
+
+#: commands/AcceptChangeCommand.cpp:31
+msgctxt "(qtundo-format)"
+msgid "Accept change"
+msgstr "Прихвати измјену"
+
+#: commands/AutoResizeCommand.cpp:19
+#, kde-format
+msgctxt "Disable Shrink To Fit"
+msgid "Disable"
+msgstr "Искључи"
+
+#: commands/AutoResizeCommand.cpp:19
+#, kde-format
+msgctxt "Enable Shrink To Fit"
+msgid "Enable"
+msgstr "Укључи"
+
+#: commands/AutoResizeCommand.cpp:22
+#, kde-format
+msgctxt "(qtundo-format) Enable/Disable Grow To Fit Width"
+msgid "%1 Grow To Fit Width"
+msgstr "%1 ширење по ширини"
+
+#: commands/AutoResizeCommand.cpp:25
+#, kde-format
+msgctxt "(qtundo-format) Enable/Disable Grow To Fit Height"
+msgid "%1 Grow To Fit Height"
+msgstr "%1 ширење по висини"
+
+#: commands/AutoResizeCommand.cpp:28
+#, kde-format
+msgctxt "(qtundo-format) Enable/Disable Shrink To Fit"
+msgid "%1 Shrink To Fit"
+msgstr "%1 умањивање према величини облика"
+
+#: commands/ChangeListLevelCommand.cpp:28
+msgctxt "(qtundo-format)"
+msgid "Change List Level"
+msgstr "Промијени ниво списка"
+
+#: commands/RejectChangeCommand.cpp:35
+msgctxt "(qtundo-format)"
+msgid "Reject change"
+msgstr "Одбаци измјену"
+
+#: commands/ShowChangesCommand.cpp:40
+msgctxt "(qtundo-format)"
+msgid "Show Changes"
+msgstr "Прикажи измјене"
+
+#: commands/ShowChangesCommand.cpp:42
+msgctxt "(qtundo-format)"
+msgid "Hide Changes"
+msgstr "Сакриј измјене"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, TableOfContentsStyleConfigure)
+#. i18n: ectx: property (windowTitle), widget (QDialog, AcceptRejectChangeDialog)
+#. i18n: ectx: property (windowTitle), widget (QDialog, TableOfContentsConfigure)
+#: dialogs/AcceptRejectChangeDialog.ui:26
+#: dialogs/TableOfContentsConfigure.ui:14
+#: dialogs/TableOfContentsStyleConfigure.ui:14
+#, kde-format
+msgid "Dialog"
+msgstr "Дијалог"
+
+#. i18n: ectx: property (text), widget (QPushButton, acceptButton)
+#: dialogs/AcceptRejectChangeDialog.ui:44
+#, kde-format
+msgid "Accept"
+msgstr "Прихвати"
+
+#. i18n: ectx: property (text), widget (QPushButton, rejectButton)
+#: dialogs/AcceptRejectChangeDialog.ui:57
+#, kde-format
+msgid "Reject"
+msgstr "Одбаци"
+
+#. i18n: ectx: property (text), widget (QPushButton, cancelButton)
+#: dialogs/AcceptRejectChangeDialog.ui:70
+#, kde-format
+msgid "Cancel"
+msgstr "Одустани"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/AcceptRejectChangeDialog.ui:96
+#, kde-format
+msgid "Change Log"
+msgstr "Дневник измијена"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/AcceptRejectChangeDialog.ui:109
+#, kde-format
+msgid "Author"
+msgstr "Аутор"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/AcceptRejectChangeDialog.ui:122
+#, kde-format
+msgid "Date"
+msgstr "Датум"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: dialogs/AcceptRejectChangeDialog.ui:135
+#, kde-format
+msgid "Type"
+msgstr "Тип"
+
+#: dialogs/BibliographyConfigureDialog.cpp:92
+#, kde-format
+msgid "Ascending"
+msgstr "Растуће"
+
+#: dialogs/BibliographyConfigureDialog.cpp:93
+#, kde-format
+msgid "Descending"
+msgstr "Опадајуће"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, BibliographyConfigureDialog)
+#. i18n: ectx: property (toolTip), widget (QToolButton, configureBibliography)
+#: dialogs/BibliographyConfigureDialog.ui:14
+#: dialogs/SimpleCitationBibliographyWidget.ui:55
+#, kde-format
+msgid "Configure bibliography"
+msgstr "Подеси литературу"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: dialogs/BibliographyConfigureDialog.ui:20
+#, kde-format
+msgid "Formatting of bibliography entries"
+msgstr "Форматирање уноса литературе"
+
+#. i18n: ectx: property (text), widget (QLabel, prefixLabel)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/BibliographyConfigureDialog.ui:28 dialogs/ListLevelWidget.ui:396
+#: dialogs/ParagraphBulletsNumbers.ui:70
+#, kde-format
+msgid "Prefix:"
+msgstr "Префикс:"
+
+#. i18n: ectx: property (text), widget (QLabel, suffixLabel)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: dialogs/BibliographyConfigureDialog.ui:48 dialogs/ListLevelWidget.ui:373
+#: dialogs/ParagraphBulletsNumbers.ui:86
+#, kde-format
+msgid "Suffix:"
+msgstr "Суфикс:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, numberedEntries)
+#: dialogs/BibliographyConfigureDialog.ui:70
+#, kde-format
+msgid "Number entries"
+msgstr "Нумериши уносе"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: dialogs/BibliographyConfigureDialog.ui:80
+#, kde-format
+msgid "Sort"
+msgstr "Ређање"
+
+#. i18n: ectx: property (text), widget (QCheckBox, sortByPosition)
+#: dialogs/BibliographyConfigureDialog.ui:86
+#, kde-format
+msgid "Sort by position"
+msgstr "Поређај по положају"
+
+#. i18n: ectx: property (title), widget (QGroupBox, sortKeyGroupBox)
+#: dialogs/BibliographyConfigureDialog.ui:93
+#, kde-format
+msgid "Sort keys"
+msgstr "Кључеви ређања"
+
+#. i18n: ectx: property (text), widget (QPushButton, addSortKeyButton)
+#: dialogs/BibliographyConfigureDialog.ui:103
+#, kde-format
+msgid "Add sort key"
+msgstr "Додај кључ ређања"
+
+#. i18n: ectx: property (text), widget (QLabel, sortAlgorithmLabel)
+#: dialogs/BibliographyConfigureDialog.ui:131
+#, kde-format
+msgid "Sort algorithm:"
+msgstr "Алгоритам ређања:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sortAlgorithm)
+#: dialogs/BibliographyConfigureDialog.ui:139
+#, kde-format
+msgid "Alphanumeric"
+msgstr "Alphanumeric"
+
+#: dialogs/BibliographyTemplate.cpp:30
+#, kde-format
+msgid "Bibliography"
+msgstr "Литература"
+
+#: dialogs/BibliographyTemplate.cpp:43 ReferencesToolFactory.cpp:19
+#, kde-format
+msgid "References"
+msgstr "Референце"
+
+#: dialogs/ChangeConfigureDialog.cpp:141
+#, kde-format
+msgid "This is a line of inserted text."
+msgstr "Ово је ред уметнутог текста."
+
+#: dialogs/ChangeConfigureDialog.cpp:147
+#, kde-format
+msgid "This is a line of deleted text."
+msgstr "Ово је ред обрисаног текста."
+
+#: dialogs/ChangeConfigureDialog.cpp:153
+#, kde-format
+msgid "This is a line of text whose format has been changed."
+msgstr "Ово је ред текста чији је формат измијењен."
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, ChangeConfigureDialog)
+#: dialogs/ChangeConfigureDialog.ui:17
+#, kde-format
+msgid "Configure Change Tracking"
+msgstr "Подешавање праћења измијена"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/ChangeConfigureDialog.ui:30
+#, kde-format
+msgid "General Settings"
+msgstr "Опште поставке"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/ChangeConfigureDialog.ui:37
+#, kde-format
+msgid "Saving Format"
+msgstr "Формат уписивања"
+
+#. i18n: ectx: property (text), widget (QRadioButton, odf12RadioButton)
+#: dialogs/ChangeConfigureDialog.ui:44
+#, kde-format
+msgid "ODF 1.2"
+msgstr "ОДФ 1.2"
+
+#. i18n: ectx: property (text), widget (QRadioButton, deltaXmlRadioButton)
+#: dialogs/ChangeConfigureDialog.ui:51
+#, kde-format
+msgid "DeltaXML (Experimental)"
+msgstr "DeltaXML (експериментално)"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: dialogs/ChangeConfigureDialog.ui:58
+#, kde-format
+msgid "Author Name"
+msgstr "Име аутора"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/ChangeConfigureDialog.ui:75
+#, kde-format
+msgid "Change Visualization Settings"
+msgstr "Поставке приказа измијена"
+
+#. i18n: ectx: property (title), widget (QGroupBox, insertionGroupBox)
+#: dialogs/ChangeConfigureDialog.ui:89
+#, kde-format
+msgid "Insertions"
+msgstr "Уметања"
+
+#. i18n: ectx: property (text), widget (QLabel, insertionColorLabel)
+#. i18n: ectx: property (text), widget (QLabel, deletionColorLabel)
+#. i18n: ectx: property (text), widget (QLabel, formatColorLabel)
+#: dialogs/ChangeConfigureDialog.ui:105 dialogs/ChangeConfigureDialog.ui:188
+#: dialogs/ChangeConfigureDialog.ui:247
+#, kde-format
+msgid "Background Color"
+msgstr "Боја позадине"
+
+#. i18n: ectx: property (text), widget (QToolButton, moreOptions)
+#. i18n: ectx: property (text), widget (QToolButton, toolAutoSpellCheck)
+#. i18n: ectx: property (text), widget (QToolButton, configureSection)
+#. i18n: ectx: property (text), widget (QToolButton, splitSections)
+#. i18n: ectx: property (text), widget (QToolButton, insertSection)
+#. i18n: ectx: property (text), widget (QuickTableButton, quickTable)
+#. i18n: ectx: property (text), widget (QToolButton, insertVariable)
+#. i18n: ectx: property (text), widget (QToolButton, insertSpecialChar)
+#. i18n: ectx: property (text), widget (QToolButton, insertPageBreak)
+#. i18n: ectx: property (text), widget (FormattingButton, bulletListButton)
+#. i18n: ectx: property (text), widget (QToolButton, resetBackground)
+#. i18n: ectx: property (text), widget (QToolButton, resetTextColor)
+#. i18n: ectx: property (text), widget (QToolButton, toolButton)
+#. i18n: ectx: property (text), widget (QToolButton, toolButton_5)
+#. i18n: ectx: property (text), widget (QToolButton, toolButton_7)
+#. i18n: ectx: property (text), widget (QToolButton, toolButton_4)
+#. i18n: ectx: property (text), widget (QToolButton, toolButton_8)
+#. i18n: ectx: property (text), widget (QToolButton, toolButton_3)
+#. i18n: ectx: property (text), widget (QToolButton, toolButton_6)
+#. i18n: ectx: property (text), widget (QToolButton, toolButton_2)
+#. i18n: ectx: property (text), widget (QToolButton, splitCells)
+#. i18n: ectx: property (text), widget (QToolButton, mergeCells)
+#. i18n: ectx: property (text), widget (FormattingButton, border)
+#. i18n: ectx: property (text), widget (QPushButton, insertionColorButton)
+#. i18n: ectx: property (text), widget (QPushButton, deletionColorButton)
+#. i18n: ectx: property (text), widget (QPushButton, formatColorButton)
+#. i18n: ectx: property (text), widget (QToolButton, customCharacter)
+#: dialogs/ChangeConfigureDialog.ui:127 dialogs/ChangeConfigureDialog.ui:207
+#: dialogs/ChangeConfigureDialog.ui:266 dialogs/CharacterHighlighting.ui:40
+#: dialogs/CharacterHighlighting.ui:84 dialogs/FontDecorations.ui:36
+#: dialogs/FontDecorations.ui:62 dialogs/FontDecorations.ui:109
+#: dialogs/FontDecorations.ui:122 dialogs/FontDecorations.ui:135
+#: dialogs/FontDecorations.ui:148 dialogs/FontDecorations.ui:161
+#: dialogs/FontDecorations.ui:174 dialogs/FontDecorations.ui:187
+#: dialogs/FontDecorations.ui:200 dialogs/ParagraphBulletsNumbers.ui:221
+#: dialogs/SimpleCharacterWidget.ui:128 dialogs/SimpleInsertWidget.ui:49
+#: dialogs/SimpleInsertWidget.ui:62 dialogs/SimpleInsertWidget.ui:75
+#: dialogs/SimpleInsertWidget.ui:88 dialogs/SimpleInsertWidget.ui:101
+#: dialogs/SimpleInsertWidget.ui:114 dialogs/SimpleInsertWidget.ui:124
+#: dialogs/SimpleParagraphWidget.ui:73 dialogs/SimpleParagraphWidget.ui:167
+#: dialogs/SimpleSpellCheckingWidget.ui:26 dialogs/SimpleTableWidget.ui:101
+#: dialogs/SimpleTableWidget.ui:111 dialogs/SimpleTableWidget.ui:137
+#, kde-format
+msgid "..."
+msgstr "..."
+
+#. i18n: ectx: property (html), widget (QTextEdit, previewTextEdit)
+#: dialogs/ChangeConfigureDialog.ui:158
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Bitstream Vera Sans'; font-"
+"size:9pt; font-weight:400; font-style:normal;\">\n"
+"<p align=\"center\" style=\" margin-top:0px; margin-bottom:0px; margin-"
+"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+"style=\" font-family:'MS Shell Dlg 2'; font-size:11pt; font-weight:600; text-"
+"decoration: underline;\">Preview</span></p>\n"
+"<p align=\"center\" style=\"-qt-paragraph-type:empty; margin-top:0px; margin-"
+"bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-"
+"indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt; font-weight:600;"
+"\"></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-weight:600;\">Inserted Text</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-size:8pt;\">This is a line of text before the "
+"inserted text. This is a line of inserted text. This is a line after the "
+"inserted text.</span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
+"family:'MS Shell Dlg 2';\"></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-weight:600;\">Deleted Text</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-size:8pt;\">This is a line of text before the "
+"deleted text. This is a line of deleted text. This is a line after the "
+"deleted text.</span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
+"family:'MS Shell Dlg 2';\"></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-weight:600;\">Formatted Text</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-size:8pt;\">This is a line of text before the "
+"format-change text. This is a line of text whose format has been changed. "
+"This is a line of text after the format-change text.</span></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Bitstream Vera Sans'; font-"
+"size:9pt; font-weight:400; font-style:normal;\">\n"
+"<p align=\"center\" style=\" margin-top:0px; margin-bottom:0px; margin-"
+"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+"style=\" font-family:'MS Shell Dlg 2'; font-size:11pt; font-weight:600; text-"
+"decoration: underline;\">Преглед</span></p>\n"
+"<p align=\"center\" style=\"-qt-paragraph-type:empty; margin-top:0px; margin-"
+"bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-"
+"indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt; font-weight:600;"
+"\"></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-weight:600;\">Уметнути текст</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-size:8pt;\">Ово је ред текста прије уметнутог "
+"текста. Ово је ред уметнутог текста. Ово је ред послије уметнутог текста.</"
+"span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
+"family:'MS Shell Dlg 2';\"></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-weight:600;\">Обрисани текст</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-size:8pt;\">Ово је ред текста прије обрисаног "
+"текста. Ово је ред обрисаног текста. Ово је ред послије обрисаног текста.</"
+"span></p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-"
+"family:'MS Shell Dlg 2';\"></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-weight:600;\">Форматирани текст</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'MS Shell Dlg 2'; font-size:8pt;\">Ово је ред текста прије текста са "
+"измијењеним форматом. Ово је ред текста чији је формат измијењен. Ово је ред "
+"текста послије текста са измијењеним форматом.</span></p></body></html>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, deletionGroupBox)
+#: dialogs/ChangeConfigureDialog.ui:172
+#, kde-format
+msgid "Deletions"
+msgstr "Брисања"
+
+#. i18n: ectx: property (title), widget (QGroupBox, formatGroupBox)
+#: dialogs/ChangeConfigureDialog.ui:231
+#, kde-format
+msgid "Format Changes"
+msgstr "Измјене формата"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ChangeTrackingOptions)
+#: dialogs/ChangeTrackingOptionsWidget.ui:14
+#, kde-format
+msgid "Change Tracking Options"
+msgstr "Опције праћења измијена"
+
+#. i18n: ectx: property (text), widget (QPushButton, configureChangeTrackingButton)
+#: dialogs/ChangeTrackingOptionsWidget.ui:142
+#, kde-format
+msgid "Configure Settings"
+msgstr "Подеси поставке"
+
+#. i18n: ectx: property (text), widget (QCheckBox, recordChangesCheckBox)
+#: dialogs/ChangeTrackingOptionsWidget.ui:175
+#, kde-format
+msgid "Record Changes"
+msgstr "Биљежи измјене"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showChangesCheckBox)
+#: dialogs/ChangeTrackingOptionsWidget.ui:182
+#, kde-format
+msgid "Show Changes"
+msgstr "Прикажи измјене"
+
+#: dialogs/CharacterGeneral.cpp:60 dialogs/FormattingPreview.cpp:38
+#, kde-format
+msgid "Font"
+msgstr "Фонт"
+
+#. i18n: ectx: attribute (title), widget (QWidget, generalTab)
+#: dialogs/CharacterGeneral.ui:33
+#, kde-format
+msgid "General"
+msgstr "Опште"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/CharacterGeneral.ui:39
+#, kde-format
+msgctxt "Name of the style"
+msgid "Name:"
+msgstr "Име:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/CharacterGeneral.ui:52
+#, kde-format
+msgid "Next style:"
+msgstr "Сљедећи стил:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/CharacterGeneral.ui:68
+#, kde-format
+msgid "Parent style:"
+msgstr "Родитељски стил:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, inToc)
+#: dialogs/CharacterGeneral.ui:84
+#, kde-format
+msgid "Include in table of contents"
+msgstr "Укључи у садржај"
+
+#: dialogs/CharacterHighlighting.cpp:303 dialogs/CharacterHighlighting.cpp:314
+#, kde-format
+msgid "Normal"
+msgstr "нормално"
+
+#: dialogs/CharacterHighlighting.cpp:304
+#, kde-format
+msgid "Small Caps"
+msgstr "мали верзал"
+
+#: dialogs/CharacterHighlighting.cpp:305
+#, kde-format
+msgid "Uppercase"
+msgstr "велика слова"
+
+#: dialogs/CharacterHighlighting.cpp:306
+#, kde-format
+msgid "Lowercase"
+msgstr "мала слова"
+
+#: dialogs/CharacterHighlighting.cpp:307
+#, kde-format
+msgid "Capitalize"
+msgstr "велико прво слово"
+
+#: dialogs/CharacterHighlighting.cpp:315 TextTool.cpp:291
+#, kde-format
+msgid "Superscript"
+msgstr "Изложилац"
+
+#: dialogs/CharacterHighlighting.cpp:316 TextTool.cpp:297
+#, kde-format
+msgid "Subscript"
+msgstr "Индекс"
+
+#. i18n: ectx: property (text), widget (QLabel, textColorLabel)
+#: dialogs/CharacterHighlighting.ui:27 dialogs/FontDecorations.ui:49
+#, kde-format
+msgid "Text color:"
+msgstr "Боја текста:"
+
+#. i18n: ectx: property (text), widget (QLabel, backgroundColorLabel)
+#: dialogs/CharacterHighlighting.ui:71 dialogs/FontDecorations.ui:69
+#: dialogs/ParagraphDecorations.ui:15
+#, kde-format
+msgid "Background color:"
+msgstr "Боја позадине:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/CharacterHighlighting.ui:110
+#, kde-format
+msgid "Underlining:"
+msgstr "Подвлачење:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/CharacterHighlighting.ui:141
+#, kde-format
+msgid "Strikethrough:"
+msgstr "Прецртавање:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/CharacterHighlighting.ui:172
+#, kde-format
+msgid "Capitalization:"
+msgstr "Величина слова:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/CharacterHighlighting.ui:185
+#, kde-format
+msgctxt "Character position"
+msgid "Position:"
+msgstr "Положај:"
+
+#: dialogs/CitationInsertionDialog.cpp:24
+#, kde-format
+msgid "Select"
+msgstr "Изабери"
+
+#: dialogs/CitationInsertionDialog.cpp:40 dialogs/StyleManager.cpp:442
+#, kde-format
+msgid "Warning"
+msgstr "Упозорење"
+
+#: dialogs/CitationInsertionDialog.cpp:41
+#, kde-format
+msgid ""
+"The document already contains the bibliography entry with different data.\n"
+"Do you want to adjust existing entries?"
+msgstr ""
+"Документ већ садржи овај унос литературе са другачијим подацима.\n"
+"Желите ли да ускладите постојеће уносе?"
+
+#: dialogs/CitationInsertionDialog.cpp:58
+#: dialogs/CitationInsertionDialog.cpp:75
+#, kde-format
+msgid "Short name%1"
+msgstr "Кратко име %1"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, CitationInsertionDialog)
+#: dialogs/CitationInsertionDialog.ui:20
+#, kde-format
+msgid "Insert Bibliography entry"
+msgstr "Уметање уноса литературе"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: dialogs/CitationInsertionDialog.ui:32
+#, kde-format
+msgid "Insert Bibliography Entry Details"
+msgstr "Подаци о уносу литературе"
+
+#. i18n: ectx: property (text), widget (QLabel, shortnameLabel)
+#: dialogs/CitationInsertionDialog.ui:38
+#, kde-format
+msgid "Short Name:"
+msgstr "Кратко име:"
+
+#. i18n: ectx: property (text), widget (QLabel, sourcetypeLabel)
+#: dialogs/CitationInsertionDialog.ui:52
+#, kde-format
+msgid "Source:"
+msgstr "Извор:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:60 dialogs/InsertBibliographyDialog.ui:61
+#, kde-format
+msgid "Article"
+msgstr "Article"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:65 dialogs/InsertBibliographyDialog.ui:66
+#, kde-format
+msgid "Book"
+msgstr "Book"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:70 dialogs/InsertBibliographyDialog.ui:71
+#, kde-format
+msgid "Booklet"
+msgstr "Booklet"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:75 dialogs/InsertBibliographyDialog.ui:76
+#, kde-format
+msgid "Conference"
+msgstr "Conference"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:80 dialogs/InsertBibliographyDialog.ui:81
+#, kde-format
+msgid "Email"
+msgstr "Email"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#: dialogs/CitationInsertionDialog.ui:85
+#, kde-format
+msgid "Inbook"
+msgstr "Inbook"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#: dialogs/CitationInsertionDialog.ui:90
+#, kde-format
+msgid "Incollection"
+msgstr "Incollection"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#: dialogs/CitationInsertionDialog.ui:95
+#, kde-format
+msgid "Inproceedings"
+msgstr "Inproceedings"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:100
+#: dialogs/InsertBibliographyDialog.ui:101
+#, kde-format
+msgid "Journal"
+msgstr "Journal"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:105
+#: dialogs/InsertBibliographyDialog.ui:106
+#, kde-format
+msgid "Manual"
+msgstr "Manual"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:110
+#: dialogs/InsertBibliographyDialog.ui:111
+#, kde-format
+msgid "Masters thesis"
+msgstr "Masters thesis"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:115
+#: dialogs/InsertBibliographyDialog.ui:116
+#, kde-format
+msgid "Misc"
+msgstr "Misc"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:120
+#: dialogs/InsertBibliographyDialog.ui:121
+#, kde-format
+msgid "PhD thesis"
+msgstr "PhD thesis"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:125
+#: dialogs/InsertBibliographyDialog.ui:126
+#, kde-format
+msgid "Proceedings"
+msgstr "Proceedings"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#: dialogs/CitationInsertionDialog.ui:130
+#, kde-format
+msgid "Tech Report"
+msgstr "Tech Report"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:135
+#: dialogs/InsertBibliographyDialog.ui:136
+#, kde-format
+msgid "Unpublished"
+msgstr "Unpublished"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/CitationInsertionDialog.ui:140
+#: dialogs/InsertBibliographyDialog.ui:141
+#, kde-format
+msgid "WWW"
+msgstr "WWW"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#: dialogs/CitationInsertionDialog.ui:145
+#, kde-format
+msgid "custom 1"
+msgstr "custom 1"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#: dialogs/CitationInsertionDialog.ui:150
+#, kde-format
+msgid "custom 2"
+msgstr "custom 2"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#: dialogs/CitationInsertionDialog.ui:155
+#, kde-format
+msgid "custom 3"
+msgstr "custom 3"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#: dialogs/CitationInsertionDialog.ui:160
+#, kde-format
+msgid "custom 4"
+msgstr "custom 4"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
+#: dialogs/CitationInsertionDialog.ui:165
+#, kde-format
+msgid "custom 5"
+msgstr "custom 5"
+
+#. i18n: ectx: property (text), widget (QLabel, authorLabel)
+#: dialogs/CitationInsertionDialog.ui:173
+#, kde-format
+msgid "Author:"
+msgstr "Аутор:"
+
+#. i18n: ectx: property (text), widget (QLabel, titleLabel)
+#: dialogs/CitationInsertionDialog.ui:183
+#: dialogs/InsertBibliographyDialog.ui:32
+#, kde-format
+msgid "Title:"
+msgstr "Наслов:"
+
+#. i18n: ectx: property (text), widget (QLabel, yearLabel)
+#: dialogs/CitationInsertionDialog.ui:193
+#, kde-format
+msgid "Year:"
+msgstr "Година:"
+
+#. i18n: ectx: property (text), widget (QLabel, publisherLabel)
+#: dialogs/CitationInsertionDialog.ui:203
+#, kde-format
+msgid "Publisher:"
+msgstr "Издавач:"
+
+#. i18n: ectx: property (text), widget (QLabel, addressLabel)
+#: dialogs/CitationInsertionDialog.ui:213
+#, kde-format
+msgid "Address:"
+msgstr "Адреса:"
+
+#. i18n: ectx: property (text), widget (QLabel, isbnLabel)
+#: dialogs/CitationInsertionDialog.ui:223
+#, kde-format
+msgid "ISBN:"
+msgstr "ISBN:"
+
+#. i18n: ectx: property (text), widget (QLabel, chapterLabel)
+#: dialogs/CitationInsertionDialog.ui:233
+#, kde-format
+msgid "Chapter:"
+msgstr "Поглавље:"
+
+#. i18n: ectx: property (text), widget (QLabel, issnLabel)
+#: dialogs/CitationInsertionDialog.ui:243
+#, kde-format
+msgid "ISSN:"
+msgstr "ISSN:"
+
+#. i18n: ectx: property (text), widget (QLabel, editorLabel)
+#: dialogs/CitationInsertionDialog.ui:253
+#, kde-format
+msgid "Editor:"
+msgstr "Уредник:"
+
+#. i18n: ectx: property (text), widget (QLabel, pagesLabel)
+#: dialogs/CitationInsertionDialog.ui:263
+#, kde-format
+msgid "Page(s):"
+msgstr "Странице:"
+
+#. i18n: ectx: property (text), widget (QLabel, booktitleLabel)
+#: dialogs/CitationInsertionDialog.ui:273
+#, kde-format
+msgid "Book title:"
+msgstr "Наслов књиге:"
+
+#. i18n: ectx: property (text), widget (QLabel, editionLabel)
+#: dialogs/CitationInsertionDialog.ui:283
+#, kde-format
+msgid "Edition:"
+msgstr "Издање:"
+
+#. i18n: ectx: property (text), widget (QLabel, publicationLabel)
+#: dialogs/CitationInsertionDialog.ui:293
+#, kde-format
+msgid "Publication:"
+msgstr "Публикација:"
+
+#. i18n: ectx: property (text), widget (QLabel, volumeLabel)
+#: dialogs/CitationInsertionDialog.ui:303
+#, kde-format
+msgid "Volume:"
+msgstr "Том:"
+
+#. i18n: ectx: property (text), widget (QLabel, institutionLabel)
+#: dialogs/CitationInsertionDialog.ui:313
+#, kde-format
+msgid "Institution:"
+msgstr "Установа:"
+
+#. i18n: ectx: property (text), widget (QLabel, organisationLabel)
+#: dialogs/CitationInsertionDialog.ui:323
+#, kde-format
+msgid "Organisation:"
+msgstr "Организација:"
+
+#. i18n: ectx: property (text), widget (QLabel, reporttypeLabel)
+#: dialogs/CitationInsertionDialog.ui:333
+#, kde-format
+msgid "Type of Report:"
+msgstr "Врста извјештаја:"
+
+#. i18n: ectx: property (text), widget (QLabel, schoolLabel)
+#: dialogs/CitationInsertionDialog.ui:343
+#, kde-format
+msgid "University:"
+msgstr "Универзитет:"
+
+#. i18n: ectx: property (text), widget (QLabel, journalLabel)
+#: dialogs/CitationInsertionDialog.ui:353
+#, kde-format
+msgid "Journal:"
+msgstr "Часопис:"
+
+#. i18n: ectx: property (text), widget (QLabel, monthLabel)
+#: dialogs/CitationInsertionDialog.ui:363
+#, kde-format
+msgid "Month:"
+msgstr "Мјесец:"
+
+#. i18n: ectx: property (text), widget (QLabel, seriesLabel)
+#: dialogs/CitationInsertionDialog.ui:373
+#, kde-format
+msgid "Series:"
+msgstr "Серија:"
+
+#. i18n: ectx: property (text), widget (QLabel, numberLabel)
+#: dialogs/CitationInsertionDialog.ui:383
+#, kde-format
+msgid "Number:"
+msgstr "Број:"
+
+#. i18n: ectx: property (text), widget (QLabel, noteLabel)
+#: dialogs/CitationInsertionDialog.ui:393
+#, kde-format
+msgid "Note:"
+msgstr "Напомена:"
+
+#. i18n: ectx: property (text), widget (QLabel, annotationLabel)
+#: dialogs/CitationInsertionDialog.ui:403
+#, kde-format
+msgid "Annotation:"
+msgstr "Тумачење:"
+
+#. i18n: ectx: property (text), widget (QLabel, urlLabel)
+#: dialogs/CitationInsertionDialog.ui:413
+#, kde-format
+msgid "URL:"
+msgstr "УРЛ:"
+
+#. i18n: ectx: property (text), widget (QLabel, ud1Label)
+#: dialogs/CitationInsertionDialog.ui:423
+#, kde-format
+msgid "User-defined 1:"
+msgstr "Кориснички дефинисано 1:"
+
+#. i18n: ectx: property (text), widget (QLabel, ud3Label)
+#: dialogs/CitationInsertionDialog.ui:433
+#, kde-format
+msgid "User-defined 3:"
+msgstr "Кориснички дефинисано 3:"
+
+#. i18n: ectx: property (text), widget (QLabel, ud2Label)
+#: dialogs/CitationInsertionDialog.ui:440
+#, kde-format
+msgid "User-defined 2:"
+msgstr "Кориснички дефинисано 2:"
+
+#. i18n: ectx: property (text), widget (QLabel, ud4Label)
+#: dialogs/CitationInsertionDialog.ui:453
+#, kde-format
+msgid "User-defined 4:"
+msgstr "Кориснички дефинисано 4:"
+
+#. i18n: ectx: property (text), widget (QLabel, ud5Label)
+#: dialogs/CitationInsertionDialog.ui:463
+#, kde-format
+msgid "User-defined 5:"
+msgstr "Кориснички дефинисано 5:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/CitationInsertionDialog.ui:485
+#, kde-format
+msgid "OR"
+msgstr "ИЛИ"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: dialogs/CitationInsertionDialog.ui:509
+#, kde-format
+msgid "From the document:"
+msgstr "Из документа:"
+
+#: dialogs/DockerStylesComboModel.cpp:64
+#, kde-format
+msgid "Used Styles"
+msgstr "Коришћени стилови"
+
+#: dialogs/DockerStylesComboModel.cpp:67
+#, kde-format
+msgid "Unused Styles"
+msgstr "Некоришћени стилови"
+
+#. i18n: ectx: property (title), widget (QGroupBox)
+#: dialogs/FontDecorations.ui:17
+#, kde-format
+msgid "Colors"
+msgstr "Боје"
+
+#. i18n: ectx: property (title), widget (QGroupBox, shadowGroupBox)
+#: dialogs/FontDecorations.ui:95
+#, kde-format
+msgid "Text Shadow"
+msgstr "Сијенка текста"
+
+#. i18n: ectx: property (text), widget (QLabel, shadowColorLabel)
+#: dialogs/FontDecorations.ui:244
+#, kde-format
+msgid "Color:"
+msgstr "Боја:"
+
+#. i18n: ectx: property (text), widget (QLabel, shadowDistanceLabel)
+#: dialogs/FontDecorations.ui:257
+#, kde-format
+msgid "Distance:"
+msgstr "Растојање:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, positionGroupBox)
+#: dialogs/FontDecorations.ui:289
+#, kde-format
+msgid "Position"
+msgstr "Положај"
+
+#. i18n: ectx: property (text), widget (QCheckBox, hyphenate)
+#: dialogs/FontDecorations.ui:295
+#, kde-format
+msgid "Automatic hyphenation"
+msgstr "Аутоматска подјела на слогове"
+
+#: dialogs/FontDia.cpp:34
+#, kde-format
+msgid "Select Font"
+msgstr "Избор фонта"
+
+#: dialogs/FontDia.cpp:70
+msgctxt "(qtundo-format)"
+msgid "Font"
+msgstr "Промијени фонт"
+
+#. i18n: ectx: property (text), widget (FormattingButton, addBibliography)
+#. i18n: ectx: property (windowTitle), widget (QDialog, InsertBibliographyDialog)
+#: dialogs/InsertBibliographyDialog.ui:17
+#: dialogs/SimpleCitationBibliographyWidget.ui:39 ReferencesTool.cpp:162
+#, kde-format
+msgid "Insert Bibliography"
+msgstr "Уметни литературу"
+
+#. i18n: ectx: property (title), widget (QGroupBox, titlegroupBox)
+#: dialogs/InsertBibliographyDialog.ui:26
+#, kde-format
+msgid "Bibliography title"
+msgstr "Наслов литературе"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: dialogs/InsertBibliographyDialog.ui:45
+#, kde-format
+msgid "Bibliography entries"
+msgstr "Уноси литературе"
+
+#. i18n: ectx: property (text), widget (QLabel, bibTypesLabel)
+#: dialogs/InsertBibliographyDialog.ui:53
+#, kde-format
+msgid "Bibliography type:"
+msgstr "Врста литературе:"
+
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/InsertBibliographyDialog.ui:86
+#, kde-format
+msgid "In book"
+msgstr "In book"
+
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/InsertBibliographyDialog.ui:91
+#, kde-format
+msgid "In collection"
+msgstr "In collection"
+
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/InsertBibliographyDialog.ui:96
+#, kde-format
+msgid "In proceedings"
+msgstr "In proceedings"
+
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/InsertBibliographyDialog.ui:131
+#, kde-format
+msgid "Tech report"
+msgstr "Tech report"
+
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/InsertBibliographyDialog.ui:146
+#, kde-format
+msgid "custom1"
+msgstr "custom1"
+
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/InsertBibliographyDialog.ui:151
+#, kde-format
+msgid "custom2"
+msgstr "custom2"
+
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/InsertBibliographyDialog.ui:156
+#, kde-format
+msgid "custom3"
+msgstr "custom3"
+
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/InsertBibliographyDialog.ui:161
+#, kde-format
+msgid "custom4"
+msgstr "custom4"
+
+#. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
+#: dialogs/InsertBibliographyDialog.ui:166
+#, kde-format
+msgid "custom5"
+msgstr "custom5"
+
+#. i18n: ectx: property (text), widget (QLabel, availableFieldsLabel)
+#: dialogs/InsertBibliographyDialog.ui:178
+#, kde-format
+msgid "Available fields "
+msgstr "Доступна поља "
+
+#. i18n: ectx: property (text), widget (QPushButton, add)
+#: dialogs/InsertBibliographyDialog.ui:192
+#, kde-format
+msgid "Add >>"
+msgstr "Додај >>"
+
+#. i18n: ectx: property (text), widget (QPushButton, span)
+#: dialogs/InsertBibliographyDialog.ui:199
+#, kde-format
+msgid "Span"
+msgstr "Додај текст"
+
+#. i18n: ectx: property (text), widget (QPushButton, remove)
+#: dialogs/InsertBibliographyDialog.ui:206
+#, kde-format
+msgid "<<Remove"
+msgstr "<<Уклони"
+
+#. i18n: ectx: property (text), widget (QLabel, addedFieldsLabel)
+#: dialogs/InsertBibliographyDialog.ui:217
+#, kde-format
+msgid "Fields added"
+msgstr "Додата поља"
+
+#: dialogs/InsertCharacter.cpp:16
+#, kde-format
+msgid "Special Characters"
+msgstr "Посебни знакови"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonInsert)
+#: dialogs/InsertCharacter.cpp:26 dialogs/ManageBookmark.ui:34
+#: ReferencesTool.cpp:114 TextTool.cpp:2388
+#, kde-format
+msgid "Insert"
+msgstr "Уметни"
+
+#: dialogs/InsertCharacter.cpp:28
+#, kde-format
+msgctxt "Close dialog"
+msgid "Close"
+msgstr "Затвори"
+
+#. i18n: ectx: property (text), widget (QLabel, filterLabel)
+#: dialogs/LanguageTab.ui:19
+#, kde-format
+msgid "Quick search:"
+msgstr "Брза претрага:"
+
+#: dialogs/LinkInsertionDialog.cpp:71 dialogs/LinkInsertionDialog.cpp:152
+#: dialogs/LinkInsertionDialog.cpp:186 dialogs/LinkInsertionDialog.cpp:278
+#, kde-format
+msgid "The URL is invalid"
+msgstr "УРЛ није исправан"
+
+#: dialogs/LinkInsertionDialog.cpp:88
+#, kde-format
+msgid "Bookmark does not exist"
+msgstr "Обиљеживач не постоји"
+
+#: dialogs/LinkInsertionDialog.cpp:190
+#, no-c-format, kde-format
+msgid "Fetching the title: 0% complete"
+msgstr "Добављам наслов: довршено 0%"
+
+#: dialogs/LinkInsertionDialog.cpp:213
+#, kde-format
+msgid "Fetch timed out"
+msgstr "Истекло је вријеме за добављање"
+
+#: dialogs/LinkInsertionDialog.cpp:267
+#, no-c-format, kde-format
+msgid "Fetching the title: %1% complete"
+msgstr "Добављам наслов: довршено %1%"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, LinkInsertionDialog)
+#: dialogs/LinkInsertionDialog.ui:14
+#, kde-format
+msgid "Link"
+msgstr "Веза"
+
+#. i18n: ectx: attribute (title), widget (QWidget, weblinkInsertionTab)
+#: dialogs/LinkInsertionDialog.ui:30
+#, kde-format
+msgid "Web Link"
+msgstr "Веб веза"
+
+#. i18n: ectx: attribute (toolTip), widget (QWidget, weblinkInsertionTab)
+#: dialogs/LinkInsertionDialog.ui:34
+#, kde-format
+msgid ""
+"Insert links to web documents. You can provide both URL and a label for the "
+"link,\n"
+" or just enter the URL and hit \"Fetch the title from URL\""
+msgstr ""
+"Уметните везе ка веб документима. Можете да задате и УРЛ и етикету везе,\n"
+" или само да унесете УРЛ и кликнете на „Добави наслов са УРЛ‑а“"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_2)
+#: dialogs/LinkInsertionDialog.ui:42
+#, kde-format
+msgid "The address of your document (Uniform Resource Locator)"
+msgstr "Адреса вашег документа (Uniform Resource Locator)"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/LinkInsertionDialog.ui:45
+#, kde-format
+msgid " URL:"
+msgstr " УРЛ:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, fetchTitleButton)
+#: dialogs/LinkInsertionDialog.ui:58
+#, kde-format
+msgid ""
+"Hit this button to get the title from the URL. Redirections are also "
+"handled. "
+msgstr ""
+"Кликните на ово дугме да добавите наслов са УРЛ‑а. Подржана су и "
+"преусмјеравања. "
+
+#. i18n: ectx: property (text), widget (QPushButton, fetchTitleButton)
+#: dialogs/LinkInsertionDialog.ui:61
+#, kde-format
+msgid "Fetch Title From URL"
+msgstr "Добави наслов са УРЛ‑а"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label)
+#. i18n: ectx: property (toolTip), widget (QLabel, label_6)
+#: dialogs/LinkInsertionDialog.ui:81 dialogs/LinkInsertionDialog.ui:165
+#, kde-format
+msgid "The text that will be displayed for your link"
+msgstr "Текст који ће бити приказан за вашу везу"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: dialogs/LinkInsertionDialog.ui:84 dialogs/LinkInsertionDialog.ui:168
+#, kde-format
+msgid " Text:"
+msgstr " Текст:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, bookmarkLinkInsertionTab)
+#: dialogs/LinkInsertionDialog.ui:113
+#, kde-format
+msgid "Link To Bookmark"
+msgstr "Веза ка обиљеживачу"
+
+#. i18n: ectx: attribute (toolTip), widget (QWidget, bookmarkLinkInsertionTab)
+#: dialogs/LinkInsertionDialog.ui:117
+#, kde-format
+msgid ""
+"Insert links to Bookmarks. To create bookmarks,\n"
+"click \"Bookmarks\" in the Links and Bookmarks section"
+msgstr ""
+"Уметните везе ка обиљеживачима. Да бисте направили обиљеживаче,\n"
+"кликните на „Обиљеживачи“ у одијељку „Везе и обиљеживачи“"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_5)
+#: dialogs/LinkInsertionDialog.ui:132
+#, kde-format
+msgid "The name of the bookmark to where the link has to point to"
+msgstr "Име обиљеживача на који веза треба да показује"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: dialogs/LinkInsertionDialog.ui:135
+#, kde-format
+msgid " Name:"
+msgstr " Име:"
+
+#. i18n: ectx: property (whatsThis), widget (QWidget, ParagraphIndentSpacing)
+#. i18n: ectx: property (whatsThis), widget (QWidget, ListLevelWidget)
+#: dialogs/ListLevelWidget.ui:14 dialogs/ParagraphIndentSpacing.ui:14
+#, kde-format
+msgid "<p><ul><li><b>Single</b>: The normal linespacing</li></ul></p> "
+msgstr "<p><ul><li><b>Једноструки</b>: Нормалан проред</li></ul></p> "
+
+#. i18n: ectx: property (text), widget (QCheckBox, addTabStop)
+#: dialogs/ListLevelWidget.ui:47
+#, kde-format
+msgid "Add tab stop"
+msgstr "Додај табулатор"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, labelFollowedBy)
+#: dialogs/ListLevelWidget.ui:71
+#, kde-format
+msgid "Tab character"
+msgstr "знак табулатора"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, labelFollowedBy)
+#: dialogs/ListLevelWidget.ui:76
+#, kde-format
+msgid "Space character"
+msgstr "знак размака"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, labelFollowedBy)
+#: dialogs/ListLevelWidget.ui:81
+#, kde-format
+msgid "Nothing"
+msgstr "ништа"
+
+#. i18n: ectx: property (text), widget (QLabel, loremIpsum)
+#: dialogs/ListLevelWidget.ui:95
+#, kde-format
+msgid ""
+"              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed "
+"do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad "
+"minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex "
+"ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate "
+"velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat "
+"cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id "
+"est laborum."
+msgstr ""
+"              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed "
+"do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad "
+"minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex "
+"ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate "
+"velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat "
+"cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id "
+"est laborum."
+
+#. i18n: ectx: property (text), widget (QLabel, labelLabel)
+#: dialogs/ListLevelWidget.ui:117
+#, kde-format
+msgid "LABEL"
+msgstr "ЕТИКЕТА"
+
+#. i18n: ectx: property (text), widget (QLabel, tabStopLabel)
+#: dialogs/ListLevelWidget.ui:149
+#, kde-format
+msgid "First line separated from label by:"
+msgstr "Између етикете и првог реда:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, left)
+#. i18n: ectx: property (text), item, widget (QComboBox, alignment)
+#: dialogs/ListLevelWidget.ui:204 dialogs/ParagraphLayout.ui:22
+#, kde-format
+msgid "Left"
+msgstr "Лијево"
+
+#. i18n: ectx: property (text), widget (QRadioButton, center)
+#. i18n: ectx: property (text), item, widget (QComboBox, alignment)
+#: dialogs/ListLevelWidget.ui:209 dialogs/ParagraphLayout.ui:29
+#, kde-format
+msgid "Center"
+msgstr "Средина"
+
+#. i18n: ectx: property (text), widget (QRadioButton, right)
+#. i18n: ectx: property (text), item, widget (QComboBox, alignment)
+#: dialogs/ListLevelWidget.ui:214 dialogs/ParagraphLayout.ui:36
+#, kde-format
+msgid "Right"
+msgstr "Десно"
+
+#. i18n: ectx: property (text), widget (QLabel, increaseLabel)
+#: dialogs/ListLevelWidget.ui:300
+#, kde-format
+msgid "Per level increase:"
+msgstr "Повећање по нивоу:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, numberTab)
+#: dialogs/ListLevelWidget.ui:334
+#, kde-format
+msgid "Number"
+msgstr "Број"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: dialogs/ListLevelWidget.ui:366
+#, kde-format
+msgid "Format:"
+msgstr "Формат:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/ListLevelWidget.ui:429
+#, kde-format
+msgid "Display levels above:"
+msgstr "Број приказаних виших нивоа:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, synchro)
+#: dialogs/ListLevelWidget.ui:436
+#, kde-format
+msgid "Letter synchronization"
+msgstr "Синхронизација слова"
+
+#. i18n: ectx: attribute (title), widget (QWidget, bulletTab)
+#: dialogs/ListLevelWidget.ui:454
+#, kde-format
+msgid "Bullet"
+msgstr "Предзнак"
+
+#. i18n: ectx: attribute (title), widget (QWidget, imageTab)
+#: dialogs/ListLevelWidget.ui:459
+#, kde-format
+msgid "Picture"
+msgstr "Слика"
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton)
+#: dialogs/ListLevelWidget.ui:481
+#, kde-format
+msgid "Load Image..."
+msgstr "Учитај слику..."
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonRename)
+#: dialogs/ManageBookmark.ui:20
+#, kde-format
+msgid "&Rename"
+msgstr "&Преименуј"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonDelete)
+#: dialogs/ManageBookmark.ui:27
+#, kde-format
+msgid "&Delete"
+msgstr "&Обриши"
+
+#: dialogs/ManageBookmarkDialog.cpp:68
+#, kde-format
+msgid "Please provide a new name for the bookmark"
+msgstr "Унесите ново име обиљеживача"
+
+#: dialogs/ManageBookmarkDialog.cpp:68
+#, kde-format
+msgid "Rename Bookmark"
+msgstr "Преименовање обиљеживача"
+
+#: dialogs/ManageBookmarkDialog.cpp:72 dialogs/ManageBookmarkDialog.cpp:113
+#, kde-format
+msgid "A bookmark with the name \"%1\" already exists."
+msgstr "Обиљеживач по имену „%1“ већ постоји."
+
+#: dialogs/ManageBookmarkDialog.cpp:105
+#, kde-format
+msgid "Insert Bookmark"
+msgstr "Уметање обиљеживача"
+
+#: dialogs/ManageBookmarkDialog.cpp:106
+#, kde-format
+msgid "Please provide a name for the bookmark"
+msgstr "Унесите име обиљеживача"
+
+#: dialogs/ManageBookmarkDialog.cpp:129 ReferencesTool.cpp:193
+#, kde-format
+msgid "Manage Bookmarks"
+msgstr "Управљај обиљеживачима"
+
+#: dialogs/NotesConfigurationDialog.cpp:24
+#, kde-format
+msgid "Footnote Settings"
+msgstr "Поставке фуснота"
+
+#: dialogs/NotesConfigurationDialog.cpp:27
+#, kde-format
+msgid "Endnote Settings"
+msgstr "Поставке завршних напомена"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: dialogs/NotesConfigurationDialog.ui:54
+#, kde-format
+msgid "Automatic Numbering:"
+msgstr "Аутоматско нумерисање:"
+
+#. i18n: ectx: property (text), widget (QLabel, prefix)
+#: dialogs/NotesConfigurationDialog.ui:75
+#, kde-format
+msgid " Prefix:"
+msgstr " Префикс:"
+
+#. i18n: ectx: property (text), widget (QLabel, startAt)
+#: dialogs/NotesConfigurationDialog.ui:85
+#, kde-format
+msgid " Start at:"
+msgstr " Почни од:"
+
+#. i18n: ectx: property (text), widget (QLabel, numStyle)
+#: dialogs/NotesConfigurationDialog.ui:95
+#, kde-format
+msgid " Format:"
+msgstr " Формат:"
+
+#. i18n: ectx: property (text), widget (QLabel, suffix)
+#: dialogs/NotesConfigurationDialog.ui:111
+#, kde-format
+msgid " Suffix:"
+msgstr " Суфикс:"
+
+#. i18n: ectx: property (text), widget (QLabel, beginAt)
+#: dialogs/NotesConfigurationDialog.ui:127
+#, kde-format
+msgid "Starts over at:"
+msgstr "Обухват нумерисања:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, beginAtCombo)
+#: dialogs/NotesConfigurationDialog.ui:144
+#, kde-format
+msgid "Page"
+msgstr "страница"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, beginAtCombo)
+#: dialogs/NotesConfigurationDialog.ui:149
+#, kde-format
+msgid "Chapter"
+msgstr "поглавље"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, beginAtCombo)
+#: dialogs/NotesConfigurationDialog.ui:154
+#, kde-format
+msgid "Document"
+msgstr "документ"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, numStyleCombo)
+#: dialogs/NotesConfigurationDialog.ui:233
+#, kde-format
+msgid "1, 2, 3, ..."
+msgstr "1, 2, 3, ..."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, numStyleCombo)
+#: dialogs/NotesConfigurationDialog.ui:238
+#, kde-format
+msgid "a, b, c, ..., aa, ab, ..., ba, bb, ..."
+msgstr "a, b, c, ..., aa, ab, ..., ba, bb, ..."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, numStyleCombo)
+#: dialogs/NotesConfigurationDialog.ui:243
+#, kde-format
+msgid "A, B, C, ..., AA, AB, ..., BA, BB, ..."
+msgstr "A, B, C, ..., AA, AB, ..., BA, BB, ..."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, numStyleCombo)
+#: dialogs/NotesConfigurationDialog.ui:248
+#, kde-format
+msgid "a, b, c, ..., aa, bb, ..., aaa, bbb, ..."
+msgstr "a, b, c, ..., aa, bb, ..., aaa, bbb, ..."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, numStyleCombo)
+#: dialogs/NotesConfigurationDialog.ui:253
+#, kde-format
+msgid "A, B, C, ..., AA, BB, ..., AAA, BBB, ..."
+msgstr "A, B, C, ..., AA, BB, ..., AAA, BBB, ..."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, numStyleCombo)
+#: dialogs/NotesConfigurationDialog.ui:258
+#, kde-format
+msgid "i, ii, iii, ..."
+msgstr "i, ii, iii, ..."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, numStyleCombo)
+#: dialogs/NotesConfigurationDialog.ui:263
+#, kde-format
+msgid "I,II,III, ..."
+msgstr "I,II,III, ..."
+
+#. i18n: ectx: property (title), widget (QGroupBox, continuationBox)
+#: dialogs/NotesConfigurationDialog.ui:290
+#, kde-format
+msgid "Continuation Notice:"
+msgstr "Обавјештење о наставку:"
+
+#. i18n: ectx: property (text), widget (QLabel, cont2)
+#: dialogs/NotesConfigurationDialog.ui:305
+#, kde-format
+msgid "Text saying it is a continuation:"
+msgstr "Текст који казује да је ово наставак:"
+
+#. i18n: ectx: property (text), widget (QLabel, cont1)
+#: dialogs/NotesConfigurationDialog.ui:315
+#, kde-format
+msgid " Text saying it will continue:"
+msgstr " Текст који казује да слиједи наставак:"
+
+#: dialogs/ParagraphBulletsNumbers.cpp:34
+#, kde-format
+msgctxt "Automatic horizontal alignment"
+msgid "Auto"
+msgstr "аутоматски"
+
+#: dialogs/ParagraphBulletsNumbers.cpp:35
+#, kde-format
+msgctxt "Text alignment"
+msgid "Left"
+msgstr "лијево"
+
+#: dialogs/ParagraphBulletsNumbers.cpp:36
+#, kde-format
+msgctxt "Text alignment"
+msgid "Right"
+msgstr "десно"
+
+#: dialogs/ParagraphBulletsNumbers.cpp:37
+#, kde-format
+msgctxt "Text alignment"
+msgid "Centered"
+msgstr "центрирано"
+
+#: dialogs/ParagraphBulletsNumbers.cpp:39
+#, kde-format
+msgctxt "Tab follows the bullet or number"
+msgid "Tab Stop"
+msgstr "табулатор"
+
+#: dialogs/ParagraphBulletsNumbers.cpp:40
+#, kde-format
+msgctxt "Space"
+msgid "Space"
+msgstr "размак"
+
+#: dialogs/ParagraphBulletsNumbers.cpp:41
+#, kde-format
+msgctxt "None"
+msgid "Nothing"
+msgstr "ништа"
+
+#: dialogs/ParagraphBulletsNumbers.cpp:349
+#, kde-format
+msgid "Select a list image"
+msgstr "Избор слике за списак"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/ParagraphBulletsNumbers.ui:31
+#, kde-format
+msgid "Start at:"
+msgstr "Почни од:"
+
+#. i18n: ectx: property (text), widget (QLabel, distanceLabel)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: dialogs/ParagraphBulletsNumbers.ui:57 dialogs/ParagraphLayout.ui:15
+#, kde-format
+msgid "Alignment:"
+msgstr "Поравнање:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/ParagraphBulletsNumbers.ui:105
+#, kde-format
+msgid "Depth:"
+msgstr "Дубина:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: dialogs/ParagraphBulletsNumbers.ui:128
+#, kde-format
+msgid "Display Levels:"
+msgstr "Број приказаних нивоа:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: dialogs/ParagraphBulletsNumbers.ui:148
+#, kde-format
+msgid "Bullet/Number followed by"
+msgstr "Иза предзнака/броја"
+
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, doubleSpinBox)
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, doubleSpinBox_2)
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, doubleSpinBox_3)
+#: dialogs/ParagraphBulletsNumbers.ui:158
+#: dialogs/ParagraphBulletsNumbers.ui:175
+#: dialogs/ParagraphBulletsNumbers.ui:192
+#, kde-format
+msgid " cm"
+msgstr " cm"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: dialogs/ParagraphBulletsNumbers.ui:165
+#, kde-format
+msgid "at"
+msgstr "на"
+
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: dialogs/ParagraphBulletsNumbers.ui:182
+#, kde-format
+msgid "Aligned at"
+msgstr "Поравнато на"
+
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#: dialogs/ParagraphBulletsNumbers.ui:199
+#, kde-format
+msgid "Indented at"
+msgstr "Увучено на"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: dialogs/ParagraphBulletsNumbers.ui:211
+#, kde-format
+msgid "Custom character:"
+msgstr "Посебан знак:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, restartNumbering)
+#: dialogs/ParagraphBulletsNumbers.ui:241
+#, kde-format
+msgid "Restart numbering at this paragraph"
+msgstr "Почни нумерисање испочетка од овог пасуса"
+
+#. i18n: ectx: property (text), widget (QCheckBox, letterSynchronization)
+#: dialogs/ParagraphBulletsNumbers.ui:248
+#, kde-format
+msgid "Letter Synchronization"
+msgstr "Синхронизација слова"
+
+#. i18n: ectx: property (text), widget (QLabel, widthLabel)
+#: dialogs/ParagraphBulletsNumbers.ui:257
+#, kde-format
+msgid "Width"
+msgstr "Ширина"
+
+#. i18n: ectx: property (text), widget (QLabel, insertImageLabel)
+#: dialogs/ParagraphBulletsNumbers.ui:264
+#, kde-format
+msgid "Insert Image"
+msgstr "Уметни слику"
+
+#. i18n: ectx: property (text), widget (QLabel, heightLabel)
+#: dialogs/ParagraphBulletsNumbers.ui:274
+#, kde-format
+msgid "Height"
+msgstr "Висина"
+
+#. i18n: ectx: property (text), widget (QPushButton, insertImage)
+#: dialogs/ParagraphBulletsNumbers.ui:284
+#, kde-format
+msgid "Browse..."
+msgstr "Прегледај..."
+
+#: dialogs/ParagraphDecorations.cpp:18
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset background color"
+msgstr "Ресетуј боју позадине"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, resetBackgroundColor)
+#: dialogs/ParagraphDecorations.ui:36
+#, kde-format
+msgid "Reset background color"
+msgstr "Ресетуј боју позадине"
+
+#: dialogs/ParagraphDropCaps.cpp:22
+#, kde-format
+msgid "Whole Word"
+msgstr "цијела ријеч"
+
+#. i18n: ectx: property (text), widget (QCheckBox, capsState)
+#: dialogs/ParagraphDropCaps.ui:15
+#, kde-format
+msgid "Enable drop caps"
+msgstr "Укључи иницијал"
+
+#. i18n: ectx: property (text), widget (QLabel, distanceLabel)
+#. i18n: ectx: property (text), widget (QLabel, charactersLabel)
+#: dialogs/ParagraphDropCaps.ui:22 dialogs/ParagraphDropCaps.ui:42
+#, kde-format
+msgid "Distance to paragraph:"
+msgstr "Растојање од пасуса:"
+
+#. i18n: ectx: property (text), widget (QLabel, linesLabel)
+#: dialogs/ParagraphDropCaps.ui:71
+#, kde-format
+msgid "Number of lines it covers:"
+msgstr "Број редова који заузима:"
+
+#: dialogs/ParagraphGeneral.cpp:40
+#, kde-format
+msgid "Indent/Spacing"
+msgstr "Увлачење/размак"
+
+#: dialogs/ParagraphGeneral.cpp:45
+#, kde-format
+msgid "General Layout"
+msgstr "Општи распоред"
+
+#: dialogs/ParagraphGeneral.cpp:50
+#, kde-format
+msgid "Bullets/Numbers"
+msgstr "Предзнаци/бројеви"
+
+#: dialogs/ParagraphGeneral.cpp:55
+#, kde-format
+msgid "Decorations"
+msgstr "Декорације"
+
+#: dialogs/ParagraphGeneral.cpp:60
+#, kde-format
+msgid "Drop Caps"
+msgstr "Иницијал"
+
+#: dialogs/ParagraphIndentSpacing.cpp:28
+#, kde-format
+msgctxt "Line spacing value"
+msgid "Single"
+msgstr "једноструки"
+
+#: dialogs/ParagraphIndentSpacing.cpp:29
+#, kde-format
+msgctxt "Line spacing value"
+msgid "1.5 Lines"
+msgstr "1,5 реда"
+
+#: dialogs/ParagraphIndentSpacing.cpp:30
+#, kde-format
+msgctxt "Line spacing value"
+msgid "Double"
+msgstr "двоструки"
+
+#: dialogs/ParagraphIndentSpacing.cpp:31
+#, kde-format
+msgctxt "Line spacing type"
+msgid "Proportional"
+msgstr "пропорционални"
+
+#: dialogs/ParagraphIndentSpacing.cpp:32
+#, kde-format
+msgctxt "Line spacing type"
+msgid "Additional"
+msgstr "додатни"
+
+#: dialogs/ParagraphIndentSpacing.cpp:33
+#, kde-format
+msgctxt "Line spacing type"
+msgid "Fixed"
+msgstr "фиксни"
+
+#: dialogs/ParagraphIndentSpacing.cpp:34
+#, kde-format
+msgctxt "Line spacing type"
+msgid "At least"
+msgstr "најмање"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/ParagraphIndentSpacing.ui:22
+#, kde-format
+msgid "Left Indent:"
+msgstr "Увлачење слијева:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/ParagraphIndentSpacing.ui:35
+#, kde-format
+msgid "Right Indent:"
+msgstr "Увлачење здесна:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/ParagraphIndentSpacing.ui:48
+#, kde-format
+msgid "First Line Indent:"
+msgstr "Увлачење првог реда:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, autoTextIndent)
+#: dialogs/ParagraphIndentSpacing.ui:66
+#, kde-format
+msgid "Auto-infer from text size"
+msgstr "Аутоматски одреди према величини текста"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/ParagraphIndentSpacing.ui:75
+#, kde-format
+msgid "Line Spacing:"
+msgstr "Проред:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, percentPage)
+#: dialogs/ParagraphIndentSpacing.ui:107
+#, no-c-format, kde-format
+msgid " %"
+msgstr " %"
+
+#. i18n: ectx: property (text), widget (QCheckBox, useFont)
+#: dialogs/ParagraphIndentSpacing.ui:129
+#, kde-format
+msgid "Use Font Metrics"
+msgstr "Користи метрику фонта"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/ParagraphIndentSpacing.ui:136
+#, kde-format
+msgid "Paragraph Space Before:"
+msgstr "Размак прије пасуса:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: dialogs/ParagraphIndentSpacing.ui:146
+#, kde-format
+msgid "Paragraph Space After:"
+msgstr "Размак послије пасуса:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, justify)
+#: dialogs/ParagraphLayout.ui:43
+#, kde-format
+msgid "Justify"
+msgstr "Развучено"
+
+#. i18n: ectx: property (text), widget (QLabel, distanceLabel)
+#: dialogs/ParagraphLayout.ui:50
+#, kde-format
+msgid "Behavior at end of frame and page:"
+msgstr "Понашање на крају оквира и странице:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, keepTogether)
+#: dialogs/ParagraphLayout.ui:57
+#, kde-format
+msgid "Keep lines together"
+msgstr "Држи редове заједно"
+
+#. i18n: ectx: property (text), widget (QCheckBox, breakBefore)
+#: dialogs/ParagraphLayout.ui:64
+#, kde-format
+msgid "Insert break before paragraph"
+msgstr "Уметни прелом прије пасуса"
+
+#. i18n: ectx: property (text), widget (QCheckBox, breakAfter)
+#: dialogs/ParagraphLayout.ui:71
+#, kde-format
+msgid "Insert break after paragraph"
+msgstr "Уметни прелом послије пасуса"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/ParagraphLayout.ui:78
+#, kde-format
+msgid "Leave at least this many lines (orphans):"
+msgstr "Остави бар оволико редова (усамљени редови):"
+
+#: dialogs/ParagraphSettingsDialog.cpp:28
+#, kde-format
+msgid "Paragraph Format"
+msgstr "Формат пасуса"
+
+#: dialogs/QuickTableButton.cpp:147
+#, kde-format
+msgid "Insert a table"
+msgstr "Уметни табелу"
+
+#: dialogs/SectionFormatDialog.cpp:41
+#, kde-format
+msgid "Section name"
+msgstr "име одијељка"
+
+#: dialogs/SectionFormatDialog.cpp:100 dialogs/SectionsSplitDialog.cpp:20
+#, kde-format
+msgid "Configure sections"
+msgstr "Подешавање одјељака"
+
+#: dialogs/SectionFormatDialog.cpp:149
+#, kde-format
+msgid "Invalid characters or section with such name exists."
+msgstr "Има лоших знакова или одјељак са тим именом већ постоји."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/SectionFormatDialog.ui:29
+#, kde-format
+msgid "Section name:"
+msgstr "Име одијељка:"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SectionsSplitDialog)
+#: dialogs/SectionsSplitDialog.ui:6
+#, kde-format
+msgid "Split sections"
+msgstr "Раздвајање одјељака"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/SectionsSplitDialog.ui:12
+#, kde-format
+msgid "Insert paragraph..."
+msgstr "Уметни пасус..."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: dialogs/SectionsSplitDialog.ui:23
+#, kde-format
+msgid "before start of section:"
+msgstr "прије почетка одијељка:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: dialogs/SectionsSplitDialog.ui:37
+#, kde-format
+msgid "after end of section:"
+msgstr "послије краја одијељка:"
+
+#. i18n: ectx: property (text), widget (QToolButton, insertAnnotation)
+#: dialogs/SimpleAnnotationWidget.ui:32
+#, kde-format
+msgid "Insert Note"
+msgstr "Уметни напомену"
+
+#. i18n: ectx: property (text), widget (QToolButton, removeAnnotation)
+#: dialogs/SimpleAnnotationWidget.ui:42
+#, kde-format
+msgid "Remove Note"
+msgstr "Уклони напомену"
+
+#. i18n: ectx: property (text), widget (QToolButton, addCitation)
+#: dialogs/SimpleCaptionsWidget.ui:34
+#, kde-format
+msgid "Add caption"
+msgstr "Додај натпис"
+
+#: dialogs/SimpleCharacterWidget.cpp:53
+#, kde-format
+msgid "Change font format"
+msgstr "Промијени формат фонта"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, addCitation)
+#: dialogs/SimpleCitationBibliographyWidget.ui:26
+#, kde-format
+msgid "Insert citation at current position"
+msgstr "Уметни навод на текућем положају"
+
+#. i18n: ectx: property (text), widget (QToolButton, addCitation)
+#: dialogs/SimpleCitationBibliographyWidget.ui:29 ReferencesTool.cpp:157
+#, kde-format
+msgid "Insert Citation"
+msgstr "Уметни навод"
+
+#. i18n: ectx: property (text), widget (QToolButton, configureBibliography)
+#: dialogs/SimpleCitationBibliographyWidget.ui:58
+#, kde-format
+msgid "Configure Bibliography"
+msgstr "Подеси литературу"
+
+#: dialogs/SimpleFootEndNotesWidget.cpp:26
+#, kde-format
+msgid "Inserts a footnote at the current cursor position"
+msgstr "Умеће фусноту на текућем положају курсора"
+
+#: dialogs/SimpleFootEndNotesWidget.cpp:31
+#, kde-format
+msgid "Inserts an endnote at the current cursor position"
+msgstr "Умеће завршну напомену на текућем положају курсора"
+
+#. i18n: ectx: property (text), widget (FormattingButton, addEndnote)
+#: dialogs/SimpleFootEndNotesWidget.ui:29
+#, kde-format
+msgid "Endnote"
+msgstr "Завршна напомена"
+
+#. i18n: ectx: property (text), widget (FormattingButton, addFootnote)
+#: dialogs/SimpleFootEndNotesWidget.ui:48
+#, kde-format
+msgid "Footnote"
+msgstr "Фуснота"
+
+#. i18n: ectx: property (toolTip), widget (QWidget, SimpleInsertWidget)
+#: dialogs/SimpleInsertWidget.ui:20
+#, kde-format
+msgid "Other insertions from \"References\"  below and in \"Add Shape\" docker"
+msgstr ""
+"Остало што се може уметнути налази се ниже, под „Референце“, и у сидришту "
+"„Додај облик“"
+
+#. i18n: ectx: property (text), widget (QToolButton, insertLink)
+#: dialogs/SimpleLinksWidget.ui:34
+#, kde-format
+msgid "Hyperlinks"
+msgstr "Хипервезе"
+
+#. i18n: ectx: property (text), widget (FormattingButton, invokeBookmarkHandler)
+#: dialogs/SimpleLinksWidget.ui:44 ReferencesTool.cpp:189
+#, kde-format
+msgid "Bookmarks"
+msgstr "Обиљеживачи"
+
+#: dialogs/SimpleParagraphWidget.cpp:84
+#, kde-format
+msgid "Change paragraph format"
+msgstr "Промијени формат пасуса"
+
+#: dialogs/SimpleParagraphWidget.cpp:292
+#, kde-format
+msgid "Recently Used Level Formats"
+msgstr "Недавно коришћени формати нивоа"
+
+#: dialogs/SimpleParagraphWidget.cpp:297
+#, kde-format
+msgid "Library of Level Formats"
+msgstr "Библиотека формата нивоа"
+
+#. i18n: ectx: property (text), widget (QPushButton, bDelete)
+#: dialogs/SimpleParagraphWidget.cpp:301 dialogs/SimpleParagraphWidget.cpp:356
+#: dialogs/StyleManager.ui:104 TextTool.cpp:2767
+#, kde-format
+msgid "Delete"
+msgstr "Обриши"
+
+#: dialogs/SimpleParagraphWidget.cpp:304 dialogs/SimpleParagraphWidget.cpp:359
+#, kde-format
+msgid "Edit..."
+msgstr "Уреди..."
+
+#: dialogs/SimpleParagraphWidget.cpp:312
+#, kde-format
+msgid "Define New Level Format..."
+msgstr "Дефиниши нови формат нивоа..."
+
+#: dialogs/SimpleParagraphWidget.cpp:313
+#, kde-format
+msgid "Define new bullet or numbering format"
+msgstr "Дефиниши нови формат предзнака или нумерисања"
+
+#: dialogs/SimpleParagraphWidget.cpp:333
+#, kde-format
+msgid "Define New List Level Format"
+msgstr "Дефинисање новог формата нивоа списка"
+
+#: dialogs/SimpleParagraphWidget.cpp:550
+#, kde-format
+msgid "Edit List Level Format"
+msgstr "Уређивање формата нивоа списка"
+
+#. i18n: ectx: property (text), widget (FormattingButton, addToC)
+#: dialogs/SimpleTableOfContentsWidget.ui:34
+#: dialogs/TableOfContentsTemplate.cpp:38
+#, kde-format
+msgid "Contents"
+msgstr "Садржај"
+
+#: dialogs/SimpleTableWidget.cpp:45
+#, kde-format
+msgid "Set Border Color..."
+msgstr "Постави боју ивице..."
+
+#: dialogs/SimpleTableWidget.cpp:173
+#, kde-format
+msgctxt "No border - has to fit in 48pixels"
+msgid "None"
+msgstr "Ништа"
+
+#: dialogs/SimpleTableWidget.cpp:174
+#, kde-format
+msgid "No Border"
+msgstr "Без ивице"
+
+#: dialogs/StyleManager.cpp:38
+#, kde-format
+msgid "Create a new style inheriting the current style"
+msgstr "Направи нови стил који насљеђује текући"
+
+#: dialogs/StyleManager.cpp:344 dialogs/StyleManager.cpp:357
+#, kde-format
+msgid "New Style"
+msgstr "Нови стил"
+
+#: dialogs/StyleManager.cpp:442
+#, kde-format
+msgid "Another style named '%1' already exist. Please choose another name."
+msgstr "Већ постоји други стил по имену „%1“. Изаберите друго име."
+
+#. i18n: ectx: attribute (title), widget (QListView, paragraphStylesListView)
+#: dialogs/StyleManager.ui:52 TextTool.cpp:2376
+#, kde-format
+msgid "Paragraph"
+msgstr "Пасус"
+
+#. i18n: ectx: attribute (title), widget (QListView, characterStylesListView)
+#: dialogs/StyleManager.ui:66 TextTool.cpp:2374
+#, kde-format
+msgid "Character"
+msgstr "Знак"
+
+#. i18n: ectx: property (text), widget (QPushButton, bNew)
+#: dialogs/StyleManager.ui:97
+#, kde-format
+msgid "&New"
+msgstr "&Нови"
+
+#: dialogs/StyleManagerDialog.cpp:23
+#, kde-format
+msgid "Style Manager"
+msgstr "Менаџер стилова"
+
+#: dialogs/StyleManagerDialog.cpp:53
+#, kde-format
+msgid "Save Changes"
+msgstr "Уписивање измијена"
+
+#: dialogs/StyleManagerDialog.cpp:54
+#, kde-format
+msgid ""
+"You have changes that are not applied. What do you want to do with those "
+"changes?"
+msgstr "Имате измјене које нису примијењене. Шта желите да урадите са њима?"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/StyleManagerWelcome.ui:42
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">It is possible to assign a "
+"named style to text and alter the style properties to change all text with "
+"that style.</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Applying a style change "
+"will reformat all text that previously got the named style assigned to it. "
+"Use the Styles docker to apply styles to text.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Тексту можете додијелити "
+"именовани стил, па мијењањем својстава стила мијењати сав текст у том стилу."
+"</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Примјена измјене стила "
+"поново форматира сав текст коме је тај стил претходно додијељен. Стилови се "
+"на текст примјењују из сидришта „Стилови“.</p></body></html>"
+
+#: dialogs/StylesComboPreview.cpp:68
+#, kde-format
+msgid "Create a new style with the current properties"
+msgstr "Направи нови стил са текућим својствима"
+
+#: dialogs/StylesComboPreview.cpp:175
+#, kde-format
+msgid "New style"
+msgstr "Нови стил"
+
+#: dialogs/StylesModel.cpp:38 dialogs/StylesModel.cpp:112
+#: dialogs/StylesModel.cpp:195
+#, kde-format
+msgid "None"
+msgstr "Ниједан"
+
+#: dialogs/TableCellsWidget.cpp:53
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space between the cell border and its content"
+msgstr "Размак између ивице ћелије и њеног садржаја"
+
+#: dialogs/TableCellsWidget.cpp:60
+#, kde-format
+msgctxt "@label"
+msgid "Background:"
+msgstr "Позадина:"
+
+#: dialogs/TableCellsWidget.cpp:65
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align to top"
+msgstr "Поравнај уз врх"
+
+#: dialogs/TableCellsWidget.cpp:66
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Center vertically"
+msgstr "Центрирај усправно"
+
+#: dialogs/TableCellsWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align to bottom"
+msgstr "Поравнај уз дно"
+
+#: dialogs/TableCellsWidget.cpp:79
+#, kde-format
+msgctxt "@label"
+msgid "Vertical alignment:"
+msgstr "Усправно поравнање:"
+
+#: dialogs/TableCellsWidget.cpp:80
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Padding:"
+msgstr "Одступ:"
+
+#: dialogs/TableDialog.cpp:14
+#, kde-format
+msgid "Insert Table"
+msgstr "Уметање табеле"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupLogical)
+#: dialogs/TableDialog.ui:23
+#, kde-format
+msgid "Columns and rows"
+msgstr "Колоне и врсте"
+
+#. i18n: ectx: property (text), widget (QLabel, labelColumns)
+#: dialogs/TableDialog.ui:32
+#, kde-format
+msgid "Number of columns:"
+msgstr "Број колона:"
+
+#. i18n: ectx: property (text), widget (QLabel, labelRows)
+#: dialogs/TableDialog.ui:55
+#, kde-format
+msgid "Number of rows:"
+msgstr "Број врста:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupPhysical)
+#: dialogs/TableDialog.ui:97
+#, kde-format
+msgid "Width strategy"
+msgstr "Одређивање ширине"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioFixed)
+#: dialogs/TableDialog.ui:112
+#, kde-format
+msgid "Fixed column width:"
+msgstr "Фиксна ширина колоне:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioFitContents)
+#: dialogs/TableDialog.ui:125
+#, kde-format
+msgid "Fit to contents"
+msgstr "Према садржају"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioFitAvail)
+#: dialogs/TableDialog.ui:138
+#, kde-format
+msgid "Fit to available surrounding"
+msgstr "Према расположивом простору"
+
+#: dialogs/TableGeometryWidget.cpp:54
+#, kde-format
+msgctxt "@item:valuesuffix table size"
+msgid "Automatic"
+msgstr "аутоматски"
+
+#: dialogs/TableGeometryWidget.cpp:64
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table"
+msgstr "Ширина табеле"
+
+#: dialogs/TableGeometryWidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space above the table"
+msgstr "Размак изнад табеле"
+
+#: dialogs/TableGeometryWidget.cpp:68
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Space below the table"
+msgstr "Размак испод табеле"
+
+#: dialogs/TableGeometryWidget.cpp:69
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the selected columns"
+msgstr "Ширина изабраних колона"
+
+#: dialogs/TableGeometryWidget.cpp:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Minimum height of the selected rows"
+msgstr "Најмања висина изабраних врста"
+
+#: dialogs/TableGeometryWidget.cpp:75
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Full width"
+msgstr "пуна"
+
+#: dialogs/TableGeometryWidget.cpp:76
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Percentage"
+msgstr "проценат"
+
+#: dialogs/TableGeometryWidget.cpp:77
+#, kde-format
+msgctxt "@item:inlistbox table width"
+msgid "Fixed"
+msgstr "фиксна"
+
+#: dialogs/TableGeometryWidget.cpp:79
+#, kde-format
+msgctxt "@item:valuesuffix percent"
+msgid " %"
+msgstr " %"
+
+#: dialogs/TableGeometryWidget.cpp:81
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Width of the table, as a share of the text area"
+msgstr "Ширина табеле, као удио области текста"
+
+#: dialogs/TableGeometryWidget.cpp:86
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Width:"
+msgstr "Ширина:"
+
+#: dialogs/TableGeometryWidget.cpp:91
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align table to the left"
+msgstr "Поравнај табелу лијево"
+
+#: dialogs/TableGeometryWidget.cpp:92
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Center table"
+msgstr "Центрирај табелу"
+
+#: dialogs/TableGeometryWidget.cpp:93
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Align table to the right"
+msgstr "Поравнај табелу десно"
+
+#: dialogs/TableGeometryWidget.cpp:105
+#, kde-format
+msgctxt "@label"
+msgid "Alignment:"
+msgstr "Поравнање:"
+
+#: dialogs/TableGeometryWidget.cpp:107
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing above:"
+msgstr "Размак изнад:"
+
+#: dialogs/TableGeometryWidget.cpp:108
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing below:"
+msgstr "Размак испод:"
+
+#: dialogs/TableGeometryWidget.cpp:116
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Column width:"
+msgstr "Ширина колоне:"
+
+#: dialogs/TableGeometryWidget.cpp:117
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Row height:"
+msgstr "Висина врсте:"
+
+#: dialogs/TableGeometryWidget.cpp:244
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Име:"
+
+#: dialogs/TableLayoutWidget.cpp:25
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow table to split across pages"
+msgstr "Дозволи прелом табеле преко више страница"
+
+#: dialogs/TableLayoutWidget.cpp:26
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep row on one page"
+msgstr "Држи врсту на једној страници"
+
+#: dialogs/TableLayoutWidget.cpp:27
+#, kde-format
+msgctxt "@option:check"
+msgid "Start table on a new page"
+msgstr "Почни табелу на новој страници"
+
+#: dialogs/TableLayoutWidget.cpp:31
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Rows at the top of the table that are repeated on each page"
+msgstr "Врсте на врху табеле које се понављају на свакој страници"
+
+#: dialogs/TableLayoutWidget.cpp:32
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Heading rows:"
+msgstr "Врсте заглавља:"
+
+#: dialogs/TableOfContentsConfigure.cpp:61
+#, kde-format
+msgid "Table of Contents - Configure"
+msgstr "Подешавање садржаја"
+
+#: dialogs/TableOfContentsConfigure.cpp:63
+#, kde-format
+msgid "Table Title"
+msgstr "Наслов садржаја"
+
+#: dialogs/TableOfContentsConfigure.cpp:64
+#, kde-format
+msgid "Use outline"
+msgstr "Користи структуру"
+
+#: dialogs/TableOfContentsConfigure.cpp:65
+#, kde-format
+msgid "Use styles"
+msgstr "Користи стилове"
+
+#: dialogs/TableOfContentsConfigure.cpp:66 ReferencesTool.cpp:170
+#, kde-format
+msgid "Configure"
+msgstr "Подеси"
+
+#: dialogs/TableOfContentsConfigure.cpp:67
+#, kde-format
+msgid "Index"
+msgstr "Садржај"
+
+#: dialogs/TableOfContentsConfigure.cpp:68
+#: dialogs/TableOfContentsStyleModel.cpp:232
+#, kde-format
+msgid "Styles"
+msgstr "Стилови"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: dialogs/TableOfContentsConfigure.ui:49
+#, kde-format
+msgid "Tab 1"
+msgstr "Језичак 1"
+
+#. i18n: ectx: property (text), widget (QLabel, labelTitle)
+#: dialogs/TableOfContentsConfigure.ui:57
+#: dialogs/TableOfContentsEntryModel.cpp:27
+#, kde-format
+msgid "Title"
+msgstr "Наслов"
+
+#. i18n: ectx: property (text), widget (QCheckBox, useOutline)
+#. i18n: ectx: property (text), widget (QCheckBox, useStyles)
+#: dialogs/TableOfContentsConfigure.ui:69
+#: dialogs/TableOfContentsConfigure.ui:78
+#, kde-format
+msgid "CheckBox"
+msgstr "Кућица"
+
+#. i18n: ectx: property (text), widget (QPushButton, configureStyles)
+#: dialogs/TableOfContentsConfigure.ui:85
+#, kde-format
+msgid "PushButton"
+msgstr "Дугме"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: dialogs/TableOfContentsConfigure.ui:108
+#, kde-format
+msgid "Tab 2"
+msgstr "Језичак 2"
+
+#: dialogs/TableOfContentsEntryModel.cpp:30
+#, kde-format
+msgid "Level %1"
+msgstr "Ниво %1"
+
+#: dialogs/TableOfContentsEntryModel.cpp:139
+#: dialogs/TableOfContentsStyleModel.cpp:234
+#, kde-format
+msgid "Level"
+msgstr "Ниво"
+
+#: dialogs/TableOfContentsEntryModel.cpp:141
+#, kde-format
+msgid "Style"
+msgstr "Стил"
+
+#: dialogs/TableOfContentsStyleConfigure.cpp:25
+#, kde-format
+msgid "Table of Contents - Configure Styles"
+msgstr "Подешавање стилова садржаја"
+
+#: dialogs/TableOfContentsStyleConfigure.cpp:29
+#, kde-format
+msgid "Styles available"
+msgstr "Доступни стилови"
+
+#. i18n: ectx: property (text), widget (QLabel, stylesAvailableLabel)
+#: dialogs/TableOfContentsStyleConfigure.ui:20
+#, kde-format
+msgid "TextLabel"
+msgstr "Текстуална етикета"
+
+#: dialogs/TableOfContentsStyleDelegate.cpp:40
+#: dialogs/TableOfContentsStyleModel.cpp:96
+#, kde-format
+msgid "Disabled"
+msgstr "искључено"
+
+#: dialogs/TableOfContentsTemplate.cpp:27
+#, kde-format
+msgid "Table Of Contents"
+msgstr "Садржај"
+
+#: dialogs/TableStyleWidget.cpp:101
+#, kde-format
+msgctxt "table style"
+msgid "Minimal"
+msgstr "Минимални"
+
+#: dialogs/TableStyleWidget.cpp:142
+#, kde-format
+msgctxt "table style"
+msgid "Invoice"
+msgstr "Фактура"
+
+#: dialogs/TableStyleWidget.cpp:156
+#, kde-format
+msgctxt "table style"
+msgid "Grid"
+msgstr "Мрежа"
+
+#: dialogs/TableStyleWidget.cpp:158
+#, kde-format
+msgctxt "table style"
+msgid "Blue"
+msgstr "Плава"
+
+#: dialogs/TableStyleWidget.cpp:159
+#, kde-format
+msgctxt "table style"
+msgid "Green"
+msgstr "Зелена"
+
+#: dialogs/TableStyleWidget.cpp:160
+#, kde-format
+msgctxt "table style"
+msgid "Orange"
+msgstr "Наранџаста"
+
+#: dialogs/TableStyleWidget.cpp:161
+#, kde-format
+msgctxt "table style"
+msgid "Gray"
+msgstr "Сива"
+
+#: dialogs/TableStyleWidget.cpp:162
+#, kde-format
+msgctxt "table style"
+msgid "Navy"
+msgstr "Тегет"
+
+#: dialogs/TableStyleWidget.cpp:163
+#, kde-format
+msgctxt "table style"
+msgid "Olive"
+msgstr "Маслинаста"
+
+#: dialogs/TableStyleWidget.cpp:164
+#, kde-format
+msgctxt "table style"
+msgid "Yellow"
+msgstr "Жута"
+
+#: dialogs/TableStyleWidget.cpp:165
+#, kde-format
+msgctxt "table style"
+msgid "Ledger"
+msgstr "Књиговодствени"
+
+#: dialogs/TableStyleWidget.cpp:166
+#, kde-format
+msgctxt "table style"
+msgid "Rose"
+msgstr "Ружичаста"
+
+#: dialogs/TableStyleWidget.cpp:397
+#, kde-format
+msgctxt "@label"
+msgid "Table style"
+msgstr "Стил табеле"
+
+#: dialogs/TableStyleWidget.cpp:402
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Header row"
+msgstr "Врста заглавља"
+
+#: dialogs/TableStyleWidget.cpp:403
+#, kde-format
+msgctxt "@option:check table style"
+msgid "First column"
+msgstr "Прва колона"
+
+#: dialogs/TableStyleWidget.cpp:404
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Total row"
+msgstr "Врста збира"
+
+#: dialogs/TableStyleWidget.cpp:405
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Last column"
+msgstr "Посљедња колона"
+
+#: dialogs/TableStyleWidget.cpp:406
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded rows"
+msgstr "Пругасте врсте"
+
+#: dialogs/TableStyleWidget.cpp:407
+#, kde-format
+msgctxt "@option:check table style"
+msgid "Banded columns"
+msgstr "Пругасте колоне"
+
+#: dialogs/TableStyleWidget.cpp:460
+#, kde-format
+msgctxt "@item:inlistbox table style"
+msgid "None"
+msgstr "ниједан"
+
+#: ReferencesTool.cpp:116
+#, kde-format
+msgid "Insert a Table of Contents into the document."
+msgstr "Уметни садржај у документ."
+
+#: ReferencesTool.cpp:118 TextTool.cpp:418
+#, kde-format
+msgid "Insert Custom..."
+msgstr "Посебно уметање..."
+
+#: ReferencesTool.cpp:120
+#, kde-format
+msgid "Insert a custom Table of Contents into the document."
+msgstr "Уметни посебан садржај у документ."
+
+#: ReferencesTool.cpp:122
+#, kde-format
+msgid "Configure..."
+msgstr "Подеси..."
+
+#: ReferencesTool.cpp:124
+#, kde-format
+msgid "Configure the Table of Contents"
+msgstr "Подеси садржај"
+
+#: ReferencesTool.cpp:127
+#, kde-format
+msgid "Insert footnote with auto number"
+msgstr "Уметни фусноту са аутоматским бројем"
+
+#: ReferencesTool.cpp:132
+#, kde-format
+msgid "Insert Labeled Footnote"
+msgstr "Уметни фусноту са етикетом"
+
+#: ReferencesTool.cpp:133 ReferencesTool.cpp:144
+#, kde-format
+msgid "Insert with label:"
+msgstr "Уметни са етикетом:"
+
+#: ReferencesTool.cpp:138
+#, kde-format
+msgid "Insert endnote with auto number"
+msgstr "Уметни завршну напомену са аутоматским бројем"
+
+#: ReferencesTool.cpp:143
+#, kde-format
+msgid "Insert Labeled Endnote"
+msgstr "Уметни завршну напомену са етикетом"
+
+#: ReferencesTool.cpp:149 ReferencesTool.cpp:153
+#, kde-format
+msgid "Settings..."
+msgstr "Поставке..."
+
+#: ReferencesTool.cpp:159
+#, kde-format
+msgid "Insert a citation into the document."
+msgstr "Уметни навод у документ."
+
+#: ReferencesTool.cpp:164
+#, kde-format
+msgid "Insert a bibliography into the document."
+msgstr "Уметни литературу у документ."
+
+#: ReferencesTool.cpp:166
+#, kde-format
+msgid "Insert Custom Bibliography"
+msgstr "Уметни посебну литературу"
+
+#: ReferencesTool.cpp:168
+#, kde-format
+msgid "Insert a custom Bibliography into the document."
+msgstr "Уметни посебну литературу у документ."
+
+#: ReferencesTool.cpp:172
+#, kde-format
+msgid "Configure the bibliography"
+msgstr "Подеси литературу"
+
+#: ReferencesTool.cpp:175
+#, kde-format
+msgid "Insert Link"
+msgstr "Уметни везу"
+
+#: ReferencesTool.cpp:177
+#, kde-format
+msgid "Insert a weblink or link to a bookmark."
+msgstr "Уметни веб везу или везу ка обиљеживачу."
+
+#: ReferencesTool.cpp:181
+#, kde-format
+msgid "Add Bookmark"
+msgstr "Додај обиљеживач"
+
+#: ReferencesTool.cpp:182
+#, kde-format
+msgid "Add Bookmark :"
+msgstr "Додај обиљеживач:"
+
+#: ReferencesTool.cpp:187
+#, kde-format
+msgid ""
+"Insert a Bookmark. This is useful to create links that point to areas within "
+"the document"
+msgstr ""
+"Уметни обиљеживач. Ово је корисно за прављење веза које показују на мјеста "
+"унутар документа"
+
+#: ReferencesTool.cpp:191
+#, kde-format
+msgid ""
+"Display a pop up that hosts the options to add new Bookmark or handle "
+"existing Bookmarks"
+msgstr ""
+"Прикажи искакач са опцијама за додавање новог обиљеживача и руковање "
+"постојећим"
+
+#: ReferencesTool.cpp:195
+#, kde-format
+msgid ""
+"Manage your Bookmarks. Check where are they pointing to, Delete or Rename."
+msgstr ""
+"Управљајте обиљеживачима. Провјерите куда показују, обришите их или "
+"преименујте."
+
+#: ReferencesTool.cpp:230
+#, kde-format
+msgctxt "as in table of contents, list of pictures, index"
+msgid "Tables, Lists & Indexes"
+msgstr "Садржаји, спискови и индекси"
+
+#: ReferencesTool.cpp:233
+#, kde-format
+msgid "Footnotes and Endnotes"
+msgstr "Фусноте и завршне напомене"
+
+#: ReferencesTool.cpp:236
+#, kde-format
+msgid "Citations and Bibliography"
+msgstr "Наводи и литература"
+
+#: ReferencesTool.cpp:239
+#, kde-format
+msgid "Links and Bookmarks"
+msgstr "Везе и обиљеживачи"
+
+#: ReferencesTool.cpp:364
+#, kde-format
+msgid "Bookmark cannot be empty"
+msgstr "Обиљеживач не може бити празан"
+
+#: ReferencesTool.cpp:371
+#, kde-format
+msgid "Duplicate Name. Click \"Manage Bookmarks\""
+msgstr "Име већ постоји. Кликните на „Управљај обиљеживачима“"
+
+#: ReferencesTool.cpp:372
+#, kde-format
+msgid "to Rename or Delete Bookmarks"
+msgstr "да преименујете или обришете обиљеживаче"
+
+#: ReviewTool.cpp:51 ReviewTool.cpp:52
+#, kde-format
+msgid "Remove Comment"
+msgstr "Уклони коментар"
+
+#: ReviewTool.cpp:96
+#, kde-format
+msgid "Spell check"
+msgstr "Провјера правописа"
+
+#: ReviewTool.cpp:99
+#, kde-format
+msgid "Comments"
+msgstr "Коментари"
+
+#: ReviewToolFactory.cpp:24
+#, kde-format
+msgid "Review"
+msgstr "Преглед"
+
+#: TableTool.cpp:36
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Rows, Columns and Borders"
+msgstr "Врсте, колоне и ивице"
+
+#: TableTool.cpp:40
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Pages"
+msgstr "Странице"
+
+#: TableTool.cpp:53
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Style"
+msgstr "Стил"
+
+#: TableTool.cpp:57
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Geometry"
+msgstr "Геометрија"
+
+#: TableTool.cpp:61
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Cells"
+msgstr "Ћелије"
+
+#: TableTool.cpp:75
+#, kde-format
+msgctxt "@title:group table sidebar"
+msgid "Protection"
+msgstr "Заштита"
+
+#: TableTool.cpp:83
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Table"
+msgstr "Табела"
+
+#: TextShapeFactory.cpp:31 TextShapeFactory.cpp:41
+#, kde-format
+msgid "Text"
+msgstr "Текст"
+
+#: TextShapeFactory.cpp:33
+#, kde-format
+msgid "A shape that shows text"
+msgstr "Облик који приказује текст"
+
+#: TextShapeFactory.cpp:43
+#, kde-format
+msgid "Text Shape"
+msgstr "Текстуални облик"
+
+#: TextTool.cpp:214
+#, kde-format
+msgid "Configure current section"
+msgstr "Подеси текући одјељак"
+
+#: TextTool.cpp:218
+#, kde-format
+msgid "Insert new section"
+msgstr "Уметни нови одјељак"
+
+#: TextTool.cpp:222
+#, kde-format
+msgid "Insert paragraph between sections"
+msgstr "Уметни пасус између одјељака"
+
+#: TextTool.cpp:226
+#, kde-format
+msgid "Paste As Text"
+msgstr "Налијепи као текст"
+
+#: TextTool.cpp:231
+#, kde-format
+msgid "Bold"
+msgstr "Подебљано"
+
+#: TextTool.cpp:237
+#, kde-format
+msgid "Italic"
+msgstr "Курзив"
+
+#: TextTool.cpp:243
+#, kde-format
+msgctxt "Text formatting"
+msgid "Underline"
+msgstr "Подвучено"
+
+#: TextTool.cpp:249
+#, kde-format
+msgid "Strikethrough"
+msgstr "Прецртано"
+
+#: TextTool.cpp:255
+#, kde-format
+msgid "Align Left"
+msgstr "Поравнај лијево"
+
+#: TextTool.cpp:262
+#, kde-format
+msgid "Align Right"
+msgstr "Поравнај десно"
+
+#: TextTool.cpp:269
+#, kde-format
+msgid "Align Center"
+msgstr "Поравнај по средини"
+
+#: TextTool.cpp:277
+#, kde-format
+msgid "Align Block"
+msgstr "Развуци"
+
+#: TextTool.cpp:284
+#, kde-format
+msgid "Change text direction"
+msgstr "Промијени смјер текста"
+
+#: TextTool.cpp:286
+#, kde-format
+msgid "Change writing direction"
+msgstr "Промијени смјер писања"
+
+#: TextTool.cpp:305
+#, kde-format
+msgid "Increase Indent"
+msgstr "Повећај увлачење"
+
+#: TextTool.cpp:311
+#, kde-format
+msgid "Decrease Indent"
+msgstr "Смањи увлачење"
+
+#: TextTool.cpp:315
+#, kde-format
+msgid "Toggle List or List Level Formatting"
+msgstr "Укључи/искључи списак или форматирање нивоа списка"
+
+#: TextTool.cpp:316
+#, kde-format
+msgid "Toggle list on/off, or change format of current level"
+msgstr "Укључи/искључи списак или промијени формат текућег нивоа"
+
+#: TextTool.cpp:319
+#, kde-format
+msgid "Increase Font Size"
+msgstr "Повећај величину фонта"
+
+#: TextTool.cpp:324
+#, kde-format
+msgid "Decrease Font Size"
+msgstr "Смањи величину фонта"
+
+#: TextTool.cpp:330
+#, kde-format
+msgid "Font Family"
+msgstr "Породица фонтова"
+
+#: TextTool.cpp:334
+#, kde-format
+msgid "Variable"
+msgstr "Промјенљива"
+
+#: TextTool.cpp:338
+#, kde-format
+msgid "Insert Non-Breaking Space"
+msgstr "Уметни беспреломни размак"
+
+#: TextTool.cpp:343
+#, kde-format
+msgid "Insert Non-Breaking Hyphen"
+msgstr "Уметни беспреломну цртицу"
+
+#: TextTool.cpp:348
+#, kde-format
+msgid "Insert Index"
+msgstr "Уметни индекс"
+
+#: TextTool.cpp:353
+#, kde-format
+msgid "Insert Soft Hyphen"
+msgstr "Уметни меку цртицу"
+
+#: TextTool.cpp:359
+#, kde-format
+msgid "Line Break"
+msgstr "Прелом реда"
+
+#: TextTool.cpp:364
+#, kde-format
+msgid "Page Break"
+msgstr "Прелом странице"
+
+#: TextTool.cpp:368
+#, kde-format
+msgid "Insert a page break"
+msgstr "Уметни прелом странице"
+
+#: TextTool.cpp:369
+#, kde-format
+msgid "All text after this point will be moved into the next page."
+msgstr "Сав текст послије овог мјеста биће премјештен на сљедећу страницу."
+
+#: TextTool.cpp:372
+#, kde-format
+msgid "Font..."
+msgstr "Фонт..."
+
+#: TextTool.cpp:375
+#, kde-format
+msgid "Change character size, font, boldface, italics etc."
+msgstr "Промијени величину знакова, фонт, подебљаност, курзив итд."
+
+#: TextTool.cpp:376
+#, kde-format
+msgid "Change the attributes of the currently selected characters."
+msgstr "Промијени атрибуте тренутно изабраних знакова."
+
+#: TextTool.cpp:379
+#, kde-format
+msgid "Font Size"
+msgstr "Величина фонта"
+
+#: TextTool.cpp:385
+#, kde-format
+msgid "Text Color..."
+msgstr "Боја текста..."
+
+#: TextTool.cpp:386
+#, kde-format
+msgid "Text Color"
+msgstr "Боја текста"
+
+#: TextTool.cpp:392
+#, kde-format
+msgid "Background Color..."
+msgstr "Боја позадине..."
+
+#: TextTool.cpp:393
+#, kde-format
+msgid "Background"
+msgstr "Позадина"
+
+#: TextTool.cpp:397
+#, kde-format
+msgid "Auto Resize To Content"
+msgstr "Аутоматски промијени величину према садржају"
+
+#: TextTool.cpp:402
+#, kde-format
+msgid "Grow To Fit Width"
+msgstr "Рашири по ширини"
+
+#: TextTool.cpp:407
+#, kde-format
+msgid "Grow To Fit Height"
+msgstr "Рашири по висини"
+
+#: TextTool.cpp:412
+#, kde-format
+msgid "Shrink To Fit"
+msgstr "Умањи према величини облика"
+
+#: TextTool.cpp:420
+#, kde-format
+msgid "Insert a table into the document."
+msgstr "Уметни табелу у документ."
+
+#: TextTool.cpp:423
+#, kde-format
+msgctxt "@action"
+msgid "Insert Row Above"
+msgstr "Уметни врсту изнад"
+
+#: TextTool.cpp:424
+#, kde-format
+msgid "Insert Row Above"
+msgstr "Уметни врсту изнад"
+
+#: TextTool.cpp:428
+#, kde-format
+msgctxt "@action"
+msgid "Insert Row Below"
+msgstr "Уметни врсту испод"
+
+#: TextTool.cpp:429
+#, kde-format
+msgid "Insert Row Below"
+msgstr "Уметни врсту испод"
+
+#: TextTool.cpp:433
+#, kde-format
+msgctxt "@action"
+msgid "Insert Column Left"
+msgstr "Уметни колону лијево"
+
+#: TextTool.cpp:434
+#, kde-format
+msgid "Insert Column Left"
+msgstr "Уметни колону лијево"
+
+#: TextTool.cpp:438
+#, kde-format
+msgctxt "@action"
+msgid "Insert Column Right"
+msgstr "Уметни колону десно"
+
+#: TextTool.cpp:439
+#, kde-format
+msgid "Insert Column Right"
+msgstr "Уметни колону десно"
+
+#: TextTool.cpp:443
+#, kde-format
+msgctxt "@action"
+msgid "Delete Column"
+msgstr "Обриши колону"
+
+#: TextTool.cpp:444
+#, kde-format
+msgid "Delete Column"
+msgstr "Обриши колону"
+
+#: TextTool.cpp:448
+#, kde-format
+msgctxt "@action"
+msgid "Delete Row"
+msgstr "Обриши врсту"
+
+#: TextTool.cpp:449
+#, kde-format
+msgid "Delete Row"
+msgstr "Обриши врсту"
+
+#: TextTool.cpp:453
+#, kde-format
+msgid "Merge Cells"
+msgstr "Стопи ћелије"
+
+#: TextTool.cpp:457
+#, kde-format
+msgid "Split Cells"
+msgstr "Раздвој ћелије"
+
+#: TextTool.cpp:461
+#, kde-format
+msgctxt "@action"
+msgid "Protect Cells"
+msgstr "Заштити ћелије"
+
+#: TextTool.cpp:463
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent the selected cells from being edited"
+msgstr "Спријечи уређивање изабраних ћелија"
+
+#: TextTool.cpp:470
+#, kde-format
+msgctxt "@action"
+msgid "Protect Table"
+msgstr "Заштити табелу"
+
+#: TextTool.cpp:472
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Prevent rows and columns from being added, removed or resized"
+msgstr "Спријечи додавање, уклањање и промјену величине врста и колона"
+
+#: TextTool.cpp:479
+#, kde-format
+msgctxt "@action"
+msgid "Delete Table"
+msgstr "Обриши табелу"
+
+#: TextTool.cpp:486
+#, kde-format
+msgctxt "@action"
+msgid "Distribute Columns Evenly"
+msgstr "Равномјерно расподијели колоне"
+
+#: TextTool.cpp:494
+#, kde-format
+msgctxt "@action"
+msgid "Cell Background"
+msgstr "Позадина ћелије"
+
+#: TextTool.cpp:495
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Fill the selected cells with a color"
+msgstr "Попуни изабране ћелије бојом"
+
+#: TextTool.cpp:520
+#, kde-format
+msgid "Select a border style and paint that style onto a table"
+msgstr "Изабери стил ивице и нанеси га на табелу"
+
+#: TextTool.cpp:524
+#, kde-format
+msgid "Paragraph..."
+msgstr "Пасус..."
+
+#: TextTool.cpp:527
+#, kde-format
+msgid "Change paragraph margins, text flow, borders, bullets, numbering etc."
+msgstr ""
+"Промијени маргине пасуса, ток текста, ивице, предзнаке, нумерисање итд."
+
+#: TextTool.cpp:529
+#, kde-format
+msgid ""
+"<p>Change paragraph margins, text flow, borders, bullets, numbering etc.</"
+"p><p>Select text in multiple paragraphs to change the formatting of all "
+"selected paragraphs.</p><p>If no text is selected, the paragraph where the "
+"cursor is located will be changed.</p>"
+msgstr ""
+"<p>Мијења маргине пасуса, ток текста, ивице, предзнаке, нумерисање итд.</"
+"p><p>Изаберите текст у више пасуса да промијените форматирање свих изабраних "
+"пасуса.</p><p>Ако није изабран никакав текст, мијења се пасус у коме се "
+"налази курсор.</p>"
+
+#: TextTool.cpp:533
+#, kde-format
+msgid "Style Manager..."
+msgstr "Менаџер стилова..."
+
+#: TextTool.cpp:535
+#, kde-format
+msgid "Change attributes of styles"
+msgstr "Промијени атрибуте стилова"
+
+#: TextTool.cpp:536
+#, kde-format
+msgid ""
+"<p>Change font and paragraph attributes of styles.</p><p>Multiple styles can "
+"be changed using the dialog box.</p>"
+msgstr ""
+"<p>Мијења атрибуте фонта и пасуса у стиловима.</p><p>Помоћу дијалога може се "
+"измијенити више стилова.</p>"
+
+#: TextTool.cpp:543
+#, kde-format
+msgid "Special Character..."
+msgstr "Посебан знак..."
+
+#: TextTool.cpp:547
+#, kde-format
+msgid "Insert one or more symbols or characters not found on the keyboard"
+msgstr "Уметни један или више симбола или знакова којих нема на тастатури"
+
+#: TextTool.cpp:548
+#, kde-format
+msgid "Insert one or more symbols or characters not found on the keyboard."
+msgstr "Уметни један или више симбола или знакова којих нема на тастатури."
+
+#: TextTool.cpp:551
+#, kde-format
+msgid "Repaint"
+msgstr "Поново исцртај"
+
+#: TextTool.cpp:556
+#, kde-format
+msgid "Insert Comment"
+msgstr "Уметни коментар"
+
+#: TextTool.cpp:640
+#, kde-format
+msgid "Insertion"
+msgstr "Уметање"
+
+#: TextTool.cpp:642
+#, kde-format
+msgid "Deletion"
+msgstr "Брисање"
+
+#: TextTool.cpp:644
+#, kde-format
+msgid "Formatting"
+msgstr "Форматирање"
+
+#: TextTool.cpp:659
+#, kde-format
+msgid "Ctrl+click to go to link "
+msgstr "Ctrl+клик за прелазак на везу "
+
+#: TextTool.cpp:666
+#, kde-format
+msgid "Ctrl+click to go to the note "
+msgstr "Ctrl+клик за прелазак на напомену "
+
+#: TextTool.cpp:672
+#, kde-format
+msgid "Ctrl+click to go to the note reference"
+msgstr "Ctrl+клик за прелазак на референцу напомене"
+
+#: TextTool.cpp:777
+#, kde-format
+msgid "follows along"
+msgstr "помијера се заједно"
+
+#: TextTool.cpp:807
+#, kde-format
+msgid "Press shift to not resize this"
+msgstr "Притисните Shift да овоме не мијењате величину"
+
+#: TextTool.cpp:1010
+msgctxt "(qtundo-format)"
+msgid "Change Border Formatting"
+msgstr "Промијени форматирање ивица"
+
+#: TextTool.cpp:1223
+msgctxt "(qtundo-format)"
+msgid "Cut"
+msgstr "Исијеци"
+
+#: TextTool.cpp:1504
+msgctxt "(qtundo-format)"
+msgid "Adjust Column Width"
+msgstr "Подеси ширину колоне"
+
+#: TextTool.cpp:1548
+msgctxt "(qtundo-format)"
+msgid "Adjust Row Height"
+msgstr "Подеси висину врсте"
+
+#: TextTool.cpp:2385
+#, kde-format
+msgid "Table"
+msgstr "Табела"
+
+#: TextTool.cpp:2762 TextTool.cpp:2767
+#, kde-format
+msgid "Autocorrection"
+msgstr "Аутоматско исправљање"
+
+#: TextTool.cpp:2762
+#, kde-format
+msgid "Key Press"
+msgstr "Притисак тастера"
+
+#: TextToolFactory.cpp:18
+#, kde-format
+msgid "Text editing"
+msgstr "Уређивање текста"

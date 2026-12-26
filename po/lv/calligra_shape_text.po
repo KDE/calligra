@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #: AnnotationTextShapeFactory.cpp:31 AnnotationTextShapeFactory.cpp:39
 #, kde-format
@@ -98,7 +98,7 @@ msgstr "Slēpt izmaiņas"
 #: dialogs/TableOfContentsStyleConfigure.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr "Lodziņš"
+msgstr "Dialoglodziņš"
 
 #. i18n: ectx: property (text), widget (QPushButton, acceptButton)
 #: dialogs/AcceptRejectChangeDialog.ui:44
@@ -2249,46 +2249,43 @@ msgstr "Nav"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space between the cell border and its content"
-msgstr ""
+msgstr "Atstarpe starp šūnas apmali un tās saturu"
 
 #: dialogs/TableCellsWidget.cpp:60
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgctxt "@label"
 msgid "Background:"
-msgstr "Fons"
+msgstr "Fons:"
 
 #: dialogs/TableCellsWidget.cpp:65
-#, fuzzy, kde-format
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align to top"
-msgstr "Izlīdzināt pa kreisi"
+msgstr "Izlīdzināt augšā"
 
 #: dialogs/TableCellsWidget.cpp:66
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Center vertically"
-msgstr ""
+msgstr "Centrēt vertikāli"
 
 #: dialogs/TableCellsWidget.cpp:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Align to bottom"
-msgstr ""
+msgstr "Izlīdzināt apakšā"
 
 #: dialogs/TableCellsWidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Alignment:"
+#, kde-format
 msgctxt "@label"
 msgid "Vertical alignment:"
-msgstr "Līdzinājums:"
+msgstr "Vertikālais līdzinājums:"
 
 #: dialogs/TableCellsWidget.cpp:80
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Padding:"
-msgstr ""
+msgstr "Iekšējā atkāpe:"
 
 #: dialogs/TableDialog.cpp:14
 #, kde-format
@@ -2338,65 +2335,61 @@ msgid "Fit to available surrounding"
 msgstr "Atbilstoši apkārt esošajai vietai"
 
 #: dialogs/TableGeometryWidget.cpp:54
-#, fuzzy, kde-format
-#| msgid "Automatic Numbering:"
+#, kde-format
 msgctxt "@item:valuesuffix table size"
 msgid "Automatic"
-msgstr "Automātiska numurēšana:"
+msgstr "Automātiski"
 
 #: dialogs/TableGeometryWidget.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Width of the table"
-msgstr ""
+msgstr "Tabulas platums"
 
 #: dialogs/TableGeometryWidget.cpp:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space above the table"
-msgstr ""
+msgstr "Atstarpe virs tabulas"
 
 #: dialogs/TableGeometryWidget.cpp:68
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space below the table"
-msgstr ""
+msgstr "Atstarpe zem tabulas"
 
 #: dialogs/TableGeometryWidget.cpp:69
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Width of the selected columns"
-msgstr ""
+msgstr "Atlasīto kolonnu platums"
 
 #: dialogs/TableGeometryWidget.cpp:70
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Minimum height of the selected rows"
-msgstr ""
+msgstr "Atlasīto rindu minimālais augstums"
 
 #: dialogs/TableGeometryWidget.cpp:75
 #, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Full width"
-msgstr ""
+msgstr "Pilns platums"
 
 #: dialogs/TableGeometryWidget.cpp:76
 #, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Percentage"
-msgstr ""
+msgstr "Procentuāli"
 
 #: dialogs/TableGeometryWidget.cpp:77
-#, fuzzy, kde-format
-#| msgctxt "Line spacing type"
-#| msgid "Fixed"
+#, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Fixed"
-msgstr "Fiksēta"
+msgstr "Fiksēts"
 
 #: dialogs/TableGeometryWidget.cpp:79
-#, fuzzy, kde-format
-#| msgid " %"
+#, kde-format
 msgctxt "@item:valuesuffix percent"
 msgid " %"
 msgstr " %"
@@ -2405,39 +2398,34 @@ msgstr " %"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Width of the table, as a share of the text area"
-msgstr ""
+msgstr "Tabulas platums kā daļa no teksta apgabala"
 
 #: dialogs/TableGeometryWidget.cpp:86
-#, fuzzy, kde-format
-#| msgid "Width"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Width:"
-msgstr "Platums"
+msgstr "Platums:"
 
 #: dialogs/TableGeometryWidget.cpp:91
-#, fuzzy, kde-format
-#| msgid "Insert a table into the document."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align table to the left"
-msgstr "Dokumentā ievieto tabulu."
+msgstr "Izlīdzināt tabulu pa kreisi"
 
 #: dialogs/TableGeometryWidget.cpp:92
-#, fuzzy, kde-format
-#| msgctxt "Text alignment"
-#| msgid "Centered"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Center table"
-msgstr "Centrā"
+msgstr "Centrēt tabulu"
 
 #: dialogs/TableGeometryWidget.cpp:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Align table to the right"
-msgstr ""
+msgstr "Izlīdzināt tabulu pa labi"
 
 #: dialogs/TableGeometryWidget.cpp:105
-#, fuzzy, kde-format
-#| msgid "Alignment:"
+#, kde-format
 msgctxt "@label"
 msgid "Alignment:"
 msgstr "Līdzinājums:"
@@ -2446,32 +2434,28 @@ msgstr "Līdzinājums:"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing above:"
-msgstr ""
+msgstr "Atstarpe virs:"
 
 #: dialogs/TableGeometryWidget.cpp:108
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing below:"
-msgstr ""
+msgstr "Atstarpe zem:"
 
 #: dialogs/TableGeometryWidget.cpp:116
-#, fuzzy, kde-format
-#| msgid "Fixed column width:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Column width:"
-msgstr "Fiksēts kolonnas platums:"
+msgstr "Kolonnas platums:"
 
 #: dialogs/TableGeometryWidget.cpp:117
-#, fuzzy, kde-format
-#| msgid "Right:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Row height:"
-msgstr "Pa labi:"
+msgstr "Rindas augstums:"
 
 #: dialogs/TableGeometryWidget.cpp:244
-#, fuzzy, kde-format
-#| msgctxt "Name of the style"
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Nosaukums:"
@@ -2480,31 +2464,31 @@ msgstr "Nosaukums:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow table to split across pages"
-msgstr ""
+msgstr "Ļaut tabulu sadalīt pa lapām"
 
 #: dialogs/TableLayoutWidget.cpp:26
 #, kde-format
 msgctxt "@option:check"
 msgid "Keep row on one page"
-msgstr ""
+msgstr "Paturēt rindu vienā lapā"
 
 #: dialogs/TableLayoutWidget.cpp:27
 #, kde-format
 msgctxt "@option:check"
 msgid "Start table on a new page"
-msgstr ""
+msgstr "Sākt tabulu jaunā lapā"
 
 #: dialogs/TableLayoutWidget.cpp:31
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Rows at the top of the table that are repeated on each page"
-msgstr ""
+msgstr "Tabulas augšējās rindas, kas atkārtojas katrā lapā"
 
 #: dialogs/TableLayoutWidget.cpp:32
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Heading rows:"
-msgstr ""
+msgstr "Virsraksta rindas:"
 
 #: dialogs/TableOfContentsConfigure.cpp:61
 #, kde-format
@@ -2622,120 +2606,118 @@ msgstr "Satura rādītājs"
 #, kde-format
 msgctxt "table style"
 msgid "Minimal"
-msgstr ""
+msgstr "Minimāls"
 
 #: dialogs/TableStyleWidget.cpp:142
 #, kde-format
 msgctxt "table style"
 msgid "Invoice"
-msgstr ""
+msgstr "Rēķins"
 
 #: dialogs/TableStyleWidget.cpp:156
 #, kde-format
 msgctxt "table style"
 msgid "Grid"
-msgstr ""
+msgstr "Režģis"
 
 #: dialogs/TableStyleWidget.cpp:158
 #, kde-format
 msgctxt "table style"
 msgid "Blue"
-msgstr ""
+msgstr "Zils"
 
 #: dialogs/TableStyleWidget.cpp:159
 #, kde-format
 msgctxt "table style"
 msgid "Green"
-msgstr ""
+msgstr "Zaļš"
 
 #: dialogs/TableStyleWidget.cpp:160
 #, kde-format
 msgctxt "table style"
 msgid "Orange"
-msgstr ""
+msgstr "Oranžs"
 
 #: dialogs/TableStyleWidget.cpp:161
 #, kde-format
 msgctxt "table style"
 msgid "Gray"
-msgstr ""
+msgstr "Pelēks"
 
 #: dialogs/TableStyleWidget.cpp:162
 #, kde-format
 msgctxt "table style"
 msgid "Navy"
-msgstr ""
+msgstr "Tumšzils"
 
 #: dialogs/TableStyleWidget.cpp:163
 #, kde-format
 msgctxt "table style"
 msgid "Olive"
-msgstr ""
+msgstr "Olīvzaļš"
 
 #: dialogs/TableStyleWidget.cpp:164
 #, kde-format
 msgctxt "table style"
 msgid "Yellow"
-msgstr ""
+msgstr "Dzeltens"
 
 #: dialogs/TableStyleWidget.cpp:165
 #, kde-format
 msgctxt "table style"
 msgid "Ledger"
-msgstr ""
+msgstr "Virsgrāmata"
 
 #: dialogs/TableStyleWidget.cpp:166
 #, kde-format
 msgctxt "table style"
 msgid "Rose"
-msgstr ""
+msgstr "Rožains"
 
 #: dialogs/TableStyleWidget.cpp:397
-#, fuzzy, kde-format
-#| msgid "Table Title"
+#, kde-format
 msgctxt "@label"
 msgid "Table style"
-msgstr "Tabulas virsraksts"
+msgstr "Tabulas stils"
 
 #: dialogs/TableStyleWidget.cpp:402
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Header row"
-msgstr ""
+msgstr "Galvenes rinda"
 
 #: dialogs/TableStyleWidget.cpp:403
 #, kde-format
 msgctxt "@option:check table style"
 msgid "First column"
-msgstr ""
+msgstr "Pirmā kolonna"
 
 #: dialogs/TableStyleWidget.cpp:404
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Total row"
-msgstr ""
+msgstr "Kopsummas rinda"
 
 #: dialogs/TableStyleWidget.cpp:405
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Last column"
-msgstr ""
+msgstr "Pēdējā kolonna"
 
 #: dialogs/TableStyleWidget.cpp:406
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Banded rows"
-msgstr ""
+msgstr "Joslotas rindas"
 
 #: dialogs/TableStyleWidget.cpp:407
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Banded columns"
-msgstr ""
+msgstr "Joslotas kolonnas"
 
 #: dialogs/TableStyleWidget.cpp:460
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox table style"
 msgid "None"
 msgstr "Nav"
@@ -2923,22 +2905,19 @@ msgid "Review"
 msgstr "Pārskatīšana"
 
 #: TableTool.cpp:36
-#, fuzzy, kde-format
-#| msgid "Columns and rows"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Rows, Columns and Borders"
-msgstr "Kolonnas un rindas"
+msgstr "Rindas, kolonnas un apmales"
 
 #: TableTool.cpp:40
-#, fuzzy, kde-format
-#| msgid "Page"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Pages"
-msgstr "Lapa"
+msgstr "Lapas"
 
 #: TableTool.cpp:53
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Style"
 msgstr "Stils"
@@ -2947,25 +2926,22 @@ msgstr "Stils"
 #, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Geometry"
-msgstr ""
+msgstr "Ģeometrija"
 
 #: TableTool.cpp:61
-#, fuzzy, kde-format
-#| msgid "Merge Cells"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Cells"
-msgstr "Apvienot šūnas"
+msgstr "Šūnas"
 
 #: TableTool.cpp:75
-#, fuzzy, kde-format
-#| msgid "Position"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Protection"
-msgstr "Novietojums"
+msgstr "Aizsardzība"
 
 #: TableTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Table"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Table"
 msgstr "Tabula"
@@ -3203,8 +3179,7 @@ msgid "Insert a table into the document."
 msgstr "Dokumentā ievieto tabulu."
 
 #: TextTool.cpp:423
-#, fuzzy, kde-format
-#| msgid "Insert Row Above"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Row Above"
 msgstr "Ievietot rindu virs"
@@ -3215,8 +3190,7 @@ msgid "Insert Row Above"
 msgstr "Ievietot rindu virs"
 
 #: TextTool.cpp:428
-#, fuzzy, kde-format
-#| msgid "Insert Row Below"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Row Below"
 msgstr "Ievietot rindu zem"
@@ -3227,8 +3201,7 @@ msgid "Insert Row Below"
 msgstr "Ievietot rindu zem"
 
 #: TextTool.cpp:433
-#, fuzzy, kde-format
-#| msgid "Insert Column Left"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Column Left"
 msgstr "Ievietot kolonnu pa kreisi"
@@ -3239,8 +3212,7 @@ msgid "Insert Column Left"
 msgstr "Ievietot kolonnu pa kreisi"
 
 #: TextTool.cpp:438
-#, fuzzy, kde-format
-#| msgid "Insert Column Right"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Column Right"
 msgstr "Ievietot kolonnu pa labi"
@@ -3251,8 +3223,7 @@ msgid "Insert Column Right"
 msgstr "Ievietot kolonnu pa labi"
 
 #: TextTool.cpp:443
-#, fuzzy, kde-format
-#| msgid "Delete Column"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Column"
 msgstr "Dzēst kolonnu"
@@ -3263,8 +3234,7 @@ msgid "Delete Column"
 msgstr "Dzēst kolonnu"
 
 #: TextTool.cpp:448
-#, fuzzy, kde-format
-#| msgid "Delete Row"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Row"
 msgstr "Dzēst rindu"
@@ -3285,56 +3255,52 @@ msgid "Split Cells"
 msgstr "Sadalīt šūnas"
 
 #: TextTool.cpp:461
-#, fuzzy, kde-format
-#| msgid "Merge Cells"
+#, kde-format
 msgctxt "@action"
 msgid "Protect Cells"
-msgstr "Apvienot šūnas"
+msgstr "Aizsargāt šūnas"
 
 #: TextTool.cpp:463
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prevent the selected cells from being edited"
-msgstr ""
+msgstr "Neļaut rediģēt atlasītās šūnas"
 
 #: TextTool.cpp:470
-#, fuzzy, kde-format
-#| msgid "Insert Table"
+#, kde-format
 msgctxt "@action"
 msgid "Protect Table"
-msgstr "Ievietot tabulu"
+msgstr "Aizsargāt tabulu"
 
 #: TextTool.cpp:472
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prevent rows and columns from being added, removed or resized"
-msgstr ""
+msgstr "Neļaut pievienot vai noņemt rindas un kolonnas un mainīt to izmēru"
 
 #: TextTool.cpp:479
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Table"
-msgstr "Dzēst"
+msgstr "Dzēst tabulu"
 
 #: TextTool.cpp:486
 #, kde-format
 msgctxt "@action"
 msgid "Distribute Columns Evenly"
-msgstr ""
+msgstr "Vienmērīgi sadalīt kolonnas"
 
 #: TextTool.cpp:494
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgctxt "@action"
 msgid "Cell Background"
-msgstr "Fons"
+msgstr "Šūnas fons"
 
 #: TextTool.cpp:495
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Fill the selected cells with a color"
-msgstr ""
+msgstr "Aizpildīt atlasītās šūnas ar krāsu"
 
 #: TextTool.cpp:520
 #, kde-format

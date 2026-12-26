@@ -1,0 +1,413 @@
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: KarbonTools\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavianlatin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: CalligraphyTool/KarbonCalligraphicShapeFactory.cpp:15
+#, kde-format
+msgid "A calligraphic shape"
+msgstr "Kaligrafski oblik"
+
+#: CalligraphyTool/KarbonCalligraphicShapeFactory.cpp:17
+#, kde-format
+msgid "Calligraphic Shape"
+msgstr "Kaligrafski oblik"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:56
+#, kde-format
+msgid "Save profile as..."
+msgstr "Sačuvaj profil kao..."
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:61
+#, kde-format
+msgid "Remove profile"
+msgstr "Ukloni profil"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:69
+#, kde-format
+msgid "&Follow selected path"
+msgstr "P&rati izabranu putanju"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:72
+#, kde-format
+msgid "Use tablet &pressure"
+msgstr "Koristi &pritisak sa tablice"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:75
+#, kde-format
+msgid "Width:"
+msgstr "Širina:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:83
+#, kde-format
+msgid "Thinning:"
+msgstr "Stanjivanje:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:92
+#, kde-format
+msgid "Use tablet &angle"
+msgstr "Koristi &ugao sa tablice"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:95
+#, kde-format
+msgid "Angle:"
+msgstr "Ugao:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:104
+#, kde-format
+msgid "Fixation:"
+msgstr "Fiksacija:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:113
+#, kde-format
+msgid "Caps:"
+msgstr "Završeci:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:122
+#, kde-format
+msgid "Mass:"
+msgstr "Masa:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:131
+#, kde-format
+msgid "Drag:"
+msgstr "Otpor:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:188
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:189
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:216
+#, kde-format
+msgid "Current"
+msgstr "tekući"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:207
+#, kde-format
+msgid "Profile name"
+msgstr "Ime profila"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:208
+#, kde-format
+msgid "Please insert the name by which you want to save this profile:"
+msgstr "Unesite ime pod kojim želite da sačuvate ovaj profil:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
+#, kde-format
+msgctxt "invalid profile name"
+msgid "Invalid name."
+msgstr "Loše ime."
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
+#, kde-format
+msgid "Sorry, the name you entered is invalid."
+msgstr "Ime koje ste unijeli nije ispravno."
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:225
+#, kde-format
+msgid ""
+"A profile with that name already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"Profil sa tim imenom već postoji.\n"
+"Želite li da ga prebrišete?"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:340
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:365
+#, kde-format
+msgid "Mouse"
+msgstr "miš"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:353
+#, kde-format
+msgid "Graphics Pen"
+msgstr "grafička olovka"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:331
+#, kde-format
+msgid "Fill"
+msgstr "Popuna"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:359
+#, kde-format
+msgid "Calligraphy: increase width"
+msgstr "Kaligrafija: povećaj širinu"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:364
+#, kde-format
+msgid "Calligraphy: decrease width"
+msgstr "Kaligrafija: smanji širinu"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:369
+#, kde-format
+msgid "Calligraphy: increase angle"
+msgstr "Kaligrafija: povećaj ugao"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:374
+#, kde-format
+msgid "Calligraphy: decrease angle"
+msgstr "Kaligrafija: smanji ugao"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:381
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:382
+#: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
+#, kde-format
+msgid "Calligraphy"
+msgstr "Kaligrafija"
+
+#: filterEffectTool/FilterAddCommand.cpp:21
+msgctxt "(qtundo-format)"
+msgid "Add filter effect"
+msgstr "Dodaj efekat filtera"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:59
+#, kde-format
+msgid "Add effect to current filter stack"
+msgstr "Dodaj efekat na tekući stek filtera"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:69
+#, kde-format
+msgid "Add to filter presets"
+msgstr "Dodaj u pretpodešavanja filtera"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:73
+#, kde-format
+msgid "Remove filter preset"
+msgstr "Ukloni pretpodešavanje filtera"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
+#, kde-format
+msgid "Effect name"
+msgstr "Ime efekta"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
+#, kde-format
+msgid "Please enter a name for the filter effect"
+msgstr "Unesite ime za efekat filtera"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, FilterEffectEditWidget)
+#: filterEffectTool/FilterEffectEditWidget.ui:32
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:320
+#, kde-format
+msgid "Filter Effect Editor"
+msgstr "Uređivač efekata filtera"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: filterEffectTool/FilterEffectEditWidget.ui:40
+#, kde-format
+msgid "Effects and Connections"
+msgstr "Efekti i veze"
+
+#. i18n: ectx: property (text), widget (QToolButton, removeEffect)
+#. i18n: ectx: property (text), widget (QToolButton, addEffect)
+#. i18n: ectx: property (text), widget (QToolButton, raiseEffect)
+#. i18n: ectx: property (text), widget (QToolButton, lowerEffect)
+#. i18n: ectx: property (text), widget (QToolButton, addPreset)
+#. i18n: ectx: property (text), widget (QToolButton, removePreset)
+#: filterEffectTool/FilterEffectEditWidget.ui:57
+#: filterEffectTool/FilterEffectEditWidget.ui:67
+#: filterEffectTool/FilterEffectEditWidget.ui:74
+#: filterEffectTool/FilterEffectEditWidget.ui:81
+#: filterEffectTool/FilterEffectEditWidget.ui:102
+#: filterEffectTool/FilterEffectEditWidget.ui:109
+#, kde-format
+msgid "..."
+msgstr "..."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: filterEffectTool/FilterEffectEditWidget.ui:92
+#, kde-format
+msgid "Filter Presets"
+msgstr "Pretpodešavanja filtera"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: filterEffectTool/FilterEffectEditWidget.ui:116
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:473
+#, kde-format
+msgid "Effect Properties"
+msgstr "Svojstva efekta"
+
+#: filterEffectTool/FilterRemoveCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Remove filter effect"
+msgstr "Ukloni efekat filtera"
+
+#: filterEffectTool/FilterStackSetCommand.cpp:25
+msgctxt "(qtundo-format)"
+msgid "Set filter stack"
+msgstr "Postavi stek filtera"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:438
+#, kde-format
+msgid "Effects"
+msgstr "Efekti"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:446
+#, kde-format
+msgid "View and edit filter"
+msgstr "Prikaži i uredi filter"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:452
+#, kde-format
+msgid "Remove filter from object"
+msgstr "Ukloni filter sa objekta"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:456
+#, kde-format
+msgid "Add Filter"
+msgstr "Dodaj filter"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:485
+#, kde-format
+msgid "X:"
+msgstr "X:"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:491
+#, kde-format
+msgid "Y:"
+msgstr "Y:"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:497
+#, kde-format
+msgid "W:"
+msgstr "Š:"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:503
+#, kde-format
+msgid "H:"
+msgstr "V:"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:508
+#, kde-format
+msgid "Effect Region"
+msgstr "Oblast efekta"
+
+#: filterEffectTool/KarbonFilterEffectsToolFactory.cpp:16
+#, kde-format
+msgid "Filter effects editing"
+msgstr "Uređivanje efekata filtera"
+
+#: KarbonGradientTool.cpp:198
+#, kde-format
+msgid "Drag to move gradient position."
+msgstr "Prevucite da promijenite položaj preliva."
+
+#: KarbonGradientTool.cpp:207
+#, kde-format
+msgid "Drag to move color stop. Double click to remove color stop."
+msgstr ""
+"Prevucite da pomjerite tačku boje. Kliknite dvaput da uklonite tačku boje."
+
+#: KarbonGradientTool.cpp:209
+#, kde-format
+msgid "Drag to move color stop."
+msgstr "Prevucite da pomjerite tačku boje."
+
+#: KarbonGradientTool.cpp:216
+#, kde-format
+msgid "Drag to move gradient position. Double click to insert color stop."
+msgstr ""
+"Prevucite da promijenite položaj preliva. Kliknite dvaput da umetnete tačku "
+"boje."
+
+#: KarbonGradientTool.cpp:492
+#, kde-format
+msgid "Edit Gradient"
+msgstr "Uređivanje preliva"
+
+#: KarbonGradientTool.cpp:494
+#, kde-format
+msgid "Predefined Gradients"
+msgstr "Predefinisani prelivi"
+
+#: KarbonGradientToolFactory.cpp:17
+#, kde-format
+msgid "Gradient editing"
+msgstr "Uređivanje preliva"
+
+#: KarbonPatternOptionsWidget.cpp:22
+#, kde-format
+msgid "Original"
+msgstr "izvorno"
+
+#: KarbonPatternOptionsWidget.cpp:23
+#, kde-format
+msgid "Tiled"
+msgstr "popločano"
+
+#: KarbonPatternOptionsWidget.cpp:24
+#, kde-format
+msgid "Stretched"
+msgstr "razvučeno"
+
+#: KarbonPatternOptionsWidget.cpp:26
+#, kde-format
+msgid "Top Left"
+msgstr "gore lijevo"
+
+#: KarbonPatternOptionsWidget.cpp:27
+#, kde-format
+msgid "Top"
+msgstr "vrh"
+
+#: KarbonPatternOptionsWidget.cpp:28
+#, kde-format
+msgid "Top Right"
+msgstr "gore desno"
+
+#: KarbonPatternOptionsWidget.cpp:29
+#, kde-format
+msgid "Left"
+msgstr "lijevo"
+
+#: KarbonPatternOptionsWidget.cpp:30
+#, kde-format
+msgid "Center"
+msgstr "sredina"
+
+#: KarbonPatternOptionsWidget.cpp:31
+#, kde-format
+msgid "Right"
+msgstr "desno"
+
+#: KarbonPatternOptionsWidget.cpp:32
+#, kde-format
+msgid "Bottom Left"
+msgstr "dolje lijevo"
+
+#: KarbonPatternOptionsWidget.cpp:33
+#, kde-format
+msgid "Bottom"
+msgstr "dno"
+
+#: KarbonPatternOptionsWidget.cpp:34
+#, kde-format
+msgid "Bottom Right"
+msgstr "dolje desno"
+
+#: KarbonPatternTool.cpp:270
+#, kde-format
+msgid "Pattern Options"
+msgstr "Opcije obrasca"
+
+#: KarbonPatternTool.cpp:272
+#, kde-format
+msgid "Patterns"
+msgstr "Obrasci"
+
+#: KarbonPatternToolFactory.cpp:17
+#, kde-format
+msgid "Pattern editing"
+msgstr "Uređivanje obrasca"

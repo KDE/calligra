@@ -11,16 +11,16 @@ msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.08.2\n"
 
 #. i18n: ectx: Menu (file)
 #: part/calligrawords.rc:4 part/calligrawords_readonly.rc:4
@@ -102,9 +102,6 @@ msgid "&Tools"
 msgstr "&Rīki"
 
 #: part/commands/KWChangePageStyleCommand.cpp:22
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Iestatīt lapas stilu"
@@ -1384,7 +1381,7 @@ msgid ""
 "This is not a word processing document, but %1. Please try opening it with "
 "the appropriate application."
 msgstr ""
-"Šis nav teksta dokuments, bet %1. Mēģiniet to atvērt ar piemērotu programmu."
+"Šis nav teksta dokuments, bet %1. Mēģiniet to atvērt ar piemērotu lietotni."
 
 #: part/KWPageManager.cpp:24 part/KWPageManager.cpp:414
 #, kde-format
@@ -1658,8 +1655,7 @@ msgid "Configure..."
 msgstr "Konfigurēt..."
 
 #: part/KWView.cpp:410
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@action"
 msgid "Page Layout"
 msgstr "Lapas izkārtojums"
@@ -1668,7 +1664,7 @@ msgstr "Lapas izkārtojums"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the page layout controls in the sidebar"
-msgstr ""
+msgstr "Rādīt lapas izkārtojuma vadīklas sānjoslā"
 
 #: part/KWView.cpp:415
 #, kde-format
@@ -1706,53 +1702,40 @@ msgid "Header & Footer"
 msgstr "Galvene un kājene"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
-#, fuzzy, kde-format
-#| msgid "&Page"
+#, kde-format
 msgctxt "@title:tab Words sidebar tool"
 msgid "Page"
-msgstr "&Lapas"
+msgstr "Lapa"
 
 #: part/pagetool/SimpleSetupWidget.cpp:114
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
 msgid "Change Page Layout"
-msgstr "Mainīt lapas stilu"
+msgstr "Mainīt lapas izkārtojumu"
 
 #: part/pagetool/SimpleSetupWidget.cpp:159
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for deleting an unused page style"
 msgid "Delete Page Style"
-msgstr "Iestatīt lapas stilu"
+msgstr "Dzēst lapas stilu"
 
 #: part/pagetool/SimpleSetupWidget.cpp:186
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing the page fill"
 msgid "Change Page Background"
-msgstr "Mainīt lapas stilu"
+msgstr "Mainīt lapas fonu"
 
 #: part/pagetool/SimpleSetupWidget.cpp:232
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply Style"
-msgstr "Stils"
+msgstr "Lietot stilu"
 
 #: part/pagetool/SimpleSetupWidget.cpp:234
-#, fuzzy, kde-format
-#| msgid "Clone"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clone"
 msgstr "Klonēt"
 
 #: part/pagetool/SimpleSetupWidget.cpp:235
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Dzēst"
@@ -1761,72 +1744,64 @@ msgstr "Dzēst"
 #, kde-format
 msgctxt "@item:inlistbox Page orientation"
 msgid "Portrait"
-msgstr ""
+msgstr "Portrets"
 
 #: part/pagetool/SimpleSetupWidget.cpp:259
 #, kde-format
 msgctxt "@item:inlistbox Page orientation"
 msgid "Landscape"
-msgstr ""
+msgstr "Ainava"
 
 #: part/pagetool/SimpleSetupWidget.cpp:261
-#, fuzzy, kde-format
-#| msgid "Automatically refresh data"
+#, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Automatic"
-msgstr "Automātiski atjaunot datus"
+msgstr "Automātisks"
 
 #: part/pagetool/SimpleSetupWidget.cpp:262
 #, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Left to right"
-msgstr ""
+msgstr "No kreisās uz labo"
 
 #: part/pagetool/SimpleSetupWidget.cpp:263
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Light Blue"
+#, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Right to left"
-msgstr "Gaiši zils"
+msgstr "No labās uz kreiso"
 
 #: part/pagetool/SimpleSetupWidget.cpp:283
 #, kde-format
 msgctxt "@title:group"
 msgid "Fill"
-msgstr ""
+msgstr "Aizpildījums"
 
 #: part/pagetool/SimpleSetupWidget.cpp:288
-#, fuzzy, kde-format
-#| msgid "Margins"
+#, kde-format
 msgctxt "@title:group"
 msgid "Margins"
-msgstr "Apmales"
+msgstr "Malas"
 
 #: part/pagetool/SimpleSetupWidget.cpp:295
-#, fuzzy, kde-format
-#| msgid "&Top"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Top"
-msgstr "&Augšā"
+msgstr "Augšējā"
 
 #: part/pagetool/SimpleSetupWidget.cpp:296
-#, fuzzy, kde-format
-#| msgid "&Bottom"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Bottom"
-msgstr "&Apakšā"
+msgstr "Apakšējā"
 
 #: part/pagetool/SimpleSetupWidget.cpp:310
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Columns"
 msgstr "Kolonnas"
 
 #: part/pagetool/SimpleSetupWidget.cpp:321
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Columns"
 msgstr "Kolonnas"
@@ -1835,18 +1810,16 @@ msgstr "Kolonnas"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing"
-msgstr ""
+msgstr "Atstarpe"
 
 #: part/pagetool/SimpleSetupWidget.cpp:332
-#, fuzzy, kde-format
-#| msgid "Page Style"
+#, kde-format
 msgctxt "@title:group"
 msgid "Page Style"
 msgstr "Lapas stils"
 
 #: part/pagetool/SimpleSetupWidget.cpp:335
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Style"
 msgstr "Stils"
@@ -1855,113 +1828,106 @@ msgstr "Stils"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "New style name"
-msgstr ""
+msgstr "Jaunā stila nosaukums"
 
 #: part/pagetool/SimpleSetupWidget.cpp:341
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New style name"
-msgstr ""
+msgstr "Jaunā stila nosaukums"
 
 #: part/pagetool/SimpleSetupWidget.cpp:404
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Inner"
-msgstr ""
+msgstr "Iekšējā"
 
 #: part/pagetool/SimpleSetupWidget.cpp:404
-#, fuzzy, kde-format
-#| msgid "&Left"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Left"
-msgstr "Pa &kreisi"
+msgstr "Kreisā"
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Outer"
-msgstr ""
+msgstr "Ārējā"
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
-#, fuzzy, kde-format
-#| msgid "&Right"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Right"
-msgstr "Pa &labi"
+msgstr "Labā"
 
 #: part/pagetool/SimpleSetupWidget.cpp:610
-#, fuzzy, kde-format
-#| msgid "Change the page style"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete an unused page style"
-msgstr "Mainīt lapas stilu"
+msgstr "Dzēst neizmantotu lapas stilu"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
 #: part/pagetool/SimpleSetupWidget.ui:11
 #, kde-format
 msgctxt "@title:group"
 msgid "Paper"
-msgstr ""
+msgstr "Papīrs"
 
 #. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
 #: part/pagetool/SimpleSetupWidget.ui:25
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Paper size"
-msgstr ""
+msgstr "Papīra izmērs"
 
 #. i18n: ectx: property (text), widget (QLabel, orientationLabel)
 #: part/pagetool/SimpleSetupWidget.ui:37
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Orientation"
-msgstr ""
+msgstr "Orientācija"
 
 #. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
 #: part/pagetool/SimpleSetupWidget.ui:54
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@label"
 msgid "Page layout preview"
-msgstr "Lapas izkārtojums"
+msgstr "Lapas izkārtojuma priekšskatījums"
 
 #. i18n: ectx: property (text), widget (QLabel, widthLabel)
 #: part/pagetool/SimpleSetupWidget.ui:61
-#, fuzzy, kde-format
-#| msgid "Width:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Width"
-msgstr "Platums:"
+msgstr "Platums"
 
 #. i18n: ectx: property (text), widget (QLabel, heightLabel)
 #: part/pagetool/SimpleSetupWidget.ui:69
-#, fuzzy, kde-format
-#| msgid "Height:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Height"
-msgstr "Augstums:"
+msgstr "Augstums"
 
 #. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
 #: part/pagetool/SimpleSetupWidget.ui:81
-#, fuzzy, kde-format
-#| msgid "Retain original aspect ratio"
+#, kde-format
 msgctxt "@action:button"
 msgid "Lock aspect ratio"
-msgstr "Saglabāt orģinālo malu attiecību"
+msgstr "Fiksēt malu attiecību"
 
 #. i18n: ectx: property (text), widget (QLabel, unitsLabel)
 #: part/pagetool/SimpleSetupWidget.ui:98
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Units"
-msgstr ""
+msgstr "Mērvienības"
 
 #. i18n: ectx: property (text), widget (QLabel, directionLabel)
 #: part/pagetool/SimpleSetupWidget.ui:104
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text direction"
-msgstr ""
+msgstr "Teksta virziens"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -2113,147 +2079,121 @@ msgstr "Cits teksts"
 #~ msgstr "Pa kreisi:"
 
 #, fuzzy
-#~| msgid "Remove Page"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Page"
 #~ msgstr "Izņemt lapu"
 
 #, fuzzy
-#~| msgid "Paragraph"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Para&graph"
 #~ msgstr "Rindkopa"
 
 #, fuzzy
-#~| msgid "Create"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&To Character"
 #~ msgstr "Izveidot"
 
 #, fuzzy
-#~| msgid "Create"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&As Character"
 #~ msgstr "Izveidot"
 
 #, fuzzy
-#~| msgid "Left"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Left"
 #~ msgstr "Kreisā"
 
 #, fuzzy
-#~| msgid "Right"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Right"
 #~ msgstr "Labā"
 
 #, fuzzy
-#~| msgid "Bottom:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Bottom"
 #~ msgstr "Apakšējā:"
 
 #, fuzzy
-#~| msgid "Text Run Around"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Text Wrap-around"
 #~ msgstr "Teksts iet apkārt"
 
 #, fuzzy
-#~| msgid "Text will run through this frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Run through this shape"
 #~ msgstr "Teksts ies caur šo ietvaru"
 
 #, fuzzy
-#~| msgid "Text will run through this frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Skip below this shape"
 #~ msgstr "Teksts ies caur šo ietvaru"
 
 #, fuzzy
-#~| msgid "Text will run through this frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Run on left side of this shape"
 #~ msgstr "Teksts ies caur šo ietvaru"
 
 #, fuzzy
-#~| msgid "Text will run through this frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Run on right side of this shape"
 #~ msgstr "Teksts ies caur šo ietvaru"
 
 #, fuzzy
-#~| msgid "Text will run through this frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Run on longest side of this shape"
 #~ msgstr "Teksts ies caur šo ietvaru"
 
 #, fuzzy
-#~| msgid "Text will run through this frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Run on both sides of this shape"
 #~ msgstr "Teksts ies caur šo ietvaru"
 
 #, fuzzy
-#~| msgid "Distance Between Frame and Text:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Distance Between Shape and Text:"
 #~ msgstr "Attālums starp ietvaru un tekstu:"
 
 #, fuzzy
-#~| msgid "Position"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Vertical Positioning"
 #~ msgstr "Pozīcija"
 
 #, fuzzy
-#~| msgid "Position"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Horizontal Positioning"
 #~ msgstr "Pozīcija"
 
 #, fuzzy
-#~| msgid "Name of frameset:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Name of frameset:"
 #~ msgstr "Ietvaru komplekta nosaukums:"
 
 #, fuzzy
-#~| msgid "Create a new frameset:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Create a new frameset:"
 #~ msgstr "Veidot jaunu ietvaru komplektu:"
 
 #, fuzzy
-#~| msgid "Select existing frameset to connect to:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Select existing frameset to connect to:"
 #~ msgstr "Izvēlieties esošu ietvaru komplektu, kam pievienot:"
 
 #, fuzzy
-#~| msgid "Frameset Name"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Frameset Name"
 #~ msgstr "Kadru komplekta nosaukums"
 
 #, fuzzy
-#~| msgid "&Rename"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Rename"
 #~ msgstr "Pā&rdēvēt"
 
 #, fuzzy
-#~| msgid "&Delete"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Delete"
 #~ msgstr "&Dzēst"
 
 #, fuzzy
-#~| msgid ""
-#~| "Bookmarks allow you to jump between parts of your document.\n"
-#~| "Please provide the name of your bookmark."
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Bookmarks allow you to jump between parts of your document.\n"
@@ -2263,891 +2203,701 @@ msgstr "Cits teksts"
 #~ "Lūdzu ievadiet grāmatzīmes nosaukumu."
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Name:"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Page Size && Margins"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Size && Margins"
 #~ msgstr "Lapas izmērs un apmales"
 
 #, fuzzy
-#~| msgid "Left:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Left by:"
 #~ msgstr "Kreisā:"
 
 #, fuzzy
-#~| msgid "Right:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Right by:"
 #~ msgstr "Labā:"
 
 #, fuzzy
-#~| msgid "Columns:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Columns:"
 #~ msgstr "Kolonas:"
 
 #, fuzzy
-#~| msgid "Column spacing:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Column spacing:"
 #~ msgstr "Noklusētais attālums starp kolonām:"
 
 #, fuzzy
-#~| msgid "Words"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Words"
 #~ msgstr "Vārdi"
 
 #, fuzzy
-#~| msgid "Sentences"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Sentences"
 #~ msgstr "Teikumi"
 
 #, fuzzy
-#~| msgid "Syllables"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Syllables"
 #~ msgstr "Zilbes"
 
 #, fuzzy
-#~| msgid "Lines"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Lines"
 #~ msgstr "Rindas"
 
 #, fuzzy
-#~| msgid "Characters without spaces"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Characters With Spaces"
 #~ msgstr "Rakstzīmes bez atstarpēm:"
 
 #, fuzzy
-#~| msgid "Characters without spaces"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Characters without spaces"
 #~ msgstr "Rakstzīmes bez atstarpēm:"
 
 #, fuzzy
-#~| msgid "Formatting Characters"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "East Asian characters"
 #~ msgstr "Formatēšanas rakstzīmes"
 
 #, fuzzy
-#~| msgid "Flesch reading ease"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Flesch Reading Ease"
 #~ msgstr "Flesch lasīšanas atvieglināšana"
 
 #, fuzzy
-#~| msgid "&File"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&File"
 #~ msgstr "&Fails"
 
 #, fuzzy
-#~| msgid "&Edit"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Edit"
 #~ msgstr "R&ediģēt"
 
 #, fuzzy
-#~| msgid "&View"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&View"
 #~ msgstr "S&kats"
 
 #, fuzzy
-#~| msgid "&Display Mode"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Display Mode"
 #~ msgstr "A&ttēlošanas režīms"
 
 #, fuzzy
-#~| msgid "Statistics"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Semantics"
 #~ msgstr "Statistika"
 
 #, fuzzy
-#~| msgid "&Settings"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Settings"
 #~ msgstr "Ie&statījumi"
 
 #, fuzzy
-#~| msgid "Spellcheck"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Spellcheck"
 #~ msgstr "Pareizrakstības pārbaude"
 
 #, fuzzy
-#~| msgid "Edit"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Edit"
 #~ msgstr "Rediģēt"
 
 #, fuzzy
-#~| msgid "Spell Check Result"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Spell Check Result"
 #~ msgstr "Pareizrakstības pārbaudes rezultāts"
 
 #, fuzzy
-#~| msgid "Change Variable To"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Change Variable To"
 #~ msgstr "Mainīt mainīgo uz"
 
 #, fuzzy
-#~| msgid "..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "..."
 #~ msgstr "..."
 
 #, fuzzy
-#~| msgid "&Tools"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Tools"
 #~ msgstr "&Rīki"
 
 #, fuzzy
-#~| msgid "Make inline"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Baseline"
 #~ msgstr "Padarīt iekļautu"
 
 #, fuzzy
-#~| msgid "Create"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Character"
 #~ msgstr "Izveidot"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Row"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Row"
 #~ msgstr "Rinda"
 
 #, fuzzy
-#~| msgid "Provide main text area"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page text area"
 #~ msgstr "Izveidot galveno teksta laukumu"
 
 #, fuzzy
-#~| msgid "Paragraph"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Paragraph area"
 #~ msgstr "Rindkopa"
 
 #, fuzzy
-#~| msgid "Provide main text area"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Paragraph text area"
 #~ msgstr "Izveidot galveno teksta laukumu"
 
 #, fuzzy
-#~| msgid "Frame Borders"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Left page border"
 #~ msgstr "Ietvaru robežas"
 
 #, fuzzy
-#~| msgid "Frame Borders"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Right page border"
 #~ msgstr "Ietvaru robežas"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Grid 1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Grid"
 #~ msgstr "Režģis 1"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Document Title"
 #~ msgctxt "(qtundo-format) @title:tab Document settings page"
 #~ msgid "Document"
 #~ msgstr "Dokumenta virsraksts"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Document Title"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Document Settings"
 #~ msgstr "Dokumenta virsraksts"
 
 #, fuzzy
-#~| msgid "Create New Bookmark"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Create New Bookmark"
 #~ msgstr "Izveidot jaunu grāmatzīmi"
 
 #, fuzzy
-#~| msgid "frameset"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "frameset"
 #~ msgstr "ietvaru komplekts"
 
 #, fuzzy
-#~| msgid "No framesets in document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "No framesets in document"
 #~ msgstr "Dokumentā nav ietvaru komplektu"
 
 #, fuzzy
-#~| msgid "Position"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Smart Positioning"
 #~ msgstr "Pozīcija"
 
 #, fuzzy
-#~| msgid "Text Run Around"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Text Run Around"
 #~ msgstr "Teksts iet apkārt"
 
 #, fuzzy
-#~| msgid "Connect Text Frames"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Connect Text Frames"
 #~ msgstr "Savienot Teksta Kadrus"
 
 #, fuzzy
-#~| msgid "Columns"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Columns"
 #~ msgstr "Kolonas"
 
 #, fuzzy
-#~| msgid "Delete"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Delete"
 #~ msgstr "Dzēst"
 
 #, fuzzy
-#~| msgid "Insert Page"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Clone Page Style"
 #~ msgstr "Ievietot lapu"
 
 #, fuzzy
-#~| msgid "Rename Bookmark"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Rename Bookmark"
 #~ msgstr "Pārdēvēt grāmatzīmi"
 
 #, fuzzy
-#~| msgid "Please provide a new name for the bookmark"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Please provide a new name for the bookmark"
 #~ msgstr "Lūdzu ievadiet jaunu nosaukumu šai grāmatzīmei"
 
 #, fuzzy
-#~| msgid "There exist already a bookmark with the name \"%1\"."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "A bookmark with the name \"%1\" already exists."
 #~ msgstr "Grāmatzīme ar nosaukumu \"%1\" jau pastāv."
 
 #, fuzzy
-#~| msgid "Select Bookmark"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Select Bookmark"
 #~ msgstr "Izvēlieties grāmatzīmi"
 
 #, fuzzy
-#~| msgid "Geometry"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Geometry"
 #~ msgstr "Ģeometrija"
 
 #, fuzzy
-#~| msgid "Remove Page"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page #"
 #~ msgstr "Izņemt lapu"
 
 #, fuzzy
-#~| msgid "Statistics"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Statistics"
 #~ msgstr "Statistika"
 
 #, fuzzy
-#~| msgid "Words:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Words:"
 #~ msgstr "Vārdi:"
 
 #, fuzzy
-#~| msgid "Sentences:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Sentences:"
 #~ msgstr "Teikumi:"
 
 #, fuzzy
-#~| msgid "Syllables:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Syllables:"
 #~ msgstr "Zilbes:"
 
 #, fuzzy
-#~| msgid "Characters including spaces:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Characters (spaces):"
 #~ msgstr "Rakstzīmes, iekļaujot atstarpes:"
 
 #, fuzzy
-#~| msgid "Characters including spaces:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Characters (no spaces):"
 #~ msgstr "Rakstzīmes, iekļaujot atstarpes:"
 
 #, fuzzy
-#~| msgid "Lines:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Lines:"
 #~ msgstr "Rindas:"
 
 #, fuzzy
-#~| msgid "Flesch reading ease"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Flesch reading ease"
 #~ msgstr "Flesch lasīšanas atvieglināšana"
 
 #, fuzzy
-#~| msgid "Formatting Characters"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "East asian characters:"
 #~ msgstr "Formatēšanas rakstzīmes"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Standard"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Standard"
 #~ msgstr "Standarta"
 
 #, fuzzy
-#~| msgid "Head 1"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Head 1"
 #~ msgstr "Virsraksts 1"
 
 #, fuzzy
-#~| msgid "Head 2"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Head 2"
 #~ msgstr "Virsraksts 2"
 
 #, fuzzy
-#~| msgid "Head 3"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Head 3"
 #~ msgstr "Virsraksts 3"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Enumerated List"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Enumerated List"
 #~ msgstr "Numurēts saraksts"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Alphabetical List"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Alphabetical List"
 #~ msgstr "Alfabētisks saraksts"
 
 #, fuzzy
-#~| msgid "Bullet List"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Bullet List"
 #~ msgstr "Atzīmju saraksts"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Contents Title"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Contents Title"
 #~ msgstr "Satura virsraksts"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Contents Head 1"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Contents Head 1"
 #~ msgstr "Satura virsraksts 1"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Contents Head 2"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Contents Head 2"
 #~ msgstr "Satura virsraksts 2"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Contents Head 3"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Contents Head 3"
 #~ msgstr "Satura virsraksts 3"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Document Title"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Document Title"
 #~ msgstr "Dokumenta virsraksts"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Header"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Header"
 #~ msgstr "Augšmala"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Footer"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Footer"
 #~ msgstr "Apakšmala"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Plain"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Plain"
 #~ msgstr "Vienkāršs"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Borders 1"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Borders 1"
 #~ msgstr "Apmales 1"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Borders 2"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Borders 2"
 #~ msgstr "Apmales 2"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Borders 3"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Borders 3"
 #~ msgstr "Apmales 3"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Row"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Row"
 #~ msgstr "Rinda"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Column"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Column"
 #~ msgstr "Kolonna"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Light Gray"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Light Gray"
 #~ msgstr "Gaiši pelēks"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Dark Gray"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Dark Gray"
 #~ msgstr "Tumši pelēks"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Black"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Black"
 #~ msgstr "Melns"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Light Blue"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Light Blue"
 #~ msgstr "Gaiši zils"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Dark Blue"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Dark Blue"
 #~ msgstr "Tumši zils"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Red"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Red"
 #~ msgstr "Sarkans"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Yellow"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Yellow"
 #~ msgstr "Dzeltens"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Colorful"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Colorful"
 #~ msgstr "Krāsains"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Bluish"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Bluish"
 #~ msgstr "Zilgans"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Simple 1"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Simple 1"
 #~ msgstr "Vienkāršs 1"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Simple 2"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Simple 2"
 #~ msgstr "Vienkāršs 2"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Simple 3"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Simple 3"
 #~ msgstr "Vienkāršs 3"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Header 1"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Header 1"
 #~ msgstr "Galvene 1"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Header 2"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Header 2"
 #~ msgstr "Galvene 2"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Header 3"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Header 3"
 #~ msgstr "Galvene 3"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Header 4"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Header 4"
 #~ msgstr "Galvene 4"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Columns 1"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Columns 1"
 #~ msgstr "Kolonas 1"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Columns 2"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Columns 2"
 #~ msgstr "Kolonas 2"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Grid 1"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Grid 1"
 #~ msgstr "Režģis 1"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Grid 2"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Grid 2"
 #~ msgstr "Režģis 2"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Grid 3"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Grid 3"
 #~ msgstr "Režģis 3"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Gray Heading"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Gray Heading"
 #~ msgstr "Pelēka galvene"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Blue Heading"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Blue Heading"
 #~ msgstr "Zila galvene"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Blue Traditional"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Blue Traditional"
 #~ msgstr "Tradicionāli zils"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Gray Traditional"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Gray Traditional"
 #~ msgstr "Standarta pelēkais"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Blue Top and Bottom"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Blue Top and Bottom"
 #~ msgstr "Zila augša un apakša"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Gray Top and Bottom"
 #~ msgctxt "(qtundo-format) Style name"
 #~ msgid "Gray Top and Bottom"
 #~ msgstr "Pelēka augša un apakša"
 
 #, fuzzy
-#~| msgid "KOffice Word Processor"
 #~ msgctxt "(qtundo-format) application name"
 #~ msgid "Calligra Words"
 #~ msgstr "KOffice tekstapstrādes programma"
 
 #, fuzzy
-#~| msgid "KOffice Word Processor"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Word processor"
 #~ msgstr "KOffice tekstapstrādes programma"
 
 #, fuzzy
-#~| msgid "(c) 1998-2009, The KWord Team"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Copyright 1998-%1, The Words Team"
 #~ msgstr "(c) 1998-2009, KWord komanda"
 
 #, fuzzy
-#~| msgid "Formatting Characters"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Formatting stuff"
 #~ msgstr "Formatēšanas rakstzīmes"
 
 #, fuzzy
-#~| msgid "&File"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Filter"
 #~ msgstr "&Fails"
 
 #, fuzzy
-#~| msgid "Statistics"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Statistics docker"
 #~ msgstr "Statistika"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Footer"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Foot and endnotes"
 #~ msgstr "Apakšmala"
 
 #, fuzzy
-#~| msgid "Thomas Zander"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Thomas Zander"
 #~ msgstr "Thomas Zander"
 
 #, fuzzy
-#~| msgid "Girish Ramakrishnan"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Girish Ramakrishnan"
 #~ msgstr "Girish Ramakrishnan"
 
 #, fuzzy
-#~| msgid "ODF Support"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "ODF Support"
 #~ msgstr "ODF atbalsts"
 
 #, fuzzy
-#~| msgid "David Faure"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "David Faure"
 #~ msgstr "David Faure"
 
 #, fuzzy
-#~| msgid "Laurent Montel"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Laurent Montel"
 #~ msgstr "Laurent Montel"
 
 #, fuzzy
-#~| msgid "Sven Lüppken"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Sven Lüppken"
 #~ msgstr "Sven Lüppken"
 
 #, fuzzy
-#~| msgid "Frank Dekervel"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Frank Dekervel"
 #~ msgstr "Frank Dekervel"
 
 #, fuzzy
-#~| msgid "Krister Wicksell Eriksson"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Krister Wicksell Eriksson"
 #~ msgstr "Krister Wicksell Eriksson"
 
 #, fuzzy
-#~| msgid "Dag Andersen"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Dag Andersen"
 #~ msgstr "Dag Andersen"
 
 #, fuzzy
-#~| msgid "Nash Hoogwater"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Nash Hoogwater"
 #~ msgstr "Nash Hoogwater"
 
 #, fuzzy
-#~| msgid "KFormula"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "KFormula"
 #~ msgstr "KFormula"
 
 #, fuzzy
-#~| msgid "Ulrich Kuettler"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Ulrich Kuettler"
 #~ msgstr "Ulrich Kuettler"
 
 #, fuzzy
-#~| msgid "Shaheed Haque"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Shaheed Haque"
 #~ msgstr "Shaheed Haque"
 
 #, fuzzy
-#~| msgid "Werner Trobin"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Werner Trobin"
 #~ msgstr "Werner Trobin"
 
 #, fuzzy
-#~| msgid "Nicolas Goutte"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Nicolas Goutte"
 #~ msgstr "Nicolas Goutte"
 
 #, fuzzy
-#~| msgid "Ariya Hidayat"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Ariya Hidayat"
 #~ msgstr "Ariya Hidayat"
 
 #, fuzzy
-#~| msgid "Clarence Dang"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Clarence Dang"
 #~ msgstr "Clarence Dang"
 
 #, fuzzy
-#~| msgid "Robert Jacolin"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Robert Jacolin"
 #~ msgstr "Robert Jacolin"
 
 #, fuzzy
-#~| msgid "Enno Bartels"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Enno Bartels"
 #~ msgstr "Enno Bartels"
 
 #, fuzzy
-#~| msgid "Ewald Snel"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Ewald Snel"
 #~ msgstr "Ewald Snel"
 
 #, fuzzy
-#~| msgid "Tomasz Grobelny"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Tomasz Grobelny"
 #~ msgstr "Tomasz Grobelny"
 
 #, fuzzy
-#~| msgid "Michael Johnson"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Michael Johnson"
 #~ msgstr "Michael Johnson"
 
 #, fuzzy
-#~| msgid "Page Break"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page break icon"
 #~ msgstr "Lapas pārtraukums"
 
 #, fuzzy
-#~| msgctxt "NAME OF TRANSLATORS"
-#~| msgid "Your names"
 #~ msgctxt "(qtundo-format) NAME OF TRANSLATORS"
 #~ msgid "Your names"
 #~ msgstr "Kaspars Bankovskis, Andris Maziks, Gints Polis, Viesturs Zariņš"
 
 #, fuzzy
-#~| msgctxt "EMAIL OF TRANSLATORS"
-#~| msgid "Your emails"
 #~ msgctxt "(qtundo-format) EMAIL OF TRANSLATORS"
 #~ msgid "Your emails"
 #~ msgstr ""
@@ -3155,72 +2905,57 @@ msgstr "Cits teksts"
 #~ "zarins@mii.lu.lv"
 
 #, fuzzy
-#~| msgid "Copy"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Copy"
 #~ msgstr "Kopēt"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Standard"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Standard"
 #~ msgstr "Standarta"
 
 #, fuzzy
-#~| msgctxt "Style name"
-#~| msgid "Document Title"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Document Title"
 #~ msgstr "Dokumenta virsraksts"
 
 #, fuzzy
-#~| msgid "Head 1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Head 1"
 #~ msgstr "Virsraksts 1"
 
 #, fuzzy
-#~| msgid "Head 2"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Head 2"
 #~ msgstr "Virsraksts 2"
 
 #, fuzzy
-#~| msgid "Head 3"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Head 3"
 #~ msgstr "Virsraksts 3"
 
 #, fuzzy
-#~| msgid "Bullet List"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Bullet List"
 #~ msgstr "Atzīmju saraksts"
 
 #, fuzzy
-#~| msgid "&Tools"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Tools"
 #~ msgstr "&Rīki"
 
 #, fuzzy
-#~| msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Invalid OASIS OpenDocument file. No office:body tag found."
 #~ msgstr "Nederīgs OASIS OpenDocument fails. Nav atrasts tags office:body."
 
 #, fuzzy
-#~| msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Invalid OASIS OpenDocument file. No tag found inside office:body."
 #~ msgstr ""
 #~ "Nederīgs OASIS OpenDocument fails. Nav neviena taga iekšā office:body."
 
 #, fuzzy
-#~| msgid ""
-#~| "This is not a word processing document, but %1. Please try opening it "
-#~| "with the appropriate application."
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "This is not a word processing document, but %1. Please try opening it "
@@ -3230,106 +2965,86 @@ msgstr "Cits teksts"
 #~ "programmu."
 
 #, fuzzy
-#~| msgid "Can not find needed text component, KWord will quit now"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Can not find needed text component, Words will quit now"
 #~ msgstr "Neizdevās atrast nepieciešamo teksta komponenti, KWord tagad izies"
 
 #, fuzzy
-#~| msgid "Installation Error"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Installation Error"
 #~ msgstr "Instalācijas kļūda"
 
 #, fuzzy
-#~| msgid "Modified"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Modified"
 #~ msgstr "izmainīts"
 
 #, fuzzy
-#~| msgid "Saved"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Saved"
 #~ msgstr "Saglabāts"
 
 #, fuzzy
-#~| msgid "Page: %1/%2"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page %1 of %2"
 #~ msgstr "Lapa: %1/%2"
 
 #, fuzzy
-#~| msgid "Page: %1/%2"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page %1-%2 of %3"
 #~ msgstr "Lapa: %1/%2"
 
 #, fuzzy
-#~| msgid "Lines"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Line %1"
 #~ msgstr "Rindas"
 
 #, fuzzy
-#~| msgid "Frame Borders"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Number"
 #~ msgstr "Ietvaru robežas"
 
 #, fuzzy
-#~| msgid "Insert Page"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Style"
 #~ msgstr "Ievietot lapu"
 
 #, fuzzy
-#~| msgid "Page Break"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Size"
 #~ msgstr "Lapas pārtraukums"
 
 #, fuzzy
-#~| msgid "State: saved/modified"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Saved/Modified"
 #~ msgstr "Stāvoklis: saglabāts/izmainīts"
 
 #, fuzzy
-#~| msgid "Mouseposition: X:Y"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Mouse Cursor X:Y"
 #~ msgstr "Peles pozīcija: X:Y"
 
 #, fuzzy
-#~| msgid "Zoom Controller"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Zoom Controller"
 #~ msgstr "Mēroga kontrolieris"
 
 #, fuzzy
-#~| msgid "Page Properties"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Shape Properties..."
 #~ msgstr "Lapas īpašības"
 
 #, fuzzy
-#~| msgid "Formatting Characters"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Show Formatting Characters"
 #~ msgstr "Formatēšanas rakstzīmes"
 
 #, fuzzy
-#~| msgid "Toggle the display of non-printing characters"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Toggle the display of non-printing characters"
 #~ msgstr "Pārslēgt nedrukājamo rakstzīmju rādīšanu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Toggle the display of non-printing characters.<br/><br/>When this is "
-#~| "enabled, KWord shows you tabs, spaces, carriage returns and other non-"
-#~| "printing characters."
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Toggle the display of non-printing characters.<br/><br/>When this is "
@@ -3341,16 +3056,11 @@ msgstr "Cits teksts"
 #~ "citus nedrukājamos simbolus."
 
 #, fuzzy
-#~| msgid "Turns the border display on and off"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Turns the border display on and off"
 #~ msgstr "Ieslēdz un izslēdz robežu attēlošanu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Turns the border display on and off.<br/><br/>The borders are never "
-#~| "printed. This option is useful to see how the document will appear on "
-#~| "the printed page."
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Turns the border display on and off.<br/><br/>The borders are never "
@@ -3362,22 +3072,16 @@ msgstr "Cits teksts"
 #~ "uz drukātas lapas."
 
 #, fuzzy
-#~| msgid "Frame Borders"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Show Table Borders"
 #~ msgstr "Ietvaru robežas"
 
 #, fuzzy
-#~| msgid "Toggle the display of non-printing characters"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Toggle the display of table borders"
 #~ msgstr "Pārslēgt nedrukājamo rakstzīmju rādīšanu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Toggle the display of non-printing characters.<br/><br/>When this is "
-#~| "enabled, KWord shows you tabs, spaces, carriage returns and other non-"
-#~| "printing characters."
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Toggle the display of table borders.<br/><br/>When this is enabled, Words "
@@ -3388,16 +3092,11 @@ msgstr "Cits teksts"
 #~ "citus nedrukājamos simbolus."
 
 #, fuzzy
-#~| msgid "Toggle the display of non-printing characters"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Toggle the display of section bounds"
 #~ msgstr "Pārslēgt nedrukājamo rakstzīmju rādīšanu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Toggle the display of non-printing characters.<br/><br/>When this is "
-#~| "enabled, KWord shows you tabs, spaces, carriage returns and other non-"
-#~| "printing characters."
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Toggle the display of section bounds.<br/><br/>When this is enabled, any "
@@ -3408,23 +3107,16 @@ msgstr "Cits teksts"
 #~ "citus nedrukājamos simbolus."
 
 #, fuzzy
-#~| msgid "Show Rulers"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Show Rulers"
 #~ msgstr "Rādīt lineālus"
 
 #, fuzzy
-#~| msgid "Shows or hides rulers"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Shows or hides rulers"
 #~ msgstr "Rāda vai slēpj lineālus"
 
 #, fuzzy
-#~| msgid ""
-#~| "The rulers are the white measuring spaces top and left of the document. "
-#~| "The rulers show the position and width of pages and of frames and can be "
-#~| "used to position tabulators among others.<p>Uncheck this to disable the "
-#~| "rulers from being displayed.</p>"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "The rulers are the white measuring spaces top and left of the document. "
@@ -3437,52 +3129,41 @@ msgstr "Cits teksts"
 #~ "novietošanai. <p> Noņemiet atzīmi, lai nerādītu lineālus.</p>"
 
 #, fuzzy
-#~| msgid "Snap to Grid"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Snap to Grid"
 #~ msgstr "Piesaistīt pie režģa"
 
 #, fuzzy
-#~| msgid "Status Bar"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Show Status Bar"
 #~ msgstr "Statusa josla"
 
 #, fuzzy
-#~| msgid "Shows or hides the status bar"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Shows or hides the status bar"
 #~ msgstr "Rādīt un slēpj statusa joslu"
 
 #, fuzzy
-#~| msgid "Create"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Create"
 #~ msgstr "Izveidot"
 
 #, fuzzy
-#~| msgid "Insert Page"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Configure..."
 #~ msgstr "Ievietot lapu"
 
 #, fuzzy
-#~| msgid "Page Layout..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Layout..."
 #~ msgstr "Lapas izkārtojums..."
 
 #, fuzzy
-#~| msgid "Change properties of entire page"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Change properties of entire page"
 #~ msgstr "Mainīt visas lapas īpašības"
 
 #, fuzzy
-#~| msgid ""
-#~| "Change properties of the entire page.<p>Currently you can change paper "
-#~| "size, paper orientation, header and footer sizes, and column settings.</"
-#~| "p>"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Change properties of the entire page.<p>Currently you can change paper "
@@ -3493,142 +3174,117 @@ msgstr "Cits teksts"
 #~ "iestatījumus.</p>"
 
 #, fuzzy
-#~| msgid "Create Frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Create Header"
 #~ msgstr "Izveidot ietvaru"
 
 #, fuzzy
-#~| msgid "Create Frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Create Footer"
 #~ msgstr "Izveidot ietvaru"
 
 #, fuzzy
-#~| msgid "No framesets in document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Shows comments in the document"
 #~ msgstr "Dokumentā nav ietvaru komplektu"
 
 #, fuzzy
-#~| msgid "Shows or hides the status bar"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Shows or hides word counting in status bar"
 #~ msgstr "Rādīt un slēpj statusa joslu"
 
 #, fuzzy
-#~| msgid "Page Break"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Setup"
 #~ msgstr "Lapas pārtraukums"
 
 #, fuzzy
-#~| msgid "Even Pages Footer"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Header & Footer"
 #~ msgstr "Pāra lapu apakšmala"
 
 #, fuzzy
-#~| msgid "Page Layout..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page layout"
 #~ msgstr "Lapas izkārtojums..."
 
 #, fuzzy
-#~| msgid "Insert Page"
 #~ msgctxt "(qtundo-format) Next search result"
 #~ msgid "Next"
 #~ msgstr "Ievietot lapu"
 
 #, fuzzy
-#~| msgid "Options"
 #~ msgctxt "(qtundo-format) Search options"
 #~ msgid "Options"
 #~ msgstr "Opcijas"
 
 #, fuzzy
-#~| msgid "Odd Pages Header"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Odd Pages Header"
 #~ msgstr "Nepāra lapu augšmala"
 
 #, fuzzy
-#~| msgid "Even Pages Header"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Even Pages Header"
 #~ msgstr "Pāra lapu augšmala"
 
 #, fuzzy
-#~| msgid "Odd Pages Footer"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Odd Pages Footer"
 #~ msgstr "Nepāra lapu apakšmala"
 
 #, fuzzy
-#~| msgid "Even Pages Footer"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Even Pages Footer"
 #~ msgstr "Pāra lapu apakšmala"
 
 #, fuzzy
-#~| msgid "Main text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Main text"
 #~ msgstr "Pamata teksts"
 
 #, fuzzy
-#~| msgid "Bookmarks"
 #~ msgid "Book"
 #~ msgstr "Grāmatzīmes"
 
 #, fuzzy
-#~| msgid "KOffice Word Processor"
 #~ msgctxt "application name"
 #~ msgid "Calligra Author"
 #~ msgstr "KOffice tekstapstrādes programma"
 
 #, fuzzy
-#~| msgid "(c) 1998-2009, The KWord Team"
 #~ msgid "Copyright 2012-%1, The Author Team"
 #~ msgstr "(c) 1998-2009, KWord komanda"
 
 #, fuzzy
-#~| msgid "Can not find needed text component, KWord will quit now"
 #~ msgid "Can not find needed text component, Author will quit now"
 #~ msgstr "Neizdevās atrast nepieciešamo teksta komponenti, KWord tagad izies"
 
 #, fuzzy
-#~| msgid "Insert Page"
 #~ msgid "Select Cover Image..."
 #~ msgstr "Ievietot lapu"
 
 #, fuzzy
-#~| msgid "Main text"
 #~ msgid "Main"
 #~ msgstr "Pamata teksts"
 
 #, fuzzy
-#~| msgid "ODF Support"
 #~ msgid "Supporting"
 #~ msgstr "ODF atbalsts"
 
 #, fuzzy
-#~| msgid "Autocorrection"
 #~ msgid "Actor description:"
 #~ msgstr "Autokorekcija"
 
 #, fuzzy
-#~| msgid "Edit"
 #~ msgid "1st Edit"
 #~ msgstr "Rediģēt"
 
 #, fuzzy
-#~| msgid "Edit"
 #~ msgid "2nd Edit"
 #~ msgstr "Rediģēt"
 
 #, fuzzy
-#~| msgid "Edit"
 #~ msgid "3rd Edit"
 #~ msgstr "Rediģēt"
 
@@ -3636,13 +3292,11 @@ msgstr "Cits teksts"
 #~ msgstr "Atveramais fails"
 
 #, fuzzy
-#~| msgid "Create Frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Create Frame"
 #~ msgstr "Izveidot ietvaru"
 
 #, fuzzy
-#~| msgid "Delete Frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Delete Frame"
 #~ msgstr "Dzēst ietvaru"
@@ -3693,7 +3347,6 @@ msgstr "Cits teksts"
 #~ msgstr "Neveidot nākamo ietvaru"
 
 #, fuzzy
-#~| msgid "Place a copy of this frame"
 #~ msgid "Copy this Frame"
 #~ msgstr "Ievietot šī ietvara kopiju"
 
@@ -3710,7 +3363,6 @@ msgstr "Cits teksts"
 #~ msgstr "Izmaiņas tiks pielietotas visiem rāmjiem komplektā"
 
 #, fuzzy
-#~| msgid "Select All Frames"
 #~ msgid "Select All Shapes"
 #~ msgstr "Izvēlēties visus ietvarus"
 
@@ -3730,19 +3382,16 @@ msgstr "Cits teksts"
 #~ "mainīsies arī visas tā saistītās kopijas."
 
 #, fuzzy
-#~| msgid "Create Linked Copy"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Create Linked Copy"
 #~ msgstr "Veidot saistītu kopiju"
 
 #, fuzzy
-#~| msgid "Insert Page"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Insert Page"
 #~ msgstr "Ievietot lapu"
 
 #, fuzzy
-#~| msgid "Remove Page"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Remove Page"
 #~ msgstr "Izņemt lapu"
@@ -3754,27 +3403,22 @@ msgstr "Cits teksts"
 #~ msgstr "Izvēlēties grāmatzīmi..."
 
 #, fuzzy
-#~| msgid "Bookmarks"
 #~ msgid "Bookmark"
 #~ msgstr "Grāmatzīmes"
 
 #, fuzzy
-#~| msgid "Characters including spaces:"
 #~ msgid "Characters (excluding spaces):"
 #~ msgstr "Rakstzīmes, iekļaujot atstarpes:"
 
 #, fuzzy
-#~| msgid "Flesch reading ease:"
 #~ msgid "Flesch Reading Ease:"
 #~ msgstr "Flesch lasīšanas atvieglināšana:"
 
 #, fuzzy
-#~| msgid "Sentences"
 #~ msgid "Preferences"
 #~ msgstr "Teikumi"
 
 #, fuzzy
-#~| msgid "Automatically refresh data"
 #~ msgid "Automatically update"
 #~ msgstr "Automātiski atjaunot datus"
 
@@ -3785,9 +3429,6 @@ msgstr "Cits teksts"
 #~ msgstr "Nekorekts dokuments. Nav norādīts MIME tips."
 
 #, fuzzy
-#~| msgid ""
-#~| "Invalid document. Expected mimetype application/x-kword or application/"
-#~| "vnd.kde.kword, got %1"
 #~ msgid ""
 #~ "Invalid document. Expected mimetype application/x-words or application/"
 #~ "vnd.kde.words, got %1"
@@ -3805,18 +3446,15 @@ msgstr "Cits teksts"
 #~ msgstr "Nebija iespējams atrast piezīmes tekstu"
 
 #, fuzzy
-#~| msgid "Raise Frame"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Clip Frame"
 #~ msgstr "Pacelt ietvaru"
 
 #, fuzzy
-#~| msgid "Create Frame"
 #~ msgid "Create Frame-clip"
 #~ msgstr "Izveidot ietvaru"
 
 #, fuzzy
-#~| msgid "Remove Page"
 #~ msgid "Remove Frame-clip"
 #~ msgstr "Izņemt lapu"
 
@@ -3827,7 +3465,6 @@ msgstr "Cits teksts"
 #~ msgstr "Viss teksts pēc šīs vietas tiks pārvietots uz nākamo lapu."
 
 #, fuzzy
-#~| msgid "Format"
 #~ msgid "Form"
 #~ msgstr "Formāts"
 
@@ -3838,7 +3475,6 @@ msgstr "Cits teksts"
 #~ msgstr "Ieslēgt dokumenta apakšmalas"
 
 #, fuzzy
-#~| msgid "Words"
 #~ msgctxt "application name"
 #~ msgid "Words"
 #~ msgstr "Vārdi"
@@ -3884,10 +3520,6 @@ msgstr "Cits teksts"
 #~ msgstr "Parāda vai paslēpj augšmalas"
 
 #, fuzzy
-#~| msgid ""
-#~| "Selecting this option toggles the display of headers in KWord.<br/><br/"
-#~| ">Headers are special frames at the top of each page which can contain "
-#~| "page numbers or other information."
 #~ msgid ""
 #~ "Selecting this option toggles the display of headers in Words.<br/><br/"
 #~ ">Headers are special frames at the top of each page which can contain "
@@ -3901,10 +3533,6 @@ msgstr "Cits teksts"
 #~ msgstr "Paslēpj un parāda apakšmalu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Selecting this option toggles the display of footers in KWord. <br/><br/"
-#~| ">Footers are special frames at the bottom of each page which can contain "
-#~| "page numbers or other information."
 #~ msgid ""
 #~ "Selecting this option toggles the display of footers in Words. <br/><br/"
 #~ ">Footers are special shapes at the bottom of each page which can contain "
@@ -3919,14 +3547,10 @@ msgstr "Cits teksts"
 #~ msgstr "&Ievietot"
 
 #, fuzzy
-#~| msgid "Raise Frame"
 #~ msgid "Raise Shape"
 #~ msgstr "Pacelt ietvaru"
 
 #, fuzzy
-#~| msgid ""
-#~| "Raise the currently selected frame so that it appears above all the "
-#~| "other frames"
 #~ msgid ""
 #~ "Raise the currently selected shape so that it appears above all the other "
 #~ "shape"
@@ -3934,10 +3558,6 @@ msgstr "Cits teksts"
 #~ "Paceļ izvēlēto ietvaru tā lai, tas būtu virs visiem citiem ietvariem"
 
 #, fuzzy
-#~| msgid ""
-#~| "Raise the currently selected frame so that it appears above all the "
-#~| "other frames. This is only useful if frames overlap each other. If "
-#~| "multiple frames are selected they are all raised in turn."
 #~ msgid ""
 #~ "Raise the currently selected shape so that it appears above all the other "
 #~ "shapes. This is only useful if shapes overlap each other. If multiple "
@@ -3948,14 +3568,10 @@ msgstr "Cits teksts"
 #~ "vairāki ietvari, tie tiek pacelti vienā piegājienā."
 
 #, fuzzy
-#~| msgid "Lower Frame"
 #~ msgid "Lower Shape"
 #~ msgstr "Nolaist ietvaru"
 
 #, fuzzy
-#~| msgid ""
-#~| "Lower the currently selected frame so that it disappears under any frame "
-#~| "that overlaps it"
 #~ msgid ""
 #~ "Lower the currently selected shape so that it disappears under any shape "
 #~ "that overlaps it"
@@ -3964,10 +3580,6 @@ msgstr "Cits teksts"
 #~ "pārklāj to."
 
 #, fuzzy
-#~| msgid ""
-#~| "Lower the currently selected frame so that it disappears under any frame "
-#~| "that overlaps it. If multiple frames are selected they are all lowered "
-#~| "in turn."
 #~ msgid ""
 #~ "Lower the currently selected shape so that it disappears under any shape "
 #~ "that overlaps it. If multiple shape are selected they are all lowered in "
@@ -3987,27 +3599,22 @@ msgstr "Cits teksts"
 #~ msgstr "Mainīgs"
 
 #, fuzzy
-#~| msgid "Create"
 #~ msgid "As Character"
 #~ msgstr "Izveidot"
 
 #, fuzzy
-#~| msgid "Create"
 #~ msgid "To Character"
 #~ msgstr "Izveidot"
 
 #, fuzzy
-#~| msgid "Paragraph"
 #~ msgid "To Paragraph"
 #~ msgstr "Rindkopa"
 
 #, fuzzy
-#~| msgid "Remove Page"
 #~ msgid "To Page"
 #~ msgstr "Izņemt lapu"
 
 #, fuzzy
-#~| msgid "Page Layout..."
 #~ msgid "Page..."
 #~ msgstr "Lapas izkārtojums..."
 
@@ -4015,7 +3622,6 @@ msgstr "Cits teksts"
 #~ msgstr "Dzēst lapu"
 
 #, fuzzy
-#~| msgid "Insert Page"
 #~ msgid "Insert Image Options"
 #~ msgstr "Ievietot lapu"
 
@@ -4026,12 +3632,10 @@ msgstr "Cits teksts"
 #~ msgstr "Izslēgt dokumenta apakšmalas"
 
 #, fuzzy
-#~| msgid "Status Bar"
 #~ msgid "Hide Status Bar"
 #~ msgstr "Statusa josla"
 
 #, fuzzy
-#~| msgid "Enno Bartels"
 #~ msgid "Endnote"
 #~ msgstr "Enno Bartels"
 
@@ -4052,7 +3656,6 @@ msgstr "Cits teksts"
 #~ "teksta plūsmā vietā, kas vistuvāka ietvara pašreizējai vietai."
 
 #, fuzzy
-#~| msgid "&Settings"
 #~ msgid "Set Floating"
 #~ msgstr "Ie&statījumi"
 
@@ -4076,7 +3679,6 @@ msgstr "Cits teksts"
 #~ msgstr "Iet&vari"
 
 #, fuzzy
-#~| msgid "Table"
 #~ msgid "Tables"
 #~ msgstr "Tabula"
 
@@ -4102,7 +3704,6 @@ msgstr "Cits teksts"
 #~ msgstr "Veidot pielāgotu kontūru"
 
 #, fuzzy
-#~| msgid "Create custom outline"
 #~ msgid "Create Custom Outline"
 #~ msgstr "Veidot pielāgotu kontūru"
 

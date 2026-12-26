@@ -1,0 +1,522 @@
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: koffice-defaulttools\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavianlatin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#. i18n: ectx: property (text), widget (QCheckBox, toggleEditMode)
+#: connectionTool/ConnectionPointWidget.ui:48
+#, kde-format
+msgid "Edit Mode"
+msgstr "Režim uređivanja"
+
+#. i18n: ectx: property (text), widget (QLabel, labelEscape)
+#: connectionTool/ConnectionPointWidget.ui:55
+#, kde-format
+msgid "Escape Direction"
+msgstr "Smjer izlaska"
+
+#. i18n: ectx: property (text), widget (QLabel, labelAlign)
+#: connectionTool/ConnectionPointWidget.ui:115
+#, kde-format
+msgid "Alignment"
+msgstr "Poravnanje"
+
+#. i18n: ectx: property (text), widget (QToolButton, alignPercent)
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, scaleXSpinBox)
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, scaleYSpinBox)
+#: connectionTool/ConnectionPointWidget.ui:134
+#: defaulttool/DefaultToolTransformWidget.ui:106
+#: defaulttool/DefaultToolTransformWidget.ui:138
+#, no-c-format, kde-format
+msgid "%"
+msgstr "%"
+
+#: connectionTool/ConnectionTool.cpp:65
+#, kde-format
+msgid "Edit connection points"
+msgstr "Uredi tačke veze"
+
+#: connectionTool/ConnectionTool.cpp:72
+#, kde-format
+msgid "Align to left edge"
+msgstr "Poravnaj uz lijevu ivicu"
+
+#: connectionTool/ConnectionTool.cpp:75
+#, kde-format
+msgid "Align to horizontal center"
+msgstr "Poravnaj po sredini vodoravno"
+
+#: connectionTool/ConnectionTool.cpp:78
+#, kde-format
+msgid "Align to right edge"
+msgstr "Poravnaj uz desnu ivicu"
+
+#: connectionTool/ConnectionTool.cpp:81
+#, kde-format
+msgid "Align to top edge"
+msgstr "Poravnaj uz gornju ivicu"
+
+#: connectionTool/ConnectionTool.cpp:84
+#, kde-format
+msgid "Align to vertical center"
+msgstr "Poravnaj po sredini uspravno"
+
+#: connectionTool/ConnectionTool.cpp:87
+#, kde-format
+msgid "Align to bottom edge"
+msgstr "Poravnaj uz donju ivicu"
+
+#: connectionTool/ConnectionTool.cpp:91
+#, kde-format
+msgid "Escape in all directions"
+msgstr "Izlazak u svim smjerovima"
+
+#: connectionTool/ConnectionTool.cpp:94
+#, kde-format
+msgid "Escape in horizontal directions"
+msgstr "Izlazak u vodoravnim smjerovima"
+
+#: connectionTool/ConnectionTool.cpp:97
+#, kde-format
+msgid "Escape in vertical directions"
+msgstr "Izlazak u uspravnim smjerovima"
+
+#: connectionTool/ConnectionTool.cpp:100
+#, kde-format
+msgid "Escape in left direction"
+msgstr "Izlazak ulijevo"
+
+#: connectionTool/ConnectionTool.cpp:103
+#, kde-format
+msgid "Escape in right direction"
+msgstr "Izlazak udesno"
+
+#: connectionTool/ConnectionTool.cpp:106
+#, kde-format
+msgid "Escape in up direction"
+msgstr "Izlazak nagore"
+
+#: connectionTool/ConnectionTool.cpp:109
+#, kde-format
+msgid "Escape in down direction"
+msgstr "Izlazak nadolje"
+
+#: connectionTool/ConnectionTool.cpp:427
+msgctxt "(qtundo-format)"
+msgid "Create Connection"
+msgstr "Napravi vezu"
+
+#: connectionTool/ConnectionTool.cpp:771 connectionTool/ConnectionTool.cpp:783
+#, kde-format
+msgid "Drag to edit connection."
+msgstr "Prevucite da uredite vezu."
+
+#: connectionTool/ConnectionTool.cpp:773 connectionTool/ConnectionTool.cpp:785
+#, kde-format
+msgid "Double click connection or press delete to remove it."
+msgstr "Kliknite dvaput na vezu ili pritisnite Delete da je uklonite."
+
+#: connectionTool/ConnectionTool.cpp:775
+#, kde-format
+msgid "Click to edit connection points."
+msgstr "Kliknite da uredite tačke veze."
+
+#: connectionTool/ConnectionTool.cpp:789
+#, kde-format
+msgid ""
+"Drag to move connection point. Double click connection or press delete to "
+"remove it."
+msgstr ""
+"Prevucite da pomjerite tačku veze. Kliknite dvaput na tačku ili pritisnite "
+"Delete da je uklonite."
+
+#: connectionTool/ConnectionTool.cpp:791
+#, kde-format
+msgid "Double click connection point or press delete to remove it."
+msgstr "Kliknite dvaput na tačku veze ili pritisnite Delete da je uklonite."
+
+#: connectionTool/ConnectionTool.cpp:793
+#, kde-format
+msgid "Double click to add connection point."
+msgstr "Kliknite dvaput da dodate tačku veze."
+
+#: connectionTool/ConnectionTool.cpp:796
+#, kde-format
+msgid "Drag to create new connection."
+msgstr "Prevucite da napravite novu vezu."
+
+#: connectionTool/ConnectionTool.cpp:824
+#, kde-format
+msgid "Connection"
+msgstr "Veza"
+
+#: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1181
+#, kde-format
+msgid "Line"
+msgstr "Linija"
+
+#: connectionTool/ConnectionTool.cpp:834
+#, kde-format
+msgid "Connection Point"
+msgstr "Tačka veze"
+
+#: connectionTool/ConnectionToolFactory.cpp:18
+#, kde-format
+msgid "Connect shapes"
+msgstr "Poveži oblike"
+
+#: defaulttool/DefaultTool.cpp:221
+#, kde-format
+msgid "Bring to &Front"
+msgstr "Dovedi &ispred svega"
+
+#: defaulttool/DefaultTool.cpp:226
+#, kde-format
+msgid "&Raise"
+msgstr "&Podigni"
+
+#: defaulttool/DefaultTool.cpp:231
+#, kde-format
+msgid "&Lower"
+msgstr "&Spusti"
+
+#: defaulttool/DefaultTool.cpp:236
+#, kde-format
+msgid "Send to &Back"
+msgstr "Pošalji i&za svega"
+
+#: defaulttool/DefaultTool.cpp:241
+#, kde-format
+msgid "Align Left"
+msgstr "Poravnaj lijevo"
+
+#: defaulttool/DefaultTool.cpp:245
+#, kde-format
+msgid "Horizontally Center"
+msgstr "Centriraj vodoravno"
+
+#: defaulttool/DefaultTool.cpp:249
+#, kde-format
+msgid "Align Right"
+msgstr "Poravnaj desno"
+
+#: defaulttool/DefaultTool.cpp:253
+#, kde-format
+msgid "Align Top"
+msgstr "Poravnaj na vrhu"
+
+#: defaulttool/DefaultTool.cpp:257
+#, kde-format
+msgid "Vertically Center"
+msgstr "Centriraj uspravno"
+
+#: defaulttool/DefaultTool.cpp:261
+#, kde-format
+msgid "Align Bottom"
+msgstr "Poravnaj na dnu"
+
+#: defaulttool/DefaultTool.cpp:265
+#, kde-format
+msgid "Group"
+msgstr "Grupiši"
+
+#: defaulttool/DefaultTool.cpp:269
+#, kde-format
+msgid "Ungroup"
+msgstr "Razgrupiši"
+
+#: defaulttool/DefaultTool.cpp:463 defaulttool/DefaultTool.cpp:535
+#, kde-format
+msgid "Click and drag to move guide line."
+msgstr "Kliknite i prevucite da pomjerite vodilju."
+
+#: defaulttool/DefaultTool.cpp:469
+#, kde-format
+msgid ""
+"Left click rotates around center, right click around highlighted position."
+msgstr "Lijevi klik rotira oko sredine, a desni klik oko istaknutog položaja."
+
+#: defaulttool/DefaultTool.cpp:471
+#, kde-format
+msgid "Click and drag to shear selection."
+msgstr "Kliknite i prevucite da smaknete izbor."
+
+#: defaulttool/DefaultTool.cpp:473
+#, kde-format
+msgid "Click and drag to resize selection."
+msgstr "Kliknite i prevucite da promijenite veličinu izbora."
+
+#: defaulttool/DefaultTool.cpp:525
+#, kde-format
+msgid "Click and drag to move selection."
+msgstr "Kliknite i prevucite da pomjerite izbor."
+
+#: defaulttool/DefaultTool.cpp:530
+#, kde-format
+msgid ""
+"Click and drag to resize selection. Middle click to set highlighted position."
+msgstr ""
+"Kliknite i prevucite da promijenite veličinu izbora. Kliknite srednjim "
+"dugmetom da postavite istaknuti položaj."
+
+#: defaulttool/DefaultTool.cpp:1050
+msgctxt "(qtundo-format)"
+msgid "Group shapes"
+msgstr "Grupiši oblike"
+
+#: defaulttool/DefaultTool.cpp:1082
+msgctxt "(qtundo-format)"
+msgid "Ungroup shapes"
+msgstr "Razgrupiši oblike"
+
+#: defaulttool/DefaultTool.cpp:1175
+#, kde-format
+msgid "Arrange"
+msgstr "Raspoređivanje"
+
+#: defaulttool/DefaultTool.cpp:1178
+#, kde-format
+msgid "Geometry"
+msgstr "Geometrija"
+
+#: defaulttool/DefaultTool.cpp:1186
+#, kde-format
+msgid "Fill"
+msgstr "Popuna"
+
+#: defaulttool/DefaultTool.cpp:1191
+#, kde-format
+msgid "Shadow"
+msgstr "Sijenka"
+
+#: defaulttool/DefaultToolFactory.cpp:17
+#, kde-format
+msgid "Shape handling"
+msgstr "Rukovanje oblicima"
+
+#: defaulttool/DefaultToolTransformWidget.cpp:97
+#: defaulttool/ShapeRotateStrategy.cpp:140
+msgctxt "(qtundo-format)"
+msgid "Rotate"
+msgstr "Rotiraj"
+
+#: defaulttool/DefaultToolTransformWidget.cpp:135
+msgctxt "(qtundo-format)"
+msgid "Shear X"
+msgstr "Smakni po X"
+
+#: defaulttool/DefaultToolTransformWidget.cpp:173
+msgctxt "(qtundo-format)"
+msgid "Shear Y"
+msgstr "Smakni po Y"
+
+#: defaulttool/DefaultToolTransformWidget.cpp:215
+#: defaulttool/DefaultToolTransformWidget.cpp:252
+msgctxt "(qtundo-format)"
+msgid "Scale"
+msgstr "Skaliraj"
+
+#: defaulttool/DefaultToolTransformWidget.cpp:284
+msgctxt "(qtundo-format)"
+msgid "Reset Transformations"
+msgstr "Resetuj transformacije"
+
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, rotateSpinBox)
+#: defaulttool/DefaultToolTransformWidget.ui:25
+#, kde-format
+msgid "°"
+msgstr "°"
+
+#. i18n: ectx: property (text), widget (QPushButton, rotateButton)
+#: defaulttool/DefaultToolTransformWidget.ui:38
+#, kde-format
+msgid "Rotate"
+msgstr "Rotiraj"
+
+#. i18n: ectx: property (text), widget (QPushButton, shearXButton)
+#: defaulttool/DefaultToolTransformWidget.ui:64
+#, kde-format
+msgid "Shear X"
+msgstr "Smakni po X"
+
+#. i18n: ectx: property (text), widget (QPushButton, shearYButton)
+#: defaulttool/DefaultToolTransformWidget.ui:90
+#, kde-format
+msgid "Shear Y"
+msgstr "Smakni po Y"
+
+#. i18n: ectx: property (text), widget (QPushButton, scaleXButton)
+#: defaulttool/DefaultToolTransformWidget.ui:122
+#, kde-format
+msgid "Scale X"
+msgstr "Skaliraj po X"
+
+#. i18n: ectx: property (text), widget (QPushButton, scaleYButton)
+#: defaulttool/DefaultToolTransformWidget.ui:154
+#, kde-format
+msgid "Scale Y"
+msgstr "Skaliraj po Y"
+
+#. i18n: ectx: property (text), widget (QCheckBox, scaleAspectCheckBox)
+#: defaulttool/DefaultToolTransformWidget.ui:161
+#, kde-format
+msgid "Keep aspect ratio"
+msgstr "Održi proporciju"
+
+#. i18n: ectx: property (text), widget (QPushButton, resetButton)
+#: defaulttool/DefaultToolTransformWidget.ui:174
+#, kde-format
+msgid "Reset Transformations"
+msgstr "Resetuj transformacije"
+
+#: defaulttool/DefaultToolWidget.cpp:217
+#: defaulttool/ShapeResizeStrategy.cpp:332
+msgctxt "(qtundo-format)"
+msgid "Resize"
+msgstr "Promijeni veličinu"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: defaulttool/DefaultToolWidget.ui:35
+#, kde-format
+msgid "X:"
+msgstr "X:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: defaulttool/DefaultToolWidget.ui:97
+#, kde-format
+msgid "Y:"
+msgstr "Y:"
+
+#: defaulttool/ShapeMoveStrategy.cpp:53
+#, kde-format
+msgid "Press ALT to hold x- or y-position."
+msgstr "Pritisnite Alt da zadržite položaj po x ili y."
+
+#: defaulttool/ShapeResizeStrategy.cpp:123
+#, kde-format
+msgid "Press CTRL to resize from center."
+msgstr "Pritisnite Ctrl da mijenjate veličinu od sredine."
+
+#: defaulttool/ShapeRotateStrategy.cpp:49
+#, kde-format
+msgid "Press ALT to rotate in 45 degree steps."
+msgstr "Pritisnite Alt da rotirate u koracima od 45 stepeni."
+
+#: defaulttool/ShapeShearStrategy.cpp:193
+msgctxt "(qtundo-format)"
+msgid "Shear"
+msgstr "Smakni"
+
+#: guidestool/GuidesTool.cpp:131
+#, kde-format
+msgid "Double click to add guide line."
+msgstr "Kliknite dvaput da dodate vodilju."
+
+#: guidestool/GuidesTool.cpp:134
+#, kde-format
+msgid "Click and drag to move guide line. Double click to remove guide line."
+msgstr ""
+"Kliknite i prevucite da pomjerite vodilju. Kliknite dvaput da je uklonite."
+
+#: guidestool/GuidesTool.cpp:373
+#, kde-format
+msgid "Guides Editor"
+msgstr "Uređivanje vodilja"
+
+#: guidestool/GuidesTool.cpp:379
+#, kde-format
+msgid "Guides Insertor"
+msgstr "Umetanje vodilja"
+
+#: guidestool/GuidesToolFactory.cpp:14
+#, kde-format
+msgid "Edit guidelines"
+msgstr "Uredi vodilje"
+
+#. i18n: ectx: property (text), widget (QLabel, label1)
+#: guidestool/GuidesToolOptionWidget.cpp:18
+#: guidestool/InsertGuidesToolOptionWidget.ui:25
+#, kde-format
+msgid "Horizontal"
+msgstr "vodoravno"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: guidestool/GuidesToolOptionWidget.cpp:19
+#: guidestool/InsertGuidesToolOptionWidget.ui:65
+#, kde-format
+msgid "Vertical"
+msgstr "uspravno"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: guidestool/GuidesToolOptionWidget.ui:17
+#, kde-format
+msgid "Orientation:"
+msgstr "Usmjerenje:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: guidestool/GuidesToolOptionWidget.ui:27
+#, kde-format
+msgid "Position:"
+msgstr "Položaj:"
+
+#. i18n: ectx: property (text), widget (QPushButton, addButton)
+#: guidestool/GuidesToolOptionWidget.ui:37
+#, kde-format
+msgid "Add"
+msgstr "Dodaj"
+
+#. i18n: ectx: property (text), widget (QPushButton, removeButton)
+#: guidestool/GuidesToolOptionWidget.ui:44
+#, kde-format
+msgid "Remove"
+msgstr "Ukloni"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, m_horizontalSpinBox)
+#: guidestool/InsertGuidesToolOptionWidget.ui:38
+#, kde-format
+msgid "Insert this number of horizontal equally spaced guides."
+msgstr "Umetni ovoliko vodoravnih vodilja na jednakom razmaku."
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, m_horizontalEdgesCheckBox)
+#: guidestool/InsertGuidesToolOptionWidget.ui:51
+#, kde-format
+msgid "Insert guides at the horizontal edges."
+msgstr "Umetni vodilje na vodoravne ivice."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, m_verticalSpinBox)
+#: guidestool/InsertGuidesToolOptionWidget.ui:78
+#, kde-format
+msgid "Insert this number of vertical equally spaced guides."
+msgstr "Umetni ovoliko uspravnih vodilja na jednakom razmaku."
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, m_verticalEdgesCheckBox)
+#: guidestool/InsertGuidesToolOptionWidget.ui:91
+#, kde-format
+msgid "Insert guides at the vertical edges."
+msgstr "Umetni vodilje na uspravne ivice."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_erasePreviousCheckBox)
+#: guidestool/InsertGuidesToolOptionWidget.ui:105
+#, kde-format
+msgid "Erase previous guides"
+msgstr "Obriši prethodne vodilje"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_createButton)
+#: guidestool/InsertGuidesToolOptionWidget.ui:112
+#, kde-format
+msgid "Create"
+msgstr "Napravi"

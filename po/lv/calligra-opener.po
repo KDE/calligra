@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -50,15 +50,15 @@ msgid ""
 "filename>.<nl/>Do you want to open the file using default application "
 "<application>%2</application>?"
 msgstr ""
-"Neizdevās atrast „Calligra“ programmu, ar ko atvērt <filename>%1</filename>."
-"<nl/>Vai vēlaties atvērt šo datni ar noklusējuma programmu „<application>%2</"
+"Neizdevās atrast „Calligra“ lietotni, ar ko atvērt <filename>%1</filename>."
+"<nl/>Vai vēlaties atvērt šo datni ar noklusējuma lietotni „<application>%2</"
 "application>“?"
 
 #: main.cpp:126
 #, kde-format
 msgctxt "@title:window"
 msgid "Calligra Application Not Found"
-msgstr "„Calligra“ programma nav atrasta"
+msgstr "„Calligra“ lietotne nav atrasta"
 
 #: main.cpp:156
 #, kde-format
@@ -83,7 +83,7 @@ msgstr "Jarosław Staniek"
 #: main.cpp:168
 #, kde-format
 msgid "Lists names of all available Calligra applications"
-msgstr "Uzskaita visu pieejamo „Calligra“ programmu nosaukumus"
+msgstr "Uzskaita visu pieejamo „Calligra“ lietotņu nosaukumus"
 
 #: main.cpp:169
 #, kde-format

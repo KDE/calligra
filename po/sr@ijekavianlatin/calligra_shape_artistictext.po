@@ -1,0 +1,169 @@
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: ArtisticTextShape\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavianlatin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: AddTextRangeCommand.cpp:19 AddTextRangeCommand.cpp:29
+msgctxt "(qtundo-format)"
+msgid "Add text range"
+msgstr "Dodaj opseg teksta"
+
+#: ArtisticTextShapeFactory.cpp:17
+#, kde-format
+msgid "ArtisticTextShape"
+msgstr "Oblik umjetničkog teksta"
+
+#: ArtisticTextShapeFactory.cpp:19
+#, kde-format
+msgid "A shape which shows a single text line"
+msgstr "Oblik koji prikazuje jedan red teksta"
+
+#: ArtisticTextShapeFactory.cpp:29
+#, kde-format
+msgid "Artistic Text"
+msgstr "Umjetnički tekst"
+
+#: ArtisticTextTool.cpp:74
+#, kde-format
+msgid "Detach Path"
+msgstr "Otkači putanju"
+
+#: ArtisticTextTool.cpp:79
+#, kde-format
+msgid "Convert to Path"
+msgstr "Pretvori u putanju"
+
+#: ArtisticTextTool.cpp:84
+#, kde-format
+msgid "Bold text"
+msgstr "Podebljan tekst"
+
+#: ArtisticTextTool.cpp:89
+#, kde-format
+msgid "Italic text"
+msgstr "Kurzivan tekst"
+
+#: ArtisticTextTool.cpp:94
+#, kde-format
+msgid "Superscript"
+msgstr "Izložilac"
+
+#: ArtisticTextTool.cpp:99
+#, kde-format
+msgid "Subscript"
+msgstr "Indeks"
+
+#: ArtisticTextTool.cpp:104
+#, kde-format
+msgid "Anchor at Start"
+msgstr "Usidri na početku"
+
+#: ArtisticTextTool.cpp:109
+#, kde-format
+msgid "Anchor at Middle"
+msgstr "Usidri na sredini"
+
+#: ArtisticTextTool.cpp:114
+#, kde-format
+msgid "Anchor at End"
+msgstr "Usidri na kraju"
+
+#: ArtisticTextTool.cpp:305
+#, kde-format
+msgid "Click to change cursor position."
+msgstr "Kliknite da promijenite položaj kursora."
+
+#: ArtisticTextTool.cpp:307
+#, kde-format
+msgid "Click to select text shape."
+msgstr "Kliknite da izaberete tekstualni oblik."
+
+#: ArtisticTextTool.cpp:310
+#, kde-format
+msgid "Double click to put text on path."
+msgstr "Kliknite dvaput da postavite tekst na putanju."
+
+#: ArtisticTextTool.cpp:313
+#, kde-format
+msgid "Drag handle to change start offset."
+msgstr "Prevucite ručku da promijenite početni pomak."
+
+#: ArtisticTextTool.cpp:317
+#, kde-format
+msgid "Press escape to finish editing."
+msgstr "Pritisnite Escape da završite uređivanje."
+
+#: ArtisticTextTool.cpp:496
+#, kde-format
+msgid "Press return to finish editing."
+msgstr "Pritisnite Return da završite uređivanje."
+
+#: ArtisticTextTool.cpp:591
+msgctxt "(qtundo-format)"
+msgid "Convert to Path"
+msgstr "Pretvori u putanju"
+
+#: ArtisticTextTool.cpp:604
+#, kde-format
+msgid "Text Properties"
+msgstr "Svojstva teksta"
+
+#: ArtisticTextTool.cpp:613
+#, kde-format
+msgid "Text On Path"
+msgstr "Tekst na putanji"
+
+#: ArtisticTextToolFactory.cpp:17
+#, kde-format
+msgid "Artistic text editing"
+msgstr "Uređivanje umjetničkog teksta"
+
+#: AttachTextToPathCommand.cpp:17
+msgctxt "(qtundo-format)"
+msgid "Attach Path"
+msgstr "Prikači putanju"
+
+#: ChangeTextAnchorCommand.cpp:15
+msgctxt "(qtundo-format)"
+msgid "Change text anchor"
+msgstr "Promijeni sidro teksta"
+
+#: ChangeTextFontCommand.cpp:20
+msgctxt "(qtundo-format)"
+msgid "Change font"
+msgstr "Promijeni font"
+
+#: ChangeTextOffsetCommand.cpp:18
+msgctxt "(qtundo-format)"
+msgid "Change Text Offset"
+msgstr "Promijeni pomak teksta"
+
+#: DetachTextFromPathCommand.cpp:16
+msgctxt "(qtundo-format)"
+msgid "Detach Path"
+msgstr "Otkači putanju"
+
+#: RemoveTextRangeCommand.cpp:19
+msgctxt "(qtundo-format)"
+msgid "Remove text range"
+msgstr "Ukloni opseg teksta"
+
+#: ReplaceTextRangeCommand.cpp:23 ReplaceTextRangeCommand.cpp:40
+#: ReplaceTextRangeCommand.cpp:57
+msgctxt "(qtundo-format)"
+msgid "Replace text range"
+msgstr "Zamijeni opseg teksta"
