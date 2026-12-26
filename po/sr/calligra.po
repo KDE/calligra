@@ -1,0 +1,5321 @@
+# Translation of calligra.po into Serbian.
+# Marko Rosic <roske@kde.org.yu>, 2002.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2004, 2005, 2006, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2019.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: calligra\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-10 00:46+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.11.4\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Марко Росић,Топлица Танасковић,Часлав Илић,Немања Хиршл"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+"roske@kde.org.yu,toptan@kde.org.yu,caslav.ilic@gmx.net,nemhirsl@gmail.com"
+
+#: basicflakes/plugin/KoCreatePathToolFactory.cpp:17
+#, kde-format
+msgid "Draw path"
+msgstr "Цртај путању"
+
+#: basicflakes/plugin/KoPencilToolFactory.cpp:16
+#, kde-format
+msgid "Freehand path"
+msgstr "Путања слободном руком"
+
+#: basicflakes/tools/KoCreatePathTool.cpp:442
+#, kde-format
+msgid "Angle snapping delta:"
+msgstr "Корак уклапања по углу:"
+
+#: basicflakes/tools/KoCreatePathTool.cpp:449
+#, kde-format
+msgid "Activate angle snap:"
+msgstr "Укључи уклапање по углу:"
+
+#: basicflakes/tools/KoCreatePathTool.cpp:457
+#, kde-format
+msgid "Angle Constraints"
+msgstr "Ограничења угла"
+
+#: basicflakes/tools/KoCreatePathTool.cpp:461
+#: basicflakes/tools/KoPencilTool.cpp:339 widgets/KoGradientEditWidget.cpp:150
+#, kde-format
+msgid "Line"
+msgstr "Линија"
+
+#: basicflakes/tools/KoPencilTool.cpp:276
+#, kde-format
+msgid "Precision:"
+msgstr "Тачност:"
+
+#: basicflakes/tools/KoPencilTool.cpp:278
+#, kde-format
+msgctxt "The raw line data"
+msgid "Raw"
+msgstr "сирово"
+
+#: basicflakes/tools/KoPencilTool.cpp:279
+#: flake/KoConnectionShapeConfigWidget.cpp:20
+#, kde-format
+msgid "Curve"
+msgstr "крива"
+
+#: basicflakes/tools/KoPencilTool.cpp:280
+#: flake/KoConnectionShapeConfigWidget.cpp:19
+#, kde-format
+msgid "Straight"
+msgstr "права"
+
+#: basicflakes/tools/KoPencilTool.cpp:289
+#: basicflakes/tools/KoPencilTool.cpp:295
+#, kde-format
+msgid "Optimize"
+msgstr "Оптимизуј"
+
+#: basicflakes/tools/KoPencilTool.cpp:301
+#, kde-format
+msgid "Exactness:"
+msgstr "Прецизност:"
+
+#: basicflakes/tools/KoPencilTool.cpp:334
+#: basicflakes/tools/KoPencilTool.cpp:335
+#, kde-format
+msgid "Pencil"
+msgstr "Оловка"
+
+#: flake/commands/KoConnectionShapeTypeCommand.cpp:17
+msgctxt "(qtundo-format)"
+msgid "Change Connection"
+msgstr "Промени везу"
+
+#: flake/commands/KoParameterHandleMoveCommand.cpp:26
+msgctxt "(qtundo-format)"
+msgid "Change parameter"
+msgstr "Промени параметар"
+
+#: flake/commands/KoParameterToPathCommand.cpp:32
+#: flake/commands/KoParameterToPathCommand.cpp:41
+msgctxt "(qtundo-format)"
+msgid "Convert to Path"
+msgstr "Претвори у путању"
+
+#: flake/commands/KoPathBreakAtPointCommand.cpp:29
+msgctxt "(qtundo-format)"
+msgid "Break subpath at points"
+msgstr "Прекини потпутању у тачкама"
+
+#: flake/commands/KoPathCombineCommand.cpp:47
+msgctxt "(qtundo-format)"
+msgid "Combine paths"
+msgstr "Споји путање"
+
+#: flake/commands/KoPathControlPointMoveCommand.cpp:32
+msgctxt "(qtundo-format)"
+msgid "Move control point"
+msgstr "Помери контролну тачку"
+
+#: flake/commands/KoPathFillRuleCommand.cpp:33
+msgctxt "(qtundo-format)"
+msgid "Set fill rule"
+msgstr "Постави правило попуне"
+
+#: flake/commands/KoPathPointInsertCommand.cpp:70
+msgctxt "(qtundo-format)"
+msgid "Insert points"
+msgstr "Уметни тачке"
+
+#: flake/commands/KoPathPointMergeCommand.cpp:138
+msgctxt "(qtundo-format)"
+msgid "Merge points"
+msgstr "Стопи тачке"
+
+#: flake/commands/KoPathPointMoveCommand.cpp:36
+#: flake/commands/KoPathPointMoveCommand.cpp:52
+msgctxt "(qtundo-format)"
+msgid "Move points"
+msgstr "Помери тачке"
+
+#: flake/commands/KoPathPointRemoveCommand.cpp:92
+#: flake/commands/KoPathPointRemoveCommand.cpp:120
+msgctxt "(qtundo-format)"
+msgid "Remove points"
+msgstr "Уклони тачке"
+
+#: flake/commands/KoPathPointTypeCommand.cpp:32
+msgctxt "(qtundo-format)"
+msgid "Set point type"
+msgstr "Постави тип тачке"
+
+#: flake/commands/KoPathReverseCommand.cpp:39
+msgctxt "(qtundo-format)"
+msgid "Reverse paths"
+msgstr "Обрни смер путања"
+
+#: flake/commands/KoPathSegmentBreakCommand.cpp:28
+msgctxt "(qtundo-format)"
+msgid "Break subpath"
+msgstr "Прекини потпутању"
+
+#: flake/commands/KoPathSegmentTypeCommand.cpp:118
+msgctxt "(qtundo-format)"
+msgid "Change segments to curves"
+msgstr "Претвори сегменте у криве"
+
+#: flake/commands/KoPathSegmentTypeCommand.cpp:120
+msgctxt "(qtundo-format)"
+msgid "Change segments to lines"
+msgstr "Претвори сегменте у линије"
+
+#: flake/commands/KoPathShapeMarkerCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Set marker"
+msgstr "Постави маркер"
+
+#: flake/commands/KoShapeAlignCommand.cpp:78
+msgctxt "(qtundo-format)"
+msgid "Align shapes"
+msgstr "Поравнај облике"
+
+#: flake/commands/KoShapeBackgroundCommand.cpp:49
+#: flake/commands/KoShapeBackgroundCommand.cpp:60
+#: flake/commands/KoShapeBackgroundCommand.cpp:75
+msgctxt "(qtundo-format)"
+msgid "Set background"
+msgstr "Постави позадину"
+
+#: flake/commands/KoShapeClipCommand.cpp:64
+#: flake/commands/KoShapeClipCommand.cpp:81
+msgctxt "(qtundo-format)"
+msgid "Clip Shape"
+msgstr "Одсеци облик"
+
+#: flake/commands/KoShapeCreateCommand.cpp:41
+msgctxt "(qtundo-format)"
+msgid "Create shape"
+msgstr "Направи облик"
+
+#: flake/commands/KoShapeDeleteCommand.cpp:44
+msgctxt "(qtundo-format) Delete one shape"
+msgid "Delete shape"
+msgstr "Обриши облик"
+
+#: flake/commands/KoShapeDeleteCommand.cpp:56
+msgctxt "(qtundo-format)"
+msgid "Delete shape"
+msgid_plural "Delete shapes"
+msgstr[0] "Обриши облике"
+msgstr[1] "Обриши облике"
+msgstr[2] "Обриши облике"
+msgstr[3] "Обриши облик"
+
+#: flake/commands/KoShapeDistributeCommand.cpp:121
+msgctxt "(qtundo-format)"
+msgid "Distribute shapes"
+msgstr "Расподели облике"
+
+#: flake/commands/KoShapeGroupCommand.cpp:85
+msgctxt "(qtundo-format)"
+msgid "Group shapes"
+msgstr "Групиши облике"
+
+#: flake/commands/KoShapeGroupCommand.cpp:87
+msgctxt "(qtundo-format)"
+msgid "Add shapes to group"
+msgstr "Додај облике у групу"
+
+#: flake/commands/KoShapeKeepAspectRatioCommand.cpp:17
+msgctxt "(qtundo-format)"
+msgid "Keep Aspect Ratio"
+msgstr "Одржи пропорцију"
+
+#: flake/commands/KoShapeLockCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Lock shapes"
+msgstr "Закључај облике"
+
+#: flake/commands/KoShapeMoveCommand.cpp:37
+#: flake/commands/KoShapeMoveCommand.cpp:57
+msgctxt "(qtundo-format)"
+msgid "Move shapes"
+msgstr "Помери облике"
+
+#: flake/commands/KoShapeRenameCommand.cpp:29
+msgctxt "(qtundo-format)"
+msgid "Rename Shape"
+msgstr "Преименуј облик"
+
+#: flake/commands/KoShapeReorderCommand.cpp:40
+msgctxt "(qtundo-format)"
+msgid "Reorder shapes"
+msgstr "Промени редослед облика"
+
+#: flake/commands/KoShapeRunAroundCommand.cpp:77
+msgctxt "(qtundo-format)"
+msgid "Change Shape RunAround"
+msgstr "Промени опточавање облика"
+
+#: flake/commands/KoShapeShadowCommand.cpp:59
+#: flake/commands/KoShapeShadowCommand.cpp:76
+#: flake/commands/KoShapeShadowCommand.cpp:87
+msgctxt "(qtundo-format)"
+msgid "Set Shadow"
+msgstr "Постави сенку"
+
+#: flake/commands/KoShapeShearCommand.cpp:43
+msgctxt "(qtundo-format)"
+msgid "Shear shapes"
+msgstr "Смакни облике"
+
+#: flake/commands/KoShapeSizeCommand.cpp:33
+msgctxt "(qtundo-format)"
+msgid "Resize shapes"
+msgstr "Промени величину облика"
+
+#: flake/commands/KoShapeStrokeCommand.cpp:63
+#: flake/commands/KoShapeStrokeCommand.cpp:80
+#: flake/commands/KoShapeStrokeCommand.cpp:91
+msgctxt "(qtundo-format)"
+msgid "Set stroke"
+msgstr "Постави потез"
+
+#: flake/commands/KoShapeTransparencyCommand.cpp:33
+#: flake/commands/KoShapeTransparencyCommand.cpp:44
+#: flake/commands/KoShapeTransparencyCommand.cpp:57
+msgctxt "(qtundo-format)"
+msgid "Set opacity"
+msgstr "Постави непрозирност"
+
+#: flake/commands/KoShapeUnclipCommand.cpp:114
+msgctxt "(qtundo-format)"
+msgid "Unclip Shape"
+msgstr "Укини одсецање облика"
+
+#: flake/commands/KoShapeUnclipCommand.cpp:124
+msgctxt "(qtundo-format)"
+msgid "Unclip Shapes"
+msgstr "Укини одсецање облика"
+
+#: flake/commands/KoShapeUngroupCommand.cpp:48
+msgctxt "(qtundo-format)"
+msgid "Ungroup shapes"
+msgstr "Разгрупиши облике"
+
+#: flake/commands/KoSubpathJoinCommand.cpp:36
+msgctxt "(qtundo-format)"
+msgid "Close subpath"
+msgstr "Затвори потпутању"
+
+#: flake/commands/KoSubpathJoinCommand.cpp:38
+msgctxt "(qtundo-format)"
+msgid "Join subpaths"
+msgstr "Споји потпутање"
+
+#: flake/commands/KoSubpathRemoveCommand.cpp:19
+msgctxt "(qtundo-format)"
+msgid "Remove subpath"
+msgstr "Уклони потпутању"
+
+#: flake/KoConnectionShapeConfigWidget.cpp:17
+#, kde-format
+msgid "Standard"
+msgstr "стандардно"
+
+#: flake/KoConnectionShapeConfigWidget.cpp:18
+#, kde-format
+msgid "Lines"
+msgstr "линије"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#. i18n: ectx: property (text), widget (QLabel, lblTypeDesc)
+#: flake/KoConnectionShapeConfigWidget.ui:35
+#: widgets/koDocumentInfoAboutWidget.ui:141
+#: widgets/KoGradientEditWidget.cpp:155
+#, kde-format
+msgid "Type:"
+msgstr "Тип:"
+
+#: flake/KoConnectionShapeFactory.cpp:22
+#, kde-format
+msgid "Tie"
+msgstr "Веза"
+
+#: flake/KoConnectionShapeFactory.cpp:24
+#, kde-format
+msgid "A connection between two other shapes"
+msgstr "Веза између два друга облика"
+
+#: flake/KoGridData.cpp:206
+#, kde-format
+msgid "Show Grid"
+msgstr "Прикажи мрежу"
+
+#: flake/KoGridData.cpp:207
+#, kde-format
+msgid "Shows or hides grid"
+msgstr "Приказује или сакрива мрежу"
+
+#: flake/KoPathShapeFactory.cpp:22
+#, kde-format
+msgid "Simple path shape"
+msgstr "Једноставан облик путање"
+
+#: flake/KoPathShapeFactory.cpp:24
+#, kde-format
+msgid "A simple path shape"
+msgstr "Једноставан облик путање"
+
+#: flake/KoShapeController.cpp:60 rdf/InsertSemanticObjectCreateAction.cpp:42
+#: rdf/InsertSemanticObjectReferenceAction.cpp:48
+#: text/InsertTextReferenceAction.cpp:50 text/InsertVariableAction.cpp:46
+#, kde-format
+msgid "%1 Options"
+msgstr "Опције: %1"
+
+#: flake/KoShapePaste.cpp:163
+msgctxt "(qtundo-format)"
+msgid "Paste Shapes"
+msgstr "Налепи облике"
+
+#: flake/KoToolManager.cpp:442
+#, kde-format
+msgid "Active tool: %1"
+msgstr "Активна алатка: %1"
+
+#: flake/KoToolProxy.cpp:590
+msgctxt "(qtundo-format)"
+msgid "Paste Image"
+msgstr "Налепи слику"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, nodeSnapGuide)
+#: flake/SnapGuideConfigWidget.ui:30
+#, kde-format
+msgid "Nodes"
+msgstr "Чворови"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, extensionSnapGuide)
+#: flake/SnapGuideConfigWidget.ui:43
+#, kde-format
+msgid "Extension of lines"
+msgstr "Продужетак линија"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, boundingBoxSnapGuide)
+#: flake/SnapGuideConfigWidget.ui:56
+#, kde-format
+msgid "Bounding box of shape"
+msgstr "Гранична кутија облика"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, snapDistance)
+#: flake/SnapGuideConfigWidget.ui:72
+#, kde-format
+msgid "Proximity distance where snapping happens"
+msgstr "Растојање на ком долази до уклапања"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, snapDistance)
+#: flake/SnapGuideConfigWidget.ui:75
+#, kde-format
+msgid " px"
+msgstr " пикс."
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, orthogonalSnapGuide)
+#: flake/SnapGuideConfigWidget.ui:85
+#, kde-format
+msgid "Orthogonal"
+msgstr "Управно"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, intersectionSnapGuide)
+#: flake/SnapGuideConfigWidget.ui:98
+#, kde-format
+msgid "Intersection of lines"
+msgstr "Пресек линија"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, lineGuideSnapGuide)
+#: flake/SnapGuideConfigWidget.ui:111
+#, kde-format
+msgid "Guide lines"
+msgstr "Водиље"
+
+#: flake/svg/SvgShapeFactory.cpp:23
+#, kde-format
+msgid "Embedded svg shape"
+msgstr "Угнежђени СВГ облик"
+
+#: flake/tools/KoCreateShapesToolFactory.cpp:16
+#, kde-format
+msgid "Create object"
+msgstr "Направи објекат"
+
+#: flake/tools/KoPanToolFactory.cpp:17
+#, kde-format
+msgid "Pan"
+msgstr "Померање приказа"
+
+#: flake/tools/KoPathSegmentChangeStrategy.cpp:127
+msgctxt "(qtundo-format)"
+msgid "Change Segment"
+msgstr "Промени сегмент"
+
+#: flake/tools/KoPathTool.cpp:95
+#, kde-format
+msgid "Corner point"
+msgstr "Угаона тачка"
+
+#: flake/tools/KoPathTool.cpp:100
+#, kde-format
+msgid "Smooth point"
+msgstr "Глатка тачка"
+
+#: flake/tools/KoPathTool.cpp:105
+#, kde-format
+msgid "Symmetric Point"
+msgstr "Симетрична тачка"
+
+#: flake/tools/KoPathTool.cpp:110
+#, kde-format
+msgid "Make curve point"
+msgstr "Претвори у тачку криве"
+
+#: flake/tools/KoPathTool.cpp:114
+#, kde-format
+msgid "Make line point"
+msgstr "Претвори у тачку линије"
+
+#: flake/tools/KoPathTool.cpp:118
+#, kde-format
+msgid "Segment to Line"
+msgstr "Претвори сегмент у линију"
+
+#: flake/tools/KoPathTool.cpp:123
+#, kde-format
+msgid "Segment to Curve"
+msgstr "Претвори сегмент у криву"
+
+#: flake/tools/KoPathTool.cpp:128
+#, kde-format
+msgid "Insert point"
+msgstr "Уметни тачку"
+
+#: flake/tools/KoPathTool.cpp:133
+#, kde-format
+msgid "Remove point"
+msgstr "Уклони тачку"
+
+#: flake/tools/KoPathTool.cpp:138
+#, kde-format
+msgid "Break at point"
+msgstr "Прекини у тачки"
+
+#: flake/tools/KoPathTool.cpp:142
+#, kde-format
+msgid "Break at segment"
+msgstr "Прекини на сегменту"
+
+#: flake/tools/KoPathTool.cpp:146
+#, kde-format
+msgid "Join with segment"
+msgstr "Споји сегментом"
+
+#: flake/tools/KoPathTool.cpp:151
+#, kde-format
+msgid "Merge points"
+msgstr "Стопи тачке"
+
+#: flake/tools/KoPathTool.cpp:155
+#, kde-format
+msgid "To Path"
+msgstr "Претвори у путању"
+
+#: flake/tools/KoPathTool.cpp:188
+#, kde-format
+msgid "Line/Curve"
+msgstr "Линија/крива"
+
+#: flake/tools/KoPathTool.cpp:522
+#, kde-format
+msgid "Drag to move handle."
+msgstr "Превуците да померите ручку."
+
+#: flake/tools/KoPathTool.cpp:586
+#, kde-format
+msgid "Drag to move point. Shift click to change point type."
+msgstr "Превуците да померите тачку. Кликните уз Shift да промените тип тачке."
+
+#: flake/tools/KoPathTool.cpp:588
+#, kde-format
+msgid "Drag to move control point."
+msgstr "Превуците да померите контролну тачку."
+
+#: flake/tools/KoPathTool.cpp:613
+#, kde-format
+msgid "Drag to change curve directly. Double click to insert new path point."
+msgstr ""
+"Превуците да непосредно промените криву. Кликните двапут да уметнете нову "
+"тачку путање."
+
+#: flake/tools/KoPathTool.cpp:620
+#, kde-format
+msgid "Press B to break path at selected point."
+msgstr "Притисните B да прекинете путању у изабраној тачки."
+
+#: flake/tools/KoPathTool.cpp:622
+#, kde-format
+msgid "Press B to break path at selected segments."
+msgstr "Притисните B да прекинете путању на изабраним сегментима."
+
+#: flake/tools/KoPathToolFactory.cpp:17
+#, kde-format
+msgid "Path editing"
+msgstr "Уређивање путање"
+
+#: flake/tools/KoZoomToolFactory.cpp:17 widgets/KoZoomController_p.h:34
+#: widgets/KoZoomWidget.cpp:52
+#, kde-format
+msgid "Zoom"
+msgstr "Увеличање"
+
+#. i18n: ectx: property (text), widget (QRadioButton, zoomInButton)
+#: flake/tools/KoZoomToolWidget.ui:20
+#, kde-format
+msgid "Zoom In"
+msgstr "Увеличај"
+
+#. i18n: ectx: property (text), widget (QRadioButton, zoomOutButton)
+#: flake/tools/KoZoomToolWidget.ui:30
+#, kde-format
+msgid "Zoom Out"
+msgstr "Умањи"
+
+#. i18n: ectx: property (text), widget (QToolButton, corner)
+#. i18n: ectx: property (text), widget (QToolButton, smooth)
+#. i18n: ectx: property (text), widget (QToolButton, symmetric)
+#. i18n: ectx: property (text), widget (QToolButton, lineSegment)
+#. i18n: ectx: property (text), widget (QToolButton, curveSegment)
+#. i18n: ectx: property (text), widget (QToolButton, linePoint)
+#. i18n: ectx: property (text), widget (QToolButton, curvePoint)
+#. i18n: ectx: property (text), widget (QToolButton, addPoint)
+#. i18n: ectx: property (text), widget (QToolButton, removePoint)
+#. i18n: ectx: property (text), widget (QToolButton, breakPoint)
+#. i18n: ectx: property (text), widget (QToolButton, breakSegment)
+#. i18n: ectx: property (text), widget (QToolButton, joinSegment)
+#. i18n: ectx: property (text), widget (QToolButton, mergePoints)
+#. i18n: ectx: property (text), widget (QToolButton, add)
+#. i18n: ectx: property (text), widget (QToolButton, remove)
+#. i18n: ectx: property (text), widget (QToolButton, open)
+#. i18n: ectx: property (text), widget (QToolButton, save)
+#: flake/tools/PathToolOptionWidgetBase.ui:39
+#: flake/tools/PathToolOptionWidgetBase.ui:46
+#: flake/tools/PathToolOptionWidgetBase.ui:53
+#: flake/tools/PathToolOptionWidgetBase.ui:73
+#: flake/tools/PathToolOptionWidgetBase.ui:80
+#: flake/tools/PathToolOptionWidgetBase.ui:87
+#: flake/tools/PathToolOptionWidgetBase.ui:94
+#: flake/tools/PathToolOptionWidgetBase.ui:101
+#: flake/tools/PathToolOptionWidgetBase.ui:108
+#: flake/tools/PathToolOptionWidgetBase.ui:115
+#: flake/tools/PathToolOptionWidgetBase.ui:122
+#: flake/tools/PathToolOptionWidgetBase.ui:129
+#: flake/tools/PathToolOptionWidgetBase.ui:136 widgets/KoEditColorSet.ui:48
+#: widgets/KoEditColorSet.ui:58 widgets/KoEditColorSet.ui:68
+#: widgets/KoEditColorSet.ui:78
+#, kde-format
+msgid "..."
+msgstr "..."
+
+#. i18n: ectx: property (text), widget (QPushButton, convertToPath)
+#: flake/tools/PathToolOptionWidgetBase.ui:186
+#, kde-format
+msgid "Convert To Path"
+msgstr "Претвори у путању"
+
+#: kundo2/kundo2group.cpp:347 kundo2/kundo2stack.cpp:1129
+#, kde-format
+msgctxt "Default text for undo action"
+msgid "Undo"
+msgstr "Опозови"
+
+#: kundo2/kundo2group.cpp:347 kundo2/kundo2stack.cpp:1129
+#: main/KoUndoStackAction.cpp:41
+#, kde-format
+msgid "Undo %1"
+msgstr "Опозови: %1"
+
+#: kundo2/kundo2group.cpp:372 kundo2/kundo2stack.cpp:1153
+#, kde-format
+msgctxt "Default text for redo action"
+msgid "Redo"
+msgstr "Понови"
+
+#: kundo2/kundo2group.cpp:372 kundo2/kundo2stack.cpp:1153
+#: main/KoUndoStackAction.cpp:41
+#, kde-format
+msgid "Redo %1"
+msgstr "Понови: %1"
+
+#: kundo2/kundo2model.cpp:54
+#, kde-format
+msgid "<empty>"
+msgstr "<празно>"
+
+#: kundo2/kundo2stack.cpp:1409 main/KoMainWindow.cpp:1434
+#: main/KoUndoStackAction.cpp:33
+#, kde-format
+msgid "Redo"
+msgstr "Понови"
+
+#: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1433
+#: main/KoUndoStackAction.cpp:25
+#, kde-format
+msgid "Undo"
+msgstr "Опозови"
+
+#. i18n: ectx: Menu (file)
+#: main/calligra_shell.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Фајл"
+
+#. i18n: ectx: Menu (settings)
+#: main/calligra_shell.rc:32
+#, kde-format
+msgid "&Settings"
+msgstr "&Подешавање"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: main/calligra_shell.rc:46
+#, kde-format
+msgid "File"
+msgstr "Фајл"
+
+#: main/config/KoConfigDocumentPage.cpp:62
+#, kde-format
+msgid "No autosave"
+msgstr "без аутоматског уписивања"
+
+#: main/config/KoConfigDocumentPage.cpp:63
+#, kde-format
+msgctxt "unit symbol for minutes, leading space as separator"
+msgid " min"
+msgstr " мин."
+
+#: main/config/KoConfigDocumentPage.cpp:65
+#, kde-format
+msgid "Autosave interval:"
+msgstr "Период аутоматског уписивања:"
+
+#: main/config/KoConfigDocumentPage.cpp:69
+#, kde-format
+msgid "Create backup file:"
+msgstr "Прави резервни фајл:"
+
+#: main/config/KoConfigGridPage.cpp:57
+#, kde-format
+msgctxt "@option:check"
+msgid "Show grid"
+msgstr "Прикажи мрежу"
+
+#: main/config/KoConfigGridPage.cpp:59
+#, kde-format
+msgctxt "@option:check"
+msgid "Snap to grid"
+msgstr "Уклапај уз мрежу"
+
+#: main/config/KoConfigGridPage.cpp:63
+#, kde-format
+msgid "Grid:"
+msgstr "Мрежа:"
+
+#: main/config/KoConfigGridPage.cpp:65
+#, kde-format
+msgid "Grid color:"
+msgstr "Боја мреже:"
+
+#: main/config/KoConfigGridPage.cpp:81
+#, kde-format
+msgctxt "Horizontal grid spacing"
+msgid "Horizontal spacing:"
+msgstr "Водоравни размак:"
+
+#: main/config/KoConfigGridPage.cpp:82
+#, kde-format
+msgctxt "Vertical grid spacing"
+msgid "Vertical spacing:"
+msgstr "Усправни размак:"
+
+#: main/config/KoConfigMiscPage.cpp:76
+#, kde-format
+msgid "Units:"
+msgstr "Јединице:"
+
+#: main/config/KoConfigMiscPage.cpp:85
+#, kde-format
+msgid "Handle radius:"
+msgstr "Полупречник ручке:"
+
+#: main/config/KoConfigMiscPage.cpp:92
+#, kde-format
+msgid "Grab sensitivity:"
+msgstr "Осетљивост хватања:"
+
+#: main/config/KoConfigMiscPage.cpp:99
+#, kde-format
+msgid "Paste offset:"
+msgstr "Помак при налепљивању:"
+
+#: main/config/KoConfigMiscPage.cpp:103
+#, kde-format
+msgctxt "@option:check"
+msgid "Paste at Cursor"
+msgstr "Налепи на место показивача"
+
+#: main/KoApplication.cpp:194
+#, kde-format
+msgid "Only print and exit"
+msgstr "Само одштампај и изађи"
+
+#: main/KoApplication.cpp:196
+#, kde-format
+msgid "Open a new document based on the given template (desktopfile name)"
+msgstr "Отвори нови документ према датом шаблону (име .desktop фајла)"
+
+#: main/KoApplication.cpp:197
+#, kde-format
+msgid "Open a new document based on the given template file"
+msgstr "Отвори нови документ према датом фајлу шаблона"
+
+#: main/KoApplication.cpp:198
+#, kde-format
+msgid "Override display DPI"
+msgstr "Прегази DPI екрана"
+
+#: main/KoApplication.cpp:199
+#, kde-format
+msgid "Only export to PDF and exit"
+msgstr "Само извези у ПДФ и изађи"
+
+#: main/KoApplication.cpp:200
+#, kde-format
+msgid "Filename for export-pdf"
+msgstr "Име фајла за export-pdf"
+
+#: main/KoApplication.cpp:201
+#, kde-format
+msgid "just load the file and then exit"
+msgstr "Само учитај фајл и затим изађи"
+
+#: main/KoApplication.cpp:203
+#, kde-format
+msgid "load the file, show the window and progressbar and then exit"
+msgstr "Учитај фајл, прикажи прозор и траку напретка и затим изађи"
+
+#: main/KoApplication.cpp:205
+#, kde-format
+msgid "Filename to write profiling information into."
+msgstr "Име фајла у који се уписују подаци профилисања."
+
+#: main/KoApplication.cpp:208
+#, kde-format
+msgid "Load a file and save it as an ODF file. Meant for debugging."
+msgstr "Учитај фајл и сачувај га као ОДФ фајл. Намењено исправљању грешака."
+
+#: main/KoApplication.cpp:210
+#, kde-format
+msgid "File(s) or URL(s) to open"
+msgstr "Фајлови или УРЛ‑ови за отварање"
+
+#: main/KoApplication.cpp:220
+#, kde-format
+msgid ""
+"You are running a 32 bits build on a 64 bits Windows.\n"
+"This is not recommended.\n"
+"Please download and install the x64 build instead."
+msgstr ""
+"Користите 32‑битно издање на 64‑битном Виндоузу.\n"
+"То се не препоручује.\n"
+"Преузмите и инсталирајте издање за x64."
+
+#: main/KoApplication.cpp:260
+#, kde-format
+msgid "%1: Critical Error"
+msgstr "%1: критична грешка"
+
+#: main/KoApplication.cpp:261
+#, kde-format
+msgid ""
+"Essential application components could not be found.\n"
+"This might be an installation issue.\n"
+"Try restarting or reinstalling."
+msgstr ""
+"Не могу да нађем неопходне компоненте програма.\n"
+"Можда је проблем у инсталацији.\n"
+"Покушајте да поново покренете или поново инсталирате програм."
+
+#: main/KoApplication.cpp:498
+#, kde-format
+msgid "No template found for: %1"
+msgstr "Нема ниједног шаблона за: %1"
+
+#: main/KoApplication.cpp:501
+#, kde-format
+msgid "Too many templates found for: %1"
+msgstr "Пронађено је превише шаблона за: %1"
+
+#: main/KoApplication.cpp:523 main/KoApplication.cpp:540
+#, kde-format
+msgid "Template %1 failed to load."
+msgstr "Шаблон %1 није могао да се учита."
+
+#: main/KoApplication.cpp:530
+#, kde-format
+msgid "No template found at: %1"
+msgstr "Нема ниједног шаблона на: %1"
+
+#: main/KoAutoSaveRecoveryDialog.cpp:158
+#, kde-format
+msgctxt "@title:window"
+msgid "Recover Files"
+msgstr "Опоравак фајлова"
+
+#: main/KoAutoSaveRecoveryDialog.cpp:160
+#, kde-format
+msgid "Discard All"
+msgstr "Одбаци све"
+
+#: main/KoAutoSaveRecoveryDialog.cpp:165
+#, kde-format
+msgid "The following autosave file can be recovered:"
+msgstr "Следећи аутоматски уписан фајл може да се опорави:"
+
+#: main/KoAutoSaveRecoveryDialog.cpp:167
+#, kde-format
+msgid "The following autosave files can be recovered:"
+msgstr "Следећи аутоматски уписани фајлови могу да се опораве:"
+
+#: main/KoAutoSaveRecoveryDialog.cpp:205
+#, kde-format
+msgid ""
+"If you select Cancel, all recoverable files will be kept.\n"
+"If you press OK, selected files will be recovered, the unselected files "
+"discarded."
+msgstr ""
+"Ако изаберете „Одустани“, биће задржани сви фајлови који могу да се "
+"опораве.\n"
+"Ако притиснете „У реду“, изабрани фајлови биће опорављени, а неизабрани "
+"одбачени."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_alwaysUseCheckBox)
+#: main/KoDetailsPaneBase.ui:97
+#, kde-format
+msgid "Always use this template at application start up"
+msgstr "Увек користи овај шаблон при покретању програма"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_alwaysUseCheckBox)
+#: main/KoDetailsPaneBase.ui:100
+#, kde-format
+msgid "Always use this template"
+msgstr "Увек користи овај шаблон"
+
+#: main/KoDocument.cpp:552
+#, kde-format
+msgid "Making backup..."
+msgstr "Правим резервну копију..."
+
+#: main/KoDocument.cpp:567
+#, kde-format
+msgid "Saving..."
+msgstr "Уписујем..."
+
+#: main/KoDocument.cpp:595
+#, kde-format
+msgid ""
+"Could not save\n"
+"%1"
+msgstr ""
+"Не могу да сачувам\n"
+"%1"
+
+#: main/KoDocument.cpp:597
+#, kde-format
+msgid ""
+"Could not save %1\n"
+"Reason: %2"
+msgstr ""
+"Не могу да сачувам %1\n"
+"Разлог: %2"
+
+#: main/KoDocument.cpp:625
+#, kde-format
+msgid "Document <i>%1</i> saved"
+msgstr "Документ <i>%1</i> је сачуван"
+
+#: main/KoDocument.cpp:713
+#, kde-format
+msgid ""
+"The password of this encrypted document is not known. Autosave aborted! "
+"Please save your work manually."
+msgstr ""
+"Лозинка овог шифрованог документа није позната. Аутоматско уписивање је "
+"прекинуто! Сачувајте свој рад ручно."
+
+#: main/KoDocument.cpp:716
+#, kde-format
+msgid "Autosaving..."
+msgstr "Уписујем аутоматски..."
+
+#: main/KoDocument.cpp:728
+#, kde-format
+msgid "Error during autosave! Partition full?"
+msgstr "Грешка током аутоматског уписивања. Нема простора на диску?"
+
+#: main/KoDocument.cpp:816
+#, kde-format
+msgid "Could not create the file for saving"
+msgstr "Не могу да направим фајл за уписивање"
+
+#: main/KoDocument.cpp:860 main/KoDocument.cpp:882 main/KoDocument.cpp:912
+#: main/KoDocument.cpp:946
+#, kde-format
+msgid "Not able to write '%1'. Partition full?"
+msgstr "Не могу да запишем „%1“. Нема простора на диску?"
+
+#: main/KoDocument.cpp:867
+#, kde-format
+msgid "Not able to write RDF metadata. Partition full?"
+msgstr "Не могу да запишем РДФ метаподатке. Нема простора на диску?"
+
+#: main/KoDocument.cpp:875 main/KoDocument.cpp:921 main/KoDocument.cpp:1980
+#, kde-format
+msgid "Error while trying to write '%1'. Partition full?"
+msgstr "Не могу да запишем „%1“. Нема простора на диску?"
+
+#: main/KoDocument.cpp:1222
+#, kde-format
+msgid ""
+"Malformed URL\n"
+"%1"
+msgstr ""
+"Неисправно записан URL\n"
+"%1"
+
+#: main/KoDocument.cpp:1238
+#, kde-format
+msgid ""
+"An autosaved file exists for this document.\n"
+"Do you want to open it instead?"
+msgstr ""
+"Постоји аутоматски уписан фајл овог документа.\n"
+"Желите ли да отворите њега уместо документа?"
+
+#: main/KoDocument.cpp:1314 main/KoDocument.cpp:1675 main/KoMainWindow.cpp:673
+#, kde-format
+msgid "The file %1 does not exist."
+msgstr "Фајл %1 не постоји."
+
+#: main/KoDocument.cpp:1438
+#, kde-format
+msgid "Opening Document"
+msgstr "Отварам документ"
+
+#: main/KoDocument.cpp:1454
+#, kde-format
+msgid "Could not create the filter plugin"
+msgstr "Не могу да направим прикључак филтера"
+
+#: main/KoDocument.cpp:1458
+#, kde-format
+msgid "Could not create the output document"
+msgstr "Не могу да направим излазни документ"
+
+#: main/KoDocument.cpp:1462
+#, kde-format
+msgid "File not found"
+msgstr "Фајл није нађен"
+
+#: main/KoDocument.cpp:1466
+#, kde-format
+msgid "Cannot create storage"
+msgstr "Не могу да направим складиште"
+
+#: main/KoDocument.cpp:1470
+#, kde-format
+msgid "Bad MIME type"
+msgstr "Лош MIME тип"
+
+#: main/KoDocument.cpp:1474
+#, kde-format
+msgid "Error in embedded document"
+msgstr "Грешка у угњежденом документу"
+
+#: main/KoDocument.cpp:1478
+#, kde-format
+msgid "Format not recognized"
+msgstr "Формат није препознат"
+
+#: main/KoDocument.cpp:1482
+#, kde-format
+msgid "Not implemented"
+msgstr "Није имплементирано"
+
+#: main/KoDocument.cpp:1486
+#, kde-format
+msgid "Parsing error"
+msgstr "Грешка у рашчлањивању"
+
+#: main/KoDocument.cpp:1490
+#, kde-format
+msgid "Document is password protected"
+msgstr "Документ је заштићен лозинком"
+
+#: main/KoDocument.cpp:1494
+#, kde-format
+msgid "Invalid file format"
+msgstr "Лош формат фајла"
+
+#: main/KoDocument.cpp:1502
+#, kde-format
+msgid "Internal error"
+msgstr "Унутрашња грешка"
+
+#: main/KoDocument.cpp:1506
+#, kde-format
+msgid "Out of memory"
+msgstr "Нема меморије"
+
+#: main/KoDocument.cpp:1510
+#, kde-format
+msgid "Empty Filter Plugin"
+msgstr "Празан прикључак филтера"
+
+#: main/KoDocument.cpp:1514
+#, kde-format
+msgid "Trying to load into the wrong kind of document"
+msgstr "Покушај учитавања у погрешну врсту документа"
+
+#: main/KoDocument.cpp:1518
+#, kde-format
+msgid "Failed to download remote file"
+msgstr "Не могу да преузмем удаљени фајл"
+
+#: main/KoDocument.cpp:1527
+#, kde-format
+msgid "Unknown error"
+msgstr "Непозната грешка"
+
+#: main/KoDocument.cpp:1532
+#, kde-format
+msgid ""
+"Could not open %2.\n"
+"Reason: %1.\n"
+"%3"
+msgstr ""
+"Не могу да отворим %2.\n"
+"Разлог: %1.\n"
+"%3"
+
+#: main/KoDocument.cpp:1590
+#, kde-format
+msgid "Document <i>%1</i> loaded"
+msgstr "Документ <i>%1</i> је учитан"
+
+#: main/KoDocument.cpp:1647 odf/KoOdfReadStore.cpp:98
+#: odf/KoOdfReadStore.cpp:143
+#, kde-format
+msgid "Could not find %1"
+msgstr "Не могу да нађем %1"
+
+#: main/KoDocument.cpp:1659
+#, kde-format
+msgid ""
+"Parsing error in %1 at line %2, column %3\n"
+"Error message: %4"
+msgstr ""
+"Грешка при рашчлањивању у %1 у реду %2, колони %3\n"
+"Порука о грешци: %4"
+
+#: main/KoDocument.cpp:1682
+#, kde-format
+msgid "%1 is not a file."
+msgstr "%1 није фајл."
+
+#: main/KoDocument.cpp:1697
+#, kde-format
+msgid "Could not open the file for reading (check read permissions)."
+msgstr "Не могу да отворим фајл за читање (проверите дозволе читања)."
+
+#: main/KoDocument.cpp:1708
+#, kde-format
+msgid "Could not read the beginning of the file."
+msgstr "Не могу да прочитам почетак фајла."
+
+#: main/KoDocument.cpp:1739
+#, kde-format
+msgid ""
+"parsing error in the main document at line %1, column %2\n"
+"Error message: %3"
+msgstr ""
+"Грешка у рашчлањивању главног документа у реду %1, колони %2\n"
+"Порука о грешци: %3"
+
+#: main/KoDocument.cpp:1760
+#, kde-format
+msgid "Not a valid Calligra file: %1"
+msgstr "Није исправан фајл Калигре: %1"
+
+#: main/KoDocument.cpp:1841
+#, kde-format
+msgid "Invalid document: no file 'maindoc.xml'."
+msgstr "Неисправан документ: нема фајла „maindoc.xml“."
+
+#: main/KoDocument.cpp:1866
+#, kde-format
+msgid ""
+"Document <i>%1</i> contains several versions. Go to File->Versions to open "
+"an old version."
+msgstr ""
+"Документ <i>%1</i> садржи више верзија. Идите на „Фајл→Верзије“ да отворите "
+"стару верзију."
+
+#: main/KoDocument.cpp:2066 main/KoDocument.cpp:2526 main/KoDocument.cpp:2555
+#: pigment/resources/KoColorSet.cpp:316 pigment/resources/KoColorSet.cpp:412
+#, kde-format
+msgid "Untitled"
+msgstr "Неименовано"
+
+#: main/KoDocument.cpp:2069 main/KoMainWindow.cpp:1136
+#, kde-format
+msgid ""
+"<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save it?"
+"</p>"
+msgstr ""
+"<p>Документ <b>„%1“</b> је измењен.</p><p>Желите ли да га сачувате?</p>"
+
+#: main/KoDocument.cpp:2152
+#, kde-format
+msgid "Internal error: saveXML not implemented"
+msgstr "Унутрашња грешка: saveXML није имплементиран"
+
+#: main/KoDocument.cpp:2185
+#, kde-format
+msgid ""
+"Could not open\n"
+"%1"
+msgstr ""
+"Не могу да отворим\n"
+"%1"
+
+#: main/KoDocument.cpp:2187
+#, kde-format
+msgid ""
+"Could not open %1\n"
+"Reason: %2"
+msgstr ""
+"Не могу да отворим %1\n"
+"Разлог: %2"
+
+#: main/KoDocument.cpp:2240
+msgid "a word processing"
+msgstr "документ за обраду текста"
+
+#: main/KoDocument.cpp:2241
+msgid "a spreadsheet"
+msgstr "табеларни прорачун"
+
+#: main/KoDocument.cpp:2242
+msgid "a presentation"
+msgstr "презентација"
+
+#: main/KoDocument.cpp:2243
+msgid "a chart"
+msgstr "графикон"
+
+#: main/KoDocument.cpp:2244
+msgid "a drawing"
+msgstr "цртеж"
+
+#: main/KoDocument.cpp:2558
+#, kde-format
+msgid ""
+"The document \"%1\" has been modified.\n"
+"Do you want to save your changes or discard them?"
+msgstr ""
+"Документ „%1“ је измењен.\n"
+"Желите ли да сачувате или одбаците измене?"
+
+#: main/KoDocument.cpp:2561
+#, kde-format
+msgid "Close Document"
+msgstr "Затварање документа"
+
+#: main/KoDocumentSectionDelegate.cpp:512
+#, kde-format
+msgid "%1 %"
+msgstr "%1 %"
+
+#: main/KoDocumentSectionToolTip.cpp:39
+#, kde-format
+msgid "No"
+msgstr "не"
+
+#: main/KoDocumentSectionToolTip.cpp:39
+#, kde-format
+msgid "Yes"
+msgstr "да"
+
+#: main/KoFilterManager.cpp:220 main/KoFilterManager.cpp:230
+#, kde-format
+msgid "Could not export file."
+msgstr "Не могу да извезем фајл."
+
+#: main/KoFilterManager.cpp:220 main/KoFilterManager.cpp:230
+#, kde-format
+msgid "Missing Export Filter"
+msgstr "Недостаје филтер за извоз"
+
+#: main/KoFilterManager.cpp:546
+#, kde-format
+msgid ""
+"Could not import file of type\n"
+"%1"
+msgstr ""
+"Не могу да увезем фајл типа\n"
+"%1"
+
+#: main/KoFilterManager.cpp:549
+#, kde-format
+msgid "Missing Import Filter"
+msgstr "Недостаје филтер за увоз"
+
+#: main/KoFilterManager_p.cpp:30
+#, kde-format
+msgid "Choose Filter"
+msgstr "Избор филтера"
+
+#: main/KoFindText.cpp:47
+#, kde-format
+msgid "Case Sensitive"
+msgstr "Разликуј величину слова"
+
+#: main/KoFindText.cpp:47
+#, kde-format
+msgid "Match cases when searching"
+msgstr "Разликује величину слова при тражењу"
+
+#: main/KoFindText.cpp:48
+#, kde-format
+msgid "Match only whole words"
+msgstr "Налази само целе речи"
+
+#: main/KoFindText.cpp:48
+#, kde-format
+msgid "Whole Words Only"
+msgstr "Само целе речи"
+
+#: main/KoFindText.cpp:49
+#, kde-format
+msgid "Find from Cursor"
+msgstr "Тражи од курсора"
+
+#: main/KoFindText.cpp:49
+#, kde-format
+msgid "Start searching from the current cursor"
+msgstr "Почиње тражење од тренутног положаја курсора"
+
+#: main/KoMainWindow.cpp:154
+#, kde-format
+msgid "%1 unsaved document (%2)"
+msgstr "%1, несачуван документ (%2)"
+
+#: main/KoMainWindow.cpp:259
+#, kde-format
+msgid "Export as PDF..."
+msgstr "Извези као ПДФ..."
+
+#: main/KoMainWindow.cpp:271
+#, kde-format
+msgid "Reload"
+msgstr "Учитај поново"
+
+#: main/KoMainWindow.cpp:275
+#, kde-format
+msgid "Versions..."
+msgstr "Верзије..."
+
+#: main/KoMainWindow.cpp:279
+#, kde-format
+msgid "Open ex&isting Document as Untitled Document..."
+msgstr "Отвори пос&тојећи документ као неименован документ..."
+
+#: main/KoMainWindow.cpp:283
+#, kde-format
+msgid "E&xport..."
+msgstr "Из&вези..."
+
+#: main/KoMainWindow.cpp:287
+#, kde-format
+msgid "En&crypt Document"
+msgstr "Ш&ифруј документ"
+
+#: main/KoMainWindow.cpp:292
+#, kde-format
+msgid "&Uncompress to Directory"
+msgstr "&Распакуј у фасциклу"
+
+#: main/KoMainWindow.cpp:297
+#, kde-format
+msgid "&New View"
+msgstr "&Нови приказ"
+
+#: main/KoMainWindow.cpp:303 widgets/KoDocumentInfoDlg.cpp:87
+#, kde-format
+msgid "Document Information"
+msgstr "Информације о документу"
+
+#: main/KoMainWindow.cpp:327
+#, kde-format
+msgid "Full Screen Mode"
+msgstr "Преко целог екрана"
+
+#: main/KoMainWindow.cpp:332
+#, kde-format
+msgid "Show Dockers"
+msgstr "Прикажи сидришта"
+
+#: main/KoMainWindow.cpp:337
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Docker Titlebars"
+msgstr "Прикажи насловне траке сидришта"
+
+#: main/KoMainWindow.cpp:344
+#, kde-format
+msgid "Dockers"
+msgstr "Сидришта"
+
+#: main/KoMainWindow.cpp:628
+#, kde-format
+msgid "(write protected)"
+msgstr "(заштићено од писања)"
+
+#: main/KoMainWindow.cpp:633
+#, kde-format
+msgid "Save as %1"
+msgstr "Сачувај као %1"
+
+#: main/KoMainWindow.cpp:635
+#, kde-format
+msgid "Save"
+msgstr "Сачувај"
+
+#: main/KoMainWindow.cpp:815 widgets/KoDocumentInfoDlg.cpp:368
+#, kde-format
+msgid "%1 (unknown file type)"
+msgstr "%1 (непознат тип фајла)"
+
+#: main/KoMainWindow.cpp:821
+#, kde-format
+msgid ""
+"<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
+"want to save in this format?</qt>"
+msgstr ""
+"<qt>Уписивањем као %1 може доћи до делимичног губитка форматирања.<p>Желите "
+"ли и даље да се сачува у овом формату?</qt>"
+
+#: main/KoMainWindow.cpp:824
+#, kde-format
+msgid "Confirm Save"
+msgstr "Потврда уписивања"
+
+#: main/KoMainWindow.cpp:830
+#, kde-format
+msgid ""
+"<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you still "
+"want to export to this format?</qt>"
+msgstr ""
+"<qt>Извожењем у %1 може доћи до делимичног губитка форматирања.<p>Желите ли "
+"и даље да се извезе у овом формату?</qt>"
+
+#: main/KoMainWindow.cpp:833
+#, kde-format
+msgid "Confirm Export"
+msgstr "Потврда извоза"
+
+#: main/KoMainWindow.cpp:834
+#, kde-format
+msgid "Export"
+msgstr "Извези"
+
+#: main/KoMainWindow.cpp:934
+#, kde-format
+msgid "untitled"
+msgstr "Неименовано"
+
+#: main/KoMainWindow.cpp:1198
+#, kde-format
+msgid "Open Document"
+msgstr "Отварање документа"
+
+#: main/KoMainWindow.cpp:1206 pageapp/KoPAView.cpp:519
+#, kde-format
+msgid "Import Document"
+msgstr "Увоз документа"
+
+#: main/KoMainWindow.cpp:1372
+#, kde-format
+msgid "Export as PDF"
+msgstr "Извоз у ПДФ"
+
+#: main/KoMainWindow.cpp:1414
+#, kde-format
+msgid "Cannot export to the specified file"
+msgstr "Не могу да извезем у наведени фајл"
+
+#: main/KoMainWindow.cpp:1616 pageapp/KoPADocumentStructureDocker.cpp:102
+#, kde-format
+msgid "Document"
+msgstr "Документ"
+
+#: main/KoMainWindow.cpp:1624
+#, kde-format
+msgid "Document - %1"
+msgstr "Документ — %1"
+
+#: main/KoMainWindow.cpp:1654
+#, kde-format
+msgid ""
+"You will lose all changes made since your last save\n"
+"Do you want to continue?"
+msgstr ""
+"Изгубићете све измене направљене од последњег уписивања\n"
+"Желите ли да наставите?"
+
+#: main/KoMainWindow.cpp:1656
+#, kde-format
+msgid "Warning"
+msgstr "Упозорење"
+
+#: main/KoMainWindow.cpp:2019
+#, kde-format
+msgid "Show %1 Toolbar"
+msgstr "Прикажи траку алатки %1"
+
+#: main/KoMainWindow.cpp:2021
+#, kde-format
+msgid "Hide %1 Toolbar"
+msgstr "Сакриј траку алатки %1"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_openExistingButton)
+#: main/KoOpenPane.cpp:102 main/KoOpenPane.cpp:156 main/KoOpenPaneBase.ui:99
+#, kde-format
+msgid "Open Existing Document"
+msgstr "Отвори постојећи документ"
+
+#: main/KoOpenPane.cpp:167
+#, kde-format
+msgid "Recent Documents"
+msgstr "Недавни документи"
+
+#: main/KoOpenPane.cpp:250
+#, kde-format
+msgid "Custom Document"
+msgstr "Посебан документ"
+
+#: main/KoPrintingDialog.cpp:44
+#, kde-format
+msgid "Stop"
+msgstr "Заустави"
+
+#: main/KoPrintingDialog.cpp:134
+#, kde-format
+msgid "Printing"
+msgstr "Штампам"
+
+#: main/KoPrintingDialog_p.h:140
+#, kde-format
+msgid "Printing done"
+msgstr "Штампање је завршено"
+
+#: main/KoPrintingDialog_p.h:141
+#, kde-format
+msgid "Close"
+msgstr "Затвори"
+
+#: main/KoPrintingDialog_p.h:160
+#, kde-format
+msgid "Stopped"
+msgstr "Заустављено"
+
+#: main/KoRecentDocumentsPane.cpp:66
+#, kde-format
+msgid "Open This Document"
+msgstr "Отвори овај документ"
+
+#: main/KoRecentDocumentsPane.cpp:165
+#, kde-format
+msgctxt "File modification date and time. %1 is date time"
+msgid "<tr><td><b>Modified:</b></td><td>%1</td></tr>"
+msgstr "<tr><td><b>Измењено:</b></td><td>%1</td></tr>"
+
+#: main/KoRecentDocumentsPane.cpp:168
+#, kde-format
+msgctxt "File access date and time. %1 is date time"
+msgid "<tr><td><b>Accessed:</b></td><td>%1</td></tr>"
+msgstr "<tr><td><b>Приступљено:</b></td><td>%1</td></tr>"
+
+#: main/KoShapeCollectionMenu.cpp:354 text/styles/KoStyleManager.cpp:95
+#: text/styles/KoStyleManager.cpp:100
+#, kde-format
+msgid "Default"
+msgstr "Подразумевано"
+
+#: main/KoShapeCollectionMenu.cpp:358
+#, kde-format
+msgid "Geometrics"
+msgstr "Геометријски облици"
+
+#: main/KoShapeCollectionMenu.cpp:369
+#, kde-format
+msgid "Arrows"
+msgstr "Стрелице"
+
+#: main/KoShapeCollectionMenu.cpp:373
+#, kde-format
+msgid "Funny"
+msgstr "Забавни облици"
+
+#: main/KoStandardAction.cpp:19
+#, kde-format
+msgid "Show Guides"
+msgstr "Прикажи водиље"
+
+#: main/KoStandardAction.cpp:20
+#, kde-format
+msgid "Shows or hides guides"
+msgstr "Приказује или сакрива водиље"
+
+#: main/KoTemplateCreateDia.cpp:103
+#, kde-format
+msgid "Create Template"
+msgstr "Стварање шаблона"
+
+#: main/KoTemplateCreateDia.cpp:112
+#, kde-format
+msgctxt "Template name"
+msgid "Name:"
+msgstr "Име:"
+
+#: main/KoTemplateCreateDia.cpp:121
+#, kde-format
+msgid "Group:"
+msgstr "Група:"
+
+#: main/KoTemplateCreateDia.cpp:136
+#, kde-format
+msgid "&Add Group..."
+msgstr "&Додај групу..."
+
+#: main/KoTemplateCreateDia.cpp:139 main/KoVersionDialog.cpp:60
+#, kde-format
+msgid "&Remove"
+msgstr "&Уклони"
+
+#: main/KoTemplateCreateDia.cpp:145
+#, kde-format
+msgid "Picture"
+msgstr "Слика"
+
+#: main/KoTemplateCreateDia.cpp:148
+#, kde-format
+msgid "&Preview"
+msgstr "&Преглед"
+
+#: main/KoTemplateCreateDia.cpp:153
+#, kde-format
+msgid "Custom:"
+msgstr "Посебна:"
+
+#: main/KoTemplateCreateDia.cpp:157
+#, kde-format
+msgid "&Select..."
+msgstr "&Изабери..."
+
+#: main/KoTemplateCreateDia.cpp:166
+#, kde-format
+msgid "Use the new template as default"
+msgstr "Користи нови шаблон као подразумевани"
+
+#: main/KoTemplateCreateDia.cpp:304
+#, kde-format
+msgid "Do you really want to overwrite the existing '%1' template?"
+msgstr "Желите ли заиста да пребришете постојећи шаблон „%1“?"
+
+#: main/KoTemplateCreateDia.cpp:416 main/KoTemplateCreateDia.cpp:421
+#, kde-format
+msgid "Add Group"
+msgstr "Додавање групе"
+
+#: main/KoTemplateCreateDia.cpp:416
+#, kde-format
+msgid "Enter group name:"
+msgstr "Унесите име групе:"
+
+#: main/KoTemplateCreateDia.cpp:421
+#, kde-format
+msgid "This name is already used."
+msgstr "Ово име је већ у употреби."
+
+#: main/KoTemplateCreateDia.cpp:445
+#, kde-format
+msgid "Do you really want to remove that group?"
+msgstr "Желите ли заиста да уклоните групу?"
+
+#: main/KoTemplateCreateDia.cpp:446
+#, kde-format
+msgid "Remove Group"
+msgstr "Уклањање групе"
+
+#: main/KoTemplateCreateDia.cpp:448
+#, kde-format
+msgid "Do you really want to remove that template?"
+msgstr "Желите ли заиста да уклоните шаблон?"
+
+#: main/KoTemplateCreateDia.cpp:449
+#, kde-format
+msgid "Remove Template"
+msgstr "Уклањање шаблона"
+
+#: main/KoTemplateCreateDia.cpp:497
+#, kde-format
+msgid "Could not load picture."
+msgstr "Не могу да учитам слику."
+
+#: main/KoTemplateCreateDia.cpp:499
+#, kde-format
+msgid "No picture available."
+msgstr "Нема расположивих слика."
+
+#: main/KoTemplatesPane.cpp:36
+#, kde-format
+msgid "Use This Template"
+msgstr "Користи овај шаблон"
+
+#: main/KoVersionDialog.cpp:34
+#, kde-format
+msgid "Version"
+msgstr "Верзија"
+
+#: main/KoVersionDialog.cpp:48
+#, kde-format
+msgid "Date & Time"
+msgstr "Датум и време"
+
+#: main/KoVersionDialog.cpp:49
+#, kde-format
+msgid "Saved By"
+msgstr "Сачувао"
+
+#: main/KoVersionDialog.cpp:50 main/KoVersionDialog.cpp:209
+#, kde-format
+msgid "Comment"
+msgstr "Коментар"
+
+#: main/KoVersionDialog.cpp:57
+#, kde-format
+msgid "&Add"
+msgstr "&Додај"
+
+#: main/KoVersionDialog.cpp:63
+#, kde-format
+msgid "&Modify"
+msgstr "&Измени"
+
+#: main/KoVersionDialog.cpp:66
+#, kde-format
+msgid "&Open"
+msgstr "&Отвори"
+
+#: main/KoVersionDialog.cpp:114
+#, kde-format
+msgid "A new version could not be added"
+msgstr "Не могу да додам нову верзију"
+
+#: main/KoVersionDialog.cpp:221 main/KoVersionDialog.cpp:223
+#, kde-format
+msgid "Date: %1"
+msgstr "Датум: %1"
+
+#: main/KoView.cpp:347
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Add Shape"
+msgstr "Додај облик"
+
+#: main/KoView.cpp:358
+#, kde-format
+msgid "Active Author Profile"
+msgstr "Активни профил аутора"
+
+#: main/KoView.cpp:372 main/KoView.cpp:427
+#, kde-format
+msgctxt "choice for author profile"
+msgid "Anonymous"
+msgstr "Анонимни"
+
+#: main/KoView.cpp:426 widgets/KoConfigAuthorPage.cpp:68
+#, kde-format
+msgid "Default Author Profile"
+msgstr "Подразумевани профил аутора"
+
+#: odf/KoDocumentInfo.cpp:80
+#, kde-format
+msgid "Unknown"
+msgstr "Непознато"
+
+#: odf/KoOdfReadStore.cpp:91 odf/KoOdfReadStore.cpp:136
+#, kde-format
+msgid "No store backend"
+msgstr "Нема позадине складишта"
+
+#: odf/KoOdfReadStore.cpp:126
+#, kde-format
+msgid ""
+"Parsing error in the main document at line %1, column %2\n"
+"Error message: %3"
+msgstr ""
+"Грешка у рашчлањивању главног документа у реду %1, колони %2\n"
+"Порука о грешци: %3"
+
+#: odf/KoOdfReadStore.cpp:156
+#, kde-format
+msgid "Could not open %1"
+msgstr "Не могу да отворим %1"
+
+#: odf/KoPageFormat.cpp:48
+msgctxt "Page size"
+msgid "ISO A3"
+msgstr "ИСО А3"
+
+#: odf/KoPageFormat.cpp:49
+msgctxt "Page size"
+msgid "ISO A4"
+msgstr "ИСО А4"
+
+#: odf/KoPageFormat.cpp:50
+msgctxt "Page size"
+msgid "ISO A5"
+msgstr "ИСО А5"
+
+#: odf/KoPageFormat.cpp:51
+msgctxt "Page size"
+msgid "US Letter"
+msgstr "САД летер"
+
+#: odf/KoPageFormat.cpp:52
+msgctxt "Page size"
+msgid "US Legal"
+msgstr "САД легал"
+
+#: odf/KoPageFormat.cpp:53
+msgctxt "Page size"
+msgid "Screen"
+msgstr "екран"
+
+#: odf/KoPageFormat.cpp:54
+msgctxt "Page size"
+msgid "Custom"
+msgstr "посебна"
+
+#: odf/KoPageFormat.cpp:55
+msgctxt "Page size"
+msgid "ISO B5"
+msgstr "ИСО Б5"
+
+#: odf/KoPageFormat.cpp:56
+msgctxt "Page size"
+msgid "US Executive"
+msgstr "САД егзекутив"
+
+#: odf/KoPageFormat.cpp:57
+msgctxt "Page size"
+msgid "ISO A0"
+msgstr "ИСО А0"
+
+#: odf/KoPageFormat.cpp:58
+msgctxt "Page size"
+msgid "ISO A1"
+msgstr "ИСО А1"
+
+#: odf/KoPageFormat.cpp:59
+msgctxt "Page size"
+msgid "ISO A2"
+msgstr "ИСО А2"
+
+#: odf/KoPageFormat.cpp:60
+msgctxt "Page size"
+msgid "ISO A6"
+msgstr "ИСО А6"
+
+#: odf/KoPageFormat.cpp:61
+msgctxt "Page size"
+msgid "ISO A7"
+msgstr "ИСО А7"
+
+#: odf/KoPageFormat.cpp:62
+msgctxt "Page size"
+msgid "ISO A8"
+msgstr "ИСО А8"
+
+#: odf/KoPageFormat.cpp:63
+msgctxt "Page size"
+msgid "ISO A9"
+msgstr "ИСО А9"
+
+#: odf/KoPageFormat.cpp:64
+msgctxt "Page size"
+msgid "ISO B0"
+msgstr "ИСО Б0"
+
+#: odf/KoPageFormat.cpp:65
+msgctxt "Page size"
+msgid "ISO B1"
+msgstr "ИСО Б1"
+
+#: odf/KoPageFormat.cpp:66
+msgctxt "Page size"
+msgid "ISO B10"
+msgstr "ИСО Б10"
+
+#: odf/KoPageFormat.cpp:67
+msgctxt "Page size"
+msgid "ISO B2"
+msgstr "ИСО Б2"
+
+#: odf/KoPageFormat.cpp:68
+msgctxt "Page size"
+msgid "ISO B3"
+msgstr "ИСО Б3"
+
+#: odf/KoPageFormat.cpp:69
+msgctxt "Page size"
+msgid "ISO B4"
+msgstr "ИСО Б4"
+
+#: odf/KoPageFormat.cpp:70
+msgctxt "Page size"
+msgid "ISO B6"
+msgstr "ИСО Б6"
+
+#: odf/KoPageFormat.cpp:71
+msgctxt "Page size"
+msgid "ISO C5"
+msgstr "ИСО Ц5"
+
+#: odf/KoPageFormat.cpp:72
+msgctxt "Page size"
+msgid "US Common 10"
+msgstr "САД обични 10"
+
+#: odf/KoPageFormat.cpp:73
+msgctxt "Page size"
+msgid "ISO DL"
+msgstr "ИСО ДЛ"
+
+#: odf/KoPageFormat.cpp:74
+msgctxt "Page size"
+msgid "US Folio"
+msgstr "САД фолио"
+
+#: odf/KoPageFormat.cpp:75
+msgctxt "Page size"
+msgid "US Ledger"
+msgstr "САД леџер"
+
+#: odf/KoPageFormat.cpp:76
+msgctxt "Page size"
+msgid "US Tabloid"
+msgstr "САД таблоид"
+
+#: odf/KoUnit.cpp:27
+#, kde-format
+msgid "Millimeters (mm)"
+msgstr "милиметри (mm)"
+
+#: odf/KoUnit.cpp:29
+#, kde-format
+msgid "Centimeters (cm)"
+msgstr "центиметри (cm)"
+
+#: odf/KoUnit.cpp:31
+#, kde-format
+msgid "Decimeters (dm)"
+msgstr "дециметри (dm)"
+
+#: odf/KoUnit.cpp:33
+#, kde-format
+msgid "Inches (in)"
+msgstr "инчи (in)"
+
+#: odf/KoUnit.cpp:35
+#, kde-format
+msgid "Pica (pi)"
+msgstr "пике (pi)"
+
+#: odf/KoUnit.cpp:37
+#, kde-format
+msgid "Cicero (cc)"
+msgstr "цицеро (cc)"
+
+#: odf/KoUnit.cpp:39
+#, kde-format
+msgid "Points (pt)"
+msgstr "тачке (pt)"
+
+#: odf/KoUnit.cpp:41
+#, kde-format
+msgid "Pixels (px)"
+msgstr "пиксели (px)"
+
+#: odf/KoUnit.cpp:43
+#, kde-format
+msgid "Unsupported unit"
+msgstr "неподржана јединица"
+
+#: pageapp/commands/KoPAChangeMasterPageCommand.cpp:21
+msgctxt "(qtundo-format)"
+msgid "Change master slide"
+msgstr "Промени главни слајд"
+
+#: pageapp/commands/KoPAChangeMasterPageCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Change master page"
+msgstr "Промени главну страницу"
+
+#: pageapp/commands/KoPAChangePageLayoutCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Set Page Layout"
+msgstr "Постави распоред странице"
+
+#: pageapp/commands/KoPADisplayMasterBackgroundCommand.cpp:18
+msgctxt "(qtundo-format)"
+msgid "Display master background"
+msgstr "Прикажи позадину главног слајда"
+
+#: pageapp/commands/KoPADisplayMasterBackgroundCommand.cpp:21
+msgctxt "(qtundo-format)"
+msgid "Display slide background"
+msgstr "Прикажи позадину слајда"
+
+#: pageapp/commands/KoPADisplayMasterBackgroundCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Display page background"
+msgstr "Прикажи позадину странице"
+
+#: pageapp/commands/KoPADisplayMasterShapesCommand.cpp:18
+msgctxt "(qtundo-format)"
+msgid "Show master shapes"
+msgstr "Прикажи облике главног слајда"
+
+#: pageapp/commands/KoPADisplayMasterShapesCommand.cpp:20
+msgctxt "(qtundo-format)"
+msgid "Hide master shapes"
+msgstr "Сакриј облике главног слајда"
+
+#: pageapp/commands/KoPAPageDeleteCommand.cpp:26
+msgctxt "(qtundo-format) Delete one slide"
+msgid "Delete slide"
+msgstr "Обриши слајд"
+
+#: pageapp/commands/KoPAPageDeleteCommand.cpp:28
+msgctxt "(qtundo-format) Delete one page"
+msgid "Delete page"
+msgstr "Обриши страницу"
+
+#: pageapp/commands/KoPAPageDeleteCommand.cpp:49
+msgctxt "(qtundo-format)"
+msgid "Delete slide"
+msgid_plural "Delete slides"
+msgstr[0] "Обриши слајдове"
+msgstr[1] "Обриши слајдове"
+msgstr[2] "Обриши слајдове"
+msgstr[3] "Обриши слајд"
+
+#: pageapp/commands/KoPAPageDeleteCommand.cpp:51
+msgctxt "(qtundo-format)"
+msgid "Delete page"
+msgid_plural "Delete pages"
+msgstr[0] "Обриши странице"
+msgstr[1] "Обриши странице"
+msgstr[2] "Обриши странице"
+msgstr[3] "Обриши страницу"
+
+#: pageapp/commands/KoPAPageInsertCommand.cpp:24
+msgctxt "(qtundo-format)"
+msgid "Insert slide"
+msgstr "Уметни слајд"
+
+#: pageapp/commands/KoPAPageInsertCommand.cpp:26
+msgctxt "(qtundo-format)"
+msgid "Insert page"
+msgstr "Уметни страницу"
+
+#: pageapp/commands/KoPAPageMoveCommand.cpp:34
+msgctxt "(qtundo-format)"
+msgid "Move slide"
+msgid_plural "Move slides"
+msgstr[0] "Помери слајдове"
+msgstr[1] "Помери слајдове"
+msgstr[2] "Помери слајдове"
+msgstr[3] "Помери слајд"
+
+#: pageapp/commands/KoPAPageMoveCommand.cpp:36
+msgctxt "(qtundo-format)"
+msgid "Move page"
+msgid_plural "Move pages"
+msgstr[0] "Помери странице"
+msgstr[1] "Помери странице"
+msgstr[2] "Помери странице"
+msgstr[3] "Помери страницу"
+
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:28
+#, kde-format
+msgid "Configure"
+msgstr "Подешавање"
+
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:33
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:34 pigment/KoCompositeOp.cpp:59
+#: pigment/KoCompositeOpRegistry.cpp:25
+#, kde-format
+msgid "Misc"
+msgstr "Разно"
+
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:38
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:39
+#, kde-format
+msgid "Grid"
+msgstr "Мрежа"
+
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:45
+#, kde-format
+msgctxt "@title:tab Document settings page"
+msgid "Document"
+msgstr "Документ"
+
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:46
+#, kde-format
+msgid "Document Settings"
+msgstr "Поставке документа"
+
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:50
+#, kde-format
+msgctxt "@title:tab Author page"
+msgid "Author"
+msgstr "Аутор"
+
+#: pageapp/dialogs/KoPAConfigureDialog.cpp:51 widgets/KoDocumentInfoDlg.cpp:121
+#, kde-format
+msgid "Author"
+msgstr "Аутор"
+
+#: pageapp/dialogs/KoPAMasterPageDialog.cpp:27
+#, kde-format
+msgid "Select a master slide design:"
+msgstr "Изаберите дизајн главног слајда:"
+
+#: pageapp/dialogs/KoPAMasterPageDialog.cpp:28
+#, kde-format
+msgid "Master Slide"
+msgstr "Главни слајд"
+
+#: pageapp/dialogs/KoPAMasterPageDialog.cpp:30
+#, kde-format
+msgid "Select a master page design:"
+msgstr "Изаберите дизајн главне странице:"
+
+#: pageapp/dialogs/KoPAMasterPageDialog.cpp:31
+#: pageapp/tools/backgroundTool/KoPABackgroundTool.cpp:93
+#, kde-format
+msgid "Master Page"
+msgstr "Главна страница"
+
+#: pageapp/KoPADocumentModel.cpp:170 pageapp/KoPAPageThumbnailModel.cpp:52
+#, kde-format
+msgid "Slide %1"
+msgstr "Слајд %1"
+
+#: pageapp/KoPADocumentModel.cpp:172
+#, kde-format
+msgid "Page  %1"
+msgstr "Страница %1"
+
+#: pageapp/KoPADocumentModel.cpp:175
+#: pageapp/KoPADocumentStructureDocker.cpp:110
+#, kde-format
+msgid "Layer"
+msgstr "Слој"
+
+#: pageapp/KoPADocumentModel.cpp:177
+#, kde-format
+msgid "Group"
+msgstr "Група"
+
+#: pageapp/KoPADocumentModel.cpp:179
+#, kde-format
+msgid "Shape"
+msgstr "Облик"
+
+#: pageapp/KoPADocumentModel.cpp:268
+msgctxt "(qtundo-format)"
+msgid "Rename Slide"
+msgstr "Преименуј слајд"
+
+#: pageapp/KoPADocumentModel.cpp:270
+msgctxt "(qtundo-format)"
+msgid "Rename Page"
+msgstr "Преименуј страницу"
+
+#: pageapp/KoPADocumentModel.cpp:273
+msgctxt "(qtundo-format)"
+msgid "Rename Layer"
+msgstr "Преименуј слој"
+
+#: pageapp/KoPADocumentModel.cpp:309
+#: pageapp/KoPADocumentStructureDocker.cpp:109
+#, kde-format
+msgid "Slide"
+msgstr "Слајд"
+
+#: pageapp/KoPADocumentModel.cpp:312
+#, kde-format
+msgid "Visible"
+msgstr "Видљиво"
+
+#: pageapp/KoPADocumentModel.cpp:313
+#, kde-format
+msgid "Locked"
+msgstr "Закључано"
+
+#: pageapp/KoPADocumentModel.cpp:525 pageapp/KoPADocumentModel.cpp:544
+msgctxt "(qtundo-format)"
+msgid "Reparent shapes"
+msgstr "Промени родитеља облика"
+
+#: pageapp/KoPADocumentModel.cpp:676
+#, kde-format
+msgid "&Move Here"
+msgstr "&Премести овде"
+
+#: pageapp/KoPADocumentModel.cpp:680
+#, kde-format
+msgid "&Copy Here"
+msgstr "&Копирај овде"
+
+#: pageapp/KoPADocumentModel.cpp:684
+#, kde-format
+msgid "C&ancel"
+msgstr "&Одустани"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:98
+#, kde-format
+msgid "Add a new slide or layer"
+msgstr "Додај нови слајд или слој"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:99
+#, kde-format
+msgid "Slides"
+msgstr "Слајдови"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:101
+#, kde-format
+msgid "Add a new page or layer"
+msgstr "Додај нову страницу или слој"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:109
+#: widgets/KoPageLayoutDialog.cpp:40
+#, kde-format
+msgid "Page"
+msgstr "Страница"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:117
+#: pageapp/KoPADocumentStructureDocker.cpp:622
+#, kde-format
+msgid "Delete selected objects"
+msgstr "Обриши изабране објекте"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:125
+#, kde-format
+msgid "Raise selected objects"
+msgstr "Подигни изабране објекте"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:131
+#, kde-format
+msgid "Lower selected objects"
+msgstr "Спусти изабране објекте"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:140
+#, kde-format
+msgid "Minimal View"
+msgstr "Минималан приказ"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:142
+#, kde-format
+msgid "Detailed View"
+msgstr "Детаљан приказ"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:144
+#, kde-format
+msgid "Thumbnail View"
+msgstr "Приказ сличица"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:154
+#, kde-format
+msgid "View mode"
+msgstr "Режим приказа"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:302
+#, kde-format
+msgid "Enter the name of the new layer:"
+msgstr "Унесите име новог слоја:"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:302
+#, kde-format
+msgid "New Layer"
+msgstr "Нови слој"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:302
+#, kde-format
+msgid "New layer"
+msgstr "Нови слој"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:315
+msgctxt "(qtundo-format)"
+msgid "Create Layer"
+msgstr "Направи слој"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:341
+msgctxt "(qtundo-format)"
+msgid "Delete Layer"
+msgstr "Обриши слој"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:343
+#, kde-format
+msgid "Could not delete all layers. At least one layer is required."
+msgstr "Не могу да обришем све слојеве. Потребан је бар један слој."
+
+#: pageapp/KoPADocumentStructureDocker.cpp:343
+#, kde-format
+msgid "Error deleting layers"
+msgstr "Грешка при брисању слојева"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:618
+#, kde-format
+msgid "Add a new slide"
+msgstr "Додај нови слајд"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:620
+#, kde-format
+msgid "Add a new page"
+msgstr "Додај нову страницу"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:624
+#, kde-format
+msgid "Cut"
+msgstr "Исеци"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:625
+#: pigment/compositeops/KoCompositeOpCopy.h:22
+#: pigment/compositeops/KoCompositeOpCopy2.h:32
+#: pigment/KoCompositeOpRegistry.cpp:78
+#, kde-format
+msgid "Copy"
+msgstr "Копирај"
+
+#: pageapp/KoPADocumentStructureDocker.cpp:626
+#, kde-format
+msgid "Paste"
+msgstr "Налепи"
+
+#: pageapp/KoPAPageThumbnailModel.cpp:54
+#, kde-format
+msgid "Page %1"
+msgstr "Страница %1"
+
+#: pageapp/KoPAPastePage.cpp:112
+msgctxt "(qtundo-format)"
+msgid "Paste Slide"
+msgid_plural "Paste Slides"
+msgstr[0] "Налепи слајдове"
+msgstr[1] "Налепи слајдове"
+msgstr[2] "Налепи слајдове"
+msgstr[3] "Налепи слајд"
+
+#: pageapp/KoPAPastePage.cpp:114
+msgctxt "(qtundo-format)"
+msgid "Paste Page"
+msgid_plural "Paste Pages"
+msgstr[0] "Налепи странице"
+msgstr[1] "Налепи странице"
+msgstr[2] "Налепи странице"
+msgstr[3] "Налепи страницу"
+
+#: pageapp/KoPAView.cpp:298
+#, kde-format
+msgid "Tools"
+msgstr "Алатке"
+
+#: pageapp/KoPAView.cpp:350
+#, kde-format
+msgid "D&elete"
+msgstr "О&бриши"
+
+#: pageapp/KoPAView.cpp:360
+#, kde-format
+msgid "Snap to Grid"
+msgstr "Уклапај уз мрежу"
+
+#: pageapp/KoPAView.cpp:369
+#, kde-format
+msgid "Show Master Pages"
+msgstr "Прикажи главне странице"
+
+#: pageapp/KoPAView.cpp:373
+#, kde-format
+msgid "Show Rulers"
+msgstr "Прикажи лењире"
+
+#: pageapp/KoPAView.cpp:375
+#, kde-format
+msgid "Show/hide the view's rulers"
+msgstr "Прикажи/сакриј лењире приказа"
+
+#: pageapp/KoPAView.cpp:379
+#, kde-format
+msgid "Show Page Margins"
+msgstr "Прикажи маргине странице"
+
+#: pageapp/KoPAView.cpp:381
+#, kde-format
+msgid "Show/hide the page margins"
+msgstr "Прикажи/сакриј маргине странице"
+
+#: pageapp/KoPAView.cpp:385
+#, kde-format
+msgid "Insert Page"
+msgstr "Уметни страницу"
+
+#: pageapp/KoPAView.cpp:387 pageapp/KoPAView.cpp:388
+#, kde-format
+msgid "Insert a new page after the current one"
+msgstr "Уметни нову страницу после текуће"
+
+#: pageapp/KoPAView.cpp:391
+#, kde-format
+msgid "Copy Page"
+msgstr "Копирај страницу"
+
+#: pageapp/KoPAView.cpp:393 pageapp/KoPAView.cpp:394
+#, kde-format
+msgid "Copy the current page"
+msgstr "Копирај текућу страницу"
+
+#: pageapp/KoPAView.cpp:397
+#, kde-format
+msgid "Delete Page"
+msgstr "Обриши страницу"
+
+#: pageapp/KoPAView.cpp:400 pageapp/KoPAView.cpp:401
+#, kde-format
+msgid "Delete the current page"
+msgstr "Обриши текућу страницу"
+
+#: pageapp/KoPAView.cpp:404
+#, kde-format
+msgid "Master Page..."
+msgstr "Главна страница..."
+
+#: pageapp/KoPAView.cpp:408
+#, kde-format
+msgid "Page Layout..."
+msgstr "Распоред странице..."
+
+#. i18n: ectx: property (text), widget (QTableWidget, variables)
+#: pageapp/KoPAView.cpp:418 rdf/KoSemanticStylesheetsEditor.ui:57
+#, kde-format
+msgid "Variable"
+msgstr "Променљива"
+
+#: pageapp/KoPAView.cpp:423
+#, kde-format
+msgid "Import Document..."
+msgstr "Увези документ..."
+
+#: pageapp/KoPAView.cpp:427
+#, kde-format
+msgid "Configure..."
+msgstr "Подеси..."
+
+#: pageapp/KoPAView.cpp:517
+#, kde-format
+msgid "Import Slideshow"
+msgstr "Увоз слајд‑шоуа"
+
+#: pageapp/KoPAView.cpp:536 pageapp/KoPAView.cpp:548 pageapp/KoPAView.cpp:551
+#, kde-format
+msgid ""
+"Could not import\n"
+"%1"
+msgstr ""
+"Не могу да увезем\n"
+"%1"
+
+#: pageapp/KoPAView.cpp:663
+msgctxt "(qtundo-format)"
+msgid "Change page layout"
+msgstr "Промени распоред странице"
+
+#. i18n: ectx: property (text), widget (QPushButton, backgroundImage)
+#: pageapp/tools/backgroundTool/BackgroundToolWidget.ui:43
+#, kde-format
+msgid "Set image ..."
+msgstr "Постави слику ..."
+
+#: pageapp/tools/backgroundTool/KoPABackgroundTool.cpp:86
+#: pageapp/widgets/KoPABackgroundFillWidget.cpp:21
+#, kde-format
+msgid "Background"
+msgstr "Позадина"
+
+#: pageapp/tools/backgroundTool/KoPABackgroundTool.cpp:86
+#, kde-format
+msgid "Page Background"
+msgstr "Позадина странице"
+
+#: pageapp/tools/backgroundTool/KoPABackgroundToolFactory.cpp:36
+#, kde-format
+msgid "Page Design"
+msgstr "Дизајн странице"
+
+#: pageapp/tools/backgroundTool/KoPABackgroundToolFactory.cpp:36
+#, kde-format
+msgid "Slide Design"
+msgstr "Дизајн слајда"
+
+#: pageapp/tools/backgroundTool/KoPABackgroundToolWidget.cpp:40
+#, kde-format
+msgid "Use background of master page"
+msgstr "Користи позадину главне странице"
+
+#: pageapp/tools/backgroundTool/KoPABackgroundToolWidget.cpp:40
+#, kde-format
+msgid "Use background of master slide"
+msgstr "Користи позадину главног слајда"
+
+#: pageapp/tools/backgroundTool/KoPABackgroundToolWidget.cpp:42
+#, kde-format
+msgid "Display shapes of master page"
+msgstr "Прикажи облике главне странице"
+
+#: pageapp/tools/backgroundTool/KoPABackgroundToolWidget.cpp:42
+#, kde-format
+msgid "Display shapes of master slide"
+msgstr "Прикажи облике главног слајда"
+
+#: pageapp/tools/backgroundTool/KoPABackgroundToolWidget.cpp:96
+msgctxt "(qtundo-format)"
+msgid "Change page background image"
+msgstr "Промени слику позадине странице"
+
+#: pageapp/tools/backgroundTool/KoPABackgroundToolWidget.cpp:96
+msgctxt "(qtundo-format)"
+msgid "Change slide background image"
+msgstr "Промени слику позадине слајда"
+
+#: pageapp/widgets/KoPageNavigator.cpp:53
+#, kde-format
+msgid "Master Slide %1/%2"
+msgstr "Главни слајд %1/%2"
+
+#: pageapp/widgets/KoPageNavigator.cpp:53
+#, kde-format
+msgid "Slide %1/%2"
+msgstr "Слајд %1/%2"
+
+#: pageapp/widgets/KoPageNavigator.cpp:54
+#, kde-format
+msgid "Master Page %1/%2"
+msgstr "Главна страница %1/%2"
+
+#: pageapp/widgets/KoPageNavigator.cpp:54
+#, kde-format
+msgid "Page %1/%2"
+msgstr "Страница %1/%2"
+
+#: pigment/colorspaces/KoAlphaColorSpace.cpp:35
+#, kde-format
+msgid "Clear"
+msgstr "Очисти"
+
+#: pigment/colorspaces/KoAlphaColorSpace.cpp:102
+#: pigment/compositeops/KoCompositeOps.h:135
+#: pigment/KoCompositeOpRegistry.cpp:29
+#, kde-format
+msgid "Subtract"
+msgstr "Одузми"
+
+#: pigment/colorspaces/KoAlphaColorSpace.cpp:167
+#: pigment/compositeops/KoCompositeOps.h:137
+#: pigment/KoCompositeOpRegistry.cpp:30
+#, kde-format
+msgid "Multiply"
+msgstr "Помножи"
+
+#: pigment/colorspaces/KoAlphaColorSpace.cpp:227
+#: pigment/colorspaces/KoAlphaColorSpace.h:205
+#: pigment/KoColorModelStandardIds.cpp:11
+#, kde-format
+msgid "Alpha mask"
+msgstr "Алфа маска"
+
+#: pigment/colorspaces/KoAlphaColorSpace.cpp:229
+#: pigment/colorspaces/KoLabColorSpace.cpp:49
+#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:32
+#, kde-format
+msgid "Alpha"
+msgstr "Алфа"
+
+#: pigment/colorspaces/KoAlphaColorSpace.h:145
+#: pigment/colorspaces/KoAlphaColorSpace.h:151
+#: pigment/colorspaces/KoAlphaColorSpace.h:156
+#: pigment/colorspaces/KoAlphaColorSpace.h:161
+#: pigment/colorspaces/KoAlphaColorSpace.h:165
+#: pigment/colorspaces/KoAlphaColorSpace.h:169
+#: pigment/colorspaces/KoAlphaColorSpace.h:173
+#: pigment/colorspaces/KoAlphaColorSpace.h:177
+#: pigment/colorspaces/KoAlphaColorSpace.h:184
+#: pigment/colorspaces/KoAlphaColorSpace.h:188
+#, kde-format
+msgid "Undefined operation in the alpha color space"
+msgstr "Недефинисана операција у алфа простору боја"
+
+#: pigment/colorspaces/KoLabColorSpace.cpp:26
+#: pigment/colorspaces/KoLabColorSpace.h:55
+#, kde-format
+msgid "L*a*b* (16-bit integer/channel, unmanaged)"
+msgstr "L*a*b* (16‑битни цео број по каналу, без управљања бојама)"
+
+#: pigment/colorspaces/KoLabColorSpace.cpp:28
+#: pigment/compositeops/KoCompositeOps.h:207
+#: pigment/KoCompositeOpRegistry.cpp:102
+#, kde-format
+msgid "Lightness"
+msgstr "Светлина"
+
+#: pigment/colorspaces/KoLabColorSpace.cpp:35
+#: pigment/KoBasicHistogramProducers.cpp:416
+#, kde-format
+msgid "a*"
+msgstr "a*"
+
+#: pigment/colorspaces/KoLabColorSpace.cpp:42
+#: pigment/KoBasicHistogramProducers.cpp:417
+#, kde-format
+msgid "b*"
+msgstr "b*"
+
+#: pigment/colorspaces/KoRgbU16ColorSpace.cpp:25
+#: pigment/colorspaces/KoRgbU16ColorSpace.h:47
+#, kde-format
+msgid "RGB (16-bit integer/channel, unmanaged)"
+msgstr "РГБ (16‑битни цео број по каналу, без управљања бојама)"
+
+#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:27
+#: pigment/colorspaces/KoRgbU8ColorSpace.h:47
+#, kde-format
+msgid "RGB (8-bit integer/channel, unmanaged)"
+msgstr "РГБ (8‑битни цео број по каналу, без управљања бојама)"
+
+#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:29
+#, kde-format
+msgid "Blue"
+msgstr "Плава"
+
+#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:30
+#, kde-format
+msgid "Green"
+msgstr "Зелена"
+
+#: pigment/colorspaces/KoRgbU8ColorSpace.cpp:31
+#, kde-format
+msgid "Red"
+msgstr "Црвена"
+
+#: pigment/colorspaces/KoSimpleColorSpace.h:62
+#: pigment/colorspaces/KoSimpleColorSpace.h:70
+#, kde-format
+msgid "Undefined operation in the %1 space"
+msgstr "Недефинисана операција у простору %1"
+
+#: pigment/colorspaces/KoSimpleColorSpace.h:91
+#: pigment/colorspaces/KoSimpleColorSpace.h:97
+#: pigment/colorspaces/KoSimpleColorSpace.h:103
+#: pigment/colorspaces/KoSimpleColorSpace.h:109
+#: pigment/colorspaces/KoSimpleColorSpace.h:115
+#: pigment/colorspaces/KoSimpleColorSpace.h:120
+#: pigment/colorspaces/KoSimpleColorSpace.h:125
+#: pigment/colorspaces/KoSimpleColorSpace.h:129
+#: pigment/colorspaces/KoSimpleColorSpace.h:133
+#: pigment/colorspaces/KoSimpleColorSpace.h:140
+#: pigment/colorspaces/KoSimpleColorSpace.h:144
+#, kde-format
+msgid "Undefined operation in the %1 color space"
+msgstr "Недефинисана операција у простору боја %1"
+
+#: pigment/colorspaces/KoSimpleColorSpaceEngine.cpp:56
+#, kde-format
+msgid "Simple Color Conversion Engine"
+msgstr "Једноставан мотор за претварање боја"
+
+#: pigment/compositeops/KoCompositeOpAlphaDarken.h:28
+#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken128.h:189
+#: pigment/compositeops/KoOptimizedCompositeOpAlphaDarken32.h:233
+#, kde-format
+msgid "Alpha darken"
+msgstr "Алфа потамњивање"
+
+#: pigment/compositeops/KoCompositeOpBehind.h:26
+#: pigment/KoCompositeOpRegistry.cpp:60
+#, kde-format
+msgid "Behind"
+msgstr "Иза"
+
+#: pigment/compositeops/KoCompositeOpDissolve.h:42
+#: pigment/KoCompositeOpRegistry.cpp:74
+#, kde-format
+msgid "Dissolve"
+msgstr "Разложи"
+
+#: pigment/compositeops/KoCompositeOpErase.h:26
+#: pigment/KoCompositeOpRegistry.cpp:63
+#, kde-format
+msgid "Erase"
+msgstr "Обриши"
+
+#: pigment/compositeops/KoCompositeOpGreater.h:40
+#: pigment/KoCompositeOpRegistry.cpp:61
+#, kde-format
+msgid "Greater"
+msgstr "Веће"
+
+#: pigment/compositeops/KoCompositeOpOver.h:48
+#: pigment/compositeops/KoOptimizedCompositeOpOver128.h:244
+#: pigment/compositeops/KoOptimizedCompositeOpOver32.h:200
+#: pigment/KoCompositeOpRegistry.cpp:59 pigment/KoCompositeOpRegistry.cpp:125
+#, kde-format
+msgid "Normal"
+msgstr "Нормално"
+
+#: pigment/compositeops/KoCompositeOps.h:109
+#: pigment/KoCompositeOpRegistry.cpp:62
+#, kde-format
+msgid "Overlay"
+msgstr "Преклопи"
+
+#: pigment/compositeops/KoCompositeOps.h:110
+#: pigment/KoCompositeOpRegistry.cpp:66
+#, kde-format
+msgid "Grain Merge"
+msgstr "Стопи зрно"
+
+#: pigment/compositeops/KoCompositeOps.h:111
+#: pigment/KoCompositeOpRegistry.cpp:67
+#, kde-format
+msgid "Grain Extract"
+msgstr "Издвој зрно"
+
+#: pigment/compositeops/KoCompositeOps.h:112
+#: pigment/KoCompositeOpRegistry.cpp:65
+#, kde-format
+msgid "Hard Mix"
+msgstr "Тврдо мешање"
+
+#: pigment/compositeops/KoCompositeOps.h:113
+#: pigment/KoCompositeOpRegistry.cpp:70
+#, kde-format
+msgid "Geometric Mean"
+msgstr "Геометријска средина"
+
+#: pigment/compositeops/KoCompositeOps.h:114
+#: pigment/KoCompositeOpRegistry.cpp:68
+#, kde-format
+msgid "Parallel"
+msgstr "Паралелно"
+
+#: pigment/compositeops/KoCompositeOps.h:115
+#: pigment/KoCompositeOpRegistry.cpp:69
+#, kde-format
+msgid "Allanon"
+msgstr "Allanon"
+
+#: pigment/compositeops/KoCompositeOps.h:117
+#: pigment/KoCompositeOpRegistry.cpp:44
+#, kde-format
+msgid "Screen"
+msgstr "Екран"
+
+#: pigment/compositeops/KoCompositeOps.h:118
+#: pigment/KoCompositeOpRegistry.cpp:40
+#, kde-format
+msgid "Color Dodge"
+msgstr "Посветљивање боје"
+
+#: pigment/compositeops/KoCompositeOps.h:119
+#: pigment/KoCompositeOpRegistry.cpp:41
+#, kde-format
+msgid "Linear Dodge"
+msgstr "Линеарно посветљивање"
+
+#: pigment/compositeops/KoCompositeOps.h:120 pigment/KoCompositeOp.cpp:31
+#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:42
+#, kde-format
+msgid "Lighten"
+msgstr "Посветли"
+
+#: pigment/compositeops/KoCompositeOps.h:121
+#: pigment/KoCompositeOpRegistry.cpp:47
+#, kde-format
+msgid "Hard Light"
+msgstr "Тврдо светло"
+
+#: pigment/compositeops/KoCompositeOps.h:122
+#: pigment/KoCompositeOpRegistry.cpp:49
+#, kde-format
+msgid "Soft Light (SVG)"
+msgstr "Меко светло (СВГ)"
+
+#: pigment/compositeops/KoCompositeOps.h:123
+#: pigment/KoCompositeOpRegistry.cpp:48
+#, kde-format
+msgid "Soft Light (Photoshop)"
+msgstr "Меко светло (Фотошоп)"
+
+#: pigment/compositeops/KoCompositeOps.h:124
+#: pigment/KoCompositeOpRegistry.cpp:50
+#, kde-format
+msgid "Gamma Light"
+msgstr "Гама светло"
+
+#: pigment/compositeops/KoCompositeOps.h:125
+#: pigment/KoCompositeOpRegistry.cpp:46
+#, kde-format
+msgid "Vivid Light"
+msgstr "Живо светло"
+
+#: pigment/compositeops/KoCompositeOps.h:126
+#: pigment/KoCompositeOpRegistry.cpp:45
+#, kde-format
+msgid "Pin Light"
+msgstr "Тачкасто светло"
+
+#: pigment/compositeops/KoCompositeOps.h:127
+#: pigment/KoCompositeOpRegistry.cpp:43
+#, kde-format
+msgid "Linear Light"
+msgstr "Линеарно светло"
+
+#: pigment/compositeops/KoCompositeOps.h:129
+#, kde-format
+msgid "Color Burn"
+msgstr "Потамњивање боје"
+
+#: pigment/compositeops/KoCompositeOps.h:130
+#: pigment/KoCompositeOpRegistry.cpp:35
+#, kde-format
+msgid "Linear Burn"
+msgstr "Линеарно потамњивање"
+
+#: pigment/compositeops/KoCompositeOps.h:131 pigment/KoCompositeOp.cpp:35
+#: pigment/KoCompositeOpRegistry.cpp:24 pigment/KoCompositeOpRegistry.cpp:36
+#, kde-format
+msgid "Darken"
+msgstr "Потамни"
+
+#: pigment/compositeops/KoCompositeOps.h:132
+#: pigment/KoCompositeOpRegistry.cpp:37
+#, kde-format
+msgid "Gamma Dark"
+msgstr "Гама тама"
+
+#: pigment/compositeops/KoCompositeOps.h:134
+#: pigment/KoCompositeOpRegistry.cpp:28
+#, kde-format
+msgid "Addition"
+msgstr "Сабирање"
+
+#: pigment/compositeops/KoCompositeOps.h:136
+#, kde-format
+msgid "Inversed-Subtract"
+msgstr "Обрнуто одузимање"
+
+#: pigment/compositeops/KoCompositeOps.h:138
+#: pigment/KoCompositeOpRegistry.cpp:31
+#, kde-format
+msgid "Divide"
+msgstr "Подели"
+
+#: pigment/compositeops/KoCompositeOps.h:140
+#: pigment/KoCompositeOpRegistry.cpp:57
+#, kde-format
+msgid "Arcus Tangent"
+msgstr "Аркус тангенс"
+
+#: pigment/compositeops/KoCompositeOps.h:141
+#: pigment/KoCompositeOpRegistry.cpp:53
+#, kde-format
+msgid "Difference"
+msgstr "Разлика"
+
+#: pigment/compositeops/KoCompositeOps.h:142
+#: pigment/KoCompositeOpRegistry.cpp:56
+#, kde-format
+msgid "Exclusion"
+msgstr "Искључивање"
+
+#: pigment/compositeops/KoCompositeOps.h:143
+#: pigment/KoCompositeOpRegistry.cpp:54
+#, kde-format
+msgid "Equivalence"
+msgstr "Еквиваленција"
+
+#: pigment/compositeops/KoCompositeOps.h:144
+#, kde-format
+msgid "Additive-Subtractive"
+msgstr "Адитивно-субтрактивно"
+
+#: pigment/compositeops/KoCompositeOps.h:175
+#: pigment/KoCompositeOpRegistry.cpp:75
+#, kde-format
+msgid "Copy Red"
+msgstr "Копирај црвену"
+
+#: pigment/compositeops/KoCompositeOps.h:176
+#: pigment/KoCompositeOpRegistry.cpp:76
+#, kde-format
+msgid "Copy Green"
+msgstr "Копирај зелену"
+
+#: pigment/compositeops/KoCompositeOps.h:177
+#: pigment/KoCompositeOpRegistry.cpp:77
+#, kde-format
+msgid "Copy Blue"
+msgstr "Копирај плаву"
+
+#: pigment/compositeops/KoCompositeOps.h:178
+#: pigment/KoCompositeOpRegistry.cpp:79
+#, kde-format
+msgid "Tangent Normalmap"
+msgstr "Тангентна мапа нормала"
+
+#: pigment/compositeops/KoCompositeOps.h:179
+#, kde-format
+msgid "Combine Normal Maps"
+msgstr "Споји мапе нормала"
+
+#: pigment/compositeops/KoCompositeOps.h:181 pigment/KoCompositeOp.cpp:18
+#: pigment/KoCompositeOpRegistry.cpp:81
+#, kde-format
+msgid "Color"
+msgstr "Боја"
+
+#: pigment/compositeops/KoCompositeOps.h:182
+#: pigment/KoCompositeOpRegistry.cpp:82
+#, kde-format
+msgid "Hue"
+msgstr "Нијанса"
+
+#: pigment/compositeops/KoCompositeOps.h:183
+#: pigment/KoCompositeOpRegistry.cpp:83
+#, kde-format
+msgid "Saturation"
+msgstr "Засићење"
+
+#: pigment/compositeops/KoCompositeOps.h:184
+#: pigment/KoCompositeOpRegistry.cpp:86
+#, kde-format
+msgid "Increase Saturation"
+msgstr "Повећај засићење"
+
+#: pigment/compositeops/KoCompositeOps.h:185
+#: pigment/KoCompositeOpRegistry.cpp:85
+#, kde-format
+msgid "Decrease Saturation"
+msgstr "Смањи засићење"
+
+#: pigment/compositeops/KoCompositeOps.h:186
+#: pigment/KoCompositeOpRegistry.cpp:84
+#, kde-format
+msgid "Luminosity"
+msgstr "Луминозност"
+
+#: pigment/compositeops/KoCompositeOps.h:187
+#: pigment/KoCompositeOpRegistry.cpp:88
+#, kde-format
+msgid "Increase Luminosity"
+msgstr "Повећај луминозност"
+
+#: pigment/compositeops/KoCompositeOps.h:188
+#: pigment/KoCompositeOpRegistry.cpp:87
+#, kde-format
+msgid "Decrease Luminosity"
+msgstr "Смањи луминозност"
+
+#: pigment/compositeops/KoCompositeOps.h:189
+#: pigment/KoCompositeOpRegistry.cpp:38
+#, kde-format
+msgid "Darker Color"
+msgstr "Тамнија боја"
+
+#: pigment/compositeops/KoCompositeOps.h:190
+#: pigment/KoCompositeOpRegistry.cpp:51
+#, kde-format
+msgid "Lighter Color"
+msgstr "Светлија боја"
+
+#: pigment/compositeops/KoCompositeOps.h:193
+#: pigment/KoCompositeOpRegistry.cpp:90
+#, kde-format
+msgid "Color HSI"
+msgstr "Боја HSI"
+
+#: pigment/compositeops/KoCompositeOps.h:194
+#: pigment/KoCompositeOpRegistry.cpp:91
+#, kde-format
+msgid "Hue HSI"
+msgstr "Нијанса HSI"
+
+#: pigment/compositeops/KoCompositeOps.h:195
+#: pigment/KoCompositeOpRegistry.cpp:92
+#, kde-format
+msgid "Saturation HSI"
+msgstr "Засићење HSI"
+
+#: pigment/compositeops/KoCompositeOps.h:196
+#: pigment/KoCompositeOpRegistry.cpp:95
+#, kde-format
+msgid "Increase Saturation HSI"
+msgstr "Повећај засићење HSI"
+
+#: pigment/compositeops/KoCompositeOps.h:197
+#: pigment/KoCompositeOpRegistry.cpp:94
+#, kde-format
+msgid "Decrease Saturation HSI"
+msgstr "Смањи засићење HSI"
+
+#: pigment/compositeops/KoCompositeOps.h:198
+#: pigment/KoCompositeOpRegistry.cpp:93
+#, kde-format
+msgid "Intensity"
+msgstr "Интензитет"
+
+#: pigment/compositeops/KoCompositeOps.h:199
+#: pigment/KoCompositeOpRegistry.cpp:97
+#, kde-format
+msgid "Increase Intensity"
+msgstr "Повећај интензитет"
+
+#: pigment/compositeops/KoCompositeOps.h:200
+#: pigment/KoCompositeOpRegistry.cpp:96
+#, kde-format
+msgid "Decrease Intensity"
+msgstr "Смањи интензитет"
+
+#: pigment/compositeops/KoCompositeOps.h:202
+#: pigment/KoCompositeOpRegistry.cpp:99
+#, kde-format
+msgid "Color HSL"
+msgstr "Боја HSL"
+
+#: pigment/compositeops/KoCompositeOps.h:203
+#: pigment/KoCompositeOpRegistry.cpp:100
+#, kde-format
+msgid "Hue HSL"
+msgstr "Нијанса HSL"
+
+#: pigment/compositeops/KoCompositeOps.h:204
+#: pigment/KoCompositeOpRegistry.cpp:101
+#, kde-format
+msgid "Saturation HSL"
+msgstr "Засићење HSL"
+
+#: pigment/compositeops/KoCompositeOps.h:205
+#: pigment/KoCompositeOpRegistry.cpp:104
+#, kde-format
+msgid "Increase Saturation HSL"
+msgstr "Повећај засићење HSL"
+
+#: pigment/compositeops/KoCompositeOps.h:206
+#: pigment/KoCompositeOpRegistry.cpp:103
+#, kde-format
+msgid "Decrease Saturation HSL"
+msgstr "Смањи засићење HSL"
+
+#: pigment/compositeops/KoCompositeOps.h:208
+#: pigment/KoCompositeOpRegistry.cpp:106
+#, kde-format
+msgid "Increase Lightness"
+msgstr "Повећај светлину"
+
+#: pigment/compositeops/KoCompositeOps.h:209
+#: pigment/KoCompositeOpRegistry.cpp:105
+#, kde-format
+msgid "Decrease Lightness"
+msgstr "Смањи светлину"
+
+#: pigment/compositeops/KoCompositeOps.h:211
+#: pigment/KoCompositeOpRegistry.cpp:108
+#, kde-format
+msgid "Color HSV"
+msgstr "Боја HSV"
+
+#: pigment/compositeops/KoCompositeOps.h:212
+#: pigment/KoCompositeOpRegistry.cpp:109
+#, kde-format
+msgid "Hue HSV"
+msgstr "Нијанса HSV"
+
+#: pigment/compositeops/KoCompositeOps.h:213
+#: pigment/KoCompositeOpRegistry.cpp:110
+#, kde-format
+msgid "Saturation HSV"
+msgstr "Засићење HSV"
+
+#: pigment/compositeops/KoCompositeOps.h:214
+#: pigment/KoCompositeOpRegistry.cpp:113
+#, kde-format
+msgid "Increase Saturation HSV"
+msgstr "Повећај засићење HSV"
+
+#: pigment/compositeops/KoCompositeOps.h:215
+#: pigment/KoCompositeOpRegistry.cpp:112
+#, kde-format
+msgid "Decrease Saturation HSV"
+msgstr "Смањи засићење HSV"
+
+#: pigment/compositeops/KoCompositeOps.h:216
+#: pigment/KoCompositeOpRegistry.cpp:111
+#, kde-format
+msgid "Value"
+msgstr "Вредност"
+
+#: pigment/compositeops/KoCompositeOps.h:217
+#: pigment/KoCompositeOpRegistry.cpp:115
+#, kde-format
+msgid "Increase Value"
+msgstr "Повећај вредност"
+
+#: pigment/compositeops/KoCompositeOps.h:218
+#: pigment/KoCompositeOpRegistry.cpp:114
+#, kde-format
+msgid "Decrease Value"
+msgstr "Смањи вредност"
+
+#: pigment/KoBasicHistogramProducers.cpp:340
+#: pigment/KoBasicHistogramProducers.cpp:405
+#, kde-format
+msgid "Generic RGB Histogram"
+msgstr "Општи РГБ хистограм"
+
+#: pigment/KoBasicHistogramProducers.cpp:344
+#, kde-format
+msgid "R"
+msgstr "R"
+
+#: pigment/KoBasicHistogramProducers.cpp:345
+#, kde-format
+msgid "G"
+msgstr "G"
+
+#: pigment/KoBasicHistogramProducers.cpp:346
+#, kde-format
+msgid "B"
+msgstr "B"
+
+#: pigment/KoBasicHistogramProducers.cpp:411
+#, kde-format
+msgid "L*a*b* Histogram"
+msgstr "L*a*b* хистограм"
+
+#: pigment/KoBasicHistogramProducers.cpp:415
+#, kde-format
+msgid "L*"
+msgstr "L*"
+
+#: pigment/KoBasicHistogramProducers.cpp:492
+#, kde-format
+msgid "Generic L*a*b* Histogram"
+msgstr "Општи L*a*b* хистограм"
+
+#: pigment/KoColorModelStandardIds.cpp:12
+#, kde-format
+msgid "RGB"
+msgstr "РГБ"
+
+#: pigment/KoColorModelStandardIds.cpp:13
+#, kde-format
+msgid "XYZ"
+msgstr "XYZ"
+
+#: pigment/KoColorModelStandardIds.cpp:14
+#, kde-format
+msgid "L*a*b*"
+msgstr "L*a*b*"
+
+#: pigment/KoColorModelStandardIds.cpp:15
+#, kde-format
+msgid "CMYK"
+msgstr "ЦМИК"
+
+#: pigment/KoColorModelStandardIds.cpp:16
+#, kde-format
+msgid "Grayscale"
+msgstr "Нијансе сиве"
+
+#: pigment/KoColorModelStandardIds.cpp:17
+#, kde-format
+msgid "Grayscale (without transparency)"
+msgstr "Нијансе сиве (без провидности)"
+
+#: pigment/KoColorModelStandardIds.cpp:18
+#, kde-format
+msgid "YCbCr"
+msgstr "ИЦбЦр"
+
+#: pigment/KoColorModelStandardIds.cpp:20
+#, kde-format
+msgid "8 Bits"
+msgstr "8 бита"
+
+#: pigment/KoColorModelStandardIds.cpp:21
+#, kde-format
+msgid "16 Bits"
+msgstr "16 бита"
+
+#: pigment/KoColorModelStandardIds.cpp:22
+#, kde-format
+msgid "16 Bits Float"
+msgstr "16 бита, покретни зарез"
+
+#: pigment/KoColorModelStandardIds.cpp:23
+#, kde-format
+msgid "32 Bits Float"
+msgstr "32 бита, покретни зарез"
+
+#: pigment/KoColorModelStandardIds.cpp:24
+#, kde-format
+msgid "64 Bits Float"
+msgstr "64 бита, покретни зарез"
+
+#: pigment/KoCompositeOp.cpp:23 pigment/KoCompositeOpRegistry.cpp:24
+#, kde-format
+msgid "Arithmetic"
+msgstr "Аритметика"
+
+#: pigment/KoCompositeOp.cpp:27 pigment/KoCompositeOpRegistry.cpp:25
+#, kde-format
+msgid "Negative"
+msgstr "Негативно"
+
+#: pigment/KoCompositeOp.cpp:39 pigment/KoCompositeOpRegistry.cpp:25
+#, kde-format
+msgid "HSY"
+msgstr "HSY"
+
+#: pigment/KoCompositeOp.cpp:43 pigment/KoCompositeOpRegistry.cpp:26
+#, kde-format
+msgid "HSI"
+msgstr "HSI"
+
+#: pigment/KoCompositeOp.cpp:47 pigment/KoCompositeOpRegistry.cpp:26
+#, kde-format
+msgid "HSL"
+msgstr "HSL"
+
+#: pigment/KoCompositeOp.cpp:51 pigment/KoCompositeOpRegistry.cpp:26
+#, kde-format
+msgid "HSV"
+msgstr "HSV"
+
+#: pigment/KoCompositeOp.cpp:55 pigment/KoCompositeOpRegistry.cpp:25
+#, kde-format
+msgid "Mix"
+msgstr "Мешање"
+
+#: pigment/KoCompositeOpRegistry.cpp:32
+#, kde-format
+msgid "Inverse Subtract"
+msgstr "Обрнуто одузимање"
+
+#: pigment/KoCompositeOpRegistry.cpp:34
+#, kde-format
+msgid "Burn"
+msgstr "Потамњивање"
+
+#: pigment/KoCompositeOpRegistry.cpp:55
+#, kde-format
+msgid "Additive Subtractive"
+msgstr "Адитивно-субтрактивно"
+
+#: pigment/KoCompositeOpRegistry.cpp:64
+#, kde-format
+msgid "Alpha Darken"
+msgstr "Алфа потамњивање"
+
+#: pigment/KoCompositeOpRegistry.cpp:72
+#, kde-format
+msgid "Bumpmap"
+msgstr "Мапа рељефа"
+
+#: pigment/KoCompositeOpRegistry.cpp:73
+#, kde-format
+msgid "Combine Normal Map"
+msgstr "Споји мапу нормала"
+
+#: pigment/resources/KoStopGradient.cpp:417
+#, kde-format
+msgid "SVG Gradient"
+msgstr "СВГ прелив"
+
+#: rdf/InsertSemanticObjectReferenceAction.cpp:40
+#, kde-format
+msgid "Select the object you want to reference"
+msgstr "Изаберите објекат на који ће референца упућивати"
+
+#: rdf/KoDocumentRdf.cpp:594
+#, kde-format
+msgid "Reference"
+msgstr "Референца"
+
+#: rdf/KoDocumentRdfEditWidget.cpp:238
+#, kde-format
+msgid "Set For All Existing"
+msgstr "Постави за све постојеће"
+
+#: rdf/KoDocumentRdfEditWidget.cpp:300
+#, kde-format
+msgctxt "statement is an Rdf related term"
+msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
+msgid_plural ""
+"<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
+msgstr[0] "<qt>Измене ће бити изгубљене.<p>Остао је %1 лош исказ.</qt>"
+msgstr[1] "<qt>Измене ће бити изгубљене.<p>Остала су %1 лоша исказа.</qt>"
+msgstr[2] "<qt>Измене ће бити изгубљене.<p>Остало је %1 лоших исказа.</qt>"
+msgstr[3] "<qt>Измене ће бити изгубљене.<p>Остао је један лош исказ.</qt>"
+
+#: rdf/KoDocumentRdfEditWidget.cpp:303
+#, kde-format
+msgctxt "statement is an Rdf related term"
+msgid "Discard invalid statements?"
+msgstr "Одбацити лоше исказе?"
+
+#: rdf/KoDocumentRdfEditWidget.cpp:342
+#, kde-format
+msgid "Rdf"
+msgstr "РДФ"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: rdf/KoDocumentRdfEditWidget.ui:21
+#, kde-format
+msgid "Triples"
+msgstr "Тројке"
+
+#. i18n: ectx: property (text), widget (QPushButton, newStylesheet)
+#. i18n: ectx: property (text), widget (QPushButton, newTripleButton)
+#. i18n: ectx: property (text), widget (QPushButton, newNamespaceButton)
+#: rdf/KoDocumentRdfEditWidget.ui:39 rdf/KoDocumentRdfEditWidget.ui:84
+#: rdf/KoSemanticStylesheetsEditor.ui:77
+#, kde-format
+msgid "new"
+msgstr "Направи"
+
+#. i18n: ectx: property (text), widget (QPushButton, copyTripleButton)
+#: rdf/KoDocumentRdfEditWidget.ui:46
+#, kde-format
+msgid "copy"
+msgstr "Копирај"
+
+#. i18n: ectx: property (text), widget (QPushButton, deleteStylesheet)
+#. i18n: ectx: property (text), widget (QPushButton, deleteTripleButton)
+#. i18n: ectx: property (text), widget (QPushButton, deleteNamespaceButton)
+#: rdf/KoDocumentRdfEditWidget.ui:53 rdf/KoDocumentRdfEditWidget.ui:91
+#: rdf/KoSemanticStylesheetsEditor.ui:84
+#, kde-format
+msgid "delete"
+msgstr "Обриши"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: rdf/KoDocumentRdfEditWidget.ui:76
+#, kde-format
+msgid "Namespaces"
+msgstr "Именски простори"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
+#: rdf/KoDocumentRdfEditWidget.ui:123
+#, kde-format
+msgid "Prefix"
+msgstr "префикс"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_namespaceView)
+#: rdf/KoDocumentRdfEditWidget.ui:128
+#, kde-format
+msgid "Namespace"
+msgstr "именски простор"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
+#: rdf/KoDocumentRdfEditWidget.ui:137
+#, kde-format
+msgid "Semantic"
+msgstr "Семантика"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
+#: rdf/KoDocumentRdfEditWidget.ui:156
+#, kde-format
+msgid "SPARQL"
+msgstr "СПАРКЛ"
+
+#. i18n: ectx: property (plainText), widget (QTextEdit, m_sparqlQuery)
+#: rdf/KoDocumentRdfEditWidget.ui:172
+#, kde-format
+msgid ""
+"\n"
+"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
+"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
+"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
+"pkg#>\n"
+"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
+"\n"
+"            select ?s ?p ?o\n"
+"            where { ?s ?p ?o }"
+msgstr ""
+"\n"
+"            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
+"            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
+"            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
+"pkg#>\n"
+"            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
+"\n"
+"            select ?s ?p ?o\n"
+"            where { ?s ?p ?o }"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_sparqlExecute)
+#: rdf/KoDocumentRdfEditWidget.ui:181
+#, kde-format
+msgid "Execute"
+msgstr "Изврши"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_5)
+#: rdf/KoDocumentRdfEditWidget.ui:211
+#, kde-format
+msgid "Stylesheets"
+msgstr "Описи стилова"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: rdf/KoDocumentRdfEditWidget.ui:217
+#, kde-format
+msgid ""
+"Set the default stylesheet for Semantic objects in this document. New RDF "
+"objects will use this stylesheet automatically. The buttons allow you to set "
+"the stylesheet for all existing semantic objects to the new default "
+"stylesheet as well."
+msgstr ""
+"Поставите подразумевани опис стила за семантичке објекте у овом документу. "
+"Нови РДФ објекти ће аутоматски користити овај опис стила. Помоћу дугмади "
+"можете поставити нови подразумевани опис стила и за све постојеће семантичке "
+"објекте."
+
+#: rdf/KoRdfSemanticTreeWidgetItem.cpp:101
+#, kde-format
+msgid "Apply Stylesheet"
+msgstr "Примени опис стила"
+
+#: rdf/KoRdfSemanticTreeWidgetItem.cpp:103
+#: rdf/KoSemanticStylesheetsEditor.cpp:101
+#, kde-format
+msgid "System"
+msgstr "Системски"
+
+#: rdf/KoRdfSemanticTreeWidgetItem.cpp:110
+#: rdf/KoSemanticStylesheetsEditor.cpp:116
+#, kde-format
+msgid "User"
+msgstr "Кориснички"
+
+#: rdf/KoRdfSemanticTreeWidgetItem.cpp:121
+#, kde-format
+msgid "Reapply Current"
+msgstr "Поново примени текући"
+
+#: rdf/KoRdfSemanticTreeWidgetItem.cpp:124
+#, kde-format
+msgid "Disassociate"
+msgstr "Укини придруживање"
+
+#: rdf/KoRdfSemanticTreeWidgetItem.cpp:143
+#, kde-format
+msgid "Edit %1"
+msgstr "Уређивање: %1"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: rdf/KoSemanticStylesheetsEditor.ui:17
+#, kde-format
+msgid "Stylesheet Definition"
+msgstr "Дефиниција описа стила"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: rdf/KoSemanticStylesheetsEditor.ui:29
+#, kde-format
+msgid "Variables Available"
+msgstr "Доступне променљиве"
+
+#. i18n: ectx: property (text), widget (QTableWidget, variables)
+#: rdf/KoSemanticStylesheetsEditor.ui:62
+#, kde-format
+msgid "Description"
+msgstr "опис"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, stylesheets)
+#: rdf/KoSemanticStylesheetsEditor.ui:107
+#, kde-format
+msgid "Stylesheet Name"
+msgstr "име описа стила"
+
+#: rdf/KoSopranoTableModel.cpp:71
+#, kde-format
+msgid "Empty"
+msgstr "празно"
+
+#: rdf/KoSopranoTableModel.cpp:73 rdf/KoSopranoTableModelDelegate.cpp:28
+#, kde-format
+msgid "URI"
+msgstr "УРИ"
+
+#: rdf/KoSopranoTableModel.cpp:75 rdf/KoSopranoTableModelDelegate.cpp:29
+#, kde-format
+msgid "Literal"
+msgstr "литерал"
+
+#: rdf/KoSopranoTableModel.cpp:77 rdf/KoSopranoTableModelDelegate.cpp:30
+#, kde-format
+msgid "Blank"
+msgstr "празан чвор"
+
+#: rdf/KoSopranoTableModel.cpp:119
+#, kde-format
+msgid "Valid"
+msgstr "исправно"
+
+#: rdf/KoSopranoTableModel.cpp:121
+#, kde-format
+msgid "Subject"
+msgstr "субјекат"
+
+#: rdf/KoSopranoTableModel.cpp:123
+#, kde-format
+msgid "Predicate"
+msgstr "предикат"
+
+#: rdf/KoSopranoTableModel.cpp:125
+#, kde-format
+msgid "Object"
+msgstr "објекат"
+
+#: rdf/KoSopranoTableModel.cpp:127
+#, kde-format
+msgid "Obj Type"
+msgstr "тип објекта"
+
+#: rdf/KoSopranoTableModel.cpp:129
+#, kde-format
+msgid "DataType"
+msgstr "тип податка"
+
+#: rdf/KoSopranoTableModel.cpp:131
+#, kde-format
+msgid "Stored In"
+msgstr "складиштено у"
+
+#: store/KoEncryptedStore.cpp:383
+#, kde-format
+msgid ""
+"This document contains an unknown checksum. When you give a password it "
+"might not be verified."
+msgstr ""
+"Овај документ садржи непознату контролну суму. Лозинка коју унесете можда "
+"неће моћи да се провери."
+
+#: store/KoEncryptedStore.cpp:384
+#, kde-format
+msgctxt "@dialog:title"
+msgid "Warning"
+msgstr "Упозорење"
+
+#: store/KoEncryptedStore.cpp:408 store/KoEncryptedStore.cpp:437
+#: store/KoEncryptedStore.cpp:455
+#, kde-format
+msgid ""
+"This document contains an unknown encryption method. Some parts may be "
+"unreadable."
+msgstr ""
+"Овај документ садржи непознат метод шифровања. Неки делови можда неће бити "
+"читљиви."
+
+#: store/KoEncryptedStore.cpp:409 store/KoEncryptedStore.cpp:438
+#: store/KoEncryptedStore.cpp:456 store/KoEncryptedStore.cpp:479
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Warning"
+msgstr "Упозорење"
+
+#: store/KoEncryptedStore.cpp:478
+#, kde-format
+msgid ""
+"This document contains incomplete encryption data. Some parts may be "
+"unreadable."
+msgstr ""
+"Овај документ садржи непотпуне податке о шифровању. Неки делови можда неће "
+"бити читљиви."
+
+#: store/KoEncryptedStore.cpp:563
+#, kde-format
+msgid ""
+"The manifest file seems to be corrupted. It cannot be modified and the "
+"document will remain unreadable. Please try and save the document again to "
+"prevent losing your work."
+msgstr ""
+"Фајл манифеста је изгледа оштећен. Не може да се измени и документ ће остати "
+"нечитљив. Покушајте поново да сачувате документ како не бисте изгубили свој "
+"рад."
+
+#: store/KoEncryptedStore.cpp:614
+#, kde-format
+msgid ""
+"The manifest file cannot be written. The document will remain unreadable. "
+"Please try and save the document again to prevent losing your work."
+msgstr ""
+"Не могу да упишем фајл манифеста. Документ ће остати нечитљив. Покушајте "
+"поново да сачувате документ како не бисте изгубили свој рад."
+
+#: store/KoEncryptedStore.cpp:737
+#, kde-format
+msgid "Please enter the password to open this file."
+msgstr "Унесите лозинку да отворите овај фајл."
+
+#: store/KoEncryptedStore.cpp:943
+#, kde-format
+msgid "Please enter the password to encrypt the document with."
+msgstr "Унесите лозинку којом ће документ бити шифрован."
+
+#: store/KoEncryptedStore.cpp:958
+#, kde-format
+msgid "Do you want to save the password?"
+msgstr "Желите ли да сачувате лозинку?"
+
+#: store/KoNetAccess.cpp:89
+#, kde-format
+msgid "File '%1' is not readable"
+msgstr "Фајл „%1“ није читљив"
+
+#: store/KoNetAccess.cpp:372
+#, kde-format
+msgid "ERROR: Unknown protocol '%1'"
+msgstr "ГРЕШКА: непознат протокол „%1“"
+
+#: store/KoStore.cpp:152
+#, kde-format
+msgid "Calligra Storage"
+msgstr "Складиште Калигре"
+
+#: store/KoStore.cpp:152
+#, kde-format
+msgid "The directory mode is not supported for remote locations."
+msgstr "Режим фасцикле није подржан за удаљене локације."
+
+#: text/commands/ChangeListCommand.cpp:30
+#: text/commands/ChangeListCommand.cpp:78
+#: text/commands/ChangeListCommand.cpp:90
+msgctxt "(qtundo-format)"
+msgid "Change List"
+msgstr "Промени списак"
+
+#: text/commands/ChangeStylesMacroCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Change Styles"
+msgstr "Промени стилове"
+
+#: text/commands/ChangeTrackedDeleteCommand.cpp:263
+#, kde-format
+msgid "Delete"
+msgstr "Обриши"
+
+#: text/commands/ChangeTrackedDeleteCommand.cpp:318
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:89
+#: text/KoTextEditor_undo.cpp:175 text/KoTextEditor_undo.cpp:213
+#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+msgctxt "(qtundo-format)"
+msgid "Text"
+msgstr "Измени текст"
+
+#: text/commands/DeleteCommand.cpp:56
+msgctxt "(qtundo-format)"
+msgid "Delete"
+msgstr "Обриши"
+
+#: text/commands/DeleteTableColumnCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Delete Column"
+msgstr "Обриши колону"
+
+#: text/commands/DeleteTableRowCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Delete Row"
+msgstr "Обриши врсту"
+
+#: text/commands/InsertNoteCommand.cpp:20
+msgctxt "(qtundo-format)"
+msgid "Insert Footnote"
+msgstr "Уметни фусноту"
+
+#: text/commands/InsertNoteCommand.cpp:22
+msgctxt "(qtundo-format)"
+msgid "Insert Endnote"
+msgstr "Уметни завршну напомену"
+
+#: text/commands/InsertTableColumnCommand.cpp:25
+msgctxt "(qtundo-format)"
+msgid "Insert Column Right"
+msgstr "Уметни колону десно"
+
+#: text/commands/InsertTableColumnCommand.cpp:27
+msgctxt "(qtundo-format)"
+msgid "Insert Column Left"
+msgstr "Уметни колону лево"
+
+#: text/commands/InsertTableRowCommand.cpp:25
+msgctxt "(qtundo-format)"
+msgid "Insert Row Below"
+msgstr "Уметни врсту испод"
+
+#: text/commands/InsertTableRowCommand.cpp:27
+msgctxt "(qtundo-format)"
+msgid "Insert Row Above"
+msgstr "Уметни врсту изнад"
+
+#: text/commands/ListItemNumberingCommand.cpp:22
+msgctxt "(qtundo-format)"
+msgid "Change List Numbering"
+msgstr "Промени нумерисање списка"
+
+#: text/commands/NewSectionCommand.cpp:22
+msgctxt "(qtundo-format)"
+msgid "New Section"
+msgstr "Направи нови одељак"
+
+#: text/commands/ParagraphFormattingCommand.cpp:82
+msgctxt "(qtundo-format)"
+msgid "Direct Paragraph Formatting"
+msgstr "Непосредно форматирај пасус"
+
+#: text/commands/RenameSectionCommand.cpp:20
+msgctxt "(qtundo-format)"
+msgid "Rename Section"
+msgstr "Преименуј одељак"
+
+#: text/commands/ResizeTableCommand.cpp:30
+msgctxt "(qtundo-format)"
+msgid "Adjust Column Width"
+msgstr "Подеси ширину колоне"
+
+#: text/commands/ResizeTableCommand.cpp:32
+msgctxt "(qtundo-format)"
+msgid "Adjust Row Height"
+msgstr "Подеси висину врсте"
+
+#: text/commands/SplitSectionsCommand.cpp:24
+msgctxt "(qtundo-format)"
+msgid "Split sections startings"
+msgstr "Раздвој почетке одељака"
+
+#: text/commands/SplitSectionsCommand.cpp:26
+msgctxt "(qtundo-format)"
+msgid "Split sections endings"
+msgstr "Раздвој завршетке одељака"
+
+#: text/commands/TextPasteCommand.cpp:53
+msgctxt "(qtundo-format)"
+msgid "Paste As Text"
+msgstr "Налепи као текст"
+
+#: text/commands/TextPasteCommand.cpp:55
+msgctxt "(qtundo-format)"
+msgid "Paste"
+msgstr "Налепи"
+
+#: text/InsertTextLocator.cpp:13
+#, kde-format
+msgid "Index Reference"
+msgstr "Референца индекса"
+
+#: text/InsertTextReferenceAction.cpp:22 text/InsertTextReferenceAction.cpp:50
+#, kde-format
+msgid "Text Reference"
+msgstr "Текстуална референца"
+
+#: text/InsertTextReferenceAction.cpp:31
+#, kde-format
+msgid "Please create an index to reference first."
+msgstr "Прво направите индекс на који ће референца упућивати."
+
+#: text/InsertTextReferenceAction.cpp:40
+#, kde-format
+msgid "Select the index you want to reference"
+msgstr "Изаберите индекс на који ће референца упућивати"
+
+#: text/KoFindStrategy.cpp:55
+#, kde-format
+msgid "Found 1 match"
+msgid_plural "Found %1 matches"
+msgstr[0] "Нађено је %1 поклапање"
+msgstr[1] "Нађена су %1 поклапања"
+msgstr[2] "Нађено је %1 поклапања"
+msgstr[3] "Нађено је једно поклапање"
+
+#: text/KoFindStrategy.cpp:55
+#, kde-format
+msgid "Found no match"
+msgstr "Није нађено ниједно поклапање"
+
+#: text/KoReplaceStrategy.cpp:43
+#, kde-format
+msgid ""
+"Found no match\n"
+"\n"
+"No text was replaced"
+msgstr ""
+"Није нађено ниједно поклапање\n"
+"\n"
+"Ниједан текст није замењен"
+
+#: text/KoReplaceStrategy.cpp:45
+#, kde-format
+msgid "1 replacement made"
+msgid_plural "%1 replacements made"
+msgstr[0] "Извршена је %1 замена"
+msgstr[1] "Извршене су %1 замене"
+msgstr[2] "Извршено је %1 замена"
+msgstr[3] "Извршена је једна замена"
+
+#: text/KoReplaceStrategy.cpp:57
+#, kde-format
+msgid "Replace %1 with %2?"
+msgstr "Заменити „%1“ са „%2“?"
+
+#: text/KoSectionModel.cpp:87
+#, kde-format
+msgctxt "new numbered section name"
+msgid "New section %1"
+msgstr "Нови одељак %1"
+
+#: text/KoText.cpp:19
+#, kde-format
+msgctxt "Underline Style"
+msgid "None"
+msgstr "Никакво"
+
+#: text/KoText.cpp:20
+#, kde-format
+msgctxt "Underline Style"
+msgid "Single"
+msgstr "Једноструко"
+
+#: text/KoText.cpp:21
+#, kde-format
+msgctxt "Underline Style"
+msgid "Double"
+msgstr "Двоструко"
+
+#: text/KoTextEditor.cpp:182 text/KoTextEditor.cpp:1482
+#: text/KoTextEditor.cpp:1484
+msgctxt "(qtundo-format)"
+msgid "New Paragraph"
+msgstr "Направи нови пасус"
+
+#: text/KoTextEditor.cpp:476
+msgctxt "(qtundo-format)"
+msgid "Add Bookmark"
+msgstr "Додај обележивач"
+
+#: text/KoTextEditor.cpp:491
+msgctxt "(qtundo-format)"
+msgid "Add Annotation"
+msgstr "Додај тумачење"
+
+#: text/KoTextEditor.cpp:515
+msgctxt "(qtundo-format)"
+msgid "Insert Index"
+msgstr "Уметни индекс"
+
+#: text/KoTextEditor.cpp:541
+msgctxt "(qtundo-format)"
+msgid "Insert Variable"
+msgstr "Уметни променљиву"
+
+#: text/KoTextEditor.cpp:605
+msgctxt "(qtundo-format)"
+msgid "Insert Break"
+msgstr "Уметни прелом"
+
+#: text/KoTextEditor.cpp:913 text/KoTextEditor.cpp:915
+#: text/KoTextEditor.cpp:930
+msgctxt "(qtundo-format)"
+msgid "Insert Table"
+msgstr "Уметни табелу"
+
+#: text/KoTextEditor.cpp:1070
+msgctxt "(qtundo-format)"
+msgid "Merge Cells"
+msgstr "Стопи ћелије"
+
+#: text/KoTextEditor.cpp:1087
+msgctxt "(qtundo-format)"
+msgid "Split Cells"
+msgstr "Раздвој ћелије"
+
+#: text/KoTextEditor.cpp:1113
+msgctxt "(qtundo-format)"
+msgid "Adjust Table Width"
+msgstr "Подеси ширину табеле"
+
+#: text/KoTextEditor.cpp:1129
+msgctxt "(qtundo-format)"
+msgid "Change Border Formatting"
+msgstr "Промени форматирање ивица"
+
+#: text/KoTextEditor.cpp:1178 text/KoTextEditor.cpp:1180
+#: text/KoTextEditor.cpp:1198
+msgctxt "(qtundo-format)"
+msgid "Insert Table Of Contents"
+msgstr "Уметни садржај"
+
+#: text/KoTextEditor.cpp:1237
+msgctxt "(qtundo-format)"
+msgid "Modify Table Of Contents"
+msgstr "Измени садржај"
+
+#: text/KoTextEditor.cpp:1254 text/KoTextEditor.cpp:1256
+#: text/KoTextEditor.cpp:1275
+msgctxt "(qtundo-format)"
+msgid "Insert Bibliography"
+msgstr "Уметни литературу"
+
+#: text/KoTextEditor.cpp:1312 text/KoTextEditor.cpp:1314
+msgctxt "(qtundo-format)"
+msgid "Add Citation"
+msgstr "Додај навод"
+
+#: text/KoTextEditor.cpp:1341 text/KoTextEditor.cpp:1343
+#: text/KoTextEditor.cpp:1381
+msgctxt "(qtundo-format)"
+msgid "Typing"
+msgstr "Унеси текст"
+
+#: text/KoTextEditor_format.cpp:57
+msgctxt "(qtundo-format)"
+msgid "Bold"
+msgstr "Подебљај"
+
+#: text/KoTextEditor_format.cpp:70
+msgctxt "(qtundo-format)"
+msgid "Italic"
+msgstr "Постави курзив"
+
+#: text/KoTextEditor_format.cpp:83
+msgctxt "(qtundo-format)"
+msgid "Underline"
+msgstr "Подвуци"
+
+#: text/KoTextEditor_format.cpp:102
+msgctxt "(qtundo-format)"
+msgid "Strike Out"
+msgstr "Прецртај"
+
+#: text/KoTextEditor_format.cpp:139 text/KoTextEditor_format.cpp:140
+msgctxt "(qtundo-format)"
+msgid "Change Alignment"
+msgstr "Промени поравнање"
+
+#: text/KoTextEditor_format.cpp:157
+msgctxt "(qtundo-format)"
+msgid "Set Vertical Alignment"
+msgstr "Постави усправно поравнање"
+
+#: text/KoTextEditor_format.cpp:192 text/KoTextEditor_format.cpp:193
+msgctxt "(qtundo-format)"
+msgid "Decrease Indent"
+msgstr "Смањи увлачење"
+
+#: text/KoTextEditor_format.cpp:229 text/KoTextEditor_format.cpp:230
+msgctxt "(qtundo-format)"
+msgid "Increase Indent"
+msgstr "Повећај увлачење"
+
+#: text/KoTextEditor_format.cpp:271 text/KoTextEditor_format.cpp:273
+msgctxt "(qtundo-format)"
+msgid "Decrease font size"
+msgstr "Смањи величину фонта"
+
+#: text/KoTextEditor_format.cpp:284 text/KoTextEditor_format.cpp:286
+msgctxt "(qtundo-format)"
+msgid "Increase font size"
+msgstr "Повећај величину фонта"
+
+#: text/KoTextEditor_format.cpp:297
+msgctxt "(qtundo-format)"
+msgid "Set Font"
+msgstr "Постави фонт"
+
+#: text/KoTextEditor_format.cpp:311
+msgctxt "(qtundo-format)"
+msgid "Set Font Size"
+msgstr "Постави величину фонта"
+
+#: text/KoTextEditor_format.cpp:324
+msgctxt "(qtundo-format)"
+msgid "Set Background Color"
+msgstr "Постави боју позадине"
+
+#: text/KoTextEditor_format.cpp:337
+msgctxt "(qtundo-format)"
+msgid "Set Text Color"
+msgstr "Постави боју текста"
+
+#: text/KoTextEditor_format.cpp:365 text/KoTextEditor_format.cpp:404
+msgctxt "(qtundo-format)"
+msgid "Set Character Style"
+msgstr "Постави стил знакова"
+
+#: text/KoTextEditor_format.cpp:470
+msgctxt "(qtundo-format)"
+msgid "Set Paragraph Style"
+msgstr "Постави стил пасуса"
+
+#: text/KoTextEditor_format.cpp:532
+msgctxt "(qtundo-format)"
+msgid "Formatting"
+msgstr "Форматирај"
+
+#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+msgctxt "(qtundo-format)"
+msgid "Format"
+msgstr "Форматирај"
+
+#: widgets/KoColorPopupAction.cpp:82
+#, kde-format
+msgid "Opacity"
+msgstr "Непрозирност"
+
+#: widgets/KoColorSetWidget.cpp:150
+#, kde-format
+msgid "Recent:"
+msgstr "Недавне:"
+
+#: widgets/KoColorSetWidget.cpp:163
+#, kde-format
+msgid "Add / Remove Colors..."
+msgstr "Додај/уклони боје..."
+
+#: widgets/KoConfigAuthorPage.cpp:50
+#, kde-format
+msgid "Add new author profile (starts out as a copy of current)"
+msgstr "Додај нови профил аутора (почиње као копија текућег)"
+
+#: widgets/KoConfigAuthorPage.cpp:54
+#, kde-format
+msgid "Delete the author profile"
+msgstr "Обриши профил аутора"
+
+#: widgets/KoConfigAuthorPage.cpp:128
+#, kde-format
+msgid "Name (not duplicate or blank name):"
+msgstr "Име (не сме бити празно ни већ заузето):"
+
+#: widgets/KoConfigAuthorPage.cpp:128
+#, kde-format
+msgid "Name of Profile"
+msgstr "Име профила"
+
+#. i18n: ectx: property (text), widget (QLabel, fullNameLabel)
+#: widgets/KoConfigAuthorPage.ui:20 widgets/koDocumentInfoAuthorWidget.ui:14
+#, kde-format
+msgid "Name:"
+msgstr "Име:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblInitialsDesc)
+#: widgets/KoConfigAuthorPage.ui:40 widgets/koDocumentInfoAuthorWidget.ui:24
+#, kde-format
+msgid "Initials:"
+msgstr "Иницијали:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblTitleDesc)
+#: widgets/KoConfigAuthorPage.ui:63 widgets/koDocumentInfoAuthorWidget.ui:34
+#, kde-format
+msgid "Title:"
+msgstr "Титула:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblPositionDesc)
+#: widgets/KoConfigAuthorPage.ui:79 widgets/koDocumentInfoAuthorWidget.ui:44
+#, kde-format
+msgid "Position:"
+msgstr "Положај:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblCompanyDesc)
+#: widgets/KoConfigAuthorPage.ui:95 widgets/koDocumentInfoAuthorWidget.ui:54
+#, kde-format
+msgid "Company:"
+msgstr "Фирма:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblEmailDesc)
+#: widgets/KoConfigAuthorPage.ui:111 widgets/koDocumentInfoAuthorWidget.ui:61
+#, kde-format
+msgid "Email:"
+msgstr "Е‑пошта:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblPhoneHome)
+#: widgets/KoConfigAuthorPage.ui:127 widgets/koDocumentInfoAuthorWidget.ui:68
+#, kde-format
+msgid "Telephone (home):"
+msgstr "Телефон (кућа):"
+
+#. i18n: ectx: property (text), widget (QLabel, lblPhoneWork)
+#: widgets/KoConfigAuthorPage.ui:143 widgets/koDocumentInfoAuthorWidget.ui:75
+#, kde-format
+msgid "Telephone (work):"
+msgstr "Телефон (посао):"
+
+#. i18n: ectx: property (text), widget (QLabel, lblFaxDesc)
+#: widgets/KoConfigAuthorPage.ui:159 widgets/koDocumentInfoAuthorWidget.ui:82
+#, kde-format
+msgid "Fax:"
+msgstr "Факс:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblStreetDesc)
+#: widgets/KoConfigAuthorPage.ui:175 widgets/koDocumentInfoAuthorWidget.ui:89
+#, kde-format
+msgid "Street:"
+msgstr "Улица:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblPostalDesc)
+#: widgets/KoConfigAuthorPage.ui:191 widgets/koDocumentInfoAuthorWidget.ui:96
+#, kde-format
+msgid "Postal code:"
+msgstr "Поштански број:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblCityDesc)
+#: widgets/KoConfigAuthorPage.ui:207 widgets/koDocumentInfoAuthorWidget.ui:103
+#, kde-format
+msgid "City:"
+msgstr "Град:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblCountryDesc)
+#: widgets/KoConfigAuthorPage.ui:223 widgets/koDocumentInfoAuthorWidget.ui:110
+#, kde-format
+msgid "Country:"
+msgstr "Држава:"
+
+#: widgets/KoCsvImportDialog.cpp:86
+#, kde-format
+msgid "Import Data"
+msgstr "Увоз података"
+
+#: widgets/KoCsvImportDialog.cpp:179 widgets/KoCsvImportDialog.cpp:467
+#: widgets/KoCsvImportDialog.cpp:490
+#, kde-format
+msgid "Generic"
+msgstr "Опште"
+
+#: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
+#: widgets/KoModeBox.cpp:498
+#, kde-format
+msgid "Text"
+msgstr "Текст"
+
+#: widgets/KoCsvImportDialog.cpp:183 widgets/KoCsvImportDialog.cpp:494
+#, kde-format
+msgid "Date"
+msgstr "Датум"
+
+#: widgets/KoCsvImportDialog.cpp:185 widgets/KoCsvImportDialog.cpp:496
+#, kde-format
+msgid "Currency"
+msgstr "Валута"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_comboQuote)
+#: widgets/KoCsvImportDialog.cpp:187 widgets/KoCsvImportDialog.cpp:498
+#: widgets/KoCsvImportDialog.cpp:600 widgets/KoCsvImportDialog.ui:222
+#, kde-format
+msgid "None"
+msgstr "Ниједан"
+
+#: widgets/KoCsvImportDialog.cpp:625
+#, kde-format
+msgid ""
+"Please check the ranges you specified. The start value must be lower than "
+"the end value."
+msgstr ""
+"Проверите опсеге које сте навели. Почетна вредност мора бити мања од крајње."
+
+#. i18n: ectx: attribute (title), widget (QWidget, m_dataTab)
+#: widgets/KoCsvImportDialog.ui:52
+#, kde-format
+msgid "Data"
+msgstr "Подаци"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_firstRowHeader)
+#: widgets/KoCsvImportDialog.ui:64
+#, kde-format
+msgid "First row contains headers"
+msgstr "Прва врста садржи заглавља"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_firstColHeader)
+#: widgets/KoCsvImportDialog.ui:77
+#, kde-format
+msgid "First column contains headers"
+msgstr "Прва колона садржи заглавља"
+
+#. i18n: ectx: attribute (title), widget (QWidget, m_formatTab)
+#: widgets/KoCsvImportDialog.ui:101
+#, kde-format
+msgid "Format"
+msgstr "Формат"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_delimiterBox)
+#: widgets/KoCsvImportDialog.ui:113
+#, kde-format
+msgid "Delimiter"
+msgstr "Раздвајач"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_radioComma)
+#: widgets/KoCsvImportDialog.ui:119
+#, kde-format
+msgid "Comma"
+msgstr "Запета"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_radioSemicolon)
+#: widgets/KoCsvImportDialog.ui:129
+#, kde-format
+msgid "Semicolon"
+msgstr "Тачка-запета"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_radioOther)
+#: widgets/KoCsvImportDialog.ui:136
+#, kde-format
+msgid "Other"
+msgstr "Друго"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_radioTab)
+#: widgets/KoCsvImportDialog.ui:143
+#, kde-format
+msgid "Tabulator"
+msgstr "Табулатор"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_radioSpace)
+#: widgets/KoCsvImportDialog.ui:150
+#, kde-format
+msgid "Space"
+msgstr "Размак"
+
+#. i18n: ectx: property (text), widget (QLabel, label2)
+#: widgets/KoCsvImportDialog.ui:195
+#, kde-format
+msgid "Text&quote:"
+msgstr "&Наводник за текст:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_comboQuote)
+#: widgets/KoCsvImportDialog.ui:212
+#, kde-format
+msgid "\""
+msgstr "\""
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_comboQuote)
+#: widgets/KoCsvImportDialog.ui:217
+#, kde-format
+msgid "'"
+msgstr "'"
+
+#. i18n: ectx: property (text), widget (QLabel, label3)
+#: widgets/KoCsvImportDialog.ui:246
+#, kde-format
+msgid "Decimal symbol:"
+msgstr "Децимални симбол:"
+
+#. i18n: ectx: property (text), widget (QLabel, label4)
+#: widgets/KoCsvImportDialog.ui:275
+#, kde-format
+msgid "Thousands separator:"
+msgstr "Раздвајач хиљада:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_ignoreDuplicates)
+#: widgets/KoCsvImportDialog.ui:320
+#, kde-format
+msgid "Ignore duplicate delimiters"
+msgstr "Игнориши вишеструке раздвајаче"
+
+#. i18n: ectx: property (text), widget (QLabel, label1)
+#: widgets/KoCsvImportDialog.ui:327
+#, kde-format
+msgid "&Format:"
+msgstr "&Формат:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, m_rangesTab)
+#: widgets/KoCsvImportDialog.ui:341
+#, kde-format
+msgid "Ranges"
+msgstr "Опсези"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_updateButton)
+#: widgets/KoCsvImportDialog.ui:347
+#, kde-format
+msgid "Update"
+msgstr "Ажурирај"
+
+#. i18n: ectx: property (text), widget (QLabel, TextLabel3_2)
+#: widgets/KoCsvImportDialog.ui:414
+#, kde-format
+msgid "Import columns:"
+msgstr "Увези колоне:"
+
+#. i18n: ectx: property (text), widget (QLabel, TextLabel3)
+#: widgets/KoCsvImportDialog.ui:433
+#, kde-format
+msgid "Import lines:"
+msgstr "Увези врсте:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: widgets/KoCsvImportDialog.ui:443 widgets/KoCsvImportDialog.ui:466
+#, kde-format
+msgid "to"
+msgstr "до"
+
+#: widgets/KoDialog.cpp:256
+#, kde-format
+msgid "&Try"
+msgstr "&Испробај"
+
+#: widgets/KoDialog.cpp:459
+#, kde-format
+msgid "modified"
+msgstr "измењено"
+
+#: widgets/KoDialog.cpp:468
+#, kde-format
+msgctxt "Document/application separator in titlebar"
+msgid " – "
+msgstr " — "
+
+#: widgets/KoDialog.cpp:823
+#, kde-format
+msgid "&Details"
+msgstr "&Детаљи"
+
+#: widgets/KoDialog.cpp:971
+#, kde-format
+msgid "Get help..."
+msgstr "Потражи помоћ..."
+
+#: widgets/KoDockWidgetTitleBar.cpp:54
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Float Docker"
+msgstr "Одвоји сидриште"
+
+#: widgets/KoDockWidgetTitleBar.cpp:61
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close Docker"
+msgstr "Затвори сидриште"
+
+#: widgets/KoDockWidgetTitleBar.cpp:71
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Collapse Docker"
+msgstr "Сажми сидриште"
+
+#: widgets/KoDockWidgetTitleBar.cpp:80
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Lock Docker"
+msgstr "Закључај сидриште"
+
+#. i18n: ectx: property (text), widget (QPushButton, pbEncrypt)
+#: widgets/koDocumentInfoAboutWidget.ui:23 widgets/KoDocumentInfoDlg.cpp:217
+#: widgets/KoDocumentInfoDlg.cpp:312
+#, kde-format
+msgid "&Encrypt"
+msgstr "&Шифруј"
+
+#. i18n: ectx: property (text), widget (QLabel, lblKeywordsDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:64
+#, kde-format
+msgid "Keywords:"
+msgstr "Кључне речи:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblSubjectDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:111
+#, kde-format
+msgid "Subject:"
+msgstr "Тема:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblLastPrintedDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:124
+#, kde-format
+msgid "Last printed:"
+msgstr "Последње штампано:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblEditingDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:158
+#, kde-format
+msgid "Total editing time:"
+msgstr "Укупно време уређивања:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblEncryptedDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:178
+#, kde-format
+msgid "Encryption:"
+msgstr "Шифровање:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblTitleDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:188
+#, kde-format
+msgctxt "Document title"
+msgid "Title:"
+msgstr "Наслов:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblRevisionDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:201
+#, kde-format
+msgid "Revision number:"
+msgstr "Број ревизије:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblModifiedDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:211
+#, kde-format
+msgid "Modified:"
+msgstr "Измењено:"
+
+#. i18n: ectx: property (text), widget (QLabel, lbCommentsDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:231
+#, kde-format
+msgid "Comments:"
+msgstr "Коментари:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblCreatedDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:251
+#, kde-format
+msgid "Created:"
+msgstr "Направљено:"
+
+#. i18n: ectx: property (text), widget (QLabel, filePathInfoLabel)
+#: widgets/koDocumentInfoAboutWidget.ui:261
+#, kde-format
+msgid "Path:"
+msgstr "Путања:"
+
+#. i18n: ectx: property (text), widget (QPushButton, pbReset)
+#: widgets/koDocumentInfoAboutWidget.ui:280
+#, kde-format
+msgid "&Reset"
+msgstr "&Ресетуј"
+
+#. i18n: ectx: property (text), widget (QLabel, lbLanguageDesc)
+#: widgets/koDocumentInfoAboutWidget.ui:297
+#, kde-format
+msgid "Language:"
+msgstr "Језик:"
+
+#: widgets/KoDocumentInfoDlg.cpp:98 widgets/KoDocumentInfoDlg.cpp:99
+#, kde-format
+msgid "General"
+msgstr "Опште"
+
+#: widgets/KoDocumentInfoDlg.cpp:122
+#, kde-format
+msgid "Last saved by"
+msgstr "Последњи сачувао"
+
+#: widgets/KoDocumentInfoDlg.cpp:171
+#, kde-format
+msgid "Use ';' (Example: Office;KDE;Calligra)"
+msgstr "Користите „;“ (пример: канцеларија;КДЕ;Калигра)"
+
+#: widgets/KoDocumentInfoDlg.cpp:201 widgets/KoDocumentInfoDlg.cpp:297
+#, kde-format
+msgid "This document will be decrypted"
+msgstr "Овај документ ће бити дешифрован"
+
+#: widgets/KoDocumentInfoDlg.cpp:203 widgets/KoDocumentInfoDlg.cpp:299
+#, kde-format
+msgid "Do not decrypt"
+msgstr "Не дешифруј"
+
+#: widgets/KoDocumentInfoDlg.cpp:205 widgets/KoDocumentInfoDlg.cpp:301
+#, kde-format
+msgid "This document is encrypted"
+msgstr "Овај документ је шифрован"
+
+#: widgets/KoDocumentInfoDlg.cpp:207 widgets/KoDocumentInfoDlg.cpp:303
+#, kde-format
+msgid "D&ecrypt"
+msgstr "&Дешифруј"
+
+#: widgets/KoDocumentInfoDlg.cpp:211 widgets/KoDocumentInfoDlg.cpp:306
+#, kde-format
+msgid "This document will be encrypted."
+msgstr "Овај документ ће бити шифрован."
+
+#: widgets/KoDocumentInfoDlg.cpp:213 widgets/KoDocumentInfoDlg.cpp:308
+#, kde-format
+msgid "Do not encrypt"
+msgstr "Не шифруј"
+
+#: widgets/KoDocumentInfoDlg.cpp:215 widgets/KoDocumentInfoDlg.cpp:310
+#, kde-format
+msgid "This document is not encrypted"
+msgstr "Овај документ није шифрован"
+
+#: widgets/KoDocumentInfoDlg.cpp:221
+#, kde-format
+msgid "This document does not support encryption"
+msgstr "Овај документ не подржава шифровање"
+
+#: widgets/KoDocumentInfoDlg.cpp:231
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Not set"
+msgstr "Није постављено"
+
+#: widgets/KoDocumentInfoDlg.cpp:274 widgets/KoDocumentInfoDlg.cpp:280
+#, kde-format
+msgctxt "list separator"
+msgid ", "
+msgstr ", "
+
+#: widgets/KoDocumentInfoDlg.cpp:333
+#, kde-format
+msgid ""
+"<qt>Decrypting the document will remove the password protection from it."
+"<p>Do you still want to decrypt the file?</qt>"
+msgstr ""
+"<qt>Дешифровањем документа уклања се његова заштита лозинком.<p>Желите ли и "
+"даље да дешифрујете фајл?</qt>"
+
+#: widgets/KoDocumentInfoDlg.cpp:335
+#, kde-format
+msgid "Confirm Decrypt"
+msgstr "Потврда дешифровања"
+
+#: widgets/KoDocumentInfoDlg.cpp:336
+#, kde-format
+msgid "Decrypt"
+msgstr "Дешифруј"
+
+#: widgets/KoDocumentInfoDlg.cpp:345
+#, kde-format
+msgid ""
+"<qt>Your document could not be saved automatically.<p>To complete the "
+"decryption, please save the document.</qt>"
+msgstr ""
+"<qt>Не могу аутоматски да сачувам ваш документ.<p>Да бисте довршили "
+"дешифровање, сачувајте документ.</qt>"
+
+#: widgets/KoDocumentInfoDlg.cpp:347 widgets/KoDocumentInfoDlg.cpp:354
+#: widgets/KoDocumentInfoDlg.cpp:389 widgets/KoDocumentInfoDlg.cpp:397
+#, kde-format
+msgid "Save Document"
+msgstr "Уписивање документа"
+
+#: widgets/KoDocumentInfoDlg.cpp:352
+#, kde-format
+msgid ""
+"<qt>To complete the decryption the document needs to be saved.<p>Do you want "
+"to save the document now?</qt>"
+msgstr ""
+"<qt>Да би се дешифровање довршило, документ мора да се сачува.<p>Желите ли "
+"сада да сачувате документ?</qt>"
+
+#: widgets/KoDocumentInfoDlg.cpp:371
+#, kde-format
+msgid ""
+"<qt>The document is currently saved as %1. The document needs to be changed "
+"to <b>OASIS OpenDocument</b> to be encrypted.<p>Do you want to change the "
+"file to OASIS OpenDocument?</qt>"
+msgstr ""
+"<qt>Документ је тренутно сачуван као %1. Да би могао да се шифрује, мора да "
+"се пребаци у формат <b>отвореног документа (Оејзис)</b>.<p>Желите ли да "
+"пребаците фајл у формат отвореног документа (Оејзис)?</qt>"
+
+#: widgets/KoDocumentInfoDlg.cpp:374
+#, kde-format
+msgid "Change Filetype"
+msgstr "Промена типа фајла"
+
+#: widgets/KoDocumentInfoDlg.cpp:375
+#, kde-format
+msgid "Change"
+msgstr "Промени"
+
+#: widgets/KoDocumentInfoDlg.cpp:387
+#, kde-format
+msgid ""
+"<qt>Your document could not be saved automatically.<p>To complete the "
+"encryption, please save the document.</qt>"
+msgstr ""
+"<qt>Не могу аутоматски да сачувам ваш документ.<p>Да бисте довршили "
+"шифровање, сачувајте документ.</qt>"
+
+#: widgets/KoDocumentInfoDlg.cpp:395
+#, kde-format
+msgid ""
+"<qt>The document has been changed since it was opened. To complete the "
+"encryption the document needs to be saved.<p>Do you want to save the "
+"document now?</qt>"
+msgstr ""
+"<qt>Документ је измењен откако је отворен. Да би се шифровање довршило, "
+"документ мора да се сачува.<p>Желите ли сада да сачувате документ?</qt>"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, add)
+#: widgets/KoEditColorSet.ui:45
+#, kde-format
+msgid "Add"
+msgstr "Додај"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, remove)
+#: widgets/KoEditColorSet.ui:55
+#, kde-format
+msgid "Remove"
+msgstr "Уклони"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, open)
+#: widgets/KoEditColorSet.ui:65
+#, kde-format
+msgid "Open palette"
+msgstr "Отвори палету"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, save)
+#: widgets/KoEditColorSet.ui:75
+#, kde-format
+msgid "Save palette"
+msgstr "Сачувај палету"
+
+#: widgets/KoEditColorSetDialog.cpp:146
+#, kde-format
+msgid "Add Color To Palette"
+msgstr "Додавање боје у палету"
+
+#: widgets/KoEditColorSetDialog.cpp:146
+#, kde-format
+msgid "Color name:"
+msgstr "Име боје:"
+
+#: widgets/KoEditColorSetDialog.cpp:174
+#, kde-format
+msgid "Gimp Color Palette (*.gpl)"
+msgstr "Палета боја Гимпа (*.gpl)"
+
+#: widgets/KoEditColorSetDialog.cpp:187
+#, kde-format
+msgid "Cannot write to palette file %1. Maybe it is read-only. "
+msgstr "Не могу да пишем у фајл палете %1. Можда је само‑за‑читање. "
+
+#: widgets/KoEditColorSetDialog.cpp:187
+#, kde-format
+msgid "Palette"
+msgstr "Палета"
+
+#: widgets/KoEditColorSetDialog.cpp:201
+#, kde-format
+msgid "Add/Remove Colors"
+msgstr "Додавање и уклањање боја"
+
+#: widgets/KoFillConfigWidget.cpp:147
+#, kde-format
+msgctxt "No stroke or fill"
+msgid "None"
+msgstr "Ништа"
+
+#: widgets/KoFillConfigWidget.cpp:155
+#, kde-format
+msgctxt "Solid color stroke or fill"
+msgid "Solid"
+msgstr "Пуна боја"
+
+#: widgets/KoFillConfigWidget.cpp:163
+#, kde-format
+msgid "Gradient"
+msgstr "Прелив"
+
+#: widgets/KoFillConfigWidget.cpp:171
+#, kde-format
+msgid "Pattern"
+msgstr "Образац"
+
+#: widgets/KoFillConfigWidget.cpp:185
+#, kde-format
+msgid "Change the filling color"
+msgstr "Промени боју попуне"
+
+#: widgets/KoFillConfigWidget.cpp:196
+#, kde-format
+msgid "Change the filling gradient"
+msgstr "Промени прелив попуне"
+
+#: widgets/KoFillConfigWidget.cpp:203
+#, kde-format
+msgid "Change the filling pattern"
+msgstr "Промени образац попуне"
+
+#: widgets/KoGradientEditWidget.cpp:148
+#, kde-format
+msgid "Target:"
+msgstr "Циљ:"
+
+#: widgets/KoGradientEditWidget.cpp:151
+#, kde-format
+msgid "Fill"
+msgstr "попуна"
+
+#: widgets/KoGradientEditWidget.cpp:157
+#, kde-format
+msgctxt "Linear gradient type"
+msgid "Linear"
+msgstr "линеарни"
+
+#: widgets/KoGradientEditWidget.cpp:158
+#, kde-format
+msgctxt "Radial gradient type"
+msgid "Radial"
+msgstr "радијални"
+
+#: widgets/KoGradientEditWidget.cpp:159
+#, kde-format
+msgctxt "Conical gradient type"
+msgid "Conical"
+msgstr "конусни"
+
+#: widgets/KoGradientEditWidget.cpp:162
+#, kde-format
+msgid "Repeat:"
+msgstr "Понављање:"
+
+#: widgets/KoGradientEditWidget.cpp:164
+#, kde-format
+msgctxt "No gradient spread"
+msgid "None"
+msgstr "ништа"
+
+#: widgets/KoGradientEditWidget.cpp:165
+#, kde-format
+msgid "Reflect"
+msgstr "пресликавање"
+
+#: widgets/KoGradientEditWidget.cpp:166
+#, kde-format
+msgid "Repeat"
+msgstr "понављање"
+
+#: widgets/KoGradientEditWidget.cpp:169
+#, kde-format
+msgid "Overall opacity:"
+msgstr "Укупна непрозирност:"
+
+#: widgets/KoGradientEditWidget.cpp:174
+#, kde-format
+msgid "Color stop:"
+msgstr "Тачка боје:"
+
+#: widgets/KoGradientEditWidget.cpp:182
+#, kde-format
+msgid "Stop color."
+msgstr "Боја тачке."
+
+#: widgets/KoGradientEditWidget.cpp:185
+#, kde-format
+msgid "&Add to Predefined Gradients"
+msgstr "&Додај међу предефинисане преливе"
+
+#: widgets/KoModeBox.cpp:501
+#, kde-format
+msgid "Icon and Text"
+msgstr "Иконица и текст"
+
+#: widgets/KoModeBox.cpp:502
+#, kde-format
+msgid "Icon only"
+msgstr "Само иконица"
+
+#: widgets/KoModeBox.cpp:505
+#, kde-format
+msgid "Sidebar side"
+msgstr "Страна бочне траке"
+
+#: widgets/KoModeBox.cpp:514
+#, kde-format
+msgid "Left side"
+msgstr "Лева страна"
+
+#: widgets/KoModeBox.cpp:515
+#, kde-format
+msgid "Right side"
+msgstr "Десна страна"
+
+#: widgets/KoPageLayoutDialog.cpp:36
+#, kde-format
+msgid "Page Layout"
+msgstr "Распоред странице"
+
+#: widgets/KoPageLayoutDialog.cpp:95
+#, kde-format
+msgid "Apply to document"
+msgstr "Примени на документ"
+
+#: widgets/KoPageLayoutWidget.cpp:180
+#, kde-format
+msgid "Left Edge Margin:"
+msgstr "Маргина уз леву ивицу:"
+
+#: widgets/KoPageLayoutWidget.cpp:181
+#, kde-format
+msgid "Right Edge Margin:"
+msgstr "Маргина уз десну ивицу:"
+
+#. i18n: ectx: property (text), widget (QLabel, leftLabel)
+#: widgets/KoPageLayoutWidget.cpp:183 widgets/KoPageLayoutWidget.ui:222
+#, kde-format
+msgid "Binding Edge Margin:"
+msgstr "Маргина уз повез:"
+
+#. i18n: ectx: property (text), widget (QLabel, rightLabel)
+#: widgets/KoPageLayoutWidget.cpp:184 widgets/KoPageLayoutWidget.ui:242
+#, kde-format
+msgid "Page Edge Margin:"
+msgstr "Маргина уз ивицу странице:"
+
+#: widgets/KoPageLayoutWidget.cpp:286
+#, kde-format
+msgid "Facing Pages:"
+msgstr "Наспрамне странице:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, facingPages)
+#: widgets/KoPageLayoutWidget.cpp:287 widgets/KoPageLayoutWidget.ui:160
+#, kde-format
+msgid "Facing pages"
+msgstr "Наспрамне странице"
+
+#: widgets/KoPageLayoutWidget.cpp:289
+#, kde-format
+msgid "Page Layout:"
+msgstr "Распоред странице:"
+
+#: widgets/KoPageLayoutWidget.cpp:290
+#, kde-format
+msgid "Page spread"
+msgstr "Двострука страница"
+
+#. i18n: ectx: property (text), widget (QLabel, unitsLabel)
+#: widgets/KoPageLayoutWidget.ui:25
+#, kde-format
+msgid "Unit:"
+msgstr "Јединице:"
+
+#. i18n: ectx: property (text), widget (QLabel, stylesLabel)
+#: widgets/KoPageLayoutWidget.ui:45
+#, kde-format
+msgid "Follow style:"
+msgstr "Прати стил:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: widgets/KoPageLayoutWidget.ui:61
+#, kde-format
+msgid "Size:"
+msgstr "Величина:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: widgets/KoPageLayoutWidget.ui:77
+#, kde-format
+msgid "Width:"
+msgstr "Ширина:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: widgets/KoPageLayoutWidget.ui:104
+#, kde-format
+msgid "Height:"
+msgstr "Висина:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: widgets/KoPageLayoutWidget.ui:119
+#, kde-format
+msgid "Orientation:"
+msgstr "Усмерење:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, portrait)
+#: widgets/KoPageLayoutWidget.ui:129
+#, kde-format
+msgid "Portrait"
+msgstr "Портрет"
+
+#. i18n: ectx: property (text), widget (QRadioButton, landscape)
+#: widgets/KoPageLayoutWidget.ui:136
+#, kde-format
+msgid "Landscape"
+msgstr "Пејзаж"
+
+#. i18n: ectx: property (text), widget (QLabel, facingPageLabel)
+#: widgets/KoPageLayoutWidget.ui:143
+#, kde-format
+msgid "Facing pages:"
+msgstr "Наспрамне странице:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, singleSided)
+#: widgets/KoPageLayoutWidget.ui:153
+#, kde-format
+msgid "Single sided"
+msgstr "Једнострано"
+
+#. i18n: ectx: property (text), widget (QLabel, directionLabel)
+#: widgets/KoPageLayoutWidget.ui:167
+#, kde-format
+msgid "Text direction:"
+msgstr "Смер текста:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, textDirection)
+#: widgets/KoPageLayoutWidget.ui:184
+#, kde-format
+msgid "Automatic"
+msgstr "аутоматски"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, textDirection)
+#: widgets/KoPageLayoutWidget.ui:189
+#, kde-format
+msgid "Left to right"
+msgstr "слева удесно"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, textDirection)
+#: widgets/KoPageLayoutWidget.ui:194
+#, kde-format
+msgid "Right to left"
+msgstr "здесна улево"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: widgets/KoPageLayoutWidget.ui:202
+#, kde-format
+msgid "Top Margin:"
+msgstr "Горња маргина:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#: widgets/KoPageLayoutWidget.ui:262
+#, kde-format
+msgid "Bottom Margin:"
+msgstr "Доња маргина:"
+
+#: widgets/KoResourceItemChooser.cpp:138
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Import resource"
+msgstr "Увези ресурс"
+
+#: widgets/KoResourceItemChooser.cpp:145
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete resource"
+msgstr "Обриши ресурс"
+
+#: widgets/KoResourceItemChooser.cpp:191
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose File to Add"
+msgstr "Избор фајла за додавање"
+
+#: widgets/KoResourceItemChooserContextMenu.cpp:105
+#: widgets/KoTagToolButton.cpp:52
+#, kde-format
+msgid "New tag"
+msgstr "Нова ознака"
+
+#: widgets/KoResourceItemChooserContextMenu.cpp:140
+#, kde-format
+msgid "Assign to tag"
+msgstr "Додели ознаци"
+
+#: widgets/KoResourceItemChooserContextMenu.cpp:149
+#, kde-format
+msgid "Remove from this tag"
+msgstr "Уклони из ове ознаке"
+
+#: widgets/KoResourceItemChooserContextMenu.cpp:159
+#, kde-format
+msgid "Remove from other tag"
+msgstr "Уклони из друге ознаке"
+
+#: widgets/KoResourceModel.cpp:69
+#, kde-format
+msgid "Tags"
+msgstr "Ознаке"
+
+#: widgets/KoResourceTaggingManager.cpp:131
+#, kde-format
+msgid "Unable to undelete tag"
+msgstr "Не могу да повратим обрисану ознаку"
+
+#: widgets/KoResourceTaggingManager.cpp:132
+#, kde-format
+msgid ""
+"<qt>The tag you are trying to undelete already exists in tag list.<br>Please "
+"enter a new, unique name for it.</qt>"
+msgstr ""
+"<qt>Ознака коју покушавате да повратите већ постоји на списку ознака."
+"<br>Унесите ново, јединствено име за њу.</qt>"
+
+#: widgets/KoResourceTaggingManager.cpp:140
+#, kde-format
+msgid "Tag was not undeleted."
+msgstr "Ознака није повраћена."
+
+#: widgets/KoRuler.cpp:1174
+#, kde-format
+msgid "First line indent"
+msgstr "Увлачење првог реда"
+
+#: widgets/KoRuler.cpp:1177
+#, kde-format
+msgid "Left indent"
+msgstr "Увлачење слева"
+
+#: widgets/KoRuler.cpp:1180
+#, kde-format
+msgid "Right indent"
+msgstr "Увлачење здесна"
+
+#: widgets/KoShadowConfigWidget.cpp:53
+#, kde-format
+msgid "Change the color of the shadow"
+msgstr "Промени боју сенке"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: widgets/KoShadowConfigWidget.ui:67
+#, kde-format
+msgid "Blur:"
+msgstr "Замућење:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: widgets/KoShadowConfigWidget.ui:84
+#, kde-format
+msgid "Distance:"
+msgstr "Растојање:"
+
+#: widgets/KoShapePropertyWidget.cpp:46
+#, kde-format
+msgctxt "@title:group"
+msgid "Shape Properties"
+msgstr "Својства облика"
+
+#: widgets/KoShapePropertyWidget.cpp:57
+#, kde-format
+msgctxt "@info"
+msgid "No properties available"
+msgstr "Нема доступних својстава"
+
+#: widgets/KoStrokeConfigWidget.cpp:83
+#, kde-format
+msgid "Butt cap"
+msgstr "Раван завршетак"
+
+#: widgets/KoStrokeConfigWidget.cpp:90
+#, kde-format
+msgid "Round cap"
+msgstr "Заобљен завршетак"
+
+#: widgets/KoStrokeConfigWidget.cpp:97
+#, kde-format
+msgid "Square cap"
+msgstr "Квадратан завршетак"
+
+#: widgets/KoStrokeConfigWidget.cpp:108
+#, kde-format
+msgid "Miter join"
+msgstr "Оштар спој"
+
+#: widgets/KoStrokeConfigWidget.cpp:115
+#, kde-format
+msgid "Round join"
+msgstr "Заобљен спој"
+
+#: widgets/KoStrokeConfigWidget.cpp:122
+#, kde-format
+msgid "Bevel join"
+msgstr "Зарубљен спој"
+
+#: widgets/KoStrokeConfigWidget.cpp:132
+#, kde-format
+msgid "Miter limit"
+msgstr "Граница оштрог споја"
+
+#: widgets/KoStrokeConfigWidget.cpp:202
+#, kde-format
+msgid "Thickness:"
+msgstr "Дебљина:"
+
+#: widgets/KoStrokeConfigWidget.cpp:212
+#, kde-format
+msgid "Set line width of actual selection"
+msgstr "Постави дебљину линије тренутног избора"
+
+#: widgets/KoStrokeConfigWidget.cpp:228
+#, kde-format
+msgid "Change the color of the line/border"
+msgstr "Промени боју линије/ивице"
+
+#: widgets/KoTagChooserWidget.cpp:42
+#, kde-format
+msgid "Tag"
+msgstr "Ознака"
+
+#: widgets/KoTagFilterWidget.cpp:39
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<qt>Entering search terms here will add to, or remove resources from the "
+"current tag view.<para>To filter based on the partial, case insensitive name "
+"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
+"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
+"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
+"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
+"icode>.</para>Filter results cannot be saved for the <interface>All Presets</"
+"interface> view.<br>In this view, pressing <interface>Enter</interface> or "
+"clearing the filter box will restore all items.<br>Create and/or switch to a "
+"different tag if you want to save filtered resources into named sets.</qt>"
+msgstr ""
+"<qt>Уносом израза за претрагу овде додајете ресурсе у текући приказ ознаке "
+"или их уклањате из њега.<para>Да бисте филтрирали према делу имена ресурса, "
+"без разликовања величине слова:<br><icode>деоимена</icode> или <icode>!"
+"деоимена</icode>.</para><para>Укључивање и искључивање других скупова ознака:"
+"<br><icode>[ИмеОзнаке]</icode> или <icode>![ИмеОзнаке]</icode>.</"
+"para><para>Укључивање и искључивање према пуном имену, уз разликовање "
+"величине слова:<br><icode>\"ТачноИме\"</icode> или <icode>!\"ТачноИме\"</"
+"icode>.</para>Резултати филтрирања не могу да се сачувају за приказ "
+"<interface>Сва претподешавања</interface>.<br>У том приказу, притисак на "
+"<interface>Enter</interface> или чишћење поља филтера враћа све ставке."
+"<br>Направите другу ознаку или пређите на њу ако желите да сачувате "
+"филтриране ресурсе у именоване скупове.</qt>"
+
+#: widgets/KoTagFilterWidget.cpp:52
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<qt>Entering search terms here will add to, or remove resources from the "
+"current tag view.<para>To filter based on the partial, case insensitive name "
+"of a resource:<br><icode>partialname</icode> or <icode>!partialname</icode>."
+"</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</icode> or "
+"<icode>![Tagname]</icode>.</para><para>Case sensitive and full name matching "
+"in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!\"ExactMatch\"</"
+"icode>.</para>Pressing <interface>Enter</interface> or clicking the "
+"<interface>Save</interface> button will save the changes.</qt>"
+msgstr ""
+"<qt>Уносом израза за претрагу овде додајете ресурсе у текући приказ ознаке "
+"или их уклањате из њега.<para>Да бисте филтрирали према делу имена ресурса, "
+"без разликовања величине слова:<br><icode>деоимена</icode> или <icode>!"
+"деоимена</icode>.</para><para>Укључивање и искључивање других скупова ознака:"
+"<br><icode>[ИмеОзнаке]</icode> или <icode>![ИмеОзнаке]</icode>.</"
+"para><para>Укључивање и искључивање према пуном имену, уз разликовање "
+"величине слова:<br><icode>\"ТачноИме\"</icode> или <icode>!\"ТачноИме\"</"
+"icode>.</para>Притисак на <interface>Enter</interface> или клик на дугме "
+"<interface>Сачувај</interface> сачуваће измене.</qt>"
+
+#: widgets/KoTagFilterWidget.cpp:65
+#, kde-format
+msgid "Enter resource filters here"
+msgstr "Овде унесите филтере ресурса"
+
+#: widgets/KoTagFilterWidget.cpp:76
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<qt>Save the currently filtered set as the new members of the current tag.</"
+"qt>"
+msgstr ""
+"<qt>Сачувај тренутно филтриран скуп као нове чланове текуће ознаке.</qt>"
+
+#: widgets/KoTagToolButton.cpp:45
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "<qt>Show the tag box options.</qt>"
+msgstr "<qt>Прикажи опције поља за ознаке.</qt>"
+
+#: widgets/KoTagToolButton.cpp:60
+#, kde-format
+msgid "Rename tag"
+msgstr "Преименуј ознаку"
+
+#: widgets/KoTagToolButton.cpp:70
+#, kde-format
+msgid "Delete this tag"
+msgstr "Обриши ову ознаку"
+
+#: widgets/KoTagToolButton.cpp:86
+#, kde-format
+msgid "Clear undelete list"
+msgstr "Очисти списак обрисаних ознака"
+
+#: widgets/KoTagToolButton.cpp:114
+#, kde-format
+msgid "Undelete"
+msgstr "Поврати"
+
+#: widgets/KoToolBox.cpp:308
+#, kde-format
+msgctxt "@item:inmenu Icon size"
+msgid "Default"
+msgstr "Подразумевана"
+
+#: widgets/KoToolBox.cpp:313
+#, kde-format
+msgid "%1x%2"
+msgstr "%1×%2"
+
+#: widgets/KoToolBoxButton.cpp:53
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "%1"
+msgstr "%1"
+
+#: widgets/KoToolBoxButton.cpp:53
+#, kde-format
+msgctxt "@info:tooltip %2 is shortcut"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: widgets/KoToolBoxDocker.cpp:25
+#, kde-format
+msgid "Toolbox"
+msgstr "Алатница"
+
+#: widgets/KoToolBoxDocker.cpp:134
+#, kde-format
+msgid "Icon Size"
+msgstr "Величина иконица"
+
+#: widgets/KoToolBoxDocker.cpp:137
+#, kde-format
+msgctxt "Toolbox layout"
+msgid "Layout"
+msgstr "Распоред"
+
+#: widgets/KoToolBoxDocker.cpp:140
+#, kde-format
+msgctxt "@item:inmenu Toolbox layout direction"
+msgid "&Automatic"
+msgstr "&Аутоматски"
+
+#: widgets/KoToolBoxDocker.cpp:147
+#, kde-format
+msgctxt "@item:inmenu Toolbox layout direction"
+msgid "&Left-to-right"
+msgstr "&Слева удесно"
+
+#: widgets/KoToolBoxDocker.cpp:154
+#, kde-format
+msgctxt "@item:inmenu Toolbox layout direction"
+msgid "&Right-to-left"
+msgstr "&Здесна улево"
+
+#: widgets/KoToolDocker.cpp:117
+#, kde-format
+msgid "Tool Options"
+msgstr "Опције алатке"
+
+#: widgets/KoViewItemContextBar.cpp:176
+#, kde-format
+msgid "deselect item"
+msgstr "Поништи избор ставке"
+
+#: widgets/KoViewItemContextBar.cpp:176
+#, kde-format
+msgid "select item"
+msgstr "Изабери ставку"
+
+#: widgets/KoZoomAction.cpp:189 widgets/KoZoomAction.cpp:201
+#: widgets/KoZoomMode.cpp:11
+#, kde-format
+msgid "%1%"
+msgstr "%1%"
+
+#: widgets/KoZoomMode.cpp:12
+msgid "Fit Page Width"
+msgstr "Уклопи ширину странице"
+
+#: widgets/KoZoomMode.cpp:13
+msgid "Fit Page"
+msgstr "Уклопи страницу"
+
+#: widgets/KoZoomMode.cpp:15
+msgid "Actual Pixels"
+msgstr "Стварни пиксели"
+
+#: widgets/KoZoomMode.cpp:19
+msgid "Fit Text Width"
+msgstr "Уклопи ширину текста"
+
+#: widgets/KoZoomWidget.cpp:69
+#, kde-format
+msgid "Use same aspect as pixels"
+msgstr "Користи исту пропорцију као пиксели"
+
+#: widgets/KoZoomWidget.cpp:78
+#, kde-format
+msgid "Zoom to Selection"
+msgstr "Увеличај избор"
+
+#: widgets/KoZoomWidget.cpp:87
+#, kde-format
+msgid "Zoom to All"
+msgstr "Увеличај све"
+
+#: widgetutils/KoFileDialog.cpp:394
+#, kde-format
+msgid "All files"
+msgstr "сви фајлови"
+
+#: widgetutils/KoFileDialog.cpp:397
+#, kde-format
+msgid "All supported formats"
+msgstr "сви подржани формати"
+
+#: widgetutils/KoGroupButton.cpp:134
+#, kde-format
+msgctxt "@info:tooltip of custom triple button"
+msgid "%1"
+msgstr "%1"

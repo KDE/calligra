@@ -1,0 +1,665 @@
+# Translation of karbon.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2004, 2005, 2006, 2011, 2012, 2016.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: karbon\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.10.2\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: common/commands/KarbonBooleanCommand.cpp:63 ui/KarbonView.cpp:762
+msgctxt "(qtundo-format)"
+msgid "Boolean Operation"
+msgstr "Изврши логичку операцију"
+
+#. i18n: ectx: Menu (object_order)
+#: data/karbon.rc:16 data/karbon.rc:77
+#, kde-format
+msgid "&Order"
+msgstr "&Ред"
+
+#. i18n: ectx: Menu (object_align)
+#: data/karbon.rc:23 data/karbon.rc:84
+#, kde-format
+msgid "&Align"
+msgstr "&Поравнај"
+
+#. i18n: ectx: Menu (file)
+#: data/karbon.rc:34
+#, kde-format
+msgid "&File"
+msgstr "&Фајл"
+
+#. i18n: ectx: Menu (edit)
+#: data/karbon.rc:38 data/karbon_readonly.rc:11
+#, kde-format
+msgid "&Edit"
+msgstr "&Уређивање"
+
+#. i18n: ectx: Menu (view)
+#: data/karbon.rc:52 data/karbon_readonly.rc:17
+#, kde-format
+msgid "&View"
+msgstr "При&каз"
+
+#. i18n: ectx: Menu (object)
+#: data/karbon.rc:74
+#, kde-format
+msgid "&Object"
+msgstr "&Објекат"
+
+#. i18n: ectx: Menu (object_distribute)
+#: data/karbon.rc:94
+#, kde-format
+msgid "&Distribute"
+msgstr "&Расподијели"
+
+#. i18n: ectx: Menu (path)
+#: data/karbon.rc:113
+#, kde-format
+msgid "&Path"
+msgstr "Пу&тања"
+
+#. i18n: ectx: Menu (effects)
+#: data/karbon.rc:127
+#, kde-format
+msgid "Effe&cts"
+msgstr "&Ефекти"
+
+#. i18n: ectx: Menu (settings)
+#: data/karbon.rc:129
+#, kde-format
+msgid "&Settings"
+msgstr "&Подешавање"
+
+#. i18n: ectx: Menu (page)
+#: data/karbon.rc:137
+#, kde-format
+msgid "&Page"
+msgstr "&Страница"
+
+#. i18n: ectx: ToolBar (edit_toolbar)
+#: data/karbon.rc:150
+#, kde-format
+msgid "Edit"
+msgstr "Уређивање"
+
+#. i18n: ectx: ToolBar (object_toolbar)
+#: data/karbon.rc:156
+#, kde-format
+msgid "Object"
+msgstr "Објекат"
+
+#. i18n: ectx: ToolBar (align_toolbar)
+#: data/karbon.rc:165
+#, kde-format
+msgid "Align"
+msgstr "Поравнање"
+
+#. i18n: ectx: ToolBar (Effects)
+#: data/karbon.rc:174
+#, kde-format
+msgid "Effects"
+msgstr "Ефекти"
+
+#. i18n: ectx: ToolBar (add_shape_toolbar)
+#: data/karbon.rc:177
+#, kde-format
+msgid "Add Shape"
+msgstr "Додај облик"
+
+#. i18n: ectx: ToolBar (view_toolbar)
+#: data/karbon_readonly.rc:25
+#, kde-format
+msgid "View"
+msgstr "Приказ"
+
+#: plugins/flattenpath/FlattenPathPlugin.cpp:49
+#, kde-format
+msgid "&Flatten Path..."
+msgstr "С&пљошти путању..."
+
+#: plugins/flattenpath/FlattenPathPlugin.cpp:86
+#, kde-format
+msgid "Flatten Path"
+msgstr "Спљоштавање путање"
+
+#: plugins/flattenpath/FlattenPathPlugin.cpp:98
+#: plugins/refinepath/RefinePathPlugin.cpp:93
+#: plugins/roundcorners/RoundCornersPlugin.cpp:107
+#: plugins/whirlpinch/WhirlPinchPlugin.cpp:114
+#, kde-format
+msgid "Properties"
+msgstr "Својства"
+
+#: plugins/flattenpath/FlattenPathPlugin.cpp:102
+#, kde-format
+msgid "Flatness:"
+msgstr "Спљоштеност:"
+
+#: plugins/flattenpath/KarbonPathFlattenCommand.cpp:152
+msgctxt "(qtundo-format)"
+msgid "Flatten path"
+msgstr "Спљошти путању"
+
+#: plugins/refinepath/KarbonPathRefineCommand.cpp:33
+msgctxt "(qtundo-format)"
+msgid "Refine path"
+msgstr "Дотјерај путању"
+
+#: plugins/refinepath/RefinePathPlugin.cpp:49
+#, kde-format
+msgid "&Refine Path..."
+msgstr "&Дотјерај путању..."
+
+#: plugins/refinepath/RefinePathPlugin.cpp:85
+#, kde-format
+msgid "Refine Path"
+msgstr "Дотјеривање путање"
+
+#: plugins/refinepath/RefinePathPlugin.cpp:97
+#, kde-format
+msgid "Subdivisions:"
+msgstr "Број подјела:"
+
+#: plugins/roundcorners/RoundCornersCommand.cpp:30
+#: plugins/roundcorners/RoundCornersPlugin.cpp:79
+msgctxt "(qtundo-format)"
+msgid "Round Corners"
+msgstr "Заобли углове"
+
+#: plugins/roundcorners/RoundCornersPlugin.cpp:52
+#, kde-format
+msgid "&Round Corners..."
+msgstr "Зао&бљени углови..."
+
+#: plugins/roundcorners/RoundCornersPlugin.cpp:95
+#, kde-format
+msgid "Round Corners"
+msgstr "Заобљени углови"
+
+#: plugins/roundcorners/RoundCornersPlugin.cpp:111
+#: plugins/whirlpinch/WhirlPinchPlugin.cpp:129
+#, kde-format
+msgid "Radius:"
+msgstr "Полупречник:"
+
+#: plugins/whirlpinch/KarbonWhirlPinchCommand.cpp:98
+msgctxt "(qtundo-format)"
+msgid "Whirl & pinch"
+msgstr "Примијени вртлог и уштипак"
+
+#: plugins/whirlpinch/WhirlPinchPlugin.cpp:53
+#, kde-format
+msgid "&Whirl/Pinch..."
+msgstr "&Вртлог/уштипак..."
+
+#: plugins/whirlpinch/WhirlPinchPlugin.cpp:94
+#, kde-format
+msgid "Whirl Pinch"
+msgstr "Вртлог/уштипак"
+
+#: plugins/whirlpinch/WhirlPinchPlugin.cpp:102
+#, kde-format
+msgid "Info"
+msgstr "Информација"
+
+#: plugins/whirlpinch/WhirlPinchPlugin.cpp:104
+#, kde-format
+msgid ""
+"The result of the Whirlpinch effect can be improved by refining the path "
+"shape beforehand."
+msgstr ""
+"Резултат ефекта „Вртлог/уштипак“ може се побољшати ако се облик путање "
+"претходно дотјера."
+
+#: plugins/whirlpinch/WhirlPinchPlugin.cpp:118
+#, kde-format
+msgid "Angle:"
+msgstr "Угао:"
+
+#: plugins/whirlpinch/WhirlPinchPlugin.cpp:122
+#, kde-format
+msgid "Pinch:"
+msgstr "Уштипак:"
+
+#: ui/commands/KarbonLayerReorderCommand.cpp:26
+#: ui/commands/KarbonLayerReorderCommand.cpp:38
+msgctxt "(qtundo-format)"
+msgid "Raise Layer"
+msgstr "Подигни слој"
+
+#: ui/commands/KarbonLayerReorderCommand.cpp:28
+#: ui/commands/KarbonLayerReorderCommand.cpp:40
+msgctxt "(qtundo-format)"
+msgid "Lower Layer"
+msgstr "Спусти слој"
+
+#: ui/dialogs/KarbonConfigureDialog.cpp:32
+#, kde-format
+msgid "Configure"
+msgstr "Подешавање"
+
+#: ui/dialogs/KarbonConfigureDialog.cpp:40
+#: ui/dialogs/KarbonConfigureDialog.cpp:41
+#: ui/widgets/KarbonConfigInterfacePage.cpp:41
+#, kde-format
+msgid "Interface"
+msgstr "Сучеље"
+
+#: ui/dialogs/KarbonConfigureDialog.cpp:45
+#: ui/dialogs/KarbonConfigureDialog.cpp:46
+#, kde-format
+msgid "Misc"
+msgstr "Разно"
+
+#: ui/dialogs/KarbonConfigureDialog.cpp:50
+#: ui/dialogs/KarbonConfigureDialog.cpp:51
+#, kde-format
+msgid "Grid"
+msgstr "Мрежа"
+
+#: ui/dialogs/KarbonConfigureDialog.cpp:57
+#, kde-format
+msgctxt "@title:tab Document settings page"
+msgid "Document"
+msgstr "Документ"
+
+#: ui/dialogs/KarbonConfigureDialog.cpp:58
+#, kde-format
+msgid "Document Settings"
+msgstr "Поставке документа"
+
+#: ui/dialogs/KarbonConfigureDialog.cpp:62
+#, kde-format
+msgctxt "@title:tab Author page"
+msgid "Author"
+msgstr "Аутор"
+
+#: ui/dialogs/KarbonConfigureDialog.cpp:63
+#, kde-format
+msgid "Author"
+msgstr "Аутор"
+
+#: ui/KarbonAboutData.h:20
+#, kde-format
+msgid "Karbon"
+msgstr "Karbon"
+
+#: ui/KarbonAboutData.h:22
+#, kde-format
+msgid "A Vector Graphics Drawing Application."
+msgstr "Програм за цртање векторске графике."
+
+#: ui/KarbonAboutData.h:24
+#, kde-format
+msgid "(c) 2001-%1, The Karbon Developers"
+msgstr "© 2001–%1, програмери Karbon‑а"
+
+#: ui/KarbonAboutData.h:29
+#, kde-format
+msgid "Anthony Fieroni"
+msgstr "Anthony Fieroni"
+
+#: ui/KarbonAboutData.h:29
+#, kde-format
+msgid "Maintainer"
+msgstr "Одржавалац"
+
+#: ui/KarbonAboutData.h:30
+#, kde-format
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: ui/KarbonAboutData.h:31
+#, kde-format
+msgid "Port to Qt6"
+msgstr "Преношење на КуТ 6"
+
+#: ui/KarbonAboutData.h:35
+#, kde-format
+msgid "Rob Buis"
+msgstr "Rob Buis"
+
+#: ui/KarbonAboutData.h:36
+#, kde-format
+msgid "Tomislav Lukman"
+msgstr "Tomislav Lukman"
+
+#: ui/KarbonAboutData.h:37
+#, kde-format
+msgid "Benoît Vautrin"
+msgstr "Benoît Vautrin"
+
+#: ui/KarbonAboutData.h:38 ui/KarbonAboutData.h:39 ui/KarbonAboutData.h:40
+#: ui/KarbonAboutData.h:41 ui/KarbonAboutData.h:42
+#, kde-format
+msgid "Bug fixes and improvements"
+msgstr "Исправке грешака и побољшања"
+
+#: ui/KarbonAboutData.h:38
+#, kde-format
+msgid "Jan Hambrecht"
+msgstr "Jan Hambrecht"
+
+#: ui/KarbonAboutData.h:39
+#, kde-format
+msgid "Peter Simonsson"
+msgstr "Петер Симонсон"
+
+#: ui/KarbonAboutData.h:40
+#, kde-format
+msgid "Tim Beaulen"
+msgstr "Тим Бјулен"
+
+#: ui/KarbonAboutData.h:41
+#, kde-format
+msgid "Boudewijn Rempt"
+msgstr "Boudewijn Rempt"
+
+#: ui/KarbonAboutData.h:42
+#, kde-format
+msgid "Pierre Stirnweiss"
+msgstr "Pierre Stirnweiss"
+
+#: ui/KarbonAboutData.h:43
+#, kde-format
+msgid "Bug fixes"
+msgstr "Исправке грешака"
+
+#: ui/KarbonAboutData.h:43
+#, kde-format
+msgid "Inge Wallin"
+msgstr "Инге Валин"
+
+#: ui/KarbonAboutData.h:44
+#, kde-format
+msgid "Alan Horkan"
+msgstr "Alan Horkan"
+
+#: ui/KarbonAboutData.h:44
+#, kde-format
+msgid "Helpful patches and advice"
+msgstr "Корисне закрпе и савјети"
+
+#. i18n translator strings
+#: ui/KarbonAboutData.h:47
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Часлав Илић,Немања Хиршл"
+
+#: ui/KarbonAboutData.h:47
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "chaslav@sezampro.yu,nemhirsl@gmail.com"
+
+#: ui/KarbonDocumentMergeCommand.cpp:113 ui/KarbonView.cpp:434
+msgctxt "(qtundo-format)"
+msgid "Insert graphics"
+msgstr "Уметни графику"
+
+#: ui/KarbonView.cpp:369
+#, kde-format
+msgid "Choose Graphic to Add"
+msgstr "Избор графике за додавање"
+
+#: ui/KarbonView.cpp:405
+#, kde-format
+msgid "Could not load image."
+msgstr "Не могу да учитам слику."
+
+#: ui/KarbonView.cpp:405 ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#, kde-format
+msgid "Import graphic"
+msgstr "Увоз графике"
+
+#: ui/KarbonView.cpp:410 ui/KarbonView.cpp:417
+#, kde-format
+msgid "Could not create image shape."
+msgstr "Не могу да направим облик слике."
+
+#: ui/KarbonView.cpp:636
+msgctxt "(qtundo-format)"
+msgid "Mirror Horizontally"
+msgstr "Пресликај водоравно"
+
+#: ui/KarbonView.cpp:638
+msgctxt "(qtundo-format)"
+msgid "Mirror Vertically"
+msgstr "Пресликај усправно"
+
+#: ui/KarbonView.cpp:640
+msgctxt "(qtundo-format)"
+msgid "Mirror Horizontally and Vertically"
+msgstr "Пресликај водоравно и усправно"
+
+#: ui/KarbonView.cpp:695
+msgctxt "(qtundo-format)"
+msgid "Separate paths"
+msgstr "Раздвој путање"
+
+#: ui/KarbonView.cpp:876
+#, kde-format
+msgid "Outline &Mode"
+msgstr "Режим &обриса"
+
+#: ui/KarbonView.cpp:884
+#, kde-format
+msgid "&Import Graphic..."
+msgstr "Увез&и графику..."
+
+#: ui/KarbonView.cpp:888
+#, kde-format
+msgid "Edit Guides"
+msgstr "Уреди водиље"
+
+#: ui/KarbonView.cpp:894
+#, kde-format
+msgctxt "Duplicate selection"
+msgid "&Duplicate"
+msgstr "&Дуплирај"
+
+#: ui/KarbonView.cpp:899
+#, kde-format
+msgid "Distribute Center (Horizontal)"
+msgstr "Расподијели центар (водоравно)"
+
+#: ui/KarbonView.cpp:903
+#, kde-format
+msgid "Distribute Gaps (Horizontal)"
+msgstr "Расподијели процјепе (водоравно)"
+
+#: ui/KarbonView.cpp:907
+#, kde-format
+msgid "Distribute Left Borders"
+msgstr "Расподијели лијеве ивице"
+
+#: ui/KarbonView.cpp:911
+#, kde-format
+msgid "Distribute Right Borders"
+msgstr "Расподијели десне ивице"
+
+#: ui/KarbonView.cpp:915
+#, kde-format
+msgid "Distribute Center (Vertical)"
+msgstr "Расподијели центар (усправно)"
+
+#: ui/KarbonView.cpp:919
+#, kde-format
+msgid "Distribute Gaps (Vertical)"
+msgstr "Расподијели процјепе (усправно)"
+
+#: ui/KarbonView.cpp:923
+#, kde-format
+msgid "Distribute Bottom Borders"
+msgstr "Расподијели ивице на дну"
+
+#: ui/KarbonView.cpp:927
+#, kde-format
+msgid "Distribute Top Borders"
+msgstr "Расподијели ивице на врху"
+
+#: ui/KarbonView.cpp:931
+#, kde-format
+msgid "Show Color Palette"
+msgstr "Прикажи палету боја"
+
+#: ui/KarbonView.cpp:933
+#, kde-format
+msgid "Show or hide color palette"
+msgstr "Прикажи или сакриј палету боја"
+
+#: ui/KarbonView.cpp:937
+#, kde-format
+msgid "&Clip Object"
+msgstr "&Одсијеци објекат"
+
+#: ui/KarbonView.cpp:941
+#, kde-format
+msgid "&Unclip Objects"
+msgstr "&Укини одсијецање објеката"
+
+#: ui/KarbonView.cpp:945
+#, kde-format
+msgid "Mirror Vertically"
+msgstr "Пресликај усправно"
+
+#: ui/KarbonView.cpp:949
+#, kde-format
+msgid "Mirror Horizontally"
+msgstr "Пресликај водоравно"
+
+#: ui/KarbonView.cpp:956
+#, kde-format
+msgid "&Close Path"
+msgstr "&Затвори путању"
+
+#: ui/KarbonView.cpp:962
+#, kde-format
+msgid "Com&bine Path"
+msgstr "&Споји путање"
+
+#: ui/KarbonView.cpp:968
+#, kde-format
+msgid "Se&parate Path"
+msgstr "Раз&двој путање"
+
+#: ui/KarbonView.cpp:974
+#, kde-format
+msgid "Re&verse Path"
+msgstr "&Обрни смјер путања"
+
+#: ui/KarbonView.cpp:980
+#, kde-format
+msgid "Intersect Paths"
+msgstr "Пресијеци путање"
+
+#: ui/KarbonView.cpp:986
+#, kde-format
+msgid "Subtract Paths"
+msgstr "Одузми путање"
+
+#: ui/KarbonView.cpp:992
+#, kde-format
+msgid "Unite Paths"
+msgstr "Уједини путање"
+
+#: ui/KarbonView.cpp:998
+#, kde-format
+msgid "Exclude Paths"
+msgstr "Изузми пресјек путања"
+
+#: ui/KarbonView.cpp:1004
+#, kde-format
+msgid "Snap Path to Grid"
+msgstr "Уклопи путању уз мрежу"
+
+#: ui/KarbonView.cpp:1012
+#, kde-format
+msgid "Zoom to Selection"
+msgstr "Увеличај избор"
+
+#: ui/KarbonView.cpp:1016
+#, kde-format
+msgid "Zoom to Drawing"
+msgstr "Увеличај цртеж"
+
+#: ui/KarbonZoomController.cpp:55
+#, kde-format
+msgid "Zoom"
+msgstr "Увеличање"
+
+#: ui/widgets/KarbonConfigInterfacePage.cpp:58
+#, kde-format
+msgid "Show status bar:"
+msgstr "Прикажи траку стања:"
+
+#: ui/widgets/KarbonConfigInterfacePage.cpp:64
+#, kde-format
+msgid "Number of recent files:"
+msgstr "Број недавних фајлова:"
+
+#: ui/widgets/KarbonConfigInterfacePage.cpp:70
+#, kde-format
+msgid "Palette font size:"
+msgstr "Величина фонта палета:"
+
+#: ui/widgets/KarbonPaletteBarWidget.cpp:51
+#, kde-format
+msgid "Select palette"
+msgstr "Изабери палету"
+
+#: ui/widgets/KarbonSmallStylePreview.cpp:46
+#, kde-format
+msgid "Press to apply fill to selection"
+msgstr "Притисните да примијените попуну на избор"
+
+#: ui/widgets/KarbonSmallStylePreview.cpp:88
+#, kde-format
+msgctxt "The style has no fill"
+msgid "None"
+msgstr "Ништа"
+
+#: ui/widgets/KarbonSmallStylePreview.cpp:110
+#, kde-format
+msgid "Press to apply stroke to selection"
+msgstr "Притисните да примијените потез на избор"
+
+#: ui/widgets/KarbonSmallStylePreview.cpp:159
+#, kde-format
+msgctxt "The style has a custom stroking"
+msgid "Custom"
+msgstr "Посебан"
+
+#: ui/widgets/KarbonSmallStylePreview.cpp:165
+#, kde-format
+msgctxt "The style has no stroking"
+msgid "None"
+msgstr "Ништа"
+
+#: ui/widgets/KarbonSmallStylePreview.cpp:185
+#, kde-format
+msgid "Stroke:"
+msgstr "Потез:"
+
+#: ui/widgets/KarbonSmallStylePreview.cpp:190
+#, kde-format
+msgid "Fill:"
+msgstr "Попуна:"

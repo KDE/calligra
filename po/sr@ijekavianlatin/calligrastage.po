@@ -1,0 +1,2213 @@
+# Translation of calligrastage.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2004, 2005, 2006, 2010, 2011, 2012, 2013, 2014, 2015, 2016.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: calligrastage\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-02 03:13+0000\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavianlatin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.11.4\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#. i18n: ectx: Menu (edit)
+#: part/calligrastage.rc:10
+#, kde-format
+msgid "&Edit"
+msgstr "&Uređivanje"
+
+#. i18n: ectx: Menu (view)
+#: part/calligrastage.rc:29
+#, kde-format
+msgid "&View"
+msgstr "Pri&kaz"
+
+#. i18n: ectx: Menu (insert)
+#: part/calligrastage.rc:49
+#, kde-format
+msgid "&Insert"
+msgstr "Ume&tanje"
+
+#. i18n: ectx: Menu (format)
+#: part/calligrastage.rc:54
+#, kde-format
+msgid "F&ormat"
+msgstr "F&ormat"
+
+#. i18n: ectx: Menu (page)
+#: part/calligrastage.rc:63
+#, kde-format
+msgid "&Slide"
+msgstr "&Slajd"
+
+#. i18n: ectx: Menu (slideshow)
+#: part/calligrastage.rc:74
+#, kde-format
+msgid "Sli&de Show"
+msgstr "Slaj&d‑šou"
+
+#. i18n: ectx: Menu (settings)
+#: part/calligrastage.rc:81
+#, kde-format
+msgid "&Settings"
+msgstr "&Podešavanje"
+
+#: part/commands/KPrAddCustomSlideShowCommand.cpp:19
+msgctxt "(qtundo-format)"
+msgid "Add custom slide show"
+msgstr "Dodaj poseban slajd‑šou"
+
+#: part/commands/KPrAnimationCreateCommand.cpp:32
+msgctxt "(qtundo-format)"
+msgid "Create shape animation"
+msgstr "Napravi animaciju oblika"
+
+#: part/commands/KPrAnimationEditNodeTypeCommand.cpp:34
+msgctxt "(qtundo-format)"
+msgid "Edit animation trigger event"
+msgstr "Uredi događaj koji pokreće animaciju"
+
+#: part/commands/KPrAnimationRemoveCommand.cpp:30
+msgctxt "(qtundo-format)"
+msgid "Remove shape animation"
+msgstr "Ukloni animaciju oblika"
+
+#: part/commands/KPrDelCustomSlideShowCommand.cpp:20
+msgctxt "(qtundo-format)"
+msgid "Delete custom slide show"
+msgstr "Obriši poseban slajd‑šou"
+
+#: part/commands/KPrDeleteSlidesCommand.cpp:25
+msgctxt "(qtundo-format) Delete one slide"
+msgid "Delete slide"
+msgstr "Obriši slajd"
+
+#: part/commands/KPrDeleteSlidesCommand.cpp:44
+msgctxt "(qtundo-format)"
+msgid "Delete slide"
+msgid_plural "Delete slides"
+msgstr[0] "Obriši slajdove"
+msgstr[1] "Obriši slajdove"
+msgstr[2] "Obriši slajdove"
+msgstr[3] "Obriši slajd"
+
+#: part/commands/KPrEditAnimationTimeLineCommand.cpp:35
+msgctxt "(qtundo-format)"
+msgid "Edit animation delay/duration"
+msgstr "Uredi zastoj/trajanje animacije"
+
+#: part/commands/KPrEditCustomSlideShowsCommand.cpp:21
+msgctxt "(qtundo-format)"
+msgid "Edit custom slide show"
+msgstr "Uredi poseban slajd‑šou"
+
+#: part/commands/KPrPageEffectSetCommand.cpp:38
+msgctxt "(qtundo-format)"
+msgid "Create Slide Effect"
+msgstr "Napravi efekat slajda"
+
+#: part/commands/KPrPageEffectSetCommand.cpp:40
+msgctxt "(qtundo-format)"
+msgid "Modify Slide Effect"
+msgstr "Izmijeni efekat slajda"
+
+#: part/commands/KPrPageEffectSetCommand.cpp:43
+msgctxt "(qtundo-format)"
+msgid "Delete Slide Effect"
+msgstr "Obriši efekat slajda"
+
+#: part/commands/KPrPageTransitionSetCommand.cpp:32
+msgctxt "(qtundo-format)"
+msgid "Modify Slide Transition"
+msgstr "Izmijeni prelaz slajda"
+
+#: part/commands/KPrRenameCustomSlideShowCommand.cpp:24
+msgctxt "(qtundo-format)"
+msgid "Rename custom slide show"
+msgstr "Preimenuj poseban slajd‑šou"
+
+#: part/commands/KPrReorderAnimationCommand.cpp:34
+msgctxt "(qtundo-format)"
+msgid "Reorder animations"
+msgstr "Promijeni redoslijed animacija"
+
+#: part/KPrAboutData.h:19
+#, kde-format
+msgctxt "application name"
+msgid "Calligra Stage"
+msgstr "Calligrina Pozornica"
+
+#: part/KPrAboutData.h:21
+#, kde-format
+msgid "Presentation Tool"
+msgstr "Alatka za prezentacije"
+
+#: part/KPrAboutData.h:23
+#, kde-format
+msgid "Copyright 1998-%1, The Stage Team"
+msgstr "© 1998–%1, tim Calligrine Pozornice"
+
+#: part/KPrAboutData.h:29
+#, kde-format
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: part/KPrAboutData.h:30
+#, kde-format
+msgid "Maintainer/Port to Qt6"
+msgstr "Održavalac/prenos na Qt 6"
+
+#: part/KPrAboutData.h:34 part/KPrAboutData.h:35
+#, kde-format
+msgid "Former maintainer"
+msgstr "Bivši održavalac"
+
+#: part/KPrAboutData.h:34
+#, kde-format
+msgid "Thorsten Zachmann"
+msgstr "Thorsten Zachmann"
+
+#: part/KPrAboutData.h:35
+#, kde-format
+msgid "Laurent Montel"
+msgstr "Loren Montel"
+
+#: part/KPrAboutData.h:36
+#, kde-format
+msgid "Original author"
+msgstr "Prvobitni autor"
+
+#: part/KPrAboutData.h:36
+#, kde-format
+msgid "Reginald Stadlbauer"
+msgstr "Reginald Stadlbauer"
+
+#: part/KPrAboutData.h:37
+#, kde-format
+msgid "Werner Trobin"
+msgstr "Werner Trobin"
+
+#: part/KPrAboutData.h:38
+#, kde-format
+msgid "David Faure"
+msgstr "David For"
+
+#: part/KPrAboutData.h:39
+#, kde-format
+msgid "Toshitaka Fujioka"
+msgstr "Toshitaka Fujioka"
+
+#: part/KPrAboutData.h:40
+#, kde-format
+msgid "Lukáš Tinkl"
+msgstr "Lukaš Tinkl"
+
+#: part/KPrAboutData.h:41
+#, kde-format
+msgid "Ariya Hidayat"
+msgstr "Arija Hidajat"
+
+#: part/KPrAboutData.h:42
+#, kde-format
+msgid "Percy Leonhardt"
+msgstr "Persi Leonhart"
+
+#: part/KPrAboutData.h:43
+#, kde-format
+msgid "Thomas Zander"
+msgstr "Thomas Zander"
+
+#: part/KPrAboutData.h:44
+#, kde-format
+msgid "Peter Simonsson"
+msgstr "Peter Simonson"
+
+#: part/KPrAboutData.h:45
+#, kde-format
+msgid "Boudewijn Rempt "
+msgstr "Boudewijn Rempt "
+
+#: part/KPrAboutData.h:46
+#, kde-format
+msgid "Carlos Licea "
+msgstr "Carlos Licea "
+
+#: part/KPrAboutData.h:47
+#, kde-format
+msgid "C. Boemann "
+msgstr "C. Boemann "
+
+#: part/KPrAboutData.h:48
+#, kde-format
+msgid "Fredy Yanardi "
+msgstr "Fredy Yanardi "
+
+#: part/KPrAboutData.h:49
+#, kde-format
+msgid "Jan Hambrecht "
+msgstr "Jan Hambrecht "
+
+#: part/KPrAboutData.h:50
+#, kde-format
+msgid "Marijn Kruisselbrink "
+msgstr "Marijn Kruisselbrink "
+
+#: part/KPrAboutData.h:51
+#, kde-format
+msgid "Martin Pfeiffer "
+msgstr "Martin Pfeiffer "
+
+#: part/KPrAboutData.h:52
+#, kde-format
+msgid "Sven Langkamp "
+msgstr "Sven Langkamp "
+
+#: part/KPrAboutData.h:53
+#, kde-format
+msgid "Timothée Lacroix "
+msgstr "Timothée Lacroix "
+
+#: part/KPrAboutData.h:55
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "chaslav@sezampro.yu,nemhirsl@gmail.com"
+
+#. i18n translator strings
+#: part/KPrAboutData.h:55
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Časlav Ilić,Nemanja Hiršl"
+
+#: part/KPrCustomSlideShowsModel.cpp:52
+#: part/KPrSlidesSorterDocumentModel.cpp:83
+#, kde-format
+msgid "Unknown"
+msgstr "nepoznat"
+
+#: part/KPrCustomSlideShowsModel.cpp:57
+#: part/KPrSlidesSorterDocumentModel.cpp:88 part/ui/KPrHtmlExportDialog.cpp:114
+#, kde-format
+msgid "Slide %1"
+msgstr "slajd %1"
+
+#: part/KPrEndOfSlideShowPage.cpp:69
+#, kde-format
+msgid "End of presentation. Click to exit."
+msgstr "Kraj prezentacije. Kliknite za izlaz."
+
+#: part/KPrPageLayoutWidget.cpp:45 part/tools/KPrPlaceholderToolFactory.cpp:15
+#, kde-format
+msgid "Layout"
+msgstr "Raspored"
+
+#: part/KPrPart.cpp:69
+#, kde-format
+msgid "Can not find needed text component, Calligra Stage will quit now."
+msgstr ""
+"Ne mogu da nađem potrebnu tekstualnu komponentu, Calligrina Pozornica će "
+"sada biti napuštena."
+
+#: part/KPrPart.cpp:74
+#, kde-format
+msgid "Can not find needed picture component, Calligra Stage will quit now."
+msgstr ""
+"Ne mogu da nađem potrebnu komponentu za slike, Calligrina Pozornica će sada "
+"biti napuštena."
+
+#: part/KPrPart.cpp:87
+#, kde-format
+msgid "Installation Error"
+msgstr "Greška instalacije"
+
+#: part/KPrPicturesImport.cpp:59
+msgctxt "(qtundo-format)"
+msgid "Insert Pictures"
+msgstr "Umetni slike"
+
+#: part/KPrPlaceholderShapeFactory.cpp:32
+#, kde-format
+msgid "Placeholder shape"
+msgstr "Oblik mjestodržača"
+
+#: part/KPrPlaceholderStrategy.cpp:34
+msgid "Double click to add a title"
+msgstr "Kliknite dvaput da dodate naslov"
+
+#: part/KPrPlaceholderStrategy.cpp:35
+msgid "Double click to add an outline"
+msgstr "Kliknite dvaput da dodate strukturu"
+
+#: part/KPrPlaceholderStrategy.cpp:36 part/KPrPlaceholderStrategy.cpp:37
+msgid "Double click to add a text"
+msgstr "Kliknite dvaput da dodate tekst"
+
+#: part/KPrPlaceholderStrategy.cpp:38
+msgid "Double click to add notes"
+msgstr "Kliknite dvaput da dodate bilješke"
+
+#: part/KPrPlaceholderStrategy.cpp:48
+msgid "Double click to add a picture"
+msgstr "Kliknite dvaput da dodate sliku"
+
+#: part/KPrPlaceholderStrategy.cpp:52
+msgid "Double click to add a chart"
+msgstr "Kliknite dvaput da dodate grafikon"
+
+#: part/KPrPlaceholderStrategy.cpp:56
+msgid "Double click to add an object"
+msgstr "Kliknite dvaput da dodate objekat"
+
+#: part/KPrPresentationDrawWidget.cpp:86
+#, kde-format
+msgid "Pen Color"
+msgstr "Boja pera"
+
+#: part/KPrPresentationDrawWidget.cpp:87
+#, kde-format
+msgid "Pen Size"
+msgstr "Veličina pera"
+
+#: part/KPrPresentationDrawWidget.cpp:89
+#, kde-format
+msgid "Black"
+msgstr "Crna"
+
+#: part/KPrPresentationDrawWidget.cpp:90
+#, kde-format
+msgid "White"
+msgstr "Bijela"
+
+#: part/KPrPresentationDrawWidget.cpp:91
+#, kde-format
+msgid "Green"
+msgstr "Zelena"
+
+#: part/KPrPresentationDrawWidget.cpp:92
+#, kde-format
+msgid "Red"
+msgstr "Crvena"
+
+#: part/KPrPresentationDrawWidget.cpp:93
+#, kde-format
+msgid "Blue"
+msgstr "Plava"
+
+#: part/KPrPresentationDrawWidget.cpp:94
+#, kde-format
+msgid "Yellow"
+msgstr "Žuta"
+
+#: part/KPrPresenterViewInterface.cpp:49 part/KPrView.cpp:95
+#, kde-format
+msgid "Next Slide"
+msgstr "Sljedeći slajd"
+
+#: part/KPrPresenterViewInterface.cpp:59
+#, kde-format
+msgid "Speaker Notes"
+msgstr "Bilješke izlagača"
+
+#: part/KPrPresenterViewInterface.cpp:87
+#, kde-format
+msgid "Current Slide %1 of %2"
+msgstr "Tekući slajd: %1 od %2"
+
+#: part/KPrPresenterViewInterface.cpp:87
+#, kde-format
+msgid "End of Slide Show"
+msgstr "Kraj slajd‑šoua"
+
+#: part/KPrShapeAnimations.cpp:210
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:510
+#, kde-format
+msgid "start on mouse click"
+msgstr "Počni na klik mišem"
+
+#: part/KPrShapeAnimations.cpp:212
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:218
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:513
+#, kde-format
+msgid "start after previous animation"
+msgstr "Počni poslije prethodne animacije"
+
+#: part/KPrShapeAnimations.cpp:214
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:221
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:516
+#, kde-format
+msgid "start with previous animation"
+msgstr "Počni uz prethodnu animaciju"
+
+#: part/KPrShapeAnimations.cpp:225
+#, kde-format
+msgid "Start after %1 seconds. Duration of %2 seconds."
+msgstr "Početak poslije %1 sek. Trajanje %2 sek."
+
+#: part/KPrShapeAnimations.cpp:244
+#: part/tools/animationtool/KPrAnimationToolFactory.cpp:21
+#, kde-format
+msgid "Animation"
+msgstr "Animacija"
+
+#: part/KPrShapeAnimations.cpp:248
+#, kde-format
+msgid "Shape"
+msgstr "Oblik"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:279
+#, kde-format
+msgid "&Move Here"
+msgstr "&Premjesti ovdje"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:283
+#, kde-format
+msgid "&Copy Here"
+msgstr "&Kopiraj ovdje"
+
+#: part/KPrSlidesSorterDocumentModel.cpp:287
+#, kde-format
+msgid "C&ancel"
+msgstr "&Odustani"
+
+#: part/KPrView.cpp:75
+#, kde-format
+msgid "Normal"
+msgstr "Normalno"
+
+#: part/KPrView.cpp:80
+#, kde-format
+msgid "Show Master Slides"
+msgstr "Prikaži glavne slajdove"
+
+#: part/KPrView.cpp:81
+#, kde-format
+msgid "Import Slideshow..."
+msgstr "Uvezi slajd‑šou..."
+
+#: part/KPrView.cpp:82
+#, kde-format
+msgid "Insert Slide"
+msgstr "Umetni slajd"
+
+#: part/KPrView.cpp:83 part/KPrView.cpp:84
+#, kde-format
+msgid "Insert a new slide after the current one"
+msgstr "Umetni novi slajd poslije tekućeg"
+
+#: part/KPrView.cpp:85
+#, kde-format
+msgid "Copy Slide"
+msgstr "Kopiraj slajd"
+
+#: part/KPrView.cpp:86 part/KPrView.cpp:87
+#, kde-format
+msgid "Copy the current slide"
+msgstr "Kopiraj tekući slajd"
+
+#: part/KPrView.cpp:88 part/KPrViewModeSlidesSorter.cpp:174
+#, kde-format
+msgid "Delete Slide"
+msgstr "Obriši slajd"
+
+#: part/KPrView.cpp:89 part/KPrView.cpp:90
+#, kde-format
+msgid "Delete the current slide"
+msgstr "Obriši tekući slajd"
+
+#: part/KPrView.cpp:91
+#, kde-format
+msgid "Master Slide..."
+msgstr "Glavni slajd..."
+
+#: part/KPrView.cpp:92
+#, kde-format
+msgid "Previous Slide"
+msgstr "Prethodni slajd"
+
+#: part/KPrView.cpp:93 part/KPrView.cpp:94
+#, kde-format
+msgid "Go to previous slide"
+msgstr "Idi na prethodni slajd"
+
+#: part/KPrView.cpp:96 part/KPrView.cpp:97
+#, kde-format
+msgid "Go to next slide"
+msgstr "Idi na sljedeći slajd"
+
+#: part/KPrView.cpp:98
+#, kde-format
+msgid "First Slide"
+msgstr "Prvi slajd"
+
+#: part/KPrView.cpp:99 part/KPrView.cpp:100
+#, kde-format
+msgid "Go to first slide"
+msgstr "Idi na prvi slajd"
+
+#: part/KPrView.cpp:101
+#, kde-format
+msgid "Last Slide"
+msgstr "Posljednji slajd"
+
+#: part/KPrView.cpp:102 part/KPrView.cpp:103
+#, kde-format
+msgid "Go to last slide"
+msgstr "Idi na posljednji slajd"
+
+#: part/KPrView.cpp:104
+#, kde-format
+msgid "Configure Stage..."
+msgstr "Podesi Calligrinu Pozornicu..."
+
+#: part/KPrView.cpp:239
+#, kde-format
+msgid "Export as HTML..."
+msgstr "Izvezi kao HTML..."
+
+#: part/KPrView.cpp:265
+#, kde-format
+msgid "Insert Pictures as Slides..."
+msgstr "Umetni slike kao slajdove..."
+
+#: part/KPrView.cpp:274
+#, kde-format
+msgid "Create Appear Animation"
+msgstr "Napravi animaciju pojavljivanja"
+
+#: part/KPrView.cpp:278
+#, kde-format
+msgid "Edit Custom Slide Shows..."
+msgstr "Uredi posebne slajd‑šoue..."
+
+#: part/KPrView.cpp:282
+#, kde-format
+msgid "Start Presentation"
+msgstr "Počni prezentaciju"
+
+#: part/KPrView.cpp:285
+#, kde-format
+msgid "From Current Slide"
+msgstr "Od tekućeg slajda"
+
+#: part/KPrView.cpp:289
+#, kde-format
+msgid "From First Slide"
+msgstr "Od prvog slajda"
+
+#: part/KPrView.cpp:294
+#, kde-format
+msgid "Stop presentation"
+msgstr "Zaustavi prezentaciju"
+
+#: part/KPrView.cpp:300
+#, kde-format
+msgid "Show Status Bar"
+msgstr "Prikaži traku stanja"
+
+#: part/KPrView.cpp:301
+#, kde-format
+msgid "Hide Status Bar"
+msgstr "Sakrij traku stanja"
+
+#: part/KPrView.cpp:302
+#, kde-format
+msgid "Shows or hides the status bar"
+msgstr "Prikazuje ili skriva traku stanja"
+
+#: part/KPrView.cpp:311
+#, kde-format
+msgid "Configure Slide Show..."
+msgstr "Podesi slajd‑šou..."
+
+#: part/KPrView.cpp:315
+#, kde-format
+msgid "Configure Presenter View..."
+msgstr "Podesi prikaz za izlagača..."
+
+#: part/KPrView.cpp:319
+#, kde-format
+msgid "Draw on the presentation..."
+msgstr "Crtaj po prezentaciji..."
+
+#: part/KPrView.cpp:326
+#, kde-format
+msgid "Highlight the presentation..."
+msgstr "Istakni na prezentaciji..."
+
+#: part/KPrView.cpp:333
+#, kde-format
+msgid "Blackscreen on the presentation..."
+msgstr "Zacrni ekran na prezentaciji..."
+
+#: part/KPrViewModeNotes.cpp:36
+#, kde-format
+msgid "Notes"
+msgstr "Bilješke"
+
+#: part/KPrViewModeSlidesSorter.cpp:64
+#, kde-format
+msgid "Slides Sorter"
+msgstr "Ređanje slajdova"
+
+#: part/KPrViewModeSlidesSorter.cpp:74
+#, kde-format
+msgid "Slide Show: "
+msgstr "Slajd‑šou: "
+
+#: part/KPrViewModeSlidesSorter.cpp:83
+#, kde-format
+msgid "Add a new custom slide show"
+msgstr "Dodaj novi poseban slajd‑šou"
+
+#: part/KPrViewModeSlidesSorter.cpp:88
+#, kde-format
+msgid "Delete current custom slide show"
+msgstr "Obriši tekući poseban slajd‑šou"
+
+#: part/KPrViewModeSlidesSorter.cpp:92
+#, kde-format
+msgid "Add slides to current custom slide show"
+msgstr "Dodaj slajdove u tekući poseban slajd‑šou"
+
+#: part/KPrViewModeSlidesSorter.cpp:97
+#, kde-format
+msgid "Remove slides from current custom slide show"
+msgstr "Ukloni slajdove iz tekućeg posebnog slajd‑šoua"
+
+#: part/KPrViewModeSlidesSorter.cpp:173
+#, kde-format
+msgid "Duplicate Slide"
+msgstr "Dupliraj slajd"
+
+#: part/KPrViewModeSlidesSorter.cpp:175
+#, kde-format
+msgid "Start Slideshow"
+msgstr "Pokreni slajd‑šou"
+
+#: part/KPrViewModeSlidesSorter.cpp:532
+#, kde-format
+msgid "Add a new slide"
+msgstr "Dodaj novi slajd"
+
+#: part/KPrViewModeSlidesSorter.cpp:533 part/KPrViewModeSlidesSorter.cpp:551
+#, kde-format
+msgid "Delete selected slides"
+msgstr "Obriši izabrane slajdove"
+
+#: part/KPrViewModeSlidesSorter.cpp:537
+#, kde-format
+msgid "Rename"
+msgstr "Preimenuj"
+
+#: part/KPrViewModeSlidesSorter.cpp:541
+#, kde-format
+msgid "Cut"
+msgstr "Isijeci"
+
+#: part/KPrViewModeSlidesSorter.cpp:542
+#, kde-format
+msgid "Copy"
+msgstr "Kopiraj"
+
+#: part/KPrViewModeSlidesSorter.cpp:543
+#, kde-format
+msgid "Paste"
+msgstr "Nalijepi"
+
+#: part/KPrViewModeSlidesSorter.cpp:638 part/KPrViewModeSlidesSorter.cpp:642
+#, kde-format
+msgid "Slide Show %1"
+msgstr "slajd‑šou %1"
+
+#: part/KPrViewModeSlidesSorter.cpp:655
+#: part/ui/KPrConfigureSlideShowDialog.cpp:26
+#, kde-format
+msgid "All slides"
+msgstr "svi slajdovi"
+
+#: part/KPrViewModeSlidesSorter.cpp:682 part/ui/KPrHtmlExportDialog.cpp:153
+#: part/ui/KPrHtmlExportDialog.cpp:207
+#, kde-format
+msgid "Error"
+msgstr "Greška"
+
+#: part/KPrViewModeSlidesSorter.cpp:682
+#, kde-format
+msgid "There cannot be two slideshows with the same name."
+msgstr "Ne mogu da postoje dva slajd‑šoua sa istim imenom."
+
+#: part/pagelayout/KPrPlaceholders.cpp:46
+#: part/pagelayout/KPrPlaceholders.cpp:47
+msgctxt "(qtundo-format)"
+msgid "Set Layout"
+msgstr "Postavi raspored"
+
+#: part/tools/animationtool/KPrAnimationSelectorWidget.cpp:54
+#, kde-format
+msgid "Automatic animation preview"
+msgstr "Automatski pregled animacije"
+
+#: part/tools/animationtool/KPrAnimationSelectorWidget.cpp:301
+#: part/tools/animationtool/KPrAnimationSelectorWidget.cpp:309
+#, kde-format
+msgid "Preview animation"
+msgstr "Pregledaj animaciju"
+
+#: part/tools/animationtool/KPrAnimationTool.cpp:215
+#, kde-format
+msgid "Slide Transitions"
+msgstr "Prelazi slajdova"
+
+#: part/tools/animationtool/KPrAnimationTool.cpp:217
+#, kde-format
+msgid "Shape Click Actions"
+msgstr "Radnje pri kliku na oblik"
+
+#: part/tools/animationtool/KPrAnimationTool.cpp:219
+#, kde-format
+msgid "Shape Animations"
+msgstr "Animacije oblika"
+
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:50
+#, kde-format
+msgid "Manage animation delay and duration: "
+msgstr "Upravljanje zastojem i trajanjem animacija: "
+
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:51
+#, kde-format
+msgid "Start: "
+msgstr "Početak: "
+
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:55
+#, kde-format
+msgid "on mouse click"
+msgstr "na klik mišem"
+
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:56
+#, kde-format
+msgid "after previous animation"
+msgstr "poslije prethodne animacije"
+
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:57
+#, kde-format
+msgid "with previous animation"
+msgstr "uz prethodnu animaciju"
+
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:59
+#, kde-format
+msgid "Delay: "
+msgstr "Zastoj: "
+
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:64
+#, kde-format
+msgid "Duration: "
+msgstr "Trajanje: "
+
+#: part/tools/animationtool/KPrEditAnimationsWidget.cpp:71
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:124
+#, kde-format
+msgid "Preview Shape Animation"
+msgstr "Pregledaj animaciju oblika"
+
+#: part/tools/animationtool/KPrPageEffectDocker.cpp:50
+#, kde-format
+msgid "No Effect"
+msgstr "Bez efekta"
+
+#: part/tools/animationtool/KPrPageEffectDocker.cpp:70
+#, kde-format
+msgid " sec"
+msgstr " sek."
+
+#: part/tools/animationtool/KPrPageEffectDocker.cpp:80
+#, kde-format
+msgid "Manual"
+msgstr "ručno"
+
+#: part/tools/animationtool/KPrPageEffectDocker.cpp:81
+#, kde-format
+msgid "Automatic"
+msgstr "automatski"
+
+#: part/tools/animationtool/KPrPageEffectDocker.cpp:89
+#, kde-format
+msgid "Slide Transition:"
+msgstr "Prelaz slajda:"
+
+#: part/tools/animationtool/KPrPageEffectDocker.cpp:98
+#, kde-format
+msgid "Apply To All Slides"
+msgstr "Primijeni na sve slajdove"
+
+#: part/tools/animationtool/KPrPageEffectDocker.cpp:253
+msgctxt "(qtundo-format)"
+msgid "Apply Slide Effect to all Slides"
+msgstr "Primijeni efekat slajda na sve slajdove"
+
+#: part/tools/animationtool/KPrPredefinedAnimationsLoader.cpp:158
+#, kde-format
+msgid "Entrance"
+msgstr "Ulaz"
+
+#: part/tools/animationtool/KPrPredefinedAnimationsLoader.cpp:164
+#, kde-format
+msgid "Exit"
+msgstr "Izlaz"
+
+#: part/tools/animationtool/KPrPredefinedAnimationsLoader.cpp:169
+#, kde-format
+msgid "Emphasis"
+msgstr "Naglašenje"
+
+#: part/tools/animationtool/KPrPredefinedAnimationsLoader.cpp:174
+#, kde-format
+msgid "Custom"
+msgstr "Posebno"
+
+#: part/tools/animationtool/KPrPredefinedAnimationsLoader.cpp:179
+#, kde-format
+msgid "Motion path"
+msgstr "Putanja kretanja"
+
+#: part/tools/animationtool/KPrPredefinedAnimationsLoader.cpp:184
+#, kde-format
+msgid "Ole Action"
+msgstr "OLE radnja"
+
+#: part/tools/animationtool/KPrPredefinedAnimationsLoader.cpp:189
+#, kde-format
+msgid "Media Call"
+msgstr "Poziv medijuma"
+
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:77
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:81
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:505
+#, kde-format
+msgid "Edit animation"
+msgstr "Uredi animaciju"
+
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:95
+#, kde-format
+msgid "Add new animation"
+msgstr "Dodaj novu animaciju"
+
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:107
+#, kde-format
+msgid "Remove animation"
+msgstr "Ukloni animaciju"
+
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:111
+#, kde-format
+msgid "Order: "
+msgstr "Redoslijed: "
+
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:114
+#, kde-format
+msgid "Move animation up"
+msgstr "Pomjeri animaciju nagore"
+
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:119
+#, kde-format
+msgid "Move animation down"
+msgstr "Pomjeri animaciju nadolje"
+
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:503
+#, kde-format
+msgid "Add a new animation"
+msgstr "Dodaj novu animaciju"
+
+#: part/tools/animationtool/KPrShapeAnimationDocker.cpp:504
+#, kde-format
+msgid "Delete current animation"
+msgstr "Obriši tekuću animaciju"
+
+#: part/tools/animationtool/KPrTimeLineHeader.cpp:71
+#, kde-format
+msgid "seconds"
+msgstr "Sekunde"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, WdgToolCrop)
+#: part/tools/animationtool/wdg_tool_crop.ui:16
+#, kde-format
+msgid "Crop"
+msgstr "Sasijecanje"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: part/tools/animationtool/wdg_tool_crop.ui:36
+#, kde-format
+msgid "X:"
+msgstr "X:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, boolWidth)
+#: part/tools/animationtool/wdg_tool_crop.ui:60
+#, kde-format
+msgid "W&idth:"
+msgstr "&Širina:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, boolWidth)
+#: part/tools/animationtool/wdg_tool_crop.ui:63
+#, kde-format
+msgid "Will keep the width of the crop constant"
+msgstr "Širina isječka ostaje ista"
+
+#. i18n: ectx: property (text), widget (QCheckBox, boolHeight)
+#: part/tools/animationtool/wdg_tool_crop.ui:84
+#, kde-format
+msgid "&Height:"
+msgstr "&Visina:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, boolHeight)
+#: part/tools/animationtool/wdg_tool_crop.ui:87
+#, kde-format
+msgid "Will keep the height of the crop constant"
+msgstr "Visina isječka ostaje ista"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: part/tools/animationtool/wdg_tool_crop.ui:94
+#, kde-format
+msgid "Y:"
+msgstr "Y:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, boolRatio)
+#: part/tools/animationtool/wdg_tool_crop.ui:111
+#, kde-format
+msgid "R&atio:"
+msgstr "&Proporcija:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, boolRatio)
+#: part/tools/animationtool/wdg_tool_crop.ui:114
+#, kde-format
+msgid "Will keep the ratio constant"
+msgstr "Proporcija ostaje ista"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbType)
+#: part/tools/animationtool/wdg_tool_crop.ui:132
+#, kde-format
+msgid "Layer"
+msgstr "sloj"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbType)
+#: part/tools/animationtool/wdg_tool_crop.ui:137
+#, kde-format
+msgid "Image"
+msgstr "slika"
+
+#. i18n: ectx: property (text), widget (QPushButton, bnCrop)
+#: part/tools/animationtool/wdg_tool_crop.ui:145
+#, kde-format
+msgid "&Crop"
+msgstr "&Sasijeci"
+
+#: part/tools/KPrPlaceholderTool.cpp:90
+msgctxt "(qtundo-format)"
+msgid "Edit Shape"
+msgstr "Uredi oblik"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: part/ui/KPrConfigurePresenterView.ui:16
+#, kde-format
+msgid "Multiple monitors"
+msgstr "Više monitora"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: part/ui/KPrConfigurePresenterView.ui:24
+#, kde-format
+msgid "Presentation monitor:"
+msgstr "Monitor za prezentaciju:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, presenterViewCheckBox)
+#: part/ui/KPrConfigurePresenterView.ui:39
+#, kde-format
+msgid "Enable presenter view"
+msgstr "Uključi prikaz za izlagača"
+
+#: part/ui/KPrConfigurePresenterViewDialog.cpp:27
+#, kde-format
+msgid "Monitor %1 (primary)"
+msgstr "monitor %1 (primarni)"
+
+#: part/ui/KPrConfigurePresenterViewDialog.cpp:29
+#, kde-format
+msgid "Monitor %1"
+msgstr "monitor %1"
+
+#: part/ui/KPrConfigurePresenterViewDialog.cpp:38
+#, kde-format
+msgid "Configure Presenter View"
+msgstr "Podešavanje prikaza za izlagača"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, KPrConfigureSlideShow)
+#: part/ui/KPrConfigureSlideShow.ui:13
+#: part/ui/KPrConfigureSlideShowDialog.cpp:32
+#, kde-format
+msgid "Configure Slide Show"
+msgstr "Podešavanje slajd‑šoua"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: part/ui/KPrConfigureSlideShow.ui:19
+#, kde-format
+msgid "Slides"
+msgstr "Slajdovi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: part/ui/KPrConfigureSlideShow.ui:27
+#, kde-format
+msgid "Presentation Slides:"
+msgstr "Slajdovi prezentacije:"
+
+#. i18n: ectx: property (text), widget (QPushButton, editSlidesButton)
+#: part/ui/KPrConfigureSlideShow.ui:54
+#, kde-format
+msgid "Edit Custom Slide Shows ..."
+msgstr "Uredi posebne slajd‑šoue ..."
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, KPrHtmlExport)
+#: part/ui/KPrHtmlExport.ui:20
+#, kde-format
+msgid "HTML Export"
+msgstr "Izvoz u HTML"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_slideslist)
+#: part/ui/KPrHtmlExport.ui:29
+#, kde-format
+msgid "Tick the slide should be exported :"
+msgstr "Popunite kućice slajdova za izvoz:"
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton_selectAll)
+#: part/ui/KPrHtmlExport.ui:55
+#, kde-format
+msgid "Select all"
+msgstr "Izaberi sve"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_css)
+#: part/ui/KPrHtmlExport.ui:65
+#, kde-format
+msgid "Select template (.css) :"
+msgstr "Izaberite šablon (.css):"
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton_deselectAll)
+#: part/ui/KPrHtmlExport.ui:78
+#, kde-format
+msgid "Deselect all"
+msgstr "Poništi izbor"
+
+#. i18n: ectx: property (text), widget (QLabel, textlable_top)
+#: part/ui/KPrHtmlExport.ui:101
+#, kde-format
+msgid "Title"
+msgstr "Naslov"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_preview)
+#: part/ui/KPrHtmlExport.ui:117
+#, kde-format
+msgid "Output preview"
+msgstr "Pregled izlaza"
+
+#. i18n: ectx: property (text), widget (QToolButton, toolButton_previous)
+#. i18n: ectx: property (text), widget (QToolButton, toolButton_next)
+#: part/ui/KPrHtmlExport.ui:148 part/ui/KPrHtmlExport.ui:164
+#, kde-format
+msgid "..."
+msgstr "..."
+
+#. i18n: ectx: property (text), widget (QPushButton, pushbuttonBrowseTemplate)
+#: part/ui/KPrHtmlExport.ui:227
+#, kde-format
+msgid "Browse"
+msgstr "Pregledaj"
+
+#. i18n: ectx: property (text), widget (QLabel, label_author)
+#: part/ui/KPrHtmlExport.ui:243
+#, kde-format
+msgid "Author"
+msgstr "Autor"
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton_Favorite)
+#: part/ui/KPrHtmlExport.ui:258
+#, kde-format
+msgid "Delete Favorite"
+msgstr "Obriši omiljeni šablon"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_browser)
+#: part/ui/KPrHtmlExport.ui:286
+#, kde-format
+msgid "Open in browser"
+msgstr "Otvori u pregledaču"
+
+#: part/ui/KPrHtmlExportDialog.cpp:34
+#, kde-format
+msgid "Html Export"
+msgstr "Izvoz u HTML"
+
+#: part/ui/KPrHtmlExportDialog.cpp:35
+#, kde-format
+msgid "Export"
+msgstr "Izvezi"
+
+#: part/ui/KPrHtmlExportDialog.cpp:153
+#, kde-format
+msgid "There is already a favorite file with this name"
+msgstr "Već postoji omiljeni fajl sa ovim imenom"
+
+#: part/ui/KPrHtmlExportDialog.cpp:198
+#, kde-format
+msgid "Incorrect file, .zip only or corrupted zip"
+msgstr "Loš fajl: nije .zip ili je arhiva oštećena"
+
+#: part/ui/KPrHtmlExportDialog.cpp:203
+#, kde-format
+msgid "Zip file need to contain style.css"
+msgstr "ZIP fajl mora da sadrži style.css"
+
+#: part/ui/KPrHtmlExportDialog.cpp:306
+#, kde-format
+msgid "Delete Template"
+msgstr "Obriši šablon"
+
+#: part/ui/KPrHtmlExportDialog.cpp:309
+#, kde-format
+msgid "You may not remove the templates provided with the application"
+msgstr "Ne možete da uklonite šablone isporučene uz program"
+
+#: part/ui/KPrHtmlExportDialog.cpp:315
+#, kde-format
+msgid "Add Template"
+msgstr "Dodaj šablon"
+
+#: part/ui/KPrHtmlExportDialog.cpp:325
+#, kde-format
+msgid "Confirm remove"
+msgstr "Potvrda uklanjanja"
+
+#: part/ui/KPrHtmlExportDialog.cpp:326
+#, kde-format
+msgid "Are you sure you want to remove \"%1\"?"
+msgstr "Želite li zaista da uklonite „%1“?"
+
+#: plugins/eventactions/sound/KPrSoundEventActionWidget.cpp:78
+msgctxt "(qtundo-format)"
+msgid "Change sound action"
+msgstr "Promijeni zvučnu radnju"
+
+#: plugins/eventactions/sound/KPrSoundEventActionWidget.cpp:101
+#, kde-format
+msgid "No sound"
+msgstr "bez zvuka"
+
+#: plugins/eventactions/sound/KPrSoundEventActionWidget.cpp:102
+#, kde-format
+msgid "Import..."
+msgstr "uvezi..."
+
+#: plugins/pageeffects/barwipe/KPrBarWipeEffectFactory.cpp:21
+#, kde-format
+msgid "Bar"
+msgstr "Traka"
+
+#: plugins/pageeffects/barwipe/KPrBarWipeEffectFactory.cpp:31
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:33
+#: plugins/pageeffects/edgewipe/barnveewipe/BarnVeeWipeEffectFactory.cpp:26
+#: plugins/pageeffects/edgewipe/veewipe/VeeWipeEffectFactory.cpp:26
+#: plugins/pageeffects/edgewipe/zigzagwipe/ZigZagWipeEffectFactory.cpp:25
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:40
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:40
+#: plugins/pageeffects/spacerotation/KPrSpaceRotationEffectFactory.cpp:29
+msgid "From Bottom"
+msgstr "Odozdo"
+
+#: plugins/pageeffects/barwipe/KPrBarWipeEffectFactory.cpp:31
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:32
+#: plugins/pageeffects/edgewipe/barnveewipe/BarnVeeWipeEffectFactory.cpp:26
+#: plugins/pageeffects/edgewipe/veewipe/VeeWipeEffectFactory.cpp:26
+#: plugins/pageeffects/edgewipe/zigzagwipe/ZigZagWipeEffectFactory.cpp:25
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:37
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:37
+#: plugins/pageeffects/spacerotation/KPrSpaceRotationEffectFactory.cpp:29
+msgid "From Left"
+msgstr "Slijeva"
+
+#: plugins/pageeffects/barwipe/KPrBarWipeEffectFactory.cpp:31
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:34
+#: plugins/pageeffects/edgewipe/barnveewipe/BarnVeeWipeEffectFactory.cpp:26
+#: plugins/pageeffects/edgewipe/veewipe/VeeWipeEffectFactory.cpp:26
+#: plugins/pageeffects/edgewipe/zigzagwipe/ZigZagWipeEffectFactory.cpp:25
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:38
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:38
+#: plugins/pageeffects/spacerotation/KPrSpaceRotationEffectFactory.cpp:29
+msgid "From Right"
+msgstr "Zdesna"
+
+#: plugins/pageeffects/barwipe/KPrBarWipeEffectFactory.cpp:31
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:31
+#: plugins/pageeffects/edgewipe/barnveewipe/BarnVeeWipeEffectFactory.cpp:26
+#: plugins/pageeffects/edgewipe/veewipe/VeeWipeEffectFactory.cpp:26
+#: plugins/pageeffects/edgewipe/zigzagwipe/ZigZagWipeEffectFactory.cpp:25
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:39
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:39
+#: plugins/pageeffects/spacerotation/KPrSpaceRotationEffectFactory.cpp:29
+msgid "From Top"
+msgstr "Odozgo"
+
+#: plugins/pageeffects/barwipe/KPrBarWipeEffectFactory.cpp:38
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:45
+#: plugins/pageeffects/clockwipe/doublefanwipe/KPrDoubleFanWipeEffectFactory.cpp:41
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:52
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:55
+#: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:40
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:45
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:61
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:45
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:44
+#: plugins/pageeffects/edgewipe/barnveewipe/BarnVeeWipeEffectFactory.cpp:33
+#: plugins/pageeffects/edgewipe/barnzigzagwipe/BarnZigZagWipeEffectFactory.cpp:32
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:44
+#: plugins/pageeffects/edgewipe/diagonalwipe/DiagonalWipeEffectFactory.cpp:33
+#: plugins/pageeffects/edgewipe/fourboxwipe/FourBoxWipeEffectFactory.cpp:34
+#: plugins/pageeffects/edgewipe/miscdiagonalwipe/MiscDiagonalWipeEffectFactory.cpp:35
+#: plugins/pageeffects/edgewipe/veewipe/VeeWipeEffectFactory.cpp:33
+#: plugins/pageeffects/edgewipe/zigzagwipe/ZigZagWipeEffectFactory.cpp:32
+#: plugins/pageeffects/fade/KPrFadeEffectFactory.cpp:33
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:86
+#: plugins/pageeffects/iriswipe/ellipseWipe/KPrEllipseWipeEffectFactory.cpp:52
+#: plugins/pageeffects/iriswipe/eyeWipe/KPrEyeWipeEffectFactory.cpp:55
+#: plugins/pageeffects/iriswipe/hexagonWipe/KPrHexagonWipeEffectFactory.cpp:66
+#: plugins/pageeffects/iriswipe/irisWipe/KPrIrisWipeEffectFactory.cpp:50
+#: plugins/pageeffects/iriswipe/miscShapeWipe/KPrMiscShapeWipeEffectFactory.cpp:50
+#: plugins/pageeffects/iriswipe/pentagonWipe/KPrPentagonWipeEffectFactory.cpp:57
+#: plugins/pageeffects/iriswipe/roundRectWipe/KPrRoundRectWipeEffectFactory.cpp:43
+#: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:95
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:82
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:52
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:70
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:51
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:60
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:47
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:51
+#: plugins/pageeffects/spacerotation/KPrSpaceRotationEffectFactory.cpp:36
+#: plugins/pageeffects/swapeffect/KPrSwapEffectFactory.cpp:30
+#, kde-format
+msgid "Unknown subtype"
+msgstr "Nepoznata podvrsta"
+
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:17
+#, kde-format
+msgid "Clock"
+msgstr "Kazaljka"
+
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:31
+msgid "From Twelve Clockwise"
+msgstr "Od dvanaest, u smjeru kazaljke časovnika"
+
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:32
+msgid "From Three Clockwise"
+msgstr "Od tri, u smjeru kazaljke časovnika"
+
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:33
+msgid "From Six Clockwise"
+msgstr "Od šest, u smjeru kazaljke časovnika"
+
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:34
+msgid "From Nine Clockwise"
+msgstr "Od devet, u smjeru kazaljke časovnika"
+
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:35
+msgid "From Twelve Counterclockwise"
+msgstr "Od dvanaest, suprotno kazaljci časovnika"
+
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:36
+msgid "From Three Counterclockwise"
+msgstr "Od tri, suprotno kazaljci časovnika"
+
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:37
+msgid "From Six Counterclockwise"
+msgstr "Od šest, suprotno kazaljci časovnika"
+
+#: plugins/pageeffects/clockwipe/clockwipe/KPrClockWipeEffectFactory.cpp:38
+msgid "From Nine Counterclockwise"
+msgstr "Od devet, suprotno kazaljci časovnika"
+
+#: plugins/pageeffects/clockwipe/doublefanwipe/KPrDoubleFanWipeEffectFactory.cpp:17
+#, kde-format
+msgid "Double Fan"
+msgstr "Dvostruka lepeza"
+
+#: plugins/pageeffects/clockwipe/doublefanwipe/KPrDoubleFanWipeEffectFactory.cpp:29
+msgid "Fan Out Vertical"
+msgstr "Širenje lepeze, uspravno"
+
+#: plugins/pageeffects/clockwipe/doublefanwipe/KPrDoubleFanWipeEffectFactory.cpp:30
+msgid "Fan Out Horizontal"
+msgstr "Širenje lepeze, vodoravno"
+
+#: plugins/pageeffects/clockwipe/doublefanwipe/KPrDoubleFanWipeEffectFactory.cpp:31
+msgid "Fan In Vertical"
+msgstr "Skupljanje lepeze, uspravno"
+
+#: plugins/pageeffects/clockwipe/doublefanwipe/KPrDoubleFanWipeEffectFactory.cpp:32
+msgid "Fan In Horizontal"
+msgstr "Skupljanje lepeze, vodoravno"
+
+#: plugins/pageeffects/clockwipe/doublefanwipe/KPrDoubleFanWipeEffectFactory.cpp:33
+msgid "Fan In Vertical Reverse"
+msgstr "Skupljanje lepeze, uspravno, obrnuto"
+
+#: plugins/pageeffects/clockwipe/doublefanwipe/KPrDoubleFanWipeEffectFactory.cpp:34
+msgid "Fan In Horizontal Reverse"
+msgstr "Skupljanje lepeze, vodoravno, obrnuto"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Double Sweep"
+msgstr "Dvostruki zamah"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:34
+msgid "Parallel Vertical"
+msgstr "Paralelno, uspravno"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:35
+msgid "Parallel Diagonal"
+msgstr "Paralelno, dijagonalno"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:36
+msgid "Opposite Vertical"
+msgstr "U suprotnim smjerovima, uspravno"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:37
+msgid "Opposite Horizontal"
+msgstr "U suprotnim smjerovima, vodoravno"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:38
+msgid "Parallel Diagonal Top Left"
+msgstr "Paralelno, dijagonalno, gore lijevo"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:39
+msgid "Parallel Diagonal Bottom Left"
+msgstr "Paralelno, dijagonalno, dolje lijevo"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:40
+msgid "Parallel Vertical Reverse"
+msgstr "Paralelno, uspravno, obrnuto"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:41
+msgid "Parallel Diagonal Reverse"
+msgstr "Paralelno, dijagonalno, obrnuto"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:42
+msgid "Opposite Vertical Reverse"
+msgstr "U suprotnim smjerovima, uspravno, obrnuto"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:43
+msgid "Opposite Horizontal Reverse"
+msgstr "U suprotnim smjerovima, vodoravno, obrnuto"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:44
+msgid "Parallel Diagonal Top Left Reverse"
+msgstr "Paralelno, dijagonalno, gore lijevo, obrnuto"
+
+#: plugins/pageeffects/clockwipe/doublesweepwipe/KPrDoubleSweepWipeEffectFactory.cpp:45
+msgid "Parallel Diagonal Bottom Left Reverse"
+msgstr "Paralelno, dijagonalno, dolje lijevo, obrnuto"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:18
+#, kde-format
+msgid "Fan"
+msgstr "Lepeza"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:37
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:35
+msgid "Center Right"
+msgstr "Sredina, desno"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:38
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:34
+msgid "Center Top"
+msgstr "Sredina, gore"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:39
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:37
+msgid "Center Left"
+msgstr "Sredina, lijevo"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:40
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:36
+msgid "Center Bottom"
+msgstr "Sredina, dolje"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:41
+msgid "Fan Out Top"
+msgstr "Širenje lepeze, gore"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:42
+msgid "Fan Out Right"
+msgstr "Širenje lepeze, desno"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:43
+msgid "Fan Out Bottom"
+msgstr "Širenje lepeze, dolje"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:44
+msgid "Fan Out Left"
+msgstr "Širenje lepeze, lijevo"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:45
+msgid "Fan In Top"
+msgstr "Skupljanje lepeze, gore"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:46
+msgid "Fan In Right"
+msgstr "Skupljanje lepeze, desno"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:47
+msgid "Fan In Bottom"
+msgstr "Skupljanje lepeze, dolje"
+
+#: plugins/pageeffects/clockwipe/fanwipe/KPrFanWipeEffectFactory.cpp:48
+msgid "Fan In Left"
+msgstr "Skupljanje lepeze, lijevo"
+
+#: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Pin Wheel"
+msgstr "Vjetrenjača"
+
+#: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:28
+msgid "Two Blades Vertical Clockwise"
+msgstr "Dva kraka, uspravno, u smjeru kazaljke časovnika"
+
+#: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:29
+msgid "Two Blades Horizontal Clockwise"
+msgstr "Dva kraka, vodoravno, u smjeru kazaljke časovnika"
+
+#: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:30
+msgid "Four Blades Horizontal Clockwise"
+msgstr "Četiri kraka, vodoravno, u smjeru kazaljke časovnika"
+
+#: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:31
+msgid "Two Blades Vertical Counterclockwise"
+msgstr "Dva kraka, uspravno, suprotno kazaljci časovnika"
+
+#: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:32
+msgid "Two Blades Horizontal Counterclockwise"
+msgstr "Dva kraka, vodoravno, suprotno kazaljci časovnika"
+
+#: plugins/pageeffects/clockwipe/pinwheelwipe/KPrPinWheelWipeEffectFactory.cpp:33
+msgid "Four Blades Horizontal Counterclockwise"
+msgstr "Četiri kraka, vodoravno, suprotno kazaljci časovnika"
+
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Saloon Door"
+msgstr "Salunska vrata"
+
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:35
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:43
+msgid "To Top"
+msgstr "Nagore"
+
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:36
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:41
+msgid "To Left"
+msgstr "Ulijevo"
+
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:37
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:44
+msgid "To Bottom"
+msgstr "Nadolje"
+
+#: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:38
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:42
+msgid "To Right"
+msgstr "Udesno"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:17
+#, kde-format
+msgid "Single Sweep"
+msgstr "Jednostruki zamah"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:39
+msgid "Clockwise Top"
+msgstr "U smjeru kazaljke časovnika, gore"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:40
+msgid "Clockwise Right"
+msgstr "U smjeru kazaljke časovnika, desno"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:41
+msgid "Clockwise Bottom"
+msgstr "U smjeru kazaljke časovnika, dolje"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:42
+msgid "Clockwise Left"
+msgstr "U smjeru kazaljke časovnika, lijevo"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:43
+msgid "Clockwise Top Left"
+msgstr "U smjeru kazaljke časovnika, gore lijevo"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:44
+msgid "Counterclockwise Bottom Left"
+msgstr "Suprotno kazaljci časovnika, dolje lijevo"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:45
+msgid "Clockwise Bottom Right"
+msgstr "U smjeru kazaljke časovnika, dolje desno"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:46
+msgid "Counterclockwise Top Right"
+msgstr "Suprotno kazaljci časovnika, gore desno"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:47
+msgid "Counterclockwise Top"
+msgstr "Suprotno kazaljci časovnika, gore"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:48
+msgid "Counterclockwise Right"
+msgstr "Suprotno kazaljci časovnika, desno"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:49
+msgid "Counterclockwise Bottom"
+msgstr "Suprotno kazaljci časovnika, dolje"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:50
+msgid "Counterclockwise Left"
+msgstr "Suprotno kazaljci časovnika, lijevo"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:51
+msgid "Counterclockwise Top Left"
+msgstr "Suprotno kazaljci časovnika, gore lijevo"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:52
+msgid "Clockwise Bottom Left"
+msgstr "U smjeru kazaljke časovnika, dolje lijevo"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:53
+msgid "Counterclockwise Bottom Right"
+msgstr "Suprotno kazaljci časovnika, dolje desno"
+
+#: plugins/pageeffects/clockwipe/singlesweepwipe/KPrSingleSweepWipeEffectFactory.cpp:54
+msgid "Clockwise Top Right"
+msgstr "U smjeru kazaljke časovnika, gore desno"
+
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Windshield"
+msgstr "Brisač vjetrobrana"
+
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:31
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:74
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:70
+msgid "Right"
+msgstr "Desno"
+
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:32
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:72
+#: plugins/pageeffects/iriswipe/pentagonWipe/KPrPentagonWipeEffectFactory.cpp:50
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:68
+msgid "Up"
+msgstr "Gore"
+
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:33
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:30
+#: plugins/pageeffects/edgewipe/barnzigzagwipe/BarnZigZagWipeEffectFactory.cpp:25
+#: plugins/pageeffects/iriswipe/ellipseWipe/KPrEllipseWipeEffectFactory.cpp:45
+#: plugins/pageeffects/iriswipe/eyeWipe/KPrEyeWipeEffectFactory.cpp:44
+#: plugins/pageeffects/iriswipe/hexagonWipe/KPrHexagonWipeEffectFactory.cpp:59
+#: plugins/pageeffects/iriswipe/roundRectWipe/KPrRoundRectWipeEffectFactory.cpp:36
+msgid "Vertical"
+msgstr "Uspravno"
+
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:34
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:32
+#: plugins/pageeffects/edgewipe/barnzigzagwipe/BarnZigZagWipeEffectFactory.cpp:25
+#: plugins/pageeffects/iriswipe/ellipseWipe/KPrEllipseWipeEffectFactory.cpp:45
+#: plugins/pageeffects/iriswipe/eyeWipe/KPrEyeWipeEffectFactory.cpp:46
+#: plugins/pageeffects/iriswipe/hexagonWipe/KPrHexagonWipeEffectFactory.cpp:59
+#: plugins/pageeffects/iriswipe/roundRectWipe/KPrRoundRectWipeEffectFactory.cpp:36
+#: plugins/pageeffects/swapeffect/KPrSwapEffectFactory.cpp:23
+msgid "Horizontal"
+msgstr "Vodoravno"
+
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:35
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:75
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:71
+msgid "Right Reverse"
+msgstr "Desno, obrnuto"
+
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:36
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:73
+#: plugins/pageeffects/iriswipe/pentagonWipe/KPrPentagonWipeEffectFactory.cpp:50
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:69
+msgid "Up Reverse"
+msgstr "Gore, obrnuto"
+
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:37
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:31
+#: plugins/pageeffects/iriswipe/ellipseWipe/KPrEllipseWipeEffectFactory.cpp:45
+#: plugins/pageeffects/iriswipe/eyeWipe/KPrEyeWipeEffectFactory.cpp:45
+#: plugins/pageeffects/iriswipe/hexagonWipe/KPrHexagonWipeEffectFactory.cpp:59
+#: plugins/pageeffects/iriswipe/roundRectWipe/KPrRoundRectWipeEffectFactory.cpp:36
+msgid "Vertical Reverse"
+msgstr "Uspravno, obrnuto"
+
+#: plugins/pageeffects/clockwipe/windshieldwipe/KPrWindShieldWipeEffectFactory.cpp:38
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:33
+#: plugins/pageeffects/iriswipe/ellipseWipe/KPrEllipseWipeEffectFactory.cpp:45
+#: plugins/pageeffects/iriswipe/eyeWipe/KPrEyeWipeEffectFactory.cpp:47
+#: plugins/pageeffects/iriswipe/hexagonWipe/KPrHexagonWipeEffectFactory.cpp:59
+#: plugins/pageeffects/iriswipe/roundRectWipe/KPrRoundRectWipeEffectFactory.cpp:36
+msgid "Horizontal Reverse"
+msgstr "Vodoravno, obrnuto"
+
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Barn Door"
+msgstr "Vrata ambara"
+
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:34
+msgid "Diagonal Bottom Left"
+msgstr "Dijagonalno, dolje lijevo"
+
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:35
+msgid "Diagonal Bottom Left Reverse"
+msgstr "Dijagonalno, dolje lijevo, obrnuto"
+
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:36
+msgid "Diagonal Top Left"
+msgstr "Dijagonalno, gore lijevo"
+
+#: plugins/pageeffects/edgewipe/barndoorwipe/BarnDoorWipeEffectFactory.cpp:37
+msgid "Diagonal Top Left Reverse"
+msgstr "Dijagonalno, gore lijevo, obrnuto"
+
+#: plugins/pageeffects/edgewipe/barnveewipe/BarnVeeWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Barn Vee"
+msgstr "Klinasta vrata ambara"
+
+#: plugins/pageeffects/edgewipe/barnzigzagwipe/BarnZigZagWipeEffectFactory.cpp:15
+#, kde-format
+msgid "Barn Zig Zag"
+msgstr "Cik‑cak vrata ambara"
+
+#: plugins/pageeffects/edgewipe/barnzigzagwipe/BarnZigZagWipeEffectFactory.cpp:25
+msgid "Horizontal Reversed"
+msgstr "Vodoravno, obrnuto"
+
+#: plugins/pageeffects/edgewipe/barnzigzagwipe/BarnZigZagWipeEffectFactory.cpp:25
+msgid "Vertical Reversed"
+msgstr "Uspravno, obrnuto"
+
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Box"
+msgstr "Kutija"
+
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:30
+#: plugins/pageeffects/edgewipe/diagonalwipe/DiagonalWipeEffectFactory.cpp:26
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:41
+msgid "From Top Left"
+msgstr "Iz gornjeg lijevog ugla"
+
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:31
+#: plugins/pageeffects/edgewipe/diagonalwipe/DiagonalWipeEffectFactory.cpp:26
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:42
+msgid "From Top Right"
+msgstr "Iz gornjeg desnog ugla"
+
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:32
+#: plugins/pageeffects/edgewipe/diagonalwipe/DiagonalWipeEffectFactory.cpp:26
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:43
+msgid "From Bottom Left"
+msgstr "Iz donjeg lijevog ugla"
+
+#: plugins/pageeffects/edgewipe/boxwipe/BoxWipeEffectFactory.cpp:33
+#: plugins/pageeffects/edgewipe/diagonalwipe/DiagonalWipeEffectFactory.cpp:26
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:44
+msgid "From Bottom Right"
+msgstr "Iz donjeg desnog ugla"
+
+#: plugins/pageeffects/edgewipe/diagonalwipe/DiagonalWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Diagonal"
+msgstr "Dijagonala"
+
+#: plugins/pageeffects/edgewipe/fourboxwipe/FourBoxWipeEffectFactory.cpp:17
+#, kde-format
+msgid "Four Box"
+msgstr "Četiri kutije"
+
+#: plugins/pageeffects/edgewipe/fourboxwipe/FourBoxWipeEffectFactory.cpp:27
+msgid "Corners In"
+msgstr "Uglovi, ka sredini"
+
+#: plugins/pageeffects/edgewipe/fourboxwipe/FourBoxWipeEffectFactory.cpp:27
+msgid "Corners In Reverse"
+msgstr "Uglovi, ka sredini, obrnuto"
+
+#: plugins/pageeffects/edgewipe/fourboxwipe/FourBoxWipeEffectFactory.cpp:27
+msgid "Corners Out"
+msgstr "Uglovi, od sredine"
+
+#: plugins/pageeffects/edgewipe/fourboxwipe/FourBoxWipeEffectFactory.cpp:27
+msgid "Corners Out Reverse"
+msgstr "Uglovi, od sredine, obrnuto"
+
+#: plugins/pageeffects/edgewipe/miscdiagonalwipe/MiscDiagonalWipeEffectFactory.cpp:17
+#, kde-format
+msgid "Misc Diagonal"
+msgstr "Razne dijagonale"
+
+#: plugins/pageeffects/edgewipe/miscdiagonalwipe/MiscDiagonalWipeEffectFactory.cpp:26
+msgid "Double Barn Door"
+msgstr "Dvostruka vrata ambara"
+
+#: plugins/pageeffects/edgewipe/miscdiagonalwipe/MiscDiagonalWipeEffectFactory.cpp:27
+msgid "Double Diamond"
+msgstr "Dvostruki romb"
+
+#: plugins/pageeffects/edgewipe/veewipe/VeeWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Vee"
+msgstr "Klin"
+
+#: plugins/pageeffects/edgewipe/zigzagwipe/ZigZagWipeEffectFactory.cpp:15
+#, kde-format
+msgid "Zig Zag"
+msgstr "Cik‑cak"
+
+#: plugins/pageeffects/fade/KPrFadeEffectFactory.cpp:18
+#, kde-format
+msgid "Fade"
+msgstr "Pretapanje"
+
+#: plugins/pageeffects/fade/KPrFadeEffectFactory.cpp:26
+msgid "Crossfade"
+msgstr "Unakrsno pretapanje"
+
+#: plugins/pageeffects/fade/KPrFadeEffectFactory.cpp:26
+msgid "Fade over Color"
+msgstr "Pretapanje preko boje"
+
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:18
+#, kde-format
+msgid "ArrowHead"
+msgstr "Vrh strelice"
+
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:76
+#: plugins/pageeffects/iriswipe/pentagonWipe/KPrPentagonWipeEffectFactory.cpp:50
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:72
+msgid "Down"
+msgstr "Dolje"
+
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:77
+#: plugins/pageeffects/iriswipe/pentagonWipe/KPrPentagonWipeEffectFactory.cpp:50
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:73
+msgid "Down Reverse"
+msgstr "Dolje, obrnuto"
+
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:78
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:74
+msgid "Left"
+msgstr "Lijevo"
+
+#: plugins/pageeffects/iriswipe/arrowHeadWipe/KPrArrowHeadWipeEffectFactory.cpp:79
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:75
+msgid "Left Reverse"
+msgstr "Lijevo, obrnuto"
+
+#: plugins/pageeffects/iriswipe/ellipseWipe/KPrEllipseWipeEffectFactory.cpp:14
+#, kde-format
+msgid "Ellipse"
+msgstr "Elipsa"
+
+#: plugins/pageeffects/iriswipe/ellipseWipe/KPrEllipseWipeEffectFactory.cpp:45
+msgid "Circle"
+msgstr "Krug"
+
+#: plugins/pageeffects/iriswipe/ellipseWipe/KPrEllipseWipeEffectFactory.cpp:45
+msgid "Circle Reverse"
+msgstr "Krug, obrnuto"
+
+#: plugins/pageeffects/iriswipe/eyeWipe/KPrEyeWipeEffectFactory.cpp:17
+#, kde-format
+msgid "Eye"
+msgstr "Oko"
+
+#: plugins/pageeffects/iriswipe/hexagonWipe/KPrHexagonWipeEffectFactory.cpp:23
+#, kde-format
+msgid "Hexagon"
+msgstr "Šestougao"
+
+#: plugins/pageeffects/iriswipe/irisWipe/KPrIrisWipeEffectFactory.cpp:17
+#, kde-format
+msgid "Iris"
+msgstr "Blenda"
+
+#: plugins/pageeffects/iriswipe/irisWipe/KPrIrisWipeEffectFactory.cpp:43
+msgid "Diamond"
+msgstr "Romb"
+
+#: plugins/pageeffects/iriswipe/irisWipe/KPrIrisWipeEffectFactory.cpp:43
+msgid "Diamond Reverse"
+msgstr "Romb, obrnuto"
+
+#: plugins/pageeffects/iriswipe/irisWipe/KPrIrisWipeEffectFactory.cpp:43
+msgid "Rectangular"
+msgstr "Pravougaonik"
+
+#: plugins/pageeffects/iriswipe/irisWipe/KPrIrisWipeEffectFactory.cpp:43
+msgid "Rectangular Reverse"
+msgstr "Pravougaonik, obrnuto"
+
+#: plugins/pageeffects/iriswipe/miscShapeWipe/KPrMiscShapeWipeEffectFactory.cpp:14
+#, kde-format
+msgid "Misc"
+msgstr "Razno"
+
+#: plugins/pageeffects/iriswipe/miscShapeWipe/KPrMiscShapeWipeEffectFactory.cpp:43
+msgid "Heart"
+msgstr "Srce"
+
+#: plugins/pageeffects/iriswipe/miscShapeWipe/KPrMiscShapeWipeEffectFactory.cpp:43
+msgid "Heart Reverse"
+msgstr "Srce, obrnuto"
+
+#: plugins/pageeffects/iriswipe/miscShapeWipe/KPrMiscShapeWipeEffectFactory.cpp:43
+msgid "Keyhole"
+msgstr "Ključaonica"
+
+#: plugins/pageeffects/iriswipe/miscShapeWipe/KPrMiscShapeWipeEffectFactory.cpp:43
+msgid "Keyhole Reverse"
+msgstr "Ključaonica, obrnuto"
+
+#: plugins/pageeffects/iriswipe/pentagonWipe/KPrPentagonWipeEffectFactory.cpp:18
+#, kde-format
+msgid "Pentagon"
+msgstr "Petougao"
+
+#: plugins/pageeffects/iriswipe/roundRectWipe/KPrRoundRectWipeEffectFactory.cpp:14
+#, kde-format
+msgid "RoundRect"
+msgstr "Zaobljeni pravougaonik"
+
+#: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:23
+#, kde-format
+msgid "Star"
+msgstr "Zvijezda"
+
+#: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:83
+msgid "Four Point Star"
+msgstr "Četvorokraka zvijezda"
+
+#: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:84
+msgid "Four Point Star Reverse"
+msgstr "Četvorokraka zvijezda, obrnuto"
+
+#: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:85
+msgid "Five Point Star"
+msgstr "Petokraka zvijezda"
+
+#: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:86
+msgid "Five Point Star Reverse"
+msgstr "Petokraka zvijezda, obrnuto"
+
+#: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:87
+msgid "Six Point Star"
+msgstr "Šestokraka zvijezda"
+
+#: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:88
+msgid "Six Point Star Reverse"
+msgstr "Šestokraka zvijezda, obrnuto"
+
+#: plugins/pageeffects/iriswipe/triangleWipe/KPrTriangleWipeEffectFactory.cpp:18
+#, kde-format
+msgid "Triangle"
+msgstr "Trougao"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Box Snakes"
+msgstr "Zmije u kutijama"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:34
+msgid "Two Box Top In"
+msgstr "Dvije kutije, gore, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:35
+msgid "Two Box Bottom In"
+msgstr "Dvije kutije, dolje, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:36
+msgid "Two Box Left In"
+msgstr "Dvije kutije, lijevo, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:37
+msgid "Two Box Right In"
+msgstr "Dvije kutije, desno, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:38
+msgid "Four Box Vertical In"
+msgstr "Četiri kutije, uspravno, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:39
+msgid "Four Box Horizontal In"
+msgstr "Četiri kutije, vodoravno, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:40
+msgid "Two Box Top Out"
+msgstr "Dvije kutije, gore, od sredine"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:41
+msgid "Two Box Bottom Out"
+msgstr "Dvije kutije, dolje, od sredine"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:42
+msgid "Two Box Left Out"
+msgstr "Dvije kutije, lijevo, od sredine"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:43
+msgid "Two Box Right Out"
+msgstr "Dvije kutije, desno, od sredine"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:44
+msgid "Four Box Vertical Out"
+msgstr "Četiri kutije, uspravno, od sredine"
+
+#: plugins/pageeffects/matrixwipe/boxsnakes/KPrBoxSnakesWipeEffectFactory.cpp:45
+msgid "Four Box Horizontal Out"
+msgstr "Četiri kutije, vodoravno, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:18
+#, kde-format
+msgid "Parallel Snakes"
+msgstr "Paralelne zmije"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:44
+msgid "Vertical Top Same In"
+msgstr "Uspravno, gore, u istom smjeru, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:45
+msgid "Vertical Top Same Out"
+msgstr "Uspravno, gore, u istom smjeru, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:46
+msgid "Vertical Bottom Same In"
+msgstr "Uspravno, dolje, u istom smjeru, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:47
+msgid "Vertical Bottom Same Out"
+msgstr "Uspravno, dolje, u istom smjeru, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:48
+msgid "Vertical Top Left Opposite In"
+msgstr "Uspravno, gore lijevo, u suprotnim smjerovima, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:49
+msgid "Vertical Top Left Opposite Out"
+msgstr "Uspravno, gore lijevo, u suprotnim smjerovima, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:50
+msgid "Vertical Bottom Left Opposite In"
+msgstr "Uspravno, dolje lijevo, u suprotnim smjerovima, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:51
+msgid "Vertical Bottom Left Opposite Out"
+msgstr "Uspravno, dolje lijevo, u suprotnim smjerovima, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:52
+msgid "Horizontal Left Same In"
+msgstr "Vodoravno, lijevo, u istom smjeru, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:53
+msgid "Horizontal Left Same Out"
+msgstr "Vodoravno, lijevo, u istom smjeru, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:54
+msgid "Horizontal Right Same In"
+msgstr "Vodoravno, desno, u istom smjeru, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:55
+msgid "Horizontal Right Same Out"
+msgstr "Vodoravno, desno, u istom smjeru, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:56
+msgid "Horizontal Top Left Opposite In"
+msgstr "Vodoravno, gore lijevo, u suprotnim smjerovima, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:57
+msgid "Horizontal Top Left Opposite Out"
+msgstr "Vodoravno, gore lijevo, u suprotnim smjerovima, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:58
+msgid "Horizontal Top Right Opposite In"
+msgstr "Vodoravno, gore desno, u suprotnim smjerovima, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:59
+msgid "Horizontal Top Right Opposite Out"
+msgstr "Vodoravno, gore desno, u suprotnim smjerovima, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:60
+msgid "Diagonal Bottom Left Opposite In"
+msgstr "Dijagonalno, dolje lijevo, u suprotnim smjerovima, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:61
+msgid "Diagonal Bottom Left Opposite Out"
+msgstr "Dijagonalno, dolje lijevo, u suprotnim smjerovima, od sredine"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:62
+msgid "Diagonal Top Left Opposite In"
+msgstr "Dijagonalno, gore lijevo, u suprotnim smjerovima, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/parallelsnakes/KPrParallelSnakesWipeEffectFactory.cpp:63
+msgid "Diagonal Top Left Opposite Out"
+msgstr "Dijagonalno, gore lijevo, u suprotnim smjerovima, od sredine"
+
+#: plugins/pageeffects/matrixwipe/snakewipe/KPrSnakeWipeEffectFactory.cpp:23
+#, kde-format
+msgid "Snake"
+msgstr "Zmija"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:16
+#, kde-format
+msgid "Spiral"
+msgstr "Spirala"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:38
+msgid "Clockwise Top Left In"
+msgstr "U smjeru kazaljke časovnika, gore lijevo, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:39
+msgid "Clockwise Top Left Out"
+msgstr "U smjeru kazaljke časovnika, gore lijevo, od sredine"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:40
+msgid "Clockwise Top Right In"
+msgstr "U smjeru kazaljke časovnika, gore desno, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:41
+msgid "Clockwise Top Right Out"
+msgstr "U smjeru kazaljke časovnika, gore desno, od sredine"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:42
+msgid "Clockwise Bottom Left In"
+msgstr "U smjeru kazaljke časovnika, dolje lijevo, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:43
+msgid "Clockwise Bottom Left Out"
+msgstr "U smjeru kazaljke časovnika, dolje lijevo, od sredine"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:44
+msgid "Clockwise Bottom Right In"
+msgstr "U smjeru kazaljke časovnika, dolje desno, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:45
+msgid "Clockwise Bottom Right Out"
+msgstr "U smjeru kazaljke časovnika, dolje desno, od sredine"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:46
+msgid "Counterclockwise Top Left In"
+msgstr "Suprotno kazaljci časovnika, gore lijevo, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:47
+msgid "Counterclockwise Top Left Out"
+msgstr "Suprotno kazaljci časovnika, gore lijevo, od sredine"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:48
+msgid "Counterclockwise Top Right In"
+msgstr "Suprotno kazaljci časovnika, gore desno, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:49
+msgid "Counterclockwise Top Right Out"
+msgstr "Suprotno kazaljci časovnika, gore desno, od sredine"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:50
+msgid "Counterclockwise Bottom Left In"
+msgstr "Suprotno kazaljci časovnika, dolje lijevo, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:51
+msgid "Counterclockwise Bottom Left Out"
+msgstr "Suprotno kazaljci časovnika, dolje lijevo, od sredine"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:52
+msgid "Counterclockwise Bottom Right In"
+msgstr "Suprotno kazaljci časovnika, dolje desno, ka sredini"
+
+#: plugins/pageeffects/matrixwipe/spiralwipe/KPrSpiralWipeEffectFactory.cpp:53
+msgid "Counterclockwise Bottom Right Out"
+msgstr "Suprotno kazaljci časovnika, dolje desno, od sredine"
+
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:19
+#, kde-format
+msgid "Waterfall"
+msgstr "Vodopad"
+
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:33
+msgid "Top Left Vertical"
+msgstr "Gore lijevo, uspravno"
+
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:34
+msgid "Top Left Horizontal"
+msgstr "Gore lijevo, vodoravno"
+
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:35
+msgid "Top Right Vertical"
+msgstr "Gore desno, uspravno"
+
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:36
+msgid "Top Right Horizontal"
+msgstr "Gore desno, vodoravno"
+
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:37
+msgid "Bottom Left Vertical"
+msgstr "Dolje lijevo, uspravno"
+
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:38
+msgid "Bottom Left Horizontal"
+msgstr "Dolje lijevo, vodoravno"
+
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:39
+msgid "Bottom Right Vertical"
+msgstr "Dolje desno, uspravno"
+
+#: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:40
+msgid "Bottom Right Horizontal"
+msgstr "Dolje desno, vodoravno"
+
+#: plugins/pageeffects/slidewipe/KPrSlideWipeEffectFactory.cpp:23
+#, kde-format
+msgid "Slide"
+msgstr "Klizanje"
+
+#: plugins/pageeffects/spacerotation/KPrSpaceRotationEffectFactory.cpp:19
+#, kde-format
+msgid "Space Rotation"
+msgstr "Rotacija u prostoru"
+
+#: plugins/pageeffects/swapeffect/KPrSwapEffectFactory.cpp:16
+#, kde-format
+msgid "Swap effect"
+msgstr "Efekat zamjene"
+
+#: plugins/variable/PresentationVariableFactory.cpp:25
+#, kde-format
+msgid "Header"
+msgstr "Zaglavlje"
+
+#: plugins/variable/PresentationVariableFactory.cpp:33
+#, kde-format
+msgid "Footer"
+msgstr "Podnožje"
