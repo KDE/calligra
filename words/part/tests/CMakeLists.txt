@@ -91,3 +91,8 @@ words_part_add_unit_test(TestOdfTableRoundTrip
     TestOdfTableRoundTrip.cpp
     LINK_LIBRARIES wordsprivate Qt6::Test Qt6::Xml
 )
+
+words_part_add_unit_test(TestAnchoredShapes
+    TestAnchoredShapes.cpp
+    LINK_LIBRARIES wordsprivate Qt6::Test
+)
