@@ -79,6 +79,10 @@ void KoTextEditor::Private::documentCommandAdded()
     if (!KoTextDocument(document).undoStack()) {
         return;
     }
+    if (!isCurrentCommand()) {
+        commandStack.clear();
+        addNewCommand = true;
+    }
 
     class UndoTextCommand : public KUndo2Command
     {
@@ -151,6 +155,16 @@ void KoTextEditor::Private::documentCommandAdded()
     // Now we can create our UndoTextCommand which is parented to the commandStack't top headCommand.
     new UndoTextCommand(document, this, commandStack.top());
     debugText << "done creating the dummy UndoTextCommand";
+}
+
+bool KoTextEditor::Private::isCurrentCommand() const
+{
+    if (commandStack.isEmpty() || (editorState != KeyPress && editorState != Delete)) {
+        return true;
+    }
+    // Don't access the command, it's deleted when it was undone and another one was added
+    const KUndo2QStack *undoStack = KoTextDocument(document).undoStack();
+    return undoStack && undoStack->index() > 0 && undoStack->command(undoStack->index() - 1) == commandStack.constFirst();
 }
 
 // This method is used to update the KoTextEditor state, which will condition how the QTextDocument::undoCommandAdded signal will get handled.

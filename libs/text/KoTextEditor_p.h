@@ -43,6 +43,8 @@ public:
     ~Private() = default;
 
     void documentCommandAdded();
+    /// Whether the current typing or deletion command is still the last one of the undo stack.
+    bool isCurrentCommand() const;
     void updateState(State newState, const KUndo2MagicString &title = KUndo2MagicString());
 
     void newLine(KUndo2Command *parent);
