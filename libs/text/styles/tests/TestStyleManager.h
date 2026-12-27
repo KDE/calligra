@@ -33,6 +33,7 @@ private Q_SLOTS:
     void testAddAppliedParagraphStyle();
     void testApplyAddedParagraphStyle();
     void testAddStyleBeforeParent();
+    void testSaveParentStyles();
     void cleanup();
 
 private:

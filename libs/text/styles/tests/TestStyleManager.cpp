@@ -16,11 +16,18 @@
 #include "styles/KoTableRowStyle.h"
 #include "styles/KoTableStyle.h"
 
+#include <KoEmbeddedDocumentSaver.h>
+#include <KoGenStyles.h>
+#include <KoShapeSavingContext.h>
+#include <KoXmlWriter.h>
+
+#include <QBuffer>
 #include <QSignalSpy>
 #include <QTextBlock>
 #include <QTextCursor>
 #include <QTextDocument>
 #include <QVariant>
+#include <QXmlStreamReader>
 
 #include <QTest>
 
@@ -364,6 +371,59 @@ void TestStyleManager::testAddStyleBeforeParent()
     QVERIFY(child->styleId() != parent->styleId());
     QCOMPARE(m_styleManager->paragraphStyle(child->styleId()), child);
     QCOMPARE(m_styleManager->paragraphStyle(parent->styleId()), parent);
+}
+
+void TestStyleManager::testSaveParentStyles()
+{
+    // The character styles have the same names, to check that they aren't mixed up
+    auto parent = new KoParagraphStyle;
+    parent->setName(u"First"_s);
+    parent->setFontPointSize(20);
+    m_styleManager->add(parent);
+    auto child = new KoParagraphStyle;
+    child->setName(u"Second"_s);
+    child->setParentStyle(parent);
+    child->setAlignment(Qt::AlignRight);
+    m_styleManager->add(child);
+    child->setNextStyle(parent->styleId());
+
+    auto characterParent = new KoCharacterStyle;
+    characterParent->setName(u"Second"_s);
+    characterParent->setFontItalic(true);
+    m_styleManager->add(characterParent);
+    auto characterChild = new KoCharacterStyle;
+    characterChild->setName(u"First"_s);
+    characterChild->setParentStyle(characterParent);
+    characterChild->setFontWeight(QFont::Bold);
+    m_styleManager->add(characterChild);
+
+    QBuffer buffer;
+    buffer.open(QIODevice::WriteOnly);
+    KoXmlWriter writer(&buffer);
+    KoGenStyles styles;
+    KoEmbeddedDocumentSaver embeddedSaver;
+    KoShapeSavingContext context(writer, styles, embeddedSaver);
+    m_styleManager->saveOdf(context);
+    styles.saveOdfStyles(KoGenStyles::DocumentStyles, &writer);
+
+    QHash<QString, QString> parents;
+    QHash<QString, QString> nextStyles;
+    QXmlStreamReader reader(buffer.data());
+    reader.setNamespaceProcessing(false);
+    while (!reader.atEnd()) {
+        if (reader.readNext() == QXmlStreamReader::StartElement && reader.qualifiedName() == "style:style"_L1) {
+            const auto attributes = reader.attributes();
+            const QString name = attributes.value("style:family"_L1) + u'/' + attributes.value("style:name"_L1);
+            parents[name] = attributes.value("style:parent-style-name"_L1).toString();
+            nextStyles[name] = attributes.value("style:next-style-name"_L1).toString();
+        }
+    }
+    QCOMPARE(parents.value(u"paragraph/First"_s), QString());
+    QCOMPARE(parents.value(u"paragraph/Second"_s), u"First"_s);
+    QCOMPARE(nextStyles.value(u"paragraph/Second"_s), u"First"_s);
+    QCOMPARE(parents.value(u"text/Second"_s), QString());
+    QCOMPARE(parents.value(u"text/First"_s), u"Second"_s);
+    QCOMPARE(nextStyles.value(u"text/Second"_s), QString());
 }
 
 void TestStyleManager::cleanup()

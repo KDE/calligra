@@ -227,8 +227,9 @@ public:
     /**
      * register a relation for a previously inserted style to a previously inserted target style.
      * This allows you to insert a style relation based on generated names.
+     * Both styles have to be of the family @p familyName.
      */
-    void insertStyleRelation(const QString &source, const QString &target, const char *tagName);
+    void insertStyleRelation(const QString &source, const QString &target, const char *familyName, const char *tagName);
 
 private:
     friend KOODF_EXPORT QDebug operator<<(QDebug dbg, const KoGenStyles &styles);

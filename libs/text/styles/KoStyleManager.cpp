@@ -297,10 +297,15 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
             KoParagraphStyle *next = paragraphStyle(p->nextStyle());
             if (next == p) // this is the default
                 continue;
-            context.mainStyles().insertStyleRelation(savedNames.value(p), savedNames.value(next), "style:next-style-name");
+            context.mainStyles().insertStyleRelation(savedNames.value(p), savedNames.value(next), "paragraph", "style:next-style-name");
+        }
+        const auto parent = savedNames.constFind(p->parentStyle());
+        if (parent != savedNames.cend() && savedNames.contains(p) && *parent != savedNames.value(p)) {
+            context.mainStyles().insertStyleRelation(savedNames.value(p), *parent, "paragraph", "style:parent-style-name");
         }
     }
 
+    QHash<const KoCharacterStyle *, QString> savedCharacterNames;
     for (KoCharacterStyle *characterStyle : std::as_const(d->charStyles)) {
         if (characterStyle == d->defaultCharacterStyle)
             continue;
@@ -314,6 +319,14 @@ void KoStyleManager::saveOdf(KoShapeSavingContext &context)
         characterStyle->saveOdf(style);
         QString newName = context.mainStyles().insert(style, name, KoGenStyles::DontAddNumberToName);
         textSharedSavingData->setStyleName(characterStyle->styleId(), newName);
+        savedCharacterNames.insert(characterStyle, newName);
+    }
+
+    for (auto it = savedCharacterNames.cbegin(); it != savedCharacterNames.cend(); ++it) {
+        const auto parent = savedCharacterNames.constFind(it.key()->parentStyle());
+        if (parent != savedCharacterNames.cend() && *parent != it.value()) {
+            context.mainStyles().insertStyleRelation(it.value(), *parent, "text", "style:parent-style-name");
+        }
     }
 
     for (KoListStyle *listStyle : std::as_const(d->listStyles)) {

@@ -139,7 +139,7 @@ public:
         QString target; // the style we point to
         QString attribute; // the attribute name used for the relation
     };
-    QHash<QString, RelationTarget> relations; // key is the name of the source style
+    QMultiHash<std::pair<QByteArray, QString>, RelationTarget> relations; // key is the family and the name of the source style
 
     QByteArray rawOdfDocumentStyles;
     QByteArray rawOdfAutomaticStyles_stylesDotXml;
@@ -203,10 +203,12 @@ void KoGenStyles::Private::saveOdfDocumentStyles(KoXmlWriter *xmlWriter) const
         QVector<KoGenStyles::NamedStyle> stylesList(styles(false, styleData[i].m_type));
         QVector<KoGenStyles::NamedStyle>::const_iterator it = stylesList.constBegin();
         for (; it != stylesList.constEnd(); ++it) {
-            if (relations.contains(it->name)) {
-                KoGenStyles::Private::RelationTarget relation = relations.value(it->name);
+            const auto styleRelations = relations.values({it->style->familyName(), it->name});
+            if (!styleRelations.isEmpty()) {
                 KoGenStyle styleCopy = *(*it).style;
-                styleCopy.addAttribute(relation.attribute, relation.target);
+                for (const auto &relation : styleRelations) {
+                    styleCopy.addAttribute(relation.attribute, relation.target);
+                }
                 styleCopy
                     .writeStyle(xmlWriter, *q, styleData[i].m_elementName, (*it).name, styleData[i].m_propertiesElementName, true, styleData[i].m_drawElement);
             } else {
@@ -494,12 +496,12 @@ void KoGenStyles::insertRawOdfStyles(StylesPlacement placement, const QByteArray
     }
 }
 
-void KoGenStyles::insertStyleRelation(const QString &source, const QString &target, const char *tagName)
+void KoGenStyles::insertStyleRelation(const QString &source, const QString &target, const char *familyName, const char *tagName)
 {
     KoGenStyles::Private::RelationTarget relation;
     relation.target = target;
     relation.attribute = QString(tagName);
-    d->relations.insert(source, relation);
+    d->relations.insert({familyName, source}, relation);
 }
 
 QDebug operator<<(QDebug dbg, const KoGenStyles &styles)

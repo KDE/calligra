@@ -477,7 +477,7 @@ KoFilter::ConversionStatus DocxXmlStylesReader::read_style()
     }
 
     if (!nextStyleName.isEmpty()) {
-        mainStyles->insertStyleRelation(styleName, nextStyleName, "style:next-style-name");
+        mainStyles->insertStyleRelation(styleName, nextStyleName, "paragraph", "style:next-style-name");
     }
 
     if (isDefault) {
