@@ -20,6 +20,7 @@
 #include "Factory.h"
 #include "chart/ChartDialog.h"
 
+#include <QDomDocument>
 #include <QPainter>
 
 #include <KConfigGroup>
@@ -47,7 +48,6 @@
 #include "MapAdaptor.h"
 #include "SheetAdaptor.h"
 #include <QDBusConnection>
-#include <QDomDocument>
 #endif
 
 using namespace std;
