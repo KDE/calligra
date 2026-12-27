@@ -17,6 +17,7 @@ private Q_SLOTS:
     // tests
     void testGetImageImage();
     void testGetImageStore();
+    void testDeletedStoreImage();
     void testInvalidImageData();
 
     // imageData tests

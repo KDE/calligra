@@ -11,6 +11,8 @@
 #include <KoImageData.h>
 #include <KoStore.h>
 
+#include <memory>
+
 #include <QBuffer>
 #include <QImage>
 #include <QPixmap>
@@ -75,6 +77,19 @@ void TestImageCollection::testGetImageStore()
     delete id1;
     delete id2;
     delete store;
+}
+
+void TestImageCollection::testDeletedStoreImage()
+{
+    KoImageCollection collection;
+    std::unique_ptr<KoStore> store(KoStore::createStore(QFINDTESTDATA("store.zip"), KoStore::Read));
+    const QString image(QStringLiteral("logo-calligra.jpg"));
+    delete collection.createImageData(image, store.get());
+    QCOMPARE(collection.count(), 0);
+
+    const std::unique_ptr<KoImageData> data(collection.createImageData(image, store.get()));
+    QVERIFY(data->isValid());
+    QCOMPARE(collection.count(), 1);
 }
 
 void TestImageCollection::testInvalidImageData()

@@ -28,8 +28,6 @@ public:
     }
 
     QMap<qint64, KoImageDataPrivate *> images;
-    // an extra map to find all dataObjects based on the key of a store.
-    QMap<QByteArray, KoImageDataPrivate *> storeImages;
 };
 
 KoImageCollection::KoImageCollection(QObject *parent)
@@ -46,7 +44,6 @@ KoImageCollection::~KoImageCollection()
 bool KoImageCollection::completeLoading(KoStore *store)
 {
     Q_UNUSED(store);
-    d->storeImages.clear();
     return true;
 }
 
@@ -111,20 +108,13 @@ KoImageData *KoImageCollection::createImageData(const QString &href, KoStore *st
     //
     // The solution we use is to read the data, store it in a QTemporaryFile
     // and read and parse it on demand when the image data is actually needed.
-    // This leads to having two keys, one for the store and one for the
-    // actual image data. We need the latter so if someone else gets the same
-    // image data they can find this data and share (insert warm fuzzy feeling here).
+    // If someone else gets the same image data they can find this data and
+    // share (insert warm fuzzy feeling here).
     //
-    QByteArray storeKey = (QString::number((qint64)store) + href).toLatin1();
-    if (d->storeImages.contains(storeKey))
-        return new KoImageData(d->storeImages.value(storeKey));
-
     KoImageData *data = new KoImageData();
     data->setImage(href, store);
 
-    data = cacheImage(data);
-    d->storeImages.insert(storeKey, data->priv());
-    return data;
+    return cacheImage(data);
 }
 
 KoImageData *KoImageCollection::createImageData(const QByteArray &imageData)
