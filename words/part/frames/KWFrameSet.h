@@ -29,6 +29,12 @@ public:
     explicit KWFrameSet(Words::FrameSetType type = Words::OtherFrameSet);
     ~KWFrameSet() override;
 
+    /// A frameset which was removed from its document is deleted with its last shape.
+    void setRemoved(bool removed)
+    {
+        m_isRemoved = removed;
+    }
+
     /** fetch the frameset of a shape
      * @param shape the shape to fetch the frameset from
      */
@@ -144,6 +150,7 @@ protected:
     }
 
 private:
+    friend class KWFrame;
     /// The list of frames that this frameset owns.
     QList<KoShape *> m_shapes;
     /// The type of the frameset.
@@ -151,6 +158,7 @@ private:
     /// The name of the frameset.
     QString m_name;
     QList<KWCopyShape *> m_copyShapes;
+    bool m_isRemoved = false;
 };
 
 #endif

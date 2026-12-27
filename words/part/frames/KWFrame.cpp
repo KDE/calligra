@@ -29,4 +29,8 @@ KWFrame::~KWFrame()
 {
     m_frameSet->cleanupShape(m_shape);
     m_frameSet->removeShape(m_shape);
+    // The text ones are also used by their layout
+    if (m_frameSet->m_isRemoved && m_frameSet->type() == Words::OtherFrameSet && m_frameSet->shapeCount() == 0) {
+        delete m_frameSet;
+    }
 }

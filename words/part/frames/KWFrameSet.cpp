@@ -22,6 +22,7 @@ KWFrameSet::KWFrameSet(Words::FrameSetType type)
 
 KWFrameSet::~KWFrameSet()
 {
+    m_isRemoved = false;
     while (!shapes().isEmpty()) { // deleting a shape can result in multiple KWFrame's and shapes being deleted (e.g. copy-shapes)
         KoShape *s = shapes().last();
 

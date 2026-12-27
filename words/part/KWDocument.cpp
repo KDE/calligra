@@ -301,7 +301,10 @@ void KWDocument::firePageSetupChanged()
 void KWDocument::removeFrameSet(KWFrameSet *fs)
 {
     debugWords << "frameSet=" << fs;
-    m_frameSets.removeAt(m_frameSets.indexOf(fs));
+    if (!m_frameSets.removeOne(fs)) {
+        return;
+    }
+    fs->setRemoved(true);
     setModified(true);
     const auto allShapes = fs->shapes();
     for (KoShape *shape : allShapes)
@@ -388,6 +391,7 @@ void KWDocument::addFrameSet(KWFrameSet *fs)
         }
     }
     m_frameSets.insert(insertAt, fs);
+    fs->setRemoved(false);
 
     const auto allShapes = fs->shapes();
     for (KoShape *shape : allShapes)
