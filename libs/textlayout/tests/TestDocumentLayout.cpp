@@ -13,6 +13,9 @@
 #include <TextLayoutDebug.h>
 
 #include <KoInlineTextObjectManager.h>
+#include <KoListLevelProperties.h>
+#include <KoListStyle.h>
+#include <KoOdfNumberDefinition.h>
 #include <KoShape.h>
 #include <KoStyleManager.h>
 #include <KoTextBlockBorderData.h>
@@ -202,6 +205,30 @@ void TestDocumentLayout::testRootAreaZeroWidthAndHeight()
     QCOMPARE(provider->area()->boundingRect().height(), qreal(0.));
     // QCOMPARE(provider->area()->boundingRect().width(), qreal(6.67188));
     QCOMPARE(provider->area()->referenceRect(), QRectF(10., 10., 0., 0.));
+}
+
+void TestDocumentLayout::testMissingParentListItem()
+{
+    setupTest();
+    QTextCursor(m_doc).insertText(QStringLiteral("a\nb\nc"));
+
+    KoListStyle listStyle;
+    KoListLevelProperties level;
+    level.setLevel(2);
+    level.setLabelType(KoListStyle::NumberLabelType);
+    level.setNumberFormat(KoOdfNumberDefinition::Numeric);
+    level.setDisplayLevel(2);
+    listStyle.setLevelProperties(level);
+    for (QTextBlock block = m_doc->begin(); block.isValid(); block = block.next()) {
+        listStyle.applyStyle(block, 2);
+    }
+    m_layout->layout();
+
+    QStringList numbers;
+    for (QTextBlock block = m_doc->begin(); block.isValid(); block = block.next()) {
+        numbers.append(KoTextBlockData(block).counterText());
+    }
+    QCOMPARE(numbers, QStringList({QStringLiteral("1.1"), QStringLiteral("1.2"), QStringLiteral("1.3")}));
 }
 
 QTEST_MAIN(TestDocumentLayout)

@@ -146,7 +146,7 @@ void ListItemsHelper::recalculateBlock(QTextBlock &block)
                     KoOdfNumberDefinition numberFormat;
                     numberFormat.setFormatSpecification(static_cast<KoOdfNumberDefinition::FormatSpecification>(format.intProperty(KoListStyle::NumberFormat)));
                     numberFormat.setLetterSynchronization(format.boolProperty(KoListStyle::LetterSynchronization));
-                    item += "." + numberFormat.formattedNumber(index); // add missing counters.
+                    item += "." + numberFormat.formattedNumber(1); // add missing counters.
                 }
             } else { // just copy previous counter as prefix
                 QString otherPrefix = lf.stringProperty(KoListStyle::ListItemPrefix);
@@ -158,7 +158,7 @@ void ListItemsHelper::recalculateBlock(QTextBlock &block)
                     KoOdfNumberDefinition numberFormat;
                     numberFormat.setFormatSpecification(static_cast<KoOdfNumberDefinition::FormatSpecification>(format.intProperty(KoListStyle::NumberFormat)));
                     numberFormat.setLetterSynchronization(format.boolProperty(KoListStyle::LetterSynchronization));
-                    item += "." + numberFormat.formattedNumber(index); // add missing counters.
+                    item += "." + numberFormat.formattedNumber(1); // add missing counters.
                 }
                 tmpDisplayLevel = 0;
                 if (isOutline && counterResetRequired) {
@@ -171,7 +171,7 @@ void ListItemsHelper::recalculateBlock(QTextBlock &block)
             KoOdfNumberDefinition numberFormat;
             numberFormat.setFormatSpecification(static_cast<KoOdfNumberDefinition::FormatSpecification>(format.intProperty(KoListStyle::NumberFormat)));
             numberFormat.setLetterSynchronization(format.boolProperty(KoListStyle::LetterSynchronization));
-            item = numberFormat.formattedNumber(index) + "." + item; // add missing counters.
+            item = numberFormat.formattedNumber(1) + "." + item; // add missing counters.
         }
     }
     bool calcWidth = true;

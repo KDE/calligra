@@ -48,6 +48,11 @@ private Q_SLOTS:
      */
     void testRootAreaZeroWidthAndHeight();
 
+    /**
+     * Test the numbers of nested items without a parent item.
+     */
+    void testMissingParentListItem();
+
 private:
     void setupTest(const QString &initText = QString());
     void cleanupTest();
