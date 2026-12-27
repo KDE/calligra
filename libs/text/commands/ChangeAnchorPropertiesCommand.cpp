@@ -124,9 +124,12 @@ void ChangeAnchorPropertiesCommand::redo()
                 QTextCursor cursor(textData->document());
                 cursor.setPosition(editor->position());
 
-                m_newLocation = new KoAnchorInlineObject(m_anchor);
+                auto anchorObject = new KoAnchorInlineObject(m_anchor);
+                anchorObject->setParent(inlineManager);
+                m_newLocation = anchorObject;
 
-                inlineManager->insertInlineObject(cursor, dynamic_cast<KoInlineObject *>(m_newLocation));
+                inlineManager->insertInlineObject(cursor, anchorObject);
+                anchorObject->updatePosition(textData->document(), cursor.position() - 1, cursor.charFormat());
             } else {
                 // only insert in manager as qt re-inserts the character
                 inlineManager->addInlineObject(dynamic_cast<KoInlineObject *>(m_newLocation));
@@ -142,6 +145,7 @@ void ChangeAnchorPropertiesCommand::redo()
                 cursor.setPosition(editor->position());
 
                 KoAnchorTextRange *anchorRange = new KoAnchorTextRange(m_anchor, cursor);
+                anchorRange->setParent(rangeManager);
                 anchorRange->setManager(rangeManager);
                 rangeManager->insert(anchorRange);
 

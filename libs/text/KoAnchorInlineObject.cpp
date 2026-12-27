@@ -8,15 +8,18 @@
  */
 
 #include "KoAnchorInlineObject.h"
+
 #include "KoInlineObject_p.h"
+#include "KoInlineTextObjectManager.h"
 #include "KoShapeAnchor.h"
 
 #include <KoShape.h>
 
 #include <QFontMetricsF>
+#include <QTextBlock>
+#include <QTextCursor>
+#include <QTextDocument>
 #include <QTextInlineObject>
-
-class QTextDocument;
 
 // #define DEBUG_PAINTING
 
@@ -147,6 +150,27 @@ void KoAnchorInlineObject::paint(QPainter &, QPaintDevice *, const QTextDocument
 int KoAnchorInlineObject::position() const
 {
     Q_D(const KoAnchorInlineObject);
+    if (!d->document || id() < 0) {
+        return d->position;
+    }
+    const auto isThis = [this](const QTextCharFormat &format) {
+        return format.intProperty(KoInlineTextObjectManager::InlineInstanceId) == id();
+    };
+    if (const QTextBlock block = d->document->findBlock(d->position); block.isValid() && d->position < block.position() + block.length() - 1) {
+        QTextCursor cursor(block);
+        cursor.setPosition(d->position + 1);
+        if (isThis(cursor.charFormat())) {
+            return d->position;
+        }
+    }
+    // The text changed since the last layout
+    for (QTextBlock block = d->document->begin(); block.isValid(); block = block.next()) {
+        for (auto it = block.begin(); !it.atEnd(); ++it) {
+            if (isThis(it.fragment().charFormat())) {
+                return it.fragment().position();
+            }
+        }
+    }
     return d->position;
 }
 

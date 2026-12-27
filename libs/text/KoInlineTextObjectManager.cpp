@@ -58,12 +58,13 @@ void KoInlineTextObjectManager::insertInlineObject(QTextCursor &cursor, KoInline
     QTextCharFormat cf(oldCf);
     cf.setObjectType(QTextFormat::UserObject + 1);
     cf.setProperty(InlineInstanceId, ++m_lastObjectId);
-    cursor.insertText(QString(QChar::ObjectReplacementCharacter), cf);
     object->setId(m_lastObjectId);
     object->setManager(this);
     object->setup();
 
+    // Has to be known once the document signals the change
     insertObject(object);
+    cursor.insertText(QString(QChar::ObjectReplacementCharacter), cf);
 
     // reset to use old format so that the InlineInstanceId is no longer set.
     cursor.setCharFormat(oldCf);
@@ -72,7 +73,7 @@ void KoInlineTextObjectManager::insertInlineObject(QTextCursor &cursor, KoInline
 void KoInlineTextObjectManager::insertObject(KoInlineObject *object)
 {
     m_objects.insert(object->id(), object);
-    if (object->propertyChangeListener()) {
+    if (object->propertyChangeListener() && !m_listeners.contains(object)) {
         m_listeners.append(object);
         QHash<int, QVariant>::ConstIterator i;
         for (i = m_properties.constBegin(); i != m_properties.constEnd(); ++i)
