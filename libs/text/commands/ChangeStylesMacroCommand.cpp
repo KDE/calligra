@@ -22,7 +22,13 @@ ChangeStylesMacroCommand::ChangeStylesMacroCommand(const QList<QTextDocument *> 
 {
 }
 
-ChangeStylesMacroCommand::~ChangeStylesMacroCommand() = default;
+ChangeStylesMacroCommand::~ChangeStylesMacroCommand()
+{
+    qDeleteAll(m_origCharacterStyles);
+    qDeleteAll(m_origParagraphStyles);
+    qDeleteAll(m_changedCharacterStyles);
+    qDeleteAll(m_changedParagraphStyles);
+}
 
 // on first pass the subcommands are created (where they collect needed info)
 //     then styles are changed in the styleManager
