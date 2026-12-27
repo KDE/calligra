@@ -1037,7 +1037,7 @@ KoListStyle *KoStyleManager::defaultListStyle() const
 KoListStyle *KoStyleManager::defaultOutlineStyle() const
 {
     if (!d->defaultOutlineStyle) {
-        d->defaultOutlineStyle = d->defaultListStyle->clone();
+        d->defaultOutlineStyle = d->defaultListStyle->clone(const_cast<KoStyleManager *>(this));
 
         QList<int> levels = d->defaultOutlineStyle->listLevels();
         for (int level : std::as_const(levels)) {

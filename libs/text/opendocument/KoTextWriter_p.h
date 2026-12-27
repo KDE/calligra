@@ -90,7 +90,10 @@ class Q_DECL_HIDDEN KoTextWriter::Private
 public:
     explicit Private(KoShapeSavingContext &context);
 
-    ~Private() = default;
+    ~Private()
+    {
+        delete currentPairedInlineObjectsStack;
+    }
 
     void writeBlocks(QTextDocument *document,
                      int from,

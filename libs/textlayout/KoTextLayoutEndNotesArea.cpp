@@ -27,22 +27,16 @@ static bool beforeThan(KoInlineNote *note1, KoInlineNote *note2)
 class Q_DECL_HIDDEN KoTextLayoutEndNotesArea::Private
 {
 public:
-    Private()
-        : startOfArea(nullptr)
-    {
-    }
     QList<KoTextLayoutNoteArea *> endNoteAreas;
     QList<QTextFrame *> endNoteFrames;
-    FrameIterator *startOfArea;
-    FrameIterator *endOfArea;
-    int endNoteAutoCount;
+    bool isLayouted = false;
+    int endNoteAutoCount = 0;
 };
 
 KoTextLayoutEndNotesArea::KoTextLayoutEndNotesArea(KoTextLayoutArea *parent, KoTextDocumentLayout *documentLayout)
     : KoTextLayoutArea(parent, documentLayout)
     , d(new Private)
 {
-    d->endNoteAutoCount = 0;
 }
 
 KoTextLayoutEndNotesArea::~KoTextLayoutEndNotesArea()
@@ -57,8 +51,7 @@ bool KoTextLayoutEndNotesArea::layout(FrameIterator *cursor)
     d->endNoteAreas.clear();
     d->endNoteFrames.clear();
 
-    d->startOfArea = new FrameIterator(cursor);
-    d->endOfArea = nullptr;
+    d->isLayouted = true;
     int shiftDown = 15;
     qreal y = top() + shiftDown;
     setBottom(y);
@@ -77,7 +70,6 @@ bool KoTextLayoutEndNotesArea::layout(FrameIterator *cursor)
         d->endNoteFrames.append(subFrame);
         noteArea->setReferenceRect(left(), right(), y, maximumAllowedBottom());
         if (noteArea->layout(cursor->subFrameIterator(subFrame)) == false) {
-            d->endOfArea = new FrameIterator(cursor);
             setBottom(noteArea->bottom());
             return false;
         }
@@ -90,7 +82,6 @@ bool KoTextLayoutEndNotesArea::layout(FrameIterator *cursor)
     if (cursor->endNoteIndex == 0) {
         setBottom(top() + shiftDown);
     }
-    d->endOfArea = new FrameIterator(cursor);
     return true;
 }
 KoPointedAt KoTextLayoutEndNotesArea::hitTest(const QPointF &p, Qt::HitTestAccuracy accuracy) const
@@ -112,7 +103,7 @@ QVector<KoCharAreaInfo> KoTextLayoutEndNotesArea::generateCharAreaInfos() const
 {
     QVector<KoCharAreaInfo> result;
 
-    if (d->startOfArea == nullptr) { // We have not been layouted yet
+    if (!d->isLayouted) { // We have not been layouted yet
         return result;
     }
 
@@ -141,7 +132,7 @@ QRectF KoTextLayoutEndNotesArea::selectionBoundingBox(QTextCursor &cursor) const
 
 void KoTextLayoutEndNotesArea::paint(QPainter *painter, const KoTextDocumentLayout::PaintContext &context)
 {
-    if (d->startOfArea == nullptr) // We have not been layouted yet
+    if (!d->isLayouted) // We have not been layouted yet
         return;
 
     if (!d->endNoteAreas.isEmpty()) {
