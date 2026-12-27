@@ -29,20 +29,26 @@ KWRootAreaProviderTextBox::KWRootAreaProviderTextBox(KWTextFrameSet *textFrameSe
 
 KWRootAreaProviderTextBox::~KWRootAreaProviderTextBox()
 {
-    // FIXME : this code crashes so far, why ?
-    /*foreach (QList<KoTextLayoutRootArea*> areaList, m_rootAreaCache.values())
-        qDeleteAll(areaList);*/
-    m_rootAreaCache.clear();
+    while (!m_rootAreaCache.isEmpty()) {
+        deleteLastArea();
+    }
+}
+
+void KWRootAreaProviderTextBox::deleteLastArea()
+{
+    KoTextLayoutRootArea *area = m_rootAreaCache.takeLast();
+    if (!frameSet()->shapes().contains(area->associatedShape())) {
+        area->setAssociatedShape(nullptr); // already deleted
+    }
+    delete area;
 }
 
 void KWRootAreaProviderTextBox::clearPages(int /*pageNumber*/)
 {
     KoTextDocumentLayout *lay = dynamic_cast<KoTextDocumentLayout *>(frameSet()->document()->documentLayout());
     Q_ASSERT(lay);
-    for (KoTextLayoutRootArea *area : std::as_const(m_rootAreaCache)) {
-        releaseAllAfter(area);
-        lay->removeRootArea(area);
-    }
+    releaseAllAfter(nullptr);
+    lay->removeRootArea(nullptr);
 }
 
 void KWRootAreaProviderTextBox::setPageDirty(int /*pageNumber*/)
@@ -112,7 +118,7 @@ KWRootAreaProviderTextBox::provide(KoTextDocumentLayout *documentLayout, const R
 void KWRootAreaProviderTextBox::releaseAllAfter(KoTextLayoutRootArea *afterThis)
 {
     while (m_rootAreaCache.count() != 0 && m_rootAreaCache.back() != afterThis) {
-        m_rootAreaCache.removeLast();
+        deleteLastArea();
     }
 }
 

@@ -30,6 +30,8 @@ public:
     QRectF suggestRect(KoTextLayoutRootArea *rootArea) override;
 
 private:
+    void deleteLastArea();
+
     QList<KoTextLayoutRootArea *> m_rootAreaCache;
 };
 

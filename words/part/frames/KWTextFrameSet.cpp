@@ -139,9 +139,9 @@ void KWTextFrameSet::cleanupShape(KoShape *shape)
             KoTextLayoutRootArea *rootArea = layoutRootAreas[i];
             if (rootArea->associatedShape() == shape) {
                 KoTextLayoutRootArea *prevRootArea = i >= 1 ? layoutRootAreas[i - 1] : 0;
+                rootArea->setAssociatedShape(nullptr); // its data is already deleted
+                lay->removeRootArea(rootArea);
                 rootAreaProvider()->releaseAllAfter(prevRootArea);
-                lay->removeRootArea(prevRootArea);
-                rootArea->setAssociatedShape(nullptr);
                 break;
             }
         }

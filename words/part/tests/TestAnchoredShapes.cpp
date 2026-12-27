@@ -4,11 +4,14 @@
 #include "TestAnchoredShapes.h"
 
 #include "MockPart.h"
+#include "frames/KWFrame.h"
 #include "frames/KWTextFrameSet.h"
 #include <KWDocument.h>
 
 #include <KoShape.h>
 #include <KoShapeAnchor.h>
+#include <KoShapeFactoryBase.h>
+#include <KoShapeRegistry.h>
 #include <KoStore.h>
 #include <KoTextDocument.h>
 #include <KoTextDocumentLayout.h>
@@ -19,6 +22,7 @@
 #include <QImage>
 #include <QTemporaryDir>
 #include <QTest>
+#include <QTextCursor>
 #include <QTextDocument>
 
 using namespace Qt::StringLiterals;
@@ -135,6 +139,43 @@ void TestAnchoredShapes::testRemoveShapes()
     command.undo();
     QCOMPARE(document.textRangeManager()->textRanges(text).size(), 2);
     QCOMPARE(text->toPlainText().count(QChar::ObjectReplacementCharacter), 1);
+}
+
+void TestAnchoredShapes::testTextFrames()
+{
+    // The root areas have to be deleted, which is checked by the leak sanitizer
+    MockPart part;
+    KWDocument document(&part);
+    QVERIFY(load(document, "<text:p>Text</text:p>"));
+
+    KoShapeFactoryBase *factory = KoShapeRegistry::instance()->value(u"TextShapeID"_s);
+    QVERIFY(factory);
+    QList<KoShape *> shapes;
+    for (int i = 0; i < 3; i++) {
+        shapes.append(factory->createDefaultShape(document.resourceManager()));
+        shapes.last()->setSize({100, 50});
+        shapes.last()->setPosition({50, 100.0 + i * 100});
+    }
+    auto box = new KWTextFrameSet(&document);
+    for (KoShape *shape : std::as_const(shapes)) {
+        new KWFrame(shape, box);
+    }
+    document.addFrameSet(box);
+    QTextCursor(box->document()).insertText(u"Some text for the linked frames. "_s.repeated(10));
+    auto layout = static_cast<KoTextDocumentLayout *>(box->document()->documentLayout());
+    layout->layout();
+    QCOMPARE(layout->rootAreas().size(), 3);
+
+    // Without a layout in between
+    delete shapes.takeLast();
+    delete shapes.takeLast();
+    QCOMPARE(box->shapeCount(), 1);
+    layout->layout();
+    QCOMPARE(layout->rootAreas().size(), 1);
+
+    delete shapes.takeLast();
+    QCOMPARE(box->shapeCount(), 0);
+    QCOMPARE(layout->rootAreas().size(), 0);
 }
 
 QTEST_MAIN(TestAnchoredShapes)
