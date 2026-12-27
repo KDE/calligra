@@ -12,6 +12,8 @@
 #include <KoStore.h>
 #include <KoTextDocument.h>
 #include <KoTextDocumentLayout.h>
+#include <KoTextRangeManager.h>
+#include <kundo2command.h>
 
 #include <QBuffer>
 #include <QImage>
@@ -112,6 +114,27 @@ void TestAnchoredShapes::testLoadedShapes()
     QCOMPARE(shapes.size(), 1);
     QVERIFY(shapes.first()->isVisible());
     QVERIFY(shapes.first()->parent());
+}
+
+void TestAnchoredShapes::testRemoveShapes()
+{
+    MockPart part;
+    KWDocument document(&part);
+    QVERIFY(load(document, "<text:p>One" + image("a", "paragraph") + image("b", "char") + " two" + image("c", "as-char") + "</text:p>"));
+    const QTextDocument *text = document.mainFrameSet()->document();
+    const auto shapes = images(document);
+    QCOMPARE(shapes.size(), 3);
+    QCOMPARE(document.textRangeManager()->textRanges(text).size(), 2);
+    QCOMPARE(text->toPlainText().count(QChar::ObjectReplacementCharacter), 1);
+
+    KUndo2Command command;
+    document.shapesRemoved(shapes, &command);
+    QCOMPARE(document.textRangeManager()->textRanges(text).size(), 0);
+    QCOMPARE(text->toPlainText().count(QChar::ObjectReplacementCharacter), 0);
+
+    command.undo();
+    QCOMPARE(document.textRangeManager()->textRanges(text).size(), 2);
+    QCOMPARE(text->toPlainText().count(QChar::ObjectReplacementCharacter), 1);
 }
 
 QTEST_MAIN(TestAnchoredShapes)

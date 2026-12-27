@@ -12,4 +12,5 @@ class TestAnchoredShapes : public QObject
 private Q_SLOTS:
     void testLoadedShapes_data();
     void testLoadedShapes();
+    void testRemoveShapes();
 };

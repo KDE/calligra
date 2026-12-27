@@ -204,7 +204,7 @@ void KWDocument::shapesRemoved(const QList<KoShape *> &shapes, KUndo2Command *co
                 KoTextEditor *editor = KoTextDocument(document).textEditor();
                 anchors[editor].append(anchor);
             }
-            break;
+            continue;
         }
         const auto allAnnotationNameList = annotationManager->annotationNameList();
         for (const QString &name : allAnnotationNameList) {
