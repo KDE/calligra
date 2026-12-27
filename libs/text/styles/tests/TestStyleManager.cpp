@@ -26,6 +26,8 @@
 
 #include "TextDebug.h"
 
+using namespace Qt::StringLiterals;
+
 void TestStyleManager::initTestCase()
 {
     // Needed to use them in QVariant (for QSignalSpy).
@@ -348,6 +350,20 @@ void TestStyleManager::testApplyAddedParagraphStyle()
     QVERIFY(m_styleManager->usedParagraphStyles().contains(paragraphStyle.styleId()));
     QCOMPARE(appliedSignalSpy.count(), 1);
     QCOMPARE(appliedSignalSpy.at(0).at(0).value<const KoParagraphStyle *>(), &paragraphStyle);
+}
+
+void TestStyleManager::testAddStyleBeforeParent()
+{
+    auto parent = new KoParagraphStyle;
+    parent->setName(u"Parent"_s);
+    auto child = new KoParagraphStyle;
+    child->setName(u"Child"_s);
+    child->setParentStyle(parent);
+    m_styleManager->add(child);
+
+    QVERIFY(child->styleId() != parent->styleId());
+    QCOMPARE(m_styleManager->paragraphStyle(child->styleId()), child);
+    QCOMPARE(m_styleManager->paragraphStyle(parent->styleId()), parent);
 }
 
 void TestStyleManager::cleanup()

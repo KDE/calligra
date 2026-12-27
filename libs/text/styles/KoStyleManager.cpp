@@ -453,8 +453,10 @@ void KoStyleManager::add(KoParagraphStyle *style)
         return;
     }
     style->setParent(this);
-    style->setStyleId(d->s_stylesNumber);
-    d->paragStyles.insert(d->s_stylesNumber, style);
+    // Adding the parents below also gives out ids
+    const int id = d->s_stylesNumber++;
+    style->setStyleId(id);
+    d->paragStyles.insert(id, style);
 
     if (style->listStyle() && style->listStyle()->styleId() == 0)
         add(style->listStyle());
@@ -466,13 +468,12 @@ void KoStyleManager::add(KoParagraphStyle *style)
     }
 
     if (style != defaultParagraphStyle()) { // defaultStyle should not be user visible
-        if (style->isApplied() && !d->m_usedParagraphStyles.contains(d->s_stylesNumber)) {
-            d->m_usedParagraphStyles.append(d->s_stylesNumber);
+        if (style->isApplied() && !d->m_usedParagraphStyles.contains(id)) {
+            d->m_usedParagraphStyles.append(id);
         }
         connect(style, &KoParagraphStyle::styleApplied, this, &KoStyleManager::slotAppliedParagraphStyle);
     }
 
-    ++d->s_stylesNumber;
     Q_EMIT paragraphStyleAdded(style);
 }
 
