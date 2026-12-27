@@ -2707,12 +2707,9 @@ msgid "Split sections endings"
 msgstr "分割章节结尾"
 
 #: text/commands/SplitTableCellCommand.cpp:13
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Split Cell"
-msgstr "分割单元格"
+msgstr ""
 
 #: text/commands/TextPasteCommand.cpp:33
 msgctxt "(qtundo-format)"
@@ -2849,12 +2846,9 @@ msgid "Split Cells"
 msgstr "分割单元格"
 
 #: text/KoTextEditor.cpp:1179
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Shadow"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Heading Rows"
-msgstr "设定阴影"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1192
 msgctxt "(qtundo-format) Table undo action"
@@ -2867,67 +2861,44 @@ msgid "Keep Rows Together"
 msgstr ""
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Table"
-msgstr "插入表格"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Table"
-msgstr "插入表格"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1245
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Shape Properties"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Properties"
-msgstr "形状属性"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1328
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Column Width"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Column Width"
-msgstr "调整列宽"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1350
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Row Height"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Row Height"
-msgstr "调整行高"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1367
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Distribute shapes"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Distribute Columns"
-msgstr "分散形状"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1396
-#, fuzzy
-#| msgid "Page Background"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Background"
-msgstr "页面背景"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1407
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Alignment"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Alignment"
-msgstr "更改对齐"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1414
 msgctxt "(qtundo-format) Table undo action"
@@ -2935,28 +2906,19 @@ msgid "Cell Padding"
 msgstr ""
 
 #: text/KoTextEditor.cpp:1487
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Styles"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Style"
-msgstr "更改样式"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Merge Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Cells"
-msgstr "合并单元格"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Cells"
-msgstr "分割单元格"
+msgstr ""
 
 #: text/KoTextEditor.cpp:1576
 msgctxt "(qtundo-format)"
@@ -3722,12 +3684,10 @@ msgid "Gradient"
 msgstr "渐变"
 
 #: widgets/KoFillConfigWidget.cpp:179
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Paste Image"
+#, kde-format
 msgctxt "@info:tooltip Page fill using a tiled image"
 msgid "Image"
-msgstr "粘贴图像"
+msgstr ""
 
 #: widgets/KoFillConfigWidget.cpp:179
 #, kde-format

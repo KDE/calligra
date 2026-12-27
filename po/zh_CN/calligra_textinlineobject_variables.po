@@ -295,11 +295,10 @@ msgid "Table"
 msgstr ""
 
 #: PlaceholderVariable.cpp:94
-#, fuzzy, kde-format
-#| msgid "Subject"
+#, kde-format
 msgctxt "@item:inlistbox Placeholder content type"
 msgid "Object"
-msgstr "主题"
+msgstr ""
 
 #: PlaceholderVariable.cpp:96
 #, kde-format

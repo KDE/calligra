@@ -97,9 +97,6 @@ msgid "&Tools"
 msgstr "工具(&T)"
 
 #: part/commands/KWChangePageStyleCommand.cpp:22
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "设定页面样式"
@@ -1642,11 +1639,10 @@ msgid "Configure..."
 msgstr "配置..."
 
 #: part/KWView.cpp:410
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@action"
 msgid "Page Layout"
-msgstr "页面布局"
+msgstr ""
 
 #: part/KWView.cpp:412
 #, kde-format
@@ -1690,56 +1686,43 @@ msgid "Header & Footer"
 msgstr "页眉和页脚"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
-#, fuzzy, kde-format
-#| msgid "&Page"
+#, kde-format
 msgctxt "@title:tab Words sidebar tool"
 msgid "Page"
-msgstr "页面(&P)"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:114
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
 msgid "Change Page Layout"
-msgstr "更改页面样式"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:159
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for deleting an unused page style"
 msgid "Delete Page Style"
-msgstr "设定页面样式"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:186
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing the page fill"
 msgid "Change Page Background"
-msgstr "更改页面样式"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:232
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply Style"
-msgstr "样式"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:234
-#, fuzzy, kde-format
-#| msgid "Clone"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clone"
 msgstr "复制"
 
 #: part/pagetool/SimpleSetupWidget.cpp:235
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete"
-msgstr "删除"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:258
 #, kde-format
@@ -1766,12 +1749,10 @@ msgid "Left to right"
 msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:263
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Light Blue"
+#, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Right to left"
-msgstr "浅蓝"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:283
 #, kde-format
@@ -1786,32 +1767,28 @@ msgid "Margins"
 msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:295
-#, fuzzy, kde-format
-#| msgid "&Top"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Top"
-msgstr "上(&T)"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:296
-#, fuzzy, kde-format
-#| msgid "&Bottom"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Bottom"
-msgstr "下(&B)"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:310
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Columns"
-msgstr "列数"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:321
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Columns"
-msgstr "列数"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:322
 #, kde-format
@@ -1820,15 +1797,13 @@ msgid "Spacing"
 msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:332
-#, fuzzy, kde-format
-#| msgid "Page Style"
+#, kde-format
 msgctxt "@title:group"
 msgid "Page Style"
-msgstr "页面样式"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:335
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Style"
 msgstr "样式"
@@ -1852,11 +1827,10 @@ msgid "Inner"
 msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:404
-#, fuzzy, kde-format
-#| msgid "&Left"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Left"
-msgstr "左(&L)"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
 #, kde-format
@@ -1865,18 +1839,16 @@ msgid "Outer"
 msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
-#, fuzzy, kde-format
-#| msgid "&Right"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Right"
-msgstr "右(&R)"
+msgstr ""
 
 #: part/pagetool/SimpleSetupWidget.cpp:610
-#, fuzzy, kde-format
-#| msgid "Change the page style"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete an unused page style"
-msgstr "更改页面样式"
+msgstr ""
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
 #: part/pagetool/SimpleSetupWidget.ui:11
@@ -1901,11 +1873,10 @@ msgstr ""
 
 #. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
 #: part/pagetool/SimpleSetupWidget.ui:54
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@label"
 msgid "Page layout preview"
-msgstr "页面布局"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, widthLabel)
 #: part/pagetool/SimpleSetupWidget.ui:61
@@ -1916,11 +1887,10 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, heightLabel)
 #: part/pagetool/SimpleSetupWidget.ui:69
-#, fuzzy, kde-format
-#| msgid "&Right"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Height"
-msgstr "右(&R)"
+msgstr ""
 
 #. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
 #: part/pagetool/SimpleSetupWidget.ui:81
@@ -2041,32 +2011,3 @@ msgstr "主要文本"
 #, kde-format
 msgid "Other text"
 msgstr "其他文本"
-
-#~ msgctxt "(qtundo-format)"
-#~ msgid "Page Properties"
-#~ msgstr "页面属性"
-
-#~ msgid "Clone Page Style"
-#~ msgstr "复制页面样式"
-
-#~ msgid "Add a new page style with the name:"
-#~ msgstr "添加新的页面样式名称："
-
-#~ msgid "Page Layout..."
-#~ msgstr "页面布局..."
-
-#~ msgid "Change properties of entire page"
-#~ msgstr "更改整个页面的属性"
-
-#~ msgid ""
-#~ "Change properties of the entire page.<p>Currently you can change paper "
-#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
-#~ msgstr ""
-#~ "更改整个页面的属性。<p>当前您可以更改纸张大小、纸张方向、页眉和页脚大小，"
-#~ "以及分栏设置。</p>"
-
-#~ msgid "Page Setup"
-#~ msgstr "页面设置"
-
-#~ msgid "..."
-#~ msgstr "..."

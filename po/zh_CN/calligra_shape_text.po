@@ -2239,18 +2239,16 @@ msgid "Space between the cell border and its content"
 msgstr ""
 
 #: dialogs/TableCellsWidget.cpp:60
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgctxt "@label"
 msgid "Background:"
-msgstr "背景"
+msgstr ""
 
 #: dialogs/TableCellsWidget.cpp:65
-#, fuzzy, kde-format
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align to top"
-msgstr "左对齐"
+msgstr ""
 
 #: dialogs/TableCellsWidget.cpp:66
 #, kde-format
@@ -2265,11 +2263,10 @@ msgid "Align to bottom"
 msgstr ""
 
 #: dialogs/TableCellsWidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Alignment:"
+#, kde-format
 msgctxt "@label"
 msgid "Vertical alignment:"
-msgstr "对齐："
+msgstr ""
 
 #: dialogs/TableCellsWidget.cpp:80
 #, kde-format
@@ -2325,11 +2322,10 @@ msgid "Fit to available surrounding"
 msgstr "适应可用环境"
 
 #: dialogs/TableGeometryWidget.cpp:54
-#, fuzzy, kde-format
-#| msgid "Automatic Numbering:"
+#, kde-format
 msgctxt "@item:valuesuffix table size"
 msgid "Automatic"
-msgstr "自动编号："
+msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:64
 #, kde-format
@@ -2374,19 +2370,16 @@ msgid "Percentage"
 msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:77
-#, fuzzy, kde-format
-#| msgctxt "Line spacing type"
-#| msgid "Fixed"
+#, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Fixed"
-msgstr "等宽"
+msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:79
-#, fuzzy, kde-format
-#| msgid " %"
+#, kde-format
 msgctxt "@item:valuesuffix percent"
 msgid " %"
-msgstr " %"
+msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:81
 #, kde-format
@@ -2395,26 +2388,22 @@ msgid "Width of the table, as a share of the text area"
 msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:86
-#, fuzzy, kde-format
-#| msgid "Width"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Width:"
-msgstr "宽度"
+msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:91
-#, fuzzy, kde-format
-#| msgid "Insert a table into the document."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align table to the left"
-msgstr "向文档中插入表格。"
+msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:92
-#, fuzzy, kde-format
-#| msgctxt "Text alignment"
-#| msgid "Centered"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Center table"
-msgstr "居中对齐"
+msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:93
 #, kde-format
@@ -2423,11 +2412,10 @@ msgid "Align table to the right"
 msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:105
-#, fuzzy, kde-format
-#| msgid "Alignment:"
+#, kde-format
 msgctxt "@label"
 msgid "Alignment:"
-msgstr "对齐："
+msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:107
 #, kde-format
@@ -2442,27 +2430,22 @@ msgid "Spacing below:"
 msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:116
-#, fuzzy, kde-format
-#| msgid "Fixed column width:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Column width:"
-msgstr "固定列宽："
+msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:117
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Row Height"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Row height:"
-msgstr "调整行高"
+msgstr ""
 
 #: dialogs/TableGeometryWidget.cpp:244
-#, fuzzy, kde-format
-#| msgctxt "Name of the style"
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
-msgstr "名称："
+msgstr ""
 
 #: dialogs/TableLayoutWidget.cpp:25
 #, kde-format
@@ -2679,11 +2662,10 @@ msgid "Rose"
 msgstr ""
 
 #: dialogs/TableStyleWidget.cpp:397
-#, fuzzy, kde-format
-#| msgid "Table Title"
+#, kde-format
 msgctxt "@label"
 msgid "Table style"
-msgstr "表格标题"
+msgstr ""
 
 #: dialogs/TableStyleWidget.cpp:402
 #, kde-format
@@ -2722,11 +2704,10 @@ msgid "Banded columns"
 msgstr ""
 
 #: dialogs/TableStyleWidget.cpp:460
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox table style"
 msgid "None"
-msgstr "无"
+msgstr ""
 
 #: ReferencesTool.cpp:116
 #, kde-format
@@ -2905,25 +2886,22 @@ msgid "Review"
 msgstr "审阅"
 
 #: TableTool.cpp:36
-#, fuzzy, kde-format
-#| msgid "Columns and rows"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Rows, Columns and Borders"
-msgstr "行列"
+msgstr ""
 
 #: TableTool.cpp:40
-#, fuzzy, kde-format
-#| msgid "Page"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Pages"
-msgstr "页"
+msgstr ""
 
 #: TableTool.cpp:53
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Style"
-msgstr "样式"
+msgstr ""
 
 #: TableTool.cpp:57
 #, kde-format
@@ -2932,25 +2910,22 @@ msgid "Geometry"
 msgstr ""
 
 #: TableTool.cpp:61
-#, fuzzy, kde-format
-#| msgid "Merge Cells"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Cells"
-msgstr "合并单元格"
+msgstr ""
 
 #: TableTool.cpp:75
-#, fuzzy, kde-format
-#| msgid "Position"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Protection"
-msgstr "位置"
+msgstr ""
 
 #: TableTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Table"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Table"
-msgstr "表格"
+msgstr ""
 
 #: TextShapeFactory.cpp:31 TextShapeFactory.cpp:41
 #, kde-format
@@ -3184,11 +3159,10 @@ msgid "Insert a table into the document."
 msgstr "向文档中插入表格。"
 
 #: TextTool.cpp:423
-#, fuzzy, kde-format
-#| msgid "Insert Row Above"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Row Above"
-msgstr "向上插入行"
+msgstr ""
 
 #: TextTool.cpp:424
 #, kde-format
@@ -3196,11 +3170,10 @@ msgid "Insert Row Above"
 msgstr "向上插入行"
 
 #: TextTool.cpp:428
-#, fuzzy, kde-format
-#| msgid "Insert Row Below"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Row Below"
-msgstr "向下插入行"
+msgstr ""
 
 #: TextTool.cpp:429
 #, kde-format
@@ -3208,11 +3181,10 @@ msgid "Insert Row Below"
 msgstr "向下插入行"
 
 #: TextTool.cpp:433
-#, fuzzy, kde-format
-#| msgid "Insert Column Left"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Column Left"
-msgstr "向左插入列"
+msgstr ""
 
 #: TextTool.cpp:434
 #, kde-format
@@ -3220,11 +3192,10 @@ msgid "Insert Column Left"
 msgstr "向左插入列"
 
 #: TextTool.cpp:438
-#, fuzzy, kde-format
-#| msgid "Insert Column Right"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Column Right"
-msgstr "向右插入列"
+msgstr ""
 
 #: TextTool.cpp:439
 #, kde-format
@@ -3232,11 +3203,10 @@ msgid "Insert Column Right"
 msgstr "向右插入列"
 
 #: TextTool.cpp:443
-#, fuzzy, kde-format
-#| msgid "Delete Column"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Column"
-msgstr "删除列"
+msgstr ""
 
 #: TextTool.cpp:444
 #, kde-format
@@ -3244,11 +3214,10 @@ msgid "Delete Column"
 msgstr "删除列"
 
 #: TextTool.cpp:448
-#, fuzzy, kde-format
-#| msgid "Delete Row"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Row"
-msgstr "删除行"
+msgstr ""
 
 #: TextTool.cpp:449
 #, kde-format
@@ -3266,11 +3235,10 @@ msgid "Split Cells"
 msgstr "分割单元格"
 
 #: TextTool.cpp:461
-#, fuzzy, kde-format
-#| msgid "Merge Cells"
+#, kde-format
 msgctxt "@action"
 msgid "Protect Cells"
-msgstr "合并单元格"
+msgstr ""
 
 #: TextTool.cpp:463
 #, kde-format
@@ -3279,11 +3247,10 @@ msgid "Prevent the selected cells from being edited"
 msgstr ""
 
 #: TextTool.cpp:470
-#, fuzzy, kde-format
-#| msgid "Insert Table"
+#, kde-format
 msgctxt "@action"
 msgid "Protect Table"
-msgstr "插入表"
+msgstr ""
 
 #: TextTool.cpp:472
 #, kde-format
@@ -3292,11 +3259,10 @@ msgid "Prevent rows and columns from being added, removed or resized"
 msgstr ""
 
 #: TextTool.cpp:479
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Table"
-msgstr "删除"
+msgstr ""
 
 #: TextTool.cpp:486
 #, kde-format
@@ -3305,11 +3271,10 @@ msgid "Distribute Columns Evenly"
 msgstr ""
 
 #: TextTool.cpp:494
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgctxt "@action"
 msgid "Cell Background"
-msgstr "背景"
+msgstr ""
 
 #: TextTool.cpp:495
 #, kde-format
@@ -3465,21 +3430,3 @@ msgstr "按键"
 #, kde-format
 msgid "Text editing"
 msgstr "文本编辑"
-
-#~ msgid "Row Above"
-#~ msgstr "向上插入"
-
-#~ msgid "Row Below"
-#~ msgstr "向下插入"
-
-#~ msgid "Column Left"
-#~ msgstr "向左插入"
-
-#~ msgid "Column Right"
-#~ msgstr "向右插入"
-
-#~ msgid "Column"
-#~ msgstr "列"
-
-#~ msgid "Row"
-#~ msgstr "行"
