@@ -75,7 +75,10 @@ void KoTextShapeContainerModel::remove(KoShape *child)
     Relation relation = d->children.value(child);
     d->children.remove(child);
     if (relation.anchor) {
-        relation.anchor->placementStrategy()->detachFromModel();
+        // Missing if the shape was removed and added again without being laid out
+        if (auto strategy = relation.anchor->placementStrategy()) {
+            strategy->detachFromModel();
+        }
         d->shapeRemovedAnchors.append(relation.anchor);
     }
 }
