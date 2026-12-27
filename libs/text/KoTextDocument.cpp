@@ -285,9 +285,7 @@ void KoTextDocument::setSelections(const QVector<QAbstractTextDocumentLayout::Se
         variants.append(QVariant::fromValue<QAbstractTextDocumentLayout::Selection>(selection));
     }
 
-    if (!variants.isEmpty()) {
-        m_document->addResource(KoTextDocument::Selections, SelectionsURL, variants);
-    }
+    m_document->addResource(KoTextDocument::Selections, SelectionsURL, variants);
 }
 
 KoInlineTextObjectManager *KoTextDocument::inlineTextObjectManager() const
