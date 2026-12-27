@@ -593,6 +593,8 @@ void PictureShape::loadStyle(const KoXmlElement &element, KoShapeLoadingContext 
         }
 
         m_mirrorMode = mode;
+    } else {
+        m_mirrorMode = MirrorNone;
     }
 
     // Color-mode (effects)
@@ -604,6 +606,8 @@ void PictureShape::loadStyle(const KoXmlElement &element, KoShapeLoadingContext 
             setColorMode(Mono);
         } else if (colorMode == "watermark") {
             setColorMode(Watermark);
+        } else {
+            setColorMode(Standard);
         }
     }
 
