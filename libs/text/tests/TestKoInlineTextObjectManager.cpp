@@ -6,6 +6,12 @@
  */
 #include "TestKoInlineTextObjectManager.h"
 
+#include <KoVariableManager.h>
+#include <KoXmlNS.h>
+#include <KoXmlReader.h>
+#include <KoXmlWriter.h>
+
+#include <QBuffer>
 #include <QTest>
 #include <kundo2stack.h>
 
@@ -168,6 +174,29 @@ void TestKoInlineTextObjectManager::testListenToProperties()
     // KoInlineTextObjectManager doesn't own its inline objects.
     delete obj1;
     delete obj2;
+}
+
+void TestKoInlineTextObjectManager::testSaveUserVariables()
+{
+    KoInlineTextObjectManager manager;
+    manager.variableManager()->setValue(QStringLiteral("price"), QStringLiteral("12.5"), QStringLiteral("currency"));
+
+    QBuffer buffer;
+    buffer.open(QIODevice::WriteOnly);
+    KoXmlWriter writer(&buffer);
+    writer.startElement("office:text");
+    writer.addAttribute("xmlns:office", KoXmlNS::office);
+    writer.addAttribute("xmlns:text", KoXmlNS::text);
+    manager.variableManager()->saveOdf(&writer);
+    writer.endElement();
+    QVERIFY(buffer.data().contains("office:value=\"12.5\""));
+
+    KoXmlDocument document;
+    QVERIFY(document.setContent(buffer.data(), true));
+    KoInlineTextObjectManager loaded;
+    loaded.variableManager()->loadOdf(document.documentElement());
+    QCOMPARE(loaded.variableManager()->userType(QStringLiteral("price")), QStringLiteral("currency"));
+    QCOMPARE(loaded.variableManager()->value(QStringLiteral("price")), QStringLiteral("12.5"));
 }
 
 QTEST_MAIN(TestKoInlineTextObjectManager)

@@ -100,6 +100,7 @@ private Q_SLOTS:
     void testRetrieveInlineObject();
     void testRemoveInlineObject();
     void testListenToProperties();
+    void testSaveUserVariables();
 };
 
 #endif // TEST_KO_INLINE_TEXT_OBJECT_MANAGER_H

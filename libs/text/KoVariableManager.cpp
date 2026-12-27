@@ -141,7 +141,8 @@ void KoVariableManager::loadOdf(const KoXmlElement &bodyElement)
         } else if (type == "boolean") {
             value = e.attributeNS(KoXmlNS::office, "boolean-value");
         } else if (type == "currency") {
-            value = e.attributeNS(KoXmlNS::office, "currency");
+            // office:currency is the unit
+            value = e.attributeNS(KoXmlNS::office, "value");
         } else if (type == "date") {
             value = e.attributeNS(KoXmlNS::office, "date-value");
         } else if (type == "float") {
@@ -183,7 +184,7 @@ void KoVariableManager::saveOdf(KoXmlWriter *bodyWriter)
             } else if (type == "boolean") {
                 tag = "office:boolean-value";
             } else if (type == "currency") {
-                tag = "office:boolean-value";
+                tag = "office:value";
             } else if (type == "date") {
                 tag = "office:date-value";
             } else if (type == "float") {
