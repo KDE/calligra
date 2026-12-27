@@ -7,6 +7,8 @@
 
 #include <kundo2command.h>
 
+#include <memory>
+
 class QTextDocument;
 class QTextTable;
 class KoTableColumnStyle;
@@ -28,10 +30,10 @@ private:
     bool m_horizontal;
     int m_band;
     qreal m_size;
-    KoTableColumnStyle *m_oldColumnStyle;
-    KoTableColumnStyle *m_newColumnStyle;
-    KoTableRowStyle *m_oldRowStyle;
-    KoTableRowStyle *m_newRowStyle;
+    std::unique_ptr<KoTableColumnStyle> m_oldColumnStyle;
+    std::unique_ptr<KoTableColumnStyle> m_newColumnStyle;
+    std::unique_ptr<KoTableRowStyle> m_oldRowStyle;
+    std::unique_ptr<KoTableRowStyle> m_newRowStyle;
 };
 
 #endif // RESIZETABLECOMMAND_H

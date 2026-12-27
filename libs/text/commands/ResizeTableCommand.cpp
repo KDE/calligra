@@ -20,8 +20,6 @@ ResizeTableCommand::ResizeTableCommand(QTextTable *t, bool horizontal, int band,
     , m_horizontal(horizontal)
     , m_band(band)
     , m_size(size)
-    , m_oldColumnStyle(nullptr)
-    , m_oldRowStyle(nullptr)
 {
     if (horizontal) {
         setText(kundo2_i18n("Adjust Column Width"));
@@ -30,11 +28,7 @@ ResizeTableCommand::ResizeTableCommand(QTextTable *t, bool horizontal, int band,
     }
 }
 
-ResizeTableCommand::~ResizeTableCommand()
-{
-    delete m_oldColumnStyle;
-    delete m_oldRowStyle;
-}
+ResizeTableCommand::~ResizeTableCommand() = default;
 
 void ResizeTableCommand::undo()
 {
@@ -46,12 +40,12 @@ void ResizeTableCommand::undo()
 
     if (m_oldColumnStyle) {
         KoTableColumnStyle style = carsManager.columnStyle(m_band);
-        style.copyProperties(m_oldColumnStyle);
+        style.copyProperties(m_oldColumnStyle.get());
         carsManager.setColumnStyle(m_band, style);
     }
     if (m_oldRowStyle) {
         KoTableRowStyle style = carsManager.rowStyle(m_band);
-        style.copyProperties(m_oldRowStyle);
+        style.copyProperties(m_oldRowStyle.get());
         carsManager.setRowStyle(m_band, style);
     }
     KUndo2Command::undo();
@@ -69,18 +63,18 @@ void ResizeTableCommand::redo()
     if (!m_first) {
         if (m_horizontal) {
             KoTableColumnStyle style = carsManager.columnStyle(m_band);
-            style.copyProperties(m_newColumnStyle);
+            style.copyProperties(m_newColumnStyle.get());
             carsManager.setColumnStyle(m_band, style);
         } else {
             KoTableRowStyle style = carsManager.rowStyle(m_band);
-            style.copyProperties(m_newRowStyle);
+            style.copyProperties(m_newRowStyle.get());
             carsManager.setRowStyle(m_band, style);
         }
         KUndo2Command::redo();
     } else {
         m_first = false;
         if (m_horizontal) {
-            m_oldColumnStyle = carsManager.columnStyle(m_band).clone();
+            m_oldColumnStyle.reset(carsManager.columnStyle(m_band).clone());
             // make sure the style is set (could have been a default style)
             carsManager.setColumnStyle(m_band, carsManager.columnStyle(m_band));
 
@@ -88,9 +82,9 @@ void ResizeTableCommand::redo()
             style.setColumnWidth(m_size);
             carsManager.setColumnStyle(m_band, style);
 
-            m_newColumnStyle = carsManager.columnStyle(m_band).clone();
+            m_newColumnStyle.reset(carsManager.columnStyle(m_band).clone());
         } else {
-            m_oldRowStyle = carsManager.rowStyle(m_band).clone();
+            m_oldRowStyle.reset(carsManager.rowStyle(m_band).clone());
 
             // make sure the style is set (could have been a default style)
             carsManager.setRowStyle(m_band, carsManager.rowStyle(m_band));
@@ -99,7 +93,7 @@ void ResizeTableCommand::redo()
             style.setMinimumRowHeight(m_size);
             carsManager.setRowStyle(m_band, style);
 
-            m_newRowStyle = carsManager.rowStyle(m_band).clone();
+            m_newRowStyle.reset(carsManager.rowStyle(m_band).clone());
         }
     }
     m_document->markContentsDirty(m_tablePosition, table->lastPosition() - table->firstPosition());
