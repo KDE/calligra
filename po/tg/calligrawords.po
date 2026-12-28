@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2019-09-29 12:43+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -1389,48 +1389,48 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Виктор Ибрагимов,Роҷер Ковакс"
 
-#: part/KWDocument.cpp:483
+#: part/KWDocument.cpp:489
 #, fuzzy, kde-format
 #| msgid "Copy%1-%2"
 msgid "Copy"
 msgstr "Нусхаи%1-%2"
 
-#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:539 part/KWStatusBar.cpp:154
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Standard"
 msgid "Standard"
 msgstr "Стандартӣ"
 
-#: part/KWDocument.cpp:539
+#: part/KWDocument.cpp:545
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Document Title"
 msgid "Document Title"
 msgstr "Сарлавҳаи ҳуҷҷат"
 
-#: part/KWDocument.cpp:546
+#: part/KWDocument.cpp:552
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Head 1"
 msgid "Head 1"
 msgstr "Асосӣ 1"
 
-#: part/KWDocument.cpp:552
+#: part/KWDocument.cpp:558
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Head 2"
 msgid "Head 2"
 msgstr "Асосӣ 2"
 
-#: part/KWDocument.cpp:558
+#: part/KWDocument.cpp:564
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Head 3"
 msgid "Head 3"
 msgstr "Асосӣ 3"
 
-#: part/KWDocument.cpp:564
+#: part/KWDocument.cpp:570
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Bullet List"

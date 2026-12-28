@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2008-04-29 15:10+0700\n"
 "Last-Translator: Thanomsub Noppaburana <donga.nb@gmail.com>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -2902,9 +2902,9 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "ลบ"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
-#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
-#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:91
+#: text/KoTextEditor_undo.cpp:187 text/KoTextEditor_undo.cpp:225
+#: text/KoTextEditor_undo.cpp:256 text/KoTextEditor_undo.cpp:306
 #, fuzzy
 #| msgid "Text"
 msgctxt "(qtundo-format)"
@@ -2995,13 +2995,13 @@ msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "พอดีกับหน้า"
 
-#: text/commands/ResizeTableCommand.cpp:27
+#: text/commands/ResizeTableCommand.cpp:25
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "สัญลักษณ์กำหนดเอง"
 
-#: text/commands/ResizeTableCommand.cpp:29
+#: text/commands/ResizeTableCommand.cpp:27
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
@@ -3442,7 +3442,7 @@ msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "รูปแบบ"
 
-#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+#: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 #, fuzzy
 #| msgid "Format"
 msgctxt "(qtundo-format)"

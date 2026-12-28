@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2015-01-29 09:07+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic <kde-isl@molar.is>\n"
@@ -2746,9 +2746,9 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Eyða"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
-#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
-#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:91
+#: text/KoTextEditor_undo.cpp:187 text/KoTextEditor_undo.cpp:225
+#: text/KoTextEditor_undo.cpp:256 text/KoTextEditor_undo.cpp:306
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Text"
@@ -2829,13 +2829,13 @@ msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "Heimasíða"
 
-#: text/commands/ResizeTableCommand.cpp:27
+#: text/commands/ResizeTableCommand.cpp:25
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Laga að breidd glugga"
 
-#: text/commands/ResizeTableCommand.cpp:29
+#: text/commands/ResizeTableCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr ""
@@ -3230,7 +3230,7 @@ msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "Snið"
 
-#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+#: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 #, fuzzy
 msgctxt "(qtundo-format)"
 msgid "Format"

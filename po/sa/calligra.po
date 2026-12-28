@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2024-12-25 19:37+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -2650,9 +2650,9 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "लुप्"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
-#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
-#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:91
+#: text/KoTextEditor_undo.cpp:187 text/KoTextEditor_undo.cpp:225
+#: text/KoTextEditor_undo.cpp:256 text/KoTextEditor_undo.cpp:306
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "पाठ"
@@ -2717,12 +2717,12 @@ msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "खण्डस्य नामकरणं कुर्वन्तु"
 
-#: text/commands/ResizeTableCommand.cpp:27
+#: text/commands/ResizeTableCommand.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "स्तम्भ चौड़ाई समायोजित करें"
 
-#: text/commands/ResizeTableCommand.cpp:29
+#: text/commands/ResizeTableCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "पंक्ति ऊर्ध्वता समायोजित करें"
@@ -3114,7 +3114,7 @@ msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "स्वरूपणम्"
 
-#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+#: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "प्रारूप"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2026-12-04 17:22+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -1319,37 +1319,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Giovanni Sora"
 
-#: part/KWDocument.cpp:483
+#: part/KWDocument.cpp:489
 #, kde-format
 msgid "Copy"
 msgstr "Copia"
 
-#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:539 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Standard"
 
-#: part/KWDocument.cpp:539
+#: part/KWDocument.cpp:545
 #, kde-format
 msgid "Document Title"
 msgstr "Titulo de documento"
 
-#: part/KWDocument.cpp:546
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 1"
 msgstr "Capite 1"
 
-#: part/KWDocument.cpp:552
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 2"
 msgstr "Capite 2"
 
-#: part/KWDocument.cpp:558
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Head 3"
 msgstr "Capite 3"
 
-#: part/KWDocument.cpp:564
+#: part/KWDocument.cpp:570
 #, kde-format
 msgid "Bullet List"
 msgstr "Lista a punctos (bullet)"

@@ -127,101 +127,88 @@ msgid "Sheet%1"
 msgstr "Varaq%1"
 
 #: core/PivotTable.cpp:25
-#, fuzzy, kde-format
-#| msgid "Sum"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Sum"
 msgstr "Jami"
 
 #: core/PivotTable.cpp:27
-#, fuzzy, kde-format
-#| msgid "Count"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count"
 msgstr "Soni"
 
 #: core/PivotTable.cpp:29
-#, fuzzy, kde-format
-#| msgid "Average"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Average"
 msgstr "Örtaça"
 
 #: core/PivotTable.cpp:31
-#, fuzzy, kde-format
-#| msgid "Minimum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Minimum"
-msgstr "Minimum:"
+msgstr "Minimum"
 
 #: core/PivotTable.cpp:33
-#, fuzzy, kde-format
-#| msgid "Maximum:"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Maximum"
-msgstr "Maksimum:"
+msgstr "Maksimum"
 
 #: core/PivotTable.cpp:35
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Count Numbers"
-msgstr "Ustun raqami"
+msgstr "Sonlar soni"
 
 #: core/PivotTable.cpp:37
-#, fuzzy, kde-format
-#| msgid "Product"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Product"
-msgstr "Mahsulot"
+msgstr "Köpaytma"
 
 #: core/PivotTable.cpp:39
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Sample)"
-msgstr "Standart oğiş"
+msgstr "Standart oğiş (tanlanma)"
 
 #: core/PivotTable.cpp:41
-#, fuzzy, kde-format
-#| msgid "Standard Deviation"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Standard Deviation (Population)"
-msgstr "Standart oğiş"
+msgstr "Standart oğiş (töplam)"
 
 #: core/PivotTable.cpp:43
-#, fuzzy, kde-format
-#| msgid "Variance"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Sample)"
-msgstr "Dispersiya"
+msgstr "Dispersiya (tanlanma)"
 
 #: core/PivotTable.cpp:45
-#, fuzzy, kde-format
-#| msgid "Significance (optional)"
+#, kde-format
 msgctxt "Pivot aggregation"
 msgid "Variance (Population)"
-msgstr "Aniqlik (ixtiyoriy)"
+msgstr "Dispersiya (töplam)"
 
 #: core/PivotTable.cpp:214
-#, fuzzy, kde-format
-#| msgid "&Data"
+#, kde-format
 msgctxt "Pivot table heading for value fields"
 msgid "Data"
-msgstr "&Maʼlumotlar"
+msgstr "Maʼlumotlar"
 
 #: core/PivotTable.cpp:279
 #, kde-format
 msgctxt "Pivot table heading for totals"
 msgid "Total"
-msgstr ""
+msgstr "Jami"
 
 #: core/PivotTable.cpp:280
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "Pivot table heading for empty source cells"
 msgid "(empty)"
-msgstr "Böş"
+msgstr "(böş)"
 
 #: core/Sheet.cpp:727
 #, kde-format
@@ -8197,34 +8184,29 @@ msgid "TRANSPOSE(A1:C3)"
 msgstr "TRANSPOSE(A1:C3)"
 
 #: functions/math.xml:1300
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Rows (optional)"
-msgstr "Rejim (ixtiyoriy)"
+msgstr "Satrlar (ixtiyoriy)"
 
 #: functions/math.xml:1301 functions/math.xml:1315
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Columns (optional)"
-msgstr "Ustun katakçasi (ixtiyoriy)"
+msgstr "Ustunlar (ixtiyoriy)"
 
 #: functions/math.xml:1302
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Minimum (optional)"
-msgstr "Rejim (ixtiyoriy)"
+msgstr "Minimum (ixtiyoriy)"
 
 #: functions/math.xml:1303
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Maximum (optional)"
-msgstr "Rejim (ixtiyoriy)"
+msgstr "Maksimum (ixtiyoriy)"
 
 #: functions/math.xml:1304
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Whole numbers (optional)"
-msgstr "Mutlaq raqam (ixtiyoriy)"
+msgstr "Butun sonlar (ixtiyoriy)"
 
 #: functions/math.xml:1306
 #, kde-format
@@ -8232,39 +8214,39 @@ msgid ""
 "Returns an array of random numbers between the specified bounds. All "
 "arguments are optional."
 msgstr ""
+"Körsatilgan çegaralar orasida tasodifiy sonlar massivini qaytaradi. Barça "
+"argumentlar ixtiyoriy."
 
 #: functions/math.xml:1307
 #, kde-format
 msgid "RANDARRAY(rows; columns; minimum; maximum; whole numbers)"
-msgstr ""
+msgstr "RANDARRAY(satrlar; ustunlar; minimum; maksimum; butun sonlar)"
 
 #: functions/math.xml:1314
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgid "Rows"
-msgstr "Satrlar dan"
+msgstr "Satrlar"
 
 #: functions/math.xml:1316
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "First value (optional)"
-msgstr "Kelajakdagi qiymat (ixtiyoriy)"
+msgstr "Birinçi qiymat (ixtiyoriy)"
 
 #: functions/math.xml:1317
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Step (optional)"
-msgstr "Saralangan (ixtiyoriy)"
+msgstr "Qadam (ixtiyoriy)"
 
 #: functions/math.xml:1319
 #, kde-format
 msgid "Returns an array filled with a numeric sequence in row order."
 msgstr ""
+"Satr tartibida raqamli ketma-ketlik bilan töldirilgan massivni qaytaradi."
 
 #: functions/math.xml:1320
 #, kde-format
 msgid "SEQUENCE(rows; columns; start; step)"
-msgstr ""
+msgstr "SEQUENCE(satrlar; ustunlar; boşlaniş; qadam)"
 
 #: functions/reference.xml:5
 #, kde-format
@@ -8696,16 +8678,14 @@ msgstr "Agar topilmasa (ixtiyoriy)"
 
 #: functions/reference.xml:260 functions/reference.xml:519
 #: functions/text.xml:855
-#, fuzzy, kde-format
-#| msgid "Match type (optional)"
+#, kde-format
 msgid "Match mode (optional)"
-msgstr "Moslik turi (ixtiyoriy)"
+msgstr "Moslik rejimi (ixtiyoriy)"
 
 #: functions/reference.xml:261 functions/reference.xml:520
-#, fuzzy, kde-format
-#| msgid "Method (optional)"
+#, kde-format
 msgid "Search mode (optional)"
-msgstr "Usul (ixtiyoriy)"
+msgstr "Qidiruv rejimi (ixtiyoriy)"
 
 #: functions/reference.xml:263
 #, kde-format
@@ -8716,13 +8696,13 @@ msgstr ""
 "Massivdan qiymatni qidiradi va natija massividan mos qiymatni qaytaradi."
 
 #: functions/reference.xml:264
-#, fuzzy, kde-format
-#| msgid "XLOOKUP(value; lookup array; return array; if not found)"
+#, kde-format
 msgid ""
 "XLOOKUP(value; lookup array; return array; if not found; match mode; search "
 "mode)"
 msgstr ""
-"XLOOKUP(qiymat; qidiruv massivi; qaytariladigan massiv; agar topilmasa)"
+"XLOOKUP(qiymat; qidiruv massivi; qaytaruvçi massiv; topilmasa; moslik "
+"rejimi; qidiruv rejimi)"
 
 #: functions/reference.xml:276 functions/reference.xml:302
 #, kde-format
@@ -8997,20 +8977,19 @@ msgstr ""
 #: functions/reference.xml:444 functions/reference.xml:456
 #: functions/reference.xml:469 functions/reference.xml:481
 #: functions/reference.xml:493 functions/reference.xml:505
-#, fuzzy, kde-format
-#| msgid "Lookup array"
+#, kde-format
 msgid "Input array"
-msgstr "Qidiruv massivi"
+msgstr "Kiriş massivi"
 
 #: functions/reference.xml:445
 #, kde-format
 msgid "Inclusion mask"
-msgstr ""
+msgstr "Kiritiş niqobi"
 
 #: functions/reference.xml:446
 #, kde-format
 msgid "Result when no records match (optional)"
-msgstr ""
+msgstr "Heç qanday yozuv mos kelmaganda natija (ixtiyoriy)"
 
 #: functions/reference.xml:448
 #, kde-format
@@ -9018,29 +8997,28 @@ msgid ""
 "Returns the rows or columns selected by a Boolean array. Use the optional "
 "third argument when no records match."
 msgstr ""
+"Mantiqiy massiv orqali tanlangan satrlar yoki ustunlarni qaytaradi. Heç "
+"qanday yozuv mos kelmaganda ixtiyoriy uçinçi argumentdan foydalaning."
 
 #: functions/reference.xml:449
 #, kde-format
 msgid "FILTER(array; include; if empty)"
-msgstr ""
+msgstr "FILTER(massiv; kiritiş; böş bölsa)"
 
 #: functions/reference.xml:457
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort indices (optional)"
-msgstr "Saralangan (ixtiyoriy)"
+msgstr "Saralaş indekslari (ixtiyoriy)"
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "Saralangan (ixtiyoriy)"
+msgstr "Saralaş tartiblari (ixtiyoriy)"
 
 #: functions/reference.xml:459
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort by column (optional)"
-msgstr "Saralangan (ixtiyoriy)"
+msgstr "Ustun böyiça saralaş (ixtiyoriy)"
 
 #: functions/reference.xml:461
 #, kde-format
@@ -9048,23 +9026,24 @@ msgid ""
 "Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
 "order is 1 for ascending and -1 for descending."
 msgstr ""
+"Standart holatda satrlarni saralaydi. Ustunlarni saralaş uçun oxirgi "
+"argumentni TRUE qilib belgilang. Saralaş tartibi köpayiş böyiça 1 va kamayiş "
+"böyiça -1."
 
 #: functions/reference.xml:462
 #, kde-format
 msgid "SORT(array; sort index; sort order; by column)"
-msgstr ""
+msgstr "SORT(massiv; saralaş indeksi; saralaş tartibi; ustun böyiça)"
 
 #: functions/reference.xml:470
-#, fuzzy, kde-format
-#| msgid "Sorted by"
+#, kde-format
 msgid "Sort key"
-msgstr "Saralaş tartibi"
+msgstr "Saralaş kaliti"
 
 #: functions/reference.xml:471
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort order (optional)"
-msgstr "Saralangan (ixtiyoriy)"
+msgstr "Saralaş tartibi (ixtiyoriy)"
 
 #: functions/reference.xml:473
 #, kde-format
@@ -9072,23 +9051,23 @@ msgid ""
 "Sorts an array by one or more matching key arrays. Each key can have an "
 "ascending or descending sort order."
 msgstr ""
+"Massivni bir yoki bir neçta mos keluvçi kalit massivlari böyiça saralaydi. "
+"Har bir kalit köpayiş yoki kamayiş saralaş tartibiga ega bölişi mumkin."
 
 #: functions/reference.xml:474
 #, kde-format
 msgid "SORTBY(array; key; sort order; ...)"
-msgstr ""
+msgstr "SORTBY(massiv; kalit; saralaş tartibi; ...)"
 
 #: functions/reference.xml:482
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Compare columns (optional)"
-msgstr "Ustun katakçasi (ixtiyoriy)"
+msgstr "Ustunlarni soliştiriş (ixtiyoriy)"
 
 #: functions/reference.xml:483
-#, fuzzy, kde-format
-#| msgid "Future value (optional)"
+#, kde-format
 msgid "Return values occurring once (optional)"
-msgstr "Kelajakdagi qiymat (ixtiyoriy)"
+msgstr "Faqat bir marta uçraydigan qiymatlarni qaytariş (ixtiyoriy)"
 
 #: functions/reference.xml:485
 #, kde-format
@@ -9096,23 +9075,24 @@ msgid ""
 "Returns distinct rows or columns in their original order. Set the last "
 "argument to TRUE to return only records that occur once."
 msgstr ""
+"Asl tartibdagi takrorlanmas satrlar yoki ustunlarni qaytaradi. Faqat bir "
+"marta uçraydigan yozuvlarni qaytariş uçun oxirgi argumentni TRUE qilib "
+"belgilang."
 
 #: functions/reference.xml:486
 #, kde-format
 msgid "UNIQUE(array; by column; exactly once)"
-msgstr ""
+msgstr "UNIQUE(massiv; ustun böyiça; faqat bir marta)"
 
 #: functions/reference.xml:494 functions/reference.xml:506
-#, fuzzy, kde-format
-#| msgid "Absolute number (optional)"
+#, kde-format
 msgid "Values to ignore (optional)"
-msgstr "Mutlaq raqam (ixtiyoriy)"
+msgstr "Eʼtiborsiz qoldiriladigan qiymatlar (ixtiyoriy)"
 
 #: functions/reference.xml:495 functions/reference.xml:507
-#, fuzzy, kde-format
-#| msgid "Column cell (optional)"
+#, kde-format
 msgid "Scan by column (optional)"
-msgstr "Ustun katakçasi (ixtiyoriy)"
+msgstr "Ustun böyiça körib çiqiş (ixtiyoriy)"
 
 #: functions/reference.xml:497
 #, kde-format
@@ -9120,11 +9100,13 @@ msgid ""
 "Returns the values of an array in a single row. The ignore argument can be 1 "
 "for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Massiv qiymatlarini bitta satrda qaytaradi. Eʼtiborsiz qoldiriş argumenti "
+"böş katakçalar uçun 1, xatolar uçun 2 yoki ikkalasi uçun 3 bölişi mumkin."
 
 #: functions/reference.xml:498
 #, kde-format
 msgid "TOROW(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOROW(massiv; eʼtiborsiz qoldiriş; ustun böyiça skanerlaş)"
 
 #: functions/reference.xml:509
 #, kde-format
@@ -9132,11 +9114,13 @@ msgid ""
 "Returns the values of an array in a single column. The ignore argument can "
 "be 1 for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Massiv qiymatlarini bitta ustunda qaytaradi. Eʼtiborsiz qoldiriş argumenti "
+"böş katakçalar uçun 1, xatolar uçun 2 yoki ikkalasi uçun 3 bölişi mumkin."
 
 #: functions/reference.xml:510
 #, kde-format
 msgid "TOCOL(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOCOL(massiv; eʼtiborsiz qoldiriş; ustun böyiça skanerlaş)"
 
 #: functions/reference.xml:522
 #, kde-format
@@ -9144,11 +9128,14 @@ msgid ""
 "Returns the one-based position of a match in a single row or column. The "
 "optional modes control what counts as a match and how the array is searched."
 msgstr ""
+"Bitta satr yoki ustundagi moslikning 1 dan boşlanadigan örnini qaytaradi. "
+"Ixtiyoriy rejimlar nima moslik hisoblanişini va massiv qanday qidirilişini "
+"boşqaradi."
 
 #: functions/reference.xml:523
 #, kde-format
 msgid "XMATCH(value; lookup array; match mode; search mode)"
-msgstr ""
+msgstr "XMATCH(qiymat; qidiruv massivi; moslik rejimi; qidiruv rejimi)"
 
 #: functions/statistical.xml:5
 #, kde-format
@@ -12960,34 +12947,29 @@ msgid "BAHTTEXT(23) returns \"ยี่สิบสามบาทถ้วน\"
 msgstr "BAHTTEXT(23) \"ยี่สิบสามบาทถ้วน\" qaytaradi"
 
 #: functions/text.xml:851
-#, fuzzy, kde-format
-#| msgid "Text to display:"
+#, kde-format
 msgid "Text to split"
-msgstr "Körsatiladigan matn:"
+msgstr "Bölinadigan matn"
 
 #: functions/text.xml:852
-#, fuzzy, kde-format
-#| msgid "Column number"
+#, kde-format
 msgid "Column delimiters"
-msgstr "Ustun raqami"
+msgstr "Ustun ajratkiçlari"
 
 #: functions/text.xml:853
-#, fuzzy, kde-format
-#| msgid "Mode (optional)"
+#, kde-format
 msgid "Row delimiters (optional)"
-msgstr "Rejim (ixtiyoriy)"
+msgstr "Satr ajratkiçlari (ixtiyoriy)"
 
 #: functions/text.xml:854
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Ignore empty fields (optional)"
-msgstr "Saralangan (ixtiyoriy)"
+msgstr "Böş maydonlarni eʼtiborsiz qoldiriş (ixtiyoriy)"
 
 #: functions/text.xml:856
-#, fuzzy, kde-format
-#| msgid "Default value (optional)"
+#, kde-format
 msgid "Padding value (optional)"
-msgstr "Andoza qiymat (ixtiyoriy)"
+msgstr "Töldiriş qiymati (ixtiyoriy)"
 
 #: functions/text.xml:858
 #, kde-format
@@ -12995,6 +12977,8 @@ msgid ""
 "Splits text into an array using column delimiters, row delimiters, or both. "
 "Ragged rows are padded with #N/A by default."
 msgstr ""
+"Matnni ustun ajratuvçilari, satr ajratuvçilari yoki ikkalasi yordamida "
+"massivga ajratadi. Notekis satrlar standart holatda #N/A bilan töldiriladi."
 
 #: functions/text.xml:859
 #, kde-format
@@ -13002,6 +12986,8 @@ msgid ""
 "TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
 "pad with)"
 msgstr ""
+"TEXTSPLIT(matn; ustun ajratuvçisi; satr ajratuvçisi; böşini eʼtiborsiz "
+"qoldiriş; moslik rejimi; töldiriş qiymati)"
 
 #: functions/trig.xml:4
 #, kde-format
@@ -14767,63 +14753,56 @@ msgid "Area is too large."
 msgstr "Soha juda katta."
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "Joriy varaqdagi barça katakçalarni tanlaydi"
+msgstr "Yiğma jadvaldagi katakçani tanlang."
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
 msgctxt "Pivot table sidebar message"
 msgid "Editing and refreshing imported pivot tables is currently unavailable."
 msgstr ""
+"Import qilingan yiğma jadvallarni tahrirlaş va yangilaş hozirça mavjud emas."
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "Manba satri"
+msgstr "Manba"
 
 #: part/PivotTableTool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Rows"
-msgstr "Satrlar dan"
+msgstr "Satrlar"
 
 #: part/PivotTableTool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Columns"
 msgstr "Ustunlar"
 
 #: part/PivotTableTool.cpp:90
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Values"
 msgstr "Qiymatlar"
 
 #: part/PivotTableTool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Values"
+#, kde-format
 msgctxt "Pivot table value field list"
 msgid "Value fields"
-msgstr "Qiymatlar"
+msgstr "Qiymat maydonlari"
 
 #: part/PivotTableTool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Add"
 msgstr "Qöşiş"
 
 #: part/PivotTableTool.cpp:98
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "Pivot table layout button"
 msgid "Remove"
 msgstr "Olib taşlaş"
@@ -14832,105 +14811,99 @@ msgstr "Olib taşlaş"
 #, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Grand Totals"
-msgstr ""
+msgstr "Umumiy jami"
 
 #: part/PivotTableTool.cpp:107
-#, fuzzy, kde-format
-#| msgid "Rows from"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Rows"
-msgstr "Satrlar dan"
+msgstr "Satrlar"
 
 #: part/PivotTableTool.cpp:108
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "Pivot table layout option"
 msgid "Columns"
 msgstr "Ustunlar"
 
 #: part/PivotTableTool.cpp:114
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table sidebar button"
 msgid "Refresh Pivot Table"
-msgstr "Yiğma jadvallar yaratiş"
+msgstr "Yiğma jadvalni yangilaş"
 
 #: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
 #, kde-format
 msgctxt "Column and header for a pivot field"
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: part/PivotTableTool.cpp:220
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Row field"
-msgstr "Satr katakçasi"
+msgstr "Satr maydoni"
 
 #: part/PivotTableTool.cpp:221
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot table grouping dropdown"
 msgid "Column field"
-msgstr "Ustun sarlavhasi"
+msgstr "Ustun maydoni"
 
 #: part/PivotTableTool.cpp:226
 #, kde-format
 msgctxt "Pivot measure with its aggregation"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: part/PivotTableTool.cpp:255 ui/actions/Pivot.cpp:82 ui/actions/Pivot.cpp:83
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No pivot grouping field"
 msgid "None"
-msgstr "Heç qanday"
+msgstr "Yöq"
 
 #: part/PivotTableTool.cpp:292
 #, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Add Value Field"
-msgstr ""
+msgstr "Qiymat maydonini qöşiş"
 
 #: part/PivotTableTool.cpp:292
 #, kde-format
 msgctxt "Pivot measure dialog"
 msgid "Edit Value Field"
-msgstr ""
+msgstr "Qiymat maydonini tahrirlaş"
 
 #: part/PivotTableTool.cpp:300
-#, fuzzy, kde-format
-#| msgid "Yield"
+#, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Field:"
-msgstr "Daromadlilik"
+msgstr "Maydon:"
 
 #: part/PivotTableTool.cpp:306
 #, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "Jamlaniş usuli:"
 
 #: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table could not be calculated. Check its source range."
-msgstr ""
+msgstr "Yiğma jadvalni hisoblab bölmadi. Uning manba diapazonini tekşiring."
 
 #: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table overlaps other cells, merged cells, or protected data."
 msgstr ""
+"Yiğma jadval boşqa katakçalar, birlaştirilgan katakçalar yoki himoyalangan "
+"maʼlumotlar ustiga tuşmoqda."
 
 #: part/PivotTableTool.cpp:411
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Spreadsheet tool"
 msgid "Pivot Table"
-msgstr "&Yiğma jadvallar..."
+msgstr "Yiğma jadval"
 
 #: part/PrintJob.cpp:88
 #, kde-format
@@ -18008,147 +17981,131 @@ msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "Vaqtinça xotiradan elektron jadvalga katakça qöşadi"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Create Pivot Table"
-msgstr "Yiğma jadvallar yaratiş"
+msgstr "Yiğma jadval yaratiş"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Edit Pivot Table"
-msgstr "Yiğma jadvallar yaratiş"
+msgstr "Yiğma jadvalni tahrirlaş"
 
 #: ui/actions/Pivot.cpp:58
-#, fuzzy, kde-format
-#| msgid "Sheet:"
+#, kde-format
 msgctxt "Pivot source range example"
 msgid "Sheet1!A1:D20"
-msgstr "Varaq:"
+msgstr "Varaq1!A1:D20"
 
 #: ui/actions/Pivot.cpp:59
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Source range:"
-msgstr "Manba satri"
+msgstr "Manba diapazoni:"
 
 #: ui/actions/Pivot.cpp:63
-#, fuzzy, kde-format
-#| msgid "Move to the next sheet"
+#, kde-format
 msgctxt "Pivot destination placeholder"
 msgid "Leave blank to create a new sheet"
-msgstr "Keyingi varaqqa ötiş"
+msgstr "Yangi varaq yaratiş uçun böş qoldiring"
 
 #: ui/actions/Pivot.cpp:64
-#, fuzzy, kde-format
-#| msgid "Starting in cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Destination cell:"
-msgstr "Katakçadan boşlab"
+msgstr "Manzil katakçasi:"
 
 #: ui/actions/Pivot.cpp:70
-#, fuzzy, kde-format
-#| msgid "Row cell"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Row field:"
-msgstr "Satr katakçasi"
+msgstr "Satr maydoni:"
 
 #: ui/actions/Pivot.cpp:71
-#, fuzzy, kde-format
-#| msgid "Column Header"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Column field:"
-msgstr "Ustun sarlavhasi"
+msgstr "Ustun maydoni:"
 
 #: ui/actions/Pivot.cpp:72
-#, fuzzy, kde-format
-#| msgid "Value in X"
+#, kde-format
 msgctxt "Pivot configuration label"
 msgid "Value field:"
-msgstr "X dagi qiymat"
+msgstr "Qiymat maydoni:"
 
 #: ui/actions/Pivot.cpp:73
 #, kde-format
 msgctxt "Pivot configuration label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "Jamlaniş usuli:"
 
 #: ui/actions/Pivot.cpp:126
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Select a source range with a header row and at least one data row."
 msgstr ""
+"Sarlavha satri va kamida bitta maʼlumotlar satriga ega manba diapazonini "
+"tanlang."
 
 #: ui/actions/Pivot.cpp:134
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Choose a single cell outside an existing pivot table."
-msgstr ""
+msgstr "Mavjud yiğma jadvaldan taşqaridagi bitta katakçani tanlang."
 
 #: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Create Pivot Table…"
-msgstr "Yiğma jadvallar yaratiş"
+msgstr "Yiğma jadval yaratiş…"
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "Yiğma jadvallar yaratiş"
+msgstr "Yiğma jadval yaratiş yoki tahrirlaş"
 
 #: ui/actions/Pivot.cpp:157
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Edit Pivot Table…"
-msgstr "Yiğma jadvallar yaratiş"
+msgstr "Yiğma jadvalni tahrirlaş…"
 
 #: ui/actions/Pivot.cpp:172
 #, kde-format
 msgctxt "Pivot table error"
 msgid "A pivot sheet cannot be added to a protected workbook."
-msgstr ""
+msgstr "Himoyalangan iş kitobiga yiğma jadval varağini qöşib bölmaydi."
 
 #: ui/actions/Pivot.cpp:197
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Default pivot result sheet name"
 msgid "Pivot Table"
-msgstr "&Yiğma jadvallar..."
+msgstr "Yiğma jadval"
 
 #: ui/actions/Pivot.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Numbered pivot result sheet name"
 msgid "Pivot Table %1"
-msgstr "&Yiğma jadvallar..."
+msgstr "Yiğma jadval %1"
 
 #: ui/actions/Pivot.cpp:208
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Create Pivot Table"
-msgstr "Yiğma jadvallar yaratiş"
+msgstr "Yiğma jadval yaratiş"
 
 #: ui/actions/Pivot.cpp:216
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Refresh Pivot Table"
-msgstr "Yiğma jadvallar yaratiş"
+msgstr "Yiğma jadvalni yangilaş"
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr "Joriy iş varağidagi har bir katakça qiymatini qayta hisoblaş"
+msgstr "Yiğma jadvalni manba diapazonidan qayta hisoblaş"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18882,11 +18839,9 @@ msgid "Remove Named Area"
 msgstr "Nomlangan sohani olib taşlaş"
 
 #: ui/commands/PivotTableCommand.cpp:23
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Update Pivot Table"
-msgstr "Yiğma jadvallar yaratiş"
+msgstr "Yiğma jadvalni yangilaş"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"

@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2026-12-24 17:24+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -1332,37 +1332,37 @@ msgstr ""
 "Bram Schoenmakers - 2005; 2006,Sander de Koning - 2005, Patrick Vijgeboom - "
 "2006,Natalie Koning - 2006,Freek de Kruijf - 2008 t/m 2016"
 
-#: part/KWDocument.cpp:483
+#: part/KWDocument.cpp:489
 #, kde-format
 msgid "Copy"
 msgstr "Kopiëren"
 
-#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:539 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Standaard"
 
-#: part/KWDocument.cpp:539
+#: part/KWDocument.cpp:545
 #, kde-format
 msgid "Document Title"
 msgstr "Documenttitel"
 
-#: part/KWDocument.cpp:546
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 1"
 msgstr "Kop 1"
 
-#: part/KWDocument.cpp:552
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 2"
 msgstr "Kop 2"
 
-#: part/KWDocument.cpp:558
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Head 3"
 msgstr "Kop 3"
 
-#: part/KWDocument.cpp:564
+#: part/KWDocument.cpp:570
 #, kde-format
 msgid "Bullet List"
 msgstr "Opsomming"

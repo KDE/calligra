@@ -1,0 +1,1405 @@
+# Latvian translation for calligra.
+# This file is distributed under the same license as the calligra package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: calligragemini\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: ApplicationController.cpp:89
+#, kde-format
+msgctxt "@title:window name of a document which was not saved yet"
+msgid "Untitled"
+msgstr "Bez nosaukuma"
+
+#: ApplicationController.cpp:93
+#, kde-format
+msgctxt "@title:window %1 is the document name"
+msgid "%1 [modified]"
+msgstr "%1 [mainīts]"
+
+#: ApplicationController.cpp:141
+#, kde-format
+msgctxt "@info"
+msgid "The file does not exist anymore."
+msgstr "Datne vairs nepastāv."
+
+#: ApplicationController.cpp:144
+#, kde-format
+msgctxt "@info"
+msgid "You do not have permission to read the file."
+msgstr "Jums nav atļaujas lasīt šo datni."
+
+#: ApplicationController.cpp:149
+#, kde-format
+msgctxt "@info %1 is a file type"
+msgid "Calligra Gemini cannot open files of type %1."
+msgstr "„Calligra Gemini“ nevar atvērt %1 tipa datnes."
+
+#: ApplicationController.cpp:213
+#, kde-format
+msgctxt "@item:inlistbox file dialog filter"
+msgid "All Supported Documents (%1)"
+msgstr "Visi atbalstītie dokumenti (%1)"
+
+#: ApplicationController.cpp:338
+#, kde-format
+msgctxt "default file name of a document which was not saved yet"
+msgid "Untitled"
+msgstr "Bez nosaukuma"
+
+#: main.cpp:48
+#, kde-format
+msgid "Calligra Gemini"
+msgstr "Calligra Gemini"
+
+#: main.cpp:50 thumbnailhelper.cpp:43
+#, kde-format
+msgid "Calligra Gemini: Writing and Presenting at Home and on the Go"
+msgstr "Calligra Gemini: rakstīšana un prezentēšana mājās un ceļā"
+
+#: main.cpp:52 thumbnailhelper.cpp:45
+#, kde-format
+msgid "(c) 1999-%1 The Calligra team and KO GmbH.\n"
+msgstr "(c) 1999-%1 „Calligra“ komanda un KO GmbH.\n"
+
+#: main.cpp:63
+#, kde-format
+msgid "Document to open"
+msgstr "Atveramais dokuments"
+
+#: qml/components/FindBar.qml:36
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Find in document…"
+msgstr "Meklēt dokumentā…"
+
+#: qml/components/FindBar.qml:61
+#, kde-format
+msgctxt "@action:button"
+msgid "Previous Match"
+msgstr "Iepriekšējā atbilstība"
+
+#: qml/components/FindBar.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Next Match"
+msgstr "Nākamā atbilstība"
+
+#: qml/components/FindBar.qml:84
+#, kde-format
+msgctxt "@info %1 is the current match, %2 the number of matches"
+msgid "%1 of %2"
+msgstr "%1 no %2"
+
+#: qml/components/FindBar.qml:86
+#, kde-format
+msgctxt "@info"
+msgid "No matches"
+msgstr "Nav atbilstību"
+
+#: qml/components/FindBar.qml:90
+#, kde-format
+msgctxt "@option:check"
+msgid "Match Case"
+msgstr "Reģistrjutīgs"
+
+#: qml/components/FindBar.qml:102
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Aizvērt"
+
+#: qml/MainPage.qml:175
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Format"
+msgstr "Formāts"
+
+#: qml/MainPage.qml:185
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Bold"
+msgstr "Treknraksts"
+
+#: qml/MainPage.qml:193
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Italic"
+msgstr "Slīpraksts"
+
+#: qml/MainPage.qml:201
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Underline"
+msgstr "Pasvītrots"
+
+#: qml/MainPage.qml:209
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Bullet List"
+msgstr "Atzīmju saraksts"
+
+#: qml/MainPage.qml:217
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Alignment"
+msgstr "Izlīdzināšana"
+
+#: qml/MainPage.qml:223
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Align Left"
+msgstr "Līdzināt pa kreisi"
+
+#: qml/MainPage.qml:229
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Align Center"
+msgstr "Centrēt"
+
+#: qml/MainPage.qml:235
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Align Right"
+msgstr "Līdzināt pa labi"
+
+#: qml/MainPage.qml:241
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Justify"
+msgstr "Abpuslīdzināt"
+
+#: qml/MainPage.qml:249
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Fill"
+msgstr "Aizpildījums"
+
+#: qml/MainPage.qml:256
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fill Color…"
+msgstr "Aizpildījuma krāsa…"
+
+#: qml/MainPage.qml:258
+#, kde-format
+msgctxt "@title:window"
+msgid "Fill Color"
+msgstr "Aizpildījuma krāsa"
+
+#: qml/MainPage.qml:261
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "No Fill"
+msgstr "Bez aizpildījuma"
+
+#: qml/MainPage.qml:268
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Outline"
+msgstr "Kontūra"
+
+#: qml/MainPage.qml:275
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Outline Color…"
+msgstr "Kontūras krāsa…"
+
+#: qml/MainPage.qml:277
+#, kde-format
+msgctxt "@title:window"
+msgid "Outline Color"
+msgstr "Kontūras krāsa"
+
+#: qml/MainPage.qml:280
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "No Outline"
+msgstr "Bez kontūras"
+
+#: qml/MainPage.qml:287
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Arrange"
+msgstr "Izkārtojums"
+
+#: qml/MainPage.qml:294
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Bring to Front"
+msgstr "Izvilkt priekšā"
+
+#: qml/MainPage.qml:299
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Raise"
+msgstr "Pacelt"
+
+#: qml/MainPage.qml:304
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Lower"
+msgstr "Nolaist"
+
+#: qml/MainPage.qml:309
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Send to Back"
+msgstr "Aizvilkt aizmugurē"
+
+#: qml/MainPage.qml:320
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Slides"
+msgstr "Slaidi"
+
+#: qml/MainPage.qml:321
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Pages"
+msgstr "Lapas"
+
+#: qml/MainPage.qml:338
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Save"
+msgstr "Saglabāt"
+
+#: qml/MainPage.qml:346
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Undo"
+msgstr "Atsaukt"
+
+#: qml/MainPage.qml:357
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Redo"
+msgstr "Atkārtot"
+
+#: qml/MainPage.qml:368
+#, kde-format
+msgctxt "@action:intoolbar Start editing the document"
+msgid "Edit"
+msgstr "Rediģēt"
+
+#: qml/MainPage.qml:377
+#, kde-format
+msgctxt "@action:intoolbar Stop editing the document"
+msgid "Done"
+msgstr "Gatavs"
+
+#: qml/MainPage.qml:393
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Insert Image…"
+msgstr "Ievietot attēlu…"
+
+#: qml/MainPage.qml:403
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Delete"
+msgstr "Dzēst"
+
+#: qml/MainPage.qml:418
+#, kde-format
+msgctxt "@action:intoolbar %1 is the zoom level"
+msgid "%1%"
+msgstr "%1 %"
+
+#: qml/MainPage.qml:419
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Zoom"
+msgstr "Tālummaiņa"
+
+#: qml/MainPage.qml:424
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Zoom In"
+msgstr "Tuvināt"
+
+#: qml/MainPage.qml:430
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Zoom Out"
+msgstr "Tālināt"
+
+#: qml/MainPage.qml:439
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Actual Size"
+msgstr "Faktiskais izmērs"
+
+#: qml/MainPage.qml:445
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fit Slide"
+msgstr "Ietilpināt slaidu"
+
+#: qml/MainPage.qml:446
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fit Width"
+msgstr "Ietilpināt platumā"
+
+#: qml/MainPage.qml:458
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Present"
+msgstr "Prezentēt"
+
+#: qml/MainPage.qml:474
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save As…"
+msgstr "Saglabāt kā…"
+
+#: qml/MainPage.qml:484
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export as PDF…"
+msgstr "Eksportēt kā PDF…"
+
+#: qml/MainPage.qml:499
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Help"
+msgstr "Palīdzība"
+
+#: qml/MainPage.qml:506
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Find…"
+msgstr "Meklēt…"
+
+#: qml/MainPage.qml:514
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Check Spelling"
+msgstr "Pārbaudīt pareizrakstību"
+
+#: qml/MainPage.qml:523
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "More"
+msgstr "Vairāk"
+
+#: qml/MainPage.qml:576
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Image"
+msgstr "Ievietot attēlu"
+
+#: qml/MainPage.qml:578
+#, kde-format
+msgctxt "@item:inlistbox file dialog filter"
+msgid "Images (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
+msgstr "Attēli (*.png *.jpg *.jpeg *.gif *.bmp *.svg *.webp)"
+
+#: qml/MainPage.qml:613
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Loading document…"
+msgstr "Ielādē dokumentu…"
+
+#: qml/MainPage.qml:782 qml/WelcomePage.qml:331
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Changes"
+msgstr "Saglabāt izmaiņas"
+
+#: qml/MainPage.qml:783 qml/WelcomePage.qml:335
+#, kde-format
+msgctxt "@info"
+msgid "The document was modified. Do you want to save it before closing?"
+msgstr "Dokuments ir mainīts. Vai vēlaties to saglabāt pirms aizvēršanas?"
+
+#: qml/panels/ImageToolsPanel.qml:37
+#, kde-format
+msgctxt "@label:slider"
+msgid "Opacity"
+msgstr "Necaurspīdība"
+
+#: qml/panels/ImageToolsPanel.qml:42
+#, kde-format
+msgctxt "@info opacity in percent"
+msgid "%1%"
+msgstr "%1 %"
+
+#: qml/panels/ShapeFormattingPanel.qml:31
+#, kde-format
+msgctxt "@title"
+msgid "Shape"
+msgstr "Objekts"
+
+#: qml/panels/ShapeFormattingPanel.qml:48
+#, kde-format
+msgctxt "@action:button"
+msgid "Bring to Front"
+msgstr "Izvilkt priekšā"
+
+#: qml/panels/ShapeFormattingPanel.qml:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Raise"
+msgstr "Pacelt"
+
+#: qml/panels/ShapeFormattingPanel.qml:60
+#, kde-format
+msgctxt "@action:button"
+msgid "Lower"
+msgstr "Nolaist"
+
+#: qml/panels/ShapeFormattingPanel.qml:66
+#, kde-format
+msgctxt "@action:button"
+msgid "Send to Back"
+msgstr "Aizvilkt aizmugurē"
+
+#: qml/panels/ShapeFormattingPanel.qml:77
+#, kde-format
+msgctxt "@action:button"
+msgid "Fill Color"
+msgstr "Aizpildījuma krāsa"
+
+#: qml/panels/ShapeFormattingPanel.qml:91
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Fill"
+msgstr "Noņemt aizpildījumu"
+
+#: qml/panels/ShapeFormattingPanel.qml:100
+#, kde-format
+msgctxt "@action:button"
+msgid "Outline Color"
+msgstr "Kontūras krāsa"
+
+#: qml/panels/ShapeFormattingPanel.qml:114
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Outline"
+msgstr "Noņemt kontūru"
+
+#: qml/panels/ShapeFormattingPanel.qml:125
+#, kde-format
+msgctxt "@option:check"
+msgid "Shadow"
+msgstr "Ēna"
+
+#: qml/panels/TextFormattingPanel.qml:39
+#, kde-format
+msgctxt "@action:button"
+msgid "Go Back"
+msgstr "Atpakaļ"
+
+#: qml/panels/TextFormattingPanel.qml:68
+#, kde-format
+msgctxt "@option:radio"
+msgid "Text"
+msgstr "Teksts"
+
+#: qml/panels/TextFormattingPanel.qml:71
+#, kde-format
+msgctxt "@option:radio"
+msgid "Paragraph"
+msgstr "Rindkopa"
+
+#: qml/panels/TextFormattingPanel.qml:102
+#, kde-format
+msgctxt "@title"
+msgid "Format"
+msgstr "Formāts"
+
+#: qml/panels/TextFormattingPanel.qml:117
+#, kde-format
+msgctxt "@action:button"
+msgid "Bold"
+msgstr "Treknraksts"
+
+#: qml/panels/TextFormattingPanel.qml:123
+#, kde-format
+msgctxt "@action:button"
+msgid "Italic"
+msgstr "Slīpraksts"
+
+#: qml/panels/TextFormattingPanel.qml:129
+#, kde-format
+msgctxt "@action:button"
+msgid "Underline"
+msgstr "Pasvītrots"
+
+#: qml/panels/TextFormattingPanel.qml:135
+#, kde-format
+msgctxt "@action:button"
+msgid "Strikethrough"
+msgstr "Pārsvītrots"
+
+#: qml/panels/TextFormattingPanel.qml:148
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Font"
+msgstr "Fonts"
+
+#: qml/panels/TextFormattingPanel.qml:165
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Size"
+msgstr "Izmērs"
+
+#: qml/panels/TextFormattingPanel.qml:180
+#, kde-format
+msgctxt "@action:button"
+msgid "Text Color"
+msgstr "Teksta krāsa"
+
+#: qml/panels/TextFormattingPanel.qml:192
+#, kde-format
+msgctxt "@action:button"
+msgid "Highlight Color"
+msgstr "Izcelšanas krāsa"
+
+#: qml/panels/TextFormattingPanel.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Highlight"
+msgstr "Noņemt izcelšanu"
+
+#: qml/panels/TextFormattingPanel.qml:217
+#, kde-format
+msgctxt "@action:button"
+msgid "Paragraph Styles"
+msgstr "Rindkopu stili"
+
+#: qml/panels/TextFormattingPanel.qml:227
+#, kde-format
+msgctxt "@action:button"
+msgid "Align Left"
+msgstr "Līdzināt pa kreisi"
+
+#: qml/panels/TextFormattingPanel.qml:233
+#, kde-format
+msgctxt "@action:button"
+msgid "Align Center"
+msgstr "Centrēt"
+
+#: qml/panels/TextFormattingPanel.qml:239
+#, kde-format
+msgctxt "@action:button"
+msgid "Align Right"
+msgstr "Līdzināt pa labi"
+
+#: qml/panels/TextFormattingPanel.qml:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Justify"
+msgstr "Abpuslīdzināt"
+
+#: qml/panels/TextFormattingPanel.qml:258
+#, kde-format
+msgctxt "@action:button"
+msgid "Decrease Indent"
+msgstr "Samazināt atkāpi"
+
+#: qml/panels/TextFormattingPanel.qml:264
+#, kde-format
+msgctxt "@action:button"
+msgid "Increase Indent"
+msgstr "Palielināt atkāpi"
+
+#: qml/panels/TextFormattingPanel.qml:274
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "No List"
+msgstr "Bez saraksta"
+
+#: qml/panels/TextFormattingPanel.qml:275
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "• Bullets"
+msgstr "• Atzīmes"
+
+#: qml/panels/TextFormattingPanel.qml:276
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "- Dashes"
+msgstr "- Svītriņas"
+
+#: qml/panels/TextFormattingPanel.qml:277
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "1. Numbers"
+msgstr "1. Skaitļi"
+
+#: qml/panels/TextFormattingPanel.qml:278
+#, kde-format
+msgctxt "@option:radio list style"
+msgid "A. Letters"
+msgstr "A. Burti"
+
+#: qml/panels/TextFormattingPanel.qml:314 qml/panels/TextStylePanel.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Paragraph Styles"
+msgstr "Rindkopu stili"
+
+#: qml/PresentationDJMode.qml:60
+#, kde-format
+msgctxt "@title"
+msgid "Slide %1 of %2"
+msgstr "%1. slaids no %2"
+
+#: qml/PresentationDJMode.qml:64
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Previous Slide"
+msgstr "Iepriekšējais slaids"
+
+#: qml/PresentationDJMode.qml:71
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Next Slide"
+msgstr "Nākamais slaids"
+
+#: qml/PresentationDJMode.qml:82
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Pointer"
+msgstr "Rādītājs"
+
+#: qml/PresentationDJMode.qml:90
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Highlighter"
+msgstr "Izcelšanas rīks"
+
+#: qml/PresentationDJMode.qml:99
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "End Presentation"
+msgstr "Beigt prezentāciju"
+
+#: qml/PresentationDJMode.qml:170
+#, kde-format
+msgctxt "@title:group"
+msgid "Next Slide"
+msgstr "Nākamais slaids"
+
+#: qml/PresentationDJMode.qml:184
+#, kde-format
+msgctxt "@info"
+msgid "End of the presentation"
+msgstr "Prezentācijas beigas"
+
+#: qml/PresentationDJMode.qml:200
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Time elapsed. Click to reset."
+msgstr "Pagājušais laiks. Spiediet, lai atiestatītu."
+
+#: qml/PresentationDJMode.qml:216
+#, kde-format
+msgctxt "@title:window"
+msgid "Presentation"
+msgstr "Prezentācija"
+
+#: qml/SheetsDocumentPage.qml:92
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Cell"
+msgstr "Šūna"
+
+#: qml/SheetsDocumentPage.qml:93
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Type a cell, such as B5, to go to it"
+msgstr "Ierakstiet šūnu, piemēram, B5, lai uz to pārietu"
+
+#: qml/SheetsDocumentPage.qml:120
+#, kde-format
+msgctxt "@label formula bar, short for function"
+msgid "fx"
+msgstr "fx"
+
+#: qml/SheetsDocumentPage.qml:131
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Cell contents or formula"
+msgstr "Šūnas saturs vai formula"
+
+#: qml/SheetsDocumentPage.qml:132
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Cell contents"
+msgstr "Šūnas saturs"
+
+#: qml/SheetsDocumentPage.qml:151
+#, kde-format
+msgctxt "@action:button Discard what was typed in the cell"
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: qml/SheetsDocumentPage.qml:163
+#, kde-format
+msgctxt "@action:button Keep what was typed in the cell"
+msgid "Accept"
+msgstr "Pieņemt"
+
+#: qml/StageDocumentPage.qml:125
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Slide %1"
+msgstr "%1. slaids"
+
+#: qml/WelcomePage.qml:61 qml/WelcomePage.qml:286
+#, kde-format
+msgctxt "@info"
+msgid "Could not save the document."
+msgstr "Neizdevās saglabāt dokumentu."
+
+#: qml/WelcomePage.qml:86
+#, kde-format
+msgctxt "@info"
+msgid "The document is damaged or in an unsupported format."
+msgstr "Dokuments ir bojāts vai neatbalstītā formātā."
+
+#: qml/WelcomePage.qml:138
+#, kde-format
+msgctxt "@title"
+msgid "Calligra Gemini"
+msgstr "Calligra Gemini"
+
+#: qml/WelcomePage.qml:190
+#, kde-format
+msgctxt "@title:group"
+msgid "Open"
+msgstr "Atvērt"
+
+#: qml/WelcomePage.qml:194
+#, kde-format
+msgctxt "@action:button"
+msgid "Recent Documents"
+msgstr "Nesenie dokumenti"
+
+#: qml/WelcomePage.qml:199
+#, kde-format
+msgctxt "@action:button"
+msgid "Library"
+msgstr "Bibliotēka"
+
+#: qml/WelcomePage.qml:203
+#, kde-format
+msgctxt "@title:group"
+msgid "Create New"
+msgstr "Izveidot jaunu"
+
+#: qml/WelcomePage.qml:207
+#, kde-format
+msgctxt "@action:button"
+msgid "Document"
+msgstr "Dokuments"
+
+#: qml/WelcomePage.qml:212
+#, kde-format
+msgctxt "@action:button"
+msgid "Presentation"
+msgstr "Prezentācija"
+
+#: qml/WelcomePage.qml:217
+#, kde-format
+msgctxt "@action:button"
+msgid "Spreadsheet"
+msgstr "Izklājlapa"
+
+#: qml/WelcomePage.qml:267
+#, kde-format
+msgctxt "@title:window"
+msgid "Open Document"
+msgstr "Atvērt dokumentu"
+
+#: qml/WelcomePage.qml:277
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Document"
+msgstr "Saglabāt dokumentu"
+
+#: qml/WelcomePage.qml:295
+#, kde-format
+msgctxt "@title:window"
+msgid "Export as PDF"
+msgstr "Eksportēt kā PDF"
+
+#: qml/WelcomePage.qml:298
+#, kde-format
+msgctxt "@item:inlistbox file dialog filter"
+msgid "PDF Documents (*.pdf)"
+msgstr "PDF dokumenti (*.pdf)"
+
+#: qml/WelcomePage.qml:301
+#, kde-format
+msgctxt "@info"
+msgid "Exported to %1"
+msgstr "Eksportēts uz %1"
+
+#: qml/WelcomePage.qml:303
+#, kde-format
+msgctxt "@info"
+msgid "Could not export the document."
+msgstr "Neizdevās eksportēt dokumentu."
+
+#: qml/WelcomePage.qml:313
+#, kde-format
+msgctxt "@title:dialog %1 is a file name"
+msgid "Could Not Open “%1”"
+msgstr "Nevar atvērt „%1“"
+
+#: qml/WelcomePage.qml:316
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove from Recent Documents"
+msgstr "Noņemt no nesenajiem dokumentiem"
+
+#: qml/welcomepages/CustomDocWords.qml:46
+#, kde-format
+msgctxt "@title"
+msgid "Create Custom Document"
+msgstr "Izveidot pielāgotu dokumentu"
+
+#: qml/welcomepages/CustomDocWords.qml:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Document"
+msgstr "Izveidot dokumentu"
+
+#: qml/welcomepages/CustomDocWords.qml:58
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "Custom"
+msgstr "Pielāgots"
+
+#: qml/welcomepages/CustomDocWords.qml:59
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "Screen"
+msgstr "Ekrāns"
+
+#: qml/welcomepages/CustomDocWords.qml:60
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A0"
+msgstr "ISO A0"
+
+#: qml/welcomepages/CustomDocWords.qml:61
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A1"
+msgstr "ISO A1"
+
+#: qml/welcomepages/CustomDocWords.qml:62
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A2"
+msgstr "ISO A2"
+
+#: qml/welcomepages/CustomDocWords.qml:63
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A3"
+msgstr "ISO A3"
+
+#: qml/welcomepages/CustomDocWords.qml:64
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A4"
+msgstr "ISO A4"
+
+#: qml/welcomepages/CustomDocWords.qml:65
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A5"
+msgstr "ISO A5"
+
+#: qml/welcomepages/CustomDocWords.qml:66
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A6"
+msgstr "ISO A6"
+
+#: qml/welcomepages/CustomDocWords.qml:67
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A7"
+msgstr "ISO A7"
+
+#: qml/welcomepages/CustomDocWords.qml:68
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A8"
+msgstr "ISO A8"
+
+#: qml/welcomepages/CustomDocWords.qml:69
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO A9"
+msgstr "ISO A9"
+
+#: qml/welcomepages/CustomDocWords.qml:70
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B0"
+msgstr "ISO B0"
+
+#: qml/welcomepages/CustomDocWords.qml:71
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B1"
+msgstr "ISO B1"
+
+#: qml/welcomepages/CustomDocWords.qml:72
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B2"
+msgstr "ISO B2"
+
+#: qml/welcomepages/CustomDocWords.qml:73
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B3"
+msgstr "ISO B3"
+
+#: qml/welcomepages/CustomDocWords.qml:74
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B4"
+msgstr "ISO B4"
+
+#: qml/welcomepages/CustomDocWords.qml:75
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B5"
+msgstr "ISO B5"
+
+#: qml/welcomepages/CustomDocWords.qml:76
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B6"
+msgstr "ISO B6"
+
+#: qml/welcomepages/CustomDocWords.qml:77
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO B10"
+msgstr "ISO B10"
+
+#: qml/welcomepages/CustomDocWords.qml:78
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO C5"
+msgstr "ISO C5"
+
+#: qml/welcomepages/CustomDocWords.qml:79
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "ISO DL"
+msgstr "ISO DL"
+
+#: qml/welcomepages/CustomDocWords.qml:80
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Letter"
+msgstr "ASV vēstule"
+
+#: qml/welcomepages/CustomDocWords.qml:81
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Legal"
+msgstr "ASV juridisks"
+
+#: qml/welcomepages/CustomDocWords.qml:82
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Executive"
+msgstr "ASV izpildu"
+
+#: qml/welcomepages/CustomDocWords.qml:83
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Folio"
+msgstr "ASV folio"
+
+#: qml/welcomepages/CustomDocWords.qml:84
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Ledger"
+msgstr "ASV virsgrāmatas"
+
+#: qml/welcomepages/CustomDocWords.qml:85
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Tabloid"
+msgstr "ASV tabloīda"
+
+#: qml/welcomepages/CustomDocWords.qml:86
+#, kde-format
+msgctxt "@item:inlistbox paper size"
+msgid "US Common 10"
+msgstr "ASV parasts 10"
+
+#: qml/welcomepages/CustomDocWords.qml:100
+#, kde-format
+msgctxt "@label:spinbox value in millimeters"
+msgid "%1 mm"
+msgstr "%1 mm"
+
+#: qml/welcomepages/CustomDocWords.qml:112
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Unit:"
+msgstr "Vienība:"
+
+#: qml/welcomepages/CustomDocWords.qml:116
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Millimeters (mm)"
+msgstr "Milimetri (mm)"
+
+#: qml/welcomepages/CustomDocWords.qml:117
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Centimeters (cm)"
+msgstr "Centimetri (cm)"
+
+#: qml/welcomepages/CustomDocWords.qml:118
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Decimeters (dm)"
+msgstr "Decimetri (dm)"
+
+#: qml/welcomepages/CustomDocWords.qml:119
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Inches (in)"
+msgstr "Collas (in)"
+
+#: qml/welcomepages/CustomDocWords.qml:120
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Pica (pi)"
+msgstr "Pika (pi)"
+
+#: qml/welcomepages/CustomDocWords.qml:121
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Cicero (cc)"
+msgstr "Cicero (cc)"
+
+#: qml/welcomepages/CustomDocWords.qml:122
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Points (pt)"
+msgstr "Punkti (pt)"
+
+#: qml/welcomepages/CustomDocWords.qml:129
+#, kde-format
+msgctxt "@title:group"
+msgid "Page"
+msgstr "Lapa"
+
+#: qml/welcomepages/CustomDocWords.qml:135
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Size:"
+msgstr "Izmērs:"
+
+#: qml/welcomepages/CustomDocWords.qml:142
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Width:"
+msgstr "Platums:"
+
+#: qml/welcomepages/CustomDocWords.qml:150
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Height:"
+msgstr "Augstums:"
+
+#: qml/welcomepages/CustomDocWords.qml:156
+#, kde-format
+msgctxt "@label"
+msgid "Orientation:"
+msgstr "Orientācija:"
+
+#: qml/welcomepages/CustomDocWords.qml:160
+#, kde-format
+msgctxt "@option:radio page orientation"
+msgid "Portrait"
+msgstr "Portrets"
+
+#: qml/welcomepages/CustomDocWords.qml:164
+#, kde-format
+msgctxt "@option:radio page orientation"
+msgid "Landscape"
+msgstr "Ainava"
+
+#: qml/welcomepages/CustomDocWords.qml:168
+#, kde-format
+msgctxt "@label"
+msgid "Pages:"
+msgstr "Lapas:"
+
+#: qml/welcomepages/CustomDocWords.qml:171
+#, kde-format
+msgctxt "@option:radio"
+msgid "Single sided"
+msgstr "Vienpusējas"
+
+#: qml/welcomepages/CustomDocWords.qml:176
+#, kde-format
+msgctxt "@option:radio"
+msgid "Facing"
+msgstr "Pretējās"
+
+#: qml/welcomepages/CustomDocWords.qml:182
+#, kde-format
+msgctxt "@title:group"
+msgid "Columns"
+msgstr "Kolonnas"
+
+#: qml/welcomepages/CustomDocWords.qml:188
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Number of columns:"
+msgstr "Kolonnu skaits:"
+
+#: qml/welcomepages/CustomDocWords.qml:196
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacing:"
+msgstr "Atstarpe:"
+
+#: qml/welcomepages/CustomDocWords.qml:203
+#, kde-format
+msgctxt "@title:group"
+msgid "Margins"
+msgstr "Apmales"
+
+#: qml/welcomepages/CustomDocWords.qml:209
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Top:"
+msgstr "Augšā:"
+
+#: qml/welcomepages/CustomDocWords.qml:215
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Bottom:"
+msgstr "Apakšā:"
+
+#: qml/welcomepages/CustomDocWords.qml:221
+#, kde-format
+msgctxt "@label:spinbox page margin"
+msgid "Binding:"
+msgstr "Iesējums:"
+
+#: qml/welcomepages/CustomDocWords.qml:221
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Left:"
+msgstr "Pa kreisi:"
+
+#: qml/welcomepages/CustomDocWords.qml:227
+#, kde-format
+msgctxt "@label:spinbox page margin"
+msgid "Outside:"
+msgstr "Ārējā:"
+
+#: qml/welcomepages/CustomDocWords.qml:227
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Right:"
+msgstr "Pa labi:"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:21
+#, kde-format
+msgctxt "@title"
+msgid "Open From Your Library"
+msgstr "Atvērt no savas bibliotēkas"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:27
+#: qml/welcomepages/WelcomePageRecent.qml:22
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Other…"
+msgstr "Atvērt citu…"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:32
+#, kde-format
+msgctxt "@action:button"
+msgid "Text Documents"
+msgstr "Teksta dokumenti"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Presentations"
+msgstr "Prezentācijas"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:50
+#, kde-format
+msgctxt "@action:button"
+msgid "Spreadsheets"
+msgstr "Izklājlapas"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:72
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No text documents"
+msgstr "Nav teksta dokumentu"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:74
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No presentations"
+msgstr "Nav prezentāciju"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:76
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No spreadsheets"
+msgstr "Nav izklājlapu"
+
+#: qml/welcomepages/WelcomePageFilebrowser.qml:78
+#, kde-format
+msgctxt "@info:placeholder %1 is a folder"
+msgid "Add some to your Documents folder (%1)"
+msgstr "Pievienojiet tos savai dokumentu mapei (%1)"
+
+#: qml/welcomepages/WelcomePageRecent.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Recent Documents"
+msgstr "Nesenie dokumenti"
+
+#: qml/welcomepages/WelcomePageRecent.qml:42
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No recent documents"
+msgstr "Nav nesenu dokumentu"
+
+#: qml/welcomepages/WelcomePageRecent.qml:43
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Documents you open will show up here"
+msgstr "Te parādīsies dokumenti, kurus atverat"
+
+#: qml/welcomepages/WelcomePageSheets.qml:15
+#, kde-format
+msgctxt "@title"
+msgid "Create a Spreadsheet"
+msgstr "Izveidot izklājlapu"
+
+#: qml/welcomepages/WelcomePageSheets.qml:18
+#, kde-format
+msgctxt "@action:button"
+msgid "Empty Spreadsheet"
+msgstr "Tukša izklājlapa"
+
+#: qml/welcomepages/WelcomePageStage.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Pick a Presentation Template"
+msgstr "Izvēlieties prezentācijas veidni"
+
+#: qml/welcomepages/WelcomePageWords.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Create a Text Document"
+msgstr "Izveidot teksta dokumentu"
+
+#: qml/welcomepages/WelcomePageWords.qml:21
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Custom Document…"
+msgstr "Izveidot pielāgotu dokumentu…"
+
+#: qml/WordsDocumentPage.qml:131
+#, kde-format
+msgctxt "@info:tooltip page number"
+msgid "Page %1"
+msgstr "%1. lapa"
+
+#: ShapeFormat.cpp:260
+msgctxt "(qtundo-format)"
+msgid "Insert Image"
+msgstr "Ievietot attēlu"
+
+#: thumbnailhelper.cpp:41
+#, kde-format
+msgid "Calligra Gemini Thumbnailer"
+msgstr "„Calligra Gemini“ sīktēlu veidotājs"
+
+#: thumbnailhelper.cpp:55
+#, kde-format
+msgid "Document to thumbnail"
+msgstr "Dokuments, kuram veidot sīktēlu"
+
+#: thumbnailhelper.cpp:56
+#, kde-format
+msgid "The full path for the thumbnail file"
+msgstr "Pilns sīktēla datnes ceļš"
+
+#: thumbnailhelper.cpp:57
+#, kde-format
+msgid "The width in pixels of the thumbnail"
+msgstr "Sīktēla platums pikseļos"
+
+#: thumbnailhelper.cpp:58
+#, kde-format
+msgid "The height in pixels of the thumbnail"
+msgstr "Sīktēla augstums pikseļos"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Text Style"
+#~ msgstr "Teksta stils"
+
+#~ msgctxt "@info:status font family and point size"
+#~ msgid "%1 %2"
+#~ msgstr "%1 %2"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Opacity"
+#~ msgstr "Necaurspīdība"
+
+#~ msgctxt "@title:window"
+#~ msgid "Select a Template Style"
+#~ msgstr "Atlasiet veidnes stilu"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Classic"
+#~ msgstr "Klasisks"
+
+#~ msgctxt "@option:radio slide format"
+#~ msgid "Wide"
+#~ msgstr "Plats"

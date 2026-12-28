@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2014-03-13 00:38+0100\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -1371,39 +1371,39 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Manfred Wiese, Sönke Dibbern"
 
-#: part/KWDocument.cpp:483
+#: part/KWDocument.cpp:489
 #, kde-format
 msgid "Copy"
 msgstr "Koperen"
 
-#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:539 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Standard"
 
-#: part/KWDocument.cpp:539
+#: part/KWDocument.cpp:545
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Document Title"
 msgid "Document Title"
 msgstr "Dokment-Titel"
 
-#: part/KWDocument.cpp:546
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 1"
 msgstr "Kopp 1"
 
-#: part/KWDocument.cpp:552
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 2"
 msgstr "Kopp 2"
 
-#: part/KWDocument.cpp:558
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Head 3"
 msgstr "Kopp 3"
 
-#: part/KWDocument.cpp:564
+#: part/KWDocument.cpp:570
 #, kde-format
 msgid "Bullet List"
 msgstr "Optellpunktlist"

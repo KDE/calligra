@@ -296,8 +296,7 @@ msgid "Unknown"
 msgstr "Nomaʼlum"
 
 #: part/KPrCustomSlideShowsModel.cpp:57
-#, fuzzy, kde-format
-#| msgid "Slide %1"
+#, kde-format
 msgctxt "@item Default slide name"
 msgid "Slide %1"
 msgstr "%1-slayd"
@@ -463,182 +462,154 @@ msgid "Shape"
 msgstr "Şakl"
 
 #: part/KPrSlidesPanel.cpp:58
-#, fuzzy, kde-format
-#| msgid "Slides"
+#, kde-format
 msgctxt "@label"
 msgid "Slides"
 msgstr "Slaydlar"
 
 #: part/KPrSlidesPanel.cpp:61
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@label"
 msgid "Slides in the Custom Slide Show"
-msgstr "Maxsus slayd-şoularni tahrirlaş..."
+msgstr "Maxsus slayd-şoudagi slaydlar"
 
 #: part/KPrSlidesPanel.cpp:94
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Add custom slide show"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Custom slide show"
-msgstr "Maxsus slayd-şou qöşiş"
+msgstr "Maxsus slayd-şou"
 
 #: part/KPrSlidesPanel.cpp:98
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:button"
 msgid "New Custom Slide Show"
-msgstr "Maxsus slayd-şoularni tahrirlaş..."
+msgstr "Yangi maxsus slayd-şou"
 
 #: part/KPrSlidesPanel.cpp:99
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Delete custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Custom Slide Show"
 msgstr "Maxsus slayd-şouni öçiriş"
 
 #: part/KPrSlidesPanel.cpp:101
-#, fuzzy, kde-format
-#| msgid "Add slides to current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Selected Slides to Custom Show"
-msgstr "Joriy maxsus slayd-şouga slaydlarni qöşiş"
+msgstr "Tanlangan slaydlarni maxsus şouga qöşiş"
 
 #: part/KPrSlidesPanel.cpp:102
-#, fuzzy, kde-format
-#| msgid "Remove slides from current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Selected Slides from Custom Show"
-msgstr "Joriy maxsus slayd-şoudan slaydlarni olib taşlaş"
+msgstr "Tanlangan slaydlarni maxsus şoudan olib taşlaş"
 
 #: part/KPrSlidesPanel.cpp:109
-#, fuzzy, kde-format
-#| msgid "Slide"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Slide"
-msgstr "Suriş"
+msgstr "Slayd qöşiş"
 
 #: part/KPrSlidesPanel.cpp:110
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Selected Slides"
 msgstr "Tanlangan slaydlarni öçiriş"
 
 #: part/KPrSlidesPanel.cpp:112
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Up"
-msgstr "Tanlangan slaydlarni öçiriş"
+msgstr "Tanlangan slaydlarni yuqoriga köçiriş"
 
 #: part/KPrSlidesPanel.cpp:113
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Down"
-msgstr "Tanlangan slaydlarni öçiriş"
+msgstr "Tanlangan slaydlarni pastga köçiriş"
 
 #: part/KPrSlidesPanel.cpp:114
-#, fuzzy, kde-format
-#| msgid "Shape Click Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Slide Actions"
-msgstr "Şakl bosiliş amallari"
+msgstr "Köproq slayd amallari"
 
 #: part/KPrSlidesPanel.cpp:355
-#, fuzzy, kde-format
-#| msgid "Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Slide"
-msgstr "Suriş"
+msgstr "Slayd qöşiş"
 
 #: part/KPrSlidesPanel.cpp:356
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete Selected Slides"
 msgstr "Tanlangan slaydlarni öçiriş"
 
 #: part/KPrSlidesPanel.cpp:359
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename Slide"
-msgstr "Slaydni öçiriş"
+msgstr "Slayd nomini özgartiriş"
 
 #: part/KPrSlidesPanel.cpp:362
-#, fuzzy, kde-format
-#| msgid "Duplicate Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Duplicate Slide"
-msgstr "Slayddan nusxa köçiriş"
+msgstr "Slayd nusxasini yaratiş"
 
 #: part/KPrSlidesPanel.cpp:365
-#, fuzzy, kde-format
-#| msgid "Start Slideshow"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Start Slide Show Here"
-msgstr "Slayd-şouni boşlaş"
+msgstr "Slayd-şouni şu yerdan boşlaş"
 
 #: part/KPrSlidesPanel.cpp:370
-#, fuzzy, kde-format
-#| msgid "Cut"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
 msgstr "Kesiş"
 
 #: part/KPrSlidesPanel.cpp:371
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
-msgstr "Nusxalaş"
+msgstr "Nusxa oliş"
 
 #: part/KPrSlidesPanel.cpp:372
-#, fuzzy, kde-format
-#| msgid "Paste"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"
 msgstr "Qöyiş"
 
 #: part/KPrSlidesPanel.cpp:374
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Custom Slide Shows"
-msgstr "Maxsus slayd-şoularni tahrirlaş..."
+msgstr "Maxsus slayd-şoular"
 
 #: part/KPrSlidesPanel.cpp:386
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Selected Slides"
-msgstr "Tanlangan slaydlarni öçiriş"
+msgstr "Tanlangan slaydlarni olib taşlaş"
 
 #: part/KPrSlidesPanel.cpp:403
-#, fuzzy, kde-format
-#| msgid "All slides"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "All slides"
 msgstr "Barça slaydlar"
 
 #: part/KPrSlidesPanel.cpp:428
-#, fuzzy, kde-format
-#| msgid "Slide Show %1"
+#, kde-format
 msgctxt "@item:inlistbox Default name for a new custom slide show"
 msgid "Slide Show %1"
 msgstr "Slayd-şou %1"
 
 #: part/KPrSlidesPanel.cpp:447
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Rename custom slide show"
+#, kde-format
 msgctxt "@info"
 msgid "Enter a unique name for the custom slide show."
-msgstr "Maxsus slayd-şou nomini özgantiriş"
+msgstr "Maxsus slayd-şou uçun yagona nom kiriting."
 
 #: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
 #, kde-format
@@ -756,17 +727,16 @@ msgid "Export as HTML..."
 msgstr "HTML sifatida eksport qiliş..."
 
 #: part/KPrView.cpp:312
-#, fuzzy, kde-format
-#| msgid "Notes"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Notes Page"
-msgstr "Eslatmalar"
+msgstr "Qaydlar sahifasi"
 
 #: part/KPrView.cpp:319
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Document Structure"
-msgstr ""
+msgstr "Hujjat tuzilişini körsatiş"
 
 #: part/KPrView.cpp:329
 #, kde-format
@@ -1111,8 +1081,7 @@ msgid "&Crop"
 msgstr "&Qirqiş"
 
 #: part/tools/KPrNotesToolFactory.cpp:96
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@label"
 msgid "Speaker Notes"
 msgstr "Maʼruzaçi qaydlari"
@@ -1121,11 +1090,10 @@ msgstr "Maʼruzaçi qaydlari"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add speaker notes for this slide"
-msgstr ""
+msgstr "Uşbu slayd uçun maʼruzaçi qaydlarini qöşiş"
 
 #: part/tools/KPrNotesToolFactory.cpp:194
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Speaker Notes"
 msgstr "Maʼruzaçi qaydlari"

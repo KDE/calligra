@@ -1,7 +1,7 @@
 # translation of koffice.po to Slovenian
 # Translation of koffice.po to Slovenian
 # Copyright (C) 2001,2002,2003, 2004, 2005, 2006, 2007 Free Software Foundation, Inc.
-# $Id: calligra.po 1756245 2026-12-24 01:43:43Z scripty $
+# $Id: calligra.po 1756585 2026-12-28 01:50:48Z scripty $
 # $Source$
 #
 #
@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2026-12-23 09:25+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -2677,9 +2677,9 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Zbriši"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
-#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
-#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:91
+#: text/KoTextEditor_undo.cpp:187 text/KoTextEditor_undo.cpp:225
+#: text/KoTextEditor_undo.cpp:256 text/KoTextEditor_undo.cpp:306
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Besedilo"
@@ -2744,12 +2744,12 @@ msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "Preimenuj sekcijo"
 
-#: text/commands/ResizeTableCommand.cpp:27
+#: text/commands/ResizeTableCommand.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Prilagodi širino stolpca"
 
-#: text/commands/ResizeTableCommand.cpp:29
+#: text/commands/ResizeTableCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Prilagodi višino vrstice"
@@ -3107,7 +3107,7 @@ msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "Oblikovanje"
 
-#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+#: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Oblika"

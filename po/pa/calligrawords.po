@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2007-11-20 06:37+0530\n"
 "Last-Translator: A S Alam <aalam@users.sf.net>\n"
 "Language-Team: Punjabi <punjabi-l10n@users.sf.net>\n"
@@ -1348,38 +1348,38 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "ਅਮਨਪਰੀਤ ਸਿੰਘ ਆਲਮ"
 
-#: part/KWDocument.cpp:483
+#: part/KWDocument.cpp:489
 #, kde-format
 msgid "Copy"
 msgstr ""
 
-#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:539 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr ""
 
-#: part/KWDocument.cpp:539
+#: part/KWDocument.cpp:545
 #, fuzzy, kde-format
 #| msgid "Store Settings"
 msgid "Document Title"
 msgstr "ਸੰਭਾਲੀ ਵਿਵਸਥਾ"
 
-#: part/KWDocument.cpp:546
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 1"
 msgstr ""
 
-#: part/KWDocument.cpp:552
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 2"
 msgstr ""
 
-#: part/KWDocument.cpp:558
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Head 3"
 msgstr ""
 
-#: part/KWDocument.cpp:564
+#: part/KWDocument.cpp:570
 #, kde-format
 msgid "Bullet List"
 msgstr ""

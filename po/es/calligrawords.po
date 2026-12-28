@@ -1,25 +1,25 @@
 # Spanish translations for calligrawords.po package.
-# Copyright (C) 2009-2025 This file is copyright:
+# Copyright (C) 2009-2026 This file is copyright:
 # This file is distributed under the same license as the calligra package.
 #
-# SPDX-FileCopyrightText: 2009, 2010 Enrique Matias Sanchez (aka Quique) <cronopios@gmail.com>
+# SPDX-FileCopyrightText: 2009-2010 Enrique Matias Sanchez (aka Quique) <cronopios@gmail.com>
 # SPDX-FileCopyrightText: 2011 Cristina Yenyxe González García <the.blue.valkyrie@gmail.com>
-# SPDX-FileCopyrightText: 2011, 2012, 2013, 2014 Raul Gonzalez <raulgf83@gmail.com>
-# SPDX-FileCopyrightText: 2015, 2016, 2017, 2019, 2021, 2022, 2024 Eloy Cuadra <ecuadra@eloihr.net>
-# SPDX-FileCopyrightText: 2015, 2016, 2017, 2024, 2025 Sofía Priego <spriego@darksylvania.net>
+# SPDX-FileCopyrightText: 2011-2014 Raul Gonzalez <raulgf83@gmail.com>
+# SPDX-FileCopyrightText: 2015-2017, 2019, 2021-2022, 2024 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2015-2017, 2024-2026 Sofía Priego <spriego@darksylvania.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: calligrawords\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2025-07-06 22:21+0100\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
+"PO-Revision-Date: 2026-12-26 21:13+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. i18n: ectx: Menu (file)
@@ -102,9 +102,6 @@ msgid "&Tools"
 msgstr "Herramien&tas"
 
 #: part/commands/KWChangePageStyleCommand.cpp:22
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for applying a style to a page"
 msgid "Set Page Style"
 msgstr "Establecer el estilo de la página"
@@ -1325,37 +1322,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Sofía Priego,Raúl González,Enrique Matías Sánchez (Quique)"
 
-#: part/KWDocument.cpp:483
+#: part/KWDocument.cpp:489
 #, kde-format
 msgid "Copy"
 msgstr "Copiar"
 
-#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:539 part/KWStatusBar.cpp:154
 #, kde-format
 msgid "Standard"
 msgstr "Normal"
 
-#: part/KWDocument.cpp:539
+#: part/KWDocument.cpp:545
 #, kde-format
 msgid "Document Title"
 msgstr "Título del documento"
 
-#: part/KWDocument.cpp:546
+#: part/KWDocument.cpp:552
 #, kde-format
 msgid "Head 1"
 msgstr "Encabezado 1"
 
-#: part/KWDocument.cpp:552
+#: part/KWDocument.cpp:558
 #, kde-format
 msgid "Head 2"
 msgstr "Encabezado 2"
 
-#: part/KWDocument.cpp:558
+#: part/KWDocument.cpp:564
 #, kde-format
 msgid "Head 3"
 msgstr "Encabezado 3"
 
-#: part/KWDocument.cpp:564
+#: part/KWDocument.cpp:570
 #, kde-format
 msgid "Bullet List"
 msgstr "Lista de topos"
@@ -1664,8 +1661,7 @@ msgid "Configure..."
 msgstr "Configurar…"
 
 #: part/KWView.cpp:410
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@action"
 msgid "Page Layout"
 msgstr "Diseño de página"
@@ -1674,7 +1670,7 @@ msgstr "Diseño de página"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the page layout controls in the sidebar"
-msgstr ""
+msgstr "Mostrar los controles del diseño de página en la barra lateral"
 
 #: part/KWView.cpp:415
 #, kde-format
@@ -1712,53 +1708,40 @@ msgid "Header & Footer"
 msgstr "Encabezado y pie de página"
 
 #: part/pagetool/KWPageToolFactory.cpp:17
-#, fuzzy, kde-format
-#| msgid "&Page"
+#, kde-format
 msgctxt "@title:tab Words sidebar tool"
 msgid "Page"
-msgstr "&Página"
+msgstr "Página"
 
 #: part/pagetool/SimpleSetupWidget.cpp:114
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing page geometry or columns"
 msgid "Change Page Layout"
-msgstr "Cambiar el estilo de la página"
+msgstr "Cambiar el diseño de la página"
 
 #: part/pagetool/SimpleSetupWidget.cpp:159
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Page Style"
 msgctxt "(qtundo-format) Undo command for deleting an unused page style"
 msgid "Delete Page Style"
-msgstr "Establecer el estilo de la página"
+msgstr "Borrar el estilo de la página"
 
 #: part/pagetool/SimpleSetupWidget.cpp:186
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Page Style"
 msgctxt "(qtundo-format) Undo command for editing the page fill"
 msgid "Change Page Background"
-msgstr "Cambiar el estilo de la página"
+msgstr "Cambiar el fondo de la página"
 
 #: part/pagetool/SimpleSetupWidget.cpp:232
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply Style"
-msgstr "Estilo"
+msgstr "Aplicar estilo"
 
 #: part/pagetool/SimpleSetupWidget.cpp:234
-#, fuzzy, kde-format
-#| msgid "Clone"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clone"
 msgstr "Clonar"
 
 #: part/pagetool/SimpleSetupWidget.cpp:235
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Borrar"
@@ -1767,70 +1750,64 @@ msgstr "Borrar"
 #, kde-format
 msgctxt "@item:inlistbox Page orientation"
 msgid "Portrait"
-msgstr ""
+msgstr "Retrato"
 
 #: part/pagetool/SimpleSetupWidget.cpp:259
 #, kde-format
 msgctxt "@item:inlistbox Page orientation"
 msgid "Landscape"
-msgstr ""
+msgstr "Paisaje"
 
 #: part/pagetool/SimpleSetupWidget.cpp:261
 #, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Automatic"
-msgstr ""
+msgstr "Automático"
 
 #: part/pagetool/SimpleSetupWidget.cpp:262
 #, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Left to right"
-msgstr ""
+msgstr "De izquierda a derecha"
 
 #: part/pagetool/SimpleSetupWidget.cpp:263
-#, fuzzy, kde-format
-#| msgctxt "Style name"
-#| msgid "Light Blue"
+#, kde-format
 msgctxt "@item:inlistbox Text direction"
 msgid "Right to left"
-msgstr "Azul claro"
+msgstr "De derecha a izquierda"
 
 #: part/pagetool/SimpleSetupWidget.cpp:283
 #, kde-format
 msgctxt "@title:group"
 msgid "Fill"
-msgstr ""
+msgstr "Rellenar"
 
 #: part/pagetool/SimpleSetupWidget.cpp:288
 #, kde-format
 msgctxt "@title:group"
 msgid "Margins"
-msgstr ""
+msgstr "Márgenes"
 
 #: part/pagetool/SimpleSetupWidget.cpp:295
-#, fuzzy, kde-format
-#| msgid "&Top"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Top"
-msgstr "&Superior"
+msgstr "Superior"
 
 #: part/pagetool/SimpleSetupWidget.cpp:296
-#, fuzzy, kde-format
-#| msgid "&Bottom"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Bottom"
-msgstr "I&nferior"
+msgstr "Inferior"
 
 #: part/pagetool/SimpleSetupWidget.cpp:310
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@title:group"
 msgid "Columns"
 msgstr "Columnas"
 
 #: part/pagetool/SimpleSetupWidget.cpp:321
-#, fuzzy, kde-format
-#| msgid "Columns"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Columns"
 msgstr "Columnas"
@@ -1839,18 +1816,16 @@ msgstr "Columnas"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing"
-msgstr ""
+msgstr "Espaciado"
 
 #: part/pagetool/SimpleSetupWidget.cpp:332
-#, fuzzy, kde-format
-#| msgid "Page Style"
+#, kde-format
 msgctxt "@title:group"
 msgid "Page Style"
 msgstr "Estilo de la página"
 
 #: part/pagetool/SimpleSetupWidget.cpp:335
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Style"
 msgstr "Estilo"
@@ -1859,111 +1834,106 @@ msgstr "Estilo"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "New style name"
-msgstr ""
+msgstr "Nuevo nombre del estilo"
 
 #: part/pagetool/SimpleSetupWidget.cpp:341
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New style name"
-msgstr ""
+msgstr "Nuevo nombre del estilo"
 
 #: part/pagetool/SimpleSetupWidget.cpp:404
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Inner"
-msgstr ""
+msgstr "Interior"
 
 #: part/pagetool/SimpleSetupWidget.cpp:404
-#, fuzzy, kde-format
-#| msgid "&Left"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Left"
-msgstr "&Izquierda"
+msgstr "Izquierda"
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Outer"
-msgstr ""
+msgstr "Exterior"
 
 #: part/pagetool/SimpleSetupWidget.cpp:405
-#, fuzzy, kde-format
-#| msgid "&Right"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Right"
-msgstr "&Derecha"
+msgstr "Derecha"
 
 #: part/pagetool/SimpleSetupWidget.cpp:610
-#, fuzzy, kde-format
-#| msgid "Change the page style"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete an unused page style"
-msgstr "Cambiar el estilo de la página"
+msgstr "Borrar un estilo de la página no usado"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SimpleSetupWidget)
 #: part/pagetool/SimpleSetupWidget.ui:11
 #, kde-format
 msgctxt "@title:group"
 msgid "Paper"
-msgstr ""
+msgstr "Papel"
 
 #. i18n: ectx: property (text), widget (QLabel, paperSizeLabel)
 #: part/pagetool/SimpleSetupWidget.ui:25
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Paper size"
-msgstr ""
+msgstr "Tamaño del papel"
 
 #. i18n: ectx: property (text), widget (QLabel, orientationLabel)
 #: part/pagetool/SimpleSetupWidget.ui:37
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Orientation"
-msgstr ""
+msgstr "Orientación"
 
 #. i18n: ectx: property (accessibleName), widget (KoPagePreviewWidget, pageLayoutPreview)
 #: part/pagetool/SimpleSetupWidget.ui:54
-#, fuzzy, kde-format
-#| msgid "Page layout"
+#, kde-format
 msgctxt "@label"
 msgid "Page layout preview"
-msgstr "Diseño de página"
+msgstr "Vista previa del diseño de página"
 
 #. i18n: ectx: property (text), widget (QLabel, widthLabel)
 #: part/pagetool/SimpleSetupWidget.ui:61
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Width"
-msgstr ""
+msgstr "Anchura"
 
 #. i18n: ectx: property (text), widget (QLabel, heightLabel)
 #: part/pagetool/SimpleSetupWidget.ui:69
-#, fuzzy, kde-format
-#| msgid "&Right"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Height"
-msgstr "&Derecha"
+msgstr "Altura"
 
 #. i18n: ectx: property (accessibleName), widget (KoAspectButton, aspectButton)
 #: part/pagetool/SimpleSetupWidget.ui:81
 #, kde-format
 msgctxt "@action:button"
 msgid "Lock aspect ratio"
-msgstr ""
+msgstr "Mantener las proporciones"
 
 #. i18n: ectx: property (text), widget (QLabel, unitsLabel)
 #: part/pagetool/SimpleSetupWidget.ui:98
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Units"
-msgstr ""
+msgstr "Unidades"
 
 #. i18n: ectx: property (text), widget (QLabel, directionLabel)
 #: part/pagetool/SimpleSetupWidget.ui:104
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text direction"
-msgstr ""
+msgstr "Dirección del texto"
 
 #: part/widgets/KoFindToolbar.cpp:64
 #, kde-format
@@ -2064,49 +2034,3 @@ msgstr "Texto principal"
 #, kde-format
 msgid "Other text"
 msgstr "Otro texto"
-
-#~ msgctxt "(qtundo-format)"
-#~ msgid "Page Properties"
-#~ msgstr "Propiedades de la página"
-
-#~ msgid "Clone Page Style"
-#~ msgstr "Clonar el estilo de la página"
-
-#~ msgid "Add a new page style with the name:"
-#~ msgstr "Añadir un nuevo estilo de página con el nombre:"
-
-#~ msgid "Page Layout..."
-#~ msgstr "Disposición de la página…"
-
-#~ msgid "Change properties of entire page"
-#~ msgstr "Cambiar las propiedades de la página entera"
-
-#~ msgid ""
-#~ "Change properties of the entire page.<p>Currently you can change paper "
-#~ "size, paper orientation, header and footer sizes, and column settings.</p>"
-#~ msgstr ""
-#~ "Cambiar las propiedades de la página entera.<p>Actualmente puede cambiar "
-#~ "el tamaño de papel, orientación del papel, tamaño de las cabeceras y "
-#~ "pies, y ajustes de las columnas.</p>"
-
-#~ msgid "Page Setup"
-#~ msgstr "Configuración de página"
-
-#~ msgid "..."
-#~ msgstr "…"
-
-#~ msgid "RDF"
-#~ msgstr "RDF"
-
-#~ msgid "Semantic Stylesheets..."
-#~ msgstr "Hojas de estilo semánticas…"
-
-#~ msgid "Modify and add semantic stylesheets"
-#~ msgstr "Modificar y añadir hojas de estilo semánticas"
-
-#~ msgid ""
-#~ "Stylesheets are used to format the display of information which is stored "
-#~ "in RDF."
-#~ msgstr ""
-#~ "Las hojas de estilo se usan para formatear la visualización de la "
-#~ "información almacenada en RDF."

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2007-01-26 06:23+0100\n"
 "Last-Translator: Siarhei Liantsevich <serzh.by@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -1321,37 +1321,37 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Сяржук Лянцэвіч"
 
-#: part/KWDocument.cpp:483
+#: part/KWDocument.cpp:489
 #, fuzzy, kde-format
 msgid "Copy"
 msgstr "Копія%1-%2"
 
-#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:539 part/KWStatusBar.cpp:154
 #, fuzzy, kde-format
 msgid "Standard"
 msgstr "Звычайны"
 
-#: part/KWDocument.cpp:539
+#: part/KWDocument.cpp:545
 #, fuzzy, kde-format
 msgid "Document Title"
 msgstr "Назоў дакумента"
 
-#: part/KWDocument.cpp:546
+#: part/KWDocument.cpp:552
 #, fuzzy, kde-format
 msgid "Head 1"
 msgstr "Загаловак 1"
 
-#: part/KWDocument.cpp:552
+#: part/KWDocument.cpp:558
 #, fuzzy, kde-format
 msgid "Head 2"
 msgstr "Загаловак 2"
 
-#: part/KWDocument.cpp:558
+#: part/KWDocument.cpp:564
 #, fuzzy, kde-format
 msgid "Head 3"
 msgstr "Загаловак 3"
 
-#: part/KWDocument.cpp:564
+#: part/KWDocument.cpp:570
 #, fuzzy, kde-format
 msgid "Bullet List"
 msgstr "Маркіраваны спіс"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2008-01-19 20:08+0700\n"
 "Last-Translator: Hoàng Đức Hiếu <hieu.d.hoang@gmail.com>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@lists.kde.org>\n"
@@ -1366,45 +1366,45 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Nguyen Hung Vu(Nguyễn Hưng Vũ), nhóm Việt hoá KDE"
 
-#: part/KWDocument.cpp:483
+#: part/KWDocument.cpp:489
 #, kde-format
 msgid "Copy"
 msgstr "Chép"
 
-#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:539 part/KWStatusBar.cpp:154
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Standard"
 msgid "Standard"
 msgstr "Tiêu chuẩn"
 
-#: part/KWDocument.cpp:539
+#: part/KWDocument.cpp:545
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Document Title"
 msgid "Document Title"
 msgstr "Tiêu đề Tài liệu"
 
-#: part/KWDocument.cpp:546
+#: part/KWDocument.cpp:552
 #, fuzzy, kde-format
 msgid "Head 1"
 msgstr "Tiêu đề 1"
 
-#: part/KWDocument.cpp:552
+#: part/KWDocument.cpp:558
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Head 2"
 msgid "Head 2"
 msgstr "Tiêu đề 2"
 
-#: part/KWDocument.cpp:558
+#: part/KWDocument.cpp:564
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Head 3"
 msgid "Head 3"
 msgstr "Tiêu đề 3"
 
-#: part/KWDocument.cpp:564
+#: part/KWDocument.cpp:570
 #, fuzzy, kde-format
 msgid "Bullet List"
 msgstr "Danh sách không được xếp thứ tự"

@@ -13,15 +13,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-08-31 18:25+0100\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
+"PO-Revision-Date: 2026-12-26 22:01+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -2662,9 +2662,9 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Borrar"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
-#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
-#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:91
+#: text/KoTextEditor_undo.cpp:187 text/KoTextEditor_undo.cpp:225
+#: text/KoTextEditor_undo.cpp:256 text/KoTextEditor_undo.cpp:306
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Texto"
@@ -2729,12 +2729,12 @@ msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "Renombrar sección"
 
-#: text/commands/ResizeTableCommand.cpp:27
+#: text/commands/ResizeTableCommand.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Ajustar ancho de la columna"
 
-#: text/commands/ResizeTableCommand.cpp:29
+#: text/commands/ResizeTableCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Ajustar altura de la fila"
@@ -2750,12 +2750,9 @@ msgid "Split sections endings"
 msgstr "Dividir el final de las secciones"
 
 #: text/commands/SplitTableCellCommand.cpp:13
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Split Cell"
-msgstr "Dividir celdas"
+msgstr "Dividir celda"
 
 #: text/commands/TextPasteCommand.cpp:33
 msgctxt "(qtundo-format)"
@@ -2894,114 +2891,79 @@ msgid "Split Cells"
 msgstr "Dividir celdas"
 
 #: text/KoTextEditor.cpp:1179
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Shadow"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Heading Rows"
-msgstr "Establecer sombra"
+msgstr "Definir filas de encabezado"
 
 #: text/KoTextEditor.cpp:1192
 msgctxt "(qtundo-format) Table undo action"
 msgid "Allow Table to Split"
-msgstr ""
+msgstr "Permitir división de la tabla"
 
 #: text/KoTextEditor.cpp:1214
 msgctxt "(qtundo-format) Table undo action"
 msgid "Keep Rows Together"
-msgstr ""
+msgstr "Mantener filas unidas"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Table"
-msgstr "Insertar tabla"
+msgstr "Proteger tabla"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Table"
-msgstr "Insertar tabla"
+msgstr "Desproteger tabla"
 
 #: text/KoTextEditor.cpp:1245
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Shape Properties"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Properties"
-msgstr "Propiedades de la forma"
+msgstr "Propiedades de la tabla"
 
 #: text/KoTextEditor.cpp:1328
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Column Width"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Column Width"
-msgstr "Ajustar ancho de la columna"
+msgstr "Definir anchura de la columna"
 
 #: text/KoTextEditor.cpp:1350
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Row Height"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Row Height"
-msgstr "Ajustar altura de la fila"
+msgstr "Definir altura de la fila"
 
 #: text/KoTextEditor.cpp:1367
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Distribute shapes"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Distribute Columns"
-msgstr "Distribuir formas"
+msgstr "Distribuir columnas"
 
 #: text/KoTextEditor.cpp:1396
-#, fuzzy
-#| msgid "Page Background"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Background"
-msgstr "Fondo de la página"
+msgstr "Fondo de la celda"
 
 #: text/KoTextEditor.cpp:1407
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Alignment"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Alignment"
-msgstr "Cambiar la alineación"
+msgstr "Alineación de la celda"
 
 #: text/KoTextEditor.cpp:1414
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Padding"
-msgstr ""
+msgstr "Relleno de la celda"
 
 #: text/KoTextEditor.cpp:1487
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Styles"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Style"
-msgstr "Cambiar los estilos"
+msgstr "Estilo de la tabla"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Merge Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Cells"
-msgstr "Fusionar celdas"
+msgstr "Proteger celdas"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Cells"
-msgstr "Dividir celdas"
+msgstr "Desproteger celdas"
 
 #: text/KoTextEditor.cpp:1576
 msgctxt "(qtundo-format)"
@@ -3126,7 +3088,7 @@ msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "Formato"
 
-#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+#: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Formato"
@@ -3781,12 +3743,10 @@ msgid "Gradient"
 msgstr "Degradado"
 
 #: widgets/KoFillConfigWidget.cpp:179
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Paste Image"
+#, kde-format
 msgctxt "@info:tooltip Page fill using a tiled image"
 msgid "Image"
-msgstr "Pegar imagen"
+msgstr "Imagen"
 
 #: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
@@ -4292,646 +4252,3 @@ msgstr "Todos los formatos permitidos"
 msgctxt "@info:tooltip of custom triple button"
 msgid "%1"
 msgstr "%1"
-
-#~ msgid "Not able to write RDF metadata. Partition full?"
-#~ msgstr "No es posible escribir los metadatos RDF. ¿Partición llena?"
-
-#~ msgid "Clear"
-#~ msgstr "Borrar"
-
-#~ msgid "Subtract"
-#~ msgstr "Sustraer"
-
-#~ msgid "Multiply"
-#~ msgstr "Multiplicar"
-
-#~ msgid "Alpha mask"
-#~ msgstr "Máscara alfa"
-
-#~ msgid "Alpha"
-#~ msgstr "Alfa"
-
-#~ msgid "Undefined operation in the alpha color space"
-#~ msgstr "Operación no definida en el espacio de color alfa"
-
-#~ msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-#~ msgstr "L*a*b* (enteros de 16 bits/canal, no gestionados)"
-
-#~ msgid "Lightness"
-#~ msgstr "Luminosidad"
-
-#~ msgid "a*"
-#~ msgstr "a*"
-
-#~ msgid "b*"
-#~ msgstr "b*"
-
-#~ msgid "RGB (16-bit integer/channel, unmanaged)"
-#~ msgstr "RGB (enteros de 16 bits/canal, no gestionados)"
-
-#~ msgid "RGB (8-bit integer/channel, unmanaged)"
-#~ msgstr "RGB (enteros de 8 bits/canal, no gestionados)"
-
-#~ msgid "Blue"
-#~ msgstr "Azul"
-
-#~ msgid "Green"
-#~ msgstr "Verde"
-
-#~ msgid "Red"
-#~ msgstr "Rojo"
-
-#~ msgid "Undefined operation in the %1 space"
-#~ msgstr "Operación no definida en el espacio %1"
-
-#~ msgid "Undefined operation in the %1 color space"
-#~ msgstr "Operación no definida en el espacio de color %1"
-
-#~ msgid "Simple Color Conversion Engine"
-#~ msgstr "Motor de conversión del color sencillo"
-
-#~ msgid "Alpha darken"
-#~ msgstr "Oscurecer el alfa"
-
-#~ msgid "Behind"
-#~ msgstr "Detrás"
-
-#~ msgid "Dissolve"
-#~ msgstr "Disolver"
-
-#~ msgid "Erase"
-#~ msgstr "Borrar"
-
-#~ msgid "Greater"
-#~ msgstr "Más grande"
-
-#~ msgid "Normal"
-#~ msgstr "Normal"
-
-#~ msgid "Overlay"
-#~ msgstr "Superponer"
-
-#~ msgid "Grain Merge"
-#~ msgstr "Oscurecer gamma"
-
-#~ msgid "Grain Extract"
-#~ msgstr "Extraer granulado"
-
-#~ msgid "Hard Mix"
-#~ msgstr "Mezcla intensa"
-
-#~ msgid "Geometric Mean"
-#~ msgstr "Media geométrica"
-
-#~ msgid "Parallel"
-#~ msgstr "Paralelo"
-
-#~ msgid "Allanon"
-#~ msgstr "Allanon"
-
-#~ msgid "Screen"
-#~ msgstr "Pantalla"
-
-#~ msgid "Color Dodge"
-#~ msgstr "Desvanecimiento de color"
-
-#~ msgid "Linear Dodge"
-#~ msgstr "Desvanecimiento de bordes"
-
-#~ msgid "Lighten"
-#~ msgstr "Aclarar"
-
-#~ msgid "Hard Light"
-#~ msgstr "Luz intensa"
-
-#~ msgid "Soft Light (SVG)"
-#~ msgstr "Luz suave (SVG)"
-
-#~ msgid "Soft Light (Photoshop)"
-#~ msgstr "Luz suave (Photoshop)"
-
-#~ msgid "Gamma Light"
-#~ msgstr "Luz gamma"
-
-#~ msgid "Vivid Light"
-#~ msgstr "Luz viva"
-
-#~ msgid "Pin Light"
-#~ msgstr "Luz focal"
-
-#~ msgid "Linear Light"
-#~ msgstr "Luz lineal"
-
-#~ msgid "Color Burn"
-#~ msgstr "Quemado de color"
-
-#~ msgid "Linear Burn"
-#~ msgstr "Quemado lineal"
-
-#~ msgid "Darken"
-#~ msgstr "Oscurecer"
-
-#~ msgid "Gamma Dark"
-#~ msgstr "Oscurecer gamma"
-
-#~ msgid "Addition"
-#~ msgstr "Adicción"
-
-#~ msgid "Inversed-Subtract"
-#~ msgstr "Sustracción inversa"
-
-#~ msgid "Divide"
-#~ msgstr "Dividir"
-
-#~ msgid "Arcus Tangent"
-#~ msgstr "Arco tangente"
-
-#~ msgid "Difference"
-#~ msgstr "Diferencia"
-
-#~ msgid "Exclusion"
-#~ msgstr "Exclusión"
-
-#~ msgid "Equivalence"
-#~ msgstr "Equivalencia"
-
-#~ msgid "Additive-Subtractive"
-#~ msgstr "Sustracción adictiva"
-
-#~ msgid "Copy Red"
-#~ msgstr "Copiar rojo"
-
-#~ msgid "Copy Green"
-#~ msgstr "Copiar verde"
-
-#~ msgid "Copy Blue"
-#~ msgstr "Copiar azul"
-
-#~ msgid "Tangent Normalmap"
-#~ msgstr "Tangente de mapeado normal"
-
-#~ msgid "Combine Normal Maps"
-#~ msgstr "Combinar mapas normales"
-
-#~ msgid "Color"
-#~ msgstr "Color"
-
-#~ msgid "Hue"
-#~ msgstr "Tono"
-
-#~ msgid "Saturation"
-#~ msgstr "Saturación"
-
-#~ msgid "Increase Saturation"
-#~ msgstr "Incrementar la saturación"
-
-#~ msgid "Decrease Saturation"
-#~ msgstr "Aumentar la saturación"
-
-#~ msgid "Luminosity"
-#~ msgstr "Luminosidad"
-
-#~ msgid "Increase Luminosity"
-#~ msgstr "Aumentar la luminosidad"
-
-#~ msgid "Decrease Luminosity"
-#~ msgstr "Reducir la luminosidad"
-
-#~ msgid "Darker Color"
-#~ msgstr "Color más oscuro"
-
-#~ msgid "Lighter Color"
-#~ msgstr "Color más claro"
-
-#~ msgid "Color HSI"
-#~ msgstr "Color HSI"
-
-#~ msgid "Hue HSI"
-#~ msgstr "Tono HSI"
-
-#~ msgid "Saturation HSI"
-#~ msgstr "Saturación HSI"
-
-#~ msgid "Increase Saturation HSI"
-#~ msgstr "Aumentar saturación HSI"
-
-#~ msgid "Decrease Saturation HSI"
-#~ msgstr "Reducir saturación HSI"
-
-#~ msgid "Intensity"
-#~ msgstr "Intensidad"
-
-#~ msgid "Increase Intensity"
-#~ msgstr "Aumentar la intensidad"
-
-#~ msgid "Decrease Intensity"
-#~ msgstr "Reducir la intensidad"
-
-#~ msgid "Color HSL"
-#~ msgstr "Color HSL"
-
-#~ msgid "Hue HSL"
-#~ msgstr "Tono HSL"
-
-#~ msgid "Saturation HSL"
-#~ msgstr "Saturación HSL"
-
-#~ msgid "Increase Saturation HSL"
-#~ msgstr "Aumentar la saturación HSL"
-
-#~ msgid "Decrease Saturation HSL"
-#~ msgstr "Reducir la saturación HSL"
-
-#~ msgid "Increase Lightness"
-#~ msgstr "Aumentar la luminosidad"
-
-#~ msgid "Decrease Lightness"
-#~ msgstr "Reducir la luminosidad"
-
-#~ msgid "Color HSV"
-#~ msgstr "Color HSV"
-
-#~ msgid "Hue HSV"
-#~ msgstr "Tono HSV"
-
-#~ msgid "Saturation HSV"
-#~ msgstr "Saturación HSV"
-
-#~ msgid "Increase Saturation HSV"
-#~ msgstr "Aumentar saturación HSV"
-
-#~ msgid "Decrease Saturation HSV"
-#~ msgstr "Reducir saturación HSV"
-
-#~ msgid "Value"
-#~ msgstr "Valor"
-
-#~ msgid "Increase Value"
-#~ msgstr "Aumentar el valor"
-
-#~ msgid "Decrease Value"
-#~ msgstr "Reducir el valor"
-
-#~ msgid "Generic RGB Histogram"
-#~ msgstr "Histograma RGB genérico"
-
-#~ msgid "R"
-#~ msgstr "R"
-
-#~ msgid "G"
-#~ msgstr "G"
-
-#~ msgid "B"
-#~ msgstr "B"
-
-#~ msgid "L*a*b* Histogram"
-#~ msgstr "Histograma L*a*b*"
-
-#~ msgid "L*"
-#~ msgstr "L*"
-
-#~ msgid "Generic L*a*b* Histogram"
-#~ msgstr "Histograma L*a*b genérico"
-
-#~ msgid "RGB"
-#~ msgstr "RGB"
-
-#~ msgid "XYZ"
-#~ msgstr "XYZ"
-
-#~ msgid "L*a*b*"
-#~ msgstr "L*a*b*"
-
-#~ msgid "CMYK"
-#~ msgstr "CMYK"
-
-#~ msgid "Grayscale"
-#~ msgstr "Escala de grises"
-
-#~ msgid "Grayscale (without transparency)"
-#~ msgstr "Escala de grises (sin transparencia)"
-
-#~ msgid "YCbCr"
-#~ msgstr "YCbCr"
-
-#~ msgid "8 Bits"
-#~ msgstr "8 bits"
-
-#~ msgid "16 Bits"
-#~ msgstr "16 bits"
-
-#~ msgid "16 Bits Float"
-#~ msgstr "Coma flotante de 16 bits"
-
-#~ msgid "32 Bits Float"
-#~ msgstr "Coma flotante de 32 bits"
-
-#~ msgid "64 Bits Float"
-#~ msgstr "Coma flotante de 64 bits"
-
-#~ msgid "Arithmetic"
-#~ msgstr "Aritmética"
-
-#~ msgid "Negative"
-#~ msgstr "Negativo"
-
-#~ msgid "HSY"
-#~ msgstr "HSY"
-
-#~ msgid "HSI"
-#~ msgstr "HSI"
-
-#~ msgid "HSL"
-#~ msgstr "HSL"
-
-#~ msgid "HSV"
-#~ msgstr "HSV"
-
-#~ msgid "Mix"
-#~ msgstr "Mezcla"
-
-#~ msgid "Inverse Subtract"
-#~ msgstr "Sustracción inversa"
-
-#~ msgid "Burn"
-#~ msgstr "Quemar"
-
-#~ msgid "Additive Subtractive"
-#~ msgstr "Sustracción adictiva"
-
-#~ msgid "Alpha Darken"
-#~ msgstr "Oscurecer el alfa"
-
-#~ msgid "Bumpmap"
-#~ msgstr "Mapa de colisiones"
-
-#~ msgid "Combine Normal Map"
-#~ msgstr "Combinar mapa normal"
-
-#~ msgid "Select the object you want to reference"
-#~ msgstr "Seleccione el objeto que desee referenciar"
-
-#~ msgid "Reference"
-#~ msgstr "Referencia"
-
-#~ msgid "Set For All Existing"
-#~ msgstr "Establecer para todos los existentes"
-
-#~ msgctxt "statement is an Rdf related term"
-#~ msgid "<qt>Edits will be lost.<p>There is %1 invalid statement left.</qt>"
-#~ msgid_plural ""
-#~ "<qt>Edits will be lost.<p>There are %1 invalid statements left.</qt>"
-#~ msgstr[0] "<qt>Los cambios se perderán.<p>Hay %1 declaración inválida.</qt>"
-#~ msgstr[1] ""
-#~ "<qt>Los cambios se perderán.<p>Hay %1 declaraciones inválidas.</qt>"
-
-#~ msgctxt "statement is an Rdf related term"
-#~ msgid "Discard invalid statements?"
-#~ msgstr "¿Desea descartar las declaraciones inválidas?"
-
-#~ msgid "Rdf"
-#~ msgstr "Rdf"
-
-#~ msgid "Triples"
-#~ msgstr "Triples"
-
-#~ msgid "new"
-#~ msgstr "nuevo"
-
-#~ msgid "copy"
-#~ msgstr "copiar"
-
-#~ msgid "delete"
-#~ msgstr "borrar"
-
-#~ msgid "Namespaces"
-#~ msgstr "Espacios de nombres"
-
-#~ msgid "Prefix"
-#~ msgstr "Prefijo"
-
-#~ msgid "Namespace"
-#~ msgstr "Espacio de nombres"
-
-#~ msgid "Semantic"
-#~ msgstr "Semántico"
-
-#~ msgid "SPARQL"
-#~ msgstr "SPARQL"
-
-#~ msgid ""
-#~ "\n"
-#~ "            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-#~ "            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-#~ "            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-#~ "pkg#>\n"
-#~ "            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-#~ "\n"
-#~ "            select ?s ?p ?o\n"
-#~ "            where { ?s ?p ?o }"
-#~ msgstr ""
-#~ "\n"
-#~ "            prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
-#~ "            prefix foaf: <http://xmlns.com/foaf/0.1/>\n"
-#~ "            prefix pkg: <http://docs.oasis-open.org/ns/office/1.2/meta/"
-#~ "pkg#>\n"
-#~ "            prefix geo84: <http://www.w3.org/2003/01/geo/wgs84_pos#>\n"
-#~ "\n"
-#~ "            select ?s ?p ?o\n"
-#~ "            where { ?s ?p ?o }"
-
-#~ msgid "Execute"
-#~ msgstr "Ejecutar"
-
-#~ msgid "Stylesheets"
-#~ msgstr "Hojas de estilo"
-
-#~ msgid ""
-#~ "Set the default stylesheet for Semantic objects in this document. New RDF "
-#~ "objects will use this stylesheet automatically. The buttons allow you to "
-#~ "set the stylesheet for all existing semantic objects to the new default "
-#~ "stylesheet as well."
-#~ msgstr ""
-#~ "Establece la hoja de estilo predeterminada para los objetos semánticos de "
-#~ "este documento. Los nuevos objetos RDF utilizarán esta hoja de estilo "
-#~ "automáticamente. Los botones le permiten establecer también la hoja de "
-#~ "estilo de todos los objetos semánticos existentes a la nueva hoja de "
-#~ "estilo predeterminada."
-
-#~ msgid "Apply Stylesheet"
-#~ msgstr "Aplicar la hoja de estilo"
-
-#~ msgid "System"
-#~ msgstr "Sistema"
-
-#~ msgid "User"
-#~ msgstr "Usuario"
-
-#~ msgid "Reapply Current"
-#~ msgstr "Volver a aplicar el actual"
-
-#~ msgid "Disassociate"
-#~ msgstr "Desasociar"
-
-#~ msgid "Edit %1"
-#~ msgstr "Editar %1"
-
-#~ msgid "Stylesheet Definition"
-#~ msgstr "Definición de la hoja de estilo"
-
-#~ msgid "Variables Available"
-#~ msgstr "Variables disponibles"
-
-#~ msgid "Description"
-#~ msgstr "Descripción"
-
-#~ msgid "Stylesheet Name"
-#~ msgstr "Nombre de la hoja de estilo"
-
-#~ msgid "Empty"
-#~ msgstr "Vacío"
-
-#~ msgid "URI"
-#~ msgstr "URI"
-
-#~ msgid "Literal"
-#~ msgstr "Literal"
-
-#~ msgid "Blank"
-#~ msgstr "En blanco"
-
-#~ msgid "Valid"
-#~ msgstr "Válido"
-
-#~ msgid "Subject"
-#~ msgstr "Asunto"
-
-#~ msgid "Predicate"
-#~ msgstr "Predicado"
-
-#~ msgid "Object"
-#~ msgstr "Objeto"
-
-#~ msgid "Obj Type"
-#~ msgstr "Tipo de objeto"
-
-#~ msgid "DataType"
-#~ msgstr "Tipo de datos"
-
-#~ msgid "Stored In"
-#~ msgstr "Almacenado en"
-
-#~ msgid "Delete"
-#~ msgstr "Borrar"
-
-#~ msgid "New tag"
-#~ msgstr "Nueva etiqueta"
-
-#~ msgid "Assign to tag"
-#~ msgstr "Asignar a etiqueta"
-
-#~ msgid "Remove from this tag"
-#~ msgstr "Eliminar de esta etiqueta"
-
-#~ msgid "Remove from other tag"
-#~ msgstr "Eliminar de otra etiqueta"
-
-#~ msgid "Tags"
-#~ msgstr "Etiquetas"
-
-#~ msgid "Unable to undelete tag"
-#~ msgstr "No es posible recuperar la etiqueta"
-
-#~ msgid ""
-#~ "<qt>The tag you are trying to undelete already exists in tag list."
-#~ "<br>Please enter a new, unique name for it.</qt>"
-#~ msgstr ""
-#~ "<qt>La etiqueta que está intentado recuperar ya existe en la lista de "
-#~ "etiquetas.<br>Por favor, introduzca un nombre nuevo y único para ella.</"
-#~ "qt>"
-
-#~ msgid "Tag was not undeleted."
-#~ msgstr "La etiqueta no ha sido recuperada."
-
-#~ msgid "Tag"
-#~ msgstr "Etiqueta"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid ""
-#~ "<qt>Entering search terms here will add to, or remove resources from the "
-#~ "current tag view.<para>To filter based on the partial, case insensitive "
-#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
-#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
-#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
-#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
-#~ "\"ExactMatch\"</icode>.</para>Filter results cannot be saved for the "
-#~ "<interface>All Presets</interface> view.<br>In this view, pressing "
-#~ "<interface>Enter</interface> or clearing the filter box will restore all "
-#~ "items.<br>Create and/or switch to a different tag if you want to save "
-#~ "filtered resources into named sets.</qt>"
-#~ msgstr ""
-#~ "<qt>La introducción de términos de búsqueda aquí añadirá, o eliminará "
-#~ "recursos de la vista de la etiqueta actual.<para>Para filtrar en base al "
-#~ "nombre parcial de un recurso, sin distinguir entre mayúsculas y "
-#~ "minúsculas:<br><icode>partialname</icode> o <icode>!partialname</icode>.</"
-#~ "para><para>Inclusión/exclusión de otros conjuntos de etiquetas:"
-#~ "<br><icode>[NombreEtiqueta]</icode> o <icode>![NombreEtiqueta]</icode>.</"
-#~ "para><para>Inclusión/Exclusión de coincidencia de nombre completo y "
-#~ "distinción entre mayúsculas y minúsculas:<br><icode>\"ExactMatch\"</"
-#~ "icode> o <icode>!\"ExactMatch\"</icode>.</para>Los resultados del filtro "
-#~ "no se pueden guardar para la vista <interface>Todas las predefiniciones </"
-#~ "interface>.<br>En esta vista, pulsar <interface>Intro</interface> o "
-#~ "borrar el cuadro de filtro restaurará todos los elementos.<br>Cree y/o "
-#~ "cambie a una etiqueta diferente si desea guardar los recursos filtrados "
-#~ "en conjuntos con nombre.</qt>"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid ""
-#~ "<qt>Entering search terms here will add to, or remove resources from the "
-#~ "current tag view.<para>To filter based on the partial, case insensitive "
-#~ "name of a resource:<br><icode>partialname</icode> or <icode>!partialname</"
-#~ "icode>.</para><para>In-/exclusion of other tag sets:<br><icode>[Tagname]</"
-#~ "icode> or <icode>![Tagname]</icode>.</para><para>Case sensitive and full "
-#~ "name matching in-/exclusion:<br><icode>\"ExactMatch\"</icode> or <icode>!"
-#~ "\"ExactMatch\"</icode>.</para>Pressing <interface>Enter</interface> or "
-#~ "clicking the <interface>Save</interface> button will save the changes.</"
-#~ "qt>"
-#~ msgstr ""
-#~ "<qt>Introducir términos de búsqueda aquí añadirá o eliminará recursos de "
-#~ "la vista de la etiqueta actual.<para>Para filtrar en base al nombre "
-#~ "parcial de un recurso, sin distinguir entre mayúsculas y minúsculas:"
-#~ "<br><icode>partialname</icode> o <icode>!partialname</icode>.</"
-#~ "para><para>Inclusión/exclusión de otros conjuntos de etiquetas:"
-#~ "<br><icode>[NombreEtiqueta]</icode> o <icode>![NombreEtiqueta]</icode>.</"
-#~ "para><para>Inclusión/Exclusión de coincidencia de nombre completo y "
-#~ "distinción entre mayúsculas y minúsculas:<br><icode>\"ExactMatch\"</"
-#~ "icode> o <icode>!\"ExactMatch\"</icode>.</para>Pulsar  <interface>Intro</"
-#~ "interface> o hacer clic en el botón <interface>Guardar</interface>  "
-#~ "guardará los cambios.</qt>"
-
-#~ msgid "Enter resource filters here"
-#~ msgstr "Introduzca los filtros del recurso aquí"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid ""
-#~ "<qt>Save the currently filtered set as the new members of the current tag."
-#~ "</qt>"
-#~ msgstr ""
-#~ "<qt>Guarda el conjunto actualmente filtrado como los nuevos miembros de "
-#~ "la etiqueta actual.</qt>"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "<qt>Show the tag box options.</qt>"
-#~ msgstr "<qt>Mostrar las opciones del cuadro de la etiqueta.</qt> "
-
-#~ msgid "Rename tag"
-#~ msgstr "Renombrar etiqueta"
-
-#~ msgid "Delete this tag"
-#~ msgstr "Borrar esta etiqueta"
-
-#~ msgid "Clear undelete list"
-#~ msgstr "Borrar lista de recuperaciones"
-
-#~ msgid "Undelete"
-#~ msgstr "Recuperar"

@@ -4,21 +4,22 @@
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
 # Maris Nartiss <maris.kde@gmail.com>, 2006, 2024.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-08-10 16:08+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.04.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -192,7 +193,7 @@ msgstr "Iestatīt marķieri"
 #: flake/commands/KoShapeAlignCommand.cpp:76
 msgctxt "(qtundo-format)"
 msgid "Align shapes"
-msgstr "Izlīdzināt laukus"
+msgstr "Izlīdzināt objektus"
 
 #: flake/commands/KoShapeBackgroundCommand.cpp:47
 #: flake/commands/KoShapeBackgroundCommand.cpp:58
@@ -205,7 +206,7 @@ msgstr "Iestatīt fonu"
 #: flake/commands/KoShapeClipCommand.cpp:79
 msgctxt "(qtundo-format)"
 msgid "Clip Shape"
-msgstr "Piespraust objektu"
+msgstr "Apgriezt objektu"
 
 #: flake/commands/KoShapeCreateCommand.cpp:39
 msgctxt "(qtundo-format)"
@@ -281,7 +282,7 @@ msgstr "Iestatīt ēnu"
 #: flake/commands/KoShapeShearCommand.cpp:41
 msgctxt "(qtundo-format)"
 msgid "Shear shapes"
-msgstr "Šķelt objektus"
+msgstr "Šķiebt objektus"
 
 #: flake/commands/KoShapeSizeCommand.cpp:32
 msgctxt "(qtundo-format)"
@@ -300,17 +301,17 @@ msgstr "Noteikt līniju"
 #: flake/commands/KoShapeTransparencyCommand.cpp:55
 msgctxt "(qtundo-format)"
 msgid "Set opacity"
-msgstr "Noteikt caurspīdīgumu"
+msgstr "Iestatīt necaurspīdību"
 
 #: flake/commands/KoShapeUnclipCommand.cpp:113
 msgctxt "(qtundo-format)"
 msgid "Unclip Shape"
-msgstr "Atspraust objektu"
+msgstr "Noņemt objekta apgriešanu"
 
 #: flake/commands/KoShapeUnclipCommand.cpp:123
 msgctxt "(qtundo-format)"
 msgid "Unclip Shapes"
-msgstr "Atspraust objektus"
+msgstr "Noņemt objektu apgriešanu"
 
 #: flake/commands/KoShapeUngroupCommand.cpp:48
 msgctxt "(qtundo-format)"
@@ -548,13 +549,13 @@ msgstr "Līnija/līkne"
 #: flake/tools/KoPathTool.cpp:526
 #, kde-format
 msgid "Drag to move handle."
-msgstr "Vilkt, lai pārvietotu turi"
+msgstr "Vilkt, lai pārvietotu turi."
 
 #: flake/tools/KoPathTool.cpp:591
 #, kde-format
 msgid "Drag to move point. Shift click to change point type."
 msgstr ""
-"Vilkt, lai pārvietotu punktu. „Shift“ un vilkt, lai mainītu punkta tipu."
+"Vilkt, lai pārvietotu punktu. „Shift“+klikšķis, lai mainītu punkta tipu."
 
 #: flake/tools/KoPathTool.cpp:593
 #, kde-format
@@ -635,7 +636,7 @@ msgstr "Tālināt"
 #: widgets/KoEditColorSet.ui:78
 #, kde-format
 msgid "..."
-msgstr "..."
+msgstr "…"
 
 #. i18n: ectx: property (text), widget (QPushButton, convertToPath)
 #: flake/tools/PathToolOptionWidgetBase.ui:186
@@ -659,13 +660,13 @@ msgstr "Atsaukt „%1“"
 #, kde-format
 msgctxt "Default text for redo action"
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: kundo2/kundo2group.cpp:372 kundo2/kundo2stack.cpp:1153
 #: main/KoUndoStackAction.cpp:41
 #, kde-format
 msgid "Redo %1"
-msgstr "Atatsaukt „%1“"
+msgstr "Atkārtot „%1“"
 
 #: kundo2/kundo2model.cpp:54
 #, kde-format
@@ -676,7 +677,7 @@ msgstr "<tukšs>"
 #: main/KoUndoStackAction.cpp:33
 #, kde-format
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: kundo2/kundo2stack.cpp:1428 main/KoMainWindow.cpp:1434
 #: main/KoUndoStackAction.cpp:25
@@ -802,7 +803,7 @@ msgstr "Atvērt jaunu dokumentu pēc dotās veidnes datnes"
 #: main/KoApplication.cpp:199
 #, kde-format
 msgid "Override display DPI"
-msgstr "Aizstāt ekrāna DPI"
+msgstr "Pārdefinēt ekrāna DPI"
 
 #: main/KoApplication.cpp:200
 #, kde-format
@@ -827,7 +828,7 @@ msgstr "ielādēt datni, parādīt logu un progresa joslu un pēc tam iziet"
 #: main/KoApplication.cpp:206
 #, kde-format
 msgid "Filename to write profiling information into."
-msgstr "Datnes nosaukums informācijas profilēšanai."
+msgstr "Datne, kurā rakstīt profilēšanas informāciju."
 
 #: main/KoApplication.cpp:209
 #, kde-format
@@ -846,8 +847,7 @@ msgid ""
 "This is not recommended.\n"
 "Please download and install the x64 build instead."
 msgstr ""
-"Jūs ieslēdzāt programmas 32 bitu būvējumu 64 bitu „Windows“ "
-"operētājsistēmā.\n"
+"Jūs darbināt lietotnes 32 bitu būvējumu 64 bitu „Windows“ operētājsistēmā.\n"
 "To neiesakām.\n"
 "Lūdzu, lejupielādējiet un šīs instalācijas vietā instalējiet x64 būvējumu."
 
@@ -863,9 +863,9 @@ msgid ""
 "This might be an installation issue.\n"
 "Try restarting or reinstalling."
 msgstr ""
-"Nav atrasta programmas būtiska sastāvdaļa.\n"
+"Nav atrasta lietotnes būtiska sastāvdaļa.\n"
 "Iespējams, ir problēma ar instalāciju.\n"
-"Mēģiniet pārstartēt ierīci vai pārinstalēt programmu."
+"Mēģiniet pārstartēt ierīci vai pārinstalēt lietotni."
 
 #: main/KoApplication.cpp:501
 #, kde-format
@@ -875,7 +875,7 @@ msgstr "Nav atrasta %1 veidne"
 #: main/KoApplication.cpp:504
 #, kde-format
 msgid "Too many templates found for: %1"
-msgstr "%1 atrastas pārāk daudzas veidnes"
+msgstr "Atrastas pārāk daudzas veidnes: %1"
 
 #: main/KoApplication.cpp:526 main/KoApplication.cpp:543
 #, kde-format
@@ -923,7 +923,7 @@ msgstr ""
 #: main/KoDetailsPaneBase.ui:97
 #, kde-format
 msgid "Always use this template at application start up"
-msgstr "Ieslēdzot programmu, vienmēr atvērt šo veidni"
+msgstr "Ieslēdzot lietotni, vienmēr atvērt šo veidni"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_alwaysUseCheckBox)
 #: main/KoDetailsPaneBase.ui:100
@@ -934,12 +934,12 @@ msgstr "Vienmēr lietot šo veidni"
 #: main/KoDocument.cpp:549
 #, kde-format
 msgid "Making backup..."
-msgstr "Veido dublējumu..."
+msgstr "Veido dublējumu…"
 
 #: main/KoDocument.cpp:564
 #, kde-format
 msgid "Saving..."
-msgstr "Saglabā..."
+msgstr "Saglabā…"
 
 #: main/KoDocument.cpp:592
 #, kde-format
@@ -976,7 +976,7 @@ msgstr ""
 #: main/KoDocument.cpp:713
 #, kde-format
 msgid "Autosaving..."
-msgstr "Automātiski saglabā..."
+msgstr "Automātiski saglabā…"
 
 #: main/KoDocument.cpp:725
 #, kde-format
@@ -1092,7 +1092,7 @@ msgstr "Iekšēja kļūda"
 #: main/KoDocument.cpp:1487
 #, kde-format
 msgid "Out of memory"
-msgstr "Nepietiek operatīvās atmiņas"
+msgstr "Nepietiek atmiņas"
 
 #: main/KoDocument.cpp:1491
 #, kde-format
@@ -1252,7 +1252,7 @@ msgid ""
 "Do you want to save your changes or discard them?"
 msgstr ""
 "Dokuments „%1“ ir izmainīts.\n"
-"Vai vēlaties saglabāt izmaiņās vai tās izmest?"
+"Vai vēlaties saglabāt izmaiņas vai tās izmest?"
 
 #: main/KoDocument.cpp:2538
 #, kde-format
@@ -1341,7 +1341,7 @@ msgstr "„%1“ nesaglabāts dokuments („%2“)"
 #: main/KoMainWindow.cpp:259
 #, kde-format
 msgid "Export as PDF..."
-msgstr "Eksportēt kā PDF..."
+msgstr "Eksportēt kā PDF…"
 
 #: main/KoMainWindow.cpp:271
 #, kde-format
@@ -1351,17 +1351,17 @@ msgstr "Pārlādēt"
 #: main/KoMainWindow.cpp:275
 #, kde-format
 msgid "Versions..."
-msgstr "Versijas..."
+msgstr "Versijas…"
 
 #: main/KoMainWindow.cpp:279
 #, kde-format
 msgid "Open ex&isting Document as Untitled Document..."
-msgstr "&Atvērt šo dokumentu kā nenosauktu dokumentu..."
+msgstr "&Atvērt esošu dokumentu kā dokumentu bez nosaukuma…"
 
 #: main/KoMainWindow.cpp:283
 #, kde-format
 msgid "E&xport..."
-msgstr "E&ksportēt..."
+msgstr "E&ksportēt…"
 
 #: main/KoMainWindow.cpp:287
 #, kde-format
@@ -1407,7 +1407,7 @@ msgstr "Dokeri"
 #: main/KoMainWindow.cpp:629
 #, kde-format
 msgid "(write protected)"
-msgstr "(rakstīšanas aizsargāts)"
+msgstr "(aizsargāts pret rakstīšanu)"
 
 #: main/KoMainWindow.cpp:634
 #, kde-format
@@ -1460,7 +1460,7 @@ msgstr "Eksportēt"
 #: main/KoMainWindow.cpp:935
 #, kde-format
 msgid "untitled"
-msgstr "nenosaukts"
+msgstr "bez nosaukuma"
 
 #: main/KoMainWindow.cpp:1199
 #, kde-format
@@ -1504,7 +1504,7 @@ msgstr ""
 #: main/KoMainWindow.cpp:1657
 #, kde-format
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: main/KoMainWindow.cpp:2023
 #, kde-format
@@ -1624,7 +1624,7 @@ msgstr "Grupa:"
 #: main/KoTemplateCreateDia.cpp:136
 #, kde-format
 msgid "&Add Group..."
-msgstr "Pievienot &grupu..."
+msgstr "Pievienot &grupu…"
 
 #: main/KoTemplateCreateDia.cpp:139 main/KoVersionDialog.cpp:60
 #, kde-format
@@ -1649,7 +1649,7 @@ msgstr "Pielāgots:"
 #: main/KoTemplateCreateDia.cpp:157
 #, kde-format
 msgid "&Select..."
-msgstr "&Atlasīt..."
+msgstr "&Atlasīt…"
 
 #: main/KoTemplateCreateDia.cpp:166
 #, kde-format
@@ -1786,7 +1786,7 @@ msgstr "Nezināms"
 #: odf/KoOdfReadStore.cpp:91 odf/KoOdfReadStore.cpp:136
 #, kde-format
 msgid "No store backend"
-msgstr "Nav veikala aizmugursistēmas"
+msgstr "Nav krātuves aizmugursistēmas"
 
 #: odf/KoOdfReadStore.cpp:126
 #, kde-format
@@ -1794,18 +1794,13 @@ msgid ""
 "Parsing error in the main document at line %1, column %2\n"
 "Error message: %3"
 msgstr ""
-"Parsēšanas kļūda galvenajā dokumentā. Rinda: %1, kolonna:%2\n"
+"Parsēšanas kļūda galvenajā dokumentā. Rinda: %1, kolonna: %2\n"
 "Kļūdas paziņojums: %3"
 
 #: odf/KoOdfReadStore.cpp:156
-#, fuzzy, kde-format
-#| msgid ""
-#| "Could not open\n"
-#| "%1"
+#, kde-format
 msgid "Could not open %1"
-msgstr ""
-"Nevar atvērt\n"
-"%1"
+msgstr "Nevar atvērt %1"
 
 #: odf/KoPageFormat.cpp:48
 msgctxt "Page size"
@@ -1975,7 +1970,7 @@ msgstr "Collas (in)"
 #: odf/KoUnit.cpp:35
 #, kde-format
 msgid "Pica (pi)"
-msgstr "Cicero (pi)"
+msgstr "Pika (pi)"
 
 #: odf/KoUnit.cpp:37
 #, kde-format
@@ -2271,7 +2266,7 @@ msgstr "Minimālais skats"
 #: pageapp/KoPADocumentStructureDocker.cpp:145
 #, kde-format
 msgid "Detailed View"
-msgstr "Informatīvais skats"
+msgstr "Detalizēts skats"
 
 #: pageapp/KoPADocumentStructureDocker.cpp:147
 #, kde-format
@@ -2437,12 +2432,12 @@ msgstr "Dzēst pašreizējo lapu"
 #: pageapp/KoPAView.cpp:405
 #, kde-format
 msgid "Master Page..."
-msgstr "Parauga lapa..."
+msgstr "Parauga lapa…"
 
 #: pageapp/KoPAView.cpp:409
 #, kde-format
 msgid "Page Layout..."
-msgstr "Lapas izkārtojumus..."
+msgstr "Lapas izkārtojums…"
 
 #: pageapp/KoPAView.cpp:419
 #, kde-format
@@ -2452,12 +2447,12 @@ msgstr "Mainīgais"
 #: pageapp/KoPAView.cpp:425
 #, kde-format
 msgid "Import Document..."
-msgstr "Importēt dokumentu..."
+msgstr "Importēt dokumentu…"
 
 #: pageapp/KoPAView.cpp:429
 #, kde-format
 msgid "Configure..."
-msgstr "Konfigurēt..."
+msgstr "Konfigurēt…"
 
 #: pageapp/KoPAView.cpp:519
 #, kde-format
@@ -2482,7 +2477,7 @@ msgstr "Mainīt lapas izkārtojumu"
 #: pageapp/tools/backgroundTool/BackgroundToolWidget.ui:43
 #, kde-format
 msgid "Set image ..."
-msgstr "Uzlikt attēlu..."
+msgstr "Uzlikt attēlu…"
 
 #: pageapp/tools/backgroundTool/KoPABackgroundTool.cpp:86
 #: pageapp/widgets/KoPABackgroundFillWidget.cpp:21
@@ -2568,7 +2563,7 @@ msgstr ""
 #, kde-format
 msgctxt "@dialog:title"
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: store/KoEncryptedStore.cpp:408 store/KoEncryptedStore.cpp:437
 #: store/KoEncryptedStore.cpp:455
@@ -2585,7 +2580,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: store/KoEncryptedStore.cpp:478
 #, kde-format
@@ -2593,7 +2588,7 @@ msgid ""
 "This document contains incomplete encryption data. Some parts may be "
 "unreadable."
 msgstr ""
-"Šis dokuments satur nederīgus šifrēšanas datus. Dažas daļas var nebūt "
+"Šis dokuments satur nepilnīgus šifrēšanas datus. Dažas daļas var nebūt "
 "nolasāmas."
 
 #: store/KoEncryptedStore.cpp:563
@@ -2603,7 +2598,7 @@ msgid ""
 "document will remain unreadable. Please try and save the document again to "
 "prevent losing your work."
 msgstr ""
-"Manifesta datne izskatās bojāta. To nevar modificēt un dokuments nebūs "
+"Manifesta datne izskatās bojāta. To nevar mainīt un dokuments nebūs "
 "nolasāms. Mēģiniet vēlreiz saglabāt dokumentu, lai novērstu darba zaudēšanu."
 
 #: store/KoEncryptedStore.cpp:614
@@ -2648,7 +2643,7 @@ msgstr "„Calligra“ krātuve"
 #: store/KoStore.cpp:152
 #, kde-format
 msgid "The directory mode is not supported for remote locations."
-msgstr "Direktorija režīms nav atbalstīt attālinātām vietām."
+msgstr "Mapes režīms netiek atbalstīts attālām vietām."
 
 #: text/commands/ChangeListCommand.cpp:29
 #: text/commands/ChangeListCommand.cpp:77
@@ -2667,9 +2662,9 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Dzēst"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
-#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
-#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:91
+#: text/KoTextEditor_undo.cpp:187 text/KoTextEditor_undo.cpp:225
+#: text/KoTextEditor_undo.cpp:256 text/KoTextEditor_undo.cpp:306
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Teksts"
@@ -2687,12 +2682,12 @@ msgstr "Dzēst rindu"
 #: text/commands/InsertNoteCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Insert Footnote"
-msgstr "Ievietot vēri"
+msgstr "Ievietot zemsvītras piezīmi"
 
 #: text/commands/InsertNoteCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Insert Endnote"
-msgstr "Ievietot beigu vēri"
+msgstr "Ievietot beigu piezīmi"
 
 #: text/commands/InsertTableColumnCommand.cpp:21
 msgctxt "(qtundo-format)"
@@ -2722,7 +2717,7 @@ msgstr "Mainīt saraksta numurēšanu"
 #: text/commands/NewSectionCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "New Section"
-msgstr "Jauna atlase"
+msgstr "Jauna sadaļa"
 
 #: text/commands/ParagraphFormattingCommand.cpp:82
 msgctxt "(qtundo-format)"
@@ -2734,12 +2729,12 @@ msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "Pārdēvēt sadaļu"
 
-#: text/commands/ResizeTableCommand.cpp:27
+#: text/commands/ResizeTableCommand.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Mainīt kolonnas platumu"
 
-#: text/commands/ResizeTableCommand.cpp:29
+#: text/commands/ResizeTableCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Mainīt rindas augstumu"
@@ -2755,12 +2750,9 @@ msgid "Split sections endings"
 msgstr "Sadalīt sadaļu beigas"
 
 #: text/commands/SplitTableCellCommand.cpp:13
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Split Cell"
-msgstr "Sadalīt šūnas"
+msgstr "Sadalīt šūnu"
 
 #: text/commands/TextPasteCommand.cpp:33
 msgctxt "(qtundo-format)"
@@ -2827,7 +2819,7 @@ msgstr[2] "Veikts %1 aizstāšanu"
 #: text/KoReplaceStrategy.cpp:57
 #, kde-format
 msgid "Replace %1 with %2?"
-msgstr "Vai aizvietot „%1“ ar „%2“?"
+msgstr "Vai aizstāt „%1“ ar „%2“?"
 
 #: text/KoSectionModel.cpp:89
 #, kde-format
@@ -2901,109 +2893,79 @@ msgid "Split Cells"
 msgstr "Sadalīt šūnas"
 
 #: text/KoTextEditor.cpp:1179
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Shadow"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Heading Rows"
-msgstr "Iestatīt ēnu"
+msgstr "Iestatīt virsraksta rindas"
 
 #: text/KoTextEditor.cpp:1192
 msgctxt "(qtundo-format) Table undo action"
 msgid "Allow Table to Split"
-msgstr ""
+msgstr "Ļaut tabulu sadalīt"
 
 #: text/KoTextEditor.cpp:1214
 msgctxt "(qtundo-format) Table undo action"
 msgid "Keep Rows Together"
-msgstr ""
+msgstr "Paturēt rindas kopā"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Table"
-msgstr "Ievietot tekstu"
+msgstr "Aizsargāt tabulu"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Table"
-msgstr "Ievietot tekstu"
+msgstr "Atcelt tabulas aizsardzību"
 
 #: text/KoTextEditor.cpp:1245
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Shape Properties"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Properties"
-msgstr "Objekta īpašības"
+msgstr "Tabulas īpašības"
 
 #: text/KoTextEditor.cpp:1328
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Column Width"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Column Width"
-msgstr "Mainīt kolonnas platumu"
+msgstr "Iestatīt kolonnas platumu"
 
 #: text/KoTextEditor.cpp:1350
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Row Height"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Row Height"
-msgstr "Mainīt rindas augstumu"
+msgstr "Iestatīt rindas augstumu"
 
 #: text/KoTextEditor.cpp:1367
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Distribute shapes"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Distribute Columns"
-msgstr "Sadalīt objektus"
+msgstr "Vienmērīgi sadalīt kolonnas"
 
 #: text/KoTextEditor.cpp:1396
-#, fuzzy
-#| msgid "Page Background"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Background"
-msgstr "Lapas fons"
+msgstr "Šūnas fons"
 
 #: text/KoTextEditor.cpp:1407
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Alignment"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Alignment"
-msgstr "Mainīt izlīdzinājumu"
+msgstr "Šūnas līdzinājums"
 
 #: text/KoTextEditor.cpp:1414
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Padding"
-msgstr ""
+msgstr "Šūnas iekšējā atkāpe"
 
 #: text/KoTextEditor.cpp:1487
-#, fuzzy
-#| msgid "Change Borders"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Style"
-msgstr "Mainīt apmales"
+msgstr "Tabulas stils"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Merge Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Cells"
-msgstr "Apvienot šūnas"
+msgstr "Aizsargāt šūnas"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Cells"
-msgstr "Sadalīt šūnas"
+msgstr "Atcelt šūnu aizsardzību"
 
 #: text/KoTextEditor.cpp:1576
 msgctxt "(qtundo-format)"
@@ -3035,7 +2997,7 @@ msgstr "Ievietot bibliogrāfiju"
 #: text/KoTextEditor.cpp:1778 text/KoTextEditor.cpp:1780
 msgctxt "(qtundo-format)"
 msgid "Add Citation"
-msgstr "Pievienot citātus"
+msgstr "Pievienot citātu"
 
 #: text/KoTextEditor.cpp:1807 text/KoTextEditor.cpp:1809
 #: text/KoTextEditor.cpp:1849
@@ -3051,7 +3013,7 @@ msgstr "Treknraksts"
 #: text/KoTextEditor_format.cpp:66
 msgctxt "(qtundo-format)"
 msgid "Italic"
-msgstr "Kursīvs"
+msgstr "Slīpraksts"
 
 #: text/KoTextEditor_format.cpp:79
 msgctxt "(qtundo-format)"
@@ -3128,7 +3090,7 @@ msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "Formatējums"
 
-#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+#: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Formatēt"
@@ -3141,12 +3103,12 @@ msgstr "Necaurspīdība"
 #: widgets/KoColorSetWidget.cpp:149
 #, kde-format
 msgid "Recent:"
-msgstr "Nesenās"
+msgstr "Nesenās:"
 
 #: widgets/KoColorSetWidget.cpp:161
 #, kde-format
 msgid "Add / Remove Colors..."
-msgstr "Pievienot / noņemt krāsas..."
+msgstr "Pievienot / noņemt krāsas…"
 
 #: widgets/KoConfigAuthorPage.cpp:50
 #, kde-format
@@ -3255,7 +3217,7 @@ msgstr "Importēt datus"
 #: widgets/KoCsvImportDialog.cpp:490
 #, kde-format
 msgid "Generic"
-msgstr "Pamata"
+msgstr "Vispārīgs"
 
 #: widgets/KoCsvImportDialog.cpp:181 widgets/KoCsvImportDialog.cpp:492
 #: widgets/KoModeBox.cpp:549
@@ -3293,7 +3255,7 @@ msgstr ""
 #: widgets/KoCsvImportDialog.ui:52
 #, kde-format
 msgid "Data"
-msgstr "Datums"
+msgstr "Dati"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_firstRowHeader)
 #: widgets/KoCsvImportDialog.ui:64
@@ -3353,7 +3315,7 @@ msgstr "Atstarpe"
 #: widgets/KoCsvImportDialog.ui:195
 #, kde-format
 msgid "Text&quote:"
-msgstr "Tekstacitāts:"
+msgstr "Teksta &pēdiņas:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, m_comboQuote)
 #: widgets/KoCsvImportDialog.ui:212
@@ -3371,13 +3333,13 @@ msgstr "'"
 #: widgets/KoCsvImportDialog.ui:246
 #, kde-format
 msgid "Decimal symbol:"
-msgstr "Decimālais simbols"
+msgstr "Decimālais simbols:"
 
 #. i18n: ectx: property (text), widget (QLabel, label4)
 #: widgets/KoCsvImportDialog.ui:275
 #, kde-format
 msgid "Thousands separator:"
-msgstr "Tūkstošu atdalītājs"
+msgstr "Tūkstošu atdalītājs:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_ignoreDuplicates)
 #: widgets/KoCsvImportDialog.ui:320
@@ -3430,7 +3392,7 @@ msgstr "&Mēģināt"
 #: widgets/KoDialog.cpp:464
 #, kde-format
 msgid "modified"
-msgstr "modificēts"
+msgstr "mainīts"
 
 #: widgets/KoDialog.cpp:473
 #, kde-format
@@ -3441,12 +3403,12 @@ msgstr " — "
 #: widgets/KoDialog.cpp:828
 #, kde-format
 msgid "&Details"
-msgstr "&Informācija"
+msgstr "Sīkāka &informācija"
 
 #: widgets/KoDialog.cpp:976
 #, kde-format
 msgid "Get help..."
-msgstr "Iegūt palīdzību..."
+msgstr "Iegūt palīdzību…"
 
 #: widgets/KoDockWidgetTitleBar.cpp:54
 #, kde-format
@@ -3501,7 +3463,7 @@ msgstr "Pēdējo reizi drukāts:"
 #: widgets/koDocumentInfoAboutWidget.ui:158
 #, kde-format
 msgid "Total editing time:"
-msgstr "Kopējas rediģēšanas laiks:"
+msgstr "Kopējais rediģēšanas laiks:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblEncryptedDesc)
 #: widgets/koDocumentInfoAboutWidget.ui:178
@@ -3526,7 +3488,7 @@ msgstr "Revīzijas numurs:"
 #: widgets/koDocumentInfoAboutWidget.ui:211
 #, kde-format
 msgid "Modified:"
-msgstr "Modificēts:"
+msgstr "Mainīts:"
 
 #. i18n: ectx: property (text), widget (QLabel, lbCommentsDesc)
 #: widgets/koDocumentInfoAboutWidget.ui:231
@@ -3561,7 +3523,7 @@ msgstr "Valoda:"
 #: widgets/KoDocumentInfoDlg.cpp:97 widgets/KoDocumentInfoDlg.cpp:98
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: widgets/KoDocumentInfoDlg.cpp:121
 #, kde-format
@@ -3571,7 +3533,7 @@ msgstr "Pēdējo reizi saglabāja"
 #: widgets/KoDocumentInfoDlg.cpp:170
 #, kde-format
 msgid "Use ';' (Example: Office;KDE;Calligra)"
-msgstr "Izmantojiet ';' (Piemērs: Office;KDE;Calligra)"
+msgstr "Izmantojiet „;“ (piemērs: Office;KDE;Calligra)"
 
 #: widgets/KoDocumentInfoDlg.cpp:200 widgets/KoDocumentInfoDlg.cpp:296
 #, kde-format
@@ -3677,7 +3639,7 @@ msgid ""
 msgstr ""
 "<qt>Šobrīd dokuments ir saglabāts kā %1. Dokuments ir jāmaina uz <b>OASIS "
 "OpenDocument</b>, lai to varētu šifrēt.<p>Vai vēlaties datnes formātu mainīt "
-"uz„OASIS OpenDocument“?</qt>"
+"uz „OASIS OpenDocument“?</qt>"
 
 #: widgets/KoDocumentInfoDlg.cpp:373
 #, kde-format
@@ -3735,7 +3697,7 @@ msgstr "Saglabāt paleti"
 #: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
 msgid "Add Color To Palette"
-msgstr "Pievienot Paletei krāsu"
+msgstr "Pievienot krāsu paletei"
 
 #: widgets/KoEditColorSetDialog.cpp:145
 #, kde-format
@@ -3780,10 +3742,10 @@ msgid "Gradient"
 msgstr "Gradients"
 
 #: widgets/KoFillConfigWidget.cpp:179
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip Page fill using a tiled image"
 msgid "Image"
-msgstr "Pielāgot lappusei"
+msgstr "Attēls"
 
 #: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
@@ -3862,17 +3824,17 @@ msgstr "Kopējā necaurspīdība:"
 #: widgets/KoGradientEditWidget.cpp:174
 #, kde-format
 msgid "Color stop:"
-msgstr "Krāsu apturēšana:"
+msgstr "Krāsas pieturpunkts:"
 
 #: widgets/KoGradientEditWidget.cpp:182
 #, kde-format
 msgid "Stop color."
-msgstr "Apturēt krāsu."
+msgstr "Pieturpunkta krāsa."
 
 #: widgets/KoGradientEditWidget.cpp:185
 #, kde-format
 msgid "&Add to Predefined Gradients"
-msgstr "&Pievienot iepriekš noteiktus gradientus"
+msgstr "&Pievienot iepriekš definētajiem gradientiem"
 
 #: widgets/KoModeBox.cpp:552
 #, kde-format
@@ -3907,7 +3869,7 @@ msgstr "Lappuses izkārtojums"
 #: widgets/KoPageLayoutDialog.cpp:95
 #, kde-format
 msgid "Apply to document"
-msgstr "Pielietot dokumentam"
+msgstr "Lietot dokumentam"
 
 #: widgets/KoPageLayoutWidget.cpp:180
 #, kde-format
@@ -4153,12 +4115,12 @@ msgstr "Biezums:"
 #: widgets/KoStrokeConfigWidget.cpp:212
 #, kde-format
 msgid "Set line width of actual selection"
-msgstr "Iestatiet faktiskās atlases līnijas platumu"
+msgstr "Iestatīt pašreizējās atlases līnijas platumu"
 
 #: widgets/KoStrokeConfigWidget.cpp:228
 #, kde-format
 msgid "Change the color of the line/border"
-msgstr "Mainīt rindas/malas krāsu"
+msgstr "Mainīt līnijas/apmales krāsu"
 
 #: widgets/KoToolBox.cpp:308
 #, kde-format
@@ -5085,7 +5047,6 @@ msgstr "%1"
 #~ msgstr "Skripts"
 
 #, fuzzy
-#~| msgid "Scripts Manager"
 #~ msgid "Script Manager"
 #~ msgstr "Skriptu pārvaldītājs"
 
@@ -5100,37 +5061,30 @@ msgstr "%1"
 #~ msgstr "Izpildīt skripta failu"
 
 #, fuzzy
-#~| msgid "Scriptfile"
 #~ msgid "Add script file"
 #~ msgstr "Skripta fails"
 
 #, fuzzy
-#~| msgid "Add Completion Entry"
 #~ msgid "Add collection folder"
 #~ msgstr "Pievienot pabeigšanu ierakstam"
 
 #, fuzzy
-#~| msgid "Install Script Package"
 #~ msgid "Install script package file"
 #~ msgstr "Instalēt skriptu pakotni"
 
 #, fuzzy
-#~| msgid "Install Script Package"
 #~ msgid "Install online script package"
 #~ msgstr "Instalēt skriptu pakotni"
 
 #, fuzzy
-#~| msgid "Scriptfile"
 #~ msgid "Script File"
 #~ msgstr "Skripta fails"
 
 #, fuzzy
-#~| msgid "Scripts"
 #~ msgid "Script"
 #~ msgstr "Skripts"
 
 #, fuzzy
-#~| msgid "Completion"
 #~ msgid "Collection"
 #~ msgstr "Pabeigšana"
 
@@ -5157,9 +5111,6 @@ msgstr "%1"
 #~ "dzēst mapi \"%1\"."
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not uninstall this script package. You may not have sufficient "
-#~| "permissions to delete the folder \"%1\"."
 #~ msgid ""
 #~ "Could not uninstall the script package \"%1\" since the script is not "
 #~ "installed."
@@ -5168,9 +5119,6 @@ msgstr "%1"
 #~ "dzēst mapi \"%1\"."
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not uninstall this script package. You may not have sufficient "
-#~| "permissions to delete the folder \"%1\"."
 #~ msgid ""
 #~ "Could not uninstall the script package \"%1\". You may not have "
 #~ "sufficient permissions to delete the folder \"%1\"."
@@ -5179,7 +5127,6 @@ msgstr "%1"
 #~ "dzēst mapi \"%1\"."
 
 #, fuzzy
-#~| msgid "Download"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Download resource"
 #~ msgstr "Lejuplādēt"
@@ -5194,15 +5141,11 @@ msgstr "%1"
 #~ msgstr "Dzēst tekstu"
 
 #, fuzzy
-#~| msgctxt "NAME OF TRANSLATORS"
-#~| msgid "Your names"
 #~ msgctxt "(qtundo-format) NAME OF TRANSLATORS"
 #~ msgid "Your names"
 #~ msgstr "Māris Nartišs"
 
 #, fuzzy
-#~| msgctxt "EMAIL OF TRANSLATORS"
-#~| msgid "Your emails"
 #~ msgctxt "(qtundo-format) EMAIL OF TRANSLATORS"
 #~ msgid "Your emails"
 #~ msgstr "maris.kde@gmail.com"
@@ -5223,19 +5166,16 @@ msgstr "%1"
 #~ msgstr "Faila nosaukums"
 
 #, fuzzy
-#~| msgid "Always use this template at application start up"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Always use this template at application start up"
 #~ msgstr "Startējot aplikāciju vienmēr izmantot šo šablonu"
 
 #, fuzzy
-#~| msgid "Always use this template"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Always use this template"
 #~ msgstr "Vienmēr izmantot šo šablonu"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Nodes"
 #~ msgstr "Nav"
@@ -5256,79 +5196,66 @@ msgstr "%1"
 #~ msgstr "Pārvērst par grieķu"
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Name:"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Initials:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Initials:"
 #~ msgstr "Iniciāļi:"
 
 #, fuzzy
-#~| msgid "Title:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Title:"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Position:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Position:"
 #~ msgstr "Novietojums:"
 
 #, fuzzy
-#~| msgid "Company:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Company:"
 #~ msgstr "Kompānija:"
 
 #, fuzzy
-#~| msgid "Email:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Email:"
 #~ msgstr "E-pasts:"
 
 #, fuzzy
-#~| msgid "Telephone (home):"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Telephone (home):"
 #~ msgstr "Tālrunis (mājas):"
 
 #, fuzzy
-#~| msgid "Telephone (work):"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Telephone (work):"
 #~ msgstr "Tālrunis (darba):"
 
 #, fuzzy
-#~| msgid "Fax:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Fax:"
 #~ msgstr "Fakss:"
 
 #, fuzzy
-#~| msgid "Street:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Street:"
 #~ msgstr "Iela:"
 
 #, fuzzy
-#~| msgid "Postal code:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Postal code:"
 #~ msgstr "Pasta indekss:"
 
 #, fuzzy
-#~| msgid "City:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "City:"
 #~ msgstr "Pilsēta:"
 
 #, fuzzy
-#~| msgid "Country:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Country:"
 #~ msgstr "Valsts:"
@@ -5369,7 +5296,6 @@ msgstr "%1"
 #~ msgstr "&Tabulators"
 
 #, fuzzy
-#~| msgid "Space"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Space"
 #~ msgstr "Space"
@@ -5400,19 +5326,16 @@ msgstr "%1"
 #~ msgstr "Importēt stilu"
 
 #, fuzzy
-#~| msgid "Author"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "to"
 #~ msgstr "Autors"
 
 #, fuzzy
-#~| msgid "Unit:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Unit:"
 #~ msgstr "Vienība:"
 
 #, fuzzy
-#~| msgid "Size:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Size:"
 #~ msgstr "Izmērs:"
@@ -5433,25 +5356,21 @@ msgstr "%1"
 #~ msgstr "prezentācija"
 
 #, fuzzy
-#~| msgid "&Portrait"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Portrait"
 #~ msgstr "&Portrets"
 
 #, fuzzy
-#~| msgid "La&ndscape"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Landscape"
 #~ msgstr "Ai&nava"
 
 #, fuzzy
-#~| msgid "Language:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Facing pages:"
 #~ msgstr "Valoda:"
 
 #, fuzzy
-#~| msgid "Single"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Single sided"
 #~ msgstr "Viena"
@@ -5467,19 +5386,16 @@ msgstr "%1"
 #~ msgstr "Autoietvērējs"
 
 #, fuzzy
-#~| msgid "String:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Left to right"
 #~ msgstr "Virkne:"
 
 #, fuzzy
-#~| msgid "Right indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Right to left"
 #~ msgstr "Labā atkāpe"
 
 #, fuzzy
-#~| msgid "Margins"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Margins"
 #~ msgstr "Maliņas"
@@ -5490,19 +5406,16 @@ msgstr "%1"
 #~ msgstr "&Augšā:"
 
 #, fuzzy
-#~| msgid "Last Printing"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Binding edge:"
 #~ msgstr "Pēdējo reizi drukāts"
 
 #, fuzzy
-#~| msgid "Page Preview"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page edge:"
 #~ msgstr "Lappuses priekšskatījums"
 
 #, fuzzy
-#~| msgid "Align Auto"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Bottom:"
 #~ msgstr "Automātiska izlīdzināšana"
@@ -5513,37 +5426,31 @@ msgstr "%1"
 #~ msgstr "Aizvākt rindu"
 
 #, fuzzy
-#~| msgid "Palettes"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Open palette"
 #~ msgstr "Paletes"
 
 #, fuzzy
-#~| msgid "Palettes"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Save palette"
 #~ msgstr "Paletes"
 
 #, fuzzy
-#~| msgid "Keywords:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Keywords:"
 #~ msgstr "Atslēgvārdi:"
 
 #, fuzzy
-#~| msgid "Subject:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Subject:"
 #~ msgstr "Temats:"
 
 #, fuzzy
-#~| msgid "Last printed:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Last printed:"
 #~ msgstr "Pēdējo reizi drukāts:"
 
 #, fuzzy
-#~| msgid "Total editing time:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Total editing time:"
 #~ msgstr "Kopējas labošanas laiks:"
@@ -5554,19 +5461,16 @@ msgstr "%1"
 #~ msgstr "Apraksts:"
 
 #, fuzzy
-#~| msgid "Title:"
 #~ msgctxt "(qtundo-format) Document title"
 #~ msgid "Title:"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Revision number:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Revision number:"
 #~ msgstr "Revīzijas numurs:"
 
 #, fuzzy
-#~| msgid "Modified:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Modified:"
 #~ msgstr "Modificēts:"
@@ -5577,25 +5481,21 @@ msgstr "%1"
 #~ msgstr "Komentārs"
 
 #, fuzzy
-#~| msgid "Created:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Created:"
 #~ msgstr "Izveidots:"
 
 #, fuzzy
-#~| msgid "Edit Path"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Path:"
 #~ msgstr "Rediģēt ceļu"
 
 #, fuzzy
-#~| msgid "&Reset"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Reset"
 #~ msgstr "&Atstatīt"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Language:"
 #~ msgstr "Ielīmēt tekstu"
@@ -5616,13 +5516,11 @@ msgstr "%1"
 #~ msgstr "Dzēst tekstu"
 
 #, fuzzy
-#~| msgid "Title:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Triples"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Company:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "copy"
 #~ msgstr "Kompānija:"
@@ -5643,7 +5541,6 @@ msgstr "%1"
 #~ msgstr "Izpildu-"
 
 #, fuzzy
-#~| msgid "&Style:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Stylesheets"
 #~ msgstr "&Stils:"
@@ -5659,7 +5556,6 @@ msgstr "%1"
 #~ msgstr "Noņemt grupu"
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Angle Constraints"
 #~ msgstr "Mainīt atkāpi"
@@ -5670,7 +5566,6 @@ msgstr "%1"
 #~ msgstr "Lini"
 
 #, fuzzy
-#~| msgid "Position:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Precision:"
 #~ msgstr "Novietojums:"
@@ -5681,7 +5576,6 @@ msgstr "%1"
 #~ msgstr "Pašreizējā sekcija"
 
 #, fuzzy
-#~| msgid "String:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Straight"
 #~ msgstr "Virkne:"
@@ -5692,13 +5586,11 @@ msgstr "%1"
 #~ msgstr "Lini"
 
 #, fuzzy
-#~| msgid "Time:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Tie"
 #~ msgstr "Laiks:"
 
 #, fuzzy
-#~| msgid "Change Shadow"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Show Grid"
 #~ msgstr "Mainīt ēnojumu"
@@ -5754,7 +5646,6 @@ msgstr "%1"
 #~ msgstr "Noņemt saiti"
 
 #, fuzzy
-#~| msgid "Edit Path"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "To Path"
 #~ msgstr "Rediģēt ceļu"
@@ -5770,19 +5661,16 @@ msgstr "%1"
 #~ msgstr "Kopējas labošanas laiks:"
 
 #, fuzzy
-#~| msgid "Scripts"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Scripts"
 #~ msgstr "Skripts"
 
 #, fuzzy
-#~| msgid "Scripts Manager"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Script Manager"
 #~ msgstr "Skriptu pārvaldītājs"
 
 #, fuzzy
-#~| msgid "Execute Script File..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Execute Script File..."
 #~ msgstr "Izpildīt skripta failu..."
@@ -5793,27 +5681,21 @@ msgstr "%1"
 #~ msgstr "Skriptu pārvaldītājs..."
 
 #, fuzzy
-#~| msgid "Execute Script File"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Execute Script File"
 #~ msgstr "Izpildīt skripta failu"
 
 #, fuzzy
-#~| msgid "Install Script Package"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Install Script Package"
 #~ msgstr "Instalēt skriptu pakotni"
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Could not read the package \"%1\"."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid ""
-#~| "A script package with the name \"%1\" already exists. Replace this "
-#~| "package?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "A script package with the name \"%1\" already exists. Replace this "
@@ -5826,9 +5708,6 @@ msgstr "%1"
 #~ msgstr "&Aizvietot:"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not uninstall this script package. You may not have sufficient "
-#~| "permissions to delete the folder \"%1\"."
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not uninstall this script package. You may not have sufficient "
@@ -5838,9 +5717,6 @@ msgstr "%1"
 #~ "dzēst mapi \"%1\"."
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not uninstall this script package. You may not have sufficient "
-#~| "permissions to delete the folder \"%1\"."
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not uninstall the script package \"%1\" since the script is not "
@@ -5850,9 +5726,6 @@ msgstr "%1"
 #~ "dzēst mapi \"%1\"."
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not uninstall this script package. You may not have sufficient "
-#~| "permissions to delete the folder \"%1\"."
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not uninstall the script package \"%1\". You may not have "
@@ -5867,25 +5740,21 @@ msgstr "%1"
 #~ msgstr "Vilnītis"
 
 #, fuzzy
-#~| msgid "Scriptfile"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Add script file"
 #~ msgstr "Skripta fails"
 
 #, fuzzy
-#~| msgid "Add Completion Entry"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Add collection folder"
 #~ msgstr "Pievienot pabeigšanu ierakstam"
 
 #, fuzzy
-#~| msgid "Install Script Package"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Install script package file"
 #~ msgstr "Instalēt skriptu pakotni"
 
 #, fuzzy
-#~| msgid "Install Script Package"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Install online script package"
 #~ msgstr "Instalēt skriptu pakotni"
@@ -5896,49 +5765,41 @@ msgstr "%1"
 #~ msgstr "&Pievienot"
 
 #, fuzzy
-#~| msgid "Scriptfile"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Script File"
 #~ msgstr "Skripta fails"
 
 #, fuzzy
-#~| msgid "Scripts"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Script"
 #~ msgstr "Skripts"
 
 #, fuzzy
-#~| msgid "Completion"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Collection"
 #~ msgstr "Pabeigšana"
 
 #, fuzzy
-#~| msgid "Red"
 #~ msgctxt "(qtundo-format) Default text for redo action"
 #~ msgid "Redo"
 #~ msgstr "Sarkans"
 
 #, fuzzy
-#~| msgid "Red"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Redo %1"
 #~ msgstr "Sarkans"
 
 #, fuzzy
-#~| msgid "Red"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Redo"
 #~ msgstr "Sarkans"
 
 #, fuzzy
-#~| msgid "Document Information"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Document Settings"
 #~ msgstr "Dokumenta informācija"
 
 #, fuzzy
-#~| msgid "Autosaving..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Autosave interval:"
 #~ msgstr "Autosaglabāšana..."
@@ -5949,129 +5810,106 @@ msgstr "%1"
 #~ msgstr "Izveidot sagatavi"
 
 #, fuzzy
-#~| msgid "Change Shadow"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Grid"
 #~ msgstr "Mainīt ēnojumu"
 
 #, fuzzy
-#~| msgid "Change Shadow"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Show grid:"
 #~ msgstr "Mainīt ēnojumu"
 
 #, fuzzy
-#~| msgid "&Background color:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Grid color:"
 #~ msgstr "&Fona krāsa:"
 
 #, fuzzy
-#~| msgid "Space"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Spacing"
 #~ msgstr "Space"
 
 #, fuzzy
-#~| msgid "&Horizontal"
 #~ msgctxt "(qtundo-format) Horizontal grid spacing"
 #~ msgid "&Horizontal:"
 #~ msgstr "&Horizontāls"
 
 #, fuzzy
-#~| msgid "&Vertical"
 #~ msgctxt "(qtundo-format) Vertical grid spacing"
 #~ msgid "&Vertical:"
 #~ msgstr "&Vertikāls"
 
 #, fuzzy
-#~| msgid "Unit:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Units:"
 #~ msgstr "Vienība:"
 
 #, fuzzy
-#~| msgid "Shadow:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Paste offset:"
 #~ msgstr "Ēnojums:"
 
 #, fuzzy
-#~| msgid "Only print and exit"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Only print and exit"
 #~ msgstr "Tikai drukāt un iziet"
 
 #, fuzzy
-#~| msgid "Open a new document with a template"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Open a new document based on the given template (desktopfile name)"
 #~ msgstr "Atvērt jaunu dokumentu ar šablonu"
 
 #, fuzzy
-#~| msgid "Open a new document with a template"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Open a new document based on the given template file"
 #~ msgstr "Atvērt jaunu dokumentu ar šablonu"
 
 #, fuzzy
-#~| msgid "Override display DPI"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Override display DPI"
 #~ msgstr "Aizstāt ekrāna DPI"
 
 #, fuzzy
-#~| msgid "Only print and exit"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Only export to PDF and exit"
 #~ msgstr "Tikai drukāt un iziet"
 
 #, fuzzy
-#~| msgid "Creation error"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "%1: Critical Error"
 #~ msgstr "Izveides kļūda"
 
 #, fuzzy
-#~| msgid "No template found for: %1 "
 #~ msgctxt "(qtundo-format)"
 #~ msgid "No template found for: %1"
 #~ msgstr "Šablons priekš %1 nav atrasts"
 
 #, fuzzy
-#~| msgid "Too many templates found for: %1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Too many templates found for: %1"
 #~ msgstr "Priekš %1 ir atrasti pārāk daudzi šabloni"
 
 #, fuzzy
-#~| msgid "Template %1 failed to load."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Template %1 failed to load."
 #~ msgstr "Neizdevās ielādēt šablonu %1."
 
 #, fuzzy
-#~| msgid "No template found for: %1 "
 #~ msgctxt "(qtundo-format)"
 #~ msgid "No template found at: %1"
 #~ msgstr "Šablons priekš %1 nav atrasts"
 
 #, fuzzy
-#~| msgid "Making backup..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Making backup..."
 #~ msgstr "Rezerves kopijas veidošana..."
 
 #, fuzzy
-#~| msgid "Saving..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Saving..."
 #~ msgstr "Saglabāšana..."
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not save\n"
-#~| "%1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not save\n"
@@ -6081,9 +5919,6 @@ msgstr "%1"
 #~ "%1"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not save %1\n"
-#~| "Reason: %2"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not save %1\n"
@@ -6093,51 +5928,41 @@ msgstr "%1"
 #~ "Iemesls: %2"
 
 #, fuzzy
-#~| msgid "Document Title"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Document <i>%1</i> saved"
 #~ msgstr "Dokumenta nosaukums"
 
 #, fuzzy
-#~| msgid "Autosaving..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Autosaving..."
 #~ msgstr "Autosaglabāšana..."
 
 #, fuzzy
-#~| msgid "Error during autosave! Partition full?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Error during autosave! Partition full?"
 #~ msgstr "Kļūda autosaglabāšanas laikā! Pilns disks?"
 
 #, fuzzy
-#~| msgid "Could not create the file for saving"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Could not create the file for saving"
 #~ msgstr "Neizdevās izveidot failu saglabāšanai"
 
 #, fuzzy
-#~| msgid "Not able to write '%1'. Partition full?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Not able to write '%1'. Partition full?"
 #~ msgstr "Nav iespējams rakstīt '%1'. Pilns disks?"
 
 #, fuzzy
-#~| msgid "Not able to write '%1'. Partition full?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Not able to write RDF metadata. Partition full?"
 #~ msgstr "Nav iespējams rakstīt '%1'. Pilns disks?"
 
 #, fuzzy
-#~| msgid "Error while trying to write '%1'. Partition full?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Error while trying to write '%1'. Partition full?"
 #~ msgstr "Kļūda mēģinot rakstīt '%1'. Pilns disks?"
 
 #, fuzzy
-#~| msgid ""
-#~| "Malformed URL\n"
-#~| "%1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Malformed URL\n"
@@ -6147,9 +5972,6 @@ msgstr "%1"
 #~ "%1"
 
 #, fuzzy
-#~| msgid ""
-#~| "An autosaved file exists for this document.\n"
-#~| "Do you want to open it instead?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "An autosaved file exists for this document.\n"
@@ -6159,100 +5981,81 @@ msgstr "%1"
 #~ "Varbūt labāk atvērt to?"
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "The file %1 does not exist."
 #~ msgstr "Fails %1 neeksistē."
 
 #, fuzzy
-#~| msgid "Open Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Opening Document"
 #~ msgstr "Atvērt dokumentu"
 
 #, fuzzy
-#~| msgid "Could not create the file for saving"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Could not create the filter plugin"
 #~ msgstr "Neizdevās izveidot failu saglabāšanai"
 
 #, fuzzy
-#~| msgid "Could not create the file for saving"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Could not create the output document"
 #~ msgstr "Neizdevās izveidot failu saglabāšanai"
 
 #, fuzzy
-#~| msgid "File not found"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "File not found"
 #~ msgstr "Fails nav atrasts"
 
 #, fuzzy
-#~| msgid "Cannot create storage"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Cannot create storage"
 #~ msgstr "Nevar izveidot glabātuvi"
 
 #, fuzzy
-#~| msgid "Bad MIME type"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Bad MIME type"
 #~ msgstr "Slikts MIME tips"
 
 #, fuzzy
-#~| msgid "Error in embedded document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Error in embedded document"
 #~ msgstr "Kļūda iegultajā dokumentā"
 
 #, fuzzy
-#~| msgid "Format not recognized"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Format not recognized"
 #~ msgstr "Formāts nav atpazīts"
 
 #, fuzzy
-#~| msgid "Not implemented"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Not implemented"
 #~ msgstr "Nav realizēts"
 
 #, fuzzy
-#~| msgid "Parsing error"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Parsing error"
 #~ msgstr "Parsēšanas kļūda"
 
 #, fuzzy
-#~| msgid "Document is password protected"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Document is password protected"
 #~ msgstr "Dokuments ir aizsargāts ar paroli"
 
 #, fuzzy
-#~| msgid "Internal error"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Internal error"
 #~ msgstr "Iekšēja kļūda"
 
 #, fuzzy
-#~| msgid "Out of memory"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Out of memory"
 #~ msgstr "Nepietiek operatīvās atmiņas"
 
 #, fuzzy
-#~| msgid "Unknown error"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Unknown error"
 #~ msgstr "Nezināma kļūda"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not open\n"
-#~| "%2.\n"
-#~| "Reason: %1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not open %2.\n"
@@ -6264,21 +6067,16 @@ msgstr "%1"
 #~ "Iemesls: %1"
 
 #, fuzzy
-#~| msgid "Document Title"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Document <i>%1</i> loaded"
 #~ msgstr "Dokumenta nosaukums"
 
 #, fuzzy
-#~| msgid "Could not find %1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Could not find %1"
 #~ msgstr "Nevar atrast %1"
 
 #, fuzzy
-#~| msgid ""
-#~| "Parsing error in %1 at line %2, column %3\n"
-#~| "Error message: %4"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Parsing error in %1 at line %2, column %3\n"
@@ -6288,27 +6086,21 @@ msgstr "%1"
 #~ "Kļūdas paziņojums: %4"
 
 #, fuzzy
-#~| msgid "%1 is not a file."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "%1 is not a file."
 #~ msgstr "%1 nav fails."
 
 #, fuzzy
-#~| msgid "Could not open the file for reading (check read permissions)."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Could not open the file for reading (check read permissions)."
 #~ msgstr "Nevar atvērt failu lasīšanai (pārbaudiet lasīšanas tiesības)."
 
 #, fuzzy
-#~| msgid "Could not read the beginning of the file."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Could not read the beginning of the file."
 #~ msgstr "Nevar nolasīt faila sākumu."
 
 #, fuzzy
-#~| msgid ""
-#~| "parsing error in the main document at line %1, column %2\n"
-#~| "Error message: %3"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "parsing error in the main document at line %1, column %2\n"
@@ -6318,13 +6110,11 @@ msgstr "%1"
 #~ "Kļūdas paziņojums: %3"
 
 #, fuzzy
-#~| msgid "Not a valid KOffice file: %1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Not a valid Calligra file: %1"
 #~ msgstr "Nekorekts KOffice fails: %1"
 
 #, fuzzy
-#~| msgid "Invalid document: no file 'maindoc.xml'."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Invalid document: no file 'maindoc.xml'."
 #~ msgstr "Nepareizs dokuments: nav faila 'maindoc.xml'."
@@ -6335,9 +6125,6 @@ msgstr "%1"
 #~ msgstr "Virsraksts"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save "
-#~| "it?</p>"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save "
@@ -6347,15 +6134,11 @@ msgstr "%1"
 #~ "saglabāt ?</p>"
 
 #, fuzzy
-#~| msgid "Internal error: saveXML not implemented"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Internal error: saveXML not implemented"
 #~ msgstr "Iekšēja kļūda: saveXML nav implementēts"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not open\n"
-#~| "%1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not open\n"
@@ -6365,9 +6148,6 @@ msgstr "%1"
 #~ "%1"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not open %1\n"
-#~| "Reason: %2"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not open %1\n"
@@ -6377,39 +6157,31 @@ msgstr "%1"
 #~ "Iemesls: %2"
 
 #, fuzzy
-#~| msgid "a word processing"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "a word processing"
 #~ msgstr "teksta apstrādes"
 
 #, fuzzy
-#~| msgid "a spreadsheet"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "a spreadsheet"
 #~ msgstr "tabullapa"
 
 #, fuzzy
-#~| msgid "a presentation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "a presentation"
 #~ msgstr "prezentācija"
 
 #, fuzzy
-#~| msgid "a chart"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "a chart"
 #~ msgstr "diagramma"
 
 #, fuzzy
-#~| msgid "a drawing"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "a drawing"
 #~ msgstr "zīmējums"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>The document <b>'%1'</b> has been modified.</p><p>Do you want to save "
-#~| "it?</p>"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "The document \"%1\" has been modified.\n"
@@ -6419,13 +6191,11 @@ msgstr "%1"
 #~ "saglabāt ?</p>"
 
 #, fuzzy
-#~| msgid "Custom Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Close Document"
 #~ msgstr "Pielāgots dokuments"
 
 #, fuzzy
-#~| msgid "%1%"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "%1 %"
 #~ msgstr "%1%"
@@ -6436,21 +6206,16 @@ msgstr "%1"
 #~ msgstr "Piezīme"
 
 #, fuzzy
-#~| msgid "Could not export file."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Could not export file."
 #~ msgstr "Nevar eksportēt failu."
 
 #, fuzzy
-#~| msgid "Missing Export Filter"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Missing Export Filter"
 #~ msgstr "Trūkst eksporta filtrs"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not import file of type\n"
-#~| "%1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not import file of type\n"
@@ -6460,13 +6225,11 @@ msgstr "%1"
 #~ "%1"
 
 #, fuzzy
-#~| msgid "Missing Import Filter"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Missing Import Filter"
 #~ msgstr "Trūkst importa filtrs"
 
 #, fuzzy
-#~| msgid "Choose Filter"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Choose Filter"
 #~ msgstr "Filtra izvēle"
@@ -6477,7 +6240,6 @@ msgstr "%1"
 #~ msgstr "Saglabāt dokumentu kā"
 
 #, fuzzy
-#~| msgid "E&xport..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Export as PDF..."
 #~ msgstr "E&ksportēt..."
@@ -6488,19 +6250,16 @@ msgstr "%1"
 #~ msgstr "Izlādēt"
 
 #, fuzzy
-#~| msgid "Versions..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Versions..."
 #~ msgstr "Versijas..."
 
 #, fuzzy
-#~| msgid "E&xport..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "E&xport..."
 #~ msgstr "E&ksportēt..."
 
 #, fuzzy
-#~| msgid "Import Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "En&crypt Document"
 #~ msgstr "Importēt dokumentu"
@@ -6511,13 +6270,11 @@ msgstr "%1"
 #~ msgstr "A&izvākt skatu"
 
 #, fuzzy
-#~| msgid "Document Information"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Document Information"
 #~ msgstr "Dokumenta informācija"
 
 #, fuzzy
-#~| msgid "Show %1 Toolbar"
 #~ msgctxt "(qtundo-format) @action:inmenu"
 #~ msgid "Show Docker Titlebars"
 #~ msgstr "Rādīt %1 rīkjoslu"
@@ -6528,21 +6285,16 @@ msgstr "%1"
 #~ msgstr "ieraksta aizsardzība"
 
 #, fuzzy
-#~| msgid "Save as %1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Save as %1"
 #~ msgstr "Saglabāt kā %1"
 
 #, fuzzy
-#~| msgid "%1 (unknown file type)"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "%1 (unknown file type)"
 #~ msgstr "%1 (Nezināms faila tips)"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
-#~| "want to save in this format?</qt>"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "<qt>Saving as a %1 may result in some loss of formatting.<p>Do you still "
@@ -6552,15 +6304,11 @@ msgstr "%1"
 #~ "vēlaties saglabāt šajā formātā?</qt>"
 
 #, fuzzy
-#~| msgid "Confirm Save"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Confirm Save"
 #~ msgstr "Apstiprināt saglabāšanu"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you "
-#~| "still want to export to this format?</qt>"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "<qt>Exporting as a %1 may result in some loss of formatting.<p>Do you "
@@ -6570,7 +6318,6 @@ msgstr "%1"
 #~ "vēlaties eksportēt?</qt>"
 
 #, fuzzy
-#~| msgid "Confirm Export"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Confirm Export"
 #~ msgstr "Apstiprināt eksportēšanu"
@@ -6586,39 +6333,31 @@ msgstr "%1"
 #~ msgstr "Virsraksts"
 
 #, fuzzy
-#~| msgid "Open Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Open Document"
 #~ msgstr "Atvērt dokumentu"
 
 #, fuzzy
-#~| msgid "Import Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Import Document"
 #~ msgstr "Importēt dokumentu"
 
 #, fuzzy
-#~| msgid "E&xport..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Export as PDF"
 #~ msgstr "E&ksportēt..."
 
 #, fuzzy
-#~| msgid "Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Document"
 #~ msgstr "Dokuments"
 
 #, fuzzy
-#~| msgid "Document - %1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Document - %1"
 #~ msgstr "Dokuments - %1"
 
 #, fuzzy
-#~| msgid ""
-#~| "You will lose all your changes!\n"
-#~| "Do you want to continue?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "You will lose all changes made since your last save\n"
@@ -6633,93 +6372,76 @@ msgstr "%1"
 #~ msgstr "zīmējums"
 
 #, fuzzy
-#~| msgid "Show %1 Toolbar"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Show %1 Toolbar"
 #~ msgstr "Rādīt %1 rīkjoslu"
 
 #, fuzzy
-#~| msgid "Hide %1 Toolbar"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Hide %1 Toolbar"
 #~ msgstr "Slēpt %1 rīkjoslu"
 
 #, fuzzy
-#~| msgid "Open This Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Open Existing Document"
 #~ msgstr "Atvērt šo dokumentu"
 
 #, fuzzy
-#~| msgid "Recent Documents"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Recent Documents"
 #~ msgstr "Nesenie dokumenti"
 
 #, fuzzy
-#~| msgid "Custom Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Custom Document"
 #~ msgstr "Pielāgots dokuments"
 
 #, fuzzy
-#~| msgid "Last Printing"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Printing"
 #~ msgstr "Pēdējo reizi drukāts"
 
 #, fuzzy
-#~| msgid "Last Printing"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Printing done"
 #~ msgstr "Pēdējo reizi drukāts"
 
 #, fuzzy
-#~| msgid "Colors"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Close"
 #~ msgstr "Krāsas"
 
 #, fuzzy
-#~| msgid "Open This Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Open This Document"
 #~ msgstr "Atvērt šo dokumentu"
 
 #, fuzzy
-#~| msgctxt "File modification date and time. %1 is date time"
-#~| msgid "<tr><td><b>Modified:</b></td><td>%1</td></tr>"
 #~ msgctxt "(qtundo-format) File modification date and time. %1 is date time"
 #~ msgid "<tr><td><b>Modified:</b></td><td>%1</td></tr>"
 #~ msgstr "<tr><td><b>Modificēts:</b></td><td>%1</td></tr>"
 
 #, fuzzy
-#~| msgctxt "File access date and time. %1 is date time"
-#~| msgid "<tr><td><b>Accessed:</b></td><td>%1</td></tr>"
 #~ msgctxt "(qtundo-format) File access date and time. %1 is date time"
 #~ msgid "<tr><td><b>Accessed:</b></td><td>%1</td></tr>"
 #~ msgstr "<tr><td><b>Piekļuves laiks:</b></td><td>%1</td></tr>"
 
 #, fuzzy
-#~| msgid "Create Template"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Create Template"
 #~ msgstr "Izveidot sagatavi"
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgctxt "(qtundo-format) Template name"
 #~ msgid "Name:"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Group:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Group:"
 #~ msgstr "Grupa:"
 
 #, fuzzy
-#~| msgid "&Add Group..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Add Group..."
 #~ msgstr "Pievienot grup&u..."
@@ -6730,79 +6452,66 @@ msgstr "%1"
 #~ msgstr "A&izvākt skatu"
 
 #, fuzzy
-#~| msgid "Picture"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Picture"
 #~ msgstr "Attēls"
 
 #, fuzzy
-#~| msgid "Preview:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Preview"
 #~ msgstr "Priekšskatījums:"
 
 #, fuzzy
-#~| msgid "Custom"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Custom:"
 #~ msgstr "Pielāgots"
 
 #, fuzzy
-#~| msgid "&Select..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Select..."
 #~ msgstr "&Izvēlēties..."
 
 #, fuzzy
-#~| msgid "Use the new template as default"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Use the new template as default"
 #~ msgstr "Izmantot jauno sagatavi kā noklusējuma sagatavi"
 
 #, fuzzy
-#~| msgid "Do you really want to overwrite the existing '%1' template?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Do you really want to overwrite the existing '%1' template?"
 #~ msgstr "Vai tiešām vēlaties pārrakstīt eksistējošo sagatavi ’%1’?"
 
 #, fuzzy
-#~| msgid "Add Group"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Add Group"
 #~ msgstr "Pievienot grupu"
 
 #, fuzzy
-#~| msgid "Enter group name:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Enter group name:"
 #~ msgstr "Ievadiet grupas nosaukumu:"
 
 #, fuzzy
-#~| msgid "This name is already used."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "This name is already used."
 #~ msgstr "Nosaukums jau ir izmantots."
 
 #, fuzzy
-#~| msgid "Do you really want to remove that group?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Do you really want to remove that group?"
 #~ msgstr "Vai tiešām jūs vēlaties dzēst šo grupu?"
 
 #, fuzzy
-#~| msgid "Remove Group"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Remove Group"
 #~ msgstr "Noņemt grupu"
 
 #, fuzzy
-#~| msgid "Do you really want to remove that template?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Do you really want to remove that template?"
 #~ msgstr "Vai tiešām vēlaties dzēst šo sagatavi?"
 
 #, fuzzy
-#~| msgid "Remove Template"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Remove Template"
 #~ msgstr "Noņemt sagatavi"
@@ -6813,49 +6522,41 @@ msgstr "%1"
 #~ msgstr "Dzēst tekstu"
 
 #, fuzzy
-#~| msgid "Could not load picture."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Could not load picture."
 #~ msgstr "Nevar ielādēt attēlu."
 
 #, fuzzy
-#~| msgid "No picture available."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "No picture available."
 #~ msgstr "Attēls nav pieejams."
 
 #, fuzzy
-#~| msgid "Use This Template"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Use This Template"
 #~ msgstr "izmantot šo šablonu"
 
 #, fuzzy
-#~| msgid "Version"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Version"
 #~ msgstr "Versija"
 
 #, fuzzy
-#~| msgid "Date & Time"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Date & Time"
 #~ msgstr "Datums un laiks"
 
 #, fuzzy
-#~| msgid "Saved By"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Saved By"
 #~ msgstr "Saglabājis"
 
 #, fuzzy
-#~| msgid "Comment"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Comment"
 #~ msgstr "Komentārs"
 
 #, fuzzy
-#~| msgid "&Add"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Add"
 #~ msgstr "&Pievienot"
@@ -6866,7 +6567,6 @@ msgstr "%1"
 #~ msgstr "Modificēts:"
 
 #, fuzzy
-#~| msgid "&Open"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Open"
 #~ msgstr "&Atvērt"
@@ -6877,15 +6577,11 @@ msgstr "%1"
 #~ msgstr "Datums:"
 
 #, fuzzy
-#~| msgid "Unknown"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Unknown"
 #~ msgstr "Nezināms"
 
 #, fuzzy
-#~| msgid ""
-#~| "Parsing error in the main document at line %1, column %2\n"
-#~| "Error message: %3"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Parsing error in the main document at line %1, column %2\n"
@@ -6895,19 +6591,16 @@ msgstr "%1"
 #~ "Kļūdas paziņojums: %3"
 
 #, fuzzy
-#~| msgid "ISO A3"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A3"
 #~ msgstr "ISO A3"
 
 #, fuzzy
-#~| msgid "ISO A4"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A4"
 #~ msgstr "ISO A4"
 
 #, fuzzy
-#~| msgid "ISO A5"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A5"
 #~ msgstr "ISO A5"
@@ -6923,19 +6616,16 @@ msgstr "%1"
 #~ msgstr "Legāls"
 
 #, fuzzy
-#~| msgid "Screen"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "Screen"
 #~ msgstr "Ekrāns"
 
 #, fuzzy
-#~| msgid "Custom"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "Custom"
 #~ msgstr "Pielāgots"
 
 #, fuzzy
-#~| msgid "ISO B5"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO B5"
 #~ msgstr "ISO B5"
@@ -6946,91 +6636,76 @@ msgstr "%1"
 #~ msgstr "Izpildu-"
 
 #, fuzzy
-#~| msgid "ISO A0"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A0"
 #~ msgstr "ISO A0"
 
 #, fuzzy
-#~| msgid "ISO A1"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A1"
 #~ msgstr "ISO A1"
 
 #, fuzzy
-#~| msgid "ISO A2"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A2"
 #~ msgstr "ISO A2"
 
 #, fuzzy
-#~| msgid "ISO A6"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A6"
 #~ msgstr "ISO A6"
 
 #, fuzzy
-#~| msgid "ISO A7"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A7"
 #~ msgstr "ISO A7"
 
 #, fuzzy
-#~| msgid "ISO A8"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A8"
 #~ msgstr "ISO A8"
 
 #, fuzzy
-#~| msgid "ISO A9"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO A9"
 #~ msgstr "ISO A9"
 
 #, fuzzy
-#~| msgid "ISO B0"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO B0"
 #~ msgstr "ISO B0"
 
 #, fuzzy
-#~| msgid "ISO B1"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO B1"
 #~ msgstr "ISO B1"
 
 #, fuzzy
-#~| msgid "ISO B10"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO B10"
 #~ msgstr "ISO B10"
 
 #, fuzzy
-#~| msgid "ISO B2"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO B2"
 #~ msgstr "ISO B2"
 
 #, fuzzy
-#~| msgid "ISO B3"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO B3"
 #~ msgstr "ISO B3"
 
 #, fuzzy
-#~| msgid "ISO B4"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO B4"
 #~ msgstr "ISO B4"
 
 #, fuzzy
-#~| msgid "ISO B6"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO B6"
 #~ msgstr "ISO B6"
 
 #, fuzzy
-#~| msgid "ISO C5"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO C5"
 #~ msgstr "ISO C5"
@@ -7041,7 +6716,6 @@ msgstr "%1"
 #~ msgstr "Sabiedrisks"
 
 #, fuzzy
-#~| msgid "ISO DL"
 #~ msgctxt "(qtundo-format) Page size"
 #~ msgid "ISO DL"
 #~ msgstr "ISO DL"
@@ -7062,43 +6736,36 @@ msgstr "%1"
 #~ msgstr "Tabloīds"
 
 #, fuzzy
-#~| msgid "Millimeters (mm)"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Millimeters (mm)"
 #~ msgstr "Millimetri (mm)"
 
 #, fuzzy
-#~| msgid "Centimeters (cm)"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Centimeters (cm)"
 #~ msgstr "Centimetri (cm)"
 
 #, fuzzy
-#~| msgid "Decimeters (dm)"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Decimeters (dm)"
 #~ msgstr "Decimetri (dm)"
 
 #, fuzzy
-#~| msgid "Inches (in)"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Inches (in)"
 #~ msgstr "Collas (in)"
 
 #, fuzzy
-#~| msgid "Pica (pi)"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Pica (pi)"
 #~ msgstr "Pica (pi)"
 
 #, fuzzy
-#~| msgid "Cicero (cc)"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Cicero (cc)"
 #~ msgstr "Cicero (cc)"
 
 #, fuzzy
-#~| msgid "Points (pt)"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Points (pt)"
 #~ msgstr "Punkti (pt)"
@@ -7109,37 +6776,31 @@ msgstr "%1"
 #~ msgstr "Punkti (pt)"
 
 #, fuzzy
-#~| msgid "Confirm Save"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Configure"
 #~ msgstr "Apstiprināt saglabāšanu"
 
 #, fuzzy
-#~| msgid "Document"
 #~ msgctxt "(qtundo-format) @title:tab Document settings page"
 #~ msgid "Document"
 #~ msgstr "Dokuments"
 
 #, fuzzy
-#~| msgid "Author"
 #~ msgctxt "(qtundo-format) @title:tab Author page"
 #~ msgid "Author"
 #~ msgstr "Autors"
 
 #, fuzzy
-#~| msgid "Author"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Author"
 #~ msgstr "Autors"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Master Slide"
 #~ msgstr "Ielīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Master Page"
 #~ msgstr "Ielīmēt tekstu"
@@ -7155,7 +6816,6 @@ msgstr "%1"
 #~ msgstr "Lavanda"
 
 #, fuzzy
-#~| msgid "Group:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Group"
 #~ msgstr "Grupa:"
@@ -7166,19 +6826,16 @@ msgstr "%1"
 #~ msgstr "Vilnītis"
 
 #, fuzzy
-#~| msgid "Size:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Slide"
 #~ msgstr "Izmērs:"
 
 #, fuzzy
-#~| msgid "Variable"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Visible"
 #~ msgstr "Mainīgs"
 
 #, fuzzy
-#~| msgid "Loaded"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Locked"
 #~ msgstr "Ielādēts"
@@ -7189,7 +6846,6 @@ msgstr "%1"
 #~ msgstr "Dzēst tekstu"
 
 #, fuzzy
-#~| msgid "Green"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "&Copy Here"
 #~ msgstr "Zaļš"
@@ -7200,13 +6856,11 @@ msgstr "%1"
 #~ msgstr "Mainīt reģistru"
 
 #, fuzzy
-#~| msgid "Add Newline"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Add a new slide or layer"
 #~ msgstr "Pievienot jaunu rindiņu"
 
 #, fuzzy
-#~| msgid "Add Newline"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Add a new page or layer"
 #~ msgstr "Pievienot jaunu rindiņu"
@@ -7217,13 +6871,11 @@ msgstr "%1"
 #~ msgstr "Pielāgot lappusei"
 
 #, fuzzy
-#~| msgid "Remove Selected Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Delete selected objects"
 #~ msgstr "Aizvākt iezīmēto tekstu"
 
 #, fuzzy
-#~| msgid "Remove Selected Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Raise selected objects"
 #~ msgstr "Aizvākt iezīmēto tekstu"
@@ -7234,31 +6886,26 @@ msgstr "%1"
 #~ msgstr "Izveidot dokumentu"
 
 #, fuzzy
-#~| msgid "Change Borders"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "View mode"
 #~ msgstr "Mainīt apmales"
 
 #, fuzzy
-#~| msgid "Add Newline"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Add a new slide"
 #~ msgstr "Pievienot jaunu rindiņu"
 
 #, fuzzy
-#~| msgid "Add Newline"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Add a new page"
 #~ msgstr "Pievienot jaunu rindiņu"
 
 #, fuzzy
-#~| msgid "Custom"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Cut"
 #~ msgstr "Pielāgots"
 
 #, fuzzy
-#~| msgid "Company:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Copy"
 #~ msgstr "Kompānija:"
@@ -7284,7 +6931,6 @@ msgstr "%1"
 #~ msgstr "Ievietot tekstu"
 
 #, fuzzy
-#~| msgid "Company Name"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Copy Page"
 #~ msgstr "Kompānijas nosaukums"
@@ -7300,25 +6946,21 @@ msgstr "%1"
 #~ msgstr "Dzēst tekstu"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Master Page..."
 #~ msgstr "Ielīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Page Layout"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Layout..."
 #~ msgstr "Lappuses izkārtojums"
 
 #, fuzzy
-#~| msgid "Variable"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Variable"
 #~ msgstr "Mainīgs"
 
 #, fuzzy
-#~| msgid "Import Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Import Document..."
 #~ msgstr "Importēt dokumentu"
@@ -7329,9 +6971,6 @@ msgstr "%1"
 #~ msgstr "Importēt stilu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not open\n"
-#~| "%1"
 #~ msgctxt "(qtundo-format)"
 #~ msgid ""
 #~ "Could not import\n"
@@ -7351,7 +6990,6 @@ msgstr "%1"
 #~ msgstr "Sekunde"
 
 #, fuzzy
-#~| msgid "Page Preview"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Design"
 #~ msgstr "Lappuses priekšskatījums"
@@ -7367,31 +7005,26 @@ msgstr "%1"
 #~ msgstr "Sekunde"
 
 #, fuzzy
-#~| msgid "Change Case"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Display shapes of master page"
 #~ msgstr "Mainīt reģistru"
 
 #, fuzzy
-#~| msgid "Change Case"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Display shapes of master slide"
 #~ msgstr "Mainīt reģistru"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Master Slide %1/%2"
 #~ msgstr "Ielīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Size:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Slide %1/%2"
 #~ msgstr "Izmērs:"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Master Page %1/%2"
 #~ msgstr "Ielīmēt tekstu"
@@ -7412,19 +7045,16 @@ msgstr "%1"
 #~ msgstr "Gaiši ciāna"
 
 #, fuzzy
-#~| msgid "Blue"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Blue"
 #~ msgstr "Zils"
 
 #, fuzzy
-#~| msgid "Green"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Green"
 #~ msgstr "Zaļš"
 
 #, fuzzy
-#~| msgid "Red"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Red"
 #~ msgstr "Sarkans"
@@ -7435,13 +7065,11 @@ msgstr "%1"
 #~ msgstr "Reģistrs"
 
 #, fuzzy
-#~| msgid "Created:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Greater"
 #~ msgstr "Izveidots:"
 
 #, fuzzy
-#~| msgid "Normal"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Normal"
 #~ msgstr "Normāls"
@@ -7452,13 +7080,11 @@ msgstr "%1"
 #~ msgstr "&Augstums:"
 
 #, fuzzy
-#~| msgid "Variable"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Parallel"
 #~ msgstr "Mainīgs"
 
 #, fuzzy
-#~| msgid "Screen"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Screen"
 #~ msgstr "Ekrāns"
@@ -7469,7 +7095,6 @@ msgstr "%1"
 #~ msgstr "Krāsas"
 
 #, fuzzy
-#~| msgid "Change Borders"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Linear Dodge"
 #~ msgstr "Mainīt apmales"
@@ -7485,13 +7110,11 @@ msgstr "%1"
 #~ msgstr "&Augstums:"
 
 #, fuzzy
-#~| msgid "String:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Soft Light (SVG)"
 #~ msgstr "Virkne:"
 
 #, fuzzy
-#~| msgid "String:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Soft Light (Photoshop)"
 #~ msgstr "Virkne:"
@@ -7517,26 +7140,21 @@ msgstr "%1"
 #~ msgstr "Viegli Zaļa"
 
 #, fuzzy
-#~| msgid "Color:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Color Burn"
 #~ msgstr "Krāsa:"
 
 #, fuzzy
-#~| msgid "Change Borders"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Linear Burn"
 #~ msgstr "Mainīt apmales"
 
 #, fuzzy
-#~| msgctxt "color"
-#~| msgid "DarkGreen"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Darken"
 #~ msgstr "Tumši zaļa"
 
 #, fuzzy
-#~| msgid "Position"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Addition"
 #~ msgstr "Amats"
@@ -7552,19 +7170,16 @@ msgstr "%1"
 #~ msgstr "Kopsavilkums"
 
 #, fuzzy
-#~| msgid "Company Name"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Copy Red"
 #~ msgstr "Kompānijas nosaukums"
 
 #, fuzzy
-#~| msgid "Green"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Copy Green"
 #~ msgstr "Zaļš"
 
 #, fuzzy
-#~| msgid "Company Name"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Copy Blue"
 #~ msgstr "Kompānijas nosaukums"
@@ -7575,43 +7190,36 @@ msgstr "%1"
 #~ msgstr "Pielāgots līniju platums"
 
 #, fuzzy
-#~| msgid "Color:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Color"
 #~ msgstr "Krāsa:"
 
 #, fuzzy
-#~| msgid "Hue"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Hue"
 #~ msgstr "Nokrāsa"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Saturation"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Increase Saturation"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Decrease Saturation"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Change font size?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Increase Luminosity"
 #~ msgstr "Mainīt fonta izmēru?"
 
 #, fuzzy
-#~| msgid "Change font size?"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Decrease Luminosity"
 #~ msgstr "Mainīt fonta izmēru?"
@@ -7622,151 +7230,126 @@ msgstr "%1"
 #~ msgstr "Sekunde"
 
 #, fuzzy
-#~| msgid "Color:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Lighter Color"
 #~ msgstr "Krāsa:"
 
 #, fuzzy
-#~| msgid "Color:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Color HSI"
 #~ msgstr "Krāsa:"
 
 #, fuzzy
-#~| msgid "Hue"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Hue HSI"
 #~ msgstr "Nokrāsa"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Saturation HSI"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Increase Saturation HSI"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Decrease Saturation HSI"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Increase Intensity"
 #~ msgstr "Mainīt atkāpi"
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Decrease Intensity"
 #~ msgstr "Mainīt atkāpi"
 
 #, fuzzy
-#~| msgid "Color:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Color HSL"
 #~ msgstr "Krāsa:"
 
 #, fuzzy
-#~| msgid "Hue"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Hue HSL"
 #~ msgstr "Nokrāsa"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Saturation HSL"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Increase Saturation HSL"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Decrease Saturation HSL"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Increase Lightness"
 #~ msgstr "Mainīt atkāpi"
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Decrease Lightness"
 #~ msgstr "Mainīt atkāpi"
 
 #, fuzzy
-#~| msgid "Color:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Color HSV"
 #~ msgstr "Krāsa:"
 
 #, fuzzy
-#~| msgid "Hue"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Hue HSV"
 #~ msgstr "Nokrāsa"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Saturation HSV"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Increase Saturation HSV"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Saturation"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Decrease Saturation HSV"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgid "Value"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Value"
 #~ msgstr "Vērtība"
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Increase Value"
 #~ msgstr "Mainīt atkāpi"
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Decrease Value"
 #~ msgstr "Mainīt atkāpi"
 
 #, fuzzy
-#~| msgid "Gray"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Grayscale"
 #~ msgstr "Pelēks"
 
 #, fuzzy
-#~| msgid " pts"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "8 Bits"
 #~ msgstr " pts"
@@ -7787,8 +7370,6 @@ msgstr "%1"
 #~ msgstr "Kopsavilkums"
 
 #, fuzzy
-#~| msgctxt "color"
-#~| msgid "DarkGreen"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Alpha Darken"
 #~ msgstr "Tumši zaļa"
@@ -7799,7 +7380,6 @@ msgstr "%1"
 #~ msgstr "Pielāgots līniju platums"
 
 #, fuzzy
-#~| msgid "Red"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Rdf"
 #~ msgstr "Sarkans"
@@ -7810,37 +7390,31 @@ msgstr "%1"
 #~ msgstr "&Ievietot:"
 
 #, fuzzy
-#~| msgid "Black"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Blank"
 #~ msgstr "Melns"
 
 #, fuzzy
-#~| msgid "Size:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Valid"
 #~ msgstr "Izmērs:"
 
 #, fuzzy
-#~| msgid "Subject:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Subject"
 #~ msgstr "Temats:"
 
 #, fuzzy
-#~| msgid "Picture"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Predicate"
 #~ msgstr "Attēls"
 
 #, fuzzy
-#~| msgid "Object"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Object"
 #~ msgstr "Objekts"
 
 #, fuzzy
-#~| msgid "Type"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Obj Type"
 #~ msgstr "Tips"
@@ -7856,7 +7430,6 @@ msgstr "%1"
 #~ msgstr "Vai tiešām vēlaties dzēst šo sagatavi?"
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "File '%1' is not readable"
 #~ msgstr "Fails %1 neeksistē."
@@ -7870,20 +7443,16 @@ msgstr "%1"
 #~ msgstr[2] "Aizvietot tekstu"
 
 #, fuzzy
-#~| msgctxt "We add the 1/2 char at the %1"
-#~| msgid "Re&place 1/2... with %1..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Replace %1 with %2?"
 #~ msgstr "Ai&zvietot 1/2... ar %1..."
 
 #, fuzzy
-#~| msgid "Completion"
 #~ msgctxt "(qtundo-format) new numbered section name"
 #~ msgid "New section %1"
 #~ msgstr "Pabeigšana"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "(qtundo-format) Underline Style"
 #~ msgid "None"
 #~ msgstr "Nav"
@@ -7904,13 +7473,11 @@ msgstr "%1"
 #~ msgstr "&Noklusētais"
 
 #, fuzzy
-#~| msgid "Recent file:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Recent:"
 #~ msgstr "Nesens fails:"
 
 #, fuzzy
-#~| msgid "More Colors..."
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Add / Remove Colors..."
 #~ msgstr "Vairāk krāsu..."
@@ -7926,13 +7493,11 @@ msgstr "%1"
 #~ msgstr "Importēt dokumentu"
 
 #, fuzzy
-#~| msgid "Generic"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Generic"
 #~ msgstr "Pamata"
 
 #, fuzzy
-#~| msgid "Date"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Date"
 #~ msgstr "Datums"
@@ -7943,13 +7508,11 @@ msgstr "%1"
 #~ msgstr "Pašreizējā sekcija"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "None"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "Modified:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "modified"
 #~ msgstr "Modificēts:"
@@ -7960,13 +7523,11 @@ msgstr "%1"
 #~ msgstr "&Noklusētais"
 
 #, fuzzy
-#~| msgid "Custom Document"
 #~ msgctxt "(qtundo-format) @info:tooltip"
 #~ msgid "Close Docker"
 #~ msgstr "Pielāgots dokuments"
 
 #, fuzzy
-#~| msgid "Custom Document"
 #~ msgctxt "(qtundo-format) @info:tooltip"
 #~ msgid "Collapse Docker"
 #~ msgstr "Pielāgots dokuments"
@@ -7977,13 +7538,11 @@ msgstr "%1"
 #~ msgstr "Ceļvedis Līnijas"
 
 #, fuzzy
-#~| msgid "General"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "General"
 #~ msgstr "Pamata"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Last saved by"
 #~ msgstr "Ielīmēt tekstu"
@@ -8039,37 +7598,31 @@ msgstr "%1"
 #~ msgstr "Mainīt reģistru"
 
 #, fuzzy
-#~| msgid "Bookmark name:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Color name:"
 #~ msgstr "Grāmatzīmes nosaukums:"
 
 #, fuzzy
-#~| msgid "Palettes"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Palette"
 #~ msgstr "Paletes"
 
 #, fuzzy
-#~| msgid "Remove Column"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Add/Remove Colors"
 #~ msgstr "Aizvākt kolonnu"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "(qtundo-format) No stroke or fill"
 #~ msgid "None"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "Change Case"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Change the filling gradient"
 #~ msgstr "Mainīt reģistru"
 
 #, fuzzy
-#~| msgid "Type:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Type:"
 #~ msgstr "Tips:"
@@ -8080,7 +7633,6 @@ msgstr "%1"
 #~ msgstr "Lini"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "(qtundo-format) No gradient spread"
 #~ msgid "None"
 #~ msgstr "Nav"
@@ -8091,67 +7643,56 @@ msgstr "%1"
 #~ msgstr "Pilsēta:"
 
 #, fuzzy
-#~| msgid "&Color:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Color stop:"
 #~ msgstr "&Krāsa:"
 
 #, fuzzy
-#~| msgid "Text"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Icon and Text"
 #~ msgstr "Teksts"
 
 #, fuzzy
-#~| msgid "Align Auto"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Bottom side"
 #~ msgstr "Automātiska izlīdzināšana"
 
 #, fuzzy
-#~| msgid "Left indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Left side"
 #~ msgstr "Kreisā atkāpe"
 
 #, fuzzy
-#~| msgid "Right indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Right side"
 #~ msgstr "Labā atkāpe"
 
 #, fuzzy
-#~| msgid "Page Layout"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Layout"
 #~ msgstr "Lappuses izkārtojums"
 
 #, fuzzy
-#~| msgid "Empty Document"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Apply to document"
 #~ msgstr "Tukšs dokuments"
 
 #, fuzzy
-#~| msgid "Left:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Left Edge:"
 #~ msgstr "Kreisais:"
 
 #, fuzzy
-#~| msgid "Right:"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Right Edge:"
 #~ msgstr "Labais:"
 
 #, fuzzy
-#~| msgid "Last Printing"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Binding Edge:"
 #~ msgstr "Pēdējo reizi drukāts"
 
 #, fuzzy
-#~| msgid "Page Size"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Edge:"
 #~ msgstr "Lappuses izmērs"
@@ -8167,19 +7708,16 @@ msgstr "%1"
 #~ msgstr "Pielāgot lappusei"
 
 #, fuzzy
-#~| msgid "Page Layout"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page Layout:"
 #~ msgstr "Lappuses izkārtojums"
 
 #, fuzzy
-#~| msgid "a spreadsheet"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Page spread"
 #~ msgstr "tabullapa"
 
 #, fuzzy
-#~| msgid "Import Document"
 #~ msgctxt "(qtundo-format) @info:tooltip"
 #~ msgid "Import resource"
 #~ msgstr "Importēt dokumentu"
@@ -8190,7 +7728,6 @@ msgstr "%1"
 #~ msgstr "Dzēst tekstu"
 
 #, fuzzy
-#~| msgid "Download"
 #~ msgctxt "(qtundo-format) @info:tooltip"
 #~ msgid "Download resource"
 #~ msgstr "Lejuplādēt"
@@ -8201,7 +7738,6 @@ msgstr "%1"
 #~ msgstr "Dzēst tekstu"
 
 #, fuzzy
-#~| msgid "Choose Filter"
 #~ msgctxt "(qtundo-format) @title:window"
 #~ msgid "Choose File to Add"
 #~ msgstr "Filtra izvēle"
@@ -8212,19 +7748,16 @@ msgstr "%1"
 #~ msgstr "Noņemt saiti"
 
 #, fuzzy
-#~| msgid "First line indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "First line indent"
 #~ msgstr "Pirmās līnijas atkāpe"
 
 #, fuzzy
-#~| msgid "Left indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Left indent"
 #~ msgstr "Kreisā atkāpe"
 
 #, fuzzy
-#~| msgid "Right indent"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Right indent"
 #~ msgstr "Labā atkāpe"
@@ -8270,7 +7803,6 @@ msgstr "%1"
 #~ msgstr "&Noklusētais"
 
 #, fuzzy
-#~| msgid "%1%"
 #~ msgctxt "(qtundo-format) @info:tooltip"
 #~ msgid "%1"
 #~ msgstr "%1%"
@@ -8286,19 +7818,16 @@ msgstr "%1"
 #~ msgstr "Pabeigšanas opcijas"
 
 #, fuzzy
-#~| msgid "Select Character"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "deselect item"
 #~ msgstr "Izvēlēties rakstzīmi"
 
 #, fuzzy
-#~| msgid "Select Character"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "select item"
 #~ msgstr "Izvēlēties rakstzīmi"
 
 #, fuzzy
-#~| msgid "%1%"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "%1%"
 #~ msgstr "%1%"
@@ -8319,25 +7848,21 @@ msgstr "%1"
 #~ msgstr "Pielāgot platumam"
 
 #, fuzzy
-#~| msgid "%1%"
 #~ msgctxt "(qtundo-format) @info:tooltip of custom triple button"
 #~ msgid "%1"
 #~ msgstr "%1%"
 
 #, fuzzy
-#~| msgid "Mid:"
 #~ msgctxt "Label for the Find text input box"
 #~ msgid "Find:"
 #~ msgstr "Vidus:"
 
 #, fuzzy
-#~| msgid "Text"
 #~ msgctxt "Next search result"
 #~ msgid "Next"
 #~ msgstr "Teksts"
 
 #, fuzzy
-#~| msgid "Preview:"
 #~ msgctxt "Previous search result"
 #~ msgid "Previous"
 #~ msgstr "Priekšskatījums:"
@@ -8363,7 +7888,6 @@ msgstr "%1"
 #~ msgstr "&Aizvietot:"
 
 #, fuzzy
-#~| msgid "No template found for: %1 "
 #~ msgctxt "Total number of matches"
 #~ msgid "1 match found"
 #~ msgid_plural "%1 matches found"
@@ -8372,43 +7896,35 @@ msgstr "%1"
 #~ msgstr[2] "Šablons priekš %1 nav atrasts"
 
 #, fuzzy
-#~| msgid "No template found for: %1 "
 #~ msgid "No matches found"
 #~ msgstr "Šablons priekš %1 nav atrasts"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgctxt "Text list-style"
 #~ msgid "None"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "Right indent"
 #~ msgid "Rightwards Arrow Bullet"
 #~ msgstr "Labā atkāpe"
 
 #, fuzzy
-#~| msgid "Title:"
 #~ msgid "Tamil"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Time:"
 #~ msgid "Tibetan"
 #~ msgstr "Laiks:"
 
 #, fuzzy
-#~| msgid "Palettes"
 #~ msgid "Open File"
 #~ msgstr "Paletes"
 
 #, fuzzy
-#~| msgid "Palettes"
 #~ msgid "Open Files"
 #~ msgstr "Paletes"
 
 #, fuzzy
-#~| msgid "Choose Filter"
 #~ msgid "Filter:"
 #~ msgstr "Filtra izvēle"
 
@@ -8417,12 +7933,10 @@ msgstr "%1"
 #~ msgstr "Lavanda"
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgid "Named"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Palettes"
 #~ msgid "Save File"
 #~ msgstr "Paletes"
 
@@ -8438,27 +7952,22 @@ msgstr "%1"
 #~ msgstr "Izmantot jauno sagatavi katru reizi startējot %1"
 
 #, fuzzy
-#~| msgid "Palettes"
 #~ msgid "Testing: OpenFile"
 #~ msgstr "Paletes"
 
 #, fuzzy
-#~| msgid "Missing Import Filter"
 #~ msgid "Testing: ImportFile"
 #~ msgstr "Trūkst importa filtrs"
 
 #, fuzzy
-#~| msgid "Missing Import Filter"
 #~ msgid "Testing: ImportFiles"
 #~ msgstr "Trūkst importa filtrs"
 
 #, fuzzy
-#~| msgid "Import Document"
 #~ msgid "Testing: Import Directory"
 #~ msgstr "Importēt dokumentu"
 
 #, fuzzy
-#~| msgid "Palettes"
 #~ msgid "Testing: SaveFile"
 #~ msgstr "Paletes"
 
@@ -8467,17 +7976,14 @@ msgstr "%1"
 #~ msgstr "Pielāgots līniju platums"
 
 #, fuzzy
-#~| msgid "Could not export file."
 #~ msgid "Could not open \"%1\" project file."
 #~ msgstr "Nevar eksportēt failu."
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgid "The database \"%1\" does not exist."
 #~ msgstr "Fails %1 neeksistē."
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgid "The database file \"%1\" does not exist."
 #~ msgstr "Fails %1 neeksistē."
 
@@ -8486,73 +7992,55 @@ msgstr "%1"
 #~ msgstr "Izveidot sagatavi"
 
 #, fuzzy
-#~| msgid "Cannot create storage"
 #~ msgid "Cannot create table without fields."
 #~ msgstr "Nevar izveidot glabātuvi"
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgid "Could not create the same table \"%1\" twice."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgid "Table \"%1\" does not exist."
 #~ msgstr "Fails %1 neeksistē."
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not load embedded object:\n"
-#~| "%1"
 #~ msgid "Could not remove object's data."
 #~ msgstr ""
 #~ "Nevar ielādēt iegulto objektu:\n"
 #~ "%1"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not uninstall this script package. You may not have sufficient "
-#~| "permissions to delete the folder \"%1\"."
 #~ msgid "Could not alter table \"%1\" using the same table as destination."
 #~ msgstr ""
 #~ "Nav iespējams atinstalēt skripta paku. Iespējams, ka jums nav tiesību "
 #~ "dzēst mapi \"%1\"."
 
 #, fuzzy
-#~| msgid "Could not read the beginning of the file."
 #~ msgid "Could not rename table \"%1\" using the same name."
 #~ msgstr "Nevar nolasīt faila sākumu."
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgid "Query \"%1\" does not exist."
 #~ msgstr "Fails %1 neeksistē."
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgid "Begin transaction failed."
 #~ msgstr "Mainīt atkāpi"
 
 #, fuzzy
-#~| msgid "This name is already used."
 #~ msgid "Transaction already started."
 #~ msgstr "Nosaukums jau ir izmantots."
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgid "Column <resource>%1</resource> does not exist in the query."
 #~ msgstr "Fails %1 neeksistē."
 
 #, fuzzy
-#~| msgid "Error while saving embedded documents"
 #~ msgctxt "Extended schema for a table: loading error"
 #~ msgid "Error while loading extended table schema."
 #~ msgstr "Kļūda saglabājot iegultos dokumentus"
 
 #, fuzzy
-#~| msgid ""
-#~| "Parsing error in %1 at line %2, column %3\n"
-#~| "Error message: %4"
 #~ msgid ""
 #~ "Error in XML data: \"%1\" in line %2, column %3.\n"
 #~ "XML data: %4"
@@ -8561,17 +8049,14 @@ msgstr "%1"
 #~ "Kļūdas paziņojums: %4"
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgid "Could not insert record because there is no master table specified."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgid "Could not delete record because there is no master table specified."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid "Unknown error"
 #~ msgid "Unknown error."
 #~ msgstr "Nezināma kļūda"
 
@@ -8581,132 +8066,106 @@ msgstr "%1"
 #~ msgstr "Datums:"
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgid "Could not set value of database property \"%1\"."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgid "Could not read database property \"%1\"."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid "Could not read the beginning of the file."
 #~ msgid "Could not read database properties."
 #~ msgstr "Nevar nolasīt faila sākumu."
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgid "Could not find database driver \"%1\"."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgid "Could not load database driver \"%1\"."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgid "Could not find service <resource>%1</resource>."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid "File not found"
 #~ msgid "Field not found"
 #~ msgstr "Fails nav atrasts"
 
 #, fuzzy
-#~| msgid "Could not create the file for saving"
 #~ msgid "Could not access the table directly using its name"
 #~ msgstr "Neizdevās izveidot failu saglabāšanai"
 
 #, fuzzy
-#~| msgid "File not found"
 #~ msgid "Table not found"
 #~ msgstr "Fails nav atrasts"
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgid "Table \"%1\" has no \"%2\" field."
 #~ msgstr "Fails %1 neeksistē."
 
 #, fuzzy
-#~| msgid "Number:"
 #~ msgid "Short Integer Number"
 #~ msgstr "Numurs:"
 
 #, fuzzy
-#~| msgid "Number:"
 #~ msgid "Integer Number"
 #~ msgstr "Numurs:"
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgid "Yes/No Value"
 #~ msgstr "Mainīt atkāpi"
 
 #, fuzzy
-#~| msgid "Date & Time"
 #~ msgid "Date and Time"
 #~ msgstr "Datums un laiks"
 
 #, fuzzy
-#~| msgid "Time:"
 #~ msgid "Time"
 #~ msgstr "Laiks:"
 
 #, fuzzy
-#~| msgid "Revision number:"
 #~ msgid "Single Precision Number"
 #~ msgstr "Revīzijas numurs:"
 
 #, fuzzy
-#~| msgid "Revision number:"
 #~ msgid "Double Precision Number"
 #~ msgstr "Revīzijas numurs:"
 
 #, fuzzy
-#~| msgid "Text"
 #~ msgid "Long Text"
 #~ msgstr "Teksts"
 
 #, fuzzy
-#~| msgid "Add Group"
 #~ msgid "Invalid Group"
 #~ msgstr "Pievienot grupu"
 
 #, fuzzy
-#~| msgid "Change Case"
 #~ msgid "Floating Point Number"
 #~ msgstr "Mainīt reģistru"
 
 #, fuzzy
-#~| msgid "Date & Time"
 #~ msgid "Date/Time"
 #~ msgstr "Datums un laiks"
 
 #, fuzzy
-#~| msgid "Internal error"
 #~ msgid "Syntax Error"
 #~ msgstr "Iekšēja kļūda"
 
 #, fuzzy
-#~| msgid "Internal error"
 #~ msgid "Syntax error."
 #~ msgstr "Iekšēja kļūda"
 
 #, fuzzy
-#~| msgid "Error!"
 #~ msgid "Error"
 #~ msgstr "Kļūda!"
 
 #, fuzzy
-#~| msgid "Internal error"
 #~ msgid "Error near \"%1\"."
 #~ msgstr "Iekšēja kļūda"
 
 #, fuzzy
-#~| msgid "Revision number:"
 #~ msgid "Server's port number"
 #~ msgstr "Revīzijas numurs:"
 
@@ -8715,22 +8174,18 @@ msgstr "%1"
 #~ msgstr "Izveidot sagatavi"
 
 #, fuzzy
-#~| msgid "Change Indent"
 #~ msgid "Test Connection"
 #~ msgstr "Mainīt atkāpi"
 
 #, fuzzy
-#~| msgid "Number:"
 #~ msgid "Number"
 #~ msgstr "Numurs:"
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgid "Name"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Object"
 #~ msgid "Object Name"
 #~ msgstr "Objekts"
 
@@ -8739,7 +8194,6 @@ msgstr "%1"
 #~ msgstr "Viegli Zaļa"
 
 #, fuzzy
-#~| msgid "Color:"
 #~ msgid "Line Color"
 #~ msgstr "Krāsa:"
 
@@ -8755,17 +8209,14 @@ msgstr "%1"
 #~ msgstr "Sekunde"
 
 #, fuzzy
-#~| msgid "Size:"
 #~ msgid "Size"
 #~ msgstr "Izmērs:"
 
 #, fuzzy
-#~| msgid "Colors"
 #~ msgid "Cross"
 #~ msgstr "Krāsas"
 
 #, fuzzy
-#~| msgid "&Style:"
 #~ msgid "Style"
 #~ msgstr "&Stils:"
 
@@ -8778,27 +8229,22 @@ msgstr "%1"
 #~ msgstr "Faila nosaukums"
 
 #, fuzzy
-#~| msgid "Comment"
 #~ msgid "Center"
 #~ msgstr "Komentārs"
 
 #, fuzzy
-#~| msgid "Left:"
 #~ msgid "Left"
 #~ msgstr "Kreisais:"
 
 #, fuzzy
-#~| msgid "Right:"
 #~ msgid "Right"
 #~ msgstr "Labais:"
 
 #, fuzzy
-#~| msgid "Vertical alignment:"
 #~ msgid "Horizontal Alignment"
 #~ msgstr "Vertikālā izlīdzināšana :"
 
 #, fuzzy
-#~| msgid "Align Auto"
 #~ msgid "Bottom"
 #~ msgstr "Automātiska izlīdzināšana"
 
@@ -8807,7 +8253,6 @@ msgstr "%1"
 #~ msgstr "&Augšā:"
 
 #, fuzzy
-#~| msgid "Vertical alignment:"
 #~ msgid "Vertical Alignment"
 #~ msgstr "Vertikālā izlīdzināšana :"
 
@@ -8816,12 +8261,10 @@ msgstr "%1"
 #~ msgstr "Ievietot saiti"
 
 #, fuzzy
-#~| msgid "&Background color:"
 #~ msgid "Background Opacity"
 #~ msgstr "&Fona krāsa:"
 
 #, fuzzy
-#~| msgid "Street:"
 #~ msgid "Stretch"
 #~ msgstr "Iela:"
 
@@ -8830,7 +8273,6 @@ msgstr "%1"
 #~ msgstr "Izmainīt Panelis Reverss"
 
 #, fuzzy
-#~| msgid "Completion"
 #~ msgid "Caption"
 #~ msgstr "Pabeigšana"
 
@@ -8839,42 +8281,34 @@ msgstr "%1"
 #~ msgstr "Lavanda"
 
 #, fuzzy
-#~| msgid "Completion"
 #~ msgid "Group Section Editor"
 #~ msgstr "Pabeigšana"
 
 #, fuzzy
-#~| msgid "Columns:"
 #~ msgid "Column:"
 #~ msgstr "Kolonnas:"
 
 #, fuzzy
-#~| msgid "Street:"
 #~ msgid "Sort:"
 #~ msgstr "Iela:"
 
 #, fuzzy
-#~| msgid "Change Shadow"
 #~ msgid "Show group header:"
 #~ msgstr "Mainīt ēnojumu"
 
 #, fuzzy
-#~| msgid "Change Shadow"
 #~ msgid "Show group footer:"
 #~ msgstr "Mainīt ēnojumu"
 
 #, fuzzy
-#~| msgid "Header"
 #~ msgid "Report Header"
 #~ msgstr "Galvene"
 
 #, fuzzy
-#~| msgid "Footer"
 #~ msgid "Report Footer"
 #~ msgstr "Kājene"
 
 #, fuzzy
-#~| msgid "Title:"
 #~ msgid "Title"
 #~ msgstr "Nosaukums:"
 
@@ -8886,28 +8320,23 @@ msgstr "%1"
 #~ msgstr "prezentācija"
 
 #, fuzzy
-#~| msgid "Page Size"
 #~ msgid "Page Unit"
 #~ msgstr "Lappuses izmērs"
 
 #, fuzzy
-#~| msgid "Scripts Manager"
 #~ msgid "Script Interpreter"
 #~ msgstr "Skriptu pārvaldītājs"
 
 #, fuzzy
-#~| msgid "Object"
 #~ msgid "Object Script"
 #~ msgstr "Objekts"
 
 #, fuzzy
-#~| msgid "%1%"
 #~ msgctxt "<data-source>: <object>"
 #~ msgid "%1: %2"
 #~ msgstr "%1%"
 
 #, fuzzy
-#~| msgid "Add..."
 #~ msgid "Edit..."
 #~ msgstr "Pievienot..."
 
@@ -8920,12 +8349,10 @@ msgstr "%1"
 #~ msgstr "Dzēst tekstu"
 
 #, fuzzy
-#~| msgid "Change Shadow"
 #~ msgid "Show report footer"
 #~ msgstr "Mainīt ēnojumu"
 
 #, fuzzy
-#~| msgid "Page Preview"
 #~ msgid "Page Header"
 #~ msgstr "Lappuses priekšskatījums"
 
@@ -8934,37 +8361,30 @@ msgstr "%1"
 #~ msgstr "Pielāgot lappusei"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgid "Even pages:"
 #~ msgstr "Ielīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Company Name"
 #~ msgid "Any pages:"
 #~ msgstr "Kompānijas nosaukums"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgid "Last page:"
 #~ msgstr "Ielīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Company Name"
 #~ msgid "Odd pages:"
 #~ msgstr "Kompānijas nosaukums"
 
 #, fuzzy
-#~| msgid "Footer"
 #~ msgid "Page Footer"
 #~ msgstr "Kājene"
 
 #, fuzzy
-#~| msgid "Completion"
 #~ msgid "Group Sections"
 #~ msgstr "Pabeigšana"
 
 #, fuzzy
-#~| msgid "Completion"
 #~ msgid "Section"
 #~ msgstr "Pabeigšana"
 
@@ -8994,7 +8414,6 @@ msgstr "%1"
 #~ msgstr "&Noklusētais"
 
 #, fuzzy
-#~| msgid "Confirm Save"
 #~ msgid "Configuration..."
 #~ msgstr "Apstiprināt saglabāšanu"
 
@@ -9003,42 +8422,34 @@ msgstr "%1"
 #~ msgstr "Noklusējuma krāsa"
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgid "Database file \"%1\" does not exist."
 #~ msgstr "Fails %1 neeksistē."
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgid "Table \"%1\" does not exist in the database."
 #~ msgstr "Fails %1 neeksistē."
 
 #, fuzzy
-#~| msgid "Could not read the package \"%1\"."
 #~ msgid "Could not compact database \"%1\"."
 #~ msgstr "Neizdevās nolasīt pakotni \"%1\"."
 
 #, fuzzy
-#~| msgid "Could not read the beginning of the file."
 #~ msgid "Could not gain exclusive access for writing the file."
 #~ msgstr "Nevar nolasīt faila sākumu."
 
 #, fuzzy
-#~| msgid "Could not load picture."
 #~ msgid "Could not close busy database."
 #~ msgstr "Nevar ielādēt attēlu."
 
 #, fuzzy
-#~| msgid "Could not export file."
 #~ msgid "Could not remove file \"%1\"."
 #~ msgstr "Nevar eksportēt failu."
 
 #, fuzzy
-#~| msgid "The file %1 does not exist."
 #~ msgid "Table \"%1\" does not exist"
 #~ msgstr "Fails %1 neeksistē."
 
 #, fuzzy
-#~| msgid "Change Shadow"
 #~ msgid "Grid Snap"
 #~ msgstr "Mainīt ēnojumu"
 
@@ -9047,22 +8458,18 @@ msgstr "%1"
 #~ msgstr "Datuma formāts"
 
 #, fuzzy
-#~| msgid "Import Document"
 #~ msgid "Testing: OpenDirectories"
 #~ msgstr "Importēt dokumentu"
 
 #, fuzzy
-#~| msgid "Import Document"
 #~ msgid "Testing: ImportDirectories"
 #~ msgstr "Importēt dokumentu"
 
 #, fuzzy
-#~| msgid "Palettes"
 #~ msgid "Testing: SaveFiles"
 #~ msgstr "Paletes"
 
 #, fuzzy
-#~| msgid "Import Document"
 #~ msgid "Import Directories"
 #~ msgstr "Importēt dokumentu"
 
@@ -9074,19 +8481,14 @@ msgstr "%1"
 #~ msgstr "Kļūda!"
 
 #, fuzzy
-#~| msgid "Completion"
 #~ msgid "Locations"
 #~ msgstr "Pabeigšana"
 
 #, fuzzy
-#~| msgid "Version"
 #~ msgid "Region"
 #~ msgstr "Versija"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not save\n"
-#~| "%1"
 #~ msgid ""
 #~ "Could not add entry\n"
 #~ "%1"
@@ -9095,9 +8497,6 @@ msgstr "%1"
 #~ "%1"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not save\n"
-#~| "%1"
 #~ msgid ""
 #~ "Could not save iCal file\n"
 #~ "%1"
@@ -9106,27 +8505,22 @@ msgstr "%1"
 #~ "%1"
 
 #, fuzzy
-#~| msgid "Completion"
 #~ msgid "&Location:"
 #~ msgstr "Pabeigšana"
 
 #, fuzzy
-#~| msgid "Street:"
 #~ msgid "&Start:"
 #~ msgstr "Iela:"
 
 #, fuzzy
-#~| msgid "Time:"
 #~ msgid "Timezone"
 #~ msgstr "Laiks:"
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgid "&Name:"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Number:"
 #~ msgid "&Phone Number:"
 #~ msgstr "Numurs:"
 
@@ -9135,7 +8529,6 @@ msgstr "%1"
 #~ msgstr "Dzēst tekstu"
 
 #, fuzzy
-#~| msgid "Document Information"
 #~ msgid "Contact Information"
 #~ msgstr "Dokumenta informācija"
 
@@ -9144,22 +8537,18 @@ msgstr "%1"
 #~ msgstr "Importēt dokumentu"
 
 #, fuzzy
-#~| msgid "E&xport..."
 #~ msgid "Export as vcard..."
 #~ msgstr "E&ksportēt..."
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgid "&Name"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Edit Path"
 #~ msgid "The Earth"
 #~ msgstr "Rediģēt ceļu"
 
 #, fuzzy
-#~| msgid "Document Information"
 #~ msgid "Location Information"
 #~ msgstr "Dokumenta informācija"
 
@@ -9175,7 +8564,6 @@ msgstr "%1"
 #~ "Vai vēlaties to pārrakstīt?"
 
 #, fuzzy
-#~| msgid "Unknown KOffice MimeType %s. Check your installation."
 #~ msgid "Unknown Calligra MimeType %1. Check your installation."
 #~ msgstr "Nezināms KOffice MIME tips %s. Pārbaudiet instalāciju."
 
@@ -9195,7 +8583,6 @@ msgstr "%1"
 #~ msgstr "Eksportēt dokumentu kā"
 
 #, fuzzy
-#~| msgid "E&xport..."
 #~ msgid "Export to PDF"
 #~ msgstr "E&ksportēt..."
 
@@ -9212,22 +8599,18 @@ msgstr "%1"
 #~ msgstr "Mainīt reģistru"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgid "Even Pages(s)"
 #~ msgstr "Ielīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Company Name"
 #~ msgid "Any Pages(s)"
 #~ msgstr "Kompānijas nosaukums"
 
 #, fuzzy
-#~| msgid "Colors"
 #~ msgid "&Close"
 #~ msgstr "Krāsas"
 
 #, fuzzy
-#~| msgid "None"
 #~ msgid "Dodge"
 #~ msgstr "Nav"
 
@@ -9236,12 +8619,10 @@ msgstr "%1"
 #~ msgstr "&Augstums:"
 
 #, fuzzy
-#~| msgid "String:"
 #~ msgid "Soft light"
 #~ msgstr "Virkne:"
 
 #, fuzzy
-#~| msgid "Change Shadow"
 #~ msgid "Show Shadow"
 #~ msgstr "Mainīt ēnojumu"
 
@@ -9250,17 +8631,14 @@ msgstr "%1"
 #~ msgstr "Viena"
 
 #, fuzzy
-#~| msgid "Shadow:"
 #~ msgid "Offset:"
 #~ msgstr "Ēnojums:"
 
 #, fuzzy
-#~| msgid "&Style:"
 #~ msgid "Style:"
 #~ msgstr "&Stils:"
 
 #, fuzzy
-#~| msgid "Insert Line Break"
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Insert Bookmark"
 #~ msgstr "Ievietot līnijas pārtraukumu"
@@ -9290,7 +8668,6 @@ msgstr "%1"
 #~ msgstr "Ievietot tekstu"
 
 #, fuzzy
-#~| msgid "Insert Line Break"
 #~ msgid "Insert Bibliography"
 #~ msgstr "Ievietot līnijas pārtraukumu"
 
@@ -9304,7 +8681,6 @@ msgstr "%1"
 #~ msgstr "&Noklusētais"
 
 #, fuzzy
-#~| msgid "&Background color:"
 #~ msgid "Background Tool"
 #~ msgstr "&Fona krāsa:"
 
@@ -9358,22 +8734,18 @@ msgstr "%1"
 #~ msgstr "&Ielādēt no adrešu grāmatiņas"
 
 #, fuzzy
-#~| msgid "Shadow:"
 #~ msgid "Shadow Angle:"
 #~ msgstr "Ēnojums:"
 
 #, fuzzy
-#~| msgid "&Shadow color:"
 #~ msgid "Shadow Color:"
 #~ msgstr "Ē&nojuma krāsa:"
 
 #, fuzzy
-#~| msgid "Vertical alignment:"
 #~ msgid "Set Horizontal Alignment"
 #~ msgstr "Vertikālā izlīdzināšana :"
 
 #, fuzzy
-#~| msgid "Change Borders"
 #~ msgid "Line Break"
 #~ msgstr "Mainīt apmales"
 
@@ -9404,7 +8776,6 @@ msgstr "%1"
 #~ msgstr "&Vertikāls"
 
 #, fuzzy
-#~| msgid "Last Printing"
 #~ msgid "Printing page %1"
 #~ msgstr "Pēdējo reizi drukāts"
 
@@ -9413,7 +8784,6 @@ msgstr "%1"
 #~ msgstr "Datuma formāts"
 
 #, fuzzy
-#~| msgid "I&mport..."
 #~ msgid "Import"
 #~ msgstr "I&mportēt..."
 
@@ -9422,7 +8792,6 @@ msgstr "%1"
 #~ msgstr "Vilnītis"
 
 #, fuzzy
-#~| msgid "Company Name"
 #~ msgid "Copy Opacy"
 #~ msgstr "Kompānijas nosaukums"
 
@@ -9445,17 +8814,14 @@ msgstr "%1"
 #~ msgstr "Ievietot saiti"
 
 #, fuzzy
-#~| msgid "Time:"
 #~ msgid "Pie"
 #~ msgstr "Laiks:"
 
 #, fuzzy
-#~| msgid "Version"
 #~ msgid "Ring"
 #~ msgstr "Versija"
 
 #, fuzzy
-#~| msgid "Color:"
 #~ msgid "Polar"
 #~ msgstr "Krāsa:"
 
@@ -9464,17 +8830,14 @@ msgstr "%1"
 #~ msgstr "Datums"
 
 #, fuzzy
-#~| msgid "Space"
 #~ msgid "Stacked"
 #~ msgstr "Space"
 
 #, fuzzy
-#~| msgid "Recent file:"
 #~ msgid "Percent"
 #~ msgstr "Nesens fails:"
 
 #, fuzzy
-#~| msgid "Bookmark name:"
 #~ msgid "Color Scheme"
 #~ msgstr "Grāmatzīmes nosaukums:"
 
@@ -9487,7 +8850,6 @@ msgstr "%1"
 #~ msgstr "Sekunde"
 
 #, fuzzy
-#~| msgid "a chart"
 #~ msgid "Chart"
 #~ msgstr "diagramma"
 
@@ -9496,17 +8858,14 @@ msgstr "%1"
 #~ msgstr "Noklusējuma krāsa"
 
 #, fuzzy
-#~| msgid "Custom"
 #~ msgid "Out"
 #~ msgstr "Pielāgots"
 
 #, fuzzy
-#~| msgid "Paste Text"
 #~ msgid "Paste Slides"
 #~ msgstr "Ielīmēt tekstu"
 
 #, fuzzy
-#~| msgid "Insert Line Break"
 #~ msgid "Insert Linebreak"
 #~ msgstr "Ievietot līnijas pārtraukumu"
 

@@ -2247,46 +2247,43 @@ msgstr "Heç qanday"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space between the cell border and its content"
-msgstr ""
+msgstr "Katakça çegarasi va uning tarkibi orasidagi oraliq"
 
 #: dialogs/TableCellsWidget.cpp:60
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgctxt "@label"
 msgid "Background:"
-msgstr "Orqa fon"
+msgstr "Orqa fon:"
 
 #: dialogs/TableCellsWidget.cpp:65
-#, fuzzy, kde-format
-#| msgid "Align Left"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align to top"
-msgstr "Çapga tekislaş"
+msgstr "Yuqoriga tekislaş"
 
 #: dialogs/TableCellsWidget.cpp:66
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Center vertically"
-msgstr ""
+msgstr "Vertikal markazlaş"
 
 #: dialogs/TableCellsWidget.cpp:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Align to bottom"
-msgstr ""
+msgstr "Pastga tekislaş"
 
 #: dialogs/TableCellsWidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Alignment:"
+#, kde-format
 msgctxt "@label"
 msgid "Vertical alignment:"
-msgstr "Tekislaş:"
+msgstr "Vertikal tekislaş:"
 
 #: dialogs/TableCellsWidget.cpp:80
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Padding:"
-msgstr ""
+msgstr "Içki oraliq:"
 
 #: dialogs/TableDialog.cpp:14
 #, kde-format
@@ -2336,65 +2333,61 @@ msgid "Fit to available surrounding"
 msgstr "Mavjud atrofga moslaş"
 
 #: dialogs/TableGeometryWidget.cpp:54
-#, fuzzy, kde-format
-#| msgid "Automatic Numbering:"
+#, kde-format
 msgctxt "@item:valuesuffix table size"
 msgid "Automatic"
-msgstr "Avtomatik raqamlaş:"
+msgstr "Avtomatik"
 
 #: dialogs/TableGeometryWidget.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Width of the table"
-msgstr ""
+msgstr "Jadval kengligi"
 
 #: dialogs/TableGeometryWidget.cpp:67
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space above the table"
-msgstr ""
+msgstr "Jadval ustidagi oraliq"
 
 #: dialogs/TableGeometryWidget.cpp:68
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space below the table"
-msgstr ""
+msgstr "Jadval ostidagi oraliq"
 
 #: dialogs/TableGeometryWidget.cpp:69
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Width of the selected columns"
-msgstr ""
+msgstr "Tanlangan ustunlarning kengligi"
 
 #: dialogs/TableGeometryWidget.cpp:70
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Minimum height of the selected rows"
-msgstr ""
+msgstr "Tanlangan satrlarning eng kiçik balandligi"
 
 #: dialogs/TableGeometryWidget.cpp:75
 #, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Full width"
-msgstr ""
+msgstr "Töliq kenglik"
 
 #: dialogs/TableGeometryWidget.cpp:76
 #, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Percentage"
-msgstr ""
+msgstr "Foiz"
 
 #: dialogs/TableGeometryWidget.cpp:77
-#, fuzzy, kde-format
-#| msgctxt "Line spacing type"
-#| msgid "Fixed"
+#, kde-format
 msgctxt "@item:inlistbox table width"
 msgid "Fixed"
 msgstr "Qatʼiy"
 
 #: dialogs/TableGeometryWidget.cpp:79
-#, fuzzy, kde-format
-#| msgid " %"
+#, kde-format
 msgctxt "@item:valuesuffix percent"
 msgid " %"
 msgstr " %"
@@ -2403,39 +2396,34 @@ msgstr " %"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Width of the table, as a share of the text area"
-msgstr ""
+msgstr "Matn maydoniga nisbatan jadval kengligi"
 
 #: dialogs/TableGeometryWidget.cpp:86
-#, fuzzy, kde-format
-#| msgid "Width"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Width:"
-msgstr "Kenglik"
+msgstr "Kenglik:"
 
 #: dialogs/TableGeometryWidget.cpp:91
-#, fuzzy, kde-format
-#| msgid "Insert a table into the document."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Align table to the left"
-msgstr "Hujjatga jadval qöşiş."
+msgstr "Jadvalni çapga tekislaş"
 
 #: dialogs/TableGeometryWidget.cpp:92
-#, fuzzy, kde-format
-#| msgctxt "Text alignment"
-#| msgid "Centered"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Center table"
-msgstr "Markazda"
+msgstr "Jadvalni markazlaş"
 
 #: dialogs/TableGeometryWidget.cpp:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Align table to the right"
-msgstr ""
+msgstr "Jadvalni öngga tekislaş"
 
 #: dialogs/TableGeometryWidget.cpp:105
-#, fuzzy, kde-format
-#| msgid "Alignment:"
+#, kde-format
 msgctxt "@label"
 msgid "Alignment:"
 msgstr "Tekislaş:"
@@ -2444,33 +2432,28 @@ msgstr "Tekislaş:"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing above:"
-msgstr ""
+msgstr "Yuqoridagi oraliq:"
 
 #: dialogs/TableGeometryWidget.cpp:108
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacing below:"
-msgstr ""
+msgstr "Pastdagi oraliq:"
 
 #: dialogs/TableGeometryWidget.cpp:116
-#, fuzzy, kde-format
-#| msgid "Fixed column width:"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Column width:"
-msgstr "Belgilangan ustun eni:"
+msgstr "Ustun kengligi:"
 
 #: dialogs/TableGeometryWidget.cpp:117
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Row Height"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Row height:"
-msgstr "Satr balandligini moslaştiriş"
+msgstr "Satr balandligi:"
 
 #: dialogs/TableGeometryWidget.cpp:244
-#, fuzzy, kde-format
-#| msgctxt "Name of the style"
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Nomi:"
@@ -2479,31 +2462,31 @@ msgstr "Nomi:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow table to split across pages"
-msgstr ""
+msgstr "Jadvalni sahifalar böylab bölişga ruxsat beriş"
 
 #: dialogs/TableLayoutWidget.cpp:26
 #, kde-format
 msgctxt "@option:check"
 msgid "Keep row on one page"
-msgstr ""
+msgstr "Satrni bir sahifada saqlaş"
 
 #: dialogs/TableLayoutWidget.cpp:27
 #, kde-format
 msgctxt "@option:check"
 msgid "Start table on a new page"
-msgstr ""
+msgstr "Jadvalni yangi sahifadan boşlaş"
 
 #: dialogs/TableLayoutWidget.cpp:31
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Rows at the top of the table that are repeated on each page"
-msgstr ""
+msgstr "Jadvalning yuqori qismidagi har bir sahifada takrorlanadigan satrlar"
 
 #: dialogs/TableLayoutWidget.cpp:32
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Heading rows:"
-msgstr ""
+msgstr "Sarlavha satrlari:"
 
 #: dialogs/TableOfContentsConfigure.cpp:61
 #, kde-format
@@ -2621,123 +2604,121 @@ msgstr "Mundarija"
 #, kde-format
 msgctxt "table style"
 msgid "Minimal"
-msgstr ""
+msgstr "Minimal"
 
 #: dialogs/TableStyleWidget.cpp:142
 #, kde-format
 msgctxt "table style"
 msgid "Invoice"
-msgstr ""
+msgstr "Hisob-faktura"
 
 #: dialogs/TableStyleWidget.cpp:156
 #, kde-format
 msgctxt "table style"
 msgid "Grid"
-msgstr ""
+msgstr "Tör"
 
 #: dialogs/TableStyleWidget.cpp:158
 #, kde-format
 msgctxt "table style"
 msgid "Blue"
-msgstr ""
+msgstr "Kök"
 
 #: dialogs/TableStyleWidget.cpp:159
 #, kde-format
 msgctxt "table style"
 msgid "Green"
-msgstr ""
+msgstr "Yaşil"
 
 #: dialogs/TableStyleWidget.cpp:160
 #, kde-format
 msgctxt "table style"
 msgid "Orange"
-msgstr ""
+msgstr "Töq sariq"
 
 #: dialogs/TableStyleWidget.cpp:161
 #, kde-format
 msgctxt "table style"
 msgid "Gray"
-msgstr ""
+msgstr "Kulrang"
 
 #: dialogs/TableStyleWidget.cpp:162
 #, kde-format
 msgctxt "table style"
 msgid "Navy"
-msgstr ""
+msgstr "Töq kök"
 
 #: dialogs/TableStyleWidget.cpp:163
 #, kde-format
 msgctxt "table style"
 msgid "Olive"
-msgstr ""
+msgstr "Zaytun"
 
 #: dialogs/TableStyleWidget.cpp:164
 #, kde-format
 msgctxt "table style"
 msgid "Yellow"
-msgstr ""
+msgstr "Sariq"
 
 #: dialogs/TableStyleWidget.cpp:165
 #, kde-format
 msgctxt "table style"
 msgid "Ledger"
-msgstr ""
+msgstr "Hisob kitobi"
 
 #: dialogs/TableStyleWidget.cpp:166
 #, kde-format
 msgctxt "table style"
 msgid "Rose"
-msgstr ""
+msgstr "Atirgul"
 
 #: dialogs/TableStyleWidget.cpp:397
-#, fuzzy, kde-format
-#| msgid "Table Title"
+#, kde-format
 msgctxt "@label"
 msgid "Table style"
-msgstr "Jadval sarlavhasi"
+msgstr "Jadval uslubi"
 
 #: dialogs/TableStyleWidget.cpp:402
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Header row"
-msgstr ""
+msgstr "Sarlavha satri"
 
 #: dialogs/TableStyleWidget.cpp:403
 #, kde-format
 msgctxt "@option:check table style"
 msgid "First column"
-msgstr ""
+msgstr "Birinçi ustun"
 
 #: dialogs/TableStyleWidget.cpp:404
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Total row"
-msgstr ""
+msgstr "Jami satri"
 
 #: dialogs/TableStyleWidget.cpp:405
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Last column"
-msgstr ""
+msgstr "Oxirgi ustun"
 
 #: dialogs/TableStyleWidget.cpp:406
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Banded rows"
-msgstr ""
+msgstr "Yöl-yöl satrlar"
 
 #: dialogs/TableStyleWidget.cpp:407
 #, kde-format
 msgctxt "@option:check table style"
 msgid "Banded columns"
-msgstr ""
+msgstr "Yöl-yöl ustunlar"
 
 #: dialogs/TableStyleWidget.cpp:460
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox table style"
 msgid "None"
-msgstr "Heç qanday"
+msgstr "Yöq"
 
 #: ReferencesTool.cpp:116
 #, kde-format
@@ -2922,22 +2903,19 @@ msgid "Review"
 msgstr "Taqriz"
 
 #: TableTool.cpp:36
-#, fuzzy, kde-format
-#| msgid "Columns and rows"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Rows, Columns and Borders"
-msgstr "Ustunlar va satrlar"
+msgstr "Satrlar, ustunlar va çegaralar"
 
 #: TableTool.cpp:40
-#, fuzzy, kde-format
-#| msgid "Page"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Pages"
-msgstr "Sahifa"
+msgstr "Sahifalar"
 
 #: TableTool.cpp:53
-#, fuzzy, kde-format
-#| msgid "Style"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Style"
 msgstr "Uslub"
@@ -2946,25 +2924,22 @@ msgstr "Uslub"
 #, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Geometry"
-msgstr ""
+msgstr "Geometriya"
 
 #: TableTool.cpp:61
-#, fuzzy, kde-format
-#| msgid "Merge Cells"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Cells"
-msgstr "Katakçalarni birlaştiriş"
+msgstr "Katakçalar"
 
 #: TableTool.cpp:75
-#, fuzzy, kde-format
-#| msgid "Position"
+#, kde-format
 msgctxt "@title:group table sidebar"
 msgid "Protection"
-msgstr "Örni"
+msgstr "Himoya"
 
 #: TableTool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Table"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Table"
 msgstr "Jadval"
@@ -3201,8 +3176,7 @@ msgid "Insert a table into the document."
 msgstr "Hujjatga jadval qöşiş."
 
 #: TextTool.cpp:423
-#, fuzzy, kde-format
-#| msgid "Insert Row Above"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Row Above"
 msgstr "Yuqoriga satr qöşiş"
@@ -3213,8 +3187,7 @@ msgid "Insert Row Above"
 msgstr "Yuqoriga satr qöşiş"
 
 #: TextTool.cpp:428
-#, fuzzy, kde-format
-#| msgid "Insert Row Below"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Row Below"
 msgstr "Pastga satr qöşiş"
@@ -3225,8 +3198,7 @@ msgid "Insert Row Below"
 msgstr "Pastga satr qöşiş"
 
 #: TextTool.cpp:433
-#, fuzzy, kde-format
-#| msgid "Insert Column Left"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Column Left"
 msgstr "Çapga ustun qöşiş"
@@ -3237,8 +3209,7 @@ msgid "Insert Column Left"
 msgstr "Çapga ustun qöşiş"
 
 #: TextTool.cpp:438
-#, fuzzy, kde-format
-#| msgid "Insert Column Right"
+#, kde-format
 msgctxt "@action"
 msgid "Insert Column Right"
 msgstr "Öngga ustun qöşiş"
@@ -3249,8 +3220,7 @@ msgid "Insert Column Right"
 msgstr "Öngga ustun qöşiş"
 
 #: TextTool.cpp:443
-#, fuzzy, kde-format
-#| msgid "Delete Column"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Column"
 msgstr "Ustunni öçiriş"
@@ -3261,8 +3231,7 @@ msgid "Delete Column"
 msgstr "Ustunni öçiriş"
 
 #: TextTool.cpp:448
-#, fuzzy, kde-format
-#| msgid "Delete Row"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Row"
 msgstr "Satrni öçiriş"
@@ -3283,56 +3252,53 @@ msgid "Split Cells"
 msgstr "Katakçalarni böliş"
 
 #: TextTool.cpp:461
-#, fuzzy, kde-format
-#| msgid "Merge Cells"
+#, kde-format
 msgctxt "@action"
 msgid "Protect Cells"
-msgstr "Katakçalarni birlaştiriş"
+msgstr "Katakçalarni himoya qiliş"
 
 #: TextTool.cpp:463
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prevent the selected cells from being edited"
-msgstr ""
+msgstr "Tanlangan katakçalarni tahrirlaşni taqiqlaş"
 
 #: TextTool.cpp:470
-#, fuzzy, kde-format
-#| msgid "Insert Table"
+#, kde-format
 msgctxt "@action"
 msgid "Protect Table"
-msgstr "Jadval qöyiş"
+msgstr "Jadvalni himoya qiliş"
 
 #: TextTool.cpp:472
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prevent rows and columns from being added, removed or resized"
 msgstr ""
+"Satrlar va ustunlarni qöşiş, olib taşlaş yoki ölçamini özgartirişni taqiqlaş"
 
 #: TextTool.cpp:479
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action"
 msgid "Delete Table"
-msgstr "Öçiriş"
+msgstr "Jadvalni öçiriş"
 
 #: TextTool.cpp:486
 #, kde-format
 msgctxt "@action"
 msgid "Distribute Columns Evenly"
-msgstr ""
+msgstr "Ustunlarni teng taqsimlaş"
 
 #: TextTool.cpp:494
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgctxt "@action"
 msgid "Cell Background"
-msgstr "Orqa fon"
+msgstr "Katakça orqa foni"
 
 #: TextTool.cpp:495
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Fill the selected cells with a color"
-msgstr ""
+msgstr "Tanlangan katakçalarni rang bilan töldiriş"
 
 #: TextTool.cpp:520
 #, kde-format

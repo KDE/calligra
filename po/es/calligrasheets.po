@@ -5,7 +5,7 @@
 # SPDX-FileCopyrightText: 2002-2006 Juan Manuel Garcia Molina <juanma@superiodico.net>
 # SPDX-FileCopyrightText: 2007, 2009-2010 Enrique Matias Sanchez (Quique) <cronopios@gmail.com>
 # SPDX-FileCopyrightText: 2007-2008 Jaime Robles <jaime@kde.org>
-# SPDX-FileCopyrightText: 2008, 2015-2018, 2022-2024, 2026 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2008, 2015-2018, 2022-2024 Eloy Cuadra <ecuadra@eloihr.net>
 # SPDX-FileCopyrightText: 2009 Cristina Yenyxe Gonzalez Garcia <the.blue.valkyrie@gmail.com>
 # SPDX-FileCopyrightText: 2011-2015 Raul Gonzalez <raulgf83@gmail.com>
 # SPDX-FileCopyrightText: 2015-2017, 2024-2026 Sofía Priego <spriego@darksylvania.net>
@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: calligrasheets\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-19 19:00+0100\n"
+"PO-Revision-Date: 2026-12-26 22:39+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -9054,10 +9054,9 @@ msgid "Sort indices (optional)"
 msgstr "Ordenar índices (opcional)"
 
 #: functions/reference.xml:458
-#, fuzzy, kde-format
-#| msgid "Sorted (optional)"
+#, kde-format
 msgid "Sort orders (optional)"
-msgstr "Ordenado (opcional)"
+msgstr "Criterios de ordenación (opcional)"
 
 #: functions/reference.xml:459
 #, kde-format
@@ -9070,6 +9069,9 @@ msgid ""
 "Sorts rows by default. Set the last argument to TRUE to sort columns. Sort "
 "order is 1 for ascending and -1 for descending."
 msgstr ""
+"Ordenar filas de forma predeterminada. Defina el último argumento a TRUE "
+"para ordenar las columnas. El orden es 1 para ascendente y -1 para "
+"descendente."
 
 #: functions/reference.xml:462
 #, kde-format
@@ -9077,10 +9079,9 @@ msgid "SORT(array; sort index; sort order; by column)"
 msgstr "SORT(array; índice de ordenación; criterio de ordenación; por columna)"
 
 #: functions/reference.xml:470
-#, fuzzy, kde-format
-#| msgid "Sorted by"
+#, kde-format
 msgid "Sort key"
-msgstr "Ordenado por"
+msgstr "Clave de ordenación"
 
 #: functions/reference.xml:471
 #, kde-format
@@ -9141,11 +9142,13 @@ msgid ""
 "Returns the values of an array in a single row. The ignore argument can be 1 "
 "for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Devuelve los valores de un array en una única fila. El argumento «ignorar» "
+"puede ser 1 para celdas vacías, 2 para errores o 3 para ambos."
 
 #: functions/reference.xml:498
 #, kde-format
 msgid "TOROW(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOROW(array; ignorar; explorar por columna)"
 
 #: functions/reference.xml:509
 #, kde-format
@@ -9153,11 +9156,13 @@ msgid ""
 "Returns the values of an array in a single column. The ignore argument can "
 "be 1 for blank cells, 2 for errors, or 3 for both."
 msgstr ""
+"Devuelve los valores de un array en una única columna. El argumento "
+"«ignorar» puede ser 1 para celdas vacías, 2 para errores o 3 para ambos."
 
 #: functions/reference.xml:510
 #, kde-format
 msgid "TOCOL(array; ignore; scan by column)"
-msgstr ""
+msgstr "TOCOL(array; ignorar; explorar por columna)"
 
 #: functions/reference.xml:522
 #, kde-format
@@ -9165,11 +9170,15 @@ msgid ""
 "Returns the one-based position of a match in a single row or column. The "
 "optional modes control what counts as a match and how the array is searched."
 msgstr ""
+"Devuelve la posición basada en 1 de una coincidencia en una única fila o "
+"columna. Los modos opcionales controlan lo que cuenta como coincidencia y "
+"cómo se busca el array."
 
 #: functions/reference.xml:523
 #, kde-format
 msgid "XMATCH(value; lookup array; match mode; search mode)"
 msgstr ""
+"XMATCH(valor; array de búsqueda; modo de coincidencia; modo de búsqueda)"
 
 #: functions/statistical.xml:5
 #, kde-format
@@ -13046,6 +13055,8 @@ msgid ""
 "Splits text into an array using column delimiters, row delimiters, or both. "
 "Ragged rows are padded with #N/A by default."
 msgstr ""
+"Divide un texto en una array usando delimitadores de columnas, de filas o "
+"ambos. Las filas irregulares se rellenan con «#N/D» de forma predeterminada."
 
 #: functions/text.xml:859
 #, kde-format
@@ -13053,6 +13064,8 @@ msgid ""
 "TEXTSPLIT(text; column delimiter; row delimiter; ignore empty; match mode; "
 "pad with)"
 msgstr ""
+"TEXTSPLIT(texto; delimitador de columnas; delimitador de filas; ignorar "
+"vacíos; modo de coincidencia; rellenar con)"
 
 #: functions/trig.xml:4
 #, kde-format
@@ -14820,24 +14833,24 @@ msgid "Area is too large."
 msgstr "El área es demasiado grande."
 
 #: part/PivotTableTool.cpp:44
-#, fuzzy, kde-format
-#| msgid "Selects all cells in the current sheet"
+#, kde-format
 msgctxt "Pivot table tool prompt"
 msgid "Select a cell in a pivot table."
-msgstr "Selecciona todas las celdas de la hoja actual"
+msgstr "Seleccione una celda de una tabla dinámica."
 
 #: part/PivotTableTool.cpp:48
 #, kde-format
 msgctxt "Pivot table sidebar message"
 msgid "Editing and refreshing imported pivot tables is currently unavailable."
 msgstr ""
+"En la actualidad no se pueden editar ni actualizar las tablas dinámicas "
+"importadas."
 
 #: part/PivotTableTool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Source string"
+#, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Source"
-msgstr "Cadena de origen"
+msgstr "Origen"
 
 #: part/PivotTableTool.cpp:79
 #, kde-format
@@ -14879,7 +14892,7 @@ msgstr "Eliminar"
 #, kde-format
 msgctxt "Pivot table sidebar heading"
 msgid "Grand Totals"
-msgstr ""
+msgstr "Sumas totales"
 
 #: part/PivotTableTool.cpp:107
 #, kde-format
@@ -14894,11 +14907,10 @@ msgid "Columns"
 msgstr "Columnas"
 
 #: part/PivotTableTool.cpp:114
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table sidebar button"
 msgid "Refresh Pivot Table"
-msgstr "Crear tablas dinámicas"
+msgstr "Actualizar tabla dinámica"
 
 #: part/PivotTableTool.cpp:209 ui/actions/Pivot.cpp:90
 #, kde-format
@@ -14952,26 +14964,28 @@ msgstr "Campo:"
 #, kde-format
 msgctxt "Pivot measure dialog label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "Resumir por:"
 
 #: part/PivotTableTool.cpp:354 ui/actions/Pivot.cpp:38 ui/actions/Pivot.cpp:193
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table could not be calculated. Check its source range."
 msgstr ""
+"No se puede calcular la tabla dinámica. Compruebe su intervalo de origen."
 
 #: part/PivotTableTool.cpp:361 ui/actions/Pivot.cpp:43
 #, kde-format
 msgctxt "Pivot table error"
 msgid "The pivot table overlaps other cells, merged cells, or protected data."
 msgstr ""
+"La tabla dinámica se solapa con otras celdas, celdas fusionadas o datos "
+"protegidos."
 
 #: part/PivotTableTool.cpp:411
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Spreadsheet tool"
 msgid "Pivot Table"
-msgstr "Tablas &dinámicas…"
+msgstr "Tabla dinámica"
 
 #: part/PrintJob.cpp:88
 #, kde-format
@@ -18061,18 +18075,16 @@ msgid "Inserts a cell from the clipboard into the spreadsheet"
 msgstr "Inserta una celda desde el portapapeles en la hoja de cálculo"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Create Pivot Table"
-msgstr "Crear tablas dinámicas"
+msgstr "Crear tabla dinámica"
 
 #: ui/actions/Pivot.cpp:53
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Pivot table dialog title"
 msgid "Edit Pivot Table"
-msgstr "Crear tablas dinámicas"
+msgstr "Editar tabla dinámica"
 
 #: ui/actions/Pivot.cpp:58
 #, kde-format
@@ -18120,81 +18132,75 @@ msgstr "Campo de valor:"
 #, kde-format
 msgctxt "Pivot configuration label"
 msgid "Summarize by:"
-msgstr ""
+msgstr "Resumir por:"
 
 #: ui/actions/Pivot.cpp:126
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Select a source range with a header row and at least one data row."
 msgstr ""
+"Seleccione un intervalo de origen con una fila de encabezado y al menos una "
+"fila de datos."
 
 #: ui/actions/Pivot.cpp:134
 #, kde-format
 msgctxt "Pivot table error"
 msgid "Choose a single cell outside an existing pivot table."
-msgstr ""
+msgstr "Escoja una única celda fuera de una tabla dinámica existente."
 
 #: ui/actions/Pivot.cpp:149 ui/actions/Pivot.cpp:158
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Create Pivot Table…"
-msgstr "Crear tablas dinámicas"
+msgstr "Crear tabla dinámica…"
 
 #: ui/actions/Pivot.cpp:149
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Create or edit a pivot table"
-msgstr "Crear tablas dinámicas"
+msgstr "Crear o editar una tabla dinámica"
 
 #: ui/actions/Pivot.cpp:157
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Edit Pivot Table…"
-msgstr "Crear tablas dinámicas"
+msgstr "Editar tabla dinámica…"
 
 #: ui/actions/Pivot.cpp:172
 #, kde-format
 msgctxt "Pivot table error"
 msgid "A pivot sheet cannot be added to a protected workbook."
 msgstr ""
+"Una hoja dinámica no se puede añadir a un cuaderno de trabajo protegido."
 
 #: ui/actions/Pivot.cpp:197
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Default pivot result sheet name"
 msgid "Pivot Table"
-msgstr "Tablas &dinámicas…"
+msgstr "Tabla dinámica"
 
 #: ui/actions/Pivot.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Pivot Tables..."
+#, kde-format
 msgctxt "Numbered pivot result sheet name"
 msgid "Pivot Table %1"
-msgstr "Tablas &dinámicas…"
+msgstr "Tabla dinámica %1"
 
 #: ui/actions/Pivot.cpp:208
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Create Pivot Table"
-msgstr "Crear tablas dinámicas"
+msgstr "Crear tabla dinámica"
 
 #: ui/actions/Pivot.cpp:216
-#, fuzzy, kde-format
-#| msgid "Create Pivot Tables"
+#, kde-format
 msgctxt "Data menu action"
 msgid "Refresh Pivot Table"
-msgstr "Crear tablas dinámicas"
+msgstr "Actualizar tabla dinámica"
 
 #: ui/actions/Pivot.cpp:218
-#, fuzzy, kde-format
-#| msgid "Recalculate the value of every cell in the current worksheet"
+#, kde-format
 msgctxt "Data action tooltip"
 msgid "Recalculate the pivot table from its source range"
-msgstr "Recalcular el valor de cada celda de la hoja de trabajo actual"
+msgstr "Recalcular la tabla dinámica a partir de su intervalo de origen"
 
 #: ui/actions/SelectAll.cpp:20
 #, kde-format
@@ -18930,11 +18936,9 @@ msgid "Remove Named Area"
 msgstr "Eliminar área con nombre"
 
 #: ui/commands/PivotTableCommand.cpp:23
-#, fuzzy
-#| msgid "Create Pivot Tables"
 msgctxt "(qtundo-format) Undo action"
 msgid "Update Pivot Table"
-msgstr "Crear tablas dinámicas"
+msgstr "Actualizar tabla dinámica"
 
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"

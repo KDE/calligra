@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2014-07-02 23:21+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -2771,9 +2771,9 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Wegdoon"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
-#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
-#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:91
+#: text/KoTextEditor_undo.cpp:187 text/KoTextEditor_undo.cpp:225
+#: text/KoTextEditor_undo.cpp:256 text/KoTextEditor_undo.cpp:306
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Text"
@@ -2848,14 +2848,14 @@ msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "Form ümnömen"
 
-#: text/commands/ResizeTableCommand.cpp:27
+#: text/commands/ResizeTableCommand.cpp:25
 #, fuzzy
 #| msgid "Insert Column Right"
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Striep rechterhand infögen"
 
-#: text/commands/ResizeTableCommand.cpp:29
+#: text/commands/ResizeTableCommand.cpp:27
 #, fuzzy
 #| msgid "Insert Column Right"
 msgctxt "(qtundo-format)"
@@ -3305,7 +3305,7 @@ msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "Formaat"
 
-#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+#: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 #, fuzzy
 #| msgid "Format"
 msgctxt "(qtundo-format)"

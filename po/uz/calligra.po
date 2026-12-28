@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -2655,9 +2655,9 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "Öçiriş"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
-#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
-#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:91
+#: text/KoTextEditor_undo.cpp:187 text/KoTextEditor_undo.cpp:225
+#: text/KoTextEditor_undo.cpp:256 text/KoTextEditor_undo.cpp:306
 msgctxt "(qtundo-format)"
 msgid "Text"
 msgstr "Matn"
@@ -2722,12 +2722,12 @@ msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "Bölim nomini özgantiriş"
 
-#: text/commands/ResizeTableCommand.cpp:27
+#: text/commands/ResizeTableCommand.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "Ustun enini moslaştiriş"
 
-#: text/commands/ResizeTableCommand.cpp:29
+#: text/commands/ResizeTableCommand.cpp:27
 msgctxt "(qtundo-format)"
 msgid "Adjust Row Height"
 msgstr "Satr balandligini moslaştiriş"
@@ -2743,12 +2743,9 @@ msgid "Split sections endings"
 msgstr "Bölimlar tugaşini ajratiş"
 
 #: text/commands/SplitTableCellCommand.cpp:13
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Split Cell"
-msgstr "Katakçalarni böliş"
+msgstr "Katakçani böliş"
 
 #: text/commands/TextPasteCommand.cpp:33
 msgctxt "(qtundo-format)"
@@ -2887,114 +2884,79 @@ msgid "Split Cells"
 msgstr "Katakçalarni böliş"
 
 #: text/KoTextEditor.cpp:1179
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Set Shadow"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Heading Rows"
-msgstr "Soyani belgilaş"
+msgstr "Sarlavha qatorlarini belgilaş"
 
 #: text/KoTextEditor.cpp:1192
 msgctxt "(qtundo-format) Table undo action"
 msgid "Allow Table to Split"
-msgstr ""
+msgstr "Jadvalni bölişga ruxsat beriş"
 
 #: text/KoTextEditor.cpp:1214
 msgctxt "(qtundo-format) Table undo action"
 msgid "Keep Rows Together"
-msgstr ""
+msgstr "Qatorlarni birga saqlaş"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Table"
-msgstr "Jadval qöyiş"
+msgstr "Jadvalni himoya qiliş"
 
 #: text/KoTextEditor.cpp:1225
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Insert Table"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Table"
-msgstr "Jadval qöyiş"
+msgstr "Jadval himoyasini olib taşlaş"
 
 #: text/KoTextEditor.cpp:1245
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Shape Properties"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Properties"
-msgstr "Şakl xossalari"
+msgstr "Jadval xossalari"
 
 #: text/KoTextEditor.cpp:1328
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Column Width"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Column Width"
-msgstr "Ustun enini moslaştiriş"
+msgstr "Ustun kengligini belgilaş"
 
 #: text/KoTextEditor.cpp:1350
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Adjust Row Height"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Set Row Height"
-msgstr "Satr balandligini moslaştiriş"
+msgstr "Qator balandligini belgilaş"
 
 #: text/KoTextEditor.cpp:1367
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Distribute shapes"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Distribute Columns"
-msgstr "Şakllarni taqsimlaş"
+msgstr "Ustunlarni taqsimlaş"
 
 #: text/KoTextEditor.cpp:1396
-#, fuzzy
-#| msgid "Page Background"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Background"
-msgstr "Sahifa orqa foni"
+msgstr "Katakça orqa foni"
 
 #: text/KoTextEditor.cpp:1407
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Alignment"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Alignment"
-msgstr "Tekislaşni özgantiriş"
+msgstr "Katakça tekislanişi"
 
 #: text/KoTextEditor.cpp:1414
 msgctxt "(qtundo-format) Table undo action"
 msgid "Cell Padding"
-msgstr ""
+msgstr "Katakça içki oraliği"
 
 #: text/KoTextEditor.cpp:1487
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Change Styles"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Table Style"
-msgstr "Uslublarni özgantiriş"
+msgstr "Jadval uslubi"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Merge Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Protect Cells"
-msgstr "Katakçalarni birlaştiriş"
+msgstr "Katakçalarni himoya qiliş"
 
 #: text/KoTextEditor.cpp:1546
-#, fuzzy
-#| msgctxt "(qtundo-format)"
-#| msgid "Split Cells"
 msgctxt "(qtundo-format) Table undo action"
 msgid "Unprotect Cells"
-msgstr "Katakçalarni böliş"
+msgstr "Katakçalar himoyasini olib taşlaş"
 
 #: text/KoTextEditor.cpp:1576
 msgctxt "(qtundo-format)"
@@ -3119,7 +3081,7 @@ msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "Sanani körinişi"
 
-#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+#: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 msgctxt "(qtundo-format)"
 msgid "Format"
 msgstr "Format qiliş"
@@ -3771,12 +3733,10 @@ msgid "Gradient"
 msgstr "Gradient"
 
 #: widgets/KoFillConfigWidget.cpp:179
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Paste Image"
+#, kde-format
 msgctxt "@info:tooltip Page fill using a tiled image"
 msgid "Image"
-msgstr "Tasvirni qöyiş"
+msgstr "Rasm"
 
 #: widgets/KoFillConfigWidget.cpp:179
 #, kde-format

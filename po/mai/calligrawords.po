@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kword\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2009-04-22 00:20+0530\n"
 "Last-Translator: Sangeeta Kumari <sangeeta09@gmail.com>\n"
 "Language-Team: Maithili <maithili.sf.net>\n"
@@ -1407,47 +1407,47 @@ msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "संगीता कुमारी"
 
-#: part/KWDocument.cpp:483
+#: part/KWDocument.cpp:489
 #, kde-format
 msgid "Copy"
 msgstr "कापी करू"
 
-#: part/KWDocument.cpp:533 part/KWStatusBar.cpp:154
+#: part/KWDocument.cpp:539 part/KWStatusBar.cpp:154
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Standard"
 msgid "Standard"
 msgstr "मानक"
 
-#: part/KWDocument.cpp:539
+#: part/KWDocument.cpp:545
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Document Title"
 msgid "Document Title"
 msgstr "दस्ताबेज शीर्षक"
 
-#: part/KWDocument.cpp:546
+#: part/KWDocument.cpp:552
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Header 1"
 msgid "Head 1"
 msgstr "हेडर 1"
 
-#: part/KWDocument.cpp:552
+#: part/KWDocument.cpp:558
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Header 2"
 msgid "Head 2"
 msgstr "हेडर 2"
 
-#: part/KWDocument.cpp:558
+#: part/KWDocument.cpp:564
 #, fuzzy, kde-format
 #| msgctxt "Style name"
 #| msgid "Header 3"
 msgid "Head 3"
 msgstr "हेडर 3"
 
-#: part/KWDocument.cpp:564
+#: part/KWDocument.cpp:570
 #, kde-format
 msgid "Bullet List"
 msgstr ""

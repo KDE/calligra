@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:59+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2007-08-23 12:35+0330\n"
 "Last-Translator: Nazanin Kazemi <kazemi@itland.ir>\n"
 "Language-Team: Persian <kde-i18n-fa@kde.org>\n"
@@ -2955,9 +2955,9 @@ msgctxt "(qtundo-format)"
 msgid "Delete"
 msgstr "حذف"
 
-#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:87
-#: text/KoTextEditor_undo.cpp:173 text/KoTextEditor_undo.cpp:211
-#: text/KoTextEditor_undo.cpp:242 text/KoTextEditor_undo.cpp:292
+#: text/commands/DeleteCommand.cpp:484 text/KoTextEditor_undo.cpp:91
+#: text/KoTextEditor_undo.cpp:187 text/KoTextEditor_undo.cpp:225
+#: text/KoTextEditor_undo.cpp:256 text/KoTextEditor_undo.cpp:306
 #, fuzzy
 #| msgid "Text"
 msgctxt "(qtundo-format)"
@@ -3048,14 +3048,14 @@ msgctxt "(qtundo-format)"
 msgid "Rename Section"
 msgstr "ایجاد شکلها"
 
-#: text/commands/ResizeTableCommand.cpp:27
+#: text/commands/ResizeTableCommand.cpp:25
 #, fuzzy
 #| msgid "Custom Line Width"
 msgctxt "(qtundo-format)"
 msgid "Adjust Column Width"
 msgstr "عرض خط سفارشی"
 
-#: text/commands/ResizeTableCommand.cpp:29
+#: text/commands/ResizeTableCommand.cpp:27
 #, fuzzy
 #| msgid "Custom Line Width"
 msgctxt "(qtundo-format)"
@@ -3503,7 +3503,7 @@ msgctxt "(qtundo-format)"
 msgid "Formatting"
 msgstr "قالب"
 
-#: text/KoTextEditor_p.h:159 text/KoTextEditor_p.h:200
+#: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 #, fuzzy
 #| msgid "Format"
 msgctxt "(qtundo-format)"
