@@ -114,7 +114,7 @@
     <p xml:lang="it">Calligra Stage è un'applicazione per presentazioni tanto facile da utilizzare quanto è flessibile. Puoi creare facilmente presentazioni che contengono un'ampia varietà di elementi, dalla grafica al testo, dai grafici alle immagini. Calligra Stage è espandibile tramite un sistema di estensioni, per cui è semplice aggiungere nuovi effetti o anche nuovi modi di gestire le tue presentazioni. Grazie all'integrazione con Calligra, tutta la potenza e la flessibilità degli elementi di Calligra sono disponibili in Stage.</p>
     <p xml:lang="ka">Calligra Stage ადვილი, მაგრამ მოქნილი პრეზენტაციის აპლიკაციაა. მისი გამოყენებით ადვილად შეგიძლიათ შექმნათ პრეზენტაცია მრავალი ელემენტის გამოყენებით - გრაფიკიდან, ტექსტიდან, გრაფიკებიდან და გამოსახულებებიდან. Calligra Stage გაფართოებადია დამატებების სისტემით, ასე რომ მასში ახალი ეფექტების და შემცველობის ელემენტების დამატება ძალიან ადვილია. იმის გამო, რომ ის ჩაშენებულია Calligra-ში, ყველა მისი ფუნქციონალი ასევე ხელმისაწვდომია Stage-შიც.</p>
     <p xml:lang="ko">Caligra 스테이지는 사용하기 쉽지만 여전히 탄력적인 프레젠테이션 앱입니다. 그래픽에서 텍스트, 차트에서 이미지에 이르기까지 다양한 요소가 들어 있는 프레젠테이션을 쉽게 만들 수 있습니다. Caligra 스테이지는 플러그인 시스템을 통해 확장 가능하므로 새로운 효과, 새로운 컨텐츠 요소 또는 프레젠테이션을 관리하는 새로운 방법을 쉽게 추가할 수 있습니다. Caligra와의 통합으로 인해 Caligra 콘텐츠 요소의 모든 기능과 유연성을 스테이지에서 사용할 수 있습니다.</p>
-    <p xml:lang="lv">„Calligra Stage“ ir viegli lietojama un vienlaicīgi elastīga prezentāciju programma. Varat viegli veidot prezentācijas ar plašu dažādu elementu klāstu — no grafikas līdz tekstam un no diagrammām līdz attēliem. „Calligra Stage“ varat paplašināt ar spraudņu sistēmu, kas atvieglo jaunu efektu, satura elementu vai pat prezentāciju pārvaldīšanas veidu pievienošanu. Tā kā „Stage“ ir integrēta „Calligra“ programmatūrā, tad tā satur visus jaudīgos un pielāgojamos „Calligra“ satura elementus.</p>
+    <p xml:lang="lv">„Calligra Stage“ ir viegli lietojama un vienlaicīgi elastīga prezentāciju lietotne. Varat viegli veidot prezentācijas ar plašu dažādu elementu klāstu — no grafikas līdz tekstam un no diagrammām līdz attēliem. „Calligra Stage“ varat paplašināt ar spraudņu sistēmu, kas atvieglo jaunu efektu, satura elementu vai pat prezentāciju pārvaldīšanas veidu pievienošanu. Tā kā „Stage“ ir integrēta „Calligra“ programmatūrā, tad tā satur visus jaudīgos un pielāgojamos „Calligra“ satura elementus.</p>
     <p xml:lang="nl">Calligra Stage is een gemakkelijk te gebruiken maar toch flexibele toepassing voor presentaties. U kunt gemakkelijk presentaties maken met een rijke variatie van elementen, van grafische tot tekst, van grafieken tot afbeeldingen. Calligra Stage is uit te breiden met een systeem van plug-ins, zodat het gemakkelijk is om nieuwe effecten toe te voegen, nieuwe soorten inhoud of zelfs nieuwe manieren van het beheren van uw presentatie. Vanwege de integratie met Calligra, is alle kracht en flexibiliteit van de inhoudselementen van Calligra beschikbaar in Stage.</p>
     <p xml:lang="pl">Scena Calligra jest łatwym w użyciu, a zarazem elastycznym programem do prezentowania. Można łatwo tworzyć prezentację zawierające bogatą różnorodność elementów, od grafiki do tekstu, od wykresów do obrazów. Scena Calligra jest rozszerzalna przez system wtyczek, tak że można łatwo dodać nowe efekty, nowe elementy lub nawet nowe sposoby na zarządzanie prezentacją. Ze względów na powiązanie z Calligrą, cała moc i elastyczność elementów Calligry jest dostępna również dla Sceny.</p>
     <p xml:lang="pt">O Calligra Stage é uma aplicação de apresentações simples de usar, mas também bastante flexível. Poderá criar facilmente apresentações que contêm uma grande variedade de elementos, desde gráficos a texto, assim como de gráficos a imagens. O Calligra Stage é modular através de um sistema de 'plugins', pelo que é fácil adicionar novos efeitos, elementos de conteúdo ou até novas formas de gerir a sua apresentação. Devido à integração com o Calligra, todo o poder e flexibilidade dos elementos de conteúdo do Calligra estão disponíveis no Stage.</p>
@@ -422,6 +422,7 @@
           <li xml:lang="he">התאימות מול תקן OpenDocument 1.4 השתפרה</li>
           <li xml:lang="it">Migliora la compatibilità con lo standard OpenDocument 1.4.</li>
           <li xml:lang="ka">გაუმჯობესდა სტანდარტთან OpenDocument 1.4.</li>
+          <li xml:lang="lv">Uzlabota saderība ar OpenDocument 1.4 standartu.</li>
           <li xml:lang="nl">Verbeter de compatibiliteit met de OpenDocument 1.4-standaard.</li>
           <li xml:lang="pt-BR">Melhoria da compatibilidade com o padrão OpenDocument 1.4.</li>
           <li xml:lang="ru">Улучшена совместимость со стандартом OpenDocument 1.4.</li>
@@ -442,6 +443,7 @@
           <li xml:lang="es">Restaurar la protección por contraseña en las propiedades del documento y admitir el cifrado AES-256 para archivos de OpenDocument.</li>
           <li xml:lang="it">Ripristina la protezione tramite password nelle Proprietà del documento e aggiunge il supporto per la cifratura AES-256 per i file OpenDocument.</li>
           <li xml:lang="ka">პაროლით დაცვის აღდგენა დოკუმენტის თვისებების ფანჯარაში და AES-256 დაშიფვრის მხარდაჭერა OpenDocument-ის ფაილებისთვის.</li>
+          <li xml:lang="lv">Atjaunota aizsardzība ar paroli dokumenta īpašībās un AES-256 šifrēšanas atbalsts OpenDocument datnēm.</li>
           <li xml:lang="nl">Herstel wachtwoordbeveiliging in documenteigenschappen en voeg ondersteuning toe voor AES-256-versleuteling voor OpenDocument-bestanden.</li>
           <li xml:lang="pt-BR">Restauração da proteção por senha nas Propriedades do Documento e suporte à criptografia AES-256 para arquivos OpenDocument.</li>
           <li xml:lang="ru">В свойства документа возвращена защита паролем, добавлена поддержка шифрования AES-256 для файлов OpenDocument.</li>
@@ -462,6 +464,7 @@
           <li xml:lang="es">Corregir la selección de tipos de letra y preservar las familias de tipos de letra cuando se cargan estilos y se formatea texto.</li>
           <li xml:lang="it">Corregge la selezione dei caratteri e preserva le famiglie di caratteri durante il caricamento degli stili e la formattazione del testo.</li>
           <li xml:lang="ka">გასწორდა ფონის არჩევანი და ფონის ოჯახების შენარჩუნება სტილების ჩატვირთვისას და ტექსტის დაფორმატებისას.</li>
+          <li xml:lang="lv">Izlabota fontu izvēle; fontu saimes tiek saglabātas, ielādējot stilus un formatējot tekstu.</li>
           <li xml:lang="nl">Corrigeer de lettertypeselectie en behoud lettertypefamilies bij het laden van stijlen en het opmaken van tekst.</li>
           <li xml:lang="pt-BR">Correção da seleção de fontes e preservação das famílias de fontes ao carregar estilos e formatar texto.</li>
           <li xml:lang="ru">Исправлен выбор шрифта; при загрузке стилей и форматировании текста гарнитуры шрифтов больше не теряются.</li>
@@ -482,6 +485,7 @@
           <li xml:lang="es">Mejorar deshacer y rehacer cuando se mueven puntos de ruta y puntos de control.</li>
           <li xml:lang="it">Migliora le funzioni di annullamento e ripristino durante lo spostamento di punti del tracciato e punti di controllo.</li>
           <li xml:lang="ka">გაუმჯობესდა ბოლო ბრძანებების გაუქმება და გამეორება ბილიკისა და საკონტროლო წერტილების გადატანისას.</li>
+          <li xml:lang="lv">Uzlabota atsaukšana un atkārtošana, pārvietojot ceļa punktus un vadības punktus.</li>
           <li xml:lang="nl">Verbeter het ongedaan maken en opnieuw uitvoeren bij het verplaatsen van padpunten en controlepunten.</li>
           <li xml:lang="pt-BR">Melhoria das funções de desfazer e refazer ao mover pontos de caminho e pontos de controle.</li>
           <li xml:lang="ru">Улучшены отмена и повтор действий при перемещении точек контура и управляющих точек.</li>
@@ -503,6 +507,7 @@
           <li xml:lang="he">תוקנו זליגות זיכרון בהנפשות שקופיות ועריכת מסמכים.</li>
           <li xml:lang="it">Corregge le perdite di memoria nelle animazioni delle diapositive e nella modifica dei documenti.</li>
           <li xml:lang="ka">გასწორდა მეხსიერების გაჟონვები სლაიდის ანიმაციებში და დოკუმენტის ჩასწორებისას.</li>
+          <li xml:lang="lv">Izlabotas atmiņas noplūdes slaidu animācijās un dokumentu rediģēšanā.</li>
           <li xml:lang="nl">Los geheugenlekken op in dia-animaties en documentbewerking.</li>
           <li xml:lang="pt-BR">Correção de vazamentos de memória em animações de slides e na edição de documentos.</li>
           <li xml:lang="ru">Исправлены утечки памяти в анимации слайдов и при редактировании документов.</li>
@@ -556,7 +561,7 @@
         <p xml:lang="he">המהדורה הזאת מוסיפה תמיכה ב־flatpak לחבילת כלי המשרד Calligra. מכילה גם תיקונים גרפיים קטנים לרשימת השקופיות ומתקנת את התצוגה המקדימה האוטומטית של ההנפשות.</p>
         <p xml:lang="it">Questa versione aggiunge il supporto flatpak alla suite Calligra Office. Contiene anche alcune piccole modifiche grafiche all'elenco delle diapositive e corregge l'anteprima automatica delle animazioni.</p>
         <p xml:lang="ka">ეს ვერსია Calligra-ის საოფისე პაკეტს flatpak-ის მხარდაჭერას ამატებს. ის ასევე შეიცავს რამდენიმე პატარა გრაფიკულ ცვლილებას სლაიდების სიაში და გასწორდა ანიმაციების ავტომატური მინიატურა.</p>
-        <p xml:lang="lv">Šī relīze „Calligra Office“ svītai pievienot „Flatpak“ atbalstu. Tāpat arī tā satur nelielas grafiskas izmaiņas slaidu sarakstam un labo animāciju automātisko priekšskatījumu.</p>
+        <p xml:lang="lv">Šī relīze „Calligra Office“ komplektam pievieno „Flatpak“ atbalstu. Tā satur arī nelielas grafiskas izmaiņas slaidu sarakstā un labo animāciju automātisko priekšskatījumu.</p>
         <p xml:lang="nl">Deze uitgave voegt ondersteuning van Flatpak toe aan de Calligra kantoorsuite. Het bevat ook enkele kleine grafische wijzigingen in de dia-lijst en lost het probleem op met de automatische preview van de animaties.</p>
         <p xml:lang="pt-BR">Esta versão adiciona suporte a Flatpak ao pacote Calligra Office. Ela também inclui algumas pequenas alterações gráficas na lista de slides e corrige a pré-visualização automática das animações.</p>
         <p xml:lang="ru">В этом выпуске добавлена поддержка Flatpak для офисного пакета Calligra. Кроме того, выпуск содержит небольшие графические изменения списка слайдов и исправляет автоматический предварительный просмотр анимации.</p>
@@ -588,7 +593,7 @@
         <p xml:lang="he">השינויים המשמעותיים ביותר ב־Calligra הם המעבר המלא ל־Qt6 ו־KF6, לרבות מתיחת פנים משמעותית של ממשק המשתמש.</p>
         <p xml:lang="it">Le modifiche più significative riguardano la transizione completa di Calligra a Qt6 e KF6, nonché una revisione radicale della sua interfaccia utente.</p>
         <p xml:lang="ka">ყველაზე მნიშვნელოვანი ცვლილება ისაა, რომ Calligra ახლა სრულადაა გადატანილი Qt6-ზე და KF6-ზე, ინტერფეისის ძირეული ცვლილების ჩათვლით.</p>
-        <p xml:lang="lv">Nozīmīgākās izmaiņas ir tas, ka „Calligra“ tagad pilnībā izmanto „Qt6“ un KF6, kā arī ir pilnīgi pārstrādāta programmas saskarne.</p>
+        <p xml:lang="lv">Nozīmīgākās izmaiņas ir tas, ka „Calligra“ tagad pilnībā izmanto „Qt6“ un KF6, kā arī ir pilnīgi pārstrādāta lietotnes saskarne.</p>
         <p xml:lang="nl">De belangrijkste wijzigingen zijn dat Calligra volledig is overgezet naar Qt6 en KF6, samen met een belangrijke herziening van zijn gebruikersinterface.</p>
         <p xml:lang="pt-BR">As mudanças mais significativas são a transição completa do Calligra para Qt6 e KF6, juntamente com uma grande reformulação de sua interface de usuário.</p>
         <p xml:lang="ru">Наиболее значительные изменения: полный перевод Calligra на Qt6 и KF6, а также масштабная переработка пользовательского интерфейса.</p>
@@ -615,7 +620,7 @@
         <p xml:lang="he">„במה” לא השתנתה מעבר לעיצוב סרגל הצד מחדש. חלונית העצה לשקופיות נתמכת מעתה גם ב־Wayland.</p>
         <p xml:lang="it">Stage non ha subito grandi cambiamenti, a parte la riprogettazione della barra laterale. Anche i suggerimenti per le diapositive sono ora compatibili con Wayland.</p>
         <p xml:lang="ka">Stage არ შეცვლილა, თუ გვერდითა პანელის დიზაინის ცვლილებას არ ჩავთვლით. სლაიდების მინიშნებები ახლა თავსებადია Wayland-თან.</p>
-        <p xml:lang="lv">„Stage“ nesaskārās ar plašām izmaiņām, neskaitot jaunu sānu joslas dizainu. Slaidu paskaidres tagad ir saderīgas arī ar „Wayland“.</p>
+        <p xml:lang="lv">„Stage“ nav īpaši mainījies, neskaitot sānu joslas jauno dizainu. Slaidu paskaidres tagad ir saderīgas arī ar „Wayland“.</p>
         <p xml:lang="nl">Stage is, afgezien van het herontwerp van de zijbalk, niet echt veranderd. De tekstballon voor de dia's is nu ook compatibel met Wayland.</p>
         <p xml:lang="pt-BR">O Stage não mudou muito além da reformulação da barra lateral. As dicas de ferramentas para os slides agora também são compatíveis com Wayland.</p>
         <p xml:lang="ru">В Calligra Stage нет существенных изменений (не считая переработки боковой панели). Всплывающая подсказка для слайдов теперь совместима с Wayland.</p>

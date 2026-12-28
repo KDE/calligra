@@ -68,7 +68,7 @@
   <summary xml:lang="ja">スプレッドシート</summary>
   <summary xml:lang="ka">ელექტრონული ცხრილი</summary>
   <summary xml:lang="ko">스프레드시트</summary>
-  <summary xml:lang="lv">Izklājlapas</summary>
+  <summary xml:lang="lv">Izklājlapa</summary>
   <summary xml:lang="nl">Rekenblad</summary>
   <summary xml:lang="pl">Arkusz kalkulacyjny</summary>
   <summary xml:lang="pt">Folha de Cálculo</summary>
@@ -330,7 +330,7 @@
       <li xml:lang="ja">使い慣れた環境での操作</li>
       <li xml:lang="ka">იმუშავეთ ნაცნობ გარემოში</li>
       <li xml:lang="ko">익숙한 환경에서 작업</li>
-      <li xml:lang="lv">Darbs pazīstamā vidē.</li>
+      <li xml:lang="lv">Darbs pazīstamā vidē</li>
       <li xml:lang="nl">Werk in een bekende omgeving</li>
       <li xml:lang="pl">Praca w znajomym środowisku</li>
       <li xml:lang="pt">Funciona num ambiente familiar</li>
@@ -383,6 +383,7 @@
           <li xml:lang="es">Mejorar la compatibilidad con hojas de cálculo de LibreOffice añadiendo compatibilidad con FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY y SEQUENCE, y extendiendo XLOOKUP.</li>
           <li xml:lang="it">Migliora la compatibilità con i fogli di calcolo di LibreOffice aggiungendo il supporto per FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY e SEQUENCE, ed estendi XLOOKUP.</li>
           <li xml:lang="ka">გაუმჯობესდა LibreOffice-ის ელცხრილებთან თავსებადობა FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY, SEQUENCE და XLOOKUP-ის გაფართოების დამატებით.</li>
+          <li xml:lang="lv">Uzlabota saderība ar LibreOffice izklājlapām, pievienojot atbalstu FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY un SEQUENCE, un paplašināta XLOOKUP.</li>
           <li xml:lang="nl">Verbeter de compatibiliteit met LibreOffice-rekenbladen door ondersteuning toe te voegen voor FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY en SEQUENCE, en breid XLOOKUP uit.</li>
           <li xml:lang="pt-BR">Melhoria da compatibilidade com planilhas do LibreOffice adicionando suporte a FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY e SEQUENCE, e ampliando o suporte ao XLOOKUP.</li>
           <li xml:lang="ru">Улучшена совместимость с электронными таблицами LibreOffice: добавлена поддержка FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY и SEQUENCE, расширены возможности XLOOKUP.</li>
@@ -393,6 +394,7 @@
           <li xml:lang="sr-ijekavianlatin">Poboljšana saglasnost sa tabelarnim proračunima LibreOfficea dodavanjem podrške za FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY i SEQUENCE, i proširena funkcija XLOOKUP.</li>
           <li xml:lang="tr">FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY ve SEQUENCE işlevleri için destek eklenerek ve XLOOKUP genişletilerek LibreOffice hesap tabloları ile uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено сумісність з електронними таблицями LibreOffice додаванням підтримки FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY і SEQUENCE, а також розширенням XLOOKUP.</li>
+          <li xml:lang="uz">FILTER, SORT, SORTBY, UNIQUE, LET, LAMBDA, XMATCH, TEXTSPLIT, TOROW, TOCOL, RANDARRAY va SEQUENCE funksiyalarini qöllab-quvvatlaşni qöşiş hamda XLOOKUP funksiyasini kengaytiriş orqali LibreOffice elektron jadvallari bilan moslikni yaxşilaş.</li>
         </ul>
       </description>
     </release>
@@ -407,6 +409,7 @@
           <li xml:lang="es">Mejorar la compatibilidad con OpenDocument 1.4 y permitir la apertura de hojas de cálculo planas de OpenDocument (FODS).</li>
           <li xml:lang="it">Migliora la compatibilità con OpenDocument 1.4 e aggiunge il supporto per l'apertura di fogli di calcolo OpenDocument in formato flat (FODS).</li>
           <li xml:lang="ka">გაუმჯობესდა OpenDocument 1.4-თან თავსებადობა და დაემატა ბრტყელი OpenDocument-ის ელცხრილების (FODS) მხარდაჭერა.</li>
+          <li xml:lang="lv">Uzlabota OpenDocument 1.4 saderība un pievienots atbalsts plakano OpenDocument izklājlapu (FODS) atvēršanai.</li>
           <li xml:lang="nl">Verbeter de compatibiliteit met OpenDocument 1.4 en voeg ondersteuning toe voor het openen van 'platte' OpenDocument-rekenbladen (FODS).</li>
           <li xml:lang="pt-BR">Melhoria da compatibilidade com o OpenDocument 1.4 e adição do suporte para a abertura de planilhas OpenDocument em formato plano (FODS).</li>
           <li xml:lang="ru">Улучшена совместимость с OpenDocument 1.4, добавлена поддержка открытия электронных таблиц OpenDocument в одном XML-файле (FODS).</li>
@@ -427,6 +430,7 @@
           <li xml:lang="es">Expandir la compatibilidad de funciones de hoja de cálculo, incluidas LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC y YIELD, así como mejorar la compatibilidad con LibreOffice.</li>
           <li xml:lang="it">Amplia il supporto per le funzioni dei fogli di calcolo, incluse LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC e YIELD, e migliora la compatibilità con LibreOffice.</li>
           <li xml:lang="ka">გაფართოვდა ელცხრილის ფუნქციების მხარდაჭერა LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC და YIELD-ის ჩათვლით და გაუმჯობესდა LibreOffice-სთან თავსებადობა.</li>
+          <li xml:lang="lv">Paplašināts izklājlapu funkciju atbalsts, tostarp LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC un YIELD, un uzlabota saderība ar LibreOffice.</li>
           <li xml:lang="nl">Breid de ondersteuning voor rekenbladfuncties uit – waaronder LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC en YIELD – en verbeter de compatibiliteit met LibreOffice.</li>
           <li xml:lang="pt-BR">Ampliação do suporte a funções de planilha, incluindo LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC e YIELD, e melhoria da compatibilidade com o LibreOffice.</li>
           <li xml:lang="ru">Расширена поддержка функций электронных таблиц, в том числе LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC и YIELD, улучшена совместимость с LibreOffice.</li>
@@ -447,6 +451,7 @@
           <li xml:lang="es">Corregir la evaluación de fórmulas, la importación de matrices, los cálculos de matrices y el recálculo de fórmulas dependientes. Mejorar el rendimiento de los cálculos y prevenir fallos de la aplicación, bucles infinitos y división por cero en funciones financieras.</li>
           <li xml:lang="it">Corregge la valutazione delle formule, l'importazione di matrici, i calcoli su array e il ricalcolo delle formule dipendenti. Migliora le prestazioni di calcolo e prevenire arresti anomali, cicli infiniti e divisioni per zero nelle funzioni finanziarie.</li>
           <li xml:lang="ka">გასწორდა ფორმულის გამოთვლა, მატრიცის შემოტანა, მასივის გამოთვლა და დამოკიდებული ფორმულების თავიდან გამოთვლა. გაუმჯობესდა გამოთვლის წარმადობა და პროგრამის ავარიული დასრულების თავიდან არიდება, უსასრულო ციკლები და ნულზე გაყოფა ფინანსურ ფუნქციებში.</li>
+          <li xml:lang="lv">Izlabota formulu izvērtēšana, matricu imports, masīvu aprēķini un atkarīgo formulu pārrēķināšana. Uzlabota aprēķinu veiktspēja un novērstas avārijas, bezgalīgi cikli un dalīšana ar nulli finanšu funkcijās.</li>
           <li xml:lang="nl">Corrigeer de evaluatie van formules, het importeren van matrices, berekeningen met arrays en de herberekening van afhankelijke formules. Verbeter de rekenprestaties en voorkom crashes, oneindige lussen en delingen door nul in financiële functies.</li>
           <li xml:lang="pt-BR">Correção da avaliação de fórmulas, a importação de matrizes, os cálculos com arrays e o recálculo de fórmulas dependentes. Melhoria do desempenho dos cálculos e evitar travamentos, loops infinitos e divisões por zero em funções financeiras.</li>
           <li xml:lang="ru">Исправлены вычисление формул, импорт матриц, расчёты с массивами и пересчёт зависимых формул. Ускорены вычисления, устранены аварийные завершения, бесконечные циклы и деление на ноль в финансовых функциях.</li>
@@ -467,6 +472,7 @@
           <li xml:lang="es">Restaurar la protección por contraseña en las propiedades del documento y admitir el cifrado AES-256 para archivos de OpenDocument.</li>
           <li xml:lang="it">Ripristina la protezione tramite password nelle Proprietà del documento e aggiunge il supporto per la cifratura AES-256 per i file OpenDocument.</li>
           <li xml:lang="ka">პაროლით დაცვის აღდგენა დოკუმენტის თვისებების ფანჯარაში და AES-256 დაშიფვრის მხარდაჭერა OpenDocument-ის ფაილებისთვის.</li>
+          <li xml:lang="lv">Atjaunota aizsardzība ar paroli dokumenta īpašībās un AES-256 šifrēšanas atbalsts OpenDocument datnēm.</li>
           <li xml:lang="nl">Herstel wachtwoordbeveiliging in documenteigenschappen en voeg ondersteuning toe voor AES-256-versleuteling voor OpenDocument-bestanden.</li>
           <li xml:lang="pt-BR">Restauração da proteção por senha nas Propriedades do Documento e suporte à criptografia AES-256 para arquivos OpenDocument.</li>
           <li xml:lang="ru">В свойства документа возвращена защита паролем, добавлена поддержка шифрования AES-256 для файлов OpenDocument.</li>
@@ -487,6 +493,7 @@
           <li xml:lang="es">Corregir fugas de memoria cuando se editan documentos y se trabaja con formas.</li>
           <li xml:lang="it">Corregge le perdite di memoria durante la modifica di documenti e il lavoro con le forme.</li>
           <li xml:lang="ka">გასწორდა მეხსიერების გაჟონვა დოკუმენტების ჩასწორებისას და მოხაზულობებთან მუშაობისას.</li>
+          <li xml:lang="lv">Izlabotas atmiņas noplūdes, rediģējot dokumentus un strādājot ar objektiem.</li>
           <li xml:lang="nl">Los geheugenlekken op die optreden bij het bewerken van documenten en het werken met vormen.</li>
           <li xml:lang="pt-BR">Correção de vazamentos de memória ao editar documentos e trabalhar com formas.</li>
           <li xml:lang="ru">Исправлены утечки памяти при редактировании документов и работе с фигурами.</li>
@@ -541,7 +548,7 @@
         <p xml:lang="ia">Iste version adde supporto de flatpak al suite de Calligra Office</p>
         <p xml:lang="it">Questa versione aggiunge il supporto flatpak alla suite Calligra Office.</p>
         <p xml:lang="ka">ეს ვერსია ამატებს flatpak-ის მხარდაჭერა საოფისე პაკეტში Calligra.</p>
-        <p xml:lang="lv">Šī relīze „Calligra Office“ svītai pievienot „Flatpak“ atbalstu.</p>
+        <p xml:lang="lv">Šī relīze „Calligra Office“ komplektam pievieno „Flatpak“ atbalstu.</p>
         <p xml:lang="nl">Deze uitgave voegt ondersteuning voor flatpak toe aan de Calligra kantoorsuite.</p>
         <p xml:lang="pt-BR">Esta versão adiciona suporte ao Flatpak ao pacote Calligra Office.</p>
         <p xml:lang="ru">В этом выпуске добавлена поддержка Flatpak для офисного пакета Calligra.</p>
@@ -573,7 +580,7 @@
         <p xml:lang="he">השינויים המשמעותיים ביותר ב־Calligra הם המעבר המלא ל־Qt6 ו־KF6, לרבות מתיחת פנים משמעותית של ממשק המשתמש.</p>
         <p xml:lang="it">Le modifiche più significative riguardano la transizione completa di Calligra a Qt6 e KF6, nonché una revisione radicale della sua interfaccia utente.</p>
         <p xml:lang="ka">ყველაზე მნიშვნელოვანი ცვლილება ისაა, რომ Calligra ახლა სრულადაა გადატანილი Qt6-ზე და KF6-ზე, ინტერფეისის ძირეული ცვლილების ჩათვლით.</p>
-        <p xml:lang="lv">Nozīmīgākās izmaiņas ir tas, ka „Calligra“ tagad pilnībā izmanto „Qt6“ un KF6, kā arī ir pilnīgi pārstrādāta programmas saskarne.</p>
+        <p xml:lang="lv">Nozīmīgākās izmaiņas ir tas, ka „Calligra“ tagad pilnībā izmanto „Qt6“ un KF6, kā arī ir pilnīgi pārstrādāta lietotnes saskarne.</p>
         <p xml:lang="nl">De belangrijkste wijzigingen zijn dat Calligra volledig is overgezet naar Qt6 en KF6, samen met een belangrijke herziening van zijn gebruikersinterface.</p>
         <p xml:lang="pt-BR">As mudanças mais significativas são a transição completa do Calligra para Qt6 e KF6, juntamente com uma grande reformulação de sua interface de usuário.</p>
         <p xml:lang="ru">Наиболее значительные изменения: полный перевод Calligra на Qt6 и KF6, а также масштабная переработка пользовательского интерфейса.</p>
@@ -600,7 +607,7 @@
         <p xml:lang="he">כחלק מההסבה ל־Qt6, „גיליונות” איבדה את מערכת הסקריפטים שלה שמבוססת על תשתית Kross שאינה מתעדכנת יותר. השינוי החזותי המובהק הוא שעורך התאים הועבר ממעגן שמוצב מימין לתצוגת גיליון הנתונים כברירת מחדל לווידג׳ט רגיל למעלה. זה דורש פחות מקום שמעתה ניתן לפנות אותו לטובת גיליון הנתונים.</p>
         <p xml:lang="it">Con parte della conversione a Qt6, Sheets ha perso il suo sistema di scripting basato sul framework Kross, ormai non più supportato. Visivamente, un cambiamento notevole è che l'editor di celle è passato da un'area di aggancio posizionata in modo predefinito a sinistra della vista del foglio di calcolo a un normale oggetto nella parte alta. Questo occupa molto meno spazio, che può essere utilizzato dal foglio di calcolo.</p>
         <p xml:lang="ka">როგორც Qt6-ზე გადატანის ნაწილი, Sheets-მა დაკარგა თავისი სკრიტინგის სისტემა, რომელიც ყურადღებამიუქცეველ Kross ბიბლიოთეკაზე იყო დაფუძნებული. ვიზუალურად შესამჩნევი თვისება ისაა, რომ უჯრედის რედაქტორი გადატანილია ელცხრილის მარცხენა მხარეს არსებული პანელიდან ზედა მხარეს ნორმალურ ვიჯეტში. ამას ნაკლები ადგილი მიაქვს, რომელიც, შეგიძლიათ, ელცხრილისთვის გამოიყენოთ.</p>
-        <p xml:lang="lv">Kā daļa no „Qt6“ porta, „Sheets“ ir zaudējis skriptēšanas sistēmu, kuras pamatā bija vairs neuzturētais „Kross“ satvars. Starp vizuāli redzamajām izmaiņām jāmin tad, ka šūnu redaktors ir pārvietots no dokota lodziņa izklājlapas skata kreisajā pusē pēc noklusējuma ir normālu logdaļu augšpusē. Tādējādi tas izklājlapā aizņem daudz mazāk vietas.</p>
+        <p xml:lang="lv">Pārejot uz „Qt6“, „Sheets“ zaudēja skriptēšanas sistēmu, kuras pamatā bija vairs neuzturētais „Kross“ ietvars. Vizuāli pamanāma izmaiņa ir tā, ka šūnu redaktors no dokera, kas pēc noklusējuma atradās izklājlapas skata kreisajā pusē, ir pārvietots uz parastu logrīku augšpusē. Tas aizņem daudz mazāk vietas, ko tagad var izmantot izklājlapa.</p>
         <p xml:lang="nl">Als onderdeel van de overzetting naar Qt6 verloor Sheets zijn scriptingsysteem, gebaseerd op het niet langer onderhouden Kross-framework. Visueel is een opvallende verandering dat de celbewerker is verplaatst van een vastzetter aan de linkerkant van de rekenbladweergave naar een normaal widget bovenaan. Dit neemt veel minder ruimte in beslag, die nu door het rekenblad zelf kan worden gebruikt.</p>
         <p xml:lang="pt-BR">Como parte da migração para o Qt6, o Sheets perdeu seu sistema de scripts baseado no framework Kross, que não recebe mais manutenção. Visualmente, uma mudança perceptível é que o editor de células passou de um painel posicionado à esquerda da visualização da planilha por padrão para um widget normal na parte superior. Isso ocupa muito menos espaço, que pode ser usado pela planilha.</p>
         <p xml:lang="ru">В рамках перехода на Qt6 в Sheets была удалена система сценариев, основанная на более не поддерживаемом фреймворке Kross. Заметным визуальным изменением стало перемещение редактора ячеек из панели, по умолчанию расположенной слева от представления электронной таблицы, в обычный виджет сверху. Это занимает значительно меньше места, которое теперь может использоваться электронной таблицей.</p>

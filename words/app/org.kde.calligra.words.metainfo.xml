@@ -69,7 +69,7 @@
   <summary xml:lang="ja">ワードプロセッサ</summary>
   <summary xml:lang="ka">რედაქტორი</summary>
   <summary xml:lang="ko">워드 프로세서</summary>
-  <summary xml:lang="lv">Teksta apstrādes programma</summary>
+  <summary xml:lang="lv">Teksta apstrādes lietotne</summary>
   <summary xml:lang="nb">Tekstbehandler</summary>
   <summary xml:lang="nl">Tekstverwerker</summary>
   <summary xml:lang="pl">Edytor tekstu</summary>
@@ -118,7 +118,7 @@
     <p xml:lang="ja">Words はワードプロセッサおよびデスクトップ出版のためのアプリケーションです。直感的な操作で有益かつ魅力的な文書が簡単に作成できます</p>
     <p xml:lang="ka">Words ინტუიტიური ტექსტის პროცესორი და ამუშაო მაგიის გამომცემლის აპლიკაციაა. მასთან ერთად შეგიძლიათ ინფორმატიული და მიმზიდველი დოკუმენტები სიამოვნებითა და ადვილად შექმნათ.</p>
     <p xml:lang="ko">Words는 직관적인 워드 프로세서 및 데스크톱 출판 앱입니다. 이를 통해 정보를 제공하고 매력적인 문서를 쉽고 재미있게 작성할 수 있습니다.</p>
-    <p xml:lang="lv">„Words“ ir intuitīva teksta apstrādes un datorizdevniecības programma. Ar to varat patīkami un ērti veidot informatīvus un pievilcīgus dokumentus.</p>
+    <p xml:lang="lv">„Words“ ir intuitīva teksta apstrādes un datorizdevniecības lietotne. Ar to varat patīkami un ērti veidot informatīvus un pievilcīgus dokumentus.</p>
     <p xml:lang="nb">Words er en intuitiv tekstbehandler, som kan brrukes til skrivebordspublisering. Du kan lett lage informative og attraktive dokumenter med glede.</p>
     <p xml:lang="nl">Words is een intuïtieve toepassing voor tekstverwerken en weergeven op het bureaublad. Hiermee kunt u informatieve en attractieve documenten met plezier en gemak maken.</p>
     <p xml:lang="pl">Słowa jest intuicyjnym edytorem tekstu i biurkowym programem do publikowania. Dzięki niemu można tworzyć informacyjne i atrakcyjne dokumenty z łatwością użycia.</p>
@@ -345,7 +345,7 @@
       <li xml:lang="ja">現在のワードプロセッサに求められるすべての機能を含む</li>
       <li xml:lang="ka">შეიცავს ყველა ფუნქციას, რომელსაც თანამედროვე ტექსტური რედაქტორისგან მოელით</li>
       <li xml:lang="ko">최신 워드 프로세서에서 기대되는 모든 기능 포함</li>
-      <li xml:lang="lv">Iekļauj visas iespējas, ko sagaidāt no modernas teksta apstrādes programmas</li>
+      <li xml:lang="lv">Iekļauj visas iespējas, ko sagaidāt no modernas teksta apstrādes lietotnes</li>
       <li xml:lang="nb">Har alle egenskaper forventet av en moderne tekstbehandler</li>
       <li xml:lang="nl">Bevat alle functies die verwacht worden van een moderne tekstverwerker</li>
       <li xml:lang="pl">Zawiera wszystkie cechy oczekiwane od nowoczesnego edytora tekstu</li>
@@ -481,6 +481,7 @@
           <li xml:lang="es">Mejorar la compatibilidad con el estándar OpenDocument 1.4.</li>
           <li xml:lang="it">Migliora la compatibilità con lo standard OpenDocument 1.4.</li>
           <li xml:lang="ka">გაუმჯობესდა სტანდარტთან OpenDocument 1.4.</li>
+          <li xml:lang="lv">Uzlabota saderība ar OpenDocument 1.4 standartu.</li>
           <li xml:lang="nl">Verbeter de compatibiliteit met de OpenDocument 1.4-standaard.</li>
           <li xml:lang="pt-BR">Melhoria da compatibilidade com o padrão OpenDocument 1.4.</li>
           <li xml:lang="ru">Улучшена совместимость со стандартом OpenDocument 1.4.</li>
@@ -502,6 +503,7 @@
           <li xml:lang="es">Restaurar la protección por contraseña en las propiedades del documento y admitir el cifrado AES-256 para archivos de OpenDocument.</li>
           <li xml:lang="it">Ripristina la protezione tramite password nelle Proprietà del documento e aggiunge il supporto per la cifratura AES-256 per i file OpenDocument.</li>
           <li xml:lang="ka">პაროლით დაცვის აღდგენა დოკუმენტის თვისებების ფანჯარაში და AES-256 დაშიფვრის მხარდაჭერა OpenDocument-ის ფაილებისთვის.</li>
+          <li xml:lang="lv">Atjaunota aizsardzība ar paroli dokumenta īpašībās un AES-256 šifrēšanas atbalsts OpenDocument datnēm.</li>
           <li xml:lang="nl">Herstel wachtwoordbeveiliging in documenteigenschappen en voeg ondersteuning toe voor AES-256-versleuteling voor OpenDocument-bestanden.</li>
           <li xml:lang="pt-BR">Restauração da proteção por senha nas Propriedades do Documento e suporte à criptografia AES-256 para arquivos OpenDocument.</li>
           <li xml:lang="ru">В свойства документа возвращена защита паролем, добавлена поддержка шифрования AES-256 для файлов OpenDocument.</li>
@@ -522,6 +524,7 @@
           <li xml:lang="es">Corregir la selección de tipos de letra y preservar las familias de tipos de letra cuando se cargan estilos y se formatea texto.</li>
           <li xml:lang="it">Corregge la selezione dei caratteri e preserva le famiglie di caratteri durante il caricamento degli stili e la formattazione del testo.</li>
           <li xml:lang="ka">გასწორდა ფონის არჩევანი და ფონის ოჯახების შენარჩუნება სტილების ჩატვირთვისას და ტექსტის დაფორმატებისას.</li>
+          <li xml:lang="lv">Izlabota fontu izvēle; fontu saimes tiek saglabātas, ielādējot stilus un formatējot tekstu.</li>
           <li xml:lang="nl">Corrigeer de lettertypeselectie en behoud lettertypefamilies bij het laden van stijlen en het opmaken van tekst.</li>
           <li xml:lang="pt-BR">Correção da seleção de fontes e preservação das famílias de fontes ao carregar estilos e formatar texto.</li>
           <li xml:lang="ru">Исправлен выбор шрифта; при загрузке стилей и форматировании текста гарнитуры шрифтов больше не теряются.</li>
@@ -542,6 +545,7 @@
           <li xml:lang="es">Actualizar la importación de documentos RTF para usar QRtfReader.</li>
           <li xml:lang="it">Aggiorna l'importazione di documenti RTF in modo da utilizzare QRtfReader.</li>
           <li xml:lang="ka">განახლდა RTF დოკუმენტის შემოტანა. ახლა ის QRtfReader-ს იყენებს.</li>
+          <li xml:lang="lv">RTF dokumentu imports atjaunināts, lai izmantotu QRtfReader.</li>
           <li xml:lang="nl">Werk het importeren van RTF-documenten bij zodat gebruik wordt gemaakt van QRtfReader.</li>
           <li xml:lang="pt-BR">Atualização da importação de documentos RTF para utilizar o QRtfReader.</li>
           <li xml:lang="ru">Импорт документов RTF переведён на QRtfReader.</li>
@@ -562,6 +566,7 @@
           <li xml:lang="es">Mejorar la experiencia de edición de fórmulas matemáticas.</li>
           <li xml:lang="it">Migliora l'esperienza di modifica delle formule matematiche.</li>
           <li xml:lang="ka">გაუმჯობესდა მათემატიკური ფუნქციის ჩასწორების გარემო.</li>
+          <li xml:lang="lv">Uzlabota matemātisko formulu rediģēšanas pieredze.</li>
           <li xml:lang="nl">Verbeter de ervaring bij het bewerken van wiskundige formules.</li>
           <li xml:lang="pt-BR">Melhoria da experiência de edição de fórmulas matemáticas.</li>
           <li xml:lang="ru">Улучшено редактирование математических формул.</li>
@@ -582,6 +587,7 @@
           <li xml:lang="es">Mejorar la gestión de deshacer para nombres de sección y numeración de listas.</li>
           <li xml:lang="it">Migliora la gestione dell'annullamento per i nomi delle sezioni e la numerazione degli elenchi.</li>
           <li xml:lang="ka">გაუმჯობესდა ბოლო ქმედების გაუქმება სექციის სახელებისთვის და სიის დანომვრისთვის.</li>
+          <li xml:lang="lv">Uzlabota atsaukšana sadaļu nosaukumiem un sarakstu numerācijai.</li>
           <li xml:lang="nl">Verbeter de afhandeling van ongedaan maken voor sectienamen en lijstnummering.</li>
           <li xml:lang="pt-BR">Melhoria do tratamento de desfazer para nomes de seções e numeração de listas.</li>
           <li xml:lang="ru">Улучшена отмена действий для названий разделов и нумерации списков.</li>
@@ -602,6 +608,7 @@
           <li xml:lang="es">Corregir fugas de memoria cuando se editan documentos y se trabaja con formas.</li>
           <li xml:lang="it">Corregge le perdite di memoria durante la modifica di documenti e il lavoro con le forme.</li>
           <li xml:lang="ka">გასწორდა მეხსიერების გაჟონვა დოკუმენტების ჩასწორებისას და მოხაზულობებთან მუშაობისას.</li>
+          <li xml:lang="lv">Izlabotas atmiņas noplūdes, rediģējot dokumentus un strādājot ar objektiem.</li>
           <li xml:lang="nl">Los geheugenlekken op die optreden bij het bewerken van documenten en het werken met vormen.</li>
           <li xml:lang="pt-BR">Correção de vazamentos de memória ao editar documentos e trabalhar com formas.</li>
           <li xml:lang="ru">Исправлены утечки памяти при редактировании документов и работе с фигурами.</li>
@@ -656,7 +663,7 @@
         <p xml:lang="ia">Iste version adde supporto de flatpak al suite de Calligra Office</p>
         <p xml:lang="it">Questa versione aggiunge il supporto flatpak alla suite Calligra Office.</p>
         <p xml:lang="ka">ეს ვერსია ამატებს flatpak-ის მხარდაჭერა საოფისე პაკეტში Calligra.</p>
-        <p xml:lang="lv">Šī relīze „Calligra Office“ svītai pievienot „Flatpak“ atbalstu.</p>
+        <p xml:lang="lv">Šī relīze „Calligra Office“ komplektam pievieno „Flatpak“ atbalstu.</p>
         <p xml:lang="nl">Deze uitgave voegt ondersteuning voor flatpak toe aan de Calligra kantoorsuite.</p>
         <p xml:lang="pt-BR">Esta versão adiciona suporte ao Flatpak ao pacote Calligra Office.</p>
         <p xml:lang="ru">В этом выпуске добавлена поддержка Flatpak для офисного пакета Calligra.</p>
@@ -688,7 +695,7 @@
         <p xml:lang="he">השינויים המשמעותיים ביותר ב־Calligra הם המעבר המלא ל־Qt6 ו־KF6, לרבות מתיחת פנים משמעותית של ממשק המשתמש.</p>
         <p xml:lang="it">Le modifiche più significative riguardano la transizione completa di Calligra a Qt6 e KF6, nonché una revisione radicale della sua interfaccia utente.</p>
         <p xml:lang="ka">ყველაზე მნიშვნელოვანი ცვლილება ისაა, რომ Calligra ახლა სრულადაა გადატანილი Qt6-ზე და KF6-ზე, ინტერფეისის ძირეული ცვლილების ჩათვლით.</p>
-        <p xml:lang="lv">Nozīmīgākās izmaiņas ir tas, ka „Calligra“ tagad pilnībā izmanto „Qt6“ un KF6, kā arī ir pilnīgi pārstrādāta programmas saskarne.</p>
+        <p xml:lang="lv">Nozīmīgākās izmaiņas ir tas, ka „Calligra“ tagad pilnībā izmanto „Qt6“ un KF6, kā arī ir pilnīgi pārstrādāta lietotnes saskarne.</p>
         <p xml:lang="nl">De belangrijkste wijzigingen zijn dat Calligra volledig is overgezet naar Qt6 en KF6, samen met een belangrijke herziening van zijn gebruikersinterface.</p>
         <p xml:lang="pt-BR">As mudanças mais significativas são a transição completa do Calligra para Qt6 e KF6, juntamente com uma grande reformulação de sua interface de usuário.</p>
         <p xml:lang="ru">Наиболее значительные изменения: полный перевод Calligra на Qt6 и KF6, а также масштабная переработка пользовательского интерфейса.</p>
@@ -715,7 +722,7 @@
         <p xml:lang="he">ב„מילים” יש מעתה עיצוב חדש לסרגל הצד והתצוגה הראשית משתמש בצללית כדי להגדיר את גבולות המסמך. חלוניות מנהל הסגנונות ופריסת העמוד עודכנו גם הן לפי העיצוב החדש.</p>
         <p xml:lang="it">Word ora presenta il nuovo aspetto della barra laterale e la vista principale utilizza un'ombra per definire i bordi del documento. Anche la finestra Gestione stili e Impaginazione sono state aggiornate con un nuovo aspetto.</p>
         <p xml:lang="ka">Word-ს ახლა გვერდითი პანელის ახალი დიზაინი აქვს და მთავარი ხედი დოკუმენტის საზღვრებისთვის ჩრდილებს იყენებს. ასევე განახლდა დიზაინი სტილების მენეჯერისა და გვერდის განლაგების დიალოგებისთვის.</p>
-        <p xml:lang="lv">„Word“ tagad ir jauns sānu joslas dizains, bet pamata skatā tiek izmantota ēna, lai stingrāk norādītu uz dokumenta robežām. Tāpat jaunajā dizainā ir atjaunināts stilu pārvaldnieka un lapas izkārtojuma lodziņš.</p>
+        <p xml:lang="lv">„Words“ tagad ir jaunais sānu joslas dizains, bet galvenajā skatā tiek izmantota ēna, lai iezīmētu dokumenta robežas. Jaunā dizainā ir atjaunināts arī stilu pārvaldnieka un lapas izkārtojuma dialoglodziņš.</p>
         <p xml:lang="nl">Word heeft nu een nieuw ontwerp voor de zijbalk en de hoofdweergave gebruikt een schaduw om de documentranden te definiëren. Het dialoogvenster Stijlbeheer en Pagina-indeling zijn ook bijgewerkt met een nieuw ontwerp.</p>
         <p xml:lang="pt-BR">O Word agora apresenta o novo design da barra lateral, e a visualização principal usa uma sombra para definir as bordas do documento. O Gerenciador de Estilos e a caixa de diálogo Layout da Página também foram atualizados com um novo design.</p>
         <p xml:lang="ru">Текстовый процессор теперь содержит боковую панель с новым дизайном, а в главном окне для определения границ документа используется тень. Оформление диалоговых окон «Диспетчер стилей» и «Формат страницы» также было обновлено.</p>

@@ -74,7 +74,7 @@
   <summary xml:lang="ja">画像の寸法</summary>
   <summary xml:lang="ka">ვექტორული გრაფიკა</summary>
   <summary xml:lang="ko">확장 가능한 그래픽</summary>
-  <summary xml:lang="lv">Mērogojamas grafikas</summary>
+  <summary xml:lang="lv">Mērogojama grafika</summary>
   <summary xml:lang="nl">Vectorafbeeldingen</summary>
   <summary xml:lang="pl">Skalowalna grafika</summary>
   <summary xml:lang="pt">Gráficos Vectoriais</summary>
@@ -119,7 +119,7 @@
     <p xml:lang="it">Karbon è un'applicazione di disegno vettoriale con un'interfaccia utente facile da utilizzare, altamente personalizzabile ed estendibile. Ciò rende Karbon un'ottima applicazione per gli utenti che iniziano a esplorare il mondo della grafica vettoriale così come per gli artisti che vogliono creare straordinarie opere vettoriali. </p>
     <p xml:lang="ka">Karbon ვექტორული ხაზვის აპლიკაციაა მომხმარებლის ინტერფეისით რომელიც იოლი, მორგებადი და გაფართოებადია. ეს Karbon-ს გადასარევ აპლიკაციად ქმნის მოხმარებლებისთვის, რომლებსაც სურთ, მიმოიხილონ ვექტორული გრაფიკის სამყარო და ხელოვნებისთვის, რომლებიც სუნთქვისშემკვრელ ვექტორულ გრაფიკას ქმნიან.</p>
     <p xml:lang="ko">Karbon은 사용하기 쉽고 원하는 대로 그릴 수 있는 확장성이 뛰어난 사용자 인터페이스를 갖춘 벡터 그리기 앱입니다. 이로 인해 Karbon은 벡터 그래픽의 세계를 탐험하기 시작하는 사용자들과 놀랄 만큼 아름다운 벡터 아트를 만들고자 하는 예술가들에게 훌륭한 앱이 되었습니다.</p>
-    <p xml:lang="lv">„Karbon“ ir vektoru zīmēšanas programma ar viegli lietojamu, pielāgojamu un paplašināmu lietotāja saskarni. Tas „Karbon“ padara par lielisku programmu lietotājiem, kuri sāk izpētīt vektoru grafiku pasauli, kā arī māksliniekiem, kuri vēlas radīt elpu aizraujošu mākslu.</p>
+    <p xml:lang="lv">„Karbon“ ir vektorgrafikas zīmēšanas lietotne ar viegli lietojamu, ļoti pielāgojamu un paplašināmu lietotāja saskarni. Tas padara „Karbon“ par lielisku lietotni lietotājiem, kuri sāk izpētīt vektorgrafikas pasauli, kā arī māksliniekiem, kuri vēlas radīt elpu aizraujošu vektormākslu.</p>
     <p xml:lang="nl">Karbon is een toepassing voor tekenen met vectoren met een gebruikersinterface dat gemakkelijk is te gebruiken, zeer goed aan te passen en uit te breiden. Dit maakt Karbon een geweldige toepassing voor gebruikers die de wereld van grafiek met vectoren aan het verkennen zijn evenals voor kunstenaars die adembenemende vectorkunst willen maken.</p>
     <p xml:lang="pl">Karbon jest programem do rysowania wektorowego z układem sterowania, który jest łatwy w użyciu, wysoce dostosowywalny i rozszerzalny. To czyni Karbon wspaniałym programem dla użytkowników zaczynających poznawanie świata grafiki wektorowej, a artystów zachęca do tworzenie sztuki wektorowej zapierającej dech w piersiach.</p>
     <p xml:lang="pt">O Karbon é uma aplicação de desenho vectorial com uma interface simples de usar, facilmente configurável e modular. Isto torna o Karbon uma óptima aplicação para os utilizadores que começam a explorar o mundo dos gráficos vectoriais, assim como para os artistas que desejam criar arte vectorial espectacular.</p>
@@ -251,7 +251,7 @@
       <li xml:lang="ja">書き込み可能な形式: ODG, SVG, PNG, PDF, WMF</li>
       <li xml:lang="ka">ODG, SVG, PNG, PDF, WMF-ის ჩაწერის მხარდაჭერა</li>
       <li xml:lang="ko">ODG, SVG, PNG, PDF, WMF 파일 쓰기 지원</li>
-      <li xml:lang="lv">Saglabāšanas atbalsts ODG, SVG, PNG, PDF, WMF atbalstam</li>
+      <li xml:lang="lv">Saglabāšanas atbalsts ODG, SVG, PNG, PDF, WMF formātam</li>
       <li xml:lang="nl">Ondersteuning voor schrijven van ODG, SVG, PNG, PDF, WMF</li>
       <li xml:lang="pl">Obsługa zapisywania dla ODG, SVG, PNG, PDF, WMF</li>
       <li xml:lang="pt">Suporte da gravação de imagens em ODG, SVG, PNG, PDF, WMF</li>
@@ -336,7 +336,7 @@
       <li xml:lang="it">Area di aggancio di livelli per una facile gestione di documenti complessi incluse miniature di anteprima, supporto di forme raggruppate tramite il trascinamento e rilascio, controllo della visibilità delle forme e blocco</li>
       <li xml:lang="ka">ფენის მიმაგრება კომპლექსური დოკუმენტების ადვილად დასამუშავებლად მინიატურების ჩათვლით. მონახაზებს დაჯგუფების მხარდაჭერა გადათრევა/დაგდებით. აკონტროლეთ მონახაზების ხილვადობა და ჩაკეტვა</li>
       <li xml:lang="ko">섬네일 미리 보기, 드래그 앤 드롭으로 도형 그룹화 지원, 도형 또는 잠금의 가시성을 제어하는 복잡한 문서를 쉽게 처리 할 수 있는 레이어 고정 표시 도구</li>
-      <li xml:lang="lv">Izkārtojuma dokers vieglai kompleksu dokumentu apstrādei satur priekšskatījuma sīktēlus, atbalstu objektu grupēšanai ar vilkšanu un nomešanu, objektu redzamības un slēgšanas kontrolēšanu.</li>
+      <li xml:lang="lv">Slāņu dokers vieglai sarežģītu dokumentu apstrādei, ieskaitot priekšskatījuma sīktēlus, objektu grupēšanas atbalstu ar vilkšanu un nomešanu, objektu redzamības vai slēgšanas kontroli</li>
       <li xml:lang="nl">Laagverankering voor gemakkelijke behandeling van complexe documenten inclusief voorbeeldminiaturen, ondersteuning voor groeperen van vormen via slepen en laten vallen, besturing van zichtbaarheid van vormen of vastzetten</li>
       <li xml:lang="pl">Dokowanie warstw dla łatwiejszej obsługi złożonych dokumentów zawierający: podgląd miniatur, obsługę grupowania kształtów poprzez przeciągnij i upuść, sterowanie widocznością kształtów czy blokowanie.</li>
       <li xml:lang="pt">Área de camadas para o tratamento de documentos complexos, incluindo miniaturas da antevisão, suporte para o agrupamento de formas por arrastamento, o controlo da visibilidade das formas ou o seu bloqueio</li>
@@ -584,7 +584,7 @@
       <li xml:lang="it">Forme di testo artistico con supporto per le bordature che seguono il tracciato (ad es. testo su tracciato)</li>
       <li xml:lang="ka">არტისტული ტექსტის მოხაზულობა ბილიკის მიყოლით (ანუ ტექსტი ბილიკზე)</li>
       <li xml:lang="ko">경로 외곽성을 따라서 텍스트를 배치할 수 있는 예술적 텍스트 도형</li>
-      <li xml:lang="lv">Māksliniecisks teksta objekts ar atbalstu ceļu kontūrām (piemēram, teksts uz ceļa).</li>
+      <li xml:lang="lv">Māksliniecisks teksta objekts ar atbalstu sekošanai ceļu kontūrām (piemēram, teksts uz ceļa)</li>
       <li xml:lang="nl">Artistieke tekstvormen met ondersteuning voor het volden van paden (dwz. tekst op een pad)</li>
       <li xml:lang="pl">Kształty artystycznego tekstu z obsługą dla następujących zarysów ścieżek (tj. tekst na ścieżce)</li>
       <li xml:lang="pt">Forma de texto artístico com suporte para caminhos de seguimento (i.e., texto ao longo de um caminho)</li>
@@ -667,7 +667,7 @@
       <li xml:lang="it">Espandibile tramite la scrittura di estensioni per nuovi strumenti, forme e aree di aggancio</li>
       <li xml:lang="ka">გაფართოებადი დამატებებით ახალი ხელსაწყოებისთვის, მოხაზულობებისთვის და პანელებისთვის</li>
       <li xml:lang="ko">새로운 도구, 모양 및 고정 표시 도구용 플러그인을 작성하여 확장 가능</li>
-      <li xml:lang="lv">Paplašināma ar spraudņu sistēma jauniem rīkiem, objektiem un dokeriem</li>
+      <li xml:lang="lv">Paplašināma, rakstot spraudņus jauniem rīkiem, objektiem un dokeriem</li>
       <li xml:lang="nl">Uit te breiden door het schrijven van plug-ins voor nieuwe hulpmiddelen, vormen en verankering</li>
       <li xml:lang="pl">Rozszerzalne wtyczki zapisu dla nowych narzędzi, kształtów i dokowań</li>
       <li xml:lang="pt">Modular, através da criação de 'plugins' para novas ferramentas, formas e áreas acopláveis</li>
@@ -754,6 +754,7 @@
           <li xml:lang="es">Mejorar la compatibilidad con el estándar OpenDocument 1.4.</li>
           <li xml:lang="it">Migliora la compatibilità con lo standard OpenDocument 1.4.</li>
           <li xml:lang="ka">გაუმჯობესდა სტანდარტთან OpenDocument 1.4.</li>
+          <li xml:lang="lv">Uzlabota saderība ar OpenDocument 1.4 standartu.</li>
           <li xml:lang="nl">Verbeter de compatibiliteit met de OpenDocument 1.4-standaard.</li>
           <li xml:lang="pt-BR">Melhoria da compatibilidade com o padrão OpenDocument 1.4.</li>
           <li xml:lang="ru">Улучшена совместимость со стандартом OpenDocument 1.4.</li>
@@ -774,6 +775,7 @@
           <li xml:lang="es">Restaurar la protección por contraseña en las propiedades del documento y admitir el cifrado AES-256 para archivos de OpenDocument.</li>
           <li xml:lang="it">Ripristina la protezione tramite password nelle Proprietà del documento e aggiunge il supporto per la cifratura AES-256 per i file OpenDocument.</li>
           <li xml:lang="ka">პაროლით დაცვის აღდგენა დოკუმენტის თვისებების ფანჯარაში და AES-256 დაშიფვრის მხარდაჭერა OpenDocument-ის ფაილებისთვის.</li>
+          <li xml:lang="lv">Atjaunota aizsardzība ar paroli dokumenta īpašībās un AES-256 šifrēšanas atbalsts OpenDocument datnēm.</li>
           <li xml:lang="nl">Herstel wachtwoordbeveiliging in documenteigenschappen en voeg ondersteuning toe voor AES-256-versleuteling voor OpenDocument-bestanden.</li>
           <li xml:lang="pt-BR">Restauração da proteção por senha nas Propriedades do Documento e suporte à criptografia AES-256 para arquivos OpenDocument.</li>
           <li xml:lang="ru">В свойства документа возвращена защита паролем, добавлена поддержка шифрования AES-256 для файлов OpenDocument.</li>
@@ -794,6 +796,7 @@
           <li xml:lang="es">Corregir la selección de tipos de letra y preservar las familias de tipos de letra cuando se cargan estilos y se formatea texto.</li>
           <li xml:lang="it">Corregge la selezione dei caratteri e preserva le famiglie di caratteri durante il caricamento degli stili e la formattazione del testo.</li>
           <li xml:lang="ka">გასწორდა ფონის არჩევანი და ფონის ოჯახების შენარჩუნება სტილების ჩატვირთვისას და ტექსტის დაფორმატებისას.</li>
+          <li xml:lang="lv">Izlabota fontu izvēle; fontu saimes tiek saglabātas, ielādējot stilus un formatējot tekstu.</li>
           <li xml:lang="nl">Corrigeer de lettertypeselectie en behoud lettertypefamilies bij het laden van stijlen en het opmaken van tekst.</li>
           <li xml:lang="pt-BR">Correção da seleção de fontes e preservação das famílias de fontes ao carregar estilos e formatar texto.</li>
           <li xml:lang="ru">Исправлен выбор шрифта; при загрузке стилей и форматировании текста гарнитуры шрифтов больше не теряются.</li>
@@ -814,6 +817,7 @@
           <li xml:lang="es">Mejorar deshacer y rehacer cuando se mueven puntos de ruta y puntos de control.</li>
           <li xml:lang="it">Migliora le funzioni di annullamento e ripristino durante lo spostamento di punti del tracciato e punti di controllo.</li>
           <li xml:lang="ka">გაუმჯობესდა ბოლო ბრძანებების გაუქმება და გამეორება ბილიკისა და საკონტროლო წერტილების გადატანისას.</li>
+          <li xml:lang="lv">Uzlabota atsaukšana un atkārtošana, pārvietojot ceļa punktus un vadības punktus.</li>
           <li xml:lang="nl">Verbeter het ongedaan maken en opnieuw uitvoeren bij het verplaatsen van padpunten en controlepunten.</li>
           <li xml:lang="pt-BR">Melhoria das funções de desfazer e refazer ao mover pontos de caminho e pontos de controle.</li>
           <li xml:lang="ru">Улучшены отмена и повтор действий при перемещении точек контура и управляющих точек.</li>
@@ -834,6 +838,7 @@
           <li xml:lang="es">Corregir fugas de memoria cuando se editan documentos y se trabaja con formas.</li>
           <li xml:lang="it">Corregge le perdite di memoria durante la modifica di documenti e il lavoro con le forme.</li>
           <li xml:lang="ka">გასწორდა მეხსიერების გაჟონვები დოკუმენტების ჩასწორებისას და მოხაზულობებთან მუშაობისას.</li>
+          <li xml:lang="lv">Izlabotas atmiņas noplūdes, rediģējot dokumentus un strādājot ar objektiem.</li>
           <li xml:lang="nl">Los geheugenlekken op die optreden bij het bewerken van documenten en het werken met vormen.</li>
           <li xml:lang="pt-BR">Correção de vazamentos de memória ao editar documentos e trabalhar com formas.</li>
           <li xml:lang="ru">Исправлены утечки памяти при редактировании документов и работе с фигурами.</li>
@@ -887,7 +892,7 @@
         <p xml:lang="ia">Iste version adde supporto de flatpak al suite de Calligra Office</p>
         <p xml:lang="it">Questa versione aggiunge il supporto flatpak alla suite Calligra Office.</p>
         <p xml:lang="ka">ეს ვერსია ამატებს flatpak-ის მხარდაჭერა საოფისე პაკეტში Calligra.</p>
-        <p xml:lang="lv">Šī relīze „Calligra Office“ svītai pievienot „Flatpak“ atbalstu.</p>
+        <p xml:lang="lv">Šī relīze „Calligra Office“ komplektam pievieno „Flatpak“ atbalstu.</p>
         <p xml:lang="nl">Deze uitgave voegt ondersteuning voor flatpak toe aan de Calligra kantoorsuite.</p>
         <p xml:lang="pt-BR">Esta versão adiciona suporte ao Flatpak ao pacote Calligra Office.</p>
         <p xml:lang="ru">В этом выпуске добавлена поддержка Flatpak для офисного пакета Calligra.</p>
@@ -918,7 +923,7 @@
         <p xml:lang="ga">Is iad na hathruithe is suntasaí ná gur aistríodh Calligra go hiomlán go Qt6 agus KF6, mar aon le hathchóiriú mór ar a chomhéadan úsáideora.</p>
         <p xml:lang="it">Le modifiche più significative riguardano la transizione completa di Calligra a Qt6 e KF6, nonché una revisione radicale della sua interfaccia utente.</p>
         <p xml:lang="ka">ყველაზე მნიშვნელოვანი ცვლილება ისაა, რომ Calligra ახლა სრულადაა გადატანილი Qt6-ზე და KF6-ზე, ინტერფეისის ძირეული ცვლილების ჩათვლით.</p>
-        <p xml:lang="lv">Nozīmīgākās izmaiņas ir tas, ka „Calligra“ tagad pilnībā izmanto „Qt6“ un KF6, kā arī ir pilnīgi pārstrādāta programmas saskarne.</p>
+        <p xml:lang="lv">Nozīmīgākās izmaiņas ir tas, ka „Calligra“ tagad pilnībā izmanto „Qt6“ un KF6, kā arī ir pilnīgi pārstrādāta lietotnes saskarne.</p>
         <p xml:lang="nl">De belangrijkste wijzigingen zijn dat Calligra volledig is overgezet naar Qt6 en KF6, samen met een belangrijke herziening van zijn gebruikersinterface.</p>
         <p xml:lang="pt-BR">As mudanças mais significativas são a transição completa do Calligra para Qt6 e KF6, juntamente com uma grande reformulação de sua interface de usuário.</p>
         <p xml:lang="ru">Наиболее значительные изменения: полный перевод Calligra на Qt6 и KF6, а также масштабная переработка пользовательского интерфейса.</p>
@@ -944,7 +949,7 @@
         <p xml:lang="ga">Ní bhfuair Karbon mórán athraithe seachas an ceann a raibh tionchar aige ar an ardán ar fad.</p>
         <p xml:lang="it">Karbon non ha subito grandi cambiamenti, a parte quelli che hanno interessato l'intera piattaforma.</p>
         <p xml:lang="ka">Karbon-ს არ მიუღია გარედან ისეთი ცვლილებები, რომლებიც მთელ პლატფორმას შეეხებოდა.</p>
-        <p xml:lang="lv">„Karbon“ nesaskārās ar plašām izmaiņām, neskaitot visu platformu ietekmējošās izmaiņas.</p>
+        <p xml:lang="lv">„Karbon“ nav piedzīvojis daudz izmaiņu, neskaitot tās, kas ietekmē visu platformu.</p>
         <p xml:lang="nl">Karbon kreeg niet veel wijzigingen buiten die het gehele platform beïnvloedden.</p>
         <p xml:lang="pt-BR">O Karbon não recebeu muitas alterações além daquela que afetou toda a plataforma.</p>
         <p xml:lang="ru">В Karbon почти нет изменений (кроме того, которое касается всей платформы).</p>
