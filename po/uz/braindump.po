@@ -94,7 +94,7 @@ msgstr "Holatlar"
 #: plugins/stateshape/StateShapeConfigWidget.ui:17
 #, kde-format
 msgid "State:"
-msgstr "Viloyat/Ştat:"
+msgstr "Holat:"
 
 #: plugins/stateshape/StateShapeFactory.cpp:31
 #, kde-format
@@ -238,7 +238,7 @@ msgstr "Ustun"
 #: src/layouts/FreeLayout.cpp:60
 #, kde-format
 msgid "Free"
-msgstr "Böş"
+msgstr "Erkin"
 
 #: src/MainWindow.cpp:96
 #, kde-format
@@ -253,7 +253,7 @@ msgstr "Nomsiz %1"
 #: src/SectionPropertiesDock.cpp:33
 #, kde-format
 msgid "Dump properties"
-msgstr "Töp xossalari"
+msgstr "Damp xossalari"
 
 #: src/SectionsBoxDock.cpp:44
 #, kde-format

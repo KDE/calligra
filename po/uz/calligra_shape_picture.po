@@ -63,13 +63,13 @@ msgstr "Çap:"
 #: forms/wdgPictureTool.ui:68
 #, kde-format
 msgid "Right:"
-msgstr "Öngga:"
+msgstr "Öng:"
 
 #. i18n: ectx: property (text), widget (QLabel, bottomLabel)
 #: forms/wdgPictureTool.ui:91
 #, kde-format
 msgid "Bottom:"
-msgstr "Pastdan:"
+msgstr "Past:"
 
 #. i18n: ectx: property (text), widget (QLabel, topLabel)
 #: forms/wdgPictureTool.ui:111

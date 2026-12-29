@@ -32,13 +32,13 @@ msgstr "idiyevmh@gmail.com"
 #: AxesConfigWidget.cpp:77 AxesConfigWidget.cpp:83 LegendConfigWidget.ui:33
 #, kde-format
 msgid "Start"
-msgstr "Işga tuşiriş"
+msgstr "Boşi"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, legendAlignment)
 #: AxesConfigWidget.cpp:78 AxesConfigWidget.cpp:82 LegendConfigWidget.ui:43
 #, kde-format
 msgid "End"
-msgstr "End"
+msgstr "Oxiri"
 
 #: AxesConfigWidget.cpp:80
 #, kde-format
@@ -543,12 +543,12 @@ msgstr "Çiziş maydoni"
 #: ChartTool.cpp:1065
 msgctxt "(qtundo-format)"
 msgid "Show Legend"
-msgstr "Afsonani körsatiş"
+msgstr "Şartli belgilarni körsatiş"
 
 #: ChartTool.cpp:1067
 msgctxt "(qtundo-format)"
 msgid "Hide Legend"
-msgstr "Afsonani yaşiriş"
+msgstr "Şartli belgilarni yaşiriş"
 
 #: ChartToolFactory.cpp:26
 #, kde-format
@@ -1058,7 +1058,7 @@ msgstr "Xatolik çiziqlari"
 #: dialogs/PieDataEditor.ui:33
 #, kde-format
 msgid "Insert"
-msgstr "Insert"
+msgstr "Qöşiş"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, CellRegionDialog)
 #. i18n: ectx: property (windowTitle), widget (QDialog, AxisScalingDialog)
@@ -1448,7 +1448,7 @@ msgstr "Musbat "
 #: dialogs/FormatErrorBarDialog.ui:173 dialogs/FormatErrorBarDialog.ui:338
 #, kde-format
 msgid "Negative"
-msgstr "Negativ"
+msgstr "Manfiy"
 
 #. i18n: ectx: property (text), widget (QCheckBox, sameValueForBoth)
 #: dialogs/FormatErrorBarDialog.ui:207
@@ -1841,4 +1841,4 @@ msgstr "Joriy tanlovning çiziq enini belgilaş"
 #: widgets/StrokeConfigWidget.cpp:210
 #, kde-format
 msgid "Change the color of the line"
-msgstr "Çiziq rangini özgantiriş"
+msgstr "Çiziq rangini özgartiriş"

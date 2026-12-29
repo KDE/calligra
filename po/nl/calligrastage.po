@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2026-12-23 18:06+0100\n"
+"PO-Revision-Date: 2026-12-28 12:39+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -479,171 +479,145 @@ msgid "Shape"
 msgstr "Vorm"
 
 #: part/KPrSlidesPanel.cpp:58
-#, fuzzy, kde-format
-#| msgid "Slides"
+#, kde-format
 msgctxt "@label"
 msgid "Slides"
 msgstr "Dia's"
 
 #: part/KPrSlidesPanel.cpp:61
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@label"
 msgid "Slides in the Custom Slide Show"
-msgstr "Eigen diapresentaties bewerken..."
+msgstr "Dia's in de aangepaste diapresentaties"
 
 #: part/KPrSlidesPanel.cpp:94
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Add custom slide show"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Custom slide show"
-msgstr "Eigen diapresentatie toevoegen"
+msgstr "Aangepaste diapresentatie"
 
 #: part/KPrSlidesPanel.cpp:98
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:button"
 msgid "New Custom Slide Show"
-msgstr "Eigen diapresentaties bewerken..."
+msgstr "Nieuwe aangepaste diapresentatie"
 
 #: part/KPrSlidesPanel.cpp:99
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Delete custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Custom Slide Show"
-msgstr "Eigen diapresentatie verwijderen"
+msgstr "Aangepaste diapresentatie verwijderen"
 
 #: part/KPrSlidesPanel.cpp:101
-#, fuzzy, kde-format
-#| msgid "Add slides to current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Selected Slides to Custom Show"
-msgstr "Dia's aan de huidige eigen diapresentatie toevoegen"
+msgstr "Geselecteerde dia's aan aangepaste presentatie toevoegen"
 
 #: part/KPrSlidesPanel.cpp:102
-#, fuzzy, kde-format
-#| msgid "Remove slides from current custom slide show"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Selected Slides from Custom Show"
-msgstr "Dia's uit de huidige eigen diapresentatie verwijderen"
+msgstr "Geselecteerde dia's uit de aangepaste presentatie verwijderen"
 
 #: part/KPrSlidesPanel.cpp:109
-#, fuzzy, kde-format
-#| msgid "Add Slide"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Slide"
 msgstr "Dia toevoegen"
 
 #: part/KPrSlidesPanel.cpp:110
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Selected Slides"
 msgstr "Geselecteerde dia's verwijderen"
 
 #: part/KPrSlidesPanel.cpp:112
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Up"
-msgstr "Geselecteerde dia's verwijderen"
+msgstr "Geselecteerde dia's omhoog verplaatsen"
 
 #: part/KPrSlidesPanel.cpp:113
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:button"
 msgid "Move Selected Slides Down"
-msgstr "Geselecteerde dia's verwijderen"
+msgstr "Geselecteerde dia's omlaag verplaatsen"
 
 #: part/KPrSlidesPanel.cpp:114
-#, fuzzy, kde-format
-#| msgid "Shape Click Actions"
+#, kde-format
 msgctxt "@action:button"
 msgid "More Slide Actions"
-msgstr "Klikacties vormgeven"
+msgstr "Meer acties op dia's"
 
 #: part/KPrSlidesPanel.cpp:355
-#, fuzzy, kde-format
-#| msgid "Add Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Slide"
 msgstr "Dia toevoegen"
 
 #: part/KPrSlidesPanel.cpp:356
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete Selected Slides"
 msgstr "Geselecteerde dia's verwijderen"
 
 #: part/KPrSlidesPanel.cpp:359
-#, fuzzy, kde-format
-#| msgid "Delete Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename Slide"
-msgstr "Dia verwijderen"
+msgstr "Dia hernoemen"
 
 #: part/KPrSlidesPanel.cpp:362
-#, fuzzy, kde-format
-#| msgid "Duplicate Slide"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Duplicate Slide"
 msgstr "Dia dupliceren"
 
 #: part/KPrSlidesPanel.cpp:365
-#, fuzzy, kde-format
-#| msgid "Start Slideshow"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Start Slide Show Here"
-msgstr "Diavoorstelling starten"
+msgstr "Diavoorstelling hier starten"
 
 #: part/KPrSlidesPanel.cpp:370
-#, fuzzy, kde-format
-#| msgid "Cut"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Cut"
 msgstr "Knippen"
 
 #: part/KPrSlidesPanel.cpp:371
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "Kopiëren"
 
 #: part/KPrSlidesPanel.cpp:372
-#, fuzzy, kde-format
-#| msgid "Paste"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Paste"
 msgstr "Plakken"
 
 #: part/KPrSlidesPanel.cpp:374
-#, fuzzy, kde-format
-#| msgid "Edit Custom Slide Shows..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Custom Slide Shows"
-msgstr "Eigen diapresentaties bewerken..."
+msgstr "Aangepaste diapresentaties"
 
 #: part/KPrSlidesPanel.cpp:386
-#, fuzzy, kde-format
-#| msgid "Delete selected slides"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Selected Slides"
 msgstr "Geselecteerde dia's verwijderen"
 
 #: part/KPrSlidesPanel.cpp:403
-#, fuzzy, kde-format
-#| msgid "All slides"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "All slides"
 msgstr "Alle dia's"
 
 #: part/KPrSlidesPanel.cpp:428
-#, fuzzy, kde-format
-#| msgid "Slide Show %1"
+#, kde-format
 msgctxt "@item:inlistbox Default name for a new custom slide show"
 msgid "Slide Show %1"
 msgstr "Diapresentatie %1"
@@ -1136,8 +1110,7 @@ msgid "Add speaker notes for this slide"
 msgstr "Notities voor de spreker toevoegen aan deze dia"
 
 #: part/tools/KPrNotesToolFactory.cpp:194
-#, fuzzy, kde-format
-#| msgid "Speaker Notes"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Speaker Notes"
 msgstr "Notities voor de spreker"

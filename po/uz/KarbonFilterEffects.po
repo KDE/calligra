@@ -123,7 +123,7 @@ msgstr "Funksiya"
 #: ComponentTransferEffectConfigWidget.cpp:48
 #, kde-format
 msgid "Identity"
-msgstr "Şaxsiyat"
+msgstr "Ayniyat"
 
 #: ComponentTransferEffectConfigWidget.cpp:49
 #, kde-format
@@ -175,7 +175,7 @@ msgstr "Daraja körsatkiçi"
 #: OffsetEffectFactory.cpp:13
 #, kde-format
 msgid "Offset"
-msgstr "ofset"
+msgstr "Ofset"
 
 #: CompositeEffect.cpp:19 CompositeEffectFactory.cpp:14
 #, kde-format

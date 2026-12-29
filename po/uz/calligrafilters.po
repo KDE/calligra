@@ -79,7 +79,7 @@ msgstr "Birlik:"
 #: karbon/image/ImageExportOptionsWidget.ui:124
 #, kde-format
 msgid "Background Color"
-msgstr "Qöşimça orqa fon rangi"
+msgstr "Orqa fon rangi"
 
 #. i18n: ectx: property (text), widget (QLabel, labelColor)
 #: karbon/image/ImageExportOptionsWidget.ui:133
@@ -236,7 +236,7 @@ msgstr "Blokni yozib bölmadi"
 #: sheets/csv/csvexport.cc:253
 #, kde-format
 msgid "<SHEETNAME>"
-msgstr "<VARAQNOMI>"
+msgstr "<SHEETNAME>"
 
 #: sheets/csv/csvexportdialog.cpp:37
 #, kde-format
@@ -308,13 +308,13 @@ msgstr "Ajratuvçi satr"
 #: sheets/csv/exportdialogui.ui:131
 #, kde-format
 msgid "********<SHEETNAME>********"
-msgstr "********<VARAQNOMI>********"
+msgstr "********<SHEETNAME>********"
 
 #. i18n: ectx: property (text), widget (QLabel, TextLabel6)
 #: sheets/csv/exportdialogui.ui:144
 #, kde-format
 msgid "<SHEETNAME> gets replaced by the name of the next sheet."
-msgstr "<VARAQNOMI> keyingi varaq nomi bilan almaştiriladi."
+msgstr "<SHEETNAME> keyingi varaq nomi bilan almaştiriladi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_delimiterAboveAll)
 #: sheets/csv/exportdialogui.ui:163

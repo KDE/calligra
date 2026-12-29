@@ -2191,7 +2191,7 @@ msgid ""
 "The WEEKNUM() function returns the non-ISO week number in which the date "
 "falls into."
 msgstr ""
-"WEEKNUM() funksiyasi sana tuşadigan ISO bölmağan hafta raqamini qaytaradi."
+"WEEKNUM() funksiyasi sana tuşadigan ISO bölmagan hafta raqamini qaytaradi."
 
 #: functions/datetime.xml:612
 #, kde-format
@@ -3438,7 +3438,7 @@ msgstr "IMSQRT(\"1.2i\") \"0.774597+0.774597i\" qaytaradi "
 #: functions/engineering.xml:685
 #, kde-format
 msgid "Power"
-msgstr "Quvvat"
+msgstr "Daraja"
 
 #: functions/engineering.xml:689
 #, kde-format
@@ -4231,7 +4231,7 @@ msgstr "DOLLARFR(1.125; 16) 1.02 qaytaradi. (1 + 2/16)"
 #: functions/financial.xml:1418
 #, kde-format
 msgid "Rate"
-msgstr "Nisbat"
+msgstr "Stavka"
 
 #: functions/financial.xml:424 functions/financial.xml:846
 #: functions/financial.xml:995
@@ -4958,7 +4958,7 @@ msgstr "PPMT(0.0875;1;36;5000;8000;1) -18.48 ga teng"
 #: functions/financial.xml:1072 functions/financial.xml:1520
 #, kde-format
 msgid "Issue"
-msgstr "Muammo"
+msgstr "Çiqariliş"
 
 #: functions/financial.xml:1076 functions/financial.xml:1196
 #: functions/financial.xml:1301 functions/financial.xml:1325
@@ -5309,7 +5309,7 @@ msgid ""
 "The XIRR function calculates the internal rate of return for a non-periodic "
 "series of cash flows."
 msgstr ""
-"XIRR funksiyasi davriy bölmağan pul oqimlari qatori uçun içki daromadlilik "
+"XIRR funksiyasi davriy bölmagan pul oqimlari qatori uçun içki daromadlilik "
 "meʼyorini hisoblaydi."
 
 #: functions/financial.xml:1408
@@ -6073,7 +6073,7 @@ msgid ""
 "error)."
 msgstr ""
 "AND() funksiyasi agar barça qiymatlar rost bölsa, True qaytaradi. Aks holda "
-"False qaytaradi (agar qiymatlardan biri xato bölmasa — unda xato qaytaradi)."
+"False qaytaradi (agar qiymatlardan biri xato bölsa — unda xato qaytaradi)."
 
 #: functions/logic.xml:52
 #, kde-format
@@ -6098,7 +6098,7 @@ msgid ""
 "returns an error)."
 msgstr ""
 "OR() funksiyasi agar qiymatlardan kamida bittasi rost bölsa, True qaytaradi. "
-"Aks holda False qaytaradi (agar qiymatlardan biri xato bölmasa, unda xato "
+"Aks holda False qaytaradi (agar qiymatlardan biri xato bölsa, unda xato "
 "qaytaradi)."
 
 #: functions/logic.xml:83
@@ -6759,7 +6759,7 @@ msgid ""
 "count using a range: COUNTA(A1:B5) or using a list of values like "
 "COUNTA(12;5;12.5)."
 msgstr ""
-"Uşbu funksiya uzatilgan barça böş bölmağan argumentlar sonini qaytaradi. "
+"Uşbu funksiya uzatilgan barça böş bölmagan argumentlar sonini qaytaradi. "
 "Oraliq yordamida COUNTA(A1:B5) yoki qiymatlar röyxati yordamida "
 "COUNTA(12;5;12.5) kabi sanaşingiz mumkin."
 
@@ -7271,7 +7271,7 @@ msgid ""
 "The SQRT() function returns the non-negative square root of the argument. It "
 "is an error if the argument is negative."
 msgstr ""
-"SQRT() funksiyasi argumentning manfiy bölmağan kvadrat ildizini qaytaradi. "
+"SQRT() funksiyasi argumentning manfiy bölmagan kvadrat ildizini qaytaradi. "
 "Agar argument manfiy bölsa, xato beradi."
 
 #: functions/math.xml:659
@@ -7295,7 +7295,7 @@ msgid ""
 "The SQRTPI() function returns the non-negative square root of x * PI. It is "
 "an error if the argument is negative."
 msgstr ""
-"SQRTPI() funksiyasi x * PI ning manfiy bölmağan kvadrat ildizini qaytaradi. "
+"SQRTPI() funksiyasi x * PI ning manfiy bölmagan kvadrat ildizini qaytaradi. "
 "Agar argument manfiy bölsa, xato beradi."
 
 #: functions/math.xml:675
@@ -7352,7 +7352,7 @@ msgstr "LOGn(12;2) 3.5849625 ga teng"
 #, kde-format
 msgid "The ROOTN() function returns the non-negative nth root of x."
 msgstr ""
-"ROOTN() funksiyasi x ning manfiy bölmağan n-darajali ildizini qaytaradi."
+"ROOTN() funksiyasi x ning manfiy bölmagan n-darajali ildizini qaytaradi."
 
 #: functions/math.xml:734
 #, kde-format
@@ -7367,7 +7367,7 @@ msgstr "ROOTN(9;2) 3 ga teng"
 #: functions/math.xml:748
 #, kde-format
 msgid "The CUR() function returns the non-negative cube root of x."
-msgstr "CUR() funksiyasi x ning manfiy bölmağan kub ildizini qaytaradi."
+msgstr "CUR() funksiyasi x ning manfiy bölmagan kub ildizini qaytaradi."
 
 #: functions/math.xml:749
 #, kde-format
@@ -8113,7 +8113,7 @@ msgstr "MMULT(A1:C3)"
 #: functions/math.xml:1250 functions/math.xml:1285
 #, kde-format
 msgid "Matrix"
-msgstr "Matrix"
+msgstr "Matritsa"
 
 #: functions/math.xml:1254
 #, kde-format
@@ -8396,12 +8396,12 @@ msgstr "CELL(\"ADDRESS\", C7) $C$7 qaytaradi"
 #: functions/reference.xml:82
 #, kde-format
 msgid "Index"
-msgstr "Index"
+msgstr "Indeks"
 
 #: functions/reference.xml:86
 #, kde-format
 msgid "Arguments"
-msgstr "depending on main option - Argumentlar — asosiy parametrga qarab"
+msgstr "Argumentlar"
 
 #: functions/reference.xml:89
 #, kde-format
@@ -8893,7 +8893,7 @@ msgstr "Siljitilgan oraliq eni (ixtiyoriy)"
 #: functions/reference.xml:394
 #, kde-format
 msgid "Modifies a reference's position and dimension."
-msgstr "Havolaning joylaşuvi va ölçamini özgantiradi."
+msgstr "Havolaning joylaşuvi va ölçamini özgartiradi."
 
 #: functions/reference.xml:395
 #, kde-format
@@ -9285,12 +9285,12 @@ msgstr "Beta parametri"
 #: functions/statistical.xml:103 functions/statistical.xml:139
 #, kde-format
 msgid "Start"
-msgstr "Işga tuşiriş"
+msgstr "Boşlaniş"
 
 #: functions/statistical.xml:107 functions/statistical.xml:143
 #, kde-format
 msgid "End"
-msgstr "End"
+msgstr "Tugaş"
 
 #: functions/statistical.xml:111 functions/statistical.xml:1873
 #, kde-format
@@ -9670,7 +9670,7 @@ msgid ""
 "The FINV() function returns the unique non-negative number x such that "
 "FDIST(x;r1;r2) = p."
 msgstr ""
-"FINV() funksiyasi FDIST(x;r1;r2) = p böladigan yagona manfiy bölmağan x "
+"FINV() funksiyasi FDIST(x;r1;r2) = p böladigan yagona manfiy bölmagan x "
 "sonini qaytaradi."
 
 #: functions/statistical.xml:368
@@ -10460,7 +10460,7 @@ msgid ""
 msgstr ""
 "PERCENTILE() funksiyasi Maʼlumotlar dagi maʼlumot qiymatlarining x-inçi "
 "tanlanma protsentilini qaytaradi. Protsentil maʼlumotlar qatorining eng "
-"kiçik (alfa=0) dan eng katta qiymatigaça (alfa=1) ölşov qiymatini qaytaradi. "
+"kiçik (alfa=0) dan eng katta qiymatigaça (alfa=1) ölçov qiymatini qaytaradi. "
 "alfa = 25% uçun protsentil birinçi kvartilni bildiradi; alfa = 50% esa "
 "MEDIAN dir. Böş katakçalar nol deb hisoblanadi, matnli katakçalar esa "
 "eʼtiborsiz qoldiriladi."
@@ -10647,8 +10647,8 @@ msgstr "SKEWP(11.4; 17.3; 21.3; 25.9; 40.1) 0.6552 qaytaradi"
 msgid ""
 "The SLOPE() function calculates the slope of the linear regression line."
 msgstr ""
-"SLOPE() funksiyasi çiziqli regressiya çiziğining qiymat burçak "
-"koeffitsiyentini hisoblaydi."
+"SLOPE() funksiyasi çiziqli regressiya çiziğining burçak koeffitsiyentini "
+"hisoblaydi."
 
 #: functions/statistical.xml:1136
 #, kde-format
@@ -12595,7 +12595,7 @@ msgid ""
 "By applying the encryption function again to the resulting text, you can "
 "decrypt the text."
 msgstr ""
-"Hosil bölgan matnga şifirlaş funksiyasini yana qöllaş orqali matnni şifrdan "
+"Hosil bölgan matnga şifrlaş funksiyasini yana qöllaş orqali matnni şifrdan "
 "çiqarişingiz mumkin."
 
 #: functions/text.xml:592
@@ -12775,7 +12775,7 @@ msgstr "Qidirilayotgan matn"
 #: functions/text.xml:731 functions/text.xml:760
 #, kde-format
 msgid "Regular expression"
-msgstr "Doimiy ifoda"
+msgstr "Muntazam ifoda"
 
 #: functions/text.xml:735
 #, kde-format
@@ -14036,7 +14036,7 @@ msgstr "&Tör rangi:"
 msgid ""
 "Click here to change the grid color ie the color of the borders of each cell."
 msgstr ""
-"Tör rangini, yaʼni har bir katakça çegaralarining rangini özgantiriş uçun şu "
+"Tör rangini, yaʼni har bir katakça çegaralarining rangini özgartiriş uçun şu "
 "yerni bosing."
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
@@ -14187,13 +14187,13 @@ msgstr "Satrlar dan"
 #: part/dialogs/PageLayoutSheetPage.ui:206
 #, kde-format
 msgid "to"
-msgstr "dan"
+msgstr "gaça"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
 #: part/dialogs/PageLayoutSheetPage.ui:269
 #, kde-format
 msgid "Scaling"
-msgstr "Massştablaş"
+msgstr "Masştablaş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, zoomButton)
 #: part/dialogs/PageLayoutSheetPage.ui:275
@@ -14657,7 +14657,7 @@ msgid ""
 msgstr ""
 "<b>Çop etiladigan varaqlar röyxati.</b><br>\n"
 "Faqat şu yerda röyxatga olingan varaqlar röyxat tartibida çop etiladi. "
-"Yuqoriga va pastga tugmalari yordamida çop etiş tartibini özgantirişingiz "
+"Yuqoriga va pastga tugmalari yordamida çop etiş tartibini özgartirişingiz "
 "mumkin.<br>\n"
 "Hatto bir varaqni bir martadan köp çop etiş ham mumkin. Şunçaki kerakli "
 "varaqni yana qöşing va röyxatni ehtiyojlaringizga qarab tartiblang."
@@ -14958,12 +14958,12 @@ msgstr "Faol varaqni olib taşlaş"
 #: part/View.cpp:250
 #, kde-format
 msgid "Rename Sheet..."
-msgstr "Varaq nomini özgantiriş..."
+msgstr "Varaq nomini özgartiriş..."
 
 #: part/View.cpp:253
 #, kde-format
 msgid "Rename the active sheet"
-msgstr "Faol varaq nomini özgantiriş"
+msgstr "Faol varaq nomini özgartiriş"
 
 #: part/View.cpp:255
 #, kde-format
@@ -15319,12 +15319,12 @@ msgstr "Nomini kiriting:"
 #: part/View.cpp:1867
 #, kde-format
 msgid "Rename Sheet"
-msgstr "Varaq nomini özgantiriş"
+msgstr "Varaq nomini özgartiriş"
 
 #: part/View.cpp:1873 part/View.cpp:1879
 #, kde-format
 msgid "Change Sheet Name"
-msgstr "Varaq nomini özgantiriş"
+msgstr "Varaq nomini özgartiriş"
 
 #: part/View.cpp:1873
 #, kde-format
@@ -15374,7 +15374,7 @@ msgstr "%1×%2"
 #: part/ViewAdaptor.cpp:125 ui/actions/Font.cpp:150
 msgctxt "(qtundo-format)"
 msgid "Change Text Color"
-msgstr "Matn rangini özgantiriş"
+msgstr "Matn rangini özgartiriş"
 
 #: part/ViewAdaptor.cpp:137 part/ViewAdaptor.cpp:149 ui/actions/Style.cpp:646
 msgctxt "(qtundo-format)"
@@ -15388,7 +15388,7 @@ msgstr "Orqa fon rangini özgartiriş"
 #: ui/actions/Border.cpp:197 ui/actions/Border.cpp:235
 msgctxt "(qtundo-format)"
 msgid "Change Border"
-msgstr "Çegarani özgantiriş"
+msgstr "Çegarani özgartiriş"
 
 #: ui/actions/AdjustRowCol.cpp:31
 #, kde-format
@@ -15553,22 +15553,22 @@ msgstr "Satr: %1"
 #: ui/actions/AdjustRowCol.cpp:374
 #, kde-format
 msgid "Resize Column..."
-msgstr "Ustun ölçamini özgantiriş..."
+msgstr "Ustun ölçamini özgartiriş..."
 
 #: ui/actions/AdjustRowCol.cpp:374
 #, kde-format
 msgid "Resize Row..."
-msgstr "Satr ölçamini özgantiriş..."
+msgstr "Satr ölçamini özgartiriş..."
 
 #: ui/actions/AdjustRowCol.cpp:376
 #, kde-format
 msgid "Change the height of a row"
-msgstr "Satr balandligini özgantiriş"
+msgstr "Satr balandligini özgartiriş"
 
 #: ui/actions/AdjustRowCol.cpp:376
 #, kde-format
 msgid "Change the width of a column"
-msgstr "Ustun enini özgantiriş"
+msgstr "Ustun enini özgartiriş"
 
 #: ui/actions/Align.cpp:19
 #, kde-format
@@ -15583,7 +15583,7 @@ msgstr "Katakça tarkibini çapdan tekislaş"
 #: ui/actions/Align.cpp:36 ui/actions/Align.cpp:68 ui/actions/Align.cpp:100
 msgctxt "(qtundo-format)"
 msgid "Change Horizontal Alignment"
-msgstr "Gorizontal tekislaşni özgantiriş"
+msgstr "Gorizontal tekislaşni özgartiriş"
 
 #: ui/actions/Align.cpp:51
 #, kde-format
@@ -15631,7 +15631,7 @@ msgstr "Yuqori"
 #: ui/actions/Align.cpp:132 ui/actions/Align.cpp:168 ui/actions/Align.cpp:204
 msgctxt "(qtundo-format)"
 msgid "Change Vertical Alignment"
-msgstr "Vertikal tekislaşni özgantiriş"
+msgstr "Vertikal tekislaşni özgartiriş"
 
 #: ui/actions/Align.cpp:149
 #, kde-format
@@ -15664,17 +15664,17 @@ msgstr "Katakça tarkibini katakça markazida tekislaş"
 #: ui/actions/Align.cpp:196 ui/dialogs/PositionWidget.ui:148
 #, kde-format
 msgid "Middle"
-msgstr "Örta tugma"
+msgstr "Örta"
 
 #: ui/actions/Angle.cpp:25
 #, kde-format
 msgid "Change Angle..."
-msgstr "Burçakni özgantiriş..."
+msgstr "Burçakni özgartiriş..."
 
 #: ui/actions/Angle.cpp:25
 #, kde-format
 msgid "Change the angle that cell contents are printed"
-msgstr "Katakça tarkibi çop etiladigan burçakni özgantiriş"
+msgstr "Katakça tarkibi çop etiladigan burçakni özgartiriş"
 
 #: ui/actions/Angle.cpp:34
 #, kde-format
@@ -15684,7 +15684,7 @@ msgstr "Burçak"
 #: ui/actions/Angle.cpp:56
 msgctxt "(qtundo-format)"
 msgid "Change Angle"
-msgstr "Burçakni özgantiriş"
+msgstr "Burçakni özgartiriş"
 
 #: ui/actions/AutoFilter.cpp:21
 #, kde-format
@@ -15842,7 +15842,7 @@ msgstr "Yangi çegara rangini tanlaş"
 #: ui/actions/Border.cpp:285
 msgctxt "(qtundo-format)"
 msgid "Change Border Color"
-msgstr "Çegara rangini özgantiriş"
+msgstr "Çegara rangini özgartiriş"
 
 #: ui/actions/Cells.cpp:20 ui/actions/Cells.cpp:34
 #, kde-format
@@ -16110,7 +16110,7 @@ msgstr "Soha nomini kiriting:"
 #: ui/actions/dialogs/AngleDialog.cpp:25 ui/actions/dialogs/AngleDialog.cpp:26
 #, kde-format
 msgid "Change Angle"
-msgstr "Burçakni özgantiriş"
+msgstr "Burçakni özgartiriş"
 
 #: ui/actions/dialogs/AngleDialog.cpp:33
 #, kde-format
@@ -16259,7 +16259,7 @@ msgstr "Konsolidatsiya"
 #: ui/actions/dialogs/SubtotalDialog.cpp:88
 #, kde-format
 msgid "Product"
-msgstr "Mahsulot"
+msgstr "Köpaytma"
 
 #: ui/actions/dialogs/ConsolidateDialog.cpp:71
 #, kde-format
@@ -16422,7 +16422,7 @@ msgstr "teng emas"
 #: ui/actions/dialogs/DatabaseDialog.cpp:256
 #, kde-format
 msgid "in"
-msgstr "nafas oliş"
+msgstr "kiradi"
 
 #: ui/actions/dialogs/DatabaseDialog.cpp:222
 #: ui/actions/dialogs/DatabaseDialog.cpp:241
@@ -16783,7 +16783,7 @@ msgstr "Katakçani kiriting:"
 #: ui/actions/dialogs/PasteInsertDialog.cpp:35
 #, kde-format
 msgid "Insert"
-msgstr "Insert"
+msgstr "Qöşiş"
 
 #: ui/actions/dialogs/InsertDialog.cpp:41
 #: ui/actions/dialogs/PasteInsertDialog.cpp:37
@@ -16931,7 +16931,7 @@ msgstr "Maxsus röyxatlar"
 #: ui/actions/dialogs/ListDialog.cpp:46
 #, kde-format
 msgid "Save Changes"
-msgstr "Belgi uslubini özgartiriş"
+msgstr "Özgartirişlarni saqlaş"
 
 #: ui/actions/dialogs/ListDialog.cpp:54
 #, kde-format
@@ -17071,17 +17071,17 @@ msgstr "Yiğma jadval parametrlari"
 #: ui/actions/dialogs/Resize2Dialog.cpp:31
 #, kde-format
 msgid "Resize Row"
-msgstr "Satr ölçamini özgantiriş"
+msgstr "Satr ölçamini özgartiriş"
 
 #: ui/actions/dialogs/Resize2Dialog.cpp:42
 #, kde-format
 msgid "Height:"
-msgstr "Uzunasi:"
+msgstr "Balandligi:"
 
 #: ui/actions/dialogs/Resize2Dialog.cpp:78
 #, kde-format
 msgid "Resize Column"
-msgstr "Ustun ölçamini özgantiriş"
+msgstr "Ustun ölçamini özgartiriş"
 
 #: ui/actions/dialogs/Resize2Dialog.cpp:89
 #, kde-format
@@ -17091,7 +17091,7 @@ msgstr "Kengligi:"
 #: ui/actions/dialogs/SeriesDialog.cpp:29
 #, kde-format
 msgid "Series"
-msgstr "Turli qismlar (Seriya)"
+msgstr "Qator"
 
 #: ui/actions/dialogs/SeriesDialog.cpp:31
 #, kde-format
@@ -17304,7 +17304,7 @@ msgstr "Ya&ngi..."
 #: ui/actions/dialogs/StyleManagerDialog.cpp:59
 #, kde-format
 msgid "&Modify..."
-msgstr "Özgar&tiriş"
+msgstr "Özgar&tiriş..."
 
 #: ui/actions/dialogs/StyleManagerDialog.cpp:61
 #, kde-format
@@ -17325,7 +17325,7 @@ msgstr "Oraliq yakunlar"
 #: ui/actions/dialogs/SubtotalDialog.cpp:42
 #, kde-format
 msgid "Remove All"
-msgstr "Hammasini ajratiş"
+msgstr "Hammasini olib taşlaş"
 
 #: ui/actions/dialogs/SubtotalDialog.cpp:69
 #, kde-format
@@ -17360,7 +17360,7 @@ msgstr "Oraliq yakunlarni qöşiş uçun kamida bitta ustunni tanlaşingiz kerak
 #: ui/actions/dialogs/ValidityDialog.cpp:41 ui/actions/Validity.cpp:55
 #, kde-format
 msgid "Validity"
-msgstr "Amal qiliş muddati"
+msgstr "Yaroqlilik"
 
 #: ui/actions/dialogs/ValidityDialog.cpp:42
 #, kde-format
@@ -17614,7 +17614,7 @@ msgstr "Katakça şriftini belgilaş"
 #: ui/actions/Style.cpp:495 ui/actions/Style.cpp:519
 msgctxt "(qtundo-format)"
 msgid "Change Font"
-msgstr "Şriftni özgantiriş"
+msgstr "Şriftni özgartiriş"
 
 #: ui/actions/Font.cpp:77
 #, kde-format
@@ -18395,7 +18395,7 @@ msgstr "Andoza uslubni belgilaş"
 #: ui/actions/Style.cpp:622
 #, kde-format
 msgid "Background Color"
-msgstr "Qöşimça orqa fon rangi"
+msgstr "Orqa fon rangi"
 
 #: ui/actions/Style.cpp:622
 #, kde-format
@@ -18470,7 +18470,7 @@ msgstr "Katta harflar"
 #: ui/actions/TextCase.cpp:34
 #, kde-format
 msgid "Lower"
-msgstr "Orqaga"
+msgstr "Kiçik harflar"
 
 #: ui/actions/TextCase.cpp:37
 #, kde-format
@@ -18525,7 +18525,7 @@ msgstr "Birinçi harfni boş harf qiliş"
 #: ui/actions/TextCase.cpp:120
 msgctxt "(qtundo-format)"
 msgid "Change Case"
-msgstr "Registrni özgantiriş"
+msgstr "Registrni özgartiriş"
 
 #: ui/actions/Validity.cpp:21
 #, kde-format
@@ -18701,7 +18701,7 @@ msgstr "Sen"
 #: ui/commands/AutoFillCommand.cpp:146
 #, kde-format
 msgid "Oct"
-msgstr "Oct"
+msgstr "Okt"
 
 #: ui/commands/AutoFillCommand.cpp:147
 #, kde-format
@@ -18711,7 +18711,7 @@ msgstr "Noy"
 #: ui/commands/AutoFillCommand.cpp:148
 #, kde-format
 msgid "Dec"
-msgstr "Dec"
+msgstr "Dek"
 
 #: ui/commands/AutoFillCommand.cpp:153
 #, kde-format
@@ -18846,12 +18846,12 @@ msgstr "Yiğma jadvalni yangilaş"
 #: ui/commands/RowColumnManipulators.cpp:35
 msgctxt "(qtundo-format)"
 msgid "Resize Column"
-msgstr "Ustun ölçamini özgantiriş"
+msgstr "Ustun ölçamini özgartiriş"
 
 #: ui/commands/RowColumnManipulators.cpp:91
 msgctxt "(qtundo-format)"
 msgid "Resize Row"
-msgstr "Satr ölçamini özgantiriş"
+msgstr "Satr ölçamini özgartiriş"
 
 #: ui/commands/RowColumnManipulators.cpp:277
 msgctxt "(qtundo-format)"
@@ -18923,7 +18923,7 @@ msgstr "Satrlarni olib taşlaş"
 #: ui/commands/SheetCommands.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Rename Sheet"
-msgstr "Varaq nomini özgantiriş"
+msgstr "Varaq nomini özgartiriş"
 
 #: ui/commands/SheetCommands.cpp:46
 #, kde-format
@@ -18965,7 +18965,7 @@ msgstr "Varaqni olib taşlaş"
 #: ui/commands/SheetCommands.cpp:197
 msgctxt "(qtundo-format)"
 msgid "Change Sheet Properties"
-msgstr "Varaq xossalarini özgantiriş"
+msgstr "Varaq xossalarini özgartiriş"
 
 #: ui/commands/StyleCommand.cpp:34
 msgctxt "(qtundo-format)"
@@ -19008,7 +19008,7 @@ msgstr ""
 "Hozirda tanlangan katakçalar uçun şrift uslubini tanlang. Turli uslublarga "
 "ega bir neçta katakçani tanlaganingizda, körsatilgan uslub «Har xil "
 "(Özgartirilmaydi)» ga örnatiladi va uni şunday qoldiriş har bir katakça uçun "
-"joriy uslub sozlamalaringizni saqlab qoladi. Masalan, «Oddiy» ga özgantiriş "
+"joriy uslub sozlamalaringizni saqlab qoladi. Masalan, «Oddiy» ga özgartiriş "
 "tanlangan barça katakçalar matni uslubini «Oddiy» ga özgantiradi."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, style_combo)
@@ -19040,7 +19040,7 @@ msgstr ""
 "qalinligiga ega bir neçta katakçani tanlaganingizda, körsatilgan qalinlik "
 "«Har xil (Özgartirilmaydi)» ga örnatiladi va uni şunday qoldiriş har bir "
 "katakça uçun joriy qalinlik sozlamalaringizni saqlab qoladi. Masalan, "
-"«Qalin» ga özgantiriş tanlangan barça katakçalar şrift qalinligini «Qalin» "
+"«Qalin» ga özgartiriş tanlangan barça katakçalar şrift qalinligini «Qalin» "
 "ga özgantiradi."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, weight_combo)
@@ -19395,7 +19395,7 @@ msgstr ""
 #: ui/dialogs/LayoutPage_Float.cpp:160
 #, kde-format
 msgid "variable"
-msgstr "Karib orollari"
+msgstr "özgaruvçan"
 
 #: ui/dialogs/LayoutPage_Float.cpp:164
 #, kde-format
@@ -19689,7 +19689,7 @@ msgstr ""
 #: ui/dialogs/ProtectionWidget.ui:41
 #, kde-format
 msgid "Printing"
-msgstr "Çop etilmoqda"
+msgstr "Çop etiş"
 
 #. i18n: ectx: property (whatsThis), widget (Calligra::Sheets::LayoutCheckbox, m_bDontPrint)
 #: ui/dialogs/ProtectionWidget.ui:48

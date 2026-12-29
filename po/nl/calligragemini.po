@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:59+0000\n"
-"PO-Revision-Date: 2026-12-24 17:20+0100\n"
+"PO-Revision-Date: 2026-12-28 12:42+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -486,12 +486,10 @@ msgid "Fill Color"
 msgstr "Vulkleur"
 
 #: qml/panels/ShapeFormattingPanel.qml:91
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "No Fill"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Fill"
-msgstr "Geen opvulling"
+msgstr "Opvulling verwijderen"
 
 #: qml/panels/ShapeFormattingPanel.qml:100
 #, kde-format
@@ -500,12 +498,10 @@ msgid "Outline Color"
 msgstr "Kleur van omranding"
 
 #: qml/panels/ShapeFormattingPanel.qml:114
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "No Outline"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Outline"
-msgstr "Geen omranding"
+msgstr "Omranding verwijderen"
 
 #: qml/panels/ShapeFormattingPanel.qml:125
 #, kde-format
@@ -526,18 +522,16 @@ msgid "Text"
 msgstr "Tekst"
 
 #: qml/panels/TextFormattingPanel.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Paragraph Styles"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Paragraph"
 msgstr "Paragraaf"
 
 #: qml/panels/TextFormattingPanel.qml:102
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title"
 msgid "Format"
-msgstr "Format"
+msgstr "Opmaak"
 
 #: qml/panels/TextFormattingPanel.qml:117
 #, kde-format
@@ -546,23 +540,19 @@ msgid "Bold"
 msgstr "Vet"
 
 #: qml/panels/TextFormattingPanel.qml:123
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Italic"
+#, kde-format
 msgctxt "@action:button"
 msgid "Italic"
 msgstr "Cursief"
 
 #: qml/panels/TextFormattingPanel.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Underline"
+#, kde-format
 msgctxt "@action:button"
 msgid "Underline"
 msgstr "Onderstrepen"
 
 #: qml/panels/TextFormattingPanel.qml:135
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Strikethrough"
 msgstr "Doorstrepen"
@@ -592,12 +582,10 @@ msgid "Highlight Color"
 msgstr "Oplichtkleur"
 
 #: qml/panels/TextFormattingPanel.qml:206
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Highlighter"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Highlight"
-msgstr "Accentuering"
+msgstr "Accentuering verwijderen"
 
 #: qml/panels/TextFormattingPanel.qml:217
 #, kde-format
@@ -624,9 +612,7 @@ msgid "Align Right"
 msgstr "Rechts uitlijnen"
 
 #: qml/panels/TextFormattingPanel.qml:245
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Justify"
+#, kde-format
 msgctxt "@action:button"
 msgid "Justify"
 msgstr "Uitvullen"
@@ -650,32 +636,28 @@ msgid "No List"
 msgstr "Geen lijst"
 
 #: qml/panels/TextFormattingPanel.qml:275
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Bullet List"
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "• Bullets"
-msgstr "&Opsommingstekens"
+msgstr "• Opsom-stippen"
 
 #: qml/panels/TextFormattingPanel.qml:276
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "- Dashes"
-msgstr "Streepjes"
+msgstr "- Streepjes"
 
 #: qml/panels/TextFormattingPanel.qml:277
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "1. Numbers"
-msgstr "Getallen"
+msgstr "1. Cijfers"
 
 #: qml/panels/TextFormattingPanel.qml:278
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox paper size"
-#| msgid "US Letter"
+#, kde-format
 msgctxt "@option:radio list style"
 msgid "A. Letters"
-msgstr "US Letter"
+msgstr "A. Letters"
 
 #: qml/panels/TextFormattingPanel.qml:314 qml/panels/TextStylePanel.qml:20
 #, kde-format
@@ -774,13 +756,13 @@ msgid "Cell contents"
 msgstr "Celinhoud"
 
 #: qml/SheetsDocumentPage.qml:151
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button Discard what was typed in the cell"
 msgid "Cancel"
 msgstr "Annuleren"
 
 #: qml/SheetsDocumentPage.qml:163
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button Keep what was typed in the cell"
 msgid "Accept"
 msgstr "Accepteren"

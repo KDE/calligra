@@ -220,7 +220,7 @@ msgstr "Ixtiyoriy format"
 #: FixedDateFormat.ui:101
 #, kde-format
 msgid "..."
-msgstr "Tanlaş"
+msgstr "..."
 
 #: InfoVariableFactory.cpp:24
 #, kde-format
@@ -235,7 +235,7 @@ msgstr "Sarlavha"
 #: InfoVariableFactory.cpp:40
 #, kde-format
 msgid "Subject"
-msgstr "Subyekt"
+msgstr "Mavzu"
 
 #: InfoVariableFactory.cpp:48
 #, kde-format
@@ -336,7 +336,7 @@ msgstr "Maxsus"
 #: UserVariableOptionsWidget.cpp:34
 #, kde-format
 msgid "Name:"
-msgstr "Ismi:"
+msgstr "Nomi:"
 
 #: UserVariableOptionsWidget.cpp:45
 #, kde-format

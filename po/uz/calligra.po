@@ -59,7 +59,7 @@ msgstr "Burçak çeklovlari"
 #: basicflakes/tools/KoPencilTool.cpp:339 widgets/KoGradientEditWidget.cpp:150
 #, kde-format
 msgid "Line"
-msgstr "Qator"
+msgstr "Çiziq"
 
 #: basicflakes/tools/KoPencilTool.cpp:276
 #, kde-format
@@ -104,12 +104,12 @@ msgstr "Qalam"
 #: flake/commands/KoConnectionShapeTypeCommand.cpp:16
 msgctxt "(qtundo-format)"
 msgid "Change Connection"
-msgstr "Ulanişni özgantiriş"
+msgstr "Ulanişni özgartiriş"
 
 #: flake/commands/KoParameterHandleMoveCommand.cpp:25
 msgctxt "(qtundo-format)"
 msgid "Change parameter"
-msgstr "Parametrni özgantiriş"
+msgstr "Parametrni özgartiriş"
 
 #: flake/commands/KoParameterToPathCommand.cpp:31
 #: flake/commands/KoParameterToPathCommand.cpp:40
@@ -177,12 +177,12 @@ msgstr "Ostki konturni ajratiş"
 #: flake/commands/KoPathSegmentTypeCommand.cpp:117
 msgctxt "(qtundo-format)"
 msgid "Change segments to curves"
-msgstr "Segmentlarni egri çiziqlarga özgantiriş"
+msgstr "Segmentlarni egri çiziqlarga özgartiriş"
 
 #: flake/commands/KoPathSegmentTypeCommand.cpp:119
 msgctxt "(qtundo-format)"
 msgid "Change segments to lines"
-msgstr "Segmentlarni töğri çiziqlarga özgantiriş"
+msgstr "Segmentlarni töğri çiziqlarga özgartiriş"
 
 #: flake/commands/KoPathShapeMarkerCommand.cpp:20
 msgctxt "(qtundo-format)"
@@ -258,17 +258,17 @@ msgstr "Şakllarni köçiriş"
 #: flake/commands/KoShapeRenameCommand.cpp:28
 msgctxt "(qtundo-format)"
 msgid "Rename Shape"
-msgstr "Şakl nomini özgantiriş"
+msgstr "Şakl nomini özgartiriş"
 
 #: flake/commands/KoShapeReorderCommand.cpp:37
 msgctxt "(qtundo-format)"
 msgid "Reorder shapes"
-msgstr "Şakllar tartibini özgantiriş"
+msgstr "Şakllar tartibini özgartiriş"
 
 #: flake/commands/KoShapeRunAroundCommand.cpp:75
 msgctxt "(qtundo-format)"
 msgid "Change Shape RunAround"
-msgstr "Şakl atrofida matn öralişini özgantiriş"
+msgstr "Şakl atrofida matn öralişini özgartiriş"
 
 #: flake/commands/KoShapeShadowCommand.cpp:59
 #: flake/commands/KoShapeShadowCommand.cpp:76
@@ -285,7 +285,7 @@ msgstr "Şakllarni qiyşaytiş"
 #: flake/commands/KoShapeSizeCommand.cpp:32
 msgctxt "(qtundo-format)"
 msgid "Resize shapes"
-msgstr "Şakllar ölçamini özgantiriş"
+msgstr "Şakllar ölçamini özgartiriş"
 
 #: flake/commands/KoShapeStrokeCommand.cpp:63
 #: flake/commands/KoShapeStrokeCommand.cpp:80
@@ -467,7 +467,7 @@ msgstr "Panorama"
 #: flake/tools/KoPathSegmentChangeStrategy.cpp:124
 msgctxt "(qtundo-format)"
 msgid "Change Segment"
-msgstr "Segmentni özgantiriş"
+msgstr "Segmentni özgartiriş"
 
 #: flake/tools/KoPathTool.cpp:94
 #, kde-format
@@ -565,7 +565,7 @@ msgstr "Boşqaruv nuqtasini köçiriş uçun sudrang."
 #, kde-format
 msgid "Drag to change curve directly. Double click to insert new path point."
 msgstr ""
-"Egri çiziqni töğridan-töğri özgantiriş uçun sudrang. Yangi kontur nuqtasini "
+"Egri çiziqni töğridan-töğri özgartiriş uçun sudrang. Yangi kontur nuqtasini "
 "qöşiş uçun ikki marta bosing."
 
 #: flake/tools/KoPathTool.cpp:625
@@ -635,7 +635,7 @@ msgstr "Kiçraytiriş"
 #: widgets/KoEditColorSet.ui:78
 #, kde-format
 msgid "..."
-msgstr "Tanlaş"
+msgstr "..."
 
 #. i18n: ectx: property (text), widget (QPushButton, convertToPath)
 #: flake/tools/PathToolOptionWidgetBase.ui:186
@@ -1364,7 +1364,7 @@ msgstr "&Eksport qiliş..."
 #: main/KoMainWindow.cpp:287
 #, kde-format
 msgid "En&crypt Document"
-msgstr "Hujjatni &şifirlaş"
+msgstr "Hujjatni &şifrlaş"
 
 #: main/KoMainWindow.cpp:292
 #, kde-format
@@ -1647,12 +1647,12 @@ msgstr "Maxsus:"
 #: main/KoTemplateCreateDia.cpp:157
 #, kde-format
 msgid "&Select..."
-msgstr "Tanlaş..."
+msgstr "&Tanlaş..."
 
 #: main/KoTemplateCreateDia.cpp:166
 #, kde-format
 msgid "Use the new template as default"
-msgstr "Yangi andozadan andoza sifatida foydalaniş"
+msgstr "Yangi andozadan standart sifatida foydalaniş"
 
 #: main/KoTemplateCreateDia.cpp:304
 #, kde-format
@@ -1993,12 +1993,12 @@ msgstr "Qöllab-quvvatlanmaydigan birlik"
 #: pageapp/commands/KoPAChangeMasterPageCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Change master slide"
-msgstr "Asosiy slaydni özgantiriş"
+msgstr "Asosiy slaydni özgartiriş"
 
 #: pageapp/commands/KoPAChangeMasterPageCommand.cpp:23
 msgctxt "(qtundo-format)"
 msgid "Change master page"
-msgstr "Asosiy sahifani özgantiriş"
+msgstr "Asosiy sahifani özgartiriş"
 
 #: pageapp/commands/KoPAChangePageLayoutCommand.cpp:23
 msgctxt "(qtundo-format)"
@@ -2167,23 +2167,23 @@ msgstr "Şakl"
 #: pageapp/KoPADocumentModel.cpp:269
 msgctxt "(qtundo-format)"
 msgid "Rename Slide"
-msgstr "Slayd nomini özgantiriş"
+msgstr "Slayd nomini özgartiriş"
 
 #: pageapp/KoPADocumentModel.cpp:271
 msgctxt "(qtundo-format)"
 msgid "Rename Page"
-msgstr "Sahifa nomini özgantiriş"
+msgstr "Sahifa nomini özgartiriş"
 
 #: pageapp/KoPADocumentModel.cpp:274
 msgctxt "(qtundo-format)"
 msgid "Rename Layer"
-msgstr "Qatlam nomini özgantiriş"
+msgstr "Qatlam nomini özgartiriş"
 
 #: pageapp/KoPADocumentModel.cpp:310
 #: pageapp/KoPADocumentStructureDocker.cpp:112
 #, kde-format
 msgid "Slide"
-msgstr "Suriş"
+msgstr "Slayd"
 
 #: pageapp/KoPADocumentModel.cpp:313
 #, kde-format
@@ -2198,7 +2198,7 @@ msgstr "Qulflangan"
 #: pageapp/KoPADocumentModel.cpp:526 pageapp/KoPADocumentModel.cpp:545
 msgctxt "(qtundo-format)"
 msgid "Reparent shapes"
-msgstr "Şakllarning ota-onasini özgantiriş"
+msgstr "Şakllarning ota-onasini özgartiriş"
 
 #: pageapp/KoPADocumentModel.cpp:678
 #, kde-format
@@ -2463,7 +2463,7 @@ msgstr ""
 #: pageapp/KoPAView.cpp:666
 msgctxt "(qtundo-format)"
 msgid "Change page layout"
-msgstr "Sahifa maketini özgantiriş"
+msgstr "Sahifa maketini özgartiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, backgroundImage)
 #: pageapp/tools/backgroundTool/BackgroundToolWidget.ui:43
@@ -2515,12 +2515,12 @@ msgstr "Asosiy slayd şakllarini körsatiş"
 #: pageapp/tools/backgroundTool/KoPABackgroundToolWidget.cpp:96
 msgctxt "(qtundo-format)"
 msgid "Change page background image"
-msgstr "Sahifa orqa fon rasmini özgantiriş"
+msgstr "Sahifa orqa fon rasmini özgartiriş"
 
 #: pageapp/tools/backgroundTool/KoPABackgroundToolWidget.cpp:96
 msgctxt "(qtundo-format)"
 msgid "Change slide background image"
-msgstr "Slayd orqa fon rasmini özgantiriş"
+msgstr "Slayd orqa fon rasmini özgartiriş"
 
 #: pageapp/widgets/KoPageNavigator.cpp:53
 #, kde-format
@@ -2564,7 +2564,7 @@ msgid ""
 "This document contains an unknown encryption method. Some parts may be "
 "unreadable."
 msgstr ""
-"Uşbu hujjat nomaʼlum şifirlaş usulini öz içiga oladi. Ayrim qismlarni öqib "
+"Uşbu hujjat nomaʼlum şifrlaş usulini öz içiga oladi. Ayrim qismlarni öqib "
 "bölmasligi mumkin."
 
 #: store/KoEncryptedStore.cpp:409 store/KoEncryptedStore.cpp:438
@@ -2580,7 +2580,7 @@ msgid ""
 "This document contains incomplete encryption data. Some parts may be "
 "unreadable."
 msgstr ""
-"Uşbu hujjat töliq bölmagan şifirlaş maʼlumotlarini öz içiga oladi. Ayrim "
+"Uşbu hujjat töliq bölmagan şifrlaş maʼlumotlarini öz içiga oladi. Ayrim "
 "qismlarni öqib bölmasligi mumkin."
 
 #: store/KoEncryptedStore.cpp:563
@@ -2611,7 +2611,7 @@ msgstr "Uşbu faylni oçiş uçun parolni kiriting."
 #: store/KoEncryptedStore.cpp:944
 #, kde-format
 msgid "Please enter the password to encrypt the document with."
-msgstr "Hujjatni şifirlaş uçun parolni kiriting."
+msgstr "Hujjatni şifrlaş uçun parolni kiriting."
 
 #: store/KoEncryptedStore.cpp:959
 #, kde-format
@@ -2643,12 +2643,12 @@ msgstr "Jild rejimi masofaviy joylaşuvlar uçun qöllab-quvvatlanmaydi."
 #: text/commands/ChangeListCommand.cpp:89
 msgctxt "(qtundo-format)"
 msgid "Change List"
-msgstr "Röyxatni özgantiriş"
+msgstr "Röyxatni özgartiriş"
 
 #: text/commands/ChangeStylesMacroCommand.cpp:18
 msgctxt "(qtundo-format)"
 msgid "Change Styles"
-msgstr "Uslublarni özgantiriş"
+msgstr "Uslublarni özgartiriş"
 
 #: text/commands/DeleteCommand.cpp:56
 msgctxt "(qtundo-format)"
@@ -2705,7 +2705,7 @@ msgstr "Yuqoriga satr qöşiş"
 #: text/commands/ListItemNumberingCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Change List Numbering"
-msgstr "Röyxat raqamlaşini özgantiriş"
+msgstr "Röyxat raqamlaşini özgartiriş"
 
 #: text/commands/NewSectionCommand.cpp:20
 msgctxt "(qtundo-format)"
@@ -2720,7 +2720,7 @@ msgstr "Abzatsni töğridan-töğri formatlaş"
 #: text/commands/RenameSectionCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Rename Section"
-msgstr "Bölim nomini özgantiriş"
+msgstr "Bölim nomini özgartiriş"
 
 #: text/commands/ResizeTableCommand.cpp:25
 msgctxt "(qtundo-format)"
@@ -2966,7 +2966,7 @@ msgstr "Jadval enini moslaştiriş"
 #: text/KoTextEditor.cpp:1595
 msgctxt "(qtundo-format)"
 msgid "Change Border Formatting"
-msgstr "Çegara formatlaşini özgantiriş"
+msgstr "Çegara formatlaşini özgartiriş"
 
 #: text/KoTextEditor.cpp:1644 text/KoTextEditor.cpp:1646
 #: text/KoTextEditor.cpp:1664
@@ -2977,7 +2977,7 @@ msgstr "Mundarija qöşiş"
 #: text/KoTextEditor.cpp:1703
 msgctxt "(qtundo-format)"
 msgid "Modify Table Of Contents"
-msgstr "Mundarijani özgantiriş"
+msgstr "Mundarijani özgartiriş"
 
 #: text/KoTextEditor.cpp:1720 text/KoTextEditor.cpp:1722
 #: text/KoTextEditor.cpp:1741
@@ -3019,7 +3019,7 @@ msgstr "Ustidan çiziş"
 #: text/KoTextEditor_format.cpp:135 text/KoTextEditor_format.cpp:136
 msgctxt "(qtundo-format)"
 msgid "Change Alignment"
-msgstr "Tekislaşni özgantiriş"
+msgstr "Tekislaşni özgartiriş"
 
 #: text/KoTextEditor_format.cpp:153
 msgctxt "(qtundo-format)"
@@ -3079,7 +3079,7 @@ msgstr "Abzats uslubini belgilaş"
 #: text/KoTextEditor_format.cpp:526
 msgctxt "(qtundo-format)"
 msgid "Formatting"
-msgstr "Sanani körinişi"
+msgstr "Formatlaş"
 
 #: text/KoTextEditor_p.h:161 text/KoTextEditor_p.h:202
 msgctxt "(qtundo-format)"
@@ -3089,7 +3089,7 @@ msgstr "Format qiliş"
 #: widgets/KoColorPopupAction.cpp:81
 #, kde-format
 msgid "Opacity"
-msgstr "Şaffoflik"
+msgstr "Noşaffoflik"
 
 #: widgets/KoColorSetWidget.cpp:149
 #, kde-format
@@ -3137,13 +3137,13 @@ msgstr "Boş harflar:"
 #: widgets/KoConfigAuthorPage.ui:63 widgets/koDocumentInfoAuthorWidget.ui:34
 #, kde-format
 msgid "Title:"
-msgstr "Sarlavha:"
+msgstr "Unvon:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPositionDesc)
 #: widgets/KoConfigAuthorPage.ui:79 widgets/koDocumentInfoAuthorWidget.ui:44
 #, kde-format
 msgid "Position:"
-msgstr "Joylaşuvi:"
+msgstr "Lavozim:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCompanyDesc)
 #: widgets/KoConfigAuthorPage.ui:95 widgets/koDocumentInfoAuthorWidget.ui:54
@@ -3373,7 +3373,7 @@ msgstr "Import satrlari:"
 #: widgets/KoCsvImportDialog.ui:443 widgets/KoCsvImportDialog.ui:466
 #, kde-format
 msgid "to"
-msgstr "dan"
+msgstr "gaça"
 
 #: widgets/KoDialog.cpp:261
 #, kde-format
@@ -3430,7 +3430,7 @@ msgstr "Dokerni qulflaş"
 #: widgets/KoDocumentInfoDlg.cpp:311
 #, kde-format
 msgid "&Encrypt"
-msgstr "&Şifirlaş"
+msgstr "&Şifrlaş"
 
 #. i18n: ectx: property (text), widget (QLabel, lblKeywordsDesc)
 #: widgets/koDocumentInfoAboutWidget.ui:64
@@ -3564,7 +3564,7 @@ msgstr "Uşbu hujjat şifrlanmagan"
 #: widgets/KoDocumentInfoDlg.cpp:220
 #, kde-format
 msgid "This document does not support encryption"
-msgstr "Uşbu hujjat şifirlaşni qöllab-quvvatlamaydi"
+msgstr "Uşbu hujjat şifrlaşni qöllab-quvvatlamaydi"
 
 #: widgets/KoDocumentInfoDlg.cpp:230
 #, kde-format
@@ -3628,14 +3628,14 @@ msgid ""
 "to <b>OASIS OpenDocument</b> to be encrypted.<p>Do you want to change the "
 "file to OASIS OpenDocument?</qt>"
 msgstr ""
-"<qt>Hujjat hozirda %1 sifatida saqlangan. Şifirlaş uçun hujjatni <b>OASIS "
-"OpenDocument</b> ga özgantiriş kerak.<p>Faylni OASIS OpenDocument ga "
-"özgantirmoqçimisiz?</qt>"
+"<qt>Hujjat hozirda %1 sifatida saqlangan. Şifrlaş uçun hujjatni <b>OASIS "
+"OpenDocument</b> ga özgartiriş kerak.<p>Faylni OASIS OpenDocument ga "
+"özgartirmoqçimisiz?</qt>"
 
 #: widgets/KoDocumentInfoDlg.cpp:373
 #, kde-format
 msgid "Change Filetype"
-msgstr "Fayl turini özgantiriş"
+msgstr "Fayl turini özgartiriş"
 
 #: widgets/KoDocumentInfoDlg.cpp:374
 #, kde-format
@@ -3648,7 +3648,7 @@ msgid ""
 "<qt>Your document could not be saved automatically.<p>To complete the "
 "encryption, please save the document.</qt>"
 msgstr ""
-"<qt>Hujjatingizni avtomatik saqlab bölmadi.<p>Şifirlaşni yakunlaş uçun "
+"<qt>Hujjatingizni avtomatik saqlab bölmadi.<p>Şifrlaşni yakunlaş uçun "
 "hujjatni saqlang.</qt>"
 
 #: widgets/KoDocumentInfoDlg.cpp:394
@@ -3658,7 +3658,7 @@ msgid ""
 "encryption the document needs to be saved.<p>Do you want to save the "
 "document now?</qt>"
 msgstr ""
-"<qt>Hujjat oçilganidan beri özgartirilgan. Şifirlaşni yakunlaş uçun hujjatni "
+"<qt>Hujjat oçilganidan beri özgartirilgan. Şifrlaşni yakunlaş uçun hujjatni "
 "saqlaş kerak.<p>Hujjatni hozir saqlamoqçimisiz?</qt>"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, add)
@@ -3741,22 +3741,22 @@ msgstr "Rasm"
 #: widgets/KoFillConfigWidget.cpp:179
 #, kde-format
 msgid "Pattern"
-msgstr "Andoza"
+msgstr "Naqş"
 
 #: widgets/KoFillConfigWidget.cpp:193
 #, kde-format
 msgid "Change the filling color"
-msgstr "Töldiriş rangini özgantiriş"
+msgstr "Töldiriş rangini özgartiriş"
 
 #: widgets/KoFillConfigWidget.cpp:203
 #, kde-format
 msgid "Change the filling gradient"
-msgstr "Töldiriş gradiyentini özgantiriş"
+msgstr "Töldiriş gradiyentini özgartiriş"
 
 #: widgets/KoFillConfigWidget.cpp:209
 #, kde-format
 msgid "Change the filling pattern"
-msgstr "Töldiriş naqşini özgantiriş"
+msgstr "Töldiriş naqşini özgartiriş"
 
 #: widgets/KoGradientEditWidget.cpp:148
 #, kde-format
@@ -3810,7 +3810,7 @@ msgstr "Qaytariş"
 #: widgets/KoGradientEditWidget.cpp:169
 #, kde-format
 msgid "Overall opacity:"
-msgstr "Umumiy şaffoflik:"
+msgstr "Umumiy noşaffoflik:"
 
 #: widgets/KoGradientEditWidget.cpp:174
 #, kde-format
@@ -3933,7 +3933,7 @@ msgstr "Kengligi:"
 #: widgets/KoPageLayoutWidget.ui:104
 #, kde-format
 msgid "Height:"
-msgstr "Uzunasi:"
+msgstr "Balandligi:"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: widgets/KoPageLayoutWidget.ui:119
@@ -4037,7 +4037,7 @@ msgstr "Öngdan çekiniş"
 #: widgets/KoShadowConfigWidget.cpp:53
 #, kde-format
 msgid "Change the color of the shadow"
-msgstr "Soya rangini özgantiriş"
+msgstr "Soya rangini özgartiriş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: widgets/KoShadowConfigWidget.ui:67
@@ -4111,7 +4111,7 @@ msgstr "Joriy tanlovning çiziq enini belgilaş"
 #: widgets/KoStrokeConfigWidget.cpp:228
 #, kde-format
 msgid "Change the color of the line/border"
-msgstr "Çiziq/çegara rangini özgantiriş"
+msgstr "Çiziq/çegara rangini özgartiriş"
 
 #: widgets/KoToolBox.cpp:308
 #, kde-format
@@ -4139,7 +4139,7 @@ msgstr "%1 (%2)"
 #: widgets/KoToolBoxDocker.cpp:25
 #, kde-format
 msgid "Toolbox"
-msgstr "Toolbox"
+msgstr "Asboblar paneli"
 
 #: widgets/KoToolBoxDocker.cpp:134
 #, kde-format

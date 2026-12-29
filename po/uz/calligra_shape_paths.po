@@ -223,7 +223,7 @@ msgstr "Egri çiziq"
 #: spiral/SpiralShapeConfigWidget.cpp:17
 #, kde-format
 msgid "Line"
-msgstr "Qator"
+msgstr "Töğri çiziq"
 
 #: spiral/SpiralShapeConfigWidget.cpp:23
 #, kde-format
@@ -311,7 +311,7 @@ msgstr "Yulduz"
 #: star/StarShapeFactory.cpp:37
 #, kde-format
 msgid "Star"
-msgstr "Yulduzça qöyiş (Sevimlilarga qöşiş)"
+msgstr "Yulduz"
 
 #: star/StarShapeFactory.cpp:51
 #, kde-format

@@ -59,13 +59,13 @@ msgstr "Optimallaştiriş"
 #: SolverMainWidget.ui:43
 #, kde-format
 msgid "Maximize"
-msgstr "Yoyiş"
+msgstr "Maksimallaştiriş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, minimizeButton)
 #: SolverMainWidget.ui:50
 #, kde-format
 msgid "Minimize"
-msgstr "Qayiriş"
+msgstr "Minimallaştiriş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, valueButton)
 #: SolverMainWidget.ui:60

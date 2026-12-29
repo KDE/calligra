@@ -169,7 +169,7 @@ msgstr "Ulaniş"
 #: connectionTool/ConnectionTool.cpp:829 defaulttool/DefaultTool.cpp:1181
 #, kde-format
 msgid "Line"
-msgstr "Qator"
+msgstr "Çiziq"
 
 #: connectionTool/ConnectionTool.cpp:834
 #, kde-format
@@ -251,7 +251,7 @@ msgstr "Yönaltiruvçi çiziqni siljitiş uçun bosing va sudrang."
 msgid ""
 "Left click rotates around center, right click around highlighted position."
 msgstr ""
-"Çap tugma markaz atrofida, öng tugma ajratilgan öriş atrofida aylantiradi."
+"Çap tugma markaz atrofida, öng tugma ajratilgan örin atrofida aylantiradi."
 
 #: defaulttool/DefaultTool.cpp:471
 #, kde-format

@@ -133,7 +133,7 @@ msgstr "Slayd ötişini özgartiriş"
 #: part/commands/KPrRenameCustomSlideShowCommand.cpp:24
 msgctxt "(qtundo-format)"
 msgid "Rename custom slide show"
-msgstr "Maxsus slayd-şou nomini özgantiriş"
+msgstr "Maxsus slayd-şou nomini özgartiriş"
 
 #: part/commands/KPrReorderAnimationCommand.cpp:34
 msgctxt "(qtundo-format)"
@@ -1297,7 +1297,7 @@ msgstr "«%1» ni haqiqatan ham olib taşlamoqçimisiz?"
 #: plugins/eventactions/sound/KPrSoundEventActionWidget.cpp:78
 msgctxt "(qtundo-format)"
 msgid "Change sound action"
-msgstr "Tovuş amalini özgantiriş"
+msgstr "Tovuş amalini özgartiriş"
 
 #: plugins/eventactions/sound/KPrSoundEventActionWidget.cpp:101
 #, kde-format
@@ -1312,7 +1312,7 @@ msgstr "Import qiliş..."
 #: plugins/pageeffects/barwipe/KPrBarWipeEffectFactory.cpp:21
 #, kde-format
 msgid "Bar"
-msgstr "Polosa"
+msgstr "Yölak"
 
 #: plugins/pageeffects/barwipe/KPrBarWipeEffectFactory.cpp:31
 #: plugins/pageeffects/clockwipe/saloondoorwipe/KPrSaloonDoorWipeEffectFactory.cpp:33
@@ -2003,7 +2003,7 @@ msgstr "Yumaloq törtburçak"
 #: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:23
 #, kde-format
 msgid "Star"
-msgstr "Yulduzça qöyiş (Sevimlilarga qöşiş)"
+msgstr "Yulduz"
 
 #: plugins/pageeffects/iriswipe/starWipe/KPrStarWipeEffectFactory.cpp:83
 msgid "Four Point Star"
@@ -2249,7 +2249,7 @@ msgstr "Soat miliga teskari pastki öng taşqariga"
 #: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:19
 #, kde-format
 msgid "Waterfall"
-msgstr "Şarşara (Waterfall)"
+msgstr "Şarşara"
 
 #: plugins/pageeffects/matrixwipe/waterfallwipe/KPrWaterfallWipeEffectFactory.cpp:33
 msgid "Top Left Vertical"

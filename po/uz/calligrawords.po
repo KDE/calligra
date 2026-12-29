@@ -91,7 +91,7 @@ msgstr "Imlo tekşiruvi natijasi"
 #: part/calligrawords.rc:174
 #, kde-format
 msgid "Change Variable To"
-msgstr "Özgaruvçini şunga özgantiriş"
+msgstr "Özgaruvçini şunga özgartiriş"
 
 #. i18n: ectx: Menu (tools)
 #: part/calligrawords_readonly.rc:30
@@ -236,7 +236,7 @@ msgstr "Pastni şunga tekislaş:"
 #: part/dialogs/KWAnchoringProperties.ui:206
 #, kde-format
 msgid "Offset"
-msgstr "ofset"
+msgstr "Ofset"
 
 #. i18n: ectx: property (text), widget (QLabel, lVOffset)
 #. i18n: ectx: property (text), widget (QLabel, lHOffset)
@@ -322,7 +322,7 @@ msgstr ""
 #: part/dialogs/KWCreateBookmark.ui:38
 #, kde-format
 msgid "Name:"
-msgstr "Ismi:"
+msgstr "Nomi:"
 
 #. i18n: ectx: property (text), widget (QLabel, columnsLabel)
 #: part/dialogs/KWDocumentColumns.ui:21
@@ -388,7 +388,7 @@ msgstr "Matn ramkalarini ulaş"
 #: part/dialogs/KWFrameDialog.cpp:64
 msgctxt "(qtundo-format)"
 msgid "Change Shape Properties"
-msgstr "Şakl xossalarini özgantiriş"
+msgstr "Şakl xossalarini özgartiriş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpAnchor)
 #: part/dialogs/KWInsertImage.ui:17
@@ -717,7 +717,7 @@ msgstr "Böğinlar"
 #: part/dockers/StatisticsPreferencesPopup.ui:38
 #, kde-format
 msgid "Lines"
-msgstr "Çiziqlar"
+msgstr "Satrlar"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_charspace)
 #: part/dockers/StatisticsPreferencesPopup.ui:45
@@ -879,7 +879,7 @@ msgstr "Töq kulrang"
 #, kde-format
 msgctxt "Style name"
 msgid "Black"
-msgstr "Qora (Black)"
+msgstr "Qora"
 
 #: part/i18n/stylenames.cpp:33
 #, kde-format
@@ -1179,7 +1179,7 @@ msgstr "Hanzes Matus"
 #: part/KWAboutData.h:49
 #, kde-format
 msgid "Lukáš Tvrdý"
-msgstr "Lukáş Tvrdý"
+msgstr "Lukáš Tvrdý"
 
 #: part/KWAboutData.h:50
 #, kde-format
@@ -1427,12 +1427,12 @@ msgstr "Sahifa raqami"
 #: part/KWStatusBar.cpp:145
 #, kde-format
 msgid "Line Number"
-msgstr "Son"
+msgstr "Satr raqami"
 
 #: part/KWStatusBar.cpp:157
 #, kde-format
 msgid "Change the page style"
-msgstr "Sahifa uslubini özgantiriş"
+msgstr "Sahifa uslubini özgartiriş"
 
 #: part/KWStatusBar.cpp:165
 #, kde-format
@@ -1472,7 +1472,7 @@ msgstr "Şakl xossalari..."
 #: part/KWView.cpp:276
 #, kde-format
 msgid "Change how the shape behave"
-msgstr "Şaklning özini qanday tutişini özgantiriş"
+msgstr "Şaklning özini qanday tutişini özgartiriş"
 
 #: part/KWView.cpp:289
 #, kde-format

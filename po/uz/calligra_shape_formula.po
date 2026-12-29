@@ -89,7 +89,7 @@ msgstr "Şrift:"
 #, kde-format
 msgctxt "@title:group"
 msgid "Insert"
-msgstr "Insert"
+msgstr "Kiritiş"
 
 #: FormulaToolWidget.cpp:70
 #, kde-format

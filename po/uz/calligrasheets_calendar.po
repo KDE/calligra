@@ -105,7 +105,7 @@ msgstr "Taqvim vositasi"
 #: CalendarToolWidget.ui:20
 #, kde-format
 msgid "Insert"
-msgstr "Insert"
+msgstr "Kiritiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: CalendarToolWidget.ui:27

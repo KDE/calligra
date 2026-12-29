@@ -301,7 +301,7 @@ msgstr "Qöşişlar"
 #: dialogs/ChangeConfigureDialog.ui:247
 #, kde-format
 msgid "Background Color"
-msgstr "Qöşimça orqa fon rangi"
+msgstr "Orqa fon rangi"
 
 #. i18n: ectx: property (text), widget (QToolButton, moreOptions)
 #. i18n: ectx: property (text), widget (QToolButton, toolAutoSpellCheck)
@@ -508,7 +508,7 @@ msgstr "Keyingi uslub:"
 #: dialogs/CharacterGeneral.ui:68
 #, kde-format
 msgid "Parent style:"
-msgstr "Ota-ona uslub:"
+msgstr "Asosiy uslub:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, inToc)
 #: dialogs/CharacterGeneral.ui:84
@@ -643,7 +643,7 @@ msgstr "Manba:"
 #: dialogs/CitationInsertionDialog.ui:60 dialogs/InsertBibliographyDialog.ui:61
 #, kde-format
 msgid "Article"
-msgstr "Artikl"
+msgstr "Maqola"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
 #. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
@@ -705,7 +705,7 @@ msgstr "Jurnal"
 #: dialogs/InsertBibliographyDialog.ui:106
 #, kde-format
 msgid "Manual"
-msgstr "Qölda"
+msgstr "Qöllanma"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, sourceType)
 #. i18n: ectx: property (text), item, widget (QListWidget, bibTypes)
@@ -976,7 +976,7 @@ msgstr "Foydalanuvçi belgilagan 5:"
 #: dialogs/CitationInsertionDialog.ui:485
 #, kde-format
 msgid "OR"
-msgstr "OR"
+msgstr "YOKI"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: dialogs/CitationInsertionDialog.ui:509
@@ -1160,7 +1160,7 @@ msgstr "Maxsus belgilar"
 #: ReferencesTool.cpp:114 TextTool.cpp:2388
 #, kde-format
 msgid "Insert"
-msgstr "Insert"
+msgstr "Qöşiş"
 
 #: dialogs/InsertCharacter.cpp:28
 #, kde-format
@@ -1412,7 +1412,7 @@ msgstr "Harflarni sinxronlaş"
 #: dialogs/ListLevelWidget.ui:454
 #, kde-format
 msgid "Bullet"
-msgstr "Öq"
+msgstr "Belgi"
 
 #. i18n: ectx: attribute (title), widget (QWidget, imageTab)
 #: dialogs/ListLevelWidget.ui:459
@@ -2180,7 +2180,7 @@ msgstr "Uslublar menejeri"
 #: dialogs/StyleManagerDialog.cpp:53
 #, kde-format
 msgid "Save Changes"
-msgstr "Belgi uslubini özgartiriş"
+msgstr "Özgarişlarni saqlaş"
 
 #: dialogs/StyleManagerDialog.cpp:54
 #, kde-format
@@ -2516,7 +2516,7 @@ msgstr "Sozlaş"
 #: dialogs/TableOfContentsConfigure.cpp:67
 #, kde-format
 msgid "Index"
-msgstr "Index"
+msgstr "Indeks"
 
 #: dialogs/TableOfContentsConfigure.cpp:68
 #: dialogs/TableOfContentsStyleModel.cpp:232
@@ -2844,7 +2844,7 @@ msgid ""
 "Manage your Bookmarks. Check where are they pointing to, Delete or Rename."
 msgstr ""
 "Xatçöplaringizni boşqaring. Qayerga körsatişini tekşiring, Öçiring yoki "
-"Nomini özgantiring."
+"Nomini özgartiring."
 
 #: ReferencesTool.cpp:230
 #, kde-format
@@ -3389,7 +3389,7 @@ msgstr "Öçiriş"
 #: TextTool.cpp:644
 #, kde-format
 msgid "Formatting"
-msgstr "Sanani körinişi"
+msgstr "Formatlaş"
 
 #: TextTool.cpp:659
 #, kde-format

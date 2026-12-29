@@ -608,7 +608,7 @@ msgstr "Çizmaga yaqinlaştiriş"
 #: ui/KarbonZoomController.cpp:55
 #, kde-format
 msgid "Zoom"
-msgstr "Massştab"
+msgstr "Masştab"
 
 #: ui/widgets/KarbonConfigInterfacePage.cpp:58
 #, kde-format

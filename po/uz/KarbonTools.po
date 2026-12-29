@@ -232,7 +232,7 @@ msgstr "Effektlar va ulanişlar"
 #: filterEffectTool/FilterEffectEditWidget.ui:109
 #, kde-format
 msgid "..."
-msgstr "Tanlaş"
+msgstr "..."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: filterEffectTool/FilterEffectEditWidget.ui:92
@@ -413,7 +413,7 @@ msgstr "Naqş parametrlari"
 #: KarbonPatternTool.cpp:272
 #, kde-format
 msgid "Patterns"
-msgstr "Şablonlar"
+msgstr "Naqşlar"
 
 #: KarbonPatternToolFactory.cpp:17
 #, kde-format
