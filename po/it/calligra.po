@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: calligra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:05+0000\n"
-"PO-Revision-Date: 2026-12-22 14:10+0100\n"
+"PO-Revision-Date: 2026-12-29 10:40+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -3736,8 +3736,7 @@ msgid "Gradient"
 msgstr "Sfumatura"
 
 #: widgets/KoFillConfigWidget.cpp:179
-#, fuzzy, kde-format
-#| msgid "Image"
+#, kde-format
 msgctxt "@info:tooltip Page fill using a tiled image"
 msgid "Image"
 msgstr "Immagine"

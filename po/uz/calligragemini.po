@@ -276,12 +276,10 @@ msgid "Slides"
 msgstr "Slaydlar"
 
 #: qml/MainPage.qml:321
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Pages:"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Pages"
-msgstr "Sahifalar:"
+msgstr "Sahifalar"
 
 #: qml/MainPage.qml:338
 #, kde-format
