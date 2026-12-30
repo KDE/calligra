@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Calligra Suite\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-10 00:46+0000\n"
-"PO-Revision-Date: 2026-12-22 18:15+0300\n"
+"PO-Revision-Date: 2026-12-30 01:38+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -188,7 +188,7 @@ msgstr "Metin"
 #: engine/FunctionDescription.cpp:39
 #, kde-format
 msgid "Whole number (like 1, 132, 2344)"
-msgstr "Tam sayı (1, 23, 874 gibi)"
+msgstr "Tam sayı (1, 132, 2344 gibi)"
 
 #: engine/FunctionDescription.cpp:41
 #, kde-format
@@ -407,9 +407,9 @@ msgid ""
 "parameter. Note that a negative number of bits to left shift by becomes a "
 "right shift. "
 msgstr ""
-"BITLSHIFT() işlevi, ilk parametreyi bit bit sola kaydırma işlemini yapar. "
-"Kaç bit kaydırma işlemi yapılacağı ikinci parametre ile tanımlanır. Sola "
-"kaydırma sayısı negatif olarak girilirse kaydırma işlemi sağa doğru yapılır. "
+"BITLSHIFT() işlevi, ilk parametreyi bit bit sola kaydırır. Kaç bit "
+"kaydırılacağı ikinci parametre ile belirlenir. Sola kaydırma sayısı negatif "
+"girilirse kaydırma işlemi sağa doğru yapılır."
 
 #: functions/bitops.xml:40
 #, kde-format
@@ -429,9 +429,9 @@ msgid ""
 "parameter. Note that a negative number of bits to right shift by becomes a "
 "left shift. "
 msgstr ""
-"BITRSHIFT() işlevi, ilk parametreyi bit bit sağa kaydırma işlemini yapar. "
-"Kaç bit kaydırma işlemi yapılacağı ikinci parametre ile tanımlanır. Sola "
-"kaydırma sayısı negatif olarak girilirse kaydırma işlemi sola doğru yapılır. "
+"BITRSHIFT() işlevi, ilk parametreyi bit bit sağa kaydırır. Kaç bit "
+"kaydırılacağı ikinci parametre ile belirlenir. Sağa kaydırma sayısı negatif "
+"girilirse kaydırma işlemi sola doğru yapılır."
 
 #: functions/bitops.xml:58
 #, kde-format
@@ -458,7 +458,7 @@ msgid ""
 "BITOR(12;10) returns 14 (because decimal 12 is binary 1100, and decimal 10 "
 "is binary 1010; and 1100 \"ored\" with 1010 is 1110, which is integer 14)."
 msgstr ""
-"BITAND(12; 10), 14 döndürür (çünkü 12’nin ikilik değeri 1100 ve 10’un ikilik "
+"BITOR(12; 10), 14 döndürür (çünkü 12’nin ikilik değeri 1100 ve 10’un ikilik "
 "değeri 1010’dur. 1100 ile 1010’un bit bit veya işlemine tabi tutulması "
 "sonucu 1110 eder ve bu da 14’e karşılık gelir)."
 
@@ -482,7 +482,7 @@ msgid ""
 "BITXOR(12;10) returns 6 (because decimal 12 is binary 1100, and decimal 10 "
 "is binary 1010; and 1100 \"xored\" with 1010 is 0110, which is integer 6)."
 msgstr ""
-"BITXOR(12; 10) 6 döndürür (çünkü 12’nin ikilik değeri 1100 ve 10’un ikilik "
+"BITXOR(12; 10), 6 döndürür (çünkü 12’nin ikilik değeri 1100 ve 10’un ikilik "
 "değeri 1010’dur. 1100 ile 1010’un bit bit özel veya işlemine tabi tutulması "
 "sonucu 0110 eder ve bu da 6’ya karşılık gelir)."
 
@@ -502,9 +502,8 @@ msgid ""
 "The BOOL2STRING() function returns a string value for a given boolean value. "
 "This method is intended for using a boolean in methods which require a string"
 msgstr ""
-"BOOL2STRING() işlevi, verilen bir Boole değeri için bir karakter dizisi "
-"döndürür. Bu yöntem, karakter dizisi gerektiren yöntemlerde Boole "
-"kullanılması amaçlıdır."
+"BOOL2STRING() işlevi, verilen bir Boole değeri için bir dizge döndürür. Bu "
+"yöntem, dizge gerektiren yöntemlerde Boole değeri kullanmak içindir."
 
 #: functions/conversion.xml:16
 #, kde-format
@@ -519,12 +518,12 @@ msgstr "BOOL2STRING(doğru), “doğru” döndürür"
 #: functions/conversion.xml:18
 #, kde-format
 msgid "BOOL2STRING(false) returns \"False\""
-msgstr "BOOL2STRING(false), “yanlış” döndürür"
+msgstr "BOOL2STRING(yanlış), “yanlış” döndürür"
 
 #: functions/conversion.xml:19
 #, kde-format
 msgid "upper(BOOL2STRING(find(\"nan\";\"banana\"))) returns TRUE"
-msgstr "UPPER(BOOL2STRING(find(\"nan\"; \"ananas\"))), 3 döndürür"
+msgstr "upper(BOOL2STRING(find(\"nan\"; \"banana\"))), “doğru” döndürür"
 
 #: functions/conversion.xml:27
 #, kde-format
@@ -540,9 +539,8 @@ msgid ""
 "returned."
 msgstr ""
 "INT2BOOL() işlevi, verilen bir tam sayının Boole karşılığını döndürür. Bu "
-"yöntem, Boole kullanımın gerektiği yerlerde tam sayı değeri kullanmak "
-"içindir. Yalnızca 0 ve 1 kabul edilen değerlerdir. Diğer değerlerin "
-"girilmesi durumunda yanlış döndürülür."
+"yöntem, Boole değeri gerektiren yöntemlerde tam sayı kullanmak içindir. "
+"Yalnızca 0 ve 1 kabul edilir. Başka bir değer verilirse “yanlış” döndürülür."
 
 #: functions/conversion.xml:32
 #, kde-format
@@ -552,17 +550,17 @@ msgstr "INT2BOOL(değer)"
 #: functions/conversion.xml:33
 #, kde-format
 msgid "INT2BOOL(1) returns true"
-msgstr "INT2BOOL(1), doğru döndürür"
+msgstr "INT2BOOL(1), “doğru” döndürür"
 
 #: functions/conversion.xml:34
 #, kde-format
 msgid "INT2BOOL(0) returns false"
-msgstr "INT2BOOL(0), yanlış döndürür"
+msgstr "INT2BOOL(0), “yanlış” döndürür"
 
 #: functions/conversion.xml:35
 #, kde-format
 msgid "OR(INT2BOOL(1); false) returns true"
-msgstr "OR(INT2BOOL(1); false), doğru döndürür"
+msgstr "OR(INT2BOOL(1); yanlış), “doğru” döndürür"
 
 #: functions/conversion.xml:48
 #, kde-format
@@ -571,8 +569,9 @@ msgid ""
 "This method is intended for using a boolean value in methods which require "
 "an integer."
 msgstr ""
-"BOOL2INT() işlevi, verilen bir Boole değeri için bir sayısal değer döndürür. "
-"Bu yöntem sayısal değer gerektiren yöntemlerde Boole kullanılması amaçlıdır."
+"BOOL2INT() işlevi, verilen bir Boole değeri için bir tam sayı değeri "
+"döndürür. Bu yöntem, tam sayı gerektiren yöntemlerde Boole değeri kullanmak "
+"içindir."
 
 #: functions/conversion.xml:49
 #, kde-format
@@ -582,12 +581,12 @@ msgstr "BOOL2INT(değer)"
 #: functions/conversion.xml:50
 #, kde-format
 msgid "BOOL2INT(True) returns 1"
-msgstr "BOOL2INT(True), 1 döndürür"
+msgstr "BOOL2INT(doğru), 1 döndürür"
 
 #: functions/conversion.xml:51
 #, kde-format
 msgid "BOOL2INT(False) returns 0"
-msgstr "BOOL2INT(False), 0 döndürür"
+msgstr "BOOL2INT(yanlış), 0 döndürür"
 
 #: functions/conversion.xml:60 functions/conversion.xml:77
 #, kde-format
@@ -623,7 +622,7 @@ msgstr "NUM2STRING(2,05), “2,05” döndürür"
 #: functions/conversion.xml:68
 #, kde-format
 msgid "=find(\"101\";NUM2STRING(A1)) (A1 = 2.010102) returns True"
-msgstr "FIND(\"101\"; NUM2STRING(A1)) (A1 = 2,010102), doğru döndürür"
+msgstr "=find(\"101\"; NUM2STRING(A1)) (A1 = 2,010102), “doğru” döndürür"
 
 #: functions/conversion.xml:81
 #, kde-format
@@ -670,8 +669,7 @@ msgstr "Dönüştürülecek ASCII değerleri"
 msgid ""
 "The ASCIITOCHAR() function returns the character for each given ASCII code"
 msgstr ""
-"The ASCIITOCHAR() işlevi, verilen her ASCII koduna karşılık bir karakter "
-"döndürür"
+"ASCIITOCHAR() işlevi, verilen her ASCII koduna karşılık bir karakter döndürür"
 
 #: functions/conversion.xml:110
 #, kde-format
@@ -691,12 +689,12 @@ msgstr "ASCIITOCHAR(75; 68; 69), “KDE” döndürür"
 #: functions/conversion.xml:120 functions/conversion.xml:142
 #, kde-format
 msgid "Value in X"
-msgstr "X türünden değer"
+msgstr "X değeri"
 
 #: functions/conversion.xml:124 functions/conversion.xml:146
 #, kde-format
 msgid "Value in Y"
-msgstr "Y türünden değer"
+msgstr "Y değeri"
 
 #: functions/conversion.xml:128
 #, kde-format
@@ -728,7 +726,7 @@ msgid ""
 "The POLA() function returns the angle (in radians) corresponding to the "
 "position of a point in a cartesian landmark."
 msgstr ""
-"POLA() işlevi, bir noktanın kartezyen düzlemdeki konumunun açısını (yarıçap "
+"POLA() işlevi, bir noktanın kartezyen düzlemdeki konumunun açısını (radyan "
 "türünden) döndürür."
 
 #: functions/conversion.xml:151
@@ -774,7 +772,7 @@ msgid ""
 "The CARX() function returns the X position corresponding to the position of "
 "a point in a polar landmark."
 msgstr ""
-"CARX() işlevi, bir noktanın, kutupsal kordinatlardaki X konumunu döndürür."
+"CARX() işlevi, bir noktanın, kutupsal koordinatlardaki X konumunu döndürür."
 
 #: functions/conversion.xml:174
 #, kde-format
@@ -840,7 +838,7 @@ msgid ""
 "The SEXDEC() function returns a decimal value. You can also supply a time "
 "value."
 msgstr ""
-"SEXDEC() işlevi, sayısal bir değer döndürür. Dilerseniz bir zaman değişkeni "
+"SEXDEC() işlevi, ondalık bir değer döndürür. Dilerseniz bir zaman değişkeni "
 "de girebilirsiniz."
 
 #: functions/conversion.xml:215
@@ -864,7 +862,7 @@ msgid ""
 "The CARY() function returns the Y position corresponding to the position of "
 "a point in a polar landmark."
 msgstr ""
-"CARY() işlevi, bir noktanın, kutupsal kordinatlardaki Y konumunun değerini "
+"CARY() işlevi, bir noktanın, kutupsal koordinatlardaki Y konumunun değerini "
 "döndürür."
 
 #: functions/conversion.xml:234
@@ -936,7 +934,7 @@ msgstr "ROMAN(-55), “Err” döndürür"
 #: functions/conversion.xml:267
 #, kde-format
 msgid "Numeral"
-msgstr "Sayı İfade Düzeni"
+msgstr "Sayı"
 
 #: functions/conversion.xml:271
 #, kde-format
@@ -1001,7 +999,7 @@ msgid ""
 "Sums up the numbers in a column of a database specified by a set of "
 "conditions."
 msgstr ""
-"Belirli koşullara göre, bir veri tabanın sütunu içindeki sayıları toplar."
+"Belirli koşullara göre, bir veri tabanının sütunu içindeki sayıları toplar."
 
 #: functions/database.xml:24
 #, kde-format
@@ -1019,8 +1017,8 @@ msgid ""
 "Calculates the average in a column of a database specified by a set of "
 "conditions for values that are numbers"
 msgstr ""
-"Sayı olan değerleri için koşulların belirlendiği, veri tabanındaki bir "
-"sütundaki değerlerin ortalamasını hesaplanır"
+"Bir veri tabanının, koşullarla belirtilen bir sütunundaki sayısal değerlerin "
+"ortalamasını hesaplar"
 
 #: functions/database.xml:46
 #, kde-format
@@ -1103,7 +1101,7 @@ msgstr ""
 #: functions/database.xml:136
 #, kde-format
 msgid "DMAX(Database; \"Header\"; Conditions)"
-msgstr "DMAX(Başlık; \"Başlık\"; Koşullar)"
+msgstr "DMAX(Veri Tabanı; \"Başlık\"; Koşullar)"
 
 #: functions/database.xml:137
 #, kde-format
@@ -1155,8 +1153,9 @@ msgid ""
 "sample using all numeric values in a column of a database specified by a set "
 "of conditions."
 msgstr ""
-"Belirli koşullara göre belirlenmiş, bir veri tabanı içindeki bir sütundaki, "
-"bir örneğe dayalı bir seçimdeki yaklaşık standart sapmayı hesaplar."
+"Bir veri tabanının, koşullarla belirtilen bir sütunundaki tüm sayısal "
+"değerleri kullanarak, bir örneğe dayalı olarak topluluğun tahminî standart "
+"sapmasını döndürür."
 
 #: functions/database.xml:204
 #, kde-format
@@ -1175,8 +1174,8 @@ msgid ""
 "population using all numeric values in a column of a database specified by a "
 "set of conditions."
 msgstr ""
-"Bir koşullar seti ile belirtilen veri tabanı sütunundaki bütün sayısal "
-"değerleri kullanarak, bütün topluluğa dayanan o toplululuğun standart "
+"Bir koşullar kümesi ile belirtilen veri tabanı sütunundaki bütün sayısal "
+"değerleri kullanarak, bütün topluluğa dayanan o topluluğun standart "
 "sapmasını döndürür."
 
 #: functions/database.xml:227
@@ -1196,9 +1195,9 @@ msgid ""
 "all numeric values in a column of a database specified by a set of "
 "conditions."
 msgstr ""
-"Belirli koşullara göre belirlenmiş, bir veri tabanı içindeki bir sütundaki, "
-"tüm değerlerin kullanılarak yapılmış örneğe dayalı bir seçimdeki yaklaşık "
-"standart sapmayı hesaplar."
+"Bir veri tabanının, koşullarla belirtilen bir sütunundaki tüm sayısal "
+"değerleri kullanarak, bir örneğe dayalı olarak topluluğun tahminî varyansını "
+"döndürür."
 
 #: functions/database.xml:250
 #, kde-format
@@ -1218,7 +1217,7 @@ msgid ""
 "conditions."
 msgstr ""
 "Bir koşullar kümesi ile belirtilen veri tabanı sütunundaki bütün sayısal "
-"değerleri kullanarak, bütün topluluğa dayanan o toplululuğun varyansını "
+"değerleri kullanarak, bütün topluluğa dayanan o topluluğun varyansını "
 "döndürür."
 
 #: functions/database.xml:273
@@ -1234,7 +1233,7 @@ msgstr "DVARP(A1:C5; \"Aylık Maaş\"; A9:A11)"
 #: functions/database.xml:284
 #, kde-format
 msgid "Range containing the pivot table"
-msgstr "Pivot tablosunu içeren erim"
+msgstr "Özet tabloyu içeren erim"
 
 #: functions/database.xml:288
 #, kde-format
@@ -1244,7 +1243,7 @@ msgstr "Özet veri alanının adı"
 #: functions/database.xml:291
 #, kde-format
 msgid "Fetches summary data from a pivot table."
-msgstr "Pivot tablosundan özet veri getirir."
+msgstr "Özet tablodan özet veri getirir."
 
 #: functions/database.xml:292
 #, kde-format
@@ -1265,7 +1264,7 @@ msgstr "Tarih ve Zaman"
 #: ui/dialogs/LayoutPage_Float.cpp:99
 #, kde-format
 msgid "Date"
-msgstr "Gün"
+msgstr "Tarih"
 
 #: functions/datetime.xml:15 functions/datetime.xml:607
 #, kde-format
@@ -1280,11 +1279,10 @@ msgid ""
 "2, monday is 1, tuesday 2, ... and if the method is 3 WEEKDAY() returns 0 "
 "for monday, 1 for tuesday,..."
 msgstr ""
-"WEEKDAY() işlevi, verilen tarihin haftanın hangi gününe geldiğini bulur. "
-"Eğer 1. (öntanımlı) yöntem kullanılırsa WEEKDAY() işlevi, 1 değeri için "
-"Pazar, 2 değeri için Pazartesi…. sonuçlarını döndürür. Eğer 2. yöntem "
-"kullanılırsa Pazartesi için 1, Salı için 2… değerleri geçerli olur. Eğer 3. "
-"yöntem kullanılırsa WEEKDAY() işlevi, Pazartesi için 0, Salı için 1…"
+"WEEKDAY() işlevi, verilen tarihin haftanın hangi günü olduğunu döndürür. "
+"Yöntem 1 ise (varsayılan) WEEKDAY() pazar için 1, pazartesi için 2… "
+"döndürür. Yöntem 2 ise pazartesi 1, salı 2… olur. Yöntem 3 ise WEEKDAY() "
+"pazartesi için 0, salı için 1… döndürür."
 
 #: functions/datetime.xml:20
 #, kde-format
@@ -1318,9 +1316,9 @@ msgid ""
 "a 360-day calendar in which all months are assumed to have 30 days. If "
 "method is false (default) the US method will be used, the European otherwise."
 msgstr ""
-"GÜN360() işlevi, her ayın 30 gün kabul edildiği 360 günlük takvimde tarih1 "
-"ve tarih2 arasındaki gün sayısını döndürür. Eğer bu yöntem yanlışsa "
-"(öntanımlı olarak) ABD yöntemi, değilse Avrupa yöntemi kullanılır."
+"DAYS360() işlevi, tüm ayların 30 gün sayıldığı 360 günlük takvimi kullanarak "
+"tarih1 ile tarih2 arasındaki gün sayısını döndürür. Yöntem “yanlış” ise "
+"(varsayılan) ABD yöntemi, değilse Avrupa yöntemi kullanılır."
 
 #: functions/datetime.xml:43
 #, kde-format
@@ -1330,7 +1328,7 @@ msgstr "DAYS360(tarih1; tarih2; yöntem)"
 #: functions/datetime.xml:44
 #, kde-format
 msgid "DAYS360(\"2/22/2002\"; \"4/21/2002\"; FALSE) returns 59"
-msgstr "DAYS360(\"2/22/2002\"; \"4/21/2002\"; FALSE), 59 döndürür"
+msgstr "DAYS360(\"2/22/2002\"; \"4/21/2002\"; yanlış), 59 döndürür"
 
 #: functions/datetime.xml:56 functions/datetime.xml:180
 #: functions/datetime.xml:197 functions/datetime.xml:214
@@ -1358,7 +1356,7 @@ msgstr "TIMEVALUE(zaman)"
 #: functions/datetime.xml:62
 #, kde-format
 msgid "TIMEVALUE(\"10:05:02\") returns 0.42"
-msgstr "TIMEVALUE(\"10:05:02\") 0,42 döndürür"
+msgstr "TIMEVALUE(\"10:05:02\"), 0,42 döndürür"
 
 #: functions/datetime.xml:75
 #, kde-format
@@ -1491,7 +1489,7 @@ msgid ""
 "The DAY functions returns the day of a date. If no parameter is specified "
 "the current day gets returned."
 msgstr ""
-"DAY() işlevi, verilen tarihin gün bölümünü döndürür. Eğer herhangi bir "
+"DAY işlevi, verilen tarihin gün bölümünü döndürür. Eğer herhangi bir "
 "parametre girilmezse içinde bulunulan gün, geçerli gün kabul edilir."
 
 #: functions/datetime.xml:168
@@ -1597,7 +1595,7 @@ msgstr "İkinci tarih değeri"
 #: functions/datetime.xml:285
 #, kde-format
 msgid "Calculation mode"
-msgstr "Hesaplama konumu"
+msgstr "Hesaplama kipi"
 
 #: functions/datetime.xml:243
 #, kde-format
@@ -1607,15 +1605,15 @@ msgid ""
 "returns the maximal possible number of weeks between those days. If the mode "
 "is 1, it only returns the number of whole weeks in between."
 msgstr ""
-"HAFTALAR() işlevi, iki tarihin ay olarak farkını döndürür. Üçüncü parametre "
-"ise hesaplama ayarını ifade eder. Eğer bu değer 0 ise HAFTALAR() işlevi, "
-"olabilecek olan en üst değeri döndürür. Eğer bu değer 1 ise yalnızca tam "
-"haftaların sayısı döndürülür."
+"WEEKS() işlevi, iki tarih arasındaki farkı hafta olarak döndürür. Üçüncü "
+"parametre hesaplama kipini belirtir: Kip 0 ise WEEKS() bu günler arasındaki "
+"olası en yüksek hafta sayısını, kip 1 ise yalnızca aradaki tam haftaların "
+"sayısını döndürür."
 
 #: functions/datetime.xml:244
 #, kde-format
 msgid "WEEKS(date2; date1; mode)"
-msgstr "WEEKS(tarih2; tarih2; durum)"
+msgstr "WEEKS(tarih2; tarih1; kip)"
 
 #: functions/datetime.xml:245
 #, kde-format
@@ -1623,7 +1621,7 @@ msgid ""
 "WEEKS(\"2002-02-18\"; \"2002-02-26\"; 0) returns 1, because there is one "
 "week and 1 day in between"
 msgstr ""
-"WEEKS(\"2002-02-18\"; \"2002-02-26\"; 0), 0 döndürür; çünkü arada bir hafta "
+"WEEKS(\"2002-02-18\"; \"2002-02-26\"; 0), 1 döndürür; çünkü arada bir hafta "
 "ve bir gün vardır"
 
 #: functions/datetime.xml:246
@@ -1633,9 +1631,9 @@ msgid ""
 "whole week in between, starting at the first day of the week (monday or "
 "sunday, depending on your local settings)"
 msgstr ""
-"WEEKS(\"2002-19-02\"; \"2002-19-02\"; 1), 0 döndürür; çünkü haftanın son "
-"gününden başlayarak (bireysel ayarlarınıza bağlı olarak) arada tam bir hafta "
-"yoktur"
+"WEEKS(\"2002-19-02\"; \"2002-19-02\"; 1), 0 döndürür; çünkü haftanın ilk "
+"gününden (yerel ayarlarınıza bağlı olarak pazartesi veya pazar) başlayarak "
+"arada tam bir hafta yoktur."
 
 #: functions/datetime.xml:266
 #, kde-format
@@ -1645,15 +1643,15 @@ msgid ""
 "returns the maximal possible number of months between those days. If the "
 "mode is 1, it only returns the number of complete months in between."
 msgstr ""
-"MONTHS() işlevi, iki tarihin ay olarak farkını döndürür. Üçüncü parametre "
-"ise hesaplama ayarını ifade eder. Eğer bu değer 0 ise, MONTHS() işlevi, "
-"olabilecek olan en üst değeri döndürür. Eğer bu değer 1 ise yalnızca tam "
-"ayların sayısı gönderilir."
+"MONTHS() işlevi, iki tarih arasındaki farkı ay olarak döndürür. Üçüncü "
+"parametre hesaplama kipini belirtir: Kip 0 ise MONTHS() bu günler arasındaki "
+"olası en yüksek ay sayısını, kip 1 ise yalnızca aradaki tam ayların sayısını "
+"döndürür."
 
 #: functions/datetime.xml:267
 #, kde-format
 msgid "MONTHS(date2; date1; mode)"
-msgstr "MONTHS(tarih1; tarih2; durum)"
+msgstr "MONTHS(tarih2; tarih1; kip)"
 
 #: functions/datetime.xml:268
 #, kde-format
@@ -1662,7 +1660,7 @@ msgid ""
 "month and 8 days in between"
 msgstr ""
 "MONTHS(\"2002-01-18\"; \"2002-02-26\"; 0), 1 döndürür; çünkü arada 1 ay ve 8 "
-"gün vardır"
+"gün vardır."
 
 #: functions/datetime.xml:269
 #, kde-format
@@ -1682,16 +1680,15 @@ msgid ""
 "is 1, it only returns whole years, starting at the 1st Jan and ending on the "
 "31st Dec."
 msgstr ""
-"YEARS() işlevi, iki tarih arasındaki yıl farkını hesaplar. Üçüncü parametre "
-"ise hesaplama biçimini gösterir. Eğer bu değer 0 ise, YEARS() bu tarihler "
-"arasında hesaplanabile en yüksek değeri döndürür. Eğer bu değer 0 ise, 01 "
-"Ocak’tan başlayan ve 31 Aralık’ta son bulan, yalnızca tam yılların sayısı "
-"gönderilir."
+"YEARS() işlevi, iki tarih arasındaki farkı yıl olarak döndürür. Üçüncü "
+"parametre hesaplama kipini belirtir: Kip 0 ise YEARS() bu günler arasındaki "
+"olası en yüksek yıl sayısını, kip 1 ise yalnızca 1 Ocak’ta başlayıp 31 "
+"Aralık’ta biten tam yılların sayısını döndürür."
 
 #: functions/datetime.xml:290
 #, kde-format
 msgid "YEARS(date2; date1; mode)"
-msgstr "YEARS(tarih1; tarih2; kip)"
+msgstr "YEARS(tarih2; tarih1; kip)"
 
 #: functions/datetime.xml:291
 #, kde-format
@@ -1825,7 +1822,7 @@ msgstr "HOURS(\"10:5:2\"), 10 döndürür"
 #: functions/datetime.xml:405
 #, kde-format
 msgid "The function ISLEAPYEAR() returns True if the given year is leap."
-msgstr "ARTIKYILMI() işlevi, verilen yıl artık yıl olduğunda “doğru” döndürür."
+msgstr "ISLEAPYEAR() işlevi, verilen yıl artık yıl ise “doğru” döndürür."
 
 #: functions/datetime.xml:406
 #, kde-format
@@ -1843,7 +1840,7 @@ msgid ""
 "The function DAYSINMONTH() returns the number of days in the given year and "
 "month."
 msgstr ""
-"AYDAKİGÜNLER() işlevi, verilen yıl ve ay içindeki günlerin sayısını döndürür."
+"DAYSINMONTH() işlevi, verilen yıl ve ay içindeki günlerin sayısını döndürür."
 
 #: functions/datetime.xml:424
 #, kde-format
@@ -1947,12 +1944,12 @@ msgstr "DAYNAME(1), Pazartesi döndürür (eğer hafta Pazartesi ile başlıyors
 #: functions/datetime.xml:504
 #, kde-format
 msgid "Number of month (1..12)"
-msgstr "Ay numarası 1..12)"
+msgstr "Ay numarası (1‥12)"
 
 #: functions/datetime.xml:508
 #, kde-format
 msgid "The MONTHNAME() function returns the name of the month (1...12)."
-msgstr "MONTHNAME() işlevi, ayın numarasını (1…12) döndürür."
+msgstr "MONTHNAME() işlevi, ayın (1‥12) adını döndürür."
 
 #: functions/datetime.xml:509
 #, kde-format
@@ -2067,7 +2064,7 @@ msgstr "EASTERSUNDAY(yıl)"
 #: functions/datetime.xml:580
 #, kde-format
 msgid "EASTERSUNDAY(2003) returns \"20th April 2003\""
-msgstr "EASTERSUNDAY(2003), “13 Nisan 2003” döndürür"
+msgstr "EASTERSUNDAY(2003), “20 Nisan 2003” döndürür"
 
 #: functions/datetime.xml:592
 #, kde-format
@@ -2078,7 +2075,7 @@ msgid ""
 "that week which contains the first Thursday of the year."
 msgstr ""
 "ISOWEEKNUM() işlevi, bir günün içinde bulunacağı haftanın sayısını döndürür. "
-"Bu işlev SO8601 standartıyla uyumludur: haftalar Pazartesi ile başlar ve "
+"Bu işlev ISO8601 standardıyla uyumludur: haftalar Pazartesi ile başlar ve "
 "Pazar ile sona ererler. Yılın ilk haftası ilk Perşembeyi içeren haftadır."
 
 #: functions/datetime.xml:593
@@ -2097,13 +2094,13 @@ msgid ""
 "The WEEKNUM() function returns the non-ISO week number in which the date "
 "falls into."
 msgstr ""
-"WEEKNUM() işlevi, tarihin içinde bulunduğu hafta sayısını ISO standartından "
-"bağımsız döndürür."
+"WEEKNUM() işlevi, tarihin içinde bulunduğu hafta numarasını ISO "
+"standardından bağımsız döndürür."
 
 #: functions/datetime.xml:612
 #, kde-format
 msgid "WEEKNUM(date; method)"
-msgstr "WEEKNUM(tarih, yöntem)"
+msgstr "WEEKNUM(tarih; yöntem)"
 
 #: functions/datetime.xml:613
 #, kde-format
@@ -2152,8 +2149,8 @@ msgid ""
 "complete years; \"ym\": month excluding years; \"yd\": days excluding years; "
 "\"md\": days excluding months and years"
 msgstr ""
-"Aralık şunlardan biri olmalıdır: “m”: Ay; “d”: Gün; “y”: Yıl; \"ym”: Ay "
-"dışında yıllar; “yd”: Gün hariç yıllar; “md”: Aylar ve yıllar dışında günler."
+"Aralık şunlardan biri olmalıdır: “m”: ay; “d”: gün; “y”: tam yıl; “ym”: "
+"yıllar hariç ay; “yd”: yıllar hariç gün; “md”: aylar ve yıllar hariç gün."
 
 #: functions/datetime.xml:637
 #, kde-format
@@ -2342,7 +2339,7 @@ msgstr "Mühendislik"
 #: functions/engineering.xml:15 functions/math.xml:706
 #, kde-format
 msgid "Base"
-msgstr "Temel"
+msgstr "Taban"
 
 #: functions/engineering.xml:19
 #, kde-format
@@ -2378,7 +2375,7 @@ msgstr "İşlevin hesaplandığı yer"
 #: functions/engineering.xml:79 functions/engineering.xml:100
 #, kde-format
 msgid "Order of the function"
-msgstr "İşlevin sıralaması"
+msgstr "İşlevin derecesi"
 
 #: functions/engineering.xml:41
 #, kde-format
@@ -2417,7 +2414,7 @@ msgid ""
 "equivalent to the Bessel function evaluated for purely imaginary arguments."
 msgstr ""
 "BESSELK() işlevi, değiştirilmiş Bessel işlevini döndürür ki bu da Bessel "
-"işlevinin bütünüyle sanal argümanlar için hesaplanmış haline eşittir."
+"işlevinin bütünüyle sanal argümanlar için hesaplanmış hâline eşittir."
 
 #: functions/engineering.xml:84
 #, kde-format
@@ -2473,8 +2470,8 @@ msgid ""
 "(hundredweight)."
 msgstr ""
 "Desteklenen kütle birimleri: g (gram), sg (adet), lbm (libre), u (atom "
-"kütlesi), ozm (ons), taş, ton, tahıl, pweight (pennyweight), hweight (yüzlük "
-"ağırlık)."
+"kütlesi), ozm (ons), stone, ton, grain, pweight (pennyweight), hweight "
+"(yüzlük ağırlık)."
 
 #: functions/engineering.xml:131
 #, kde-format
@@ -2483,7 +2480,7 @@ msgid ""
 "(nautical mile), ang (Angstrom), parsec, lightyear."
 msgstr ""
 "Desteklenen uzaklık birimleri: m (metre), in (inç), ft (ayak), mi (mil), Nmi "
-"(deniz mili), ang (Angstrom), parsek, ışıkyılı."
+"(deniz mili), ang (Angstrom), parsec, lightyear."
 
 #: functions/engineering.xml:132
 #, kde-format
@@ -2497,7 +2494,7 @@ msgstr ""
 #: functions/engineering.xml:133
 #, kde-format
 msgid "Supported force units: N (Newton), dyn, pound."
-msgstr "Desteklenen güç birimleri: N (Newton), dyn, paund."
+msgstr "Desteklenen kuvvet birimleri: N (Newton), dyn, pound."
 
 #: functions/engineering.xml:134
 #, kde-format
@@ -2514,12 +2511,12 @@ msgstr ""
 #, kde-format
 msgid "Supported power units: W (Watt), HP (horsepower), PS (Pferdestaerke)."
 msgstr ""
-"Desteklenen kuvvet birimleri: W (Watt), HP (beygirgücü), PS (Pferdestaerke)."
+"Desteklenen güç birimleri: W (Watt), HP (beygir gücü), PS (Pferdestaerke)."
 
 #: functions/engineering.xml:136
 #, kde-format
 msgid "Supported magnetism units: T (Tesla), ga (Gauss)."
-msgstr "Destelenen manyetizma birimleri: T (Tesla), ga (Gauss)."
+msgstr "Desteklenen manyetizma birimleri: T (Tesla), ga (Gauss)."
 
 #: functions/engineering.xml:137
 #, kde-format
@@ -2536,9 +2533,9 @@ msgid ""
 "(cubic foot), yd3 (cubic yard), GRT or regton (gross register ton)."
 msgstr ""
 "Desteklenen hacim birimleri: l (litre), tsp (çay kaşığı), tbs (yemek "
-"kaşığı), oz (ons sıvı), cup, pt (bira bardağı), qt (litre), gal (galon), "
-"barrel, m3 (metreküp), mi3 (kübik mil), Nmi3 (kübik Deniz mili), in3 (kübik "
-"inç), ft3 (kübik ayak), yd3 (kübik yarda), GRT veya regton (brüt kayıt ton)."
+"kaşığı), oz (ons sıvı), cup, pt (pint), qt (kuart), gal (galon), barrel, m3 "
+"(metreküp), mi3 (kübik mil), Nmi3 (kübik Deniz mili), in3 (kübik inç), ft3 "
+"(kübik ayak), yd3 (kübik yarda), GRT veya regton (brüt kayıt ton)."
 
 #: functions/engineering.xml:139
 #, kde-format
@@ -2547,9 +2544,8 @@ msgid ""
 "Nautical mile), in2 (square inch), ft2 (square foot), yd2 (square yard), "
 "acre, ha (hectare)."
 msgstr ""
-"Desteklenen alan birimleri: m2 (metre kare), mi2 (mil kare), Nmi2 (deniz "
-"mili kare), in2 (inç kare), ft2 (ayak kare), yd2 (yarda kare), acre, ha "
-"(hektar)."
+"Desteklenen alan birimleri: m2 (metrekare), mi2 (mil kare), Nmi2 (deniz mili "
+"kare), in2 (inç kare), ft2 (ayak kare), yd2 (yarda kare), acre, ha (hektar)."
 
 #: functions/engineering.xml:140
 #, kde-format
@@ -3041,9 +3037,9 @@ msgid "IMREAL(\"1.2i\") returns 0 "
 msgstr "IMREAL(\"1,2i\"), 0 döndürür "
 
 #: functions/engineering.xml:452
-#, kde-format
+#, fuzzy, kde-format
 msgid "The IMCOS(string) returns the cosine of a complex number."
-msgstr "IMCOS(dizi) işlevi, bir karmaşık sayının kosünüsünü döndürür."
+msgstr "IMCOS(dizi) işlevi, bir karmaşık sayının kosinüsünü döndürür."
 
 #: functions/engineering.xml:453
 #, kde-format
@@ -3061,10 +3057,10 @@ msgid "IMCOS(\"12i\") returns 81 377.4 "
 msgstr "IMCOS(\"12i\"), 81 377,4 döndürür "
 
 #: functions/engineering.xml:467
-#, kde-format
+#, fuzzy, kde-format
 msgid "The IMCOSH(string) returns the hyperbolic cosine of a complex number."
 msgstr ""
-"IMCOSH(dizi) işlevi, bir karmaşık sayının hiperbolik kosünüsünü döndürür."
+"IMCOSH(dizi) işlevi, bir karmaşık sayının hiperbolik kosinüsünü döndürür."
 
 #: functions/engineering.xml:468
 #, kde-format
@@ -3097,9 +3093,9 @@ msgid "IMCOT(\"1+i\") returns \"0.21762-0.86801i\""
 msgstr "IMCOT(\"1+i\"), “0,21762 − 0,86801i” döndürür"
 
 #: functions/engineering.xml:496
-#, kde-format
+#, fuzzy, kde-format
 msgid "The IMCSC(string) returns the cosecant of a complex number."
-msgstr "IMSCS(dizi) işlevi, bir karmaşık sayının kosekantını döndürür."
+msgstr "IMCSC(dizi) işlevi, bir karmaşık sayının kosekantını döndürür."
 
 #: functions/engineering.xml:497
 #, kde-format
@@ -3246,7 +3242,7 @@ msgstr "IMTANH(\"1,2\"), 0,83365 döndürür"
 #: functions/engineering.xml:612
 #, kde-format
 msgid "The IMEXP(string) returns the exponential of a complex number."
-msgstr "IMEXP(dizi) işlevi, bir karmaşık sayının üssünü hesaplar."
+msgstr "IMEXP(dizge) işlevi, bir karmaşık sayının üstelini döndürür."
 
 #: functions/engineering.xml:613
 #, kde-format
@@ -3315,7 +3311,7 @@ msgstr "IMLOG10(dizi)"
 #: functions/engineering.xml:658
 #, kde-format
 msgid "IMLOG10(\"3+4i\") returns \"0.69897+0.402719i\""
-msgstr "IMLOG10(\"3+4i\") “0,69897+0,402719i” döndürür"
+msgstr "IMLOG10(\"3+4i\"), “0,69897+0,402719i” döndürür"
 
 #: functions/engineering.xml:670
 #, kde-format
@@ -3486,7 +3482,7 @@ msgid ""
 "The IMARGUMENT(complex number) returns the argument of a complex number of "
 "form x+yi."
 msgstr ""
-"IMARGUMENT(karmaşık sayı) işlevi, x+yi biçimineki bir karmaşık sayının "
+"IMARGUMENT(karmaşık sayı) işlevi, x+yi biçimindeki bir karmaşık sayının "
 "argümanını döndürür."
 
 #: functions/engineering.xml:847
@@ -3514,7 +3510,7 @@ msgstr "IMARGUMENT(\"12\"), “#BÖL/0” döndürür"
 msgid ""
 "The IMABS(complex number) returns the norm of a complex number of form x+yi."
 msgstr ""
-"IMABS(karmaşık sayı) işlevi, x+yi biçimindeki bir karmaşık sayının normu "
+"IMABS(karmaşık sayı) işlevi, x+yi biçimindeki bir karmaşık sayının normunu "
 "döndürür."
 
 #: functions/engineering.xml:863
@@ -3555,8 +3551,8 @@ msgid ""
 "The DELTA() function returns 1 if x equals y, otherwise returns 0. y "
 "defaults to 0."
 msgstr ""
-"DELTA() işlevi, x değeri y değerine eşit olursa 0 döndürür, diğer durumlarda "
-"ise 0. y’nin öntamınlı değeri sıfırdır."
+"DELTA() işlevi, X ile Y eşitse 1, değilse 0 döndürür. Y’nin varsayılan "
+"değeri 0’dır."
 
 #: functions/engineering.xml:883
 #, kde-format
@@ -3576,7 +3572,7 @@ msgstr "DELTA(3; 3), 1 döndürür"
 #: functions/engineering.xml:886
 #, kde-format
 msgid "DELTA(1; TRUE) returns 1"
-msgstr "DELTA(1; TRUE), 1 döndürür"
+msgstr "DELTA(1; doğru), 1 döndürür"
 
 #: functions/engineering.xml:902
 #, kde-format
@@ -3605,7 +3601,7 @@ msgstr "GESTEP(3; 3), 1 döndürür"
 #: functions/engineering.xml:906
 #, kde-format
 msgid "GESTEP(0.4; TRUE) returns 0"
-msgstr "GESTEP(0,4; TRUE), 0 döndürür"
+msgstr "GESTEP(0,4; doğru), 0 döndürür"
 
 #: functions/engineering.xml:907
 #, kde-format
@@ -3620,12 +3616,12 @@ msgstr "Finansal"
 #: functions/financial.xml:11 functions/financial.xml:50
 #, kde-format
 msgid "Issue date"
-msgstr "Basım tarihi"
+msgstr "Düzenlenme tarihi"
 
 #: functions/financial.xml:15
 #, kde-format
 msgid "First interest"
-msgstr "İlk faiz oranı"
+msgstr "İlk faiz"
 
 #: functions/financial.xml:19 functions/financial.xml:54
 #: functions/financial.xml:181 functions/financial.xml:349
@@ -3638,7 +3634,7 @@ msgstr "İlk faiz oranı"
 #: functions/financial.xml:1482 functions/financial.xml:1512
 #, kde-format
 msgid "Settlement"
-msgstr "Yerleşim"
+msgstr "Ödeme"
 
 #: functions/financial.xml:23 functions/financial.xml:58
 #, kde-format
@@ -3648,7 +3644,7 @@ msgstr "Menkul değerin yıllık oranı"
 #: functions/financial.xml:27 functions/financial.xml:62
 #, kde-format
 msgid "Par value"
-msgstr "Başlangıç değeri"
+msgstr "Nominal değer"
 
 #: functions/financial.xml:31
 #, kde-format
@@ -3660,10 +3656,10 @@ msgstr "Yıl içindeki ödeme sayısı"
 #: functions/financial.xml:620 functions/financial.xml:1465
 #, kde-format
 msgid "Day counting basis"
-msgstr "Hesaplama yöntemindeki gün sayısı"
+msgstr "Gün sayma temeli"
 
 #: functions/financial.xml:39
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The ACCRINT function returns accrued interest for a security which pays "
 "periodic interest. Allowed frequencies are 1 - annual, 2 - semi-annual or 4 "
@@ -3674,13 +3670,13 @@ msgstr ""
 "ACCRINT işlevi, periyodik faiz ödeyen bir menkul kıymet için birikmiş faizi "
 "döndürür. İzin verilen aralıklar 1 — yıllık, 2 — yarı yıllık veya 4 — üç "
 "ayda bir olur. Kural, kullanmak istediğiniz gün sayısının türü: 0: US 30/360 "
-"(öntanımlı), 1: gerçek günler, 2: gerçek günler/360, 3: gerçek günler/365 ya "
-"da Avrupai 30/360."
+"(öntanımlı), 1: gerçek günler, 2: gerçek günler/360, 3: gerçek günler/365 "
+"veya 4: Avrupa 30/360."
 
 #: functions/financial.xml:40
 #, kde-format
 msgid "ACCRINT(issue; first interest; settlement; rate; par; frequency; basis)"
-msgstr "ACCRINT(düzenleme; faiz oranı; ödeme; oran; eşitlik; sıklık; kural)"
+msgstr "ACCRINT(düzenleme; ilk faiz; ödeme; oran; eşitlik; sıklık; kural)"
 
 #: functions/financial.xml:41
 #, kde-format
@@ -3692,7 +3688,7 @@ msgstr ""
 "döndürür"
 
 #: functions/financial.xml:70
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The ACCRINTM function returns accrued interest for a security which pays "
 "interests at maturity date. Basis is the type of day counting you want to "
@@ -3702,12 +3698,12 @@ msgstr ""
 "ACCRINTM işlevi, faizleri vadesinde ödeyen bir menkul kıymet için birikmiş "
 "faizi döndürür. Kural, kullanmak istediğiniz gün sayısının türü: 0: US "
 "30/360 (öntanımlı), 1: gerçek günler, 2: gerçek günler/360, 3: gerçek "
-"günler/365 ya da Avrupai 30/360."
+"günler/365 veya 4: Avrupa 30/360."
 
 #: functions/financial.xml:71
 #, kde-format
 msgid "ACCRINTM(issue; settlement; rate; par; basis)"
-msgstr "ACCRINTH(düzenleme; ödeme; oran; eşitlik; temel)"
+msgstr "ACCRINTM(düzenleme; ödeme; oran; eşitlik; temel)"
 
 #: functions/financial.xml:72
 #, kde-format
@@ -3844,7 +3840,7 @@ msgid ""
 msgstr ""
 "CONTINUOUS() işlevi, sermaye, nominal oran ve yıl türünden zaman "
 "verildiğinde sürekli bileşik faiz üzerinden getiriyi hesaplar. Örneğin: "
-"$1000’ın 1 yıl için %​10 kazancı CONTINUOUS(1000;,1;1) veya $1105,17 olur."
+"$1000’ın 1 yıl için %​10 kazancı CONTINUOUS(1000; 0,1; 1) veya $1105,17 olur."
 
 #: functions/financial.xml:172
 #, kde-format
@@ -3876,7 +3872,7 @@ msgid "Frequency"
 msgstr "Sıklık"
 
 #: functions/financial.xml:197
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The COUPNUM function returns the number of coupons to be paid between the "
 "settlement and the maturity. Basis is the type of day counting you want to "
@@ -3884,8 +3880,8 @@ msgid ""
 "days/365 or 4: European 30/360."
 msgstr ""
 "COUPNUM işlevi, antlaşma ve vade tarihi arasında ödenecek kupon sayısını "
-"döndürür. Gün hesaplamada kullanılcak ölçü ise: 0: ABD 30/360 (öntanımlı), "
-"1: takim günü, 2: takvim günü/360, 3: takvim günü/365 or 4: Avrupa 30/365."
+"döndürür. Gün hesaplamada kullanılacak ölçü ise: 0: ABD 30/360 (öntanımlı), "
+"1: takvim günü, 2: takvim günü/360, 3: takvim günü/365 veya 4: Avrupa 30/360."
 
 #: functions/financial.xml:198
 #, kde-format
@@ -4041,7 +4037,7 @@ msgid "Redemption"
 msgstr "İtfâ"
 
 #: functions/financial.xml:369
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The DISC function returns the discount rate for a security. Basis is the "
 "type of day counting you want to use: 0: US 30/360 (default), 1: real days, "
@@ -4049,8 +4045,8 @@ msgid ""
 msgstr ""
 "DISC işlevi, bir yatırım aracının zaman içindeki değeri hesaplaması için "
 "indirim oranını döndürür. Gün hesaplamada kullanılacak ölçü ise: 0: ABD "
-"30/360 (öntanımlı), 1: takim günü, 2: takvim günü/360, 3: takvim günü/365 "
-"veya 4: Avrupa 30/365."
+"30/360 (öntanımlı), 1: takvim günü, 2: takvim günü/360, 3: takvim günü/365 "
+"veya 4: Avrupa 30/360."
 
 #: functions/financial.xml:370
 #, kde-format
@@ -4065,13 +4061,13 @@ msgstr "DISC(\"2/28/2001\"; \"8/31/2001\"; 12; 14), 0,2841 döndürür"
 #: functions/financial.xml:380
 #, kde-format
 msgid "Fractional Dollar"
-msgstr "Kesir Dolar"
+msgstr "Kesirli dolar"
 
 #: functions/financial.xml:384 functions/financial.xml:404
 #: ui/dialogs/LayoutPage_Float.cpp:90
 #, kde-format
 msgid "Fraction"
-msgstr "Bölüm"
+msgstr "Kesir"
 
 #: functions/financial.xml:388
 #, kde-format
@@ -4081,8 +4077,8 @@ msgid ""
 "is the denominator of the fraction"
 msgstr ""
 "DOLLARDE() işlevi, bir ondalık sayı olarak belirtilen bir dolar ücretini "
-"döndürür. Kesirli dolar, dönüştürülmesi gereken sayı ve kesir de, kesirin "
-"kalanıdır"
+"döndürür. Kesirli dolar, dönüştürülmesi gereken sayı ve kesir de, kesrin "
+"paydasıdır"
 
 #: functions/financial.xml:389
 #, kde-format
@@ -4097,7 +4093,7 @@ msgstr "DOLLARDE(1,02; 16), 1 ve 2/16 anlamına gelir ve 1,125 döndürür"
 #: functions/financial.xml:400
 #, kde-format
 msgid "Decimal Dollar"
-msgstr "Ondalik Dolar"
+msgstr "Ondalık dolar"
 
 #: functions/financial.xml:408
 #, kde-format
@@ -4107,8 +4103,8 @@ msgid ""
 "denominator of the fraction"
 msgstr ""
 "DOLLARFR() işlevi, bir kesirli sayı olarak belirtilen bir dolar ücretini "
-"döndürür. Ondalık dolar, dönüştürülmesi gereken sayı ve kesir de, kesirin "
-"kalanıdır"
+"döndürür. Ondalık dolar, dönüştürülmesi gereken sayı ve kesir de, kesrin "
+"paydasıdır"
 
 #: functions/financial.xml:409
 #, kde-format
@@ -4147,7 +4143,7 @@ msgid ""
 "Returns the number of periods needed for an investment to retain a desired "
 "value."
 msgstr ""
-"Bir yatırımın belli bir değer gelinceye kadar geçmesi gereken süreyi "
+"Bir yatırımın belli bir değere gelinceye kadar geçmesi gereken süreyi "
 "hesaplar."
 
 #: functions/financial.xml:433
@@ -4169,7 +4165,7 @@ msgstr "Kupon"
 #: functions/financial.xml:1080
 #, kde-format
 msgid "Yield"
-msgstr "Ödeme"
+msgstr "Getiri"
 
 #: functions/financial.xml:464 functions/financial.xml:781
 #: functions/financial.xml:928 functions/financial.xml:971
@@ -4178,7 +4174,7 @@ msgstr "Ödeme"
 #: functions/financial.xml:1532
 #, kde-format
 msgid "Basis"
-msgstr "Ölçü"
+msgstr "Temel"
 
 #: functions/financial.xml:468
 #, kde-format
@@ -4299,8 +4295,8 @@ msgid ""
 "(France), GRD (Greece), IEP (Ireland), ITL (Italy), LUF (Luxembourg), NLG "
 "(Netherlands), or PTE (Portugal)."
 msgstr ""
-"EUROCONVERT() işlevi, Avrupa para birliğinde bulunun bir ülke para birimini "
-"EURO aracılığı ile başka bir ülke para birimine dönüştürür.  Para birimi "
+"EUROCONVERT() işlevi, Avrupa para birliğinde bulunan bir ülke para birimini "
+"EURO aracılığı ile başka bir ülke para birimine dönüştürür. Para birimi "
 "şunlardan birisidir: ATS (Avusturya), BEF (Belçika), DEM (Almanya), ESP "
 "(İspanya), EUR (Euro), FIM (Finlandiya), FRF (Fransa), GRD (Yunanistan), IEP "
 "(İrlanda), ITL (İtalya), LUF (Lüksemburg), NLG (Hollanda) veya PTE "
@@ -4346,7 +4342,7 @@ msgstr "FV(1000; 0,08; 2) eşittir 1166,40"
 #: functions/financial.xml:581 functions/financial.xml:1128
 #, kde-format
 msgid "Payment per period"
-msgstr "Dönem başı ödeme"
+msgstr "Dönem başına ödeme"
 
 #: functions/financial.xml:593
 #, no-c-format, kde-format
@@ -4359,8 +4355,8 @@ msgid ""
 "period."
 msgstr ""
 "FV_ANNUITY() işlevi; ödeme miktarı, faiz oranı ve dönem sayısı verildiğinde "
-"ödemeler akışının gelecek döndürür. Örneğin; eğer 20 yıl boyunca, %​8 faiz "
-"oranı ile her yıl $500 alırsanız 20 yıl sonunda toplam "
+"ödemeler akışının gelecekteki değerini döndürür. Örneğin; eğer 20 yıl "
+"boyunca, %​8 faiz oranı ile her yıl $500 alırsanız 20 yıl sonunda toplam "
 "FV_annuity(500;0,08;20) veya $22.880,98 olacaktır. Bu işlev ödemelerin her "
 "dönem sonunda yapıldığını varsayar."
 
@@ -4381,7 +4377,7 @@ msgid "Investment"
 msgstr "Yatırım"
 
 #: functions/financial.xml:624
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The INTRATE function returns the interest rate for a fully invested "
 "security. Basis is the type of day counting you want to use: 0: US 30/360 "
@@ -4390,7 +4386,7 @@ msgid ""
 msgstr ""
 "INTRATE işlevi, tamamen yatırım yapılmış bir yatırım aracı için faiz oranını "
 "döndürür. Gün hesaplamada kullanılacak ölçü: 0: ABD 30/360 (öntanımlı), 1: "
-"takim günü, 2: takvim günü/360, 3: takvim günü/365 or 4: Avrupa 30/365."
+"takvim günü, 2: takvim günü/360, 3: takvim günü/365 veya 4: Avrupa 30/360."
 
 #: functions/financial.xml:625
 #, kde-format
@@ -4443,14 +4439,12 @@ msgid ""
 "Period is the amortizement period. 1 for the first and NPER for the last "
 "period."
 msgstr ""
-"Dönem, dönemi belirtir ve en küçük 1 ile en fazla NPER arasındaki aralık "
-"içinde olması gerekir."
+"Dönem, amortisman dönemidir. İlk dönem için 1, son dönem için NPER olur."
 
 #: functions/financial.xml:661 functions/financial.xml:1048
 #, kde-format
 msgid "NPER is the total number of periods during which annuity is paid."
-msgstr ""
-"NPER, yıllık ödemenin yapıldığı süre içindeki dönem toplam dönem sayısıdır."
+msgstr "NPER, yıllık ödemenin yapıldığı toplam dönem sayısıdır."
 
 #: functions/financial.xml:662 functions/financial.xml:716
 #: functions/financial.xml:1049
@@ -4514,7 +4508,7 @@ msgstr "Tahmin"
 msgid ""
 "The IRR function calculates the internal rate of return for a series of cash "
 "flows."
-msgstr "IRR işlevi, bir para akışı dizisindeki dahili getiri oranını döndürür."
+msgstr "IRR işlevi, bir para akışı dizisi için iç getiri oranını hesaplar."
 
 #: functions/financial.xml:687
 #, kde-format
@@ -4537,13 +4531,12 @@ msgid ""
 "Period is the amortizement period. 1 for the first and NPer for the last "
 "period."
 msgstr ""
-"Dönem, dönemi belirtir ve en küçük 1 ile en fazla TAKSİT_SAYISI arasındaki "
-"aralık içinde olması gerekir."
+"Dönem, amortisman dönemidir. İlk dönem için 1, son dönem için NPer olur."
 
 #: functions/financial.xml:715
 #, kde-format
 msgid "NPer is the total number of periods during which annuity is paid."
-msgstr "TAKSİT_SAYISI, bir yatırımdaki ödeme dönemleri sayısıdır."
+msgstr "NPer, yıllık ödemenin yapıldığı toplam dönem sayısıdır."
 
 #: functions/financial.xml:717
 #, kde-format
@@ -4583,9 +4576,9 @@ msgid ""
 "at a rate of 13% that matures in 4 years is worth "
 "LEVEL_COUPON(1000;.13;2;4;.1) or $1096.95."
 msgstr ""
-"LEVEL_COUPON() işlevi, düzey kuponu bonosunun değerlerini hesaplar. Örneğin; "
-"4 yıl içinde vadesi dolacak, %​10 faiz oranlı ve %​13 oranındaki yarı yıllık "
-"$1000’lık bir tahvilin değeri LEVEL_COUPON(1000;.13;2;4;.1) veya "
+"LEVEL_COUPON() işlevi, sabit kuponlu bir tahvilin değerini hesaplar. "
+"Örneğin; 4 yıl içinde vadesi dolacak, %​10 faiz oranlı ve %​13 oranındaki yarı "
+"yıllık $1000’lık bir tahvilin değeri LEVEL_COUPON(1000;.13;2;4;.1) veya "
 "$1096,95’dır."
 
 #: functions/financial.xml:752
@@ -4605,8 +4598,8 @@ msgid ""
 "The MDURATION() function will calculate the modified Macauley duration of a "
 "fixed interest security in years."
 msgstr ""
-"MDURATION işlevi, sabit faizli bir yatırım aracının yıllar içindeki "
-"değiştirilmiş Macauley süresini hesaplayacaktır."
+"MDURATION() işlevi, sabit faizli bir yatırım aracının değiştirilmiş Macauley "
+"süresini yıl olarak hesaplar."
 
 #: functions/financial.xml:786
 #, kde-format
@@ -4633,8 +4626,8 @@ msgid ""
 "The MIRR() function will calculate the modified internal rate of return "
 "(IRR) of a series of periodic investments."
 msgstr ""
-"MIRR() işlevi, periyodik bir yatırım serisini değiştirilmiş dahili getiri "
-"oranını hesaplayacaktır."
+"MIRR() işlevi, bir dizi dönemsel yatırımın değiştirilmiş iç getiri oranını "
+"(IRR) hesaplar."
 
 #: functions/financial.xml:809
 #, kde-format
@@ -4659,14 +4652,15 @@ msgid ""
 "example: to earn 8% on an account compounded monthly, you need a return of "
 "NOMINAL(.08;12) or 7.72%."
 msgstr ""
-"NOMINAL() işlevi, yıllık olarak hesaplanmış verimli bir faiz oranı için "
-"nominal (belirli) faiz oranını hesaplar. Örneğin; aylık birleşik bir hesapta "
-"%​8 kazanmak için NOMINAL(.08; 12) veya %​​7,72 getiriye gereksiniminiz vardır."
+"NOMINAL() işlevi, yıllık olarak hesaplanmış etkin bir faiz oranı için "
+"nominal (belirli) faiz oranını hesaplar. Örneğin; aylık bileşik faizli bir "
+"hesapta %​8 kazanmak için NOMINAL(.08; 12) veya %​​7,72 getiriye gereksiniminiz "
+"vardır."
 
 #: functions/financial.xml:828
 #, kde-format
 msgid "NOMINAL(effective;periods)"
-msgstr "NOMINAL(ekten;dönemler)"
+msgstr "NOMINAL(etken; dönemler)"
 
 #: functions/financial.xml:829
 #, kde-format
@@ -4681,7 +4675,7 @@ msgstr "Ödeme"
 #: functions/financial.xml:850 functions/financial.xml:999
 #, kde-format
 msgid "Future value (FV - optional)"
-msgstr "Future value (GD — isteğe bağlı)"
+msgstr "Gelecekteki değer (GD — isteğe bağlı)"
 
 #: functions/financial.xml:858
 #, kde-format
@@ -4696,7 +4690,7 @@ msgstr "NPER(oran;ödeme;şd;gd;tür)"
 #: functions/financial.xml:860
 #, kde-format
 msgid "NPER(0.1; -100; 1000) equals 11"
-msgstr "PERMUT(1; 1) eşittir 1"
+msgstr "NPER(0,1; -100; 1000) eşittir 11"
 
 #: functions/financial.xml:861
 #, kde-format
@@ -4847,7 +4841,7 @@ msgstr "PPMT(0,0875; 1; 36;5000; 8000; 1) eşittir −18,48"
 #: functions/financial.xml:1072 functions/financial.xml:1520
 #, kde-format
 msgid "Issue"
-msgstr "Sayı"
+msgstr "Düzenlenme"
 
 #: functions/financial.xml:1076 functions/financial.xml:1196
 #: functions/financial.xml:1301 functions/financial.xml:1325
@@ -4924,11 +4918,11 @@ msgid ""
 "want to buy it in two years while earning 8% interest, you need to start "
 "with PV(1166.4;0.08;2) or $1000."
 msgstr ""
-"PV() işlevi, bir yatırımın mevduatını döndürür — faiz oranı veya enflasyon "
-"değeri verildiğinde, gelecekteki paranın toplam değeridir. Örneğin; yeni bir "
-"bilgisayar almak için $1166,40’a gereksiniminiz varsa ve bunu iki yıl içinde "
-"%​8 faiz kazanarak almak istiyorsanız PV(1166,4; 0,08; 2) veya $1000’la "
-"başlamalısınız."
+"PV() işlevi, bir yatırımın bugünkü değerini döndürür — faiz veya enflasyon "
+"oranı verildiğinde, gelecekteki bir para tutarının bugünkü değeridir. "
+"Örneğin; yeni bilgisayarınız için $1166,40’a gereksiniminiz varsa ve bunu %​8 "
+"faiz kazanarak iki yıl içinde almak istiyorsanız PV(1166,4; 0,08; 2) veya "
+"$1000’la başlamalısınız."
 
 #: functions/financial.xml:1119
 #, kde-format
@@ -4949,7 +4943,7 @@ msgid ""
 "PV_ANNUITY(50000;0.05;20) or $623,111. This function assumes that payments "
 "are made at the end of each period."
 msgstr ""
-"PV_ANNUITY() işlevi, yıllık ödemelerin veya ödeme dizisinin şimdiki "
+"PV_ANNUITY() işlevi, yıllık ödemelerin veya ödeme dizisinin şimdiki değerini "
 "döndürür. Örneğin; 20 yıl boyunca, %​5 faiz oranı ile yılda $50.000 ödeyecek "
 "“milyon dolarlık” bir piyango biletinin gerçek ederi PV_ANNUITY(50000; 0,05; "
 "20) veya $623.111’dır. Bu işlev ödemelerin dönem sonunda yapıldığını "
@@ -5075,12 +5069,12 @@ msgid ""
 "life is the number of periods (typically years) over which the asset is "
 "depreciated."
 msgstr ""
-"SYD() işlevi, bir varlığın, maliyet, atıl değer, beklenen yaşa süresi ve "
+"SYD() işlevi, bir varlığın, maliyet, atıl değer, beklenen yaşam süresi ve "
 "döneme bağlı olarak yıl haneleri toplamı yöntemi ile değer kaybını hesaplar. "
 "Bu yöntem ile değer kaybı ilk yıllarda, daha sonraki yıllara göre daha hızlı "
 "olmaktadır. Kaybedilen değer, ilk değerden atıl değerin çıkarılması ile "
-"bulunur. Kullanım süresi, varlığın değer kaybına uğradığı (bu ise gelende "
-"yıl olmaktadır) dönemlerdir."
+"bulunur. Kullanım süresi, varlığın değer kaybına uğradığı (genellikle yıl) "
+"dönem sayısıdır."
 
 #: functions/financial.xml:1282
 #, kde-format
@@ -5098,7 +5092,7 @@ msgid ""
 "The TBILLEQ functions returns the bond equivalent for a treasury bill. The "
 "maturity date must be after the settlement date but within 365 days."
 msgstr ""
-"TBILLEQ işlevi, bir devlet tahvili için eşdeğer bono döndürür. Vade, ödeme "
+"TBILLEQ işlevi, bir hazine bonosunun tahvil eşdeğerini döndürür. Vade, ödeme "
 "tarihinden sonra; ancak 365 gün içinde olmalıdır."
 
 #: functions/financial.xml:1306
@@ -5118,7 +5112,7 @@ msgid ""
 "bill. The maturity date must be after the settlement date but within 365 "
 "days. The discount rate must be positive."
 msgstr ""
-"TBILLPRICE işlevi, bir devlet tahvili için her $100’lık değerin ücretini "
+"TBILLPRICE işlevi, bir hazine bonosu için her $100’lık değerin ücretini "
 "döndürür. Vade, ödeme tarihinden sonra; ancak 365 gün içinde olmalıdır. "
 "İndirim oranı pozitif olmalıdır."
 
@@ -5139,14 +5133,13 @@ msgid ""
 "date must be after the settlement date but within 365 days. The price must "
 "be positive."
 msgstr ""
-"TBILLYIELD işlevi, bir devlet tahvili için kazancı/kârı döndürür. Vade, "
-"ödeme tarihinden sonra; ancak 365 gün içinde olmalıdır. Fiyat, pozitif "
-"olmalıdır."
+"TBILLYIELD işlevi, bir hazine bonosu için getiriyi döndürür. Vade, ödeme "
+"tarihinden sonra; ancak 365 gün içinde olmalıdır. Fiyat, pozitif olmalıdır."
 
 #: functions/financial.xml:1354
 #, kde-format
 msgid "TBILLYIELD(settlement; maturity; price)"
-msgstr "HTAHÖDEME(ödeme; vade; fiyat)"
+msgstr "TBILLYIELD(ödeme; vade; fiyat)"
 
 #: functions/financial.xml:1355
 #, kde-format
@@ -5160,9 +5153,9 @@ msgid ""
 "an expected useful life, and a final value of salvage for a period "
 "specified, using the variable-rate declining balance method."
 msgstr ""
-"VDB, başlangıç değeri, beklenen faydalı ömür ve belirtilen bir dönem için "
-"nihâî kurtarma değeri ile, değişken oran azalan bakiyeler oranını kullanarak "
-"bir varlığın amortisman indirimini hesaplar."
+"VDB; başlangıç değeri, beklenen yararlı ömrü ve son atıl değeri bilinen bir "
+"varlığın belirtilen bir dönemdeki amortisman payını, değişken oranlı azalan "
+"bakiyeler yöntemini kullanarak hesaplar."
 
 #: functions/financial.xml:1386
 #, kde-format
@@ -5170,8 +5163,8 @@ msgid ""
 "VDB(cost; salvage; life; start-period; end-period; [; depreciation-factor = "
 "2 [; switch = false ]] )"
 msgstr ""
-"VDB(masraf; kurtarma; ömür; başlangıç-dönemi; bitiş-dönemi; [; amortisman-"
-"katsayısı = 2 [; değişim = false ]] )"
+"VDB(maliyet; atıl değer; yaşam süresi; başlangıç-dönemi; bitiş-dönemi; [; "
+"amortisman-çarpanı = 2 [; geçiş = yanlış ]] )"
 
 #: functions/financial.xml:1387
 #, kde-format
@@ -5189,7 +5182,8 @@ msgid ""
 "The XIRR function calculates the internal rate of return for a non-periodic "
 "series of cash flows."
 msgstr ""
-"XIRR işlevi, periyodik olmayan para akışı dizisi için dâhili oranı hesaplar."
+"XIRR işlevi, dönemsel olmayan bir para akışı dizisi için iç getiri oranını "
+"hesaplar."
 
 #: functions/financial.xml:1408
 #, kde-format
@@ -5277,8 +5271,8 @@ msgid ""
 "YIELDDISC calculates the yield of a discounted security per 100 currency "
 "units of face value."
 msgstr ""
-"YIELDDISC görünür değerin her 100 para biriminin indirimli güvenliğinin "
-"verimini hesaplar."
+"YIELDDISC, nominal değerin her 100 para birimi için iskontolu bir menkul "
+"kıymetin getirisini hesaplar."
 
 #: functions/financial.xml:1503
 #, kde-format
@@ -5299,7 +5293,8 @@ msgid ""
 "The YIELDMAT function calculates the yield of the security that pays "
 "interest on the maturity date."
 msgstr ""
-"YIELDMAT işlevi, vadesinde faiz ödeyen bir menkul kıymet için kârı hesaplar."
+"YIELDMAT işlevi, vadesinde faiz ödeyen bir menkul kıymet için getiriyi "
+"hesaplar."
 
 #: functions/financial.xml:1537
 #, kde-format
@@ -5329,7 +5324,7 @@ msgstr ""
 #: functions/financial.xml:1562
 #, kde-format
 msgid "ZERO_COUPON(face value;rate;years)"
-msgstr "ZERO_COUPON(görünür değer;oran;yıllar)"
+msgstr "ZERO_COUPON(nominal değer; oran; yıllar)"
 
 #: functions/financial.xml:1563
 #, kde-format
@@ -5372,8 +5367,8 @@ msgid ""
 "Error codes are modelled on Excel."
 msgstr ""
 "ERRORTYPE() işlevi, bir hatayı sayıya dönüştürür. Eğer değer bir hata "
-"değilse hata döndürür. Aksi halde, sayısal bir değer döndürülür. Hata "
-"kodları Excel’de modellenmiştir."
+"değilse hata döndürür. Aksi hâlde, sayısal bir değer döndürülür. Hata "
+"kodları Excel örnek alınarak belirlenmiştir."
 
 #: functions/information.xml:16
 #, kde-format
@@ -5427,7 +5422,7 @@ msgid ""
 "that date. Anything else will cause the function to return 0."
 msgstr ""
 "N() işlevi, bir değeri bir sayıya dönüştürür. Eğer verilen değer bir sayıya "
-"karşılık geliyorsa bu işlev o sayıyı döndürür. Eğer değer “true” ise bu "
+"karşılık geliyorsa bu işlev o sayıyı döndürür. Eğer değer “doğru” ise bu "
 "işlev 1 döndürür. Eğer bu değer bir tarih ise, bu tarihin seri numarası "
 "gönderilir. Bunun dışındaki değerler karşılığında 0 gönderilecektir."
 
@@ -5494,8 +5489,8 @@ msgid ""
 "The ISLOGICAL() function returns True if the parameter is a boolean value. "
 "Otherwise it returns False."
 msgstr ""
-"ISLOGICAL() işlevi, verilen değişken Boole değeri ile True değerini "
-"döndürür. Diğer durumlarda False döndürür."
+"ISLOGICAL() işlevi, verilen değişken Boole değeri ise “doğru” değerini "
+"döndürür. Diğer durumlarda “yanlış” döndürür."
 
 #: functions/information.xml:73
 #, kde-format
@@ -5505,12 +5500,12 @@ msgstr "ISLOGICAL(x)"
 #: functions/information.xml:74
 #, kde-format
 msgid "ISLOGICAL(A1>A2) returns True"
-msgstr "ISLOGICAL(A1>A2), True döndürür"
+msgstr "ISLOGICAL(A1>A2), “doğru” döndürür"
 
 #: functions/information.xml:75
 #, kde-format
 msgid "ISLOGICAL(12) returns False"
-msgstr "ISLOGICAL(12), False döndürür"
+msgstr "ISLOGICAL(12), “yanlış” döndürür"
 
 #: functions/information.xml:87
 #, kde-format
@@ -5518,8 +5513,8 @@ msgid ""
 "The ISBLANK() function returns True if the parameter is empty. Otherwise it "
 "returns False."
 msgstr ""
-"ISBLANK() işlevi, parametre boş ise True döndürür. Diğer durumlarda False "
-"döndürür."
+"ISBLANK() işlevi, parametre boş ise “doğru” döndürür. Diğer durumlarda "
+"“yanlış” döndürür."
 
 #: functions/information.xml:88
 #, kde-format
@@ -5529,12 +5524,12 @@ msgstr "ISBLANK(x)"
 #: functions/information.xml:89
 #, kde-format
 msgid "ISBLANK(A1) returns True if A1 is empty"
-msgstr "ISBLANK(A1), A1 boş ise True döndürür"
+msgstr "ISBLANK(A1), A1 boş ise “doğru” döndürür"
 
 #: functions/information.xml:90
 #, kde-format
 msgid "ISBLANK(A1) returns False if A1 holds a value"
-msgstr "ISBLANK(A1), A1 herhangi bir değer taşıyorsa False döndürür"
+msgstr "ISBLANK(A1), A1 herhangi bir değer taşıyorsa “yanlış” döndürür"
 
 #: functions/information.xml:102
 #, kde-format
@@ -5542,8 +5537,8 @@ msgid ""
 "The ISNUMBER() function returns True if the parameter is a numerical value. "
 "Otherwise it returns False. It's the same as ISNUM."
 msgstr ""
-"ISNUMBER() işlevi, verilen değer sayısal bir değerse True; diğer durumlarda "
-"False döndürür. ISNUM ile aynıdır."
+"ISNUMBER() işlevi, verilen değer sayısal bir değerse “doğru”; diğer "
+"durumlarda “yanlış” döndürür. ISNUM ile aynıdır."
 
 #: functions/information.xml:103
 #, kde-format
@@ -5553,12 +5548,12 @@ msgstr "ISNUMBER(x)"
 #: functions/information.xml:104
 #, kde-format
 msgid "ISNUMBER(12) returns True"
-msgstr "ISNUMBER(12), True döndürür"
+msgstr "ISNUMBER(12), “doğru” döndürür"
 
 #: functions/information.xml:105
 #, kde-format
 msgid "ISNUMBER(hello) returns False"
-msgstr "ISNUMBER(merhaba), False döndürür"
+msgstr "ISNUMBER(merhaba), “yanlış” döndürür"
 
 #: functions/information.xml:118
 #, kde-format
@@ -5566,8 +5561,8 @@ msgid ""
 "The ISNUM() function returns True if the parameter is a numerical value. "
 "Otherwise it returns False. It's the same as ISNUMBER."
 msgstr ""
-"ISNUM() işlevi, verilen değer sayısal bir değer ise True değerini döndürür. "
-"Diğer durumlarda ise False döndürür. ISNUMBER ile aynıdır."
+"ISNUM() işlevi, verilen değer sayısal bir değer ise “doğru” değerini "
+"döndürür. Diğer durumlarda ise “yanlış” döndürür. ISNUMBER ile aynıdır."
 
 #: functions/information.xml:119
 #, kde-format
@@ -5577,12 +5572,12 @@ msgstr "ISNUM(x)"
 #: functions/information.xml:120
 #, kde-format
 msgid "ISNUM(12) returns True"
-msgstr "ISNUM(12), True döndürür"
+msgstr "ISNUM(12), “doğru” döndürür"
 
 #: functions/information.xml:121
 #, kde-format
 msgid "ISNUM(hello) returns False"
-msgstr "ISNUM(merhaba), False döndürür"
+msgstr "ISNUM(merhaba), “yanlış” döndürür"
 
 #: functions/information.xml:134
 #, kde-format
@@ -5590,8 +5585,8 @@ msgid ""
 "The ISTIME() function returns True if the parameter is a time value. "
 "Otherwise it returns False."
 msgstr ""
-"ISTIME() işlevi, eğer verilen zaman değeri güncel değer ise True değerini "
-"döndürür. Diğer durumda False."
+"ISTIME() işlevi, parametre bir zaman değeriyse “doğru”, diğer durumlarda "
+"“yanlış” döndürür."
 
 #: functions/information.xml:135
 #, kde-format
@@ -5601,12 +5596,12 @@ msgstr "ISTIME(x)"
 #: functions/information.xml:136
 #, kde-format
 msgid "ISTIME(\"12:05\") returns True"
-msgstr "ISTIME(\"12:05\"), True döndürür"
+msgstr "ISTIME(\"12:05\"), “doğru” döndürür"
 
 #: functions/information.xml:137
 #, kde-format
 msgid "ISTIME(\"hello\") returns False"
-msgstr "ISTIME(\"merhaba\"), False döndürür"
+msgstr "ISTIME(\"merhaba\"), “yanlış” döndürür"
 
 #: functions/information.xml:149
 #, kde-format
@@ -5614,8 +5609,8 @@ msgid ""
 "The ISDATE() function returns True if the parameter is a date value. "
 "Otherwise it returns False"
 msgstr ""
-"ISDATE() işlevi, verilen tarih değeri güncel değerse True, diğer durumlarda "
-"False döndürür"
+"ISDATE() işlevi, parametre bir tarih değeriyse “doğru”, diğer durumlarda "
+"“yanlış” döndürür"
 
 #: functions/information.xml:150
 #, kde-format
@@ -5625,12 +5620,12 @@ msgstr "ISDATE(x)"
 #: functions/information.xml:151
 #, kde-format
 msgid "ISDATE(\"2000-2-2\") returns True"
-msgstr "ISDATE(\"2000-2-2\"), True döndürür"
+msgstr "ISDATE(\"2000-2-2\"), “doğru” döndürür"
 
 #: functions/information.xml:152
 #, kde-format
 msgid "ISDATE(\"hello\") returns False"
-msgstr "ISDATE(\"merhaba\"), False döndürür"
+msgstr "ISDATE(\"merhaba\"), “yanlış” döndürür"
 
 #: functions/information.xml:164
 #, kde-format
@@ -5638,8 +5633,8 @@ msgid ""
 "The ISREF() function returns True if the parameter refers to a reference. "
 "Otherwise it returns False"
 msgstr ""
-"ISREF() işlevi, eğer parametre bir başvuruya karşılık geliyorsa True; diğer "
-"durumlarda False döndürür"
+"ISREF() işlevi, eğer parametre bir başvuruya karşılık geliyorsa “doğru”; "
+"diğer durumlarda “yanlış” döndürür"
 
 #: functions/information.xml:165
 #, kde-format
@@ -5649,20 +5644,21 @@ msgstr "ISREF(x)"
 #: functions/information.xml:166
 #, kde-format
 msgid "ISREF(A12) returns true"
-msgstr "ISREF(A12), True döndürür"
+msgstr "ISREF(A12), “doğru” döndürür"
 
 #: functions/information.xml:167
 #, kde-format
 msgid "ISREF(\"hello\") returns false"
-msgstr "ISREF(\"merhaba\"), False döndürür"
+msgstr "ISREF(\"merhaba\"), “yanlış” döndürür"
 
 #: functions/information.xml:179
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The ISTEXT() function returns True if the parameter is a string. Otherwise "
 "it returns False"
 msgstr ""
-"ISTEXT() işlevi, eğer parametre bir diziyse True, değilse False döndürür"
+"ISTEXT() işlevi, eğer parametre bir diziyse “doğru”, değilse “yanlış” "
+"döndürür"
 
 #: functions/information.xml:180
 #, kde-format
@@ -5672,21 +5668,21 @@ msgstr "ISTEXT(x)"
 #: functions/information.xml:181
 #, kde-format
 msgid "ISTEXT(12) returns False"
-msgstr "ISTEXT(12), False döndürür"
+msgstr "ISTEXT(12), “yanlış” döndürür"
 
 #: functions/information.xml:182
 #, kde-format
 msgid "ISTEXT(\"hello\") returns True"
-msgstr "ISTEXT(\"merhaba\"), True döndürür"
+msgstr "ISTEXT(\"merhaba\"), “doğru” döndürür"
 
 #: functions/information.xml:194
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The ISNONTEXT() function returns True if the parameter is not a string. "
 "Otherwise it returns False. It's the same as ISNOTTEXT."
 msgstr ""
-"ISNONTEXT() işlevi, verilen değer bir karakter dizisi değil ise True "
-"döndürür. Diğer durumlarda ise False döndürür. ISNOTTEXT ile aynıdır."
+"ISNONTEXT() işlevi, verilen değer bir karakter dizisi değil ise “doğru” "
+"döndürür. Diğer durumlarda ise “yanlış” döndürür. ISNOTTEXT ile aynıdır."
 
 #: functions/information.xml:195
 #, kde-format
@@ -5696,21 +5692,21 @@ msgstr "ISNONTEXT(x)"
 #: functions/information.xml:196
 #, kde-format
 msgid "ISNONTEXT(12) returns True"
-msgstr "ISNONTEXT(12), True döndürür"
+msgstr "ISNONTEXT(12), “doğru” döndürür"
 
 #: functions/information.xml:197
 #, kde-format
 msgid "ISNONTEXT(\"hello\") returns False"
-msgstr "ISNONTEXT(\"merhaba\"), False döndürür"
+msgstr "ISNONTEXT(\"merhaba\"), “yanlış” döndürür"
 
 #: functions/information.xml:210
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The ISNOTTEXT() function returns True if the parameter is not a string. "
 "Otherwise it returns False. It's the same as ISNONTEXT."
 msgstr ""
-"ISNOTTEXT() işlevi, verilen değer karakter dizisi değil ise True döndürür. "
-"Diğer durumlarda False döndürür. ISNONTEXT ile aynıdır."
+"ISNOTTEXT() işlevi, verilen değer karakter dizisi değil ise “doğru” "
+"döndürür. Diğer durumlarda “yanlış” döndürür. ISNONTEXT ile aynıdır."
 
 #: functions/information.xml:211
 #, kde-format
@@ -5720,12 +5716,12 @@ msgstr "ISNOTTEXT(x)"
 #: functions/information.xml:212
 #, kde-format
 msgid "ISNOTTEXT(12) returns True"
-msgstr "ISNOTTEXT(12), True döndürür"
+msgstr "ISNOTTEXT(12), “doğru” döndürür"
 
 #: functions/information.xml:213
 #, kde-format
 msgid "ISNOTTEXT(\"hello\") returns False"
-msgstr "ISNOTTEXT(\"merhaba\"), False döndürür"
+msgstr "ISNOTTEXT(\"merhaba\"), “yanlış” döndürür"
 
 #: functions/information.xml:226
 #, kde-format
@@ -5733,8 +5729,8 @@ msgid ""
 "The ISFORMULA() function returns True if the referenced cell contains a "
 "formula. Otherwise it returns False"
 msgstr ""
-"ISFORMULA() işlevi, kaynak hücre bir formül içeriyorsa True, diğer "
-"durumlarda False döndürür"
+"ISFORMULA() işlevi, başvurulan hücre bir formül içeriyorsa “doğru”, diğer "
+"durumlarda “yanlış” döndürür"
 
 #: functions/information.xml:227
 #, kde-format
@@ -5747,22 +5743,23 @@ msgid ""
 "The ISODD() function returns True if the number is odd. Otherwise returns "
 "False."
 msgstr ""
-"ISODD() işlevi, sayı tek ise True döndürür. Aksi takdirde False döndürür."
+"ISODD() işlevi, sayı tek ise “doğru” döndürür. Aksi takdirde “yanlış” "
+"döndürür."
 
 #: functions/information.xml:240
 #, kde-format
 msgid "ISODD(x)"
-msgstr "ISLOGIC(x)"
+msgstr "ISODD(x)"
 
 #: functions/information.xml:241
 #, kde-format
 msgid "ISODD(12) returns False"
-msgstr "ISODD(12), False döndürür"
+msgstr "ISODD(12), “yanlış” döndürür"
 
 #: functions/information.xml:242
 #, kde-format
 msgid "ISODD(-7) returns True"
-msgstr "ISODD(-7), True döndürür"
+msgstr "ISODD(-7), “doğru” döndürür"
 
 #: functions/information.xml:254
 #, kde-format
@@ -5770,7 +5767,7 @@ msgid ""
 "The ISEVEN() function returns True if the number is even. Otherwise returns "
 "False."
 msgstr ""
-"ISEVEN() işlevi, verilen sayı tek ise True, diğer durumlarda False döndürür."
+"ISEVEN() işlevi, sayı çift ise “doğru”, diğer durumlarda “yanlış” döndürür."
 
 #: functions/information.xml:255
 #, kde-format
@@ -5780,12 +5777,12 @@ msgstr "ISEVEN(x)"
 #: functions/information.xml:256
 #, kde-format
 msgid "ISEVEN(12) returns True"
-msgstr "ISEVEN(12), True döndürür"
+msgstr "ISEVEN(12), “doğru” döndürür"
 
 #: functions/information.xml:257
 #, kde-format
 msgid "ISEVEN(-7) returns False"
-msgstr "ISEVEN(-7), False döndürür"
+msgstr "ISEVEN(-7), “yanlış” döndürür"
 
 #: functions/information.xml:269
 #, kde-format
@@ -5794,9 +5791,9 @@ msgid ""
 "A. Otherwise, it returns False. Use ISERROR() if you want to include the N/A "
 "error as well."
 msgstr ""
-"ISERR() işlevi, parametresi #YOK dışında bir hata ise True, aksi halde False "
-"döndürür. Eğer #YOK hatasını da içermek istiyorsanız ISERROR() işlevini "
-"kullanın."
+"ISERR() işlevi, parametresi #YOK dışında bir hata ise “doğru”, aksi hâlde "
+"“yanlış” döndürür. Eğer #YOK hatasını da içermek istiyorsanız ISERROR() "
+"işlevini kullanın."
 
 #: functions/information.xml:270
 #, kde-format
@@ -5809,8 +5806,8 @@ msgid ""
 "The ISERROR() function returns True if its parameter is an error of any "
 "type. Otherwise, it returns False."
 msgstr ""
-"ISERROR() işlevi, verilen değer herhangi bir tür hata ise True değerini "
-"döndürür. Diğer durumlarda False döndürür."
+"ISERROR() işlevi, verilen değer herhangi bir tür hata ise “doğru” değerini "
+"döndürür. Diğer durumlarda “yanlış” döndürür."
 
 #: functions/information.xml:285
 #, kde-format
@@ -5823,8 +5820,8 @@ msgid ""
 "The ISNA() function returns True if its parameter is a N/A error. In all "
 "other cases, it returns False."
 msgstr ""
-"ISNA() işlevi, verilen değer #YOK hatası ise True döndürür. Diğer durumlarda "
-"False döndürür."
+"ISNA() işlevi, verilen değer #YOK hatası ise “doğru” döndürür. Diğer "
+"durumlarda “yanlış” döndürür."
 
 #: functions/information.xml:300
 #, kde-format
@@ -5890,12 +5887,12 @@ msgstr "FILENAME()"
 #: functions/logic.xml:5
 #, kde-format
 msgid "Logical"
-msgstr "Mantııksal"
+msgstr "Mantıksal"
 
 #: functions/logic.xml:11
 #, kde-format
 msgid "The FALSE() function returns the boolean value FALSE."
-msgstr "FALSE() işlevi, Boole değeri olan FALSE sonucunu döndürür."
+msgstr "FALSE() işlevi, Boole değeri olan “yanlış” sonucunu döndürür."
 
 #: functions/logic.xml:12
 #, kde-format
@@ -5905,12 +5902,12 @@ msgstr "FALSE()"
 #: functions/logic.xml:13
 #, kde-format
 msgid "FALSE() returns FALSE"
-msgstr "FALSE(), FALSE döndürür"
+msgstr "FALSE(), “yanlış” döndürür"
 
 #: functions/logic.xml:21
 #, kde-format
 msgid "The TRUE() function returns the boolean value TRUE."
-msgstr "TRUE() işlevi, Boole değeri olan TRUE sonucunu döndürür."
+msgstr "TRUE() işlevi, Boole değeri olan “doğru” sonucunu döndürür."
 
 #: functions/logic.xml:22
 #, kde-format
@@ -5920,7 +5917,7 @@ msgstr "TRUE()"
 #: functions/logic.xml:23
 #, kde-format
 msgid "TRUE() returns TRUE"
-msgstr "TRUE(), TRUE döndürür"
+msgstr "TRUE(), “doğru” döndürür"
 
 #: functions/logic.xml:31 functions/logic.xml:35 functions/logic.xml:39
 #: functions/logic.xml:43 functions/logic.xml:47 functions/logic.xml:62
@@ -5942,8 +5939,8 @@ msgid ""
 "returns False (unless any of the values in an error - then it returns an "
 "error)."
 msgstr ""
-"AND() işlevi; ancak tüm değerler doğru olduğunda True döndürür. Aksi "
-"durumlarda False döndürür (değerlerden biri hatalıysa hata döndürür)."
+"AND() işlevi; ancak tüm değerler doğru olduğunda “doğru” döndürür. Aksi "
+"durumlarda “yanlış” döndürür (değerlerden biri hatalıysa hata döndürür)."
 
 #: functions/logic.xml:52
 #, kde-format
@@ -5953,12 +5950,12 @@ msgstr "AND(değer; değer; …)"
 #: functions/logic.xml:53
 #, kde-format
 msgid "AND(true;true;true) returns True"
-msgstr "AND(true; true; true) True döndürür"
+msgstr "AND(doğru; doğru; doğru), “doğru” döndürür"
 
 #: functions/logic.xml:54
 #, kde-format
 msgid "AND(true;false) returns False"
-msgstr "AND(true; false) False döndürür"
+msgstr "AND(doğru; yanlış), “yanlış” döndürür"
 
 #: functions/logic.xml:82
 #, kde-format
@@ -5967,8 +5964,8 @@ msgid ""
 "Otherwise it returns False (unless any of the values is an error, then it "
 "returns an error)."
 msgstr ""
-"OR() işlevi, en azından bir değer doğru olduğunda True döndürür. Aksi "
-"durumda False döndürür (değerlerden biri hatalıysa hata döndürür)."
+"OR() işlevi, en azından bir değer doğru olduğunda “doğru” döndürür. Aksi "
+"durumda “yanlış” döndürür (değerlerden biri hatalıysa hata döndürür)."
 
 #: functions/logic.xml:83
 #, kde-format
@@ -5978,12 +5975,12 @@ msgstr "OR(değer; değer; …)"
 #: functions/logic.xml:84
 #, kde-format
 msgid "OR(false;false;false) returns False"
-msgstr "OR(false; false; false), False döndürür"
+msgstr "OR(yanlış; yanlış; yanlış), “yanlış” döndürür"
 
 #: functions/logic.xml:85
 #, kde-format
 msgid "OR(true;false) returns True"
-msgstr "OR(true; false), True döndürür"
+msgstr "OR(doğru; yanlış), “doğru” döndürür"
 
 #: functions/logic.xml:113
 #, kde-format
@@ -5991,8 +5988,8 @@ msgid ""
 "The NAND() function returns True if at least one value is not true. "
 "Otherwise it returns False."
 msgstr ""
-"NAND() işlevi, değerlerden en az biri True olmazsa True döndürür. Diğer "
-"durumlarda False."
+"NAND() işlevi, değerlerden en az biri doğru değilse “doğru”, diğer "
+"durumlarda “yanlış” döndürür."
 
 #: functions/logic.xml:114
 #, kde-format
@@ -6002,12 +5999,12 @@ msgstr "NAND(değer; değer; …)"
 #: functions/logic.xml:115
 #, kde-format
 msgid "NAND(true;false;false) returns True"
-msgstr "NAND(true; false; false), True döndürür"
+msgstr "NAND(doğru; yanlış; yanlış), “doğru” döndürür"
 
 #: functions/logic.xml:116
 #, kde-format
 msgid "NAND(true;true) returns False"
-msgstr "NAND(true; true), False döndürür"
+msgstr "NAND(doğru; doğru), “yanlış” döndürür"
 
 #: functions/logic.xml:144
 #, kde-format
@@ -6015,8 +6012,8 @@ msgid ""
 "The NOR() function returns True if all the values given as parameters are of "
 "boolean type and have the value false. Otherwise it returns False."
 msgstr ""
-"NOR() işlevi, eğer tüm parametre olarak verilen değerler Boole ve yanlış "
-"değerine sahipse True döndürür. Diğer durumlarda ise False değerini döndürür."
+"NOR() işlevi, parametre olarak verilen tüm değerler Boole türündeyse ve "
+"“yanlış” değerine sahipse “doğru”, diğer durumlarda “yanlış” döndürür."
 
 #: functions/logic.xml:145
 #, kde-format
@@ -6026,12 +6023,12 @@ msgstr "NOR(değer; değer; …)"
 #: functions/logic.xml:146
 #, kde-format
 msgid "NOR(true;false;false) returns False"
-msgstr "NOR(true; false; false), “doğru” döndürür"
+msgstr "NOR(doğru; yanlış; yanlış), “yanlış” döndürür"
 
 #: functions/logic.xml:147
 #, kde-format
 msgid "NOR(false;false) returns True"
-msgstr "NOR(false; false), “doğru” döndürür"
+msgstr "NOR(yanlış; yanlış), “doğru” döndürür"
 
 #: functions/logic.xml:175
 #, kde-format
@@ -6039,8 +6036,9 @@ msgid ""
 "The XOR() function returns False if the number of True values is even. "
 "Otherwise it returns True. It returns an error if any argument is an error."
 msgstr ""
-"XOR() işlevi, “doğru” değerlerinin sayısı tek ise False döndürür. Diğer "
-"durumlarda “doğru” döndürür. Eğer herhangi bir değer hata ise hata döndürür."
+"XOR() işlevi, “doğru” değerlerinin sayısı çift ise “yanlış”, diğer "
+"durumlarda “doğru” döndürür. Bağımsız değişkenlerden biri hataysa hata "
+"döndürür."
 
 #: functions/logic.xml:176
 #, kde-format
@@ -6050,12 +6048,12 @@ msgstr "XOR(değer; değer; …)"
 #: functions/logic.xml:177
 #, kde-format
 msgid "XOR(false;false;false) returns True"
-msgstr "XOR(false; false; false), “doğru” döndürür"
+msgstr "XOR(yanlış; yanlış; yanlış), “doğru” döndürür"
 
 #: functions/logic.xml:178
 #, kde-format
 msgid "XOR(true;false) returns True"
-msgstr "XOR(true; false), “doğru” döndürür"
+msgstr "XOR(doğru; yanlış), “doğru” döndürür"
 
 #: functions/logic.xml:186
 #, kde-format
@@ -6068,8 +6066,8 @@ msgid ""
 "The NOT() function returns True if the value is False and returns False if "
 "the value is True. It returns an error if the input in an error."
 msgstr ""
-"NOT() işlevi, verilen değer “doğru” ise False ve False ise “doğru” değerini "
-"döndürür. Eğer girdi bir hata içeriyor ise hata döndürür."
+"NOT() işlevi, değer “yanlış” ise “doğru”, “doğru” ise “yanlış” döndürür. "
+"Girdi bir hataysa hata döndürür."
 
 #: functions/logic.xml:191
 #, kde-format
@@ -6079,12 +6077,12 @@ msgstr "NOT(bool)"
 #: functions/logic.xml:192
 #, kde-format
 msgid "NOT(false) returns True"
-msgstr "NOT(false), “doğru” döndürür"
+msgstr "NOT(yanlış), “doğru” döndürür"
 
 #: functions/logic.xml:193
 #, kde-format
 msgid "NOT(true) returns False"
-msgstr "NOT(true), False döndürür"
+msgstr "NOT(doğru), “yanlış” döndürür"
 
 #: functions/logic.xml:201
 #, kde-format
@@ -6108,14 +6106,13 @@ msgid ""
 "second parameter if the condition is True. Otherwise it returns the third "
 "parameter (which defaults to being false)."
 msgstr ""
-"IF() işlevi, koşullu bir işlevdir. Koşul doğruysa işlev ikinci parametreyi "
-"döndürür. Aksi durumda üçüncü parametreyi döndürür (bu yanlışa  "
-"öntanımlıdır)."
+"IF() işlevi, koşullu bir işlevdir. Koşul “doğru” ise ikinci parametreyi, "
+"diğer durumlarda üçüncü parametreyi (varsayılan olarak “yanlış”) döndürür."
 
 #: functions/logic.xml:214
 #, kde-format
 msgid "IF(condition;if_true;if_false)"
-msgstr "IF(koşul;true_ise;false_ise)"
+msgstr "IF(koşul; doğruysa; yanlışsa)"
 
 #: functions/logic.xml:215
 #, kde-format
@@ -6136,12 +6133,12 @@ msgstr "Herhangi Alternatif"
 #, kde-format
 msgid ""
 "Return X unless it is an Error, in which case return an alternative value."
-msgstr "Bir Error olmadıkça X, aksi taktirde alternatif bir değer döndürür."
+msgstr "X bir hata değilse X’i, hata ise başka bir değer döndürür."
 
 #: functions/logic.xml:232
 #, kde-format
 msgid "IFERROR(AnyX;AnyAlternative)"
-msgstr "IFERROR(HerhangiX;HerhangiAlternatif)"
+msgstr "IFERROR(HerhangiX; HerhangiAlternatif)"
 
 #: functions/logic.xml:233
 #, kde-format
@@ -6150,17 +6147,17 @@ msgid ""
 "value else the content of A2 is returned."
 msgstr ""
 "IFERROR(A1; A2), A1 hücresinin içeriği bir hata değeri değilse A1 hücresinin "
-"içeriğini, aksi halde A2 hücresinin içeriğini döndürür."
+"içeriğini, aksi hâlde A2 hücresinin içeriğini döndürür."
 
 #: functions/logic.xml:249
 #, kde-format
 msgid "Return X unless it is an NA, in which case return an alternative value."
-msgstr "NA değil ise X, aksi durumda da diğer bir değer döndür."
+msgstr "X, #YOK değilse X’i, #YOK ise başka bir değer döndürür."
 
 #: functions/logic.xml:250
 #, kde-format
 msgid "IFNA(AnyX;AnyAlternative)"
-msgstr "IFNA(HerhangiX;HerhangiBaşkaDeğer)"
+msgstr "IFNA(HerhangiX; HerhangiBaşkaDeğer)"
 
 #: functions/logic.xml:251
 #, kde-format
@@ -6169,12 +6166,12 @@ msgid ""
 "value else the content of A2 is returned."
 msgstr ""
 "IFNA(A1; A2), A1 hücresinin içeriği bir #YOK hata değeri değilse A1 "
-"hücresinin içeriğini, aksi halde A2 hücresinin içeriğini döndürür."
+"hücresinin içeriğini, aksi hâlde A2 hücresinin içeriğini döndürür."
 
 #: functions/math.xml:5
 #, kde-format
 msgid "Math"
-msgstr "Mat"
+msgstr "Matematik"
 
 #: functions/math.xml:11 ui/actions/dialogs/FormulaDialog.cpp:51
 #, kde-format
@@ -6232,12 +6229,12 @@ msgstr "X, kuvvet serilerinin bağımsız değişkeni"
 #: functions/math.xml:48
 #, kde-format
 msgid "N the initial power to which X is to be raised"
-msgstr "N, X’in ulaşması gereken ilk kuvveti"
+msgstr "N, X’in yükseltileceği ilk kuvvet"
 
 #: functions/math.xml:52
 #, kde-format
 msgid "M the increment by which to increase N for each term in the series"
-msgstr "M, serilerdeki her terim için N artıranı"
+msgstr "M, serideki her terim için N değerinin artırılacağı miktar"
 
 #: functions/math.xml:56
 #, kde-format
@@ -6245,12 +6242,12 @@ msgid ""
 "Coefficients a set of coefficients by which each successive power of the "
 "variable X is multiplied"
 msgstr ""
-"Katsayılar, X değişkeninin çarpıldığı herbir ardışık kuvvet katsayılarıdır"
+"Katsayılar, X değişkeninin her ardışık kuvvetinin çarpıldığı katsayı kümesi"
 
 #: functions/math.xml:60
 #, kde-format
 msgid "The SERIESSUM() function returns the sum of a power series."
-msgstr "SERIESSUM() işlevi, bir katsayı dizisinin toplamını döndürür."
+msgstr "SERIESSUM() işlevi, bir kuvvet serisinin toplamını döndürür."
 
 #: functions/math.xml:61
 #, kde-format
@@ -6333,10 +6330,10 @@ msgid ""
 "digits, roundoff error is inherent (but usually insignificant) in all "
 "calculations."
 msgstr ""
-"EPS() makinenin epsilon döndürür. Bu ise 1 ile en yakın (daha büyük) kayan "
-"nokta değeri arasındaki farktır. Bilgisayarlar sonlu sayıdaki hanelerle "
-"çalıştıkları için yuvarlama hatası (önemsiz olsa da) tüm işlemlerde "
-"olacaktır."
+"EPS() makinenin epsilon değerini döndürür. Bu ise 1 ile en yakın (daha "
+"büyük) kayan nokta değeri arasındaki farktır. Bilgisayarlar sonlu sayıdaki "
+"hanelerle çalıştıkları için yuvarlama hatası (önemsiz olsa da) tüm "
+"işlemlerde olacaktır."
 
 #: functions/math.xml:118
 #, kde-format
@@ -6354,9 +6351,9 @@ msgid ""
 "0.5*EPS() returns the \"unit round\"; this value is interesting because it "
 "is the largest number x where (1+x)-1=0 (due to roundoff errors)."
 msgstr ""
-"0,5 * EPS(), “birim yuvarlama” sonucunu gönderecektir. (1 + x) − 1 = 0 "
-"eşitliğini (yuvarlama hataları ile) sağlayan en büyük x değeri olması "
-"açısından bu değer ile ilgilenilmektedir."
+"0,5 * EPS(), “birim yuvarlama” sonucunu döndürür. (1 + x) − 1 = 0 eşitliğini "
+"(yuvarlama hataları ile) sağlayan en büyük x değeri olması açısından bu "
+"değer ile ilgilenilmektedir."
 
 #: functions/math.xml:121
 #, kde-format
@@ -6400,31 +6397,30 @@ msgstr "POWER(2; 3) eşittir 8"
 msgid ""
 "The POW(x;y) function returns the value of x raised to the power of y. It's "
 "the same as POWER."
-msgstr ""
-"KUV(x;y) işlevi x’in y’inci kuvvetini döndürür. KUVVET ile aynı işlevi "
-"yerine getirir."
+msgstr "POW(x;y) işlevi, x’in y’inci kuvvetini döndürür. POWER ile aynıdır."
 
 #: functions/math.xml:159
 #, kde-format
 msgid "POW(value;value)"
-msgstr "KUV(değer;değer)"
+msgstr "POW(değer; değer)"
 
 #: functions/math.xml:160
 #, kde-format
 msgid "POW(1.2;3.4) equals 1.8572"
-msgstr "KUV(1,2; 3,4) eşittir 1,8572"
+msgstr "POW(1,2; 3,4) eşittir 1,8572"
 
 #: functions/math.xml:161
 #, kde-format
 msgid "POW(2;3) equals 8"
-msgstr "KUV(2; 3) eşittir 8"
+msgstr "POW(2; 3) eşittir 8"
 
 #: functions/math.xml:174
 #, kde-format
 msgid ""
 "The EVEN() function returns the number rounded up to the nearest even "
 "integer."
-msgstr "ENT() işlevi, en yakın çift tam sayıya yuvarlatılmış sayıyı döndürür."
+msgstr ""
+"EVEN() işlevi, en yakın çift tam sayıya yukarı yuvarlanmış sayıyı döndürür."
 
 #: functions/math.xml:175
 #, kde-format
@@ -6452,8 +6448,8 @@ msgid ""
 "The TRUNC() function truncates a numeric value to a certain precision. If "
 "the precision is omitted 0 is assumed."
 msgstr ""
-"TRUNC() işlevi, bir sayısal değeri belli bir duyarlılığa kadar yuvarlar. "
-"Duyarlılık değeri girilmezse 0 kabul edilir."
+"TRUNC() işlevi, bir sayısal değeri belirli bir duyarlılığa göre kırpar. "
+"Duyarlılık verilmezse 0 kabul edilir."
 
 #: functions/math.xml:195
 #, kde-format
@@ -6476,8 +6472,8 @@ msgid ""
 "The ODD() function returns the number rounded up (or down, for negative "
 "values) to the nearest odd integer. By definition, ODD(0) is 1."
 msgstr ""
-"ODD() işlevi, sayıyı en yakın tek sayıya yukarı yuvarlar( negatif sayılar "
-"için aşağı). ODD(0) tanım gereği 1 değerine eşittir."
+"ODD() işlevi, en yakın tek tam sayıya yukarı (negatif değerler için aşağı) "
+"yuvarlanmış sayıyı döndürür. Tanım gereği ODD(0), 1’dir."
 
 #: functions/math.xml:213
 #, kde-format
@@ -6502,7 +6498,7 @@ msgstr "ODD(-2), −3 döndürür"
 #: functions/math.xml:229
 #, kde-format
 msgid "The GAMMA() function returns the gamma function value."
-msgstr "GAMMA() işlevi, gama işlev döndürür."
+msgstr "GAMMA() işlevi, gama işlevinin değerini döndürür."
 
 #: functions/math.xml:230
 #, kde-format
@@ -6520,8 +6516,8 @@ msgid ""
 "The MOD() function returns the remainder after division. If the second "
 "parameter is null the function returns #DIV/0."
 msgstr ""
-"MOD() işlevi, bölme işleminden sonra işlemin kalan kısmını döndürür. Eğer "
-"ikinci parametre girimezse işlev #DIV/0 sonucunu döndürür."
+"MOD() işlevi, bölme işleminden kalanı döndürür. İkinci parametre sıfır ise "
+"işlev #DIV/0 döndürür."
 
 #: functions/math.xml:249
 #, kde-format
@@ -6544,8 +6540,7 @@ msgid ""
 "This function returns -1 if the number is negative, 0 if the number is null "
 "and 1 if the number is positive."
 msgstr ""
-"Bu işlev, eğer girilen sayı eksi ise −1, girilen değer boş ise 0, artı ise "
-"de 1 döndürür."
+"Bu işlev, eğer girilen sayı eksi ise −1, sıfır ise 0, artı ise de 1 döndürür."
 
 #: functions/math.xml:265
 #, kde-format
@@ -6570,7 +6565,7 @@ msgstr "SIGN(-5) eşittir −1"
 #: functions/math.xml:280
 #, kde-format
 msgid "This function multiplies each value by -1."
-msgstr "Bu işlev tüm değerileri −1 sayısı ile çarpar."
+msgstr "Bu işlev tüm değerleri −1 sayısı ile çarpar."
 
 #: functions/math.xml:281
 #, kde-format
@@ -6733,7 +6728,7 @@ msgid ""
 "The FACTDOUBLE() function calculates the double factorial of a number, i.e. "
 "x!!."
 msgstr ""
-"FACTDOUBLE() işlevi, bir sayının çifte faktöryetlini hesapar. Örneğin x!!."
+"FACTDOUBLE() işlevi, bir sayının çift faktöriyelini hesaplar; örneğin, x!!."
 
 #: functions/math.xml:384
 #, kde-format
@@ -6787,8 +6782,8 @@ msgid ""
 msgstr ""
 "SUMA() işlevi, parametre olarak verilen tüm değerlerin toplamını hesaplar. "
 "SUMA(A1:B5) gibi bir erimin veya SUMA(12; 5; 12,5) gibi bir değer listesinin "
-"toplamını hesaplayabilirsiniz. Bir parametre metin veya FALSE Boole değeri "
-"içeriyorsa 0, TRUE değeri içeriyorsa 1 olarak sayılır."
+"toplamını hesaplayabilirsiniz. Bir parametre metin veya “yanlış” Boole "
+"değeri içeriyorsa 0, “doğru” değeri içeriyorsa 1 olarak sayılır."
 
 #: functions/math.xml:418
 #, kde-format
@@ -6798,7 +6793,7 @@ msgstr "SUMA(12; 5; 7) eşittir 24"
 #: functions/math.xml:419
 #, kde-format
 msgid "SUMA(12.5; 2; TRUE) equals 15.5"
-msgstr "SUMA(12,5; 2; TRUE) eşittir 15,5"
+msgstr "SUMA(12,5; 2; doğru) eşittir 15,5"
 
 #: functions/math.xml:429
 #, kde-format
@@ -6818,7 +6813,7 @@ msgid ""
 "values in the check range are summed. The length of the check range should "
 "be equal or less than the length of the sum range."
 msgstr ""
-"SUMIF() işlevi, parametre olarak verilen ve kriterlere uyan tüm değerlerin "
+"SUMIF() işlevi, parametre olarak verilen ve ölçütlere uyan tüm değerlerin "
 "toplamını hesaplar. Toplam erimi isteğe bağlıdır. Belirtilmezse denetim "
 "aralığındaki değerler toplanır. Denetim eriminin uzunluğu, toplam eriminin "
 "uzunluğuna eşit veya ondan küçük olmalıdır."
@@ -6826,7 +6821,7 @@ msgstr ""
 #: functions/math.xml:442
 #, kde-format
 msgid "SUMIF(checkrange;criteria;sumrange)"
-msgstr "SUMIF(denetim_erimi; kriter; toplam_erimi)"
+msgstr "SUMIF(denetim_erimi; ölçüt; toplam_erimi)"
 
 #: functions/math.xml:443
 #, kde-format
@@ -6842,7 +6837,7 @@ msgid ""
 "corresponding value in A1:A4 matches =0"
 msgstr ""
 "SUMIF(A1:A4; \"=0\"; B1:B4) ifadesi, A1:A4 erimindeki karşılık gelen değerin "
-"=0 olması durumunda B1:B4 aralığındaki tüm değerleri toplar"
+"=0 olması durumunda B1:B4 erimindeki tüm değerleri toplar"
 
 #: functions/math.xml:458
 #, kde-format
@@ -6964,28 +6959,28 @@ msgid ""
 "The MAX() function returns the largest value given in the parameters. String "
 "and logical values are ignored."
 msgstr ""
-"MAK() işlevi, verilen değerler içinden en büyük olan değeri döndürür. Dizge "
+"MAX() işlevi, verilen değerler içinden en büyük olan değeri döndürür. Dizge "
 "ve mantıksal değerler yok sayılır."
 
 #: functions/math.xml:542
 #, kde-format
 msgid "MAX(value;value;...)"
-msgstr "MAK(değer; değer; …)"
+msgstr "MAX(değer; değer; …)"
 
 #: functions/math.xml:543
 #, kde-format
 msgid "MAX(12;5; 7) returns 12"
-msgstr "MAK(12; 5; 7), 12 döndürür"
+msgstr "MAX(12; 5; 7), 12 döndürür"
 
 #: functions/math.xml:544
 #, kde-format
 msgid "MAX(12.5; 2) returns 12.5"
-msgstr "MAK(12,5; 2), 12,5 döndürür"
+msgstr "MAX(12,5; 2), 12,5 döndürür"
 
 #: functions/math.xml:545
 #, kde-format
 msgid "MAX(0.5; 0.4; TRUE; 0.2) returns 0.5"
-msgstr "MAK(0,5; 0,4; TRUE; 0,2), 0,5 döndürür"
+msgstr "MAX(0,5; 0,4; doğru; 0,2), 0,5 döndürür"
 
 #: functions/math.xml:562
 #, kde-format
@@ -6993,28 +6988,29 @@ msgid ""
 "The MAXA() function returns the largest value given in the parameters. TRUE "
 "evaluates to 1, FALSE evaluates to 0. String values are ignored."
 msgstr ""
-"MAKA() işlevi, verilen değerler içinden en büyük olan değeri döndürür. TRUE "
-"değeri 1 değerine, FALSE değeri 0 değerine döndürülür. Dizgeler yok sayılır."
+"MAXA() işlevi, verilen değerler içinden en büyük olan değeri döndürür. "
+"“Doğru” değeri 1 değerine, “yanlış” değeri 0 değerine dönüştürülür. Dizgeler "
+"yok sayılır."
 
 #: functions/math.xml:563
 #, kde-format
 msgid "MAXA(value;value;...)"
-msgstr "MAKA(değer; değer; …)"
+msgstr "MAXA(değer; değer; …)"
 
 #: functions/math.xml:564
 #, kde-format
 msgid "MAXA(12;5; 7) returns 12"
-msgstr "MAKA(12;5; 7), 12 döndürür"
+msgstr "MAXA(12;5; 7), 12 döndürür"
 
 #: functions/math.xml:565
 #, kde-format
 msgid "MAXA(12.5; 2) returns 12.5"
-msgstr "MAKA(12,5; 2), 12,5 döndürür"
+msgstr "MAXA(12,5; 2), 12,5 döndürür"
 
 #: functions/math.xml:566
 #, kde-format
 msgid "MAXA(0.5; 0.4; TRUE; 0.2) returns 1"
-msgstr "MAKA(0,5; 0,4; TRUE; 0,2), 1 döndürür"
+msgstr "MAXA(0,5; 0,4; doğru; 0,2), 1 döndürür"
 
 #: functions/math.xml:583
 #, kde-format
@@ -7043,7 +7039,7 @@ msgstr "MIN(12,5; 2), 2 döndürür"
 #: functions/math.xml:587
 #, kde-format
 msgid "MIN(0.4; 2; FALSE; 0.7) returns 0.4"
-msgstr "MIN(0,4; 2; FALSE; 0,7), 0,4 döndürür"
+msgstr "MIN(0,4; 2; yanlış; 0,7), 0,4 döndürür"
 
 #: functions/math.xml:604
 #, kde-format
@@ -7051,8 +7047,8 @@ msgid ""
 "The MINA() function returns the smallest value given in the parameters. TRUE "
 "evaluates to 1, FALSE to 0. String values are ignored."
 msgstr ""
-"MINA() işlevi, verilen değerler içinden en küçük olan değeri döndürür. TRUE "
-"değeri 1 değerini, FALSE değeri 0 değerini döndürür. Dizgeler yok sayılır."
+"MINA() işlevi, verilen değerler içinden en küçük olan değeri döndürür. "
+"“Doğru” 1, “yanlış” 0 olarak değerlendirilir. Dizgeler yok sayılır."
 
 #: functions/math.xml:605
 #, kde-format
@@ -7072,7 +7068,7 @@ msgstr "MINA(12,5; 2), 2 döndürür"
 #: functions/math.xml:608
 #, kde-format
 msgid "MINA(0.4; 2; FALSE; 0.7) returns 0."
-msgstr "MINA(0,4; 2; FALSE; 0,7), 0 döndürür."
+msgstr "MINA(0,4; 2; yanlış; 0,7), 0 döndürür."
 
 #: functions/math.xml:625
 #, kde-format
@@ -7106,7 +7102,7 @@ msgid ""
 "The MULTINOMIAL() function returns the multinomial of each number in the "
 "parameters. It uses this formula for MULTINOMIAL(a,b,c):"
 msgstr ""
-"MULTINOMINAL() işlevi, verilen her bir sayının katlı terimini döndürür. "
+"MULTINOMIAL() işlevi, verilen her bir sayının katlı terimini döndürür. "
 "MULTINOMIAL(a,b,c) için şu formülü kullanır:"
 
 #: functions/math.xml:644
@@ -7141,7 +7137,7 @@ msgstr "SQRT(x)"
 #: functions/math.xml:660
 #, kde-format
 msgid "SQRT(9) equals 3"
-msgstr "SQRT(9) 3"
+msgstr "SQRT(9) eşittir 3"
 
 #: functions/math.xml:661
 #, kde-format
@@ -7225,7 +7221,7 @@ msgstr "ROOTN(9; 2) eşittir 3"
 #: functions/math.xml:748
 #, kde-format
 msgid "The CUR() function returns the non-negative cube root of x."
-msgstr "CUR() işlevi, kök x değerinin negatif olmayan küpünü döndürür."
+msgstr "CUR() işlevi, x değerinin negatif olmayan küp kökünü döndürür."
 
 #: functions/math.xml:749
 #, kde-format
@@ -7235,7 +7231,7 @@ msgstr "CUR(x)"
 #: functions/math.xml:750
 #, kde-format
 msgid "CUR(27) equals 3"
-msgstr "CUR(27) 3"
+msgstr "CUR(27) eşittir 3"
 
 #: functions/math.xml:759
 #, kde-format
@@ -7312,7 +7308,8 @@ msgstr "LOG2(0) eşittir −sonsuz"
 msgid ""
 "The EXP() function returns the value of e (the base of natural logarithms) "
 "raised to the power of x."
-msgstr "EXP() işlevi, e değerinin x kuvvetindeki döndürür."
+msgstr ""
+"EXP() işlevi, e (doğal logaritma tabanı) değerinin x kuvvetini döndürür."
 
 #: functions/math.xml:821
 #, kde-format
@@ -7372,10 +7369,10 @@ msgid ""
 "to the nearest integer. If the Mode parameter is non-zero, the function "
 "rounds away from zero, instead of up towards the positive infinity."
 msgstr ""
-"CEILING() işlevi, x’i girdiden büyük olan Ağırlığın en yakın çarpımına "
-"(sıfırdan uzağa) yukarı yuvarlar. Ağırlığın öntanımlı değeri 1 (veya değer "
-"negatif ise −1)’dir, bu da en yakın tam sayıya yukarı yuvarlandığı anlamına "
-"gelir. Mod paremetresi sıfır değilse işlev pozitif sonsuza yuvarlamak yerine "
+"CEILING() işlevi, X’i, Ağırlık değerinin girdiden büyük olan en yakın katına "
+"yukarı (sıfırdan uzağa) yuvarlar. Ağırlık değerinin varsayılanı 1’dir (değer "
+"negatifse −1); bu, en yakın tam sayıya yukarı yuvarlamak anlamına gelir. Kip "
+"parametresi sıfır değilse işlev, pozitif sonsuza doğru yuvarlamak yerine "
 "sıfırdan uzağa yuvarlar."
 
 #: functions/math.xml:864
@@ -7409,7 +7406,8 @@ msgid ""
 "Round a number x down to the nearest multiple of the second parameter, "
 "Significance."
 msgstr ""
-"x sayısını ikinci parmetre olan Ağırlık değerinin çarpanına aşağı yuvarlar."
+"X sayısını, ikinci parametre olan Ağırlık değerinin en yakın katına aşağı "
+"yuvarlar."
 
 #: functions/math.xml:899
 #, kde-format
@@ -7504,7 +7502,7 @@ msgstr "INT(15) eşittir 15"
 #: functions/math.xml:948
 #, kde-format
 msgid "The RAND() function returns a pseudo-random number between 0 and 1."
-msgstr "RAND() işlevi, 0 ve 1 arasında yalancı-rastgele bir sayı döndürür."
+msgstr "RAND() işlevi, 0 ve 1 arasında sözde rastgele bir sayı döndürür."
 
 #: functions/math.xml:949
 #, kde-format
@@ -7514,7 +7512,7 @@ msgstr "RAND()"
 #: functions/math.xml:950
 #, kde-format
 msgid "RAND() equals for example 0.78309922..."
-msgstr "RAND(); örneğin eşittir 0,78309922…"
+msgstr "RAND(), örneğin 0,78309922… değerine eşittir."
 
 #: functions/math.xml:960 functions/math.xml:975
 #, kde-format
@@ -7526,8 +7524,7 @@ msgstr "Bir kayan noktalı değer (0’dan büyük)"
 msgid ""
 "The RANDEXP() function returns an exponentially-distributed pseudo-random "
 "number."
-msgstr ""
-"RANDEXP() işlevi, üstel olarak-dağıtık yalancı-rastgele bir sayı döndürür."
+msgstr "RANDEXP() işlevi, üstel dağılımlı sözde rastgele bir sayı döndürür."
 
 #: functions/math.xml:965
 #, kde-format
@@ -7545,7 +7542,7 @@ msgid ""
 "The RANDPOISSON() function returns a poisson-distributed pseudo-random "
 "number."
 msgstr ""
-"RANDPOISSON() işlevi, poisson-dağıtık yalancı-rastgele bir sayı döndürür."
+"RANDPOISSON() işlevi, Poisson dağılımlı sözde rastgele bir sayı döndürür."
 
 #: functions/math.xml:984
 #, kde-format
@@ -7572,8 +7569,7 @@ msgstr "Denemeler (0’dan büyük)"
 msgid ""
 "The RANDBINOM() function returns a binomially-distributed pseudo-random "
 "number."
-msgstr ""
-"RANDBINOM() işlevi, binomsal-dağıtık yalancı-rastgele bir sayı döndürür."
+msgstr "RANDBINOM() işlevi, binom dağılımlı sözde rastgele bir sayı döndürür."
 
 #: functions/math.xml:1003
 #, kde-format
@@ -7596,7 +7592,7 @@ msgid ""
 "The RANDNEGBINOM() function returns a negative binomially-distributed pseudo-"
 "random number."
 msgstr ""
-"RANDNEGBINOM() işlevi, binomsal-dağıtık yalancı-rastgele bir negatif sayı "
+"RANDNEGBINOM() işlevi, negatif binom dağılımlı sözde rastgele bir sayı "
 "döndürür."
 
 #: functions/math.xml:1023
@@ -7615,7 +7611,7 @@ msgid ""
 "The RANDBERNOULLI() function returns a Bernoulli-distributed pseudo-random "
 "number."
 msgstr ""
-"RANDBERNOULLI() işlevi, Bernoulli-dağıtık yalancı-rastgele bir sayı döndürür."
+"RANDBERNOULLI() işlevi, Bernoulli dağılımlı sözde rastgele bir sayı döndürür."
 
 #: functions/math.xml:1043
 #, kde-format
@@ -7625,7 +7621,7 @@ msgstr "RANDBERNOULLI(x)"
 #: functions/math.xml:1044
 #, kde-format
 msgid "RANDBERNOULLI(0.45)"
-msgstr "RANDBERNOULLI(0.45)"
+msgstr "RANDBERNOULLI(0,45)"
 
 #: functions/math.xml:1053
 #, kde-format
@@ -7643,7 +7639,7 @@ msgid ""
 "The RANDNORM() function returns a Normal(Gaussian)-distributed pseudo-random "
 "number."
 msgstr ""
-"RANDNORM() işlevi, Normal(Gauss)-dağıtık yalancı-rastgele bir sayı döndürür."
+"RANDNORM() işlevi, normal (Gauss) dağılımlı sözde rastgele bir sayı döndürür."
 
 #: functions/math.xml:1062
 #, kde-format
@@ -7671,7 +7667,7 @@ msgid ""
 "The RANDBETWEEN() function returns a pseudo-random number between bottom and "
 "top value. If bottom > top this function returns Err."
 msgstr ""
-"RANDBETWEEN() işlevi, alt ve üst değer arasında yalancı-rastgele bir sayı "
+"RANDBETWEEN() işlevi, alt ve üst değer arasında sözde rastgele bir sayı "
 "döndürür. Eğer alt > üst ise işlev Err döndürür."
 
 #: functions/math.xml:1081
@@ -7682,12 +7678,12 @@ msgstr "RANDBETWEEN(alt;üst)"
 #: functions/math.xml:1082
 #, kde-format
 msgid "RANDBETWEEN(12;78) equals for example 61.0811..."
-msgstr "RANDBETWEEN(12; 78); örneğin eşittir 61,0811…"
+msgstr "RANDBETWEEN(12; 78), örneğin 61,0811… değerine eşittir."
 
 #: functions/math.xml:1094
 #, kde-format
 msgid "Multiple"
-msgstr "Çarpma"
+msgstr "Kat"
 
 #: functions/math.xml:1098
 #, kde-format
@@ -7701,7 +7697,7 @@ msgstr ""
 #: functions/math.xml:1099
 #, kde-format
 msgid "MROUND(value; multiple)"
-msgstr "MROUND(değer; katsayı)"
+msgstr "MROUND(değer; kat)"
 
 #: functions/math.xml:1100
 #, kde-format
@@ -7729,7 +7725,7 @@ msgstr ""
 "ROUND(değer;[basamaklar]) işlevi, yuvarlanmış değeri döndürür. Basamaklar, "
 "sayıyı kaç basamak yuvarlamak istediğinizi belirtir. Eğer basamaklar değeri "
 "sıfır ya da boş ise değer en yakın büyük tam sayıya yuvarlanır. Eğer "
-"basamaklar sıfırdan küçükse sayının ilgilitam sayı kısmı yuvarlanır."
+"basamaklar sıfırdan küçükse sayının ilgili tam sayı kısmı yuvarlanır."
 
 #: functions/math.xml:1119
 #, kde-format
@@ -7769,7 +7765,7 @@ msgid ""
 "to round that number. If digits is zero or omitted, value is rounded up to "
 "the nearest integer."
 msgstr ""
-"ROUNDUP(değer;[basamaklar]) işlevi, muklak değeri daha büyük olacak şekilde "
+"ROUNDUP(değer; [basamaklar]) işlevi, mutlak değeri daha büyük olacak şekilde "
 "yuvarlanmış değeri döndürür. Basamaklar, sayıyı kaç basamak yuvarlamak "
 "istediğinizi belirtir. Eğer basamaklar sıfır ya da verilmemiş ise sayı en "
 "yakın tam sayıya yuvarlanır."
@@ -7881,7 +7877,7 @@ msgstr "Payda"
 #: functions/math.xml:1204
 #, kde-format
 msgid "Function QUOTIENT returns the integer portion of numerator/denumerator."
-msgstr "QUOTIENT fonskiyonu, pay/payda değerinin tam sayı kısmını döndürür."
+msgstr "QUOTIENT işlevi, pay/payda değerinin tam sayı kısmını döndürür."
 
 #: functions/math.xml:1205
 #, kde-format
@@ -7899,13 +7895,13 @@ msgid ""
 "Function MDETERM returns the determinant of a given matrix. The matrix must "
 "be of type n x n."
 msgstr ""
-"QUOTIENT işlevi, verilen bir matriksin determinantını döndürür. Matriks n x "
-"n türünde olmalıdır."
+"MDETERM işlevi, verilen bir matrisin determinantını döndürür. Matris, n x n "
+"türünde olmalıdır."
 
 #: functions/math.xml:1220
 #, kde-format
 msgid "MDETERM(matrix)"
-msgstr "MDETERM(matriks)"
+msgstr "MDETERM(matris)"
 
 #: functions/math.xml:1221
 #, kde-format
@@ -7929,8 +7925,8 @@ msgid ""
 "matrix must be the same as row count of the second one. The result is a "
 "matrix."
 msgstr ""
-"MMULT işlevi iki matriksi çarpar. İlk matriksteki sütun sayısı ikinci "
-"matriksteki satır sayısına eşit olmalıdır. Sonuç bir matrikstir."
+"MMULT işlevi, iki matrisi çarpar. İlk matrisin sütun sayısı, ikincinin satır "
+"sayısı ile aynı olmalıdır. Sonuç bir matristir."
 
 #: functions/math.xml:1239 functions/math.xml:1257 functions/math.xml:1274
 #: functions/math.xml:1290
@@ -7988,7 +7984,7 @@ msgstr "MINVERSE(A1:C3)"
 #: functions/math.xml:1269
 #, kde-format
 msgid "Dimension"
-msgstr "Boyutlar"
+msgstr "Boyut"
 
 #: functions/math.xml:1273
 #, kde-format
@@ -7998,12 +7994,12 @@ msgstr "Verilen boyutta birim matris oluşturur."
 #: functions/math.xml:1275
 #, kde-format
 msgid "MUNIT(dimension)"
-msgstr "MBİRİM(boyut)"
+msgstr "MUNIT(boyut)"
 
 #: functions/math.xml:1276
 #, kde-format
 msgid "MUNIT(3) creates a 3x3 unity matrix"
-msgstr "MBİRİM(3) 3 × 3 boyutunda birim matris oluşturur"
+msgstr "MUNIT(3), 3 × 3 boyutunda birim matris oluşturur"
 
 #: functions/math.xml:1289 functions/math.xml:1291
 #, kde-format
@@ -8011,7 +8007,7 @@ msgid ""
 "Returns the transpose of a matrix, i.e. rows and columns of the matrix are "
 "exchanged."
 msgstr ""
-"Bir matrisin transpozesini yani satır ve sütunları yer değiştirmiş halini "
+"Bir matrisin transpozesini yani satır ve sütunları yer değiştirmiş hâlini "
 "döndürür."
 
 #: functions/math.xml:1292
@@ -8022,7 +8018,7 @@ msgstr "TRANSPOSE(matris)"
 #: functions/math.xml:1293
 #, kde-format
 msgid "TRANSPOSE(A1:C3)"
-msgstr "TRANSPOSEA1:C3)"
+msgstr "TRANSPOSE(A1:C3)"
 
 #: functions/reference.xml:5
 #, kde-format
@@ -8060,7 +8056,7 @@ msgid ""
 "The ADDRESS creates a cell address. Parameter Row is the row number and "
 "Column is the column number."
 msgstr ""
-"ADRES bir hücre adresi oluşturur. Satır parametresi satır sayısına, Sütun "
+"ADDRESS, bir hücre adresi oluşturur. Satır parametresi satır sayısına, Sütun "
 "parametresi ise sütun sayısına karşılık gelir."
 
 #: functions/reference.xml:32
@@ -8074,15 +8070,15 @@ msgstr ""
 "bağıl sütun,  3 = bağıl satır; kesin sütun ve 4 = Bağıl."
 
 #: functions/reference.xml:33
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "A1 Style specifies the style of the address to return. If A1 is set to TRUE "
 "(default) the address is returned in A1 style if it is set to FALSE in R1C1 "
 "style."
 msgstr ""
-"A1 Biçemi, döndürülecek adresin biçemini belirtir. Eğer A1 TRUE (öntanımlı) "
-"olarak atanırsa adres A1 biçeminde, FALSE olarak atanırsa R1C1 biçeminde "
-"döndürülür."
+"A1 Biçemi, döndürülecek adresin biçemini belirtir. Eğer A1 "
+"“doğru” (öntanımlı) olarak atanırsa adres A1 biçeminde, “yanlış” olarak "
+"atanırsa R1C1 biçeminde döndürülür."
 
 #: functions/reference.xml:34
 #, kde-format
@@ -8107,17 +8103,17 @@ msgstr "ADDRESS(6; 4; 2), D$6 döndürür"
 #: functions/reference.xml:38
 #, kde-format
 msgid "ADDRESS(6; 4; 2; FALSE; \"Sheet1\") returns Sheet1!R6C[4]"
-msgstr "ADDRESS(6; 4; 2; FALSE; \"Sheet1\"), Sheet1!R6C[4] döndürür"
+msgstr "ADDRESS(6; 4; 2; yanlış; \"Sheet1\"), Sheet1!R6C[4] döndürür"
 
 #: functions/reference.xml:39
 #, kde-format
 msgid "ADDRESS(6; 4; 1; FALSE; \"Sheet1\") returns Sheet1!R6C4"
-msgstr "ADDRESS(6; 4; 1; FALSE; \"Sheet1\"), Sheet1!R6C4 döndürür"
+msgstr "ADDRESS(6; 4; 1; yanlış; \"Sheet1\"), Sheet1!R6C4 döndürür"
 
 #: functions/reference.xml:40
 #, kde-format
 msgid "ADDRESS(6; 4; 4; TRUE; \"Sheet1\") returns Sheet1!D6"
-msgstr "ADDRESS(6; 4; 4; TRUE; \"Sheet1\"), Sheet1!D6 döndürür"
+msgstr "ADDRESS(6; 4; 4; doğru; \"Sheet1\"), Sheet1!D6 döndürür"
 
 #: functions/reference.xml:52
 #, kde-format
@@ -8147,12 +8143,12 @@ msgstr "AREAS((A1; A2:A4)), 2 döndürür"
 #, kde-format
 msgid ""
 "Returns information about position, formatting or contents in a reference."
-msgstr "Bir kaynaktaki konum, biçim ya da içerik hakkında bilgi döndürür."
+msgstr "Bir başvurudaki konum, biçim ya da içerik hakkında bilgi döndürür."
 
 #: functions/reference.xml:72
 #, kde-format
 msgid "CELL(type; reference)"
-msgstr "HÜCRE(tür; başvuru)"
+msgstr "CELL(tür; başvuru)"
 
 #: functions/reference.xml:73
 #, kde-format
@@ -8205,7 +8201,7 @@ msgid ""
 "The COLUMN function returns the column of given cell reference. If no "
 "parameter is specified the column of the current cell gets returned."
 msgstr ""
-"COLUMN işlevi, verilen hücrenin sütunu bildirir. Hiçbir parametrenin "
+"COLUMN işlevi, verilen hücrenin sütununu bildirir. Hiçbir parametrenin "
 "girilmemesi durumunda ise üzerinde çalışılan hücrenin sütunu gönderilir."
 
 #: functions/reference.xml:105
@@ -8359,12 +8355,12 @@ msgid ""
 "Returns the sheet number of the reference or the string representing a sheet "
 "name."
 msgstr ""
-"Kaynağın sayfa numarasını veya sayfa adını temsil eden dizgeyi döndürür."
+"Başvurunun sayfa numarasını veya sayfa adını temsil eden dizgeyi döndürür."
 
 #: functions/reference.xml:214
 #, kde-format
 msgid "SHEET(reference)"
-msgstr "SHEET(kaynak)"
+msgstr "SHEET(başvuru)"
 
 #: functions/reference.xml:215
 #, kde-format
@@ -8374,13 +8370,13 @@ msgstr "SHEET(Sheet1!C7), 1 döndürür"
 #: functions/reference.xml:216
 #, kde-format
 msgid "SHEET(Sheet2!C7) returns 2"
-msgstr "SHEET(Sheet2!C7), 2 değerini döndrür"
+msgstr "SHEET(Sheet2!C7), 2 döndürür"
 
 #: functions/reference.xml:228
 #, kde-format
 msgid "Returns the number of sheets in a reference or current document."
 msgstr ""
-"Bir kaynaktaki ya da mevcut belgedeki çalışma sayfası sayısını döndürür."
+"Bir başvurudaki ya da geçerli belgedeki çalışma sayfası sayısını döndürür."
 
 #: functions/reference.xml:229
 #, kde-format
@@ -8404,7 +8400,7 @@ msgid "Result vector"
 msgstr "Sonuç vektörü"
 
 #: functions/reference.xml:248
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The LOOKUP function looks up the first parameter in the lookup vector. It "
 "returns a value in the result Vector with the same index as the matching "
@@ -8417,7 +8413,7 @@ msgstr ""
 "LOOKUP işlevi, arama vektöründeki ilk parametreye bakar. Arama vektöründe "
 "eşleşen bir değerle aynı indekse sahip bir değeri sonuç vektöründe döndürür. "
 "Eğer değer arama vektöründe yoksa bir sonraki daha düşük olanı alır. Eğer "
-"arama vektöründen hiç bir değer eşleşmez ise bir hata döndürülür. Arama "
+"arama vektöründen hiçbir değer eşleşmez ise bir hata döndürülür. Arama "
 "vektörü artan sırada olmalıdır ve arama ve sonuç vekrörleri aynı boyutta "
 "olmalıdır. Sayısal değerler, karakter dizileri ve Boole değerler tanımlıdır. "
 "Karakter dizileri arasındaki karşılaştırma BÜYÜK/küçük harf duyarsızdır."
@@ -8430,7 +8426,8 @@ msgstr "LOOKUP(değer; arama vektörü; sonuç vektörü)"
 #: functions/reference.xml:250
 #, kde-format
 msgid "LOOKUP(1.232; A1:A6; B1:B6) for A1 = 1, A2 = 2 returns the value of B1."
-msgstr "LOOKUP(1,232; A1:A6; B1:B6), A1 = 1, A2 = 2 için B1’in döndürür."
+msgstr ""
+"LOOKUP(1,232; A1:A6; B1:B6), A1 = 1, A2 = 2 için B1’in değerini döndürür."
 
 #: functions/reference.xml:257
 #, kde-format
@@ -8477,8 +8474,8 @@ msgid ""
 "Look for a matching value in the first row of the given table, and return "
 "the value of the indicated row."
 msgstr ""
-"Verilen tablonun ilk satırında eşleşen bir değer ara ve ilgili satırın "
-"değerini döndür."
+"Verilen tablonun ilk satırında eşleşen bir değer arar ve belirtilen "
+"satırdaki değeri döndürür."
 
 #: functions/reference.xml:287
 #, kde-format
@@ -8489,10 +8486,10 @@ msgid ""
 "be sorted. The search will end, if the 'lookup value' is lower than the "
 "value, currently compared to."
 msgstr ""
-"“Arama değeri” için “veri kaynağı”nın ilk satırına bakar. Eğer bir eşleşme "
-"varsa “satır” ve sütundaki değer, değerin bulunduğu, döndürülür. Eğer "
-"“sıralı” seçeneği true ise ilk satır sıralı olarak varsayılır. Eğer “arama "
-"değeri” karşılaştırılmakta olan değerden küçük ise arama sonlandırılır."
+"“Veri kaynağı”nın ilk satırında “arama değeri”ni arar. Bir değer eşleşirse "
+"değerin bulunduğu sütun ile “satır”daki değer döndürülür. “Sıralı” değeri "
+"“doğru” ise (varsayılan) ilk satırın sıralı olduğu varsayılır. “Arama "
+"değeri”, karşılaştırılmakta olan değerden küçük ise arama sonlandırılır."
 
 #: functions/reference.xml:288
 #, kde-format
@@ -8505,8 +8502,8 @@ msgid ""
 "Look for a matching value in the first column of the given table, and return "
 "the value of the indicated column."
 msgstr ""
-"Verilen tablonun ilk sütununda eşleşen bir değer ara ve belirtilen sütundaki "
-"değeri döndür."
+"Verilen tablonun ilk sütununda eşleşen bir değer arar ve belirtilen "
+"sütundaki değeri döndürür."
 
 #: functions/reference.xml:313
 #, kde-format
@@ -8517,11 +8514,10 @@ msgid ""
 "to be sorted. The search will end, if the 'lookup value' is lower than the "
 "value, currently compared to."
 msgstr ""
-"“Arama değeri” için “veri kaynağı”nın ilk sütununa bakar. Eğer bir eşleşme "
-"varsa içinde aranan değerin bulunduğu “sütun” ve satırdaki değer döndürülür. "
-"Eğer “sıralı” seçeneği true ise ilk sütun sıralı olarak varsayılır. Eğer "
-"“arama değeri” karşılaştırılmakta olan değerden küçük ise arama "
-"sonlandırılır."
+"“Veri kaynağı”nın ilk sütununda “arama değeri”ni arar. Bir değer eşleşirse "
+"değerin bulunduğu satır ile “sütun”daki değer döndürülür. “Sıralı” değeri "
+"“doğru” ise (varsayılan) ilk sütunun sıralı olduğu varsayılır. “Arama "
+"değeri”, karşılaştırılmakta olan değerden küçük ise arama sonlandırılır."
 
 #: functions/reference.xml:314
 #, kde-format
@@ -8581,12 +8577,12 @@ msgstr ""
 #: functions/reference.xml:351
 #, kde-format
 msgid "Search value"
-msgstr "Değeri ara"
+msgstr "Arama değeri"
 
 #: functions/reference.xml:355
 #, kde-format
 msgid "Search region"
-msgstr "Bölgeyi ara"
+msgstr "Arama bölgesi"
 
 #: functions/reference.xml:359
 #, kde-format
@@ -8611,7 +8607,7 @@ msgstr ""
 "indeksi döndürülür. Eğer eşleşme türü 1 (ya da boş) ise arama değerine eşit "
 "ya da daha küçük olan ilk değerin indeksi döndürülür ve arama bölgesindeki "
 "değerler artan sırada sıralı olmalıdır. Eğer eşleşme türü −1 ise arama "
-"değerine eşit ya da daha büyük olan en küçük değer bulunur ve aram  bölgesi "
+"değerine eşit ya da daha büyük olan en küçük değer bulunur ve arama bölgesi "
 "azalan sırada sıralı olmalıdır."
 
 #: functions/reference.xml:364
@@ -8647,7 +8643,7 @@ msgstr "Ofset eriminin genişliği (isteğe bağlı)"
 #: functions/reference.xml:392
 #, kde-format
 msgid "Modifies a reference's position and dimension."
-msgstr "Bir kaynağın konumunu ve boyutunu değiştirir."
+msgstr "Bir başvurunun konumunu ve boyutunu değiştirir."
 
 #: functions/reference.xml:393
 #, kde-format
@@ -8783,8 +8779,8 @@ msgid ""
 "The AVEDEV() function calculates the average of the absolute deviations of a "
 "data set from their mean."
 msgstr ""
-"AVEDEV() işlevi, bir veri takımının ortalama değerlerinden mutlak sapmaların "
-"toplamını hesaplar."
+"AVEDEV() işlevi, bir veri kümesinin kendi ortalamasından mutlak sapmalarının "
+"ortalamasını hesaplar."
 
 #: functions/statistical.xml:32
 #, kde-format
@@ -8843,10 +8839,10 @@ msgid ""
 "cells are not counted."
 msgstr ""
 "AVERAGEA() verilen değişkenlerin ortalamasını hesaplar. Sayılar, metin ve "
-"mantıksal değerler de bu hesaplama dahil edilmektedir. Eğer hücre metin veya "
-"mantıksal olarak FALSE değerini içerirse bu sıfır (0) olarak hesaba "
-"katılmaktadır. Eğer değişkenler TRUE olarak bulunuyorsa bu bir (1) olarak "
-"hesaplanmaktadır. Boş hücreler hesaba dahil edilmez."
+"mantıksal değerler de bu hesaplamaya dâhil edilmektedir. Eğer hücre metin "
+"veya mantıksal olarak “yanlış” değerini içerirse bu sıfır (0) olarak hesaba "
+"katılmaktadır. Eğer değişkenler “doğru” olarak bulunuyorsa bu bir (1) olarak "
+"hesaplanmaktadır. Boş hücreler hesaba dâhil edilmez."
 
 #: functions/statistical.xml:82
 #, kde-format
@@ -8906,7 +8902,7 @@ msgstr ""
 #: functions/statistical.xml:117
 #, kde-format
 msgid "BETADIST(number;alpha;beta;start;end;[cumulative=TRUE])"
-msgstr "BETADIST(sayı;alfa;beta;bağlangıç;bitiş;[birikimli=TRUE])"
+msgstr "BETADIST(sayı; alfa; beta; başlangıç; bitiş; [birikimli=doğru])"
 
 #: functions/statistical.xml:118
 #, kde-format
@@ -8963,8 +8959,8 @@ msgid ""
 "The CHIDIST() function returns the probability value from the indicated Chi "
 "square that a hypothesis is confirmed."
 msgstr ""
-"CHIDIST() işlevi, doğrulanmış bir hipotezle gösterilen bir ki kare’den "
-"olasılık döndürür."
+"CHIDIST() işlevi, belirtilen ki kareden, bir hipotezin doğrulanma "
+"olasılığını döndürür."
 
 #: functions/statistical.xml:169
 #, kde-format
@@ -9011,10 +9007,10 @@ msgid ""
 "first parameter should not be less than the second. Otherwise the function "
 "returns an error."
 msgstr ""
-"COMBIN() işlevi, olası birleşimlerin(kombinasyon) sayısını hesaplar. İlk "
-"değer toplam eleman sayısıdır. İkinci değer ise seçilebilecek eleman "
-"sayısıdır. Her iki değer de artı olmalı ve ilk değer, ikincisinden küçük "
-"olmalalıdır. Aksi durumlarda hata iletisi gönderilecektir."
+"COMBIN() işlevi, olası kombinasyonların sayısını hesaplar. İlk parametre "
+"toplam öge sayısı, ikinci parametre seçilecek öge sayısıdır. Her iki "
+"parametre de pozitif olmalı ve ilk parametre ikinciden küçük olmamalıdır. "
+"Diğer durumlarda işlev bir hata döndürür."
 
 #: functions/statistical.xml:188
 #, kde-format
@@ -9024,7 +9020,7 @@ msgstr "COMBIN(toplam;seçilen)"
 #: functions/statistical.xml:189
 #, kde-format
 msgid "COMBIN(12;5) returns 792"
-msgstr "COMBIN(12,5), 792 döndürür"
+msgstr "COMBIN(12; 5), 792 döndürür"
 
 #: functions/statistical.xml:190
 #, kde-format
@@ -9069,12 +9065,12 @@ msgstr "Güven aralığının düzeyi"
 #: functions/statistical.xml:221
 #, kde-format
 msgid "Standard deviation for the total population"
-msgstr "Toplam nüfus için standart sapma"
+msgstr "Toplam topluluk için standart sapma"
 
 #: functions/statistical.xml:225
 #, kde-format
 msgid "Size of the total population"
-msgstr "Toplam nüfusun büyüklüğü"
+msgstr "Toplam topluluğun büyüklüğü"
 
 #: functions/statistical.xml:229
 #, kde-format
@@ -9082,8 +9078,7 @@ msgid ""
 "The CONFIDENCE() function returns the confidence interval for a population "
 "mean."
 msgstr ""
-"The CONFIDENCE()  işlevi topluluk orta değeri için güvenirlik aralığı "
-"hesaplar."
+"CONFIDENCE() işlevi, topluluk ortalaması için güven aralığını döndürür."
 
 #: functions/statistical.xml:230
 #, kde-format
@@ -9188,7 +9183,7 @@ msgstr "EXPONDIST() işlevi, üstel dağılımı döndürür."
 #: functions/statistical.xml:321
 #, kde-format
 msgid "The lambda parameter must be positive."
-msgstr "Lambda paramatresi pozitif olmalıdır."
+msgstr "Lambda parametresi pozitif olmalıdır."
 
 #: functions/statistical.xml:322 functions/statistical.xml:1017
 #: functions/statistical.xml:1693
@@ -9197,12 +9192,12 @@ msgid ""
 "Cumulative = 0 calculates the density function; cumulative = 1 calculates "
 "the distribution."
 msgstr ""
-"Birikimli = 0 yoğunluk işlevini hesaplar. Birikim = 1 dağılımı hesaplar."
+"Birikimli = 0 yoğunluk işlevini hesaplar; birikimli = 1 dağılımı hesaplar."
 
 #: functions/statistical.xml:323
 #, kde-format
 msgid "EXPONDIST(number;lambda;cumulative)"
-msgstr "EXPONDIST(sayı;lambda;genel)"
+msgstr "EXPONDIST(sayı;lambda;birikimli)"
 
 #: functions/statistical.xml:324
 #, kde-format
@@ -9333,8 +9328,8 @@ msgid ""
 "Counts the number of values for each interval given by the border values in "
 "the second parameter."
 msgstr ""
-"İkinci parametredeki sınır değerlerinde verilen her aralık değerinin "
-"sayısını sayar."
+"İkinci parametredeki sınır değerleriyle verilen her aralıktaki değerlerin "
+"sayısını hesaplar."
 
 #: functions/statistical.xml:420
 #, kde-format
@@ -9377,7 +9372,7 @@ msgstr "FREQUENCY(erim_verisi; erim_kovaları)"
 #: functions/statistical.xml:442
 #, kde-format
 msgid "Cumulated flag"
-msgstr "Toplam bayrak"
+msgstr "Birikimli bayrağı"
 
 #: functions/statistical.xml:446
 #, kde-format
@@ -9391,7 +9386,7 @@ msgid ""
 "if it's 1, the distribution is returned."
 msgstr ""
 "Eğer son parametre (biriktirilmiş) 0 ise işlevin yoğunluğunu hesaplar; eğer "
-"1 ise dağılın döndürülür."
+"1 ise dağılım döndürülür."
 
 #: functions/statistical.xml:448
 #, kde-format
@@ -9401,7 +9396,7 @@ msgstr "İlk üç parametre pozitif olmalı."
 #: functions/statistical.xml:449
 #, kde-format
 msgid "GAMMADIST(number;alpha;beta;cumulated)"
-msgstr "GAMMADIST(sayı;alfa;beta;toplam)"
+msgstr "GAMMADIST(sayı; alfa; beta; birikimli)"
 
 #: functions/statistical.xml:450
 #, kde-format
@@ -9420,7 +9415,7 @@ msgid ""
 "GAMMAINV(x;alpha;beta;TRUE()) = p."
 msgstr ""
 "GAMMAINV() işlevi, GAMMAINV(x;alpha;beta;TRUE()) = p olacak şekilde eşsiz x "
-">= 0 döndürür."
+">= 0 sayısını döndürür."
 
 #: functions/statistical.xml:472
 #, kde-format
@@ -9442,7 +9437,7 @@ msgstr "GAMMADIST(GAMMAINV(0,3; 3; 4); 3; 4) eşittir 0,3"
 msgid ""
 "The number for which the integral value of standard normal distribution is "
 "to be calculated"
-msgstr "Ölçünlü normal dağılımın hesaplanacağı integral değerin sayısı"
+msgstr "Standart normal dağılımın integral değerinin hesaplanacağı sayı"
 
 #: functions/statistical.xml:487
 #, kde-format
@@ -9450,7 +9445,7 @@ msgid ""
 "The GAUSS() function returns the integral values for the standard normal "
 "cumulative distribution."
 msgstr ""
-"GAUSS() işlevi, standart normal birikimli dağılım için tümleşik değerleri "
+"GAUSS() işlevi, standart normal birikimli dağılım için integral değerlerini "
 "döndürür."
 
 #: functions/statistical.xml:488
@@ -9475,7 +9470,7 @@ msgstr ""
 #: functions/statistical.xml:518
 #, kde-format
 msgid "GEOMEAN(value; value;...)"
-msgstr "GEOMEAN (değer; değer; …)"
+msgstr "GEOMEAN(değer; değer; …)"
 
 #: functions/statistical.xml:519
 #, kde-format
@@ -9581,8 +9576,8 @@ msgid ""
 "data set. You have to provide at least 4 values, otherwise an error is "
 "returned."
 msgstr ""
-"KURT() işlevi, bir veri kümesinin, hatadan arındırılmış, kurtosis öngörüsünü "
-"hesaplar. En az 4 değer vermelidir, diğer durumlarda hata iletisi gönderilir."
+"KURT() işlevi, bir veri kümesinin basıklığının yansız bir tahminini "
+"hesaplar. En az 4 değer vermelisiniz; diğer durumlarda hata döndürülür."
 
 #: functions/statistical.xml:625
 #, kde-format
@@ -9605,9 +9600,8 @@ msgid ""
 "The KURTP() function calculates an population kurtosis of a data set. You "
 "have to provide at least 4 values, otherwise an error is returned."
 msgstr ""
-"KURTP() işlevi, bir veri kümesinin, hatadan arındırılmış,topluluk kurtosis "
-"öngörüsünü hesaplar. En az 4 değer vermelidir, diğer durumlarda hata iletisi "
-"gönderilir."
+"KURTP() işlevi, bir veri kümesinin topluluk basıklığını hesaplar. En az 4 "
+"değer vermelisiniz; diğer durumlarda hata döndürülür."
 
 #: functions/statistical.xml:657
 #, kde-format
@@ -9679,12 +9673,12 @@ msgstr "Standart logaritmik dağılımın standart sapması"
 msgid ""
 "The LOGINV() function returns the inverse of the lognormal cumulative "
 "distribution."
-msgstr "LOGINV() işlevi, ters lognormal genel birikinli dağılımını döndürür."
+msgstr "LOGINV() işlevi, lognormal birikimli dağılımın tersini döndürür."
 
 #: functions/statistical.xml:721
 #, kde-format
 msgid "LOGINV(p; mean; stdev)"
-msgstr "LOGINV(p; orta; stdev)"
+msgstr "LOGINV(p; ortalama; stdev)"
 
 #: functions/statistical.xml:722
 #, kde-format
@@ -9717,13 +9711,13 @@ msgstr "LOGNORMDIST(0,1; 0; 1) eşittir 0,01"
 #: functions/statistical.xml:752
 #, kde-format
 msgid "Floating point value or range of values"
-msgstr "Değerler eriminin kayan nokta değeri"
+msgstr "Kayan noktalı değer veya değer erimi"
 
 #: functions/statistical.xml:756 functions/statistical.xml:760
 #: functions/statistical.xml:764 functions/statistical.xml:768
 #, kde-format
 msgid "Floating point values or range of values"
-msgstr "Değerler eriminin kayan nokta değerleri"
+msgstr "Kayan noktalı değerler veya değer erimi"
 
 #: functions/statistical.xml:772
 #, kde-format
@@ -9793,7 +9787,7 @@ msgstr "Başarısız denemelerin sayısı"
 #: functions/statistical.xml:814 functions/statistical.xml:1764
 #, kde-format
 msgid "Number of successful trials"
-msgstr "Başarılı denemlerin sayısı"
+msgstr "Başarılı denemelerin sayısı"
 
 #: functions/statistical.xml:818 functions/statistical.xml:1768
 #, kde-format
@@ -9803,7 +9797,7 @@ msgstr "Başarı olasılığı"
 #: functions/statistical.xml:822
 #, kde-format
 msgid "The NEGBINOMDIST() function returns the negative binomial distribution."
-msgstr "NEGBINOMDIST() işlevi, negatif binominal dağılımı döndürür."
+msgstr "NEGBINOMDIST() işlevi, negatif binom dağılımı döndürür."
 
 #: functions/statistical.xml:823
 #, kde-format
@@ -9830,7 +9824,7 @@ msgstr "Dağılımın standart sapması"
 #: functions/statistical.xml:848
 #, kde-format
 msgid "The NORMDIST() function returns the normal cumulative distribution."
-msgstr "NORMDIST() işlevi, normal birikimli dağılım döndürür."
+msgstr "NORMDIST() işlevi, normal birikimli dağılımı döndürür."
 
 #: functions/statistical.xml:849
 #, kde-format
@@ -9888,7 +9882,7 @@ msgid ""
 "must be positive."
 msgstr ""
 "NORMINV() işlevi, normal birikimli dağılımın tersini döndürür. Sayı 0 ve 1 "
-"(dahil değil) arasında olmalıdır ve STD pozitif olmalıdır."
+"(dâhil değil) arasında olmalıdır ve STD pozitif olmalıdır."
 
 #: functions/statistical.xml:876
 #, kde-format
@@ -9903,12 +9897,12 @@ msgstr "NORMINV(0,9; 63; 5) eşittir 69,41"
 #: functions/statistical.xml:885
 #, kde-format
 msgid "Value to which the standard normal distribution is calculated"
-msgstr "Ölçünlü (stadart) normal dağılımın hesaplanacağı değer"
+msgstr "Standart normal dağılımın hesaplanacağı değer"
 
 #: functions/statistical.xml:889
 #, kde-format
 msgid "The NORMSDIST() function returns the standard normal distribution."
-msgstr "NORMSDIST() işlevi, ölçünlü (standart) normal dağılımı döndürür."
+msgstr "NORMSDIST() işlevi, standart normal dağılımı döndürür."
 
 #: functions/statistical.xml:890
 #, kde-format
@@ -9927,7 +9921,7 @@ msgid ""
 "cumulative distribution. The number must be between 0 and 1 (non-inclusive)."
 msgstr ""
 "NORMSINV() işlevi, standart normal birikimli dağılımın tersini döndürür. "
-"Sayı 0 ve 1 (dahil değil) arasında olmalıdır."
+"Sayı 0 ve 1 (dâhil değil) arasında olmalıdır."
 
 #: functions/statistical.xml:904
 #, kde-format
@@ -9981,7 +9975,7 @@ msgstr "PERMUT(toplam;kullanılacak)"
 #: functions/statistical.xml:942
 #, kde-format
 msgid "PERMUT(8;5) equals 6720"
-msgstr "PERMUT(8,5) eşittir 6720"
+msgstr "PERMUT(8; 5) eşittir 6720"
 
 #: functions/statistical.xml:943
 #, kde-format
@@ -10024,7 +10018,7 @@ msgstr "Değerler erimi"
 #: functions/statistical.xml:974
 #, kde-format
 msgid "The percentile value between 0 and 1, inclusive."
-msgstr "0 ve 1 arasında yüzdesel değer, dahili."
+msgstr "0 ile 1 arasında (bunlar dâhil) yüzdelik değer."
 
 #: functions/statistical.xml:978
 #, no-c-format, kde-format
@@ -10036,11 +10030,11 @@ msgid ""
 "MEDIAN. Blank cells will be considered as a zero, and cells with text will "
 "be ignored."
 msgstr ""
-"PERCENTILE() işlevi, veri içindeki veri değerlerinin x. örnek yüzdesini "
-"döndürür. Bir yüzde, veri dizisinin en küçük değerinden (alfa=0) en büyük "
-"değerine giden (alfa=1) bir veri dizisi için ölçek döndürür. Alfa = %​25 için "
-"yüzde ilk dördünü ifade eder; alfa = %​50 ORTANCA’dır. Boş hücreler sıfır "
-"olarak varsayılacak ve metin içeren hücreler yok sayılacaktır."
+"PERCENTILE() işlevi, Veri içindeki veri değerlerinin x. örnek yüzdeliğini "
+"döndürür. Yüzdelik, bir veri dizisinin en küçük (alfa=0) değerinden en büyük "
+"(alfa=1) değerine giden ölçek değerini döndürür. Alfa = %​25 için yüzdelik, "
+"ilk çeyrek demektir; alfa = %​50, MEDIAN’dır. Boş hücreler sıfır kabul edilir "
+"ve metin içeren hücreler yok sayılır."
 
 #: functions/statistical.xml:979
 #, kde-format
@@ -10051,7 +10045,7 @@ msgstr "PERCENTILE(veri;alfa)"
 #, kde-format
 msgid ""
 "The number for which the standard normal distribution is to be calculated"
-msgstr "Ölçünlü normal dağılımın hesaplanacağı sayı"
+msgstr "Standart normal dağılımın hesaplanacağı sayı"
 
 #: functions/statistical.xml:993
 #, kde-format
@@ -10059,7 +10053,8 @@ msgid ""
 "The PHI() function returns value of the distribution function for a standard "
 "normal distribution."
 msgstr ""
-"PHI() işlevi, bir standart normal dağılım için dağılım işlevinin döndürür."
+"PHI() işlevi, bir standart normal dağılım için dağılım işlevinin değerini "
+"döndürür."
 
 #: functions/statistical.xml:994
 #, kde-format
@@ -10089,7 +10084,7 @@ msgstr "Lambda ve sayısal parametreler pozitif olmalıdır."
 #: functions/statistical.xml:1018
 #, kde-format
 msgid "POISSON(number;lambda;cumulative)"
-msgstr "POISSON(sayı;lambda;genel)"
+msgstr "POISSON(sayı; lambda; birikimli)"
 
 #: functions/statistical.xml:1019
 #, kde-format
@@ -10134,7 +10129,7 @@ msgstr "Eğer 0 değil ise derecelendirme artan sıradadır."
 #: functions/statistical.xml:1044
 #, kde-format
 msgid "RANK(Value; Data; Order)"
-msgstr "SIRA(Değer; Veri; Sıralama)"
+msgstr "RANK(Değer; Veri; Sıralama)"
 
 #: functions/statistical.xml:1045
 #, kde-format
@@ -10166,7 +10161,7 @@ msgid ""
 "If \"arrayY\" and \"arrayX\" are empty or have a different number of data "
 "points, then #N/A is returned."
 msgstr ""
-"Eğer “diziY” ve “dizil” boş veya farklı sayıda veri noktasına sahipse #YOK "
+"Eğer “diziY” ve “diziX” boş veya farklı sayıda veri noktasına sahipse #YOK "
 "değeri döndürülür."
 
 #: functions/statistical.xml:1063
@@ -10177,7 +10172,7 @@ msgstr "RSQ(bilinen Y; bilinen X)"
 #: functions/statistical.xml:1087
 #, kde-format
 msgid "The SKEW() function returns an estimate for skewness of a distribution"
-msgstr "SKEW() işlevi, bir dağılımın eğikliği hakkında bir tahmin döndürür"
+msgstr "SKEW() işlevi, bir dağılımın çarpıklığı için bir tahmin döndürür"
 
 #: functions/statistical.xml:1088
 #, kde-format
@@ -10197,7 +10192,7 @@ msgstr "SKEW(11,4; 17,3; 21,3; 25,9; 40,1), 0,9768 döndürür"
 #: functions/statistical.xml:1115
 #, kde-format
 msgid "The SKEWP() function returns the population skewness of a distribution"
-msgstr "SKEWP() işlevi, bir dağılımın nüfus eğriliğini döndürür"
+msgstr "SKEWP() işlevi, bir dağılımın topluluk çarpıklığını döndürür"
 
 #: functions/statistical.xml:1116
 #, kde-format
@@ -10268,7 +10263,7 @@ msgstr "STANDARDIZE() işlevi, normalleştirilmiş değeri hesaplar."
 #: functions/statistical.xml:1175
 #, kde-format
 msgid "STANDARDIZE(x; mean, stdev)"
-msgstr "STANDARDIZE(x; orta, st_sapma)"
+msgstr "STANDARDIZE(x; ortalama, st_sapma)"
 
 #: functions/statistical.xml:1176
 #, kde-format
@@ -10307,8 +10302,9 @@ msgid ""
 msgstr ""
 "STDEVA() işlevi, bir örneğe bağlı olarak tahmini standart sapmayı döndürür. "
 "Standart sapma, değerlerin ortalama değerden ne kadar dağıtık olduğu "
-"konusunda bir ölçüdür. Eğer başvurulan hücre metin veya FALSE Boole değerini "
-"içeriyorsa 0 olarak sayılır. Eğer Boole değişken TRUE ise 1 olarak sayılır."
+"konusunda bir ölçüdür. Eğer başvurulan hücre metin veya “yanlış” Boole "
+"değerini içeriyorsa 0 olarak sayılır. Eğer Boole değişken “doğru” ise 1 "
+"olarak sayılır."
 
 #: functions/statistical.xml:1236
 #, kde-format
@@ -10330,7 +10326,7 @@ msgstr "STDEVA(6; 7; A1; 8) eşittir 3,109; A1 “doğru” ise"
 msgid ""
 "The STDEVP() function returns the standard deviation based on an entire "
 "population"
-msgstr "STDEVP() işlevi, bütün bir nüfusa bağlı standart sapmayı döndürür"
+msgstr "STDEVP() işlevi, bütün bir topluluğa bağlı standart sapmayı döndürür"
 
 #: functions/statistical.xml:1269
 #, kde-format
@@ -10349,9 +10345,9 @@ msgid ""
 "population. If a referenced cell contains text or contains the boolean value "
 "FALSE, it is counted as 0. If the boolean value is TRUE it is counted as 1."
 msgstr ""
-"STDEVPA() işlevi, bütün bir nüfusa bağlı standart sapmayı döndürür. Eğer bir "
-"kaynak hücre metin veya FALSE mantıksal değerini içeriyor ise 0 olarak "
-"sayılır. Eğer mantıksal değer TRUE ise 1 olarak sayılır."
+"STDEVPA() işlevi, bütün bir topluluğa bağlı standart sapmayı döndürür. Eğer "
+"bir kaynak hücre metin veya “yanlış” mantıksal değerini içeriyor ise 0 "
+"olarak sayılır. Eğer mantıksal değer “doğru” ise 1 olarak sayılır."
 
 #: functions/statistical.xml:1300
 #, kde-format
@@ -10371,7 +10367,7 @@ msgstr "STDEVPA(6; 7; A1; 8) eşittir 2,69…, A1 “doğru” ise"
 #: functions/statistical.xml:1303
 #, kde-format
 msgid "STDEVPA(6; 7; A1; 8) equals 3.11..., if A1 is FALSE"
-msgstr "STDEVPA(6; 7; A1; 8) eşittir 3,11…, A1 FALSE ise"
+msgstr "STDEVPA(6; 7; A1; 8) eşittir 3,11…, A1 “yanlış” ise"
 
 #: functions/statistical.xml:1321
 #, kde-format
@@ -10393,7 +10389,7 @@ msgstr "STEYX(y; x)"
 #: functions/statistical.xml:1783 functions/statistical.xml:1787
 #, kde-format
 msgid "Value (array)"
-msgstr "Value (dizi)"
+msgstr "Değer (dizi)"
 
 #: functions/statistical.xml:1346
 #, kde-format
@@ -10469,7 +10465,7 @@ msgstr "T dağılımının serbestlik dereceleri"
 #: functions/statistical.xml:1400
 #, kde-format
 msgid "Mode (1 or 2)"
-msgstr "Durum (1 veya 2)"
+msgstr "Kip (1 veya 2)"
 
 #: functions/statistical.xml:1404
 #, kde-format
@@ -10480,9 +10476,7 @@ msgstr "TDIST() işlevi, t dağılımını döndürür."
 #, kde-format
 msgid ""
 "Mode = 1 returns the one-tailed test, Mode = 2 returns the two-tailed test."
-msgstr ""
-"Durum = 1 ise bir uzantılı testi yapar, Durum = 2 ise iki uzantılı testi "
-"yapar."
+msgstr "Kip = 1 ise tek uçlu testi, Kip = 2 ise iki uçlu testi döndürür."
 
 #: functions/statistical.xml:1406
 #, kde-format
@@ -10539,7 +10533,7 @@ msgstr ""
 "yeniden verilmelidir. "
 
 #: functions/statistical.xml:1433
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "The regression line can be forced to intersect the origin (X=0, Y=0) by "
 "setting the 4th parameter, allowOffset, to FALSE or 0. Setting this "
@@ -10547,8 +10541,8 @@ msgid ""
 "the vertical axis at a non-zero value of Y. "
 msgstr ""
 "Regresyon doğrusunun orijinden (X=0, Y=0) geçmesini sağlamak için 4. "
-"parametre olan ofsete_izin_ver’i FALSE veya 0 olarak ayarlayabilirsiniz. Bu "
-"parametreyi “true” veya 1 (öntanımlı) olarak ayarlamak, en iyi uyum "
+"parametre olan ofsete_izin_ver’i “yanlış” veya 0 olarak ayarlayabilirsiniz. "
+"Bu parametreyi “doğru” veya 1 (öntanımlı) olarak ayarlamak, en iyi uyum "
 "doğrusunun dikey ekseni sıfır olmayan bir Y değerinde kesmesine olanak "
 "tanır. "
 
@@ -10582,8 +10576,8 @@ msgid ""
 "TREND(known Y-range; [known X-range; [new X-range; [allowOffset=TRUE/"
 "FALSE]]])"
 msgstr ""
-"TREND(bilinen_y_erimi; [bilinen_x_erimi; [yeni_x_erimi; [ofseteİzinVer=true/"
-"false]]])"
+"TREND(bilinen_y_erimi; [bilinen_x_erimi; [yeni_x_erimi; [ofseteİzinVer=doğru/"
+"yanlış]]])"
 
 #: functions/statistical.xml:1448
 #, kde-format
@@ -10750,7 +10744,7 @@ msgstr "VAR(12; 5; 7) eşittir 13"
 #: functions/statistical.xml:1521
 #, kde-format
 msgid "VAR(15;80;3) equals 1716.333..."
-msgstr "VAR(15; 80; 3) eşittir 1716,33…"
+msgstr "VAR(15; 80; 3) eşittir 1716,333…"
 
 #: functions/statistical.xml:1522
 #, kde-format
@@ -10766,10 +10760,11 @@ msgid ""
 "value zero (0). If the argument evaluates to TRUE, it is counted as one (1). "
 "Note that empty cells are not counted."
 msgstr ""
-"VARA() işlevi, sayılar, metin ve mantıksal değerleri de hesaplamaya dahil "
+"VARA() işlevi, sayılar, metin ve mantıksal değerleri de hesaplamaya dâhil "
 "edecek bir örneği temel alarak varyansı hesaplar. Eğer hücre metin "
-"içeriyorsa veya argüman FALSE ise sıfır (0) değeri olarak sayılır. Eğer "
-"argüman “true” ise bir (1) olarak sayılır. Boş hücreler hesaba dahil edilmez."
+"içeriyorsa veya argüman “yanlış” ise sıfır (0) değeri olarak sayılır. Eğer "
+"argüman “doğru” ise bir (1) olarak sayılır. Boş hücreler hesaba dâhil "
+"edilmez."
 
 #: functions/statistical.xml:1555
 #, kde-format
@@ -10853,9 +10848,9 @@ msgid ""
 "Text and boolean values that evaluate to FALSE are counted as 0, boolean "
 "value that evaluate to TRUE are counted as 1. Empty cells are not counted."
 msgstr ""
-"VARPA() işlevi, bütün bir nüfusu temel alarak varyansı hesaplar. FALSE olan "
-"metin ve mantıksal değerler 0 olarak hesaplanır, “true” olan mantıksal değer "
-"1 olarak hesaplanır. Boş hücreler hesaba katılmaz."
+"VARPA() işlevi, bütün bir nüfusu temel alarak varyansı hesaplar. “Yanlış” "
+"olan metin ve mantıksal değerler 0 olarak hesaplanır, “doğru” olan mantıksal "
+"değer 1 olarak hesaplanır. Boş hücreler hesaba katılmaz."
 
 #: functions/statistical.xml:1661
 #, kde-format
@@ -10880,7 +10875,7 @@ msgstr "VARPA(6; 7; 8) eşittir 0,6666667…"
 #: functions/statistical.xml:1691
 #, kde-format
 msgid "The WEIBULL() function returns the Weibull distribution."
-msgstr "WEIBULL() işlevi, Weibull dağıtımını döndürür."
+msgstr "WEIBULL() işlevi, Weibull dağılımını döndürür."
 
 #: functions/statistical.xml:1692
 #, kde-format
@@ -10888,13 +10883,13 @@ msgid ""
 "The alpha and beta parameters must be positive, the number (first parameter) "
 "must be non-negative."
 msgstr ""
-"Alfa ve beta parameterleri pozitif olmak zorundadır, sayı (ilk parametre) "
-"negatif olamamalıdır."
+"Alfa ve beta parametreleri pozitif olmalı, sayı (ilk parametre) negatif "
+"olmamalıdır."
 
 #: functions/statistical.xml:1694
 #, kde-format
 msgid "WEIBULL(number;alpha;beta;cumulative)"
-msgstr "WEIBULL(sayı; alfa; beta; toplam)"
+msgstr "WEIBULL(sayı; alfa; beta; birikimli)"
 
 #: functions/statistical.xml:1695
 #, kde-format
@@ -10954,7 +10949,7 @@ msgstr "ZTEST(x; ortalama; standart_sapma)"
 #: functions/statistical.xml:1772
 #, kde-format
 msgid "The BINO() function returns the binomial distribution."
-msgstr "BIN() işlevi, binomiyal dağılımı döndürür."
+msgstr "BINO() işlevi, binom dağılımını döndürür."
 
 #: functions/statistical.xml:1773
 #, kde-format
@@ -10964,7 +10959,7 @@ msgid ""
 "of trials should be greater than the number of successes and the probability "
 "should be smaller or equal to 1."
 msgstr ""
-"İlk parametre denemelerin sayısı, ikinci parametrenin başarı sayısı, üçüncü "
+"İlk parametre denemelerin sayısı, ikinci parametre başarı sayısı, üçüncü "
 "parametre başarı olasılığıdır. Deneme sayısı, başarı sayısından daha büyük "
 "olmalı ve olasılık 1’den küçük veya eşit olmalıdır."
 
@@ -10985,8 +10980,8 @@ msgid ""
 "of these values. The number of values in the two arrays should be equal. "
 "Otherwise this function returns Err."
 msgstr ""
-"SUMXMY2 () işlevi, (SUM ((X-Y)^2)), bu değerlerin farklarının karesini "
-"döndürür. İki dizideki değerlerin sayısı eşit olmalıdır. Aksi takdirde bu "
+"SUMXMY2() işlevi (SUM((X-Y)^2)), bu değerlerin farklarının karesini "
+"döndürür. İki dizideki değerlerin sayısı eşit olmalıdır. Diğer durumlarda bu "
 "işlev Err döndürür."
 
 #: functions/statistical.xml:1792
@@ -11013,10 +11008,10 @@ msgid ""
 "should be larger than the number of failures and the probability should be "
 "smaller or equal to 1."
 msgstr ""
-"INVBINO () işlevi, negatif binom dağılımını döndürür. İlk parametre "
-"denemelerin sayısıdır, ikinci parametre arızaların sayısıdır ve üçüncü "
-"arızanın olasılığıdır. Deneme sayısı başarısızlık sayısından daha büyük "
-"olmalı ve olasılık 1’den küçük veya eşit olmalıdır."
+"INVBINO() işlevi, negatif binom dağılımını döndürür. İlk parametre deneme "
+"sayısı, ikinci parametre başarısızlık sayısı, üçüncü parametre başarısızlık "
+"olasılığıdır. Deneme sayısı başarısızlık sayısından büyük olmalı ve olasılık "
+"1’den küçük veya 1’e eşit olmalıdır."
 
 #: functions/statistical.xml:1814
 #, kde-format
@@ -11026,7 +11021,7 @@ msgstr "INVBINO(deneme_sayısı; başarısızlık; başarısızlık_olasılığ�
 #: functions/statistical.xml:1815
 #, kde-format
 msgid "INVBINO(12;3;0.2) returns 0.236223201"
-msgstr "INVBINO(12; 3; 0,8), 0,236223201 döndürür"
+msgstr "INVBINO(12; 3; 0,2), 0,236223201 döndürür"
 
 #: functions/statistical.xml:1827
 #, kde-format
@@ -11096,7 +11091,7 @@ msgid ""
 "the chi-square distribution."
 msgstr ""
 "CHISQDIST() işlevi, ki kare dağılımı için kümülatif dağılım işlevinin "
-"değerini (kümülatif YANLIŞ ise olasılık yoğunluğu işlevini) döndürür."
+"değerini (kümülatif “yanlış” ise olasılık yoğunluğu işlevini) döndürür."
 
 #: functions/statistical.xml:1878
 #, kde-format
@@ -11106,7 +11101,7 @@ msgstr "CHISQDIST(sayı; serbestlik_açısı; kümülatif)"
 #: functions/statistical.xml:1879
 #, kde-format
 msgid "CHISQDIST(13.27; 5; TRUE) returns 0.979"
-msgstr "CHISQDIST(13,27; 5; TRUE), 0,979 döndürür"
+msgstr "CHISQDIST(13,27; 5; doğru), 0,979 döndürür"
 
 #: functions/statistical.xml:1897
 #, kde-format
@@ -11114,7 +11109,7 @@ msgid ""
 "The CHISQINV() function returns the inverse of CHISQDIST(number; "
 "degrees_freedom; TRUE)."
 msgstr ""
-"CHISQINV() işlivi, CHISQDIST(sayı; serbestlik_açısı; DOĞRU) işlevinin "
+"CHISQINV() işlevi, CHISQDIST(sayı; serbestlik_derecesi; doğru) işlevinin "
 "tersini döndürür."
 
 #: functions/statistical.xml:1898
@@ -11125,7 +11120,7 @@ msgstr "CHISQINV(olasılık; derece_serbestliği)"
 #: functions/statistical.xml:1899
 #, kde-format
 msgid "CHISQINV(CHISQDIST(13.27; 5; TRUE); 5) returns 13.27"
-msgstr "CHISQINV(CHISQDIST(13,27; 5; TRUE); 5), 13,27 döndürür"
+msgstr "CHISQINV(CHISQDIST(13,27; 5; doğru); 5), 13,27 döndürür"
 
 #: functions/statistical.xml:1916
 #, kde-format
@@ -11213,16 +11208,16 @@ msgid "Known x-values (defaults to the sequence 1, 2, 3, ...)"
 msgstr "Bilinen X değerleri (öntanımlı olarak 1, 2, 3, … dizisidir)"
 
 #: functions/statistical.xml:1981 functions/statistical.xml:2010
-#, kde-format
+#, fuzzy, kde-format
 msgid "Whether to fit an intercept (defaults to TRUE)"
-msgstr "Bir kesişimin hesaplanıp hesaplanmayacağı (öntanımlı değer DOĞRU)"
+msgstr "Bir kesişimin hesaplanıp hesaplanmayacağı (öntanımlı değer “doğru”)"
 
 #: functions/statistical.xml:1985 functions/statistical.xml:2014
-#, kde-format
+#, fuzzy, kde-format
 msgid "Whether to return additional regression statistics (defaults to FALSE)"
 msgstr ""
 "Ek regresyon istatistiklerinin döndürülüp döndürülmeyeceği (öntanımlı değer "
-"YANLIŞ)"
+"“yanlış”)"
 
 #: functions/statistical.xml:1989
 #, kde-format
@@ -11236,7 +11231,7 @@ msgid ""
 msgstr ""
 "LINEST() işlevi, en küçük kareler yöntemini kullanarak verilen verilere bir "
 "Y = m*X + b doğrusu uydurur (yalnızca tek bir bilinen X erimi desteklenir) "
-"ve {m, b} döndürür. İstatistikler DOĞRU ise bunun yerine m’nin ve b’nin "
+"ve {m, b} döndürür. İstatistikler “doğru” ise bunun yerine m’nin ve b’nin "
 "standart hatalarını, R kareyi ve Y tahmininin standart hatasını, F "
 "istatistiğini ve serbestlik derecelerini, ayrıca regresyon ve artık kareler "
 "toplamlarını içeren 5 satırlık bir dizi döndürür."
@@ -11261,7 +11256,7 @@ msgid ""
 msgstr ""
 "LOGEST() işlevi, ln(Y)’yi X’e göre doğrusal regresyona sokarak (bkz. LINEST) "
 "verilen verilere bir Y = b*m^X üstel eğrisi uydurur ve {m, b} döndürür. "
-"İstatistikler DOĞRU ise ln(Y) üzerindeki temel doğrusal uyum için "
+"İstatistikler “doğru” ise ln(Y) üzerindeki temel doğrusal uyum için "
 "hesaplanan, LINEST ile aynı ek regresyon istatistiklerini de döndürür."
 
 #: functions/statistical.xml:2019
@@ -11282,7 +11277,7 @@ msgstr "Derecelendirilecek değer"
 #: functions/statistical.xml:2037
 #, kde-format
 msgid "Number of significant digits (defaults to 3)"
-msgstr "Anlamlı "
+msgstr "Anlamlı basamak sayısı (varsayılan: 3)"
 
 #: functions/statistical.xml:2041
 #, kde-format
@@ -11334,9 +11329,9 @@ msgid ""
 "the decimals rounded to the specified place. Although the name is DOLLAR, "
 "this function will do the conversion according to the current locale."
 msgstr ""
-"DOLLAR() işlevi, bir sayıyı, verilen ondalık basamak bilgisine uygun olarak, "
-"parasal biçimi kullanarak metne dönüştürür. Her ne kadar da işlevi adı "
-"DOLLAR() olsa da işlev çeviriyi yerel ayarlara göre yapacaktır."
+"DOLLAR() işlevi, ondalık basamakları belirtilen basamağa yuvarlayarak bir "
+"sayıyı para birimi biçiminde metne dönüştürür. Adı DOLLAR olsa da bu işlev, "
+"dönüştürmeyi geçerli yerele göre yapar."
 
 #: functions/text.xml:20
 #, kde-format
@@ -11370,7 +11365,7 @@ msgstr ""
 "FIXED() işlevi, bir sayıyı, sıfırdan sonraki basamaklarını belli bir sayıya "
 "yuvarlayarak sonucu metin olarak döndürür. Eğer basamak değeri eksi ise "
 "noktanın solundaki bölümü yuvarlanır. Eğer basamak değeri girilmezse bu "
-"değer 2 olarak alınır. Eğer seçmeli değişken, virgülsüz, “true” olarak "
+"değer 2 olarak alınır. Eğer seçmeli değişken, virgülsüz, “doğru” olarak "
 "girilirse binlik ayraçları görüntülenmeyecektir."
 
 #: functions/text.xml:43
@@ -11386,7 +11381,7 @@ msgstr "FIXED(1234,567; 1), “1.234,6” döndürür"
 #: functions/text.xml:45
 #, kde-format
 msgid "FIXED(1234.567;1;FALSE) returns \"1234.6\""
-msgstr "FIXED(1234,567; 1; FALSE), “1234,6” döndürür"
+msgstr "FIXED(1234,567; 1; yanlış), “1234,6” döndürür"
 
 #: functions/text.xml:46
 #, kde-format
@@ -11411,7 +11406,7 @@ msgstr "Yeni metin"
 #: functions/text.xml:66
 #, kde-format
 msgid "Which occurrence to replace"
-msgstr "Değiştirmek için yineleme sıklığı"
+msgstr "Kaçıncı yinelemenin değiştirileceği"
 
 #: functions/text.xml:70
 #, kde-format
@@ -11422,16 +11417,16 @@ msgid ""
 "SUBSTITUTE when you want to replace specific text, use REPLACE when you want "
 "to replace any text that occurs in a specific location."
 msgstr ""
-"SUBSTITUTE() işlevi, bir metindeki eski_metin’i yeni_metin ile değiştirir. "
-"Eğer bir_seferlik seçilirse, yalnızca o anki seçili olan eski_metin "
-"değiştirilecektir. Diğer durumda tüm diğer eski_metin değerleri, yeni_metin "
-"ile değiştirilecektir. Belirgin bir metni değişmek için SUBSTITUTE, herhangi "
-"bir konumdaki bir metni değişmek için REPLACE işlevi kullanılabilir."
+"SUBSTITUTE() işlevi, bir metin dizgesindeki eski_metin’i yeni_metin ile "
+"değiştirir. yineleme_no belirtilirse eski_metin’in yalnızca o yinelemesi "
+"değiştirilir. Diğer durumda tüm eski_metin’ler yeni_metin ile değiştirilir. "
+"Belirli bir metni değiştirmek için SUBSTITUTE, belirli bir konumda bulunan "
+"herhangi bir metni değiştirmek için REPLACE kullanın."
 
 #: functions/text.xml:71
 #, kde-format
 msgid "SUBSTITUTE(text; old_text; new_text; instance_num)"
-msgstr "SUBSTITUTE(metin; eski_metin; yeni_metin; bir_seferlik)"
+msgstr "SUBSTITUTE(metin; eski_metin; yeni_metin; yineleme_no)"
 
 #: functions/text.xml:72
 #, kde-format
@@ -11483,9 +11478,9 @@ msgid ""
 "question mark matches any single character, an asterisk matches any "
 "sequences of characters."
 msgstr ""
-"Arama karakterlerini, soru işareti (?) ve yıldız (*), kullanabilirsiniz.   "
-"Soru işareti herhangi bir tek karakteri, yıldız ise herhangi uzunluktaki "
-"karakter dizisini bulur."
+"Joker karakterleri, yani soru işaretini (?) ve yıldızı (*) "
+"kullanabilirsiniz. Soru işareti herhangi bir tek karakterle, yıldız herhangi "
+"bir karakter dizisiyle eşleşir."
 
 #: functions/text.xml:100
 #, kde-format
@@ -11555,9 +11550,9 @@ msgid ""
 "refers to, text then T returns value. If value does not refer to text then T "
 "returns empty text."
 msgstr ""
-"T() işlevi, bir değer ile belirtilen metni döndürür. Eğer bu değer, metin "
-"ise veya metne atıf yapıyorsa işlev bu metni döndürür. Diğer durumlarda T "
-"işlevi boş bir metin değeri döndürür."
+"T() işlevi, bir değerin başvurduğu metni döndürür. Değer metinse veya metne "
+"başvuruyorsa T, değeri döndürür. Değer metne başvurmuyorsa T, boş metin "
+"döndürür."
 
 #: functions/text.xml:145
 #, kde-format
@@ -11606,8 +11601,8 @@ msgid ""
 "The PROPER() function converts the first letter of each word to uppercase "
 "and the rest of the letters to lowercase."
 msgstr ""
-"PROPER() işlevi, verilen metnin ilk harfini büyük, diğerlerini küçük harfe "
-"çevirir."
+"PROPER() işlevi, her sözcüğün ilk harfini büyük harfe, geri kalan harfleri "
+"küçük harfe dönüştürür."
 
 #: functions/text.xml:175
 #, kde-format
@@ -11632,7 +11627,7 @@ msgstr "Karşılaştırılacak dizge"
 #: functions/text.xml:192
 #, kde-format
 msgid "Compare case-sensitive (true/false)"
-msgstr "BÜYÜK/küçük harfe duyarlılık (true/false)"
+msgstr "BÜYÜK/küçük harfe duyarlılık (doğru/yanlış)"
 
 #: functions/text.xml:196
 #, kde-format
@@ -11640,8 +11635,8 @@ msgid ""
 "The COMPARE() function returns 0 if the two strings are equal; -1 if the "
 "first one is lower in value than the second one; otherwise it returns 1."
 msgstr ""
-"EXACT() işlevi, eğer iki dizge eşit ise True döndürür. Aksi durumda False "
-"döndürür."
+"COMPARE() işlevi, iki dizge eşitse 0; birincinin değeri ikincininkinden "
+"küçükse −1; diğer durumlarda 1 döndürür."
 
 #: functions/text.xml:197
 #, kde-format
@@ -11651,17 +11646,17 @@ msgstr "COMPARE(dizge1; dizge2; doğru|yanlış)"
 #: functions/text.xml:198
 #, kde-format
 msgid "COMPARE(\"Calligra\"; \"Calligra\"; true) returns 0"
-msgstr "COMPARE(\"Calligra\"; \"Calligra\"; true), 0 döndürür"
+msgstr "COMPARE(\"Calligra\"; \"Calligra\"; doğru), 0 döndürür"
 
 #: functions/text.xml:199
 #, kde-format
 msgid "COMPARE(\"calligra\"; \"Calligra\"; true) returns 1"
-msgstr "COMPARE(\"calligra\"; \"Calligra\"; true), 1 döndürür"
+msgstr "COMPARE(\"calligra\"; \"Calligra\"; doğru), 1 döndürür"
 
 #: functions/text.xml:200
 #, kde-format
 msgid "COMPARE(\"kspread\"; \"Calligra\"; false) returns 1"
-msgstr "COMPARE(\"kspread\"; \"Calligra\"; false), 1 döndürür"
+msgstr "COMPARE(\"kspread\"; \"Calligra\"; yanlış), 1 döndürür"
 
 #: functions/text.xml:217
 #, kde-format
@@ -11670,7 +11665,7 @@ msgid ""
 "it returns False."
 msgstr ""
 "EXACT() işlevi, verilen iki değer de eşitse “doğru” döndürür. Diğer "
-"durumlarda False döndürür."
+"durumlarda “yanlış” döndürür."
 
 #: functions/text.xml:218
 #, kde-format
@@ -11705,7 +11700,7 @@ msgstr "Değiştirilecek karakter sayısı"
 #: functions/text.xml:241 functions/text.xml:272
 #, kde-format
 msgid "The text that will replace characters in old text"
-msgstr "Eski metindeki karakterlerlerin yerine geçecek metin"
+msgstr "Eski metindeki karakterlerin yerine geçecek metin"
 
 #: functions/text.xml:245
 #, kde-format
@@ -11713,8 +11708,8 @@ msgid ""
 "The REPLACE() function replaces part of a text string with a different text "
 "string."
 msgstr ""
-"REPLACE() işlevi, bir yazı dizisinin bi bölümünü başka bir yazı dizisi ile "
-"değiştirir."
+"REPLACE() işlevi, bir metin dizgesinin bir bölümünü başka bir metin dizgesi "
+"ile değiştirir."
 
 #: functions/text.xml:246
 #, kde-format
@@ -11753,13 +11748,13 @@ msgid ""
 "The REPLACEB() function replaces part of a text string with a different text "
 "string using byte positions."
 msgstr ""
-"REPLACE() işlevi, bir yazı dizisinin bi bölümünü bayt konumu kullanarak "
-"başka bir yazı dizisi ile değiştirir."
+"REPLACEB() işlevi, bayt konumlarını kullanarak bir metin dizgesinin bir "
+"bölümünü başka bir metin dizgesi ile değiştirir."
 
 #: functions/text.xml:277
 #, kde-format
 msgid "REPLACEB(text;BytePosition;ByteLength Len;new_text)"
-msgstr "REPLACEB(text;BytePosition;ByteLength Len;new_text)"
+msgstr "REPLACEB(metin; BaytKonumu; BaytUzunluğu; yeni_metin)"
 
 #: functions/text.xml:297
 #, kde-format
@@ -11793,9 +11788,8 @@ msgid ""
 "You can also use function SEARCH, but unlike SEARCH, FIND is case-sensitive "
 "and does not allow wildcard characters."
 msgstr ""
-"SEARCH, işlevini de kullanabilirsiniz; ancak SEARCH işlevinden farklı "
-"olarak, FIND işlevi BÜYÜK/küçük harfe duyarlıdır ve arama karakterlerine "
-"izin vermez."
+"SEARCH işlevini de kullanabilirsiniz; ancak SEARCH işlevinden farklı olarak, "
+"FIND işlevi BÜYÜK/küçük harfe duyarlıdır ve joker karakterlere izin vermez."
 
 #: functions/text.xml:304
 #, kde-format
@@ -11874,8 +11868,8 @@ msgid ""
 "The MID() function returns a substring that contains 'length' characters of "
 "the string, starting at 'position' index."
 msgstr ""
-"MID() işlevi, “uzunluk” değerindeki kadar bir metni “konum” değerinden "
-"başlayarak, sonuç olarak döndürür."
+"MID() işlevi, dizgenin “konum” sırasından başlayan “uzunluk” sayıda "
+"karakterini içeren bir alt dizge döndürür."
 
 #: functions/text.xml:361
 #, kde-format
@@ -11913,8 +11907,8 @@ msgid ""
 "The MIDB() function returns a substring that contains 'length' characters of "
 "the string, starting at 'position' index using byte positions."
 msgstr ""
-"MIDB() işlevi, bayt konumlarını kullanarak dizgenin “konum” indisinden "
-"başlayarak “uzunluk” karakterini içeren bir alt dizge döndürür."
+"MIDB() işlevi, bayt konumlarını kullanarak dizgenin “konum” sırasından "
+"başlayan “uzunluk” sayıda karakterini içeren bir alt dizge döndürür."
 
 #: functions/text.xml:390
 #, kde-format
@@ -11934,7 +11928,7 @@ msgstr "LEN() işlevi, dizgenin uzunluğunu döndürür."
 #: functions/text.xml:409
 #, kde-format
 msgid "LEN(text)"
-msgstr "UZUNLUK(metin)"
+msgstr "LEN(metin)"
 
 #: functions/text.xml:410
 #, kde-format
@@ -11963,8 +11957,8 @@ msgstr "LENB(metin)"
 #, kde-format
 msgid "The TRIM() function returns text with only single spaces between words."
 msgstr ""
-"TRIM() işlevi, sözcüklerin arasındaki aralığı bire indirerek metni "
-"değiştirir."
+"TRIM() işlevi, metni sözcükler arasında yalnızca tek boşluk bırakarak "
+"döndürür."
 
 #: functions/text.xml:438
 #, kde-format
@@ -12010,8 +12004,9 @@ msgid ""
 "rightmost characters of the string. The whole string is returned if 'length' "
 "exceeds the length of the string."
 msgstr ""
-"RIGHT() işlevi, verilen diziden uzunluk kadar bir diziyi, sağdan, alır.Eğer "
-"verilen uzunluk, girilen dizininkinden fazla ise tüm dizi döndürülür."
+"RIGHT() işlevi, dizgenin en sağdaki “uzunluk” sayıda karakterini içeren bir "
+"alt dizge döndürür. “Uzunluk”, dizgenin uzunluğunu aşarsa tüm dizge "
+"döndürülür."
 
 #: functions/text.xml:486
 #, kde-format
@@ -12021,7 +12016,7 @@ msgstr "RIGHT(metin;uzunluk)"
 #: functions/text.xml:487
 #, kde-format
 msgid "RIGHT(\"hello\";2) returns \"lo\""
-msgstr "RIGHT(\"merhaba\"; 2), “ba”  döndürür"
+msgstr "RIGHT(\"merhaba\"; 2), “ba” döndürür"
 
 #: functions/text.xml:488
 #, kde-format
@@ -12040,15 +12035,14 @@ msgid ""
 "rightmost characters of the string using byte positions. The whole string is "
 "returned if 'length' exceeds the length of the string."
 msgstr ""
-"RIGHTB() işlevi, bayt konumlarını kullanarak karakter dizisinin en sağ "
-"karakterinden “uzunluk” kadar bir diziyi içeren alt karakter dizisini döner. "
-"Eğer “uzunluk” verilen karakter dizisinin uzunluğuna ulaşırsa bütün karakter "
-"dizisini döner."
+"RIGHTB() işlevi, bayt konumlarını kullanarak dizgenin en sağdaki “uzunluk” "
+"sayıda karakterini içeren bir alt dizge döndürür. “Uzunluk”, dizgenin "
+"uzunluğunu aşarsa tüm dizge döndürülür."
 
 #: functions/text.xml:510
 #, kde-format
 msgid "RIGHTB(text;ByteLength)"
-msgstr "RIGHTB(metin;BaytUzunluk)"
+msgstr "RIGHTB(metin; BaytUzunluğu)"
 
 #: functions/text.xml:530
 #, kde-format
@@ -12058,10 +12052,9 @@ msgid ""
 "the length of the string. It is an error for the number of characters to be "
 "less than 0."
 msgstr ""
-"LEFT() işlevi, verilen karakter dizisinin en sol karakterine kadar "
-"’uzunluk’u içeren alt karakter dizisini döner. Eğer ’uzunluk’ karakter "
-"dizisinin uzunluğuna ulaşırsa tüm karakter dizisini döner. Karakter "
-"sayısının 0’dan küçük olması hatadır."
+"LEFT() işlevi, dizgenin en soldaki “uzunluk” sayıda karakterini içeren bir "
+"alt dizge döndürür. “Uzunluk”, dizgenin uzunluğunu aşarsa tüm dizge "
+"döndürülür. Karakter sayısının 0’dan küçük olması hatadır."
 
 #: functions/text.xml:531
 #, kde-format
@@ -12091,10 +12084,10 @@ msgid ""
 "if 'length' exceeds the length of the string. It is an error for the number "
 "of characters to be less than 0."
 msgstr ""
-"LEFTB() işlevi, bayt konumu kullanarak verilen karakter dizisinin en sol "
-"karakterine kadar ’uzunluk’u içeren alt karakter dizisini döner. Eğer "
-"’uzunluk’ karakter dizisinin uzunluğuna ulaşırsa tüm karakter dizisini "
-"döner. Karakter sayısının 0’dan küçük olası hatadır."
+"LEFTB() işlevi, bayt konumlarını kullanarak dizgenin en soldaki “uzunluk” "
+"sayıda karakterini içeren bir alt dizge döndürür. “Uzunluk”, dizgenin "
+"uzunluğunu aşarsa tüm dizge döndürülür. Karakter sayısının 0’dan küçük "
+"olması hatadır."
 
 #: functions/text.xml:555
 #, kde-format
@@ -12115,8 +12108,8 @@ msgid ""
 "rounds down to zero)."
 msgstr ""
 "REPT() işlevi, ilk parametreyi ikinci parametre kadar yineler. İkinci "
-"parametre negatif olamaz ve bu işlev ikinci parametre sıfır olursa boş "
-"karakter dizisi döndürür (veya sıfıra yuvarlar)."
+"parametre negatif olmamalıdır; ikinci parametre sıfır ise (veya sıfıra "
+"yuvarlanıyorsa) bu işlev boş dizge döndürür."
 
 #: functions/text.xml:576
 #, kde-format
@@ -12290,13 +12283,13 @@ msgid ""
 "The CODE() function returns a numeric code for the first character in a text "
 "string."
 msgstr ""
-"KOD() işlevi, bir metin dizgesindeki ilk karakter için bir sayısal kod "
+"CODE() işlevi, bir metin dizgesindeki ilk karakter için sayısal bir kod "
 "döndürür."
 
 #: functions/text.xml:703
 #, kde-format
 msgid "CODE(text)"
-msgstr "KOD(metin)"
+msgstr "CODE(metin)"
 
 #: functions/text.xml:704
 #, kde-format
@@ -12362,8 +12355,8 @@ msgid ""
 "If no default value is given, an empty string is assumed. If no back-"
 "reference is given, 0 is assumed (so that entire matching part is returned)."
 msgstr ""
-"Eğer öntanımlı değer verilmezse boş karakter dizisi varsayılır. Eğer geri "
-"başvuru verilirse 0 varsayılır (böylece tüm bulunan parça döndürülür)."
+"Varsayılan değer verilmezse boş dizge varsayılır. Geri başvuru verilmezse 0 "
+"varsayılır (böylece eşleşen kısmın tamamı döndürülür)."
 
 #: functions/text.xml:746
 #, kde-format
@@ -12403,7 +12396,7 @@ msgid ""
 "REGEXPRE(\"14 and 15 and 16\";\"[0-9]+\";\"num\") returns \"num and num and "
 "num\""
 msgstr ""
-"REGEXPRE(\"14 ve 15 ve 16\"; \"[0-9]+\"; \"num\"), “num and num and num” "
+"REGEXPRE(\"14 ve 15 ve 16\"; \"[0-9]+\"; \"num\"), “num ve num ve num” "
 "döndürür"
 
 #: functions/text.xml:782
@@ -12510,12 +12503,12 @@ msgstr "Trigonometrik"
 #, kde-format
 msgid ""
 "The COS() function returns the cosine of x, where x is given in radians."
-msgstr "COS() işlevi, radyan türünden verilen x’in kosünüsünü döndürür."
+msgstr "COS() işlevi, radyan türünden verilen X’in kosinüsünü döndürür."
 
 #: functions/trig.xml:15
 #, kde-format
 msgid "COS(Float)"
-msgstr "COS(Kayannokta)"
+msgstr "COS(KayanNokta)"
 
 #: functions/trig.xml:16
 #, kde-format
@@ -12546,12 +12539,12 @@ msgstr "ACOT(0) eşittir 1,57079633"
 #, kde-format
 msgid "The SIN() function returns the sine of x, where x is given in radians."
 msgstr ""
-"SİN() işlevi, radyan türünden verilen x değişkeninin sinüs değerini hesaplar."
+"SIN() işlevi, radyan türünden verilen x değişkeninin sinüs değerini hesaplar."
 
 #: functions/trig.xml:47
 #, kde-format
 msgid "SIN(Float)"
-msgstr "SİN(Kayannokta)"
+msgstr "SIN(KayanNokta)"
 
 #: functions/trig.xml:48
 #, kde-format
@@ -12592,23 +12585,23 @@ msgid ""
 "The ACOS() function returns the arc cosine in radians and the value is "
 "mathematically defined to be 0 to PI (inclusive)."
 msgstr ""
-"ACOS() işlevi, radyan cinsindeki değerlerin ark kosinüs değerini hesaplar ve "
-"değer matematiksel olarak 0’dan PI’ye olacak biçimde tanımlıdır (içerir)."
+"ACOS() işlevi, ark kosinüsü radyan türünden döndürür; değer matematiksel "
+"olarak 0 ile PI arasında (bunlar dâhil) tanımlıdır."
 
 #: functions/trig.xml:80
 #, kde-format
 msgid "ACOS(Float)"
-msgstr "AKOS(Kayannokta)"
+msgstr "ACOS(KayanNokta)"
 
 #: functions/trig.xml:81
 #, kde-format
 msgid "ACOS(0.8) equals 0.6435011"
-msgstr "AKOS(0,8) eşittir 0,6435011"
+msgstr "ACOS(0,8) eşittir 0,6435011"
 
 #: functions/trig.xml:82
 #, kde-format
 msgid "ACOS(0) equals 1.57079633"
-msgstr "AKOS(0) eşittir 1,57079633"
+msgstr "ACOS(0) eşittir 1,57079633"
 
 #: functions/trig.xml:95
 #, kde-format
@@ -12616,24 +12609,23 @@ msgid ""
 "The ASIN() function returns the arc sine in radians and the value is "
 "mathematically defined to be -PI/2 to PI/2 (inclusive)."
 msgstr ""
-"ASIN() işlevi, radyan türünden verilen değerlerin ark sinüsünü hesaplar ve "
-"değer matematiksel olarak −PI/2’den PI/2’ye olacak biçimde tanımlıdır "
-"(içerir)."
+"ASIN() işlevi, ark sinüsü radyan türünden döndürür; değer matematiksel "
+"olarak −PI/2 ile PI/2 arasında (bunlar dâhil) tanımlıdır."
 
 #: functions/trig.xml:96
 #, kde-format
 msgid "ASIN(Float)"
-msgstr "ASİN(Kayannokta)"
+msgstr "ASIN(KayanNokta)"
 
 #: functions/trig.xml:97
 #, kde-format
 msgid "ASIN(0.8) equals 0.92729522"
-msgstr "ASİN(0,8) eşittir 0,92729522"
+msgstr "ASIN(0,8) eşittir 0,92729522"
 
 #: functions/trig.xml:98
 #, kde-format
 msgid "ASIN(0) equals 0"
-msgstr "ASİN(0) eşittir 0"
+msgstr "ASIN(0) eşittir 0"
 
 #: functions/trig.xml:111
 #, kde-format
@@ -12641,7 +12633,8 @@ msgid ""
 "The ATAN() function returns the arc tangent in radians and the value is "
 "mathematically defined to be -PI/2 to PI/2 (inclusive)."
 msgstr ""
-"ATAN() işlevi, radyan türünden verilen değerlerin ark tanjantını hesaplar."
+"ATAN() işlevi, ark tanjantı radyan türünden döndürür; değer matematiksel "
+"olarak −PI/2 ile PI/2 arasında (bunlar dâhil) tanımlıdır."
 
 #: functions/trig.xml:112
 #, kde-format
@@ -12664,8 +12657,8 @@ msgid ""
 "The COSH() function returns the hyperbolic cosine of x, which is defined "
 "mathematically as (exp(x) + exp(-x)) / 2."
 msgstr ""
-"COSH() işlevi, verilen x değişkeninin  (exp(x) + exp(−x)) / 2. olarak "
-"tanımlanan hiperbolik kosinüsünü hesaplar."
+"COSH() işlevi, X’in matematiksel olarak (exp(x) + exp(−x)) / 2 biçiminde "
+"tanımlanan hiperbolik kosinüsünü döndürür."
 
 #: functions/trig.xml:129
 #, kde-format
@@ -12688,13 +12681,13 @@ msgid ""
 "The SINH() function returns the hyperbolic sine of x, which is defined "
 "mathematically as (exp(x) - exp(-x)) / 2."
 msgstr ""
-"SINH() işlevi, x değişkeninin matematiksel olarak (exp(x) − exp(−x)) / 2 "
-"olarak tanımlanan hiperbolik sinüsünü hesaplar."
+"SINH() işlevi, X’in matematiksel olarak (exp(x) − exp(−x)) / 2 biçiminde "
+"tanımlanan hiperbolik sinüsünü döndürür."
 
 #: functions/trig.xml:145
 #, kde-format
 msgid "SINH(Float)"
-msgstr "SINH(Kayannokta))"
+msgstr "SINH(KayanNokta)"
 
 #: functions/trig.xml:146
 #, kde-format
@@ -12712,13 +12705,13 @@ msgid ""
 "The TANH() function returns the hyperbolic tangent of x, which is defined "
 "mathematically as sinh(x)/cosh(x)."
 msgstr ""
-"TANH() işlevi, x değişkeninin matematiksel olak sinh(x)/cosh(x) tanımlanan "
-"hiperbolik tanjantını hesaplar."
+"TANH() işlevi, X’in matematiksel olarak sinh(x)/cosh(x) biçiminde tanımlanan "
+"hiperbolik tanjantını döndürür."
 
 #: functions/trig.xml:161
 #, kde-format
 msgid "TANH(Float)"
-msgstr "TANH(kayannokta)"
+msgstr "TANH(KayanNokta)"
 
 #: functions/trig.xml:162
 #, kde-format
@@ -12737,9 +12730,9 @@ msgid ""
 "the value whose hyperbolic cosine is x. If x is less than 1.0, acosh() "
 "returns not-a-number (NaN) and errno is set."
 msgstr ""
-"ACOSH() işlevi, x değişkenin ters hiperbolik kosinüs değerini hesaplar. Eğer "
-"x değişkeni 1,0’dan küçükse ACOSH() sayı olmayan değer (NaN) döndürür ve "
-"hata numarası belirtilir."
+"ACOSH() işlevi, X’in ters hiperbolik kosinüsünü hesaplar; bu, hiperbolik "
+"kosinüsü X olan değerdir. X, 1,0’dan küçükse acosh() sayı olmayan değer "
+"(NaN) döndürür ve errno ayarlanır."
 
 #: functions/trig.xml:177
 #, kde-format
@@ -12754,7 +12747,7 @@ msgstr "ACOSH(5) eşittir 2,29243167"
 #: functions/trig.xml:179
 #, kde-format
 msgid "ACOSH(0) equals NaN"
-msgstr "ACOSH(0) eşittir sayı olmayan değer"
+msgstr "ACOSH(0) eşittir NaN"
 
 #: functions/trig.xml:192
 #, kde-format
@@ -12762,18 +12755,18 @@ msgid ""
 "The ASINH() function calculates the inverse hyperbolic sine of x; that is "
 "the value whose hyperbolic sine is x."
 msgstr ""
-"ASİNH() işlevi, x’in ters hiperbolik sinus değerini hesaplar; bu hiperbolik "
-"sinüs, x’in değeridir."
+"ASINH() işlevi, X’in ters hiperbolik sinüsünü hesaplar; bu, hiperbolik "
+"sinüsü X olan değerdir."
 
 #: functions/trig.xml:193
 #, kde-format
 msgid "ASINH(Float)"
-msgstr "ASİNH(kayannokta)"
+msgstr "ASINH(KayanNokta)"
 
 #: functions/trig.xml:194
 #, kde-format
 msgid "ASINH(0.8) equals 0.73266826"
-msgstr "ASİNH(0,8) eşittir 0,73266826"
+msgstr "ASINH(0,8) eşittir 0,73266826"
 
 #: functions/trig.xml:195
 #, kde-format
@@ -12787,9 +12780,9 @@ msgid ""
 "the value whose hyperbolic tangent is x. If the absolute value of x is "
 "greater than 1.0, ATANH() returns not-a-number (NaN)."
 msgstr ""
-"ATANH() işlevi, X’in ters hiperbolik tanjant değerini hesaplar; öyle ki bu "
-"sonucun hiperbolik tamjantı X edecektir. Eğer X’in mutlak değeri 1,0’dan "
-"büyükse ATANH() işlevi, sayı olmayan değeri (NaN) döndürür."
+"ATANH() işlevi, X’in ters hiperbolik tanjantını hesaplar; bu, hiperbolik "
+"tanjantı X olan değerdir. X’in mutlak değeri 1,0’dan büyükse ATANH() sayı "
+"olmayan değer (NaN) döndürür."
 
 #: functions/trig.xml:209
 #, kde-format
@@ -12813,14 +12806,14 @@ msgid ""
 "similar to calculating the arc tangent of y/x, except that the signs of both "
 "arguments are used to determine the quadrant of the result."
 msgstr ""
-"Bu işlev x ve y değişkenlerinin ark tanjantlarını hesaplar. Bu, x/y’nin ark "
-"tanjantını hesaplamaya benzerdir; ancak sonucun çeyreğini belirlemede her "
-"iki argüman da kullanılır."
+"Bu işlev, X ve Y değişkenlerinin ark tanjantını hesaplar. Bu, Y/X’in ark "
+"tanjantını hesaplamaya benzer; ancak sonucun çeyreğini belirlemek için her "
+"iki argümanın da işareti kullanılır."
 
 #: functions/trig.xml:229
 #, kde-format
 msgid "ATAN2(value;value)"
-msgstr "ATAN2(değer;değer)"
+msgstr "ATAN2(değer; değer)"
 
 #: functions/trig.xml:230
 #, kde-format
@@ -12840,7 +12833,7 @@ msgstr "Bu işlev, radyan açıyı derece açıya dönüştürür."
 #: functions/trig.xml:245
 #, kde-format
 msgid "DEGREES(Float)"
-msgstr "DEGREES(kayannokta)"
+msgstr "DEGREES(KayanNokta)"
 
 #: functions/trig.xml:246
 #, kde-format
@@ -12880,7 +12873,7 @@ msgstr "RADIANS(90) eşittir 1,5707"
 #: functions/trig.xml:272
 #, kde-format
 msgid "The PI() function returns the value of PI."
-msgstr "PI() işlevi, Pİ değerini döndürür."
+msgstr "PI() işlevi, PI değerini döndürür."
 
 #: functions/trig.xml:273
 #, kde-format
@@ -12896,17 +12889,17 @@ msgstr "PI() eşittir 3,141592654…"
 #, kde-format
 msgid ""
 "The CSC() function returns the cosecant of x, where x is given in radians."
-msgstr "CSC() işlevi, radian türünden verilen x’in kotanjantını döndürür."
+msgstr "CSC() işlevi, radyan türünden verilen X’in kosekantını döndürür."
 
 #: functions/trig.xml:287
 #, kde-format
 msgid "CSC(Float)"
-msgstr "CSS(KayanNoktalı)"
+msgstr "CSC(KayanNokta)"
 
 #: functions/trig.xml:288
 #, kde-format
 msgid "CSC(PI()/2) equals 1"
-msgstr "CSC(PI()/2), 1"
+msgstr "CSC(PI()/2) eşittir 1"
 
 #: functions/trig.xml:300
 #, kde-format
@@ -12914,12 +12907,12 @@ msgid ""
 "The CSCH() function returns the hyperbolic cosecant of x, where x is given "
 "in radians."
 msgstr ""
-"CSCH() işlevi, radyan türünden verilen x’in hiperbolik kotanjantını döndürür."
+"CSCH() işlevi, radyan türünden verilen X’in hiperbolik kosekantını döndürür."
 
 #: functions/trig.xml:301
 #, kde-format
 msgid "CSCH(Float)"
-msgstr "CSCH(KayanNoktalı)"
+msgstr "CSCH(KayanNokta)"
 
 #: functions/trig.xml:302
 #, kde-format
@@ -12930,12 +12923,12 @@ msgstr "CSCH(PI()/2) eşittir 0,434537208…"
 #, kde-format
 msgid ""
 "The SEC() function returns the secant of x, where x is given in radians."
-msgstr "SEC() işlevi, radyan türünden verilen x değerinin sekantını döndürür."
+msgstr "SEC() işlevi, radyan türünden verilen X değerinin sekantını döndürür."
 
 #: functions/trig.xml:315
 #, kde-format
 msgid "SEC(Float)"
-msgstr "SEC(KayanNoktalı)"
+msgstr "SEC(KayanNokta)"
 
 #: functions/trig.xml:316
 #, kde-format
@@ -12948,13 +12941,13 @@ msgid ""
 "The SECH() function returns the hyperbolic secant of x, where x is given in "
 "radians."
 msgstr ""
-"SECH() işlevi, radyan türünden verilen x değerinin hiperbolik sekantını "
+"SECH() işlevi, radyan türünden verilen X değerinin hiperbolik sekantını "
 "döndürür."
 
 #: functions/trig.xml:329
 #, kde-format
 msgid "SECH(Float)"
-msgstr "SECH(Float)"
+msgstr "SECH(KayanNokta)"
 
 #: functions/trig.xml:330
 #, kde-format
@@ -13470,7 +13463,7 @@ msgid ""
 "default."
 msgstr ""
 "Bazı yedekleme dosyalarının oluşturulmasını istiyorsanız bu kutucuğu "
-"işaretleyin. Her ön tanımlı için bu işaretlidir."
+"işaretleyin. Bu, varsayılan olarak işaretlidir."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: part/dialogs/InterfaceOptionsWidget.ui:19
@@ -14058,7 +14051,7 @@ msgstr ""
 #: part/dialogs/SheetPropertiesWidget.ui:183
 #, kde-format
 msgid "Show formula &indicator"
-msgstr "Formül belirtecin&i göster"
+msgstr "Formül göstergesin&i göster"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, showGridCheckBox)
 #: part/dialogs/SheetPropertiesWidget.ui:190
@@ -14453,7 +14446,7 @@ msgstr "Sonraki"
 #: part/View.cpp:323
 #, kde-format
 msgid "Move to the next sheet"
-msgstr "Sonraki sayfaya taşı"
+msgstr "Sonraki sayfaya git"
 
 #: part/View.cpp:328
 #, kde-format
@@ -14468,7 +14461,7 @@ msgstr "Önceki"
 #: part/View.cpp:330
 #, kde-format
 msgid "Move to the previous sheet"
-msgstr "Önceki sayfaya taşı"
+msgstr "Önceki sayfaya git"
 
 #: part/View.cpp:335
 #, kde-format
@@ -14713,12 +14706,12 @@ msgstr "En fazla: "
 #: part/View.cpp:1952
 #, kde-format
 msgid "Count: "
-msgstr "Hesapla: "
+msgstr "Sayım: "
 
 #: part/View.cpp:1956
 #, kde-format
 msgid "CountA: "
-msgstr "HesaplaA: "
+msgstr "SayımA: "
 
 #: part/View.cpp:1963
 #, kde-format
@@ -15321,7 +15314,7 @@ msgstr "Koşullu Biçimlendirme Ekle"
 #: ui/actions/Consolidate.cpp:22
 #, kde-format
 msgid "&Consolidate..."
-msgstr "&Pekiştir…"
+msgstr "Verileri &Birleştir…"
 
 #: ui/actions/Consolidate.cpp:22
 #, kde-format
@@ -16125,7 +16118,7 @@ msgstr "Açıklama kullanılabilir değil."
 #: ui/actions/dialogs/GoalSeekDialog.cpp:43
 #, kde-format
 msgid "Goal Seek"
-msgstr "Hedef Araması"
+msgstr "Hedef Arama"
 
 #: ui/actions/dialogs/GotoDialog.cpp:27 ui/actions/dialogs/GotoDialog.cpp:29
 #, kde-format
@@ -16198,7 +16191,7 @@ msgstr "Sütunu kaldır"
 #: ui/actions/dialogs/InsertDialog.cpp:52
 #, kde-format
 msgid "Remove Cells"
-msgstr "Hücreyi Kaldır"
+msgstr "Hücreleri Kaldır"
 
 #: ui/actions/dialogs/LinkDialog.cpp:58 ui/actions/dialogs/LinkDialog.cpp:59
 #, kde-format
@@ -16414,7 +16407,7 @@ msgstr "Kaynak Seç"
 #: ui/actions/dialogs/pivotmain.cpp:47
 #, kde-format
 msgid "Pivot Table Configuration Window"
-msgstr "Pivot Tablo Yapılandırma Penceresi"
+msgstr "Özet Tablo Yapılandırma Penceresi"
 
 #: ui/actions/dialogs/pivotmain.cpp:51
 #, kde-format
@@ -16424,7 +16417,7 @@ msgstr "Süzgeç Ekle"
 #: ui/actions/dialogs/pivotoptions.cpp:28
 #, kde-format
 msgid "Pivot Options"
-msgstr "Pivot Seçenekleri"
+msgstr "Özet Tablo Seçenekleri"
 
 #: ui/actions/dialogs/Resize2Dialog.cpp:31
 #, kde-format
@@ -17061,7 +17054,7 @@ msgstr "%1 hücresi ile hedef arama bir çözüm buldu."
 #: ui/actions/GoalSeek.cpp:179
 #, kde-format
 msgid "Goal seeking with cell %1 has found NO solution."
-msgstr "Sonuç arayan %1 hücresi HİÇ çözüm bulamadı."
+msgstr "%1 hücresi ile hedef arama HİÇBİR çözüm bulamadı."
 
 #: ui/actions/Goto.cpp:25
 #, kde-format
@@ -18800,7 +18793,7 @@ msgstr ""
 #: ui/dialogs/PositionWidget.ui:88
 #, kde-format
 msgid "Rotation"
-msgstr "Konum"
+msgstr "Döndürme"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, spinBox3)
 #: ui/dialogs/PositionWidget.ui:110
