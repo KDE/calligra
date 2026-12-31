@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kpresenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -65,7 +65,7 @@ msgstr "&Iestatījumi"
 #: part/commands/KPrAddCustomSlideShowCommand.cpp:19
 msgctxt "(qtundo-format)"
 msgid "Add custom slide show"
-msgstr "Pievienot pielāgotu slaidrādi"
+msgstr "Pievienot pielāgotu slīdrādi"
 
 #: part/commands/KPrAnimationCreateCommand.cpp:32
 msgctxt "(qtundo-format)"
@@ -85,7 +85,7 @@ msgstr "Noņemt objekta animāciju"
 #: part/commands/KPrDelCustomSlideShowCommand.cpp:20
 msgctxt "(qtundo-format)"
 msgid "Delete custom slide show"
-msgstr "Dzēst pielāgoto slaidrādi"
+msgstr "Dzēst pielāgoto slīdrādi"
 
 #: part/commands/KPrDeleteSlidesCommand.cpp:25
 msgctxt "(qtundo-format) Delete one slide"
@@ -108,7 +108,7 @@ msgstr "Rediģēt animācijas aizturi/ilgumu"
 #: part/commands/KPrEditCustomSlideShowsCommand.cpp:21
 msgctxt "(qtundo-format)"
 msgid "Edit custom slide show"
-msgstr "Rediģēt pielāgoto slaidrādi"
+msgstr "Rediģēt pielāgoto slīdrādi"
 
 #: part/commands/KPrPageEffectSetCommand.cpp:38
 msgctxt "(qtundo-format)"
@@ -133,7 +133,7 @@ msgstr "Mainīt slaida pāreju"
 #: part/commands/KPrRenameCustomSlideShowCommand.cpp:24
 msgctxt "(qtundo-format)"
 msgid "Rename custom slide show"
-msgstr "Pārdēvēt pielāgoto slaidrādi"
+msgstr "Pārdēvēt pielāgoto slīdrādi"
 
 #: part/commands/KPrReorderAnimationCommand.cpp:34
 msgctxt "(qtundo-format)"
@@ -426,7 +426,7 @@ msgstr "Pašreizējais slaids: %1 no %2"
 #: part/KPrPresenterViewInterface.cpp:87
 #, kde-format
 msgid "End of Slide Show"
-msgstr "Slaidrādes beigas"
+msgstr "Slīdrādes beigas"
 
 #: part/KPrShapeAnimations.cpp:210
 #: part/tools/animationtool/KPrEditAnimationsWidget.cpp:215
@@ -475,37 +475,37 @@ msgstr "Slaidi"
 #, kde-format
 msgctxt "@label"
 msgid "Slides in the Custom Slide Show"
-msgstr "Pielāgotās slaidrādes slaidi"
+msgstr "Pielāgotās slīdrādes slaidi"
 
 #: part/KPrSlidesPanel.cpp:94
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Custom slide show"
-msgstr "Pielāgota slaidrāde"
+msgstr "Pielāgota slīdrāde"
 
 #: part/KPrSlidesPanel.cpp:98
 #, kde-format
 msgctxt "@action:button"
 msgid "New Custom Slide Show"
-msgstr "Jauna pielāgota slaidrāde"
+msgstr "Jauna pielāgota slīdrāde"
 
 #: part/KPrSlidesPanel.cpp:99
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete Custom Slide Show"
-msgstr "Dzēst pielāgoto slaidrādi"
+msgstr "Dzēst pielāgoto slīdrādi"
 
 #: part/KPrSlidesPanel.cpp:101
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Selected Slides to Custom Show"
-msgstr "Pievienot atlasītos slaidus pielāgotajai slaidrādei"
+msgstr "Pievienot atlasītos slaidus pielāgotajai slīdrādei"
 
 #: part/KPrSlidesPanel.cpp:102
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove Selected Slides from Custom Show"
-msgstr "Noņemt atlasītos slaidus no pielāgotās slaidrādes"
+msgstr "Noņemt atlasītos slaidus no pielāgotās slīdrādes"
 
 #: part/KPrSlidesPanel.cpp:109
 #, kde-format
@@ -565,7 +565,7 @@ msgstr "Dublēt slaidu"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Start Slide Show Here"
-msgstr "Sākt slaidrādi no šejienes"
+msgstr "Sākt slīdrādi no šejienes"
 
 #: part/KPrSlidesPanel.cpp:370
 #, kde-format
@@ -589,7 +589,7 @@ msgstr "Ielīmēt"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Custom Slide Shows"
-msgstr "Pielāgotās slaidrādes"
+msgstr "Pielāgotās slīdrādes"
 
 #: part/KPrSlidesPanel.cpp:386
 #, kde-format
@@ -607,13 +607,13 @@ msgstr "Visi slaidi"
 #, kde-format
 msgctxt "@item:inlistbox Default name for a new custom slide show"
 msgid "Slide Show %1"
-msgstr "%1. slaidrāde"
+msgstr "%1. slīdrāde"
 
 #: part/KPrSlidesPanel.cpp:447
 #, kde-format
 msgctxt "@info"
 msgid "Enter a unique name for the custom slide show."
-msgstr "Ievadiet unikālu pielāgotās slaidrādes nosaukumu."
+msgstr "Ievadiet unikālu pielāgotās slīdrādes nosaukumu."
 
 #: part/KPrSlidesSorterDocumentModel.cpp:96 part/ui/KPrHtmlExportDialog.cpp:114
 #, kde-format
@@ -648,7 +648,7 @@ msgstr "Rādīt šablona slaidus"
 #: part/KPrView.cpp:91
 #, kde-format
 msgid "Import Slideshow..."
-msgstr "Importēt slaidrādi..."
+msgstr "Importēt slīdrādi…"
 
 #: part/KPrView.cpp:92
 #, kde-format
@@ -755,7 +755,7 @@ msgstr "Izveidot parādīšanās animāciju"
 #: part/KPrView.cpp:341
 #, kde-format
 msgid "Edit Custom Slide Shows..."
-msgstr "Rediģēt pielāgotās slaidrādes..."
+msgstr "Rediģēt pielāgotās slīdrādes…"
 
 #: part/KPrView.cpp:345
 #, kde-format
@@ -795,7 +795,7 @@ msgstr "Rāda vai slēpj statusa joslu"
 #: part/KPrView.cpp:374
 #, kde-format
 msgid "Configure Slide Show..."
-msgstr "Konfigurēt slaidrādi..."
+msgstr "Konfigurēt slīdrādi…"
 
 #: part/KPrView.cpp:378
 #, kde-format
@@ -1145,7 +1145,7 @@ msgstr "Konfigurēt prezentācijas skatu"
 #: part/ui/KPrConfigureSlideShowDialog.cpp:31
 #, kde-format
 msgid "Configure Slide Show"
-msgstr "Konfigurēt slaidrādi"
+msgstr "Konfigurēt slīdrādi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: part/ui/KPrConfigureSlideShow.ui:19
@@ -1163,7 +1163,7 @@ msgstr "Prezentācijas slaidi:"
 #: part/ui/KPrConfigureSlideShow.ui:54
 #, kde-format
 msgid "Edit Custom Slide Shows ..."
-msgstr "Rediģēt pielāgotās slaidrādes..."
+msgstr "Rediģēt pielāgotās slīdrādes…"
 
 #: part/ui/KPrConfigureSlideShowDialog.cpp:25
 #, kde-format

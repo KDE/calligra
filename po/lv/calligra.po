@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:05+0000\n"
-"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -136,7 +136,7 @@ msgstr "Pārvietot kontroles punktu"
 #: flake/commands/KoPathFillRuleCommand.cpp:31
 msgctxt "(qtundo-format)"
 msgid "Set fill rule"
-msgstr "Noteikt aizpildījuma noteikumu"
+msgstr "Iestatīt aizpildīšanas noteikumu"
 
 #: flake/commands/KoPathPointInsertCommand.cpp:71
 msgctxt "(qtundo-format)"
@@ -1107,7 +1107,7 @@ msgstr "Mēģina ielādēt nepareiza tipa dokumentā"
 #: main/KoDocument.cpp:1499
 #, kde-format
 msgid "Failed to download remote file"
-msgstr "Neizdevās lejupielādēt attālinātu datni"
+msgstr "Neizdevās lejupielādēt attālu datni"
 
 #: main/KoDocument.cpp:1508
 #, kde-format

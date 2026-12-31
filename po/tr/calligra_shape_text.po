@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: calligra-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:08+0000\n"
-"PO-Revision-Date: 2026-12-22 18:07+0300\n"
+"PO-Revision-Date: 2026-12-30 17:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -173,7 +173,7 @@ msgstr "Kaynakça girişlerinin biçimlendirmesi"
 #: dialogs/ParagraphBulletsNumbers.ui:70
 #, kde-format
 msgid "Prefix:"
-msgstr "Önek:"
+msgstr "Ön ek:"
 
 #. i18n: ectx: property (text), widget (QLabel, suffixLabel)
 #. i18n: ectx: property (text), widget (QLabel, label_5)
@@ -181,7 +181,7 @@ msgstr "Önek:"
 #: dialogs/ParagraphBulletsNumbers.ui:86
 #, kde-format
 msgid "Suffix:"
-msgstr "Sonek:"
+msgstr "Son ek:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, numberedEntries)
 #: dialogs/BibliographyConfigureDialog.ui:70
@@ -1495,7 +1495,7 @@ msgstr "Otomatik Numaralandırma:"
 #: dialogs/NotesConfigurationDialog.ui:75
 #, kde-format
 msgid " Prefix:"
-msgstr " Önek:"
+msgstr " Ön ek:"
 
 #. i18n: ectx: property (text), widget (QLabel, startAt)
 #: dialogs/NotesConfigurationDialog.ui:85
@@ -1513,7 +1513,7 @@ msgstr " Biçim:"
 #: dialogs/NotesConfigurationDialog.ui:111
 #, kde-format
 msgid " Suffix:"
-msgstr " Sonek:"
+msgstr " Son ek:"
 
 #. i18n: ectx: property (text), widget (QLabel, beginAt)
 #: dialogs/NotesConfigurationDialog.ui:127
