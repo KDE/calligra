@@ -516,6 +516,7 @@
           <li xml:lang="tr">OpenDocument dosyaları için AES-256 şifrelemesi desteği ve belge özelliklerinde parola koruması özellikleri geri getirildi.</li>
           <li xml:lang="uk">Відновлено захист паролем у властивостях документа і додано підтримку шифрування AES-256 для файлів OpenDocument.</li>
           <li xml:lang="uz">Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi.</li>
+          <li xml:lang="zh-CN">在文档属性中恢复密码保护，并支持对 OpenDocument 文件使用 AES-256 加密。</li>
           <li>Fix font selection and preserve font families when loading styles and formatting text.</li>
           <li xml:lang="ar">إصلاح اختيار الخطوط والحفاظ على عائلات الخطوط عند تحميل الأنماط وتنسيق النص.</li>
           <li xml:lang="ca">Corregeix la selecció de les lletres i conserva les famílies de lletres quan es carreguen els estils i el format de text.</li>
@@ -537,6 +538,7 @@
           <li xml:lang="tr">Stilleri ve metin biçimlendirmesini yüklerken yazı tipi seçimi ve yazı tipi aileleri artık korunuyor.</li>
           <li xml:lang="uk">Виправлено вибір шрифтів і збереження гарнітури шрифтів під час завантаження стилів та форматування тексту.</li>
           <li xml:lang="uz">Uslublarni yuklaş va matnni formatlaşda şrift tanlaş va şrift oilalarini saqlaş tuzatildi.</li>
+          <li xml:lang="zh-CN">修复字体选择，并在加载样式和格式化文本时保留字体系列。</li>
           <li>Update RTF document import to use QRtfReader.</li>
           <li xml:lang="ar">تحديث عملية استيراد مستندات RTF لاستخدام QRtfReader.</li>
           <li xml:lang="ca">Actualitza la importació de documents RTF per utilitzar QRtfReader.</li>
@@ -558,6 +560,7 @@
           <li xml:lang="tr">RTF belgesi içe aktarma, artık QRtfReader kullanıyor.</li>
           <li xml:lang="uk">Оновлено засіб імпортування документів RTF з метою використання QRtfReader.</li>
           <li xml:lang="uz">QRtfReader dan foydalaniş uçun RTF hujjat importi yangilandi.</li>
+          <li xml:lang="zh-CN">更新 RTF 文档导入以使用 QRtfReader。</li>
           <li>Improve mathematical formula editing experience.</li>
           <li xml:lang="ar">تحسين تجربة تحرير الصيغ الرياضية.</li>
           <li xml:lang="ca">Millorar l'experiència d'edició de fórmules matemàtiques.</li>
@@ -579,6 +582,7 @@
           <li xml:lang="tr">Matematiksel formül düzenleme deneyimi iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено середовище редагування математичних формул.</li>
           <li xml:lang="uz">Matematik formulalarni tahrirlaş qulayligi oşirildi.</li>
+          <li xml:lang="zh-CN">改善数学公式编辑体验。</li>
           <li>Improve undo handling for section names and list numbering.</li>
           <li xml:lang="ar">تحسين معالجة التراجع فيما يخص أسماء الأقسام وترقيم القوائم.</li>
           <li xml:lang="ca">Millora la gestió de desfer dels noms de seccions i la numeració de llistes.</li>
@@ -600,6 +604,7 @@
           <li xml:lang="tr">Bölüm adları ve liste numaralandırması için geri alma iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено обробку скасування дій для назв розділів і нумерації списків.</li>
           <li xml:lang="uz">Bölim nomlari va röyxat raqamlari uçun bekor qiliş işi yaxşilandi.</li>
+          <li xml:lang="zh-CN">改进对章节名称和列表编号的撤销处理。</li>
           <li>Fix memory leaks when editing documents and working with shapes.</li>
           <li xml:lang="ar">إصلاح تسريبات الذاكرة عند تحرير المستندات والتعامل مع الأشكال.</li>
           <li xml:lang="ca">Corregeix fuites de memòria en editar documents i treballar amb formes.</li>
@@ -621,6 +626,7 @@
           <li xml:lang="tr">Belge düzenlerken ve şekillerle çalışırken oluşan bellek sızıntıları giderildi.</li>
           <li xml:lang="uk">Виправлено витоки пам’яті під час редагування документів і роботи з формами.</li>
           <li xml:lang="uz">Hujjatlarni tahrirlaş va şakllar bilan işlaşdagi xotira sizib çiqişlari tuzatildi.</li>
+          <li xml:lang="zh-CN">修复在编辑文档和处理形状时的内存泄漏。</li>
         </ul>
       </description>
     </release>

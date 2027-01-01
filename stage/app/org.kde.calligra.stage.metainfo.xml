@@ -435,6 +435,7 @@
           <li xml:lang="tr">OpenDocument 1.4 standardıyla uyumluluk iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено сумісність зі стандартом OpenDocument 1.4.</li>
           <li xml:lang="uz">OpenDocument 1.4 standarti bilan moslik yaxşilandi.</li>
+          <li xml:lang="zh-CN">提高与 OpenDocument 1.4 标准的兼容性。</li>
           <li>Restore password protection in Document Properties and support AES-256 encryption for OpenDocument files.</li>
           <li xml:lang="ar">استعادة حماية كلمة السر في خصائص المستند، ودعم تعمية AES-256 لملفات OpenDocument.</li>
           <li xml:lang="ca">Restaura la protecció amb contrasenya a les Propietats del document i admet l'encriptatge AES-256 als fitxers OpenDocument.</li>
@@ -456,6 +457,7 @@
           <li xml:lang="tr">OpenDocument dosyaları için AES-256 şifrelemesi desteği ve belge özelliklerinde parola koruması özellikleri geri getirildi.</li>
           <li xml:lang="uk">Відновлено захист паролем у властивостях документа і додано підтримку шифрування AES-256 для файлів OpenDocument.</li>
           <li xml:lang="uz">Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi.</li>
+          <li xml:lang="zh-CN">在文档属性中恢复密码保护，并支持 OpenDocument 文件的 AES-256 加密。</li>
           <li>Fix font selection and preserve font families when loading styles and formatting text.</li>
           <li xml:lang="ar">إصلاح اختيار الخطوط والحفاظ على عائلات الخطوط عند تحميل الأنماط وتنسيق النص.</li>
           <li xml:lang="ca">Corregeix la selecció de les lletres i conserva les famílies de lletres quan es carreguen els estils i el format de text.</li>
@@ -477,6 +479,7 @@
           <li xml:lang="tr">Stilleri ve metin biçimlendirmesini yüklerken yazı tipi seçimi ve yazı tipi aileleri artık korunuyor.</li>
           <li xml:lang="uk">Виправлено вибір шрифтів і збереження гарнітури шрифтів під час завантаження стилів та форматування тексту.</li>
           <li xml:lang="uz">Uslublarni yuklaş va matnni formatlaşda şrift tanlaş va şrift oilalarini saqlaş tuzatildi.</li>
+          <li xml:lang="zh-CN">修复字体选择并在加载样式和格式化文本时保留字体类。</li>
           <li>Improve undo and redo when moving path points and control points.</li>
           <li xml:lang="ar">تحسين وظيفتي التراجع والإعادة عند تحريك نقاط المسار ونقاط التحكم.</li>
           <li xml:lang="ca">Millora el desfer i refer en moure els punts de camí i els punts de control.</li>
@@ -498,6 +501,7 @@
           <li xml:lang="tr">Yol ve denetim noktalarını hareket ettirme ile ilgili geri alma/yineleme işlemleri iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено скасування та повторення дій під час пересування точок контуру і контрольних точок.</li>
           <li xml:lang="uz">Yöl nuqtalari va boşqaruv nuqtalarini siljitişda bekor qiliş va qaytariş yaxşilandi.</li>
+          <li xml:lang="zh-CN">在移动路径点和控制点时改进撤销和重做功能。</li>
           <li>Fix memory leaks in slide animations and document editing.</li>
           <li xml:lang="ar">إصلاح تسريبات الذاكرة في رسوم الشرائح المتحركة وتحرير المستندات.</li>
           <li xml:lang="ca">Corregeix fuites de memòria a les animacions de diapositives i l'edició de documents.</li>
@@ -520,6 +524,7 @@
           <li xml:lang="tr">Belge düzenlerken ve şekillerle çalışırken oluşan bellek sızıntıları giderildi.</li>
           <li xml:lang="uk">Усунено витоки пам'яті в анімаціях слайдів та під час редагування документів.</li>
           <li xml:lang="uz">Slayd animatsiyalari va hujjatni tahrirlaşdagi xotira sizib çiqişlari tuzatildi.</li>
+          <li xml:lang="zh-CN">修复幻灯片动画和文档编辑中的内存泄漏。</li>
         </ul>
       </description>
     </release>
